@@ -98,7 +98,6 @@ namespace Content.Client.Entry
         {
             Dependencies.BuildGraph();
             Dependencies.InjectDependencies(this);
-            // InitializeCMUDynamicCassetteNetwork(); // RuCM edit: moved into Content.RUMC
             InitializeRuMCDynamicCassetteNetwork(); // RuCM edit
 
             _contentLoc.Initialize();

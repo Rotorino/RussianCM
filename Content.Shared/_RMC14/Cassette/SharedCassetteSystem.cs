@@ -527,7 +527,7 @@ public abstract partial class SharedCassetteSystem : EntitySystem
         args.Verbs.Add(new AlternativeVerb
         {
             Text = Loc.GetString(HasComp<RuMCDynamicCassetteComponent>(tape) // RuCM edit
-                ? "rumc-cassette-tape-dynamic-choose"
+                ? "rumc-cassette-tape-dynamic-choose" // RuCM edit
                 : "rmc-cassette-tape-custom-choose"),
             Act = () =>
             {
