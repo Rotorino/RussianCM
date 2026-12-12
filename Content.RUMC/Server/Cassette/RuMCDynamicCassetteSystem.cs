@@ -31,6 +31,7 @@ public sealed class RuMCDynamicCassetteSystem : EntitySystem
     [Dependency] private readonly IGameTiming _timing = default!;
     [Dependency] private readonly SharedTransformSystem _transform = default!;
     [Dependency] private readonly CassetteSystem _cassette = default!;
+    [Dependency] private readonly SharedAudioSystem _audio = default!;
 
     private readonly MemoryContentRoot _content = new();
     private readonly Dictionary<Guid, byte[]> _tracks = new();
@@ -44,6 +45,13 @@ public sealed class RuMCDynamicCassetteSystem : EntitySystem
     private readonly Dictionary<NetUserId, CacheRequest> _cacheRequests = new();
     private readonly Queue<TrackDelivery> _trackDeliveries = new();
     private readonly HashSet<TrackDelivery> _pendingTrackDeliveries = new();
+    private readonly Dictionary<TrackDelivery, TimeSpan> _trackDeliveryDeadlines = new();
+    private readonly Dictionary<EntityUid, DynamicPlayback> _playbacks = new();
+    private readonly Dictionary<PlaybackListener, ListenerStream> _listenerStreams = new();
+    private readonly List<EntityUid> _playbacksToStop = new();
+    private readonly List<PlaybackListener> _listenerStreamsToStop = new();
+    private readonly List<PlaybackListener> _listenerRemovalScratch = new();
+    private readonly List<TrackDelivery> _deliveryRemovalScratch = new();
     private int _storedBytes;
     private int _pendingUploadBytes;
     private TimeSpan _nextTrackDelivery;
@@ -263,7 +271,7 @@ public sealed class RuMCDynamicCassetteSystem : EntitySystem
             _clientTracks.Remove(args.Session.UserId);
             _clientTrackCachesReceived.Remove(args.Session.UserId);
             _cacheRequests.Remove(args.Session.UserId);
-            RemoveClientPlayback(args.Session.UserId);
+            StopPlayback(userId: args.Session.UserId);
             RemovePendingDeliveries(args.Session.UserId);
             RemoveUploads(args.Session.UserId);
             if (_activePermits.Remove(args.Session.UserId, out var permit))
@@ -377,12 +385,7 @@ public sealed class RuMCDynamicCassetteSystem : EntitySystem
 
     private void ClearTracks()
     {
-        _listenerRemovalScratch.Clear();
-        _listenerRemovalScratch.AddRange(_listenerStreams.Keys);
-        foreach (var listener in _listenerRemovalScratch)
-        {
-            StopListenerStream(listener);
-        }
+        StopPlayback();
         _tracks.Clear();
         _permits.Clear();
         _uploads.Clear();
@@ -395,7 +398,6 @@ public sealed class RuMCDynamicCassetteSystem : EntitySystem
         _trackDeliveries.Clear();
         _pendingTrackDeliveries.Clear();
         _trackDeliveryDeadlines.Clear();
-        _playbacks.Clear();
         _content.Clear();
         _storedBytes = 0;
         _pendingUploadBytes = 0;
@@ -476,16 +478,6 @@ public sealed class RuMCDynamicCassetteSystem : EntitySystem
     }
     private readonly record struct CacheRequest(Guid Id, TimeSpan ExpiresAt);
     private readonly record struct TrackDelivery(NetUserId UserId, Guid TrackId);
-
-    [Dependency] private readonly SharedAudioSystem _audio = default!;
-
-    private readonly Dictionary<TrackDelivery, TimeSpan> _trackDeliveryDeadlines = new();
-    private readonly Dictionary<EntityUid, DynamicPlayback> _playbacks = new();
-    private readonly Dictionary<PlaybackListener, ListenerStream> _listenerStreams = new();
-    private readonly List<EntityUid> _playbacksToStop = new();
-    private readonly List<PlaybackListener> _listenerStreamsToStop = new();
-    private readonly List<PlaybackListener> _listenerRemovalScratch = new();
-    private readonly List<TrackDelivery> _deliveryRemovalScratch = new();
 
     private void OnPublicPlayback(Entity<CassettePlayerComponent> player, ref RuMCPublicCassettePlaybackEvent args)
     {
@@ -706,29 +698,21 @@ public sealed class RuMCDynamicCassetteSystem : EntitySystem
         _listenerStreams[listener] = new ListenerStream(playback.TrackId, audio.Entity);
     }
 
-    private void StopPlayback(EntityUid speaker)
+    private void StopPlayback(EntityUid? speaker = null, NetUserId? userId = null)
     {
-        _playbacks.Remove(speaker);
+        if (speaker is { } targetSpeaker)
+            _playbacks.Remove(targetSpeaker);
+        else if (userId is null)
+            _playbacks.Clear();
+
         _listenerRemovalScratch.Clear();
         foreach (var listener in _listenerStreams.Keys)
         {
-            if (listener.Speaker == speaker)
-                _listenerRemovalScratch.Add(listener);
-        }
+            if (speaker is { } selectedSpeaker && listener.Speaker != selectedSpeaker ||
+                userId is { } selectedUserId && listener.UserId != selectedUserId)
+                continue;
 
-        foreach (var listener in _listenerRemovalScratch)
-        {
-            StopListenerStream(listener);
-        }
-    }
-
-    private void RemoveClientPlayback(NetUserId userId)
-    {
-        _listenerRemovalScratch.Clear();
-        foreach (var listener in _listenerStreams.Keys)
-        {
-            if (listener.UserId == userId)
-                _listenerRemovalScratch.Add(listener);
+            _listenerRemovalScratch.Add(listener);
         }
 
         foreach (var listener in _listenerRemovalScratch)
@@ -782,7 +766,7 @@ public sealed class RuMCDynamicCassetteSystem : EntitySystem
     private sealed class DynamicPlayback(Guid trackId, TimeSpan startedAt)
     {
         public readonly Guid TrackId = trackId;
-        public AudioState State = AudioState.Playing;
+        public AudioState State { get; private set; } = AudioState.Playing;
         private readonly TimeSpan _startedAt = startedAt;
         private TimeSpan _pausedDuration;
         private TimeSpan? _pausedAt;
