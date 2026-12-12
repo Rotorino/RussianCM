@@ -513,6 +513,9 @@ public sealed class RuMCDynamicCassetteSystem : EntitySystem
         GetClientTracks(session.UserId).Add(message.TrackId);
     }
 
+    private static float GetTrackDeliveryRange(CassettePlayerComponent player) =>
+        player.AudioParams.MaxDistance + 2f;
+
     private void QueueTracksInRangeRuMC()
     {
         if (_tracks.Count == 0 || _clientTrackCachesReceived.Count == 0)
@@ -523,7 +526,7 @@ public sealed class RuMCDynamicCassetteSystem : EntitySystem
             if (!TryGetPlaybackPlayer(speaker, playback, out var player))
                 continue;
 
-            var deliveryRange = player.AudioParams.MaxDistance + 2f;
+            var deliveryRange = GetTrackDeliveryRange(player);
             foreach (var userId in _clientTrackCachesReceived)
             {
                 if (!_players.TryGetSessionById(userId, out var session) ||
@@ -589,7 +592,7 @@ public sealed class RuMCDynamicCassetteSystem : EntitySystem
                 !TryGetPlaybackPlayer(speaker, playback, out var player))
                 continue;
 
-            if (_transform.InRange(user, speaker, player.AudioParams.MaxDistance + 2f))
+            if (_transform.InRange(user, speaker, GetTrackDeliveryRange(player)))
                 return true;
         }
 
@@ -632,7 +635,7 @@ public sealed class RuMCDynamicCassetteSystem : EntitySystem
                 !_players.TryGetSessionById(listener.UserId, out var session) ||
                 session.AttachedEntity is not { } user ||
                 !TryGetPlaybackPlayer(listener.Speaker, playback, out var player) ||
-                !_transform.InRange(user, listener.Speaker, player.AudioParams.MaxDistance + 2f))
+                !_transform.InRange(user, listener.Speaker, GetTrackDeliveryRange(player)))
             {
                 _listenerStreamsToStop.Add(listener);
             }
