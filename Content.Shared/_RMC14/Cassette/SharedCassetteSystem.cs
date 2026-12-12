@@ -5,7 +5,6 @@ using Content.Shared.Actions;
 using Content.Shared.Actions.Components;
 using Content.Shared.Clothing;
 using Content.Shared.Clothing.EntitySystems;
-// using Content.Shared.CMU14.Cassette; // RuCM edit: moved to RuMC
 using Content.Shared._RuMC14.Cassette; // RuCM edit
 using Content.Shared.Examine;
 using Content.Shared.Hands.EntitySystems;
@@ -319,9 +318,6 @@ public abstract partial class SharedCassetteSystem : EntitySystem
             }
 
             // RuCM edit Start
-            // player.Comp.AudioStream = publicPlayback
-            //     ? _audio.PlayPvs(song, player, audioParams)?.Entity
-            //     : _audio.PlayGlobal(song, actor, audioParams)?.Entity;
             if (publicPlayback)
             {
                 var playback = new RuMCPublicCassettePlaybackEvent(tapeId.Value, tape.Value);
