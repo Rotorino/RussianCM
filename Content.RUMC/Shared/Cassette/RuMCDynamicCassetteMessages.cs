@@ -20,7 +20,7 @@ public static class RuMCDynamicCassetteLimits
     public const int MaxDurationSeconds = 10 * 60;
     public const uint MaxSampleRate = 48000;
     public static readonly TimeSpan UploadPermitLifetime = TimeSpan.FromSeconds(30);
-    public static readonly ResPath ContentPrefix = new("/Audio/CMU14/DynamicCassettes");
+    public static readonly ResPath ContentPrefix = new("/Audio/_RuMC14/DynamicCassettes");
 
     public static bool HasOggContainerHeader(ReadOnlySpan<byte> data) =>
         data.Length >= 4 && data[0] == (byte) 'O' && data[1] == (byte) 'g' &&

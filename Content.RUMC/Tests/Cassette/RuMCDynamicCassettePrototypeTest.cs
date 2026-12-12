@@ -3,7 +3,7 @@ using Content.Shared.Hands;
 using Content.Shared._RMC14.Cassette;
 using Robust.Shared.Map;
 
-namespace Content.IntegrationTests.CMU14.Cassette;
+namespace Content.IntegrationTests._RuMC14.Cassette;
 
 [TestFixture]
 public sealed class RuMCDynamicCassettePrototypeTest

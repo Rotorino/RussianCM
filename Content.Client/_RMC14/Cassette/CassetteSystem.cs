@@ -1,9 +1,11 @@
-// CMU14 Begin: dynamic cassette uploads
+// RuCM edit Start: dynamic cassette uploads
 using System.IO;
 using System.Threading.Tasks;
+// using Content.Client.CMU14.Cassette; // RuCM edit: moved to RuMC
+// using Content.Shared.CMU14.Cassette; // RuCM edit: moved to RuMC
 using Content.Client._RuMC14.Cassette; // RuCM edit
-using Content.Shared._RuMC14.Cassette;
-// CMU14 End
+using Content.Shared._RuMC14.Cassette; // RuCM edit
+// RuCM edit End
 using Content.Shared._RMC14.Cassette;
 using Content.Shared._RMC14.CCVar;
 using Content.Shared.GameTicking;
@@ -50,7 +52,7 @@ public sealed partial class CassetteSystem : SharedCassetteSystem
         SubscribeLocalEvent<CassettePlayerComponent, ComponentRemove>(OnPlayerRemoved); // CMU14
 
         Subs.CVar(_config, RMCCVars.VolumeGainCassettes, SetGain, true);
-        _dynamicCassettes.UploadFinished += OnDynamicUploadFinished; // CMU14
+        _dynamicCassettes.UploadFinished += OnDynamicUploadFinished; // RuCM edit
 
         // CMU14 Begin: AudioSystem loads songs when played. Preloading every tape retains
         // the entire decoded music library in native audio buffers for the client's lifetime.
@@ -160,7 +162,7 @@ public sealed partial class CassetteSystem : SharedCassetteSystem
 
     protected override async void ChooseCustomTrack(Entity<CassetteTapeComponent> tape)
     {
-        // CMU14 Begin: server-backed custom cassette uploads
+        // RuCM edit Start: server-backed custom cassette uploads
         try
         {
             if (!_timing.IsFirstTimePredicted || _trackDialogOpen)
@@ -296,7 +298,7 @@ public sealed partial class CassetteSystem : SharedCassetteSystem
         if (_player.LocalEntity is { } player)
             _popup.PopupEntity(Loc.GetString(localization), player, player);
     }
-    // CMU14 End
+    // RuCM edit End
 
     private void SetAudioGain(EntityUid? audio)
     {

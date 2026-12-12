@@ -4,7 +4,7 @@ using System.Linq;
 using Content.Shared._RuMC14.Cassette;
 using NUnit.Framework;
 
-namespace Content.Tests.CMU14.Cassette;
+namespace Content.Tests._RuMC14.Cassette;
 
 [TestFixture]
 public sealed class RuMCDynamicCassetteValidationTest

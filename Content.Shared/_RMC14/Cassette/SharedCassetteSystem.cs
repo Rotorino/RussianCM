@@ -5,7 +5,7 @@ using Content.Shared.Actions;
 using Content.Shared.Actions.Components;
 using Content.Shared.Clothing;
 using Content.Shared.Clothing.EntitySystems;
-using Content.Shared._RuMC14.Cassette; // CMU14
+// using Content.Shared.CMU14.Cassette; // RuCM edit: moved to RuMC
 using Content.Shared._RuMC14.Cassette; // RuCM edit
 using Content.Shared.Examine;
 using Content.Shared.Hands.EntitySystems;
@@ -307,7 +307,7 @@ public abstract partial class SharedCassetteSystem : EntitySystem
         {
             var song = tapeComp.Songs[tape.Value];
             var audioParams = player.Comp.AudioParams;
-            var publicPlayback = HasComp<RuMCPublicCassettePlayerComponent>(player); // CMU14
+            var publicPlayback = HasComp<RuMCPublicCassettePlayerComponent>(player); // RuCM edit
             if (!publicPlayback && TryComp(actor, out ActorComponent? actorComp))
             {
                 var gain = _netConfig.GetClientCVar(actorComp.PlayerSession.Channel, RMCCVars.VolumeGainCassettes);
@@ -318,7 +318,7 @@ public abstract partial class SharedCassetteSystem : EntitySystem
             // player.Comp.AudioStream = publicPlayback
             //     ? _audio.PlayPvs(song, player, audioParams)?.Entity
             //     : _audio.PlayGlobal(song, actor, audioParams)?.Entity;
-            if (publicPlayback) // CMU14
+            if (publicPlayback)
             {
                 var playback = new RuMCPublicCassettePlaybackEvent(tapeId.Value, tape.Value);
                 RaiseLocalEvent(player, ref playback);
@@ -425,7 +425,7 @@ public abstract partial class SharedCassetteSystem : EntitySystem
         if (HasComp<XenoComponent>(user))
             return;
 
-        // CMU14 Begin: public cassette player controls
+        // RuCM edit Start: public cassette player controls
         if (HasComp<RuMCPublicCassettePlayerComponent>(ent))
         {
             if (!TryGetTape(ent, out _))
@@ -471,7 +471,7 @@ public abstract partial class SharedCassetteSystem : EntitySystem
             });
             return;
         }
-        // CMU14 End
+        // RuCM edit End
 
         args.Verbs.Add(new AlternativeVerb
         {
@@ -480,7 +480,7 @@ public abstract partial class SharedCassetteSystem : EntitySystem
         });
     }
 
-    // CMU14 method
+    // RuCM edit method
     private bool CanControlPublicPlayer(Entity<CassettePlayerComponent> player, EntityUid user)
     {
         return HasComp<RuMCPublicCassettePlayerComponent>(player) &&
@@ -492,7 +492,7 @@ public abstract partial class SharedCassetteSystem : EntitySystem
     {
         using (args.PushGroup(nameof(CassetteTapeComponent)))
         {
-            // CMU14 Begin: dynamic cassette examine text
+            // RuCM edit Start: dynamic cassette examine text
             if (TryComp(ent, out RuMCDynamicCassetteComponent? dynamicCassette))
             {
                 args.PushMarkup(Loc.GetString("rumc-cassette-tape-dynamic-examine",
@@ -503,7 +503,8 @@ public abstract partial class SharedCassetteSystem : EntitySystem
                         ("title", FormattedMessage.EscapeText(title))));
             }
             else if (ent.Comp.Custom)
-                args.PushMarkup(Loc.GetString("rmc-cassette-tape-custom")); // CMU14 End
+                args.PushMarkup(Loc.GetString("rmc-cassette-tape-custom"));
+            // RuCM edit End
             else
                 args.PushMarkup(Loc.GetString("rmc-cassette-tape-examine", ("total", ent.Comp.Songs.Count)));
         }
@@ -525,7 +526,7 @@ public abstract partial class SharedCassetteSystem : EntitySystem
 
         args.Verbs.Add(new AlternativeVerb
         {
-            Text = Loc.GetString(HasComp<RuMCDynamicCassetteComponent>(tape) // CMU14
+            Text = Loc.GetString(HasComp<RuMCDynamicCassetteComponent>(tape) // RuCM edit
                 ? "rumc-cassette-tape-dynamic-choose"
                 : "rmc-cassette-tape-custom-choose"),
             Act = () =>

@@ -50,6 +50,7 @@ public sealed class CMUNetworkMessageBoundsTest
         yield return Case(new MentorMessagesReceivedMsg(), fixedLength: true);
         yield return Case(new RMCExcludedTimersMsg());
         yield return Case(new MappingMapDataMessage(), prefix: b => b.WriteVariableInt32(1));
+        // RuCM edit Start: cassette network messages
         yield return Case(new RuMCCassetteUploadStartMsg(), prefix: b => b.Write(Guid.Empty.ToByteArray()), suffix: "Title");
         yield return Case(new RuMCCassetteUploadChunkMsg(), prefix: b =>
         {
@@ -62,6 +63,7 @@ public sealed class CMUNetworkMessageBoundsTest
             b.Write(Guid.Empty.ToByteArray());
             b.Write(byte.MaxValue);
         });
+        // RuCM edit End
     }
 
     [TestCaseSource(nameof(TruncatedMessages))]
@@ -116,6 +118,7 @@ public sealed class CMUNetworkMessageBoundsTest
         Assert.That(receivedMentors.Messages, Is.EqualTo(mentors.Messages));
         Assert.That(receivedMentors.IsHistory, Is.True);
 
+        // RuCM edit Start: cassette cache round-trip
         var cache = new RuMCCassetteTrackCacheMsg
         {
             RequestId = Guid.Parse("f5bb8042-a3b2-491e-8161-315c31ab1343"),
@@ -131,8 +134,10 @@ public sealed class CMUNetworkMessageBoundsTest
             Assert.That(receivedCache.RequestId, Is.EqualTo(cache.RequestId));
             Assert.That(receivedCache.TrackIds, Is.EqualTo(cache.TrackIds));
         });
+        // RuCM edit End
     }
 
+    // RuCM edit Start: cassette transfer coverage
     [Test]
     public void CassetteTransferMessagesUseBoundedOrderedUploads()
     {
@@ -154,11 +159,9 @@ public sealed class CMUNetworkMessageBoundsTest
             Data = data,
         };
         var receivedChunk = RoundTrip(chunk, new RuMCCassetteUploadChunkMsg());
-        // RuCM edit Start
         var trackId = Guid.Parse("a057f84f-215e-4730-864f-a15105f578d4");
         var ready = new RuMCCassetteTrackReadyMsg { TrackId = trackId };
         var receivedReady = RoundTrip(ready, new RuMCCassetteTrackReadyMsg());
-        // RuCM edit End
 
         Assert.Multiple(() =>
         {
@@ -166,16 +169,17 @@ public sealed class CMUNetworkMessageBoundsTest
             Assert.That(chunk.DeliveryMethod, Is.EqualTo(NetDeliveryMethod.ReliableOrdered));
             Assert.That(new RuMCCassetteTrackDataMsg().DeliveryMethod,
                 Is.EqualTo(NetDeliveryMethod.ReliableUnordered));
-            Assert.That(ready.DeliveryMethod, Is.EqualTo(NetDeliveryMethod.ReliableOrdered)); // RuCM edit
+            Assert.That(ready.DeliveryMethod, Is.EqualTo(NetDeliveryMethod.ReliableOrdered));
             Assert.That(receivedStart.Permit, Is.EqualTo(permit));
             Assert.That(receivedStart.Title, Is.EqualTo(start.Title));
             Assert.That(receivedStart.TotalBytes, Is.EqualTo(start.TotalBytes));
             Assert.That(receivedChunk.Permit, Is.EqualTo(permit));
             Assert.That(receivedChunk.Offset, Is.Zero);
             Assert.That(receivedChunk.Data, Is.EqualTo(data));
-            Assert.That(receivedReady.TrackId, Is.EqualTo(trackId)); // RuCM edit
+            Assert.That(receivedReady.TrackId, Is.EqualTo(trackId));
         });
     }
+    // RuCM edit End
 
     [Test]
     public void ExactLengthPayloadReachesDeserializer()

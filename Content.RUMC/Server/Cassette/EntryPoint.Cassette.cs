@@ -1,31 +1,28 @@
-using Content.Server._RuMC14.Cassette; // RuCM edit
+using Content.Server._RuMC14.Cassette;
 using Content.Shared._RuMC14.Cassette;
-using Content.Shared._RuMC14.Cassette; // RuCM edit
 using Robust.Shared.Network;
 
 namespace Content.Server.Entry;
 
 public sealed partial class EntryPoint
 {
-    [Dependency] private readonly IServerNetManager _cmuCassetteNet = default!;
+    [Dependency] private readonly IServerNetManager _ruMCCassetteNet = default!;
 
-    private void InitializeRuMCDynamicCassetteNetwork() // RuCM edit
+    private void InitializeRuMCDynamicCassetteNetwork()
     {
-        _cmuCassetteNet.RegisterNetMessage<RuMCCassetteUploadPermitRequestMsg>(message =>
-            _entSys.GetEntitySystem<RuMCDynamicCassetteSystem>().OnPermitRequest(message)); // RuCM edit
-        _cmuCassetteNet.RegisterNetMessage<RuMCCassetteUploadStartMsg>(message =>
-            _entSys.GetEntitySystem<RuMCDynamicCassetteSystem>().OnUploadStart(message)); // RuCM edit
-        _cmuCassetteNet.RegisterNetMessage<RuMCCassetteUploadChunkMsg>(message =>
-            _entSys.GetEntitySystem<RuMCDynamicCassetteSystem>().OnUploadChunk(message)); // RuCM edit
-        _cmuCassetteNet.RegisterNetMessage<RuMCCassetteUploadPermitMsg>();
-        _cmuCassetteNet.RegisterNetMessage<RuMCCassetteTrackDataMsg>();
-        // RuCM edit Start
-        _cmuCassetteNet.RegisterNetMessage<RuMCCassetteTrackReadyMsg>(message =>
+        _ruMCCassetteNet.RegisterNetMessage<RuMCCassetteUploadPermitRequestMsg>(message =>
+            _entSys.GetEntitySystem<RuMCDynamicCassetteSystem>().OnPermitRequest(message));
+        _ruMCCassetteNet.RegisterNetMessage<RuMCCassetteUploadStartMsg>(message =>
+            _entSys.GetEntitySystem<RuMCDynamicCassetteSystem>().OnUploadStart(message));
+        _ruMCCassetteNet.RegisterNetMessage<RuMCCassetteUploadChunkMsg>(message =>
+            _entSys.GetEntitySystem<RuMCDynamicCassetteSystem>().OnUploadChunk(message));
+        _ruMCCassetteNet.RegisterNetMessage<RuMCCassetteUploadPermitMsg>();
+        _ruMCCassetteNet.RegisterNetMessage<RuMCCassetteTrackDataMsg>();
+        _ruMCCassetteNet.RegisterNetMessage<RuMCCassetteTrackReadyMsg>(message =>
             _entSys.GetEntitySystem<RuMCDynamicCassetteSystem>().OnTrackReady(message));
-        // RuCM edit End
-        _cmuCassetteNet.RegisterNetMessage<RuMCCassetteTrackCacheRequestMsg>();
-        _cmuCassetteNet.RegisterNetMessage<RuMCCassetteTrackCacheMsg>(message =>
-            _entSys.GetEntitySystem<RuMCDynamicCassetteSystem>().OnTrackCache(message)); // RuCM edit
-        _cmuCassetteNet.RegisterNetMessage<RuMCCassetteUploadResultMsg>();
+        _ruMCCassetteNet.RegisterNetMessage<RuMCCassetteTrackCacheRequestMsg>();
+        _ruMCCassetteNet.RegisterNetMessage<RuMCCassetteTrackCacheMsg>(message =>
+            _entSys.GetEntitySystem<RuMCDynamicCassetteSystem>().OnTrackCache(message));
+        _ruMCCassetteNet.RegisterNetMessage<RuMCCassetteUploadResultMsg>();
     }
 }
