@@ -6,7 +6,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Client._RuMC14.Cassette;
 
-public sealed partial class RuMCDynamicCassetteSystem : EntitySystem
+public sealed class RuMCDynamicCassetteSystem : EntitySystem
 {
     [Dependency] private readonly INetManager _net = default!;
     [Dependency] private readonly IResourceManager _resources = default!;
@@ -18,6 +18,11 @@ public sealed partial class RuMCDynamicCassetteSystem : EntitySystem
     private PendingUpload? _uploadInFlight;
 
     public event Action<RuMCCassetteUploadStatus, Guid>? UploadFinished;
+
+    private void ConfirmTrackReady(Guid trackId)
+    {
+        _net.ClientSendMessage(new RuMCCassetteTrackReadyMsg { TrackId = trackId });
+    }
 
     public override void Initialize()
     {
