@@ -10,6 +10,7 @@ using Content.Shared.CCVar;
 using Content.Shared.CMU14.Atmos;
 using Content.Shared.CMU14.Chemistry.Fuel;
 using Content.Shared.CMU14.Chemistry.Reagents;
+using Content.Shared.CMU14.Round.Antags.Arsonist;
 using Content.Shared.CMU14.Weapons;
 using Content.Shared.Chemistry.Components;
 using Content.Shared.Chemistry.EntitySystems;
@@ -23,6 +24,7 @@ using Content.Shared.Trigger.Systems;
 using Robust.Shared.Containers;
 using Robust.Shared.GameObjects;
 using Robust.Shared.Map;
+using Content.Shared._RuCM.Balance; // RuMC edit
 
 namespace Content.IntegrationTests._CMU14.Research;
 
@@ -188,10 +190,13 @@ public sealed class CMUFireConsistencyTest : GameTest
             var fires = Fires();
             Assert.Multiple(() =>
             {
-                Assert.That(fires, Has.Length.EqualTo(CircleTiles(CMUFuelProfileSystem.CircleRadius(FixedPoint2.New(20), 5))),
-                    "20u bursts into a √20 ≈ 4 tile circle");
+                // RuMC edit start
+                var radius = SEntMan.System<CMUFuelProfileSystem>().GrenadeRadius(FixedPoint2.New(20),
+                    Math.Min(5, Server.CfgMan.GetCVar(RuBalanceCVars.ChemGrenadeFireMaxRadius)));
+                Assert.That(fires, Has.Length.EqualTo(CircleTiles(radius)), $"20u bursts into a radius {radius} circle");
+                // RuMC edit end
                 foreach (var fire in fires)
-                    AssertTiered(fire, 30);
+                    AssertTiered(fire, Math.Min(30, Server.CfgMan.GetCVar(RuBalanceCVars.ChemGrenadeFireMaxIntensity))); // RuMC edit
                 foreach (var beaker in beakers)
                 {
                     Assert.That(solutions.TryGetSolution(beaker, "beaker", out _, out var left), Is.True);
@@ -290,6 +295,40 @@ public sealed class CMUFireConsistencyTest : GameTest
         });
     }
 
+    [TestCase(false)]
+    [TestCase(true)]
+    public async Task CraftedAlcoholMolotovSpreadsOnlyForArsonist(bool arsonist)
+    {
+        var map = await Pair.CreateTestMap();
+        var initialTiles = CircleTiles(CMUFuelProfileSystem.MolotovMaxRadius);
+        await Server.WaitAssertion(() =>
+        {
+            Floor(map, 5);
+            var crafter = SEntMan.SpawnEntity(null, map.GridCoords);
+            if (arsonist)
+                SEntMan.EnsureComponent<ArsonistComponent>(crafter);
+
+            var bottle = SEntMan.SpawnEntity("RMCDrinkAlcoholWhiskey", map.GridCoords);
+            var paper = SEntMan.SpawnEntity("Paper", map.GridCoords);
+            var flammable = SEntMan.System<SharedRMCFlammableSystem>();
+            Assert.That(flammable.CMUTryCraftMolotov(bottle, paper, crafter, out var molotov), Is.True);
+            SEntMan.DeleteEntity(crafter);
+
+            var trigger = new RMCTriggerEvent(null, false);
+            SEntMan.EventBus.RaiseLocalEvent(molotov!.Value, ref trigger);
+            Assert.That(Fires(), Has.Length.EqualTo(initialTiles));
+        });
+
+        await Pair.RunSeconds(9);
+        await Server.WaitAssertion(() =>
+        {
+            if (arsonist)
+                Assert.That(Fires().Length, Is.GreaterThan(initialTiles));
+            else
+                Assert.That(Fires(), Has.Length.EqualTo(initialTiles));
+        });
+    }
+
     /// <summary>
     /// Flowing fuels creep even where the map disables spread, Viscous fuels never creep even where it is enabled,
     /// and plain fuels follow the map default.
@@ -337,9 +376,19 @@ public sealed class CMUFireConsistencyTest : GameTest
             Assert.That(spread.Depth, Is.EqualTo(3));
             spread.NextSpread = TimeSpan.Zero;
             spreading.Update(0);
+            // CMU14: the tile and the colour advertised to clients must match the resulting fire.
+            var warning = SEntMan.QueryEntities<CMUFireSpreadWarningComponent>().Single();
+            var warnedTile = SComp<TransformComponent>(warning.Owner).Coordinates;
+            Assert.That(Fires(), Has.Length.EqualTo(1));
+            Assert.That(SComp<Content.Shared._RMC14.Sprite.SpriteColorComponent>(warning.Owner).Color,
+                Is.EqualTo(SComp<CMUFireTierComponent>(fire.Owner).Color));
+            warning.Comp.IgniteAt = SGameTiming.CurTime;
+            spreading.Update(0);
+            // CMU14 end
             var fires = Fires();
             Assert.That(fires, Has.Length.EqualTo(2), "the Flowing fire spread to a neighbouring tile");
             var child = fires.Single(f => f.Owner != fire.Owner);
+            Assert.That(SComp<TransformComponent>(child.Owner).Coordinates, Is.EqualTo(warnedTile)); // CMU14
             Assert.Multiple(() =>
             {
                 Assert.That(SEntMan.HasComponent<CMUAllowFireSpreadComponent>(child.Owner), Is.True, "the child keeps creeping");
