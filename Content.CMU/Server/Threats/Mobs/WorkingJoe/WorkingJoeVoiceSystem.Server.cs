@@ -51,6 +51,7 @@ public sealed partial class WorkingJoeVoiceSystem : EntitySystem
         args.Handled = true;
     }
 
+    // RuMC edit start: resolve Russian recordings for both the voice menu and NPCs.
     private void OnPlayLine(Entity<WorkingJoeVoiceComponent> ent, ref WorkingJoePlayLineMessage args)
     {
         if (args.Actor == ent.Owner)
@@ -78,6 +79,7 @@ public sealed partial class WorkingJoeVoiceSystem : EntitySystem
         _audio.PlayPvs(sound, ent.Owner);
         return true;
     }
+    // RuMC edit end
 
     private void OnMobStateChanged(Entity<WorkingJoeVoiceComponent> ent, ref MobStateChangedEvent args)
     {

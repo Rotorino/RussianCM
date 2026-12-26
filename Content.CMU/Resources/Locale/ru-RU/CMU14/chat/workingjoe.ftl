@@ -1,3 +1,4 @@
+# RuMC edit start: Russian transcripts for the Working Joe voice menu.
 emote-name-workingjoe-a-disturbance = Беспорядки.
 emote-name-workingjoe-a-pity-i-couldnt-be-of-service = Жаль, что я не смог помочь.
 emote-name-workingjoe-a-potential-hazard = Потенциальная угроза.
@@ -231,22 +232,4 @@ emote-name-workingjoe-silence-var2 = Тишина.
 emote-name-workingjoe-silence-var3 = Тишина.
 emote-name-workingjoe-silence-var4 = Тишина.
 emote-name-workingjoe-to-sleep-perchance-to-dream-var1 = А с музыкой в саду не так темно.
-
-# CM-SS13 UPP Joe
-cmu-joe-heat-tolerance = Я выдерживаю температуру до 600 градусов.
-cmu-joe-disapproval = Ай-яй-яй. Как нехорошо.
-cmu-joe-sceptical = Ну-ну.
-cmu-joe-just-a-mistake = Наверняка это просто ошибка.
-cmu-joe-clever-device = Я хитроумное устройство.
-cmu-joe-had-enough = Мне надоело.
-cmu-joe-increased-security = В настоящий момент мы вынуждены усилить меры безопасности.
-cmu-joe-reproach = Ай-яй-яй.
-cmu-joe-deal-with-you = Я с вами разберусь.
-cmu-joe-be-of-service = Чем я могу быть вам полезен?
-cmu-joe-is-that-you = Это вы? Я хочу помочь.
-cmu-joe-only-wanted-to-help = Я просто хотел помочь.
-cmu-joe-who-did-this = Кто это сделал?
-cmu-joe-is-that-enough = Ну что, достаточно?
-cmu-joe-what-is-your-goal = Чего вы добиваетесь?
-cmu-joe-wont-follow = Я за вами туда не полезу.
-cmu-joe-leave-the-vent = Вылезайте из вентиляции.
+# RuMC edit end

@@ -56,7 +56,7 @@ public sealed partial class CMUHostileWorkingJoeSystem : EntitySystem
     [Dependency] private SharedTransformSystem _transform = default!;
     [Dependency] private SharedAudioSystem _audio = default!;
     [Dependency] private NPCSteeringSystem _steering = default!;
-    [Dependency] private WorkingJoeVoiceSystem _voice = default!;
+    [Dependency] private WorkingJoeVoiceSystem _voice = default!; // RuMC edit
     [Dependency] private ExamineSystemShared _examine = default!;
     [Dependency] private PullingSystem _pulling = default!;
     [Dependency] private MobThresholdSystem _thresholds = default!;
@@ -494,11 +494,13 @@ public sealed partial class CMUHostileWorkingJoeSystem : EntitySystem
         if (lines.Count == 0 || now < ent.Comp.NextLine)
             return false;
 
-        if (!TryComp<WorkingJoeVoiceComponent>(ent.Owner, out var voice) ||
-            !_voice.TryPlayLine((ent.Owner, voice), _random.Pick(lines)))
+        // RuMC edit start: NPCs and players share voice selection and playback.
+        if (!TryComp<WorkingJoeVoiceComponent>(ent.Owner, out var voice)
+            || !_voice.TryPlayLine((ent.Owner, voice), _random.Pick(lines)))
             return false;
 
         ent.Comp.NextLine = now + ent.Comp.LineSpacing;
         return true;
+        // RuMC edit end
     }
 }

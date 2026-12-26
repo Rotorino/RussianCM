@@ -27,9 +27,7 @@ public sealed partial class WorkingJoeVoiceBui : BoundUserInterface
         _window.OnLineSelected += OnLineSelected;
 
         var voice = EntMan.GetComponent<WorkingJoeVoiceComponent>(Owner);
-        var russian = _proto.Index(WorkingJoeVoiceComponent.RussianSounds).Sounds;
         var lines = new List<WorkingJoeVoiceLine>();
-        var english = new List<WorkingJoeVoiceLine>();
         foreach (EmotePrototype emote in _proto.EnumeratePrototypes<EmotePrototype>())
         {
             if (emote.Whitelist?.Tags == null)
@@ -37,8 +35,7 @@ public sealed partial class WorkingJoeVoiceBui : BoundUserInterface
             if (!emote.Whitelist.Tags.Contains(voice.VoiceTag))
                 continue;
 
-            var target = russian.ContainsKey(emote.ID) ? lines : english;
-            target.Add(new()
+            lines.Add(new()
             {
                 EmoteId = emote.ID,
                 DisplayName = _loc.GetString(emote.Name),
@@ -46,7 +43,7 @@ public sealed partial class WorkingJoeVoiceBui : BoundUserInterface
             });
         }
 
-        _window.SetLines(lines, english);
+        _window.SetLines(lines, _proto.Index(WorkingJoeVoiceComponent.RussianSounds)); // RuMC edit
         _window.OpenCentered();
     }
 

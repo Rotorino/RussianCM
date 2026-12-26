@@ -1,0 +1,50 @@
+ent-ActionWorkingJoeVoice = { action-name-workingjoe-voice }
+    .desc = { action-desc-workingjoe-voice }
+
+working-joe-voice-window-title = Синтезатор голоса Рабочего Джо
+working-joe-voice-search-placeholder = Найти реплику…
+working-joe-voice-category-all = Все реплики
+working-joe-voice-category-favorites = ★ Избранное
+working-joe-voice-category-recent = ⏲ Недавние
+working-joe-voice-category-questions = Вопросы
+working-joe-voice-favorite-add = Добавить в избранное
+working-joe-voice-favorite-remove = Убрать из избранного
+working-joe-voice-no-results = Реплик не найдено.
+
+cmu-joe-voice-category-accusation = Обвинения
+cmu-joe-voice-category-alert = Тревога
+cmu-joe-voice-category-apollo = APOLLO
+cmu-joe-voice-category-concern = Беспокойство
+cmu-joe-voice-category-curious = Любопытство
+cmu-joe-voice-category-farewell = Прощание
+cmu-joe-voice-category-greeting = Приветствие
+cmu-joe-voice-category-identification = Опознание
+cmu-joe-voice-category-interrogation = Допрос
+cmu-joe-voice-category-negative = Недовольство
+cmu-joe-voice-category-observation = Наблюдения
+cmu-joe-voice-category-positive = Помощь
+cmu-joe-voice-category-propaganda = Реклама
+cmu-joe-voice-category-search = Поиск
+cmu-joe-voice-category-statement = Сообщения
+cmu-joe-voice-category-threat = Угрозы
+cmu-joe-voice-category-warning = Предупреждения
+cmu-joe-voice-english = Английские записи
+
+# CM-SS13 UPP Joe
+cmu-joe-heat-tolerance = Я выдерживаю температуру до 600 градусов.
+cmu-joe-disapproval = Ай-яй-яй. Как нехорошо.
+cmu-joe-sceptical = Ну-ну.
+cmu-joe-just-a-mistake = Наверняка это просто ошибка.
+cmu-joe-clever-device = Я хитроумное устройство.
+cmu-joe-had-enough = Мне надоело.
+cmu-joe-increased-security = В настоящий момент мы вынуждены усилить меры безопасности.
+cmu-joe-reproach = Ай-яй-яй.
+cmu-joe-deal-with-you = Я с вами разберусь.
+cmu-joe-be-of-service = Чем я могу быть вам полезен?
+cmu-joe-is-that-you = Это вы? Я хочу помочь.
+cmu-joe-only-wanted-to-help = Я просто хотел помочь.
+cmu-joe-who-did-this = Кто это сделал?
+cmu-joe-is-that-enough = Ну что, достаточно?
+cmu-joe-what-is-your-goal = Чего вы добиваетесь?
+cmu-joe-wont-follow = Я за вами туда не полезу.
+cmu-joe-leave-the-vent = Вылезайте из вентиляции.
