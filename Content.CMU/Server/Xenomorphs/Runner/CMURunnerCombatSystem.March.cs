@@ -1,6 +1,7 @@
 using System.Numerics;
 using Content.Server.CMU14.Xenomorphs.Packs;
 using Content.Shared._RMC14.Xenonids.Construction;
+using Content.Shared.CMU14.Expeditions;
 using Content.Shared.DoAfter;
 using Content.Shared.Doors.Components;
 using Content.Shared.Doors.Systems;
@@ -35,14 +36,23 @@ public sealed partial class CMURunnerCombatSystem
             order.NextRoute = default;
         }
         if (order.Route.Count == 0 || brain.EscapePoint != null ||
-            a.Bombarding || a.BracedForBattery || a.Guarding != null || a.BatteryDuty || a.StagingGas ||
-            now - a.LastRifleHit < TimeSpan.FromSeconds(2)) return false;
+            a.Bombarding || a.BracedForBattery || a.Guarding != null || a.BatteryDuty || a.StagingGas) return false;
+        TryComp<CMUAdminXenoComponent>(uid, out var admin);
+        var recall = admin is { Arrived: false, Pack.Order: CMUXenoOrder.FallBack } &&
+                     order.Work == null && !a.Withdrawing && !a.PressingContact &&
+                     !HasComp<ActiveDoAfterComponent>(uid);
+        if (!recall && now - a.LastRifleHit < TimeSpan.FromSeconds(2)) return false;
         if (now < order.Check) return true;
-        if (brain.Target != null && now - brain.SeenAt < TimeSpan.FromSeconds(6)) return false;
+        if (!recall && brain.Target != null && now - brain.SeenAt < TimeSpan.FromSeconds(6)) return false;
         if (order.District > 0 && WoundFraction(uid) > .13f && _weeds.IsOnFriendlyWeeds(uid)) return false;
         if (a.Withdrawing && (!a.ReadyAtNest && WoundFraction(uid) > .05f ||
             now - a.LastRifleHit < TimeSpan.FromSeconds(6))) return false;
-        if (VisibleRifle(uid,order.Frontline ? 6 : 10,out _) || WoundFraction(uid) > .35f) return false;
+        if (!recall && (VisibleRifle(uid, order.Frontline ? 6 : 10, out _) || WoundFraction(uid) > .35f)) return false;
+        if (recall)
+        {
+            EndStrike(a);
+            FireWhileLeaving(uid, brain, a, now);
+        }
         // A recovered pack must be able to leave a quiet nest even if the
         // nearby assault planner can no longer find a partner or a target.
         if (a.Withdrawing || brain.Target != null || brain.RestingInCover)
@@ -55,14 +65,16 @@ public sealed partial class CMURunnerCombatSystem
         if (HasComp<ActiveDoAfterComponent>(uid)) return true;
         brain.Decision = order.Work == null ? RunnerDecision.AdvancingTogether : RunnerDecision.PushingWeeds;
         a.PanelPlan = null;
+        brain.PlanReason = order.Work == null ? "Follow the pack route" :
+            order.Job == "Seed" ? "Extend weeds into an uncovered patch" : "Move to the construction order";
         var here = _xform.GetMoverCoordinates(uid);
         var tile = here.Position.Floored();
         EntityCoordinates At(Vector2i p) => new(here.EntityId,p.X+.5f,p.Y+.5f);
         TryComp<CMUPackTerrainComponent>(here.EntityId,out var nav);
-        if (TryComp<CMUAdminXenoComponent>(uid, out var admin))
+        if (admin != null)
         {
             if (here.EntityId != admin.Pack.Grid) return false;
-            nav = admin.Pack.Site ?? nav;
+            nav = admin.Pack.Construction ?? nav;
         }
         if (nav != null && nav.Gates.Count != 0)
         {
@@ -89,7 +101,7 @@ public sealed partial class CMURunnerCombatSystem
         {
             var close = (work-tile).LengthSquared <= (order.District > 0 ? 4 : 9);
             if (now >= order.NextSeed && !_weeds.IsOnWeeds(uid) && (!order.Exact || tile != work) &&
-                (order.Panel == null || nav == null || !nav.Planned.Contains(tile)))
+                (nav == null || order.Panel == null && order.Job != "Seed" || !nav.Planned.Contains(tile)))
             {
                 order.NextSeed = now + TimeSpan.FromSeconds(1);
                 var growing = false;
@@ -138,7 +150,7 @@ public sealed partial class CMURunnerCombatSystem
             }
             else if (close)
             {
-                if (order.Job == "Spread")
+                if (order.Job is "Spread" or "Seed")
                 {
                     if (tile != work && _weeds.GetWeedsOnFloor(At(work)) == null)
                         Move(uid,At(work),.25f);
@@ -164,15 +176,21 @@ public sealed partial class CMURunnerCombatSystem
             if ((path[i]-tile).LengthSquared <= (path[nearest]-tile).LengthSquared) nearest=i;
         order.Cursor=nearest;
         var goal = path[Math.Min(order.Cursor+3,path.Count-1)];
+        if (order.Work == null && StageAtRally(uid, brain, order, here, path[^1]))
+            return true;
         if ((path[^1]-tile).LengthSquared <= 2)
         {
+            if (admin != null) admin.Arrived = true;
             brain.Decision = RunnerDecision.WaitingForBackup;
             _steering.Unregister(uid);
             return true;
         }
-        if (!_steering.CanMoveStraightTo(uid,_xform.ToMapCoordinates(At(goal))))
-            goal = path[Math.Min(order.Cursor+1,path.Count-1)];
-        Move(uid,At(goal),.45f);
+        var stepGoal = At(goal);
+        if (!_steering.CanMoveStraightTo(uid, _xform.ToMapCoordinates(stepGoal)))
+            stepGoal = At(path[Math.Min(order.Cursor + 1, path.Count - 1)]);
+        else if (order.Work == null)
+            stepGoal = MarchLane(uid, here, stepGoal);
+        Move(uid, stepGoal, .45f);
         return true;
     }
 }

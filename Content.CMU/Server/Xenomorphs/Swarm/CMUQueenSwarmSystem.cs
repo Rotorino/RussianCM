@@ -15,6 +15,7 @@ using Content.Shared._RMC14.Xenonids.Hive;
 using Content.Shared._RMC14.Xenonids.Parasite;
 using Content.Shared._RMC14.Xenonids.Weeds;
 using Content.Shared.Actions;
+using Content.Shared._RMC14.Xenonids.JoinXeno;
 using Content.Shared.CMU14.Xenomorphs.Swarm;
 using Content.Shared.Interaction;
 using Content.Shared.Mobs;
@@ -54,7 +55,7 @@ public sealed partial class CMUQueenSwarmSystem : EntitySystem
         SubscribeLocalEvent<CMUQueenSwarmComponent, CMUFollowSwarmActionEvent>(OnFollow);
         SubscribeLocalEvent<CMUSwarmLesserComponent, MobStateChangedEvent>(OnLesserState);
         SubscribeLocalEvent<CMUSwarmLesserComponent, MapInitEvent>(OnLesserInit);
-        SubscribeLocalEvent<CMUSwarmLesserComponent, ComponentStartup>(OnLesserStartup);
+        SubscribeLocalEvent<CMUSwarmLesserComponent, ComponentInit>(OnLesserInitComponents);
         SubscribeLocalEvent<CMUSwarmControllerComponent, ComponentShutdown>(OnControllerShutdown);
     }
 
@@ -209,18 +210,17 @@ public sealed partial class CMUQueenSwarmSystem : EntitySystem
         controller.Cursor = 0;
     }
 
-    private void OnLesserStartup(Entity<CMUSwarmLesserComponent> ent, ref ComponentStartup args)
+    private void OnLesserInitComponents(Entity<CMUSwarmLesserComponent> ent, ref ComponentInit args)
     {
-        // Remove the player-only input optimization before MapInit can disable NPC movement.
+        RemComp<GhostRoleComponent>(ent);
+        RemComp<GhostTakeoverAvailableComponent>(ent);
+        RemComp<LarvaQueueableComponent>(ent);
         RemComp<RMCActiveInputMoverComponent>(ent);
     }
 
     private void OnLesserInit(Entity<CMUSwarmLesserComponent> ent, ref MapInitEvent args)
     {
-        // Reuse the player lesser's anatomy and visuals without offering a ghost takeover
-        // or applying its off-weeds attrition to long-distance swarm orders.
-        RemComp<GhostRoleComponent>(ent);
-        RemComp<GhostTakeoverAvailableComponent>(ent);
+        // Long-distance orders must not apply the playable lesser's off-weeds attrition.
         RemComp<DamageOffWeedsComponent>(ent);
         // Expendable AI losses must not flood hive chat with player death announcements.
         RemComp<XenoAnnounceDeathComponent>(ent);

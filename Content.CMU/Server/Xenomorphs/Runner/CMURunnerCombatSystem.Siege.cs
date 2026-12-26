@@ -686,13 +686,14 @@ public sealed partial class CMURunnerCombatSystem
         EntityCoordinates? stage = null;
         var forward = Bearing(plan.Mark.Position - plan.Origin.Position);
         var side = new Vector2(-forward.Y, forward.X);
+        var posts = NearbyPosts(uid, here);
         var sign = Comp<CMUCasteCombatComponent>(uid).Opener?.Id == "ActionXenoLunge" ? 1 : -1;
         foreach (var (poly, travel) in ReachableFloor(here, layer, mask))
         {
             var pos = poly.Coordinates;
             var offset = pos.Position - plan.Origin.Position;
             if (travel > 6.5f || offset.LengthSquared() > 20 || Vector2.Dot(offset, forward) > 2) continue;
-            var score = travel * 0.4f + Vector2.Distance(offset, side * sign * 1.5f);
+            var score = travel * 0.4f + Vector2.Distance(offset, side * sign * 1.5f) + Crowding(posts, pos.Position);
             if (score >= best || !HasBallisticCover(mark, _xform.ToMapCoordinates(pos)) &&
                 Vector2.DistanceSquared(pos.Position, plan.Mark.Position) < 106 ||
                 !ClearReturnStep(uid, here, pos, layer, mask)) continue;
@@ -717,8 +718,10 @@ public sealed partial class CMURunnerCombatSystem
                 var step = plan.Origin.Offset(-forward * back);
                 if (Vector2.Distance(step.Position, plan.Mark.Position) < distance + 0.75f ||
                     !ClearReturnStep(uid, here, step, layer, mask)) continue;
+                var score = Crowding(posts, step.Position) - back * .3f;
+                if (score >= best) continue;
+                best = score;
                 stage = step;
-                break;
             }
         }
         return stage;

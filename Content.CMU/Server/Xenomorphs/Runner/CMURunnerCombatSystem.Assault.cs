@@ -277,7 +277,8 @@ public sealed partial class CMURunnerCombatSystem
                 !rv && together && ReadyAction(uid, "ActionXenoLunge") != null ? 4f : 1.1f;
             var travel = 0.2f + Math.Max(0, gap - reach) /
                 Math.Max(1, Comp<MovementSpeedModifierComponent>(uid).CurrentSprintSpeed);
-            if (WoundFraction(uid) + IncomingRate(brain.IncomingHits, now) * travel / limit.Value.Float() > 0.44f)
+            if (a.BreachTarget != target &&
+                WoundFraction(uid) + IncomingRate(brain.IncomingHits, now) * travel / limit.Value.Float() > 0.44f)
             {
                 a.BreakApproach = true;
                 a.NextSupport = now;

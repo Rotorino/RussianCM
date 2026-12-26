@@ -85,7 +85,7 @@ public sealed partial class CMURunnerCombatSystem
                 var rifles = EstimateOpposition(uid, brain, now);
                 var rate = Math.Max(IncomingRate(brain.IncomingHits, now), (rifles - (screened ? 0.65f : 0)) * 90);
                 var projected = _damage.GetTotalDamage(uid).Float() + rate * (seconds + 0.4f);
-                if (rifles >= 3 && projected > hp.Value.Float() * 0.5f)
+                if (front.BreachTarget != contact && rifles >= 3 && projected > hp.Value.Float() * 0.5f)
                 {
                     if (now >= strike.NextAngle)
                     {
@@ -136,6 +136,7 @@ public sealed partial class CMURunnerCombatSystem
             {
                 strike.NextFiringPoint = now + TimeSpan.FromSeconds(0.55);
                 strike.FiringPoint = null;
+                var posts = NearbyPosts(uid, here);
                 var (layer, mask) = _physics.GetHardCollision(uid);
                 var best = float.MaxValue;
                 foreach (var (poly, travel) in ReachableFloor(here, layer, mask))
@@ -144,7 +145,7 @@ public sealed partial class CMURunnerCombatSystem
                     var range = Vector2.Distance(at.Position, report.Position);
                     if (travel > 5 || range < 3 || range > 8.5f ||
                         Vector2.DistanceSquared(at.Position, origin.Position) > 36) continue;
-                    var cost = travel + Math.Abs(range - ranged.FiringDistance) * 0.4f;
+                    var cost = travel + Math.Abs(range - ranged.FiringDistance) * 0.4f + Crowding(posts, at.Position);
                     if (cost >= best || HasBallisticCover(point, _xform.ToMapCoordinates(at)) ||
                         !ClearReturnStep(uid, here, at, layer, mask)) continue;
                     strike.FiringPoint = at;

@@ -92,6 +92,7 @@ public sealed partial class CMURunnerCombatSystem
         }
         PathPoly? destinationPoly = null;
         var bestScore = float.NegativeInfinity;
+        var posts = NearbyPosts(uid, here);
         var shortestCoverCost = float.PositiveInfinity;
         foreach (var (poly, cost) in floor)
         {
@@ -147,6 +148,7 @@ public sealed partial class CMURunnerCombatSystem
                 if (urgent && protection == 3 && travel > 0.5f && travel <= 6 &&
                     _steering.CanMoveStraightTo(uid, world))
                     coverCost = travel + MathF.Max(0, 2.5f - separation);
+                if (!urgent && protection >= 3) coverCost += Crowding(posts, point.Position) * .5f;
                 if (firingLanes != null && protection >= 3 && coverCost < shortestCoverCost)
                 {
                     foreach (var gun in firingLanes)

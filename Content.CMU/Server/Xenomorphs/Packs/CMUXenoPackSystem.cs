@@ -1,4 +1,6 @@
 using System.Linq;
+using Content.Shared._RMC14.Entrenching;
+using Content.Shared.Doors.Components;
 using Content.Server._RMC14.Rules;
 using Content.Shared._RMC14.Xenonids.Hive;
 using Content.Shared._RMC14.Xenonids.Weeds;
@@ -40,13 +42,39 @@ public sealed partial class CMUXenoPackSystem : EntitySystem
     private static EntityCoordinates Cell(EntityUid grid, Vector2i p) => new(grid, p.X + .5f, p.Y + .5f);
     private Vector2i PositionOf(EntityUid id) => _transform.GetMoverCoordinates(id).Position.Floored();
 
-    private List<Vector2i> BroodRoute(EntityUid grid, Vector2i origin, Vector2i goal,
+    private bool AnchoredAt<T>(EntityUid grid, MapGridComponent map, Vector2i tile) where T : Component
+    {
+        foreach (var id in _map.GetAnchoredEntities(grid, map, tile))
+            if (HasComp<T>(id)) return true;
+        return false;
+    }
+
+    private bool FindPassage(EntityUid grid, MapGridComponent map, Vector2i tile, CMUPackTerrainComponent nav)
+    {
+        foreach (var id in _map.GetAnchoredEntities(grid, map, tile))
+        {
+            if (TryComp<DoorComponent>(id, out var door))
+            {
+                if (door.State == DoorState.Welded) return false;
+                nav.NoResin.Add(tile);
+                foreach (var dir in Steps) nav.NoResin.Add(tile + dir);
+            }
+            else if (!HasComp<BarricadeComponent>(id)) continue;
+            nav.Passages[tile] = id;
+            return true;
+        }
+        return false;
+    }
+
+    internal List<Vector2i> BroodRoute(EntityUid grid, Vector2i origin, Vector2i goal,
         HashSet<Vector2i>? costly, CMUPackTerrainComponent nav)
     {
         if (nav.Ground.Count == 0) return new();
         if (!nav.Ground.Contains(origin)) origin = nav.Ground.MinBy(p => (p-origin).LengthSquared);
         if (!nav.Ground.Contains(goal)) goal = nav.Ground.MinBy(p => (p-goal).LengthSquared);
         var blocked = new HashSet<Vector2i>();
+        var map = Comp<MapGridComponent>(grid);
+        var now = _clock.CurTime;
         for (var attempt = 0; attempt < 5; attempt++)
         {
             var queue = new PriorityQueue<Vector2i,int>();
@@ -60,7 +88,10 @@ public sealed partial class CMUXenoPackSystem : EntitySystem
                 {
                     var q = p+step;
                     if (!nav.Ground.Contains(q) || nav.Built.Contains(q) && !nav.Gates.ContainsKey(q) || blocked.Contains(q)) continue;
+                    if (nav.DeniedUntil.TryGetValue(q, out var until) && now < until) continue;
                     var next = cost[p] + (costly?.Contains(q) == true ? 6 : 1);
+                    if (nav.Passages.TryGetValue(q, out var obstacle) && !TerminatingOrDeleted(obstacle))
+                        next += TryComp<DoorComponent>(obstacle, out var door) ? door.State == DoorState.Open ? 0 : 2 : 9;
                     if (cost.TryGetValue(q,out var old) && old <= next) continue;
                     prev[q] = p;
                     cost[q] = next;
@@ -72,7 +103,8 @@ public sealed partial class CMUXenoPackSystem : EntitySystem
             while (prev.TryGetValue(path[^1],out var parent)) path.Add(parent);
             var retry = false;
             foreach (var p in path)
-                if (p != origin && !nav.Gates.ContainsKey(p) && _turf.IsTileBlocked(grid,p,Solid, minIntersectionArea:.001f))
+                if (p != origin && !nav.Gates.ContainsKey(p) && _turf.IsTileBlocked(grid,p,Solid, minIntersectionArea:.001f) &&
+                    !FindPassage(grid, map, p, nav))
                     retry |= blocked.Add(p);
             if (retry) continue;
             path.Reverse();
@@ -83,7 +115,7 @@ public sealed partial class CMUXenoPackSystem : EntitySystem
 
     // Sample along connected floor rather than through rock. Each successive
     // foreman takes the most distant still-unserved part of the floor.
-    private static IEnumerable<(Vector2i Tile,int Distance)> Reach(HashSet<Vector2i> floor,
+    internal static IEnumerable<(Vector2i Tile,int Distance)> Reach(HashSet<Vector2i> floor,
         Vector2i start, int limit)
     {
         var queue = new Queue<(Vector2i Tile,int Distance)>();

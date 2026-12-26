@@ -12,6 +12,10 @@ public static class CMUResinKit
         ["Gate"] = "E",
         ["Corner"] = "EENN",
         ["Bar"] = "E",
+        ["Stub"] = "",
+        ["Dogleg"] = "EENNE",
+        ["Hook"] = "EEN",
+        ["Elbow"] = "EN",
     };
 
     public static readonly Dictionary<string, (string Piece, int X, int Y, int Turn)[]> Plans = new()

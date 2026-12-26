@@ -232,6 +232,7 @@ public sealed partial class CMURunnerCombatSystem
             {
                 var result = new List<(EntityCoordinates, float, float, float)>(12);
                 if (!_thresholds.TryGetIncapThreshold(fighter, out var hp)) return result;
+                var posts = NearbyPosts(fighter, start, fighter == uid ? id : uid);
                 var wounds = WoundFraction(fighter);
                 var speed = Math.Max(1, Comp<MovementSpeedModifierComponent>(fighter).CurrentSprintSpeed);
                 var (layer, mask) = _physics.GetHardCollision(fighter);
@@ -257,7 +258,8 @@ public sealed partial class CMURunnerCombatSystem
                     // This leg ends at ability range. The entry evaluator
                     // separately budgets the hit and the route back to weeds.
                     var risk = 90 * exposure / hp.Value.Float();
-                    if (wounds + risk < 0.45f) result.Add((end, seconds, radians, risk));
+                    if (wounds + risk < 0.45f)
+                        result.Add((end, seconds, radians, risk + .35f * Crowding(posts, end.Position)));
                 }
                 return result;
             }

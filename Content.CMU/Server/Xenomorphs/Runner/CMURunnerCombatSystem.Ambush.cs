@@ -48,6 +48,7 @@ public sealed partial class CMURunnerCombatSystem
 
         var (layer, mask) = _physics.GetHardCollision(uid);
         var best = float.PositiveInfinity;
+        var posts = NearbyPosts(uid, start);
         EntityCoordinates? first = null;
         foreach (var (poly, cost) in ReachableFloor(start, layer, mask))
         {
@@ -56,7 +57,7 @@ public sealed partial class CMURunnerCombatSystem
             var step = poly.Coordinates;
             var point = _xform.ToMapCoordinates(step);
             var distance = Vector2.Distance(step.Position, start.Position);
-            var score = distance + Vector2.Distance(point.Position, threat.Position) * 0.45f;
+            var score = distance + Vector2.Distance(point.Position, threat.Position) * 0.45f + Crowding(posts, step.Position);
             if (distance is < 0.5f or > 3.7f || score >= best ||
                 Unavailable(step.Position) ||
                 CoverFromThreats(brain, threat, point) < 3 || !_steering.CanMoveStraightTo(uid, point))

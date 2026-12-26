@@ -211,6 +211,9 @@ public sealed partial class CMURunnerCombatSystem
         return cast;
     }
 
-    private static void CountAbility(CMURunnerCombatComponent brain, string id) =>
+    private static void CountAbility(CMURunnerCombatComponent brain, string id)
+    {
         brain.AbilityUses[id] = brain.AbilityUses.GetValueOrDefault(id) + 1;
+        brain.TraceAbility = id;
+    }
 }
