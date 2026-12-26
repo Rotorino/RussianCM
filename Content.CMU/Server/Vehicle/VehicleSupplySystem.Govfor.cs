@@ -30,6 +30,7 @@ public sealed partial class VehicleSupplySystem
     private VehicleUnlock[] GovforUnlocks => Insurgency ? InsurgencyUnlocks : DistressUnlocks;
     private int VehiclePopulation => _round.VehiclePopulation ?? (Insurgency ? 0 : int.MaxValue);
 
+    // RuMC edit start: filter the live Govfor tree on creation and when the lobby selection is applied.
     // The same faction prototypes can be used by Opfor. Edit only the live Govfor tree.
     private bool ConfigureGovforCallIns(IntelTechTree tree)
     {
@@ -61,6 +62,8 @@ public sealed partial class VehicleSupplySystem
             _intel.UpdateTree(tree.Value);
         }
     }
+
+    // RuMC edit end
 
     private bool NeedsGovforUnlock(VehicleUnlock unlock)
     {
