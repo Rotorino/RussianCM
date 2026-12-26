@@ -138,6 +138,7 @@ public sealed partial class CMURunnerCombatSystem
         var floor = ReachableFloor(here, layer, mask, parents, enemy, threat, cautious ? 3.4f : reach);
         PathPoly? best = null;
         var bestScore = float.NegativeInfinity;
+        var posts = NearbyPosts(uid, here);
         brain.RejectedFlanks.RemoveAll(lane => lane.Until <= now);
         foreach (var (poly, cost) in floor)
         {
@@ -161,7 +162,8 @@ public sealed partial class CMURunnerCombatSystem
                 continue;
             var score = -4f * Vector2.Dot(brain.LastSeenFacing, bearing)
                 - 3f * Vector2.Dot(brain.LastAttackBearing, bearing)
-                - 12f * MathF.Max(0, Vector2.Dot(brain.PreviousAttackBearing, bearing) - 0.4f) - 0.58f * cost;
+                - 12f * MathF.Max(0, Vector2.Dot(brain.PreviousAttackBearing, bearing) - 0.4f) - 0.58f * cost
+                - Crowding(posts, poly.Coordinates.Position);
             if (!cautious)
                 score -= 2f * MathF.Max(0, gap - strikeRange) + (watched ? 3f : 0f);
             if (score <= bestScore)

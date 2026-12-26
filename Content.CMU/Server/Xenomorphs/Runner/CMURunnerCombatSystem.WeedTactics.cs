@@ -1,4 +1,5 @@
 using System.Numerics;
+using Content.Server.CMU14.Xenomorphs.Packs;
 using Content.Shared._RMC14.Marines;
 using Content.Shared._RMC14.Xenonids.Construction;
 using Content.Shared._RMC14.Xenonids.Crest;
@@ -17,6 +18,57 @@ public sealed partial class CMURunnerCombatSystem
 
     // A launch site is a real friendly node. Spreading floor weeds further
     // down the street must not move the rally point into the firing lane.
+    // The fallback is a preference during withdrawal. Leave a safe patient
+    // alone and keep the normal combat nest until the fighter actually exits.
+    private void ChooseZoneRecovery(EntityUid uid, CMURunnerCombatComponent brain, CMUCasteCoordinationComponent a,
+        CMUAdminXenoComponent admin, AdminXenoZone zone, TimeSpan now)
+    {
+        if (zone.Sources.Count == 0 || now < admin.NextRecoveryCheck || a.ReadyAtNest || a.Bombarding ||
+            a.BracedForBattery || a.Guarding != null || a.PressingContact || a.Finish != null ||
+            HasComp<ActiveDoAfterComponent>(uid) || HasComp<XenoLeapingComponent>(uid)) return;
+        admin.NextRecoveryCheck = now + TimeSpan.FromSeconds(.35);
+        var wounds = WoundFraction(uid);
+        if (!a.Withdrawing && wounds < .35f || wounds < .05f || brain.RestingInCover && !brain.TookHit) return;
+        var here = _xform.GetMoverCoordinates(uid);
+        if (here.EntityId != admin.Pack.Grid) return;
+        var best = float.MaxValue;
+        EntityUid? chosen = null;
+        foreach (var node in zone.Sources)
+        {
+            if (TerminatingOrDeleted(node) || !_coordinationHive.FromSameHive(uid, node)) continue;
+            var point = _xform.GetMoverCoordinates(node);
+            if (point.EntityId != here.EntityId || _weeds.GetWeedsOnFloor(point, true) != node) continue;
+            var world = _xform.ToMapCoordinates(point);
+            var danger = 0f;
+            foreach (var (_, gun, seen) in a.RecentRifles)
+                if (now - seen < TimeSpan.FromSeconds(3))
+                    danger = Math.Max(danger, RecoveryRisk(gun, world));
+            if (a.RecoveryThreat is {} threat && now - threat.Time < TimeSpan.FromSeconds(6))
+                danger = Math.Max(danger, RecoveryRisk(threat.At, world));
+            var score = Vector2.Distance(here.Position, point.Position) + danger + (node == a.Nest ? -3 : 0);
+            if (score >= best) continue;
+            best = score;
+            chosen = node;
+        }
+        if (chosen == null) return;
+        if (a.Nest != chosen)
+        {
+            a.Nest = chosen;
+            a.Shelter = null;
+            a.ReturnRoute = null;
+            a.BestDistance = float.MaxValue;
+            a.LastProgress = now;
+        }
+        if (a.Withdrawing) return;
+        EndStrike(a);
+        a.ReturnReport = brain.LastSeen ?? brain.SearchOrigin ?? a.ReturnReport;
+        a.Departed = a.LastMoved = a.LastProgress = now;
+        a.ExitWounds = wounds;
+        a.ExitCost = 0;
+        a.Withdrawing = true;
+        a.NextSupport = now;
+    }
+
     private bool RunWeedTactics(EntityUid uid, CMURunnerCombatComponent brain, CMUCasteCoordinationComponent a, TimeSpan now)
     {
         if (a.Bombarding)
@@ -165,6 +217,8 @@ public sealed partial class CMURunnerCombatSystem
         var withdraw = a.Builder ? wounds >= 0.13f :
             cooling || artillery && wounds >= 0.24f || spent || a.BreakApproach ||
             !crossing && (wounds >= 0.45f || taken >= 0.24f || pressed && taken >= 0.12f);
+        if (a.BreachTarget != null && wounds < .5f && !a.Withdrawing && !a.BreakApproach)
+            return false;
         if (a.Guarding is {} duty && CoverWithdrawal(uid, brain, a, duty, wounds, withdraw, now))
             return true;
         if (!a.Withdrawing && !a.Builder && (a.Finish != null || withdraw || a.PassContacts > 0) &&
@@ -243,6 +297,9 @@ public sealed partial class CMURunnerCombatSystem
             a.PushReport = null;
             a.ReadyAtNest = false;
             a.ReturnReport = brain.LastSeen ?? brain.SearchOrigin ?? a.ReturnReport;
+            if (brain.LastSeen is {} seen && seen.IsValid(EntityManager) &&
+                (a.RecoveryThreat == null || brain.SeenAt > a.RecoveryThreat.Value.Time))
+                a.RecoveryThreat = (_xform.ToMapCoordinates(seen), brain.SeenAt);
             a.Withdrawing = true;
             a.ReturnRoute = null;
             a.CornerStep = null;
@@ -317,7 +374,8 @@ public sealed partial class CMURunnerCombatSystem
                              Vector2.DistanceSquared(here.Position, refuge.Position) < 0.36f;
             var arrived = onWeeds && (a.ReturnRoute?.Shelter != null ? sheltering : distanceHome <= 2.5f) &&
                           a.ReturnRoute?.TakingCover != true &&
-                          !brain.TookHit && !VisibleRifle(uid, 10, out _);
+                          !brain.TookHit && !VisibleRifle(uid, 10, out _) &&
+                          !UnsafeRecovery(a, _xform.ToMapCoordinates(here), now);
             if (!arrived || !ready)
                 a.ReadyAtNest = false;
             if (distanceHome < a.BestDistance - 0.3f)

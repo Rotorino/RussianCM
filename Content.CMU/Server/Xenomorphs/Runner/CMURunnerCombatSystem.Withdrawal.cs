@@ -1,4 +1,5 @@
 using System.Numerics;
+using Content.Server.CMU14.Xenomorphs.Packs;
 using Content.Server.NPC.Pathfinding;
 using Content.Shared._RMC14.Marines;
 using Content.Shared.NPC;
@@ -20,6 +21,8 @@ public sealed class CasteReturnRoute
     public TimeSpan RetryAfter;
     public EntityCoordinates? Shelter;
     public bool TakingCover, SharingLane;
+    public int RecoveryCandidates;
+    public float RecoveryRisk, RouteCost;
     public EntityCoordinates? DepartedCover;
     public TimeSpan LeftCoverAt;
 }
@@ -27,6 +30,7 @@ public sealed class CasteReturnRoute
 public sealed partial class CMUCasteCoordinationComponent
 {
     public (MapCoordinates At, TimeSpan Time)? LastImpact;
+    public (MapCoordinates At, TimeSpan Time)? RecoveryThreat;
 }
 
 public sealed partial class CMURunnerCombatSystem
@@ -38,6 +42,9 @@ public sealed partial class CMURunnerCombatSystem
         var source = _xform.GetMapCoordinates(shooter);
         var here = _xform.GetMapCoordinates(uid);
         if (here.MapId != source.MapId || HasBallisticCover(source, here)) return;
+        if (a.LastImpact is {} last && now - last.Time < TimeSpan.FromSeconds(1.2) && last.At.InRange(here, 2))
+            WarnFiringLane(uid, a, source, here, now);
+        a.RecoveryThreat = (source, now);
         a.LastImpact = (here, now);
         var shots = a.RecentRifles;
         var index = shots.FindIndex(s => s.Shooter == shooter);
@@ -72,15 +79,49 @@ public sealed partial class CMURunnerCombatSystem
         return true;
     }
 
+    // A corner can stop a bullet without buying enough time to stand up.
+    // Check both shoulders and a short unobstructed step by the pursuer.
+    private float RecoveryRisk(MapCoordinates gun, MapCoordinates point)
+    {
+        if (!gun.InRange(point, 11)) return 0;
+        var delta = point.Position - gun.Position;
+        var gap = delta.Length();
+        if (gap < 1 || CoverAt(gun, point) < 3) return 24 + Math.Max(0, 6 - gap) * 3;
+        var forward = delta / gap;
+        var side = new Vector2(-forward.Y, forward.X);
+        var risk = Math.Max(0, 6 - gap) * 2;
+        for (var sign = -1; sign <= 1; sign += 2)
+        {
+            var peek = gun.Offset(forward + side * (sign * 1.25f));
+            if (!HasBallisticCover(gun, peek) && !HasBallisticCover(peek, point))
+                return risk + 9;
+        }
+        return risk;
+    }
+
+    private bool UnsafeRecovery(CMUCasteCoordinationComponent a, MapCoordinates here, TimeSpan now)
+    {
+        if (a.RecoveryThreat is {} threat && now - threat.Time < TimeSpan.FromSeconds(6) &&
+            RecoveryRisk(threat.At, here) >= 8) return true;
+        foreach (var (_, gun, seen) in a.RecentRifles)
+            if (now - seen < TimeSpan.FromSeconds(3) && RecoveryRisk(gun, here) >= 8) return true;
+        return false;
+    }
+
     private void PlanReturn(EntityUid uid, CMUCasteCoordinationComponent a, CasteReturnRoute route,
         EntityCoordinates here, EntityCoordinates home, int layer, int mask, TimeSpan now,
         List<MapCoordinates>? preview = null)
     {
+        var zone = preview == null && TryComp<CMUAdminXenoComponent>(uid, out var member) &&
+                   member.Pack.Grid == home.EntityId && member.Pack.Zone is {} fallback &&
+                   fallback.Survey.Ground.Contains(home.Position.Floored()) ? fallback : null;
         var previous = route.Shelter;
         var wasTakingCover = route.TakingCover;
         if (a.LastImpact is {} recent && recent.Time > route.LeftCoverAt || now < route.RetryAfter)
             route.DepartedCover = null;
         route.TakingCover = route.SharingLane = false;
+        route.RecoveryCandidates = 0;
+        route.RecoveryRisk = route.RouteCost = 0;
         route.Steps.Clear();
         route.Shelter = null;
         route.Next = 0;
@@ -104,6 +145,9 @@ public sealed partial class CMURunnerCombatSystem
                 if (guns.Count == cap) break;
             }
         }
+        if (a.RecoveryThreat is {} threat && now - threat.Time < TimeSpan.FromSeconds(6) &&
+            threat.At.MapId == origin.MapId && !guns.Exists(g => g.InRange(threat.At, .75f)))
+            guns.Add(threat.At);
         // Share only observed hits and firing positions. A casualty still
         // warns the next fighter, but no longer claims a recovery spot.
         var impacts = new List<MapCoordinates>();
@@ -168,7 +212,15 @@ public sealed partial class CMURunnerCombatSystem
                 if (heals || preview == null && route.AvoidingFire && danger == 0 &&
                     (distance < 2.35f || guns.Count >= 2 || Vector2.DistanceSquared(here.Position, home.Position) <= 12.25f))
                 {
-                    var score = cost + distance * 0.55f + danger * 10 + (heals ? 0 : 14);
+                    var score = cost + distance * 0.55f + danger * 10 + (heals ? 0 : 22);
+                    var endpoint = _xform.ToMapCoordinates(pos);
+                    var recovery = 0f;
+                    foreach (var gun in guns)
+                        recovery = Math.Max(recovery, RecoveryRisk(gun, endpoint));
+                    score += recovery;
+                    if (zone != null && !zone.Survey.Ground.Contains(pos.Position.Floored()))
+                        score += 6;
+                    route.RecoveryCandidates++;
                     // Moving out of a blind corner reveals the same rifles
                     // again. Do not bounce back to that pocket every review.
                     // A hit or obstruction restores it as an ordinary option.
@@ -182,8 +234,10 @@ public sealed partial class CMURunnerCombatSystem
                     if (score < best)
                     {
                         best = score;
+                        route.RecoveryRisk = recovery;
+                        route.RouteCost = cost;
                         end = poly;
-                        route.TakingCover = !heals;
+                        route.TakingCover = !heals || preview == null && recovery >= 8;
                     }
                 }
             }
@@ -327,7 +381,7 @@ public sealed partial class CMURunnerCombatSystem
             if (route.Shelter != null)
             {
                 _steering.Unregister(uid);
-                brain.PlanReason = route.TakingCover ? "Wait behind cover for a clear route to weeds" :
+                brain.PlanReason = route.TakingCover ? "Stay upright until the route to safer weeds clears" :
                     "Reassess the rifle lanes at the recovery point";
                 return;
             }

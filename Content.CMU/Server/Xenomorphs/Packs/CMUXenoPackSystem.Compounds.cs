@@ -1,4 +1,6 @@
 using System.Linq;
+using Robust.Shared.Map.Components;
+using Content.Shared._RMC14.Entrenching;
 using Content.Shared._RMC14.Xenonids.Construction;
 
 namespace Content.Server.CMU14.Xenomorphs.Packs;
@@ -38,7 +40,7 @@ public sealed partial class CMUXenoPackSystem
         }
     }
 
-    private static void PlanCompounds(CMUPackTerrainComponent nav)
+    public static void PlanCompounds(CMUPackTerrainComponent nav, IEnumerable<Vector2i>? extraSites = null)
     {
         nav.LineCrew.Add(new ResinDistrict(nav.Start));
         nav.LineCrew.Add(new ResinDistrict(nav.Start));
@@ -48,11 +50,12 @@ public sealed partial class CMUXenoPackSystem
         // Rank rooms by usable footprint. Choose open chambers first,
         // then fit overlapping baffles across the narrow connections.
         int Room(Vector2i p) => Reach(nav.Ground,p,11).Count();
-        var choices = nav.Trail.Distinct()
+        var choices = nav.Trail.Concat(extraSites ?? []).Distinct()
             .Where(p => nav.Ground.Contains(p) && !nav.NoResin.Contains(p))
             .Select(p => (Tile:p, Size:Room(p))).OrderByDescending(s => s.Size).ToList();
         foreach (var (origin,size) in choices)
         {
+            if (nav.PreferredLayout == "Compact") break;
             if (sites.Any(p => (origin-p).LengthSquared < 20*20)) continue;
             var k = nav.Trail.IndexOf(nav.Trail.MinBy(p => (origin-p).LengthSquared));
             var approach = k == 0 ? nav.Start : nav.Trail[k-1];
@@ -125,6 +128,8 @@ public sealed partial class CMUXenoPackSystem
         nav.Planned.Clear();
         foreach (var m in nav.Modules)
             nav.Planned.UnionWith(m.Tiles);
+        FillTightSpaces(nav);
+        LinkCompounds(nav, nav.Modules.Where(m => !m.IsDoor).SelectMany(m => m.Tiles).ToHashSet());
         // Keep ordinary screen builders from filling the escape slots.
         foreach (var p in nav.Planned)
         {
@@ -146,8 +151,10 @@ public sealed partial class CMUXenoPackSystem
         return exits == 1 || FitsCompartment(p, nav.Ground, nav.SolidResin);
     }
 
-    private void ObserveConstruction(EntityUid grid, CMUPackTerrainComponent nav)
+    internal void ObserveConstruction(EntityUid grid, CMUPackTerrainComponent nav)
     {
+        if (nav.Breakthroughs.Count > 0)
+            ReclaimBreach(grid, nav);
         nav.Built.Clear();
         nav.SolidResin.Clear();
         nav.Gates.Clear();
@@ -166,12 +173,47 @@ public sealed partial class CMUXenoPackSystem
         }
     }
 
+    // When the pack has opened a lane, preserve that lane and turn the
+    // flanking barricades into work orders. A worker still needs safe
+    // access, plasma, weeds and a legal construction tile for each panel.
+    private void ReclaimBreach(EntityUid grid, CMUPackTerrainComponent nav)
+    {
+        var now = _clock.CurTime;
+        foreach (var (gap, breach) in nav.Breakthroughs.ToArray())
+        {
+            if (now < breach.Review || !TerminatingOrDeleted(breach.Barricade)) continue;
+            nav.Breakthroughs.Remove(gap);
+            if (!nav.Ground.Contains(gap) || nav.Exclusion.Contains(gap)) continue;
+            var map = Comp<MapGridComponent>(grid);
+            if (AnchoredAt<BarricadeComponent>(grid, map, gap)) continue;
+            var occupied = new HashSet<Vector2i>(nav.Planned);
+            occupied.UnionWith(nav.SolidResin);
+            foreach (var side in Steps)
+            {
+                var cells = new List<Vector2i>();
+                for (var d = 1; d <= 3; d++)
+                {
+                    var tile = gap + side * d;
+                    if (!nav.Ground.Contains(tile) || nav.Exclusion.Contains(tile) || nav.Lava.Contains(tile) ||
+                        occupied.Contains(tile) || !AnchoredAt<BarricadeComponent>(grid, map, tile) ||
+                        !FitsCompartment(tile, nav.Ground, occupied)) break;
+                    occupied.Add(tile);
+                    cells.Add(tile);
+                }
+                if (cells.Count == 0) continue;
+                var piece = cells.Count switch { 1 => "Stub", 2 => "Bar", _ => "Shield" };
+                nav.Modules.Add(new ResinModule("Reclaim", piece, gap, cells) { AddedAt = now });
+                nav.Planned.UnionWith(cells);
+            }
+        }
+    }
+
     private static readonly Vector2i[] BuildOffsets =
         [new(1,0), new(0,1), new(-1,0), new(0,-1), new(1,1), new(-1,1), new(1,-1), new(-1,-1)];
 
-    private bool AssignModule(EntityUid uid, EntityUid grid, CMUPackTerrainComponent nav,
+    internal bool AssignModule(EntityUid uid, EntityUid grid, CMUPackTerrainComponent nav,
         CMUXenoMarchComponent march, ResinDistrict district, List<Vector2i> marines, Vector2i front,
-        HashSet<ResinModule> claimed, TimeSpan now)
+        HashSet<ResinModule> claimed, TimeSpan now, bool areaOrder = false)
     {
         if (march.Module == null && now < march.ReviewModule) return false;
         var here = PositionOf(uid);
@@ -195,7 +237,8 @@ public sealed partial class CMUXenoPackSystem
                     return false;
             }
             var center = m.AddedAt == null ? m.Center : m.Tiles[0];
-            if (!forward) return (center-district.Center).LengthSquared < 65*65;
+            if (!forward) return areaOrder ||
+                                 (center-district.Center).LengthSquared < 65*65;
             var index = nav.Trail.IndexOf(nav.Trail.MinBy(p => (center-p).LengthSquared));
             return (center-front).LengthSquared <= 46*46 && index >= trailIndex-1;
         }
@@ -223,23 +266,24 @@ public sealed partial class CMUXenoPackSystem
             }
             nav.Retry[target] = now + TimeSpan.FromSeconds(30);
         }
-        if (old != null && old.Piece == "Gate" && old.Tiles.All(nav.Built.Contains) && !forward)
-        {
-            // Expand between completed links, never abandon the two posts
-            // to weed elsewhere before hanging their doors.
-            march.ReviewModule = now+TimeSpan.FromSeconds(12);
-            return false;
-        }
         float Cost(ResinModule m)
         {
             if (m == old) return -10000;
             var center = m.AddedAt == null ? m.Center : m.Tiles[0];
-            var score = (here-center).LengthSquared + (forward ? (front-center).LengthSquared*3 : (district.Center-center).LengthSquared);
+            var score = (here-center).LengthSquared;
+            // An area has multiple work faces. Let builders finish their
+            // current bay, then tend gaps other crews aren't already working.
+            if (areaOrder)
+                score += 1200 * claimed.Count(other => (other.Center-center).LengthSquared < 14*14);
+            else
+                score += forward ? (front-center).LengthSquared*3 : (district.Center-center).LengthSquared;
             // Extend the same cell outward, prioritising its supported
             // door pair and replacing a missing leaf before starting a new bay.
             var connected = m.Tiles.Count(p => Steps.Any(d => nav.Built.Contains(p+d*3) || nav.Built.Contains(p+d)));
             // Start from a shared anchor on each side and meet in the gap.
-            if (m.JoinsSites)
+            if (m.Design == "Reclaim")
+                score -= 900;
+            else if (m.JoinsSites)
                 score -= 850;
             else if (m.WallSpan != null)
                 score -= 490;
@@ -258,7 +302,8 @@ public sealed partial class CMUXenoPackSystem
             foreach (var p in m.Tiles.Where(Missing).OrderBy(p =>
                 (p-here).LengthSquared - 100*Steps.Count(d => nav.Built.Contains(p+d))))
             {
-                if (!FitsPanel(nav,p,m.IsDoor) || _turf.IsTileBlocked(grid,p,Solid,minIntersectionArea:.001f))
+                if (!FitsPanel(nav,p,m.IsDoor) || _turf.IsTileBlocked(grid,p,Solid,minIntersectionArea:.001f) &&
+                    !AnchoredAt<BarricadeComponent>(grid, Comp<MapGridComponent>(grid), p))
                 {
                     nav.Retry[p] = now + TimeSpan.FromSeconds(25);
                     continue;
@@ -284,7 +329,7 @@ public sealed partial class CMUXenoPackSystem
                 march.Exact = false;
                 march.Module = m;
                 march.Job = (forward ? "Front " : "") +
-                    (m.WallSpan != null ? "Anchor" : m.JoinsSites ? "Join" : m.AddedAt != null ? "Expand" : m.Design);
+                    (m.Design == "Reclaim" ? "Reclaim" : m.WallSpan != null ? "Anchor" : m.JoinsSites ? "Join" : m.AddedAt != null ? "Expand" : m.Design);
                 march.Panel = p;
                 march.Work = stance;
                 march.Route = path;
@@ -300,7 +345,7 @@ public sealed partial class CMUXenoPackSystem
         return false;
     }
 
-    private void MonitorWorker(EntityUid grid, CMUPackTerrainComponent nav, EntityUid uid,
+    internal void MonitorWorker(EntityUid grid, CMUPackTerrainComponent nav, EntityUid uid,
         CMUXenoMarchComponent march, Vector2i here, List<Vector2i> marines, TimeSpan now)
     {
         if (march.AnchorSince == default || (here-march.AnchorTile).LengthSquared >= 4 ||

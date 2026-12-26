@@ -130,17 +130,19 @@ public sealed partial class CMURunnerCombatSystem
         {
             a.NextShelter = now + TimeSpan.FromSeconds(0.35);
             a.Shelter = null;
+            var posts = NearbyPosts(uid, here);
             var best = float.MaxValue;
             for (var x = -2; x <= 2; x++)
             for (var y = -2; y <= 2; y++)
             {
                 var point = home.Offset(new Vector2(x, y));
-                var cost = Vector2.DistanceSquared(here.Position, point.Position);
+                var cost = Vector2.DistanceSquared(here.Position, point.Position) + Crowding(posts, point.Position);
                 if (x*x + y*y > 6 || cost >= best || _weeds.GetWeedsOnFloor(point) is not {} weed ||
                     !_coordinationHive.FromSameHive(uid, weed) || _path.GetPoly(point) is not {} poly ||
                     !poly.IsValid() || (poly.Data.Flags & PathfindingBreadcrumbFlag.Hazard) != 0) continue;
                 var world = _xform.ToMapCoordinates(point);
-                if (CoverAt(from, world) < 3 || !_steering.CanMoveStraightTo(uid, world)) continue;
+                cost += RecoveryRisk(from, world);
+                if (cost >= best || CoverAt(from, world) < 3 || !_steering.CanMoveStraightTo(uid, world)) continue;
                 a.Shelter = point;
                 best = cost;
             }

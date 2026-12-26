@@ -35,6 +35,7 @@ public sealed partial class CMURunnerCombatSystem
             var best = float.PositiveInfinity;
             // A shallow recess often opens up before a fragile caste gets
             // there. Check the approach to the last sighting as well.
+            var posts = NearbyPosts(uid, here);
             var advance = world.Position - threat.Position;
             var nextSight = threat.Offset(Bearing(advance) * MathF.Min(advance.Length() * 0.8f, 3f));
             foreach (var (poly, travel) in ReachableFloor(here, layer, mask))
@@ -42,7 +43,7 @@ public sealed partial class CMURunnerCombatSystem
                 if (travel > (fragile ? 6f : 4.5f) || travel >= best || poly.Box.Width < 0.5f || poly.Box.Height < 0.5f) continue;
                 var point = _xform.ToMapCoordinates(poly.Coordinates);
                 var distance = Vector2.Distance(point.Position, threat.Position);
-                var cost = travel + MathF.Abs(distance - 3) * 0.35f;
+                var cost = travel + MathF.Abs(distance - 3) * 0.35f + Crowding(posts, poly.Coordinates.Position);
                 if (cost >= best || distance < 1.1f || CoverFromThreats(brain, threat, point) < 3 ||
                     !_steering.CanMoveStraightTo(uid, point)) continue;
                 if (fragile)
@@ -272,7 +273,9 @@ public sealed partial class CMURunnerCombatSystem
         var lead = velocity * Math.Clamp((gap - radius) / sprint, chasing ? 0.15f : 0.06f, 0.24f);
         var predicted = enemy.Offset(lead);
         var best = float.PositiveInfinity;
-        var anchor = _xform.GetMoverCoordinates(uid).EntityId;
+        var local = _xform.GetMoverCoordinates(uid);
+        var posts = NearbyPosts(uid, local);
+        var anchor = local.EntityId;
         for (var i = 0; i < 16; i++)
         {
             var theta = i * MathF.Tau / 16;
@@ -327,10 +330,11 @@ public sealed partial class CMURunnerCombatSystem
                 if (CoverAt(partner, halfway) < 3)
                     cost += 0.8f;
             }
+            var destination = _xform.ToCoordinates(anchor, point);
+            if (!chasing) cost += Crowding(posts, destination.Position) * .5f;
             if (cost >= best || !_steering.CanMoveStraightTo(uid, point) ||
                 !_interaction.InRangeUnobstructed(point, enemy, radius + 1.5f, predicate: e => e == uid || e == target))
                 continue;
-            var destination = _xform.ToCoordinates(anchor, point);
             if (_path.GetPoly(destination) is not {} floor || !floor.IsValid()) continue;
             best = cost;
             brain.CombatPosition = destination;
@@ -531,7 +535,9 @@ public sealed partial class CMURunnerCombatSystem
                         kit.StartedResinWalker && kit.WeedAnchor != null;
         var best = float.PositiveInfinity;
         EntityCoordinates? goal = null;
-        var grid = _xform.GetMoverCoordinates(uid).EntityId;
+        var local = _xform.GetMoverCoordinates(uid);
+        var posts = NearbyPosts(uid, local);
+        var grid = local.EntityId;
         for (var i = 0; i < 24; i++)
         {
             var angle = i * MathF.Tau / 24;
@@ -629,6 +635,7 @@ public sealed partial class CMURunnerCombatSystem
             if (CoverAt(partner, here.Offset(step)) < 3)
                 cost += 2f;
             var destination = _xform.ToCoordinates(grid, point);
+            cost += Crowding(posts, destination.Position) * .5f;
             if (holdWeeds && cost < best && _weeds.GetWeedsOnFloor(_xform.ToCoordinates(grid, here.Offset(step))) == null)
                 cost += 2.5f;
             if (cost >= best || _path.GetPoly(destination) is not {} floor || !floor.IsValid() ||

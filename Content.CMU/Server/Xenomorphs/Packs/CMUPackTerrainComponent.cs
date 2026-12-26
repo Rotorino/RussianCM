@@ -1,3 +1,5 @@
+using Robust.Shared.Map;
+
 namespace Content.Server.CMU14.Xenomorphs.Packs;
 
 [RegisterComponent]
@@ -10,6 +12,11 @@ public sealed partial class CMUPackTerrainComponent : Component
     public readonly List<ResinDistrict> LineCrew = new();
     public readonly List<ResinModule> Modules = new();
     public readonly Dictionary<Vector2i,(Vector2i Start,Vector2i End)> LinkEnds = new();
+    // A planned route may cross an openable door or a breakable barricade.
+    // These are independent of the hive's own construction inventory.
+    public readonly Dictionary<Vector2i, EntityUid> Passages = new();
+    public readonly Dictionary<Vector2i, TimeSpan> DeniedUntil = new();
+    public readonly Dictionary<Vector2i, (EntityUid Barricade, TimeSpan Review)> Breakthroughs = new();
     public readonly Dictionary<Vector2i,EntityUid> Gates = new();
     public readonly HashSet<Vector2i> Built = new();
     public readonly HashSet<Vector2i> SolidResin = new();
@@ -17,6 +24,11 @@ public sealed partial class CMUPackTerrainComponent : Component
     public readonly HashSet<Vector2i> Exclusion = new();
     public readonly Dictionary<Vector2i,TimeSpan> Retry = new();
     public readonly HashSet<Vector2i> NoResin = new();
+    // Rotate the probe within each patch so a single surviving weed can't hide a cleared room.
+    public readonly List<Vector2i[]> WeedPatches = new();
+    public readonly Dictionary<Vector2i, TimeSpan> WeedRetry = new();
+    public int WeedProbe;
+    public TimeSpan NextWeedSurvey;
     public TimeSpan NextCrew;
     public TimeSpan NextExpansion;
     public Vector2i? LastFront;
@@ -35,6 +47,7 @@ public sealed partial class CMUXenoMarchComponent : Component
     public Vector2i Facing;
     public List<Vector2i> Route = new();
     public int Cursor;
+    public EntityCoordinates? RallyCenter, RallyPost;
     public TimeSpan Check, NextSeed;
     public int District;
     public ResinSite? Site;

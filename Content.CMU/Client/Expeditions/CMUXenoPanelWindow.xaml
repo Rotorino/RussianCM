@@ -39,6 +39,19 @@
                     </BoxContainer>
                     <RichTextLabel Text="{Loc cmu-xeno-order-help}" HorizontalExpand="True" />
                     <Button Access="Public" Name="ReleaseOrder" Text="{Loc cmu-xeno-release}" />
+                    <Label Text="{Loc cmu-xeno-zone-heading}" StyleClasses="LabelHeading" Margin="0 10 0 0" />
+                    <RichTextLabel Access="Public" Name="ZoneStatus" HorizontalExpand="True" />
+                    <BoxContainer Orientation="Horizontal" SeparationOverride="6">
+                        <OptionButton Access="Public" Name="Radius" MinHeight="30" HorizontalExpand="True" />
+                        <CheckBox Access="Public" Name="BuildZone" Text="{Loc cmu-xeno-zone-build}" Pressed="True" />
+                    </BoxContainer>
+                    <CheckBox Access="Public" Name="Patrol" Text="{Loc cmu-xeno-zone-patrol}" Pressed="True" />
+                    <Button Access="Public" Name="SetZone" Text="{Loc cmu-xeno-zone-set}" />
+                    <BoxContainer Orientation="Horizontal" SeparationOverride="5">
+                        <Button Access="Public" Name="FallBack" Text="{Loc cmu-xeno-zone-recall}" HorizontalExpand="True" />
+                        <Button Access="Public" Name="ClearZone" Text="{Loc cmu-xeno-zone-clear}" HorizontalExpand="True" />
+                    </BoxContainer>
+                    <RichTextLabel Text="{Loc cmu-xeno-zone-help}" HorizontalExpand="True" />
                     <Button Access="Public" Name="Dismiss" Text="{Loc cmu-xeno-dismiss}" Margin="0 12 0 0" />
                 </BoxContainer>
             </ScrollContainer>
@@ -46,7 +59,9 @@
                 <OptionButton Access="Public" Name="Member" MinHeight="30" HorizontalExpand="True" />
                 <RichTextLabel Access="Public" Name="Activity" HorizontalExpand="True" />
                 <controls:CMUSquadDiagram Access="Public" Name="Diagram" MinHeight="220" HorizontalExpand="True" VerticalExpand="True" />
+                <RichTextLabel Text="{Loc cmu-xeno-zone-pick}" HorizontalExpand="True" />
                 <Label Text="{Loc cmu-squads-legend}" />
+                <RichTextLabel Access="Public" Name="ZoneLegend" Text="{Loc cmu-xeno-zone-legend}" HorizontalExpand="True" Visible="False" />
                 <RichTextLabel Access="Public" Name="Detail" HorizontalExpand="True" />
             </BoxContainer>
         </BoxContainer>

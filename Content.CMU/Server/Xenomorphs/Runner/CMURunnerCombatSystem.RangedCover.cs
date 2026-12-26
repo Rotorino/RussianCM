@@ -88,7 +88,9 @@ public sealed partial class CMURunnerCombatSystem
         {
             if (now >= kit.CoverDeadline || CoverFromThreats(brain, threat, _xform.ToMapCoordinates(shelter)) < 3)
                 kit.ReloadCover = null;
-            else if (CoverFromThreats(brain, threat, world) < 3)
+            else if (CoverFromThreats(brain, threat, world) < 3 ||
+                     !world.InRange(_xform.ToMapCoordinates(shelter), .4f) &&
+                     RecoveryRisk(threat, world) > RecoveryRisk(threat, _xform.ToMapCoordinates(shelter)))
             {
                 Move(uid, shelter, 0.13f);
                 AttackOnExit(uid, brain, target, visible, now);
@@ -175,7 +177,7 @@ public sealed partial class CMURunnerCombatSystem
                 // A Healer can't salve itself. Rest on weeds only after the
                 // escape has stopped, with enough time to get up if spotted.
                 if (!observed && now - brain.SeenAt > TimeSpan.FromSeconds(3) &&
-                    _weeds.IsOnWeeds(uid) && TryComp<CMUCasteCombatComponent>(uid, out var resting) &&
+                    RecoveryRisk(threat, here) < 8 && _weeds.IsOnFriendlyWeeds(uid) && TryComp<CMUCasteCombatComponent>(uid, out var resting) &&
                     resting.Stance == CasteStance.DefendWeeds)
                 {
                     if (!HasComp<XenoRestingComponent>(uid) && TryCasteAction(uid, brain, uid, "ActionXenoRest"))
@@ -264,6 +266,7 @@ public sealed partial class CMURunnerCombatSystem
             return brain.SupportingMarine == null ? primary : Math.Min(primary, (position.Position - brain.SupportPosition.Position).Length());
         }
         var startGap = Gap(origin);
+        var startRisk = RecoveryRisk(threat, origin);
         if (brain.Disengaging && brain.LastExposed is {} sighting)
         {
             var separation = Vector2.Distance(origin.Position, sighting.Position);
@@ -287,6 +290,7 @@ public sealed partial class CMURunnerCombatSystem
             if (cost is < 1.5f or > 5 || poly.Box.Width < 0.45f || poly.Box.Height < 0.45f) continue;
             var point = _xform.ToMapCoordinates(poly.Coordinates);
             var benefit = Gap(point) - startGap - cost * 0.18f;
+            if (startRisk > 0) benefit += (startRisk - RecoveryRisk(threat, point)) * .4f;
             if (benefit <= best || CoverFromThreats(brain, threat, point) != 3 || !_steering.CanMoveStraightTo(uid, point)) continue;
             var delta = point.Position - origin.Position;
             var steps = (int) Math.Ceiling(delta.Length() / 0.45f);
@@ -492,6 +496,7 @@ public sealed partial class CMURunnerCombatSystem
         var (layer, mask) = _physics.GetHardCollision(uid);
         var bestCost = float.PositiveInfinity;
         EntityCoordinates? best = null;
+        var posts = NearbyPosts(uid, here);
         foreach (var (poly, cost) in ReachableFloor(here, layer, mask))
         {
             if (cost > (firingRange > 0 ? 3.5f : 7) || cost >= bestCost || poly.Box.Width < 0.45f || poly.Box.Height < 0.45f) continue;
@@ -506,7 +511,8 @@ public sealed partial class CMURunnerCombatSystem
             else if (CoverAt(threat, world) != 0 || !_steering.CanMoveStraightTo(uid, world) ||
                      !_interaction.InRangeUnobstructed(world, threat, firingRange, predicate: e => e == uid || e == brain.Target))
                 continue;
-            var score = cost + Math.Abs(gap - kit.FiringDistance) * 0.15f;
+            var score = cost + Math.Abs(gap - kit.FiringDistance) * 0.15f + Crowding(posts, point.Position);
+            if (firingRange == 0) score += RecoveryRisk(threat, world);
             if (firingRange > 0 && brain.SupportingMarine != null && CoverAt(brain.SupportPosition, world) < 3)
                 continue;
             if (score >= bestCost) continue;
