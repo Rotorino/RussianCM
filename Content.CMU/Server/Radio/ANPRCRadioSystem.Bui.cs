@@ -1,6 +1,7 @@
 using System.Linq;
 using System.Text;
 using Content.Shared.CMU14.Radio;
+using Content.Shared.CMU14.Threats.Mobs.CLF;
 using Content.Shared.Chat;
 using Content.Shared.Paper;
 using Content.Shared.Radio;
@@ -174,7 +175,8 @@ public sealed partial class ANPRCRadioSystem
         // the picker only ever offers nets this set is entitled to, but the message is
         // client-sent: without the same check here a hand-rolled one tunes the pack
         // straight onto an enemy net nobody ever fixed
-        if (!KnowsFrequency(ent.Comp, channelProto))
+        if (!KnowsFrequency(ent.Comp, channelProto)
+            || (AU14CommsToggleSystem.IsClf(channelProto) && !HasComp<CLFMemberComponent>(args.Actor)))
             return;
 
         ent.Comp.FrequencyOverrides.Remove(args.Slot);
@@ -186,6 +188,10 @@ public sealed partial class ANPRCRadioSystem
         UpdateRelayAnchor(ent);
         UpdateBuiState(ent);
     }
+
+    private bool CanTune(EntityUid user, ProtoId<RadioChannelPrototype> channel)
+        => !_prototype.TryIndex(channel, out var proto) || !AU14CommsToggleSystem.IsClf(proto)
+            || HasComp<CLFMemberComponent>(user);
 
     private void OnManualFrequency(Entity<ANPRCRadioComponent> ent, ref ANPRCManualFrequencyMsg args)
     {
@@ -200,6 +206,11 @@ public sealed partial class ANPRCRadioSystem
         }
 
         var onNet = _freqPlan.TryGetChannelByFrequency(frequency, out var channel);
+        if (onNet && !CanTune(args.Actor, channel))
+        {
+            _anprcChat.Notice(Loc.GetString("anprc-frequency-invalid"), args.Actor, ANPRCNotice.Warn);
+            return;
+        }
 
         if (onNet)
         {
@@ -355,6 +366,8 @@ public sealed partial class ANPRCRadioSystem
             return;
 
         var onNet = _freqPlan.TryGetChannelByFrequency(args.Frequency, out var channel);
+        if (onNet && !CanTune(args.Actor, channel))
+            return;
 
         if (onNet)
         {

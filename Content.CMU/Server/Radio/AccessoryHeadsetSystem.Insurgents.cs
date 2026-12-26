@@ -12,6 +12,7 @@ public sealed partial class AccessoryHeadsetSystem
     [Dependency] private SharedHandsSystem _hands = default!;
     [Dependency] private SharedUniformAccessorySystem _accessories = default!;
     private static readonly EntProtoId CellEarpiece = "AU14CLFHeadset";
+    private static readonly EntProtoId CommandEarpiece = "CMUInsurgentCommandEarpiece";
     private static readonly EntProtoId MedicalEarpiece = "CMUInsurgentMedicalEarpiece";
 
     private void InitializeInsurgentIssue()
@@ -25,7 +26,12 @@ public sealed partial class AccessoryHeadsetSystem
         if (args.Job.RoundForce != "CLF")
             return;
 
-        var prototype = args.Job.RoundRole is "CLFPhysician" or "CLFSurvSurgeon" ? MedicalEarpiece : CellEarpiece;
+        var prototype = args.Job.RoundRole switch
+        {
+            "CLFPhysician" or "CLFSurvSurgeon" => MedicalEarpiece,
+            "CLFCellLeader" or "CLFRadioOperator" => CommandEarpiece,
+            _ => CellEarpiece,
+        };
         _inventory.TryGetSlotEntity(ent.Owner, "jumpsuit", out var uniform);
         if (uniform is { } worn && HasIssuedEarpiece(worn, prototype))
             return;

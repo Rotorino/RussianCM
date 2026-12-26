@@ -12,6 +12,7 @@ using Content.Server.Station.Systems;
 using Content.Shared._RMC14.Vendors;
 using Content.Shared.CMU14.Insurgency;
 using Content.Shared.CMU14.Radio;
+using Content.Shared.CMU14.Threats.Mobs.CLF;
 using Content.Shared.Containers.ItemSlots;
 using Content.Shared.Inventory;
 using Content.Shared.Preferences;
@@ -92,6 +93,61 @@ public sealed class InsurgencyComsecTest
             await client.WaitPost(() => controller.MessageAdded -= Receive);
             await server.WaitPost(() => server.PlayerMan.SetAttachedEntity(pair.Player!, original));
         }
+        await pair.CleanReturnAsync();
+    }
+
+    [Test]
+    public async Task PrivateNetsRejectCapturedEquipmentAndGuessedFrequencies()
+    {
+        await using var pair = await PoolManager.GetServerClient();
+        var server = pair.Server;
+        var map = await pair.CreateTestMap();
+        await server.WaitAssertion(() =>
+        {
+            var entities = server.EntMan;
+            var ui = server.System<SharedUserInterfaceSystem>();
+            var plan = server.System<ANPRCFrequencyPlanSystem>();
+            var (member, leaderPack) = SpawnOperator(server, map.GridCoords, CellLeader);
+            var (outsider, pack) = SpawnOperator(server, map.GridCoords, RadioOperator);
+            var radio = entities.GetComponent<ANPRCRadioComponent>(pack);
+            var inventory = server.System<InventorySystem>();
+            foreach (var wearer in new[] { member, outsider })
+            {
+                if (!inventory.TryGetSlotEntity(wearer, "jumpsuit", out _))
+                {
+                    var uniform = entities.SpawnAtPosition("CMJumpsuitColonistCLFArmband", map.GridCoords);
+                    Assert.That(inventory.TryEquip(wearer, uniform, "jumpsuit", force: true), Is.True);
+                }
+            }
+            Assert.That(entities.GetComponent<ActiveRadioComponent>(member).Channels, Does.Contain("radioCLFCommand"));
+            Assert.That(entities.GetComponent<ActiveRadioComponent>(outsider).Channels, Does.Contain("radioCLFCommand"));
+            entities.RemoveComponent<CLFMemberComponent>(outsider);
+            ui.OpenUi(pack, ANPRCRadioUI.Key, outsider);
+            foreach (var id in new[] { "radioCLF", "radioCLFCommand" })
+            {
+                var channel = server.ProtoMan.Index<RadioChannelPrototype>(id);
+                Assert.That(channel.AnchorGated || channel.Tower, Is.False);
+                var friendly = new RadioReceiveAttemptEvent(channel, member, member);
+                entities.EventBus.RaiseEvent(EventSource.Local, ref friendly);
+                Assert.That(friendly.Cancelled, Is.False);
+                foreach (var receiver in new[] { outsider, pack })
+                {
+                    var attempt = new RadioReceiveAttemptEvent(channel, member, receiver);
+                    entities.EventBus.RaiseEvent(EventSource.Local, ref attempt);
+                    Assert.That(attempt.Cancelled, Is.True);
+                }
+
+                var slot = radio.Presets.First(entry => entry.Value.Id != id).Key;
+                var original = radio.Presets[slot];
+                var digits = (plan.GetFrequency(channel).Kilohertz / 100).ToString();
+                ui.RaiseUiMessage(pack, ANPRCRadioUI.Key, new ANPRCManualFrequencyMsg(slot, digits) { Actor = outsider });
+                Assert.That(radio.Presets[slot], Is.EqualTo(original));
+                var speech = new EntitySpokeEvent(member, "Cell traffic", channel, null, "English");
+                entities.EventBus.RaiseLocalEvent(member, speech);
+                Assert.That(entities.GetComponent<ANPRCRadioComponent>(leaderPack).NetLog, Is.Empty);
+                Assert.That(radio.NetLog, Is.Empty);
+            }
+        });
         await pair.CleanReturnAsync();
     }
 

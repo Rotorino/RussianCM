@@ -81,11 +81,15 @@ public sealed partial class InsurgentBoardSystem : EntitySystem
         return CanRead(board, user) && IsLeader(user);
     }
 
-    private bool IsLeader(EntityUid user)
+    // CMU14: the interim kit holder can also deploy and manage the board.
+    internal EntityUid? ActingLeader;
+
+    internal bool IsLeader(EntityUid user)
     {
         return Active && HasComp<CLFMemberComponent>(user) && _minds.TryGetMind(user, out var mind, out _) &&
-            _jobs.MindHasJobWithId(mind, "AU14JobCLFCellLeader");
+            (ActingLeader == user || _jobs.MindHasJobWithId(mind, "AU14JobCLFCellLeader"));
     }
+    // CMU14 end
 
     private void OnOpenAttempt(Entity<InsurgentBoardComponent> board, ref ActivatableUIOpenAttemptEvent args)
     {
@@ -154,12 +158,27 @@ public sealed partial class InsurgentBoardSystem : EntitySystem
 
     private static bool Valid(string value, int maximum) => value.Length > 0 && value.Length <= maximum && !value.Any(char.IsControl);
 
-    private bool Create(string name)
+    // CMU14: both interfaces use the same roster.
+    internal IEnumerable<string> TeamNames => _squads.Keys;
+
+    internal (string? Team, bool Leader) Assignment(EntityUid member)
+    {
+        foreach (var team in _squads.Values)
+        {
+            if (team.Members.Contains(member))
+                return (team.Name, team.Leader == member);
+        }
+
+        return (null, false);
+    }
+
+    internal bool Create(string name)
     {
         return _squads.Count < 8 && Valid(name, 30) && _squads.TryAdd(name, new Squad { Name = name });
     }
 
-    private bool Remove(string name) => _squads.Remove(name);
+    internal bool Remove(string name) => _squads.Remove(name);
+    // CMU14 end
 
     private bool Rename(string name, string replacement)
     {
@@ -191,6 +210,16 @@ public sealed partial class InsurgentBoardSystem : EntitySystem
         if (member is not {} target)
             return false;
 
+        // CMU14: the portable panel identifies members by entity, even for duplicate names.
+        return MoveMember(target, squad.Name, commander || squad.Leader == target);
+    }
+
+    internal bool MoveMember(EntityUid target, string? team, bool commander)
+    {
+        if (!IsMember(target) || (team != null && !_squads.ContainsKey(team)))
+            return false;
+
+        var squad = team == null ? null : _squads[team];
         foreach (var old in _squads.Values)
         {
             if (old == squad)
@@ -201,11 +230,17 @@ public sealed partial class InsurgentBoardSystem : EntitySystem
                 old.Leader = null;
         }
 
+        if (squad == null)
+            return true;
+
         squad.Members.Add(target);
         if (commander)
             squad.Leader = target;
+        else if (squad.Leader == target)
+            squad.Leader = null;
         return true;
     }
+    // CMU14 end
 
     private bool IssueOrders(string squadName, string orders)
     {

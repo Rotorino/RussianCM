@@ -4,6 +4,7 @@ using Content.Server.Radio;
 using Content.Server.Radio.EntitySystems;
 using Content.Shared.CMU14.ZLevels.Core.Components;
 using Content.Shared.CMU14.Radio;
+using Content.Shared.CMU14.Threats.Mobs.CLF;
 using Content.Shared.Ghost.Components;
 using Content.Shared._RMC14.Chat;
 using Content.Shared._RMC14.Deafness;
@@ -79,6 +80,15 @@ public sealed partial class ANPRCRangeSystem : EntitySystem
 
     private void OnSendAttempt(ref RadioSendAttemptEvent args)
     {
+        // A captured earpiece or handset does not make its user a cell member.
+        // Automated sources (e.g. sapper alarms) still transmit.
+        if (AU14CommsToggleSystem.IsClf(args.Channel) && HasComp<ActorComponent>(args.MessageSource)
+            && !HasComp<CLFMemberComponent>(args.MessageSource))
+        {
+            args.Cancelled = true;
+            return;
+        }
+
         // automated clear transmissions ignore towers, range and jamming
         if (HasComp<CMUClearRadioTransmissionComponent>(args.RadioSource))
         {
@@ -175,6 +185,19 @@ public sealed partial class ANPRCRangeSystem : EntitySystem
 
     private void OnReceiveAttempt(ref RadioReceiveAttemptEvent args)
     {
+        // Check the actual listener before any range or comms-toggle exemptions.
+        if (AU14CommsToggleSystem.IsClf(args.Channel) && !HasComp<GhostHearingComponent>(args.RadioReceiver))
+        {
+            var listener = HasComp<IntrinsicRadioReceiverComponent>(args.RadioReceiver)
+                ? args.RadioReceiver
+                : Transform(args.RadioReceiver).ParentUid;
+            if (!HasComp<CLFMemberComponent>(listener))
+            {
+                args.Cancelled = true;
+                return;
+            }
+        }
+
         // automated clear transmissions reach everyone on the net, except listeners who are deaf
         if (HasComp<CMUClearRadioTransmissionComponent>(args.RadioSource))
         {
