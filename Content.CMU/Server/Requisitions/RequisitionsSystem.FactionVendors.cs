@@ -190,12 +190,7 @@ public sealed partial class RequisitionsSystem
                 if (entry.Crate.Id == "CMUCrateHazardGear")
                     entry.Crate = "CMUCrateHazardGearMilitary";
 
-                // Light vehicles share some of these bins with armor. Keep the existing shelf sizes.
-                if (comp.Faction == "govfor" && entry.Crate.Id is
-                    "CMUCrateVehicleAmmoCupolaMixed" or "CMUCrateVehicleAmmoCupolaTracer" or
-                    "CMUCrateVehicleAmmoCupolaMixed_UPP" or "CMUCrateVehicleAmmoCupolaTracer_UPP" or
-                    "CMUCrateVehicleAmmoGrenadeLauncherMixed" or "RMCCrateVehicleAmmoRotaryCannon")
-                    entry.StockReplenishDelay = TimeSpan.FromHours(2);
+                // RuMC edit: vehicle ammo delays moved to rumcRequisitions
             }
         }
 
@@ -212,10 +207,10 @@ public sealed partial class RequisitionsSystem
             }
         }
 
+        _requisitionsSettings.Apply(comp.Categories, _requisitionsSettings.GetSettings(comp.Faction)); // RuMC edit: vendor prices use tuned ones
         AppendFactionVendorGear(consoleUid, comp);
 
-        if (comp.Faction == "govfor")
-            SplitGovforLauncherCrates(comp);
+        SplitGovforLauncherCrates(comp); // RuMC edit: for any faction
     }
 
     private void AppendFactionVendorGear(EntityUid consoleUid, RequisitionsComputerComponent comp)

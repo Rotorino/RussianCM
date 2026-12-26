@@ -7,6 +7,8 @@
   - type: CMUCinematicEmitter # CMU14
     profile: CMUVehicleOptics
     emissionOffset: 0, -2.04
+    headlightSpread: 0.27 # RuMC edit
+    headlightForward: 0.22, 0.17 # RuMC edit
   - type: CMUVBIEDRiggable # CMU14: civilian vehicles can be rigged as car bombs
   - type: CMUVehicleBlastPenetration # CMU14: soft-skinned cabin, even grenades blast through into the interior.
     defaultIntensity: 10
@@ -240,7 +242,9 @@
   components:
   - type: CMUCinematicEmitter # CMU14
     profile: CMUVehicleOptics
-    emissionOffset: 0, -2.04
+    emissionOffset: 0, -1.1 # RuMC edit
+    headlightSpread: 0.36 # RuMC edit
+    headlightForward: 0.22, 0.13 # RuMC edit
   - type: CMUVBIEDRiggable # CMU14: civilian vehicles can be rigged as car bombs
   - type: CMUVehicleBlastPenetration # CMU14: soft-skinned cabin, even grenades blast through into the interior.
     defaultIntensity: 10
@@ -481,6 +485,11 @@
   name: Kheshig-1 LMP
   description: A mine-resistant, multi-purpose vehicle utilized by the UPP for groundside operations.
   components:
+  # RuMC edit start
+  - type: CMUCinematicEmitter
+    headlightSpread: 0.5
+    headlightForward: 0.28, 0.2
+  # RuMC edit end
   - type: Sprite
     sprite: _RMC14/Structures/Vehicles/sppvan.rsi
     layers:
@@ -668,6 +677,12 @@
   name: Kheshig-1 LMP (logistics)
   description: A mine-resistant, multi-purpose vehicle utilized by the UPP for groundside operations.
   components:
+  # RuMC edit start
+  - type: CMUCinematicEmitter
+    emissionOffset: 0, -1.56
+    headlightSpread: 0.5
+    headlightForward: 0.28, 0.2
+  # RuMC edit end
   - type: PointLight
     radius: 6
   - type: Sprite

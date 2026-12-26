@@ -18,8 +18,8 @@ public sealed partial class SynthGunAccessSystem : EntitySystem
     {
         SubscribeLocalEvent<SynthGunAccessComponent, ComponentStartup>(OnGunAccessStartup);
 
-        // any antagonist synth may fire guns, however it became one: antag selection, an admin, a
-        // subversion (INSFOR) key; a reset key that clears the role takes the guns back
+        // any antagonist synth may fire guns, however it became one: antag selection, an admin
+        // RuMC edit: except INSFOR recruits
         SubscribeLocalEvent<RoleAddedEvent>(OnRoleChanged);
         SubscribeLocalEvent<RoleRemovedEvent>(OnRoleChanged);
         SubscribeLocalEvent<SynthComponent, MindAddedMessage>(OnSynthMindAdded);
@@ -103,7 +103,7 @@ public sealed partial class SynthGunAccessSystem : EntitySystem
             && !HasComp<CMUNoAntagSynthGunsComponent>(body) // e.g. the HIG Support Synthetic
             && _mind.TryGetMind(body, out var mindId, out _)
             && !(ewJoe == null && _role.MindHasRole<EWJoeRoleComponent>(mindId))
-            && _role.MindIsAntagonist(mindId);
+            && HasGunAntagRole(mindId); // RuMC edit
 
         if (antag && !synth.CanUseGuns)
         {

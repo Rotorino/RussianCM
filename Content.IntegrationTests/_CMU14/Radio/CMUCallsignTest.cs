@@ -8,7 +8,8 @@ using Content.Shared._RMC14.Marines.Squads;
 using Content.Shared.Chat;
 using Robust.Shared.GameObjects;
 using Robust.Shared.Localization;
-using Robust.Shared.Timing;
+using Robust.Shared.Prototypes;
+using Content.Shared.Radio;
 
 namespace Content.IntegrationTests.CMU14.Radio;
 
@@ -96,11 +97,15 @@ public sealed class CMUCallsignTest : GameTest
             var leaderSign = SEntMan.GetComponent<AU14CallsignComponent>(leader);
             Assert.That(leaderSign.Callsign, Is.EqualTo($"{system.GetSquadWord(squad)} 01"));
 
-            // An on-air identity contains no role marker or character name.
-            leaderSign.RadioMaskTick = Server.ResolveDependency<IGameTiming>().CurTick;
+            // CMU14: direct radio sends have no preceding speech event.
+            var prototypes = Server.ResolveDependency<IPrototypeManager>();
+            var squadNet = prototypes.Index<RadioChannelPrototype>("radioGovforAlpha");
+            var openNet = prototypes.Index<RadioChannelPrototype>("Colony");
+            Assert.That(system.GetRadioCallsign(leader, squadNet), Is.EqualTo(leaderSign.Callsign));
+            Assert.That(system.GetRadioCallsign(leader, openNet), Is.Null);
             var nameEvent = new TransformSpeakerNameEvent(leader, "Private name");
             SEntMan.EventBus.RaiseLocalEvent(leader, nameEvent);
-            Assert.That(nameEvent.VoiceName, Is.EqualTo(leaderSign.Callsign));
+            Assert.That(nameEvent.VoiceName, Is.EqualTo("Private name"));
 
             foreach (var uid in spawned)
                 SEntMan.DeleteEntity(uid);

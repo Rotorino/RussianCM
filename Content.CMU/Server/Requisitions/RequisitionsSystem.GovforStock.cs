@@ -1,4 +1,5 @@
 using System.Linq;
+using Content.Server._RuMC14.Requisitions; // RuMC edit
 using Content.Shared._RMC14.Requisitions;
 using Content.Shared._RMC14.Requisitions.Components;
 using Robust.Shared.Prototypes;
@@ -14,21 +15,16 @@ public sealed partial class CMUGovforStockComponent : Component
 
 public sealed partial class RequisitionsSystem
 {
+    [Dependency] private RuMCRequisitionsSettingsSystem _requisitionsSettings = default!; // RuMC edit
+
     // The regular crates contain two or four kits. Sell one intact kit at the existing unit price.
+    // RuMC edit: settings moved to rumcRequisitions
     private void SplitGovforLauncherCrates(RequisitionsComputerComponent computer)
     {
+        var settings = _requisitionsSettings.GetSettings(computer.Faction); // RuMC edit
         foreach (var entry in computer.Categories.SelectMany(category => category.Entries))
         {
-            // BEAR's vendor lists the same kit in a different state from its crate.
-            if (entry.Crate.Id == "RuMCWeaponLauncherDisposableTermobaric")
-            {
-                entry.Crate = "RuMCWeaponLauncherDisposableTermobaricFolded";
-                entry.Name = _prototypeManager.Index(entry.Crate).Name;
-                continue;
-            }
-
-            if (entry.Crate.Id is not ("RMCCrateM85A1" or "AU14CrateM5A1SLAW" or "RuMCCrateRPG_36" or
-                "RuMCCrateRPG_36_T" or "RuMCCrateRPO_Pchela") ||
+            if (!settings.IsSplit(entry.Crate) || // RuMC edit
                 !TryGetDeterministicManifest(entry, out var manifest) || manifest.Count != 1)
                 continue;
 
@@ -40,60 +36,60 @@ public sealed partial class RequisitionsSystem
         }
     }
 
-    private static int GovforRestockMinutes(string category, EntProtoId item)
-    {
-        var id = item.Id;
-        if (id is "RMCM2CCase" or "AU14Mk86Case")
-            return 120;
-
-        if (id is "RMCMagazineM2C" or "AU14MagazineMk86Frag" or "AU14MagazineMk86Smoke" or "AU14MagazineMk86Hornet" or
-            "RMCM85A1Case" or "CMULACNAttachmentUnderbarrelGrenadeLauncher" or "CMUATGMCase" or
-            "CMUFighterManpad" or "CMUBackpackManpadFilled" or "RMCMortarEquipmentCase" or
-            "AU14MortarEquipmentCaseRMC" or "AU14BackpackMortarFilled" ||
-            id.StartsWith("RMCWeaponLauncher", StringComparison.Ordinal) ||
-            id.StartsWith("RuMCWeaponLauncher", StringComparison.Ordinal) ||
-            id.StartsWith("AU14WeaponLauncher", StringComparison.Ordinal) ||
-            id.StartsWith("CMUWeaponLauncher", StringComparison.Ordinal))
-            return 60;
-
-        if (category is "Explosives" or "Mortar" ||
-            id is "CMUATGMMissileBagFilled" or "AU14Bangalore" or "CMUExplosiveAntitankMineM19" or
-                "RMCExplosivePlastic" or "RMCExplosiveBreachingCharge" or "RMCBoxClaymoreMineFilled" or
-                "AU14BoxClaymoreMineIncendiaryFilled" or "RMCBoxShotgunHDSG" or "AU14BoxHEDPUPP" or "AU14BoxHIDPUPP" ||
-            id.Contains("PacketGrenade", StringComparison.Ordinal) ||
-            id.Contains("Packet20MMGrenade", StringComparison.Ordinal) ||
-            id.StartsWith("CMUBoxGrenade", StringComparison.Ordinal) ||
-            id.StartsWith("RMCBoxAGM", StringComparison.Ordinal) ||
-            id.StartsWith("RMCRocket", StringComparison.Ordinal) ||
-            id.StartsWith("RuMCRocket", StringComparison.Ordinal) ||
-            id.StartsWith("CMURocket", StringComparison.Ordinal))
-            return 30;
-
-        return 0;
-    }
-
     // A mixed crate, a vendor row and a specialist row can all offer the same item.
     // Keep the order manifests for delivery and pricing, but count only the largest single bundle.
     private void BindGovforStock(Entity<RequisitionsComputerComponent> computer, ItemizedCatalogRuntime runtime)
     {
-        if (computer.Comp.Faction != "govfor" || computer.Comp.Account is not { } account)
+        // RuMC edit start
+        var settings = _requisitionsSettings.GetSettings(computer.Comp.Faction);
+        if (settings.Empty || computer.Comp.Account is not { } account)
+            // RuMC edit end
             return;
 
         var stock = EnsureComp<CMUGovforStockComponent>(account).Stock;
         foreach (var (item, keys) in runtime.SourcesByItem)
         {
-            var minutes = keys.Max(key => GovforRestockMinutes(computer.Comp.Categories[key.Category].Name, item));
-            if (minutes == 0)
+            // RuMC edit start
+            settings.TryGetEntry(item, out var tuned);
+            if (tuned?.MaxStock <= 0)
+            {
+                stock.Remove(item);
+                continue;
+            }
+
+            var ruleDelay = keys.Max(key => settings.GetRuleDelay(computer.Comp.Categories[key.Category].Name, item));
+            if (ruleDelay == null && tuned?.MaxStock == null)
                 continue;
 
-            var delay = TimeSpan.FromMinutes(minutes);
-            var amount = keys.Max(key => runtime.Sources[key].Manifest[item]);
+            var delay = tuned?.StockReplenishDelay ?? ruleDelay ??
+                keys.Max(key => runtime.Sources[key].Entry.StockReplenishDelay);
+            var amount = tuned?.MaxStock ?? keys.Max(key => runtime.Sources[key].Manifest[item]);
             if (!stock.TryGetValue(item, out var pool))
             {
-                var entry = new RequisitionsEntry { Crate = item, MaxStock = 1, StockReplenishDelay = delay };
-                pool = new ItemizedSource(entry, new() { [item] = amount }, _timing.CurTime);
+                var entry = new RequisitionsEntry
+                {
+                    Crate = item,
+                    MaxStock = amount,
+                    StartingStock = tuned?.StartingStock ?? -1,
+                    StockReplenishDelay = delay,
+                    StockReplenishAmount = tuned?.StockReplenishAmount ?? amount,
+                };
+                pool = new ItemizedSource(entry, new() { [item] = 1 }, _timing.CurTime);
                 stock.Add(item, pool);
             }
+            else if (tuned != null)
+            {
+                // The pool can be older than the platoon selection
+                if (tuned.MaxStock != null)
+                {
+                    pool.Current[item] = Math.Clamp(pool.Current[item] + amount - pool.Maximum[item], 0, amount);
+                    pool.Maximum[item] = amount;
+                }
+
+                pool.Entry.StockReplenishDelay = delay;
+                pool.Entry.StockReplenishAmount = tuned.StockReplenishAmount ?? pool.Maximum[item];
+            }
+            // RuMC edit end
 
             foreach (var key in keys)
             {

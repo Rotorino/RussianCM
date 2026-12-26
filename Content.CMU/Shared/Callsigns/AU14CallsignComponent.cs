@@ -1,5 +1,3 @@
-using Robust.Shared.Timing;
-
 namespace Content.Shared.CMU14.Callsigns;
 
 // a faction member's assigned radio callsign ("SABRE 01", "CHAOS 04"), assigned
@@ -43,6 +41,4 @@ public sealed partial class AU14CallsignComponent : Component
     // directory console section, copied from the role at assignment
     [DataField]
     public string? Category;
-
-    public GameTick RadioMaskTick;
 }

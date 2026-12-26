@@ -1,9 +1,6 @@
 using System.Globalization;
 using Content.Server.CMU14.Hearing;
 using Content.Server.CMU14.Radio;
-using Content.Server._RMC14.Marines.Roles.Ranks;
-using Content.Server.Chat.Systems;
-using Content.Server.Radio.EntitySystems;
 using Content.Shared.CMU14.CCVar;
 using Content.Shared.CMU14.Callsigns;
 using Content.Shared.CMU14.Hearing;
@@ -14,7 +11,6 @@ using Content.Shared._RMC14.Deafness;
 using Content.Shared._RMC14.Marines;
 using Content.Shared._RMC14.Marines.Squads;
 using Content.Shared._RMC14.Tracker.SquadLeader;
-using Content.Shared.Chat;
 using Content.Shared.Examine;
 using Content.Shared.GameTicking;
 using Content.Shared.Radio;
@@ -23,7 +19,6 @@ using Content.Shared.Roles;
 using Robust.Shared.Configuration;
 using Robust.Shared.Player;
 using Robust.Shared.Prototypes;
-using Robust.Shared.Timing;
 
 namespace Content.Server.CMU14.Callsigns;
 
@@ -32,7 +27,6 @@ namespace Content.Server.CMU14.Callsigns;
 public sealed partial class AU14CallsignSystem : EntitySystem
 {
     [Dependency] private IPrototypeManager _prototype = default!;
-    [Dependency] private IGameTiming _timing = default!;
     [Dependency] private IConfigurationManager _config = default!;
     [Dependency] private AU14CommsToggleSystem _comms = default!;
     [Dependency] private CMUCombatHearingSystem _combatHearing = default!;
@@ -65,8 +59,6 @@ public sealed partial class AU14CallsignSystem : EntitySystem
 
     private readonly Dictionary<(string Faction, string Category), string> _categoryWords = new();
 
-    private readonly List<(EntityUid Mob, LocId Prefix, LocId? Additional, GameTick Tick)> _prefixRestores = new();
-
     // Scratch collections are rebuilt for every assignment, with no events raised
     // between filling them and selecting a suffix.
     private readonly HashSet<int> _takenNumbers = new();
@@ -91,15 +83,6 @@ public sealed partial class AU14CallsignSystem : EntitySystem
         // deleted or despawned mobs must drop off open directory consoles
         SubscribeLocalEvent<AU14CallsignComponent, ComponentShutdown>(OnCallsignShutdown);
 
-        SubscribeLocalEvent<AU14CallsignComponent, EntitySpokeEvent>(
-            OnCallsignSpeak,
-            before: [typeof(HeadsetSystem)]);
-
-        // after RankSystem, which rewrites VoiceName to "RANK Name"
-        SubscribeLocalEvent<AU14CallsignComponent, TransformSpeakerNameEvent>(
-            OnCallsignSpeakerName,
-            after: [typeof(RankSystem)]);
-
         // squad menu asks for the callsigns of its squad, answered for the owner's faction only
         SubscribeLocalEvent<AU14CallsignComponent, AU14GetSquadCallsignsEvent>(OnGetSquadCallsigns);
 
@@ -123,34 +106,6 @@ public sealed partial class AU14CallsignSystem : EntitySystem
         }
     }
 
-    public override void Update(float frameTime)
-    {
-        if (_prefixRestores.Count == 0)
-            return;
-
-        // job prefixes stripped for a transmission get restored the next tick, the send
-        // itself happens synchronously inside the speak event
-        var tick = _timing.CurTick;
-
-        for (var i = _prefixRestores.Count - 1; i >= 0; i--)
-        {
-            var (mob, prefix, additional, strippedTick) = _prefixRestores[i];
-
-            if (strippedTick >= tick)
-                continue;
-
-            _prefixRestores.RemoveAt(i);
-
-            if (TerminatingOrDeleted(mob))
-                continue;
-
-            var restored = EnsureComp<JobPrefixComponent>(mob);
-            restored.Prefix = prefix;
-            restored.AdditionalPrefix = additional;
-            Dirty(mob, restored);
-        }
-    }
-
     private void OnRoundRestart(RoundRestartCleanupEvent ev)
     {
         _commandWords.Clear();
@@ -158,7 +113,6 @@ public sealed partial class AU14CallsignSystem : EntitySystem
         _squadWords.Clear();
         _groups.Clear();
         _categoryWords.Clear();
-        _prefixRestores.Clear();
         _takenNumbers.Clear();
         _takenSuffixes.Clear();
     }
@@ -509,51 +463,24 @@ public sealed partial class AU14CallsignSystem : EntitySystem
         return false;
     }
 
-    // flag the transmission for name masking and strip the job prefix so the radio line
-    // is just the callsign. the ANPRC transmit path does its own masking, whichever
-    // handler runs first wins safely
-    private void OnCallsignSpeak(Entity<AU14CallsignComponent> ent, ref EntitySpokeEvent args)
+    // Resolve each transmission independently, including radio sends without an EntitySpokeEvent.
+    public string? GetRadioCallsign(EntityUid source, RadioChannelPrototype channel)
     {
-        // the CLF nets can be dropped back to stock radio on their own, and stock radio
-        // puts a speaker on air under their own name
-        if (!_comms.EnabledOn(args.Channel) || args.Channel == null || string.IsNullOrEmpty(ent.Comp.Callsign))
-            return;
+        if (!TryComp(source, out AU14CallsignComponent? sign) ||
+            string.IsNullOrEmpty(sign.Callsign) || !_comms.EnabledOn(channel))
+            return null;
 
-        // the callsign only holds on the callsign factions' nets. on an open named
-        // channel - colony, WEYU, CMB - the speaker goes out under their own name
-        // and rank like anyone else. frequency 0 is a sentinel channel (ANPRC or
-        // tunable raw-frequency path), which stays masked: the real audience there
-        // is whoever tuned in, not the public
-        if (args.Channel.Frequency != RadioFrequency.Off && !AU14Callsigns.IsCallsignChannel(args.Channel) &&
-            !(ent.Comp.Fixed && string.Equals(args.Channel.Faction, ent.Comp.Faction, StringComparison.OrdinalIgnoreCase)))
-        {
-            return;
-        }
+        if (channel.Frequency != RadioFrequency.Off && !AU14Callsigns.IsCallsignChannel(channel) &&
+            !(sign.Fixed && string.Equals(channel.Faction, sign.Faction, StringComparison.OrdinalIgnoreCase)))
+            return null;
 
-        ent.Comp.RadioMaskTick = _timing.CurTick;
+        // The station or handset has already supplied its own voice name.
+        if (TryComp(source, out WearingANPRCComponent? wearing) &&
+            TryComp(wearing.Radio, out ANPRCRadioComponent? radio) && radio.NameMaskActive ||
+            TryComp(source, out ANPRCHandsetUserComponent? handset) &&
+            TryComp(handset.Radio, out ANPRCRadioComponent? handsetRadio) && handsetRadio.NameMaskActive)
+            return null;
 
-        if (TryComp(ent.Owner, out JobPrefixComponent? prefix))
-        {
-            _prefixRestores.Add((ent.Owner, prefix.Prefix, prefix.AdditionalPrefix, _timing.CurTick));
-            RemComp<JobPrefixComponent>(ent.Owner);
-        }
+        return sign.Callsign;
     }
-
-    private void OnCallsignSpeakerName(Entity<AU14CallsignComponent> ent, ref TransformSpeakerNameEvent args)
-    {
-        if (ent.Comp.RadioMaskTick != _timing.CurTick || string.IsNullOrEmpty(ent.Comp.Callsign))
-            return;
-
-        // mid ANPRC transmission the manpack's station callsign wins
-        if (TryComp(ent.Owner, out WearingANPRCComponent? wearing) &&
-            TryComp(wearing.Radio, out ANPRCRadioComponent? radio) &&
-            radio.NameMaskActive)
-        {
-            return;
-        }
-
-        // Roles belong in the authorized directory, not in the transmitted station identity.
-        args.VoiceName = ent.Comp.Callsign;
-    }
-
 }

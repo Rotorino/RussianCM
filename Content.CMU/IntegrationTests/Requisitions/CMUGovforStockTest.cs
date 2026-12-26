@@ -4,6 +4,7 @@ using Content.Server._RMC14.Requisitions;
 using Content.Server.CMU14.Round;
 using Content.Shared._RMC14.Requisitions;
 using Content.Shared._RMC14.Requisitions.Components;
+using Content.Shared._RuMC14.Requisitions; // RuMC edit
 using Content.Shared.CMU14.util;
 using Robust.Server.GameObjects;
 using Robust.Shared.GameObjects;
@@ -49,7 +50,7 @@ public sealed class CMUGovforStockTest : GameTest
 
             var enemyAmmo = SComp<RequisitionsComputerComponent>(enemy).Categories.SelectMany(c => c.Entries)
                 .Single(e => e.Crate.Id == "CMUCrateVehicleAmmoCupolaMixed");
-            Assert.That(enemyAmmo.StockReplenishDelay, Is.EqualTo(TimeSpan.FromMinutes(5)));
+            Assert.That(enemyAmmo.StockReplenishDelay, Is.EqualTo(TimeSpan.FromHours(2))); // RuMC edit: opfor limits
 
             void Checkout(EntityUid terminal, params RequisitionsCheckoutLine[] lines)
             {
@@ -74,10 +75,14 @@ public sealed class CMUGovforStockTest : GameTest
 
             Assert.That(Item(first, "RMCRocket84mm").Current, Is.EqualTo(4));
             Assert.That(Item(first, "CMPacketGrenadeHighExplosiveFilled").Current, Is.EqualTo(2));
-            Assert.That(Item(first, "RMCWeaponLauncherDisposableFolded").Current, Is.EqualTo(1));
+            // RuMC edit: SLAW is unlimited
+            Assert.That(State(first).ItemStock.Any(i => i.Prototype.Id == "RMCWeaponLauncherDisposableFolded"), Is.False);
             Assert.That(Item(first, "RMCM85A1Case").Current, Is.EqualTo(1));
-            Assert.That(State(enemy).ItemStock.Any(i => i.Prototype.Id is "RMCM2CCase" or "RMCRocket84mm" or
-                "CMPacketGrenadeHighExplosiveFilled"), Is.False);
+            // RuMC edit start: opfor has the same limits
+            Assert.That(Item(enemy, "RMCRocket84mm").Current, Is.EqualTo(4));
+            Assert.That(Item(enemy, "RMCM2CCase").Current, Is.EqualTo(1));
+            Assert.That(State(enemy).ItemStock.Any(i => i.Prototype.Id == "RMCWeaponLauncherDisposableFolded"), Is.False);
+            // RuMC edit end
             Assert.That(State(first).ItemStock.Any(i => i.Prototype.Id is "MineDetector" or
                 "RMCDropshipAttachmentAmmoRocketHarpoon" or "CMMagazineRifleM54C"), Is.False);
 
@@ -87,6 +92,10 @@ public sealed class CMUGovforStockTest : GameTest
             Assert.That(Item(other, "RMCRocket84mm").Current, Is.EqualTo(2));
             Assert.That(Item(other, "RMCRocket84mm").SecondsUntilNextReplenish, Is.EqualTo(1800));
             Assert.That(Item(other, "RMCM2CCase").SecondsUntilNextReplenish, Is.EqualTo(7200));
+            // RuMC edit start: stock is separate for each side
+            Assert.That(Item(enemy, "RMCRocket84mm").Current, Is.EqualTo(4));
+            Assert.That(Item(enemy, "RMCM2CCase").Current, Is.EqualTo(1));
+            // RuMC edit end
 
             var balance = account.Balance;
             Buy("AU14CrateM7SLAWHERocket");
@@ -96,10 +105,10 @@ public sealed class CMUGovforStockTest : GameTest
             Assert.That(Item(first, "RMCRocket84mm").Current, Is.EqualTo(2));
 
             Checkout(other, new("RMCRocket84mm", 2), new("AU14Mk86Case", 1),
-                new("RMCWeaponLauncherDisposableFolded", 1), new("CMPacketGrenadeHighExplosiveFilled", 2));
+                new("RMCWeaponLauncherDisposableFolded", 5), new("RMCM85A1Case", 1), new("CMPacketGrenadeHighExplosiveFilled", 2)); // RuMC edit
             Assert.That(account.Balance, Is.LessThan(balance));
             Assert.That(Item(first, "AU14Mk86Case").SecondsUntilNextReplenish, Is.EqualTo(7200));
-            Assert.That(Item(first, "RMCWeaponLauncherDisposableFolded").SecondsUntilNextReplenish, Is.EqualTo(3600));
+            Assert.That(Item(first, "RMCM85A1Case").SecondsUntilNextReplenish, Is.EqualTo(3600)); // RuMC edit
             Assert.That(Item(first, "CMPacketGrenadeHighExplosiveFilled").SecondsUntilNextReplenish, Is.EqualTo(1800));
             balance = account.Balance;
             system.ReapplyPlatoonCatalogs();
@@ -116,6 +125,37 @@ public sealed class CMUGovforStockTest : GameTest
             Assert.That(Item(first, "AU14Mk86Case").Current, Is.Zero);
         });
     }
+
+    // RuMC edit start
+    [Test]
+    public async Task EntrySettingsOverrideSharedStock()
+    {
+        var map = await Pair.CreateTestMap();
+        await Server.WaitAssertion(() =>
+        {
+            Server.System<PlatoonSpawnRuleSystem>().SelectedGovforPlatoon = SProtoMan.Index(USCM);
+            SProtoMan.Index<RuMCRequisitionsPrototype>("govfor").Entries["RMCM85A1Case"] = new RuMCRequisitionsEntry
+            {
+                MaxStock = 3,
+                StockReplenishDelay = TimeSpan.FromMinutes(10),
+            };
+
+            var first = SSpawnAtPosition("CMASRSConsoleGovfor", map.GridCoords);
+            var other = SSpawnAtPosition("CMASRSConsoleGovfor", map.GridCoords);
+            Server.System<RequisitionsSystem>().ChangeBudget(0, "govfor");
+
+            foreach (var console in new[] { first, other })
+            {
+                Assert.That(Item(console, "RMCM85A1Case").Current, Is.EqualTo(3));
+                Assert.That(Item(console, "RMCM85A1Case").Max, Is.EqualTo(3));
+            }
+
+            var account = SComp<RequisitionsComputerComponent>(first).Account!.Value;
+            Assert.That(SComp<CMUGovforStockComponent>(account).Stock["RMCM85A1Case"].Entry.StockReplenishDelay,
+                Is.EqualTo(TimeSpan.FromMinutes(10)));
+        });
+    }
+    // RuMC edit end
 
     [Test]
     public async Task LimitsCoverPlatoonAndVendorListings()
@@ -142,6 +182,12 @@ public sealed class CMUGovforStockTest : GameTest
 
                     if (entry.Crate.Id == "RMCCrateVehicleAmmoFrontalCannon")
                         Assert.That(entry.StockReplenishDelay, Is.EqualTo(TimeSpan.FromMinutes(5)));
+
+                    // RuMC edit start
+                    if (entry.Crate.Id is "RMCWeaponLauncherDisposableFolded" or "RuMCWeaponLauncherDisposableFolded" or
+                        "RuMCWeaponLauncherDisposableTermobaricFolded" or "RuMCWeaponLauncherDisposableFoldedIncen")
+                        Assert.That(entry.MaxStock, Is.Zero, $"{id} {entry.Crate}");
+                    // RuMC edit end
 
                     var minutes = entry.Crate.Id switch
                     {

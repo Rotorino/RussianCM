@@ -37,6 +37,7 @@ namespace Content.Server.Radio.EntitySystems;
 /// <inheritdoc/>
 public sealed partial class RadioSystem : SharedRadioSystem
 {
+    [Dependency] private Content.Server.CMU14.Callsigns.AU14CallsignSystem _callsigns = default!; // CMU14
     [Dependency] private INetManager _netMan = default!;
     [Dependency] private IReplayRecordingManager _replay = default!;
     [Dependency] private IAdminLogManager _adminLogger = default!;
@@ -417,6 +418,10 @@ public sealed partial class RadioSystem : SharedRadioSystem
 
     private string GetRadioSpeakerName(EntityUid messageSource, RadioChannelPrototype channel, string voiceName)
     {
+        // CMU14: a callsign replaces the entire label, including job and fireteam prefixes.
+        if (_callsigns.GetRadioCallsign(messageSource, channel) is { } callsign)
+            return FormattedMessage.EscapeText(callsign);
+
         var name = FormattedMessage.EscapeText(voiceName);
         // CMU14: squad, job and fireteam prefixes would disclose the officer's cover.
         if (EntityManager.IsUndercover(messageSource))

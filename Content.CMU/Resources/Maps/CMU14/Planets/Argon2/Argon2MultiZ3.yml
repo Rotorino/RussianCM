@@ -1,11 +1,11 @@
 meta:
   format: 7
   category: Map
-  engineVersion: 297.0.3
+  engineVersion: 297.0.5
   forkId: ""
   forkVersion: ""
-  time: 12/24/2026 19:24:18
-  entityCount: 23401
+  time: 12/26/2026 02:01:47
+  entityCount: 23416
 maps:
 - 1
 grids:
@@ -5864,6 +5864,12 @@ entities:
       pos: 64.5,93.5
 - proto: AU14AllianceConsoleWeYu
   entities:
+  - uid: 602
+    components:
+    - type: Transform
+      parent: 1
+      rot: 1.5707963267948966 rad
+      pos: 137.49907,-62.90844
   - uid: 19602
     components:
     - type: Transform
@@ -9405,12 +9411,15 @@ entities:
     - type: FetchItem
 - proto: AU14ObjectiveItemWYLaptop
   entities:
-  - uid: 19533
+  - uid: 392
     components:
     - type: Transform
-      parent: 1
-      pos: 138.47728,-67.405426
-    - type: FetchItem
+      parent: 23590
+    - type: Physics
+      canCollide: False
+    - type: CMULastHolder
+    - type: InsideEntityStorage
+      storage: 23590
 - proto: AU14PacketPillsTramadol
   entities:
   - uid: 19596
@@ -9914,6 +9923,13 @@ entities:
       parent: 1
       rot: 3.141592653589793 rad
       pos: 138.5,-64.5
+- proto: ButtonFrameGrey
+  entities:
+  - uid: 388
+    components:
+    - type: Transform
+      parent: 1
+      pos: 136.5,-64.5
 - proto: captureobjectiveneroidcargopier
   entities:
   - uid: 19540
@@ -10667,6 +10683,12 @@ entities:
       pos: 56.5,119.5
 - proto: CMChairOfficeDark
   entities:
+  - uid: 597
+    components:
+    - type: Transform
+      parent: 1
+      rot: 3.141592653589793 rad
+      pos: 137.02786,-66.252014
   - uid: 5512
     components:
     - type: Transform
@@ -11563,11 +11585,12 @@ entities:
       pos: 67.5,122.5
 - proto: CMPaperBin30
   entities:
-  - uid: 5560
+  - uid: 567
     components:
     - type: Transform
       parent: 1
-      pos: 138.5,-67.5
+      pos: 137.40555,-63.862583
+    - type: CMULastHolder
   - uid: 6067
     components:
     - type: Transform
@@ -11585,18 +11608,6 @@ entities:
     - type: Transform
       parent: 1
       pos: 53.528683,117.37328
-- proto: CMPenClicky
-  entities:
-  - uid: 5561
-    components:
-    - type: Transform
-      parent: 1
-      pos: 138.46407,-67.3841
-  - uid: 5562
-    components:
-    - type: Transform
-      parent: 1
-      pos: 138.58907,-67.60285
 - proto: CMPosterBobda
   entities:
   - uid: 7265
@@ -12629,6 +12640,20 @@ entities:
     - type: Transform
       parent: 1
       pos: 65.72373,119.18204
+- proto: CMUCorporateAuditTerminal
+  entities:
+  - uid: 593
+    components:
+    - type: Transform
+      parent: 1
+      pos: 137.16277,-65.5
+- proto: CMUCorporateHiringTerminal
+  entities:
+  - uid: 599
+    components:
+    - type: Transform
+      parent: 1
+      pos: 137.66277,-65.5
 - proto: CMUCorporateLogisticsTerminal
   entities:
   - uid: 19599
@@ -12643,6 +12668,20 @@ entities:
       parent: 1
       rot: 3.141592653589793 rad
       pos: 139.5,-64.5
+- proto: CMUCorporateNegotiationTerminal
+  entities:
+  - uid: 600
+    components:
+    - type: Transform
+      parent: 1
+      pos: 136.66484,-65.5
+- proto: CMUCorporateTransmissionsTerminal
+  entities:
+  - uid: 601
+    components:
+    - type: Transform
+      parent: 1
+      pos: 136.16484,-65.5
 - proto: CMUElevatorCallButton
   entities:
   - uid: 4121
@@ -13155,13 +13194,21 @@ entities:
     - type: Transform
       parent: 1
       pos: 147.5,-95.5
+- proto: CMUTacticalMapTableWeYu
+  entities:
+  - uid: 394
+    components:
+    - type: Transform
+      parent: 1
+      pos: 140.5,-62.5
 - proto: CMUUniversalPaperTool
   entities:
   - uid: 5551
     components:
     - type: Transform
       parent: 1
-      pos: 137.52295,-63.96032
+      pos: 137.78937,-64.10812
+    - type: CMULastHolder
   - uid: 5992
     components:
     - type: Transform
@@ -13206,6 +13253,25 @@ entities:
       maxIntegrity: 250
       integrity: 250
     - type: VehicleLock
+- proto: CMUWindowUltraDirectionalBlue
+  entities:
+  - uid: 397
+    components:
+    - type: Transform
+      parent: 1
+      rot: -1.5707963267948966 rad
+      pos: 138.5,-67.5
+  - uid: 595
+    components:
+    - type: Transform
+      parent: 1
+      rot: -1.5707963267948966 rad
+      pos: 138.5,-65.5
+  - uid: 596
+    components:
+    - type: Transform
+      parent: 1
+      pos: 137.5,-64.5
 - proto: CMUWYCMDoubleDoorAlmayerGlass
   entities:
   - uid: 4730
@@ -21089,6 +21155,14 @@ entities:
     - type: Transform
       parent: 1
       pos: 138.5,-58.5
+- proto: ComputerObjectivesWeYu
+  entities:
+  - uid: 604
+    components:
+    - type: Transform
+      parent: 1
+      rot: 1.5707963267948966 rad
+      pos: 137.50035,-62.09269
 - proto: CrateEngineering
   entities:
   - uid: 3604
@@ -21215,11 +21289,11 @@ entities:
       pos: 57.5,-63.5
 - proto: fetchwylaptopobjective
   entities:
-  - uid: 19950
+  - uid: 605
     components:
     - type: Transform
       parent: 1
-      pos: 138.5,-67.5
+      pos: 138.5,-61.5
 - proto: FuelDispenser
   entities:
   - uid: 4131
@@ -22117,7 +22191,6 @@ entities:
       parent: 1
       rot: -1.5707963267948966 rad
       pos: 73.5,108.5
-    - type: ARESExternalTerminal
   - uid: 4116
     components:
     - type: Transform
@@ -22130,7 +22203,6 @@ entities:
       parent: 1
       rot: -1.5707963267948966 rad
       pos: 145.5,-60.5
-    - type: ARESExternalTerminal
 - proto: RMCAIConsoleInterface
   entities:
   - uid: 3159
@@ -23139,13 +23211,6 @@ entities:
     - type: Transform
       parent: 1
       pos: 85.5,116.5
-- proto: RMCBookcase
-  entities:
-  - uid: 10238
-    components:
-    - type: Transform
-      parent: 1
-      pos: 140.5,-62.5
 - proto: RMCBoonie
   entities:
   - uid: 5644
@@ -23249,7 +23314,8 @@ entities:
     components:
     - type: Transform
       parent: 1
-      pos: 136.60922,-65.13105
+      pos: 137.40286,-64.19503
+    - type: CMULastHolder
 - proto: RMCCoatTSEPAHighVisVest
   entities:
   - uid: 3724
@@ -23262,6 +23328,13 @@ entities:
     - type: Transform
       parent: 1
       pos: 76.37656,101.472305
+- proto: RMCCoffeeMachine
+  entities:
+  - uid: 598
+    components:
+    - type: Transform
+      parent: 1
+      pos: 137.5,-67.5
 - proto: RMCCratePlasteel60
   entities:
   - uid: 3603
@@ -25562,12 +25635,13 @@ entities:
       containers:
         entity_storage: !type:Container
           ents:
-          - 7376
-          - 7377
+          - 392
           - 7378
-          - 7380
-          - 7382
           - 7383
+          - 7382
+          - 7380
+          - 7377
+          - 7376
           showEnts: False
           occludes: True
         paper_label: !type:ContainerSlot
@@ -25795,6 +25869,33 @@ entities:
     - type: Transform
       parent: 1
       pos: 61.477505,108.11396
+- proto: RMCMarkerAreaLabel
+  entities:
+  - uid: 574
+    components:
+    - type: MetaData
+      name: Колониальная логистика
+    - type: Transform
+      parent: 1
+      pos: 19.5,114.5
+- proto: RMCMarkerAreaLabelBlue
+  entities:
+  - uid: 629
+    components:
+    - type: MetaData
+      name: Ядро APOLLO
+    - type: Transform
+      parent: 1
+      pos: 57.5,100.5
+- proto: RMCMarkerAreaLabelCyan
+  entities:
+  - uid: 628
+    components:
+    - type: MetaData
+      name: Вербовка ОА
+    - type: Transform
+      parent: 1
+      pos: 66.5,118.5
 - proto: RMCMaskCoifPMC
   entities:
   - uid: 8606
@@ -25986,7 +26087,6 @@ entities:
       parent: 1
       rot: -1.5707963267948966 rad
       pos: 137.5,-63.5
-    - type: TacticalMapComputer
 - proto: RMCPatchPeace
   entities:
   - uid: 4190
@@ -27248,6 +27348,18 @@ entities:
     - type: CMULastHolder
 - proto: RMCTableHunter
   entities:
+  - uid: 387
+    components:
+    - type: Transform
+      parent: 1
+      rot: -1.5707963267948966 rad
+      pos: 137.5,-67.5
+  - uid: 576
+    components:
+    - type: Transform
+      parent: 1
+      rot: -1.5707963267948966 rad
+      pos: 137.5,-65.5
   - uid: 5538
     components:
     - type: Transform
@@ -27266,12 +27378,6 @@ entities:
       parent: 1
       rot: -1.5707963267948966 rad
       pos: 156.5,-62.5
-  - uid: 5559
-    components:
-    - type: Transform
-      parent: 1
-      rot: -1.5707963267948966 rad
-      pos: 138.5,-67.5
   - uid: 10213
     components:
     - type: Transform
@@ -27562,11 +27668,11 @@ entities:
       pos: 51.5,117.5
 - proto: RMCVendorCigsWeYa
   entities:
-  - uid: 5549
+  - uid: 391
     components:
     - type: Transform
       parent: 1
-      pos: 137.5,-67.5
+      pos: 138.5,-67.5
 - proto: RMCVendorSoda
   entities:
   - uid: 5653
@@ -128331,6 +128437,18 @@ entities:
       canCollide: False
     - type: InsideEntityStorage
       storage: 8565
+- proto: RMCWindoorSoro
+  entities:
+  - uid: 389
+    components:
+    - type: Transform
+      parent: 1
+      rot: -1.5707963267948966 rad
+      pos: 138.5,-66.5
+    - type: AccessReader
+      accessListsOriginal: []
+      access:
+      - - AU14AccessCorporateWEYU
 - proto: RMCWindowCorsatReinforcedResearch
   entities:
   - uid: 9535
@@ -128744,6 +128862,21 @@ entities:
       canCollide: False
     - type: InsideEntityStorage
       storage: 3604
+- proto: SignalButton
+  entities:
+  - uid: 588
+    components:
+    - type: Transform
+      parent: 1
+      pos: 136.5,-64.5
+    - type: DeviceLinkSource
+      linkedPorts:
+        9888:
+        - - Pressed
+          - Toggle
+        10044:
+        - - Pressed
+          - Toggle
 - proto: SignSecureSmall
   entities:
   - uid: 4393
@@ -128869,13 +129002,6 @@ entities:
     - type: Transform
       parent: 1
       pos: 139.5,-63.5
-  - uid: 19973
-    components:
-    - type: MetaData
-      name: Колониальная логистика
-    - type: Transform
-      parent: 1
-      pos: 19.5,114.5
 - proto: WoodenSupportBeam
   entities:
   - uid: 33

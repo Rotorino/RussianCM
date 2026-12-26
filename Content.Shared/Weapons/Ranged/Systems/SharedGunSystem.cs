@@ -142,6 +142,7 @@ public abstract partial class SharedGunSystem : EntitySystem
         InitializeContainer();
         InitializeSolution();
         InitializeTargetedProjectile();
+        InitializeRuMCBurst(); // RuMC edit
 
         // Interactions
         SubscribeLocalEvent<GunComponent, GetVerbsEvent<AlternativeVerb>>(OnAltVerb);
@@ -456,6 +457,10 @@ public abstract partial class SharedGunSystem : EntitySystem
             }
             gun.Comp.BurstActivated = false;
             gun.Comp.BurstShotsCount = 0;
+            // RuMC edit start: sync burst reset
+            DirtyField(gun.AsNullable(), nameof(GunComponent.BurstActivated));
+            DirtyField(gun.AsNullable(), nameof(GunComponent.BurstShotsCount));
+            // RuMC edit end
             gun.Comp.NextFire = attemptEv.ResetCooldown
                 ? curTime
                 : TimeSpan.FromSeconds(Math.Max(
@@ -504,6 +509,10 @@ public abstract partial class SharedGunSystem : EntitySystem
 
             gun.Comp.BurstActivated = false;
             gun.Comp.BurstShotsCount = 0;
+            // RuMC edit start: sync burst reset
+            DirtyField(gun.AsNullable(), nameof(GunComponent.BurstActivated));
+            DirtyField(gun.AsNullable(), nameof(GunComponent.BurstShotsCount));
+            // RuMC edit end
             gun.Comp.NextFire += TimeSpan.FromSeconds(gun.Comp.BurstCooldown);
 
             // Play empty gun sounds if relevant

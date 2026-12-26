@@ -6,6 +6,11 @@
   name: RT-01 Transport
   description: An aging eight-wheeled heavy transport built to haul personnel and equipment across a variety of terrain. Entrance on the back and sides.
   components:
+  # RuMC edit start
+  - type: CMUCinematicEmitter
+    headlightSpread: 0.62
+    headlightForward: 0.28, 0.22
+  # RuMC edit end
   # Built for Charon's Crucible: drives over lava without burning.
   - type: CMULavaProtection
   # 1500 bare. A fitted vehicle's health is its parts' total, so the wheels carry the same 1500.

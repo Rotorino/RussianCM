@@ -4,6 +4,10 @@
   name: Civilian car
   description: An old passenger car. Not much to look at, but it still runs.
   components:
+  - type: CMUCinematicEmitter
+    emissionOffset: 0, -1.6
+    headlightSpread: 0.4
+    headlightForward: 0.18, 0
   - type: Damageable
     damageModifierSet: VehicleFrameHumvee
   - type: Injurable
@@ -78,6 +82,10 @@
   name: Hippie van
   description: A cheerful old minibus that has seen more road trips than anyone can count.
   components:
+  - type: CMUCinematicEmitter
+    emissionOffset: 0, -1.6
+    headlightSpread: 0.4
+    headlightForward: 0.18, 0
   - type: Damageable
     damageModifierSet: VehicleFrameHumvee
   - type: Injurable

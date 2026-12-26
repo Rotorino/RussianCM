@@ -11,6 +11,8 @@ uniform sampler2D light_mask;
 // XY follows the main jet (backwards for rockets). Z identifies launchers.
 uniform highp vec3 muzzle_axis;
 uniform highp vec2 headlight_axis;
+uniform highp float headlight_spread; // RuMC edit
+uniform highp vec2 headlight_forward; // RuMC edit
 
 // Fold the two lenses onto one local half-plane. Visibility still comes from
 // the native source polygon and the camera, even when the vehicle turns.
@@ -23,8 +25,12 @@ highp vec2 headlightLocal(highp vec2 world)
     highp float side = dot(headlight_axis, normalize(world_x));
     if (abs(side) > 0.70710678)
         return vec2(dot(d, headlight_axis) - 11.0 / 32.0,
-                    abs(dot(d, lateral) + sign(side) * (2.0 / 32.0)) - 12.0 / 32.0);
-    return vec2(dot(d, headlight_axis), abs(dot(d, lateral)) - 0.5);
+                    abs(dot(d, lateral) + sign(side) * (2.0 / 32.0)) - headlight_spread * 0.75); // RuMC edit
+    // RuMC edit start
+    bool faces_up = dot(headlight_axis, vec2(-world_x.y, world_x.x)) > 0.0;
+    highp float forward = faces_up ? headlight_forward.x : headlight_forward.y;
+    return vec2(dot(d, headlight_axis) - forward, abs(dot(d, lateral)) - headlight_spread);
+    // RuMC edit end
 }
 
 highp vec2 muzzleLocal(highp vec2 delta)

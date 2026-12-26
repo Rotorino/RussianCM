@@ -13,6 +13,8 @@ public sealed partial class CMUCinematicEmitterComponent : Component
 {
     [DataField, AutoNetworkedField] public ProtoId<CMUCinematicLightProfilePrototype> Profile = "CMUFixture";
     [DataField, AutoNetworkedField] public Vector2 EmissionOffset;
+    [DataField, AutoNetworkedField] public float HeadlightSpread = 0.5f; // RuMC edit
+    [DataField, AutoNetworkedField] public Vector2 HeadlightForward; // RuMC edit: facing up, down
     [DataField, AutoNetworkedField] public float Intensity = 1f;
     [DataField, AutoNetworkedField] public bool Enabled = true;
 

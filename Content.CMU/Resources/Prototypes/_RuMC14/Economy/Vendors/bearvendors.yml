@@ -1226,11 +1226,6 @@
   components:
   - type: CMUVendGunsOnSafety
   - type: CMURequisitionsVendor
-  # RuMC edit start: ASRS settings
-  - type: RuMCFactionRequisitions
-    exclude:
-    - RuMCRifleVAL
-  # RuMC edit end
   - type: AccessReader
     access: [["AU14AccessGovforReq"], ["AU14AccessOpforReq"]]
   - type: Sprite
@@ -1419,7 +1414,7 @@
         amount: 2
       - id: RuMCWeaponLauncherDisposableFoldedIncen
         amount: 1
-      - id: RuMCWeaponLauncherDisposableTermobaric
+      - id: RuMCWeaponLauncherDisposableTermobaricFolded
         amount: 1
       - id: RMCRocketM5510Brute
         amount: 12

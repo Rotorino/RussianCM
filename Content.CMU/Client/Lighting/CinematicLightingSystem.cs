@@ -398,7 +398,8 @@ public sealed partial class CinematicLightingSystem : EntitySystem
         var source = new CinematicLightSource(uid, position, emissionPosition, radius, color, energy,
             maskRotation, light?.LightMask, profile, score, xform.GridUid, sprite, entityPosition, rotation,
             light?.Color ?? Color.Black, light?.Radius ?? 0f, light?.Energy ?? 0f,
-            light?.Falloff ?? 1f, light?.CurveFactor ?? 1f);
+            light?.Falloff ?? 1f, light?.CurveFactor ?? 1f)
+            { HeadlightSpread = emitter?.HeadlightSpread ?? 0.5f, HeadlightForward = emitter?.HeadlightForward ?? Vector2.Zero }; // RuMC edit
 
         // Insertion into a bounded array gives stable priority and avoids sorting an unbounded light set.
         var index = sources.Count;
@@ -481,6 +482,8 @@ internal readonly record struct CinematicLightSource(
     public Vector2? LuminousPosition { get; init; }
     public Vector2 LuminousAxis { get; init; }
     public float LuminousSpan { get; init; }
+    public float HeadlightSpread { get; init; } = 0.5f; // RuMC edit
+    public Vector2 HeadlightForward { get; init; } // RuMC edit
 }
 
 public readonly record struct CinematicLightingStatistics(
