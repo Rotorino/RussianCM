@@ -1,0 +1,3239 @@
+- type: cmu3DModel
+  id: CMU3DShipAresCabinet
+  label: AresCabinet
+  status: draft
+  description: Three full-width bays at source scale. Inferred .847 deep plinth and recessed side vents. Stock power
+    controls the entire opaque display.
+  sourcePrototypes:
+  - RMCAICore
+  referencePrototype: RMCAICore
+  referenceRsi: _RMC14/Structures/Machines/AIStuff/aicore.rsi
+  referenceState: hydra-off
+  sourceDirections: 1
+  sourceSpriteRotates: true
+  useEntityRotation: false
+  sourceSpriteOffset: 0,0
+  parts: &id001
+  - label: Crown
+    min: -1.5, -0.268, 1.84375
+    max: 1.5, 0.5, 2
+    color: '#FFFFFF'
+    surface: CMU3DShipCoreArte325837359125f05b2b3
+    surfaceAxis: XZ
+  - label: Left stile
+    min: -1.5, -0.287, 0.25
+    max: -1.34375, 0.5, 1.84375
+    color: '#FFFFFF'
+    surface: CMU3DShipCoreArt68ab2fc3fcb0671c9114
+    surfaceAxis: XZ
+  - label: Left vents
+    min: -1.34375, -0.243, 1.1875
+    max: -0.5, 0.5, 1.84375
+    color: '#FFFFFF'
+    surface: CMU3DShipCoreArtd2f5d0891a9b17761d23
+    surfaceAxis: XZ
+  - label: Left lattice
+    min: -1.34375, -0.266, 0.25
+    max: -0.5, 0.5, 1.1875
+    color: '#FFFFFF'
+    surface: CMU3DShipCoreArt495f998df9f477790623
+    surfaceAxis: XZ
+  - label: Bridge
+    min: -0.5, -0.298, 1.71875
+    max: 0.5, 0.5, 1.84375
+    color: '#FFFFFF'
+    surface: CMU3DShipCoreArte51f229bdd5eed8b3cb9
+    surfaceAxis: XZ
+  - label: Left column
+    min: -0.5, -0.322, 0.25
+    max: -0.40625, 0.5, 1.71875
+    color: '#FFFFFF'
+    surface: CMU3DShipCoreArt0c92be584e3b1bc2dece
+    surfaceAxis: XZ
+  - label: Right column
+    min: 0.40625, -0.322, 0.25
+    max: 0.5, 0.5, 1.71875
+    color: '#FFFFFF'
+    surface: CMU3DShipCoreArtc9a7149688c311627057
+    surfaceAxis: XZ
+  - label: Status
+    min: -0.40625, -0.284, 1.125
+    max: 0.40625, 0.5, 1.71875
+    color: '#FFFFFF'
+    surface: CMU3DShipCoreArte4ec412f603d2c59fc32
+    surfaceAxis: XZ
+  - label: Lower grille
+    min: -0.40625, -0.302, 0.25
+    max: 0.40625, 0.5, 1.125
+    color: '#FFFFFF'
+    surface: CMU3DShipCoreArtdf55d8f19973f19b038d
+    surfaceAxis: XZ
+  - label: Right vents
+    min: 0.5, -0.243, 1.1875
+    max: 1.34375, 0.5, 1.84375
+    color: '#FFFFFF'
+    surface: CMU3DShipCoreArtea99148456cbd280dab9
+    surfaceAxis: XZ
+  - label: Right lattice
+    min: 0.5, -0.266, 0.25
+    max: 1.34375, 0.5, 1.1875
+    color: '#FFFFFF'
+    surface: CMU3DShipCoreArt549ce67c2f00efd5e55a
+    surfaceAxis: XZ
+  - label: Right stile
+    min: 1.34375, -0.287, 0.25
+    max: 1.5, 0.5, 1.84375
+    color: '#FFFFFF'
+    surface: CMU3DShipCoreArt5d754f4282e700e8c85d
+    surfaceAxis: XZ
+  - label: Skirt
+    min: -1.5, -0.31, 0.125
+    max: 1.5, 0.5, 0.25
+    color: '#FFFFFF'
+    surface: CMU3DShipCoreArt4f5e65a6f0c58bc7c446
+    surfaceAxis: XZ
+  - label: Plinth
+    min: -1.5, -0.347, 0
+    max: 1.5, 0.5, 0.125
+    color: '#FFFFFF'
+    surface: CMU3DShipCoreArted6ac8c60e18ef848008
+    surfaceAxis: XZ
+  spriteStates:
+    hydra-off:
+      delays:
+      - 1
+      frames:
+      - parts: *id001
+    hydra:
+      delays:
+      - 0.5
+      - 0.5
+      - 0.1
+      - 0.1
+      - 0.5
+      - 0.5
+      - 0.5
+      - 0.5
+      - 0.1
+      - 0.5
+      - 0.5
+      - 0.5
+      - 0.5
+      - 0.1
+      frames:
+      - parts:
+        - label: Crown
+          min: -1.5, -0.268, 1.84375
+          max: 1.5, 0.5, 2
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArte325837359125f05b2b3
+          surfaceAxis: XZ
+        - label: Left stile
+          min: -1.5, -0.287, 0.25
+          max: -1.34375, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt68ab2fc3fcb0671c9114
+          surfaceAxis: XZ
+        - label: Left vents
+          min: -1.34375, -0.243, 1.1875
+          max: -0.5, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt1fe4f3506481e1fea3df
+          surfaceAxis: XZ
+        - label: Left lattice
+          min: -1.34375, -0.266, 0.25
+          max: -0.5, 0.5, 1.1875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArtaeba9166c3bf53269d1d
+          surfaceAxis: XZ
+        - label: Bridge
+          min: -0.5, -0.298, 1.71875
+          max: 0.5, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArte51f229bdd5eed8b3cb9
+          surfaceAxis: XZ
+        - label: Left column
+          min: -0.5, -0.322, 0.25
+          max: -0.40625, 0.5, 1.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt0c92be584e3b1bc2dece
+          surfaceAxis: XZ
+        - label: Right column
+          min: 0.40625, -0.322, 0.25
+          max: 0.5, 0.5, 1.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArtc9a7149688c311627057
+          surfaceAxis: XZ
+        - label: Status
+          min: -0.40625, -0.284, 1.125
+          max: 0.40625, 0.5, 1.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt14a793751d896f318eb4
+          surfaceAxis: XZ
+        - label: Lower grille
+          min: -0.40625, -0.302, 0.25
+          max: 0.40625, 0.5, 1.125
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt71cebd9ed8ba094d1edc
+          surfaceAxis: XZ
+        - label: Right vents
+          min: 0.5, -0.243, 1.1875
+          max: 1.34375, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArtf9d7a0ab478b97ed512d
+          surfaceAxis: XZ
+        - label: Right lattice
+          min: 0.5, -0.266, 0.25
+          max: 1.34375, 0.5, 1.1875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt8b08d9fd7b3a21d23325
+          surfaceAxis: XZ
+        - label: Right stile
+          min: 1.34375, -0.287, 0.25
+          max: 1.5, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt5d754f4282e700e8c85d
+          surfaceAxis: XZ
+        - label: Skirt
+          min: -1.5, -0.31, 0.125
+          max: 1.5, 0.5, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt4f5e65a6f0c58bc7c446
+          surfaceAxis: XZ
+        - label: Plinth
+          min: -1.5, -0.347, 0
+          max: 1.5, 0.5, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArted6ac8c60e18ef848008
+          surfaceAxis: XZ
+      - parts:
+        - label: Crown
+          min: -1.5, -0.268, 1.84375
+          max: 1.5, 0.5, 2
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArte325837359125f05b2b3
+          surfaceAxis: XZ
+        - label: Left stile
+          min: -1.5, -0.287, 0.25
+          max: -1.34375, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt68ab2fc3fcb0671c9114
+          surfaceAxis: XZ
+        - label: Left vents
+          min: -1.34375, -0.243, 1.1875
+          max: -0.5, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt4ea78d95f74c9ea90fe3
+          surfaceAxis: XZ
+        - label: Left lattice
+          min: -1.34375, -0.266, 0.25
+          max: -0.5, 0.5, 1.1875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArtfd5f354abae60cedc5fc
+          surfaceAxis: XZ
+        - label: Bridge
+          min: -0.5, -0.298, 1.71875
+          max: 0.5, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArte51f229bdd5eed8b3cb9
+          surfaceAxis: XZ
+        - label: Left column
+          min: -0.5, -0.322, 0.25
+          max: -0.40625, 0.5, 1.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt0c92be584e3b1bc2dece
+          surfaceAxis: XZ
+        - label: Right column
+          min: 0.40625, -0.322, 0.25
+          max: 0.5, 0.5, 1.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArtc9a7149688c311627057
+          surfaceAxis: XZ
+        - label: Status
+          min: -0.40625, -0.284, 1.125
+          max: 0.40625, 0.5, 1.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArtdce7b02695f008f80214
+          surfaceAxis: XZ
+        - label: Lower grille
+          min: -0.40625, -0.302, 0.25
+          max: 0.40625, 0.5, 1.125
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt4c302024b255f0c101ce
+          surfaceAxis: XZ
+        - label: Right vents
+          min: 0.5, -0.243, 1.1875
+          max: 1.34375, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt101a1e0b171bf6f6f39a
+          surfaceAxis: XZ
+        - label: Right lattice
+          min: 0.5, -0.266, 0.25
+          max: 1.34375, 0.5, 1.1875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArtdf78b7eae34c29c33fc6
+          surfaceAxis: XZ
+        - label: Right stile
+          min: 1.34375, -0.287, 0.25
+          max: 1.5, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt5d754f4282e700e8c85d
+          surfaceAxis: XZ
+        - label: Skirt
+          min: -1.5, -0.31, 0.125
+          max: 1.5, 0.5, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt4f5e65a6f0c58bc7c446
+          surfaceAxis: XZ
+        - label: Plinth
+          min: -1.5, -0.347, 0
+          max: 1.5, 0.5, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArted6ac8c60e18ef848008
+          surfaceAxis: XZ
+      - parts:
+        - label: Crown
+          min: -1.5, -0.268, 1.84375
+          max: 1.5, 0.5, 2
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArte325837359125f05b2b3
+          surfaceAxis: XZ
+        - label: Left stile
+          min: -1.5, -0.287, 0.25
+          max: -1.34375, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt68ab2fc3fcb0671c9114
+          surfaceAxis: XZ
+        - label: Left vents
+          min: -1.34375, -0.243, 1.1875
+          max: -0.5, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt1a71613df72ccce9c6a9
+          surfaceAxis: XZ
+        - label: Left lattice
+          min: -1.34375, -0.266, 0.25
+          max: -0.5, 0.5, 1.1875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArtcee48977994dcbe9db0a
+          surfaceAxis: XZ
+        - label: Bridge
+          min: -0.5, -0.298, 1.71875
+          max: 0.5, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArte51f229bdd5eed8b3cb9
+          surfaceAxis: XZ
+        - label: Left column
+          min: -0.5, -0.322, 0.25
+          max: -0.40625, 0.5, 1.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt0c92be584e3b1bc2dece
+          surfaceAxis: XZ
+        - label: Right column
+          min: 0.40625, -0.322, 0.25
+          max: 0.5, 0.5, 1.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArtc9a7149688c311627057
+          surfaceAxis: XZ
+        - label: Status
+          min: -0.40625, -0.284, 1.125
+          max: 0.40625, 0.5, 1.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt3de75a3750820174ec84
+          surfaceAxis: XZ
+        - label: Lower grille
+          min: -0.40625, -0.302, 0.25
+          max: 0.40625, 0.5, 1.125
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt71cebd9ed8ba094d1edc
+          surfaceAxis: XZ
+        - label: Right vents
+          min: 0.5, -0.243, 1.1875
+          max: 1.34375, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArtba3b409f2a34ce0788be
+          surfaceAxis: XZ
+        - label: Right lattice
+          min: 0.5, -0.266, 0.25
+          max: 1.34375, 0.5, 1.1875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt3c1b187edfefa57a48bb
+          surfaceAxis: XZ
+        - label: Right stile
+          min: 1.34375, -0.287, 0.25
+          max: 1.5, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt5d754f4282e700e8c85d
+          surfaceAxis: XZ
+        - label: Skirt
+          min: -1.5, -0.31, 0.125
+          max: 1.5, 0.5, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt4f5e65a6f0c58bc7c446
+          surfaceAxis: XZ
+        - label: Plinth
+          min: -1.5, -0.347, 0
+          max: 1.5, 0.5, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArted6ac8c60e18ef848008
+          surfaceAxis: XZ
+      - parts:
+        - label: Crown
+          min: -1.5, -0.268, 1.84375
+          max: 1.5, 0.5, 2
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArte325837359125f05b2b3
+          surfaceAxis: XZ
+        - label: Left stile
+          min: -1.5, -0.287, 0.25
+          max: -1.34375, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt68ab2fc3fcb0671c9114
+          surfaceAxis: XZ
+        - label: Left vents
+          min: -1.34375, -0.243, 1.1875
+          max: -0.5, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArta5e36b79713bba60fcac
+          surfaceAxis: XZ
+        - label: Left lattice
+          min: -1.34375, -0.266, 0.25
+          max: -0.5, 0.5, 1.1875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArtcee48977994dcbe9db0a
+          surfaceAxis: XZ
+        - label: Bridge
+          min: -0.5, -0.298, 1.71875
+          max: 0.5, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArte51f229bdd5eed8b3cb9
+          surfaceAxis: XZ
+        - label: Left column
+          min: -0.5, -0.322, 0.25
+          max: -0.40625, 0.5, 1.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt0c92be584e3b1bc2dece
+          surfaceAxis: XZ
+        - label: Right column
+          min: 0.40625, -0.322, 0.25
+          max: 0.5, 0.5, 1.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArtc9a7149688c311627057
+          surfaceAxis: XZ
+        - label: Status
+          min: -0.40625, -0.284, 1.125
+          max: 0.40625, 0.5, 1.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt3de75a3750820174ec84
+          surfaceAxis: XZ
+        - label: Lower grille
+          min: -0.40625, -0.302, 0.25
+          max: 0.40625, 0.5, 1.125
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt71cebd9ed8ba094d1edc
+          surfaceAxis: XZ
+        - label: Right vents
+          min: 0.5, -0.243, 1.1875
+          max: 1.34375, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArtcfd5307ae4d689a37dd0
+          surfaceAxis: XZ
+        - label: Right lattice
+          min: 0.5, -0.266, 0.25
+          max: 1.34375, 0.5, 1.1875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt3c1b187edfefa57a48bb
+          surfaceAxis: XZ
+        - label: Right stile
+          min: 1.34375, -0.287, 0.25
+          max: 1.5, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt5d754f4282e700e8c85d
+          surfaceAxis: XZ
+        - label: Skirt
+          min: -1.5, -0.31, 0.125
+          max: 1.5, 0.5, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt4f5e65a6f0c58bc7c446
+          surfaceAxis: XZ
+        - label: Plinth
+          min: -1.5, -0.347, 0
+          max: 1.5, 0.5, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArted6ac8c60e18ef848008
+          surfaceAxis: XZ
+      - parts:
+        - label: Crown
+          min: -1.5, -0.268, 1.84375
+          max: 1.5, 0.5, 2
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArte325837359125f05b2b3
+          surfaceAxis: XZ
+        - label: Left stile
+          min: -1.5, -0.287, 0.25
+          max: -1.34375, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt68ab2fc3fcb0671c9114
+          surfaceAxis: XZ
+        - label: Left vents
+          min: -1.34375, -0.243, 1.1875
+          max: -0.5, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt766f8db91d55f2dbff59
+          surfaceAxis: XZ
+        - label: Left lattice
+          min: -1.34375, -0.266, 0.25
+          max: -0.5, 0.5, 1.1875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt50212e4af193e956710c
+          surfaceAxis: XZ
+        - label: Bridge
+          min: -0.5, -0.298, 1.71875
+          max: 0.5, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArte51f229bdd5eed8b3cb9
+          surfaceAxis: XZ
+        - label: Left column
+          min: -0.5, -0.322, 0.25
+          max: -0.40625, 0.5, 1.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt0c92be584e3b1bc2dece
+          surfaceAxis: XZ
+        - label: Right column
+          min: 0.40625, -0.322, 0.25
+          max: 0.5, 0.5, 1.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArtc9a7149688c311627057
+          surfaceAxis: XZ
+        - label: Status
+          min: -0.40625, -0.284, 1.125
+          max: 0.40625, 0.5, 1.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt62380910a9435b679bc0
+          surfaceAxis: XZ
+        - label: Lower grille
+          min: -0.40625, -0.302, 0.25
+          max: 0.40625, 0.5, 1.125
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt71cebd9ed8ba094d1edc
+          surfaceAxis: XZ
+        - label: Right vents
+          min: 0.5, -0.243, 1.1875
+          max: 1.34375, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt14aebf1cc97508f5153e
+          surfaceAxis: XZ
+        - label: Right lattice
+          min: 0.5, -0.266, 0.25
+          max: 1.34375, 0.5, 1.1875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArtf8ca11e63223f8b942b5
+          surfaceAxis: XZ
+        - label: Right stile
+          min: 1.34375, -0.287, 0.25
+          max: 1.5, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt5d754f4282e700e8c85d
+          surfaceAxis: XZ
+        - label: Skirt
+          min: -1.5, -0.31, 0.125
+          max: 1.5, 0.5, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt4f5e65a6f0c58bc7c446
+          surfaceAxis: XZ
+        - label: Plinth
+          min: -1.5, -0.347, 0
+          max: 1.5, 0.5, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArted6ac8c60e18ef848008
+          surfaceAxis: XZ
+      - parts:
+        - label: Crown
+          min: -1.5, -0.268, 1.84375
+          max: 1.5, 0.5, 2
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArte325837359125f05b2b3
+          surfaceAxis: XZ
+        - label: Left stile
+          min: -1.5, -0.287, 0.25
+          max: -1.34375, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt68ab2fc3fcb0671c9114
+          surfaceAxis: XZ
+        - label: Left vents
+          min: -1.34375, -0.243, 1.1875
+          max: -0.5, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt82767a5e865fcfef141e
+          surfaceAxis: XZ
+        - label: Left lattice
+          min: -1.34375, -0.266, 0.25
+          max: -0.5, 0.5, 1.1875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArta55634b2a38107f0c5b6
+          surfaceAxis: XZ
+        - label: Bridge
+          min: -0.5, -0.298, 1.71875
+          max: 0.5, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArte51f229bdd5eed8b3cb9
+          surfaceAxis: XZ
+        - label: Left column
+          min: -0.5, -0.322, 0.25
+          max: -0.40625, 0.5, 1.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt0c92be584e3b1bc2dece
+          surfaceAxis: XZ
+        - label: Right column
+          min: 0.40625, -0.322, 0.25
+          max: 0.5, 0.5, 1.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArtc9a7149688c311627057
+          surfaceAxis: XZ
+        - label: Status
+          min: -0.40625, -0.284, 1.125
+          max: 0.40625, 0.5, 1.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArtade807f4cd7975277d56
+          surfaceAxis: XZ
+        - label: Lower grille
+          min: -0.40625, -0.302, 0.25
+          max: 0.40625, 0.5, 1.125
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt4c302024b255f0c101ce
+          surfaceAxis: XZ
+        - label: Right vents
+          min: 0.5, -0.243, 1.1875
+          max: 1.34375, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt6253de0e828efd7804de
+          surfaceAxis: XZ
+        - label: Right lattice
+          min: 0.5, -0.266, 0.25
+          max: 1.34375, 0.5, 1.1875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt5ada7614f79623f711c6
+          surfaceAxis: XZ
+        - label: Right stile
+          min: 1.34375, -0.287, 0.25
+          max: 1.5, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt5d754f4282e700e8c85d
+          surfaceAxis: XZ
+        - label: Skirt
+          min: -1.5, -0.31, 0.125
+          max: 1.5, 0.5, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt4f5e65a6f0c58bc7c446
+          surfaceAxis: XZ
+        - label: Plinth
+          min: -1.5, -0.347, 0
+          max: 1.5, 0.5, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArted6ac8c60e18ef848008
+          surfaceAxis: XZ
+      - parts:
+        - label: Crown
+          min: -1.5, -0.268, 1.84375
+          max: 1.5, 0.5, 2
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArte325837359125f05b2b3
+          surfaceAxis: XZ
+        - label: Left stile
+          min: -1.5, -0.287, 0.25
+          max: -1.34375, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt68ab2fc3fcb0671c9114
+          surfaceAxis: XZ
+        - label: Left vents
+          min: -1.34375, -0.243, 1.1875
+          max: -0.5, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt766f8db91d55f2dbff59
+          surfaceAxis: XZ
+        - label: Left lattice
+          min: -1.34375, -0.266, 0.25
+          max: -0.5, 0.5, 1.1875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt5a8b6748aa6098467520
+          surfaceAxis: XZ
+        - label: Bridge
+          min: -0.5, -0.298, 1.71875
+          max: 0.5, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArte51f229bdd5eed8b3cb9
+          surfaceAxis: XZ
+        - label: Left column
+          min: -0.5, -0.322, 0.25
+          max: -0.40625, 0.5, 1.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt0c92be584e3b1bc2dece
+          surfaceAxis: XZ
+        - label: Right column
+          min: 0.40625, -0.322, 0.25
+          max: 0.5, 0.5, 1.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArtc9a7149688c311627057
+          surfaceAxis: XZ
+        - label: Status
+          min: -0.40625, -0.284, 1.125
+          max: 0.40625, 0.5, 1.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArte21c4c140ad10a207bca
+          surfaceAxis: XZ
+        - label: Lower grille
+          min: -0.40625, -0.302, 0.25
+          max: 0.40625, 0.5, 1.125
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt71cebd9ed8ba094d1edc
+          surfaceAxis: XZ
+        - label: Right vents
+          min: 0.5, -0.243, 1.1875
+          max: 1.34375, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArtcfd5307ae4d689a37dd0
+          surfaceAxis: XZ
+        - label: Right lattice
+          min: 0.5, -0.266, 0.25
+          max: 1.34375, 0.5, 1.1875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt62c0e70c31df59b29f67
+          surfaceAxis: XZ
+        - label: Right stile
+          min: 1.34375, -0.287, 0.25
+          max: 1.5, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt5d754f4282e700e8c85d
+          surfaceAxis: XZ
+        - label: Skirt
+          min: -1.5, -0.31, 0.125
+          max: 1.5, 0.5, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt4f5e65a6f0c58bc7c446
+          surfaceAxis: XZ
+        - label: Plinth
+          min: -1.5, -0.347, 0
+          max: 1.5, 0.5, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArted6ac8c60e18ef848008
+          surfaceAxis: XZ
+      - parts:
+        - label: Crown
+          min: -1.5, -0.268, 1.84375
+          max: 1.5, 0.5, 2
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArte325837359125f05b2b3
+          surfaceAxis: XZ
+        - label: Left stile
+          min: -1.5, -0.287, 0.25
+          max: -1.34375, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt68ab2fc3fcb0671c9114
+          surfaceAxis: XZ
+        - label: Left vents
+          min: -1.34375, -0.243, 1.1875
+          max: -0.5, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt12a93d03450b6aca43a2
+          surfaceAxis: XZ
+        - label: Left lattice
+          min: -1.34375, -0.266, 0.25
+          max: -0.5, 0.5, 1.1875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt1dd9535eaaf90c86fc0e
+          surfaceAxis: XZ
+        - label: Bridge
+          min: -0.5, -0.298, 1.71875
+          max: 0.5, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArte51f229bdd5eed8b3cb9
+          surfaceAxis: XZ
+        - label: Left column
+          min: -0.5, -0.322, 0.25
+          max: -0.40625, 0.5, 1.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt0c92be584e3b1bc2dece
+          surfaceAxis: XZ
+        - label: Right column
+          min: 0.40625, -0.322, 0.25
+          max: 0.5, 0.5, 1.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArtc9a7149688c311627057
+          surfaceAxis: XZ
+        - label: Status
+          min: -0.40625, -0.284, 1.125
+          max: 0.40625, 0.5, 1.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt46e5fd0eda26e5a0700d
+          surfaceAxis: XZ
+        - label: Lower grille
+          min: -0.40625, -0.302, 0.25
+          max: 0.40625, 0.5, 1.125
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt4c302024b255f0c101ce
+          surfaceAxis: XZ
+        - label: Right vents
+          min: 0.5, -0.243, 1.1875
+          max: 1.34375, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArtcfd5307ae4d689a37dd0
+          surfaceAxis: XZ
+        - label: Right lattice
+          min: 0.5, -0.266, 0.25
+          max: 1.34375, 0.5, 1.1875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt91ac5ce5df510479fc89
+          surfaceAxis: XZ
+        - label: Right stile
+          min: 1.34375, -0.287, 0.25
+          max: 1.5, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt5d754f4282e700e8c85d
+          surfaceAxis: XZ
+        - label: Skirt
+          min: -1.5, -0.31, 0.125
+          max: 1.5, 0.5, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt4f5e65a6f0c58bc7c446
+          surfaceAxis: XZ
+        - label: Plinth
+          min: -1.5, -0.347, 0
+          max: 1.5, 0.5, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArted6ac8c60e18ef848008
+          surfaceAxis: XZ
+      - parts:
+        - label: Crown
+          min: -1.5, -0.268, 1.84375
+          max: 1.5, 0.5, 2
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArte325837359125f05b2b3
+          surfaceAxis: XZ
+        - label: Left stile
+          min: -1.5, -0.287, 0.25
+          max: -1.34375, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt68ab2fc3fcb0671c9114
+          surfaceAxis: XZ
+        - label: Left vents
+          min: -1.34375, -0.243, 1.1875
+          max: -0.5, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArta5e36b79713bba60fcac
+          surfaceAxis: XZ
+        - label: Left lattice
+          min: -1.34375, -0.266, 0.25
+          max: -0.5, 0.5, 1.1875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArtcee48977994dcbe9db0a
+          surfaceAxis: XZ
+        - label: Bridge
+          min: -0.5, -0.298, 1.71875
+          max: 0.5, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArte51f229bdd5eed8b3cb9
+          surfaceAxis: XZ
+        - label: Left column
+          min: -0.5, -0.322, 0.25
+          max: -0.40625, 0.5, 1.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt0c92be584e3b1bc2dece
+          surfaceAxis: XZ
+        - label: Right column
+          min: 0.40625, -0.322, 0.25
+          max: 0.5, 0.5, 1.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArtc9a7149688c311627057
+          surfaceAxis: XZ
+        - label: Status
+          min: -0.40625, -0.284, 1.125
+          max: 0.40625, 0.5, 1.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt3de75a3750820174ec84
+          surfaceAxis: XZ
+        - label: Lower grille
+          min: -0.40625, -0.302, 0.25
+          max: 0.40625, 0.5, 1.125
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt82ffb5d7b16ff01633b4
+          surfaceAxis: XZ
+        - label: Right vents
+          min: 0.5, -0.243, 1.1875
+          max: 1.34375, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArta2346b9b7ba71f44cb65
+          surfaceAxis: XZ
+        - label: Right lattice
+          min: 0.5, -0.266, 0.25
+          max: 1.34375, 0.5, 1.1875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt3c1b187edfefa57a48bb
+          surfaceAxis: XZ
+        - label: Right stile
+          min: 1.34375, -0.287, 0.25
+          max: 1.5, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt5d754f4282e700e8c85d
+          surfaceAxis: XZ
+        - label: Skirt
+          min: -1.5, -0.31, 0.125
+          max: 1.5, 0.5, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt4f5e65a6f0c58bc7c446
+          surfaceAxis: XZ
+        - label: Plinth
+          min: -1.5, -0.347, 0
+          max: 1.5, 0.5, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArted6ac8c60e18ef848008
+          surfaceAxis: XZ
+      - parts:
+        - label: Crown
+          min: -1.5, -0.268, 1.84375
+          max: 1.5, 0.5, 2
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArte325837359125f05b2b3
+          surfaceAxis: XZ
+        - label: Left stile
+          min: -1.5, -0.287, 0.25
+          max: -1.34375, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt68ab2fc3fcb0671c9114
+          surfaceAxis: XZ
+        - label: Left vents
+          min: -1.34375, -0.243, 1.1875
+          max: -0.5, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt262479ccfb9ab00830c5
+          surfaceAxis: XZ
+        - label: Left lattice
+          min: -1.34375, -0.266, 0.25
+          max: -0.5, 0.5, 1.1875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArtcee48977994dcbe9db0a
+          surfaceAxis: XZ
+        - label: Bridge
+          min: -0.5, -0.298, 1.71875
+          max: 0.5, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArte51f229bdd5eed8b3cb9
+          surfaceAxis: XZ
+        - label: Left column
+          min: -0.5, -0.322, 0.25
+          max: -0.40625, 0.5, 1.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt0c92be584e3b1bc2dece
+          surfaceAxis: XZ
+        - label: Right column
+          min: 0.40625, -0.322, 0.25
+          max: 0.5, 0.5, 1.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArtc9a7149688c311627057
+          surfaceAxis: XZ
+        - label: Status
+          min: -0.40625, -0.284, 1.125
+          max: 0.40625, 0.5, 1.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt3de75a3750820174ec84
+          surfaceAxis: XZ
+        - label: Lower grille
+          min: -0.40625, -0.302, 0.25
+          max: 0.40625, 0.5, 1.125
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArtfdb0bc082628471a31a8
+          surfaceAxis: XZ
+        - label: Right vents
+          min: 0.5, -0.243, 1.1875
+          max: 1.34375, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArtbb04bbc7943c9d331cf6
+          surfaceAxis: XZ
+        - label: Right lattice
+          min: 0.5, -0.266, 0.25
+          max: 1.34375, 0.5, 1.1875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt3c1b187edfefa57a48bb
+          surfaceAxis: XZ
+        - label: Right stile
+          min: 1.34375, -0.287, 0.25
+          max: 1.5, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt5d754f4282e700e8c85d
+          surfaceAxis: XZ
+        - label: Skirt
+          min: -1.5, -0.31, 0.125
+          max: 1.5, 0.5, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt4f5e65a6f0c58bc7c446
+          surfaceAxis: XZ
+        - label: Plinth
+          min: -1.5, -0.347, 0
+          max: 1.5, 0.5, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArted6ac8c60e18ef848008
+          surfaceAxis: XZ
+      - parts:
+        - label: Crown
+          min: -1.5, -0.268, 1.84375
+          max: 1.5, 0.5, 2
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArte325837359125f05b2b3
+          surfaceAxis: XZ
+        - label: Left stile
+          min: -1.5, -0.287, 0.25
+          max: -1.34375, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt68ab2fc3fcb0671c9114
+          surfaceAxis: XZ
+        - label: Left vents
+          min: -1.34375, -0.243, 1.1875
+          max: -0.5, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArtcedb016bac678b541ca6
+          surfaceAxis: XZ
+        - label: Left lattice
+          min: -1.34375, -0.266, 0.25
+          max: -0.5, 0.5, 1.1875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArtcee48977994dcbe9db0a
+          surfaceAxis: XZ
+        - label: Bridge
+          min: -0.5, -0.298, 1.71875
+          max: 0.5, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArte51f229bdd5eed8b3cb9
+          surfaceAxis: XZ
+        - label: Left column
+          min: -0.5, -0.322, 0.25
+          max: -0.40625, 0.5, 1.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt0c92be584e3b1bc2dece
+          surfaceAxis: XZ
+        - label: Right column
+          min: 0.40625, -0.322, 0.25
+          max: 0.5, 0.5, 1.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArtc9a7149688c311627057
+          surfaceAxis: XZ
+        - label: Status
+          min: -0.40625, -0.284, 1.125
+          max: 0.40625, 0.5, 1.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt3de75a3750820174ec84
+          surfaceAxis: XZ
+        - label: Lower grille
+          min: -0.40625, -0.302, 0.25
+          max: 0.40625, 0.5, 1.125
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt5107f98482647b120240
+          surfaceAxis: XZ
+        - label: Right vents
+          min: 0.5, -0.243, 1.1875
+          max: 1.34375, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArtccf3335a8118836f271a
+          surfaceAxis: XZ
+        - label: Right lattice
+          min: 0.5, -0.266, 0.25
+          max: 1.34375, 0.5, 1.1875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt3c1b187edfefa57a48bb
+          surfaceAxis: XZ
+        - label: Right stile
+          min: 1.34375, -0.287, 0.25
+          max: 1.5, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt5d754f4282e700e8c85d
+          surfaceAxis: XZ
+        - label: Skirt
+          min: -1.5, -0.31, 0.125
+          max: 1.5, 0.5, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt4f5e65a6f0c58bc7c446
+          surfaceAxis: XZ
+        - label: Plinth
+          min: -1.5, -0.347, 0
+          max: 1.5, 0.5, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArted6ac8c60e18ef848008
+          surfaceAxis: XZ
+      - parts:
+        - label: Crown
+          min: -1.5, -0.268, 1.84375
+          max: 1.5, 0.5, 2
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArte325837359125f05b2b3
+          surfaceAxis: XZ
+        - label: Left stile
+          min: -1.5, -0.287, 0.25
+          max: -1.34375, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt68ab2fc3fcb0671c9114
+          surfaceAxis: XZ
+        - label: Left vents
+          min: -1.34375, -0.243, 1.1875
+          max: -0.5, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt5dc862459815d8a278a8
+          surfaceAxis: XZ
+        - label: Left lattice
+          min: -1.34375, -0.266, 0.25
+          max: -0.5, 0.5, 1.1875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArtcee48977994dcbe9db0a
+          surfaceAxis: XZ
+        - label: Bridge
+          min: -0.5, -0.298, 1.71875
+          max: 0.5, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArte51f229bdd5eed8b3cb9
+          surfaceAxis: XZ
+        - label: Left column
+          min: -0.5, -0.322, 0.25
+          max: -0.40625, 0.5, 1.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt0c92be584e3b1bc2dece
+          surfaceAxis: XZ
+        - label: Right column
+          min: 0.40625, -0.322, 0.25
+          max: 0.5, 0.5, 1.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArtc9a7149688c311627057
+          surfaceAxis: XZ
+        - label: Status
+          min: -0.40625, -0.284, 1.125
+          max: 0.40625, 0.5, 1.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt3de75a3750820174ec84
+          surfaceAxis: XZ
+        - label: Lower grille
+          min: -0.40625, -0.302, 0.25
+          max: 0.40625, 0.5, 1.125
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt24828d48e2e0a24764ac
+          surfaceAxis: XZ
+        - label: Right vents
+          min: 0.5, -0.243, 1.1875
+          max: 1.34375, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArtbb04bbc7943c9d331cf6
+          surfaceAxis: XZ
+        - label: Right lattice
+          min: 0.5, -0.266, 0.25
+          max: 1.34375, 0.5, 1.1875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt3c1b187edfefa57a48bb
+          surfaceAxis: XZ
+        - label: Right stile
+          min: 1.34375, -0.287, 0.25
+          max: 1.5, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt5d754f4282e700e8c85d
+          surfaceAxis: XZ
+        - label: Skirt
+          min: -1.5, -0.31, 0.125
+          max: 1.5, 0.5, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt4f5e65a6f0c58bc7c446
+          surfaceAxis: XZ
+        - label: Plinth
+          min: -1.5, -0.347, 0
+          max: 1.5, 0.5, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArted6ac8c60e18ef848008
+          surfaceAxis: XZ
+      - parts:
+        - label: Crown
+          min: -1.5, -0.268, 1.84375
+          max: 1.5, 0.5, 2
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArte325837359125f05b2b3
+          surfaceAxis: XZ
+        - label: Left stile
+          min: -1.5, -0.287, 0.25
+          max: -1.34375, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt68ab2fc3fcb0671c9114
+          surfaceAxis: XZ
+        - label: Left vents
+          min: -1.34375, -0.243, 1.1875
+          max: -0.5, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt7864b3acfb8d8afbb5f4
+          surfaceAxis: XZ
+        - label: Left lattice
+          min: -1.34375, -0.266, 0.25
+          max: -0.5, 0.5, 1.1875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArtcee48977994dcbe9db0a
+          surfaceAxis: XZ
+        - label: Bridge
+          min: -0.5, -0.298, 1.71875
+          max: 0.5, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArte51f229bdd5eed8b3cb9
+          surfaceAxis: XZ
+        - label: Left column
+          min: -0.5, -0.322, 0.25
+          max: -0.40625, 0.5, 1.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt0c92be584e3b1bc2dece
+          surfaceAxis: XZ
+        - label: Right column
+          min: 0.40625, -0.322, 0.25
+          max: 0.5, 0.5, 1.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArtc9a7149688c311627057
+          surfaceAxis: XZ
+        - label: Status
+          min: -0.40625, -0.284, 1.125
+          max: 0.40625, 0.5, 1.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt3de75a3750820174ec84
+          surfaceAxis: XZ
+        - label: Lower grille
+          min: -0.40625, -0.302, 0.25
+          max: 0.40625, 0.5, 1.125
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt48a97685f620983622fa
+          surfaceAxis: XZ
+        - label: Right vents
+          min: 0.5, -0.243, 1.1875
+          max: 1.34375, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArtccf3335a8118836f271a
+          surfaceAxis: XZ
+        - label: Right lattice
+          min: 0.5, -0.266, 0.25
+          max: 1.34375, 0.5, 1.1875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt3c1b187edfefa57a48bb
+          surfaceAxis: XZ
+        - label: Right stile
+          min: 1.34375, -0.287, 0.25
+          max: 1.5, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt5d754f4282e700e8c85d
+          surfaceAxis: XZ
+        - label: Skirt
+          min: -1.5, -0.31, 0.125
+          max: 1.5, 0.5, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt4f5e65a6f0c58bc7c446
+          surfaceAxis: XZ
+        - label: Plinth
+          min: -1.5, -0.347, 0
+          max: 1.5, 0.5, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArted6ac8c60e18ef848008
+          surfaceAxis: XZ
+      - parts:
+        - label: Crown
+          min: -1.5, -0.268, 1.84375
+          max: 1.5, 0.5, 2
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArte325837359125f05b2b3
+          surfaceAxis: XZ
+        - label: Left stile
+          min: -1.5, -0.287, 0.25
+          max: -1.34375, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt68ab2fc3fcb0671c9114
+          surfaceAxis: XZ
+        - label: Left vents
+          min: -1.34375, -0.243, 1.1875
+          max: -0.5, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt9992a118c84061312795
+          surfaceAxis: XZ
+        - label: Left lattice
+          min: -1.34375, -0.266, 0.25
+          max: -0.5, 0.5, 1.1875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArtcee48977994dcbe9db0a
+          surfaceAxis: XZ
+        - label: Bridge
+          min: -0.5, -0.298, 1.71875
+          max: 0.5, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArte51f229bdd5eed8b3cb9
+          surfaceAxis: XZ
+        - label: Left column
+          min: -0.5, -0.322, 0.25
+          max: -0.40625, 0.5, 1.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt0c92be584e3b1bc2dece
+          surfaceAxis: XZ
+        - label: Right column
+          min: 0.40625, -0.322, 0.25
+          max: 0.5, 0.5, 1.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArtc9a7149688c311627057
+          surfaceAxis: XZ
+        - label: Status
+          min: -0.40625, -0.284, 1.125
+          max: 0.40625, 0.5, 1.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt3de75a3750820174ec84
+          surfaceAxis: XZ
+        - label: Lower grille
+          min: -0.40625, -0.302, 0.25
+          max: 0.40625, 0.5, 1.125
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt3483c07c3c81a8be60cf
+          surfaceAxis: XZ
+        - label: Right vents
+          min: 0.5, -0.243, 1.1875
+          max: 1.34375, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt5e398721023deda54b3f
+          surfaceAxis: XZ
+        - label: Right lattice
+          min: 0.5, -0.266, 0.25
+          max: 1.34375, 0.5, 1.1875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt3c1b187edfefa57a48bb
+          surfaceAxis: XZ
+        - label: Right stile
+          min: 1.34375, -0.287, 0.25
+          max: 1.5, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt5d754f4282e700e8c85d
+          surfaceAxis: XZ
+        - label: Skirt
+          min: -1.5, -0.31, 0.125
+          max: 1.5, 0.5, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt4f5e65a6f0c58bc7c446
+          surfaceAxis: XZ
+        - label: Plinth
+          min: -1.5, -0.347, 0
+          max: 1.5, 0.5, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArted6ac8c60e18ef848008
+          surfaceAxis: XZ
+  placement: floor
+- type: cmu3DModel
+  id: CMU3DShipApolloCabinet
+  label: ApolloCabinet
+  status: draft
+  description: Three full-width bays at source scale. Inferred .847 deep plinth and recessed side vents. Stock power
+    controls the entire opaque display.
+  sourcePrototypes:
+  - AU14AICoreApolloGOVFOR
+  referencePrototype: AU14AICoreApolloGOVFOR
+  referenceRsi: _RMC14/Structures/Machines/AIStuff/aicore.rsi
+  referenceState: hydra-off
+  sourceDirections: 1
+  sourceSpriteRotates: false
+  useEntityRotation: false
+  sourceSpriteOffset: 0,0
+  parts: &id002
+  - label: Crown
+    min: -1.5, -0.268, 1.84375
+    max: 1.5, 0.5, 2
+    color: '#FFFFFF'
+    surface: CMU3DShipCoreArte325837359125f05b2b3
+    surfaceAxis: XZ
+  - label: Left stile
+    min: -1.5, -0.287, 0.25
+    max: -1.34375, 0.5, 1.84375
+    color: '#FFFFFF'
+    surface: CMU3DShipCoreArt68ab2fc3fcb0671c9114
+    surfaceAxis: XZ
+  - label: Left vents
+    min: -1.34375, -0.243, 1.1875
+    max: -0.5, 0.5, 1.84375
+    color: '#FFFFFF'
+    surface: CMU3DShipCoreArtd2f5d0891a9b17761d23
+    surfaceAxis: XZ
+  - label: Left lattice
+    min: -1.34375, -0.266, 0.25
+    max: -0.5, 0.5, 1.1875
+    color: '#FFFFFF'
+    surface: CMU3DShipCoreArt495f998df9f477790623
+    surfaceAxis: XZ
+  - label: Bridge
+    min: -0.5, -0.298, 1.71875
+    max: 0.5, 0.5, 1.84375
+    color: '#FFFFFF'
+    surface: CMU3DShipCoreArte51f229bdd5eed8b3cb9
+    surfaceAxis: XZ
+  - label: Left column
+    min: -0.5, -0.322, 0.25
+    max: -0.40625, 0.5, 1.71875
+    color: '#FFFFFF'
+    surface: CMU3DShipCoreArt0c92be584e3b1bc2dece
+    surfaceAxis: XZ
+  - label: Right column
+    min: 0.40625, -0.322, 0.25
+    max: 0.5, 0.5, 1.71875
+    color: '#FFFFFF'
+    surface: CMU3DShipCoreArtc9a7149688c311627057
+    surfaceAxis: XZ
+  - label: Status
+    min: -0.40625, -0.284, 1.125
+    max: 0.40625, 0.5, 1.71875
+    color: '#FFFFFF'
+    surface: CMU3DShipCoreArte4ec412f603d2c59fc32
+    surfaceAxis: XZ
+  - label: Lower grille
+    min: -0.40625, -0.302, 0.25
+    max: 0.40625, 0.5, 1.125
+    color: '#FFFFFF'
+    surface: CMU3DShipCoreArtdf55d8f19973f19b038d
+    surfaceAxis: XZ
+  - label: Right vents
+    min: 0.5, -0.243, 1.1875
+    max: 1.34375, 0.5, 1.84375
+    color: '#FFFFFF'
+    surface: CMU3DShipCoreArtea99148456cbd280dab9
+    surfaceAxis: XZ
+  - label: Right lattice
+    min: 0.5, -0.266, 0.25
+    max: 1.34375, 0.5, 1.1875
+    color: '#FFFFFF'
+    surface: CMU3DShipCoreArt549ce67c2f00efd5e55a
+    surfaceAxis: XZ
+  - label: Right stile
+    min: 1.34375, -0.287, 0.25
+    max: 1.5, 0.5, 1.84375
+    color: '#FFFFFF'
+    surface: CMU3DShipCoreArt5d754f4282e700e8c85d
+    surfaceAxis: XZ
+  - label: Skirt
+    min: -1.5, -0.31, 0.125
+    max: 1.5, 0.5, 0.25
+    color: '#FFFFFF'
+    surface: CMU3DShipCoreArt4f5e65a6f0c58bc7c446
+    surfaceAxis: XZ
+  - label: Plinth
+    min: -1.5, -0.347, 0
+    max: 1.5, 0.5, 0.125
+    color: '#FFFFFF'
+    surface: CMU3DShipCoreArted6ac8c60e18ef848008
+    surfaceAxis: XZ
+  spriteStates:
+    hydra-off:
+      delays:
+      - 1
+      frames:
+      - parts: *id002
+    hydra:
+      delays:
+      - 0.5
+      - 0.5
+      - 0.1
+      - 0.1
+      - 0.5
+      - 0.5
+      - 0.5
+      - 0.5
+      - 0.1
+      - 0.5
+      - 0.5
+      - 0.5
+      - 0.5
+      - 0.1
+      frames:
+      - parts:
+        - label: Crown
+          min: -1.5, -0.268, 1.84375
+          max: 1.5, 0.5, 2
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArte325837359125f05b2b3
+          surfaceAxis: XZ
+        - label: Left stile
+          min: -1.5, -0.287, 0.25
+          max: -1.34375, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt68ab2fc3fcb0671c9114
+          surfaceAxis: XZ
+        - label: Left vents
+          min: -1.34375, -0.243, 1.1875
+          max: -0.5, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt1fe4f3506481e1fea3df
+          surfaceAxis: XZ
+        - label: Left lattice
+          min: -1.34375, -0.266, 0.25
+          max: -0.5, 0.5, 1.1875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArtaeba9166c3bf53269d1d
+          surfaceAxis: XZ
+        - label: Bridge
+          min: -0.5, -0.298, 1.71875
+          max: 0.5, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArte51f229bdd5eed8b3cb9
+          surfaceAxis: XZ
+        - label: Left column
+          min: -0.5, -0.322, 0.25
+          max: -0.40625, 0.5, 1.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt0c92be584e3b1bc2dece
+          surfaceAxis: XZ
+        - label: Right column
+          min: 0.40625, -0.322, 0.25
+          max: 0.5, 0.5, 1.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArtc9a7149688c311627057
+          surfaceAxis: XZ
+        - label: Status
+          min: -0.40625, -0.284, 1.125
+          max: 0.40625, 0.5, 1.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt14a793751d896f318eb4
+          surfaceAxis: XZ
+        - label: Lower grille
+          min: -0.40625, -0.302, 0.25
+          max: 0.40625, 0.5, 1.125
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt71cebd9ed8ba094d1edc
+          surfaceAxis: XZ
+        - label: Right vents
+          min: 0.5, -0.243, 1.1875
+          max: 1.34375, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArtf9d7a0ab478b97ed512d
+          surfaceAxis: XZ
+        - label: Right lattice
+          min: 0.5, -0.266, 0.25
+          max: 1.34375, 0.5, 1.1875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt8b08d9fd7b3a21d23325
+          surfaceAxis: XZ
+        - label: Right stile
+          min: 1.34375, -0.287, 0.25
+          max: 1.5, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt5d754f4282e700e8c85d
+          surfaceAxis: XZ
+        - label: Skirt
+          min: -1.5, -0.31, 0.125
+          max: 1.5, 0.5, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt4f5e65a6f0c58bc7c446
+          surfaceAxis: XZ
+        - label: Plinth
+          min: -1.5, -0.347, 0
+          max: 1.5, 0.5, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArted6ac8c60e18ef848008
+          surfaceAxis: XZ
+      - parts:
+        - label: Crown
+          min: -1.5, -0.268, 1.84375
+          max: 1.5, 0.5, 2
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArte325837359125f05b2b3
+          surfaceAxis: XZ
+        - label: Left stile
+          min: -1.5, -0.287, 0.25
+          max: -1.34375, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt68ab2fc3fcb0671c9114
+          surfaceAxis: XZ
+        - label: Left vents
+          min: -1.34375, -0.243, 1.1875
+          max: -0.5, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt4ea78d95f74c9ea90fe3
+          surfaceAxis: XZ
+        - label: Left lattice
+          min: -1.34375, -0.266, 0.25
+          max: -0.5, 0.5, 1.1875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArtfd5f354abae60cedc5fc
+          surfaceAxis: XZ
+        - label: Bridge
+          min: -0.5, -0.298, 1.71875
+          max: 0.5, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArte51f229bdd5eed8b3cb9
+          surfaceAxis: XZ
+        - label: Left column
+          min: -0.5, -0.322, 0.25
+          max: -0.40625, 0.5, 1.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt0c92be584e3b1bc2dece
+          surfaceAxis: XZ
+        - label: Right column
+          min: 0.40625, -0.322, 0.25
+          max: 0.5, 0.5, 1.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArtc9a7149688c311627057
+          surfaceAxis: XZ
+        - label: Status
+          min: -0.40625, -0.284, 1.125
+          max: 0.40625, 0.5, 1.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArtdce7b02695f008f80214
+          surfaceAxis: XZ
+        - label: Lower grille
+          min: -0.40625, -0.302, 0.25
+          max: 0.40625, 0.5, 1.125
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt4c302024b255f0c101ce
+          surfaceAxis: XZ
+        - label: Right vents
+          min: 0.5, -0.243, 1.1875
+          max: 1.34375, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt101a1e0b171bf6f6f39a
+          surfaceAxis: XZ
+        - label: Right lattice
+          min: 0.5, -0.266, 0.25
+          max: 1.34375, 0.5, 1.1875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArtdf78b7eae34c29c33fc6
+          surfaceAxis: XZ
+        - label: Right stile
+          min: 1.34375, -0.287, 0.25
+          max: 1.5, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt5d754f4282e700e8c85d
+          surfaceAxis: XZ
+        - label: Skirt
+          min: -1.5, -0.31, 0.125
+          max: 1.5, 0.5, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt4f5e65a6f0c58bc7c446
+          surfaceAxis: XZ
+        - label: Plinth
+          min: -1.5, -0.347, 0
+          max: 1.5, 0.5, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArted6ac8c60e18ef848008
+          surfaceAxis: XZ
+      - parts:
+        - label: Crown
+          min: -1.5, -0.268, 1.84375
+          max: 1.5, 0.5, 2
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArte325837359125f05b2b3
+          surfaceAxis: XZ
+        - label: Left stile
+          min: -1.5, -0.287, 0.25
+          max: -1.34375, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt68ab2fc3fcb0671c9114
+          surfaceAxis: XZ
+        - label: Left vents
+          min: -1.34375, -0.243, 1.1875
+          max: -0.5, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt1a71613df72ccce9c6a9
+          surfaceAxis: XZ
+        - label: Left lattice
+          min: -1.34375, -0.266, 0.25
+          max: -0.5, 0.5, 1.1875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArtcee48977994dcbe9db0a
+          surfaceAxis: XZ
+        - label: Bridge
+          min: -0.5, -0.298, 1.71875
+          max: 0.5, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArte51f229bdd5eed8b3cb9
+          surfaceAxis: XZ
+        - label: Left column
+          min: -0.5, -0.322, 0.25
+          max: -0.40625, 0.5, 1.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt0c92be584e3b1bc2dece
+          surfaceAxis: XZ
+        - label: Right column
+          min: 0.40625, -0.322, 0.25
+          max: 0.5, 0.5, 1.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArtc9a7149688c311627057
+          surfaceAxis: XZ
+        - label: Status
+          min: -0.40625, -0.284, 1.125
+          max: 0.40625, 0.5, 1.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt3de75a3750820174ec84
+          surfaceAxis: XZ
+        - label: Lower grille
+          min: -0.40625, -0.302, 0.25
+          max: 0.40625, 0.5, 1.125
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt71cebd9ed8ba094d1edc
+          surfaceAxis: XZ
+        - label: Right vents
+          min: 0.5, -0.243, 1.1875
+          max: 1.34375, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArtba3b409f2a34ce0788be
+          surfaceAxis: XZ
+        - label: Right lattice
+          min: 0.5, -0.266, 0.25
+          max: 1.34375, 0.5, 1.1875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt3c1b187edfefa57a48bb
+          surfaceAxis: XZ
+        - label: Right stile
+          min: 1.34375, -0.287, 0.25
+          max: 1.5, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt5d754f4282e700e8c85d
+          surfaceAxis: XZ
+        - label: Skirt
+          min: -1.5, -0.31, 0.125
+          max: 1.5, 0.5, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt4f5e65a6f0c58bc7c446
+          surfaceAxis: XZ
+        - label: Plinth
+          min: -1.5, -0.347, 0
+          max: 1.5, 0.5, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArted6ac8c60e18ef848008
+          surfaceAxis: XZ
+      - parts:
+        - label: Crown
+          min: -1.5, -0.268, 1.84375
+          max: 1.5, 0.5, 2
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArte325837359125f05b2b3
+          surfaceAxis: XZ
+        - label: Left stile
+          min: -1.5, -0.287, 0.25
+          max: -1.34375, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt68ab2fc3fcb0671c9114
+          surfaceAxis: XZ
+        - label: Left vents
+          min: -1.34375, -0.243, 1.1875
+          max: -0.5, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArta5e36b79713bba60fcac
+          surfaceAxis: XZ
+        - label: Left lattice
+          min: -1.34375, -0.266, 0.25
+          max: -0.5, 0.5, 1.1875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArtcee48977994dcbe9db0a
+          surfaceAxis: XZ
+        - label: Bridge
+          min: -0.5, -0.298, 1.71875
+          max: 0.5, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArte51f229bdd5eed8b3cb9
+          surfaceAxis: XZ
+        - label: Left column
+          min: -0.5, -0.322, 0.25
+          max: -0.40625, 0.5, 1.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt0c92be584e3b1bc2dece
+          surfaceAxis: XZ
+        - label: Right column
+          min: 0.40625, -0.322, 0.25
+          max: 0.5, 0.5, 1.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArtc9a7149688c311627057
+          surfaceAxis: XZ
+        - label: Status
+          min: -0.40625, -0.284, 1.125
+          max: 0.40625, 0.5, 1.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt3de75a3750820174ec84
+          surfaceAxis: XZ
+        - label: Lower grille
+          min: -0.40625, -0.302, 0.25
+          max: 0.40625, 0.5, 1.125
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt71cebd9ed8ba094d1edc
+          surfaceAxis: XZ
+        - label: Right vents
+          min: 0.5, -0.243, 1.1875
+          max: 1.34375, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArtcfd5307ae4d689a37dd0
+          surfaceAxis: XZ
+        - label: Right lattice
+          min: 0.5, -0.266, 0.25
+          max: 1.34375, 0.5, 1.1875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt3c1b187edfefa57a48bb
+          surfaceAxis: XZ
+        - label: Right stile
+          min: 1.34375, -0.287, 0.25
+          max: 1.5, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt5d754f4282e700e8c85d
+          surfaceAxis: XZ
+        - label: Skirt
+          min: -1.5, -0.31, 0.125
+          max: 1.5, 0.5, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt4f5e65a6f0c58bc7c446
+          surfaceAxis: XZ
+        - label: Plinth
+          min: -1.5, -0.347, 0
+          max: 1.5, 0.5, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArted6ac8c60e18ef848008
+          surfaceAxis: XZ
+      - parts:
+        - label: Crown
+          min: -1.5, -0.268, 1.84375
+          max: 1.5, 0.5, 2
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArte325837359125f05b2b3
+          surfaceAxis: XZ
+        - label: Left stile
+          min: -1.5, -0.287, 0.25
+          max: -1.34375, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt68ab2fc3fcb0671c9114
+          surfaceAxis: XZ
+        - label: Left vents
+          min: -1.34375, -0.243, 1.1875
+          max: -0.5, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt766f8db91d55f2dbff59
+          surfaceAxis: XZ
+        - label: Left lattice
+          min: -1.34375, -0.266, 0.25
+          max: -0.5, 0.5, 1.1875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt50212e4af193e956710c
+          surfaceAxis: XZ
+        - label: Bridge
+          min: -0.5, -0.298, 1.71875
+          max: 0.5, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArte51f229bdd5eed8b3cb9
+          surfaceAxis: XZ
+        - label: Left column
+          min: -0.5, -0.322, 0.25
+          max: -0.40625, 0.5, 1.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt0c92be584e3b1bc2dece
+          surfaceAxis: XZ
+        - label: Right column
+          min: 0.40625, -0.322, 0.25
+          max: 0.5, 0.5, 1.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArtc9a7149688c311627057
+          surfaceAxis: XZ
+        - label: Status
+          min: -0.40625, -0.284, 1.125
+          max: 0.40625, 0.5, 1.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt62380910a9435b679bc0
+          surfaceAxis: XZ
+        - label: Lower grille
+          min: -0.40625, -0.302, 0.25
+          max: 0.40625, 0.5, 1.125
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt71cebd9ed8ba094d1edc
+          surfaceAxis: XZ
+        - label: Right vents
+          min: 0.5, -0.243, 1.1875
+          max: 1.34375, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt14aebf1cc97508f5153e
+          surfaceAxis: XZ
+        - label: Right lattice
+          min: 0.5, -0.266, 0.25
+          max: 1.34375, 0.5, 1.1875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArtf8ca11e63223f8b942b5
+          surfaceAxis: XZ
+        - label: Right stile
+          min: 1.34375, -0.287, 0.25
+          max: 1.5, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt5d754f4282e700e8c85d
+          surfaceAxis: XZ
+        - label: Skirt
+          min: -1.5, -0.31, 0.125
+          max: 1.5, 0.5, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt4f5e65a6f0c58bc7c446
+          surfaceAxis: XZ
+        - label: Plinth
+          min: -1.5, -0.347, 0
+          max: 1.5, 0.5, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArted6ac8c60e18ef848008
+          surfaceAxis: XZ
+      - parts:
+        - label: Crown
+          min: -1.5, -0.268, 1.84375
+          max: 1.5, 0.5, 2
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArte325837359125f05b2b3
+          surfaceAxis: XZ
+        - label: Left stile
+          min: -1.5, -0.287, 0.25
+          max: -1.34375, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt68ab2fc3fcb0671c9114
+          surfaceAxis: XZ
+        - label: Left vents
+          min: -1.34375, -0.243, 1.1875
+          max: -0.5, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt82767a5e865fcfef141e
+          surfaceAxis: XZ
+        - label: Left lattice
+          min: -1.34375, -0.266, 0.25
+          max: -0.5, 0.5, 1.1875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArta55634b2a38107f0c5b6
+          surfaceAxis: XZ
+        - label: Bridge
+          min: -0.5, -0.298, 1.71875
+          max: 0.5, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArte51f229bdd5eed8b3cb9
+          surfaceAxis: XZ
+        - label: Left column
+          min: -0.5, -0.322, 0.25
+          max: -0.40625, 0.5, 1.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt0c92be584e3b1bc2dece
+          surfaceAxis: XZ
+        - label: Right column
+          min: 0.40625, -0.322, 0.25
+          max: 0.5, 0.5, 1.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArtc9a7149688c311627057
+          surfaceAxis: XZ
+        - label: Status
+          min: -0.40625, -0.284, 1.125
+          max: 0.40625, 0.5, 1.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArtade807f4cd7975277d56
+          surfaceAxis: XZ
+        - label: Lower grille
+          min: -0.40625, -0.302, 0.25
+          max: 0.40625, 0.5, 1.125
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt4c302024b255f0c101ce
+          surfaceAxis: XZ
+        - label: Right vents
+          min: 0.5, -0.243, 1.1875
+          max: 1.34375, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt6253de0e828efd7804de
+          surfaceAxis: XZ
+        - label: Right lattice
+          min: 0.5, -0.266, 0.25
+          max: 1.34375, 0.5, 1.1875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt5ada7614f79623f711c6
+          surfaceAxis: XZ
+        - label: Right stile
+          min: 1.34375, -0.287, 0.25
+          max: 1.5, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt5d754f4282e700e8c85d
+          surfaceAxis: XZ
+        - label: Skirt
+          min: -1.5, -0.31, 0.125
+          max: 1.5, 0.5, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt4f5e65a6f0c58bc7c446
+          surfaceAxis: XZ
+        - label: Plinth
+          min: -1.5, -0.347, 0
+          max: 1.5, 0.5, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArted6ac8c60e18ef848008
+          surfaceAxis: XZ
+      - parts:
+        - label: Crown
+          min: -1.5, -0.268, 1.84375
+          max: 1.5, 0.5, 2
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArte325837359125f05b2b3
+          surfaceAxis: XZ
+        - label: Left stile
+          min: -1.5, -0.287, 0.25
+          max: -1.34375, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt68ab2fc3fcb0671c9114
+          surfaceAxis: XZ
+        - label: Left vents
+          min: -1.34375, -0.243, 1.1875
+          max: -0.5, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt766f8db91d55f2dbff59
+          surfaceAxis: XZ
+        - label: Left lattice
+          min: -1.34375, -0.266, 0.25
+          max: -0.5, 0.5, 1.1875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt5a8b6748aa6098467520
+          surfaceAxis: XZ
+        - label: Bridge
+          min: -0.5, -0.298, 1.71875
+          max: 0.5, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArte51f229bdd5eed8b3cb9
+          surfaceAxis: XZ
+        - label: Left column
+          min: -0.5, -0.322, 0.25
+          max: -0.40625, 0.5, 1.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt0c92be584e3b1bc2dece
+          surfaceAxis: XZ
+        - label: Right column
+          min: 0.40625, -0.322, 0.25
+          max: 0.5, 0.5, 1.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArtc9a7149688c311627057
+          surfaceAxis: XZ
+        - label: Status
+          min: -0.40625, -0.284, 1.125
+          max: 0.40625, 0.5, 1.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArte21c4c140ad10a207bca
+          surfaceAxis: XZ
+        - label: Lower grille
+          min: -0.40625, -0.302, 0.25
+          max: 0.40625, 0.5, 1.125
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt71cebd9ed8ba094d1edc
+          surfaceAxis: XZ
+        - label: Right vents
+          min: 0.5, -0.243, 1.1875
+          max: 1.34375, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArtcfd5307ae4d689a37dd0
+          surfaceAxis: XZ
+        - label: Right lattice
+          min: 0.5, -0.266, 0.25
+          max: 1.34375, 0.5, 1.1875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt62c0e70c31df59b29f67
+          surfaceAxis: XZ
+        - label: Right stile
+          min: 1.34375, -0.287, 0.25
+          max: 1.5, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt5d754f4282e700e8c85d
+          surfaceAxis: XZ
+        - label: Skirt
+          min: -1.5, -0.31, 0.125
+          max: 1.5, 0.5, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt4f5e65a6f0c58bc7c446
+          surfaceAxis: XZ
+        - label: Plinth
+          min: -1.5, -0.347, 0
+          max: 1.5, 0.5, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArted6ac8c60e18ef848008
+          surfaceAxis: XZ
+      - parts:
+        - label: Crown
+          min: -1.5, -0.268, 1.84375
+          max: 1.5, 0.5, 2
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArte325837359125f05b2b3
+          surfaceAxis: XZ
+        - label: Left stile
+          min: -1.5, -0.287, 0.25
+          max: -1.34375, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt68ab2fc3fcb0671c9114
+          surfaceAxis: XZ
+        - label: Left vents
+          min: -1.34375, -0.243, 1.1875
+          max: -0.5, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt12a93d03450b6aca43a2
+          surfaceAxis: XZ
+        - label: Left lattice
+          min: -1.34375, -0.266, 0.25
+          max: -0.5, 0.5, 1.1875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt1dd9535eaaf90c86fc0e
+          surfaceAxis: XZ
+        - label: Bridge
+          min: -0.5, -0.298, 1.71875
+          max: 0.5, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArte51f229bdd5eed8b3cb9
+          surfaceAxis: XZ
+        - label: Left column
+          min: -0.5, -0.322, 0.25
+          max: -0.40625, 0.5, 1.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt0c92be584e3b1bc2dece
+          surfaceAxis: XZ
+        - label: Right column
+          min: 0.40625, -0.322, 0.25
+          max: 0.5, 0.5, 1.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArtc9a7149688c311627057
+          surfaceAxis: XZ
+        - label: Status
+          min: -0.40625, -0.284, 1.125
+          max: 0.40625, 0.5, 1.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt46e5fd0eda26e5a0700d
+          surfaceAxis: XZ
+        - label: Lower grille
+          min: -0.40625, -0.302, 0.25
+          max: 0.40625, 0.5, 1.125
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt4c302024b255f0c101ce
+          surfaceAxis: XZ
+        - label: Right vents
+          min: 0.5, -0.243, 1.1875
+          max: 1.34375, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArtcfd5307ae4d689a37dd0
+          surfaceAxis: XZ
+        - label: Right lattice
+          min: 0.5, -0.266, 0.25
+          max: 1.34375, 0.5, 1.1875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt91ac5ce5df510479fc89
+          surfaceAxis: XZ
+        - label: Right stile
+          min: 1.34375, -0.287, 0.25
+          max: 1.5, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt5d754f4282e700e8c85d
+          surfaceAxis: XZ
+        - label: Skirt
+          min: -1.5, -0.31, 0.125
+          max: 1.5, 0.5, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt4f5e65a6f0c58bc7c446
+          surfaceAxis: XZ
+        - label: Plinth
+          min: -1.5, -0.347, 0
+          max: 1.5, 0.5, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArted6ac8c60e18ef848008
+          surfaceAxis: XZ
+      - parts:
+        - label: Crown
+          min: -1.5, -0.268, 1.84375
+          max: 1.5, 0.5, 2
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArte325837359125f05b2b3
+          surfaceAxis: XZ
+        - label: Left stile
+          min: -1.5, -0.287, 0.25
+          max: -1.34375, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt68ab2fc3fcb0671c9114
+          surfaceAxis: XZ
+        - label: Left vents
+          min: -1.34375, -0.243, 1.1875
+          max: -0.5, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArta5e36b79713bba60fcac
+          surfaceAxis: XZ
+        - label: Left lattice
+          min: -1.34375, -0.266, 0.25
+          max: -0.5, 0.5, 1.1875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArtcee48977994dcbe9db0a
+          surfaceAxis: XZ
+        - label: Bridge
+          min: -0.5, -0.298, 1.71875
+          max: 0.5, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArte51f229bdd5eed8b3cb9
+          surfaceAxis: XZ
+        - label: Left column
+          min: -0.5, -0.322, 0.25
+          max: -0.40625, 0.5, 1.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt0c92be584e3b1bc2dece
+          surfaceAxis: XZ
+        - label: Right column
+          min: 0.40625, -0.322, 0.25
+          max: 0.5, 0.5, 1.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArtc9a7149688c311627057
+          surfaceAxis: XZ
+        - label: Status
+          min: -0.40625, -0.284, 1.125
+          max: 0.40625, 0.5, 1.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt3de75a3750820174ec84
+          surfaceAxis: XZ
+        - label: Lower grille
+          min: -0.40625, -0.302, 0.25
+          max: 0.40625, 0.5, 1.125
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt82ffb5d7b16ff01633b4
+          surfaceAxis: XZ
+        - label: Right vents
+          min: 0.5, -0.243, 1.1875
+          max: 1.34375, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArta2346b9b7ba71f44cb65
+          surfaceAxis: XZ
+        - label: Right lattice
+          min: 0.5, -0.266, 0.25
+          max: 1.34375, 0.5, 1.1875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt3c1b187edfefa57a48bb
+          surfaceAxis: XZ
+        - label: Right stile
+          min: 1.34375, -0.287, 0.25
+          max: 1.5, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt5d754f4282e700e8c85d
+          surfaceAxis: XZ
+        - label: Skirt
+          min: -1.5, -0.31, 0.125
+          max: 1.5, 0.5, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt4f5e65a6f0c58bc7c446
+          surfaceAxis: XZ
+        - label: Plinth
+          min: -1.5, -0.347, 0
+          max: 1.5, 0.5, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArted6ac8c60e18ef848008
+          surfaceAxis: XZ
+      - parts:
+        - label: Crown
+          min: -1.5, -0.268, 1.84375
+          max: 1.5, 0.5, 2
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArte325837359125f05b2b3
+          surfaceAxis: XZ
+        - label: Left stile
+          min: -1.5, -0.287, 0.25
+          max: -1.34375, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt68ab2fc3fcb0671c9114
+          surfaceAxis: XZ
+        - label: Left vents
+          min: -1.34375, -0.243, 1.1875
+          max: -0.5, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt262479ccfb9ab00830c5
+          surfaceAxis: XZ
+        - label: Left lattice
+          min: -1.34375, -0.266, 0.25
+          max: -0.5, 0.5, 1.1875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArtcee48977994dcbe9db0a
+          surfaceAxis: XZ
+        - label: Bridge
+          min: -0.5, -0.298, 1.71875
+          max: 0.5, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArte51f229bdd5eed8b3cb9
+          surfaceAxis: XZ
+        - label: Left column
+          min: -0.5, -0.322, 0.25
+          max: -0.40625, 0.5, 1.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt0c92be584e3b1bc2dece
+          surfaceAxis: XZ
+        - label: Right column
+          min: 0.40625, -0.322, 0.25
+          max: 0.5, 0.5, 1.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArtc9a7149688c311627057
+          surfaceAxis: XZ
+        - label: Status
+          min: -0.40625, -0.284, 1.125
+          max: 0.40625, 0.5, 1.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt3de75a3750820174ec84
+          surfaceAxis: XZ
+        - label: Lower grille
+          min: -0.40625, -0.302, 0.25
+          max: 0.40625, 0.5, 1.125
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArtfdb0bc082628471a31a8
+          surfaceAxis: XZ
+        - label: Right vents
+          min: 0.5, -0.243, 1.1875
+          max: 1.34375, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArtbb04bbc7943c9d331cf6
+          surfaceAxis: XZ
+        - label: Right lattice
+          min: 0.5, -0.266, 0.25
+          max: 1.34375, 0.5, 1.1875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt3c1b187edfefa57a48bb
+          surfaceAxis: XZ
+        - label: Right stile
+          min: 1.34375, -0.287, 0.25
+          max: 1.5, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt5d754f4282e700e8c85d
+          surfaceAxis: XZ
+        - label: Skirt
+          min: -1.5, -0.31, 0.125
+          max: 1.5, 0.5, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt4f5e65a6f0c58bc7c446
+          surfaceAxis: XZ
+        - label: Plinth
+          min: -1.5, -0.347, 0
+          max: 1.5, 0.5, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArted6ac8c60e18ef848008
+          surfaceAxis: XZ
+      - parts:
+        - label: Crown
+          min: -1.5, -0.268, 1.84375
+          max: 1.5, 0.5, 2
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArte325837359125f05b2b3
+          surfaceAxis: XZ
+        - label: Left stile
+          min: -1.5, -0.287, 0.25
+          max: -1.34375, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt68ab2fc3fcb0671c9114
+          surfaceAxis: XZ
+        - label: Left vents
+          min: -1.34375, -0.243, 1.1875
+          max: -0.5, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArtcedb016bac678b541ca6
+          surfaceAxis: XZ
+        - label: Left lattice
+          min: -1.34375, -0.266, 0.25
+          max: -0.5, 0.5, 1.1875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArtcee48977994dcbe9db0a
+          surfaceAxis: XZ
+        - label: Bridge
+          min: -0.5, -0.298, 1.71875
+          max: 0.5, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArte51f229bdd5eed8b3cb9
+          surfaceAxis: XZ
+        - label: Left column
+          min: -0.5, -0.322, 0.25
+          max: -0.40625, 0.5, 1.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt0c92be584e3b1bc2dece
+          surfaceAxis: XZ
+        - label: Right column
+          min: 0.40625, -0.322, 0.25
+          max: 0.5, 0.5, 1.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArtc9a7149688c311627057
+          surfaceAxis: XZ
+        - label: Status
+          min: -0.40625, -0.284, 1.125
+          max: 0.40625, 0.5, 1.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt3de75a3750820174ec84
+          surfaceAxis: XZ
+        - label: Lower grille
+          min: -0.40625, -0.302, 0.25
+          max: 0.40625, 0.5, 1.125
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt5107f98482647b120240
+          surfaceAxis: XZ
+        - label: Right vents
+          min: 0.5, -0.243, 1.1875
+          max: 1.34375, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArtccf3335a8118836f271a
+          surfaceAxis: XZ
+        - label: Right lattice
+          min: 0.5, -0.266, 0.25
+          max: 1.34375, 0.5, 1.1875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt3c1b187edfefa57a48bb
+          surfaceAxis: XZ
+        - label: Right stile
+          min: 1.34375, -0.287, 0.25
+          max: 1.5, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt5d754f4282e700e8c85d
+          surfaceAxis: XZ
+        - label: Skirt
+          min: -1.5, -0.31, 0.125
+          max: 1.5, 0.5, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt4f5e65a6f0c58bc7c446
+          surfaceAxis: XZ
+        - label: Plinth
+          min: -1.5, -0.347, 0
+          max: 1.5, 0.5, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArted6ac8c60e18ef848008
+          surfaceAxis: XZ
+      - parts:
+        - label: Crown
+          min: -1.5, -0.268, 1.84375
+          max: 1.5, 0.5, 2
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArte325837359125f05b2b3
+          surfaceAxis: XZ
+        - label: Left stile
+          min: -1.5, -0.287, 0.25
+          max: -1.34375, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt68ab2fc3fcb0671c9114
+          surfaceAxis: XZ
+        - label: Left vents
+          min: -1.34375, -0.243, 1.1875
+          max: -0.5, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt5dc862459815d8a278a8
+          surfaceAxis: XZ
+        - label: Left lattice
+          min: -1.34375, -0.266, 0.25
+          max: -0.5, 0.5, 1.1875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArtcee48977994dcbe9db0a
+          surfaceAxis: XZ
+        - label: Bridge
+          min: -0.5, -0.298, 1.71875
+          max: 0.5, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArte51f229bdd5eed8b3cb9
+          surfaceAxis: XZ
+        - label: Left column
+          min: -0.5, -0.322, 0.25
+          max: -0.40625, 0.5, 1.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt0c92be584e3b1bc2dece
+          surfaceAxis: XZ
+        - label: Right column
+          min: 0.40625, -0.322, 0.25
+          max: 0.5, 0.5, 1.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArtc9a7149688c311627057
+          surfaceAxis: XZ
+        - label: Status
+          min: -0.40625, -0.284, 1.125
+          max: 0.40625, 0.5, 1.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt3de75a3750820174ec84
+          surfaceAxis: XZ
+        - label: Lower grille
+          min: -0.40625, -0.302, 0.25
+          max: 0.40625, 0.5, 1.125
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt24828d48e2e0a24764ac
+          surfaceAxis: XZ
+        - label: Right vents
+          min: 0.5, -0.243, 1.1875
+          max: 1.34375, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArtbb04bbc7943c9d331cf6
+          surfaceAxis: XZ
+        - label: Right lattice
+          min: 0.5, -0.266, 0.25
+          max: 1.34375, 0.5, 1.1875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt3c1b187edfefa57a48bb
+          surfaceAxis: XZ
+        - label: Right stile
+          min: 1.34375, -0.287, 0.25
+          max: 1.5, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt5d754f4282e700e8c85d
+          surfaceAxis: XZ
+        - label: Skirt
+          min: -1.5, -0.31, 0.125
+          max: 1.5, 0.5, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt4f5e65a6f0c58bc7c446
+          surfaceAxis: XZ
+        - label: Plinth
+          min: -1.5, -0.347, 0
+          max: 1.5, 0.5, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArted6ac8c60e18ef848008
+          surfaceAxis: XZ
+      - parts:
+        - label: Crown
+          min: -1.5, -0.268, 1.84375
+          max: 1.5, 0.5, 2
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArte325837359125f05b2b3
+          surfaceAxis: XZ
+        - label: Left stile
+          min: -1.5, -0.287, 0.25
+          max: -1.34375, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt68ab2fc3fcb0671c9114
+          surfaceAxis: XZ
+        - label: Left vents
+          min: -1.34375, -0.243, 1.1875
+          max: -0.5, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt7864b3acfb8d8afbb5f4
+          surfaceAxis: XZ
+        - label: Left lattice
+          min: -1.34375, -0.266, 0.25
+          max: -0.5, 0.5, 1.1875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArtcee48977994dcbe9db0a
+          surfaceAxis: XZ
+        - label: Bridge
+          min: -0.5, -0.298, 1.71875
+          max: 0.5, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArte51f229bdd5eed8b3cb9
+          surfaceAxis: XZ
+        - label: Left column
+          min: -0.5, -0.322, 0.25
+          max: -0.40625, 0.5, 1.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt0c92be584e3b1bc2dece
+          surfaceAxis: XZ
+        - label: Right column
+          min: 0.40625, -0.322, 0.25
+          max: 0.5, 0.5, 1.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArtc9a7149688c311627057
+          surfaceAxis: XZ
+        - label: Status
+          min: -0.40625, -0.284, 1.125
+          max: 0.40625, 0.5, 1.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt3de75a3750820174ec84
+          surfaceAxis: XZ
+        - label: Lower grille
+          min: -0.40625, -0.302, 0.25
+          max: 0.40625, 0.5, 1.125
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt48a97685f620983622fa
+          surfaceAxis: XZ
+        - label: Right vents
+          min: 0.5, -0.243, 1.1875
+          max: 1.34375, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArtccf3335a8118836f271a
+          surfaceAxis: XZ
+        - label: Right lattice
+          min: 0.5, -0.266, 0.25
+          max: 1.34375, 0.5, 1.1875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt3c1b187edfefa57a48bb
+          surfaceAxis: XZ
+        - label: Right stile
+          min: 1.34375, -0.287, 0.25
+          max: 1.5, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt5d754f4282e700e8c85d
+          surfaceAxis: XZ
+        - label: Skirt
+          min: -1.5, -0.31, 0.125
+          max: 1.5, 0.5, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt4f5e65a6f0c58bc7c446
+          surfaceAxis: XZ
+        - label: Plinth
+          min: -1.5, -0.347, 0
+          max: 1.5, 0.5, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArted6ac8c60e18ef848008
+          surfaceAxis: XZ
+      - parts:
+        - label: Crown
+          min: -1.5, -0.268, 1.84375
+          max: 1.5, 0.5, 2
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArte325837359125f05b2b3
+          surfaceAxis: XZ
+        - label: Left stile
+          min: -1.5, -0.287, 0.25
+          max: -1.34375, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt68ab2fc3fcb0671c9114
+          surfaceAxis: XZ
+        - label: Left vents
+          min: -1.34375, -0.243, 1.1875
+          max: -0.5, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt9992a118c84061312795
+          surfaceAxis: XZ
+        - label: Left lattice
+          min: -1.34375, -0.266, 0.25
+          max: -0.5, 0.5, 1.1875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArtcee48977994dcbe9db0a
+          surfaceAxis: XZ
+        - label: Bridge
+          min: -0.5, -0.298, 1.71875
+          max: 0.5, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArte51f229bdd5eed8b3cb9
+          surfaceAxis: XZ
+        - label: Left column
+          min: -0.5, -0.322, 0.25
+          max: -0.40625, 0.5, 1.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt0c92be584e3b1bc2dece
+          surfaceAxis: XZ
+        - label: Right column
+          min: 0.40625, -0.322, 0.25
+          max: 0.5, 0.5, 1.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArtc9a7149688c311627057
+          surfaceAxis: XZ
+        - label: Status
+          min: -0.40625, -0.284, 1.125
+          max: 0.40625, 0.5, 1.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt3de75a3750820174ec84
+          surfaceAxis: XZ
+        - label: Lower grille
+          min: -0.40625, -0.302, 0.25
+          max: 0.40625, 0.5, 1.125
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt3483c07c3c81a8be60cf
+          surfaceAxis: XZ
+        - label: Right vents
+          min: 0.5, -0.243, 1.1875
+          max: 1.34375, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt5e398721023deda54b3f
+          surfaceAxis: XZ
+        - label: Right lattice
+          min: 0.5, -0.266, 0.25
+          max: 1.34375, 0.5, 1.1875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt3c1b187edfefa57a48bb
+          surfaceAxis: XZ
+        - label: Right stile
+          min: 1.34375, -0.287, 0.25
+          max: 1.5, 0.5, 1.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt5d754f4282e700e8c85d
+          surfaceAxis: XZ
+        - label: Skirt
+          min: -1.5, -0.31, 0.125
+          max: 1.5, 0.5, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt4f5e65a6f0c58bc7c446
+          surfaceAxis: XZ
+        - label: Plinth
+          min: -1.5, -0.347, 0
+          max: 1.5, 0.5, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArted6ac8c60e18ef848008
+          surfaceAxis: XZ
+  placement: floor
+- type: cmu3DModel
+  id: CMU3DShipCommsArray
+  label: CommsArray
+  status: draft
+  description: Relay base follows the .8 fixture footprint. Inferred .798 depth tapering towards the dome.
+  sourcePrototypes:
+  - AU14CommsArrayShipGovfor
+  referencePrototype: AU14CommsArrayShipGovfor
+  referenceRsi: _RMC14/Structures/Machines/AIStuff/telecommunication.rsi
+  referenceState: relay_off
+  sourceDirections: 1
+  sourceSpriteRotates: true
+  useEntityRotation: false
+  sourceSpriteOffset: 0,0
+  parts: &id003
+  - label: Dome
+    min: -0.1, -0.284, 1.291667
+    max: 0.1, 0.28, 1.333333
+    color: '#FFFFFF'
+    surface: CMU3DShipCoreArt871afcf5475d41f8344c
+    surfaceAxis: XZ
+  - label: Dome
+    min: -0.175, -0.284, 1.25
+    max: 0.175, 0.28, 1.291667
+    color: '#FFFFFF'
+    surface: CMU3DShipCoreArte7a340f9fb862ffdb96e
+    surfaceAxis: XZ
+  - label: Dome
+    min: -0.2, -0.284, 1.208333
+    max: 0.2, 0.28, 1.25
+    color: '#FFFFFF'
+    surface: CMU3DShipCoreArte827059f8dc14694731c
+    surfaceAxis: XZ
+  - label: Dome
+    min: -0.225, -0.284, 1.166667
+    max: 0.225, 0.28, 1.208333
+    color: '#FFFFFF'
+    surface: CMU3DShipCoreArtea6a96460efea4f2f6c1
+    surfaceAxis: XZ
+  - label: Dome
+    min: -0.25, -0.284, 1.125
+    max: 0.25, 0.28, 1.166667
+    color: '#FFFFFF'
+    surface: CMU3DShipCoreArt88a8d1ef701ba15ab4dd
+    surfaceAxis: XZ
+  - label: Dome
+    min: -0.275, -0.284, 1.083333
+    max: 0.275, 0.28, 1.125
+    color: '#FFFFFF'
+    surface: CMU3DShipCoreArtd8ee7a5283526597c534
+    surfaceAxis: XZ
+  - label: Dome
+    min: -0.3, -0.284, 1
+    max: 0.3, 0.28, 1.083333
+    color: '#FFFFFF'
+    surface: CMU3DShipCoreArt8aceb548ddbea9d9657b
+    surfaceAxis: XZ
+  - label: Lens
+    min: -0.325, -0.331, 0.916667
+    max: 0.325, 0.33, 1
+    color: '#FFFFFF'
+    surface: CMU3DShipCoreArtf6a3bc21f8f20e52806e
+    surfaceAxis: XZ
+  - label: Lens
+    min: -0.35, -0.331, 0.666667
+    max: 0.35, 0.33, 0.916667
+    color: '#FFFFFF'
+    surface: CMU3DShipCoreArta296dba26c0d9e1faaaa
+    surfaceAxis: XZ
+  - label: Flange
+    min: -0.35, -0.366, 0.625
+    max: 0.35, 0.36, 0.666667
+    color: '#FFFFFF'
+    surface: CMU3DShipCoreArt7fc0523b6855b20670c8
+    surfaceAxis: XZ
+  - label: Flange
+    min: -0.325, -0.366, 0.583333
+    max: 0.325, 0.36, 0.625
+    color: '#FFFFFF'
+    surface: CMU3DShipCoreArt5770620f66b7ee48ed3c
+    surfaceAxis: XZ
+  - label: Flange
+    min: -0.375, -0.366, 0.541667
+    max: 0.375, 0.36, 0.583333
+    color: '#FFFFFF'
+    surface: CMU3DShipCoreArtea2c039e65f46b0d69e0
+    surfaceAxis: XZ
+  - label: Vent
+    min: -0.4, -0.34, 0.166667
+    max: 0.4, 0.34, 0.541667
+    color: '#FFFFFF'
+    surface: CMU3DShipCoreArt85a79d79a55616818b1d
+    surfaceAxis: XZ
+  - label: Base
+    min: -0.4, -0.399, 0
+    max: 0.4, 0.399, 0.166667
+    color: '#FFFFFF'
+    surface: CMU3DShipCoreArt49c6513b98ce25a92de9
+    surfaceAxis: XZ
+  spriteStates:
+    relay_off:
+      delays:
+      - 1
+      frames:
+      - parts: *id003
+    relay_broken:
+      delays:
+      - 1
+      frames:
+      - parts:
+        - label: Dome
+          min: 0.1, -0.284, 1.208333
+          max: 0.175, 0.28, 1.25
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArtca6a267cd9bfd1b09743
+          surfaceAxis: XZ
+        - label: Dome
+          min: -0.2, -0.284, 1.166667
+          max: -0.1, 0.28, 1.208333
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt2443308e2a9f1b01364f
+          surfaceAxis: XZ
+        - label: Dome
+          min: 0.075, -0.284, 1.166667
+          max: 0.2, 0.28, 1.208333
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt4fc3dc210c64edfa188b
+          surfaceAxis: XZ
+        - label: Dome
+          min: -0.225, -0.284, 1.125
+          max: -0.075, 0.28, 1.166667
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt45e858d91c2f940ca86b
+          surfaceAxis: XZ
+        - label: Dome
+          min: 0.05, -0.284, 1.125
+          max: 0.225, 0.28, 1.166667
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt6e853fb021056e6de021
+          surfaceAxis: XZ
+        - label: Dome
+          min: -0.25, -0.284, 1.083333
+          max: -0.05, 0.28, 1.125
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArte0c833c03fc86445de38
+          surfaceAxis: XZ
+        - label: Dome
+          min: 0.025, -0.284, 1.083333
+          max: 0.25, 0.28, 1.125
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt9b6c314c9ac2d90ee7c1
+          surfaceAxis: XZ
+        - label: Dome
+          min: -0.275, -0.284, 1.041667
+          max: -0.05, 0.28, 1.083333
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArtf1afbc4eb35ff409ee14
+          surfaceAxis: XZ
+        - label: Dome
+          min: 0, -0.284, 1.041667
+          max: 0.275, 0.28, 1.083333
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt4c0fb8b8b7d86ea2900c
+          surfaceAxis: XZ
+        - label: Dome
+          min: -0.3, -0.284, 1
+          max: -0.025, 0.28, 1.041667
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt2986f8002063c3f77b86
+          surfaceAxis: XZ
+        - label: Dome
+          min: 0, -0.284, 1
+          max: 0.3, 0.28, 1.041667
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArtcdbe329b30b856c58048
+          surfaceAxis: XZ
+        - label: Lens
+          min: -0.325, -0.331, 0.958333
+          max: -0.025, 0.33, 1
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArta5356a9ccb50ec99054b
+          surfaceAxis: XZ
+        - label: Lens
+          min: 0, -0.331, 0.958333
+          max: 0.325, 0.33, 1
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt81267783eec44cd3ac0c
+          surfaceAxis: XZ
+        - label: Lens
+          min: -0.325, -0.331, 0.916667
+          max: 0.325, 0.33, 0.958333
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt91968302928ae8a873e4
+          surfaceAxis: XZ
+        - label: Lens
+          min: -0.35, -0.331, 0.666667
+          max: 0.35, 0.33, 0.916667
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt1fb8a63ee954c1312af3
+          surfaceAxis: XZ
+        - label: Flange
+          min: -0.35, -0.366, 0.625
+          max: 0.35, 0.36, 0.666667
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt04d9b28ca92a72bc6c46
+          surfaceAxis: XZ
+        - label: Flange
+          min: -0.325, -0.366, 0.583333
+          max: 0.325, 0.36, 0.625
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt5770620f66b7ee48ed3c
+          surfaceAxis: XZ
+        - label: Flange
+          min: -0.375, -0.366, 0.541667
+          max: 0.375, 0.36, 0.583333
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArtea2c039e65f46b0d69e0
+          surfaceAxis: XZ
+        - label: Vent
+          min: -0.4, -0.34, 0.166667
+          max: 0.4, 0.34, 0.541667
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt85a79d79a55616818b1d
+          surfaceAxis: XZ
+        - label: Base
+          min: -0.4, -0.399, 0
+          max: 0.4, 0.399, 0.166667
+          color: '#FFFFFF'
+          surface: CMU3DShipCoreArt49c6513b98ce25a92de9
+          surfaceAxis: XZ
+  placement: floor
+- type: cmu3DSurface
+  id: CMU3DShipCoreArte325837359125f05b2b3
+  atlasIndex: 44917
+  texture: /Textures/CMU14/ThreeD/ShipCores/CMU3DShipCoreArte325837359125f05b2b3.png
+- type: cmu3DSurface
+  id: CMU3DShipCoreArt68ab2fc3fcb0671c9114
+  atlasIndex: 44918
+  texture: /Textures/CMU14/ThreeD/ShipCores/CMU3DShipCoreArt68ab2fc3fcb0671c9114.png
+- type: cmu3DSurface
+  id: CMU3DShipCoreArtd2f5d0891a9b17761d23
+  atlasIndex: 44919
+  texture: /Textures/CMU14/ThreeD/ShipCores/CMU3DShipCoreArtd2f5d0891a9b17761d23.png
+- type: cmu3DSurface
+  id: CMU3DShipCoreArt495f998df9f477790623
+  atlasIndex: 44920
+  texture: /Textures/CMU14/ThreeD/ShipCores/CMU3DShipCoreArt495f998df9f477790623.png
+- type: cmu3DSurface
+  id: CMU3DShipCoreArte51f229bdd5eed8b3cb9
+  atlasIndex: 44921
+  texture: /Textures/CMU14/ThreeD/ShipCores/CMU3DShipCoreArte51f229bdd5eed8b3cb9.png
+- type: cmu3DSurface
+  id: CMU3DShipCoreArt0c92be584e3b1bc2dece
+  atlasIndex: 44922
+  texture: /Textures/CMU14/ThreeD/ShipCores/CMU3DShipCoreArt0c92be584e3b1bc2dece.png
+- type: cmu3DSurface
+  id: CMU3DShipCoreArtc9a7149688c311627057
+  atlasIndex: 44923
+  texture: /Textures/CMU14/ThreeD/ShipCores/CMU3DShipCoreArtc9a7149688c311627057.png
+- type: cmu3DSurface
+  id: CMU3DShipCoreArte4ec412f603d2c59fc32
+  atlasIndex: 44924
+  texture: /Textures/CMU14/ThreeD/ShipCores/CMU3DShipCoreArte4ec412f603d2c59fc32.png
+- type: cmu3DSurface
+  id: CMU3DShipCoreArtdf55d8f19973f19b038d
+  atlasIndex: 44925
+  texture: /Textures/CMU14/ThreeD/ShipCores/CMU3DShipCoreArtdf55d8f19973f19b038d.png
+- type: cmu3DSurface
+  id: CMU3DShipCoreArtea99148456cbd280dab9
+  atlasIndex: 44926
+  texture: /Textures/CMU14/ThreeD/ShipCores/CMU3DShipCoreArtea99148456cbd280dab9.png
+- type: cmu3DSurface
+  id: CMU3DShipCoreArt549ce67c2f00efd5e55a
+  atlasIndex: 44927
+  texture: /Textures/CMU14/ThreeD/ShipCores/CMU3DShipCoreArt549ce67c2f00efd5e55a.png
+- type: cmu3DSurface
+  id: CMU3DShipCoreArt5d754f4282e700e8c85d
+  atlasIndex: 44928
+  texture: /Textures/CMU14/ThreeD/ShipCores/CMU3DShipCoreArt5d754f4282e700e8c85d.png
+- type: cmu3DSurface
+  id: CMU3DShipCoreArt4f5e65a6f0c58bc7c446
+  atlasIndex: 44929
+  texture: /Textures/CMU14/ThreeD/ShipCores/CMU3DShipCoreArt4f5e65a6f0c58bc7c446.png
+- type: cmu3DSurface
+  id: CMU3DShipCoreArted6ac8c60e18ef848008
+  atlasIndex: 44930
+  texture: /Textures/CMU14/ThreeD/ShipCores/CMU3DShipCoreArted6ac8c60e18ef848008.png
+- type: cmu3DSurface
+  id: CMU3DShipCoreArt1fe4f3506481e1fea3df
+  atlasIndex: 44931
+  texture: /Textures/CMU14/ThreeD/ShipCores/CMU3DShipCoreArt1fe4f3506481e1fea3df.png
+- type: cmu3DSurface
+  id: CMU3DShipCoreArtaeba9166c3bf53269d1d
+  atlasIndex: 44932
+  texture: /Textures/CMU14/ThreeD/ShipCores/CMU3DShipCoreArtaeba9166c3bf53269d1d.png
+- type: cmu3DSurface
+  id: CMU3DShipCoreArt14a793751d896f318eb4
+  atlasIndex: 44933
+  texture: /Textures/CMU14/ThreeD/ShipCores/CMU3DShipCoreArt14a793751d896f318eb4.png
+- type: cmu3DSurface
+  id: CMU3DShipCoreArt71cebd9ed8ba094d1edc
+  atlasIndex: 44934
+  texture: /Textures/CMU14/ThreeD/ShipCores/CMU3DShipCoreArt71cebd9ed8ba094d1edc.png
+- type: cmu3DSurface
+  id: CMU3DShipCoreArtf9d7a0ab478b97ed512d
+  atlasIndex: 44935
+  texture: /Textures/CMU14/ThreeD/ShipCores/CMU3DShipCoreArtf9d7a0ab478b97ed512d.png
+- type: cmu3DSurface
+  id: CMU3DShipCoreArt8b08d9fd7b3a21d23325
+  atlasIndex: 44936
+  texture: /Textures/CMU14/ThreeD/ShipCores/CMU3DShipCoreArt8b08d9fd7b3a21d23325.png
+- type: cmu3DSurface
+  id: CMU3DShipCoreArt4ea78d95f74c9ea90fe3
+  atlasIndex: 44937
+  texture: /Textures/CMU14/ThreeD/ShipCores/CMU3DShipCoreArt4ea78d95f74c9ea90fe3.png
+- type: cmu3DSurface
+  id: CMU3DShipCoreArtfd5f354abae60cedc5fc
+  atlasIndex: 44938
+  texture: /Textures/CMU14/ThreeD/ShipCores/CMU3DShipCoreArtfd5f354abae60cedc5fc.png
+- type: cmu3DSurface
+  id: CMU3DShipCoreArtdce7b02695f008f80214
+  atlasIndex: 44939
+  texture: /Textures/CMU14/ThreeD/ShipCores/CMU3DShipCoreArtdce7b02695f008f80214.png
+- type: cmu3DSurface
+  id: CMU3DShipCoreArt4c302024b255f0c101ce
+  atlasIndex: 44940
+  texture: /Textures/CMU14/ThreeD/ShipCores/CMU3DShipCoreArt4c302024b255f0c101ce.png
+- type: cmu3DSurface
+  id: CMU3DShipCoreArt101a1e0b171bf6f6f39a
+  atlasIndex: 44941
+  texture: /Textures/CMU14/ThreeD/ShipCores/CMU3DShipCoreArt101a1e0b171bf6f6f39a.png
+- type: cmu3DSurface
+  id: CMU3DShipCoreArtdf78b7eae34c29c33fc6
+  atlasIndex: 44942
+  texture: /Textures/CMU14/ThreeD/ShipCores/CMU3DShipCoreArtdf78b7eae34c29c33fc6.png
+- type: cmu3DSurface
+  id: CMU3DShipCoreArt1a71613df72ccce9c6a9
+  atlasIndex: 44943
+  texture: /Textures/CMU14/ThreeD/ShipCores/CMU3DShipCoreArt1a71613df72ccce9c6a9.png
+- type: cmu3DSurface
+  id: CMU3DShipCoreArtcee48977994dcbe9db0a
+  atlasIndex: 44944
+  texture: /Textures/CMU14/ThreeD/ShipCores/CMU3DShipCoreArtcee48977994dcbe9db0a.png
+- type: cmu3DSurface
+  id: CMU3DShipCoreArt3de75a3750820174ec84
+  atlasIndex: 44945
+  texture: /Textures/CMU14/ThreeD/ShipCores/CMU3DShipCoreArt3de75a3750820174ec84.png
+- type: cmu3DSurface
+  id: CMU3DShipCoreArtba3b409f2a34ce0788be
+  atlasIndex: 44946
+  texture: /Textures/CMU14/ThreeD/ShipCores/CMU3DShipCoreArtba3b409f2a34ce0788be.png
+- type: cmu3DSurface
+  id: CMU3DShipCoreArt3c1b187edfefa57a48bb
+  atlasIndex: 44947
+  texture: /Textures/CMU14/ThreeD/ShipCores/CMU3DShipCoreArt3c1b187edfefa57a48bb.png
+- type: cmu3DSurface
+  id: CMU3DShipCoreArta5e36b79713bba60fcac
+  atlasIndex: 44948
+  texture: /Textures/CMU14/ThreeD/ShipCores/CMU3DShipCoreArta5e36b79713bba60fcac.png
+- type: cmu3DSurface
+  id: CMU3DShipCoreArtcfd5307ae4d689a37dd0
+  atlasIndex: 44949
+  texture: /Textures/CMU14/ThreeD/ShipCores/CMU3DShipCoreArtcfd5307ae4d689a37dd0.png
+- type: cmu3DSurface
+  id: CMU3DShipCoreArt766f8db91d55f2dbff59
+  atlasIndex: 44950
+  texture: /Textures/CMU14/ThreeD/ShipCores/CMU3DShipCoreArt766f8db91d55f2dbff59.png
+- type: cmu3DSurface
+  id: CMU3DShipCoreArt50212e4af193e956710c
+  atlasIndex: 44951
+  texture: /Textures/CMU14/ThreeD/ShipCores/CMU3DShipCoreArt50212e4af193e956710c.png
+- type: cmu3DSurface
+  id: CMU3DShipCoreArt62380910a9435b679bc0
+  atlasIndex: 44952
+  texture: /Textures/CMU14/ThreeD/ShipCores/CMU3DShipCoreArt62380910a9435b679bc0.png
+- type: cmu3DSurface
+  id: CMU3DShipCoreArt14aebf1cc97508f5153e
+  atlasIndex: 44953
+  texture: /Textures/CMU14/ThreeD/ShipCores/CMU3DShipCoreArt14aebf1cc97508f5153e.png
+- type: cmu3DSurface
+  id: CMU3DShipCoreArtf8ca11e63223f8b942b5
+  atlasIndex: 44954
+  texture: /Textures/CMU14/ThreeD/ShipCores/CMU3DShipCoreArtf8ca11e63223f8b942b5.png
+- type: cmu3DSurface
+  id: CMU3DShipCoreArt82767a5e865fcfef141e
+  atlasIndex: 44955
+  texture: /Textures/CMU14/ThreeD/ShipCores/CMU3DShipCoreArt82767a5e865fcfef141e.png
+- type: cmu3DSurface
+  id: CMU3DShipCoreArta55634b2a38107f0c5b6
+  atlasIndex: 44956
+  texture: /Textures/CMU14/ThreeD/ShipCores/CMU3DShipCoreArta55634b2a38107f0c5b6.png
+- type: cmu3DSurface
+  id: CMU3DShipCoreArtade807f4cd7975277d56
+  atlasIndex: 44957
+  texture: /Textures/CMU14/ThreeD/ShipCores/CMU3DShipCoreArtade807f4cd7975277d56.png
+- type: cmu3DSurface
+  id: CMU3DShipCoreArt6253de0e828efd7804de
+  atlasIndex: 44958
+  texture: /Textures/CMU14/ThreeD/ShipCores/CMU3DShipCoreArt6253de0e828efd7804de.png
+- type: cmu3DSurface
+  id: CMU3DShipCoreArt5ada7614f79623f711c6
+  atlasIndex: 44959
+  texture: /Textures/CMU14/ThreeD/ShipCores/CMU3DShipCoreArt5ada7614f79623f711c6.png
+- type: cmu3DSurface
+  id: CMU3DShipCoreArt5a8b6748aa6098467520
+  atlasIndex: 44960
+  texture: /Textures/CMU14/ThreeD/ShipCores/CMU3DShipCoreArt5a8b6748aa6098467520.png
+- type: cmu3DSurface
+  id: CMU3DShipCoreArte21c4c140ad10a207bca
+  atlasIndex: 44961
+  texture: /Textures/CMU14/ThreeD/ShipCores/CMU3DShipCoreArte21c4c140ad10a207bca.png
+- type: cmu3DSurface
+  id: CMU3DShipCoreArt62c0e70c31df59b29f67
+  atlasIndex: 44962
+  texture: /Textures/CMU14/ThreeD/ShipCores/CMU3DShipCoreArt62c0e70c31df59b29f67.png
+- type: cmu3DSurface
+  id: CMU3DShipCoreArt12a93d03450b6aca43a2
+  atlasIndex: 44963
+  texture: /Textures/CMU14/ThreeD/ShipCores/CMU3DShipCoreArt12a93d03450b6aca43a2.png
+- type: cmu3DSurface
+  id: CMU3DShipCoreArt1dd9535eaaf90c86fc0e
+  atlasIndex: 44964
+  texture: /Textures/CMU14/ThreeD/ShipCores/CMU3DShipCoreArt1dd9535eaaf90c86fc0e.png
+- type: cmu3DSurface
+  id: CMU3DShipCoreArt46e5fd0eda26e5a0700d
+  atlasIndex: 44965
+  texture: /Textures/CMU14/ThreeD/ShipCores/CMU3DShipCoreArt46e5fd0eda26e5a0700d.png
+- type: cmu3DSurface
+  id: CMU3DShipCoreArt91ac5ce5df510479fc89
+  atlasIndex: 44966
+  texture: /Textures/CMU14/ThreeD/ShipCores/CMU3DShipCoreArt91ac5ce5df510479fc89.png
+- type: cmu3DSurface
+  id: CMU3DShipCoreArt82ffb5d7b16ff01633b4
+  atlasIndex: 44967
+  texture: /Textures/CMU14/ThreeD/ShipCores/CMU3DShipCoreArt82ffb5d7b16ff01633b4.png
+- type: cmu3DSurface
+  id: CMU3DShipCoreArta2346b9b7ba71f44cb65
+  atlasIndex: 44968
+  texture: /Textures/CMU14/ThreeD/ShipCores/CMU3DShipCoreArta2346b9b7ba71f44cb65.png
+- type: cmu3DSurface
+  id: CMU3DShipCoreArt262479ccfb9ab00830c5
+  atlasIndex: 44969
+  texture: /Textures/CMU14/ThreeD/ShipCores/CMU3DShipCoreArt262479ccfb9ab00830c5.png
+- type: cmu3DSurface
+  id: CMU3DShipCoreArtfdb0bc082628471a31a8
+  atlasIndex: 44970
+  texture: /Textures/CMU14/ThreeD/ShipCores/CMU3DShipCoreArtfdb0bc082628471a31a8.png
+- type: cmu3DSurface
+  id: CMU3DShipCoreArtbb04bbc7943c9d331cf6
+  atlasIndex: 44971
+  texture: /Textures/CMU14/ThreeD/ShipCores/CMU3DShipCoreArtbb04bbc7943c9d331cf6.png
+- type: cmu3DSurface
+  id: CMU3DShipCoreArtcedb016bac678b541ca6
+  atlasIndex: 44972
+  texture: /Textures/CMU14/ThreeD/ShipCores/CMU3DShipCoreArtcedb016bac678b541ca6.png
+- type: cmu3DSurface
+  id: CMU3DShipCoreArt5107f98482647b120240
+  atlasIndex: 44973
+  texture: /Textures/CMU14/ThreeD/ShipCores/CMU3DShipCoreArt5107f98482647b120240.png
+- type: cmu3DSurface
+  id: CMU3DShipCoreArtccf3335a8118836f271a
+  atlasIndex: 44974
+  texture: /Textures/CMU14/ThreeD/ShipCores/CMU3DShipCoreArtccf3335a8118836f271a.png
+- type: cmu3DSurface
+  id: CMU3DShipCoreArt5dc862459815d8a278a8
+  atlasIndex: 44975
+  texture: /Textures/CMU14/ThreeD/ShipCores/CMU3DShipCoreArt5dc862459815d8a278a8.png
+- type: cmu3DSurface
+  id: CMU3DShipCoreArt24828d48e2e0a24764ac
+  atlasIndex: 44976
+  texture: /Textures/CMU14/ThreeD/ShipCores/CMU3DShipCoreArt24828d48e2e0a24764ac.png
+- type: cmu3DSurface
+  id: CMU3DShipCoreArt7864b3acfb8d8afbb5f4
+  atlasIndex: 44977
+  texture: /Textures/CMU14/ThreeD/ShipCores/CMU3DShipCoreArt7864b3acfb8d8afbb5f4.png
+- type: cmu3DSurface
+  id: CMU3DShipCoreArt48a97685f620983622fa
+  atlasIndex: 44978
+  texture: /Textures/CMU14/ThreeD/ShipCores/CMU3DShipCoreArt48a97685f620983622fa.png
+- type: cmu3DSurface
+  id: CMU3DShipCoreArt9992a118c84061312795
+  atlasIndex: 44979
+  texture: /Textures/CMU14/ThreeD/ShipCores/CMU3DShipCoreArt9992a118c84061312795.png
+- type: cmu3DSurface
+  id: CMU3DShipCoreArt3483c07c3c81a8be60cf
+  atlasIndex: 44980
+  texture: /Textures/CMU14/ThreeD/ShipCores/CMU3DShipCoreArt3483c07c3c81a8be60cf.png
+- type: cmu3DSurface
+  id: CMU3DShipCoreArt5e398721023deda54b3f
+  atlasIndex: 44981
+  texture: /Textures/CMU14/ThreeD/ShipCores/CMU3DShipCoreArt5e398721023deda54b3f.png
+- type: cmu3DSurface
+  id: CMU3DShipCoreArt871afcf5475d41f8344c
+  atlasIndex: 44982
+  texture: /Textures/CMU14/ThreeD/ShipCores/CMU3DShipCoreArt871afcf5475d41f8344c.png
+- type: cmu3DSurface
+  id: CMU3DShipCoreArte7a340f9fb862ffdb96e
+  atlasIndex: 44983
+  texture: /Textures/CMU14/ThreeD/ShipCores/CMU3DShipCoreArte7a340f9fb862ffdb96e.png
+- type: cmu3DSurface
+  id: CMU3DShipCoreArte827059f8dc14694731c
+  atlasIndex: 44984
+  texture: /Textures/CMU14/ThreeD/ShipCores/CMU3DShipCoreArte827059f8dc14694731c.png
+- type: cmu3DSurface
+  id: CMU3DShipCoreArtea6a96460efea4f2f6c1
+  atlasIndex: 44985
+  texture: /Textures/CMU14/ThreeD/ShipCores/CMU3DShipCoreArtea6a96460efea4f2f6c1.png
+- type: cmu3DSurface
+  id: CMU3DShipCoreArt88a8d1ef701ba15ab4dd
+  atlasIndex: 44986
+  texture: /Textures/CMU14/ThreeD/ShipCores/CMU3DShipCoreArt88a8d1ef701ba15ab4dd.png
+- type: cmu3DSurface
+  id: CMU3DShipCoreArtd8ee7a5283526597c534
+  atlasIndex: 44987
+  texture: /Textures/CMU14/ThreeD/ShipCores/CMU3DShipCoreArtd8ee7a5283526597c534.png
+- type: cmu3DSurface
+  id: CMU3DShipCoreArt8aceb548ddbea9d9657b
+  atlasIndex: 44988
+  texture: /Textures/CMU14/ThreeD/ShipCores/CMU3DShipCoreArt8aceb548ddbea9d9657b.png
+- type: cmu3DSurface
+  id: CMU3DShipCoreArtf6a3bc21f8f20e52806e
+  atlasIndex: 44989
+  texture: /Textures/CMU14/ThreeD/ShipCores/CMU3DShipCoreArtf6a3bc21f8f20e52806e.png
+- type: cmu3DSurface
+  id: CMU3DShipCoreArta296dba26c0d9e1faaaa
+  atlasIndex: 44990
+  texture: /Textures/CMU14/ThreeD/ShipCores/CMU3DShipCoreArta296dba26c0d9e1faaaa.png
+- type: cmu3DSurface
+  id: CMU3DShipCoreArt7fc0523b6855b20670c8
+  atlasIndex: 44991
+  texture: /Textures/CMU14/ThreeD/ShipCores/CMU3DShipCoreArt7fc0523b6855b20670c8.png
+- type: cmu3DSurface
+  id: CMU3DShipCoreArt5770620f66b7ee48ed3c
+  atlasIndex: 44992
+  texture: /Textures/CMU14/ThreeD/ShipCores/CMU3DShipCoreArt5770620f66b7ee48ed3c.png
+- type: cmu3DSurface
+  id: CMU3DShipCoreArtea2c039e65f46b0d69e0
+  atlasIndex: 44993
+  texture: /Textures/CMU14/ThreeD/ShipCores/CMU3DShipCoreArtea2c039e65f46b0d69e0.png
+- type: cmu3DSurface
+  id: CMU3DShipCoreArt85a79d79a55616818b1d
+  atlasIndex: 44994
+  texture: /Textures/CMU14/ThreeD/ShipCores/CMU3DShipCoreArt85a79d79a55616818b1d.png
+- type: cmu3DSurface
+  id: CMU3DShipCoreArt49c6513b98ce25a92de9
+  atlasIndex: 44995
+  texture: /Textures/CMU14/ThreeD/ShipCores/CMU3DShipCoreArt49c6513b98ce25a92de9.png
+- type: cmu3DSurface
+  id: CMU3DShipCoreArtca6a267cd9bfd1b09743
+  atlasIndex: 44996
+  texture: /Textures/CMU14/ThreeD/ShipCores/CMU3DShipCoreArtca6a267cd9bfd1b09743.png
+- type: cmu3DSurface
+  id: CMU3DShipCoreArt2443308e2a9f1b01364f
+  atlasIndex: 44997
+  texture: /Textures/CMU14/ThreeD/ShipCores/CMU3DShipCoreArt2443308e2a9f1b01364f.png
+- type: cmu3DSurface
+  id: CMU3DShipCoreArt4fc3dc210c64edfa188b
+  atlasIndex: 44998
+  texture: /Textures/CMU14/ThreeD/ShipCores/CMU3DShipCoreArt4fc3dc210c64edfa188b.png
+- type: cmu3DSurface
+  id: CMU3DShipCoreArt45e858d91c2f940ca86b
+  atlasIndex: 44999
+  texture: /Textures/CMU14/ThreeD/ShipCores/CMU3DShipCoreArt45e858d91c2f940ca86b.png
+- type: cmu3DSurface
+  id: CMU3DShipCoreArt6e853fb021056e6de021
+  atlasIndex: 45000
+  texture: /Textures/CMU14/ThreeD/ShipCores/CMU3DShipCoreArt6e853fb021056e6de021.png
+- type: cmu3DSurface
+  id: CMU3DShipCoreArte0c833c03fc86445de38
+  atlasIndex: 45001
+  texture: /Textures/CMU14/ThreeD/ShipCores/CMU3DShipCoreArte0c833c03fc86445de38.png
+- type: cmu3DSurface
+  id: CMU3DShipCoreArt9b6c314c9ac2d90ee7c1
+  atlasIndex: 45002
+  texture: /Textures/CMU14/ThreeD/ShipCores/CMU3DShipCoreArt9b6c314c9ac2d90ee7c1.png
+- type: cmu3DSurface
+  id: CMU3DShipCoreArtf1afbc4eb35ff409ee14
+  atlasIndex: 45003
+  texture: /Textures/CMU14/ThreeD/ShipCores/CMU3DShipCoreArtf1afbc4eb35ff409ee14.png
+- type: cmu3DSurface
+  id: CMU3DShipCoreArt4c0fb8b8b7d86ea2900c
+  atlasIndex: 45004
+  texture: /Textures/CMU14/ThreeD/ShipCores/CMU3DShipCoreArt4c0fb8b8b7d86ea2900c.png
+- type: cmu3DSurface
+  id: CMU3DShipCoreArt2986f8002063c3f77b86
+  atlasIndex: 45005
+  texture: /Textures/CMU14/ThreeD/ShipCores/CMU3DShipCoreArt2986f8002063c3f77b86.png
+- type: cmu3DSurface
+  id: CMU3DShipCoreArtcdbe329b30b856c58048
+  atlasIndex: 45006
+  texture: /Textures/CMU14/ThreeD/ShipCores/CMU3DShipCoreArtcdbe329b30b856c58048.png
+- type: cmu3DSurface
+  id: CMU3DShipCoreArta5356a9ccb50ec99054b
+  atlasIndex: 45007
+  texture: /Textures/CMU14/ThreeD/ShipCores/CMU3DShipCoreArta5356a9ccb50ec99054b.png
+- type: cmu3DSurface
+  id: CMU3DShipCoreArt81267783eec44cd3ac0c
+  atlasIndex: 45008
+  texture: /Textures/CMU14/ThreeD/ShipCores/CMU3DShipCoreArt81267783eec44cd3ac0c.png
+- type: cmu3DSurface
+  id: CMU3DShipCoreArt91968302928ae8a873e4
+  atlasIndex: 45009
+  texture: /Textures/CMU14/ThreeD/ShipCores/CMU3DShipCoreArt91968302928ae8a873e4.png
+- type: cmu3DSurface
+  id: CMU3DShipCoreArt1fb8a63ee954c1312af3
+  atlasIndex: 45010
+  texture: /Textures/CMU14/ThreeD/ShipCores/CMU3DShipCoreArt1fb8a63ee954c1312af3.png
+- type: cmu3DSurface
+  id: CMU3DShipCoreArt04d9b28ca92a72bc6c46
+  atlasIndex: 45011
+  texture: /Textures/CMU14/ThreeD/ShipCores/CMU3DShipCoreArt04d9b28ca92a72bc6c46.png

@@ -16,6 +16,7 @@ from PIL import Image, ImageDraw, ImageFont
 import yaml
 
 import build_models as bm
+from disposal_pipe_states import SOURCES as DISPOSAL_SOURCES
 import inventory
 import redux_coverage
 import redux_vehicle_shapes
@@ -257,68 +258,6 @@ def cables(rows, sources, pool):
                     sourceSpriteOffset=[0,0],sourceSpriteRotates=True,sourceDirections=1,
                     useEntityRotation=True,spriteStates=poses)
         result.append(entry);images[entry['id']]=sources.frame(rsi,prefix+'0')
-    return result,images
-
-
-PIPE_KINDS = {'DisposalPipe':'s','DisposalBend':'c','DisposalRouter':'j1s',
-              'DisposalRouterFlipped':'j2s','DisposalTrunk':'t','DisposalYJunction':'y'}
-
-
-def pipe_geometry(kind, anchored, image, pool):
-    radius=.25 if anchored else .225
-    center=-radius-.02 if anchored else radius
-    end=.5 if anchored else .4375
-    parts=[]
-    def arm(axis,a,b,label):
-        low,high=([-radius,a,center-radius],[radius,b,center+radius]) if axis=='Y' else ([a,-radius,center-radius],[b,radius,center+radius])
-        parts.append(part(label,low,high,'#545757','Cylinder'+axis))
-    exits={'s':'NS','c':'SW','j1s':'NSW','j2s':'NSE','t':'S','y':'SWE'}[kind]
-    for direction in exits:
-        axis='Y' if direction in 'NS' else 'X';sign=1 if direction in 'NE' else -1
-        arm(axis,min(0,sign*end),max(0,sign*end),'round '+direction+' barrel')
-        a,b=sorted([sign*(end-.07),sign*end])
-        low,high=([-radius-.018,a,center-radius-.018],[radius+.018,b,center+radius+.018]) if axis=='Y' else ([a,-radius-.018,center-radius-.018],[b,radius+.018,center+radius+.018])
-        parts.append(part(direction+' coupling',low,high,'#747777','Cylinder'+axis))
-    parts.append(part('curved closed junction',[-radius,-radius,center-radius],[radius,radius,center+radius],'#656868','Ellipsoid'))
-    if kind=='t':
-        parts.append(part('upright trunk throat',[-radius,-radius,center],[radius,radius,center+radius],'#555959','CylinderZ'))
-        parts.append(part('dark throat recess',[-radius*.78,-radius*.78,center+radius-.02],
-                          [radius*.78,radius*.78,center+radius+.001],'#171C1D','CylinderZ'))
-    x0,y0,x1,y1=image.getbbox()
-    # Retain the routing arrow as a small physical label, not a flat full-pipe
-    # picture protruding over the round castings at oblique angles.
-    colored=[(x,y) for y in range(image.height) for x in range(image.width)
-             if (lambda c:c[3]>0 and c[0]>c[2]*1.3 and c[1]>c[2]*1.2 and c[0]>45)(image.getpixel((x,y)))]
-    if colored:
-        ax0,ay0=min(x for x,y in colored),min(y for x,y in colored)
-        ax1,ay1=max(x for x,y in colored)+1,max(y for x,y in colored)+1
-        parts.append(part('source routing plate',[(ax0-16)/32,(16-ay1)/32,center+radius-.015],
-                          [(ax1-16)/32,(16-ay0)/32,center+radius-.001],'#FFFFFF',
-                          surface=pool.crop(image,(ax0,ay0,ax1,ay1)),surfaceAxis='XY'))
-    opening=None
-    if anchored:
-        left,bottom,right,top=(x0-16)/32,(16-y1)/32,(x1-16)/32,(16-y0)/32
-        # Finite service trough; intact source cladding is retained by the adapter.
-        opening=dict(min=[left,bottom],max=[right,top])
-        parts.append(part('finite channel bottom',[left,bottom,-.61],[right,top,-.58],'#242A2C'))
-    return parts,opening
-
-
-def pipes(sources,pool):
-    result,images=[],{}
-    rsi='Structures/Piping/disposal.rsi'
-    for uid,kind in PIPE_KINDS.items():
-        for anchored in (True,False):
-            state=('pipe-' if anchored else 'conpipe-')+kind
-            image=sources.frame(rsi,state);parts,opening=pipe_geometry(kind,anchored,image,pool)
-            extra=dict(floorOpening=opening,preserveSlabCladding=True) if anchored else dict(sourceSpriteRotates=True)
-            entry=model(uid+('' if anchored else 'Loose'),[uid] if anchored else [],parts,
-                        referencePrototype=uid,referenceRsi=rsi,referenceState=state,
-                        referenceDirection=0,sourceDirections=1,sourceSpriteOffset=[0,0],
-                        useEntityRotation=True,anchored=anchored,
-                        alternateAnchorModel='CMU3DRedux'+uid+('Loose' if anchored else ''),
-                        spriteStates={state:dict(frames=[dict(parts=deepcopy(parts))],delays=[1])},**extra)
-            result.append(entry);images[entry['id']]=image
     return result,images
 
 
@@ -566,7 +505,8 @@ def props(rows,kinds,sources,pool):
         if (row['models'] or row['conditional'] or row['native'] or
                 'GridVehicleMover' in row['components'] or
                 any(o.startswith('platoon') for o in row['origins']) or
-                row['id'] in PIPE_KINDS or row['id'] in ('RMCCableHeavy','CableApcExtension')):continue
+                row['id'] in DISPOSAL_SOURCES or row['id'] in ('CMShardGlass','RMCCableHeavy','CableApcExtension',
+                    'CMUZLevelHatchThroughDown','RMCLadderHatch','CMUZLevelLadderThroughUp2','CMUDeployableZLevelLadderThroughUp')):continue
         by_signature[json.dumps(row['sprite'],sort_keys=True)].append(row)
     for signature,group in by_signature.items():
         row=group[0];uid=row['id'];sprite=row['sprite']
@@ -672,11 +612,6 @@ def props(rows,kinds,sources,pool):
             p=[part('torch barrel',[-.06,-.23,.005],[.06,.12,top],'#4D585B','CylinderY'),
                part('torch head',[-.1,-.29,.005],[.1,-.2,.16],'#646F6D','CylinderY'),
                part('torch lens',[-.075,-.294,.03],[.075,-.29,.13],'#D2D8BC','CylinderY')]
-        elif uid=='DisposalPipeBroken':
-            top=.18
-            p=[part('broken coupling',[-.25,-.37,0],[.25,-.22,.16],'#5B6061','CylinderY')]
-            for x,z in ((-.18,.25),(-.08,.19),(.1,.22)):
-                p.append(part('fractured casting',[x,-.27,.09],[x+.065,-.2,z],'#474D4D'))
         elif 'Shard' in uid or uid=='SteelOre1' or 'RockCorner' in uid:
             top=.09 if uid!='RMCPlatformHybrisaRockCornerSmall' else .4
             p=[part('solid fractured material',[-width*.38,-length*.4,.002],[width*.4,length*.4,top],color,'WedgeY')]
@@ -702,7 +637,7 @@ def props(rows,kinds,sources,pool):
                 depth=-.267 if uid=='CMUCanisterOxygen' else -.245 if uid=='RMCDrill' else -.542 if 'WallElevator' in uid else -.245
                 p.append(part('source face',[-width/2,depth,.01],[width/2,depth+.008,top], '#FFFFFF',
                               surface=pool.crop(image,(x0,y0,x1,y1)),surfaceAxis='XZ'))
-        elif uid not in ('DisposalPipeBroken',):
+        else:
             for xa in range(x0,x1,240):
                 for ya in range(y0,y1,240):
                     xb,yb=min(x1,xa+240),min(y1,ya+240);rect=(xa,ya,xb,yb)
@@ -740,14 +675,14 @@ def main():
     saved=json.loads((ROOT/'Tools/three_d/generated/inventory.json').read_text())
     rows=redux_coverage.collect(kinds,saved)['targets']
     pool,sources=Pool(),Sources();models=[];images={}
-    for entries,refs in (vendors(rows,kinds,sources,pool),cables(rows,sources,pool),pipes(sources,pool),vehicles(rows,kinds,sources,pool),props(rows,kinds,sources,pool)):
+    for entries,refs in (vendors(rows,kinds,sources,pool),cables(rows,sources,pool),vehicles(rows,kinds,sources,pool),props(rows,kinds,sources,pool)):
         models.extend(entries);images.update(refs)
     write(MODEL,'# CMU14: generated by Tools/three_d/author_redux_coverage.py.\n'+yaml.safe_dump(serialize(models),sort_keys=False,width=115))
     write(ART,'# CMU14: original RSI crops; licenses and attribution in SOURCES_REDUX_COVERAGE.md.\n'+yaml.safe_dump(sorted(pool.entries,key=lambda e:e['atlasIndex']),sort_keys=False))
     surfaces.load_surfaces.cache_clear()
     actual=bm.load_models(MODEL)
     note='# Redux missing-model drafts\n\nGenerated with `Tools/three_d/author_redux_coverage.py`. '+str(len(actual))+' solid models, '+str(sum(len(m['sourcePrototypes']) for m in actual))+' exact prototype bindings.\n\n'
-    note+='Closed cabinets have backs, sides, plinths, roofs and deep shelves. Original stock art is printed on recessed shelf volumes. Both cable families cover all 16 source connection masks: LV has round insulated cores, while HV follows the armored rectangular conduit artwork. Disposal barrels, collars and junctions have closed sides and undersides, with source routing marks and reciprocal installed/construction poses. Installed channels retain intact floor cladding and obey the original SubFloorHide owner. Geometry height, depth and unseen surfaces are inferred and remain draft. No gameplay prototype, collision, AI or mob equipment is changed.\n\n'
+    note+='Closed cabinets have backs, sides, plinths, roofs and deep shelves. Original stock art is printed on recessed shelf volumes. Both cable families cover all 16 source connection masks: LV has round insulated cores, while HV follows the armored rectangular conduit artwork. Disposal pipe geometry and its installed and loose poses are maintained by author_architecture_disposal.py in the dedicated architecture batch. Geometry height, depth and unseen surfaces are inferred and remain draft. No gameplay prototype, collision, AI or mob equipment is changed.\n\n'
     note+='All concrete GridVehicleMover variants are included, including civilian and admin-spawnable vehicles outside supply catalogs. Vehicle hulls, wheels and installed hardpoints are separate source-layer assemblies. Mounted turrets bind their installed item through VehicleTurretVisual, follow physical entity yaw, and disappear with the source layer; they do not add equipment to mobs. APCs, Humvees, vans, cargo trucks and the tracked carrier use distinct family profiles with source-sized footprints, closed bellies, cab glazing and rear access panels. Cargo crates and drums have their own volumes. The carrier has closed/open bay poses. The fighter has a tandem cockpit, swept solid wings, forked tail, engine nozzles and folded/flight/VTOL poses at the original sprite scale. Blackfoot uses authored fuselage, cockpit, tail and engine volumes with separate stowed, hover and flight poses. Its full-airframe equipment overlays contribute only changed hardware, including the parachute variant. Tank hulls, tracks, rotating turrets and cannon barrels are separate shaped assemblies; the engineering hull has no turret race. Assemblies remain under the 128-part runtime limit. Vehicle state selection follows the source owner; wheel texture animation and aircraft effect animation are currently represented by static solid poses.\n\n'
     note+='Small props rest on their modeled footprint; cylinders, rails, ladders, cabinets and machinery have closed back/side/underside volumes. Lift platforms, gear walls and layered small props are static drafts; this pass does not add a lift travel animation or reproduce every charge/light/stock overlay. Cloned bindings retain the original models and their existing state contracts and artwork licenses.\n\n'
     note+='The audit includes hidden placements, possible round-setup vendor/vehicle outputs and all concrete drivable vehicle prototypes. Exact binding coverage is not proof of live state coverage or final visual approval. It reports unresolved saved-map prototype references separately and never invents gameplay definitions for them. Unrecognized vehicle layers retain their original sprite fallback.\n\n## Source artwork and licenses\n\n'

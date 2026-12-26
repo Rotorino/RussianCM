@@ -1,0 +1,1280 @@
+- type: cmu3DModel
+  id: CMU3DShipEquipmentVendor
+  status: draft
+  label: Equipment vendor
+  sourcePrototypes:
+  - CMVendorSEA
+  - RMCVendorSecArmory
+  referencePrototype: CMVendorSEA
+  referenceRsi: _RMC14/Structures/Machines/VendingMachines/sec.rsi
+  referenceState: normal-unshaded
+  sourceDirections: 1
+  sourceSpriteOffset: 0,0
+  sourceSpriteRotates: true
+  useEntityRotation: false
+  parts:
+  - label: Foot
+    min: -0.5, -0.345, 0
+    max: 0.46875, 0.35, 0.166667
+    color: '#2C2828'
+    shape: Box
+  - label: Foot face
+    min: -0.5, -0.346, 0
+    max: 0.46875, -0.345, 0.166667
+    color: '#FFFFFF'
+    shape: Box
+    surface: CMU3DShipEquipmentArtd28081c764f1f72ce3be
+    surfaceAxis: XZ
+  - label: Cabinet edges display
+    min: -0.375, -0.32, 0.333333
+    max: -0.28125, 0.35, 0.958333
+    color: '#212137'
+    shape: Box
+  - label: Cabinet edges display
+    min: 0.28125, -0.32, 0.333333
+    max: 0.34375, 0.35, 0.958333
+    color: '#212137'
+    shape: Box
+  - label: Cabinet edges display face
+    min: -0.375, -0.321, 0.333333
+    max: 0.34375, -0.32, 0.958333
+    color: '#FFFFFF'
+    shape: Box
+    surface: CMU3DShipEquipmentArt745ab67f8cc2991c97f0
+    surfaceAxis: XZ
+    unshaded: true
+  - label: Cabinet edges
+    min: -0.5, -0.32, 0.958333
+    max: -0.28125, 0.35, 1.333333
+    color: '#5B5E54'
+    shape: Box
+  - label: Cabinet edges
+    min: 0.28125, -0.32, 0.958333
+    max: 0.46875, 0.35, 1.333333
+    color: '#5B5E54'
+    shape: Box
+  - label: Cabinet edges
+    min: -0.5, -0.32, 0.333333
+    max: -0.375, 0.35, 0.958333
+    color: '#5B5E54'
+    shape: Box
+  - label: Cabinet edges
+    min: 0.34375, -0.32, 0.333333
+    max: 0.46875, 0.35, 0.958333
+    color: '#5B5E54'
+    shape: Box
+  - label: Cabinet edges
+    min: -0.5, -0.32, 0.166667
+    max: -0.28125, 0.35, 0.333333
+    color: '#5B5E54'
+    shape: Box
+  - label: Cabinet edges
+    min: 0.28125, -0.32, 0.166667
+    max: 0.46875, 0.35, 0.333333
+    color: '#5B5E54'
+    shape: Box
+  - label: Cabinet edges face
+    min: -0.5, -0.321, 0.166667
+    max: 0.46875, -0.32, 1.333333
+    color: '#FFFFFF'
+    shape: Box
+    surface: CMU3DShipEquipmentArt32b408454b978a3ed673
+    surfaceAxis: XZ
+  - label: Header
+    min: -0.28125, -0.33, 1.041667
+    max: 0.28125, 0.35, 1.333333
+    color: '#7E8386'
+    shape: Box
+  - label: Header face
+    min: -0.28125, -0.331, 1.041667
+    max: 0.28125, -0.33, 1.333333
+    color: '#FFFFFF'
+    shape: Box
+    surface: CMU3DShipEquipmentArt6941c03e595ed681bed4
+    surfaceAxis: XZ
+  - label: Display recess display
+    min: -0.28125, -0.285, 0.5
+    max: 0.28125, 0.35, 0.958333
+    color: '#232746'
+    shape: Box
+  - label: Display recess display face
+    min: -0.28125, -0.286, 0.5
+    max: 0.28125, -0.285, 0.958333
+    color: '#FFFFFF'
+    shape: Box
+    surface: CMU3DShipEquipmentArt05d2a471b0364ab8c1b2
+    surfaceAxis: XZ
+    unshaded: true
+  - label: Display recess
+    min: -0.28125, -0.285, 0.958333
+    max: 0.28125, 0.35, 1.041667
+    color: '#5A5F59'
+    shape: Box
+  - label: Display recess face
+    min: -0.28125, -0.286, 0.958333
+    max: 0.28125, -0.285, 1.041667
+    color: '#FFFFFF'
+    shape: Box
+    surface: CMU3DShipEquipmentArt1c7ff613e65802c2b564
+    surfaceAxis: XZ
+  - label: Retrieval controls display
+    min: -0.28125, -0.335, 0.333333
+    max: 0.28125, 0.35, 0.5
+    color: '#373D5C'
+    shape: Box
+  - label: Retrieval controls display
+    min: -0.0625, -0.335, 0.291667
+    max: 0.03125, 0.35, 0.333333
+    color: '#373D5C'
+    shape: Box
+  - label: Retrieval controls display face
+    min: -0.28125, -0.336, 0.291667
+    max: 0.28125, -0.335, 0.5
+    color: '#FFFFFF'
+    shape: Box
+    surface: CMU3DShipEquipmentArtfe9c1a77d10f68e7a021
+    surfaceAxis: XZ
+    unshaded: true
+  - label: Retrieval controls
+    min: -0.28125, -0.335, 0.291667
+    max: -0.0625, 0.35, 0.333333
+    color: '#8E9284'
+    shape: Box
+  - label: Retrieval controls
+    min: 0.03125, -0.335, 0.291667
+    max: 0.28125, 0.35, 0.333333
+    color: '#8E9284'
+    shape: Box
+  - label: Retrieval controls face
+    min: -0.28125, -0.336, 0.291667
+    max: 0.28125, -0.335, 0.333333
+    color: '#FFFFFF'
+    shape: Box
+    surface: CMU3DShipEquipmentArte901583612285d8737ee
+    surfaceAxis: XZ
+  - label: Pickup compartment
+    min: -0.28125, -0.29, 0.166667
+    max: 0.28125, 0.35, 0.291667
+    color: '#515354'
+    shape: Box
+  - label: Pickup compartment face
+    min: -0.28125, -0.291, 0.166667
+    max: 0.28125, -0.29, 0.291667
+    color: '#FFFFFF'
+    shape: Box
+    surface: CMU3DShipEquipmentArt7edae10be7cbafc3adfb
+    surfaceAxis: XZ
+  spriteStates:
+    normal-unshaded:
+      delays:
+      - 1
+      frames:
+      - parts:
+        - label: Foot
+          min: -0.5, -0.345, 0
+          max: 0.46875, 0.35, 0.166667
+          color: '#2C2828'
+          shape: Box
+        - label: Foot face
+          min: -0.5, -0.346, 0
+          max: 0.46875, -0.345, 0.166667
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipEquipmentArtd28081c764f1f72ce3be
+          surfaceAxis: XZ
+        - label: Cabinet edges display
+          min: -0.375, -0.32, 0.333333
+          max: -0.28125, 0.35, 0.958333
+          color: '#212137'
+          shape: Box
+        - label: Cabinet edges display
+          min: 0.28125, -0.32, 0.333333
+          max: 0.34375, 0.35, 0.958333
+          color: '#212137'
+          shape: Box
+        - label: Cabinet edges display face
+          min: -0.375, -0.321, 0.333333
+          max: 0.34375, -0.32, 0.958333
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipEquipmentArt745ab67f8cc2991c97f0
+          surfaceAxis: XZ
+          unshaded: true
+        - label: Cabinet edges
+          min: -0.5, -0.32, 0.958333
+          max: -0.28125, 0.35, 1.333333
+          color: '#5B5E54'
+          shape: Box
+        - label: Cabinet edges
+          min: 0.28125, -0.32, 0.958333
+          max: 0.46875, 0.35, 1.333333
+          color: '#5B5E54'
+          shape: Box
+        - label: Cabinet edges
+          min: -0.5, -0.32, 0.333333
+          max: -0.375, 0.35, 0.958333
+          color: '#5B5E54'
+          shape: Box
+        - label: Cabinet edges
+          min: 0.34375, -0.32, 0.333333
+          max: 0.46875, 0.35, 0.958333
+          color: '#5B5E54'
+          shape: Box
+        - label: Cabinet edges
+          min: -0.5, -0.32, 0.166667
+          max: -0.28125, 0.35, 0.333333
+          color: '#5B5E54'
+          shape: Box
+        - label: Cabinet edges
+          min: 0.28125, -0.32, 0.166667
+          max: 0.46875, 0.35, 0.333333
+          color: '#5B5E54'
+          shape: Box
+        - label: Cabinet edges face
+          min: -0.5, -0.321, 0.166667
+          max: 0.46875, -0.32, 1.333333
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipEquipmentArt32b408454b978a3ed673
+          surfaceAxis: XZ
+        - label: Header
+          min: -0.28125, -0.33, 1.041667
+          max: 0.28125, 0.35, 1.333333
+          color: '#7E8386'
+          shape: Box
+        - label: Header face
+          min: -0.28125, -0.331, 1.041667
+          max: 0.28125, -0.33, 1.333333
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipEquipmentArt6941c03e595ed681bed4
+          surfaceAxis: XZ
+        - label: Display recess display
+          min: -0.28125, -0.285, 0.5
+          max: 0.28125, 0.35, 0.958333
+          color: '#232746'
+          shape: Box
+        - label: Display recess display face
+          min: -0.28125, -0.286, 0.5
+          max: 0.28125, -0.285, 0.958333
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipEquipmentArt05d2a471b0364ab8c1b2
+          surfaceAxis: XZ
+          unshaded: true
+        - label: Display recess
+          min: -0.28125, -0.285, 0.958333
+          max: 0.28125, 0.35, 1.041667
+          color: '#5A5F59'
+          shape: Box
+        - label: Display recess face
+          min: -0.28125, -0.286, 0.958333
+          max: 0.28125, -0.285, 1.041667
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipEquipmentArt1c7ff613e65802c2b564
+          surfaceAxis: XZ
+        - label: Retrieval controls display
+          min: -0.28125, -0.335, 0.333333
+          max: 0.28125, 0.35, 0.5
+          color: '#373D5C'
+          shape: Box
+        - label: Retrieval controls display
+          min: -0.0625, -0.335, 0.291667
+          max: 0.03125, 0.35, 0.333333
+          color: '#373D5C'
+          shape: Box
+        - label: Retrieval controls display face
+          min: -0.28125, -0.336, 0.291667
+          max: 0.28125, -0.335, 0.5
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipEquipmentArtfe9c1a77d10f68e7a021
+          surfaceAxis: XZ
+          unshaded: true
+        - label: Retrieval controls
+          min: -0.28125, -0.335, 0.291667
+          max: -0.0625, 0.35, 0.333333
+          color: '#8E9284'
+          shape: Box
+        - label: Retrieval controls
+          min: 0.03125, -0.335, 0.291667
+          max: 0.28125, 0.35, 0.333333
+          color: '#8E9284'
+          shape: Box
+        - label: Retrieval controls face
+          min: -0.28125, -0.336, 0.291667
+          max: 0.28125, -0.335, 0.333333
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipEquipmentArte901583612285d8737ee
+          surfaceAxis: XZ
+        - label: Pickup compartment
+          min: -0.28125, -0.29, 0.166667
+          max: 0.28125, 0.35, 0.291667
+          color: '#515354'
+          shape: Box
+        - label: Pickup compartment face
+          min: -0.28125, -0.291, 0.166667
+          max: 0.28125, -0.29, 0.291667
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipEquipmentArt7edae10be7cbafc3adfb
+          surfaceAxis: XZ
+    deny-unshaded:
+      delays:
+      - 0.1
+      - 0.1
+      frames:
+      - parts:
+        - label: Foot
+          min: -0.5, -0.345, 0
+          max: 0.46875, 0.35, 0.166667
+          color: '#2C2828'
+          shape: Box
+        - label: Foot face
+          min: -0.5, -0.346, 0
+          max: 0.46875, -0.345, 0.166667
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipEquipmentArtd28081c764f1f72ce3be
+          surfaceAxis: XZ
+        - label: Cabinet edges display
+          min: -0.375, -0.32, 0.333333
+          max: -0.28125, 0.35, 0.958333
+          color: '#212137'
+          shape: Box
+        - label: Cabinet edges display
+          min: 0.28125, -0.32, 0.333333
+          max: 0.34375, 0.35, 0.958333
+          color: '#212137'
+          shape: Box
+        - label: Cabinet edges display face
+          min: -0.375, -0.321, 0.333333
+          max: 0.34375, -0.32, 0.958333
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipEquipmentArt745ab67f8cc2991c97f0
+          surfaceAxis: XZ
+          unshaded: true
+        - label: Cabinet edges
+          min: -0.5, -0.32, 0.958333
+          max: -0.28125, 0.35, 1.333333
+          color: '#5B5E54'
+          shape: Box
+        - label: Cabinet edges
+          min: 0.28125, -0.32, 0.958333
+          max: 0.46875, 0.35, 1.333333
+          color: '#5B5E54'
+          shape: Box
+        - label: Cabinet edges
+          min: -0.5, -0.32, 0.333333
+          max: -0.375, 0.35, 0.958333
+          color: '#5B5E54'
+          shape: Box
+        - label: Cabinet edges
+          min: 0.34375, -0.32, 0.333333
+          max: 0.46875, 0.35, 0.958333
+          color: '#5B5E54'
+          shape: Box
+        - label: Cabinet edges
+          min: -0.5, -0.32, 0.166667
+          max: -0.28125, 0.35, 0.333333
+          color: '#5B5E54'
+          shape: Box
+        - label: Cabinet edges
+          min: 0.28125, -0.32, 0.166667
+          max: 0.46875, 0.35, 0.333333
+          color: '#5B5E54'
+          shape: Box
+        - label: Cabinet edges face
+          min: -0.5, -0.321, 0.166667
+          max: 0.46875, -0.32, 1.333333
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipEquipmentArt32b408454b978a3ed673
+          surfaceAxis: XZ
+        - label: Header
+          min: -0.28125, -0.33, 1.041667
+          max: 0.28125, 0.35, 1.333333
+          color: '#7E8386'
+          shape: Box
+        - label: Header face
+          min: -0.28125, -0.331, 1.041667
+          max: 0.28125, -0.33, 1.333333
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipEquipmentArt6941c03e595ed681bed4
+          surfaceAxis: XZ
+        - label: Display recess display
+          min: -0.28125, -0.285, 0.5
+          max: 0.28125, 0.35, 0.958333
+          color: '#232746'
+          shape: Box
+        - label: Display recess display face
+          min: -0.28125, -0.286, 0.5
+          max: 0.28125, -0.285, 0.958333
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipEquipmentArt05d2a471b0364ab8c1b2
+          surfaceAxis: XZ
+          unshaded: true
+        - label: Display recess
+          min: -0.28125, -0.285, 0.958333
+          max: 0.28125, 0.35, 1.041667
+          color: '#5A5F59'
+          shape: Box
+        - label: Display recess face
+          min: -0.28125, -0.286, 0.958333
+          max: 0.28125, -0.285, 1.041667
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipEquipmentArt1c7ff613e65802c2b564
+          surfaceAxis: XZ
+        - label: Retrieval controls display
+          min: -0.28125, -0.335, 0.333333
+          max: 0.28125, 0.35, 0.5
+          color: '#373D5C'
+          shape: Box
+        - label: Retrieval controls display
+          min: -0.0625, -0.335, 0.291667
+          max: 0.03125, 0.35, 0.333333
+          color: '#373D5C'
+          shape: Box
+        - label: Retrieval controls display face
+          min: -0.28125, -0.336, 0.291667
+          max: 0.28125, -0.335, 0.5
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipEquipmentArt13c7db774aa37bf1ccd3
+          surfaceAxis: XZ
+          unshaded: true
+        - label: Retrieval controls
+          min: -0.28125, -0.335, 0.291667
+          max: -0.0625, 0.35, 0.333333
+          color: '#8E9284'
+          shape: Box
+        - label: Retrieval controls
+          min: 0.03125, -0.335, 0.291667
+          max: 0.28125, 0.35, 0.333333
+          color: '#8E9284'
+          shape: Box
+        - label: Retrieval controls face
+          min: -0.28125, -0.336, 0.291667
+          max: 0.28125, -0.335, 0.333333
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipEquipmentArte901583612285d8737ee
+          surfaceAxis: XZ
+        - label: Pickup compartment
+          min: -0.28125, -0.29, 0.166667
+          max: 0.28125, 0.35, 0.291667
+          color: '#515354'
+          shape: Box
+        - label: Pickup compartment face
+          min: -0.28125, -0.291, 0.166667
+          max: 0.28125, -0.29, 0.291667
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipEquipmentArt7edae10be7cbafc3adfb
+          surfaceAxis: XZ
+      - parts:
+        - label: Foot
+          min: -0.5, -0.345, 0
+          max: 0.46875, 0.35, 0.166667
+          color: '#2C2828'
+          shape: Box
+        - label: Foot face
+          min: -0.5, -0.346, 0
+          max: 0.46875, -0.345, 0.166667
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipEquipmentArtd28081c764f1f72ce3be
+          surfaceAxis: XZ
+        - label: Cabinet edges display
+          min: -0.375, -0.32, 0.333333
+          max: -0.28125, 0.35, 0.958333
+          color: '#212137'
+          shape: Box
+        - label: Cabinet edges display
+          min: 0.28125, -0.32, 0.333333
+          max: 0.34375, 0.35, 0.958333
+          color: '#212137'
+          shape: Box
+        - label: Cabinet edges display face
+          min: -0.375, -0.321, 0.333333
+          max: 0.34375, -0.32, 0.958333
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipEquipmentArt745ab67f8cc2991c97f0
+          surfaceAxis: XZ
+          unshaded: true
+        - label: Cabinet edges
+          min: -0.5, -0.32, 0.958333
+          max: -0.28125, 0.35, 1.333333
+          color: '#5B5E54'
+          shape: Box
+        - label: Cabinet edges
+          min: 0.28125, -0.32, 0.958333
+          max: 0.46875, 0.35, 1.333333
+          color: '#5B5E54'
+          shape: Box
+        - label: Cabinet edges
+          min: -0.5, -0.32, 0.333333
+          max: -0.375, 0.35, 0.958333
+          color: '#5B5E54'
+          shape: Box
+        - label: Cabinet edges
+          min: 0.34375, -0.32, 0.333333
+          max: 0.46875, 0.35, 0.958333
+          color: '#5B5E54'
+          shape: Box
+        - label: Cabinet edges
+          min: -0.5, -0.32, 0.166667
+          max: -0.28125, 0.35, 0.333333
+          color: '#5B5E54'
+          shape: Box
+        - label: Cabinet edges
+          min: 0.28125, -0.32, 0.166667
+          max: 0.46875, 0.35, 0.333333
+          color: '#5B5E54'
+          shape: Box
+        - label: Cabinet edges face
+          min: -0.5, -0.321, 0.166667
+          max: 0.46875, -0.32, 1.333333
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipEquipmentArt32b408454b978a3ed673
+          surfaceAxis: XZ
+        - label: Header
+          min: -0.28125, -0.33, 1.041667
+          max: 0.28125, 0.35, 1.333333
+          color: '#7E8386'
+          shape: Box
+        - label: Header face
+          min: -0.28125, -0.331, 1.041667
+          max: 0.28125, -0.33, 1.333333
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipEquipmentArt6941c03e595ed681bed4
+          surfaceAxis: XZ
+        - label: Display recess display
+          min: -0.28125, -0.285, 0.5
+          max: 0.28125, 0.35, 0.958333
+          color: '#232746'
+          shape: Box
+        - label: Display recess display face
+          min: -0.28125, -0.286, 0.5
+          max: 0.28125, -0.285, 0.958333
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipEquipmentArt05d2a471b0364ab8c1b2
+          surfaceAxis: XZ
+          unshaded: true
+        - label: Display recess
+          min: -0.28125, -0.285, 0.958333
+          max: 0.28125, 0.35, 1.041667
+          color: '#5A5F59'
+          shape: Box
+        - label: Display recess face
+          min: -0.28125, -0.286, 0.958333
+          max: 0.28125, -0.285, 1.041667
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipEquipmentArt1c7ff613e65802c2b564
+          surfaceAxis: XZ
+        - label: Retrieval controls display
+          min: -0.28125, -0.335, 0.333333
+          max: 0.28125, 0.35, 0.5
+          color: '#373D5C'
+          shape: Box
+        - label: Retrieval controls display
+          min: -0.0625, -0.335, 0.291667
+          max: 0.03125, 0.35, 0.333333
+          color: '#373D5C'
+          shape: Box
+        - label: Retrieval controls display face
+          min: -0.28125, -0.336, 0.291667
+          max: 0.28125, -0.335, 0.5
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipEquipmentArtfe9c1a77d10f68e7a021
+          surfaceAxis: XZ
+          unshaded: true
+        - label: Retrieval controls
+          min: -0.28125, -0.335, 0.291667
+          max: -0.0625, 0.35, 0.333333
+          color: '#8E9284'
+          shape: Box
+        - label: Retrieval controls
+          min: 0.03125, -0.335, 0.291667
+          max: 0.28125, 0.35, 0.333333
+          color: '#8E9284'
+          shape: Box
+        - label: Retrieval controls face
+          min: -0.28125, -0.336, 0.291667
+          max: 0.28125, -0.335, 0.333333
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipEquipmentArte901583612285d8737ee
+          surfaceAxis: XZ
+        - label: Pickup compartment
+          min: -0.28125, -0.29, 0.166667
+          max: 0.28125, 0.35, 0.291667
+          color: '#515354'
+          shape: Box
+        - label: Pickup compartment face
+          min: -0.28125, -0.291, 0.166667
+          max: 0.28125, -0.29, 0.291667
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipEquipmentArt7edae10be7cbafc3adfb
+          surfaceAxis: XZ
+    eject-unshaded:
+      delays:
+      - 0.1
+      - 0.1
+      frames:
+      - parts:
+        - label: Foot
+          min: -0.5, -0.345, 0
+          max: 0.46875, 0.35, 0.166667
+          color: '#2C2828'
+          shape: Box
+        - label: Foot face
+          min: -0.5, -0.346, 0
+          max: 0.46875, -0.345, 0.166667
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipEquipmentArtd28081c764f1f72ce3be
+          surfaceAxis: XZ
+        - label: Cabinet edges display
+          min: -0.375, -0.32, 0.333333
+          max: -0.28125, 0.35, 0.958333
+          color: '#212137'
+          shape: Box
+        - label: Cabinet edges display
+          min: 0.28125, -0.32, 0.333333
+          max: 0.34375, 0.35, 0.958333
+          color: '#212137'
+          shape: Box
+        - label: Cabinet edges display face
+          min: -0.375, -0.321, 0.333333
+          max: 0.34375, -0.32, 0.958333
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipEquipmentArt745ab67f8cc2991c97f0
+          surfaceAxis: XZ
+          unshaded: true
+        - label: Cabinet edges
+          min: -0.5, -0.32, 0.958333
+          max: -0.28125, 0.35, 1.333333
+          color: '#5B5E54'
+          shape: Box
+        - label: Cabinet edges
+          min: 0.28125, -0.32, 0.958333
+          max: 0.46875, 0.35, 1.333333
+          color: '#5B5E54'
+          shape: Box
+        - label: Cabinet edges
+          min: -0.5, -0.32, 0.333333
+          max: -0.375, 0.35, 0.958333
+          color: '#5B5E54'
+          shape: Box
+        - label: Cabinet edges
+          min: 0.34375, -0.32, 0.333333
+          max: 0.46875, 0.35, 0.958333
+          color: '#5B5E54'
+          shape: Box
+        - label: Cabinet edges
+          min: -0.5, -0.32, 0.166667
+          max: -0.28125, 0.35, 0.333333
+          color: '#5B5E54'
+          shape: Box
+        - label: Cabinet edges
+          min: 0.28125, -0.32, 0.166667
+          max: 0.46875, 0.35, 0.333333
+          color: '#5B5E54'
+          shape: Box
+        - label: Cabinet edges face
+          min: -0.5, -0.321, 0.166667
+          max: 0.46875, -0.32, 1.333333
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipEquipmentArt32b408454b978a3ed673
+          surfaceAxis: XZ
+        - label: Header
+          min: -0.28125, -0.33, 1.041667
+          max: 0.28125, 0.35, 1.333333
+          color: '#7E8386'
+          shape: Box
+        - label: Header face
+          min: -0.28125, -0.331, 1.041667
+          max: 0.28125, -0.33, 1.333333
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipEquipmentArt6941c03e595ed681bed4
+          surfaceAxis: XZ
+        - label: Display recess display
+          min: -0.28125, -0.285, 0.5
+          max: 0.28125, 0.35, 0.958333
+          color: '#232746'
+          shape: Box
+        - label: Display recess display face
+          min: -0.28125, -0.286, 0.5
+          max: 0.28125, -0.285, 0.958333
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipEquipmentArt05d2a471b0364ab8c1b2
+          surfaceAxis: XZ
+          unshaded: true
+        - label: Display recess
+          min: -0.28125, -0.285, 0.958333
+          max: 0.28125, 0.35, 1.041667
+          color: '#5A5F59'
+          shape: Box
+        - label: Display recess face
+          min: -0.28125, -0.286, 0.958333
+          max: 0.28125, -0.285, 1.041667
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipEquipmentArt1c7ff613e65802c2b564
+          surfaceAxis: XZ
+        - label: Retrieval controls display
+          min: -0.28125, -0.335, 0.333333
+          max: 0.28125, 0.35, 0.5
+          color: '#373D5C'
+          shape: Box
+        - label: Retrieval controls display
+          min: -0.0625, -0.335, 0.291667
+          max: 0.03125, 0.35, 0.333333
+          color: '#373D5C'
+          shape: Box
+        - label: Retrieval controls display face
+          min: -0.28125, -0.336, 0.291667
+          max: 0.28125, -0.335, 0.5
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipEquipmentArt5c71fb4090bcc2775c15
+          surfaceAxis: XZ
+          unshaded: true
+        - label: Retrieval controls
+          min: -0.28125, -0.335, 0.291667
+          max: -0.0625, 0.35, 0.333333
+          color: '#8E9284'
+          shape: Box
+        - label: Retrieval controls
+          min: 0.03125, -0.335, 0.291667
+          max: 0.28125, 0.35, 0.333333
+          color: '#8E9284'
+          shape: Box
+        - label: Retrieval controls face
+          min: -0.28125, -0.336, 0.291667
+          max: 0.28125, -0.335, 0.333333
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipEquipmentArte901583612285d8737ee
+          surfaceAxis: XZ
+        - label: Pickup compartment
+          min: -0.28125, -0.29, 0.166667
+          max: 0.28125, 0.35, 0.291667
+          color: '#515354'
+          shape: Box
+        - label: Pickup compartment face
+          min: -0.28125, -0.291, 0.166667
+          max: 0.28125, -0.29, 0.291667
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipEquipmentArt7edae10be7cbafc3adfb
+          surfaceAxis: XZ
+      - parts:
+        - label: Foot
+          min: -0.5, -0.345, 0
+          max: 0.46875, 0.35, 0.166667
+          color: '#2C2828'
+          shape: Box
+        - label: Foot face
+          min: -0.5, -0.346, 0
+          max: 0.46875, -0.345, 0.166667
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipEquipmentArtd28081c764f1f72ce3be
+          surfaceAxis: XZ
+        - label: Cabinet edges display
+          min: -0.375, -0.32, 0.333333
+          max: -0.28125, 0.35, 0.958333
+          color: '#212137'
+          shape: Box
+        - label: Cabinet edges display
+          min: 0.28125, -0.32, 0.333333
+          max: 0.34375, 0.35, 0.958333
+          color: '#212137'
+          shape: Box
+        - label: Cabinet edges display face
+          min: -0.375, -0.321, 0.333333
+          max: 0.34375, -0.32, 0.958333
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipEquipmentArt745ab67f8cc2991c97f0
+          surfaceAxis: XZ
+          unshaded: true
+        - label: Cabinet edges
+          min: -0.5, -0.32, 0.958333
+          max: -0.28125, 0.35, 1.333333
+          color: '#5B5E54'
+          shape: Box
+        - label: Cabinet edges
+          min: 0.28125, -0.32, 0.958333
+          max: 0.46875, 0.35, 1.333333
+          color: '#5B5E54'
+          shape: Box
+        - label: Cabinet edges
+          min: -0.5, -0.32, 0.333333
+          max: -0.375, 0.35, 0.958333
+          color: '#5B5E54'
+          shape: Box
+        - label: Cabinet edges
+          min: 0.34375, -0.32, 0.333333
+          max: 0.46875, 0.35, 0.958333
+          color: '#5B5E54'
+          shape: Box
+        - label: Cabinet edges
+          min: -0.5, -0.32, 0.166667
+          max: -0.28125, 0.35, 0.333333
+          color: '#5B5E54'
+          shape: Box
+        - label: Cabinet edges
+          min: 0.28125, -0.32, 0.166667
+          max: 0.46875, 0.35, 0.333333
+          color: '#5B5E54'
+          shape: Box
+        - label: Cabinet edges face
+          min: -0.5, -0.321, 0.166667
+          max: 0.46875, -0.32, 1.333333
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipEquipmentArt32b408454b978a3ed673
+          surfaceAxis: XZ
+        - label: Header
+          min: -0.28125, -0.33, 1.041667
+          max: 0.28125, 0.35, 1.333333
+          color: '#7E8386'
+          shape: Box
+        - label: Header face
+          min: -0.28125, -0.331, 1.041667
+          max: 0.28125, -0.33, 1.333333
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipEquipmentArt6941c03e595ed681bed4
+          surfaceAxis: XZ
+        - label: Display recess display
+          min: -0.28125, -0.285, 0.5
+          max: 0.28125, 0.35, 0.958333
+          color: '#232746'
+          shape: Box
+        - label: Display recess display face
+          min: -0.28125, -0.286, 0.5
+          max: 0.28125, -0.285, 0.958333
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipEquipmentArt05d2a471b0364ab8c1b2
+          surfaceAxis: XZ
+          unshaded: true
+        - label: Display recess
+          min: -0.28125, -0.285, 0.958333
+          max: 0.28125, 0.35, 1.041667
+          color: '#5A5F59'
+          shape: Box
+        - label: Display recess face
+          min: -0.28125, -0.286, 0.958333
+          max: 0.28125, -0.285, 1.041667
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipEquipmentArt1c7ff613e65802c2b564
+          surfaceAxis: XZ
+        - label: Retrieval controls display
+          min: -0.28125, -0.335, 0.333333
+          max: 0.28125, 0.35, 0.5
+          color: '#373D5C'
+          shape: Box
+        - label: Retrieval controls display
+          min: -0.0625, -0.335, 0.291667
+          max: 0.03125, 0.35, 0.333333
+          color: '#373D5C'
+          shape: Box
+        - label: Retrieval controls display face
+          min: -0.28125, -0.336, 0.291667
+          max: 0.28125, -0.335, 0.5
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipEquipmentArtfe9c1a77d10f68e7a021
+          surfaceAxis: XZ
+          unshaded: true
+        - label: Retrieval controls
+          min: -0.28125, -0.335, 0.291667
+          max: -0.0625, 0.35, 0.333333
+          color: '#8E9284'
+          shape: Box
+        - label: Retrieval controls
+          min: 0.03125, -0.335, 0.291667
+          max: 0.28125, 0.35, 0.333333
+          color: '#8E9284'
+          shape: Box
+        - label: Retrieval controls face
+          min: -0.28125, -0.336, 0.291667
+          max: 0.28125, -0.335, 0.333333
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipEquipmentArte901583612285d8737ee
+          surfaceAxis: XZ
+        - label: Pickup compartment
+          min: -0.28125, -0.29, 0.166667
+          max: 0.28125, 0.35, 0.291667
+          color: '#515354'
+          shape: Box
+        - label: Pickup compartment face
+          min: -0.28125, -0.291, 0.166667
+          max: 0.28125, -0.29, 0.291667
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipEquipmentArt7edae10be7cbafc3adfb
+          surfaceAxis: XZ
+    broken:
+      delays:
+      - 1
+      frames:
+      - parts:
+        - label: Foot
+          min: -0.5, -0.345, 0
+          max: 0.46875, 0.35, 0.166667
+          color: '#2C2828'
+          shape: Box
+        - label: Foot face
+          min: -0.5, -0.346, 0
+          max: 0.46875, -0.345, 0.166667
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipEquipmentArt0e7b66ada68311199e0f
+          surfaceAxis: XZ
+        - label: Cabinet edges
+          min: -0.5, -0.32, 0.166667
+          max: -0.28125, 0.35, 1.333333
+          color: '#3A3D46'
+          shape: Box
+        - label: Cabinet edges
+          min: 0.28125, -0.32, 0.166667
+          max: 0.46875, 0.35, 1.333333
+          color: '#3A3D46'
+          shape: Box
+        - label: Cabinet edges face
+          min: -0.5, -0.321, 0.166667
+          max: 0.46875, -0.32, 1.333333
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipEquipmentArt2f56a24ae1dd871ef4a5
+          surfaceAxis: XZ
+        - label: Header
+          min: -0.28125, -0.33, 1.041667
+          max: 0.28125, 0.35, 1.333333
+          color: '#6F6C6B'
+          shape: Box
+        - label: Header face
+          min: -0.28125, -0.331, 1.041667
+          max: 0.28125, -0.33, 1.333333
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipEquipmentArta19e2a2adcfd252ba012
+          surfaceAxis: XZ
+        - label: Display recess
+          min: -0.28125, -0.285, 0.5
+          max: 0.28125, 0.35, 1.041667
+          color: '#232746'
+          shape: Box
+        - label: Display recess face
+          min: -0.28125, -0.286, 0.5
+          max: 0.28125, -0.285, 1.041667
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipEquipmentArt7f6e475bed96ac0e3c02
+          surfaceAxis: XZ
+        - label: Retrieval controls
+          min: -0.28125, -0.335, 0.291667
+          max: 0.28125, 0.35, 0.5
+          color: '#373D5C'
+          shape: Box
+        - label: Retrieval controls face
+          min: -0.28125, -0.336, 0.291667
+          max: 0.28125, -0.335, 0.5
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipEquipmentArt7e013d7014eb91c39fd9
+          surfaceAxis: XZ
+        - label: Pickup compartment
+          min: -0.28125, -0.29, 0.166667
+          max: 0.28125, 0.35, 0.291667
+          color: '#515354'
+          shape: Box
+        - label: Pickup compartment face
+          min: -0.28125, -0.291, 0.166667
+          max: 0.28125, -0.29, 0.291667
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipEquipmentArtef2770fac6542d8f18bf
+          surfaceAxis: XZ
+    'off':
+      delays:
+      - 1
+      frames:
+      - parts:
+        - label: Foot
+          min: -0.5, -0.345, 0
+          max: 0.46875, 0.35, 0.166667
+          color: '#2C2828'
+          shape: Box
+        - label: Foot face
+          min: -0.5, -0.346, 0
+          max: 0.46875, -0.345, 0.166667
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipEquipmentArtd28081c764f1f72ce3be
+          surfaceAxis: XZ
+        - label: Cabinet edges
+          min: -0.5, -0.32, 0.166667
+          max: -0.28125, 0.35, 1.333333
+          color: '#44494A'
+          shape: Box
+        - label: Cabinet edges
+          min: 0.28125, -0.32, 0.166667
+          max: 0.46875, 0.35, 1.333333
+          color: '#44494A'
+          shape: Box
+        - label: Cabinet edges face
+          min: -0.5, -0.321, 0.166667
+          max: 0.46875, -0.32, 1.333333
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipEquipmentArt515835b25fe06ac71a9f
+          surfaceAxis: XZ
+        - label: Header
+          min: -0.28125, -0.33, 1.041667
+          max: 0.28125, 0.35, 1.333333
+          color: '#7E8386'
+          shape: Box
+        - label: Header face
+          min: -0.28125, -0.331, 1.041667
+          max: 0.28125, -0.33, 1.333333
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipEquipmentArt6941c03e595ed681bed4
+          surfaceAxis: XZ
+        - label: Display recess
+          min: -0.28125, -0.285, 0.5
+          max: 0.28125, 0.35, 1.041667
+          color: '#232746'
+          shape: Box
+        - label: Display recess face
+          min: -0.28125, -0.286, 0.5
+          max: 0.28125, -0.285, 1.041667
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipEquipmentArtf7a91b514a418f824144
+          surfaceAxis: XZ
+        - label: Retrieval controls
+          min: -0.28125, -0.335, 0.291667
+          max: 0.28125, 0.35, 0.5
+          color: '#373D5C'
+          shape: Box
+        - label: Retrieval controls face
+          min: -0.28125, -0.336, 0.291667
+          max: 0.28125, -0.335, 0.5
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipEquipmentArt681b9da6890ee2ff3134
+          surfaceAxis: XZ
+        - label: Pickup compartment
+          min: -0.28125, -0.29, 0.166667
+          max: 0.28125, 0.35, 0.291667
+          color: '#515354'
+          shape: Box
+        - label: Pickup compartment face
+          min: -0.28125, -0.291, 0.166667
+          max: 0.28125, -0.29, 0.291667
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipEquipmentArt7edae10be7cbafc3adfb
+          surfaceAxis: XZ
+    panel:
+      delays:
+      - 1
+      frames:
+      - parts:
+        - label: Foot
+          min: -0.5, -0.345, 0
+          max: 0.46875, 0.35, 0.166667
+          color: '#2C2828'
+          shape: Box
+        - label: Foot face
+          min: -0.5, -0.346, 0
+          max: 0.46875, -0.345, 0.166667
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipEquipmentArtd28081c764f1f72ce3be
+          surfaceAxis: XZ
+        - label: Cabinet edges
+          min: -0.5, -0.32, 0.166667
+          max: -0.28125, 0.35, 1.333333
+          color: '#44494A'
+          shape: Box
+        - label: Cabinet edges
+          min: 0.28125, -0.32, 0.166667
+          max: 0.46875, 0.35, 1.333333
+          color: '#44494A'
+          shape: Box
+        - label: Cabinet edges face
+          min: -0.5, -0.321, 0.166667
+          max: 0.46875, -0.32, 1.333333
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipEquipmentArt515835b25fe06ac71a9f
+          surfaceAxis: XZ
+        - label: Header
+          min: -0.28125, -0.33, 1.041667
+          max: 0.28125, 0.35, 1.333333
+          color: '#7E8386'
+          shape: Box
+        - label: Header face
+          min: -0.28125, -0.331, 1.041667
+          max: 0.28125, -0.33, 1.333333
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipEquipmentArt6941c03e595ed681bed4
+          surfaceAxis: XZ
+        - label: Display recess
+          min: -0.28125, -0.285, 0.5
+          max: 0.28125, 0.35, 1.041667
+          color: '#232746'
+          shape: Box
+        - label: Display recess face
+          min: -0.28125, -0.286, 0.5
+          max: 0.28125, -0.285, 1.041667
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipEquipmentArtf7a91b514a418f824144
+          surfaceAxis: XZ
+        - label: Retrieval controls
+          min: -0.28125, -0.335, 0.291667
+          max: 0.28125, 0.35, 0.5
+          color: '#373D5C'
+          shape: Box
+        - label: Retrieval controls face
+          min: -0.28125, -0.336, 0.291667
+          max: 0.28125, -0.335, 0.5
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipEquipmentArt681b9da6890ee2ff3134
+          surfaceAxis: XZ
+        - label: Pickup compartment
+          min: -0.28125, -0.29, 0.166667
+          max: 0.28125, 0.35, 0.291667
+          color: '#515354'
+          shape: Box
+        - label: Pickup compartment face
+          min: -0.28125, -0.291, 0.166667
+          max: 0.28125, -0.29, 0.291667
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipEquipmentArt7edae10be7cbafc3adfb
+          surfaceAxis: XZ
+        - label: Wiring panel
+          min: -0.40625, -0.348, 0
+          max: -0.25, -0.347, 0.25
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipEquipmentArt060a6b80534ea379e1b4
+          surfaceAxis: XZ
+  description: Stock three-layer cabinet including independent cover, status and display. Inferred .695 depth and
+    .003 cover clearance from the foot.
+- type: cmu3DSurface
+  id: CMU3DShipEquipmentArtd28081c764f1f72ce3be
+  atlasIndex: 47810
+  texture: /Textures/CMU14/ThreeD/ShipEquipmentVendor/CMU3DShipEquipmentArtd28081c764f1f72ce3be.png
+- type: cmu3DSurface
+  id: CMU3DShipEquipmentArt745ab67f8cc2991c97f0
+  atlasIndex: 47811
+  texture: /Textures/CMU14/ThreeD/ShipEquipmentVendor/CMU3DShipEquipmentArt745ab67f8cc2991c97f0.png
+- type: cmu3DSurface
+  id: CMU3DShipEquipmentArt32b408454b978a3ed673
+  atlasIndex: 47812
+  texture: /Textures/CMU14/ThreeD/ShipEquipmentVendor/CMU3DShipEquipmentArt32b408454b978a3ed673.png
+- type: cmu3DSurface
+  id: CMU3DShipEquipmentArt6941c03e595ed681bed4
+  atlasIndex: 47813
+  texture: /Textures/CMU14/ThreeD/ShipEquipmentVendor/CMU3DShipEquipmentArt6941c03e595ed681bed4.png
+- type: cmu3DSurface
+  id: CMU3DShipEquipmentArt05d2a471b0364ab8c1b2
+  atlasIndex: 47814
+  texture: /Textures/CMU14/ThreeD/ShipEquipmentVendor/CMU3DShipEquipmentArt05d2a471b0364ab8c1b2.png
+- type: cmu3DSurface
+  id: CMU3DShipEquipmentArt1c7ff613e65802c2b564
+  atlasIndex: 47815
+  texture: /Textures/CMU14/ThreeD/ShipEquipmentVendor/CMU3DShipEquipmentArt1c7ff613e65802c2b564.png
+- type: cmu3DSurface
+  id: CMU3DShipEquipmentArtfe9c1a77d10f68e7a021
+  atlasIndex: 47816
+  texture: /Textures/CMU14/ThreeD/ShipEquipmentVendor/CMU3DShipEquipmentArtfe9c1a77d10f68e7a021.png
+- type: cmu3DSurface
+  id: CMU3DShipEquipmentArte901583612285d8737ee
+  atlasIndex: 47817
+  texture: /Textures/CMU14/ThreeD/ShipEquipmentVendor/CMU3DShipEquipmentArte901583612285d8737ee.png
+- type: cmu3DSurface
+  id: CMU3DShipEquipmentArt7edae10be7cbafc3adfb
+  atlasIndex: 47818
+  texture: /Textures/CMU14/ThreeD/ShipEquipmentVendor/CMU3DShipEquipmentArt7edae10be7cbafc3adfb.png
+- type: cmu3DSurface
+  id: CMU3DShipEquipmentArt13c7db774aa37bf1ccd3
+  atlasIndex: 47819
+  texture: /Textures/CMU14/ThreeD/ShipEquipmentVendor/CMU3DShipEquipmentArt13c7db774aa37bf1ccd3.png
+- type: cmu3DSurface
+  id: CMU3DShipEquipmentArt5c71fb4090bcc2775c15
+  atlasIndex: 47820
+  texture: /Textures/CMU14/ThreeD/ShipEquipmentVendor/CMU3DShipEquipmentArt5c71fb4090bcc2775c15.png
+- type: cmu3DSurface
+  id: CMU3DShipEquipmentArt0e7b66ada68311199e0f
+  atlasIndex: 47821
+  texture: /Textures/CMU14/ThreeD/ShipEquipmentVendor/CMU3DShipEquipmentArt0e7b66ada68311199e0f.png
+- type: cmu3DSurface
+  id: CMU3DShipEquipmentArt2f56a24ae1dd871ef4a5
+  atlasIndex: 47822
+  texture: /Textures/CMU14/ThreeD/ShipEquipmentVendor/CMU3DShipEquipmentArt2f56a24ae1dd871ef4a5.png
+- type: cmu3DSurface
+  id: CMU3DShipEquipmentArta19e2a2adcfd252ba012
+  atlasIndex: 47823
+  texture: /Textures/CMU14/ThreeD/ShipEquipmentVendor/CMU3DShipEquipmentArta19e2a2adcfd252ba012.png
+- type: cmu3DSurface
+  id: CMU3DShipEquipmentArt7f6e475bed96ac0e3c02
+  atlasIndex: 47824
+  texture: /Textures/CMU14/ThreeD/ShipEquipmentVendor/CMU3DShipEquipmentArt7f6e475bed96ac0e3c02.png
+- type: cmu3DSurface
+  id: CMU3DShipEquipmentArt7e013d7014eb91c39fd9
+  atlasIndex: 47825
+  texture: /Textures/CMU14/ThreeD/ShipEquipmentVendor/CMU3DShipEquipmentArt7e013d7014eb91c39fd9.png
+- type: cmu3DSurface
+  id: CMU3DShipEquipmentArtef2770fac6542d8f18bf
+  atlasIndex: 47826
+  texture: /Textures/CMU14/ThreeD/ShipEquipmentVendor/CMU3DShipEquipmentArtef2770fac6542d8f18bf.png
+- type: cmu3DSurface
+  id: CMU3DShipEquipmentArt515835b25fe06ac71a9f
+  atlasIndex: 47827
+  texture: /Textures/CMU14/ThreeD/ShipEquipmentVendor/CMU3DShipEquipmentArt515835b25fe06ac71a9f.png
+- type: cmu3DSurface
+  id: CMU3DShipEquipmentArtf7a91b514a418f824144
+  atlasIndex: 47828
+  texture: /Textures/CMU14/ThreeD/ShipEquipmentVendor/CMU3DShipEquipmentArtf7a91b514a418f824144.png
+- type: cmu3DSurface
+  id: CMU3DShipEquipmentArt681b9da6890ee2ff3134
+  atlasIndex: 47829
+  texture: /Textures/CMU14/ThreeD/ShipEquipmentVendor/CMU3DShipEquipmentArt681b9da6890ee2ff3134.png
+- type: cmu3DSurface
+  id: CMU3DShipEquipmentArt060a6b80534ea379e1b4
+  atlasIndex: 47830
+  texture: /Textures/CMU14/ThreeD/ShipEquipmentVendor/CMU3DShipEquipmentArt060a6b80534ea379e1b4.png

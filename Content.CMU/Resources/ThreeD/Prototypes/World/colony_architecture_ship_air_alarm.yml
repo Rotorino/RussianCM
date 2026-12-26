@@ -1,0 +1,2713 @@
+- type: cmu3DModel
+  id: CMU3DShipAirAlarmSouth
+  label: AirAlarmSouth
+  status: draft
+  referencePrototype: AirAlarm
+  sourcePrototypes:
+  - AirAlarm
+  sourceDirections: 4
+  referenceRsi: Structures/Wallmounts/air-alarm.rsi
+  referenceState: base
+  referenceDirection: 0
+  directionalModels: &id009
+  - CMU3DShipAirAlarmSouth
+  - CMU3DShipAirAlarmNorth
+  - CMU3DShipAirAlarmEast
+  - CMU3DShipAirAlarmWest
+  sourceSpriteOffset: 0,-0.25
+  sourceSpriteRotates: true
+  useEntityRotation: true
+  parts: &id001
+  - &id002
+    label: Top
+    min: -0.359375, -0.592, 1.5175
+    max: 0.359375, -0.478, 1.58
+    color: '#FFFFFF'
+    surface: CMU3DShipAirInk39bbe631b9e2b2f605e5
+    surfaceAxis: XZ
+  - &id003
+    label: Left
+    min: -0.359375, -0.59, 1.36125
+    max: -0.296875, -0.478, 1.5175
+    color: '#FFFFFF'
+    surface: CMU3DShipAirInk1c95f0a31c280835ab20
+    surfaceAxis: XZ
+  - &id004
+    label: Screen
+    min: -0.296875, -0.58, 1.36125
+    max: 0.296875, -0.478, 1.5175
+    color: '#FFFFFF'
+    surface: CMU3DShipAirInk83ade8f3957baa144da1
+    surfaceAxis: XZ
+  - &id005
+    label: Right
+    min: 0.296875, -0.59, 1.36125
+    max: 0.359375, -0.478, 1.5175
+    color: '#FFFFFF'
+    surface: CMU3DShipAirInk4e29a9a7ea7b3787d682
+    surfaceAxis: XZ
+  - &id006
+    label: Sill
+    min: -0.359375, -0.59, 1.33
+    max: 0.359375, -0.478, 1.36125
+    color: '#FFFFFF'
+    surface: CMU3DShipAirInkafa04b77985749b756f1
+    surfaceAxis: XZ
+  - &id007
+    label: Sill
+    min: -0.328125, -0.59, 1.29875
+    max: 0.328125, -0.478, 1.33
+    color: '#FFFFFF'
+    surface: CMU3DShipAirInkfdfad28bbb9ef50b85d6
+    surfaceAxis: XZ
+  - &id008
+    label: Vent
+    min: -0.265625, -0.554, 1.205
+    max: 0.265625, -0.478, 1.29875
+    color: '#FFFFFF'
+    surface: CMU3DShipAirInk1dad7b5f1e7e4b22f42c
+    surfaceAxis: XZ
+  spriteStates:
+    base:
+      delays:
+      - 1
+      frames:
+      - parts: *id001
+    alarm0:
+      delays:
+      - 1
+      frames:
+      - parts:
+        - *id002
+        - *id003
+        - *id004
+        - *id005
+        - *id006
+        - *id007
+        - *id008
+        - label: alarm0
+          min: -0.296875, -0.583, 1.36125
+          max: -0.078125, -0.581, 1.5175
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk40484ecaf621ad4e7190
+          surfaceAxis: XZ
+          unshaded: true
+    alarm1:
+      delays:
+      - 0.5
+      - 0.5
+      frames:
+      - parts:
+        - *id002
+        - *id003
+        - *id004
+        - *id005
+        - *id006
+        - *id007
+        - *id008
+        - label: alarm1
+          min: -0.046875, -0.583, 1.455
+          max: 0.046875, -0.581, 1.48625
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk052f676c2cb1b1b0785f
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: 0.078125, -0.583, 1.455
+          max: 0.171875, -0.581, 1.48625
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk9a2a2a4dd459d55cea76
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: 0.203125, -0.583, 1.455
+          max: 0.296875, -0.581, 1.48625
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk052f676c2cb1b1b0785f
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: -0.046875, -0.583, 1.42375
+          max: -0.015625, -0.581, 1.455
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk3b22206021a52a10d46a
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: 0.015625, -0.583, 1.42375
+          max: 0.046875, -0.581, 1.455
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk3b22206021a52a10d46a
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: 0.203125, -0.583, 1.42375
+          max: 0.234375, -0.581, 1.455
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk3b22206021a52a10d46a
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: 0.265625, -0.583, 1.42375
+          max: 0.296875, -0.581, 1.455
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk3b22206021a52a10d46a
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: -0.046875, -0.583, 1.3925
+          max: 0.046875, -0.581, 1.42375
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk17d907e20529cc3449a8
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: 0.109375, -0.583, 1.3925
+          max: 0.140625, -0.581, 1.455
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInkbf073dcd13076cf5aadf
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: 0.203125, -0.583, 1.3925
+          max: 0.265625, -0.581, 1.42375
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk98e5e1f8c370dc8f72d8
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: -0.296875, -0.583, 1.36125
+          max: -0.078125, -0.581, 1.5175
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInkaa6e0e45475d07732de0
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: -0.046875, -0.583, 1.36125
+          max: -0.015625, -0.581, 1.3925
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk5a693289de1c9c5dd2dd
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: 0.015625, -0.583, 1.36125
+          max: 0.046875, -0.581, 1.3925
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk5a693289de1c9c5dd2dd
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: 0.078125, -0.583, 1.36125
+          max: 0.171875, -0.581, 1.3925
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk9a2a2a4dd459d55cea76
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: 0.203125, -0.583, 1.36125
+          max: 0.234375, -0.581, 1.3925
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk5a693289de1c9c5dd2dd
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: 0.265625, -0.583, 1.36125
+          max: 0.296875, -0.581, 1.3925
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk5a693289de1c9c5dd2dd
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - *id002
+        - *id003
+        - *id004
+        - *id005
+        - *id006
+        - *id007
+        - *id008
+        - label: alarm1
+          min: -0.046875, -0.583, 1.455
+          max: 0.046875, -0.581, 1.48625
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk052f676c2cb1b1b0785f
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: 0.078125, -0.583, 1.455
+          max: 0.171875, -0.581, 1.48625
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk9a2a2a4dd459d55cea76
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: 0.203125, -0.583, 1.455
+          max: 0.296875, -0.581, 1.48625
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk052f676c2cb1b1b0785f
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: -0.046875, -0.583, 1.42375
+          max: -0.015625, -0.581, 1.455
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk3b22206021a52a10d46a
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: 0.015625, -0.583, 1.42375
+          max: 0.046875, -0.581, 1.455
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk3b22206021a52a10d46a
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: 0.203125, -0.583, 1.42375
+          max: 0.234375, -0.581, 1.455
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk3b22206021a52a10d46a
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: 0.265625, -0.583, 1.42375
+          max: 0.296875, -0.581, 1.455
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk3b22206021a52a10d46a
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: -0.046875, -0.583, 1.3925
+          max: 0.046875, -0.581, 1.42375
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk17d907e20529cc3449a8
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: 0.109375, -0.583, 1.3925
+          max: 0.140625, -0.581, 1.455
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInkbf073dcd13076cf5aadf
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: 0.203125, -0.583, 1.3925
+          max: 0.265625, -0.581, 1.42375
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk98e5e1f8c370dc8f72d8
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: -0.296875, -0.583, 1.36125
+          max: -0.078125, -0.581, 1.5175
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk5f2724c0a02eefc275e7
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: -0.046875, -0.583, 1.36125
+          max: -0.015625, -0.581, 1.3925
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk5a693289de1c9c5dd2dd
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: 0.015625, -0.583, 1.36125
+          max: 0.046875, -0.581, 1.3925
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk5a693289de1c9c5dd2dd
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: 0.078125, -0.583, 1.36125
+          max: 0.171875, -0.581, 1.3925
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk9a2a2a4dd459d55cea76
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: 0.203125, -0.583, 1.36125
+          max: 0.234375, -0.581, 1.3925
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk5a693289de1c9c5dd2dd
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: 0.265625, -0.583, 1.36125
+          max: 0.296875, -0.581, 1.3925
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk5a693289de1c9c5dd2dd
+          surfaceAxis: XZ
+          unshaded: true
+    alarm2:
+      delays:
+      - 0.5
+      - 0.5
+      frames:
+      - parts:
+        - *id002
+        - *id003
+        - *id004
+        - *id005
+        - *id006
+        - *id007
+        - *id008
+        - label: alarm2
+          min: -0.046875, -0.583, 1.455
+          max: 0.046875, -0.581, 1.48625
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk8edc3aeddf6af3d1b2e4
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: 0.078125, -0.583, 1.455
+          max: 0.171875, -0.581, 1.48625
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk31bf7c8b2556e50980ef
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: 0.203125, -0.583, 1.455
+          max: 0.296875, -0.581, 1.48625
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk8edc3aeddf6af3d1b2e4
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: -0.046875, -0.583, 1.42375
+          max: -0.015625, -0.581, 1.455
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk41fab6adf4474a86afd4
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: 0.015625, -0.583, 1.42375
+          max: 0.046875, -0.581, 1.455
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk41fab6adf4474a86afd4
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: 0.203125, -0.583, 1.42375
+          max: 0.234375, -0.581, 1.455
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk41fab6adf4474a86afd4
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: 0.265625, -0.583, 1.42375
+          max: 0.296875, -0.581, 1.455
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk41fab6adf4474a86afd4
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: -0.046875, -0.583, 1.3925
+          max: 0.046875, -0.581, 1.42375
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk77614ea324cdb1754651
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: 0.109375, -0.583, 1.3925
+          max: 0.140625, -0.581, 1.455
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk7a427b19e4122cb6da09
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: 0.203125, -0.583, 1.3925
+          max: 0.265625, -0.581, 1.42375
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk15a45be906d0642c3e1e
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: -0.296875, -0.583, 1.36125
+          max: -0.078125, -0.581, 1.5175
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk30149e80b8268a6329eb
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: -0.046875, -0.583, 1.36125
+          max: -0.015625, -0.581, 1.3925
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInkc2710fa3096caa47c571
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: 0.015625, -0.583, 1.36125
+          max: 0.046875, -0.581, 1.3925
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInkc2710fa3096caa47c571
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: 0.078125, -0.583, 1.36125
+          max: 0.171875, -0.581, 1.3925
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk31bf7c8b2556e50980ef
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: 0.203125, -0.583, 1.36125
+          max: 0.234375, -0.581, 1.3925
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInkc2710fa3096caa47c571
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: 0.265625, -0.583, 1.36125
+          max: 0.296875, -0.581, 1.3925
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInkc2710fa3096caa47c571
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - *id002
+        - *id003
+        - *id004
+        - *id005
+        - *id006
+        - *id007
+        - *id008
+        - label: alarm2
+          min: -0.046875, -0.583, 1.455
+          max: 0.046875, -0.581, 1.48625
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk8edc3aeddf6af3d1b2e4
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: 0.078125, -0.583, 1.455
+          max: 0.171875, -0.581, 1.48625
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk31bf7c8b2556e50980ef
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: 0.203125, -0.583, 1.455
+          max: 0.296875, -0.581, 1.48625
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk8edc3aeddf6af3d1b2e4
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: -0.046875, -0.583, 1.42375
+          max: -0.015625, -0.581, 1.455
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk41fab6adf4474a86afd4
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: 0.015625, -0.583, 1.42375
+          max: 0.046875, -0.581, 1.455
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk41fab6adf4474a86afd4
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: 0.203125, -0.583, 1.42375
+          max: 0.234375, -0.581, 1.455
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk41fab6adf4474a86afd4
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: 0.265625, -0.583, 1.42375
+          max: 0.296875, -0.581, 1.455
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk41fab6adf4474a86afd4
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: -0.046875, -0.583, 1.3925
+          max: 0.046875, -0.581, 1.42375
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk77614ea324cdb1754651
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: 0.109375, -0.583, 1.3925
+          max: 0.140625, -0.581, 1.455
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk7a427b19e4122cb6da09
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: 0.203125, -0.583, 1.3925
+          max: 0.265625, -0.581, 1.42375
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk15a45be906d0642c3e1e
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: -0.296875, -0.583, 1.36125
+          max: -0.078125, -0.581, 1.5175
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk5f2724c0a02eefc275e7
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: -0.046875, -0.583, 1.36125
+          max: -0.015625, -0.581, 1.3925
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInkc2710fa3096caa47c571
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: 0.015625, -0.583, 1.36125
+          max: 0.046875, -0.581, 1.3925
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInkc2710fa3096caa47c571
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: 0.078125, -0.583, 1.36125
+          max: 0.171875, -0.581, 1.3925
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk31bf7c8b2556e50980ef
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: 0.203125, -0.583, 1.36125
+          max: 0.234375, -0.581, 1.3925
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInkc2710fa3096caa47c571
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: 0.265625, -0.583, 1.36125
+          max: 0.296875, -0.581, 1.3925
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInkc2710fa3096caa47c571
+          surfaceAxis: XZ
+          unshaded: true
+    panel:
+      delays:
+      - 1
+      frames:
+      - parts:
+        - *id002
+        - *id003
+        - *id004
+        - *id005
+        - *id006
+        - *id007
+        - *id008
+        - label: panel
+          min: -0.359375, -0.598, 1.33
+          max: 0.359375, -0.596, 1.58
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk56a0a555f1a7455f1451
+          surfaceAxis: XZ
+        - label: panel
+          min: -0.328125, -0.598, 1.29875
+          max: 0.328125, -0.596, 1.33
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInkfdfad28bbb9ef50b85d6
+          surfaceAxis: XZ
+        - label: panel
+          min: -0.328125, -0.598, 1.2675
+          max: -0.296875, -0.596, 1.29875
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk49685ad04f85bf6d7ab5
+          surfaceAxis: XZ
+        - label: panel
+          min: -0.265625, -0.598, 1.2675
+          max: 0.265625, -0.596, 1.29875
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInka46ce42749abe811caf0
+          surfaceAxis: XZ
+        - label: panel
+          min: 0.296875, -0.598, 1.2675
+          max: 0.328125, -0.596, 1.29875
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInkff293f8a604646a7750f
+          surfaceAxis: XZ
+        - label: panel
+          min: -0.328125, -0.598, 1.23625
+          max: 0.328125, -0.596, 1.2675
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInkb960f086d5649b4438fb
+          surfaceAxis: XZ
+        - label: panel
+          min: -0.265625, -0.598, 1.205
+          max: 0.265625, -0.596, 1.23625
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk98b52a7babaea1df392b
+          surfaceAxis: XZ
+  placement: floor
+  description: Fastened to the saved wall face at .478. Inferred 1.58 top edge and .114 case depth. Saved view assumes
+    normal indicator. Live layers own power, alarm timing and panel visibility.
+- type: cmu3DModel
+  id: CMU3DShipAirAlarmNorth
+  label: AirAlarmNorth
+  status: draft
+  referencePrototype: AirAlarm
+  sourcePrototypes: []
+  sourceDirections: 4
+  referenceRsi: Structures/Wallmounts/air-alarm.rsi
+  referenceState: base
+  referenceDirection: 1
+  directionalModels: *id009
+  sourceSpriteOffset: 0,-0.25
+  sourceSpriteRotates: true
+  useEntityRotation: true
+  parts: &id010
+  - &id011
+    label: Top
+    min: -0.359375, -0.592, 1.5175
+    max: 0.359375, -0.478, 1.58
+    color: '#FFFFFF'
+    surface: CMU3DShipAirInk39bbe631b9e2b2f605e5
+    surfaceAxis: XZ
+  - &id012
+    label: Left
+    min: -0.359375, -0.59, 1.36125
+    max: -0.296875, -0.478, 1.5175
+    color: '#FFFFFF'
+    surface: CMU3DShipAirInk1c95f0a31c280835ab20
+    surfaceAxis: XZ
+  - &id013
+    label: Screen
+    min: -0.296875, -0.58, 1.36125
+    max: 0.296875, -0.478, 1.5175
+    color: '#FFFFFF'
+    surface: CMU3DShipAirInk83ade8f3957baa144da1
+    surfaceAxis: XZ
+  - &id014
+    label: Right
+    min: 0.296875, -0.59, 1.36125
+    max: 0.359375, -0.478, 1.5175
+    color: '#FFFFFF'
+    surface: CMU3DShipAirInk4e29a9a7ea7b3787d682
+    surfaceAxis: XZ
+  - &id015
+    label: Sill
+    min: -0.359375, -0.59, 1.33
+    max: 0.359375, -0.478, 1.36125
+    color: '#FFFFFF'
+    surface: CMU3DShipAirInkafa04b77985749b756f1
+    surfaceAxis: XZ
+  - &id016
+    label: Sill
+    min: -0.328125, -0.59, 1.29875
+    max: 0.328125, -0.478, 1.33
+    color: '#FFFFFF'
+    surface: CMU3DShipAirInkfdfad28bbb9ef50b85d6
+    surfaceAxis: XZ
+  - &id017
+    label: Vent
+    min: -0.265625, -0.554, 1.23625
+    max: 0.265625, -0.478, 1.29875
+    color: '#FFFFFF'
+    surface: CMU3DShipAirInkfeb785a18ac2a3cdb81e
+    surfaceAxis: XZ
+  spriteStates:
+    base:
+      delays:
+      - 1
+      frames:
+      - parts: *id010
+    alarm0:
+      delays:
+      - 1
+      frames:
+      - parts:
+        - *id011
+        - *id012
+        - *id013
+        - *id014
+        - *id015
+        - *id016
+        - *id017
+        - label: alarm0
+          min: -0.296875, -0.583, 1.36125
+          max: -0.078125, -0.581, 1.5175
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk40484ecaf621ad4e7190
+          surfaceAxis: XZ
+          unshaded: true
+    alarm1:
+      delays:
+      - 0.5
+      - 0.5
+      frames:
+      - parts:
+        - *id011
+        - *id012
+        - *id013
+        - *id014
+        - *id015
+        - *id016
+        - *id017
+        - label: alarm1
+          min: -0.046875, -0.583, 1.455
+          max: 0.046875, -0.581, 1.48625
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk052f676c2cb1b1b0785f
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: 0.078125, -0.583, 1.455
+          max: 0.171875, -0.581, 1.48625
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk9a2a2a4dd459d55cea76
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: 0.203125, -0.583, 1.455
+          max: 0.296875, -0.581, 1.48625
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk052f676c2cb1b1b0785f
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: -0.046875, -0.583, 1.42375
+          max: -0.015625, -0.581, 1.455
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk3b22206021a52a10d46a
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: 0.015625, -0.583, 1.42375
+          max: 0.046875, -0.581, 1.455
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk3b22206021a52a10d46a
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: 0.203125, -0.583, 1.42375
+          max: 0.234375, -0.581, 1.455
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk3b22206021a52a10d46a
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: 0.265625, -0.583, 1.42375
+          max: 0.296875, -0.581, 1.455
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk3b22206021a52a10d46a
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: -0.046875, -0.583, 1.3925
+          max: 0.046875, -0.581, 1.42375
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk17d907e20529cc3449a8
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: 0.109375, -0.583, 1.3925
+          max: 0.140625, -0.581, 1.455
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInkbf073dcd13076cf5aadf
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: 0.203125, -0.583, 1.3925
+          max: 0.265625, -0.581, 1.42375
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk98e5e1f8c370dc8f72d8
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: -0.296875, -0.583, 1.36125
+          max: -0.078125, -0.581, 1.5175
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInkaa6e0e45475d07732de0
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: -0.046875, -0.583, 1.36125
+          max: -0.015625, -0.581, 1.3925
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk5a693289de1c9c5dd2dd
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: 0.015625, -0.583, 1.36125
+          max: 0.046875, -0.581, 1.3925
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk5a693289de1c9c5dd2dd
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: 0.078125, -0.583, 1.36125
+          max: 0.171875, -0.581, 1.3925
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk9a2a2a4dd459d55cea76
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: 0.203125, -0.583, 1.36125
+          max: 0.234375, -0.581, 1.3925
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk5a693289de1c9c5dd2dd
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: 0.265625, -0.583, 1.36125
+          max: 0.296875, -0.581, 1.3925
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk5a693289de1c9c5dd2dd
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - *id011
+        - *id012
+        - *id013
+        - *id014
+        - *id015
+        - *id016
+        - *id017
+        - label: alarm1
+          min: -0.046875, -0.583, 1.455
+          max: 0.046875, -0.581, 1.48625
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk052f676c2cb1b1b0785f
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: 0.078125, -0.583, 1.455
+          max: 0.171875, -0.581, 1.48625
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk9a2a2a4dd459d55cea76
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: 0.203125, -0.583, 1.455
+          max: 0.296875, -0.581, 1.48625
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk052f676c2cb1b1b0785f
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: -0.046875, -0.583, 1.42375
+          max: -0.015625, -0.581, 1.455
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk3b22206021a52a10d46a
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: 0.015625, -0.583, 1.42375
+          max: 0.046875, -0.581, 1.455
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk3b22206021a52a10d46a
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: 0.203125, -0.583, 1.42375
+          max: 0.234375, -0.581, 1.455
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk3b22206021a52a10d46a
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: 0.265625, -0.583, 1.42375
+          max: 0.296875, -0.581, 1.455
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk3b22206021a52a10d46a
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: -0.046875, -0.583, 1.3925
+          max: 0.046875, -0.581, 1.42375
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk17d907e20529cc3449a8
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: 0.109375, -0.583, 1.3925
+          max: 0.140625, -0.581, 1.455
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInkbf073dcd13076cf5aadf
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: 0.203125, -0.583, 1.3925
+          max: 0.265625, -0.581, 1.42375
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk98e5e1f8c370dc8f72d8
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: -0.296875, -0.583, 1.36125
+          max: -0.078125, -0.581, 1.5175
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk5f2724c0a02eefc275e7
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: -0.046875, -0.583, 1.36125
+          max: -0.015625, -0.581, 1.3925
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk5a693289de1c9c5dd2dd
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: 0.015625, -0.583, 1.36125
+          max: 0.046875, -0.581, 1.3925
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk5a693289de1c9c5dd2dd
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: 0.078125, -0.583, 1.36125
+          max: 0.171875, -0.581, 1.3925
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk9a2a2a4dd459d55cea76
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: 0.203125, -0.583, 1.36125
+          max: 0.234375, -0.581, 1.3925
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk5a693289de1c9c5dd2dd
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: 0.265625, -0.583, 1.36125
+          max: 0.296875, -0.581, 1.3925
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk5a693289de1c9c5dd2dd
+          surfaceAxis: XZ
+          unshaded: true
+    alarm2:
+      delays:
+      - 0.5
+      - 0.5
+      frames:
+      - parts:
+        - *id011
+        - *id012
+        - *id013
+        - *id014
+        - *id015
+        - *id016
+        - *id017
+        - label: alarm2
+          min: -0.046875, -0.583, 1.455
+          max: 0.046875, -0.581, 1.48625
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk8edc3aeddf6af3d1b2e4
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: 0.078125, -0.583, 1.455
+          max: 0.171875, -0.581, 1.48625
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk31bf7c8b2556e50980ef
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: 0.203125, -0.583, 1.455
+          max: 0.296875, -0.581, 1.48625
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk8edc3aeddf6af3d1b2e4
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: -0.046875, -0.583, 1.42375
+          max: -0.015625, -0.581, 1.455
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk41fab6adf4474a86afd4
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: 0.015625, -0.583, 1.42375
+          max: 0.046875, -0.581, 1.455
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk41fab6adf4474a86afd4
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: 0.203125, -0.583, 1.42375
+          max: 0.234375, -0.581, 1.455
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk41fab6adf4474a86afd4
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: 0.265625, -0.583, 1.42375
+          max: 0.296875, -0.581, 1.455
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk41fab6adf4474a86afd4
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: -0.046875, -0.583, 1.3925
+          max: 0.046875, -0.581, 1.42375
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk77614ea324cdb1754651
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: 0.109375, -0.583, 1.3925
+          max: 0.140625, -0.581, 1.455
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk7a427b19e4122cb6da09
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: 0.203125, -0.583, 1.3925
+          max: 0.265625, -0.581, 1.42375
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk15a45be906d0642c3e1e
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: -0.296875, -0.583, 1.36125
+          max: -0.078125, -0.581, 1.5175
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk30149e80b8268a6329eb
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: -0.046875, -0.583, 1.36125
+          max: -0.015625, -0.581, 1.3925
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInkc2710fa3096caa47c571
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: 0.015625, -0.583, 1.36125
+          max: 0.046875, -0.581, 1.3925
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInkc2710fa3096caa47c571
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: 0.078125, -0.583, 1.36125
+          max: 0.171875, -0.581, 1.3925
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk31bf7c8b2556e50980ef
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: 0.203125, -0.583, 1.36125
+          max: 0.234375, -0.581, 1.3925
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInkc2710fa3096caa47c571
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: 0.265625, -0.583, 1.36125
+          max: 0.296875, -0.581, 1.3925
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInkc2710fa3096caa47c571
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - *id011
+        - *id012
+        - *id013
+        - *id014
+        - *id015
+        - *id016
+        - *id017
+        - label: alarm2
+          min: -0.046875, -0.583, 1.455
+          max: 0.046875, -0.581, 1.48625
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk8edc3aeddf6af3d1b2e4
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: 0.078125, -0.583, 1.455
+          max: 0.171875, -0.581, 1.48625
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk31bf7c8b2556e50980ef
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: 0.203125, -0.583, 1.455
+          max: 0.296875, -0.581, 1.48625
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk8edc3aeddf6af3d1b2e4
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: -0.046875, -0.583, 1.42375
+          max: -0.015625, -0.581, 1.455
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk41fab6adf4474a86afd4
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: 0.015625, -0.583, 1.42375
+          max: 0.046875, -0.581, 1.455
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk41fab6adf4474a86afd4
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: 0.203125, -0.583, 1.42375
+          max: 0.234375, -0.581, 1.455
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk41fab6adf4474a86afd4
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: 0.265625, -0.583, 1.42375
+          max: 0.296875, -0.581, 1.455
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk41fab6adf4474a86afd4
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: -0.046875, -0.583, 1.3925
+          max: 0.046875, -0.581, 1.42375
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk77614ea324cdb1754651
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: 0.109375, -0.583, 1.3925
+          max: 0.140625, -0.581, 1.455
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk7a427b19e4122cb6da09
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: 0.203125, -0.583, 1.3925
+          max: 0.265625, -0.581, 1.42375
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk15a45be906d0642c3e1e
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: -0.296875, -0.583, 1.36125
+          max: -0.078125, -0.581, 1.5175
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk5f2724c0a02eefc275e7
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: -0.046875, -0.583, 1.36125
+          max: -0.015625, -0.581, 1.3925
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInkc2710fa3096caa47c571
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: 0.015625, -0.583, 1.36125
+          max: 0.046875, -0.581, 1.3925
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInkc2710fa3096caa47c571
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: 0.078125, -0.583, 1.36125
+          max: 0.171875, -0.581, 1.3925
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk31bf7c8b2556e50980ef
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: 0.203125, -0.583, 1.36125
+          max: 0.234375, -0.581, 1.3925
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInkc2710fa3096caa47c571
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: 0.265625, -0.583, 1.36125
+          max: 0.296875, -0.581, 1.3925
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInkc2710fa3096caa47c571
+          surfaceAxis: XZ
+          unshaded: true
+    panel:
+      delays:
+      - 1
+      frames:
+      - parts:
+        - *id011
+        - *id012
+        - *id013
+        - *id014
+        - *id015
+        - *id016
+        - *id017
+        - label: panel
+          min: -0.359375, -0.598, 1.33
+          max: 0.359375, -0.596, 1.58
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk56a0a555f1a7455f1451
+          surfaceAxis: XZ
+        - label: panel
+          min: -0.328125, -0.598, 1.29875
+          max: 0.328125, -0.596, 1.33
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInkfdfad28bbb9ef50b85d6
+          surfaceAxis: XZ
+        - label: panel
+          min: -0.328125, -0.598, 1.2675
+          max: -0.296875, -0.596, 1.29875
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk49685ad04f85bf6d7ab5
+          surfaceAxis: XZ
+        - label: panel
+          min: -0.265625, -0.598, 1.2675
+          max: 0.265625, -0.596, 1.29875
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk3b0e05d55eb5cdf63de4
+          surfaceAxis: XZ
+        - label: panel
+          min: 0.296875, -0.598, 1.2675
+          max: 0.328125, -0.596, 1.29875
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInkff293f8a604646a7750f
+          surfaceAxis: XZ
+        - label: panel
+          min: -0.328125, -0.598, 1.23625
+          max: 0.328125, -0.596, 1.2675
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk25404924a7d787d89848
+          surfaceAxis: XZ
+  placement: floor
+  description: Fastened to the saved wall face at .478. Inferred 1.58 top edge and .114 case depth. Saved view assumes
+    normal indicator. Live layers own power, alarm timing and panel visibility.
+- type: cmu3DModel
+  id: CMU3DShipAirAlarmEast
+  label: AirAlarmEast
+  status: draft
+  referencePrototype: AirAlarm
+  sourcePrototypes: []
+  sourceDirections: 4
+  referenceRsi: Structures/Wallmounts/air-alarm.rsi
+  referenceState: base
+  referenceDirection: 2
+  directionalModels: *id009
+  sourceSpriteOffset: 0,-0.25
+  sourceSpriteRotates: true
+  useEntityRotation: true
+  parts: &id018
+  - &id019
+    label: Top
+    min: -0.359375, -0.592, 1.5175
+    max: 0.359375, -0.478, 1.58
+    color: '#FFFFFF'
+    surface: CMU3DShipAirInk39bbe631b9e2b2f605e5
+    surfaceAxis: XZ
+  - &id020
+    label: Left
+    min: -0.359375, -0.59, 1.36125
+    max: -0.296875, -0.478, 1.5175
+    color: '#FFFFFF'
+    surface: CMU3DShipAirInk1c95f0a31c280835ab20
+    surfaceAxis: XZ
+  - &id021
+    label: Screen
+    min: -0.296875, -0.58, 1.36125
+    max: 0.296875, -0.478, 1.5175
+    color: '#FFFFFF'
+    surface: CMU3DShipAirInk83ade8f3957baa144da1
+    surfaceAxis: XZ
+  - &id022
+    label: Right
+    min: 0.296875, -0.59, 1.36125
+    max: 0.359375, -0.478, 1.5175
+    color: '#FFFFFF'
+    surface: CMU3DShipAirInk4e29a9a7ea7b3787d682
+    surfaceAxis: XZ
+  - &id023
+    label: Sill
+    min: -0.359375, -0.59, 1.33
+    max: 0.359375, -0.478, 1.36125
+    color: '#FFFFFF'
+    surface: CMU3DShipAirInkafa04b77985749b756f1
+    surfaceAxis: XZ
+  - &id024
+    label: Sill
+    min: -0.328125, -0.59, 1.29875
+    max: 0.328125, -0.478, 1.33
+    color: '#FFFFFF'
+    surface: CMU3DShipAirInkfdfad28bbb9ef50b85d6
+    surfaceAxis: XZ
+  - &id025
+    label: Vent
+    min: -0.265625, -0.554, 1.23625
+    max: 0.265625, -0.478, 1.29875
+    color: '#FFFFFF'
+    surface: CMU3DShipAirInkc938193cd2325d9bd5c9
+    surfaceAxis: XZ
+  - &id026
+    label: Vent
+    min: -0.234375, -0.554, 1.205
+    max: 0.234375, -0.478, 1.23625
+    color: '#FFFFFF'
+    surface: CMU3DShipAirInkf01749638925cd95190c
+    surfaceAxis: XZ
+  spriteStates:
+    base:
+      delays:
+      - 1
+      frames:
+      - parts: *id018
+    alarm0:
+      delays:
+      - 1
+      frames:
+      - parts:
+        - *id019
+        - *id020
+        - *id021
+        - *id022
+        - *id023
+        - *id024
+        - *id025
+        - *id026
+        - label: alarm0
+          min: -0.296875, -0.583, 1.36125
+          max: -0.078125, -0.581, 1.5175
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk40484ecaf621ad4e7190
+          surfaceAxis: XZ
+          unshaded: true
+    alarm1:
+      delays:
+      - 0.5
+      - 0.5
+      frames:
+      - parts:
+        - *id019
+        - *id020
+        - *id021
+        - *id022
+        - *id023
+        - *id024
+        - *id025
+        - *id026
+        - label: alarm1
+          min: -0.046875, -0.583, 1.455
+          max: 0.046875, -0.581, 1.48625
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk052f676c2cb1b1b0785f
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: 0.078125, -0.583, 1.455
+          max: 0.171875, -0.581, 1.48625
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk9a2a2a4dd459d55cea76
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: 0.203125, -0.583, 1.455
+          max: 0.296875, -0.581, 1.48625
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk052f676c2cb1b1b0785f
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: -0.046875, -0.583, 1.42375
+          max: -0.015625, -0.581, 1.455
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk3b22206021a52a10d46a
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: 0.015625, -0.583, 1.42375
+          max: 0.046875, -0.581, 1.455
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk3b22206021a52a10d46a
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: 0.203125, -0.583, 1.42375
+          max: 0.234375, -0.581, 1.455
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk3b22206021a52a10d46a
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: 0.265625, -0.583, 1.42375
+          max: 0.296875, -0.581, 1.455
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk3b22206021a52a10d46a
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: -0.046875, -0.583, 1.3925
+          max: 0.046875, -0.581, 1.42375
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk17d907e20529cc3449a8
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: 0.109375, -0.583, 1.3925
+          max: 0.140625, -0.581, 1.455
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInkbf073dcd13076cf5aadf
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: 0.203125, -0.583, 1.3925
+          max: 0.265625, -0.581, 1.42375
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk98e5e1f8c370dc8f72d8
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: -0.296875, -0.583, 1.36125
+          max: -0.078125, -0.581, 1.5175
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInkaa6e0e45475d07732de0
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: -0.046875, -0.583, 1.36125
+          max: -0.015625, -0.581, 1.3925
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk5a693289de1c9c5dd2dd
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: 0.015625, -0.583, 1.36125
+          max: 0.046875, -0.581, 1.3925
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk5a693289de1c9c5dd2dd
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: 0.078125, -0.583, 1.36125
+          max: 0.171875, -0.581, 1.3925
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk9a2a2a4dd459d55cea76
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: 0.203125, -0.583, 1.36125
+          max: 0.234375, -0.581, 1.3925
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk5a693289de1c9c5dd2dd
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: 0.265625, -0.583, 1.36125
+          max: 0.296875, -0.581, 1.3925
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk5a693289de1c9c5dd2dd
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - *id019
+        - *id020
+        - *id021
+        - *id022
+        - *id023
+        - *id024
+        - *id025
+        - *id026
+        - label: alarm1
+          min: -0.046875, -0.583, 1.455
+          max: 0.046875, -0.581, 1.48625
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk052f676c2cb1b1b0785f
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: 0.078125, -0.583, 1.455
+          max: 0.171875, -0.581, 1.48625
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk9a2a2a4dd459d55cea76
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: 0.203125, -0.583, 1.455
+          max: 0.296875, -0.581, 1.48625
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk052f676c2cb1b1b0785f
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: -0.046875, -0.583, 1.42375
+          max: -0.015625, -0.581, 1.455
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk3b22206021a52a10d46a
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: 0.015625, -0.583, 1.42375
+          max: 0.046875, -0.581, 1.455
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk3b22206021a52a10d46a
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: 0.203125, -0.583, 1.42375
+          max: 0.234375, -0.581, 1.455
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk3b22206021a52a10d46a
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: 0.265625, -0.583, 1.42375
+          max: 0.296875, -0.581, 1.455
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk3b22206021a52a10d46a
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: -0.046875, -0.583, 1.3925
+          max: 0.046875, -0.581, 1.42375
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk17d907e20529cc3449a8
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: 0.109375, -0.583, 1.3925
+          max: 0.140625, -0.581, 1.455
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInkbf073dcd13076cf5aadf
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: 0.203125, -0.583, 1.3925
+          max: 0.265625, -0.581, 1.42375
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk98e5e1f8c370dc8f72d8
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: -0.296875, -0.583, 1.36125
+          max: -0.078125, -0.581, 1.5175
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk5f2724c0a02eefc275e7
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: -0.046875, -0.583, 1.36125
+          max: -0.015625, -0.581, 1.3925
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk5a693289de1c9c5dd2dd
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: 0.015625, -0.583, 1.36125
+          max: 0.046875, -0.581, 1.3925
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk5a693289de1c9c5dd2dd
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: 0.078125, -0.583, 1.36125
+          max: 0.171875, -0.581, 1.3925
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk9a2a2a4dd459d55cea76
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: 0.203125, -0.583, 1.36125
+          max: 0.234375, -0.581, 1.3925
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk5a693289de1c9c5dd2dd
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: 0.265625, -0.583, 1.36125
+          max: 0.296875, -0.581, 1.3925
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk5a693289de1c9c5dd2dd
+          surfaceAxis: XZ
+          unshaded: true
+    alarm2:
+      delays:
+      - 0.5
+      - 0.5
+      frames:
+      - parts:
+        - *id019
+        - *id020
+        - *id021
+        - *id022
+        - *id023
+        - *id024
+        - *id025
+        - *id026
+        - label: alarm2
+          min: -0.046875, -0.583, 1.455
+          max: 0.046875, -0.581, 1.48625
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk8edc3aeddf6af3d1b2e4
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: 0.078125, -0.583, 1.455
+          max: 0.171875, -0.581, 1.48625
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk31bf7c8b2556e50980ef
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: 0.203125, -0.583, 1.455
+          max: 0.296875, -0.581, 1.48625
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk8edc3aeddf6af3d1b2e4
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: -0.046875, -0.583, 1.42375
+          max: -0.015625, -0.581, 1.455
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk41fab6adf4474a86afd4
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: 0.015625, -0.583, 1.42375
+          max: 0.046875, -0.581, 1.455
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk41fab6adf4474a86afd4
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: 0.203125, -0.583, 1.42375
+          max: 0.234375, -0.581, 1.455
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk41fab6adf4474a86afd4
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: 0.265625, -0.583, 1.42375
+          max: 0.296875, -0.581, 1.455
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk41fab6adf4474a86afd4
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: -0.046875, -0.583, 1.3925
+          max: 0.046875, -0.581, 1.42375
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk77614ea324cdb1754651
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: 0.109375, -0.583, 1.3925
+          max: 0.140625, -0.581, 1.455
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk7a427b19e4122cb6da09
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: 0.203125, -0.583, 1.3925
+          max: 0.265625, -0.581, 1.42375
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk15a45be906d0642c3e1e
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: -0.296875, -0.583, 1.36125
+          max: -0.078125, -0.581, 1.5175
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk30149e80b8268a6329eb
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: -0.046875, -0.583, 1.36125
+          max: -0.015625, -0.581, 1.3925
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInkc2710fa3096caa47c571
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: 0.015625, -0.583, 1.36125
+          max: 0.046875, -0.581, 1.3925
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInkc2710fa3096caa47c571
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: 0.078125, -0.583, 1.36125
+          max: 0.171875, -0.581, 1.3925
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk31bf7c8b2556e50980ef
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: 0.203125, -0.583, 1.36125
+          max: 0.234375, -0.581, 1.3925
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInkc2710fa3096caa47c571
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: 0.265625, -0.583, 1.36125
+          max: 0.296875, -0.581, 1.3925
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInkc2710fa3096caa47c571
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - *id019
+        - *id020
+        - *id021
+        - *id022
+        - *id023
+        - *id024
+        - *id025
+        - *id026
+        - label: alarm2
+          min: -0.046875, -0.583, 1.455
+          max: 0.046875, -0.581, 1.48625
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk8edc3aeddf6af3d1b2e4
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: 0.078125, -0.583, 1.455
+          max: 0.171875, -0.581, 1.48625
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk31bf7c8b2556e50980ef
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: 0.203125, -0.583, 1.455
+          max: 0.296875, -0.581, 1.48625
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk8edc3aeddf6af3d1b2e4
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: -0.046875, -0.583, 1.42375
+          max: -0.015625, -0.581, 1.455
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk41fab6adf4474a86afd4
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: 0.015625, -0.583, 1.42375
+          max: 0.046875, -0.581, 1.455
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk41fab6adf4474a86afd4
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: 0.203125, -0.583, 1.42375
+          max: 0.234375, -0.581, 1.455
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk41fab6adf4474a86afd4
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: 0.265625, -0.583, 1.42375
+          max: 0.296875, -0.581, 1.455
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk41fab6adf4474a86afd4
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: -0.046875, -0.583, 1.3925
+          max: 0.046875, -0.581, 1.42375
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk77614ea324cdb1754651
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: 0.109375, -0.583, 1.3925
+          max: 0.140625, -0.581, 1.455
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk7a427b19e4122cb6da09
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: 0.203125, -0.583, 1.3925
+          max: 0.265625, -0.581, 1.42375
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk15a45be906d0642c3e1e
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: -0.296875, -0.583, 1.36125
+          max: -0.078125, -0.581, 1.5175
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk5f2724c0a02eefc275e7
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: -0.046875, -0.583, 1.36125
+          max: -0.015625, -0.581, 1.3925
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInkc2710fa3096caa47c571
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: 0.015625, -0.583, 1.36125
+          max: 0.046875, -0.581, 1.3925
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInkc2710fa3096caa47c571
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: 0.078125, -0.583, 1.36125
+          max: 0.171875, -0.581, 1.3925
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk31bf7c8b2556e50980ef
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: 0.203125, -0.583, 1.36125
+          max: 0.234375, -0.581, 1.3925
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInkc2710fa3096caa47c571
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: 0.265625, -0.583, 1.36125
+          max: 0.296875, -0.581, 1.3925
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInkc2710fa3096caa47c571
+          surfaceAxis: XZ
+          unshaded: true
+    panel:
+      delays:
+      - 1
+      frames:
+      - parts:
+        - *id019
+        - *id020
+        - *id021
+        - *id022
+        - *id023
+        - *id024
+        - *id025
+        - *id026
+        - label: panel
+          min: -0.359375, -0.598, 1.33
+          max: 0.359375, -0.596, 1.58
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk56a0a555f1a7455f1451
+          surfaceAxis: XZ
+        - label: panel
+          min: -0.328125, -0.598, 1.29875
+          max: 0.328125, -0.596, 1.33
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInkfdfad28bbb9ef50b85d6
+          surfaceAxis: XZ
+        - label: panel
+          min: -0.328125, -0.598, 1.2675
+          max: -0.296875, -0.596, 1.29875
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk49685ad04f85bf6d7ab5
+          surfaceAxis: XZ
+        - label: panel
+          min: -0.265625, -0.598, 1.2675
+          max: 0.265625, -0.596, 1.29875
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInka46ce42749abe811caf0
+          surfaceAxis: XZ
+        - label: panel
+          min: 0.296875, -0.598, 1.2675
+          max: 0.328125, -0.596, 1.29875
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInkff293f8a604646a7750f
+          surfaceAxis: XZ
+        - label: panel
+          min: -0.328125, -0.598, 1.23625
+          max: 0.328125, -0.596, 1.2675
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInkb960f086d5649b4438fb
+          surfaceAxis: XZ
+        - label: panel
+          min: -0.234375, -0.598, 1.205
+          max: 0.234375, -0.596, 1.23625
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInkf01749638925cd95190c
+          surfaceAxis: XZ
+  placement: floor
+  description: Fastened to the saved wall face at .478. Inferred 1.58 top edge and .114 case depth. Saved view assumes
+    normal indicator. Live layers own power, alarm timing and panel visibility.
+- type: cmu3DModel
+  id: CMU3DShipAirAlarmWest
+  label: AirAlarmWest
+  status: draft
+  referencePrototype: AirAlarm
+  sourcePrototypes: []
+  sourceDirections: 4
+  referenceRsi: Structures/Wallmounts/air-alarm.rsi
+  referenceState: base
+  referenceDirection: 3
+  directionalModels: *id009
+  sourceSpriteOffset: 0,-0.25
+  sourceSpriteRotates: true
+  useEntityRotation: true
+  parts: &id027
+  - &id028
+    label: Top
+    min: -0.359375, -0.592, 1.5175
+    max: 0.359375, -0.478, 1.58
+    color: '#FFFFFF'
+    surface: CMU3DShipAirInk39bbe631b9e2b2f605e5
+    surfaceAxis: XZ
+  - &id029
+    label: Left
+    min: -0.359375, -0.59, 1.36125
+    max: -0.296875, -0.478, 1.5175
+    color: '#FFFFFF'
+    surface: CMU3DShipAirInk1c95f0a31c280835ab20
+    surfaceAxis: XZ
+  - &id030
+    label: Screen
+    min: -0.296875, -0.58, 1.36125
+    max: 0.296875, -0.478, 1.5175
+    color: '#FFFFFF'
+    surface: CMU3DShipAirInk83ade8f3957baa144da1
+    surfaceAxis: XZ
+  - &id031
+    label: Right
+    min: 0.296875, -0.59, 1.36125
+    max: 0.359375, -0.478, 1.5175
+    color: '#FFFFFF'
+    surface: CMU3DShipAirInk4e29a9a7ea7b3787d682
+    surfaceAxis: XZ
+  - &id032
+    label: Sill
+    min: -0.359375, -0.59, 1.33
+    max: 0.359375, -0.478, 1.36125
+    color: '#FFFFFF'
+    surface: CMU3DShipAirInkafa04b77985749b756f1
+    surfaceAxis: XZ
+  - &id033
+    label: Sill
+    min: -0.328125, -0.59, 1.29875
+    max: 0.328125, -0.478, 1.33
+    color: '#FFFFFF'
+    surface: CMU3DShipAirInkfdfad28bbb9ef50b85d6
+    surfaceAxis: XZ
+  - &id034
+    label: Vent
+    min: -0.265625, -0.554, 1.23625
+    max: 0.265625, -0.478, 1.29875
+    color: '#FFFFFF'
+    surface: CMU3DShipAirInkc938193cd2325d9bd5c9
+    surfaceAxis: XZ
+  - &id035
+    label: Vent
+    min: -0.234375, -0.554, 1.205
+    max: 0.234375, -0.478, 1.23625
+    color: '#FFFFFF'
+    surface: CMU3DShipAirInkf01749638925cd95190c
+    surfaceAxis: XZ
+  spriteStates:
+    base:
+      delays:
+      - 1
+      frames:
+      - parts: *id027
+    alarm0:
+      delays:
+      - 1
+      frames:
+      - parts:
+        - *id028
+        - *id029
+        - *id030
+        - *id031
+        - *id032
+        - *id033
+        - *id034
+        - *id035
+        - label: alarm0
+          min: -0.296875, -0.583, 1.36125
+          max: -0.078125, -0.581, 1.5175
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk40484ecaf621ad4e7190
+          surfaceAxis: XZ
+          unshaded: true
+    alarm1:
+      delays:
+      - 0.5
+      - 0.5
+      frames:
+      - parts:
+        - *id028
+        - *id029
+        - *id030
+        - *id031
+        - *id032
+        - *id033
+        - *id034
+        - *id035
+        - label: alarm1
+          min: -0.046875, -0.583, 1.455
+          max: 0.046875, -0.581, 1.48625
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk052f676c2cb1b1b0785f
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: 0.078125, -0.583, 1.455
+          max: 0.171875, -0.581, 1.48625
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk9a2a2a4dd459d55cea76
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: 0.203125, -0.583, 1.455
+          max: 0.296875, -0.581, 1.48625
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk052f676c2cb1b1b0785f
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: -0.046875, -0.583, 1.42375
+          max: -0.015625, -0.581, 1.455
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk3b22206021a52a10d46a
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: 0.015625, -0.583, 1.42375
+          max: 0.046875, -0.581, 1.455
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk3b22206021a52a10d46a
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: 0.203125, -0.583, 1.42375
+          max: 0.234375, -0.581, 1.455
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk3b22206021a52a10d46a
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: 0.265625, -0.583, 1.42375
+          max: 0.296875, -0.581, 1.455
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk3b22206021a52a10d46a
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: -0.046875, -0.583, 1.3925
+          max: 0.046875, -0.581, 1.42375
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk17d907e20529cc3449a8
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: 0.109375, -0.583, 1.3925
+          max: 0.140625, -0.581, 1.455
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInkbf073dcd13076cf5aadf
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: 0.203125, -0.583, 1.3925
+          max: 0.265625, -0.581, 1.42375
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk98e5e1f8c370dc8f72d8
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: -0.296875, -0.583, 1.36125
+          max: -0.078125, -0.581, 1.5175
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInkaa6e0e45475d07732de0
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: -0.046875, -0.583, 1.36125
+          max: -0.015625, -0.581, 1.3925
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk5a693289de1c9c5dd2dd
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: 0.015625, -0.583, 1.36125
+          max: 0.046875, -0.581, 1.3925
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk5a693289de1c9c5dd2dd
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: 0.078125, -0.583, 1.36125
+          max: 0.171875, -0.581, 1.3925
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk9a2a2a4dd459d55cea76
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: 0.203125, -0.583, 1.36125
+          max: 0.234375, -0.581, 1.3925
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk5a693289de1c9c5dd2dd
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: 0.265625, -0.583, 1.36125
+          max: 0.296875, -0.581, 1.3925
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk5a693289de1c9c5dd2dd
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - *id028
+        - *id029
+        - *id030
+        - *id031
+        - *id032
+        - *id033
+        - *id034
+        - *id035
+        - label: alarm1
+          min: -0.046875, -0.583, 1.455
+          max: 0.046875, -0.581, 1.48625
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk052f676c2cb1b1b0785f
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: 0.078125, -0.583, 1.455
+          max: 0.171875, -0.581, 1.48625
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk9a2a2a4dd459d55cea76
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: 0.203125, -0.583, 1.455
+          max: 0.296875, -0.581, 1.48625
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk052f676c2cb1b1b0785f
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: -0.046875, -0.583, 1.42375
+          max: -0.015625, -0.581, 1.455
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk3b22206021a52a10d46a
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: 0.015625, -0.583, 1.42375
+          max: 0.046875, -0.581, 1.455
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk3b22206021a52a10d46a
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: 0.203125, -0.583, 1.42375
+          max: 0.234375, -0.581, 1.455
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk3b22206021a52a10d46a
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: 0.265625, -0.583, 1.42375
+          max: 0.296875, -0.581, 1.455
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk3b22206021a52a10d46a
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: -0.046875, -0.583, 1.3925
+          max: 0.046875, -0.581, 1.42375
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk17d907e20529cc3449a8
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: 0.109375, -0.583, 1.3925
+          max: 0.140625, -0.581, 1.455
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInkbf073dcd13076cf5aadf
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: 0.203125, -0.583, 1.3925
+          max: 0.265625, -0.581, 1.42375
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk98e5e1f8c370dc8f72d8
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: -0.296875, -0.583, 1.36125
+          max: -0.078125, -0.581, 1.5175
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk5f2724c0a02eefc275e7
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: -0.046875, -0.583, 1.36125
+          max: -0.015625, -0.581, 1.3925
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk5a693289de1c9c5dd2dd
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: 0.015625, -0.583, 1.36125
+          max: 0.046875, -0.581, 1.3925
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk5a693289de1c9c5dd2dd
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: 0.078125, -0.583, 1.36125
+          max: 0.171875, -0.581, 1.3925
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk9a2a2a4dd459d55cea76
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: 0.203125, -0.583, 1.36125
+          max: 0.234375, -0.581, 1.3925
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk5a693289de1c9c5dd2dd
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm1
+          min: 0.265625, -0.583, 1.36125
+          max: 0.296875, -0.581, 1.3925
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk5a693289de1c9c5dd2dd
+          surfaceAxis: XZ
+          unshaded: true
+    alarm2:
+      delays:
+      - 0.5
+      - 0.5
+      frames:
+      - parts:
+        - *id028
+        - *id029
+        - *id030
+        - *id031
+        - *id032
+        - *id033
+        - *id034
+        - *id035
+        - label: alarm2
+          min: -0.046875, -0.583, 1.455
+          max: 0.046875, -0.581, 1.48625
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk8edc3aeddf6af3d1b2e4
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: 0.078125, -0.583, 1.455
+          max: 0.171875, -0.581, 1.48625
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk31bf7c8b2556e50980ef
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: 0.203125, -0.583, 1.455
+          max: 0.296875, -0.581, 1.48625
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk8edc3aeddf6af3d1b2e4
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: -0.046875, -0.583, 1.42375
+          max: -0.015625, -0.581, 1.455
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk41fab6adf4474a86afd4
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: 0.015625, -0.583, 1.42375
+          max: 0.046875, -0.581, 1.455
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk41fab6adf4474a86afd4
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: 0.203125, -0.583, 1.42375
+          max: 0.234375, -0.581, 1.455
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk41fab6adf4474a86afd4
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: 0.265625, -0.583, 1.42375
+          max: 0.296875, -0.581, 1.455
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk41fab6adf4474a86afd4
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: -0.046875, -0.583, 1.3925
+          max: 0.046875, -0.581, 1.42375
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk77614ea324cdb1754651
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: 0.109375, -0.583, 1.3925
+          max: 0.140625, -0.581, 1.455
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk7a427b19e4122cb6da09
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: 0.203125, -0.583, 1.3925
+          max: 0.265625, -0.581, 1.42375
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk15a45be906d0642c3e1e
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: -0.296875, -0.583, 1.36125
+          max: -0.078125, -0.581, 1.5175
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk30149e80b8268a6329eb
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: -0.046875, -0.583, 1.36125
+          max: -0.015625, -0.581, 1.3925
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInkc2710fa3096caa47c571
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: 0.015625, -0.583, 1.36125
+          max: 0.046875, -0.581, 1.3925
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInkc2710fa3096caa47c571
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: 0.078125, -0.583, 1.36125
+          max: 0.171875, -0.581, 1.3925
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk31bf7c8b2556e50980ef
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: 0.203125, -0.583, 1.36125
+          max: 0.234375, -0.581, 1.3925
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInkc2710fa3096caa47c571
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: 0.265625, -0.583, 1.36125
+          max: 0.296875, -0.581, 1.3925
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInkc2710fa3096caa47c571
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - *id028
+        - *id029
+        - *id030
+        - *id031
+        - *id032
+        - *id033
+        - *id034
+        - *id035
+        - label: alarm2
+          min: -0.046875, -0.583, 1.455
+          max: 0.046875, -0.581, 1.48625
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk8edc3aeddf6af3d1b2e4
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: 0.078125, -0.583, 1.455
+          max: 0.171875, -0.581, 1.48625
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk31bf7c8b2556e50980ef
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: 0.203125, -0.583, 1.455
+          max: 0.296875, -0.581, 1.48625
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk8edc3aeddf6af3d1b2e4
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: -0.046875, -0.583, 1.42375
+          max: -0.015625, -0.581, 1.455
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk41fab6adf4474a86afd4
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: 0.015625, -0.583, 1.42375
+          max: 0.046875, -0.581, 1.455
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk41fab6adf4474a86afd4
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: 0.203125, -0.583, 1.42375
+          max: 0.234375, -0.581, 1.455
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk41fab6adf4474a86afd4
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: 0.265625, -0.583, 1.42375
+          max: 0.296875, -0.581, 1.455
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk41fab6adf4474a86afd4
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: -0.046875, -0.583, 1.3925
+          max: 0.046875, -0.581, 1.42375
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk77614ea324cdb1754651
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: 0.109375, -0.583, 1.3925
+          max: 0.140625, -0.581, 1.455
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk7a427b19e4122cb6da09
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: 0.203125, -0.583, 1.3925
+          max: 0.265625, -0.581, 1.42375
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk15a45be906d0642c3e1e
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: -0.296875, -0.583, 1.36125
+          max: -0.078125, -0.581, 1.5175
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk5f2724c0a02eefc275e7
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: -0.046875, -0.583, 1.36125
+          max: -0.015625, -0.581, 1.3925
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInkc2710fa3096caa47c571
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: 0.015625, -0.583, 1.36125
+          max: 0.046875, -0.581, 1.3925
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInkc2710fa3096caa47c571
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: 0.078125, -0.583, 1.36125
+          max: 0.171875, -0.581, 1.3925
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk31bf7c8b2556e50980ef
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: 0.203125, -0.583, 1.36125
+          max: 0.234375, -0.581, 1.3925
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInkc2710fa3096caa47c571
+          surfaceAxis: XZ
+          unshaded: true
+        - label: alarm2
+          min: 0.265625, -0.583, 1.36125
+          max: 0.296875, -0.581, 1.3925
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInkc2710fa3096caa47c571
+          surfaceAxis: XZ
+          unshaded: true
+    panel:
+      delays:
+      - 1
+      frames:
+      - parts:
+        - *id028
+        - *id029
+        - *id030
+        - *id031
+        - *id032
+        - *id033
+        - *id034
+        - *id035
+        - label: panel
+          min: -0.359375, -0.598, 1.33
+          max: 0.359375, -0.596, 1.58
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk56a0a555f1a7455f1451
+          surfaceAxis: XZ
+        - label: panel
+          min: -0.328125, -0.598, 1.29875
+          max: 0.328125, -0.596, 1.33
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInkfdfad28bbb9ef50b85d6
+          surfaceAxis: XZ
+        - label: panel
+          min: -0.328125, -0.598, 1.2675
+          max: -0.296875, -0.596, 1.29875
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInk49685ad04f85bf6d7ab5
+          surfaceAxis: XZ
+        - label: panel
+          min: -0.265625, -0.598, 1.2675
+          max: 0.265625, -0.596, 1.29875
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInka46ce42749abe811caf0
+          surfaceAxis: XZ
+        - label: panel
+          min: 0.296875, -0.598, 1.2675
+          max: 0.328125, -0.596, 1.29875
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInkff293f8a604646a7750f
+          surfaceAxis: XZ
+        - label: panel
+          min: -0.328125, -0.598, 1.23625
+          max: 0.328125, -0.596, 1.2675
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInkb960f086d5649b4438fb
+          surfaceAxis: XZ
+        - label: panel
+          min: -0.234375, -0.598, 1.205
+          max: 0.234375, -0.596, 1.23625
+          color: '#FFFFFF'
+          surface: CMU3DShipAirInkf01749638925cd95190c
+          surfaceAxis: XZ
+  placement: floor
+  description: Fastened to the saved wall face at .478. Inferred 1.58 top edge and .114 case depth. Saved view assumes
+    normal indicator. Live layers own power, alarm timing and panel visibility.
+- type: cmu3DSurface
+  id: CMU3DShipAirInk39bbe631b9e2b2f605e5
+  atlasIndex: 31394
+  texture: /Textures/CMU14/ThreeD/ShipAirAlarm/CMU3DShipAirInk39bbe631b9e2b2f605e5.png
+- type: cmu3DSurface
+  id: CMU3DShipAirInk1c95f0a31c280835ab20
+  atlasIndex: 31395
+  texture: /Textures/CMU14/ThreeD/ShipAirAlarm/CMU3DShipAirInk1c95f0a31c280835ab20.png
+- type: cmu3DSurface
+  id: CMU3DShipAirInk83ade8f3957baa144da1
+  atlasIndex: 31396
+  texture: /Textures/CMU14/ThreeD/ShipAirAlarm/CMU3DShipAirInk83ade8f3957baa144da1.png
+- type: cmu3DSurface
+  id: CMU3DShipAirInk4e29a9a7ea7b3787d682
+  atlasIndex: 31397
+  texture: /Textures/CMU14/ThreeD/ShipAirAlarm/CMU3DShipAirInk4e29a9a7ea7b3787d682.png
+- type: cmu3DSurface
+  id: CMU3DShipAirInkafa04b77985749b756f1
+  atlasIndex: 31398
+  texture: /Textures/CMU14/ThreeD/ShipAirAlarm/CMU3DShipAirInkafa04b77985749b756f1.png
+- type: cmu3DSurface
+  id: CMU3DShipAirInkfdfad28bbb9ef50b85d6
+  atlasIndex: 31399
+  texture: /Textures/CMU14/ThreeD/ShipAirAlarm/CMU3DShipAirInkfdfad28bbb9ef50b85d6.png
+- type: cmu3DSurface
+  id: CMU3DShipAirInk1dad7b5f1e7e4b22f42c
+  atlasIndex: 31400
+  texture: /Textures/CMU14/ThreeD/ShipAirAlarm/CMU3DShipAirInk1dad7b5f1e7e4b22f42c.png
+- type: cmu3DSurface
+  id: CMU3DShipAirInk40484ecaf621ad4e7190
+  atlasIndex: 31401
+  texture: /Textures/CMU14/ThreeD/ShipAirAlarm/CMU3DShipAirInk40484ecaf621ad4e7190.png
+- type: cmu3DSurface
+  id: CMU3DShipAirInk052f676c2cb1b1b0785f
+  atlasIndex: 31402
+  texture: /Textures/CMU14/ThreeD/ShipAirAlarm/CMU3DShipAirInk052f676c2cb1b1b0785f.png
+- type: cmu3DSurface
+  id: CMU3DShipAirInk9a2a2a4dd459d55cea76
+  atlasIndex: 31403
+  texture: /Textures/CMU14/ThreeD/ShipAirAlarm/CMU3DShipAirInk9a2a2a4dd459d55cea76.png
+- type: cmu3DSurface
+  id: CMU3DShipAirInk3b22206021a52a10d46a
+  atlasIndex: 31404
+  texture: /Textures/CMU14/ThreeD/ShipAirAlarm/CMU3DShipAirInk3b22206021a52a10d46a.png
+- type: cmu3DSurface
+  id: CMU3DShipAirInk17d907e20529cc3449a8
+  atlasIndex: 31405
+  texture: /Textures/CMU14/ThreeD/ShipAirAlarm/CMU3DShipAirInk17d907e20529cc3449a8.png
+- type: cmu3DSurface
+  id: CMU3DShipAirInkbf073dcd13076cf5aadf
+  atlasIndex: 31406
+  texture: /Textures/CMU14/ThreeD/ShipAirAlarm/CMU3DShipAirInkbf073dcd13076cf5aadf.png
+- type: cmu3DSurface
+  id: CMU3DShipAirInk98e5e1f8c370dc8f72d8
+  atlasIndex: 31407
+  texture: /Textures/CMU14/ThreeD/ShipAirAlarm/CMU3DShipAirInk98e5e1f8c370dc8f72d8.png
+- type: cmu3DSurface
+  id: CMU3DShipAirInkaa6e0e45475d07732de0
+  atlasIndex: 31408
+  texture: /Textures/CMU14/ThreeD/ShipAirAlarm/CMU3DShipAirInkaa6e0e45475d07732de0.png
+- type: cmu3DSurface
+  id: CMU3DShipAirInk5a693289de1c9c5dd2dd
+  atlasIndex: 31409
+  texture: /Textures/CMU14/ThreeD/ShipAirAlarm/CMU3DShipAirInk5a693289de1c9c5dd2dd.png
+- type: cmu3DSurface
+  id: CMU3DShipAirInk5f2724c0a02eefc275e7
+  atlasIndex: 31410
+  texture: /Textures/CMU14/ThreeD/ShipAirAlarm/CMU3DShipAirInk5f2724c0a02eefc275e7.png
+- type: cmu3DSurface
+  id: CMU3DShipAirInk8edc3aeddf6af3d1b2e4
+  atlasIndex: 31411
+  texture: /Textures/CMU14/ThreeD/ShipAirAlarm/CMU3DShipAirInk8edc3aeddf6af3d1b2e4.png
+- type: cmu3DSurface
+  id: CMU3DShipAirInk31bf7c8b2556e50980ef
+  atlasIndex: 31412
+  texture: /Textures/CMU14/ThreeD/ShipAirAlarm/CMU3DShipAirInk31bf7c8b2556e50980ef.png
+- type: cmu3DSurface
+  id: CMU3DShipAirInk41fab6adf4474a86afd4
+  atlasIndex: 31413
+  texture: /Textures/CMU14/ThreeD/ShipAirAlarm/CMU3DShipAirInk41fab6adf4474a86afd4.png
+- type: cmu3DSurface
+  id: CMU3DShipAirInk77614ea324cdb1754651
+  atlasIndex: 31414
+  texture: /Textures/CMU14/ThreeD/ShipAirAlarm/CMU3DShipAirInk77614ea324cdb1754651.png
+- type: cmu3DSurface
+  id: CMU3DShipAirInk7a427b19e4122cb6da09
+  atlasIndex: 31415
+  texture: /Textures/CMU14/ThreeD/ShipAirAlarm/CMU3DShipAirInk7a427b19e4122cb6da09.png
+- type: cmu3DSurface
+  id: CMU3DShipAirInk15a45be906d0642c3e1e
+  atlasIndex: 31416
+  texture: /Textures/CMU14/ThreeD/ShipAirAlarm/CMU3DShipAirInk15a45be906d0642c3e1e.png
+- type: cmu3DSurface
+  id: CMU3DShipAirInk30149e80b8268a6329eb
+  atlasIndex: 31417
+  texture: /Textures/CMU14/ThreeD/ShipAirAlarm/CMU3DShipAirInk30149e80b8268a6329eb.png
+- type: cmu3DSurface
+  id: CMU3DShipAirInkc2710fa3096caa47c571
+  atlasIndex: 31418
+  texture: /Textures/CMU14/ThreeD/ShipAirAlarm/CMU3DShipAirInkc2710fa3096caa47c571.png
+- type: cmu3DSurface
+  id: CMU3DShipAirInk56a0a555f1a7455f1451
+  atlasIndex: 31419
+  texture: /Textures/CMU14/ThreeD/ShipAirAlarm/CMU3DShipAirInk56a0a555f1a7455f1451.png
+- type: cmu3DSurface
+  id: CMU3DShipAirInk49685ad04f85bf6d7ab5
+  atlasIndex: 31420
+  texture: /Textures/CMU14/ThreeD/ShipAirAlarm/CMU3DShipAirInk49685ad04f85bf6d7ab5.png
+- type: cmu3DSurface
+  id: CMU3DShipAirInka46ce42749abe811caf0
+  atlasIndex: 31421
+  texture: /Textures/CMU14/ThreeD/ShipAirAlarm/CMU3DShipAirInka46ce42749abe811caf0.png
+- type: cmu3DSurface
+  id: CMU3DShipAirInkff293f8a604646a7750f
+  atlasIndex: 31422
+  texture: /Textures/CMU14/ThreeD/ShipAirAlarm/CMU3DShipAirInkff293f8a604646a7750f.png
+- type: cmu3DSurface
+  id: CMU3DShipAirInkb960f086d5649b4438fb
+  atlasIndex: 31423
+  texture: /Textures/CMU14/ThreeD/ShipAirAlarm/CMU3DShipAirInkb960f086d5649b4438fb.png
+- type: cmu3DSurface
+  id: CMU3DShipAirInk98b52a7babaea1df392b
+  atlasIndex: 31424
+  texture: /Textures/CMU14/ThreeD/ShipAirAlarm/CMU3DShipAirInk98b52a7babaea1df392b.png
+- type: cmu3DSurface
+  id: CMU3DShipAirInkfeb785a18ac2a3cdb81e
+  atlasIndex: 31425
+  texture: /Textures/CMU14/ThreeD/ShipAirAlarm/CMU3DShipAirInkfeb785a18ac2a3cdb81e.png
+- type: cmu3DSurface
+  id: CMU3DShipAirInk3b0e05d55eb5cdf63de4
+  atlasIndex: 31426
+  texture: /Textures/CMU14/ThreeD/ShipAirAlarm/CMU3DShipAirInk3b0e05d55eb5cdf63de4.png
+- type: cmu3DSurface
+  id: CMU3DShipAirInk25404924a7d787d89848
+  atlasIndex: 31427
+  texture: /Textures/CMU14/ThreeD/ShipAirAlarm/CMU3DShipAirInk25404924a7d787d89848.png
+- type: cmu3DSurface
+  id: CMU3DShipAirInkc938193cd2325d9bd5c9
+  atlasIndex: 31428
+  texture: /Textures/CMU14/ThreeD/ShipAirAlarm/CMU3DShipAirInkc938193cd2325d9bd5c9.png
+- type: cmu3DSurface
+  id: CMU3DShipAirInkf01749638925cd95190c
+  atlasIndex: 31429
+  texture: /Textures/CMU14/ThreeD/ShipAirAlarm/CMU3DShipAirInkf01749638925cd95190c.png

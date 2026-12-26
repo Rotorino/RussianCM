@@ -1,0 +1,37 @@
+- type: cmu3DModel
+  id: CMU3DBosenmoriBlastGateWest
+  label: Bosenmori bunker gate
+  status: draft
+  referencePrototype: BlastDoor
+  sourcePrototypes: []
+  referenceRsi: _RMC14/Structures/Walls/bunker.rsi
+  referenceState: gate_west
+  referenceDirection: 0
+  sourceDirections: 1
+  useEntityRotation: true
+  sourceSpriteRotates: true
+  sourceSpriteOffset: 0, 0
+  spriteStates:
+    gate_west:
+      frames:
+      - parts:
+        - label: gate_west
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DBosenmoriGateSkin7b55a8c8225011148133
+          surfaceAxis: XZ
+      delays:
+      - 1
+  parts:
+  - label: gate_west
+    min: -0.5, -0.065, 0
+    max: 0.5, 0.065, 2.72
+    color: '#FFFFFF'
+    surface: CMU3DBosenmoriGateSkin7b55a8c8225011148133
+    surfaceAxis: XZ
+  description: Saved Bosenmori bunker-gate sprite replacement. Leaf height, depth and reverse view are inferred.
+- type: cmu3DSurface
+  id: CMU3DBosenmoriGateSkin7b55a8c8225011148133
+  atlasIndex: 6724
+  texture: /Textures/CMU14/ThreeD/BosenmoriGateArt/CMU3DBosenmoriGateSkin7b55a8c8225011148133.png

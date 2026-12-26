@@ -1,0 +1,107 @@
+- type: cmu3DModel
+  id: CMU3DShopWallShelfMetal
+  status: draft
+  label: Metal wall shelf
+  sourcePrototypes:
+  - ShelfMetal
+  referencePrototype: ShelfMetal
+  referenceRsi: Structures/Storage/Shelfs/metal.rsi
+  referenceState: base
+  sourceDirections: 1
+  useEntityRotation: true
+  wallMounted: true
+  fitInsideWall: true
+  backWallMountTargets:
+  - RMCWallHybrisa
+  parts:
+  - label: Side upright
+    min: -0.40625, -0.71, 1
+    max: -0.3125, -0.5, 1.71875
+    color: '#575757'
+    shape: Box
+  - label: Side upright
+    min: 0.3125, -0.71, 1
+    max: 0.40625, -0.5, 1.71875
+    color: '#575757'
+    shape: Box
+  - label: Side upright face
+    min: -0.40625, -0.711, 1
+    max: 0.40625, -0.71, 1.71875
+    color: '#FFFFFF'
+    shape: Box
+    surface: CMU3DShelfPaint56b4f7fb3dca7dcacbc7
+    surfaceAxis: XZ
+  - label: Upper cornice
+    min: -0.3125, -0.73, 1.625
+    max: 0.3125, -0.5, 1.71875
+    color: '#575757'
+    shape: Box
+  - label: Upper cornice face
+    min: -0.3125, -0.731, 1.625
+    max: 0.3125, -0.73, 1.71875
+    color: '#FFFFFF'
+    shape: Box
+    surface: CMU3DShelfPaintc34cb17f33de5067ef7b
+    surfaceAxis: XZ
+  - label: Middle shelf
+    min: -0.3125, -0.74, 1.34375
+    max: 0.3125, -0.5, 1.4375
+    color: '#575757'
+    shape: Box
+  - label: Middle shelf face
+    min: -0.3125, -0.741, 1.34375
+    max: 0.3125, -0.74, 1.4375
+    color: '#FFFFFF'
+    shape: Box
+    surface: CMU3DShelfPaintb011228d944760cb91bd
+    surfaceAxis: XZ
+  - label: Lower shelf
+    min: -0.3125, -0.74, 1
+    max: 0.3125, -0.5, 1.15625
+    color: '#575757'
+    shape: Box
+  - label: Lower shelf face
+    min: -0.3125, -0.741, 1
+    max: 0.3125, -0.74, 1.15625
+    color: '#FFFFFF'
+    shape: Box
+    surface: CMU3DShelfPaint1b193cb26a8346a8447a
+    surfaceAxis: XZ
+  - label: Recessed back
+    min: -0.3125, -0.53, 1.4375
+    max: 0.3125, -0.5, 1.625
+    color: '#2A2A2A'
+    shape: Box
+  - label: Recessed back
+    min: -0.3125, -0.53, 1.15625
+    max: 0.3125, -0.5, 1.34375
+    color: '#2A2A2A'
+    shape: Box
+  - label: Recessed back face
+    min: -0.3125, -0.531, 1.15625
+    max: 0.3125, -0.53, 1.625
+    color: '#FFFFFF'
+    shape: Box
+    surface: CMU3DShelfPaint12d57d32b8c7922eb45b
+    surfaceAxis: XZ
+  description: Two shelf ledges, recessed back and full original frame. Installed height and depth are inferred.
+- type: cmu3DSurface
+  id: CMU3DShelfPaint56b4f7fb3dca7dcacbc7
+  atlasIndex: 9250
+  texture: /Textures/CMU14/ThreeD/ShopWallShelves/CMU3DShelfPaint56b4f7fb3dca7dcacbc7.png
+- type: cmu3DSurface
+  id: CMU3DShelfPaintc34cb17f33de5067ef7b
+  atlasIndex: 9251
+  texture: /Textures/CMU14/ThreeD/ShopWallShelves/CMU3DShelfPaintc34cb17f33de5067ef7b.png
+- type: cmu3DSurface
+  id: CMU3DShelfPaintb011228d944760cb91bd
+  atlasIndex: 9318
+  texture: /Textures/CMU14/ThreeD/ShopWallShelves/CMU3DShelfPaintb011228d944760cb91bd.png
+- type: cmu3DSurface
+  id: CMU3DShelfPaint1b193cb26a8346a8447a
+  atlasIndex: 9319
+  texture: /Textures/CMU14/ThreeD/ShopWallShelves/CMU3DShelfPaint1b193cb26a8346a8447a.png
+- type: cmu3DSurface
+  id: CMU3DShelfPaint12d57d32b8c7922eb45b
+  atlasIndex: 9322
+  texture: /Textures/CMU14/ThreeD/ShopWallShelves/CMU3DShelfPaint12d57d32b8c7922eb45b.png

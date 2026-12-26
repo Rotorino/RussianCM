@@ -3,7 +3,7 @@ using Content.Shared.CMU14.ThreeD;
 
 namespace Content.Client.CMU14.ThreeD.Scene;
 
-/// <summary>Bounded subtraction of authored cardinal alcoves from untextured box terrain. Never changes collision.</summary>
+/// <summary>Bounded subtraction of authored cardinal alcoves from supported box terrain. Never changes collision.</summary>
 public static class CMU3DTerrainCutout
 {
     public const int MaximumParts = 128;
@@ -52,6 +52,7 @@ public static class CMU3DTerrainCutout
         if (cuts.Count > MaximumCuts)
             return false;
         var working = new List<CMU3DModelPart>(parts);
+        var intake = false;
         var changed = false;
         foreach (var cut in cuts)
         {
@@ -64,8 +65,16 @@ public static class CMU3DTerrainCutout
                     next.Add(part);
                     continue;
                 }
-                // Cropping an atlas box would stretch its normalized UVs. Leave it intact until UV cropping is supported.
-                if (!part.Valid || part.Shape != CMU3DPartShape.Box || part.Pitch != 0 || part.Surface != null ||
+                // CMU14 - the intake has a finite set of exact source rectangles.
+                // Other textured intersections still reject the entire cut.
+                if (part.Surface != null)
+                {
+                    if (cuts.Count != 1 || !IntakeFace(part, low, high, cut, next) || next.Count > MaximumParts)
+                        return false;
+                    intake = changed = true;
+                    continue;
+                }
+                if (!part.Valid || part.Shape != CMU3DPartShape.Box || part.Pitch != 0 ||
                     !TryTurn(part.YawRadians, out var partTurn))
                     return false;
                 var center = (part.Min + part.Max) / 2;
@@ -108,9 +117,88 @@ public static class CMU3DTerrainCutout
                 return false;
             working = next;
         }
+        if (intake)
+        {
+            // Split planes share a lattice so quantizing center and half-height
+            // cannot open seams between adjacent rows. Leave the crown intact.
+            for (var i = 0; i < working.Count; i++)
+            {
+                var slab = working[i];
+                if (slab.Min.Z >= 2.762f - Epsilon)
+                    continue;
+                var min = slab.Min;
+                var max = slab.Max;
+                min.Z = SnapHeight(min.Z);
+                max.Z = SnapHeight(max.Z);
+                working[i] = CopySlab(slab, min, max, slab.Label);
+            }
+        }
         if (changed)
             result = working;
         return changed;
+    }
+
+    private static float SnapHeight(float z)
+    {
+        const float scale = CMU3DSceneEncoding.CoordinateScale / 2;
+        return MathF.Abs(z - 1.1f) < Epsilon || MathF.Abs(z - 2.762f) < Epsilon
+            ? MathF.Ceiling(z * scale) / scale : MathF.Round(z * scale) / scale;
+    }
+
+    internal const string BorderSide = "CMU3DPlanetRockSurface28161";
+    internal static readonly (int X, int Y, int Width, int Height)[] IntakeRects =
+        [(0,0,32,53), (0,53,32,1), (0,53,1,1), (0,54,1,35), (31,53,1,1), (31,54,1,35)];
+
+    internal const string IntakePrefix = "Kutjevo intake course ";
+    internal static string IntakeLabel(int index) => IntakePrefix + index;
+
+    private static CMU3DModelPart CopySlab(CMU3DModelPart source, Vector3 min, Vector3 max, string label) =>
+        new() { Label = label, Min = min, Max = max, Color = source.Color, Surface = source.Surface,
+            SurfaceAxis = source.SurfaceAxis, SurfaceFlipU = source.SurfaceFlipU, Shape = source.Shape,
+            Yaw = source.Yaw, Pitch = source.Pitch, OmitWhenConnected = source.OmitWhenConnected };
+
+    private static bool IntakeFace(CMU3DModelPart part, Vector3 low, Vector3 high,
+        CMU3DTerrainVolume cut, List<CMU3DModelPart> output)
+    {
+        if (part.Surface?.Id != BorderSide || !part.Valid || part.Shape != CMU3DPartShape.Box ||
+            part.Yaw != 0 || part.Pitch != 0 || part.SurfaceFlipU ||
+            part.SurfaceAxis is not (CMU3DSurfaceAxis.XZ or CMU3DSurfaceAxis.YZ) ||
+            MathF.Abs(low.Z) > Epsilon || MathF.Abs(high.Z - 2.762f) > Epsilon ||
+            MathF.Abs(cut.Min.Z) > Epsilon || MathF.Abs(cut.Max.Z - 1.1f) > Epsilon)
+            return false;
+        var u = part.SurfaceAxis == CMU3DSurfaceAxis.XZ ? 0 : 1;
+        var depth = 1 - u;
+        if (Coordinate(cut.Min, depth) > Coordinate(low, depth) + Epsilon ||
+            Coordinate(cut.Max, depth) < Coordinate(high, depth) - Epsilon)
+            return false;
+        var left = Coordinate(low, u);
+        var right = Coordinate(high, u);
+        var lower = high.Z * 35 / 89;
+        var upper = high.Z * 36 / 89;
+        void Piece(float l, float r, float z0, float z1, int index)
+        {
+            var a = WithCoordinate(low, u, l);
+            var b = WithCoordinate(high, u, r);
+            a.Z = z0;
+            b.Z = z1;
+            output.Add(CopySlab(part, a, b, IntakeLabel(index)));
+        }
+        // The opening splits row 53. Both fractions use the same source row.
+        Piece(left, right, upper, high.Z, 0);
+        Piece(left, right, cut.Max.Z, upper, 1);
+        for (var edge = 0; edge < 2; edge++)
+        {
+            var a = edge == 0 ? left : Coordinate(cut.Max, u);
+            var b = edge == 0 ? Coordinate(cut.Min, u) : right;
+            if (b <= a + Epsilon)
+                continue;
+            if (b - a < MinimumSlabSize || b - a > (right - left) / 32)
+                return false;
+            var index = 2 + 2 * (edge ^ u);
+            Piece(a, b, lower, cut.Max.Z, index);
+            Piece(a, b, 0, lower, index + 1);
+        }
+        return true;
     }
 
     public static bool Overlaps(Vector3 low, Vector3 high, Vector3 otherLow, Vector3 otherHigh) =>

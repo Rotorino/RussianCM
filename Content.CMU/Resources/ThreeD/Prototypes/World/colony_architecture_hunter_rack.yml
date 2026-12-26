@@ -1,0 +1,129 @@
+- type: cmu3DModel
+  id: CMU3DHunterStorageRack
+  label: Hunter storage rack
+  status: draft
+  sourcePrototypes:
+  - CMUHunterShipPlacedCMRackRackSouth
+  referencePrototype: CMUHunterShipPlacedCMRackRackSouth
+  referenceRsi: CMU14/HunterShip/obj/structures/tables.rsi
+  referenceState: rack
+  referenceDirection: 0
+  referenceTint: '#6b675e'
+  sourceDirections: 1
+  sourcePinnedFacing: true
+  sourceSpriteOffset: 0, 0
+  parts:
+  - label: left upright 0
+    min: -0.34375, -0.065, 0.78125
+    max: -0.28125, 0.065, 0.8125
+    color: '#6b675e'
+    surface: CMU3DHunterRackArtd265a04bf8161a115ae1
+    surfaceAxis: XZ
+  - label: left upright 1
+    min: -0.375, -0.065, 0
+    max: -0.25, 0.065, 0.78125
+    color: '#6b675e'
+    surface: CMU3DHunterRackArt1a2cb83221db03c7149b
+    surfaceAxis: XZ
+  - label: right upright 0
+    min: 0.28125, -0.065, 0.78125
+    max: 0.34375, 0.065, 0.8125
+    color: '#6b675e'
+    surface: CMU3DHunterRackArtd265a04bf8161a115ae1
+    surfaceAxis: XZ
+  - label: right upright 1
+    min: 0.25, -0.065, 0
+    max: 0.375, 0.065, 0.78125
+    color: '#6b675e'
+    surface: CMU3DHunterRackArtcbd8056f6cef24fc7cf6
+    surfaceAxis: XZ
+  - label: upper shelf 0
+    min: -0.25, -0.3, 0.53125
+    max: 0.25, 0.3, 0.75
+    color: '#6b675e'
+    surface: CMU3DHunterRackArtdb6a0a9537e25e40f7e5
+    surfaceAxis: XZ
+  - label: middle shelf 0
+    min: -0.25, -0.3, 0.28125
+    max: 0.25, 0.3, 0.5
+    color: '#6b675e'
+    surface: CMU3DHunterRackArt30e0b3f2363caacde091
+    surfaceAxis: XZ
+  - label: lower shelf 0
+    min: -0.25, -0.3, 0.03125
+    max: 0.25, 0.3, 0.25
+    color: '#6b675e'
+    surface: CMU3DHunterRackArt30e0b3f2363caacde091
+    surfaceAxis: XZ
+  supportSurfaces:
+  - upper shelf 0
+  spriteStates:
+    rack:
+      frames:
+      - parts:
+        - label: left upright 0
+          min: -0.34375, -0.065, 0.78125
+          max: -0.28125, 0.065, 0.8125
+          color: '#6b675e'
+          surface: CMU3DHunterRackArtd265a04bf8161a115ae1
+          surfaceAxis: XZ
+        - label: left upright 1
+          min: -0.375, -0.065, 0
+          max: -0.25, 0.065, 0.78125
+          color: '#6b675e'
+          surface: CMU3DHunterRackArt1a2cb83221db03c7149b
+          surfaceAxis: XZ
+        - label: right upright 0
+          min: 0.28125, -0.065, 0.78125
+          max: 0.34375, 0.065, 0.8125
+          color: '#6b675e'
+          surface: CMU3DHunterRackArtd265a04bf8161a115ae1
+          surfaceAxis: XZ
+        - label: right upright 1
+          min: 0.25, -0.065, 0
+          max: 0.375, 0.065, 0.78125
+          color: '#6b675e'
+          surface: CMU3DHunterRackArtcbd8056f6cef24fc7cf6
+          surfaceAxis: XZ
+        - label: upper shelf 0
+          min: -0.25, -0.3, 0.53125
+          max: 0.25, 0.3, 0.75
+          color: '#6b675e'
+          surface: CMU3DHunterRackArtdb6a0a9537e25e40f7e5
+          surfaceAxis: XZ
+        - label: middle shelf 0
+          min: -0.25, -0.3, 0.28125
+          max: 0.25, 0.3, 0.5
+          color: '#6b675e'
+          surface: CMU3DHunterRackArt30e0b3f2363caacde091
+          surfaceAxis: XZ
+        - label: lower shelf 0
+          min: -0.25, -0.3, 0.03125
+          max: 0.25, 0.3, 0.25
+          color: '#6b675e'
+          surface: CMU3DHunterRackArt30e0b3f2363caacde091
+          surfaceAxis: XZ
+      delays:
+      - 1
+  description: Three shelves between two source-painted uprights. Shelf depth follows the fixture, and post thickness
+    is inferred.
+- type: cmu3DSurface
+  id: CMU3DHunterRackArtd265a04bf8161a115ae1
+  atlasIndex: 7303
+  texture: /Textures/CMU14/ThreeD/HunterStorageRack/CMU3DHunterRackArtd265a04bf8161a115ae1.png
+- type: cmu3DSurface
+  id: CMU3DHunterRackArt1a2cb83221db03c7149b
+  atlasIndex: 7304
+  texture: /Textures/CMU14/ThreeD/HunterStorageRack/CMU3DHunterRackArt1a2cb83221db03c7149b.png
+- type: cmu3DSurface
+  id: CMU3DHunterRackArtcbd8056f6cef24fc7cf6
+  atlasIndex: 7305
+  texture: /Textures/CMU14/ThreeD/HunterStorageRack/CMU3DHunterRackArtcbd8056f6cef24fc7cf6.png
+- type: cmu3DSurface
+  id: CMU3DHunterRackArtdb6a0a9537e25e40f7e5
+  atlasIndex: 7306
+  texture: /Textures/CMU14/ThreeD/HunterStorageRack/CMU3DHunterRackArtdb6a0a9537e25e40f7e5.png
+- type: cmu3DSurface
+  id: CMU3DHunterRackArt30e0b3f2363caacde091
+  atlasIndex: 7307
+  texture: /Textures/CMU14/ThreeD/HunterStorageRack/CMU3DHunterRackArt30e0b3f2363caacde091.png

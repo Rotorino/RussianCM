@@ -135,6 +135,9 @@ public sealed partial class ChatSystem : SharedChatSystem
         switch (ev.New)
         {
             case GameRunLevel.InRound:
+                // CMU14: keep lobby OOC available in Gun Game, including the admin toggle.
+                if (EntityManager.System<GameTicker>().CurrentPreset?.ID == "CMUGunGame")
+                    break;
                 if (!_configurationManager.GetCVar(CCVars.OocEnableDuringRound))
                     _configurationManager.SetCVar(CCVars.OocEnabled, false);
                 break;

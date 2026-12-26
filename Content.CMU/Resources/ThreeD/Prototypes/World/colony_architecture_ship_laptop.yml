@@ -1,0 +1,131 @@
+- type: cmu3DModel
+  id: CMU3DShipRequisitionLaptop
+  label: Bush requisition laptop
+  status: draft
+  sourcePrototypes:
+  - CMUBosenmoriExact52a504fb335e4b61
+  referencePrototype: CMUBosenmoriExact52a504fb335e4b61
+  referenceRsi: CMU14/Bosenmori/Exact/33f02f49f1f6a965daa2.rsi
+  referenceState: source
+  sourceDirections: 1
+  sourceSpriteOffset: 0,0
+  placement: surface
+  parts: &id001
+  - label: Top bezel
+    min: -0.28125, 0.14, 0.3625
+    max: 0.28125, 0.17, 0.39375
+    color: '#FFFFFF'
+    surface: CMU3DShipLaptopArt3ca6c880e695a7909b4a
+    surfaceAxis: XZ
+  - label: Top bezel
+    min: -0.3125, 0.14, 0.33125
+    max: 0.3125, 0.17, 0.3625
+    color: '#FFFFFF'
+    surface: CMU3DShipLaptopArtd87c751e0832efe365d6
+    surfaceAxis: XZ
+  - label: Left bezel
+    min: -0.3125, 0.14, 0.1125
+    max: -0.25, 0.17, 0.33125
+    color: '#FFFFFF'
+    surface: CMU3DShipLaptopArtda7972fa4ddad6eefb51
+    surfaceAxis: XZ
+  - label: Display
+    min: -0.25, 0.147, 0.1125
+    max: 0.25, 0.17, 0.33125
+    color: '#FFFFFF'
+    surface: CMU3DShipLaptopArtb7a2a5dc539053c35139
+    surfaceAxis: XZ
+  - label: Right bezel
+    min: 0.25, 0.14, 0.1125
+    max: 0.3125, 0.17, 0.33125
+    color: '#FFFFFF'
+    surface: CMU3DShipLaptopArt368dfc08b541e5817382
+    surfaceAxis: XZ
+  - label: LED strip
+    min: -0.3125, 0.14, 0.08125
+    max: 0.3125, 0.17, 0.1125
+    color: '#FFFFFF'
+    surface: CMU3DShipLaptopArt4e7c4f6e2a6bccb57a18
+    surfaceAxis: XZ
+  - label: Hinge
+    min: -0.3125, 0.133, 0.05
+    max: 0.3125, 0.17, 0.08125
+    color: '#FFFFFF'
+    surface: CMU3DShipLaptopArtf7d2ffa00d90b429bac3
+    surfaceAxis: XZ
+  - label: Function row
+    min: -0.3125, 0.109375, 0
+    max: 0.3125, 0.140625, 0.05
+    color: '#FFFFFF'
+    surface: CMU3DShipLaptopArtdb7d7f17f258e22d4264
+    surfaceAxis: XY
+  - label: Keys
+    min: -0.3125, -0.046875, 0
+    max: 0.3125, 0.109375, 0.054
+    color: '#FFFFFF'
+    surface: CMU3DShipLaptopArt27644c9b2a549b293ab1
+    surfaceAxis: XY
+  - label: Palm rest
+    min: -0.3125, -0.109375, 0
+    max: 0.3125, -0.046875, 0.048
+    color: '#FFFFFF'
+    surface: CMU3DShipLaptopArt7a54aa1f2771bb6cae7e
+    surfaceAxis: XY
+  - label: Palm rest
+    min: -0.28125, -0.140625, 0
+    max: 0.28125, -0.109375, 0.048
+    color: '#FFFFFF'
+    surface: CMU3DShipLaptopArt0529f5d8de156d0adb6d
+    surfaceAxis: XY
+  spriteStates:
+    source:
+      delays:
+      - 1
+      frames:
+      - parts: *id001
+  description: Bush lower desk 394. The stock single noRot view stays south at the saved west transform. The inferred
+    upright screen has a .007 tile inset. Keyboard rows follow the tabletop.
+- type: cmu3DSurface
+  id: CMU3DShipLaptopArt3ca6c880e695a7909b4a
+  atlasIndex: 45012
+  texture: /Textures/CMU14/ThreeD/ShipLaptop/CMU3DShipLaptopArt3ca6c880e695a7909b4a.png
+- type: cmu3DSurface
+  id: CMU3DShipLaptopArtd87c751e0832efe365d6
+  atlasIndex: 45013
+  texture: /Textures/CMU14/ThreeD/ShipLaptop/CMU3DShipLaptopArtd87c751e0832efe365d6.png
+- type: cmu3DSurface
+  id: CMU3DShipLaptopArtda7972fa4ddad6eefb51
+  atlasIndex: 45014
+  texture: /Textures/CMU14/ThreeD/ShipLaptop/CMU3DShipLaptopArtda7972fa4ddad6eefb51.png
+- type: cmu3DSurface
+  id: CMU3DShipLaptopArtb7a2a5dc539053c35139
+  atlasIndex: 45015
+  texture: /Textures/CMU14/ThreeD/ShipLaptop/CMU3DShipLaptopArtb7a2a5dc539053c35139.png
+- type: cmu3DSurface
+  id: CMU3DShipLaptopArt368dfc08b541e5817382
+  atlasIndex: 45016
+  texture: /Textures/CMU14/ThreeD/ShipLaptop/CMU3DShipLaptopArt368dfc08b541e5817382.png
+- type: cmu3DSurface
+  id: CMU3DShipLaptopArt4e7c4f6e2a6bccb57a18
+  atlasIndex: 45017
+  texture: /Textures/CMU14/ThreeD/ShipLaptop/CMU3DShipLaptopArt4e7c4f6e2a6bccb57a18.png
+- type: cmu3DSurface
+  id: CMU3DShipLaptopArtf7d2ffa00d90b429bac3
+  atlasIndex: 45018
+  texture: /Textures/CMU14/ThreeD/ShipLaptop/CMU3DShipLaptopArtf7d2ffa00d90b429bac3.png
+- type: cmu3DSurface
+  id: CMU3DShipLaptopArtdb7d7f17f258e22d4264
+  atlasIndex: 45019
+  texture: /Textures/CMU14/ThreeD/ShipLaptop/CMU3DShipLaptopArtdb7d7f17f258e22d4264.png
+- type: cmu3DSurface
+  id: CMU3DShipLaptopArt27644c9b2a549b293ab1
+  atlasIndex: 45020
+  texture: /Textures/CMU14/ThreeD/ShipLaptop/CMU3DShipLaptopArt27644c9b2a549b293ab1.png
+- type: cmu3DSurface
+  id: CMU3DShipLaptopArt7a54aa1f2771bb6cae7e
+  atlasIndex: 45021
+  texture: /Textures/CMU14/ThreeD/ShipLaptop/CMU3DShipLaptopArt7a54aa1f2771bb6cae7e.png
+- type: cmu3DSurface
+  id: CMU3DShipLaptopArt0529f5d8de156d0adb6d
+  atlasIndex: 45022
+  texture: /Textures/CMU14/ThreeD/ShipLaptop/CMU3DShipLaptopArt0529f5d8de156d0adb6d.png

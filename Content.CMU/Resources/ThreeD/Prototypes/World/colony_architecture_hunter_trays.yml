@@ -1,0 +1,122 @@
+- type: cmu3DModel
+  id: CMU3DHunterGrowingTray
+  label: Hunter hydroponics tray
+  status: draft
+  sourcePrototypes:
+  - CMUHunterShipPlacedCMHydroponicsTrayYautjaTraySouth
+  referencePrototype: CMUHunterShipPlacedCMHydroponicsTrayYautjaTraySouth
+  referenceRsi: CMU14/HunterShip/obj/structures/machinery/hydroponics.rsi
+  referenceState: yautja_tray
+  sourceDirections: 1
+  referenceDirection: 0
+  sourcePinnedFacing: true
+  sourceSpriteOffset: 0,0
+  parts: &id001
+  - label: case
+    min: -0.46875, -0.375, 0.48
+    max: 0.46875, 0.375, 0.72
+    color: '#FFFFFF'
+    surface: CMU3DHunterTrayArt7ea3398b55876a908b9e
+    surfaceAxis: XZ
+  - label: case
+    min: -0.4375, -0.375, 0.36
+    max: 0.4375, 0.375, 0.48
+    color: '#FFFFFF'
+    surface: CMU3DHunterTrayArt2e7bf40da8421075632a
+    surfaceAxis: XZ
+  - label: case
+    min: -0.46875, -0.375, 0
+    max: 0.46875, 0.375, 0.36
+    color: '#FFFFFF'
+    surface: CMU3DHunterTrayArtcddf45f586c5acbc2283
+    surfaceAxis: XZ
+  - label: lip
+    min: -0.46875, 0.28125, 0.72
+    max: 0.46875, 0.375, 0.78
+    color: '#FFFFFF'
+    surface: CMU3DHunterTrayArt518e8350f5cf3210ebda
+    surfaceAxis: XY
+  - label: lip
+    min: -0.5, -0.28125, 0.72
+    max: -0.40625, 0.28125, 0.78
+    color: '#FFFFFF'
+    surface: CMU3DHunterTrayArt9c2bc5b8301e9b0f92d6
+    surfaceAxis: XY
+  - label: lip
+    min: 0.40625, -0.28125, 0.72
+    max: 0.5, 0.28125, 0.78
+    color: '#FFFFFF'
+    surface: CMU3DHunterTrayArtad5c8d3dcf74d88cef5b
+    surfaceAxis: XY
+  - label: lip
+    min: -0.5, -0.375, 0.72
+    max: 0.5, -0.28125, 0.78
+    color: '#FFFFFF'
+    surface: CMU3DHunterTrayArta5bdd2cf5001b5625831
+    surfaceAxis: XY
+  - label: inner return
+    min: -0.40625, 0.1875, 0.72
+    max: 0.40625, 0.28125, 0.745
+    color: '#FFFFFF'
+    surface: CMU3DHunterTrayArt8aa4a0678cd14684b151
+    surfaceAxis: XY
+  - label: inner return
+    min: -0.40625, -0.28125, 0.72
+    max: 0.40625, -0.1875, 0.745
+    color: '#FFFFFF'
+    surface: CMU3DHunterTrayArt070aa2d3c9ea1b148b40
+    surfaceAxis: XY
+  - label: bed
+    min: -0.40625, -0.1875, 0.72
+    max: 0.40625, 0.1875, 0.725
+    color: '#FFFFFF'
+    surface: CMU3DHunterTrayArt3409f3ad48a95b2f3e01
+    surfaceAxis: XY
+  spriteStates:
+    yautja_tray:
+      frames:
+      - parts: *id001
+      delays:
+      - 1
+  description: Stock empty tray. Depth .75, housing height .72 and raised lip .78 inferred from the painted projection.
+    Additional visible crop and alert layers require fallback.
+- type: cmu3DSurface
+  id: CMU3DHunterTrayArt7ea3398b55876a908b9e
+  atlasIndex: 22983
+  texture: /Textures/CMU14/ThreeD/HunterTrays/CMU3DHunterTrayArt7ea3398b55876a908b9e.png
+- type: cmu3DSurface
+  id: CMU3DHunterTrayArt2e7bf40da8421075632a
+  atlasIndex: 22984
+  texture: /Textures/CMU14/ThreeD/HunterTrays/CMU3DHunterTrayArt2e7bf40da8421075632a.png
+- type: cmu3DSurface
+  id: CMU3DHunterTrayArtcddf45f586c5acbc2283
+  atlasIndex: 22985
+  texture: /Textures/CMU14/ThreeD/HunterTrays/CMU3DHunterTrayArtcddf45f586c5acbc2283.png
+- type: cmu3DSurface
+  id: CMU3DHunterTrayArt518e8350f5cf3210ebda
+  atlasIndex: 22986
+  texture: /Textures/CMU14/ThreeD/HunterTrays/CMU3DHunterTrayArt518e8350f5cf3210ebda.png
+- type: cmu3DSurface
+  id: CMU3DHunterTrayArt9c2bc5b8301e9b0f92d6
+  atlasIndex: 22987
+  texture: /Textures/CMU14/ThreeD/HunterTrays/CMU3DHunterTrayArt9c2bc5b8301e9b0f92d6.png
+- type: cmu3DSurface
+  id: CMU3DHunterTrayArtad5c8d3dcf74d88cef5b
+  atlasIndex: 22988
+  texture: /Textures/CMU14/ThreeD/HunterTrays/CMU3DHunterTrayArtad5c8d3dcf74d88cef5b.png
+- type: cmu3DSurface
+  id: CMU3DHunterTrayArta5bdd2cf5001b5625831
+  atlasIndex: 22989
+  texture: /Textures/CMU14/ThreeD/HunterTrays/CMU3DHunterTrayArta5bdd2cf5001b5625831.png
+- type: cmu3DSurface
+  id: CMU3DHunterTrayArt8aa4a0678cd14684b151
+  atlasIndex: 22990
+  texture: /Textures/CMU14/ThreeD/HunterTrays/CMU3DHunterTrayArt8aa4a0678cd14684b151.png
+- type: cmu3DSurface
+  id: CMU3DHunterTrayArt070aa2d3c9ea1b148b40
+  atlasIndex: 22991
+  texture: /Textures/CMU14/ThreeD/HunterTrays/CMU3DHunterTrayArt070aa2d3c9ea1b148b40.png
+- type: cmu3DSurface
+  id: CMU3DHunterTrayArt3409f3ad48a95b2f3e01
+  atlasIndex: 22992
+  texture: /Textures/CMU14/ThreeD/HunterTrays/CMU3DHunterTrayArt3409f3ad48a95b2f3e01.png

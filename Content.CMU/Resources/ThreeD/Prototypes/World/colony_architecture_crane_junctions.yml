@@ -1,0 +1,951 @@
+- type: cmu3DModel
+  id: CMU3DCraneJunction3
+  label: Cargo crane rail t-joint
+  status: draft
+  referencePrototype: RMCOverheadCraneTrack3
+  sourcePrototypes:
+  - RMCOverheadCraneTrack3
+  referenceRsi: _RMC14/Structures/overhead_crane_track.rsi
+  referenceState: t-joint
+  referenceDirection: 0
+  sourceDirections: 1
+  sourceSpriteOffset: 0, 0.45
+  sourceSpriteRotates: true
+  useEntityRotation: true
+  parts:
+  - label: lower bearing flange
+    min: -0.21875, 0.3125, 2.82
+    max: 0.1875, 0.5, 2.86
+    color: '#646464'
+  - label: lower bearing flange
+    min: -0.5, -0.125, 2.82
+    max: 0.5, 0.3125, 2.86
+    color: '#646464'
+  - label: inset support web
+    min: -0.1875, 0.28125, 2.86
+    max: 0.15625, 0.5, 2.95
+    color: '#808080'
+  - label: inset support web
+    min: -0.5, -0.09375, 2.86
+    max: 0.5, 0.28125, 2.95
+    color: '#808080'
+  - label: recessed rust channel
+    min: -0.0625, 0.25, 2.95
+    max: 0.03125, 0.5, 2.965
+    color: '#FFFFFF'
+    surface: CMU3DCraneJunctionArt41b7a05b8664067642ab
+    surfaceAxis: XY
+  - label: recessed rust channel
+    min: -0.5, 0.125, 2.95
+    max: 0.5, 0.21875, 2.965
+    color: '#FFFFFF'
+    surface: CMU3DCraneJunctionArtba550f40eeea8e446be6
+    surfaceAxis: XY
+  - label: upper running flange
+    min: -0.21875, 0.3125, 2.95
+    max: -0.0625, 0.5, 3.02
+    color: '#FFFFFF'
+    surface: CMU3DCraneJunctionArta1fb40dfd6123165907b
+    surfaceAxis: XY
+  - label: upper running flange
+    min: 0.03125, 0.3125, 2.95
+    max: 0.1875, 0.5, 3.02
+    color: '#FFFFFF'
+    surface: CMU3DCraneJunctionArta851b4763f3bc7dc0ed2
+    surfaceAxis: XY
+  - label: upper running flange
+    min: -0.5, 0.25, 2.95
+    max: -0.0625, 0.3125, 3.02
+    color: '#FFFFFF'
+    surface: CMU3DCraneJunctionArt1e711f5b61d0416b67ae
+    surfaceAxis: XY
+  - label: upper running flange
+    min: 0.03125, 0.25, 2.95
+    max: 0.5, 0.3125, 3.02
+    color: '#FFFFFF'
+    surface: CMU3DCraneJunctionArte05263a5223018718c06
+    surfaceAxis: XY
+  - label: upper running flange
+    min: -0.5, 0.21875, 2.95
+    max: 0.5, 0.25, 3.02
+    color: '#FFFFFF'
+    surface: CMU3DCraneJunctionArt90852a4db5984e622ad3
+    surfaceAxis: XY
+  - label: upper running flange
+    min: -0.5, -0.125, 2.95
+    max: 0.5, 0.125, 3.02
+    color: '#FFFFFF'
+    surface: CMU3DCraneJunctionArtd556174fc99fd370e7e4
+    surfaceAxis: XY
+  spriteStates:
+    t-joint:
+      frames:
+      - parts:
+        - label: lower bearing flange
+          min: -0.21875, 0.3125, 2.82
+          max: 0.1875, 0.5, 2.86
+          color: '#646464'
+        - label: lower bearing flange
+          min: -0.5, -0.125, 2.82
+          max: 0.5, 0.3125, 2.86
+          color: '#646464'
+        - label: inset support web
+          min: -0.1875, 0.28125, 2.86
+          max: 0.15625, 0.5, 2.95
+          color: '#808080'
+        - label: inset support web
+          min: -0.5, -0.09375, 2.86
+          max: 0.5, 0.28125, 2.95
+          color: '#808080'
+        - label: recessed rust channel
+          min: -0.0625, 0.25, 2.95
+          max: 0.03125, 0.5, 2.965
+          color: '#FFFFFF'
+          surface: CMU3DCraneJunctionArt41b7a05b8664067642ab
+          surfaceAxis: XY
+        - label: recessed rust channel
+          min: -0.5, 0.125, 2.95
+          max: 0.5, 0.21875, 2.965
+          color: '#FFFFFF'
+          surface: CMU3DCraneJunctionArtba550f40eeea8e446be6
+          surfaceAxis: XY
+        - label: upper running flange
+          min: -0.21875, 0.3125, 2.95
+          max: -0.0625, 0.5, 3.02
+          color: '#FFFFFF'
+          surface: CMU3DCraneJunctionArta1fb40dfd6123165907b
+          surfaceAxis: XY
+        - label: upper running flange
+          min: 0.03125, 0.3125, 2.95
+          max: 0.1875, 0.5, 3.02
+          color: '#FFFFFF'
+          surface: CMU3DCraneJunctionArta851b4763f3bc7dc0ed2
+          surfaceAxis: XY
+        - label: upper running flange
+          min: -0.5, 0.25, 2.95
+          max: -0.0625, 0.3125, 3.02
+          color: '#FFFFFF'
+          surface: CMU3DCraneJunctionArt1e711f5b61d0416b67ae
+          surfaceAxis: XY
+        - label: upper running flange
+          min: 0.03125, 0.25, 2.95
+          max: 0.5, 0.3125, 3.02
+          color: '#FFFFFF'
+          surface: CMU3DCraneJunctionArte05263a5223018718c06
+          surfaceAxis: XY
+        - label: upper running flange
+          min: -0.5, 0.21875, 2.95
+          max: 0.5, 0.25, 3.02
+          color: '#FFFFFF'
+          surface: CMU3DCraneJunctionArt90852a4db5984e622ad3
+          surfaceAxis: XY
+        - label: upper running flange
+          min: -0.5, -0.125, 2.95
+          max: 0.5, 0.125, 3.02
+          color: '#FFFFFF'
+          surface: CMU3DCraneJunctionArtd556174fc99fd370e7e4
+          surfaceAxis: XY
+      delays:
+      - 1
+  description: Source-colored running flange and rust channel on a recessed web. Heights match the adjacent crane
+    rails.
+- type: cmu3DModel
+  id: CMU3DCraneJunction7South
+  label: Cargo crane rail corner
+  status: draft
+  referencePrototype: RMCOverheadCraneTrack7
+  sourcePrototypes:
+  - RMCOverheadCraneTrack7
+  referenceRsi: _RMC14/Structures/overhead_crane_track.rsi
+  referenceState: corner
+  referenceDirection: 0
+  sourceDirections: 4
+  sourceSpriteOffset: 0, 0.45
+  sourceSpriteRotates: true
+  useEntityRotation: true
+  parts:
+  - label: lower bearing flange
+    min: -0.21875, -0.125, 2.82
+    max: 0.5, 0.3125, 2.86
+    color: '#646464'
+  - label: lower bearing flange
+    min: -0.21875, -0.5, 2.82
+    max: 0.1875, -0.125, 2.86
+    color: '#646464'
+  - label: inset support web
+    min: -0.1875, -0.09375, 2.86
+    max: 0.5, 0.28125, 2.95
+    color: '#808080'
+  - label: inset support web
+    min: -0.1875, -0.5, 2.86
+    max: 0.15625, -0.09375, 2.95
+    color: '#808080'
+  - label: recessed rust channel
+    min: -0.0625, 0.125, 2.95
+    max: 0.5, 0.21875, 2.965
+    color: '#FFFFFF'
+    surface: CMU3DCraneJunctionArt028d07d8dba53089df0a
+    surfaceAxis: XY
+  - label: recessed rust channel
+    min: -0.0625, -0.5, 2.95
+    max: 0.03125, 0.125, 2.965
+    color: '#FFFFFF'
+    surface: CMU3DCraneJunctionArta02836f3cf7a88f2a5c6
+    surfaceAxis: XY
+  - label: upper running flange
+    min: -0.21875, 0.21875, 2.95
+    max: 0.5, 0.3125, 3.02
+    color: '#FFFFFF'
+    surface: CMU3DCraneJunctionArtb173afe289367a00fc0e
+    surfaceAxis: XY
+  - label: upper running flange
+    min: 0.03125, -0.125, 2.95
+    max: 0.5, 0.125, 3.02
+    color: '#FFFFFF'
+    surface: CMU3DCraneJunctionArtde8f2f3d86685a5f620f
+    surfaceAxis: XY
+  - label: upper running flange
+    min: -0.21875, -0.5, 2.95
+    max: -0.0625, 0.21875, 3.02
+    color: '#FFFFFF'
+    surface: CMU3DCraneJunctionArt53f5337297e22006cc26
+    surfaceAxis: XY
+  - label: upper running flange
+    min: 0.03125, -0.5, 2.95
+    max: 0.1875, -0.125, 3.02
+    color: '#FFFFFF'
+    surface: CMU3DCraneJunctionArte881f653b44be25e66dd
+    surfaceAxis: XY
+  spriteStates:
+    corner:
+      frames:
+      - parts:
+        - label: lower bearing flange
+          min: -0.21875, -0.125, 2.82
+          max: 0.5, 0.3125, 2.86
+          color: '#646464'
+        - label: lower bearing flange
+          min: -0.21875, -0.5, 2.82
+          max: 0.1875, -0.125, 2.86
+          color: '#646464'
+        - label: inset support web
+          min: -0.1875, -0.09375, 2.86
+          max: 0.5, 0.28125, 2.95
+          color: '#808080'
+        - label: inset support web
+          min: -0.1875, -0.5, 2.86
+          max: 0.15625, -0.09375, 2.95
+          color: '#808080'
+        - label: recessed rust channel
+          min: -0.0625, 0.125, 2.95
+          max: 0.5, 0.21875, 2.965
+          color: '#FFFFFF'
+          surface: CMU3DCraneJunctionArt028d07d8dba53089df0a
+          surfaceAxis: XY
+        - label: recessed rust channel
+          min: -0.0625, -0.5, 2.95
+          max: 0.03125, 0.125, 2.965
+          color: '#FFFFFF'
+          surface: CMU3DCraneJunctionArta02836f3cf7a88f2a5c6
+          surfaceAxis: XY
+        - label: upper running flange
+          min: -0.21875, 0.21875, 2.95
+          max: 0.5, 0.3125, 3.02
+          color: '#FFFFFF'
+          surface: CMU3DCraneJunctionArtb173afe289367a00fc0e
+          surfaceAxis: XY
+        - label: upper running flange
+          min: 0.03125, -0.125, 2.95
+          max: 0.5, 0.125, 3.02
+          color: '#FFFFFF'
+          surface: CMU3DCraneJunctionArtde8f2f3d86685a5f620f
+          surfaceAxis: XY
+        - label: upper running flange
+          min: -0.21875, -0.5, 2.95
+          max: -0.0625, 0.21875, 3.02
+          color: '#FFFFFF'
+          surface: CMU3DCraneJunctionArt53f5337297e22006cc26
+          surfaceAxis: XY
+        - label: upper running flange
+          min: 0.03125, -0.5, 2.95
+          max: 0.1875, -0.125, 3.02
+          color: '#FFFFFF'
+          surface: CMU3DCraneJunctionArte881f653b44be25e66dd
+          surfaceAxis: XY
+      delays:
+      - 1
+  description: Source-colored running flange and rust channel on a recessed web. Heights match the adjacent crane
+    rails.
+  directionalModels: &id001
+  - CMU3DCraneJunction7South
+  - CMU3DCraneJunction7North
+  - CMU3DCraneJunction7East
+  - CMU3DCraneJunction7West
+  yawOffset: 0
+- type: cmu3DModel
+  id: CMU3DCraneJunction7North
+  label: Cargo crane rail corner
+  status: draft
+  referencePrototype: RMCOverheadCraneTrack7
+  sourcePrototypes: []
+  referenceRsi: _RMC14/Structures/overhead_crane_track.rsi
+  referenceState: corner
+  referenceDirection: 1
+  sourceDirections: 4
+  sourceSpriteOffset: 0, 0.45
+  sourceSpriteRotates: true
+  useEntityRotation: true
+  parts:
+  - label: lower bearing flange
+    min: -0.5, -0.125, 2.82
+    max: 0.1875, 0.3125, 2.86
+    color: '#646464'
+  - label: lower bearing flange
+    min: -0.21875, -0.5, 2.82
+    max: 0.1875, -0.125, 2.86
+    color: '#646464'
+  - label: inset support web
+    min: -0.5, -0.09375, 2.86
+    max: 0.15625, 0.28125, 2.95
+    color: '#808080'
+  - label: inset support web
+    min: -0.1875, -0.5, 2.86
+    max: 0.15625, -0.09375, 2.95
+    color: '#808080'
+  - label: recessed rust channel
+    min: -0.5, 0.125, 2.95
+    max: 0.03125, 0.21875, 2.965
+    color: '#FFFFFF'
+    surface: CMU3DCraneJunctionArtd6acc8bc0338b3a6722f
+    surfaceAxis: XY
+  - label: recessed rust channel
+    min: -0.0625, -0.5, 2.95
+    max: 0.03125, 0.125, 2.965
+    color: '#FFFFFF'
+    surface: CMU3DCraneJunctionArta02836f3cf7a88f2a5c6
+    surfaceAxis: XY
+  - label: upper running flange
+    min: -0.5, 0.21875, 2.95
+    max: 0.1875, 0.3125, 3.02
+    color: '#FFFFFF'
+    surface: CMU3DCraneJunctionArt31dbc356ce1547218ff7
+    surfaceAxis: XY
+  - label: upper running flange
+    min: -0.5, -0.125, 2.95
+    max: -0.0625, 0.125, 3.02
+    color: '#FFFFFF'
+    surface: CMU3DCraneJunctionArt3d254f5cb099ebed2fdd
+    surfaceAxis: XY
+  - label: upper running flange
+    min: -0.21875, -0.5, 2.95
+    max: -0.0625, -0.125, 3.02
+    color: '#FFFFFF'
+    surface: CMU3DCraneJunctionArtd92ef8aa8702c8cad1f2
+    surfaceAxis: XY
+  - label: upper running flange
+    min: 0.03125, -0.5, 2.95
+    max: 0.1875, 0.21875, 3.02
+    color: '#FFFFFF'
+    surface: CMU3DCraneJunctionArt0b2a9de67a9c3c4c521b
+    surfaceAxis: XY
+  spriteStates:
+    corner:
+      frames:
+      - parts:
+        - label: lower bearing flange
+          min: -0.5, -0.125, 2.82
+          max: 0.1875, 0.3125, 2.86
+          color: '#646464'
+        - label: lower bearing flange
+          min: -0.21875, -0.5, 2.82
+          max: 0.1875, -0.125, 2.86
+          color: '#646464'
+        - label: inset support web
+          min: -0.5, -0.09375, 2.86
+          max: 0.15625, 0.28125, 2.95
+          color: '#808080'
+        - label: inset support web
+          min: -0.1875, -0.5, 2.86
+          max: 0.15625, -0.09375, 2.95
+          color: '#808080'
+        - label: recessed rust channel
+          min: -0.5, 0.125, 2.95
+          max: 0.03125, 0.21875, 2.965
+          color: '#FFFFFF'
+          surface: CMU3DCraneJunctionArtd6acc8bc0338b3a6722f
+          surfaceAxis: XY
+        - label: recessed rust channel
+          min: -0.0625, -0.5, 2.95
+          max: 0.03125, 0.125, 2.965
+          color: '#FFFFFF'
+          surface: CMU3DCraneJunctionArta02836f3cf7a88f2a5c6
+          surfaceAxis: XY
+        - label: upper running flange
+          min: -0.5, 0.21875, 2.95
+          max: 0.1875, 0.3125, 3.02
+          color: '#FFFFFF'
+          surface: CMU3DCraneJunctionArt31dbc356ce1547218ff7
+          surfaceAxis: XY
+        - label: upper running flange
+          min: -0.5, -0.125, 2.95
+          max: -0.0625, 0.125, 3.02
+          color: '#FFFFFF'
+          surface: CMU3DCraneJunctionArt3d254f5cb099ebed2fdd
+          surfaceAxis: XY
+        - label: upper running flange
+          min: -0.21875, -0.5, 2.95
+          max: -0.0625, -0.125, 3.02
+          color: '#FFFFFF'
+          surface: CMU3DCraneJunctionArtd92ef8aa8702c8cad1f2
+          surfaceAxis: XY
+        - label: upper running flange
+          min: 0.03125, -0.5, 2.95
+          max: 0.1875, 0.21875, 3.02
+          color: '#FFFFFF'
+          surface: CMU3DCraneJunctionArt0b2a9de67a9c3c4c521b
+          surfaceAxis: XY
+      delays:
+      - 1
+  description: Source-colored running flange and rust channel on a recessed web. Heights match the adjacent crane
+    rails.
+  directionalModels: *id001
+  yawOffset: -180
+- type: cmu3DModel
+  id: CMU3DCraneJunction7East
+  label: Cargo crane rail corner
+  status: draft
+  referencePrototype: RMCOverheadCraneTrack7
+  sourcePrototypes: []
+  referenceRsi: _RMC14/Structures/overhead_crane_track.rsi
+  referenceState: corner
+  referenceDirection: 2
+  sourceDirections: 4
+  sourceSpriteOffset: 0, 0.45
+  sourceSpriteRotates: true
+  useEntityRotation: true
+  parts:
+  - label: lower bearing flange
+    min: -0.21875, 0.3125, 2.82
+    max: 0.1875, 0.5, 2.86
+    color: '#646464'
+  - label: lower bearing flange
+    min: -0.21875, -0.125, 2.82
+    max: 0.5, 0.3125, 2.86
+    color: '#646464'
+  - label: inset support web
+    min: -0.1875, 0.28125, 2.86
+    max: 0.15625, 0.5, 2.95
+    color: '#808080'
+  - label: inset support web
+    min: -0.1875, -0.09375, 2.86
+    max: 0.5, 0.28125, 2.95
+    color: '#808080'
+  - label: recessed rust channel
+    min: -0.0625, 0.21875, 2.95
+    max: 0.03125, 0.5, 2.965
+    color: '#FFFFFF'
+    surface: CMU3DCraneJunctionArt0ef1de5d63d943f2c98a
+    surfaceAxis: XY
+  - label: recessed rust channel
+    min: -0.0625, 0.125, 2.95
+    max: 0.5, 0.21875, 2.965
+    color: '#FFFFFF'
+    surface: CMU3DCraneJunctionArt260cef7d220507a9317f
+    surfaceAxis: XY
+  - label: upper running flange
+    min: 0.03125, 0.3125, 2.95
+    max: 0.1875, 0.5, 3.02
+    color: '#FFFFFF'
+    surface: CMU3DCraneJunctionArta851b4763f3bc7dc0ed2
+    surfaceAxis: XY
+  - label: upper running flange
+    min: 0.03125, 0.21875, 2.95
+    max: 0.5, 0.3125, 3.02
+    color: '#FFFFFF'
+    surface: CMU3DCraneJunctionArt84041e792d02f153e89d
+    surfaceAxis: XY
+  - label: upper running flange
+    min: -0.21875, 0.125, 2.95
+    max: -0.0625, 0.5, 3.02
+    color: '#FFFFFF'
+    surface: CMU3DCraneJunctionArt58166b95cfc75f5808ce
+    surfaceAxis: XY
+  - label: upper running flange
+    min: -0.21875, -0.125, 2.95
+    max: 0.5, 0.125, 3.02
+    color: '#FFFFFF'
+    surface: CMU3DCraneJunctionArta65d8ebe1f1c799e1f2c
+    surfaceAxis: XY
+  spriteStates:
+    corner:
+      frames:
+      - parts:
+        - label: lower bearing flange
+          min: -0.21875, 0.3125, 2.82
+          max: 0.1875, 0.5, 2.86
+          color: '#646464'
+        - label: lower bearing flange
+          min: -0.21875, -0.125, 2.82
+          max: 0.5, 0.3125, 2.86
+          color: '#646464'
+        - label: inset support web
+          min: -0.1875, 0.28125, 2.86
+          max: 0.15625, 0.5, 2.95
+          color: '#808080'
+        - label: inset support web
+          min: -0.1875, -0.09375, 2.86
+          max: 0.5, 0.28125, 2.95
+          color: '#808080'
+        - label: recessed rust channel
+          min: -0.0625, 0.21875, 2.95
+          max: 0.03125, 0.5, 2.965
+          color: '#FFFFFF'
+          surface: CMU3DCraneJunctionArt0ef1de5d63d943f2c98a
+          surfaceAxis: XY
+        - label: recessed rust channel
+          min: -0.0625, 0.125, 2.95
+          max: 0.5, 0.21875, 2.965
+          color: '#FFFFFF'
+          surface: CMU3DCraneJunctionArt260cef7d220507a9317f
+          surfaceAxis: XY
+        - label: upper running flange
+          min: 0.03125, 0.3125, 2.95
+          max: 0.1875, 0.5, 3.02
+          color: '#FFFFFF'
+          surface: CMU3DCraneJunctionArta851b4763f3bc7dc0ed2
+          surfaceAxis: XY
+        - label: upper running flange
+          min: 0.03125, 0.21875, 2.95
+          max: 0.5, 0.3125, 3.02
+          color: '#FFFFFF'
+          surface: CMU3DCraneJunctionArt84041e792d02f153e89d
+          surfaceAxis: XY
+        - label: upper running flange
+          min: -0.21875, 0.125, 2.95
+          max: -0.0625, 0.5, 3.02
+          color: '#FFFFFF'
+          surface: CMU3DCraneJunctionArt58166b95cfc75f5808ce
+          surfaceAxis: XY
+        - label: upper running flange
+          min: -0.21875, -0.125, 2.95
+          max: 0.5, 0.125, 3.02
+          color: '#FFFFFF'
+          surface: CMU3DCraneJunctionArta65d8ebe1f1c799e1f2c
+          surfaceAxis: XY
+      delays:
+      - 1
+  description: Source-colored running flange and rust channel on a recessed web. Heights match the adjacent crane
+    rails.
+  directionalModels: *id001
+  yawOffset: -90
+- type: cmu3DModel
+  id: CMU3DCraneJunction7West
+  label: Cargo crane rail corner
+  status: draft
+  referencePrototype: RMCOverheadCraneTrack7
+  sourcePrototypes: []
+  referenceRsi: _RMC14/Structures/overhead_crane_track.rsi
+  referenceState: corner
+  referenceDirection: 3
+  sourceDirections: 4
+  sourceSpriteOffset: 0, 0.45
+  sourceSpriteRotates: true
+  useEntityRotation: true
+  parts:
+  - label: lower bearing flange
+    min: -0.21875, 0.3125, 2.82
+    max: 0.1875, 0.5, 2.86
+    color: '#646464'
+  - label: lower bearing flange
+    min: -0.5, -0.125, 2.82
+    max: 0.1875, 0.3125, 2.86
+    color: '#646464'
+  - label: inset support web
+    min: -0.1875, 0.28125, 2.86
+    max: 0.15625, 0.5, 2.95
+    color: '#808080'
+  - label: inset support web
+    min: -0.5, -0.09375, 2.86
+    max: 0.15625, 0.28125, 2.95
+    color: '#808080'
+  - label: recessed rust channel
+    min: -0.0625, 0.21875, 2.95
+    max: 0.03125, 0.5, 2.965
+    color: '#FFFFFF'
+    surface: CMU3DCraneJunctionArt3d3afc8c1c7969ee9e0e
+    surfaceAxis: XY
+  - label: recessed rust channel
+    min: -0.5, 0.125, 2.95
+    max: 0.03125, 0.21875, 2.965
+    color: '#FFFFFF'
+    surface: CMU3DCraneJunctionArt6c11d02be8769f0d6737
+    surfaceAxis: XY
+  - label: upper running flange
+    min: -0.21875, 0.3125, 2.95
+    max: -0.0625, 0.5, 3.02
+    color: '#FFFFFF'
+    surface: CMU3DCraneJunctionArta1fb40dfd6123165907b
+    surfaceAxis: XY
+  - label: upper running flange
+    min: -0.5, 0.21875, 2.95
+    max: -0.0625, 0.3125, 3.02
+    color: '#FFFFFF'
+    surface: CMU3DCraneJunctionArt717f0a730124aef3a5a2
+    surfaceAxis: XY
+  - label: upper running flange
+    min: 0.03125, 0.125, 2.95
+    max: 0.1875, 0.5, 3.02
+    color: '#FFFFFF'
+    surface: CMU3DCraneJunctionArtd074ebff1a49f7f03d69
+    surfaceAxis: XY
+  - label: upper running flange
+    min: -0.5, -0.125, 2.95
+    max: 0.1875, 0.125, 3.02
+    color: '#FFFFFF'
+    surface: CMU3DCraneJunctionArt56be9b631f1a38d09e19
+    surfaceAxis: XY
+  spriteStates:
+    corner:
+      frames:
+      - parts:
+        - label: lower bearing flange
+          min: -0.21875, 0.3125, 2.82
+          max: 0.1875, 0.5, 2.86
+          color: '#646464'
+        - label: lower bearing flange
+          min: -0.5, -0.125, 2.82
+          max: 0.1875, 0.3125, 2.86
+          color: '#646464'
+        - label: inset support web
+          min: -0.1875, 0.28125, 2.86
+          max: 0.15625, 0.5, 2.95
+          color: '#808080'
+        - label: inset support web
+          min: -0.5, -0.09375, 2.86
+          max: 0.15625, 0.28125, 2.95
+          color: '#808080'
+        - label: recessed rust channel
+          min: -0.0625, 0.21875, 2.95
+          max: 0.03125, 0.5, 2.965
+          color: '#FFFFFF'
+          surface: CMU3DCraneJunctionArt3d3afc8c1c7969ee9e0e
+          surfaceAxis: XY
+        - label: recessed rust channel
+          min: -0.5, 0.125, 2.95
+          max: 0.03125, 0.21875, 2.965
+          color: '#FFFFFF'
+          surface: CMU3DCraneJunctionArt6c11d02be8769f0d6737
+          surfaceAxis: XY
+        - label: upper running flange
+          min: -0.21875, 0.3125, 2.95
+          max: -0.0625, 0.5, 3.02
+          color: '#FFFFFF'
+          surface: CMU3DCraneJunctionArta1fb40dfd6123165907b
+          surfaceAxis: XY
+        - label: upper running flange
+          min: -0.5, 0.21875, 2.95
+          max: -0.0625, 0.3125, 3.02
+          color: '#FFFFFF'
+          surface: CMU3DCraneJunctionArt717f0a730124aef3a5a2
+          surfaceAxis: XY
+        - label: upper running flange
+          min: 0.03125, 0.125, 2.95
+          max: 0.1875, 0.5, 3.02
+          color: '#FFFFFF'
+          surface: CMU3DCraneJunctionArtd074ebff1a49f7f03d69
+          surfaceAxis: XY
+        - label: upper running flange
+          min: -0.5, -0.125, 2.95
+          max: 0.1875, 0.125, 3.02
+          color: '#FFFFFF'
+          surface: CMU3DCraneJunctionArt56be9b631f1a38d09e19
+          surfaceAxis: XY
+      delays:
+      - 1
+  description: Source-colored running flange and rust channel on a recessed web. Heights match the adjacent crane
+    rails.
+  directionalModels: *id001
+  yawOffset: 90
+- type: cmu3DModel
+  id: CMU3DCraneJunction12
+  label: Cargo crane rail t-joint4
+  status: draft
+  referencePrototype: RMCOverheadCraneTrack12
+  sourcePrototypes:
+  - RMCOverheadCraneTrack12
+  referenceRsi: _RMC14/Structures/overhead_crane_track.rsi
+  referenceState: t-joint4
+  referenceDirection: 0
+  sourceDirections: 1
+  sourceSpriteOffset: 0, 0.45
+  sourceSpriteRotates: true
+  useEntityRotation: true
+  parts:
+  - label: lower bearing flange
+    min: -0.5, -0.125, 2.82
+    max: 0.5, 0.3125, 2.86
+    color: '#646464'
+  - label: lower bearing flange
+    min: -0.21875, -0.5, 2.82
+    max: 0.1875, -0.125, 2.86
+    color: '#646464'
+  - label: inset support web
+    min: -0.5, -0.09375, 2.86
+    max: 0.5, 0.28125, 2.95
+    color: '#808080'
+  - label: inset support web
+    min: -0.1875, -0.5, 2.86
+    max: 0.15625, -0.09375, 2.95
+    color: '#808080'
+  - label: recessed rust channel
+    min: -0.5, 0.125, 2.95
+    max: 0.5, 0.21875, 2.965
+    color: '#FFFFFF'
+    surface: CMU3DCraneJunctionArtba550f40eeea8e446be6
+    surfaceAxis: XY
+  - label: recessed rust channel
+    min: -0.0625, -0.5, 2.95
+    max: 0.03125, 0.09375, 2.965
+    color: '#FFFFFF'
+    surface: CMU3DCraneJunctionArta6d02ed6ebe3881f6b41
+    surfaceAxis: XY
+  - label: upper running flange
+    min: -0.5, 0.21875, 2.95
+    max: 0.5, 0.3125, 3.02
+    color: '#FFFFFF'
+    surface: CMU3DCraneJunctionArt20c928a0e07fb3861219
+    surfaceAxis: XY
+  - label: upper running flange
+    min: -0.5, 0.09375, 2.95
+    max: 0.5, 0.125, 3.02
+    color: '#FFFFFF'
+    surface: CMU3DCraneJunctionArt90852a4db5984e622ad3
+    surfaceAxis: XY
+  - label: upper running flange
+    min: -0.5, -0.125, 2.95
+    max: -0.0625, 0.09375, 3.02
+    color: '#FFFFFF'
+    surface: CMU3DCraneJunctionArt59a9f59c1e2866b90d22
+    surfaceAxis: XY
+  - label: upper running flange
+    min: 0.03125, -0.125, 2.95
+    max: 0.5, 0.09375, 3.02
+    color: '#FFFFFF'
+    surface: CMU3DCraneJunctionArt06eedfd25cf081229ec1
+    surfaceAxis: XY
+  - label: upper running flange
+    min: -0.21875, -0.5, 2.95
+    max: -0.0625, -0.125, 3.02
+    color: '#FFFFFF'
+    surface: CMU3DCraneJunctionArtd92ef8aa8702c8cad1f2
+    surfaceAxis: XY
+  - label: upper running flange
+    min: 0.03125, -0.5, 2.95
+    max: 0.1875, -0.125, 3.02
+    color: '#FFFFFF'
+    surface: CMU3DCraneJunctionArte881f653b44be25e66dd
+    surfaceAxis: XY
+  spriteStates:
+    t-joint4:
+      frames:
+      - parts:
+        - label: lower bearing flange
+          min: -0.5, -0.125, 2.82
+          max: 0.5, 0.3125, 2.86
+          color: '#646464'
+        - label: lower bearing flange
+          min: -0.21875, -0.5, 2.82
+          max: 0.1875, -0.125, 2.86
+          color: '#646464'
+        - label: inset support web
+          min: -0.5, -0.09375, 2.86
+          max: 0.5, 0.28125, 2.95
+          color: '#808080'
+        - label: inset support web
+          min: -0.1875, -0.5, 2.86
+          max: 0.15625, -0.09375, 2.95
+          color: '#808080'
+        - label: recessed rust channel
+          min: -0.5, 0.125, 2.95
+          max: 0.5, 0.21875, 2.965
+          color: '#FFFFFF'
+          surface: CMU3DCraneJunctionArtba550f40eeea8e446be6
+          surfaceAxis: XY
+        - label: recessed rust channel
+          min: -0.0625, -0.5, 2.95
+          max: 0.03125, 0.09375, 2.965
+          color: '#FFFFFF'
+          surface: CMU3DCraneJunctionArta6d02ed6ebe3881f6b41
+          surfaceAxis: XY
+        - label: upper running flange
+          min: -0.5, 0.21875, 2.95
+          max: 0.5, 0.3125, 3.02
+          color: '#FFFFFF'
+          surface: CMU3DCraneJunctionArt20c928a0e07fb3861219
+          surfaceAxis: XY
+        - label: upper running flange
+          min: -0.5, 0.09375, 2.95
+          max: 0.5, 0.125, 3.02
+          color: '#FFFFFF'
+          surface: CMU3DCraneJunctionArt90852a4db5984e622ad3
+          surfaceAxis: XY
+        - label: upper running flange
+          min: -0.5, -0.125, 2.95
+          max: -0.0625, 0.09375, 3.02
+          color: '#FFFFFF'
+          surface: CMU3DCraneJunctionArt59a9f59c1e2866b90d22
+          surfaceAxis: XY
+        - label: upper running flange
+          min: 0.03125, -0.125, 2.95
+          max: 0.5, 0.09375, 3.02
+          color: '#FFFFFF'
+          surface: CMU3DCraneJunctionArt06eedfd25cf081229ec1
+          surfaceAxis: XY
+        - label: upper running flange
+          min: -0.21875, -0.5, 2.95
+          max: -0.0625, -0.125, 3.02
+          color: '#FFFFFF'
+          surface: CMU3DCraneJunctionArtd92ef8aa8702c8cad1f2
+          surfaceAxis: XY
+        - label: upper running flange
+          min: 0.03125, -0.5, 2.95
+          max: 0.1875, -0.125, 3.02
+          color: '#FFFFFF'
+          surface: CMU3DCraneJunctionArte881f653b44be25e66dd
+          surfaceAxis: XY
+      delays:
+      - 1
+  description: Source-colored running flange and rust channel on a recessed web. Heights match the adjacent crane
+    rails.
+- type: cmu3DSurface
+  id: CMU3DCraneJunctionArt41b7a05b8664067642ab
+  atlasIndex: 9203
+  texture: /Textures/CMU14/ThreeD/CraneRailJunctions/CMU3DCraneJunctionArt41b7a05b8664067642ab.png
+- type: cmu3DSurface
+  id: CMU3DCraneJunctionArtba550f40eeea8e446be6
+  atlasIndex: 9204
+  texture: /Textures/CMU14/ThreeD/CraneRailJunctions/CMU3DCraneJunctionArtba550f40eeea8e446be6.png
+- type: cmu3DSurface
+  id: CMU3DCraneJunctionArta1fb40dfd6123165907b
+  atlasIndex: 9205
+  texture: /Textures/CMU14/ThreeD/CraneRailJunctions/CMU3DCraneJunctionArta1fb40dfd6123165907b.png
+- type: cmu3DSurface
+  id: CMU3DCraneJunctionArta851b4763f3bc7dc0ed2
+  atlasIndex: 9206
+  texture: /Textures/CMU14/ThreeD/CraneRailJunctions/CMU3DCraneJunctionArta851b4763f3bc7dc0ed2.png
+- type: cmu3DSurface
+  id: CMU3DCraneJunctionArt1e711f5b61d0416b67ae
+  atlasIndex: 9207
+  texture: /Textures/CMU14/ThreeD/CraneRailJunctions/CMU3DCraneJunctionArt1e711f5b61d0416b67ae.png
+- type: cmu3DSurface
+  id: CMU3DCraneJunctionArte05263a5223018718c06
+  atlasIndex: 9208
+  texture: /Textures/CMU14/ThreeD/CraneRailJunctions/CMU3DCraneJunctionArte05263a5223018718c06.png
+- type: cmu3DSurface
+  id: CMU3DCraneJunctionArt90852a4db5984e622ad3
+  atlasIndex: 9209
+  texture: /Textures/CMU14/ThreeD/CraneRailJunctions/CMU3DCraneJunctionArt90852a4db5984e622ad3.png
+- type: cmu3DSurface
+  id: CMU3DCraneJunctionArtd556174fc99fd370e7e4
+  atlasIndex: 9210
+  texture: /Textures/CMU14/ThreeD/CraneRailJunctions/CMU3DCraneJunctionArtd556174fc99fd370e7e4.png
+- type: cmu3DSurface
+  id: CMU3DCraneJunctionArt028d07d8dba53089df0a
+  atlasIndex: 9211
+  texture: /Textures/CMU14/ThreeD/CraneRailJunctions/CMU3DCraneJunctionArt028d07d8dba53089df0a.png
+- type: cmu3DSurface
+  id: CMU3DCraneJunctionArta02836f3cf7a88f2a5c6
+  atlasIndex: 9212
+  texture: /Textures/CMU14/ThreeD/CraneRailJunctions/CMU3DCraneJunctionArta02836f3cf7a88f2a5c6.png
+- type: cmu3DSurface
+  id: CMU3DCraneJunctionArtb173afe289367a00fc0e
+  atlasIndex: 9213
+  texture: /Textures/CMU14/ThreeD/CraneRailJunctions/CMU3DCraneJunctionArtb173afe289367a00fc0e.png
+- type: cmu3DSurface
+  id: CMU3DCraneJunctionArtde8f2f3d86685a5f620f
+  atlasIndex: 9214
+  texture: /Textures/CMU14/ThreeD/CraneRailJunctions/CMU3DCraneJunctionArtde8f2f3d86685a5f620f.png
+- type: cmu3DSurface
+  id: CMU3DCraneJunctionArt53f5337297e22006cc26
+  atlasIndex: 9215
+  texture: /Textures/CMU14/ThreeD/CraneRailJunctions/CMU3DCraneJunctionArt53f5337297e22006cc26.png
+- type: cmu3DSurface
+  id: CMU3DCraneJunctionArte881f653b44be25e66dd
+  atlasIndex: 9216
+  texture: /Textures/CMU14/ThreeD/CraneRailJunctions/CMU3DCraneJunctionArte881f653b44be25e66dd.png
+- type: cmu3DSurface
+  id: CMU3DCraneJunctionArtd6acc8bc0338b3a6722f
+  atlasIndex: 9217
+  texture: /Textures/CMU14/ThreeD/CraneRailJunctions/CMU3DCraneJunctionArtd6acc8bc0338b3a6722f.png
+- type: cmu3DSurface
+  id: CMU3DCraneJunctionArt31dbc356ce1547218ff7
+  atlasIndex: 9218
+  texture: /Textures/CMU14/ThreeD/CraneRailJunctions/CMU3DCraneJunctionArt31dbc356ce1547218ff7.png
+- type: cmu3DSurface
+  id: CMU3DCraneJunctionArt3d254f5cb099ebed2fdd
+  atlasIndex: 9219
+  texture: /Textures/CMU14/ThreeD/CraneRailJunctions/CMU3DCraneJunctionArt3d254f5cb099ebed2fdd.png
+- type: cmu3DSurface
+  id: CMU3DCraneJunctionArtd92ef8aa8702c8cad1f2
+  atlasIndex: 9220
+  texture: /Textures/CMU14/ThreeD/CraneRailJunctions/CMU3DCraneJunctionArtd92ef8aa8702c8cad1f2.png
+- type: cmu3DSurface
+  id: CMU3DCraneJunctionArt0b2a9de67a9c3c4c521b
+  atlasIndex: 9221
+  texture: /Textures/CMU14/ThreeD/CraneRailJunctions/CMU3DCraneJunctionArt0b2a9de67a9c3c4c521b.png
+- type: cmu3DSurface
+  id: CMU3DCraneJunctionArt0ef1de5d63d943f2c98a
+  atlasIndex: 9222
+  texture: /Textures/CMU14/ThreeD/CraneRailJunctions/CMU3DCraneJunctionArt0ef1de5d63d943f2c98a.png
+- type: cmu3DSurface
+  id: CMU3DCraneJunctionArt260cef7d220507a9317f
+  atlasIndex: 9223
+  texture: /Textures/CMU14/ThreeD/CraneRailJunctions/CMU3DCraneJunctionArt260cef7d220507a9317f.png
+- type: cmu3DSurface
+  id: CMU3DCraneJunctionArt84041e792d02f153e89d
+  atlasIndex: 9224
+  texture: /Textures/CMU14/ThreeD/CraneRailJunctions/CMU3DCraneJunctionArt84041e792d02f153e89d.png
+- type: cmu3DSurface
+  id: CMU3DCraneJunctionArt58166b95cfc75f5808ce
+  atlasIndex: 9225
+  texture: /Textures/CMU14/ThreeD/CraneRailJunctions/CMU3DCraneJunctionArt58166b95cfc75f5808ce.png
+- type: cmu3DSurface
+  id: CMU3DCraneJunctionArta65d8ebe1f1c799e1f2c
+  atlasIndex: 9226
+  texture: /Textures/CMU14/ThreeD/CraneRailJunctions/CMU3DCraneJunctionArta65d8ebe1f1c799e1f2c.png
+- type: cmu3DSurface
+  id: CMU3DCraneJunctionArt3d3afc8c1c7969ee9e0e
+  atlasIndex: 9227
+  texture: /Textures/CMU14/ThreeD/CraneRailJunctions/CMU3DCraneJunctionArt3d3afc8c1c7969ee9e0e.png
+- type: cmu3DSurface
+  id: CMU3DCraneJunctionArt6c11d02be8769f0d6737
+  atlasIndex: 9228
+  texture: /Textures/CMU14/ThreeD/CraneRailJunctions/CMU3DCraneJunctionArt6c11d02be8769f0d6737.png
+- type: cmu3DSurface
+  id: CMU3DCraneJunctionArt717f0a730124aef3a5a2
+  atlasIndex: 9229
+  texture: /Textures/CMU14/ThreeD/CraneRailJunctions/CMU3DCraneJunctionArt717f0a730124aef3a5a2.png
+- type: cmu3DSurface
+  id: CMU3DCraneJunctionArtd074ebff1a49f7f03d69
+  atlasIndex: 9230
+  texture: /Textures/CMU14/ThreeD/CraneRailJunctions/CMU3DCraneJunctionArtd074ebff1a49f7f03d69.png
+- type: cmu3DSurface
+  id: CMU3DCraneJunctionArt56be9b631f1a38d09e19
+  atlasIndex: 9231
+  texture: /Textures/CMU14/ThreeD/CraneRailJunctions/CMU3DCraneJunctionArt56be9b631f1a38d09e19.png
+- type: cmu3DSurface
+  id: CMU3DCraneJunctionArta6d02ed6ebe3881f6b41
+  atlasIndex: 9232
+  texture: /Textures/CMU14/ThreeD/CraneRailJunctions/CMU3DCraneJunctionArta6d02ed6ebe3881f6b41.png
+- type: cmu3DSurface
+  id: CMU3DCraneJunctionArt20c928a0e07fb3861219
+  atlasIndex: 9233
+  texture: /Textures/CMU14/ThreeD/CraneRailJunctions/CMU3DCraneJunctionArt20c928a0e07fb3861219.png
+- type: cmu3DSurface
+  id: CMU3DCraneJunctionArt59a9f59c1e2866b90d22
+  atlasIndex: 9234
+  texture: /Textures/CMU14/ThreeD/CraneRailJunctions/CMU3DCraneJunctionArt59a9f59c1e2866b90d22.png
+- type: cmu3DSurface
+  id: CMU3DCraneJunctionArt06eedfd25cf081229ec1
+  atlasIndex: 9235
+  texture: /Textures/CMU14/ThreeD/CraneRailJunctions/CMU3DCraneJunctionArt06eedfd25cf081229ec1.png

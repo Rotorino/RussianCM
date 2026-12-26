@@ -1,0 +1,653 @@
+- type: entity
+  parent: RMCXenoRunnerAcider
+  id: CMUXenoRunnerAciderNPC
+  suffix: NPC
+  components:
+  - type: ActiveNPC
+  - type: CMURunnerCombat
+  - type: CMUCasteCombat
+    stance: Skirmish
+    attacks:
+      ActionXenoTailStab: 2.3
+
+- type: entity
+  parent: CMXenoLesserDrone
+  id: CMUXenoLesserDroneNPC
+  suffix: NPC
+  components:
+  - type: ActiveNPC
+  - type: CMURunnerCombat
+  - type: CMUCasteCombat
+    stance: DefendWeeds
+    preparation: ActionLesserDronePlantWeeds
+    attacks:
+      ActionXenoTailStab: 2.3
+
+- type: entity
+  parent: CMXenoDrone
+  id: CMUXenoDroneNPC
+  suffix: NPC
+  components:
+  - type: ActiveNPC
+  - type: CMURunnerCombat
+  - type: CMUCasteCombat
+    stance: DefendWeeds
+    preparation: ActionXenoPlantWeeds
+    attacks:
+      ActionXenoTailStab: 2.3
+
+- type: entity
+  parent: CMXenoDroneGardener
+  id: CMUXenoDroneGardenerNPC
+  suffix: NPC
+  components:
+  - type: ActiveNPC
+  - type: CMURunnerCombat
+  - type: XenoFruitPlanter
+    fruitChoice: XenoFruitGreater
+  - type: CMUCasteCombat
+    stance: DefendWeeds
+    preparation: ActionXenoPlantWeedsHardy
+    homeAction: ActionXenoFruitPlant
+    attacks:
+      ActionXenoTailStab: 2.3
+
+- type: entity
+  parent: CMXenoDroneHealer
+  id: CMUXenoDroneHealerNPC
+  suffix: NPC
+  components:
+  - type: ActiveNPC
+  - type: CMURunnerCombat
+  - type: CMUCasteCombat
+    stance: DefendWeeds
+    preparation: ActionXenoPlantWeeds
+    homeAction: ActionXenoFruitPlantLesser
+    attacks:
+      ActionXenoTailStab: 2.3
+
+- type: entity
+  parent: CMXenoDroneGambler
+  id: CMUXenoDroneGamblerNPC
+  suffix: NPC
+  components:
+  - type: ActiveNPC
+  - type: CMURunnerCombat
+  - type: CMUCasteCombat
+    stance: Skirmish
+    preparation: CMUActionXenoGamble
+    attacks:
+      ActionXenoTailStab: 2.3
+      ActionXenoPunch: 1.5
+      ActionXenoHeadbutt: 3.5
+      ActionXenoSpit: 8
+      CMUActionXenoGamble: 10
+
+- type: entity
+  parent: CMXenoDefender
+  id: CMUXenoDefenderNPC
+  suffix: NPC
+  components:
+  - type: ActiveNPC
+  - type: CMURunnerCombat
+  - type: CMUCasteCombat
+    stance: Guard
+    preparation: ActionXenoToggleCrest
+    opener: ActionXenoHeadbutt
+    followUp: ActionXenoTailSweep
+    pressMelee: true
+    attacks:
+      ActionXenoTailSweep: 2.3
+      ActionXenoHeadbutt: 3.5
+      ActionXenoTailSlam: 2.3
+
+- type: entity
+  parent: CMXenoDefenderSteelcrest
+  id: CMUXenoDefenderSteelcrestNPC
+  suffix: NPC
+  components:
+  - type: ActiveNPC
+  - type: CMURunnerCombat
+  - type: CMUCasteCombat
+    stance: Guard
+    preparation: ActionXenoSoak
+    opener: ActionXenoHeadbutt
+    followUp: ActionXenoTailSlam
+    pressMelee: true
+    attacks:
+      ActionXenoHeadbutt: 3.5
+      ActionXenoTailSlam: 2.3
+
+- type: entity
+  parent: CMXenoDefenderHeatshield
+  id: CMUXenoDefenderHeatshieldNPC
+  suffix: NPC
+  components:
+  - type: ActiveNPC
+  - type: CMURunnerCombat
+  - type: CMUCasteCombat
+    stance: Guard
+    opener: ActionXenoVomitBile
+    followUp: ActionXenoTailSlam
+    pressMelee: true
+    attacks:
+      ActionXenoVomitBile: 5
+      ActionXenoTailSlam: 2.3
+
+- type: entity
+  parent: CMXenoSentinel
+  id: CMUXenoSentinelNPC
+  suffix: NPC
+  components:
+  - type: ActiveNPC
+  - type: CMURunnerCombat
+  - type: CMUCasteCombat
+    stance: FireAndMove
+    opener: ActionXenoScatteredSpit
+    followUp: ActionXenoParalyzingSlash
+    firingDistance: 5
+    attacks:
+      ActionXenoParalyzingSlash: 1.5
+      ActionXenoScatteredSpit: 4
+      ActionXenoSlowingSpit: 5
+      ActionXenoTailStab: 2.3
+
+- type: entity
+  parent: RMCXenoSentinelToxic
+  id: CMUXenoSentinelToxicNPC
+  suffix: NPC
+  components:
+  - type: ActiveNPC
+  - type: CMURunnerCombat
+  - type: CMUCasteCombat
+    stance: FireAndMove
+    opener: ActionXenoToxicSpit
+    followUp: ActionXenoDrainSting
+    firingDistance: 5
+    attacks:
+      ActionXenoDrainSting: 1.5
+      ActionXenoToxicSlash: 1.5
+      ActionXenoToxicSpit: 9
+
+- type: entity
+  parent: CMXenoBull
+  id: CMUXenoBullNPC
+  suffix: NPC
+  components:
+  - type: ActiveNPC
+  - type: CMURunnerCombat
+  - type: CMUCasteCombat
+    stance: Charge
+    pressMelee: true
+    attacks:
+      ActionXenoToggleCharging: 10
+      CMUActionXenoBullGore: 7
+      ActionXenoTailStab: 2.3
+
+- type: entity
+  parent: CMXenoWarrior
+  id: CMUXenoWarriorNPC
+  suffix: NPC
+  components:
+  - type: ActiveNPC
+  - type: CMURunnerCombat
+  - type: CMUCasteCombat
+    stance: Brawl
+    opener: ActionXenoLunge
+    followUp: ActionXenoPunch
+    pressMelee: true
+    attacks:
+      ActionXenoPunch: 1.5
+      ActionXenoLunge: 4
+      ActionXenoFling: 1.5
+      ActionXenoTailStab: 2.3
+
+- type: entity
+  parent: CMXenoWarriorBulwark
+  id: CMUXenoWarriorBulwarkNPC
+  suffix: NPC
+  components:
+  - type: ActiveNPC
+  - type: CMURunnerCombat
+  - type: CMUCasteCombat
+    stance: Guard
+    preparation: ActionXenoEncasedPlates
+    opener: ActionXenoPlateBash
+    followUp: ActionXenoBulwarkTailSwing
+    pressMelee: true
+    attacks:
+      ActionXenoPlateBash: 2
+      ActionXenoBulwarkTailSwing: 2.5
+      ActionXenoTailStab: 2.3
+
+- type: entity
+  parent: CMXenoSpitter
+  id: CMUXenoSpitterNPC
+  suffix: NPC
+  components:
+  - type: ActiveNPC
+  - type: CMURunnerCombat
+  - type: CMUCasteCombat
+    stance: FireAndMove
+    preparation: ActionXenoChargeSpit
+    opener: ActionXenoSpit
+    followUp: ActionXenoSprayAcid
+    firingDistance: 6
+    attacks:
+      ActionXenoTailStabCorrosive: 2.3
+      ActionXenoSprayAcid: 5
+      ActionXenoSpit: 10
+
+- type: entity
+  parent: CMXenoSpitterVenator
+  id: CMUXenoSpitterVenatorNPC
+  suffix: NPC
+  components:
+  - type: ActiveNPC
+  - type: CMURunnerCombat
+  - type: CMUCasteCombat
+    stance: FireAndMove
+    preparation: ActionXenoStoreAcid
+    # A direct blob hit upgrades the acid already applied by corrosive spit.
+    opener: ActionXenoVenatorCorrosiveSpit
+    followUp: ActionXenoVenatorAcidBlob
+    firingDistance: 6
+    attacks:
+      ActionXenoVenatorCorrosiveSpit: 8
+      ActionXenoVenatorAcidBlob: 6
+      ActionXenoVenatorEnzymaticBreath: 3.5
+      ActionXenoTailStab: 2.3
+
+- type: entity
+  parent: CMXenoSpitterAlchemist
+  id: CMUXenoSpitterAlchemistNPC
+  suffix: NPC
+  components:
+  - type: ActiveNPC
+  - type: CMURunnerCombat
+  - type: CMUCasteCombat
+    stance: Skirmish
+    preparation: ActionXenoProduceChemical
+    attacks:
+      ActionXenoTailInjection: 2.3
+
+- type: entity
+  parent: CMXenoBurrower
+  id: CMUXenoBurrowerNPC
+  suffix: NPC
+  components:
+  - type: ActiveNPC
+  - type: CMURunnerCombat
+  - type: CMUCasteCombat
+    stance: DefendWeeds
+    preparation: ActionXenoPlantWeeds
+    opener: ActionXenoTremor
+    followUp: ActionXenoTailStab
+    attacks:
+      ActionXenoTremor: 3
+      ActionXenoTailStab: 2.3
+
+- type: entity
+  parent: CMXenoCarrier
+  id: CMUXenoCarrierNPC
+  suffix: NPC
+  components:
+  - type: ActiveNPC
+  - type: CMURunnerCombat
+  - type: CMUCasteCombat
+    stance: DefendWeeds
+    preparation: ActionXenoPlantWeeds
+    homeAction: ActionXenoResinHole
+    attacks:
+      ActionXenoThrowParasite: 4
+      ActionXenoTailStab: 2.3
+
+- type: entity
+  parent: RMCXenoCarrierEggsac
+  id: CMUXenoCarrierEggsacNPC
+  suffix: NPC
+  components:
+  - type: ActiveNPC
+  - type: CMURunnerCombat
+  - type: CMUCasteCombat
+    stance: DefendWeeds
+    preparation: ActionXenoPlantWeeds
+    homeAction: ActionXenoGenerateEggs
+    attacks:
+      ActionXenoTailStab: 2.3
+
+- type: entity
+  parent: CMXenoHivelord
+  id: CMUXenoHivelordNPC
+  suffix: NPC
+  components:
+  - type: ActiveNPC
+  - type: CMURunnerCombat
+  - type: CMUCasteCombat
+    stance: DefendWeeds
+    preparation: ActionXenoPlantWeeds
+    homeAction: ActionXenoResinWalker
+    attacks:
+      ActionXenoTailStab: 2.3
+
+- type: entity
+  parent: CMXenoHivelordResinWhisperer
+  id: CMUXenoHivelordResinWhispererNPC
+  suffix: NPC
+  components:
+  - type: ActiveNPC
+  - type: CMURunnerCombat
+  - type: CMUCasteCombat
+    stance: DefendWeeds
+    homeAction: ActionXenoResinWalker
+    attacks:
+      ActionXenoTailStab: 2.3
+
+- type: entity
+  parent: CMXenoHivelordDesigner
+  id: CMUXenoHivelordDesignerNPC
+  suffix: NPC
+  components:
+  - type: ActiveNPC
+  - type: CMURunnerCombat
+  - type: CMUCasteCombat
+    stance: DefendWeeds
+    preparation: ActionXenoPlantWeeds
+    homeAction: ActionXenoResinWalker
+    attacks:
+      ActionXenoTailStab: 2.3
+
+- type: entity
+  parent: CMXenoReaper
+  id: CMUXenoReaperNPC
+  suffix: NPC
+  components:
+  - type: ActiveNPC
+  - type: CMURunnerCombat
+  - type: CMUCasteCombat
+    stance: DefendWeeds
+    preparation: ActionXenoPlantWeeds
+    opener: ActionXenoRapture
+    followUp: ActionXenoTailStab
+    attacks:
+      ActionXenoRapture: 3
+      ActionXenoReaperRedGas: 3
+      ActionXenoTailStab: 2.3
+
+- type: entity
+  parent: CMXenoRavager
+  id: CMUXenoRavagerNPC
+  suffix: NPC
+  components:
+  - type: ActiveNPC
+  - type: CMURunnerCombat
+    leapAction: ActionXenoAssault
+  - type: CMUCasteCombat
+    stance: Brawl
+    preparation: ActionXenoEmpower
+    opener: ActionXenoScissorCut
+    followUp: ActionXenoTailStab
+    pressMelee: true
+    attacks:
+      ActionXenoScissorCut: 2.5
+      ActionXenoTailStab: 2.3
+
+- type: entity
+  parent: RMCXenoRavagerBerserker
+  id: CMUXenoRavagerBerserkerNPC
+  suffix: NPC
+  components:
+  - type: ActiveNPC
+  - type: CMURunnerCombat
+  - type: CMUCasteCombat
+    stance: Brawl
+    opener: ActionXenoApprehend
+    followUp: ActionXenoEviscerate
+    pressMelee: true
+    attacks:
+      ActionXenoEviscerate: 1.5
+      ActionXenoClothesline: 2.5
+      ActionXenoApprehend: 4
+      ActionXenoTailStab: 2.3
+
+- type: entity
+  parent: RMCXenoRavagerHedgehog
+  id: CMUXenoRavagerHedgehogNPC
+  suffix: NPC
+  components:
+  - type: ActiveNPC
+  - type: CMURunnerCombat
+  - type: CMUCasteCombat
+    stance: FireAndMove
+    preparation: ActionXenoSpikeShield
+    firingDistance: 5
+    attacks:
+      ActionXenoSpikeShed: 2.5
+      ActionXenoFireSpikes: 8
+      ActionXenoTailStab: 2.3
+
+- type: entity
+  parent: RMCXenoCrusher
+  id: CMUXenoCrusherNPC
+  suffix: NPC
+  components:
+  - type: ActiveNPC
+  - type: CMURunnerCombat
+  - type: CMUCasteCombat
+    stance: Charge
+    opener: ActionXenoCharge
+    followUp: ActionXenoDirectionalStomp
+    pressMelee: true
+    attacks:
+      ActionXenoDirectionalStomp: 3
+      ActionXenoCharge: 7
+      ActionXenoTailStab: 2.3
+
+- type: entity
+  parent: RMCXenoCrusherCharger
+  id: CMUXenoCrusherChargerNPC
+  suffix: NPC
+  components:
+  - type: ActiveNPC
+  - type: CMURunnerCombat
+  - type: CMUCasteCombat
+    stance: Charge
+    opener: ActionXenoStomp
+    followUp: ActionXenoFling
+    pressMelee: true
+    attacks:
+      ActionXenoStomp: 2.5
+      ActionXenoFling: 1.5
+      ActionXenoTailStab: 2.3
+
+- type: entity
+  parent: CMXenoPraetorian
+  id: CMUXenoPraetorianNPC
+  suffix: NPC
+  components:
+  - type: ActiveNPC
+  - type: CMURunnerCombat
+    leapAction: ActionXenoDash
+  - type: CMUCasteCombat
+    stance: FireAndMove
+    opener: ActionXenoAcidBall
+    followUp: ActionXenoSpitPraetorian
+    firingDistance: 5
+    attacks:
+      ActionXenoAcidBall: 6
+      ActionXenoSprayAcidPraetorian: 5
+      ActionXenoSpitPraetorian: 9
+      ActionXenoTailStab: 2.3
+
+- type: entity
+  parent: RMCXenoPraetorianDancer
+  id: CMUXenoPraetorianDancerNPC
+  suffix: NPC
+  components:
+  - type: ActiveNPC
+  - type: CMURunnerCombat
+  - type: CMUCasteCombat
+    stance: Skirmish
+    preparation: ActionXenoDodge
+    opener: ActionXenoTailLance
+    followUp: ActionXenoImpale
+    pressMelee: true
+    attacks:
+      ActionXenoImpale: 1.5
+      ActionXenoTailTrip: 2.3
+      ActionXenoTailLance: 3.5
+
+- type: entity
+  parent: RMCXenoPraetorianVanguard
+  id: CMUXenoPraetorianVanguardNPC
+  suffix: NPC
+  components:
+  - type: ActiveNPC
+  - type: CMURunnerCombat
+    leapAction: ActionXenoBlitz
+  - type: CMUCasteCombat
+    stance: Charge
+    opener: ActionXenoPierce
+    followUp: ActionXenoCleaveRoot
+    pressMelee: true
+    attacks:
+      ActionXenoCleaveRoot: 2
+      ActionXenoCleaveFling: 2
+      ActionXenoPierce: 4
+      ActionXenoTailStab: 2.3
+
+- type: entity
+  parent: RMCXenoPraetorianOppressor
+  id: CMUXenoPraetorianOppressorNPC
+  suffix: NPC
+  components:
+  - type: ActiveNPC
+  - type: CMURunnerCombat
+  - type: CMUCasteCombat
+    stance: Brawl
+    opener: ActionXenoTailSeize
+    followUp: ActionXenoDislocate
+    pressMelee: true
+    attacks:
+      ActionXenoDislocate: 2
+      ActionXenoTailLash: 3
+      ActionXenoAbduct: 4
+      ActionXenoTailSeize: 2.3
+
+- type: entity
+  parent: RMCXenoPraetorianValkyrie
+  id: CMUXenoPraetorianValkyrieNPC
+  suffix: NPC
+  components:
+  - type: ActiveNPC
+  - type: CMURunnerCombat
+  - type: CMUCasteCombat
+    stance: Guard
+    opener: ActionXenoHighGallop
+    followUp: ActionXenoTantrum
+    pressMelee: true
+    attacks:
+      ActionXenoTantrum: 2
+      ActionXenoHighGallop: 5
+
+- type: entity
+  parent: RMCXenoBoiler
+  id: CMUXenoBoilerNPC
+  suffix: NPC
+  components:
+  - type: ActiveNPC
+  - type: CMURunnerCombat
+  - type: CMUCasteCombat
+    stance: Artillery
+    opener: ActionXenoBombard
+    followUp: ActionXenoSprayAcidBoiler
+    firingDistance: 7
+    attacks:
+      ActionXenoTailStabBoiler: 2.3
+      ActionXenoSprayAcidBoiler: 6
+      ActionXenoBombard: 11
+
+- type: entity
+  parent: RMCXenoBoilerSapper
+  id: CMUXenoBoilerSapperNPC
+  suffix: NPC
+  components:
+  - type: ActiveNPC
+  - type: CMURunnerCombat
+  - type: CMUCasteCombat
+    stance: FireAndMove
+    opener: ActionXenoDeployTraps
+    followUp: ActionXenoAcidShotgun
+    firingDistance: 6
+    attacks:
+      ActionXenoAcidShotgun: 5
+      ActionXenoDeployTraps: 7
+      ActionXenoTailStabBoiler: 2.3
+
+- type: entity
+  parent: CMXenoWarlock
+  id: CMUXenoWarlockNPC
+  suffix: NPC
+  components:
+  - type: ActiveNPC
+  - type: CMURunnerCombat
+  - type: CMUCasteCombat
+    stance: Artillery
+    opener: CMUActionXenoPsychicCrush
+    followUp: CMUActionXenoPsychicBlast
+    firingDistance: 6
+    attacks:
+      CMUActionXenoPsychicCrush: 5
+      CMUActionXenoPsychicBlast: 8
+      ActionXenoTailStab: 2.3
+
+- type: entity
+  parent: RMCXenoDespoiler
+  id: CMUXenoDespoilerNPC
+  suffix: NPC
+  components:
+  - type: ActiveNPC
+  - type: CMURunnerCombat
+  - type: CMUCasteCombat
+    stance: Artillery
+    firingDistance: 6
+    attacks:
+      RMCActionXenoDespoilerCausticEmbrace: 2.5
+      RMCActionXenoDespoilerAcidBarrage: 6
+      RMCActionXenoDespoilerCatalyze: 6
+      ActionXenoTailStab: 2.3
+
+- type: entity
+  parent: CMXenoQueen
+  id: CMUXenoQueenNPC
+  suffix: NPC
+  components:
+  - type: ActiveNPC
+  - type: CMURunnerCombat
+  - type: CMUCasteCombat
+    stance: Guard
+    opener: ActionXenoScreech
+    followUp: ActionXenoQueenSpit
+    pressMelee: true
+    attacks:
+      ActionXenoScreech: 4
+      ActionXenoQueenSpit: 8
+      ActionXenoTailStab: 2.3
+
+- type: entity
+  parent: RMCXenoKing
+  id: CMUXenoKingNPC
+  suffix: NPC
+  components:
+  - type: ActiveNPC
+  - type: CMURunnerCombat
+  - type: CMUCasteCombat
+    stance: Brawl
+    opener: ActionXenoDoom
+    followUp: ActionXenoRend
+    pressMelee: true
+    attacks:
+      ActionXenoRend: 2
+      ActionXenoDoom: 3
+      ActionXenoDestroy: 4
+      ActionXenoTailStab: 2.3

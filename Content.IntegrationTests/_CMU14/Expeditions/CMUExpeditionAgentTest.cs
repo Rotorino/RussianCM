@@ -79,7 +79,7 @@ public sealed class CMUExpeditionAgentTest : GameTest
             var lz = expedition.Plan.LandingZone;
             origin = new EntityCoordinates(map, new Vector2(lz.X + 0.5f, lz.Y + 0.5f));
             guard = SEntMan.SpawnEntity("CMUExpeditionScavenger", origin.Offset(new Vector2(-5, 0)));
-            var enemy = SEntMan.SpawnEntity("CMMobHuman", origin.Offset(new Vector2(5, 0)));
+            var enemy = SEntMan.SpawnEntity("CMMobHuman", origin.Offset(new Vector2(4, 0)));
             SEntMan.AddComponent<GodmodeComponent>(enemy);
             Server.System<NpcFactionSystem>().AddFaction(enemy, GOVFORPrototype);
             ally = SEntMan.SpawnEntity("CMMobHuman", origin);
@@ -130,10 +130,10 @@ public sealed class CMUExpeditionAgentTest : GameTest
             var lz = expedition.Plan.LandingZone;
             var origin = new EntityCoordinates(map, new Vector2(lz.X + 0.5f, lz.Y + 0.5f));
             guard = SEntMan.SpawnEntity("CMUExpeditionScavenger", origin.Offset(new Vector2(-4, 0)));
-            enemy = SEntMan.SpawnEntity("CMMobHuman", origin.Offset(new Vector2(5, 0)));
+            enemy = SEntMan.SpawnEntity("CMMobHuman", origin.Offset(new Vector2(4, 0)));
             SEntMan.AddComponent<GodmodeComponent>(enemy);
             Server.System<NpcFactionSystem>().AddFaction(enemy, GOVFORPrototype);
-            enemyRifle = SEntMan.SpawnEntity("WeaponRifleMAR40", origin.Offset(new Vector2(5, 0)));
+            enemyRifle = SEntMan.SpawnEntity("WeaponRifleMAR40", origin.Offset(new Vector2(4, 0)));
             Assert.That(Server.System<Content.Shared.Hands.EntitySystems.SharedHandsSystem>().TryPickupAnyHand(enemy, enemyRifle), Is.True);
             // Start from acquired cover to exercise the peek/withdraw executor. An open,
             // productive firing lane no longer makes the planner seek cover every volley.
@@ -251,7 +251,7 @@ public sealed class CMUExpeditionAgentTest : GameTest
                 generator.Update(0);
             var lz = expedition.Plan.LandingZone;
             var origin = new EntityCoordinates(map, new Vector2(lz.X + 0.5f, lz.Y + 0.5f));
-            enemy = SEntMan.SpawnEntity("CMMobHuman", origin.Offset(new Vector2(5, 0)));
+            enemy = SEntMan.SpawnEntity("CMMobHuman", origin.Offset(new Vector2(4, 0)));
             SEntMan.AddComponent<GodmodeComponent>(enemy);
             Server.System<NpcFactionSystem>().AddFaction(enemy, GOVFORPrototype);
             enemyRifle = SEntMan.SpawnEntity("WeaponRifleMAR40", SEntMan.GetComponent<TransformComponent>(enemy).Coordinates);

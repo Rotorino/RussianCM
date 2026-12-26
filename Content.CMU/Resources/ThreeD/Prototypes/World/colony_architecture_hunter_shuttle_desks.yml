@@ -1,0 +1,954 @@
+- type: cmu3DModel
+  id: CMU3DHunterShuttleDesk
+  label: Hunter shuttle console table
+  status: draft
+  sourcePrototypes:
+  - CMUYautjaHunterShuttleConsoleBase
+  referencePrototype: CMUYautjaHunterShuttleConsoleBase
+  referenceRsi: _RMC14/Structures/Furniture/Tables/hunter.rsi
+  referenceState: full
+  sourceDirections: 1
+  groundOffset: 0,0
+  parts:
+  - &id001
+    label: worktop 0
+    min: -0.4375, 0.4375, 0.77
+    max: 0.40625, 0.46875, 0.86
+    color: '#FFFFFF'
+    surface: CMU3DHunterShuttleDeskArtfda53bf9a185a7d72b64
+    surfaceAxis: XY
+  - &id002
+    label: worktop 1
+    min: -0.46875, -0.25, 0.77
+    max: 0.4375, 0.4375, 0.86
+    color: '#FFFFFF'
+    surface: CMU3DHunterShuttleDeskArtb9696f077984b91bf9b5
+    surfaceAxis: XY
+  - &id003
+    label: front apron 0
+    min: -0.46875, -0.34375, 0.59
+    max: 0.4375, -0.25, 0.83
+    color: '#FFFFFF'
+    surface: CMU3DHunterShuttleDeskArt7eade44e7ed3c9f017ca
+    surfaceAxis: XY
+  - &id004
+    label: front apron 1
+    min: -0.4375, -0.375, 0.59
+    max: 0.40625, -0.34375, 0.83
+    color: '#FFFFFF'
+    surface: CMU3DHunterShuttleDeskArtfda53bf9a185a7d72b64
+    surfaceAxis: XY
+  - label: front foot 0
+    min: -0.4375, -0.4375, 0
+    max: -0.3125, -0.375, 0.69
+    color: '#FFFFFF'
+    surface: CMU3DHunterShuttleDeskArtc148e936b71a22b5ef29
+    surfaceAxis: XY
+  - label: front foot 1
+    min: 0.28125, -0.4375, 0
+    max: 0.40625, -0.375, 0.69
+    color: '#FFFFFF'
+    surface: CMU3DHunterShuttleDeskArtc148e936b71a22b5ef29
+    surfaceAxis: XY
+  - label: rear foot
+    min: -0.38, 0.25, 0
+    max: -0.3, 0.33, 0.77
+    color: '#19191E'
+  - label: rear foot
+    min: 0.34, 0.25, 0
+    max: 0.42, 0.33, 0.77
+    color: '#19191E'
+  supportSurfaces:
+  - worktop 0
+  - worktop 1
+  description: Fixed full-state alloy worktop and front apron. Worktop elevation follows the Hunter tables; concealed
+    rear feet and apron depth are inferred.
+- type: cmu3DModel
+  id: CMU3DHunterShuttleDeskRaisedDeck
+  label: Hunter shuttle console table
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: CMUYautjaHunterShuttleConsoleBase
+  referenceRsi: _RMC14/Structures/Furniture/Tables/hunter.rsi
+  referenceState: full
+  sourceDirections: 1
+  groundOffset: 0,0
+  parts:
+  - *id001
+  - *id002
+  - *id003
+  - *id004
+  - label: front foot 0
+    min: -0.4375, -0.4375, 0.012
+    max: -0.3125, -0.375, 0.69
+    color: '#FFFFFF'
+    surface: CMU3DHunterShuttleDeskArtc148e936b71a22b5ef29
+    surfaceAxis: XY
+  - label: front foot 1
+    min: 0.28125, -0.4375, 0.012
+    max: 0.40625, -0.375, 0.69
+    color: '#FFFFFF'
+    surface: CMU3DHunterShuttleDeskArtc148e936b71a22b5ef29
+    surfaceAxis: XY
+  - label: rear foot
+    min: -0.38, 0.25, 0.012
+    max: -0.3, 0.33, 0.77
+    color: '#19191E'
+  - label: rear foot
+    min: 0.34, 0.25, 0.012
+    max: 0.42, 0.33, 0.77
+    color: '#19191E'
+  supportSurfaces:
+  - worktop 0
+  - worktop 1
+  description: Fixed full-state alloy worktop and front apron. Worktop elevation follows the Hunter tables; concealed
+    rear feet and apron depth are inferred.
+- type: cmu3DModel
+  id: CMU3DHunterShuttleCargoDisplaySouth
+  label: Hunter cargo display
+  status: draft
+  sourcePrototypes:
+  - CMUYautjaHunterShuttleSupplyTerminal
+  referencePrototype: CMUYautjaHunterShuttleSupplyTerminal
+  referenceRsi: CMU14/Yautja/Structures/yautja_machines.rsi
+  referenceState: terminal
+  referenceDirection: 0
+  sourceDirections: 4
+  sourceSpriteOffset: 0.25,0
+  sourceSpriteRotates: true
+  directionalModels: &id005
+  - CMU3DHunterShuttleCargoDisplaySouth
+  - CMU3DHunterShuttleCargoDisplayNorth
+  - CMU3DHunterShuttleCargoDisplayEast
+  - CMU3DHunterShuttleCargoDisplayWest
+  useEntityRotation: true
+  yawOffset: 0
+  groundOffset: 0.25,0
+  placement: surface
+  parts:
+  - label: cargo console foot
+    min: -0.3125, -0.1875, 0
+    max: 0.1875, 0.4375, 0.0625
+    color: '#27272A'
+  - label: display 0
+    min: -0.28125, 0.46875, 0.0625
+    max: 0.28125, 0.5, 0.24
+    color: '#FFFFFF'
+    surface: CMU3DHunterShuttleDeskArtddfb1ba86be0f65e62cf
+    surfaceAxis: XY
+  - label: display 1
+    min: -0.3125, 0.0625, 0.0625
+    max: 0.3125, 0.46875, 0.24
+    color: '#FFFFFF'
+    surface: CMU3DHunterShuttleDeskArtda63510a083de53eab47
+    surfaceAxis: XY
+  - label: keys 0
+    min: -0.3125, -0.1875, 0.0625
+    max: 0.3125, 0.0625, 0.11
+    color: '#FFFFFF'
+    surface: CMU3DHunterShuttleDeskArtb7e2e576509633c11778
+    surfaceAxis: XY
+  - label: keys 1
+    min: -0.28125, -0.21875, 0.0625
+    max: 0.28125, -0.1875, 0.11
+    color: '#FFFFFF'
+    surface: CMU3DHunterShuttleDeskArtddfb1ba86be0f65e62cf
+    surfaceAxis: XY
+  spriteStates:
+    terminal:
+      frames:
+      - parts:
+        - label: cargo console foot
+          min: -0.3125, -0.1875, 0
+          max: 0.1875, 0.4375, 0.0625
+          color: '#27272A'
+        - label: display 0
+          min: -0.28125, 0.46875, 0.0625
+          max: 0.28125, 0.5, 0.24
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDeskArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+        - label: display 1
+          min: -0.3125, 0.0625, 0.0625
+          max: 0.3125, 0.46875, 0.24
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDeskArtda63510a083de53eab47
+          surfaceAxis: XY
+        - label: keys 0
+          min: -0.3125, -0.1875, 0.0625
+          max: 0.3125, 0.0625, 0.11
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDeskArtb7e2e576509633c11778
+          surfaceAxis: XY
+        - label: keys 1
+          min: -0.28125, -0.21875, 0.0625
+          max: 0.28125, -0.1875, 0.11
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDeskArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+      delays:
+      - 1
+  description: Stock cargo display with a foot measured on the saved table. Display, keyboard and foot thickness
+    are inferred.
+- type: cmu3DModel
+  id: CMU3DHunterShuttleCargoDisplayNorth
+  label: Hunter cargo display
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: CMUYautjaHunterShuttleSupplyTerminal
+  referenceRsi: CMU14/Yautja/Structures/yautja_machines.rsi
+  referenceState: terminal
+  referenceDirection: 1
+  sourceDirections: 4
+  sourceSpriteOffset: 0.25,0
+  sourceSpriteRotates: true
+  directionalModels: *id005
+  useEntityRotation: true
+  yawOffset: -180
+  groundOffset: 0.25,0
+  placement: surface
+  parts:
+  - label: cargo console foot
+    min: -0.28125, -0.21875, 0
+    max: 0.28125, 0.375, 0.0625
+    color: '#27272A'
+  - label: display 0
+    min: -0.28125, 0.34375, 0.0625
+    max: 0.28125, 0.375, 0.24
+    color: '#FFFFFF'
+    surface: CMU3DHunterShuttleDeskArtddfb1ba86be0f65e62cf
+    surfaceAxis: XY
+  - label: display 1
+    min: -0.3125, -0.1875, 0.0625
+    max: 0.3125, 0.34375, 0.24
+    color: '#FFFFFF'
+    surface: CMU3DHunterShuttleDeskArtf0d90db1a97a8cea81a7
+    surfaceAxis: XY
+  - label: display 2
+    min: -0.28125, -0.21875, 0.0625
+    max: 0.28125, -0.1875, 0.24
+    color: '#FFFFFF'
+    surface: CMU3DHunterShuttleDeskArtddfb1ba86be0f65e62cf
+    surfaceAxis: XY
+  spriteStates:
+    terminal:
+      frames:
+      - parts:
+        - label: cargo console foot
+          min: -0.28125, -0.21875, 0
+          max: 0.28125, 0.375, 0.0625
+          color: '#27272A'
+        - label: display 0
+          min: -0.28125, 0.34375, 0.0625
+          max: 0.28125, 0.375, 0.24
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDeskArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+        - label: display 1
+          min: -0.3125, -0.1875, 0.0625
+          max: 0.3125, 0.34375, 0.24
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDeskArtf0d90db1a97a8cea81a7
+          surfaceAxis: XY
+        - label: display 2
+          min: -0.28125, -0.21875, 0.0625
+          max: 0.28125, -0.1875, 0.24
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDeskArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+      delays:
+      - 1
+  description: Stock cargo display with a foot measured on the saved table. Display, keyboard and foot thickness
+    are inferred.
+- type: cmu3DModel
+  id: CMU3DHunterShuttleCargoDisplayEast
+  label: Hunter cargo display
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: CMUYautjaHunterShuttleSupplyTerminal
+  referenceRsi: CMU14/Yautja/Structures/yautja_machines.rsi
+  referenceState: terminal
+  referenceDirection: 2
+  sourceDirections: 4
+  sourceSpriteOffset: 0.25,0
+  sourceSpriteRotates: true
+  directionalModels: *id005
+  useEntityRotation: true
+  yawOffset: -90
+  groundOffset: 0.25,0
+  placement: surface
+  parts:
+  - label: cargo console foot
+    min: -0.34375, -0.21875, 0
+    max: 0.0625, 0.15625, 0.0625
+    color: '#27272A'
+  - label: display 0
+    min: 0.15625, 0.40625, 0.0625
+    max: 0.21875, 0.4375, 0.24
+    color: '#FFFFFF'
+    surface: CMU3DHunterShuttleDeskArteba91a3ffd6dbec11139
+    surfaceAxis: XY
+  - label: display 1
+    min: 0.125, 0.34375, 0.0625
+    max: 0.25, 0.40625, 0.24
+    color: '#FFFFFF'
+    surface: CMU3DHunterShuttleDeskArt3b35f8ff259905665dca
+    surfaceAxis: XY
+  - label: display 2
+    min: 0.09375, 0.3125, 0.0625
+    max: 0.25, 0.34375, 0.24
+    color: '#FFFFFF'
+    surface: CMU3DHunterShuttleDeskArtcda289139f2b8c91d968
+    surfaceAxis: XY
+  - label: display 3
+    min: 0.0625, 0.28125, 0.0625
+    max: 0.25, 0.3125, 0.24
+    color: '#FFFFFF'
+    surface: CMU3DHunterShuttleDeskArtab39265ada96825d5d84
+    surfaceAxis: XY
+  - label: display 4
+    min: 0.03125, 0.25, 0.0625
+    max: 0.25, 0.28125, 0.24
+    color: '#FFFFFF'
+    surface: CMU3DHunterShuttleDeskArt7291b6df5c565bdafaba
+    surfaceAxis: XY
+  - label: display 5
+    min: 0, 0.21875, 0.0625
+    max: 0.25, 0.25, 0.24
+    color: '#FFFFFF'
+    surface: CMU3DHunterShuttleDeskArtd7918613666f388e7764
+    surfaceAxis: XY
+  - label: display 6
+    min: -0.03125, 0.1875, 0.0625
+    max: 0.25, 0.21875, 0.24
+    color: '#FFFFFF'
+    surface: CMU3DHunterShuttleDeskArt559760956e83425d682d
+    surfaceAxis: XY
+  - label: display 7
+    min: -0.0625, -0.03125, 0.0625
+    max: 0.25, 0.1875, 0.24
+    color: '#FFFFFF'
+    surface: CMU3DHunterShuttleDeskArt298497cecbdac2644151
+    surfaceAxis: XY
+  - label: display 8
+    min: -0.0625, -0.0625, 0.0625
+    max: 0.21875, -0.03125, 0.24
+    color: '#FFFFFF'
+    surface: CMU3DHunterShuttleDeskArtabdd0cf166395850dc12
+    surfaceAxis: XY
+  - label: display 9
+    min: -0.0625, -0.09375, 0.0625
+    max: 0.1875, -0.0625, 0.24
+    color: '#FFFFFF'
+    surface: CMU3DHunterShuttleDeskArt0f961226115e7003abdd
+    surfaceAxis: XY
+  - label: display 10
+    min: -0.0625, -0.125, 0.0625
+    max: 0.15625, -0.09375, 0.24
+    color: '#FFFFFF'
+    surface: CMU3DHunterShuttleDeskArt4a5c87d774072167177d
+    surfaceAxis: XY
+  - label: display 11
+    min: -0.0625, -0.15625, 0.0625
+    max: 0.125, -0.125, 0.24
+    color: '#FFFFFF'
+    surface: CMU3DHunterShuttleDeskArt546ad48d241d3358b695
+    surfaceAxis: XY
+  - label: display 12
+    min: -0.0625, -0.1875, 0.0625
+    max: 0.09375, -0.15625, 0.24
+    color: '#FFFFFF'
+    surface: CMU3DHunterShuttleDeskArt757d6f893f5561c0d6cf
+    surfaceAxis: XY
+  - label: display 13
+    min: -0.0625, -0.21875, 0.0625
+    max: 0.0625, -0.1875, 0.24
+    color: '#FFFFFF'
+    surface: CMU3DHunterShuttleDeskArtd9cd56b5e6a5511963f4
+    surfaceAxis: XY
+  - label: display 14
+    min: -0.0625, -0.25, 0.0625
+    max: 0.03125, -0.21875, 0.24
+    color: '#FFFFFF'
+    surface: CMU3DHunterShuttleDeskArt1e2ce6adfcdad9cc3b69
+    surfaceAxis: XY
+  - label: display 15
+    min: -0.0625, -0.28125, 0.0625
+    max: 0, -0.25, 0.24
+    color: '#FFFFFF'
+    surface: CMU3DHunterShuttleDeskArt6c22ab49bfc23bfe4284
+    surfaceAxis: XY
+  - label: keys 0
+    min: -0.34375, 0.125, 0.0625
+    max: -0.0625, 0.15625, 0.11
+    color: '#FFFFFF'
+    surface: CMU3DHunterShuttleDeskArtdedfca88e425d9e5e332
+    surfaceAxis: XY
+  - label: keys 1
+    min: -0.375, -0.25, 0.0625
+    max: -0.0625, 0.125, 0.11
+    color: '#FFFFFF'
+    surface: CMU3DHunterShuttleDeskArt8c2594ca812d58b0a7a2
+    surfaceAxis: XY
+  - label: keys 2
+    min: -0.34375, -0.28125, 0.0625
+    max: -0.0625, -0.25, 0.11
+    color: '#FFFFFF'
+    surface: CMU3DHunterShuttleDeskArtdedfca88e425d9e5e332
+    surfaceAxis: XY
+  spriteStates:
+    terminal:
+      frames:
+      - parts:
+        - label: cargo console foot
+          min: -0.34375, -0.21875, 0
+          max: 0.0625, 0.15625, 0.0625
+          color: '#27272A'
+        - label: display 0
+          min: 0.15625, 0.40625, 0.0625
+          max: 0.21875, 0.4375, 0.24
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDeskArteba91a3ffd6dbec11139
+          surfaceAxis: XY
+        - label: display 1
+          min: 0.125, 0.34375, 0.0625
+          max: 0.25, 0.40625, 0.24
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDeskArt3b35f8ff259905665dca
+          surfaceAxis: XY
+        - label: display 2
+          min: 0.09375, 0.3125, 0.0625
+          max: 0.25, 0.34375, 0.24
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDeskArtcda289139f2b8c91d968
+          surfaceAxis: XY
+        - label: display 3
+          min: 0.0625, 0.28125, 0.0625
+          max: 0.25, 0.3125, 0.24
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDeskArtab39265ada96825d5d84
+          surfaceAxis: XY
+        - label: display 4
+          min: 0.03125, 0.25, 0.0625
+          max: 0.25, 0.28125, 0.24
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDeskArt7291b6df5c565bdafaba
+          surfaceAxis: XY
+        - label: display 5
+          min: 0, 0.21875, 0.0625
+          max: 0.25, 0.25, 0.24
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDeskArtd7918613666f388e7764
+          surfaceAxis: XY
+        - label: display 6
+          min: -0.03125, 0.1875, 0.0625
+          max: 0.25, 0.21875, 0.24
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDeskArt559760956e83425d682d
+          surfaceAxis: XY
+        - label: display 7
+          min: -0.0625, -0.03125, 0.0625
+          max: 0.25, 0.1875, 0.24
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDeskArt298497cecbdac2644151
+          surfaceAxis: XY
+        - label: display 8
+          min: -0.0625, -0.0625, 0.0625
+          max: 0.21875, -0.03125, 0.24
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDeskArtabdd0cf166395850dc12
+          surfaceAxis: XY
+        - label: display 9
+          min: -0.0625, -0.09375, 0.0625
+          max: 0.1875, -0.0625, 0.24
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDeskArt0f961226115e7003abdd
+          surfaceAxis: XY
+        - label: display 10
+          min: -0.0625, -0.125, 0.0625
+          max: 0.15625, -0.09375, 0.24
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDeskArt4a5c87d774072167177d
+          surfaceAxis: XY
+        - label: display 11
+          min: -0.0625, -0.15625, 0.0625
+          max: 0.125, -0.125, 0.24
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDeskArt546ad48d241d3358b695
+          surfaceAxis: XY
+        - label: display 12
+          min: -0.0625, -0.1875, 0.0625
+          max: 0.09375, -0.15625, 0.24
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDeskArt757d6f893f5561c0d6cf
+          surfaceAxis: XY
+        - label: display 13
+          min: -0.0625, -0.21875, 0.0625
+          max: 0.0625, -0.1875, 0.24
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDeskArtd9cd56b5e6a5511963f4
+          surfaceAxis: XY
+        - label: display 14
+          min: -0.0625, -0.25, 0.0625
+          max: 0.03125, -0.21875, 0.24
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDeskArt1e2ce6adfcdad9cc3b69
+          surfaceAxis: XY
+        - label: display 15
+          min: -0.0625, -0.28125, 0.0625
+          max: 0, -0.25, 0.24
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDeskArt6c22ab49bfc23bfe4284
+          surfaceAxis: XY
+        - label: keys 0
+          min: -0.34375, 0.125, 0.0625
+          max: -0.0625, 0.15625, 0.11
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDeskArtdedfca88e425d9e5e332
+          surfaceAxis: XY
+        - label: keys 1
+          min: -0.375, -0.25, 0.0625
+          max: -0.0625, 0.125, 0.11
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDeskArt8c2594ca812d58b0a7a2
+          surfaceAxis: XY
+        - label: keys 2
+          min: -0.34375, -0.28125, 0.0625
+          max: -0.0625, -0.25, 0.11
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDeskArtdedfca88e425d9e5e332
+          surfaceAxis: XY
+      delays:
+      - 1
+  description: Stock cargo display with a foot measured on the saved table. Display, keyboard and foot thickness
+    are inferred.
+- type: cmu3DModel
+  id: CMU3DHunterShuttleCargoDisplayWest
+  label: Hunter cargo display
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: CMUYautjaHunterShuttleSupplyTerminal
+  referenceRsi: CMU14/Yautja/Structures/yautja_machines.rsi
+  referenceState: terminal
+  referenceDirection: 3
+  sourceDirections: 4
+  sourceSpriteOffset: 0.25,0
+  sourceSpriteRotates: true
+  directionalModels: *id005
+  useEntityRotation: true
+  yawOffset: 90
+  groundOffset: 0.25,0
+  placement: surface
+  parts:
+  - label: cargo console foot
+    min: -0.0625, -0.21875, 0
+    max: 0.34375, 0.15625, 0.0625
+    color: '#27272A'
+  - label: display 0
+    min: -0.21875, 0.40625, 0.0625
+    max: -0.15625, 0.4375, 0.24
+    color: '#FFFFFF'
+    surface: CMU3DHunterShuttleDeskArt66274a28510a82b665ad
+    surfaceAxis: XY
+  - label: display 1
+    min: -0.25, 0.34375, 0.0625
+    max: -0.125, 0.40625, 0.24
+    color: '#FFFFFF'
+    surface: CMU3DHunterShuttleDeskArt3b35f8ff259905665dca
+    surfaceAxis: XY
+  - label: display 2
+    min: -0.25, 0.3125, 0.0625
+    max: -0.09375, 0.34375, 0.24
+    color: '#FFFFFF'
+    surface: CMU3DHunterShuttleDeskArtd3db2d960312e39b735a
+    surfaceAxis: XY
+  - label: display 3
+    min: -0.25, 0.28125, 0.0625
+    max: -0.0625, 0.3125, 0.24
+    color: '#FFFFFF'
+    surface: CMU3DHunterShuttleDeskArtc6d9becd8e037a55ab5a
+    surfaceAxis: XY
+  - label: display 4
+    min: -0.25, 0.25, 0.0625
+    max: -0.03125, 0.28125, 0.24
+    color: '#FFFFFF'
+    surface: CMU3DHunterShuttleDeskArt93c1fd0d4457ddeb51a5
+    surfaceAxis: XY
+  - label: display 5
+    min: -0.25, 0.21875, 0.0625
+    max: 0, 0.25, 0.24
+    color: '#FFFFFF'
+    surface: CMU3DHunterShuttleDeskArt875e426278bfe4ec893f
+    surfaceAxis: XY
+  - label: display 6
+    min: -0.25, 0.1875, 0.0625
+    max: 0.03125, 0.21875, 0.24
+    color: '#FFFFFF'
+    surface: CMU3DHunterShuttleDeskArt6b1240d7e3836b15eb40
+    surfaceAxis: XY
+  - label: display 7
+    min: -0.25, -0.03125, 0.0625
+    max: 0.0625, 0.1875, 0.24
+    color: '#FFFFFF'
+    surface: CMU3DHunterShuttleDeskArt0b9d7e7249bf85e3e697
+    surfaceAxis: XY
+  - label: display 8
+    min: -0.21875, -0.0625, 0.0625
+    max: 0.0625, -0.03125, 0.24
+    color: '#FFFFFF'
+    surface: CMU3DHunterShuttleDeskArtf4e3a1755bf3fd1097d3
+    surfaceAxis: XY
+  - label: display 9
+    min: -0.1875, -0.09375, 0.0625
+    max: 0.0625, -0.0625, 0.24
+    color: '#FFFFFF'
+    surface: CMU3DHunterShuttleDeskArt22a84674311a36691195
+    surfaceAxis: XY
+  - label: display 10
+    min: -0.15625, -0.125, 0.0625
+    max: 0.0625, -0.09375, 0.24
+    color: '#FFFFFF'
+    surface: CMU3DHunterShuttleDeskArt1a49e7a71f4876f12c8c
+    surfaceAxis: XY
+  - label: display 11
+    min: -0.125, -0.15625, 0.0625
+    max: 0.0625, -0.125, 0.24
+    color: '#FFFFFF'
+    surface: CMU3DHunterShuttleDeskArta8f39432137655568ad1
+    surfaceAxis: XY
+  - label: display 12
+    min: -0.09375, -0.1875, 0.0625
+    max: 0.0625, -0.15625, 0.24
+    color: '#FFFFFF'
+    surface: CMU3DHunterShuttleDeskArt0eea6da538875edd6d1d
+    surfaceAxis: XY
+  - label: display 13
+    min: -0.0625, -0.21875, 0.0625
+    max: 0.0625, -0.1875, 0.24
+    color: '#FFFFFF'
+    surface: CMU3DHunterShuttleDeskArta2465e3514c445c9dc17
+    surfaceAxis: XY
+  - label: display 14
+    min: -0.03125, -0.25, 0.0625
+    max: 0.0625, -0.21875, 0.24
+    color: '#FFFFFF'
+    surface: CMU3DHunterShuttleDeskArt7673c5682c56d419954b
+    surfaceAxis: XY
+  - label: display 15
+    min: 0, -0.28125, 0.0625
+    max: 0.0625, -0.25, 0.24
+    color: '#FFFFFF'
+    surface: CMU3DHunterShuttleDeskArt0f34301b2e0c88f8fd48
+    surfaceAxis: XY
+  - label: keys 0
+    min: 0.0625, 0.125, 0.0625
+    max: 0.34375, 0.15625, 0.11
+    color: '#FFFFFF'
+    surface: CMU3DHunterShuttleDeskArtdedfca88e425d9e5e332
+    surfaceAxis: XY
+  - label: keys 1
+    min: 0.0625, -0.25, 0.0625
+    max: 0.375, 0.125, 0.11
+    color: '#FFFFFF'
+    surface: CMU3DHunterShuttleDeskArteefabbf8e64193725abd
+    surfaceAxis: XY
+  - label: keys 2
+    min: 0.0625, -0.28125, 0.0625
+    max: 0.34375, -0.25, 0.11
+    color: '#FFFFFF'
+    surface: CMU3DHunterShuttleDeskArtdedfca88e425d9e5e332
+    surfaceAxis: XY
+  spriteStates:
+    terminal:
+      frames:
+      - parts:
+        - label: cargo console foot
+          min: -0.0625, -0.21875, 0
+          max: 0.34375, 0.15625, 0.0625
+          color: '#27272A'
+        - label: display 0
+          min: -0.21875, 0.40625, 0.0625
+          max: -0.15625, 0.4375, 0.24
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDeskArt66274a28510a82b665ad
+          surfaceAxis: XY
+        - label: display 1
+          min: -0.25, 0.34375, 0.0625
+          max: -0.125, 0.40625, 0.24
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDeskArt3b35f8ff259905665dca
+          surfaceAxis: XY
+        - label: display 2
+          min: -0.25, 0.3125, 0.0625
+          max: -0.09375, 0.34375, 0.24
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDeskArtd3db2d960312e39b735a
+          surfaceAxis: XY
+        - label: display 3
+          min: -0.25, 0.28125, 0.0625
+          max: -0.0625, 0.3125, 0.24
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDeskArtc6d9becd8e037a55ab5a
+          surfaceAxis: XY
+        - label: display 4
+          min: -0.25, 0.25, 0.0625
+          max: -0.03125, 0.28125, 0.24
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDeskArt93c1fd0d4457ddeb51a5
+          surfaceAxis: XY
+        - label: display 5
+          min: -0.25, 0.21875, 0.0625
+          max: 0, 0.25, 0.24
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDeskArt875e426278bfe4ec893f
+          surfaceAxis: XY
+        - label: display 6
+          min: -0.25, 0.1875, 0.0625
+          max: 0.03125, 0.21875, 0.24
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDeskArt6b1240d7e3836b15eb40
+          surfaceAxis: XY
+        - label: display 7
+          min: -0.25, -0.03125, 0.0625
+          max: 0.0625, 0.1875, 0.24
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDeskArt0b9d7e7249bf85e3e697
+          surfaceAxis: XY
+        - label: display 8
+          min: -0.21875, -0.0625, 0.0625
+          max: 0.0625, -0.03125, 0.24
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDeskArtf4e3a1755bf3fd1097d3
+          surfaceAxis: XY
+        - label: display 9
+          min: -0.1875, -0.09375, 0.0625
+          max: 0.0625, -0.0625, 0.24
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDeskArt22a84674311a36691195
+          surfaceAxis: XY
+        - label: display 10
+          min: -0.15625, -0.125, 0.0625
+          max: 0.0625, -0.09375, 0.24
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDeskArt1a49e7a71f4876f12c8c
+          surfaceAxis: XY
+        - label: display 11
+          min: -0.125, -0.15625, 0.0625
+          max: 0.0625, -0.125, 0.24
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDeskArta8f39432137655568ad1
+          surfaceAxis: XY
+        - label: display 12
+          min: -0.09375, -0.1875, 0.0625
+          max: 0.0625, -0.15625, 0.24
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDeskArt0eea6da538875edd6d1d
+          surfaceAxis: XY
+        - label: display 13
+          min: -0.0625, -0.21875, 0.0625
+          max: 0.0625, -0.1875, 0.24
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDeskArta2465e3514c445c9dc17
+          surfaceAxis: XY
+        - label: display 14
+          min: -0.03125, -0.25, 0.0625
+          max: 0.0625, -0.21875, 0.24
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDeskArt7673c5682c56d419954b
+          surfaceAxis: XY
+        - label: display 15
+          min: 0, -0.28125, 0.0625
+          max: 0.0625, -0.25, 0.24
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDeskArt0f34301b2e0c88f8fd48
+          surfaceAxis: XY
+        - label: keys 0
+          min: 0.0625, 0.125, 0.0625
+          max: 0.34375, 0.15625, 0.11
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDeskArtdedfca88e425d9e5e332
+          surfaceAxis: XY
+        - label: keys 1
+          min: 0.0625, -0.25, 0.0625
+          max: 0.375, 0.125, 0.11
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDeskArteefabbf8e64193725abd
+          surfaceAxis: XY
+        - label: keys 2
+          min: 0.0625, -0.28125, 0.0625
+          max: 0.34375, -0.25, 0.11
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDeskArtdedfca88e425d9e5e332
+          surfaceAxis: XY
+      delays:
+      - 1
+  description: Stock cargo display with a foot measured on the saved table. Display, keyboard and foot thickness
+    are inferred.
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleDeskArtfda53bf9a185a7d72b64
+  atlasIndex: 13873
+  texture: /Textures/CMU14/ThreeD/HunterShuttleDesks/CMU3DHunterShuttleDeskArtfda53bf9a185a7d72b64.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleDeskArtb9696f077984b91bf9b5
+  atlasIndex: 13874
+  texture: /Textures/CMU14/ThreeD/HunterShuttleDesks/CMU3DHunterShuttleDeskArtb9696f077984b91bf9b5.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleDeskArt7eade44e7ed3c9f017ca
+  atlasIndex: 13875
+  texture: /Textures/CMU14/ThreeD/HunterShuttleDesks/CMU3DHunterShuttleDeskArt7eade44e7ed3c9f017ca.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleDeskArtc148e936b71a22b5ef29
+  atlasIndex: 13876
+  texture: /Textures/CMU14/ThreeD/HunterShuttleDesks/CMU3DHunterShuttleDeskArtc148e936b71a22b5ef29.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleDeskArtddfb1ba86be0f65e62cf
+  atlasIndex: 13877
+  texture: /Textures/CMU14/ThreeD/HunterShuttleDesks/CMU3DHunterShuttleDeskArtddfb1ba86be0f65e62cf.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleDeskArtda63510a083de53eab47
+  atlasIndex: 13878
+  texture: /Textures/CMU14/ThreeD/HunterShuttleDesks/CMU3DHunterShuttleDeskArtda63510a083de53eab47.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleDeskArtb7e2e576509633c11778
+  atlasIndex: 13879
+  texture: /Textures/CMU14/ThreeD/HunterShuttleDesks/CMU3DHunterShuttleDeskArtb7e2e576509633c11778.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleDeskArtf0d90db1a97a8cea81a7
+  atlasIndex: 13880
+  texture: /Textures/CMU14/ThreeD/HunterShuttleDesks/CMU3DHunterShuttleDeskArtf0d90db1a97a8cea81a7.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleDeskArteba91a3ffd6dbec11139
+  atlasIndex: 13881
+  texture: /Textures/CMU14/ThreeD/HunterShuttleDesks/CMU3DHunterShuttleDeskArteba91a3ffd6dbec11139.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleDeskArt3b35f8ff259905665dca
+  atlasIndex: 13882
+  texture: /Textures/CMU14/ThreeD/HunterShuttleDesks/CMU3DHunterShuttleDeskArt3b35f8ff259905665dca.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleDeskArtcda289139f2b8c91d968
+  atlasIndex: 13883
+  texture: /Textures/CMU14/ThreeD/HunterShuttleDesks/CMU3DHunterShuttleDeskArtcda289139f2b8c91d968.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleDeskArtab39265ada96825d5d84
+  atlasIndex: 13884
+  texture: /Textures/CMU14/ThreeD/HunterShuttleDesks/CMU3DHunterShuttleDeskArtab39265ada96825d5d84.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleDeskArt7291b6df5c565bdafaba
+  atlasIndex: 13885
+  texture: /Textures/CMU14/ThreeD/HunterShuttleDesks/CMU3DHunterShuttleDeskArt7291b6df5c565bdafaba.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleDeskArtd7918613666f388e7764
+  atlasIndex: 13886
+  texture: /Textures/CMU14/ThreeD/HunterShuttleDesks/CMU3DHunterShuttleDeskArtd7918613666f388e7764.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleDeskArt559760956e83425d682d
+  atlasIndex: 13887
+  texture: /Textures/CMU14/ThreeD/HunterShuttleDesks/CMU3DHunterShuttleDeskArt559760956e83425d682d.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleDeskArt298497cecbdac2644151
+  atlasIndex: 13888
+  texture: /Textures/CMU14/ThreeD/HunterShuttleDesks/CMU3DHunterShuttleDeskArt298497cecbdac2644151.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleDeskArtabdd0cf166395850dc12
+  atlasIndex: 13889
+  texture: /Textures/CMU14/ThreeD/HunterShuttleDesks/CMU3DHunterShuttleDeskArtabdd0cf166395850dc12.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleDeskArt0f961226115e7003abdd
+  atlasIndex: 13890
+  texture: /Textures/CMU14/ThreeD/HunterShuttleDesks/CMU3DHunterShuttleDeskArt0f961226115e7003abdd.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleDeskArt4a5c87d774072167177d
+  atlasIndex: 13891
+  texture: /Textures/CMU14/ThreeD/HunterShuttleDesks/CMU3DHunterShuttleDeskArt4a5c87d774072167177d.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleDeskArt546ad48d241d3358b695
+  atlasIndex: 13892
+  texture: /Textures/CMU14/ThreeD/HunterShuttleDesks/CMU3DHunterShuttleDeskArt546ad48d241d3358b695.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleDeskArt757d6f893f5561c0d6cf
+  atlasIndex: 13893
+  texture: /Textures/CMU14/ThreeD/HunterShuttleDesks/CMU3DHunterShuttleDeskArt757d6f893f5561c0d6cf.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleDeskArtd9cd56b5e6a5511963f4
+  atlasIndex: 13894
+  texture: /Textures/CMU14/ThreeD/HunterShuttleDesks/CMU3DHunterShuttleDeskArtd9cd56b5e6a5511963f4.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleDeskArt1e2ce6adfcdad9cc3b69
+  atlasIndex: 13895
+  texture: /Textures/CMU14/ThreeD/HunterShuttleDesks/CMU3DHunterShuttleDeskArt1e2ce6adfcdad9cc3b69.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleDeskArt6c22ab49bfc23bfe4284
+  atlasIndex: 13896
+  texture: /Textures/CMU14/ThreeD/HunterShuttleDesks/CMU3DHunterShuttleDeskArt6c22ab49bfc23bfe4284.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleDeskArtdedfca88e425d9e5e332
+  atlasIndex: 13897
+  texture: /Textures/CMU14/ThreeD/HunterShuttleDesks/CMU3DHunterShuttleDeskArtdedfca88e425d9e5e332.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleDeskArt8c2594ca812d58b0a7a2
+  atlasIndex: 13898
+  texture: /Textures/CMU14/ThreeD/HunterShuttleDesks/CMU3DHunterShuttleDeskArt8c2594ca812d58b0a7a2.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleDeskArt66274a28510a82b665ad
+  atlasIndex: 13899
+  texture: /Textures/CMU14/ThreeD/HunterShuttleDesks/CMU3DHunterShuttleDeskArt66274a28510a82b665ad.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleDeskArtd3db2d960312e39b735a
+  atlasIndex: 13900
+  texture: /Textures/CMU14/ThreeD/HunterShuttleDesks/CMU3DHunterShuttleDeskArtd3db2d960312e39b735a.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleDeskArtc6d9becd8e037a55ab5a
+  atlasIndex: 13901
+  texture: /Textures/CMU14/ThreeD/HunterShuttleDesks/CMU3DHunterShuttleDeskArtc6d9becd8e037a55ab5a.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleDeskArt93c1fd0d4457ddeb51a5
+  atlasIndex: 13902
+  texture: /Textures/CMU14/ThreeD/HunterShuttleDesks/CMU3DHunterShuttleDeskArt93c1fd0d4457ddeb51a5.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleDeskArt875e426278bfe4ec893f
+  atlasIndex: 13903
+  texture: /Textures/CMU14/ThreeD/HunterShuttleDesks/CMU3DHunterShuttleDeskArt875e426278bfe4ec893f.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleDeskArt6b1240d7e3836b15eb40
+  atlasIndex: 13904
+  texture: /Textures/CMU14/ThreeD/HunterShuttleDesks/CMU3DHunterShuttleDeskArt6b1240d7e3836b15eb40.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleDeskArt0b9d7e7249bf85e3e697
+  atlasIndex: 13905
+  texture: /Textures/CMU14/ThreeD/HunterShuttleDesks/CMU3DHunterShuttleDeskArt0b9d7e7249bf85e3e697.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleDeskArtf4e3a1755bf3fd1097d3
+  atlasIndex: 13906
+  texture: /Textures/CMU14/ThreeD/HunterShuttleDesks/CMU3DHunterShuttleDeskArtf4e3a1755bf3fd1097d3.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleDeskArt22a84674311a36691195
+  atlasIndex: 13907
+  texture: /Textures/CMU14/ThreeD/HunterShuttleDesks/CMU3DHunterShuttleDeskArt22a84674311a36691195.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleDeskArt1a49e7a71f4876f12c8c
+  atlasIndex: 13908
+  texture: /Textures/CMU14/ThreeD/HunterShuttleDesks/CMU3DHunterShuttleDeskArt1a49e7a71f4876f12c8c.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleDeskArta8f39432137655568ad1
+  atlasIndex: 13909
+  texture: /Textures/CMU14/ThreeD/HunterShuttleDesks/CMU3DHunterShuttleDeskArta8f39432137655568ad1.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleDeskArt0eea6da538875edd6d1d
+  atlasIndex: 13910
+  texture: /Textures/CMU14/ThreeD/HunterShuttleDesks/CMU3DHunterShuttleDeskArt0eea6da538875edd6d1d.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleDeskArta2465e3514c445c9dc17
+  atlasIndex: 13911
+  texture: /Textures/CMU14/ThreeD/HunterShuttleDesks/CMU3DHunterShuttleDeskArta2465e3514c445c9dc17.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleDeskArt7673c5682c56d419954b
+  atlasIndex: 13912
+  texture: /Textures/CMU14/ThreeD/HunterShuttleDesks/CMU3DHunterShuttleDeskArt7673c5682c56d419954b.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleDeskArt0f34301b2e0c88f8fd48
+  atlasIndex: 13913
+  texture: /Textures/CMU14/ThreeD/HunterShuttleDesks/CMU3DHunterShuttleDeskArt0f34301b2e0c88f8fd48.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleDeskArteefabbf8e64193725abd
+  atlasIndex: 13914
+  texture: /Textures/CMU14/ThreeD/HunterShuttleDesks/CMU3DHunterShuttleDeskArteefabbf8e64193725abd.png

@@ -1,0 +1,982 @@
+- type: cmu3DModel
+  id: CMU3DHunterRefrigerator
+  label: Hunter refrigerator
+  status: draft
+  sourcePrototypes:
+  - CMUHunterShipMeatLockerDrinkSoyMilkCartonx11FoodPieXenox2FoodTomatox6
+  - CMUHunterShipMeatLockerFoodBreadMeatXenoSlicex5FoodMeatTomatox5
+  - CMUHunterShipMeatLockerFoodMeatx16
+  - CMUHunterShipYautjaGroceryFridgeFoodBreadMeatXenox2FoodMeatx5FoodPieXenox2
+  - CMUHunterShipYautjaGroceryFridgeFoodBreadMeatXenox8
+  - CMUHunterShipPlacedCMLockerFridgeFridge1South
+  referencePrototype: CMUHunterShipMeatLockerDrinkSoyMilkCartonx11FoodPieXenox2FoodTomatox6
+  referenceRsi: CMU14/HunterShip/obj/structures/machinery/yautja_machines.rsi
+  referenceState: fridge1
+  sourceDirections: 1
+  sourceSpriteOffset: 0,0
+  parts: &id001
+  - label: case perimeter
+    min: -0.21875, -0.18, 1.666667
+    max: 0.1875, 0.24, 1.722222
+    color: '#272727'
+  - label: case perimeter paint
+    min: -0.21875, -0.181, 1.666667
+    max: 0.1875, -0.18, 1.722222
+    color: '#FFFFFF'
+    surface: CMU3DHunterFridgeArt309aad694acdb98d7da4
+    surfaceAxis: XZ
+  - label: case perimeter
+    min: -0.25, -0.18, 1.555556
+    max: 0.21875, 0.24, 1.666667
+    color: '#272727'
+  - label: case perimeter paint
+    min: -0.25, -0.181, 1.555556
+    max: 0.21875, -0.18, 1.666667
+    color: '#FFFFFF'
+    surface: CMU3DHunterFridgeArt3403a75befeadf58f0a8
+    surfaceAxis: XZ
+  - label: case perimeter
+    min: -0.28125, -0.18, 1.444444
+    max: 0.25, 0.24, 1.555556
+    color: '#272727'
+  - label: case perimeter paint
+    min: -0.28125, -0.181, 1.444444
+    max: 0.25, -0.18, 1.555556
+    color: '#FFFFFF'
+    surface: CMU3DHunterFridgeArtc0962b8c54d2ecfb6abf
+    surfaceAxis: XZ
+  - label: case perimeter
+    min: -0.28125, -0.18, 0.166667
+    max: -0.21875, 0.24, 1.444444
+    color: '#272727'
+  - label: case perimeter paint
+    min: -0.28125, -0.181, 0.166667
+    max: -0.21875, -0.18, 1.444444
+    color: '#FFFFFF'
+    surface: CMU3DHunterFridgeArt17564f743898124caa34
+    surfaceAxis: XZ
+  - label: case perimeter
+    min: 0.1875, -0.18, 0.166667
+    max: 0.25, 0.24, 1.444444
+    color: '#272727'
+  - label: case perimeter paint
+    min: 0.1875, -0.181, 0.166667
+    max: 0.25, -0.18, 1.444444
+    color: '#FFFFFF'
+    surface: CMU3DHunterFridgeArt5a5fbca8d43bbf89e1c8
+    surfaceAxis: XZ
+  - label: case perimeter
+    min: -0.28125, -0.18, 0.111111
+    max: 0.25, 0.24, 0.166667
+    color: '#272727'
+  - label: case perimeter paint
+    min: -0.28125, -0.181, 0.111111
+    max: 0.25, -0.18, 0.166667
+    color: '#FFFFFF'
+    surface: CMU3DHunterFridgeArt92c30ded83e53497c488
+    surfaceAxis: XZ
+  - label: case perimeter
+    min: -0.25, -0.18, 0.055556
+    max: 0.21875, 0.24, 0.111111
+    color: '#272727'
+  - label: case perimeter paint
+    min: -0.25, -0.181, 0.055556
+    max: 0.21875, -0.18, 0.111111
+    color: '#FFFFFF'
+    surface: CMU3DHunterFridgeArt039f4a7e1e8df871addd
+    surfaceAxis: XZ
+  - label: case perimeter
+    min: -0.1875, -0.18, 0
+    max: 0.15625, 0.24, 0.055556
+    color: '#272727'
+  - label: case perimeter paint
+    min: -0.1875, -0.181, 0
+    max: 0.15625, -0.18, 0.055556
+    color: '#FFFFFF'
+    surface: CMU3DHunterFridgeArt8414ff57d7d469e7a5ac
+    surfaceAxis: XZ
+  - label: closed doors
+    min: -0.21875, -0.2, 0.166667
+    max: 0.1875, -0.18, 1.444444
+    color: '#272727'
+  - label: closed doors paint
+    min: -0.21875, -0.201, 0.166667
+    max: 0.1875, -0.2, 1.444444
+    color: '#FFFFFF'
+    surface: CMU3DHunterFridgeArt2b186b2637c3aea55daa
+    surfaceAxis: XZ
+  - label: back of cabinet
+    min: -0.21875, 0.2, 0.111111
+    max: 0.1875, 0.24, 1.444444
+    color: '#292929'
+  spriteStates:
+    fridge1:
+      frames:
+      - parts: *id001
+      delays:
+      - 1
+    fridgeopen:
+      frames:
+      - parts:
+        - label: upper case
+          min: -0.21875, -0.18, 1.666667
+          max: 0.1875, 0.24, 1.722222
+          color: '#272727'
+        - label: upper case paint
+          min: -0.21875, -0.181, 1.666667
+          max: 0.1875, -0.18, 1.722222
+          color: '#FFFFFF'
+          surface: CMU3DHunterFridgeArt1e7317ae2e05fe2d8127
+          surfaceAxis: XZ
+        - label: upper case
+          min: -0.25, -0.18, 1.444444
+          max: 0.21875, 0.24, 1.666667
+          color: '#272727'
+        - label: upper case paint
+          min: -0.25, -0.181, 1.444444
+          max: 0.21875, -0.18, 1.666667
+          color: '#FFFFFF'
+          surface: CMU3DHunterFridgeArt9433efbfe3f2cac53edb
+          surfaceAxis: XZ
+        - label: shelf edge
+          min: -0.21875, -0.177, 1.166667
+          max: 0.1875, 0.24, 1.222222
+          color: '#272727'
+        - label: shelf edge paint
+          min: -0.21875, -0.178, 1.166667
+          max: 0.1875, -0.177, 1.222222
+          color: '#FFFFFF'
+          surface: CMU3DHunterFridgeArtad4d1028d3f9e70e8dde
+          surfaceAxis: XZ
+        - label: shelf edge
+          min: -0.21875, -0.177, 0.888889
+          max: 0.1875, 0.24, 0.944444
+          color: '#272727'
+        - label: shelf edge paint
+          min: -0.21875, -0.178, 0.888889
+          max: 0.1875, -0.177, 0.944444
+          color: '#FFFFFF'
+          surface: CMU3DHunterFridgeArt3529c5deed6da2c54efe
+          surfaceAxis: XZ
+        - label: shelf edge
+          min: -0.21875, -0.177, 0.611111
+          max: 0.1875, 0.24, 0.666667
+          color: '#272727'
+        - label: shelf edge paint
+          min: -0.21875, -0.178, 0.611111
+          max: 0.1875, -0.177, 0.666667
+          color: '#FFFFFF'
+          surface: CMU3DHunterFridgeArt4bdcab7df69250efee67
+          surfaceAxis: XZ
+        - label: recessed sill
+          min: -0.21875, -0.17, 0.067901
+          max: 0.1875, 0.24, 0.135802
+          color: '#272727'
+        - label: recessed sill paint
+          min: -0.21875, -0.171, 0.067901
+          max: 0.1875, -0.17, 0.135802
+          color: '#FFFFFF'
+          surface: CMU3DHunterFridgeArt35c33f117d5677f2bbed
+          surfaceAxis: XZ
+        - label: recessed sill
+          min: -0.15625, -0.17, 0
+          max: 0.15625, 0.24, 0.067901
+          color: '#272727'
+        - label: recessed sill paint
+          min: -0.15625, -0.171, 0
+          max: 0.15625, -0.17, 0.067901
+          color: '#FFFFFF'
+          surface: CMU3DHunterFridgeArta6e88b2f73b25b9dfab2
+          surfaceAxis: XZ
+        - label: door jamb
+          min: -0.21875, -0.18, 1.222222
+          max: -0.1875, 0.24, 1.444444
+          color: '#272727'
+        - label: door jamb paint
+          min: -0.21875, -0.181, 1.222222
+          max: -0.1875, -0.18, 1.444444
+          color: '#FFFFFF'
+          surface: CMU3DHunterFridgeArt519d65fa2623af163141
+          surfaceAxis: XZ
+        - label: door jamb
+          min: 0.15625, -0.18, 1.222222
+          max: 0.1875, 0.24, 1.444444
+          color: '#272727'
+        - label: door jamb paint
+          min: 0.15625, -0.181, 1.222222
+          max: 0.1875, -0.18, 1.444444
+          color: '#FFFFFF'
+          surface: CMU3DHunterFridgeArtff09f76fc7b43ad3187b
+          surfaceAxis: XZ
+        - label: door jamb
+          min: -0.21875, -0.18, 0.944444
+          max: -0.1875, 0.24, 1.166667
+          color: '#272727'
+        - label: door jamb paint
+          min: -0.21875, -0.181, 0.944444
+          max: -0.1875, -0.18, 1.166667
+          color: '#FFFFFF'
+          surface: CMU3DHunterFridgeArt9cbb6ecaa7bdb60ad771
+          surfaceAxis: XZ
+        - label: door jamb
+          min: 0.15625, -0.18, 0.944444
+          max: 0.1875, 0.24, 1.166667
+          color: '#272727'
+        - label: door jamb paint
+          min: 0.15625, -0.181, 0.944444
+          max: 0.1875, -0.18, 1.166667
+          color: '#FFFFFF'
+          surface: CMU3DHunterFridgeArt24edb0176a872f779881
+          surfaceAxis: XZ
+        - label: door jamb
+          min: -0.21875, -0.18, 0.666667
+          max: -0.1875, 0.24, 0.888889
+          color: '#272727'
+        - label: door jamb paint
+          min: -0.21875, -0.181, 0.666667
+          max: -0.1875, -0.18, 0.888889
+          color: '#FFFFFF'
+          surface: CMU3DHunterFridgeArtaa739eddb0344360dde0
+          surfaceAxis: XZ
+        - label: door jamb
+          min: 0.15625, -0.18, 0.666667
+          max: 0.1875, 0.24, 0.888889
+          color: '#272727'
+        - label: door jamb paint
+          min: 0.15625, -0.181, 0.666667
+          max: 0.1875, -0.18, 0.888889
+          color: '#FFFFFF'
+          surface: CMU3DHunterFridgeArt556e851e20a71322c961
+          surfaceAxis: XZ
+        - label: door jamb
+          min: -0.21875, -0.18, 0.135802
+          max: -0.1875, 0.24, 0.611111
+          color: '#272727'
+        - label: door jamb paint
+          min: -0.21875, -0.181, 0.135802
+          max: -0.1875, -0.18, 0.611111
+          color: '#FFFFFF'
+          surface: CMU3DHunterFridgeArt86be93bd0cb42db7503a
+          surfaceAxis: XZ
+        - label: door jamb
+          min: 0.15625, -0.18, 0.135802
+          max: 0.1875, 0.24, 0.611111
+          color: '#272727'
+        - label: door jamb paint
+          min: 0.15625, -0.181, 0.135802
+          max: 0.1875, -0.18, 0.611111
+          color: '#FFFFFF'
+          surface: CMU3DHunterFridgeArt938f64983bd50c6d36c6
+          surfaceAxis: XZ
+        - label: rear compartment
+          min: -0.1875, 0.2, 1.222222
+          max: 0.15625, 0.24, 1.444444
+          color: '#272727'
+        - label: rear compartment paint
+          min: -0.1875, 0.199, 1.222222
+          max: 0.15625, 0.2, 1.444444
+          color: '#FFFFFF'
+          surface: CMU3DHunterFridgeArt70a65676c786c653f328
+          surfaceAxis: XZ
+        - label: rear compartment
+          min: -0.1875, 0.2, 0.944444
+          max: 0.15625, 0.24, 1.166667
+          color: '#272727'
+        - label: rear compartment paint
+          min: -0.1875, 0.199, 0.944444
+          max: 0.15625, 0.2, 1.166667
+          color: '#FFFFFF'
+          surface: CMU3DHunterFridgeArt897fd48ef6ba4876a17f
+          surfaceAxis: XZ
+        - label: rear compartment
+          min: -0.1875, 0.2, 0.666667
+          max: 0.15625, 0.24, 0.888889
+          color: '#272727'
+        - label: rear compartment paint
+          min: -0.1875, 0.199, 0.666667
+          max: 0.15625, 0.2, 0.888889
+          color: '#FFFFFF'
+          surface: CMU3DHunterFridgeArt91c4f6e05d7e1bb31356
+          surfaceAxis: XZ
+        - label: rear compartment
+          min: -0.1875, 0.2, 0.135802
+          max: 0.15625, 0.24, 0.611111
+          color: '#272727'
+        - label: rear compartment paint
+          min: -0.1875, 0.199, 0.135802
+          max: 0.15625, 0.2, 0.611111
+          color: '#FFFFFF'
+          surface: CMU3DHunterFridgeArt687626370c7982aaf6f0
+          surfaceAxis: XZ
+        - label: open left leaf
+          min: -0.411458, -0.34158, 1
+          max: -0.369792, -0.32158, 1.444444
+          color: '#FFFFFF'
+          surface: CMU3DHunterFridgeArt357543ae98c816c290cf
+          surfaceAxis: XZ
+          yaw: 41.40962210927086
+        - label: open left leaf
+          min: -0.411458, -0.34158, 0.277778
+          max: -0.369792, -0.32158, 0.833333
+          color: '#FFFFFF'
+          surface: CMU3DHunterFridgeArt810594b1aca2579162eb
+          surfaceAxis: XZ
+          yaw: 41.40962210927086
+        - label: open left leaf
+          min: -0.380208, -0.31402, 0.111111
+          max: -0.338542, -0.29402, 1.444444
+          color: '#FFFFFF'
+          surface: CMU3DHunterFridgeArt9675231890d3b8406f6f
+          surfaceAxis: XZ
+          yaw: 41.40962210927086
+        - label: open left leaf
+          min: -0.348958, -0.28646, 0.055556
+          max: -0.307292, -0.26646, 1.444444
+          color: '#FFFFFF'
+          surface: CMU3DHunterFridgeArtfae9e18e1fa650b5a034
+          surfaceAxis: XZ
+          yaw: 41.40962210927086
+        - label: open left leaf
+          min: -0.317708, -0.2589, 0.111111
+          max: -0.276042, -0.2389, 1.444444
+          color: '#FFFFFF'
+          surface: CMU3DHunterFridgeArt4796c6a082cce4c099e9
+          surfaceAxis: XZ
+          yaw: 41.40962210927086
+        - label: open left leaf
+          min: -0.286458, -0.23134, 0.166667
+          max: -0.244792, -0.21134, 1.444444
+          color: '#FFFFFF'
+          surface: CMU3DHunterFridgeArt27b1a97624b354e33834
+          surfaceAxis: XZ
+          yaw: 41.40962210927086
+        - label: open left leaf
+          min: -0.255208, -0.20378, 0.166667
+          max: -0.213542, -0.18378, 1.444444
+          color: '#FFFFFF'
+          surface: CMU3DHunterFridgeArt9a50248e703109043336
+          surfaceAxis: XZ
+          yaw: 41.40962210927086
+        - label: open right leaf
+          min: 0.182292, -0.20378, 0.166667
+          max: 0.223958, -0.18378, 1.444444
+          color: '#FFFFFF'
+          surface: CMU3DHunterFridgeArt72bdbccf6c6ca1be10ad
+          surfaceAxis: XZ
+          yaw: -41.40962210927086
+        - label: open right leaf
+          min: 0.213542, -0.23134, 0.166667
+          max: 0.255208, -0.21134, 1.444444
+          color: '#FFFFFF'
+          surface: CMU3DHunterFridgeArt27b1a97624b354e33834
+          surfaceAxis: XZ
+          yaw: -41.40962210927086
+        - label: open right leaf
+          min: 0.244792, -0.2589, 0.111111
+          max: 0.286458, -0.2389, 1.444444
+          color: '#FFFFFF'
+          surface: CMU3DHunterFridgeArt8761439f41256fc7a287
+          surfaceAxis: XZ
+          yaw: -41.40962210927086
+        - label: open right leaf
+          min: 0.276042, -0.28646, 0.055556
+          max: 0.317708, -0.26646, 1.444444
+          color: '#FFFFFF'
+          surface: CMU3DHunterFridgeArt4d24e1c1abf3351834db
+          surfaceAxis: XZ
+          yaw: -41.40962210927086
+        - label: open right leaf
+          min: 0.307292, -0.31402, 0.111111
+          max: 0.348958, -0.29402, 1.444444
+          color: '#FFFFFF'
+          surface: CMU3DHunterFridgeArtc5c15cc371bf12d58026
+          surfaceAxis: XZ
+          yaw: -41.40962210927086
+        - label: open right leaf
+          min: 0.338542, -0.34158, 0.944444
+          max: 0.380208, -0.32158, 1.444444
+          color: '#FFFFFF'
+          surface: CMU3DHunterFridgeArt7d1c86dc3971e6679f9d
+          surfaceAxis: XZ
+          yaw: -41.40962210927086
+        - label: open right leaf
+          min: 0.338542, -0.34158, 0.222222
+          max: 0.380208, -0.32158, 0.777778
+          color: '#FFFFFF'
+          surface: CMU3DHunterFridgeArt601cdedc5e5243cf90e2
+          surfaceAxis: XZ
+          yaw: -41.40962210927086
+      delays:
+      - 1
+  description: Double-door refrigerator. Case depth, shelf projection, upright height and door swing are inferred
+    from the two storage states.
+- type: cmu3DModel
+  id: CMU3DHunterRefrigeratorRaisedDeck
+  label: Hunter refrigerator
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: CMUHunterShipMeatLockerDrinkSoyMilkCartonx11FoodPieXenox2FoodTomatox6
+  referenceRsi: CMU14/HunterShip/obj/structures/machinery/yautja_machines.rsi
+  referenceState: fridge1
+  sourceDirections: 1
+  sourceSpriteOffset: 0,0
+  parts: &id002
+  - label: case perimeter
+    min: -0.21875, -0.18, 1.716667
+    max: 0.1875, 0.24, 1.772222
+    color: '#272727'
+  - label: case perimeter paint
+    min: -0.21875, -0.181, 1.716667
+    max: 0.1875, -0.18, 1.772222
+    color: '#FFFFFF'
+    surface: CMU3DHunterFridgeArt309aad694acdb98d7da4
+    surfaceAxis: XZ
+  - label: case perimeter
+    min: -0.25, -0.18, 1.605556
+    max: 0.21875, 0.24, 1.716667
+    color: '#272727'
+  - label: case perimeter paint
+    min: -0.25, -0.181, 1.605556
+    max: 0.21875, -0.18, 1.716667
+    color: '#FFFFFF'
+    surface: CMU3DHunterFridgeArt3403a75befeadf58f0a8
+    surfaceAxis: XZ
+  - label: case perimeter
+    min: -0.28125, -0.18, 1.494444
+    max: 0.25, 0.24, 1.605556
+    color: '#272727'
+  - label: case perimeter paint
+    min: -0.28125, -0.181, 1.494444
+    max: 0.25, -0.18, 1.605556
+    color: '#FFFFFF'
+    surface: CMU3DHunterFridgeArtc0962b8c54d2ecfb6abf
+    surfaceAxis: XZ
+  - label: case perimeter
+    min: -0.28125, -0.18, 0.216667
+    max: -0.21875, 0.24, 1.494444
+    color: '#272727'
+  - label: case perimeter paint
+    min: -0.28125, -0.181, 0.216667
+    max: -0.21875, -0.18, 1.494444
+    color: '#FFFFFF'
+    surface: CMU3DHunterFridgeArt17564f743898124caa34
+    surfaceAxis: XZ
+  - label: case perimeter
+    min: 0.1875, -0.18, 0.216667
+    max: 0.25, 0.24, 1.494444
+    color: '#272727'
+  - label: case perimeter paint
+    min: 0.1875, -0.181, 0.216667
+    max: 0.25, -0.18, 1.494444
+    color: '#FFFFFF'
+    surface: CMU3DHunterFridgeArt5a5fbca8d43bbf89e1c8
+    surfaceAxis: XZ
+  - label: case perimeter
+    min: -0.28125, -0.18, 0.161111
+    max: 0.25, 0.24, 0.216667
+    color: '#272727'
+  - label: case perimeter paint
+    min: -0.28125, -0.181, 0.161111
+    max: 0.25, -0.18, 0.216667
+    color: '#FFFFFF'
+    surface: CMU3DHunterFridgeArt92c30ded83e53497c488
+    surfaceAxis: XZ
+  - label: case perimeter
+    min: -0.25, -0.18, 0.105556
+    max: 0.21875, 0.24, 0.161111
+    color: '#272727'
+  - label: case perimeter paint
+    min: -0.25, -0.181, 0.105556
+    max: 0.21875, -0.18, 0.161111
+    color: '#FFFFFF'
+    surface: CMU3DHunterFridgeArt039f4a7e1e8df871addd
+    surfaceAxis: XZ
+  - label: case perimeter
+    min: -0.1875, -0.18, 0.050000
+    max: 0.15625, 0.24, 0.105556
+    color: '#272727'
+  - label: case perimeter paint
+    min: -0.1875, -0.181, 0.050000
+    max: 0.15625, -0.18, 0.105556
+    color: '#FFFFFF'
+    surface: CMU3DHunterFridgeArt8414ff57d7d469e7a5ac
+    surfaceAxis: XZ
+  - label: closed doors
+    min: -0.21875, -0.2, 0.216667
+    max: 0.1875, -0.18, 1.494444
+    color: '#272727'
+  - label: closed doors paint
+    min: -0.21875, -0.201, 0.216667
+    max: 0.1875, -0.2, 1.494444
+    color: '#FFFFFF'
+    surface: CMU3DHunterFridgeArt2b186b2637c3aea55daa
+    surfaceAxis: XZ
+  - label: back of cabinet
+    min: -0.21875, 0.2, 0.161111
+    max: 0.1875, 0.24, 1.494444
+    color: '#292929'
+  spriteStates:
+    fridge1:
+      frames:
+      - parts: *id002
+      delays:
+      - 1
+    fridgeopen:
+      frames:
+      - parts:
+        - label: upper case
+          min: -0.21875, -0.18, 1.716667
+          max: 0.1875, 0.24, 1.772222
+          color: '#272727'
+        - label: upper case paint
+          min: -0.21875, -0.181, 1.716667
+          max: 0.1875, -0.18, 1.772222
+          color: '#FFFFFF'
+          surface: CMU3DHunterFridgeArt1e7317ae2e05fe2d8127
+          surfaceAxis: XZ
+        - label: upper case
+          min: -0.25, -0.18, 1.494444
+          max: 0.21875, 0.24, 1.716667
+          color: '#272727'
+        - label: upper case paint
+          min: -0.25, -0.181, 1.494444
+          max: 0.21875, -0.18, 1.716667
+          color: '#FFFFFF'
+          surface: CMU3DHunterFridgeArt9433efbfe3f2cac53edb
+          surfaceAxis: XZ
+        - label: shelf edge
+          min: -0.21875, -0.177, 1.216667
+          max: 0.1875, 0.24, 1.272222
+          color: '#272727'
+        - label: shelf edge paint
+          min: -0.21875, -0.178, 1.216667
+          max: 0.1875, -0.177, 1.272222
+          color: '#FFFFFF'
+          surface: CMU3DHunterFridgeArtad4d1028d3f9e70e8dde
+          surfaceAxis: XZ
+        - label: shelf edge
+          min: -0.21875, -0.177, 0.938889
+          max: 0.1875, 0.24, 0.994444
+          color: '#272727'
+        - label: shelf edge paint
+          min: -0.21875, -0.178, 0.938889
+          max: 0.1875, -0.177, 0.994444
+          color: '#FFFFFF'
+          surface: CMU3DHunterFridgeArt3529c5deed6da2c54efe
+          surfaceAxis: XZ
+        - label: shelf edge
+          min: -0.21875, -0.177, 0.661111
+          max: 0.1875, 0.24, 0.716667
+          color: '#272727'
+        - label: shelf edge paint
+          min: -0.21875, -0.178, 0.661111
+          max: 0.1875, -0.177, 0.716667
+          color: '#FFFFFF'
+          surface: CMU3DHunterFridgeArt4bdcab7df69250efee67
+          surfaceAxis: XZ
+        - label: recessed sill
+          min: -0.21875, -0.17, 0.117901
+          max: 0.1875, 0.24, 0.185802
+          color: '#272727'
+        - label: recessed sill paint
+          min: -0.21875, -0.171, 0.117901
+          max: 0.1875, -0.17, 0.185802
+          color: '#FFFFFF'
+          surface: CMU3DHunterFridgeArt35c33f117d5677f2bbed
+          surfaceAxis: XZ
+        - label: recessed sill
+          min: -0.15625, -0.17, 0.050000
+          max: 0.15625, 0.24, 0.117901
+          color: '#272727'
+        - label: recessed sill paint
+          min: -0.15625, -0.171, 0.050000
+          max: 0.15625, -0.17, 0.117901
+          color: '#FFFFFF'
+          surface: CMU3DHunterFridgeArta6e88b2f73b25b9dfab2
+          surfaceAxis: XZ
+        - label: door jamb
+          min: -0.21875, -0.18, 1.272222
+          max: -0.1875, 0.24, 1.494444
+          color: '#272727'
+        - label: door jamb paint
+          min: -0.21875, -0.181, 1.272222
+          max: -0.1875, -0.18, 1.494444
+          color: '#FFFFFF'
+          surface: CMU3DHunterFridgeArt519d65fa2623af163141
+          surfaceAxis: XZ
+        - label: door jamb
+          min: 0.15625, -0.18, 1.272222
+          max: 0.1875, 0.24, 1.494444
+          color: '#272727'
+        - label: door jamb paint
+          min: 0.15625, -0.181, 1.272222
+          max: 0.1875, -0.18, 1.494444
+          color: '#FFFFFF'
+          surface: CMU3DHunterFridgeArtff09f76fc7b43ad3187b
+          surfaceAxis: XZ
+        - label: door jamb
+          min: -0.21875, -0.18, 0.994444
+          max: -0.1875, 0.24, 1.216667
+          color: '#272727'
+        - label: door jamb paint
+          min: -0.21875, -0.181, 0.994444
+          max: -0.1875, -0.18, 1.216667
+          color: '#FFFFFF'
+          surface: CMU3DHunterFridgeArt9cbb6ecaa7bdb60ad771
+          surfaceAxis: XZ
+        - label: door jamb
+          min: 0.15625, -0.18, 0.994444
+          max: 0.1875, 0.24, 1.216667
+          color: '#272727'
+        - label: door jamb paint
+          min: 0.15625, -0.181, 0.994444
+          max: 0.1875, -0.18, 1.216667
+          color: '#FFFFFF'
+          surface: CMU3DHunterFridgeArt24edb0176a872f779881
+          surfaceAxis: XZ
+        - label: door jamb
+          min: -0.21875, -0.18, 0.716667
+          max: -0.1875, 0.24, 0.938889
+          color: '#272727'
+        - label: door jamb paint
+          min: -0.21875, -0.181, 0.716667
+          max: -0.1875, -0.18, 0.938889
+          color: '#FFFFFF'
+          surface: CMU3DHunterFridgeArtaa739eddb0344360dde0
+          surfaceAxis: XZ
+        - label: door jamb
+          min: 0.15625, -0.18, 0.716667
+          max: 0.1875, 0.24, 0.938889
+          color: '#272727'
+        - label: door jamb paint
+          min: 0.15625, -0.181, 0.716667
+          max: 0.1875, -0.18, 0.938889
+          color: '#FFFFFF'
+          surface: CMU3DHunterFridgeArt556e851e20a71322c961
+          surfaceAxis: XZ
+        - label: door jamb
+          min: -0.21875, -0.18, 0.185802
+          max: -0.1875, 0.24, 0.661111
+          color: '#272727'
+        - label: door jamb paint
+          min: -0.21875, -0.181, 0.185802
+          max: -0.1875, -0.18, 0.661111
+          color: '#FFFFFF'
+          surface: CMU3DHunterFridgeArt86be93bd0cb42db7503a
+          surfaceAxis: XZ
+        - label: door jamb
+          min: 0.15625, -0.18, 0.185802
+          max: 0.1875, 0.24, 0.661111
+          color: '#272727'
+        - label: door jamb paint
+          min: 0.15625, -0.181, 0.185802
+          max: 0.1875, -0.18, 0.661111
+          color: '#FFFFFF'
+          surface: CMU3DHunterFridgeArt938f64983bd50c6d36c6
+          surfaceAxis: XZ
+        - label: rear compartment
+          min: -0.1875, 0.2, 1.272222
+          max: 0.15625, 0.24, 1.494444
+          color: '#272727'
+        - label: rear compartment paint
+          min: -0.1875, 0.199, 1.272222
+          max: 0.15625, 0.2, 1.494444
+          color: '#FFFFFF'
+          surface: CMU3DHunterFridgeArt70a65676c786c653f328
+          surfaceAxis: XZ
+        - label: rear compartment
+          min: -0.1875, 0.2, 0.994444
+          max: 0.15625, 0.24, 1.216667
+          color: '#272727'
+        - label: rear compartment paint
+          min: -0.1875, 0.199, 0.994444
+          max: 0.15625, 0.2, 1.216667
+          color: '#FFFFFF'
+          surface: CMU3DHunterFridgeArt897fd48ef6ba4876a17f
+          surfaceAxis: XZ
+        - label: rear compartment
+          min: -0.1875, 0.2, 0.716667
+          max: 0.15625, 0.24, 0.938889
+          color: '#272727'
+        - label: rear compartment paint
+          min: -0.1875, 0.199, 0.716667
+          max: 0.15625, 0.2, 0.938889
+          color: '#FFFFFF'
+          surface: CMU3DHunterFridgeArt91c4f6e05d7e1bb31356
+          surfaceAxis: XZ
+        - label: rear compartment
+          min: -0.1875, 0.2, 0.185802
+          max: 0.15625, 0.24, 0.661111
+          color: '#272727'
+        - label: rear compartment paint
+          min: -0.1875, 0.199, 0.185802
+          max: 0.15625, 0.2, 0.661111
+          color: '#FFFFFF'
+          surface: CMU3DHunterFridgeArt687626370c7982aaf6f0
+          surfaceAxis: XZ
+        - label: open left leaf
+          min: -0.411458, -0.34158, 1.050000
+          max: -0.369792, -0.32158, 1.494444
+          color: '#FFFFFF'
+          surface: CMU3DHunterFridgeArt357543ae98c816c290cf
+          surfaceAxis: XZ
+          yaw: 41.40962210927086
+        - label: open left leaf
+          min: -0.411458, -0.34158, 0.327778
+          max: -0.369792, -0.32158, 0.883333
+          color: '#FFFFFF'
+          surface: CMU3DHunterFridgeArt810594b1aca2579162eb
+          surfaceAxis: XZ
+          yaw: 41.40962210927086
+        - label: open left leaf
+          min: -0.380208, -0.31402, 0.161111
+          max: -0.338542, -0.29402, 1.494444
+          color: '#FFFFFF'
+          surface: CMU3DHunterFridgeArt9675231890d3b8406f6f
+          surfaceAxis: XZ
+          yaw: 41.40962210927086
+        - label: open left leaf
+          min: -0.348958, -0.28646, 0.105556
+          max: -0.307292, -0.26646, 1.494444
+          color: '#FFFFFF'
+          surface: CMU3DHunterFridgeArtfae9e18e1fa650b5a034
+          surfaceAxis: XZ
+          yaw: 41.40962210927086
+        - label: open left leaf
+          min: -0.317708, -0.2589, 0.161111
+          max: -0.276042, -0.2389, 1.494444
+          color: '#FFFFFF'
+          surface: CMU3DHunterFridgeArt4796c6a082cce4c099e9
+          surfaceAxis: XZ
+          yaw: 41.40962210927086
+        - label: open left leaf
+          min: -0.286458, -0.23134, 0.216667
+          max: -0.244792, -0.21134, 1.494444
+          color: '#FFFFFF'
+          surface: CMU3DHunterFridgeArt27b1a97624b354e33834
+          surfaceAxis: XZ
+          yaw: 41.40962210927086
+        - label: open left leaf
+          min: -0.255208, -0.20378, 0.216667
+          max: -0.213542, -0.18378, 1.494444
+          color: '#FFFFFF'
+          surface: CMU3DHunterFridgeArt9a50248e703109043336
+          surfaceAxis: XZ
+          yaw: 41.40962210927086
+        - label: open right leaf
+          min: 0.182292, -0.20378, 0.216667
+          max: 0.223958, -0.18378, 1.494444
+          color: '#FFFFFF'
+          surface: CMU3DHunterFridgeArt72bdbccf6c6ca1be10ad
+          surfaceAxis: XZ
+          yaw: -41.40962210927086
+        - label: open right leaf
+          min: 0.213542, -0.23134, 0.216667
+          max: 0.255208, -0.21134, 1.494444
+          color: '#FFFFFF'
+          surface: CMU3DHunterFridgeArt27b1a97624b354e33834
+          surfaceAxis: XZ
+          yaw: -41.40962210927086
+        - label: open right leaf
+          min: 0.244792, -0.2589, 0.161111
+          max: 0.286458, -0.2389, 1.494444
+          color: '#FFFFFF'
+          surface: CMU3DHunterFridgeArt8761439f41256fc7a287
+          surfaceAxis: XZ
+          yaw: -41.40962210927086
+        - label: open right leaf
+          min: 0.276042, -0.28646, 0.105556
+          max: 0.317708, -0.26646, 1.494444
+          color: '#FFFFFF'
+          surface: CMU3DHunterFridgeArt4d24e1c1abf3351834db
+          surfaceAxis: XZ
+          yaw: -41.40962210927086
+        - label: open right leaf
+          min: 0.307292, -0.31402, 0.161111
+          max: 0.348958, -0.29402, 1.494444
+          color: '#FFFFFF'
+          surface: CMU3DHunterFridgeArtc5c15cc371bf12d58026
+          surfaceAxis: XZ
+          yaw: -41.40962210927086
+        - label: open right leaf
+          min: 0.338542, -0.34158, 0.994444
+          max: 0.380208, -0.32158, 1.494444
+          color: '#FFFFFF'
+          surface: CMU3DHunterFridgeArt7d1c86dc3971e6679f9d
+          surfaceAxis: XZ
+          yaw: -41.40962210927086
+        - label: open right leaf
+          min: 0.338542, -0.34158, 0.272222
+          max: 0.380208, -0.32158, 0.827778
+          color: '#FFFFFF'
+          surface: CMU3DHunterFridgeArt601cdedc5e5243cf90e2
+          surfaceAxis: XZ
+          yaw: -41.40962210927086
+      delays:
+      - 1
+  description: Double-door refrigerator. Case depth, shelf projection, upright height and door swing are inferred
+    from the two storage states.
+- type: cmu3DSurface
+  id: CMU3DHunterFridgeArt1e7317ae2e05fe2d8127
+  atlasIndex: 20877
+  texture: /Textures/CMU14/ThreeD/HunterRefrigerators/CMU3DHunterFridgeArt1e7317ae2e05fe2d8127.png
+- type: cmu3DSurface
+  id: CMU3DHunterFridgeArt9433efbfe3f2cac53edb
+  atlasIndex: 20878
+  texture: /Textures/CMU14/ThreeD/HunterRefrigerators/CMU3DHunterFridgeArt9433efbfe3f2cac53edb.png
+- type: cmu3DSurface
+  id: CMU3DHunterFridgeArtad4d1028d3f9e70e8dde
+  atlasIndex: 20879
+  texture: /Textures/CMU14/ThreeD/HunterRefrigerators/CMU3DHunterFridgeArtad4d1028d3f9e70e8dde.png
+- type: cmu3DSurface
+  id: CMU3DHunterFridgeArt3529c5deed6da2c54efe
+  atlasIndex: 20880
+  texture: /Textures/CMU14/ThreeD/HunterRefrigerators/CMU3DHunterFridgeArt3529c5deed6da2c54efe.png
+- type: cmu3DSurface
+  id: CMU3DHunterFridgeArt4bdcab7df69250efee67
+  atlasIndex: 20881
+  texture: /Textures/CMU14/ThreeD/HunterRefrigerators/CMU3DHunterFridgeArt4bdcab7df69250efee67.png
+- type: cmu3DSurface
+  id: CMU3DHunterFridgeArt35c33f117d5677f2bbed
+  atlasIndex: 20882
+  texture: /Textures/CMU14/ThreeD/HunterRefrigerators/CMU3DHunterFridgeArt35c33f117d5677f2bbed.png
+- type: cmu3DSurface
+  id: CMU3DHunterFridgeArta6e88b2f73b25b9dfab2
+  atlasIndex: 20883
+  texture: /Textures/CMU14/ThreeD/HunterRefrigerators/CMU3DHunterFridgeArta6e88b2f73b25b9dfab2.png
+- type: cmu3DSurface
+  id: CMU3DHunterFridgeArt519d65fa2623af163141
+  atlasIndex: 20910
+  texture: /Textures/CMU14/ThreeD/HunterRefrigerators/CMU3DHunterFridgeArt519d65fa2623af163141.png
+- type: cmu3DSurface
+  id: CMU3DHunterFridgeArtff09f76fc7b43ad3187b
+  atlasIndex: 20911
+  texture: /Textures/CMU14/ThreeD/HunterRefrigerators/CMU3DHunterFridgeArtff09f76fc7b43ad3187b.png
+- type: cmu3DSurface
+  id: CMU3DHunterFridgeArt9cbb6ecaa7bdb60ad771
+  atlasIndex: 20912
+  texture: /Textures/CMU14/ThreeD/HunterRefrigerators/CMU3DHunterFridgeArt9cbb6ecaa7bdb60ad771.png
+- type: cmu3DSurface
+  id: CMU3DHunterFridgeArt24edb0176a872f779881
+  atlasIndex: 20913
+  texture: /Textures/CMU14/ThreeD/HunterRefrigerators/CMU3DHunterFridgeArt24edb0176a872f779881.png
+- type: cmu3DSurface
+  id: CMU3DHunterFridgeArtaa739eddb0344360dde0
+  atlasIndex: 20914
+  texture: /Textures/CMU14/ThreeD/HunterRefrigerators/CMU3DHunterFridgeArtaa739eddb0344360dde0.png
+- type: cmu3DSurface
+  id: CMU3DHunterFridgeArt556e851e20a71322c961
+  atlasIndex: 20915
+  texture: /Textures/CMU14/ThreeD/HunterRefrigerators/CMU3DHunterFridgeArt556e851e20a71322c961.png
+- type: cmu3DSurface
+  id: CMU3DHunterFridgeArt86be93bd0cb42db7503a
+  atlasIndex: 20916
+  texture: /Textures/CMU14/ThreeD/HunterRefrigerators/CMU3DHunterFridgeArt86be93bd0cb42db7503a.png
+- type: cmu3DSurface
+  id: CMU3DHunterFridgeArt938f64983bd50c6d36c6
+  atlasIndex: 20917
+  texture: /Textures/CMU14/ThreeD/HunterRefrigerators/CMU3DHunterFridgeArt938f64983bd50c6d36c6.png
+- type: cmu3DSurface
+  id: CMU3DHunterFridgeArt70a65676c786c653f328
+  atlasIndex: 20918
+  texture: /Textures/CMU14/ThreeD/HunterRefrigerators/CMU3DHunterFridgeArt70a65676c786c653f328.png
+- type: cmu3DSurface
+  id: CMU3DHunterFridgeArt897fd48ef6ba4876a17f
+  atlasIndex: 20919
+  texture: /Textures/CMU14/ThreeD/HunterRefrigerators/CMU3DHunterFridgeArt897fd48ef6ba4876a17f.png
+- type: cmu3DSurface
+  id: CMU3DHunterFridgeArt91c4f6e05d7e1bb31356
+  atlasIndex: 20920
+  texture: /Textures/CMU14/ThreeD/HunterRefrigerators/CMU3DHunterFridgeArt91c4f6e05d7e1bb31356.png
+- type: cmu3DSurface
+  id: CMU3DHunterFridgeArt687626370c7982aaf6f0
+  atlasIndex: 20921
+  texture: /Textures/CMU14/ThreeD/HunterRefrigerators/CMU3DHunterFridgeArt687626370c7982aaf6f0.png
+- type: cmu3DSurface
+  id: CMU3DHunterFridgeArt309aad694acdb98d7da4
+  atlasIndex: 20888
+  texture: /Textures/CMU14/ThreeD/HunterRefrigerators/CMU3DHunterFridgeArt309aad694acdb98d7da4.png
+- type: cmu3DSurface
+  id: CMU3DHunterFridgeArt3403a75befeadf58f0a8
+  atlasIndex: 20889
+  texture: /Textures/CMU14/ThreeD/HunterRefrigerators/CMU3DHunterFridgeArt3403a75befeadf58f0a8.png
+- type: cmu3DSurface
+  id: CMU3DHunterFridgeArtc0962b8c54d2ecfb6abf
+  atlasIndex: 20890
+  texture: /Textures/CMU14/ThreeD/HunterRefrigerators/CMU3DHunterFridgeArtc0962b8c54d2ecfb6abf.png
+- type: cmu3DSurface
+  id: CMU3DHunterFridgeArt17564f743898124caa34
+  atlasIndex: 20891
+  texture: /Textures/CMU14/ThreeD/HunterRefrigerators/CMU3DHunterFridgeArt17564f743898124caa34.png
+- type: cmu3DSurface
+  id: CMU3DHunterFridgeArt5a5fbca8d43bbf89e1c8
+  atlasIndex: 20892
+  texture: /Textures/CMU14/ThreeD/HunterRefrigerators/CMU3DHunterFridgeArt5a5fbca8d43bbf89e1c8.png
+- type: cmu3DSurface
+  id: CMU3DHunterFridgeArt92c30ded83e53497c488
+  atlasIndex: 20893
+  texture: /Textures/CMU14/ThreeD/HunterRefrigerators/CMU3DHunterFridgeArt92c30ded83e53497c488.png
+- type: cmu3DSurface
+  id: CMU3DHunterFridgeArt039f4a7e1e8df871addd
+  atlasIndex: 20894
+  texture: /Textures/CMU14/ThreeD/HunterRefrigerators/CMU3DHunterFridgeArt039f4a7e1e8df871addd.png
+- type: cmu3DSurface
+  id: CMU3DHunterFridgeArt8414ff57d7d469e7a5ac
+  atlasIndex: 20895
+  texture: /Textures/CMU14/ThreeD/HunterRefrigerators/CMU3DHunterFridgeArt8414ff57d7d469e7a5ac.png
+- type: cmu3DSurface
+  id: CMU3DHunterFridgeArt2b186b2637c3aea55daa
+  atlasIndex: 20896
+  texture: /Textures/CMU14/ThreeD/HunterRefrigerators/CMU3DHunterFridgeArt2b186b2637c3aea55daa.png
+- type: cmu3DSurface
+  id: CMU3DHunterFridgeArt357543ae98c816c290cf
+  atlasIndex: 20897
+  texture: /Textures/CMU14/ThreeD/HunterRefrigerators/CMU3DHunterFridgeArt357543ae98c816c290cf.png
+- type: cmu3DSurface
+  id: CMU3DHunterFridgeArt810594b1aca2579162eb
+  atlasIndex: 20898
+  texture: /Textures/CMU14/ThreeD/HunterRefrigerators/CMU3DHunterFridgeArt810594b1aca2579162eb.png
+- type: cmu3DSurface
+  id: CMU3DHunterFridgeArt9675231890d3b8406f6f
+  atlasIndex: 20899
+  texture: /Textures/CMU14/ThreeD/HunterRefrigerators/CMU3DHunterFridgeArt9675231890d3b8406f6f.png
+- type: cmu3DSurface
+  id: CMU3DHunterFridgeArtfae9e18e1fa650b5a034
+  atlasIndex: 20900
+  texture: /Textures/CMU14/ThreeD/HunterRefrigerators/CMU3DHunterFridgeArtfae9e18e1fa650b5a034.png
+- type: cmu3DSurface
+  id: CMU3DHunterFridgeArt4796c6a082cce4c099e9
+  atlasIndex: 20901
+  texture: /Textures/CMU14/ThreeD/HunterRefrigerators/CMU3DHunterFridgeArt4796c6a082cce4c099e9.png
+- type: cmu3DSurface
+  id: CMU3DHunterFridgeArt27b1a97624b354e33834
+  atlasIndex: 20902
+  texture: /Textures/CMU14/ThreeD/HunterRefrigerators/CMU3DHunterFridgeArt27b1a97624b354e33834.png
+- type: cmu3DSurface
+  id: CMU3DHunterFridgeArt9a50248e703109043336
+  atlasIndex: 20903
+  texture: /Textures/CMU14/ThreeD/HunterRefrigerators/CMU3DHunterFridgeArt9a50248e703109043336.png
+- type: cmu3DSurface
+  id: CMU3DHunterFridgeArt72bdbccf6c6ca1be10ad
+  atlasIndex: 20904
+  texture: /Textures/CMU14/ThreeD/HunterRefrigerators/CMU3DHunterFridgeArt72bdbccf6c6ca1be10ad.png
+- type: cmu3DSurface
+  id: CMU3DHunterFridgeArt8761439f41256fc7a287
+  atlasIndex: 20905
+  texture: /Textures/CMU14/ThreeD/HunterRefrigerators/CMU3DHunterFridgeArt8761439f41256fc7a287.png
+- type: cmu3DSurface
+  id: CMU3DHunterFridgeArt4d24e1c1abf3351834db
+  atlasIndex: 20906
+  texture: /Textures/CMU14/ThreeD/HunterRefrigerators/CMU3DHunterFridgeArt4d24e1c1abf3351834db.png
+- type: cmu3DSurface
+  id: CMU3DHunterFridgeArtc5c15cc371bf12d58026
+  atlasIndex: 20907
+  texture: /Textures/CMU14/ThreeD/HunterRefrigerators/CMU3DHunterFridgeArtc5c15cc371bf12d58026.png
+- type: cmu3DSurface
+  id: CMU3DHunterFridgeArt7d1c86dc3971e6679f9d
+  atlasIndex: 20908
+  texture: /Textures/CMU14/ThreeD/HunterRefrigerators/CMU3DHunterFridgeArt7d1c86dc3971e6679f9d.png
+- type: cmu3DSurface
+  id: CMU3DHunterFridgeArt601cdedc5e5243cf90e2
+  atlasIndex: 20909
+  texture: /Textures/CMU14/ThreeD/HunterRefrigerators/CMU3DHunterFridgeArt601cdedc5e5243cf90e2.png

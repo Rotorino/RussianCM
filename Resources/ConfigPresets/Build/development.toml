@@ -61,8 +61,9 @@ maxlinvelocity = 72
 target_minimum_tickrate = 90
 
 [atmos]
-space_wind = true
-grid_impulse = true
+# CMU14: venting changes pressure without pushing entities or grids.
+# space_wind = true
+# grid_impulse = true
 max_process_time = 3
 
 [explosion]

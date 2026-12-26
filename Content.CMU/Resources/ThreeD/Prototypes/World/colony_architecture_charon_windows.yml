@@ -1,0 +1,903 @@
+- type: cmu3DModel
+  id: CMU3DColonyGlazingCharonsCrucibleTeal
+  label: Charon Teal colony window
+  status: draft
+  sourcePrototypes:
+  - CMUWindowCharonsCrucibleTeal
+  referencePrototype: CMUWindowCharonsCrucibleTeal
+  referenceRsi: CMU14/Structures/CharonsCrucible/windows_teal.rsi
+  referenceState: solaris_window0
+  connectToNeighbours: true
+  description: Source-coloured solid sill, thin pane and free-end carriers. Connected panel geometry follows cardinal
+    neighbours. Heights, thickness and glazing opacity are inferred. See SOURCES_CHARON_WINDOWS.md.
+  parts:
+  - label: sill 0.0
+    min: -0.500000, -0.13, 0.650000
+    max: 0.500000, 0.13, 0.812500
+    color: '#1B2223FF'
+  - label: sill 0.1
+    min: -0.500000, -0.13, 0.487500
+    max: 0.437500, 0.13, 0.650000
+    color: '#151515FF'
+  - label: sill 15.1
+    min: 0.437500, -0.13, 0.487500
+    max: 0.500000, 0.13, 0.650000
+    color: '#101010FF'
+  - label: sill 0.2
+    min: -0.500000, -0.13, 0.325000
+    max: 0.500000, 0.13, 0.487500
+    color: '#656780FF'
+  - label: sill 0.3
+    min: -0.500000, -0.13, 0.162500
+    max: 0.500000, 0.13, 0.325000
+    color: '#3D434AFF'
+  - label: sill 0.4
+    min: -0.500000, -0.13, 0.000000
+    max: 0.437500, 0.13, 0.162500
+    color: '#151515FF'
+  - label: sill 15.4
+    min: 0.437500, -0.13, 0.000000
+    max: 0.500000, 0.13, 0.162500
+    color: '#101010FF'
+  - label: glazing 0.0
+    min: -0.500000, -0.028, 2.376562
+    max: 0.500000, 0.028, 2.600000
+    color: '#68908847'
+  - label: glazing 0.1
+    min: -0.500000, -0.028, 1.929688
+    max: 0.500000, 0.028, 2.376562
+    color: '#61867F47'
+  - label: glazing 0.3
+    min: -0.500000, -0.028, 1.482813
+    max: 0.500000, 0.028, 1.929688
+    color: '#597C7547'
+  - label: glazing 0.5
+    min: -0.500000, -0.028, 1.035937
+    max: 0.500000, 0.028, 1.482813
+    color: '#597D7556'
+  - label: glazing 0.7
+    min: -0.500000, -0.028, 0.812500
+    max: 0.500000, 0.028, 1.035937
+    color: '#4E6D6656'
+  - label: west jamb 0.0
+    min: -0.500000, -0.1, 2.376562
+    max: -0.343750, 0.1, 2.600000
+    color: '#1A161AFF'
+    omitWhenConnected: 8
+  - label: west jamb 0.1
+    min: -0.500000, -0.1, 2.153125
+    max: -0.421875, 0.1, 2.376562
+    color: '#101010FF'
+    omitWhenConnected: 8
+  - label: west jamb 0.2
+    min: -0.500000, -0.1, 1.929688
+    max: -0.421875, 0.1, 2.153125
+    color: '#1B2223FF'
+    omitWhenConnected: 8
+  - label: west jamb 1.1
+    min: -0.421875, -0.1, 1.929688
+    max: -0.343750, 0.1, 2.376562
+    color: '#1A161AFF'
+    omitWhenConnected: 8
+  - label: west jamb 0.3
+    min: -0.500000, -0.1, 1.706250
+    max: -0.421875, 0.1, 1.929688
+    color: '#3D434AFF'
+    omitWhenConnected: 8
+  - label: west jamb 1.3
+    min: -0.421875, -0.1, 1.706250
+    max: -0.343750, 0.1, 1.929688
+    color: '#1B2223FF'
+    omitWhenConnected: 8
+  - label: west jamb 0.4
+    min: -0.500000, -0.1, 1.482813
+    max: -0.421875, 0.1, 1.706250
+    color: '#1B2223FF'
+    omitWhenConnected: 8
+  - label: west jamb 0.5
+    min: -0.500000, -0.1, 1.259375
+    max: -0.421875, 0.1, 1.482813
+    color: '#656780FF'
+    omitWhenConnected: 8
+  - label: west jamb 1.4
+    min: -0.421875, -0.1, 1.259375
+    max: -0.343750, 0.1, 1.706250
+    color: '#1A161AFF'
+    omitWhenConnected: 8
+  - label: west jamb 0.6
+    min: -0.500000, -0.1, 1.035937
+    max: -0.343750, 0.1, 1.259375
+    color: '#1A161AFF'
+    omitWhenConnected: 8
+  - label: west jamb 0.7
+    min: -0.500000, -0.1, 0.812500
+    max: -0.343750, 0.1, 1.035937
+    color: '#1B2223FF'
+    omitWhenConnected: 8
+  - label: east jamb 0.0
+    min: 0.343750, -0.1, 2.376562
+    max: 0.500000, 0.1, 2.600000
+    color: '#1A161AFF'
+    omitWhenConnected: 4
+  - label: east jamb 1.1
+    min: 0.421875, -0.1, 2.153125
+    max: 0.500000, 0.1, 2.376562
+    color: '#101010FF'
+    omitWhenConnected: 4
+  - label: east jamb 0.1
+    min: 0.343750, -0.1, 1.929688
+    max: 0.421875, 0.1, 2.376562
+    color: '#1A161AFF'
+    omitWhenConnected: 4
+  - label: east jamb 1.2
+    min: 0.421875, -0.1, 1.929688
+    max: 0.500000, 0.1, 2.153125
+    color: '#1B2223FF'
+    omitWhenConnected: 4
+  - label: east jamb 0.3
+    min: 0.343750, -0.1, 1.706250
+    max: 0.421875, 0.1, 1.929688
+    color: '#1B2223FF'
+    omitWhenConnected: 4
+  - label: east jamb 1.3
+    min: 0.421875, -0.1, 1.706250
+    max: 0.500000, 0.1, 1.929688
+    color: '#3D434AFF'
+    omitWhenConnected: 4
+  - label: east jamb 1.4
+    min: 0.421875, -0.1, 1.482813
+    max: 0.500000, 0.1, 1.706250
+    color: '#1B2223FF'
+    omitWhenConnected: 4
+  - label: east jamb 0.4
+    min: 0.343750, -0.1, 1.259375
+    max: 0.421875, 0.1, 1.706250
+    color: '#1A161AFF'
+    omitWhenConnected: 4
+  - label: east jamb 1.5
+    min: 0.421875, -0.1, 1.259375
+    max: 0.500000, 0.1, 1.482813
+    color: '#656780FF'
+    omitWhenConnected: 4
+  - label: east jamb 0.6
+    min: 0.343750, -0.1, 1.035937
+    max: 0.500000, 0.1, 1.259375
+    color: '#1A161AFF'
+    omitWhenConnected: 4
+  - label: east jamb 0.7
+    min: 0.343750, -0.1, 0.812500
+    max: 0.500000, 0.1, 1.035937
+    color: '#1B2223FF'
+    omitWhenConnected: 4
+- type: cmu3DModel
+  id: CMU3DColonyGlazingCharonsCrucibleOrange
+  label: Charon Orange colony window
+  status: draft
+  sourcePrototypes:
+  - CMUWindowCharonsCrucibleOrange
+  referencePrototype: CMUWindowCharonsCrucibleOrange
+  referenceRsi: CMU14/Structures/CharonsCrucible/windows_orange.rsi
+  referenceState: solaris_window0
+  connectToNeighbours: true
+  description: Source-coloured solid sill, thin pane and free-end carriers. Connected panel geometry follows cardinal
+    neighbours. Heights, thickness and glazing opacity are inferred. See SOURCES_CHARON_WINDOWS.md.
+  parts:
+  - label: sill 0.0
+    min: -0.500000, -0.13, 0.650000
+    max: 0.500000, 0.13, 0.812500
+    color: '#1B2223FF'
+  - label: sill 0.1
+    min: -0.500000, -0.13, 0.487500
+    max: 0.437500, 0.13, 0.650000
+    color: '#151515FF'
+  - label: sill 15.1
+    min: 0.437500, -0.13, 0.487500
+    max: 0.500000, 0.13, 0.650000
+    color: '#101010FF'
+  - label: sill 0.2
+    min: -0.500000, -0.13, 0.325000
+    max: 0.500000, 0.13, 0.487500
+    color: '#656780FF'
+  - label: sill 0.3
+    min: -0.500000, -0.13, 0.162500
+    max: 0.500000, 0.13, 0.325000
+    color: '#3D434AFF'
+  - label: sill 0.4
+    min: -0.500000, -0.13, 0.000000
+    max: 0.437500, 0.13, 0.162500
+    color: '#151515FF'
+  - label: sill 15.4
+    min: 0.437500, -0.13, 0.000000
+    max: 0.500000, 0.13, 0.162500
+    color: '#101010FF'
+  - label: glazing 0.0
+    min: -0.500000, -0.028, 2.376562
+    max: 0.500000, 0.028, 2.600000
+    color: '#C47E7147'
+  - label: glazing 0.1
+    min: -0.500000, -0.028, 1.929688
+    max: 0.500000, 0.028, 2.376562
+    color: '#BE716247'
+  - label: glazing 0.3
+    min: -0.500000, -0.028, 1.482813
+    max: 0.500000, 0.028, 1.929688
+    color: '#B7635347'
+  - label: glazing 0.5
+    min: -0.500000, -0.028, 1.035937
+    max: 0.500000, 0.028, 1.482813
+    color: '#B8635356'
+  - label: glazing 0.7
+    min: -0.500000, -0.028, 0.812500
+    max: 0.500000, 0.028, 1.035937
+    color: '#A5534456'
+  - label: west jamb 0.0
+    min: -0.500000, -0.1, 2.376562
+    max: -0.343750, 0.1, 2.600000
+    color: '#1A161AFF'
+    omitWhenConnected: 8
+  - label: west jamb 0.1
+    min: -0.500000, -0.1, 2.153125
+    max: -0.421875, 0.1, 2.376562
+    color: '#101010FF'
+    omitWhenConnected: 8
+  - label: west jamb 0.2
+    min: -0.500000, -0.1, 1.929688
+    max: -0.421875, 0.1, 2.153125
+    color: '#1B2223FF'
+    omitWhenConnected: 8
+  - label: west jamb 1.1
+    min: -0.421875, -0.1, 1.929688
+    max: -0.343750, 0.1, 2.376562
+    color: '#1A161AFF'
+    omitWhenConnected: 8
+  - label: west jamb 0.3
+    min: -0.500000, -0.1, 1.706250
+    max: -0.421875, 0.1, 1.929688
+    color: '#3D434AFF'
+    omitWhenConnected: 8
+  - label: west jamb 1.3
+    min: -0.421875, -0.1, 1.706250
+    max: -0.343750, 0.1, 1.929688
+    color: '#1B2223FF'
+    omitWhenConnected: 8
+  - label: west jamb 0.4
+    min: -0.500000, -0.1, 1.482813
+    max: -0.421875, 0.1, 1.706250
+    color: '#1B2223FF'
+    omitWhenConnected: 8
+  - label: west jamb 0.5
+    min: -0.500000, -0.1, 1.259375
+    max: -0.421875, 0.1, 1.482813
+    color: '#656780FF'
+    omitWhenConnected: 8
+  - label: west jamb 1.4
+    min: -0.421875, -0.1, 1.259375
+    max: -0.343750, 0.1, 1.706250
+    color: '#1A161AFF'
+    omitWhenConnected: 8
+  - label: west jamb 0.6
+    min: -0.500000, -0.1, 1.035937
+    max: -0.343750, 0.1, 1.259375
+    color: '#1A161AFF'
+    omitWhenConnected: 8
+  - label: west jamb 0.7
+    min: -0.500000, -0.1, 0.812500
+    max: -0.343750, 0.1, 1.035937
+    color: '#1B2223FF'
+    omitWhenConnected: 8
+  - label: east jamb 0.0
+    min: 0.343750, -0.1, 2.376562
+    max: 0.500000, 0.1, 2.600000
+    color: '#1A161AFF'
+    omitWhenConnected: 4
+  - label: east jamb 1.1
+    min: 0.421875, -0.1, 2.153125
+    max: 0.500000, 0.1, 2.376562
+    color: '#101010FF'
+    omitWhenConnected: 4
+  - label: east jamb 0.1
+    min: 0.343750, -0.1, 1.929688
+    max: 0.421875, 0.1, 2.376562
+    color: '#1A161AFF'
+    omitWhenConnected: 4
+  - label: east jamb 1.2
+    min: 0.421875, -0.1, 1.929688
+    max: 0.500000, 0.1, 2.153125
+    color: '#1B2223FF'
+    omitWhenConnected: 4
+  - label: east jamb 0.3
+    min: 0.343750, -0.1, 1.706250
+    max: 0.421875, 0.1, 1.929688
+    color: '#1B2223FF'
+    omitWhenConnected: 4
+  - label: east jamb 1.3
+    min: 0.421875, -0.1, 1.706250
+    max: 0.500000, 0.1, 1.929688
+    color: '#3D434AFF'
+    omitWhenConnected: 4
+  - label: east jamb 1.4
+    min: 0.421875, -0.1, 1.482813
+    max: 0.500000, 0.1, 1.706250
+    color: '#1B2223FF'
+    omitWhenConnected: 4
+  - label: east jamb 0.4
+    min: 0.343750, -0.1, 1.259375
+    max: 0.421875, 0.1, 1.706250
+    color: '#1A161AFF'
+    omitWhenConnected: 4
+  - label: east jamb 1.5
+    min: 0.421875, -0.1, 1.259375
+    max: 0.500000, 0.1, 1.482813
+    color: '#656780FF'
+    omitWhenConnected: 4
+  - label: east jamb 0.6
+    min: 0.343750, -0.1, 1.035937
+    max: 0.500000, 0.1, 1.259375
+    color: '#1A161AFF'
+    omitWhenConnected: 4
+  - label: east jamb 0.7
+    min: 0.343750, -0.1, 0.812500
+    max: 0.500000, 0.1, 1.035937
+    color: '#1B2223FF'
+    omitWhenConnected: 4
+- type: cmu3DModel
+  id: CMU3DColonyGlazingCharonsCrucibleTealReinforced
+  label: Charon Reinforced teal window
+  status: draft
+  sourcePrototypes:
+  - CMUWindowCharonsCrucibleTealReinforced
+  referencePrototype: CMUWindowCharonsCrucibleTealReinforced
+  referenceRsi: CMU14/Structures/CharonsCrucible/windows_teal.rsi
+  referenceState: solaris_rwindow0
+  connectToNeighbours: true
+  description: Source-coloured solid sill, thin pane and free-end carriers. Connected panel geometry follows cardinal
+    neighbours. Heights, thickness and glazing opacity are inferred. See SOURCES_CHARON_WINDOWS.md.
+  parts:
+  - label: sill 0.0
+    min: -0.500000, -0.13, 0.650000
+    max: 0.500000, 0.13, 0.812500
+    color: '#1B2223FF'
+  - label: sill 0.1
+    min: -0.500000, -0.13, 0.487500
+    max: 0.500000, 0.13, 0.650000
+    color: '#101010FF'
+  - label: sill 2.2
+    min: -0.375000, -0.13, 0.325000
+    max: 0.375000, 0.13, 0.487500
+    color: '#656780FF'
+  - label: sill 15.2
+    min: 0.437500, -0.13, 0.325000
+    max: 0.500000, 0.13, 0.487500
+    color: '#656780FF'
+  - label: sill 0.2
+    min: -0.500000, -0.13, 0.162500
+    max: -0.375000, 0.13, 0.487500
+    color: '#101010FF'
+  - label: sill 2.3
+    min: -0.375000, -0.13, 0.162500
+    max: 0.375000, 0.13, 0.325000
+    color: '#3D434AFF'
+  - label: sill 14.2
+    min: 0.375000, -0.13, 0.162500
+    max: 0.437500, 0.13, 0.487500
+    color: '#1A161AFF'
+  - label: sill 15.3
+    min: 0.437500, -0.13, 0.162500
+    max: 0.500000, 0.13, 0.325000
+    color: '#3D434AFF'
+  - label: sill 0.4
+    min: -0.500000, -0.13, 0.000000
+    max: -0.375000, 0.13, 0.162500
+    color: '#1A161AFF'
+  - label: sill 2.4
+    min: -0.375000, -0.13, 0.000000
+    max: 0.375000, 0.13, 0.162500
+    color: '#151515FF'
+  - label: sill 14.4
+    min: 0.375000, -0.13, 0.000000
+    max: 0.500000, 0.13, 0.162500
+    color: '#101010FF'
+  - label: glazing 0.0
+    min: -0.500000, -0.028, 2.376562
+    max: 0.500000, 0.028, 2.600000
+    color: '#68908854'
+  - label: glazing 0.1
+    min: -0.500000, -0.028, 1.929688
+    max: 0.500000, 0.028, 2.376562
+    color: '#61867F54'
+  - label: glazing 0.3
+    min: -0.500000, -0.028, 1.482813
+    max: 0.500000, 0.028, 1.929688
+    color: '#597C7554'
+  - label: glazing 0.5
+    min: -0.500000, -0.028, 1.035937
+    max: 0.500000, 0.028, 1.482813
+    color: '#597D7565'
+  - label: glazing 0.7
+    min: -0.500000, -0.028, 0.812500
+    max: 0.500000, 0.028, 1.035937
+    color: '#4E6D6665'
+  - label: west jamb 0.0
+    min: -0.500000, -0.1, 2.376562
+    max: -0.343750, 0.1, 2.600000
+    color: '#1A161AFF'
+    omitWhenConnected: 8
+  - label: west jamb 0.1
+    min: -0.500000, -0.1, 2.153125
+    max: -0.421875, 0.1, 2.376562
+    color: '#101010FF'
+    omitWhenConnected: 8
+  - label: west jamb 0.2
+    min: -0.500000, -0.1, 1.929688
+    max: -0.421875, 0.1, 2.153125
+    color: '#1B2223FF'
+    omitWhenConnected: 8
+  - label: west jamb 1.1
+    min: -0.421875, -0.1, 1.929688
+    max: -0.343750, 0.1, 2.376562
+    color: '#1A161AFF'
+    omitWhenConnected: 8
+  - label: west jamb 0.3
+    min: -0.500000, -0.1, 1.706250
+    max: -0.421875, 0.1, 1.929688
+    color: '#3D434AFF'
+    omitWhenConnected: 8
+  - label: west jamb 1.3
+    min: -0.421875, -0.1, 1.706250
+    max: -0.343750, 0.1, 1.929688
+    color: '#1B2223FF'
+    omitWhenConnected: 8
+  - label: west jamb 0.4
+    min: -0.500000, -0.1, 1.482813
+    max: -0.421875, 0.1, 1.706250
+    color: '#1B2223FF'
+    omitWhenConnected: 8
+  - label: west jamb 0.5
+    min: -0.500000, -0.1, 1.259375
+    max: -0.421875, 0.1, 1.482813
+    color: '#656780FF'
+    omitWhenConnected: 8
+  - label: west jamb 1.4
+    min: -0.421875, -0.1, 1.259375
+    max: -0.343750, 0.1, 1.706250
+    color: '#1A161AFF'
+    omitWhenConnected: 8
+  - label: west jamb 0.6
+    min: -0.500000, -0.1, 1.035937
+    max: -0.343750, 0.1, 1.259375
+    color: '#1A161AFF'
+    omitWhenConnected: 8
+  - label: west jamb 0.7
+    min: -0.500000, -0.1, 0.812500
+    max: -0.343750, 0.1, 1.035937
+    color: '#1B2223FF'
+    omitWhenConnected: 8
+  - label: east jamb 0.0
+    min: 0.343750, -0.1, 2.376562
+    max: 0.500000, 0.1, 2.600000
+    color: '#1A161AFF'
+    omitWhenConnected: 4
+  - label: east jamb 1.1
+    min: 0.421875, -0.1, 2.153125
+    max: 0.500000, 0.1, 2.376562
+    color: '#101010FF'
+    omitWhenConnected: 4
+  - label: east jamb 0.1
+    min: 0.343750, -0.1, 1.929688
+    max: 0.421875, 0.1, 2.376562
+    color: '#1A161AFF'
+    omitWhenConnected: 4
+  - label: east jamb 1.2
+    min: 0.421875, -0.1, 1.929688
+    max: 0.500000, 0.1, 2.153125
+    color: '#1B2223FF'
+    omitWhenConnected: 4
+  - label: east jamb 0.3
+    min: 0.343750, -0.1, 1.706250
+    max: 0.421875, 0.1, 1.929688
+    color: '#1B2223FF'
+    omitWhenConnected: 4
+  - label: east jamb 1.3
+    min: 0.421875, -0.1, 1.706250
+    max: 0.500000, 0.1, 1.929688
+    color: '#3D434AFF'
+    omitWhenConnected: 4
+  - label: east jamb 1.4
+    min: 0.421875, -0.1, 1.482813
+    max: 0.500000, 0.1, 1.706250
+    color: '#1B2223FF'
+    omitWhenConnected: 4
+  - label: east jamb 0.4
+    min: 0.343750, -0.1, 1.259375
+    max: 0.421875, 0.1, 1.706250
+    color: '#1A161AFF'
+    omitWhenConnected: 4
+  - label: east jamb 1.5
+    min: 0.421875, -0.1, 1.259375
+    max: 0.500000, 0.1, 1.482813
+    color: '#656780FF'
+    omitWhenConnected: 4
+  - label: east jamb 0.6
+    min: 0.343750, -0.1, 1.035937
+    max: 0.500000, 0.1, 1.259375
+    color: '#1A161AFF'
+    omitWhenConnected: 4
+  - label: east jamb 0.7
+    min: 0.343750, -0.1, 0.812500
+    max: 0.500000, 0.1, 1.035937
+    color: '#1B2223FF'
+    omitWhenConnected: 4
+- type: cmu3DModel
+  id: CMU3DColonyGlazingCharonsCrucibleOrangeReinforced
+  label: Charon Reinforced orange window
+  status: draft
+  sourcePrototypes:
+  - CMUWindowCharonsCrucibleOrangeReinforced
+  referencePrototype: CMUWindowCharonsCrucibleOrangeReinforced
+  referenceRsi: CMU14/Structures/CharonsCrucible/windows_orange.rsi
+  referenceState: solaris_rwindow0
+  connectToNeighbours: true
+  description: Source-coloured solid sill, thin pane and free-end carriers. Connected panel geometry follows cardinal
+    neighbours. Heights, thickness and glazing opacity are inferred. See SOURCES_CHARON_WINDOWS.md.
+  parts:
+  - label: sill 0.0
+    min: -0.500000, -0.13, 0.650000
+    max: 0.500000, 0.13, 0.812500
+    color: '#1B2223FF'
+  - label: sill 0.1
+    min: -0.500000, -0.13, 0.487500
+    max: 0.500000, 0.13, 0.650000
+    color: '#101010FF'
+  - label: sill 2.2
+    min: -0.375000, -0.13, 0.325000
+    max: 0.375000, 0.13, 0.487500
+    color: '#656780FF'
+  - label: sill 15.2
+    min: 0.437500, -0.13, 0.325000
+    max: 0.500000, 0.13, 0.487500
+    color: '#656780FF'
+  - label: sill 0.2
+    min: -0.500000, -0.13, 0.162500
+    max: -0.375000, 0.13, 0.487500
+    color: '#101010FF'
+  - label: sill 2.3
+    min: -0.375000, -0.13, 0.162500
+    max: 0.375000, 0.13, 0.325000
+    color: '#3D434AFF'
+  - label: sill 14.2
+    min: 0.375000, -0.13, 0.162500
+    max: 0.437500, 0.13, 0.487500
+    color: '#1A161AFF'
+  - label: sill 15.3
+    min: 0.437500, -0.13, 0.162500
+    max: 0.500000, 0.13, 0.325000
+    color: '#3D434AFF'
+  - label: sill 0.4
+    min: -0.500000, -0.13, 0.000000
+    max: -0.375000, 0.13, 0.162500
+    color: '#1A161AFF'
+  - label: sill 2.4
+    min: -0.375000, -0.13, 0.000000
+    max: 0.375000, 0.13, 0.162500
+    color: '#151515FF'
+  - label: sill 14.4
+    min: 0.375000, -0.13, 0.000000
+    max: 0.500000, 0.13, 0.162500
+    color: '#101010FF'
+  - label: glazing 0.0
+    min: -0.500000, -0.028, 2.376562
+    max: 0.500000, 0.028, 2.600000
+    color: '#C47E7154'
+  - label: glazing 0.1
+    min: -0.500000, -0.028, 1.929688
+    max: 0.500000, 0.028, 2.376562
+    color: '#BE716254'
+  - label: glazing 0.3
+    min: -0.500000, -0.028, 1.482813
+    max: 0.500000, 0.028, 1.929688
+    color: '#B7635354'
+  - label: glazing 0.5
+    min: -0.500000, -0.028, 1.035937
+    max: 0.500000, 0.028, 1.482813
+    color: '#B8635365'
+  - label: glazing 0.7
+    min: -0.500000, -0.028, 0.812500
+    max: 0.500000, 0.028, 1.035937
+    color: '#A5534465'
+  - label: west jamb 0.0
+    min: -0.500000, -0.1, 2.376562
+    max: -0.343750, 0.1, 2.600000
+    color: '#1A161AFF'
+    omitWhenConnected: 8
+  - label: west jamb 0.1
+    min: -0.500000, -0.1, 2.153125
+    max: -0.421875, 0.1, 2.376562
+    color: '#101010FF'
+    omitWhenConnected: 8
+  - label: west jamb 0.2
+    min: -0.500000, -0.1, 1.929688
+    max: -0.421875, 0.1, 2.153125
+    color: '#1B2223FF'
+    omitWhenConnected: 8
+  - label: west jamb 1.1
+    min: -0.421875, -0.1, 1.929688
+    max: -0.343750, 0.1, 2.376562
+    color: '#1A161AFF'
+    omitWhenConnected: 8
+  - label: west jamb 0.3
+    min: -0.500000, -0.1, 1.706250
+    max: -0.421875, 0.1, 1.929688
+    color: '#3D434AFF'
+    omitWhenConnected: 8
+  - label: west jamb 1.3
+    min: -0.421875, -0.1, 1.706250
+    max: -0.343750, 0.1, 1.929688
+    color: '#1B2223FF'
+    omitWhenConnected: 8
+  - label: west jamb 0.4
+    min: -0.500000, -0.1, 1.482813
+    max: -0.421875, 0.1, 1.706250
+    color: '#1B2223FF'
+    omitWhenConnected: 8
+  - label: west jamb 0.5
+    min: -0.500000, -0.1, 1.259375
+    max: -0.421875, 0.1, 1.482813
+    color: '#656780FF'
+    omitWhenConnected: 8
+  - label: west jamb 1.4
+    min: -0.421875, -0.1, 1.259375
+    max: -0.343750, 0.1, 1.706250
+    color: '#1A161AFF'
+    omitWhenConnected: 8
+  - label: west jamb 0.6
+    min: -0.500000, -0.1, 1.035937
+    max: -0.343750, 0.1, 1.259375
+    color: '#1A161AFF'
+    omitWhenConnected: 8
+  - label: west jamb 0.7
+    min: -0.500000, -0.1, 0.812500
+    max: -0.343750, 0.1, 1.035937
+    color: '#1B2223FF'
+    omitWhenConnected: 8
+  - label: east jamb 0.0
+    min: 0.343750, -0.1, 2.376562
+    max: 0.500000, 0.1, 2.600000
+    color: '#1A161AFF'
+    omitWhenConnected: 4
+  - label: east jamb 1.1
+    min: 0.421875, -0.1, 2.153125
+    max: 0.500000, 0.1, 2.376562
+    color: '#101010FF'
+    omitWhenConnected: 4
+  - label: east jamb 0.1
+    min: 0.343750, -0.1, 1.929688
+    max: 0.421875, 0.1, 2.376562
+    color: '#1A161AFF'
+    omitWhenConnected: 4
+  - label: east jamb 1.2
+    min: 0.421875, -0.1, 1.929688
+    max: 0.500000, 0.1, 2.153125
+    color: '#1B2223FF'
+    omitWhenConnected: 4
+  - label: east jamb 0.3
+    min: 0.343750, -0.1, 1.706250
+    max: 0.421875, 0.1, 1.929688
+    color: '#1B2223FF'
+    omitWhenConnected: 4
+  - label: east jamb 1.3
+    min: 0.421875, -0.1, 1.706250
+    max: 0.500000, 0.1, 1.929688
+    color: '#3D434AFF'
+    omitWhenConnected: 4
+  - label: east jamb 1.4
+    min: 0.421875, -0.1, 1.482813
+    max: 0.500000, 0.1, 1.706250
+    color: '#1B2223FF'
+    omitWhenConnected: 4
+  - label: east jamb 0.4
+    min: 0.343750, -0.1, 1.259375
+    max: 0.421875, 0.1, 1.706250
+    color: '#1A161AFF'
+    omitWhenConnected: 4
+  - label: east jamb 1.5
+    min: 0.421875, -0.1, 1.259375
+    max: 0.500000, 0.1, 1.482813
+    color: '#656780FF'
+    omitWhenConnected: 4
+  - label: east jamb 0.6
+    min: 0.343750, -0.1, 1.035937
+    max: 0.500000, 0.1, 1.259375
+    color: '#1A161AFF'
+    omitWhenConnected: 4
+  - label: east jamb 0.7
+    min: 0.343750, -0.1, 0.812500
+    max: 0.500000, 0.1, 1.035937
+    color: '#1B2223FF'
+    omitWhenConnected: 4
+- type: cmu3DModel
+  id: CMU3DColonyGlazingCharonsCrucibleOrangeAltReinforced
+  label: Charon Reinforced amber window
+  status: draft
+  sourcePrototypes:
+  - CMUWindowCharonsCrucibleOrangeAltReinforced
+  referencePrototype: CMUWindowCharonsCrucibleOrangeAltReinforced
+  referenceRsi: CMU14/Structures/CharonsCrucible/windows_orange2.rsi
+  referenceState: solaris_rwindow0
+  connectToNeighbours: true
+  description: Source-coloured solid sill, thin pane and free-end carriers. Connected panel geometry follows cardinal
+    neighbours. Heights, thickness and glazing opacity are inferred. See SOURCES_CHARON_WINDOWS.md.
+  parts:
+  - label: sill 0.0
+    min: -0.500000, -0.13, 0.650000
+    max: 0.500000, 0.13, 0.812500
+    color: '#1B2223FF'
+  - label: sill 0.1
+    min: -0.500000, -0.13, 0.487500
+    max: 0.500000, 0.13, 0.650000
+    color: '#101010FF'
+  - label: sill 2.2
+    min: -0.375000, -0.13, 0.325000
+    max: 0.375000, 0.13, 0.487500
+    color: '#656780FF'
+  - label: sill 15.2
+    min: 0.437500, -0.13, 0.325000
+    max: 0.500000, 0.13, 0.487500
+    color: '#656780FF'
+  - label: sill 0.2
+    min: -0.500000, -0.13, 0.162500
+    max: -0.375000, 0.13, 0.487500
+    color: '#101010FF'
+  - label: sill 2.3
+    min: -0.375000, -0.13, 0.162500
+    max: 0.375000, 0.13, 0.325000
+    color: '#3D434AFF'
+  - label: sill 14.2
+    min: 0.375000, -0.13, 0.162500
+    max: 0.437500, 0.13, 0.487500
+    color: '#1A161AFF'
+  - label: sill 15.3
+    min: 0.437500, -0.13, 0.162500
+    max: 0.500000, 0.13, 0.325000
+    color: '#3D434AFF'
+  - label: sill 0.4
+    min: -0.500000, -0.13, 0.000000
+    max: -0.375000, 0.13, 0.162500
+    color: '#1A161AFF'
+  - label: sill 2.4
+    min: -0.375000, -0.13, 0.000000
+    max: 0.375000, 0.13, 0.162500
+    color: '#151515FF'
+  - label: sill 14.4
+    min: 0.375000, -0.13, 0.000000
+    max: 0.500000, 0.13, 0.162500
+    color: '#101010FF'
+  - label: glazing 0.0
+    min: -0.500000, -0.028, 2.376562
+    max: 0.500000, 0.028, 2.600000
+    color: '#C4927154'
+  - label: glazing 0.1
+    min: -0.500000, -0.028, 1.929688
+    max: 0.500000, 0.028, 2.376562
+    color: '#BE876254'
+  - label: glazing 0.3
+    min: -0.500000, -0.028, 1.482813
+    max: 0.500000, 0.028, 1.929688
+    color: '#B77B5354'
+  - label: glazing 0.5
+    min: -0.500000, -0.028, 1.035937
+    max: 0.500000, 0.028, 1.482813
+    color: '#B87B5365'
+  - label: glazing 0.7
+    min: -0.500000, -0.028, 0.812500
+    max: 0.500000, 0.028, 1.035937
+    color: '#A56A4465'
+  - label: west jamb 0.0
+    min: -0.500000, -0.1, 2.376562
+    max: -0.343750, 0.1, 2.600000
+    color: '#1A161AFF'
+    omitWhenConnected: 8
+  - label: west jamb 0.1
+    min: -0.500000, -0.1, 2.153125
+    max: -0.421875, 0.1, 2.376562
+    color: '#101010FF'
+    omitWhenConnected: 8
+  - label: west jamb 0.2
+    min: -0.500000, -0.1, 1.929688
+    max: -0.421875, 0.1, 2.153125
+    color: '#1B2223FF'
+    omitWhenConnected: 8
+  - label: west jamb 1.1
+    min: -0.421875, -0.1, 1.929688
+    max: -0.343750, 0.1, 2.376562
+    color: '#1A161AFF'
+    omitWhenConnected: 8
+  - label: west jamb 0.3
+    min: -0.500000, -0.1, 1.706250
+    max: -0.421875, 0.1, 1.929688
+    color: '#3D434AFF'
+    omitWhenConnected: 8
+  - label: west jamb 1.3
+    min: -0.421875, -0.1, 1.706250
+    max: -0.343750, 0.1, 1.929688
+    color: '#1B2223FF'
+    omitWhenConnected: 8
+  - label: west jamb 0.4
+    min: -0.500000, -0.1, 1.482813
+    max: -0.421875, 0.1, 1.706250
+    color: '#1B2223FF'
+    omitWhenConnected: 8
+  - label: west jamb 0.5
+    min: -0.500000, -0.1, 1.259375
+    max: -0.421875, 0.1, 1.482813
+    color: '#656780FF'
+    omitWhenConnected: 8
+  - label: west jamb 1.4
+    min: -0.421875, -0.1, 1.259375
+    max: -0.343750, 0.1, 1.706250
+    color: '#1A161AFF'
+    omitWhenConnected: 8
+  - label: west jamb 0.6
+    min: -0.500000, -0.1, 1.035937
+    max: -0.343750, 0.1, 1.259375
+    color: '#1A161AFF'
+    omitWhenConnected: 8
+  - label: west jamb 0.7
+    min: -0.500000, -0.1, 0.812500
+    max: -0.343750, 0.1, 1.035937
+    color: '#1B2223FF'
+    omitWhenConnected: 8
+  - label: east jamb 0.0
+    min: 0.343750, -0.1, 2.376562
+    max: 0.500000, 0.1, 2.600000
+    color: '#1A161AFF'
+    omitWhenConnected: 4
+  - label: east jamb 1.1
+    min: 0.421875, -0.1, 2.153125
+    max: 0.500000, 0.1, 2.376562
+    color: '#101010FF'
+    omitWhenConnected: 4
+  - label: east jamb 0.1
+    min: 0.343750, -0.1, 1.929688
+    max: 0.421875, 0.1, 2.376562
+    color: '#1A161AFF'
+    omitWhenConnected: 4
+  - label: east jamb 1.2
+    min: 0.421875, -0.1, 1.929688
+    max: 0.500000, 0.1, 2.153125
+    color: '#1B2223FF'
+    omitWhenConnected: 4
+  - label: east jamb 0.3
+    min: 0.343750, -0.1, 1.706250
+    max: 0.421875, 0.1, 1.929688
+    color: '#1B2223FF'
+    omitWhenConnected: 4
+  - label: east jamb 1.3
+    min: 0.421875, -0.1, 1.706250
+    max: 0.500000, 0.1, 1.929688
+    color: '#3D434AFF'
+    omitWhenConnected: 4
+  - label: east jamb 1.4
+    min: 0.421875, -0.1, 1.482813
+    max: 0.500000, 0.1, 1.706250
+    color: '#1B2223FF'
+    omitWhenConnected: 4
+  - label: east jamb 0.4
+    min: 0.343750, -0.1, 1.259375
+    max: 0.421875, 0.1, 1.706250
+    color: '#1A161AFF'
+    omitWhenConnected: 4
+  - label: east jamb 1.5
+    min: 0.421875, -0.1, 1.259375
+    max: 0.500000, 0.1, 1.482813
+    color: '#656780FF'
+    omitWhenConnected: 4
+  - label: east jamb 0.6
+    min: 0.343750, -0.1, 1.035937
+    max: 0.500000, 0.1, 1.259375
+    color: '#1A161AFF'
+    omitWhenConnected: 4
+  - label: east jamb 0.7
+    min: 0.343750, -0.1, 0.812500
+    max: 0.500000, 0.1, 1.035937
+    color: '#1B2223FF'
+    omitWhenConnected: 4

@@ -1,0 +1,5442 @@
+- type: cmu3DModel
+  id: CMU3DShipRecyclerSouth
+  label: RecyclerSouth
+  status: draft
+  sourcePrototypes:
+  - Recycler
+  - CMURecycler
+  referencePrototype: Recycler
+  referenceRsi: Structures/Machines/recycler.rsi
+  referenceState: recycler-o0
+  referenceDirection: 0
+  directionalModels: &id002
+  - CMU3DShipRecyclerSouth
+  - CMU3DShipRecyclerNorth
+  - CMU3DShipRecyclerEast
+  - CMU3DShipRecyclerWest
+  sourceSpriteOffset: 0,0
+  sourceSpriteRotates: true
+  useEntityRotation: true
+  sourceDirections: 4
+  yawOffset: 0
+  placement: floor
+  parts: &id001
+  - label: Upper teeth
+    min: -0.308, -0.12, 0.90625
+    max: 0.308, 0.46, 1
+    color: '#FFFFFF'
+    surface: CMU3DShipRecyclerArt15c6304fea36a9b8d1b4
+    surfaceAxis: XZ
+  - label: Casing
+    min: -0.448, -0.41, 0.8125
+    max: 0.448, 0.46, 0.90625
+    color: '#FFFFFF'
+    surface: CMU3DShipRecyclerArt3aedd1f766b0f33e8fbb
+    surfaceAxis: XZ
+  - label: Vent
+    min: -0.448, -0.39, 0.6875
+    max: 0.448, 0.46, 0.8125
+    color: '#FFFFFF'
+    surface: CMU3DShipRecyclerArt7d29e3368d5c14b70601
+    surfaceAxis: XZ
+  - label: Hatch
+    min: -0.448, -0.395, 0.46875
+    max: 0.448, 0.46, 0.6875
+    color: '#FFFFFF'
+    surface: CMU3DShipRecyclerArt3f855184330727e36da4
+    surfaceAxis: XZ
+  - label: Lip
+    min: -0.448, -0.46, 0.34375
+    max: 0.448, 0.46, 0.46875
+    color: '#FFFFFF'
+    surface: CMU3DShipRecyclerArt81efe1917159881e4d83
+    surfaceAxis: XZ
+  - label: Post
+    min: -0.448, -0.455, 0.03125
+    max: -0.364, 0.46, 0.34375
+    color: '#FFFFFF'
+    surface: CMU3DShipRecyclerArt936c04e11eef0575ae81
+    surfaceAxis: XZ
+  - label: Post
+    min: 0.364, -0.455, 0.03125
+    max: 0.448, 0.46, 0.34375
+    color: '#FFFFFF'
+    surface: CMU3DShipRecyclerArt9c52750badf10e50df8d
+    surfaceAxis: XZ
+  - label: Rollers
+    min: -0.364, -0.28, 0.03125
+    max: 0.364, 0.46, 0.34375
+    color: '#FFFFFF'
+    surface: CMU3DShipRecyclerArt6217e5d1a1ede54c1b74
+    surfaceAxis: XZ
+  - label: Floor plate
+    min: -0.448, -0.48, 0
+    max: 0.448, 0.46, 0.03125
+    color: '#FFFFFF'
+    surface: CMU3DShipRecyclerArt4ada64b8acd93c601c37
+    surfaceAxis: XZ
+  spriteStates:
+    recycler-o0:
+      delays:
+      - 1
+      frames:
+      - parts: *id001
+    recycler-o0bld:
+      delays:
+      - 1
+      frames:
+      - parts:
+        - label: Upper teeth
+          min: -0.308, -0.12, 0.90625
+          max: 0.308, 0.46, 1
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt8e39e7974f8fc22ebbe2
+          surfaceAxis: XZ
+        - label: Casing
+          min: -0.448, -0.41, 0.8125
+          max: 0.448, 0.46, 0.90625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt3aedd1f766b0f33e8fbb
+          surfaceAxis: XZ
+        - label: Vent
+          min: -0.448, -0.39, 0.6875
+          max: 0.448, 0.46, 0.8125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt8634c9ca0e8d1bce7f09
+          surfaceAxis: XZ
+        - label: Hatch
+          min: -0.448, -0.395, 0.46875
+          max: 0.448, 0.46, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt3f855184330727e36da4
+          surfaceAxis: XZ
+        - label: Lip
+          min: -0.448, -0.46, 0.34375
+          max: 0.448, 0.46, 0.46875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt81efe1917159881e4d83
+          surfaceAxis: XZ
+        - label: Post
+          min: -0.448, -0.455, 0.03125
+          max: -0.364, 0.46, 0.34375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt59c5228a0e3b46c71948
+          surfaceAxis: XZ
+        - label: Post
+          min: 0.364, -0.455, 0.03125
+          max: 0.448, 0.46, 0.34375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtcdec4b9313ca6c399dd9
+          surfaceAxis: XZ
+        - label: Rollers
+          min: -0.364, -0.28, 0.03125
+          max: 0.364, 0.46, 0.34375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtcb204a3fa7014e384da6
+          surfaceAxis: XZ
+        - label: Floor plate
+          min: -0.448, -0.48, 0
+          max: 0.448, 0.46, 0.03125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt8c8243b5b910a474072a
+          surfaceAxis: XZ
+    recycler-o1:
+      delays:
+      - 0.04
+      - 0.04
+      - 0.04
+      - 0.04
+      frames:
+      - parts:
+        - label: Upper teeth
+          min: -0.308, -0.12, 0.90625
+          max: 0.308, 0.46, 1
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt131959ef3385a83022e8
+          surfaceAxis: XZ
+        - label: Casing
+          min: -0.448, -0.41, 0.8125
+          max: 0.448, 0.46, 0.90625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt3aedd1f766b0f33e8fbb
+          surfaceAxis: XZ
+        - label: Vent
+          min: -0.448, -0.39, 0.6875
+          max: 0.448, 0.46, 0.8125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt7d29e3368d5c14b70601
+          surfaceAxis: XZ
+        - label: Hatch
+          min: -0.448, -0.395, 0.46875
+          max: 0.448, 0.46, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtfe492179b6412a8099a2
+          surfaceAxis: XZ
+        - label: Lip
+          min: -0.448, -0.46, 0.34375
+          max: 0.448, 0.46, 0.46875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt81efe1917159881e4d83
+          surfaceAxis: XZ
+        - label: Post
+          min: -0.448, -0.455, 0.03125
+          max: -0.364, 0.46, 0.34375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt936c04e11eef0575ae81
+          surfaceAxis: XZ
+        - label: Post
+          min: 0.364, -0.455, 0.03125
+          max: 0.448, 0.46, 0.34375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt9c52750badf10e50df8d
+          surfaceAxis: XZ
+        - label: Rollers
+          min: -0.364, -0.28, 0.03125
+          max: 0.364, 0.46, 0.34375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt6217e5d1a1ede54c1b74
+          surfaceAxis: XZ
+        - label: Floor plate
+          min: -0.448, -0.48, 0
+          max: 0.448, 0.46, 0.03125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt4ada64b8acd93c601c37
+          surfaceAxis: XZ
+      - parts:
+        - label: Upper teeth
+          min: -0.308, -0.12, 0.90625
+          max: 0.308, 0.46, 1
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt90f858c489e941bbaeea
+          surfaceAxis: XZ
+        - label: Casing
+          min: -0.448, -0.41, 0.8125
+          max: 0.448, 0.46, 0.90625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt3aedd1f766b0f33e8fbb
+          surfaceAxis: XZ
+        - label: Vent
+          min: -0.448, -0.39, 0.6875
+          max: 0.448, 0.46, 0.8125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt7d29e3368d5c14b70601
+          surfaceAxis: XZ
+        - label: Hatch
+          min: -0.448, -0.395, 0.46875
+          max: 0.448, 0.46, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtfe492179b6412a8099a2
+          surfaceAxis: XZ
+        - label: Lip
+          min: -0.448, -0.46, 0.34375
+          max: 0.448, 0.46, 0.46875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt81efe1917159881e4d83
+          surfaceAxis: XZ
+        - label: Post
+          min: -0.448, -0.455, 0.03125
+          max: -0.364, 0.46, 0.34375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt936c04e11eef0575ae81
+          surfaceAxis: XZ
+        - label: Post
+          min: 0.364, -0.455, 0.03125
+          max: 0.448, 0.46, 0.34375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt9c52750badf10e50df8d
+          surfaceAxis: XZ
+        - label: Rollers
+          min: -0.364, -0.28, 0.03125
+          max: 0.364, 0.46, 0.34375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt6217e5d1a1ede54c1b74
+          surfaceAxis: XZ
+        - label: Floor plate
+          min: -0.448, -0.48, 0
+          max: 0.448, 0.46, 0.03125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt4ada64b8acd93c601c37
+          surfaceAxis: XZ
+      - parts:
+        - label: Upper teeth
+          min: -0.308, -0.12, 0.90625
+          max: 0.308, 0.46, 1
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtef1ad7c958e91be43146
+          surfaceAxis: XZ
+        - label: Casing
+          min: -0.448, -0.41, 0.8125
+          max: 0.448, 0.46, 0.90625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt3aedd1f766b0f33e8fbb
+          surfaceAxis: XZ
+        - label: Vent
+          min: -0.448, -0.39, 0.6875
+          max: 0.448, 0.46, 0.8125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt7d29e3368d5c14b70601
+          surfaceAxis: XZ
+        - label: Hatch
+          min: -0.448, -0.395, 0.46875
+          max: 0.448, 0.46, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt7e98ee9885da37ef756a
+          surfaceAxis: XZ
+        - label: Lip
+          min: -0.448, -0.46, 0.34375
+          max: 0.448, 0.46, 0.46875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt81efe1917159881e4d83
+          surfaceAxis: XZ
+        - label: Post
+          min: -0.448, -0.455, 0.03125
+          max: -0.364, 0.46, 0.34375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt936c04e11eef0575ae81
+          surfaceAxis: XZ
+        - label: Post
+          min: 0.364, -0.455, 0.03125
+          max: 0.448, 0.46, 0.34375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt9c52750badf10e50df8d
+          surfaceAxis: XZ
+        - label: Rollers
+          min: -0.364, -0.28, 0.03125
+          max: 0.364, 0.46, 0.34375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt6217e5d1a1ede54c1b74
+          surfaceAxis: XZ
+        - label: Floor plate
+          min: -0.448, -0.48, 0
+          max: 0.448, 0.46, 0.03125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt4ada64b8acd93c601c37
+          surfaceAxis: XZ
+      - parts:
+        - label: Upper teeth
+          min: -0.308, -0.12, 0.90625
+          max: 0.308, 0.46, 1
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt0959694caaeae16a0618
+          surfaceAxis: XZ
+        - label: Casing
+          min: -0.448, -0.41, 0.8125
+          max: 0.448, 0.46, 0.90625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt3aedd1f766b0f33e8fbb
+          surfaceAxis: XZ
+        - label: Vent
+          min: -0.448, -0.39, 0.6875
+          max: 0.448, 0.46, 0.8125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt7d29e3368d5c14b70601
+          surfaceAxis: XZ
+        - label: Hatch
+          min: -0.448, -0.395, 0.46875
+          max: 0.448, 0.46, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt7e98ee9885da37ef756a
+          surfaceAxis: XZ
+        - label: Lip
+          min: -0.448, -0.46, 0.34375
+          max: 0.448, 0.46, 0.46875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt81efe1917159881e4d83
+          surfaceAxis: XZ
+        - label: Post
+          min: -0.448, -0.455, 0.03125
+          max: -0.364, 0.46, 0.34375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt936c04e11eef0575ae81
+          surfaceAxis: XZ
+        - label: Post
+          min: 0.364, -0.455, 0.03125
+          max: 0.448, 0.46, 0.34375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt9c52750badf10e50df8d
+          surfaceAxis: XZ
+        - label: Rollers
+          min: -0.364, -0.28, 0.03125
+          max: 0.364, 0.46, 0.34375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt6217e5d1a1ede54c1b74
+          surfaceAxis: XZ
+        - label: Floor plate
+          min: -0.448, -0.48, 0
+          max: 0.448, 0.46, 0.03125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt4ada64b8acd93c601c37
+          surfaceAxis: XZ
+    recycler-o1bld:
+      delays:
+      - 0.04
+      - 0.04
+      - 0.04
+      - 0.04
+      frames:
+      - parts:
+        - label: Upper teeth
+          min: -0.308, -0.12, 0.90625
+          max: 0.308, 0.46, 1
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt8e39e7974f8fc22ebbe2
+          surfaceAxis: XZ
+        - label: Casing
+          min: -0.448, -0.41, 0.8125
+          max: 0.448, 0.46, 0.90625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt3aedd1f766b0f33e8fbb
+          surfaceAxis: XZ
+        - label: Vent
+          min: -0.448, -0.39, 0.6875
+          max: 0.448, 0.46, 0.8125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt8634c9ca0e8d1bce7f09
+          surfaceAxis: XZ
+        - label: Hatch
+          min: -0.448, -0.395, 0.46875
+          max: 0.448, 0.46, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtfe492179b6412a8099a2
+          surfaceAxis: XZ
+        - label: Lip
+          min: -0.448, -0.46, 0.34375
+          max: 0.448, 0.46, 0.46875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt81efe1917159881e4d83
+          surfaceAxis: XZ
+        - label: Post
+          min: -0.448, -0.455, 0.03125
+          max: -0.364, 0.46, 0.34375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt59c5228a0e3b46c71948
+          surfaceAxis: XZ
+        - label: Post
+          min: 0.364, -0.455, 0.03125
+          max: 0.448, 0.46, 0.34375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtcdec4b9313ca6c399dd9
+          surfaceAxis: XZ
+        - label: Rollers
+          min: -0.364, -0.28, 0.03125
+          max: 0.364, 0.46, 0.34375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtcb204a3fa7014e384da6
+          surfaceAxis: XZ
+        - label: Floor plate
+          min: -0.448, -0.48, 0
+          max: 0.448, 0.46, 0.03125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt8c8243b5b910a474072a
+          surfaceAxis: XZ
+      - parts:
+        - label: Upper teeth
+          min: -0.308, -0.12, 0.90625
+          max: 0.308, 0.46, 1
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtc4f5e54e0115021b1f44
+          surfaceAxis: XZ
+        - label: Casing
+          min: -0.448, -0.41, 0.8125
+          max: 0.448, 0.46, 0.90625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt3aedd1f766b0f33e8fbb
+          surfaceAxis: XZ
+        - label: Vent
+          min: -0.448, -0.39, 0.6875
+          max: 0.448, 0.46, 0.8125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt8634c9ca0e8d1bce7f09
+          surfaceAxis: XZ
+        - label: Hatch
+          min: -0.448, -0.395, 0.46875
+          max: 0.448, 0.46, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtfe492179b6412a8099a2
+          surfaceAxis: XZ
+        - label: Lip
+          min: -0.448, -0.46, 0.34375
+          max: 0.448, 0.46, 0.46875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt81efe1917159881e4d83
+          surfaceAxis: XZ
+        - label: Post
+          min: -0.448, -0.455, 0.03125
+          max: -0.364, 0.46, 0.34375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt59c5228a0e3b46c71948
+          surfaceAxis: XZ
+        - label: Post
+          min: 0.364, -0.455, 0.03125
+          max: 0.448, 0.46, 0.34375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtcdec4b9313ca6c399dd9
+          surfaceAxis: XZ
+        - label: Rollers
+          min: -0.364, -0.28, 0.03125
+          max: 0.364, 0.46, 0.34375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtcb204a3fa7014e384da6
+          surfaceAxis: XZ
+        - label: Floor plate
+          min: -0.448, -0.48, 0
+          max: 0.448, 0.46, 0.03125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt8c8243b5b910a474072a
+          surfaceAxis: XZ
+      - parts:
+        - label: Upper teeth
+          min: -0.308, -0.12, 0.90625
+          max: 0.308, 0.46, 1
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt69a5ff32ab4326333dcd
+          surfaceAxis: XZ
+        - label: Casing
+          min: -0.448, -0.41, 0.8125
+          max: 0.448, 0.46, 0.90625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt3aedd1f766b0f33e8fbb
+          surfaceAxis: XZ
+        - label: Vent
+          min: -0.448, -0.39, 0.6875
+          max: 0.448, 0.46, 0.8125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt8634c9ca0e8d1bce7f09
+          surfaceAxis: XZ
+        - label: Hatch
+          min: -0.448, -0.395, 0.46875
+          max: 0.448, 0.46, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt7e98ee9885da37ef756a
+          surfaceAxis: XZ
+        - label: Lip
+          min: -0.448, -0.46, 0.34375
+          max: 0.448, 0.46, 0.46875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt81efe1917159881e4d83
+          surfaceAxis: XZ
+        - label: Post
+          min: -0.448, -0.455, 0.03125
+          max: -0.364, 0.46, 0.34375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt59c5228a0e3b46c71948
+          surfaceAxis: XZ
+        - label: Post
+          min: 0.364, -0.455, 0.03125
+          max: 0.448, 0.46, 0.34375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtcdec4b9313ca6c399dd9
+          surfaceAxis: XZ
+        - label: Rollers
+          min: -0.364, -0.28, 0.03125
+          max: 0.364, 0.46, 0.34375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtcb204a3fa7014e384da6
+          surfaceAxis: XZ
+        - label: Floor plate
+          min: -0.448, -0.48, 0
+          max: 0.448, 0.46, 0.03125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt8c8243b5b910a474072a
+          surfaceAxis: XZ
+      - parts:
+        - label: Upper teeth
+          min: -0.308, -0.12, 0.90625
+          max: 0.308, 0.46, 1
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt84d22d5675f9148e3171
+          surfaceAxis: XZ
+        - label: Casing
+          min: -0.448, -0.41, 0.8125
+          max: 0.448, 0.46, 0.90625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt3aedd1f766b0f33e8fbb
+          surfaceAxis: XZ
+        - label: Vent
+          min: -0.448, -0.39, 0.6875
+          max: 0.448, 0.46, 0.8125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt8634c9ca0e8d1bce7f09
+          surfaceAxis: XZ
+        - label: Hatch
+          min: -0.448, -0.395, 0.46875
+          max: 0.448, 0.46, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt7e98ee9885da37ef756a
+          surfaceAxis: XZ
+        - label: Lip
+          min: -0.448, -0.46, 0.34375
+          max: 0.448, 0.46, 0.46875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt81efe1917159881e4d83
+          surfaceAxis: XZ
+        - label: Post
+          min: -0.448, -0.455, 0.03125
+          max: -0.364, 0.46, 0.34375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt59c5228a0e3b46c71948
+          surfaceAxis: XZ
+        - label: Post
+          min: 0.364, -0.455, 0.03125
+          max: 0.448, 0.46, 0.34375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtcdec4b9313ca6c399dd9
+          surfaceAxis: XZ
+        - label: Rollers
+          min: -0.364, -0.28, 0.03125
+          max: 0.364, 0.46, 0.34375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtcb204a3fa7014e384da6
+          surfaceAxis: XZ
+        - label: Floor plate
+          min: -0.448, -0.48, 0
+          max: 0.448, 0.46, 0.03125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt8c8243b5b910a474072a
+          surfaceAxis: XZ
+    recycler-o2:
+      delays:
+      - 1
+      frames:
+      - parts:
+        - label: Upper teeth
+          min: -0.308, -0.12, 0.96875
+          max: 0.14, 0.46, 1
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArte8ee57812f36b58e8ae0
+          surfaceAxis: XZ
+        - label: Upper teeth
+          min: 0.196, -0.12, 0.96875
+          max: 0.308, 0.46, 1
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt67d922bedc6b9079a883
+          surfaceAxis: XZ
+        - label: Upper teeth
+          min: -0.308, -0.12, 0.90625
+          max: 0.308, 0.46, 0.96875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArta9347f3ac407e93cf58a
+          surfaceAxis: XZ
+        - label: Casing
+          min: -0.448, -0.41, 0.875
+          max: 0.336, 0.46, 0.90625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt8591bf89fe522812f84d
+          surfaceAxis: XZ
+        - label: Casing
+          min: -0.448, -0.41, 0.8125
+          max: 0.448, 0.46, 0.875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt076167ea1d4d0176569f
+          surfaceAxis: XZ
+        - label: Vent
+          min: -0.42, -0.39, 0.6875
+          max: 0.448, 0.46, 0.8125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt5fccdc7a5bd29d03af01
+          surfaceAxis: XZ
+        - label: Hatch
+          min: -0.42, -0.395, 0.625
+          max: 0.42, 0.46, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt06ad499f7a917dc1db47
+          surfaceAxis: XZ
+        - label: Hatch
+          min: -0.448, -0.395, 0.5625
+          max: 0.42, 0.46, 0.625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtf1eab3123567cbbbdc89
+          surfaceAxis: XZ
+        - label: Hatch
+          min: -0.448, -0.395, 0.5
+          max: 0.448, 0.46, 0.5625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtf63524f2cdbdfb43cef7
+          surfaceAxis: XZ
+        - label: Hatch
+          min: -0.42, -0.395, 0.46875
+          max: 0.448, 0.46, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtd564fd9b113491a2bfdf
+          surfaceAxis: XZ
+        - label: Lip
+          min: -0.42, -0.46, 0.34375
+          max: 0.42, 0.46, 0.46875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt072de7a5e2eaace33bd6
+          surfaceAxis: XZ
+        - label: Post
+          min: -0.42, -0.455, 0.21875
+          max: -0.364, 0.46, 0.34375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArta27ed0099b6891956ab1
+          surfaceAxis: XZ
+        - label: Post
+          min: -0.448, -0.455, 0.03125
+          max: -0.364, 0.46, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtbd5b096a54030779c8b0
+          surfaceAxis: XZ
+        - label: Post
+          min: 0.364, -0.455, 0.3125
+          max: 0.42, 0.46, 0.34375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArta273532eaef1f2f9958a
+          surfaceAxis: XZ
+        - label: Post
+          min: 0.364, -0.455, 0.03125
+          max: 0.448, 0.46, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArte94d0877bf4c68c0b444
+          surfaceAxis: XZ
+        - label: Rollers
+          min: -0.364, -0.28, 0.03125
+          max: 0.364, 0.46, 0.34375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt13b25f2d8de0811aa888
+          surfaceAxis: XZ
+        - label: Floor plate
+          min: -0.448, -0.48, 0
+          max: 0.448, 0.46, 0.03125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt1ec1f8eafa1610eab5ba
+          surfaceAxis: XZ
+    recycler-o2bld:
+      delays:
+      - 1
+      frames:
+      - parts:
+        - label: Upper teeth
+          min: -0.308, -0.12, 0.96875
+          max: 0.14, 0.46, 1
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtc18494b851354fc51ae8
+          surfaceAxis: XZ
+        - label: Upper teeth
+          min: 0.196, -0.12, 0.96875
+          max: 0.308, 0.46, 1
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt60144c2f0c6c16bf1591
+          surfaceAxis: XZ
+        - label: Upper teeth
+          min: -0.308, -0.12, 0.90625
+          max: 0.308, 0.46, 0.96875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt8e5477c0655223bb0662
+          surfaceAxis: XZ
+        - label: Casing
+          min: -0.448, -0.41, 0.875
+          max: 0.336, 0.46, 0.90625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt8591bf89fe522812f84d
+          surfaceAxis: XZ
+        - label: Casing
+          min: -0.448, -0.41, 0.8125
+          max: 0.448, 0.46, 0.875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt076167ea1d4d0176569f
+          surfaceAxis: XZ
+        - label: Vent
+          min: -0.42, -0.39, 0.6875
+          max: 0.448, 0.46, 0.8125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt630f94eeca5d86dd7220
+          surfaceAxis: XZ
+        - label: Hatch
+          min: -0.42, -0.395, 0.625
+          max: 0.42, 0.46, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt06ad499f7a917dc1db47
+          surfaceAxis: XZ
+        - label: Hatch
+          min: -0.448, -0.395, 0.5625
+          max: 0.42, 0.46, 0.625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtf1eab3123567cbbbdc89
+          surfaceAxis: XZ
+        - label: Hatch
+          min: -0.448, -0.395, 0.5
+          max: 0.448, 0.46, 0.5625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtf63524f2cdbdfb43cef7
+          surfaceAxis: XZ
+        - label: Hatch
+          min: -0.42, -0.395, 0.46875
+          max: 0.448, 0.46, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtd564fd9b113491a2bfdf
+          surfaceAxis: XZ
+        - label: Lip
+          min: -0.42, -0.46, 0.34375
+          max: 0.42, 0.46, 0.46875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt072de7a5e2eaace33bd6
+          surfaceAxis: XZ
+        - label: Post
+          min: -0.42, -0.455, 0.21875
+          max: -0.364, 0.46, 0.34375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArta27ed0099b6891956ab1
+          surfaceAxis: XZ
+        - label: Post
+          min: -0.448, -0.455, 0.03125
+          max: -0.364, 0.46, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt112fe6e5316a240572fc
+          surfaceAxis: XZ
+        - label: Post
+          min: 0.364, -0.455, 0.3125
+          max: 0.42, 0.46, 0.34375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArta273532eaef1f2f9958a
+          surfaceAxis: XZ
+        - label: Post
+          min: 0.364, -0.455, 0.03125
+          max: 0.448, 0.46, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtfe4bba0a7dd023d7ef5a
+          surfaceAxis: XZ
+        - label: Rollers
+          min: -0.364, -0.28, 0.03125
+          max: 0.364, 0.46, 0.34375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt834426c0efd301b74794
+          surfaceAxis: XZ
+        - label: Floor plate
+          min: -0.448, -0.48, 0
+          max: 0.448, 0.46, 0.03125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt03123a1e885c36124ed3
+          surfaceAxis: XZ
+  description: Inferred .896 width within the .98 square collision fixture clears the Hybrisa wall trim. Inferred
+    one tile height and .18 recessed rollers under the lip.
+- type: cmu3DModel
+  id: CMU3DShipRecyclerNorth
+  label: RecyclerNorth
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: Recycler
+  referenceRsi: Structures/Machines/recycler.rsi
+  referenceState: recycler-o0
+  referenceDirection: 1
+  directionalModels: *id002
+  sourceSpriteOffset: 0,0
+  sourceSpriteRotates: true
+  useEntityRotation: true
+  sourceDirections: 4
+  yawOffset: -180
+  placement: floor
+  parts: &id003
+  - label: Casing
+    min: -0.42, -0.41, 0.96875
+    max: 0.42, 0.46, 1
+    color: '#FFFFFF'
+    surface: CMU3DShipRecyclerArt927ad094f57dfac0d135
+    surfaceAxis: XZ
+  - label: Casing
+    min: -0.448, -0.41, 0.90625
+    max: 0.448, 0.46, 0.96875
+    color: '#FFFFFF'
+    surface: CMU3DShipRecyclerArt76f8fc3c2dd6ba86486f
+    surfaceAxis: XZ
+  - label: Service hatch
+    min: -0.448, -0.39, 0.6875
+    max: 0.448, 0.46, 0.90625
+    color: '#FFFFFF'
+    surface: CMU3DShipRecyclerArt426301d467ec264c2105
+    surfaceAxis: XZ
+  - label: Vent
+    min: -0.448, -0.395, 0.46875
+    max: 0.448, 0.46, 0.6875
+    color: '#FFFFFF'
+    surface: CMU3DShipRecyclerArt1c98180a4ab6530e7006
+    surfaceAxis: XZ
+  - label: Lip
+    min: -0.448, -0.46, 0.375
+    max: 0.448, 0.46, 0.46875
+    color: '#FFFFFF'
+    surface: CMU3DShipRecyclerArt97f9223e517994bf6490
+    surfaceAxis: XZ
+  - label: Post
+    min: -0.448, -0.455, 0.03125
+    max: -0.336, 0.46, 0.375
+    color: '#FFFFFF'
+    surface: CMU3DShipRecyclerArt12d4a615f3e1accc0a21
+    surfaceAxis: XZ
+  - label: Post
+    min: 0.336, -0.455, 0.03125
+    max: 0.448, 0.46, 0.375
+    color: '#FFFFFF'
+    surface: CMU3DShipRecyclerArte32318c2b0c2ce6b5ac2
+    surfaceAxis: XZ
+  - label: Rollers
+    min: -0.336, -0.28, 0.03125
+    max: 0.336, 0.46, 0.375
+    color: '#FFFFFF'
+    surface: CMU3DShipRecyclerArt977fdfee4e72318b95fc
+    surfaceAxis: XZ
+  - label: Floor plate
+    min: -0.448, -0.48, 0
+    max: 0.448, 0.46, 0.03125
+    color: '#FFFFFF'
+    surface: CMU3DShipRecyclerArt7f065009244b34ac6cfb
+    surfaceAxis: XZ
+  spriteStates:
+    recycler-o0:
+      delays:
+      - 1
+      frames:
+      - parts: *id003
+    recycler-o0bld:
+      delays:
+      - 1
+      frames:
+      - parts:
+        - label: Casing
+          min: -0.42, -0.41, 0.96875
+          max: 0.42, 0.46, 1
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt927ad094f57dfac0d135
+          surfaceAxis: XZ
+        - label: Casing
+          min: -0.448, -0.41, 0.90625
+          max: 0.448, 0.46, 0.96875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt76f8fc3c2dd6ba86486f
+          surfaceAxis: XZ
+        - label: Service hatch
+          min: -0.448, -0.39, 0.6875
+          max: 0.448, 0.46, 0.90625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt426301d467ec264c2105
+          surfaceAxis: XZ
+        - label: Vent
+          min: -0.448, -0.395, 0.46875
+          max: 0.448, 0.46, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtc74f508c79c1bcd8a079
+          surfaceAxis: XZ
+        - label: Lip
+          min: -0.448, -0.46, 0.375
+          max: 0.448, 0.46, 0.46875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt97f9223e517994bf6490
+          surfaceAxis: XZ
+        - label: Post
+          min: -0.448, -0.455, 0.03125
+          max: -0.336, 0.46, 0.375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt12d4a615f3e1accc0a21
+          surfaceAxis: XZ
+        - label: Post
+          min: 0.336, -0.455, 0.03125
+          max: 0.448, 0.46, 0.375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArte32318c2b0c2ce6b5ac2
+          surfaceAxis: XZ
+        - label: Rollers
+          min: -0.336, -0.28, 0.03125
+          max: 0.336, 0.46, 0.375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt00113ce383fc56ee3ac7
+          surfaceAxis: XZ
+        - label: Floor plate
+          min: -0.448, -0.48, 0
+          max: 0.448, 0.46, 0.03125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt5c8d41a5f29593a2e492
+          surfaceAxis: XZ
+    recycler-o1:
+      delays:
+      - 0.04
+      - 0.04
+      - 0.04
+      - 0.04
+      frames:
+      - parts:
+        - label: Casing
+          min: -0.42, -0.41, 0.96875
+          max: 0.42, 0.46, 1
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt927ad094f57dfac0d135
+          surfaceAxis: XZ
+        - label: Casing
+          min: -0.448, -0.41, 0.90625
+          max: 0.448, 0.46, 0.96875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt76f8fc3c2dd6ba86486f
+          surfaceAxis: XZ
+        - label: Service hatch
+          min: -0.448, -0.39, 0.6875
+          max: 0.448, 0.46, 0.90625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt8c3336c1ed4d195ccfa7
+          surfaceAxis: XZ
+        - label: Vent
+          min: -0.448, -0.395, 0.46875
+          max: 0.448, 0.46, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt7352a50d4f16f3f9e4be
+          surfaceAxis: XZ
+        - label: Lip
+          min: -0.448, -0.46, 0.375
+          max: 0.448, 0.46, 0.46875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt97f9223e517994bf6490
+          surfaceAxis: XZ
+        - label: Post
+          min: -0.448, -0.455, 0.03125
+          max: -0.336, 0.46, 0.375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt12d4a615f3e1accc0a21
+          surfaceAxis: XZ
+        - label: Post
+          min: 0.336, -0.455, 0.03125
+          max: 0.448, 0.46, 0.375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArte32318c2b0c2ce6b5ac2
+          surfaceAxis: XZ
+        - label: Rollers
+          min: -0.336, -0.28, 0.03125
+          max: 0.336, 0.46, 0.375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArte74b7b77c855776b2498
+          surfaceAxis: XZ
+        - label: Floor plate
+          min: -0.448, -0.48, 0
+          max: 0.448, 0.46, 0.03125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt7f065009244b34ac6cfb
+          surfaceAxis: XZ
+      - parts:
+        - label: Casing
+          min: -0.42, -0.41, 0.96875
+          max: 0.42, 0.46, 1
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt927ad094f57dfac0d135
+          surfaceAxis: XZ
+        - label: Casing
+          min: -0.448, -0.41, 0.90625
+          max: 0.448, 0.46, 0.96875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt76f8fc3c2dd6ba86486f
+          surfaceAxis: XZ
+        - label: Service hatch
+          min: -0.448, -0.39, 0.6875
+          max: 0.448, 0.46, 0.90625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt8c3336c1ed4d195ccfa7
+          surfaceAxis: XZ
+        - label: Vent
+          min: -0.448, -0.395, 0.46875
+          max: 0.448, 0.46, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt7352a50d4f16f3f9e4be
+          surfaceAxis: XZ
+        - label: Lip
+          min: -0.448, -0.46, 0.375
+          max: 0.448, 0.46, 0.46875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt97f9223e517994bf6490
+          surfaceAxis: XZ
+        - label: Post
+          min: -0.448, -0.455, 0.03125
+          max: -0.336, 0.46, 0.375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt12d4a615f3e1accc0a21
+          surfaceAxis: XZ
+        - label: Post
+          min: 0.336, -0.455, 0.03125
+          max: 0.448, 0.46, 0.375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArte32318c2b0c2ce6b5ac2
+          surfaceAxis: XZ
+        - label: Rollers
+          min: -0.336, -0.28, 0.03125
+          max: 0.336, 0.46, 0.375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt9daa21c303a896c4d47e
+          surfaceAxis: XZ
+        - label: Floor plate
+          min: -0.448, -0.48, 0
+          max: 0.448, 0.46, 0.03125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt7f065009244b34ac6cfb
+          surfaceAxis: XZ
+      - parts:
+        - label: Casing
+          min: -0.42, -0.41, 0.96875
+          max: 0.42, 0.46, 1
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt927ad094f57dfac0d135
+          surfaceAxis: XZ
+        - label: Casing
+          min: -0.448, -0.41, 0.90625
+          max: 0.448, 0.46, 0.96875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt76f8fc3c2dd6ba86486f
+          surfaceAxis: XZ
+        - label: Service hatch
+          min: -0.448, -0.39, 0.6875
+          max: 0.448, 0.46, 0.90625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt273700f6404ed83d19e2
+          surfaceAxis: XZ
+        - label: Vent
+          min: -0.448, -0.395, 0.46875
+          max: 0.448, 0.46, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt7352a50d4f16f3f9e4be
+          surfaceAxis: XZ
+        - label: Lip
+          min: -0.448, -0.46, 0.375
+          max: 0.448, 0.46, 0.46875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt97f9223e517994bf6490
+          surfaceAxis: XZ
+        - label: Post
+          min: -0.448, -0.455, 0.03125
+          max: -0.336, 0.46, 0.375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt12d4a615f3e1accc0a21
+          surfaceAxis: XZ
+        - label: Post
+          min: 0.336, -0.455, 0.03125
+          max: 0.448, 0.46, 0.375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArte32318c2b0c2ce6b5ac2
+          surfaceAxis: XZ
+        - label: Rollers
+          min: -0.336, -0.28, 0.03125
+          max: 0.336, 0.46, 0.375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt6a03f087c4f9daa11a60
+          surfaceAxis: XZ
+        - label: Floor plate
+          min: -0.448, -0.48, 0
+          max: 0.448, 0.46, 0.03125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt7f065009244b34ac6cfb
+          surfaceAxis: XZ
+      - parts:
+        - label: Casing
+          min: -0.42, -0.41, 0.96875
+          max: 0.42, 0.46, 1
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt927ad094f57dfac0d135
+          surfaceAxis: XZ
+        - label: Casing
+          min: -0.448, -0.41, 0.90625
+          max: 0.448, 0.46, 0.96875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt76f8fc3c2dd6ba86486f
+          surfaceAxis: XZ
+        - label: Service hatch
+          min: -0.448, -0.39, 0.6875
+          max: 0.448, 0.46, 0.90625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt273700f6404ed83d19e2
+          surfaceAxis: XZ
+        - label: Vent
+          min: -0.448, -0.395, 0.46875
+          max: 0.448, 0.46, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt7352a50d4f16f3f9e4be
+          surfaceAxis: XZ
+        - label: Lip
+          min: -0.448, -0.46, 0.375
+          max: 0.448, 0.46, 0.46875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt97f9223e517994bf6490
+          surfaceAxis: XZ
+        - label: Post
+          min: -0.448, -0.455, 0.03125
+          max: -0.336, 0.46, 0.375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt12d4a615f3e1accc0a21
+          surfaceAxis: XZ
+        - label: Post
+          min: 0.336, -0.455, 0.03125
+          max: 0.448, 0.46, 0.375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArte32318c2b0c2ce6b5ac2
+          surfaceAxis: XZ
+        - label: Rollers
+          min: -0.336, -0.28, 0.03125
+          max: 0.336, 0.46, 0.375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt33df383ed72784f535f2
+          surfaceAxis: XZ
+        - label: Floor plate
+          min: -0.448, -0.48, 0
+          max: 0.448, 0.46, 0.03125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt7f065009244b34ac6cfb
+          surfaceAxis: XZ
+    recycler-o1bld:
+      delays:
+      - 0.04
+      - 0.04
+      - 0.04
+      - 0.04
+      frames:
+      - parts:
+        - label: Casing
+          min: -0.42, -0.41, 0.96875
+          max: 0.42, 0.46, 1
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt927ad094f57dfac0d135
+          surfaceAxis: XZ
+        - label: Casing
+          min: -0.448, -0.41, 0.90625
+          max: 0.448, 0.46, 0.96875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt76f8fc3c2dd6ba86486f
+          surfaceAxis: XZ
+        - label: Service hatch
+          min: -0.448, -0.39, 0.6875
+          max: 0.448, 0.46, 0.90625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt8c3336c1ed4d195ccfa7
+          surfaceAxis: XZ
+        - label: Vent
+          min: -0.448, -0.395, 0.46875
+          max: 0.448, 0.46, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtc74f508c79c1bcd8a079
+          surfaceAxis: XZ
+        - label: Lip
+          min: -0.448, -0.46, 0.375
+          max: 0.448, 0.46, 0.46875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt97f9223e517994bf6490
+          surfaceAxis: XZ
+        - label: Post
+          min: -0.448, -0.455, 0.03125
+          max: -0.336, 0.46, 0.375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt12d4a615f3e1accc0a21
+          surfaceAxis: XZ
+        - label: Post
+          min: 0.336, -0.455, 0.03125
+          max: 0.448, 0.46, 0.375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArte32318c2b0c2ce6b5ac2
+          surfaceAxis: XZ
+        - label: Rollers
+          min: -0.336, -0.28, 0.03125
+          max: 0.336, 0.46, 0.375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt00113ce383fc56ee3ac7
+          surfaceAxis: XZ
+        - label: Floor plate
+          min: -0.448, -0.48, 0
+          max: 0.448, 0.46, 0.03125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt5c8d41a5f29593a2e492
+          surfaceAxis: XZ
+      - parts:
+        - label: Casing
+          min: -0.42, -0.41, 0.96875
+          max: 0.42, 0.46, 1
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt927ad094f57dfac0d135
+          surfaceAxis: XZ
+        - label: Casing
+          min: -0.448, -0.41, 0.90625
+          max: 0.448, 0.46, 0.96875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt76f8fc3c2dd6ba86486f
+          surfaceAxis: XZ
+        - label: Service hatch
+          min: -0.448, -0.39, 0.6875
+          max: 0.448, 0.46, 0.90625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt8c3336c1ed4d195ccfa7
+          surfaceAxis: XZ
+        - label: Vent
+          min: -0.448, -0.395, 0.46875
+          max: 0.448, 0.46, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtc74f508c79c1bcd8a079
+          surfaceAxis: XZ
+        - label: Lip
+          min: -0.448, -0.46, 0.375
+          max: 0.448, 0.46, 0.46875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt97f9223e517994bf6490
+          surfaceAxis: XZ
+        - label: Post
+          min: -0.448, -0.455, 0.03125
+          max: -0.336, 0.46, 0.375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt12d4a615f3e1accc0a21
+          surfaceAxis: XZ
+        - label: Post
+          min: 0.336, -0.455, 0.03125
+          max: 0.448, 0.46, 0.375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArte32318c2b0c2ce6b5ac2
+          surfaceAxis: XZ
+        - label: Rollers
+          min: -0.336, -0.28, 0.03125
+          max: 0.336, 0.46, 0.375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt2d02be8d58d9f732750a
+          surfaceAxis: XZ
+        - label: Floor plate
+          min: -0.448, -0.48, 0
+          max: 0.448, 0.46, 0.03125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt5c8d41a5f29593a2e492
+          surfaceAxis: XZ
+      - parts:
+        - label: Casing
+          min: -0.42, -0.41, 0.96875
+          max: 0.42, 0.46, 1
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt927ad094f57dfac0d135
+          surfaceAxis: XZ
+        - label: Casing
+          min: -0.448, -0.41, 0.90625
+          max: 0.448, 0.46, 0.96875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt76f8fc3c2dd6ba86486f
+          surfaceAxis: XZ
+        - label: Service hatch
+          min: -0.448, -0.39, 0.6875
+          max: 0.448, 0.46, 0.90625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt273700f6404ed83d19e2
+          surfaceAxis: XZ
+        - label: Vent
+          min: -0.448, -0.395, 0.46875
+          max: 0.448, 0.46, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtc74f508c79c1bcd8a079
+          surfaceAxis: XZ
+        - label: Lip
+          min: -0.448, -0.46, 0.375
+          max: 0.448, 0.46, 0.46875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt97f9223e517994bf6490
+          surfaceAxis: XZ
+        - label: Post
+          min: -0.448, -0.455, 0.03125
+          max: -0.336, 0.46, 0.375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt12d4a615f3e1accc0a21
+          surfaceAxis: XZ
+        - label: Post
+          min: 0.336, -0.455, 0.03125
+          max: 0.448, 0.46, 0.375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArte32318c2b0c2ce6b5ac2
+          surfaceAxis: XZ
+        - label: Rollers
+          min: -0.336, -0.28, 0.03125
+          max: 0.336, 0.46, 0.375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt2c52a071ffbf99eac2d1
+          surfaceAxis: XZ
+        - label: Floor plate
+          min: -0.448, -0.48, 0
+          max: 0.448, 0.46, 0.03125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt5c8d41a5f29593a2e492
+          surfaceAxis: XZ
+      - parts:
+        - label: Casing
+          min: -0.42, -0.41, 0.96875
+          max: 0.42, 0.46, 1
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt927ad094f57dfac0d135
+          surfaceAxis: XZ
+        - label: Casing
+          min: -0.448, -0.41, 0.90625
+          max: 0.448, 0.46, 0.96875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt76f8fc3c2dd6ba86486f
+          surfaceAxis: XZ
+        - label: Service hatch
+          min: -0.448, -0.39, 0.6875
+          max: 0.448, 0.46, 0.90625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt273700f6404ed83d19e2
+          surfaceAxis: XZ
+        - label: Vent
+          min: -0.448, -0.395, 0.46875
+          max: 0.448, 0.46, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtc74f508c79c1bcd8a079
+          surfaceAxis: XZ
+        - label: Lip
+          min: -0.448, -0.46, 0.375
+          max: 0.448, 0.46, 0.46875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt97f9223e517994bf6490
+          surfaceAxis: XZ
+        - label: Post
+          min: -0.448, -0.455, 0.03125
+          max: -0.336, 0.46, 0.375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt12d4a615f3e1accc0a21
+          surfaceAxis: XZ
+        - label: Post
+          min: 0.336, -0.455, 0.03125
+          max: 0.448, 0.46, 0.375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArte32318c2b0c2ce6b5ac2
+          surfaceAxis: XZ
+        - label: Rollers
+          min: -0.336, -0.28, 0.03125
+          max: 0.336, 0.46, 0.375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt90e92b946edb68486567
+          surfaceAxis: XZ
+        - label: Floor plate
+          min: -0.448, -0.48, 0
+          max: 0.448, 0.46, 0.03125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt5c8d41a5f29593a2e492
+          surfaceAxis: XZ
+    recycler-o2:
+      delays:
+      - 1
+      frames:
+      - parts:
+        - label: Casing
+          min: -0.364, -0.41, 0.96875
+          max: -0.196, 0.46, 1
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt61c6190e5a37f4e20838
+          surfaceAxis: XZ
+        - label: Casing
+          min: 0.224, -0.41, 0.96875
+          max: 0.42, 0.46, 1
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt0c36aed5a45914de9d20
+          surfaceAxis: XZ
+        - label: Casing
+          min: -0.42, -0.41, 0.9375
+          max: 0.056, 0.46, 0.96875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt1177254226ed294ea4c1
+          surfaceAxis: XZ
+        - label: Casing
+          min: 0.112, -0.41, 0.9375
+          max: 0.448, 0.46, 0.96875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt84c55ac793d6c62bfa04
+          surfaceAxis: XZ
+        - label: Casing
+          min: -0.448, -0.41, 0.90625
+          max: 0.448, 0.46, 0.9375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtb01db60ed3dc6689b57f
+          surfaceAxis: XZ
+        - label: Service hatch
+          min: -0.448, -0.39, 0.78125
+          max: 0.448, 0.46, 0.90625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt3a7f1cac35fc5ee074f6
+          surfaceAxis: XZ
+        - label: Service hatch
+          min: -0.448, -0.39, 0.6875
+          max: 0.42, 0.46, 0.78125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt97a9239d926b0b0e70ed
+          surfaceAxis: XZ
+        - label: Vent
+          min: -0.448, -0.395, 0.625
+          max: 0.42, 0.46, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt6007ee22564f1225bd6d
+          surfaceAxis: XZ
+        - label: Vent
+          min: -0.42, -0.395, 0.59375
+          max: 0.42, 0.46, 0.625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt6161d3fcb9aeed8ebd8d
+          surfaceAxis: XZ
+        - label: Vent
+          min: -0.42, -0.395, 0.46875
+          max: 0.448, 0.46, 0.59375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtc99a7f8e2d0727c909f3
+          surfaceAxis: XZ
+        - label: Lip
+          min: -0.42, -0.46, 0.375
+          max: 0.448, 0.46, 0.46875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArted61bd6f1158271dd71c
+          surfaceAxis: XZ
+        - label: Post
+          min: -0.42, -0.455, 0.34375
+          max: -0.336, 0.46, 0.375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt9140716fbee69eb74ad5
+          surfaceAxis: XZ
+        - label: Post
+          min: -0.448, -0.455, 0.03125
+          max: -0.336, 0.46, 0.34375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArta69b7e79a99b41220cac
+          surfaceAxis: XZ
+        - label: Post
+          min: 0.336, -0.455, 0.34375
+          max: 0.448, 0.46, 0.375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt70b3a778fa2a567cc025
+          surfaceAxis: XZ
+        - label: Post
+          min: 0.336, -0.455, 0.15625
+          max: 0.42, 0.46, 0.34375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt36a94a1939186890601f
+          surfaceAxis: XZ
+        - label: Post
+          min: 0.336, -0.455, 0.03125
+          max: 0.448, 0.46, 0.15625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt3f3329e810966f0c2791
+          surfaceAxis: XZ
+        - label: Rollers
+          min: -0.336, -0.28, 0.03125
+          max: 0.336, 0.46, 0.375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt0a335706311656f3aec9
+          surfaceAxis: XZ
+        - label: Floor plate
+          min: -0.448, -0.48, 0
+          max: 0.448, 0.46, 0.03125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt7f065009244b34ac6cfb
+          surfaceAxis: XZ
+    recycler-o2bld:
+      delays:
+      - 1
+      frames:
+      - parts:
+        - label: Casing
+          min: -0.364, -0.41, 0.96875
+          max: -0.196, 0.46, 1
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt61c6190e5a37f4e20838
+          surfaceAxis: XZ
+        - label: Casing
+          min: 0.224, -0.41, 0.96875
+          max: 0.42, 0.46, 1
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt0c36aed5a45914de9d20
+          surfaceAxis: XZ
+        - label: Casing
+          min: -0.42, -0.41, 0.9375
+          max: 0.056, 0.46, 0.96875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt1177254226ed294ea4c1
+          surfaceAxis: XZ
+        - label: Casing
+          min: 0.112, -0.41, 0.9375
+          max: 0.448, 0.46, 0.96875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt84c55ac793d6c62bfa04
+          surfaceAxis: XZ
+        - label: Casing
+          min: -0.448, -0.41, 0.90625
+          max: 0.448, 0.46, 0.9375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtb01db60ed3dc6689b57f
+          surfaceAxis: XZ
+        - label: Service hatch
+          min: -0.448, -0.39, 0.78125
+          max: 0.448, 0.46, 0.90625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt3a7f1cac35fc5ee074f6
+          surfaceAxis: XZ
+        - label: Service hatch
+          min: -0.448, -0.39, 0.6875
+          max: 0.42, 0.46, 0.78125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt97a9239d926b0b0e70ed
+          surfaceAxis: XZ
+        - label: Vent
+          min: -0.448, -0.395, 0.625
+          max: 0.42, 0.46, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtf2d6e7ad348a4367087f
+          surfaceAxis: XZ
+        - label: Vent
+          min: -0.42, -0.395, 0.59375
+          max: 0.42, 0.46, 0.625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtf6b74edfafda8204e9a8
+          surfaceAxis: XZ
+        - label: Vent
+          min: -0.42, -0.395, 0.46875
+          max: 0.448, 0.46, 0.59375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt3b31cc7f8760fe9f2df8
+          surfaceAxis: XZ
+        - label: Lip
+          min: -0.42, -0.46, 0.375
+          max: 0.448, 0.46, 0.46875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArted61bd6f1158271dd71c
+          surfaceAxis: XZ
+        - label: Post
+          min: -0.42, -0.455, 0.34375
+          max: -0.336, 0.46, 0.375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt9140716fbee69eb74ad5
+          surfaceAxis: XZ
+        - label: Post
+          min: -0.448, -0.455, 0.03125
+          max: -0.336, 0.46, 0.34375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArta69b7e79a99b41220cac
+          surfaceAxis: XZ
+        - label: Post
+          min: 0.336, -0.455, 0.34375
+          max: 0.448, 0.46, 0.375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt70b3a778fa2a567cc025
+          surfaceAxis: XZ
+        - label: Post
+          min: 0.336, -0.455, 0.15625
+          max: 0.42, 0.46, 0.34375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt36a94a1939186890601f
+          surfaceAxis: XZ
+        - label: Post
+          min: 0.336, -0.455, 0.03125
+          max: 0.448, 0.46, 0.15625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt3f3329e810966f0c2791
+          surfaceAxis: XZ
+        - label: Rollers
+          min: -0.336, -0.28, 0.03125
+          max: 0.336, 0.46, 0.375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt2ef7e224cf3ae8bc989b
+          surfaceAxis: XZ
+        - label: Floor plate
+          min: -0.448, -0.48, 0
+          max: 0.448, 0.46, 0.03125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt5c8d41a5f29593a2e492
+          surfaceAxis: XZ
+  description: Inferred .896 width within the .98 square collision fixture clears the Hybrisa wall trim. Inferred
+    one tile height and .18 recessed rollers under the lip.
+- type: cmu3DModel
+  id: CMU3DShipRecyclerEast
+  label: RecyclerEast
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: Recycler
+  referenceRsi: Structures/Machines/recycler.rsi
+  referenceState: recycler-o0
+  referenceDirection: 2
+  directionalModels: *id002
+  sourceSpriteOffset: 0,0
+  sourceSpriteRotates: true
+  useEntityRotation: true
+  sourceDirections: 4
+  yawOffset: -90
+  placement: floor
+  parts: &id004
+  - label: Feed
+    min: -0.224, -0.31, 0.9375
+    max: -0.196, 0.46, 0.96875
+    color: '#FFFFFF'
+    surface: CMU3DShipRecyclerArt78f34202a4594b344d4f
+    surfaceAxis: XZ
+  - label: Feed
+    min: -0.252, -0.31, 0.90625
+    max: -0.196, 0.46, 0.9375
+    color: '#FFFFFF'
+    surface: CMU3DShipRecyclerArt4fbfa113475080563753
+    surfaceAxis: XZ
+  - label: Feed
+    min: -0.28, -0.31, 0.875
+    max: -0.196, 0.46, 0.90625
+    color: '#FFFFFF'
+    surface: CMU3DShipRecyclerArt8bb878a038925a8f9f4f
+    surfaceAxis: XZ
+  - label: Feed
+    min: -0.308, -0.31, 0.84375
+    max: -0.196, 0.46, 0.875
+    color: '#FFFFFF'
+    surface: CMU3DShipRecyclerArt8eeb6127eb0c079e5140
+    surfaceAxis: XZ
+  - label: Feed
+    min: -0.336, -0.31, 0.8125
+    max: -0.196, 0.46, 0.84375
+    color: '#FFFFFF'
+    surface: CMU3DShipRecyclerArt90947d905211c8d08572
+    surfaceAxis: XZ
+  - label: Feed
+    min: -0.364, -0.31, 0.78125
+    max: -0.196, 0.46, 0.8125
+    color: '#FFFFFF'
+    surface: CMU3DShipRecyclerArt2ecdcf4db863ba59f90f
+    surfaceAxis: XZ
+  - label: Feed
+    min: -0.392, -0.31, 0.71875
+    max: -0.196, 0.46, 0.78125
+    color: '#FFFFFF'
+    surface: CMU3DShipRecyclerArt8bb83db547dcbd37eccc
+    surfaceAxis: XZ
+  - label: Feed
+    min: -0.42, -0.31, 0.6875
+    max: -0.196, 0.46, 0.71875
+    color: '#FFFFFF'
+    surface: CMU3DShipRecyclerArt62b3a979adb95249e141
+    surfaceAxis: XZ
+  - label: Feed
+    min: -0.448, -0.31, 0.40625
+    max: -0.196, 0.46, 0.6875
+    color: '#FFFFFF'
+    surface: CMU3DShipRecyclerArtf129513c5189eb25fbac
+    surfaceAxis: XZ
+  - label: Base
+    min: -0.448, -0.46, 0.15625
+    max: -0.196, 0.46, 0.40625
+    color: '#FFFFFF'
+    surface: CMU3DShipRecyclerArt5a800227d4595f120014
+    surfaceAxis: XZ
+  - label: Base
+    min: -0.42, -0.46, 0.125
+    max: -0.196, 0.46, 0.15625
+    color: '#FFFFFF'
+    surface: CMU3DShipRecyclerArt7f463add1a5c265bd291
+    surfaceAxis: XZ
+  - label: Base
+    min: -0.392, -0.46, 0
+    max: -0.196, 0.46, 0.125
+    color: '#FFFFFF'
+    surface: CMU3DShipRecyclerArtfde8b4c22493ab2067c2
+    surfaceAxis: XZ
+  - label: Vent
+    min: -0.196, -0.425, 0.40625
+    max: 0.028, 0.46, 1
+    color: '#FFFFFF'
+    surface: CMU3DShipRecyclerArt9ba261cf5e893b378bf1
+    surfaceAxis: XZ
+  - label: Base
+    min: -0.196, -0.46, 0
+    max: 0.028, 0.46, 0.40625
+    color: '#FFFFFF'
+    surface: CMU3DShipRecyclerArt326029b28abb112fa114
+    surfaceAxis: XZ
+  - label: Casing
+    min: 0.028, -0.45, 0.96875
+    max: 0.42, 0.46, 1
+    color: '#FFFFFF'
+    surface: CMU3DShipRecyclerArtac88974c79a01d36ea00
+    surfaceAxis: XZ
+  - label: Casing
+    min: 0.028, -0.45, 0.40625
+    max: 0.448, 0.46, 0.96875
+    color: '#FFFFFF'
+    surface: CMU3DShipRecyclerArt3b0a8210bda405116714
+    surfaceAxis: XZ
+  - label: Base
+    min: 0.028, -0.46, 0
+    max: 0.448, 0.46, 0.40625
+    color: '#FFFFFF'
+    surface: CMU3DShipRecyclerArt310246456d18ebfcc135
+    surfaceAxis: XZ
+  spriteStates:
+    recycler-o0:
+      delays:
+      - 1
+      frames:
+      - parts: *id004
+    recycler-o0bld:
+      delays:
+      - 1
+      frames:
+      - parts:
+        - label: Feed
+          min: -0.224, -0.31, 0.9375
+          max: -0.196, 0.46, 0.96875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt78f34202a4594b344d4f
+          surfaceAxis: XZ
+        - label: Feed
+          min: -0.252, -0.31, 0.90625
+          max: -0.196, 0.46, 0.9375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt4fbfa113475080563753
+          surfaceAxis: XZ
+        - label: Feed
+          min: -0.28, -0.31, 0.875
+          max: -0.196, 0.46, 0.90625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt8bb878a038925a8f9f4f
+          surfaceAxis: XZ
+        - label: Feed
+          min: -0.308, -0.31, 0.84375
+          max: -0.196, 0.46, 0.875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt8eeb6127eb0c079e5140
+          surfaceAxis: XZ
+        - label: Feed
+          min: -0.336, -0.31, 0.8125
+          max: -0.196, 0.46, 0.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtdcd6436c30dba7551309
+          surfaceAxis: XZ
+        - label: Feed
+          min: -0.364, -0.31, 0.78125
+          max: -0.196, 0.46, 0.8125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtf2a89a2fbe6de8f4998b
+          surfaceAxis: XZ
+        - label: Feed
+          min: -0.392, -0.31, 0.71875
+          max: -0.196, 0.46, 0.78125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtc2a7f9304a093702b9cd
+          surfaceAxis: XZ
+        - label: Feed
+          min: -0.42, -0.31, 0.6875
+          max: -0.196, 0.46, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt1f7db29a38bbaa934aa7
+          surfaceAxis: XZ
+        - label: Feed
+          min: -0.448, -0.31, 0.40625
+          max: -0.196, 0.46, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt818a88288f6d8b1ea1a9
+          surfaceAxis: XZ
+        - label: Base
+          min: -0.448, -0.46, 0.15625
+          max: -0.196, 0.46, 0.40625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtafe0b68d482538acb25d
+          surfaceAxis: XZ
+        - label: Base
+          min: -0.42, -0.46, 0.125
+          max: -0.196, 0.46, 0.15625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt7f463add1a5c265bd291
+          surfaceAxis: XZ
+        - label: Base
+          min: -0.392, -0.46, 0
+          max: -0.196, 0.46, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtfde8b4c22493ab2067c2
+          surfaceAxis: XZ
+        - label: Vent
+          min: -0.196, -0.425, 0.40625
+          max: 0.028, 0.46, 1
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtb7cd246dedb78d7f926b
+          surfaceAxis: XZ
+        - label: Base
+          min: -0.196, -0.46, 0
+          max: 0.028, 0.46, 0.40625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt326029b28abb112fa114
+          surfaceAxis: XZ
+        - label: Casing
+          min: 0.028, -0.45, 0.96875
+          max: 0.42, 0.46, 1
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtac88974c79a01d36ea00
+          surfaceAxis: XZ
+        - label: Casing
+          min: 0.028, -0.45, 0.40625
+          max: 0.448, 0.46, 0.96875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt3b0a8210bda405116714
+          surfaceAxis: XZ
+        - label: Base
+          min: 0.028, -0.46, 0
+          max: 0.448, 0.46, 0.40625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt55e4d0b8a88c9ec26b00
+          surfaceAxis: XZ
+    recycler-o1:
+      delays:
+      - 0.04
+      - 0.04
+      - 0.04
+      - 0.04
+      frames:
+      - parts:
+        - label: Feed
+          min: -0.224, -0.31, 0.9375
+          max: -0.196, 0.46, 0.96875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt78f34202a4594b344d4f
+          surfaceAxis: XZ
+        - label: Feed
+          min: -0.252, -0.31, 0.90625
+          max: -0.196, 0.46, 0.9375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt4fbfa113475080563753
+          surfaceAxis: XZ
+        - label: Feed
+          min: -0.28, -0.31, 0.875
+          max: -0.196, 0.46, 0.90625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt8bb878a038925a8f9f4f
+          surfaceAxis: XZ
+        - label: Feed
+          min: -0.308, -0.31, 0.84375
+          max: -0.196, 0.46, 0.875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt8eeb6127eb0c079e5140
+          surfaceAxis: XZ
+        - label: Feed
+          min: -0.336, -0.31, 0.8125
+          max: -0.196, 0.46, 0.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt90947d905211c8d08572
+          surfaceAxis: XZ
+        - label: Feed
+          min: -0.364, -0.31, 0.78125
+          max: -0.196, 0.46, 0.8125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt2ecdcf4db863ba59f90f
+          surfaceAxis: XZ
+        - label: Feed
+          min: -0.392, -0.31, 0.71875
+          max: -0.196, 0.46, 0.78125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt8bb83db547dcbd37eccc
+          surfaceAxis: XZ
+        - label: Feed
+          min: -0.42, -0.31, 0.6875
+          max: -0.196, 0.46, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt62b3a979adb95249e141
+          surfaceAxis: XZ
+        - label: Feed
+          min: -0.448, -0.31, 0.40625
+          max: -0.196, 0.46, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtf129513c5189eb25fbac
+          surfaceAxis: XZ
+        - label: Base
+          min: -0.448, -0.46, 0.15625
+          max: -0.196, 0.46, 0.40625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt5a800227d4595f120014
+          surfaceAxis: XZ
+        - label: Base
+          min: -0.42, -0.46, 0.125
+          max: -0.196, 0.46, 0.15625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt7f463add1a5c265bd291
+          surfaceAxis: XZ
+        - label: Base
+          min: -0.392, -0.46, 0
+          max: -0.196, 0.46, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtfde8b4c22493ab2067c2
+          surfaceAxis: XZ
+        - label: Vent
+          min: -0.196, -0.425, 0.40625
+          max: 0.028, 0.46, 1
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt9ba261cf5e893b378bf1
+          surfaceAxis: XZ
+        - label: Base
+          min: -0.196, -0.46, 0
+          max: 0.028, 0.46, 0.40625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt326029b28abb112fa114
+          surfaceAxis: XZ
+        - label: Casing
+          min: 0.028, -0.45, 0.96875
+          max: 0.42, 0.46, 1
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtac88974c79a01d36ea00
+          surfaceAxis: XZ
+        - label: Casing
+          min: 0.028, -0.45, 0.40625
+          max: 0.448, 0.46, 0.96875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt89e5cde237fa215d4034
+          surfaceAxis: XZ
+        - label: Base
+          min: 0.028, -0.46, 0
+          max: 0.448, 0.46, 0.40625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt5b7cadef932eb8707c3b
+          surfaceAxis: XZ
+      - parts:
+        - label: Feed
+          min: -0.224, -0.31, 0.9375
+          max: -0.196, 0.46, 0.96875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt78f34202a4594b344d4f
+          surfaceAxis: XZ
+        - label: Feed
+          min: -0.252, -0.31, 0.90625
+          max: -0.196, 0.46, 0.9375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt4fbfa113475080563753
+          surfaceAxis: XZ
+        - label: Feed
+          min: -0.28, -0.31, 0.875
+          max: -0.196, 0.46, 0.90625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt8bb878a038925a8f9f4f
+          surfaceAxis: XZ
+        - label: Feed
+          min: -0.308, -0.31, 0.84375
+          max: -0.196, 0.46, 0.875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt8eeb6127eb0c079e5140
+          surfaceAxis: XZ
+        - label: Feed
+          min: -0.336, -0.31, 0.8125
+          max: -0.196, 0.46, 0.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt7d38d229ed4a3f2474b7
+          surfaceAxis: XZ
+        - label: Feed
+          min: -0.364, -0.31, 0.78125
+          max: -0.196, 0.46, 0.8125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt2ecdcf4db863ba59f90f
+          surfaceAxis: XZ
+        - label: Feed
+          min: -0.392, -0.31, 0.71875
+          max: -0.196, 0.46, 0.78125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt736fa53cac0fca09adb7
+          surfaceAxis: XZ
+        - label: Feed
+          min: -0.42, -0.31, 0.6875
+          max: -0.196, 0.46, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt15aff3ae530e977165b8
+          surfaceAxis: XZ
+        - label: Feed
+          min: -0.448, -0.31, 0.40625
+          max: -0.196, 0.46, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtaa95bc6c4018b0de0bcc
+          surfaceAxis: XZ
+        - label: Base
+          min: -0.448, -0.46, 0.15625
+          max: -0.196, 0.46, 0.40625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt1025eecfe1f82efd6abc
+          surfaceAxis: XZ
+        - label: Base
+          min: -0.42, -0.46, 0.125
+          max: -0.196, 0.46, 0.15625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt7f463add1a5c265bd291
+          surfaceAxis: XZ
+        - label: Base
+          min: -0.392, -0.46, 0
+          max: -0.196, 0.46, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtfde8b4c22493ab2067c2
+          surfaceAxis: XZ
+        - label: Vent
+          min: -0.196, -0.425, 0.40625
+          max: 0.028, 0.46, 1
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt0ba68b6832cbc775d9ab
+          surfaceAxis: XZ
+        - label: Base
+          min: -0.196, -0.46, 0
+          max: 0.028, 0.46, 0.40625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt326029b28abb112fa114
+          surfaceAxis: XZ
+        - label: Casing
+          min: 0.028, -0.45, 0.96875
+          max: 0.42, 0.46, 1
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtac88974c79a01d36ea00
+          surfaceAxis: XZ
+        - label: Casing
+          min: 0.028, -0.45, 0.40625
+          max: 0.448, 0.46, 0.96875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt89e5cde237fa215d4034
+          surfaceAxis: XZ
+        - label: Base
+          min: 0.028, -0.46, 0
+          max: 0.448, 0.46, 0.40625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtaf858d4c79946cbcb30c
+          surfaceAxis: XZ
+      - parts:
+        - label: Feed
+          min: -0.224, -0.31, 0.9375
+          max: -0.196, 0.46, 0.96875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt78f34202a4594b344d4f
+          surfaceAxis: XZ
+        - label: Feed
+          min: -0.252, -0.31, 0.90625
+          max: -0.196, 0.46, 0.9375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt4fbfa113475080563753
+          surfaceAxis: XZ
+        - label: Feed
+          min: -0.28, -0.31, 0.875
+          max: -0.196, 0.46, 0.90625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt8bb878a038925a8f9f4f
+          surfaceAxis: XZ
+        - label: Feed
+          min: -0.308, -0.31, 0.84375
+          max: -0.196, 0.46, 0.875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt8eeb6127eb0c079e5140
+          surfaceAxis: XZ
+        - label: Feed
+          min: -0.336, -0.31, 0.8125
+          max: -0.196, 0.46, 0.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtb84359ec9433e39a47ec
+          surfaceAxis: XZ
+        - label: Feed
+          min: -0.364, -0.31, 0.78125
+          max: -0.196, 0.46, 0.8125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt2ecdcf4db863ba59f90f
+          surfaceAxis: XZ
+        - label: Feed
+          min: -0.392, -0.31, 0.71875
+          max: -0.196, 0.46, 0.78125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt0ba131501807c6573f06
+          surfaceAxis: XZ
+        - label: Feed
+          min: -0.42, -0.31, 0.6875
+          max: -0.196, 0.46, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArte067f7feec39f4dee61e
+          surfaceAxis: XZ
+        - label: Feed
+          min: -0.448, -0.31, 0.40625
+          max: -0.196, 0.46, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt5581089870ea107f993a
+          surfaceAxis: XZ
+        - label: Base
+          min: -0.448, -0.46, 0.15625
+          max: -0.196, 0.46, 0.40625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt9a9ce82f7df7d485bcf2
+          surfaceAxis: XZ
+        - label: Base
+          min: -0.42, -0.46, 0.125
+          max: -0.196, 0.46, 0.15625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt7f463add1a5c265bd291
+          surfaceAxis: XZ
+        - label: Base
+          min: -0.392, -0.46, 0
+          max: -0.196, 0.46, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtfde8b4c22493ab2067c2
+          surfaceAxis: XZ
+        - label: Vent
+          min: -0.196, -0.425, 0.40625
+          max: 0.028, 0.46, 1
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt0ba68b6832cbc775d9ab
+          surfaceAxis: XZ
+        - label: Base
+          min: -0.196, -0.46, 0
+          max: 0.028, 0.46, 0.40625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt326029b28abb112fa114
+          surfaceAxis: XZ
+        - label: Casing
+          min: 0.028, -0.45, 0.96875
+          max: 0.42, 0.46, 1
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtac88974c79a01d36ea00
+          surfaceAxis: XZ
+        - label: Casing
+          min: 0.028, -0.45, 0.40625
+          max: 0.448, 0.46, 0.96875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtd0b3bc260bdd4f081d2b
+          surfaceAxis: XZ
+        - label: Base
+          min: 0.028, -0.46, 0
+          max: 0.448, 0.46, 0.40625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtd6c148e94de5ae5e0f0e
+          surfaceAxis: XZ
+      - parts:
+        - label: Feed
+          min: -0.224, -0.31, 0.9375
+          max: -0.196, 0.46, 0.96875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt78f34202a4594b344d4f
+          surfaceAxis: XZ
+        - label: Feed
+          min: -0.252, -0.31, 0.90625
+          max: -0.196, 0.46, 0.9375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt4fbfa113475080563753
+          surfaceAxis: XZ
+        - label: Feed
+          min: -0.28, -0.31, 0.875
+          max: -0.196, 0.46, 0.90625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt8bb878a038925a8f9f4f
+          surfaceAxis: XZ
+        - label: Feed
+          min: -0.308, -0.31, 0.84375
+          max: -0.196, 0.46, 0.875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt8eeb6127eb0c079e5140
+          surfaceAxis: XZ
+        - label: Feed
+          min: -0.336, -0.31, 0.8125
+          max: -0.196, 0.46, 0.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt6c1db5044917e37c2b3b
+          surfaceAxis: XZ
+        - label: Feed
+          min: -0.364, -0.31, 0.78125
+          max: -0.196, 0.46, 0.8125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtc3d805f8d48fa659527d
+          surfaceAxis: XZ
+        - label: Feed
+          min: -0.392, -0.31, 0.71875
+          max: -0.196, 0.46, 0.78125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt4a3badb8e9e6a9b072a7
+          surfaceAxis: XZ
+        - label: Feed
+          min: -0.42, -0.31, 0.6875
+          max: -0.196, 0.46, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt1ec438dd1efaf709747c
+          surfaceAxis: XZ
+        - label: Feed
+          min: -0.448, -0.31, 0.40625
+          max: -0.196, 0.46, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArta15a5cd426b0f45f337e
+          surfaceAxis: XZ
+        - label: Base
+          min: -0.448, -0.46, 0.15625
+          max: -0.196, 0.46, 0.40625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt6ec953495fc017e6dfb8
+          surfaceAxis: XZ
+        - label: Base
+          min: -0.42, -0.46, 0.125
+          max: -0.196, 0.46, 0.15625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt7f463add1a5c265bd291
+          surfaceAxis: XZ
+        - label: Base
+          min: -0.392, -0.46, 0
+          max: -0.196, 0.46, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtfde8b4c22493ab2067c2
+          surfaceAxis: XZ
+        - label: Vent
+          min: -0.196, -0.425, 0.40625
+          max: 0.028, 0.46, 1
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt0ba68b6832cbc775d9ab
+          surfaceAxis: XZ
+        - label: Base
+          min: -0.196, -0.46, 0
+          max: 0.028, 0.46, 0.40625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt326029b28abb112fa114
+          surfaceAxis: XZ
+        - label: Casing
+          min: 0.028, -0.45, 0.96875
+          max: 0.42, 0.46, 1
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtac88974c79a01d36ea00
+          surfaceAxis: XZ
+        - label: Casing
+          min: 0.028, -0.45, 0.40625
+          max: 0.448, 0.46, 0.96875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtd0b3bc260bdd4f081d2b
+          surfaceAxis: XZ
+        - label: Base
+          min: 0.028, -0.46, 0
+          max: 0.448, 0.46, 0.40625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt0e5e217e41723db220a7
+          surfaceAxis: XZ
+    recycler-o1bld:
+      delays:
+      - 0.04
+      - 0.04
+      - 0.04
+      - 0.04
+      frames:
+      - parts:
+        - label: Feed
+          min: -0.224, -0.31, 0.9375
+          max: -0.196, 0.46, 0.96875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt78f34202a4594b344d4f
+          surfaceAxis: XZ
+        - label: Feed
+          min: -0.252, -0.31, 0.90625
+          max: -0.196, 0.46, 0.9375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt4fbfa113475080563753
+          surfaceAxis: XZ
+        - label: Feed
+          min: -0.28, -0.31, 0.875
+          max: -0.196, 0.46, 0.90625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt8bb878a038925a8f9f4f
+          surfaceAxis: XZ
+        - label: Feed
+          min: -0.308, -0.31, 0.84375
+          max: -0.196, 0.46, 0.875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt8eeb6127eb0c079e5140
+          surfaceAxis: XZ
+        - label: Feed
+          min: -0.336, -0.31, 0.8125
+          max: -0.196, 0.46, 0.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtdcd6436c30dba7551309
+          surfaceAxis: XZ
+        - label: Feed
+          min: -0.364, -0.31, 0.78125
+          max: -0.196, 0.46, 0.8125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtf2a89a2fbe6de8f4998b
+          surfaceAxis: XZ
+        - label: Feed
+          min: -0.392, -0.31, 0.71875
+          max: -0.196, 0.46, 0.78125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtc2a7f9304a093702b9cd
+          surfaceAxis: XZ
+        - label: Feed
+          min: -0.42, -0.31, 0.6875
+          max: -0.196, 0.46, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt1f7db29a38bbaa934aa7
+          surfaceAxis: XZ
+        - label: Feed
+          min: -0.448, -0.31, 0.40625
+          max: -0.196, 0.46, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt818a88288f6d8b1ea1a9
+          surfaceAxis: XZ
+        - label: Base
+          min: -0.448, -0.46, 0.15625
+          max: -0.196, 0.46, 0.40625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtafe0b68d482538acb25d
+          surfaceAxis: XZ
+        - label: Base
+          min: -0.42, -0.46, 0.125
+          max: -0.196, 0.46, 0.15625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt7f463add1a5c265bd291
+          surfaceAxis: XZ
+        - label: Base
+          min: -0.392, -0.46, 0
+          max: -0.196, 0.46, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtfde8b4c22493ab2067c2
+          surfaceAxis: XZ
+        - label: Vent
+          min: -0.196, -0.425, 0.40625
+          max: 0.028, 0.46, 1
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtb7cd246dedb78d7f926b
+          surfaceAxis: XZ
+        - label: Base
+          min: -0.196, -0.46, 0
+          max: 0.028, 0.46, 0.40625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt326029b28abb112fa114
+          surfaceAxis: XZ
+        - label: Casing
+          min: 0.028, -0.45, 0.96875
+          max: 0.42, 0.46, 1
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtac88974c79a01d36ea00
+          surfaceAxis: XZ
+        - label: Casing
+          min: 0.028, -0.45, 0.40625
+          max: 0.448, 0.46, 0.96875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt89e5cde237fa215d4034
+          surfaceAxis: XZ
+        - label: Base
+          min: 0.028, -0.46, 0
+          max: 0.448, 0.46, 0.40625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtbf6a0562afdc2cb8ecc8
+          surfaceAxis: XZ
+      - parts:
+        - label: Feed
+          min: -0.224, -0.31, 0.9375
+          max: -0.196, 0.46, 0.96875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt78f34202a4594b344d4f
+          surfaceAxis: XZ
+        - label: Feed
+          min: -0.252, -0.31, 0.90625
+          max: -0.196, 0.46, 0.9375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt4fbfa113475080563753
+          surfaceAxis: XZ
+        - label: Feed
+          min: -0.28, -0.31, 0.875
+          max: -0.196, 0.46, 0.90625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt8bb878a038925a8f9f4f
+          surfaceAxis: XZ
+        - label: Feed
+          min: -0.308, -0.31, 0.84375
+          max: -0.196, 0.46, 0.875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt8eeb6127eb0c079e5140
+          surfaceAxis: XZ
+        - label: Feed
+          min: -0.336, -0.31, 0.8125
+          max: -0.196, 0.46, 0.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt57f1f5a4a0e3dc094c2d
+          surfaceAxis: XZ
+        - label: Feed
+          min: -0.364, -0.31, 0.78125
+          max: -0.196, 0.46, 0.8125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtf2a89a2fbe6de8f4998b
+          surfaceAxis: XZ
+        - label: Feed
+          min: -0.392, -0.31, 0.71875
+          max: -0.196, 0.46, 0.78125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt2756a654b7c28922f8f9
+          surfaceAxis: XZ
+        - label: Feed
+          min: -0.42, -0.31, 0.6875
+          max: -0.196, 0.46, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt25f2e6d81eb500c4c2cc
+          surfaceAxis: XZ
+        - label: Feed
+          min: -0.448, -0.31, 0.40625
+          max: -0.196, 0.46, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtf3a9c1e852f406c054fa
+          surfaceAxis: XZ
+        - label: Base
+          min: -0.448, -0.46, 0.15625
+          max: -0.196, 0.46, 0.40625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtff324064219a9db7dda4
+          surfaceAxis: XZ
+        - label: Base
+          min: -0.42, -0.46, 0.125
+          max: -0.196, 0.46, 0.15625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt7f463add1a5c265bd291
+          surfaceAxis: XZ
+        - label: Base
+          min: -0.392, -0.46, 0
+          max: -0.196, 0.46, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtfde8b4c22493ab2067c2
+          surfaceAxis: XZ
+        - label: Vent
+          min: -0.196, -0.425, 0.40625
+          max: 0.028, 0.46, 1
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtaf4a8205c458b8445d3c
+          surfaceAxis: XZ
+        - label: Base
+          min: -0.196, -0.46, 0
+          max: 0.028, 0.46, 0.40625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt326029b28abb112fa114
+          surfaceAxis: XZ
+        - label: Casing
+          min: 0.028, -0.45, 0.96875
+          max: 0.42, 0.46, 1
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtac88974c79a01d36ea00
+          surfaceAxis: XZ
+        - label: Casing
+          min: 0.028, -0.45, 0.40625
+          max: 0.448, 0.46, 0.96875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt89e5cde237fa215d4034
+          surfaceAxis: XZ
+        - label: Base
+          min: 0.028, -0.46, 0
+          max: 0.448, 0.46, 0.40625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtc6070d7ec495cefdb1e5
+          surfaceAxis: XZ
+      - parts:
+        - label: Feed
+          min: -0.224, -0.31, 0.9375
+          max: -0.196, 0.46, 0.96875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt78f34202a4594b344d4f
+          surfaceAxis: XZ
+        - label: Feed
+          min: -0.252, -0.31, 0.90625
+          max: -0.196, 0.46, 0.9375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt4fbfa113475080563753
+          surfaceAxis: XZ
+        - label: Feed
+          min: -0.28, -0.31, 0.875
+          max: -0.196, 0.46, 0.90625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt8bb878a038925a8f9f4f
+          surfaceAxis: XZ
+        - label: Feed
+          min: -0.308, -0.31, 0.84375
+          max: -0.196, 0.46, 0.875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt8eeb6127eb0c079e5140
+          surfaceAxis: XZ
+        - label: Feed
+          min: -0.336, -0.31, 0.8125
+          max: -0.196, 0.46, 0.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArted5dbb88871372161e22
+          surfaceAxis: XZ
+        - label: Feed
+          min: -0.364, -0.31, 0.78125
+          max: -0.196, 0.46, 0.8125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt2ecdcf4db863ba59f90f
+          surfaceAxis: XZ
+        - label: Feed
+          min: -0.392, -0.31, 0.71875
+          max: -0.196, 0.46, 0.78125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt25790c9ae5bd9bdfadc3
+          surfaceAxis: XZ
+        - label: Feed
+          min: -0.42, -0.31, 0.6875
+          max: -0.196, 0.46, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt7e4407ecbd13fdcc8ca5
+          surfaceAxis: XZ
+        - label: Feed
+          min: -0.448, -0.31, 0.40625
+          max: -0.196, 0.46, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtbddce33b8fa261714821
+          surfaceAxis: XZ
+        - label: Base
+          min: -0.448, -0.46, 0.15625
+          max: -0.196, 0.46, 0.40625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt29352b32e307b081632e
+          surfaceAxis: XZ
+        - label: Base
+          min: -0.42, -0.46, 0.125
+          max: -0.196, 0.46, 0.15625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt7f463add1a5c265bd291
+          surfaceAxis: XZ
+        - label: Base
+          min: -0.392, -0.46, 0
+          max: -0.196, 0.46, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtfde8b4c22493ab2067c2
+          surfaceAxis: XZ
+        - label: Vent
+          min: -0.196, -0.425, 0.40625
+          max: 0.028, 0.46, 1
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtaf4a8205c458b8445d3c
+          surfaceAxis: XZ
+        - label: Base
+          min: -0.196, -0.46, 0
+          max: 0.028, 0.46, 0.40625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt326029b28abb112fa114
+          surfaceAxis: XZ
+        - label: Casing
+          min: 0.028, -0.45, 0.96875
+          max: 0.42, 0.46, 1
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtac88974c79a01d36ea00
+          surfaceAxis: XZ
+        - label: Casing
+          min: 0.028, -0.45, 0.40625
+          max: 0.448, 0.46, 0.96875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtd0b3bc260bdd4f081d2b
+          surfaceAxis: XZ
+        - label: Base
+          min: 0.028, -0.46, 0
+          max: 0.448, 0.46, 0.40625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtc246a43b6883bbb280bd
+          surfaceAxis: XZ
+      - parts:
+        - label: Feed
+          min: -0.224, -0.31, 0.9375
+          max: -0.196, 0.46, 0.96875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt78f34202a4594b344d4f
+          surfaceAxis: XZ
+        - label: Feed
+          min: -0.252, -0.31, 0.90625
+          max: -0.196, 0.46, 0.9375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt4fbfa113475080563753
+          surfaceAxis: XZ
+        - label: Feed
+          min: -0.28, -0.31, 0.875
+          max: -0.196, 0.46, 0.90625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt8bb878a038925a8f9f4f
+          surfaceAxis: XZ
+        - label: Feed
+          min: -0.308, -0.31, 0.84375
+          max: -0.196, 0.46, 0.875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt8eeb6127eb0c079e5140
+          surfaceAxis: XZ
+        - label: Feed
+          min: -0.336, -0.31, 0.8125
+          max: -0.196, 0.46, 0.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt6a00c156684825c82002
+          surfaceAxis: XZ
+        - label: Feed
+          min: -0.364, -0.31, 0.78125
+          max: -0.196, 0.46, 0.8125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtc3d805f8d48fa659527d
+          surfaceAxis: XZ
+        - label: Feed
+          min: -0.392, -0.31, 0.71875
+          max: -0.196, 0.46, 0.78125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtf866447cf17a714ec213
+          surfaceAxis: XZ
+        - label: Feed
+          min: -0.42, -0.31, 0.6875
+          max: -0.196, 0.46, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt5556a4e22288d349199b
+          surfaceAxis: XZ
+        - label: Feed
+          min: -0.448, -0.31, 0.40625
+          max: -0.196, 0.46, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt19f2c54822d0c0ef8a73
+          surfaceAxis: XZ
+        - label: Base
+          min: -0.448, -0.46, 0.15625
+          max: -0.196, 0.46, 0.40625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt253540823d5a72696a12
+          surfaceAxis: XZ
+        - label: Base
+          min: -0.42, -0.46, 0.125
+          max: -0.196, 0.46, 0.15625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt7f463add1a5c265bd291
+          surfaceAxis: XZ
+        - label: Base
+          min: -0.392, -0.46, 0
+          max: -0.196, 0.46, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtfde8b4c22493ab2067c2
+          surfaceAxis: XZ
+        - label: Vent
+          min: -0.196, -0.425, 0.40625
+          max: 0.028, 0.46, 1
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtaf4a8205c458b8445d3c
+          surfaceAxis: XZ
+        - label: Base
+          min: -0.196, -0.46, 0
+          max: 0.028, 0.46, 0.40625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt326029b28abb112fa114
+          surfaceAxis: XZ
+        - label: Casing
+          min: 0.028, -0.45, 0.96875
+          max: 0.42, 0.46, 1
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtac88974c79a01d36ea00
+          surfaceAxis: XZ
+        - label: Casing
+          min: 0.028, -0.45, 0.40625
+          max: 0.448, 0.46, 0.96875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtd0b3bc260bdd4f081d2b
+          surfaceAxis: XZ
+        - label: Base
+          min: 0.028, -0.46, 0
+          max: 0.448, 0.46, 0.40625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt133b1aadee5c4c68272b
+          surfaceAxis: XZ
+    recycler-o2:
+      delays:
+      - 1
+      frames:
+      - parts:
+        - label: Feed
+          min: -0.224, -0.31, 0.9375
+          max: -0.196, 0.46, 0.96875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt78f34202a4594b344d4f
+          surfaceAxis: XZ
+        - label: Feed
+          min: -0.252, -0.31, 0.90625
+          max: -0.196, 0.46, 0.9375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt4fbfa113475080563753
+          surfaceAxis: XZ
+        - label: Feed
+          min: -0.28, -0.31, 0.875
+          max: -0.196, 0.46, 0.90625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt8bb878a038925a8f9f4f
+          surfaceAxis: XZ
+        - label: Feed
+          min: -0.308, -0.31, 0.84375
+          max: -0.196, 0.46, 0.875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt2d316d291d8bb572b18f
+          surfaceAxis: XZ
+        - label: Feed
+          min: -0.336, -0.31, 0.8125
+          max: -0.196, 0.46, 0.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt95e0ffd33eaec1fadf0b
+          surfaceAxis: XZ
+        - label: Feed
+          min: -0.364, -0.31, 0.78125
+          max: -0.196, 0.46, 0.8125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt83c704cec24d04f7b2d9
+          surfaceAxis: XZ
+        - label: Feed
+          min: -0.392, -0.31, 0.71875
+          max: -0.196, 0.46, 0.78125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt1ad2616e931fc9ccbbe6
+          surfaceAxis: XZ
+        - label: Feed
+          min: -0.42, -0.31, 0.6875
+          max: -0.196, 0.46, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt968491e6c4a9b80b5ea0
+          surfaceAxis: XZ
+        - label: Feed
+          min: -0.448, -0.31, 0.40625
+          max: -0.196, 0.46, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt4296db94136a5ac05b56
+          surfaceAxis: XZ
+        - label: Base
+          min: -0.448, -0.46, 0.15625
+          max: -0.196, 0.46, 0.40625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt4bf7e94b8a6af9e01270
+          surfaceAxis: XZ
+        - label: Base
+          min: -0.42, -0.46, 0.125
+          max: -0.196, 0.46, 0.15625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArta8b654fc945ede088751
+          surfaceAxis: XZ
+        - label: Base
+          min: -0.392, -0.46, 0
+          max: -0.196, 0.46, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt8a4b5002547de48921bb
+          surfaceAxis: XZ
+        - label: Vent
+          min: -0.196, -0.425, 0.96875
+          max: -0.056, 0.46, 1
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArta2295a4ea9e9d17adf95
+          surfaceAxis: XZ
+        - label: Vent
+          min: -0.196, -0.425, 0.40625
+          max: 0.028, 0.46, 0.96875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt2c2c1b9cadbb87f598b4
+          surfaceAxis: XZ
+        - label: Base
+          min: -0.196, -0.46, 0
+          max: 0.028, 0.46, 0.40625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtb420473c42659aabd542
+          surfaceAxis: XZ
+        - label: Casing
+          min: 0.056, -0.45, 0.96875
+          max: 0.28, 0.46, 1
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtd08b2f4c7d6d9a2293b9
+          surfaceAxis: XZ
+        - label: Casing
+          min: 0.028, -0.45, 0.9375
+          max: 0.42, 0.46, 0.96875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtdb8dafacae49fa84c831
+          surfaceAxis: XZ
+        - label: Casing
+          min: 0.028, -0.45, 0.5625
+          max: 0.448, 0.46, 0.9375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtebe22b155994ee9dedcc
+          surfaceAxis: XZ
+        - label: Casing
+          min: 0.028, -0.45, 0.53125
+          max: 0.42, 0.46, 0.5625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt58c2b0285ef60a1cb035
+          surfaceAxis: XZ
+        - label: Casing
+          min: 0.028, -0.45, 0.40625
+          max: 0.448, 0.46, 0.53125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt9b63f6b9f6fced9ee006
+          surfaceAxis: XZ
+        - label: Base
+          min: 0.028, -0.46, 0
+          max: 0.448, 0.46, 0.40625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt8b24fdfbc7b20e40f826
+          surfaceAxis: XZ
+    recycler-o2bld:
+      delays:
+      - 1
+      frames:
+      - parts:
+        - label: Feed
+          min: -0.224, -0.31, 0.9375
+          max: -0.196, 0.46, 0.96875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt78f34202a4594b344d4f
+          surfaceAxis: XZ
+        - label: Feed
+          min: -0.252, -0.31, 0.90625
+          max: -0.196, 0.46, 0.9375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt4fbfa113475080563753
+          surfaceAxis: XZ
+        - label: Feed
+          min: -0.28, -0.31, 0.875
+          max: -0.196, 0.46, 0.90625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt8bb878a038925a8f9f4f
+          surfaceAxis: XZ
+        - label: Feed
+          min: -0.308, -0.31, 0.84375
+          max: -0.196, 0.46, 0.875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt2d316d291d8bb572b18f
+          surfaceAxis: XZ
+        - label: Feed
+          min: -0.336, -0.31, 0.8125
+          max: -0.196, 0.46, 0.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtef4627556977e92dff99
+          surfaceAxis: XZ
+        - label: Feed
+          min: -0.364, -0.31, 0.78125
+          max: -0.196, 0.46, 0.8125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtf1cf6ad2697f9b7fc107
+          surfaceAxis: XZ
+        - label: Feed
+          min: -0.392, -0.31, 0.71875
+          max: -0.196, 0.46, 0.78125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt5201c6be347f413b0e50
+          surfaceAxis: XZ
+        - label: Feed
+          min: -0.42, -0.31, 0.6875
+          max: -0.196, 0.46, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtc78584207e49ad2c565b
+          surfaceAxis: XZ
+        - label: Feed
+          min: -0.448, -0.31, 0.40625
+          max: -0.196, 0.46, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt15c2022e299d10627529
+          surfaceAxis: XZ
+        - label: Base
+          min: -0.448, -0.46, 0.15625
+          max: -0.196, 0.46, 0.40625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtbb73eeef432479e9c4ad
+          surfaceAxis: XZ
+        - label: Base
+          min: -0.42, -0.46, 0.125
+          max: -0.196, 0.46, 0.15625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArta8b654fc945ede088751
+          surfaceAxis: XZ
+        - label: Base
+          min: -0.392, -0.46, 0
+          max: -0.196, 0.46, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt8a4b5002547de48921bb
+          surfaceAxis: XZ
+        - label: Vent
+          min: -0.196, -0.425, 0.96875
+          max: -0.056, 0.46, 1
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArta2295a4ea9e9d17adf95
+          surfaceAxis: XZ
+        - label: Vent
+          min: -0.196, -0.425, 0.40625
+          max: 0.028, 0.46, 0.96875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt10183083c9725080c751
+          surfaceAxis: XZ
+        - label: Base
+          min: -0.196, -0.46, 0
+          max: 0.028, 0.46, 0.40625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtb420473c42659aabd542
+          surfaceAxis: XZ
+        - label: Casing
+          min: 0.056, -0.45, 0.96875
+          max: 0.28, 0.46, 1
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtd08b2f4c7d6d9a2293b9
+          surfaceAxis: XZ
+        - label: Casing
+          min: 0.028, -0.45, 0.9375
+          max: 0.42, 0.46, 0.96875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtdb8dafacae49fa84c831
+          surfaceAxis: XZ
+        - label: Casing
+          min: 0.028, -0.45, 0.5625
+          max: 0.448, 0.46, 0.9375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtebe22b155994ee9dedcc
+          surfaceAxis: XZ
+        - label: Casing
+          min: 0.028, -0.45, 0.53125
+          max: 0.42, 0.46, 0.5625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt58c2b0285ef60a1cb035
+          surfaceAxis: XZ
+        - label: Casing
+          min: 0.028, -0.45, 0.40625
+          max: 0.448, 0.46, 0.53125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt9b63f6b9f6fced9ee006
+          surfaceAxis: XZ
+        - label: Base
+          min: 0.028, -0.46, 0
+          max: 0.448, 0.46, 0.40625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtc88c22ad9a86d6e35fa7
+          surfaceAxis: XZ
+  description: Inferred .896 width within the .98 square collision fixture clears the Hybrisa wall trim. Inferred
+    one tile height and .18 recessed rollers under the lip.
+- type: cmu3DModel
+  id: CMU3DShipRecyclerWest
+  label: RecyclerWest
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: Recycler
+  referenceRsi: Structures/Machines/recycler.rsi
+  referenceState: recycler-o0
+  referenceDirection: 3
+  directionalModels: *id002
+  sourceSpriteOffset: 0,0
+  sourceSpriteRotates: true
+  useEntityRotation: true
+  sourceDirections: 4
+  yawOffset: 90
+  placement: floor
+  parts: &id005
+  - label: Feed
+    min: 0.196, -0.31, 0.9375
+    max: 0.224, 0.46, 0.96875
+    color: '#FFFFFF'
+    surface: CMU3DShipRecyclerArt78f34202a4594b344d4f
+    surfaceAxis: XZ
+  - label: Feed
+    min: 0.196, -0.31, 0.90625
+    max: 0.252, 0.46, 0.9375
+    color: '#FFFFFF'
+    surface: CMU3DShipRecyclerArtffa42cd0d886dd3ab093
+    surfaceAxis: XZ
+  - label: Feed
+    min: 0.196, -0.31, 0.875
+    max: 0.28, 0.46, 0.90625
+    color: '#FFFFFF'
+    surface: CMU3DShipRecyclerArt0beb9607dd0175f6d25f
+    surfaceAxis: XZ
+  - label: Feed
+    min: 0.196, -0.31, 0.84375
+    max: 0.308, 0.46, 0.875
+    color: '#FFFFFF'
+    surface: CMU3DShipRecyclerArt73d296ac14b136c0c7ef
+    surfaceAxis: XZ
+  - label: Feed
+    min: 0.196, -0.31, 0.8125
+    max: 0.336, 0.46, 0.84375
+    color: '#FFFFFF'
+    surface: CMU3DShipRecyclerArt7b7663d9d66b7f1a3b64
+    surfaceAxis: XZ
+  - label: Feed
+    min: 0.196, -0.31, 0.78125
+    max: 0.364, 0.46, 0.8125
+    color: '#FFFFFF'
+    surface: CMU3DShipRecyclerArtc6e7d6d69accdf2ea256
+    surfaceAxis: XZ
+  - label: Feed
+    min: 0.196, -0.31, 0.71875
+    max: 0.392, 0.46, 0.78125
+    color: '#FFFFFF'
+    surface: CMU3DShipRecyclerArta06b0814b10e288623bf
+    surfaceAxis: XZ
+  - label: Feed
+    min: 0.196, -0.31, 0.6875
+    max: 0.42, 0.46, 0.71875
+    color: '#FFFFFF'
+    surface: CMU3DShipRecyclerArtb2b2767fb4000e4791c2
+    surfaceAxis: XZ
+  - label: Feed
+    min: 0.196, -0.31, 0.40625
+    max: 0.448, 0.46, 0.6875
+    color: '#FFFFFF'
+    surface: CMU3DShipRecyclerArtb228e206d4e315ce79d2
+    surfaceAxis: XZ
+  - label: Base
+    min: 0.196, -0.46, 0.15625
+    max: 0.448, 0.46, 0.40625
+    color: '#FFFFFF'
+    surface: CMU3DShipRecyclerArt1f0b95ab8e174cafed67
+    surfaceAxis: XZ
+  - label: Base
+    min: 0.196, -0.46, 0.125
+    max: 0.42, 0.46, 0.15625
+    color: '#FFFFFF'
+    surface: CMU3DShipRecyclerArt85f0f9985d999a85dc29
+    surfaceAxis: XZ
+  - label: Base
+    min: 0.196, -0.46, 0
+    max: 0.392, 0.46, 0.125
+    color: '#FFFFFF'
+    surface: CMU3DShipRecyclerArtb42eac2fdd5990719c0f
+    surfaceAxis: XZ
+  - label: Vent
+    min: -0.028, -0.425, 0.40625
+    max: 0.196, 0.46, 1
+    color: '#FFFFFF'
+    surface: CMU3DShipRecyclerArtb6f0ca95955601c52e30
+    surfaceAxis: XZ
+  - label: Base
+    min: -0.028, -0.46, 0
+    max: 0.196, 0.46, 0.40625
+    color: '#FFFFFF'
+    surface: CMU3DShipRecyclerArt534855094c037bb051d3
+    surfaceAxis: XZ
+  - label: Casing
+    min: -0.42, -0.45, 0.96875
+    max: -0.028, 0.46, 1
+    color: '#FFFFFF'
+    surface: CMU3DShipRecyclerArtac88974c79a01d36ea00
+    surfaceAxis: XZ
+  - label: Casing
+    min: -0.448, -0.45, 0.40625
+    max: -0.028, 0.46, 0.96875
+    color: '#FFFFFF'
+    surface: CMU3DShipRecyclerArt6ca4338952a37bedfa32
+    surfaceAxis: XZ
+  - label: Base
+    min: -0.448, -0.46, 0
+    max: -0.028, 0.46, 0.40625
+    color: '#FFFFFF'
+    surface: CMU3DShipRecyclerArt20bd693500dcc1cce875
+    surfaceAxis: XZ
+  spriteStates:
+    recycler-o0:
+      delays:
+      - 1
+      frames:
+      - parts: *id005
+    recycler-o0bld:
+      delays:
+      - 1
+      frames:
+      - parts:
+        - label: Feed
+          min: 0.196, -0.31, 0.9375
+          max: 0.224, 0.46, 0.96875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt78f34202a4594b344d4f
+          surfaceAxis: XZ
+        - label: Feed
+          min: 0.196, -0.31, 0.90625
+          max: 0.252, 0.46, 0.9375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtffa42cd0d886dd3ab093
+          surfaceAxis: XZ
+        - label: Feed
+          min: 0.196, -0.31, 0.875
+          max: 0.28, 0.46, 0.90625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt0beb9607dd0175f6d25f
+          surfaceAxis: XZ
+        - label: Feed
+          min: 0.196, -0.31, 0.84375
+          max: 0.308, 0.46, 0.875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt73d296ac14b136c0c7ef
+          surfaceAxis: XZ
+        - label: Feed
+          min: 0.196, -0.31, 0.8125
+          max: 0.336, 0.46, 0.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt83eeeb0ce15e1ad7db44
+          surfaceAxis: XZ
+        - label: Feed
+          min: 0.196, -0.31, 0.78125
+          max: 0.364, 0.46, 0.8125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt4600bcb75dedb99a362a
+          surfaceAxis: XZ
+        - label: Feed
+          min: 0.196, -0.31, 0.71875
+          max: 0.392, 0.46, 0.78125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt1496600200392f971584
+          surfaceAxis: XZ
+        - label: Feed
+          min: 0.196, -0.31, 0.6875
+          max: 0.42, 0.46, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt1670d80500f458dc9cb6
+          surfaceAxis: XZ
+        - label: Feed
+          min: 0.196, -0.31, 0.40625
+          max: 0.448, 0.46, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt09e473185527a94621ba
+          surfaceAxis: XZ
+        - label: Base
+          min: 0.196, -0.46, 0.15625
+          max: 0.448, 0.46, 0.40625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt5c3c9f9894f1609e242c
+          surfaceAxis: XZ
+        - label: Base
+          min: 0.196, -0.46, 0.125
+          max: 0.42, 0.46, 0.15625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt85f0f9985d999a85dc29
+          surfaceAxis: XZ
+        - label: Base
+          min: 0.196, -0.46, 0
+          max: 0.392, 0.46, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtb42eac2fdd5990719c0f
+          surfaceAxis: XZ
+        - label: Vent
+          min: -0.028, -0.425, 0.40625
+          max: 0.196, 0.46, 1
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt9ed56ca9119817240bae
+          surfaceAxis: XZ
+        - label: Base
+          min: -0.028, -0.46, 0
+          max: 0.196, 0.46, 0.40625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt18f81830428e54686793
+          surfaceAxis: XZ
+        - label: Casing
+          min: -0.42, -0.45, 0.96875
+          max: -0.028, 0.46, 1
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtac88974c79a01d36ea00
+          surfaceAxis: XZ
+        - label: Casing
+          min: -0.448, -0.45, 0.40625
+          max: -0.028, 0.46, 0.96875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt6ca4338952a37bedfa32
+          surfaceAxis: XZ
+        - label: Base
+          min: -0.448, -0.46, 0
+          max: -0.028, 0.46, 0.40625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt061d0d179a9e6ca0fe1b
+          surfaceAxis: XZ
+    recycler-o1:
+      delays:
+      - 0.04
+      - 0.04
+      - 0.04
+      - 0.04
+      frames:
+      - parts:
+        - label: Feed
+          min: 0.196, -0.31, 0.9375
+          max: 0.224, 0.46, 0.96875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt78f34202a4594b344d4f
+          surfaceAxis: XZ
+        - label: Feed
+          min: 0.196, -0.31, 0.90625
+          max: 0.252, 0.46, 0.9375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtffa42cd0d886dd3ab093
+          surfaceAxis: XZ
+        - label: Feed
+          min: 0.196, -0.31, 0.875
+          max: 0.28, 0.46, 0.90625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt0beb9607dd0175f6d25f
+          surfaceAxis: XZ
+        - label: Feed
+          min: 0.196, -0.31, 0.84375
+          max: 0.308, 0.46, 0.875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt73d296ac14b136c0c7ef
+          surfaceAxis: XZ
+        - label: Feed
+          min: 0.196, -0.31, 0.8125
+          max: 0.336, 0.46, 0.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt7b7663d9d66b7f1a3b64
+          surfaceAxis: XZ
+        - label: Feed
+          min: 0.196, -0.31, 0.78125
+          max: 0.364, 0.46, 0.8125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtc6e7d6d69accdf2ea256
+          surfaceAxis: XZ
+        - label: Feed
+          min: 0.196, -0.31, 0.71875
+          max: 0.392, 0.46, 0.78125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArta06b0814b10e288623bf
+          surfaceAxis: XZ
+        - label: Feed
+          min: 0.196, -0.31, 0.6875
+          max: 0.42, 0.46, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtb2b2767fb4000e4791c2
+          surfaceAxis: XZ
+        - label: Feed
+          min: 0.196, -0.31, 0.40625
+          max: 0.448, 0.46, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtb228e206d4e315ce79d2
+          surfaceAxis: XZ
+        - label: Base
+          min: 0.196, -0.46, 0.15625
+          max: 0.448, 0.46, 0.40625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt1f0b95ab8e174cafed67
+          surfaceAxis: XZ
+        - label: Base
+          min: 0.196, -0.46, 0.125
+          max: 0.42, 0.46, 0.15625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt85f0f9985d999a85dc29
+          surfaceAxis: XZ
+        - label: Base
+          min: 0.196, -0.46, 0
+          max: 0.392, 0.46, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtb42eac2fdd5990719c0f
+          surfaceAxis: XZ
+        - label: Vent
+          min: -0.028, -0.425, 0.40625
+          max: 0.196, 0.46, 1
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtb6f0ca95955601c52e30
+          surfaceAxis: XZ
+        - label: Base
+          min: -0.028, -0.46, 0
+          max: 0.196, 0.46, 0.40625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt534855094c037bb051d3
+          surfaceAxis: XZ
+        - label: Casing
+          min: -0.42, -0.45, 0.96875
+          max: -0.028, 0.46, 1
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtac88974c79a01d36ea00
+          surfaceAxis: XZ
+        - label: Casing
+          min: -0.448, -0.45, 0.40625
+          max: -0.028, 0.46, 0.96875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt9a418a242ff8edbad6d0
+          surfaceAxis: XZ
+        - label: Base
+          min: -0.448, -0.46, 0
+          max: -0.028, 0.46, 0.40625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt0acabef4392b1d8d9171
+          surfaceAxis: XZ
+      - parts:
+        - label: Feed
+          min: 0.196, -0.31, 0.9375
+          max: 0.224, 0.46, 0.96875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt78f34202a4594b344d4f
+          surfaceAxis: XZ
+        - label: Feed
+          min: 0.196, -0.31, 0.90625
+          max: 0.252, 0.46, 0.9375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtffa42cd0d886dd3ab093
+          surfaceAxis: XZ
+        - label: Feed
+          min: 0.196, -0.31, 0.875
+          max: 0.28, 0.46, 0.90625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt0beb9607dd0175f6d25f
+          surfaceAxis: XZ
+        - label: Feed
+          min: 0.196, -0.31, 0.84375
+          max: 0.308, 0.46, 0.875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt73d296ac14b136c0c7ef
+          surfaceAxis: XZ
+        - label: Feed
+          min: 0.196, -0.31, 0.8125
+          max: 0.336, 0.46, 0.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt880bbc653078c5350abc
+          surfaceAxis: XZ
+        - label: Feed
+          min: 0.196, -0.31, 0.78125
+          max: 0.364, 0.46, 0.8125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtc6e7d6d69accdf2ea256
+          surfaceAxis: XZ
+        - label: Feed
+          min: 0.196, -0.31, 0.71875
+          max: 0.392, 0.46, 0.78125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt593694977c613b1d0278
+          surfaceAxis: XZ
+        - label: Feed
+          min: 0.196, -0.31, 0.6875
+          max: 0.42, 0.46, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtce6df7cef425fc7b5c5b
+          surfaceAxis: XZ
+        - label: Feed
+          min: 0.196, -0.31, 0.40625
+          max: 0.448, 0.46, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArta3529164ab51c192c948
+          surfaceAxis: XZ
+        - label: Base
+          min: 0.196, -0.46, 0.15625
+          max: 0.448, 0.46, 0.40625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt1cb3d293391725163c63
+          surfaceAxis: XZ
+        - label: Base
+          min: 0.196, -0.46, 0.125
+          max: 0.42, 0.46, 0.15625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt85f0f9985d999a85dc29
+          surfaceAxis: XZ
+        - label: Base
+          min: 0.196, -0.46, 0
+          max: 0.392, 0.46, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtb42eac2fdd5990719c0f
+          surfaceAxis: XZ
+        - label: Vent
+          min: -0.028, -0.425, 0.40625
+          max: 0.196, 0.46, 1
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtb6f0ca95955601c52e30
+          surfaceAxis: XZ
+        - label: Base
+          min: -0.028, -0.46, 0
+          max: 0.196, 0.46, 0.40625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt534855094c037bb051d3
+          surfaceAxis: XZ
+        - label: Casing
+          min: -0.42, -0.45, 0.96875
+          max: -0.028, 0.46, 1
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtac88974c79a01d36ea00
+          surfaceAxis: XZ
+        - label: Casing
+          min: -0.448, -0.45, 0.40625
+          max: -0.028, 0.46, 0.96875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt9a418a242ff8edbad6d0
+          surfaceAxis: XZ
+        - label: Base
+          min: -0.448, -0.46, 0
+          max: -0.028, 0.46, 0.40625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtac3cb5b3227ac1242c83
+          surfaceAxis: XZ
+      - parts:
+        - label: Feed
+          min: 0.196, -0.31, 0.9375
+          max: 0.224, 0.46, 0.96875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt78f34202a4594b344d4f
+          surfaceAxis: XZ
+        - label: Feed
+          min: 0.196, -0.31, 0.90625
+          max: 0.252, 0.46, 0.9375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtffa42cd0d886dd3ab093
+          surfaceAxis: XZ
+        - label: Feed
+          min: 0.196, -0.31, 0.875
+          max: 0.28, 0.46, 0.90625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt0beb9607dd0175f6d25f
+          surfaceAxis: XZ
+        - label: Feed
+          min: 0.196, -0.31, 0.84375
+          max: 0.308, 0.46, 0.875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt73d296ac14b136c0c7ef
+          surfaceAxis: XZ
+        - label: Feed
+          min: 0.196, -0.31, 0.8125
+          max: 0.336, 0.46, 0.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt58482e8509b760b9da28
+          surfaceAxis: XZ
+        - label: Feed
+          min: 0.196, -0.31, 0.78125
+          max: 0.364, 0.46, 0.8125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtc6e7d6d69accdf2ea256
+          surfaceAxis: XZ
+        - label: Feed
+          min: 0.196, -0.31, 0.71875
+          max: 0.392, 0.46, 0.78125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt5ebbc0626105bbf462e1
+          surfaceAxis: XZ
+        - label: Feed
+          min: 0.196, -0.31, 0.6875
+          max: 0.42, 0.46, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt8f07d282af96e3b32973
+          surfaceAxis: XZ
+        - label: Feed
+          min: 0.196, -0.31, 0.40625
+          max: 0.448, 0.46, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt83b17ad0e5cf6ebd218a
+          surfaceAxis: XZ
+        - label: Base
+          min: 0.196, -0.46, 0.15625
+          max: 0.448, 0.46, 0.40625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt3ca9103deeaa25d6197e
+          surfaceAxis: XZ
+        - label: Base
+          min: 0.196, -0.46, 0.125
+          max: 0.42, 0.46, 0.15625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt85f0f9985d999a85dc29
+          surfaceAxis: XZ
+        - label: Base
+          min: 0.196, -0.46, 0
+          max: 0.392, 0.46, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtb42eac2fdd5990719c0f
+          surfaceAxis: XZ
+        - label: Vent
+          min: -0.028, -0.425, 0.40625
+          max: 0.196, 0.46, 1
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtb6f0ca95955601c52e30
+          surfaceAxis: XZ
+        - label: Base
+          min: -0.028, -0.46, 0
+          max: 0.196, 0.46, 0.40625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt534855094c037bb051d3
+          surfaceAxis: XZ
+        - label: Casing
+          min: -0.42, -0.45, 0.96875
+          max: -0.028, 0.46, 1
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtac88974c79a01d36ea00
+          surfaceAxis: XZ
+        - label: Casing
+          min: -0.448, -0.45, 0.40625
+          max: -0.028, 0.46, 0.96875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt12d5e0098a09907965cf
+          surfaceAxis: XZ
+        - label: Base
+          min: -0.448, -0.46, 0
+          max: -0.028, 0.46, 0.40625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtfb825ed6ccd4bd73a0f1
+          surfaceAxis: XZ
+      - parts:
+        - label: Feed
+          min: 0.196, -0.31, 0.9375
+          max: 0.224, 0.46, 0.96875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt78f34202a4594b344d4f
+          surfaceAxis: XZ
+        - label: Feed
+          min: 0.196, -0.31, 0.90625
+          max: 0.252, 0.46, 0.9375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtffa42cd0d886dd3ab093
+          surfaceAxis: XZ
+        - label: Feed
+          min: 0.196, -0.31, 0.875
+          max: 0.28, 0.46, 0.90625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt0beb9607dd0175f6d25f
+          surfaceAxis: XZ
+        - label: Feed
+          min: 0.196, -0.31, 0.84375
+          max: 0.308, 0.46, 0.875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt73d296ac14b136c0c7ef
+          surfaceAxis: XZ
+        - label: Feed
+          min: 0.196, -0.31, 0.8125
+          max: 0.336, 0.46, 0.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt3831e7c0d3026d0ca18d
+          surfaceAxis: XZ
+        - label: Feed
+          min: 0.196, -0.31, 0.78125
+          max: 0.364, 0.46, 0.8125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt2743f86652d15b1f053c
+          surfaceAxis: XZ
+        - label: Feed
+          min: 0.196, -0.31, 0.71875
+          max: 0.392, 0.46, 0.78125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtdc4847373723e2369890
+          surfaceAxis: XZ
+        - label: Feed
+          min: 0.196, -0.31, 0.6875
+          max: 0.42, 0.46, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArta0b90708647d730d71a0
+          surfaceAxis: XZ
+        - label: Feed
+          min: 0.196, -0.31, 0.40625
+          max: 0.448, 0.46, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtaf45ad473f3e152cbe02
+          surfaceAxis: XZ
+        - label: Base
+          min: 0.196, -0.46, 0.15625
+          max: 0.448, 0.46, 0.40625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt6c661016579e8c3d2a92
+          surfaceAxis: XZ
+        - label: Base
+          min: 0.196, -0.46, 0.125
+          max: 0.42, 0.46, 0.15625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt85f0f9985d999a85dc29
+          surfaceAxis: XZ
+        - label: Base
+          min: 0.196, -0.46, 0
+          max: 0.392, 0.46, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtb42eac2fdd5990719c0f
+          surfaceAxis: XZ
+        - label: Vent
+          min: -0.028, -0.425, 0.40625
+          max: 0.196, 0.46, 1
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtb6f0ca95955601c52e30
+          surfaceAxis: XZ
+        - label: Base
+          min: -0.028, -0.46, 0
+          max: 0.196, 0.46, 0.40625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt534855094c037bb051d3
+          surfaceAxis: XZ
+        - label: Casing
+          min: -0.42, -0.45, 0.96875
+          max: -0.028, 0.46, 1
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtac88974c79a01d36ea00
+          surfaceAxis: XZ
+        - label: Casing
+          min: -0.448, -0.45, 0.40625
+          max: -0.028, 0.46, 0.96875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt12d5e0098a09907965cf
+          surfaceAxis: XZ
+        - label: Base
+          min: -0.448, -0.46, 0
+          max: -0.028, 0.46, 0.40625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtf122afa6cbd268badd8b
+          surfaceAxis: XZ
+    recycler-o1bld:
+      delays:
+      - 0.04
+      - 0.04
+      - 0.04
+      - 0.04
+      frames:
+      - parts:
+        - label: Feed
+          min: 0.196, -0.31, 0.9375
+          max: 0.224, 0.46, 0.96875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt78f34202a4594b344d4f
+          surfaceAxis: XZ
+        - label: Feed
+          min: 0.196, -0.31, 0.90625
+          max: 0.252, 0.46, 0.9375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtffa42cd0d886dd3ab093
+          surfaceAxis: XZ
+        - label: Feed
+          min: 0.196, -0.31, 0.875
+          max: 0.28, 0.46, 0.90625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt0beb9607dd0175f6d25f
+          surfaceAxis: XZ
+        - label: Feed
+          min: 0.196, -0.31, 0.84375
+          max: 0.308, 0.46, 0.875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt73d296ac14b136c0c7ef
+          surfaceAxis: XZ
+        - label: Feed
+          min: 0.196, -0.31, 0.8125
+          max: 0.336, 0.46, 0.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt83eeeb0ce15e1ad7db44
+          surfaceAxis: XZ
+        - label: Feed
+          min: 0.196, -0.31, 0.78125
+          max: 0.364, 0.46, 0.8125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt4600bcb75dedb99a362a
+          surfaceAxis: XZ
+        - label: Feed
+          min: 0.196, -0.31, 0.71875
+          max: 0.392, 0.46, 0.78125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt1496600200392f971584
+          surfaceAxis: XZ
+        - label: Feed
+          min: 0.196, -0.31, 0.6875
+          max: 0.42, 0.46, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt1670d80500f458dc9cb6
+          surfaceAxis: XZ
+        - label: Feed
+          min: 0.196, -0.31, 0.40625
+          max: 0.448, 0.46, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt09e473185527a94621ba
+          surfaceAxis: XZ
+        - label: Base
+          min: 0.196, -0.46, 0.15625
+          max: 0.448, 0.46, 0.40625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt5c3c9f9894f1609e242c
+          surfaceAxis: XZ
+        - label: Base
+          min: 0.196, -0.46, 0.125
+          max: 0.42, 0.46, 0.15625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt85f0f9985d999a85dc29
+          surfaceAxis: XZ
+        - label: Base
+          min: 0.196, -0.46, 0
+          max: 0.392, 0.46, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtb42eac2fdd5990719c0f
+          surfaceAxis: XZ
+        - label: Vent
+          min: -0.028, -0.425, 0.40625
+          max: 0.196, 0.46, 1
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt9ed56ca9119817240bae
+          surfaceAxis: XZ
+        - label: Base
+          min: -0.028, -0.46, 0
+          max: 0.196, 0.46, 0.40625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt18f81830428e54686793
+          surfaceAxis: XZ
+        - label: Casing
+          min: -0.42, -0.45, 0.96875
+          max: -0.028, 0.46, 1
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtac88974c79a01d36ea00
+          surfaceAxis: XZ
+        - label: Casing
+          min: -0.448, -0.45, 0.40625
+          max: -0.028, 0.46, 0.96875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt9a418a242ff8edbad6d0
+          surfaceAxis: XZ
+        - label: Base
+          min: -0.448, -0.46, 0
+          max: -0.028, 0.46, 0.40625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtd8634579b22867a1f76b
+          surfaceAxis: XZ
+      - parts:
+        - label: Feed
+          min: 0.196, -0.31, 0.9375
+          max: 0.224, 0.46, 0.96875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt78f34202a4594b344d4f
+          surfaceAxis: XZ
+        - label: Feed
+          min: 0.196, -0.31, 0.90625
+          max: 0.252, 0.46, 0.9375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtffa42cd0d886dd3ab093
+          surfaceAxis: XZ
+        - label: Feed
+          min: 0.196, -0.31, 0.875
+          max: 0.28, 0.46, 0.90625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt0beb9607dd0175f6d25f
+          surfaceAxis: XZ
+        - label: Feed
+          min: 0.196, -0.31, 0.84375
+          max: 0.308, 0.46, 0.875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt73d296ac14b136c0c7ef
+          surfaceAxis: XZ
+        - label: Feed
+          min: 0.196, -0.31, 0.8125
+          max: 0.336, 0.46, 0.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt3d07c1ef91ce41dc7143
+          surfaceAxis: XZ
+        - label: Feed
+          min: 0.196, -0.31, 0.78125
+          max: 0.364, 0.46, 0.8125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt4600bcb75dedb99a362a
+          surfaceAxis: XZ
+        - label: Feed
+          min: 0.196, -0.31, 0.71875
+          max: 0.392, 0.46, 0.78125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt6e6c8cce96b8d6578eb7
+          surfaceAxis: XZ
+        - label: Feed
+          min: 0.196, -0.31, 0.6875
+          max: 0.42, 0.46, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt4085b65da269595353e7
+          surfaceAxis: XZ
+        - label: Feed
+          min: 0.196, -0.31, 0.40625
+          max: 0.448, 0.46, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtea6de5c65342a187bbed
+          surfaceAxis: XZ
+        - label: Base
+          min: 0.196, -0.46, 0.15625
+          max: 0.448, 0.46, 0.40625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt200dedc3924e4380da88
+          surfaceAxis: XZ
+        - label: Base
+          min: 0.196, -0.46, 0.125
+          max: 0.42, 0.46, 0.15625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt85f0f9985d999a85dc29
+          surfaceAxis: XZ
+        - label: Base
+          min: 0.196, -0.46, 0
+          max: 0.392, 0.46, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtb42eac2fdd5990719c0f
+          surfaceAxis: XZ
+        - label: Vent
+          min: -0.028, -0.425, 0.40625
+          max: 0.196, 0.46, 1
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt9ed56ca9119817240bae
+          surfaceAxis: XZ
+        - label: Base
+          min: -0.028, -0.46, 0
+          max: 0.196, 0.46, 0.40625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt18f81830428e54686793
+          surfaceAxis: XZ
+        - label: Casing
+          min: -0.42, -0.45, 0.96875
+          max: -0.028, 0.46, 1
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtac88974c79a01d36ea00
+          surfaceAxis: XZ
+        - label: Casing
+          min: -0.448, -0.45, 0.40625
+          max: -0.028, 0.46, 0.96875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt9a418a242ff8edbad6d0
+          surfaceAxis: XZ
+        - label: Base
+          min: -0.448, -0.46, 0
+          max: -0.028, 0.46, 0.40625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtf7d719fa7f680e4822eb
+          surfaceAxis: XZ
+      - parts:
+        - label: Feed
+          min: 0.196, -0.31, 0.9375
+          max: 0.224, 0.46, 0.96875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt78f34202a4594b344d4f
+          surfaceAxis: XZ
+        - label: Feed
+          min: 0.196, -0.31, 0.90625
+          max: 0.252, 0.46, 0.9375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtffa42cd0d886dd3ab093
+          surfaceAxis: XZ
+        - label: Feed
+          min: 0.196, -0.31, 0.875
+          max: 0.28, 0.46, 0.90625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt0beb9607dd0175f6d25f
+          surfaceAxis: XZ
+        - label: Feed
+          min: 0.196, -0.31, 0.84375
+          max: 0.308, 0.46, 0.875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt73d296ac14b136c0c7ef
+          surfaceAxis: XZ
+        - label: Feed
+          min: 0.196, -0.31, 0.8125
+          max: 0.336, 0.46, 0.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt2f322f764f014b8ca5f1
+          surfaceAxis: XZ
+        - label: Feed
+          min: 0.196, -0.31, 0.78125
+          max: 0.364, 0.46, 0.8125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtc6e7d6d69accdf2ea256
+          surfaceAxis: XZ
+        - label: Feed
+          min: 0.196, -0.31, 0.71875
+          max: 0.392, 0.46, 0.78125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt66540f5b43830f039c22
+          surfaceAxis: XZ
+        - label: Feed
+          min: 0.196, -0.31, 0.6875
+          max: 0.42, 0.46, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtfdbc274e5a65cf6a816c
+          surfaceAxis: XZ
+        - label: Feed
+          min: 0.196, -0.31, 0.40625
+          max: 0.448, 0.46, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt2c9b8d65b6321bcf8166
+          surfaceAxis: XZ
+        - label: Base
+          min: 0.196, -0.46, 0.15625
+          max: 0.448, 0.46, 0.40625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt7af5103fcf4f6e1b7bea
+          surfaceAxis: XZ
+        - label: Base
+          min: 0.196, -0.46, 0.125
+          max: 0.42, 0.46, 0.15625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt85f0f9985d999a85dc29
+          surfaceAxis: XZ
+        - label: Base
+          min: 0.196, -0.46, 0
+          max: 0.392, 0.46, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtb42eac2fdd5990719c0f
+          surfaceAxis: XZ
+        - label: Vent
+          min: -0.028, -0.425, 0.40625
+          max: 0.196, 0.46, 1
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt9ed56ca9119817240bae
+          surfaceAxis: XZ
+        - label: Base
+          min: -0.028, -0.46, 0
+          max: 0.196, 0.46, 0.40625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt18f81830428e54686793
+          surfaceAxis: XZ
+        - label: Casing
+          min: -0.42, -0.45, 0.96875
+          max: -0.028, 0.46, 1
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtac88974c79a01d36ea00
+          surfaceAxis: XZ
+        - label: Casing
+          min: -0.448, -0.45, 0.40625
+          max: -0.028, 0.46, 0.96875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt12d5e0098a09907965cf
+          surfaceAxis: XZ
+        - label: Base
+          min: -0.448, -0.46, 0
+          max: -0.028, 0.46, 0.40625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt07a5bca2e213ffa69877
+          surfaceAxis: XZ
+      - parts:
+        - label: Feed
+          min: 0.196, -0.31, 0.9375
+          max: 0.224, 0.46, 0.96875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt78f34202a4594b344d4f
+          surfaceAxis: XZ
+        - label: Feed
+          min: 0.196, -0.31, 0.90625
+          max: 0.252, 0.46, 0.9375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtffa42cd0d886dd3ab093
+          surfaceAxis: XZ
+        - label: Feed
+          min: 0.196, -0.31, 0.875
+          max: 0.28, 0.46, 0.90625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt0beb9607dd0175f6d25f
+          surfaceAxis: XZ
+        - label: Feed
+          min: 0.196, -0.31, 0.84375
+          max: 0.308, 0.46, 0.875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt73d296ac14b136c0c7ef
+          surfaceAxis: XZ
+        - label: Feed
+          min: 0.196, -0.31, 0.8125
+          max: 0.336, 0.46, 0.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt1af7c855f7181a78a08e
+          surfaceAxis: XZ
+        - label: Feed
+          min: 0.196, -0.31, 0.78125
+          max: 0.364, 0.46, 0.8125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt2743f86652d15b1f053c
+          surfaceAxis: XZ
+        - label: Feed
+          min: 0.196, -0.31, 0.71875
+          max: 0.392, 0.46, 0.78125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtb9303a17ac130b4f58a8
+          surfaceAxis: XZ
+        - label: Feed
+          min: 0.196, -0.31, 0.6875
+          max: 0.42, 0.46, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt118e007124c2e46bd4f7
+          surfaceAxis: XZ
+        - label: Feed
+          min: 0.196, -0.31, 0.40625
+          max: 0.448, 0.46, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt8d3aa7dd060c49609ee9
+          surfaceAxis: XZ
+        - label: Base
+          min: 0.196, -0.46, 0.15625
+          max: 0.448, 0.46, 0.40625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtc744af7ce694d074fd4d
+          surfaceAxis: XZ
+        - label: Base
+          min: 0.196, -0.46, 0.125
+          max: 0.42, 0.46, 0.15625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt85f0f9985d999a85dc29
+          surfaceAxis: XZ
+        - label: Base
+          min: 0.196, -0.46, 0
+          max: 0.392, 0.46, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtb42eac2fdd5990719c0f
+          surfaceAxis: XZ
+        - label: Vent
+          min: -0.028, -0.425, 0.40625
+          max: 0.196, 0.46, 1
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt9ed56ca9119817240bae
+          surfaceAxis: XZ
+        - label: Base
+          min: -0.028, -0.46, 0
+          max: 0.196, 0.46, 0.40625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt18f81830428e54686793
+          surfaceAxis: XZ
+        - label: Casing
+          min: -0.42, -0.45, 0.96875
+          max: -0.028, 0.46, 1
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtac88974c79a01d36ea00
+          surfaceAxis: XZ
+        - label: Casing
+          min: -0.448, -0.45, 0.40625
+          max: -0.028, 0.46, 0.96875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt12d5e0098a09907965cf
+          surfaceAxis: XZ
+        - label: Base
+          min: -0.448, -0.46, 0
+          max: -0.028, 0.46, 0.40625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt8cb59b05b48962a6effe
+          surfaceAxis: XZ
+    recycler-o2:
+      delays:
+      - 1
+      frames:
+      - parts:
+        - label: Feed
+          min: 0.196, -0.31, 0.9375
+          max: 0.224, 0.46, 0.96875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt78f34202a4594b344d4f
+          surfaceAxis: XZ
+        - label: Feed
+          min: 0.196, -0.31, 0.90625
+          max: 0.252, 0.46, 0.9375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtffa42cd0d886dd3ab093
+          surfaceAxis: XZ
+        - label: Feed
+          min: 0.196, -0.31, 0.875
+          max: 0.28, 0.46, 0.90625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt0beb9607dd0175f6d25f
+          surfaceAxis: XZ
+        - label: Feed
+          min: 0.196, -0.31, 0.84375
+          max: 0.308, 0.46, 0.875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt2d316d291d8bb572b18f
+          surfaceAxis: XZ
+        - label: Feed
+          min: 0.196, -0.31, 0.8125
+          max: 0.336, 0.46, 0.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt065d46653071db54548f
+          surfaceAxis: XZ
+        - label: Feed
+          min: 0.196, -0.31, 0.78125
+          max: 0.364, 0.46, 0.8125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtd428db6b2425105f4a77
+          surfaceAxis: XZ
+        - label: Feed
+          min: 0.196, -0.31, 0.71875
+          max: 0.392, 0.46, 0.78125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtaadad19766f7b5de3df5
+          surfaceAxis: XZ
+        - label: Feed
+          min: 0.196, -0.31, 0.6875
+          max: 0.42, 0.46, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtaed0bdf776ceef091659
+          surfaceAxis: XZ
+        - label: Feed
+          min: 0.196, -0.31, 0.40625
+          max: 0.448, 0.46, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArte258adbbc8af798e42ce
+          surfaceAxis: XZ
+        - label: Base
+          min: 0.196, -0.46, 0.15625
+          max: 0.448, 0.46, 0.40625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt198bea71c0746058567d
+          surfaceAxis: XZ
+        - label: Base
+          min: 0.196, -0.46, 0.125
+          max: 0.42, 0.46, 0.15625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArte891a0355abdde1122bb
+          surfaceAxis: XZ
+        - label: Base
+          min: 0.196, -0.46, 0
+          max: 0.392, 0.46, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt4b4d7b79ffc74347b49e
+          surfaceAxis: XZ
+        - label: Vent
+          min: -0.028, -0.425, 0.96875
+          max: 0.112, 0.46, 1
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt8013ef5748fc7e86e672
+          surfaceAxis: XZ
+        - label: Vent
+          min: -0.028, -0.425, 0.875
+          max: 0.196, 0.46, 0.96875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt360fccd7198b0424c15e
+          surfaceAxis: XZ
+        - label: Vent
+          min: -0.028, -0.425, 0.78125
+          max: 0.168, 0.46, 0.875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt71529a176d189b24c136
+          surfaceAxis: XZ
+        - label: Vent
+          min: -0.028, -0.425, 0.40625
+          max: 0.196, 0.46, 0.78125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt6e723a4b80e7eafb2266
+          surfaceAxis: XZ
+        - label: Base
+          min: -0.028, -0.46, 0
+          max: 0.196, 0.46, 0.40625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt66eb33a728f7860c1965
+          surfaceAxis: XZ
+        - label: Casing
+          min: -0.42, -0.45, 0.96875
+          max: -0.28, 0.46, 1
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArta2295a4ea9e9d17adf95
+          surfaceAxis: XZ
+        - label: Casing
+          min: -0.14, -0.45, 0.96875
+          max: -0.028, 0.46, 1
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt6a9927e2237ac0c52943
+          surfaceAxis: XZ
+        - label: Casing
+          min: -0.448, -0.45, 0.78125
+          max: -0.028, 0.46, 0.96875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtf1c176e3942210ba4989
+          surfaceAxis: XZ
+        - label: Casing
+          min: -0.42, -0.45, 0.5625
+          max: -0.028, 0.46, 0.78125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt690bbe9af06cf12b83b7
+          surfaceAxis: XZ
+        - label: Casing
+          min: -0.448, -0.45, 0.40625
+          max: -0.028, 0.46, 0.5625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt1a8ecbca8f41f4c00c9c
+          surfaceAxis: XZ
+        - label: Base
+          min: -0.448, -0.46, 0
+          max: -0.028, 0.46, 0.40625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtaf85b9e9e065f5999e95
+          surfaceAxis: XZ
+    recycler-o2bld:
+      delays:
+      - 1
+      frames:
+      - parts:
+        - label: Feed
+          min: 0.196, -0.31, 0.9375
+          max: 0.224, 0.46, 0.96875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt78f34202a4594b344d4f
+          surfaceAxis: XZ
+        - label: Feed
+          min: 0.196, -0.31, 0.90625
+          max: 0.252, 0.46, 0.9375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtffa42cd0d886dd3ab093
+          surfaceAxis: XZ
+        - label: Feed
+          min: 0.196, -0.31, 0.875
+          max: 0.28, 0.46, 0.90625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt0beb9607dd0175f6d25f
+          surfaceAxis: XZ
+        - label: Feed
+          min: 0.196, -0.31, 0.84375
+          max: 0.308, 0.46, 0.875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt2d316d291d8bb572b18f
+          surfaceAxis: XZ
+        - label: Feed
+          min: 0.196, -0.31, 0.8125
+          max: 0.336, 0.46, 0.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt26c21732d155190ebaa8
+          surfaceAxis: XZ
+        - label: Feed
+          min: 0.196, -0.31, 0.78125
+          max: 0.364, 0.46, 0.8125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt8f2fb9023ca13dbeedd6
+          surfaceAxis: XZ
+        - label: Feed
+          min: 0.196, -0.31, 0.71875
+          max: 0.392, 0.46, 0.78125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArte31b397b50403ac6e7c4
+          surfaceAxis: XZ
+        - label: Feed
+          min: 0.196, -0.31, 0.6875
+          max: 0.42, 0.46, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt09c36ee843fafdb88ab6
+          surfaceAxis: XZ
+        - label: Feed
+          min: 0.196, -0.31, 0.40625
+          max: 0.448, 0.46, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtb02e532db349f45a4f2c
+          surfaceAxis: XZ
+        - label: Base
+          min: 0.196, -0.46, 0.15625
+          max: 0.448, 0.46, 0.40625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt2c75c581fa5d7ed43739
+          surfaceAxis: XZ
+        - label: Base
+          min: 0.196, -0.46, 0.125
+          max: 0.42, 0.46, 0.15625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArte891a0355abdde1122bb
+          surfaceAxis: XZ
+        - label: Base
+          min: 0.196, -0.46, 0
+          max: 0.392, 0.46, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt4b4d7b79ffc74347b49e
+          surfaceAxis: XZ
+        - label: Vent
+          min: -0.028, -0.425, 0.96875
+          max: 0.112, 0.46, 1
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt8013ef5748fc7e86e672
+          surfaceAxis: XZ
+        - label: Vent
+          min: -0.028, -0.425, 0.875
+          max: 0.196, 0.46, 0.96875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt74f3a791b83838baf9c2
+          surfaceAxis: XZ
+        - label: Vent
+          min: -0.028, -0.425, 0.78125
+          max: 0.168, 0.46, 0.875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt12e81b77c98e23b8597f
+          surfaceAxis: XZ
+        - label: Vent
+          min: -0.028, -0.425, 0.40625
+          max: 0.196, 0.46, 0.78125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtbef6a5d301f9fc6f6908
+          surfaceAxis: XZ
+        - label: Base
+          min: -0.028, -0.46, 0
+          max: 0.196, 0.46, 0.40625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt94d4dfcd0043903625bb
+          surfaceAxis: XZ
+        - label: Casing
+          min: -0.42, -0.45, 0.96875
+          max: -0.28, 0.46, 1
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArta2295a4ea9e9d17adf95
+          surfaceAxis: XZ
+        - label: Casing
+          min: -0.14, -0.45, 0.96875
+          max: -0.028, 0.46, 1
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt6a9927e2237ac0c52943
+          surfaceAxis: XZ
+        - label: Casing
+          min: -0.448, -0.45, 0.78125
+          max: -0.028, 0.46, 0.96875
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArtf1c176e3942210ba4989
+          surfaceAxis: XZ
+        - label: Casing
+          min: -0.42, -0.45, 0.5625
+          max: -0.028, 0.46, 0.78125
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt690bbe9af06cf12b83b7
+          surfaceAxis: XZ
+        - label: Casing
+          min: -0.448, -0.45, 0.40625
+          max: -0.028, 0.46, 0.5625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt1a8ecbca8f41f4c00c9c
+          surfaceAxis: XZ
+        - label: Base
+          min: -0.448, -0.46, 0
+          max: -0.028, 0.46, 0.40625
+          color: '#FFFFFF'
+          surface: CMU3DShipRecyclerArt494ecbd4c0416446de27
+          surfaceAxis: XZ
+  description: Inferred .896 width within the .98 square collision fixture clears the Hybrisa wall trim. Inferred
+    one tile height and .18 recessed rollers under the lip.
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt15c6304fea36a9b8d1b4
+  atlasIndex: 31079
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt15c6304fea36a9b8d1b4.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt3aedd1f766b0f33e8fbb
+  atlasIndex: 31080
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt3aedd1f766b0f33e8fbb.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt7d29e3368d5c14b70601
+  atlasIndex: 31081
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt7d29e3368d5c14b70601.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt3f855184330727e36da4
+  atlasIndex: 31082
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt3f855184330727e36da4.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt81efe1917159881e4d83
+  atlasIndex: 31083
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt81efe1917159881e4d83.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt936c04e11eef0575ae81
+  atlasIndex: 31084
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt936c04e11eef0575ae81.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt9c52750badf10e50df8d
+  atlasIndex: 31085
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt9c52750badf10e50df8d.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt6217e5d1a1ede54c1b74
+  atlasIndex: 31086
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt6217e5d1a1ede54c1b74.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt4ada64b8acd93c601c37
+  atlasIndex: 31087
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt4ada64b8acd93c601c37.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt8e39e7974f8fc22ebbe2
+  atlasIndex: 31088
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt8e39e7974f8fc22ebbe2.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt8634c9ca0e8d1bce7f09
+  atlasIndex: 31089
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt8634c9ca0e8d1bce7f09.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt59c5228a0e3b46c71948
+  atlasIndex: 31090
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt59c5228a0e3b46c71948.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArtcdec4b9313ca6c399dd9
+  atlasIndex: 31091
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArtcdec4b9313ca6c399dd9.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArtcb204a3fa7014e384da6
+  atlasIndex: 31092
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArtcb204a3fa7014e384da6.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt8c8243b5b910a474072a
+  atlasIndex: 31093
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt8c8243b5b910a474072a.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt131959ef3385a83022e8
+  atlasIndex: 31094
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt131959ef3385a83022e8.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArtfe492179b6412a8099a2
+  atlasIndex: 31095
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArtfe492179b6412a8099a2.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt90f858c489e941bbaeea
+  atlasIndex: 31096
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt90f858c489e941bbaeea.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArtef1ad7c958e91be43146
+  atlasIndex: 31097
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArtef1ad7c958e91be43146.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt7e98ee9885da37ef756a
+  atlasIndex: 31098
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt7e98ee9885da37ef756a.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt0959694caaeae16a0618
+  atlasIndex: 31099
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt0959694caaeae16a0618.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArtc4f5e54e0115021b1f44
+  atlasIndex: 31100
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArtc4f5e54e0115021b1f44.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt69a5ff32ab4326333dcd
+  atlasIndex: 31101
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt69a5ff32ab4326333dcd.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt84d22d5675f9148e3171
+  atlasIndex: 31102
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt84d22d5675f9148e3171.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArte8ee57812f36b58e8ae0
+  atlasIndex: 31103
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArte8ee57812f36b58e8ae0.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt67d922bedc6b9079a883
+  atlasIndex: 31104
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt67d922bedc6b9079a883.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArta9347f3ac407e93cf58a
+  atlasIndex: 31105
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArta9347f3ac407e93cf58a.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt8591bf89fe522812f84d
+  atlasIndex: 31106
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt8591bf89fe522812f84d.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt076167ea1d4d0176569f
+  atlasIndex: 31107
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt076167ea1d4d0176569f.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt5fccdc7a5bd29d03af01
+  atlasIndex: 31108
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt5fccdc7a5bd29d03af01.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt06ad499f7a917dc1db47
+  atlasIndex: 31109
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt06ad499f7a917dc1db47.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArtf1eab3123567cbbbdc89
+  atlasIndex: 31110
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArtf1eab3123567cbbbdc89.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArtf63524f2cdbdfb43cef7
+  atlasIndex: 31111
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArtf63524f2cdbdfb43cef7.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArtd564fd9b113491a2bfdf
+  atlasIndex: 31112
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArtd564fd9b113491a2bfdf.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt072de7a5e2eaace33bd6
+  atlasIndex: 31113
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt072de7a5e2eaace33bd6.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArta27ed0099b6891956ab1
+  atlasIndex: 31114
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArta27ed0099b6891956ab1.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArtbd5b096a54030779c8b0
+  atlasIndex: 31115
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArtbd5b096a54030779c8b0.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArta273532eaef1f2f9958a
+  atlasIndex: 31116
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArta273532eaef1f2f9958a.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArte94d0877bf4c68c0b444
+  atlasIndex: 31117
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArte94d0877bf4c68c0b444.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt13b25f2d8de0811aa888
+  atlasIndex: 31118
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt13b25f2d8de0811aa888.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt1ec1f8eafa1610eab5ba
+  atlasIndex: 31119
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt1ec1f8eafa1610eab5ba.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArtc18494b851354fc51ae8
+  atlasIndex: 31120
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArtc18494b851354fc51ae8.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt60144c2f0c6c16bf1591
+  atlasIndex: 31121
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt60144c2f0c6c16bf1591.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt8e5477c0655223bb0662
+  atlasIndex: 31122
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt8e5477c0655223bb0662.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt630f94eeca5d86dd7220
+  atlasIndex: 31123
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt630f94eeca5d86dd7220.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt112fe6e5316a240572fc
+  atlasIndex: 31124
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt112fe6e5316a240572fc.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArtfe4bba0a7dd023d7ef5a
+  atlasIndex: 31125
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArtfe4bba0a7dd023d7ef5a.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt834426c0efd301b74794
+  atlasIndex: 31126
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt834426c0efd301b74794.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt03123a1e885c36124ed3
+  atlasIndex: 31127
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt03123a1e885c36124ed3.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt927ad094f57dfac0d135
+  atlasIndex: 31128
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt927ad094f57dfac0d135.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt76f8fc3c2dd6ba86486f
+  atlasIndex: 31129
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt76f8fc3c2dd6ba86486f.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt426301d467ec264c2105
+  atlasIndex: 31130
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt426301d467ec264c2105.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt1c98180a4ab6530e7006
+  atlasIndex: 31131
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt1c98180a4ab6530e7006.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt97f9223e517994bf6490
+  atlasIndex: 31132
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt97f9223e517994bf6490.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt12d4a615f3e1accc0a21
+  atlasIndex: 31133
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt12d4a615f3e1accc0a21.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArte32318c2b0c2ce6b5ac2
+  atlasIndex: 31134
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArte32318c2b0c2ce6b5ac2.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt977fdfee4e72318b95fc
+  atlasIndex: 31135
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt977fdfee4e72318b95fc.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt7f065009244b34ac6cfb
+  atlasIndex: 31136
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt7f065009244b34ac6cfb.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArtc74f508c79c1bcd8a079
+  atlasIndex: 31137
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArtc74f508c79c1bcd8a079.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt00113ce383fc56ee3ac7
+  atlasIndex: 31138
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt00113ce383fc56ee3ac7.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt5c8d41a5f29593a2e492
+  atlasIndex: 31139
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt5c8d41a5f29593a2e492.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt8c3336c1ed4d195ccfa7
+  atlasIndex: 31140
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt8c3336c1ed4d195ccfa7.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt7352a50d4f16f3f9e4be
+  atlasIndex: 31141
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt7352a50d4f16f3f9e4be.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArte74b7b77c855776b2498
+  atlasIndex: 31142
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArte74b7b77c855776b2498.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt9daa21c303a896c4d47e
+  atlasIndex: 31143
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt9daa21c303a896c4d47e.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt273700f6404ed83d19e2
+  atlasIndex: 31144
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt273700f6404ed83d19e2.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt6a03f087c4f9daa11a60
+  atlasIndex: 31145
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt6a03f087c4f9daa11a60.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt33df383ed72784f535f2
+  atlasIndex: 31146
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt33df383ed72784f535f2.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt2d02be8d58d9f732750a
+  atlasIndex: 31147
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt2d02be8d58d9f732750a.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt2c52a071ffbf99eac2d1
+  atlasIndex: 31148
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt2c52a071ffbf99eac2d1.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt90e92b946edb68486567
+  atlasIndex: 31149
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt90e92b946edb68486567.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt61c6190e5a37f4e20838
+  atlasIndex: 31150
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt61c6190e5a37f4e20838.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt0c36aed5a45914de9d20
+  atlasIndex: 31151
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt0c36aed5a45914de9d20.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt1177254226ed294ea4c1
+  atlasIndex: 31152
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt1177254226ed294ea4c1.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt84c55ac793d6c62bfa04
+  atlasIndex: 31153
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt84c55ac793d6c62bfa04.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArtb01db60ed3dc6689b57f
+  atlasIndex: 31154
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArtb01db60ed3dc6689b57f.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt3a7f1cac35fc5ee074f6
+  atlasIndex: 31155
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt3a7f1cac35fc5ee074f6.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt97a9239d926b0b0e70ed
+  atlasIndex: 31156
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt97a9239d926b0b0e70ed.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt6007ee22564f1225bd6d
+  atlasIndex: 31157
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt6007ee22564f1225bd6d.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt6161d3fcb9aeed8ebd8d
+  atlasIndex: 31158
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt6161d3fcb9aeed8ebd8d.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArtc99a7f8e2d0727c909f3
+  atlasIndex: 31159
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArtc99a7f8e2d0727c909f3.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArted61bd6f1158271dd71c
+  atlasIndex: 31160
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArted61bd6f1158271dd71c.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt9140716fbee69eb74ad5
+  atlasIndex: 31161
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt9140716fbee69eb74ad5.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArta69b7e79a99b41220cac
+  atlasIndex: 31162
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArta69b7e79a99b41220cac.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt70b3a778fa2a567cc025
+  atlasIndex: 31163
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt70b3a778fa2a567cc025.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt36a94a1939186890601f
+  atlasIndex: 31164
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt36a94a1939186890601f.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt3f3329e810966f0c2791
+  atlasIndex: 31165
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt3f3329e810966f0c2791.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt0a335706311656f3aec9
+  atlasIndex: 31166
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt0a335706311656f3aec9.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArtf2d6e7ad348a4367087f
+  atlasIndex: 31167
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArtf2d6e7ad348a4367087f.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArtf6b74edfafda8204e9a8
+  atlasIndex: 31168
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArtf6b74edfafda8204e9a8.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt3b31cc7f8760fe9f2df8
+  atlasIndex: 31169
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt3b31cc7f8760fe9f2df8.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt2ef7e224cf3ae8bc989b
+  atlasIndex: 31170
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt2ef7e224cf3ae8bc989b.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt78f34202a4594b344d4f
+  atlasIndex: 31171
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt78f34202a4594b344d4f.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt4fbfa113475080563753
+  atlasIndex: 31172
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt4fbfa113475080563753.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt8bb878a038925a8f9f4f
+  atlasIndex: 31173
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt8bb878a038925a8f9f4f.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt8eeb6127eb0c079e5140
+  atlasIndex: 31174
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt8eeb6127eb0c079e5140.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt90947d905211c8d08572
+  atlasIndex: 31175
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt90947d905211c8d08572.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt2ecdcf4db863ba59f90f
+  atlasIndex: 31176
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt2ecdcf4db863ba59f90f.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt8bb83db547dcbd37eccc
+  atlasIndex: 31177
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt8bb83db547dcbd37eccc.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt62b3a979adb95249e141
+  atlasIndex: 31178
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt62b3a979adb95249e141.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArtf129513c5189eb25fbac
+  atlasIndex: 31179
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArtf129513c5189eb25fbac.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt5a800227d4595f120014
+  atlasIndex: 31180
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt5a800227d4595f120014.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt7f463add1a5c265bd291
+  atlasIndex: 31181
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt7f463add1a5c265bd291.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArtfde8b4c22493ab2067c2
+  atlasIndex: 31182
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArtfde8b4c22493ab2067c2.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt9ba261cf5e893b378bf1
+  atlasIndex: 31183
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt9ba261cf5e893b378bf1.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt326029b28abb112fa114
+  atlasIndex: 31184
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt326029b28abb112fa114.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArtac88974c79a01d36ea00
+  atlasIndex: 31185
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArtac88974c79a01d36ea00.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt3b0a8210bda405116714
+  atlasIndex: 31186
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt3b0a8210bda405116714.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt310246456d18ebfcc135
+  atlasIndex: 31187
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt310246456d18ebfcc135.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArtdcd6436c30dba7551309
+  atlasIndex: 31188
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArtdcd6436c30dba7551309.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArtf2a89a2fbe6de8f4998b
+  atlasIndex: 31189
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArtf2a89a2fbe6de8f4998b.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArtc2a7f9304a093702b9cd
+  atlasIndex: 31190
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArtc2a7f9304a093702b9cd.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt1f7db29a38bbaa934aa7
+  atlasIndex: 31191
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt1f7db29a38bbaa934aa7.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt818a88288f6d8b1ea1a9
+  atlasIndex: 31192
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt818a88288f6d8b1ea1a9.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArtafe0b68d482538acb25d
+  atlasIndex: 31193
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArtafe0b68d482538acb25d.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArtb7cd246dedb78d7f926b
+  atlasIndex: 31194
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArtb7cd246dedb78d7f926b.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt55e4d0b8a88c9ec26b00
+  atlasIndex: 31195
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt55e4d0b8a88c9ec26b00.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt89e5cde237fa215d4034
+  atlasIndex: 31196
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt89e5cde237fa215d4034.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt5b7cadef932eb8707c3b
+  atlasIndex: 31197
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt5b7cadef932eb8707c3b.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt7d38d229ed4a3f2474b7
+  atlasIndex: 31198
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt7d38d229ed4a3f2474b7.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt736fa53cac0fca09adb7
+  atlasIndex: 31199
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt736fa53cac0fca09adb7.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt15aff3ae530e977165b8
+  atlasIndex: 31200
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt15aff3ae530e977165b8.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArtaa95bc6c4018b0de0bcc
+  atlasIndex: 31201
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArtaa95bc6c4018b0de0bcc.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt1025eecfe1f82efd6abc
+  atlasIndex: 31202
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt1025eecfe1f82efd6abc.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt0ba68b6832cbc775d9ab
+  atlasIndex: 31203
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt0ba68b6832cbc775d9ab.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArtaf858d4c79946cbcb30c
+  atlasIndex: 31204
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArtaf858d4c79946cbcb30c.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArtb84359ec9433e39a47ec
+  atlasIndex: 31205
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArtb84359ec9433e39a47ec.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt0ba131501807c6573f06
+  atlasIndex: 31206
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt0ba131501807c6573f06.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArte067f7feec39f4dee61e
+  atlasIndex: 31207
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArte067f7feec39f4dee61e.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt5581089870ea107f993a
+  atlasIndex: 31208
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt5581089870ea107f993a.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt9a9ce82f7df7d485bcf2
+  atlasIndex: 31209
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt9a9ce82f7df7d485bcf2.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArtd0b3bc260bdd4f081d2b
+  atlasIndex: 31210
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArtd0b3bc260bdd4f081d2b.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArtd6c148e94de5ae5e0f0e
+  atlasIndex: 31211
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArtd6c148e94de5ae5e0f0e.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt6c1db5044917e37c2b3b
+  atlasIndex: 31212
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt6c1db5044917e37c2b3b.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArtc3d805f8d48fa659527d
+  atlasIndex: 31213
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArtc3d805f8d48fa659527d.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt4a3badb8e9e6a9b072a7
+  atlasIndex: 31214
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt4a3badb8e9e6a9b072a7.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt1ec438dd1efaf709747c
+  atlasIndex: 31215
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt1ec438dd1efaf709747c.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArta15a5cd426b0f45f337e
+  atlasIndex: 31216
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArta15a5cd426b0f45f337e.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt6ec953495fc017e6dfb8
+  atlasIndex: 31217
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt6ec953495fc017e6dfb8.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt0e5e217e41723db220a7
+  atlasIndex: 31218
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt0e5e217e41723db220a7.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArtbf6a0562afdc2cb8ecc8
+  atlasIndex: 31219
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArtbf6a0562afdc2cb8ecc8.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt57f1f5a4a0e3dc094c2d
+  atlasIndex: 31220
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt57f1f5a4a0e3dc094c2d.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt2756a654b7c28922f8f9
+  atlasIndex: 31221
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt2756a654b7c28922f8f9.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt25f2e6d81eb500c4c2cc
+  atlasIndex: 31222
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt25f2e6d81eb500c4c2cc.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArtf3a9c1e852f406c054fa
+  atlasIndex: 31223
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArtf3a9c1e852f406c054fa.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArtff324064219a9db7dda4
+  atlasIndex: 31224
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArtff324064219a9db7dda4.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArtaf4a8205c458b8445d3c
+  atlasIndex: 31225
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArtaf4a8205c458b8445d3c.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArtc6070d7ec495cefdb1e5
+  atlasIndex: 31226
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArtc6070d7ec495cefdb1e5.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArted5dbb88871372161e22
+  atlasIndex: 31227
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArted5dbb88871372161e22.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt25790c9ae5bd9bdfadc3
+  atlasIndex: 31228
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt25790c9ae5bd9bdfadc3.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt7e4407ecbd13fdcc8ca5
+  atlasIndex: 31229
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt7e4407ecbd13fdcc8ca5.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArtbddce33b8fa261714821
+  atlasIndex: 31230
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArtbddce33b8fa261714821.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt29352b32e307b081632e
+  atlasIndex: 31231
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt29352b32e307b081632e.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArtc246a43b6883bbb280bd
+  atlasIndex: 31232
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArtc246a43b6883bbb280bd.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt6a00c156684825c82002
+  atlasIndex: 31233
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt6a00c156684825c82002.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArtf866447cf17a714ec213
+  atlasIndex: 31234
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArtf866447cf17a714ec213.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt5556a4e22288d349199b
+  atlasIndex: 31235
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt5556a4e22288d349199b.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt19f2c54822d0c0ef8a73
+  atlasIndex: 31236
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt19f2c54822d0c0ef8a73.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt253540823d5a72696a12
+  atlasIndex: 31237
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt253540823d5a72696a12.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt133b1aadee5c4c68272b
+  atlasIndex: 31238
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt133b1aadee5c4c68272b.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt2d316d291d8bb572b18f
+  atlasIndex: 31239
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt2d316d291d8bb572b18f.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt95e0ffd33eaec1fadf0b
+  atlasIndex: 31240
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt95e0ffd33eaec1fadf0b.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt83c704cec24d04f7b2d9
+  atlasIndex: 31241
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt83c704cec24d04f7b2d9.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt1ad2616e931fc9ccbbe6
+  atlasIndex: 31242
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt1ad2616e931fc9ccbbe6.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt968491e6c4a9b80b5ea0
+  atlasIndex: 31243
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt968491e6c4a9b80b5ea0.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt4296db94136a5ac05b56
+  atlasIndex: 31244
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt4296db94136a5ac05b56.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt4bf7e94b8a6af9e01270
+  atlasIndex: 31245
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt4bf7e94b8a6af9e01270.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArta8b654fc945ede088751
+  atlasIndex: 31246
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArta8b654fc945ede088751.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt8a4b5002547de48921bb
+  atlasIndex: 31247
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt8a4b5002547de48921bb.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArta2295a4ea9e9d17adf95
+  atlasIndex: 31248
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArta2295a4ea9e9d17adf95.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt2c2c1b9cadbb87f598b4
+  atlasIndex: 31249
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt2c2c1b9cadbb87f598b4.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArtb420473c42659aabd542
+  atlasIndex: 31250
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArtb420473c42659aabd542.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArtd08b2f4c7d6d9a2293b9
+  atlasIndex: 31251
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArtd08b2f4c7d6d9a2293b9.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArtdb8dafacae49fa84c831
+  atlasIndex: 31252
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArtdb8dafacae49fa84c831.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArtebe22b155994ee9dedcc
+  atlasIndex: 31253
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArtebe22b155994ee9dedcc.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt58c2b0285ef60a1cb035
+  atlasIndex: 31254
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt58c2b0285ef60a1cb035.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt9b63f6b9f6fced9ee006
+  atlasIndex: 31255
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt9b63f6b9f6fced9ee006.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt8b24fdfbc7b20e40f826
+  atlasIndex: 31256
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt8b24fdfbc7b20e40f826.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArtef4627556977e92dff99
+  atlasIndex: 31257
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArtef4627556977e92dff99.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArtf1cf6ad2697f9b7fc107
+  atlasIndex: 31258
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArtf1cf6ad2697f9b7fc107.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt5201c6be347f413b0e50
+  atlasIndex: 31259
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt5201c6be347f413b0e50.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArtc78584207e49ad2c565b
+  atlasIndex: 31260
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArtc78584207e49ad2c565b.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt15c2022e299d10627529
+  atlasIndex: 31261
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt15c2022e299d10627529.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArtbb73eeef432479e9c4ad
+  atlasIndex: 31262
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArtbb73eeef432479e9c4ad.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt10183083c9725080c751
+  atlasIndex: 31263
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt10183083c9725080c751.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArtc88c22ad9a86d6e35fa7
+  atlasIndex: 31264
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArtc88c22ad9a86d6e35fa7.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArtffa42cd0d886dd3ab093
+  atlasIndex: 31265
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArtffa42cd0d886dd3ab093.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt0beb9607dd0175f6d25f
+  atlasIndex: 31266
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt0beb9607dd0175f6d25f.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt73d296ac14b136c0c7ef
+  atlasIndex: 31267
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt73d296ac14b136c0c7ef.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt7b7663d9d66b7f1a3b64
+  atlasIndex: 31268
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt7b7663d9d66b7f1a3b64.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArtc6e7d6d69accdf2ea256
+  atlasIndex: 31269
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArtc6e7d6d69accdf2ea256.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArta06b0814b10e288623bf
+  atlasIndex: 31270
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArta06b0814b10e288623bf.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArtb2b2767fb4000e4791c2
+  atlasIndex: 31271
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArtb2b2767fb4000e4791c2.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArtb228e206d4e315ce79d2
+  atlasIndex: 31272
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArtb228e206d4e315ce79d2.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt1f0b95ab8e174cafed67
+  atlasIndex: 31273
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt1f0b95ab8e174cafed67.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt85f0f9985d999a85dc29
+  atlasIndex: 31274
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt85f0f9985d999a85dc29.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArtb42eac2fdd5990719c0f
+  atlasIndex: 31275
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArtb42eac2fdd5990719c0f.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArtb6f0ca95955601c52e30
+  atlasIndex: 31276
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArtb6f0ca95955601c52e30.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt534855094c037bb051d3
+  atlasIndex: 31277
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt534855094c037bb051d3.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt6ca4338952a37bedfa32
+  atlasIndex: 31278
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt6ca4338952a37bedfa32.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt20bd693500dcc1cce875
+  atlasIndex: 31279
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt20bd693500dcc1cce875.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt83eeeb0ce15e1ad7db44
+  atlasIndex: 31280
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt83eeeb0ce15e1ad7db44.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt4600bcb75dedb99a362a
+  atlasIndex: 31281
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt4600bcb75dedb99a362a.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt1496600200392f971584
+  atlasIndex: 31282
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt1496600200392f971584.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt1670d80500f458dc9cb6
+  atlasIndex: 31283
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt1670d80500f458dc9cb6.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt09e473185527a94621ba
+  atlasIndex: 31284
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt09e473185527a94621ba.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt5c3c9f9894f1609e242c
+  atlasIndex: 31285
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt5c3c9f9894f1609e242c.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt9ed56ca9119817240bae
+  atlasIndex: 31286
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt9ed56ca9119817240bae.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt18f81830428e54686793
+  atlasIndex: 31287
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt18f81830428e54686793.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt061d0d179a9e6ca0fe1b
+  atlasIndex: 31288
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt061d0d179a9e6ca0fe1b.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt9a418a242ff8edbad6d0
+  atlasIndex: 31289
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt9a418a242ff8edbad6d0.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt0acabef4392b1d8d9171
+  atlasIndex: 31290
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt0acabef4392b1d8d9171.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt880bbc653078c5350abc
+  atlasIndex: 31291
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt880bbc653078c5350abc.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt593694977c613b1d0278
+  atlasIndex: 31292
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt593694977c613b1d0278.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArtce6df7cef425fc7b5c5b
+  atlasIndex: 31293
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArtce6df7cef425fc7b5c5b.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArta3529164ab51c192c948
+  atlasIndex: 31294
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArta3529164ab51c192c948.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt1cb3d293391725163c63
+  atlasIndex: 31295
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt1cb3d293391725163c63.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArtac3cb5b3227ac1242c83
+  atlasIndex: 31296
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArtac3cb5b3227ac1242c83.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt58482e8509b760b9da28
+  atlasIndex: 31297
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt58482e8509b760b9da28.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt5ebbc0626105bbf462e1
+  atlasIndex: 31298
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt5ebbc0626105bbf462e1.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt8f07d282af96e3b32973
+  atlasIndex: 31299
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt8f07d282af96e3b32973.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt83b17ad0e5cf6ebd218a
+  atlasIndex: 31300
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt83b17ad0e5cf6ebd218a.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt3ca9103deeaa25d6197e
+  atlasIndex: 31301
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt3ca9103deeaa25d6197e.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt12d5e0098a09907965cf
+  atlasIndex: 31302
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt12d5e0098a09907965cf.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArtfb825ed6ccd4bd73a0f1
+  atlasIndex: 31303
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArtfb825ed6ccd4bd73a0f1.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt3831e7c0d3026d0ca18d
+  atlasIndex: 31304
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt3831e7c0d3026d0ca18d.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt2743f86652d15b1f053c
+  atlasIndex: 31305
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt2743f86652d15b1f053c.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArtdc4847373723e2369890
+  atlasIndex: 31306
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArtdc4847373723e2369890.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArta0b90708647d730d71a0
+  atlasIndex: 31307
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArta0b90708647d730d71a0.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArtaf45ad473f3e152cbe02
+  atlasIndex: 31308
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArtaf45ad473f3e152cbe02.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt6c661016579e8c3d2a92
+  atlasIndex: 31309
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt6c661016579e8c3d2a92.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArtf122afa6cbd268badd8b
+  atlasIndex: 31310
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArtf122afa6cbd268badd8b.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArtd8634579b22867a1f76b
+  atlasIndex: 31311
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArtd8634579b22867a1f76b.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt3d07c1ef91ce41dc7143
+  atlasIndex: 31312
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt3d07c1ef91ce41dc7143.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt6e6c8cce96b8d6578eb7
+  atlasIndex: 31313
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt6e6c8cce96b8d6578eb7.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt4085b65da269595353e7
+  atlasIndex: 31314
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt4085b65da269595353e7.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArtea6de5c65342a187bbed
+  atlasIndex: 31315
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArtea6de5c65342a187bbed.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt200dedc3924e4380da88
+  atlasIndex: 31316
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt200dedc3924e4380da88.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArtf7d719fa7f680e4822eb
+  atlasIndex: 31317
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArtf7d719fa7f680e4822eb.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt2f322f764f014b8ca5f1
+  atlasIndex: 31318
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt2f322f764f014b8ca5f1.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt66540f5b43830f039c22
+  atlasIndex: 31319
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt66540f5b43830f039c22.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArtfdbc274e5a65cf6a816c
+  atlasIndex: 31320
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArtfdbc274e5a65cf6a816c.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt2c9b8d65b6321bcf8166
+  atlasIndex: 31321
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt2c9b8d65b6321bcf8166.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt7af5103fcf4f6e1b7bea
+  atlasIndex: 31322
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt7af5103fcf4f6e1b7bea.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt07a5bca2e213ffa69877
+  atlasIndex: 31323
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt07a5bca2e213ffa69877.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt1af7c855f7181a78a08e
+  atlasIndex: 31324
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt1af7c855f7181a78a08e.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArtb9303a17ac130b4f58a8
+  atlasIndex: 31325
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArtb9303a17ac130b4f58a8.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt118e007124c2e46bd4f7
+  atlasIndex: 31326
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt118e007124c2e46bd4f7.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt8d3aa7dd060c49609ee9
+  atlasIndex: 31327
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt8d3aa7dd060c49609ee9.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArtc744af7ce694d074fd4d
+  atlasIndex: 31328
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArtc744af7ce694d074fd4d.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt8cb59b05b48962a6effe
+  atlasIndex: 31329
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt8cb59b05b48962a6effe.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt065d46653071db54548f
+  atlasIndex: 31330
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt065d46653071db54548f.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArtd428db6b2425105f4a77
+  atlasIndex: 31331
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArtd428db6b2425105f4a77.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArtaadad19766f7b5de3df5
+  atlasIndex: 31332
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArtaadad19766f7b5de3df5.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArtaed0bdf776ceef091659
+  atlasIndex: 31333
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArtaed0bdf776ceef091659.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArte258adbbc8af798e42ce
+  atlasIndex: 31334
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArte258adbbc8af798e42ce.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt198bea71c0746058567d
+  atlasIndex: 31335
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt198bea71c0746058567d.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArte891a0355abdde1122bb
+  atlasIndex: 31336
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArte891a0355abdde1122bb.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt4b4d7b79ffc74347b49e
+  atlasIndex: 31337
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt4b4d7b79ffc74347b49e.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt8013ef5748fc7e86e672
+  atlasIndex: 31338
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt8013ef5748fc7e86e672.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt360fccd7198b0424c15e
+  atlasIndex: 31339
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt360fccd7198b0424c15e.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt71529a176d189b24c136
+  atlasIndex: 31340
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt71529a176d189b24c136.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt6e723a4b80e7eafb2266
+  atlasIndex: 31341
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt6e723a4b80e7eafb2266.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt66eb33a728f7860c1965
+  atlasIndex: 31342
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt66eb33a728f7860c1965.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt6a9927e2237ac0c52943
+  atlasIndex: 31343
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt6a9927e2237ac0c52943.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArtf1c176e3942210ba4989
+  atlasIndex: 31344
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArtf1c176e3942210ba4989.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt690bbe9af06cf12b83b7
+  atlasIndex: 31345
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt690bbe9af06cf12b83b7.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt1a8ecbca8f41f4c00c9c
+  atlasIndex: 31346
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt1a8ecbca8f41f4c00c9c.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArtaf85b9e9e065f5999e95
+  atlasIndex: 31347
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArtaf85b9e9e065f5999e95.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt26c21732d155190ebaa8
+  atlasIndex: 31348
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt26c21732d155190ebaa8.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt8f2fb9023ca13dbeedd6
+  atlasIndex: 31349
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt8f2fb9023ca13dbeedd6.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArte31b397b50403ac6e7c4
+  atlasIndex: 31350
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArte31b397b50403ac6e7c4.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt09c36ee843fafdb88ab6
+  atlasIndex: 31351
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt09c36ee843fafdb88ab6.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArtb02e532db349f45a4f2c
+  atlasIndex: 31352
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArtb02e532db349f45a4f2c.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt2c75c581fa5d7ed43739
+  atlasIndex: 31353
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt2c75c581fa5d7ed43739.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt74f3a791b83838baf9c2
+  atlasIndex: 31354
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt74f3a791b83838baf9c2.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt12e81b77c98e23b8597f
+  atlasIndex: 31355
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt12e81b77c98e23b8597f.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArtbef6a5d301f9fc6f6908
+  atlasIndex: 31356
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArtbef6a5d301f9fc6f6908.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt94d4dfcd0043903625bb
+  atlasIndex: 31357
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt94d4dfcd0043903625bb.png
+- type: cmu3DSurface
+  id: CMU3DShipRecyclerArt494ecbd4c0416446de27
+  atlasIndex: 31358
+  texture: /Textures/CMU14/ThreeD/ShipRecycler/CMU3DShipRecyclerArt494ecbd4c0416446de27.png

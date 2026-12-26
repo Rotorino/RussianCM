@@ -413,7 +413,9 @@ public sealed partial class AdminLogManager : SharedAdminLogManager, IAdminLogMa
         // CMU14 End
 
         // CMU14: DoAdminAlerts(players, message, impact, handler);
-        DoAdminAlerts(players, message, alertImpact, handler);
+        // CMU14: filter chat only, preserving the audit record and Extreme relay.
+        if (CMUSendChatAlert(type, handler.Values))
+            DoAdminAlerts(players, message, alertImpact, handler);
 
         if (preRound)
         {

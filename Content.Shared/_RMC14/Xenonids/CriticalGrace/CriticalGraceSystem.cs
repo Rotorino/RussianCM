@@ -35,9 +35,14 @@ public sealed partial class CriticalGraceSystem : EntitySystem
         if (!_mobState.IsAlive(ent))
             return;
 
-        var grace = EnsureComp<InCriticalGraceComponent>(ent);
+        // CMU14: var grace = EnsureComp<InCriticalGraceComponent>(ent);
         var ev = new GetCriticalGraceTimeEvent(ent.Comp.GraceDuration);
         RaiseLocalEvent(ent, ref ev);
+        // CMU14: resolve Warding before deciding whether to delay critical state.
+        if (ev.Time <= TimeSpan.Zero)
+            return;
+
+        var grace = EnsureComp<InCriticalGraceComponent>(ent);
         grace.GraceEndsAt = _timing.CurTime + ev.Time;
 
         args.State = Shared.Mobs.MobState.Alive;

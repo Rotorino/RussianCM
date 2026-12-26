@@ -1,0 +1,1236 @@
+- type: cmu3DModel
+  id: CMU3DFittingRMCPrefabGreeble1
+  label: RMCPrefabGreeble1
+  status: draft
+  sourcePrototypes:
+  - RMCPrefabGreeble1
+  referencePrototype: RMCPrefabGreeble1
+  referenceRsi: _RMC14/Structures/prefab_greebles.rsi
+  referenceState: antenna1
+  sourceDirections: 1
+  useEntityRotation: true
+  sourceSpriteRotates: true
+  sourceSpriteOffset: 0,0
+  parts: &id001
+  - label: Upright
+    min: -0.0625, -0.4375, 0.71875
+    max: 0.03125, -0.3775, 0.84375
+    color: '#1B1716'
+  - label: Upright
+    min: -0.28125, -0.4375, 0.65625
+    max: 0.25, -0.3775, 0.71875
+    color: '#383838'
+  - label: Upright
+    min: -0.0625, -0.4375, 0.625
+    max: 0.03125, -0.3775, 0.65625
+    color: '#383838'
+  - label: Upright
+    min: -0.28125, -0.4375, 0.5625
+    max: 0.25, -0.3775, 0.625
+    color: '#383838'
+  - label: Upright
+    min: -0.0625, -0.4375, 0.53125
+    max: 0.03125, -0.3775, 0.5625
+    color: '#383838'
+  - label: Upright
+    min: -0.28125, -0.4375, 0.46875
+    max: 0.25, -0.3775, 0.53125
+    color: '#383838'
+  - label: Upright
+    min: -0.28125, -0.4375, 0.34375
+    max: -0.15625, -0.3775, 0.375
+    color: '#383838'
+  - label: Upright
+    min: -0.0625, -0.4375, 0.34375
+    max: 0.03125, -0.3775, 0.46875
+    color: '#383838'
+  - label: Upright
+    min: -0.28125, -0.4375, 0.3125
+    max: 0.03125, -0.3775, 0.34375
+    color: '#383838'
+  - label: Upright
+    min: -0.15625, -0.4375, 0.28125
+    max: 0.125, -0.3775, 0.3125
+    color: '#292826'
+  - label: Upright
+    min: -0.0625, -0.4375, 0.25
+    max: 0.25, -0.3775, 0.28125
+    color: '#383838'
+  - label: Upright
+    min: 0.125, -0.4375, 0.21875
+    max: 0.25, -0.3775, 0.25
+    color: '#292826'
+  - label: Upright
+    min: -0.0625, -0.4375, 0.125
+    max: 0.03125, -0.3775, 0.25
+    color: '#383838'
+  - label: Mounting foot
+    min: -0.125, -0.4375, 0
+    max: 0.09375, -0.2775, 0.125
+    color: '#383838'
+  - label: Original face
+    min: -0.28125, -0.4395, 0
+    max: 0.25, -0.4375, 0.84375
+    color: '#FFFFFF'
+    surface: CMU3DFittingPaintdc731c20c7b5d969736b
+    surfaceAxis: XZ
+  spriteStates:
+    antenna1:
+      frames:
+      - parts: *id001
+      delays:
+      - 1
+  description: Original roof accessory artwork and timing. Mount height follows admitted structural geometry. Housing
+    and post depths are inferred.
+- type: cmu3DModel
+  id: CMU3DFittingRMCPrefabGreeble10
+  label: RMCPrefabGreeble10
+  status: draft
+  sourcePrototypes:
+  - RMCPrefabGreeble10
+  referencePrototype: RMCPrefabGreeble10
+  referenceRsi: _RMC14/Structures/prefab_greebles.rsi
+  referenceState: vent4
+  sourceDirections: 1
+  useEntityRotation: true
+  sourceSpriteRotates: true
+  sourceSpriteOffset: 0,0
+  parts: &id002
+  - label: Module housing
+    min: -0.25, -0.09375, 0
+    max: 0.25, 0.1875, 0.21
+    color: '#FFFFFF'
+    surface: CMU3DFittingPaintfbfee6cf4f40ddbd9558
+    surfaceAxis: XY
+  - label: Module housing
+    min: -0.3125, -0.375, 0
+    max: 0.3125, -0.09375, 0.21
+    color: '#FFFFFF'
+    surface: CMU3DFittingPaint1cef44a9021972e015ab
+    surfaceAxis: XY
+  - label: Module housing
+    min: -0.3125, -0.46875, 0
+    max: 0.3125, -0.375, 0.1365
+    color: '#FFFFFF'
+    surface: CMU3DFittingPaint0dbb690ebd27f5629e87
+    surfaceAxis: XY
+  spriteStates:
+    vent4:
+      frames:
+      - parts: *id002
+      - parts:
+        - label: Module housing
+          min: -0.25, -0.09375, 0
+          max: 0.25, 0.1875, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DFittingPaint88a008d3af68f06877a6
+          surfaceAxis: XY
+        - label: Module housing
+          min: -0.3125, -0.375, 0
+          max: 0.3125, -0.09375, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DFittingPaint1aba660ed40958a57bd7
+          surfaceAxis: XY
+        - label: Module housing
+          min: -0.3125, -0.46875, 0
+          max: 0.3125, -0.375, 0.1365
+          color: '#FFFFFF'
+          surface: CMU3DFittingPaint0dbb690ebd27f5629e87
+          surfaceAxis: XY
+      delays:
+      - 0.1
+      - 0.1
+  description: Original roof accessory artwork and timing. Mount height follows admitted structural geometry. Housing
+    and post depths are inferred.
+- type: cmu3DModel
+  id: CMU3DFittingRMCPrefabGreeble11
+  label: RMCPrefabGreeble11
+  status: draft
+  sourcePrototypes:
+  - RMCPrefabGreeble11
+  referencePrototype: RMCPrefabGreeble11
+  referenceRsi: _RMC14/Structures/prefab_greebles.rsi
+  referenceState: vent5
+  sourceDirections: 1
+  useEntityRotation: true
+  sourceSpriteRotates: true
+  sourceSpriteOffset: 0,0
+  parts: &id003
+  - label: Module housing
+    min: -0.40625, -0.09375, 0
+    max: 0.40625, 0.1875, 0.21
+    color: '#FFFFFF'
+    surface: CMU3DFittingPaint9fc51f72295372b037b4
+    surfaceAxis: XY
+  - label: Module housing
+    min: -0.46875, -0.375, 0
+    max: 0.46875, -0.09375, 0.21
+    color: '#FFFFFF'
+    surface: CMU3DFittingPaintaaee0a6a3fc4b9398a47
+    surfaceAxis: XY
+  - label: Module housing
+    min: -0.46875, -0.46875, 0
+    max: 0.46875, -0.375, 0.1365
+    color: '#FFFFFF'
+    surface: CMU3DFittingPaint57ea51870c39c6cca8a6
+    surfaceAxis: XY
+  spriteStates:
+    vent5:
+      frames:
+      - parts: *id003
+      - parts:
+        - label: Module housing
+          min: -0.40625, -0.09375, 0
+          max: 0.40625, 0.1875, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DFittingPaintdd18111e9a330a81b404
+          surfaceAxis: XY
+        - label: Module housing
+          min: -0.46875, -0.375, 0
+          max: 0.46875, -0.09375, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DFittingPaintbeecd051fc353586feea
+          surfaceAxis: XY
+        - label: Module housing
+          min: -0.46875, -0.46875, 0
+          max: 0.46875, -0.375, 0.1365
+          color: '#FFFFFF'
+          surface: CMU3DFittingPaint57ea51870c39c6cca8a6
+          surfaceAxis: XY
+      delays:
+      - 0.1
+      - 0.1
+  description: Original roof accessory artwork and timing. Mount height follows admitted structural geometry. Housing
+    and post depths are inferred.
+- type: cmu3DModel
+  id: CMU3DFittingRMCPrefabGreeble12
+  label: RMCPrefabGreeble12
+  status: draft
+  sourcePrototypes:
+  - RMCPrefabGreeble12
+  referencePrototype: RMCPrefabGreeble12
+  referenceRsi: _RMC14/Structures/prefab_greebles.rsi
+  referenceState: windsock
+  sourceDirections: 1
+  useEntityRotation: true
+  sourceSpriteRotates: true
+  sourceSpriteOffset: 0,0
+  parts: &id004
+  - label: Upright
+    min: -0.125, -0.5, 0.90625
+    max: 0, -0.44, 0.9375
+    color: '#271F1B'
+  - label: Upright
+    min: -0.15625, -0.5, 0.875
+    max: 0.125, -0.44, 0.90625
+    color: '#271F1B'
+  - label: Upright
+    min: -0.3125, -0.5, 0.84375
+    max: -0.21875, -0.44, 1
+    color: '#504B4B'
+  - label: Upright
+    min: -0.1875, -0.5, 0.84375
+    max: 0.28125, -0.44, 0.875
+    color: '#271F1B'
+  - label: Upright
+    min: -0.3125, -0.5, 0.8125
+    max: 0.40625, -0.44, 0.84375
+    color: '#504B2C'
+  - label: Upright
+    min: -0.3125, -0.5, 0.78125
+    max: -0.21875, -0.44, 0.8125
+    color: '#271F1B'
+  - label: Upright
+    min: -0.1875, -0.5, 0.78125
+    max: 0.4375, -0.44, 0.8125
+    color: '#C87231'
+  - label: Upright
+    min: -0.3125, -0.5, 0.75
+    max: 0.4375, -0.44, 0.78125
+    color: '#B05B2C'
+  - label: Upright
+    min: -0.1875, -0.5, 0.71875
+    max: 0.4375, -0.44, 0.75
+    color: '#7B3B19'
+  - label: Upright
+    min: -0.3125, -0.5, 0.6875
+    max: -0.21875, -0.44, 0.75
+    color: '#3B3533'
+  - label: Upright
+    min: -0.1875, -0.5, 0.6875
+    max: 0.40625, -0.44, 0.71875
+    color: '#7B3B17'
+  - label: Upright
+    min: -0.3125, -0.5, 0.65625
+    max: -0.1875, -0.44, 0.6875
+    color: '#292826'
+  - label: Upright
+    min: -0.15625, -0.5, 0.65625
+    max: 0.28125, -0.44, 0.6875
+    color: '#3B231B'
+  - label: Upright
+    min: -0.1875, -0.5, 0.625
+    max: 0.125, -0.44, 0.65625
+    color: '#271F1B'
+  - label: Upright
+    min: -0.125, -0.5, 0.59375
+    max: 0, -0.44, 0.625
+    color: '#271F1B'
+  - label: Upright
+    min: -0.3125, -0.5, 0.21875
+    max: -0.21875, -0.44, 0.65625
+    color: '#292826'
+  - label: Mounting foot
+    min: -0.40625, -0.5, 0
+    max: -0.125, -0.34, 0.21875
+    color: '#504B4B'
+  - label: Original face
+    min: -0.40625, -0.502, 0
+    max: 0.4375, -0.5, 1
+    color: '#FFFFFF'
+    surface: CMU3DFittingPaintcd4fb974f82037ba57d5
+    surfaceAxis: XZ
+  spriteStates:
+    windsock:
+      frames:
+      - parts: *id004
+      - parts:
+        - label: Upright
+          min: -0.125, -0.5, 0.875
+          max: 0.03125, -0.44, 0.90625
+          color: '#271F1B'
+        - label: Upright
+          min: -0.3125, -0.5, 0.84375
+          max: -0.21875, -0.44, 1
+          color: '#504B4B'
+        - label: Upright
+          min: -0.15625, -0.5, 0.84375
+          max: 0.125, -0.44, 0.875
+          color: '#271F1B'
+        - label: Upright
+          min: -0.3125, -0.5, 0.8125
+          max: 0.125, -0.44, 0.84375
+          color: '#735336'
+        - label: Upright
+          min: -0.3125, -0.5, 0.78125
+          max: -0.21875, -0.44, 0.8125
+          color: '#271F1B'
+        - label: Upright
+          min: -0.1875, -0.5, 0.78125
+          max: 0.28125, -0.44, 0.8125
+          color: '#4F271B'
+        - label: Upright
+          min: -0.3125, -0.5, 0.75
+          max: 0.3125, -0.44, 0.78125
+          color: '#A35B2C'
+        - label: Upright
+          min: -0.1875, -0.5, 0.71875
+          max: 0.375, -0.44, 0.75
+          color: '#B05B2C'
+        - label: Upright
+          min: -0.3125, -0.5, 0.6875
+          max: -0.21875, -0.44, 0.75
+          color: '#3B3533'
+        - label: Upright
+          min: -0.1875, -0.5, 0.6875
+          max: 0.40625, -0.44, 0.71875
+          color: '#B05B2C'
+        - label: Upright
+          min: -0.3125, -0.5, 0.625
+          max: 0.40625, -0.44, 0.6875
+          color: '#7B3B1B'
+        - label: Upright
+          min: -0.15625, -0.5, 0.59375
+          max: 0.25, -0.44, 0.625
+          color: '#271F1B'
+        - label: Upright
+          min: 0.28125, -0.5, 0.59375
+          max: 0.375, -0.44, 0.625
+          color: '#271F1B'
+        - label: Upright
+          min: -0.125, -0.5, 0.5625
+          max: -0.03125, -0.44, 0.59375
+          color: '#271F1B'
+        - label: Upright
+          min: -0.3125, -0.5, 0.21875
+          max: -0.21875, -0.44, 0.625
+          color: '#292826'
+        - label: Mounting foot
+          min: -0.40625, -0.5, 0
+          max: -0.125, -0.34, 0.21875
+          color: '#504B4B'
+        - label: Original face
+          min: -0.40625, -0.502, 0
+          max: 0.40625, -0.5, 1
+          color: '#FFFFFF'
+          surface: CMU3DFittingPaint1b34f47a715b072f0a58
+          surfaceAxis: XZ
+      - parts:
+        - label: Upright
+          min: -0.125, -0.5, 0.90625
+          max: 0, -0.44, 0.9375
+          color: '#271F1B'
+        - label: Upright
+          min: -0.15625, -0.5, 0.875
+          max: 0.125, -0.44, 0.90625
+          color: '#271F1B'
+        - label: Upright
+          min: -0.3125, -0.5, 0.84375
+          max: -0.21875, -0.44, 1
+          color: '#504B4B'
+        - label: Upright
+          min: -0.1875, -0.5, 0.84375
+          max: 0.28125, -0.44, 0.875
+          color: '#271F1B'
+        - label: Upright
+          min: -0.3125, -0.5, 0.8125
+          max: 0.40625, -0.44, 0.84375
+          color: '#504B2C'
+        - label: Upright
+          min: -0.3125, -0.5, 0.78125
+          max: -0.21875, -0.44, 0.8125
+          color: '#271F1B'
+        - label: Upright
+          min: -0.1875, -0.5, 0.78125
+          max: 0.4375, -0.44, 0.8125
+          color: '#C87231'
+        - label: Upright
+          min: -0.3125, -0.5, 0.75
+          max: 0.4375, -0.44, 0.78125
+          color: '#B05B2C'
+        - label: Upright
+          min: -0.1875, -0.5, 0.71875
+          max: 0.4375, -0.44, 0.75
+          color: '#7B3B19'
+        - label: Upright
+          min: -0.3125, -0.5, 0.6875
+          max: -0.21875, -0.44, 0.75
+          color: '#3B3533'
+        - label: Upright
+          min: -0.1875, -0.5, 0.6875
+          max: 0.40625, -0.44, 0.71875
+          color: '#7B3B17'
+        - label: Upright
+          min: -0.3125, -0.5, 0.65625
+          max: -0.1875, -0.44, 0.6875
+          color: '#292826'
+        - label: Upright
+          min: -0.15625, -0.5, 0.65625
+          max: 0.28125, -0.44, 0.6875
+          color: '#3B231B'
+        - label: Upright
+          min: -0.1875, -0.5, 0.625
+          max: 0.125, -0.44, 0.65625
+          color: '#271F1B'
+        - label: Upright
+          min: -0.125, -0.5, 0.59375
+          max: 0, -0.44, 0.625
+          color: '#271F1B'
+        - label: Upright
+          min: -0.3125, -0.5, 0.21875
+          max: -0.21875, -0.44, 0.65625
+          color: '#292826'
+        - label: Mounting foot
+          min: -0.40625, -0.5, 0
+          max: -0.125, -0.34, 0.21875
+          color: '#504B4B'
+        - label: Original face
+          min: -0.40625, -0.502, 0
+          max: 0.4375, -0.5, 1
+          color: '#FFFFFF'
+          surface: CMU3DFittingPaintcd4fb974f82037ba57d5
+          surfaceAxis: XZ
+      - parts:
+        - label: Upright
+          min: -0.09375, -0.5, 0.9375
+          max: 0, -0.44, 0.96875
+          color: '#271F1B'
+        - label: Upright
+          min: -0.125, -0.5, 0.90625
+          max: 0.28125, -0.44, 0.9375
+          color: '#271F1B'
+        - label: Upright
+          min: -0.15625, -0.5, 0.875
+          max: 0.4375, -0.44, 0.90625
+          color: '#B05B2C'
+        - label: Upright
+          min: -0.3125, -0.5, 0.84375
+          max: -0.21875, -0.44, 1
+          color: '#504B4B'
+        - label: Upright
+          min: -0.1875, -0.5, 0.84375
+          max: 0.46875, -0.44, 0.875
+          color: '#E88A36'
+        - label: Upright
+          min: -0.3125, -0.5, 0.8125
+          max: 0.46875, -0.44, 0.84375
+          color: '#B05B2C'
+        - label: Upright
+          min: -0.3125, -0.5, 0.78125
+          max: -0.21875, -0.44, 0.8125
+          color: '#271F1B'
+        - label: Upright
+          min: -0.1875, -0.5, 0.78125
+          max: 0.4375, -0.44, 0.8125
+          color: '#7B3B1B'
+        - label: Upright
+          min: -0.3125, -0.5, 0.75
+          max: 0.375, -0.44, 0.78125
+          color: '#653B1B'
+        - label: Upright
+          min: -0.3125, -0.5, 0.71875
+          max: -0.21875, -0.44, 0.75
+          color: '#504B4B'
+        - label: Upright
+          min: -0.15625, -0.5, 0.71875
+          max: 0.3125, -0.44, 0.75
+          color: '#4F271B'
+        - label: Upright
+          min: -0.3125, -0.5, 0.6875
+          max: -0.1875, -0.44, 0.71875
+          color: '#271F1B'
+        - label: Upright
+          min: -0.15625, -0.5, 0.6875
+          max: 0.15625, -0.44, 0.71875
+          color: '#7B3B17'
+        - label: Upright
+          min: -0.1875, -0.5, 0.65625
+          max: -0.15625, -0.44, 0.6875
+          color: '#271F1B'
+        - label: Upright
+          min: -0.125, -0.5, 0.65625
+          max: 0.15625, -0.44, 0.6875
+          color: '#271F1B'
+        - label: Upright
+          min: -0.15625, -0.5, 0.625
+          max: 0.03125, -0.44, 0.65625
+          color: '#271F1B'
+        - label: Upright
+          min: -0.09375, -0.5, 0.59375
+          max: -0.03125, -0.44, 0.625
+          color: '#271F1B'
+        - label: Upright
+          min: -0.3125, -0.5, 0.21875
+          max: -0.21875, -0.44, 0.6875
+          color: '#292826'
+        - label: Mounting foot
+          min: -0.40625, -0.5, 0
+          max: -0.125, -0.34, 0.21875
+          color: '#504B4B'
+        - label: Original face
+          min: -0.40625, -0.502, 0
+          max: 0.46875, -0.5, 1
+          color: '#FFFFFF'
+          surface: CMU3DFittingPaint70b463a8090d3eaf595d
+          surfaceAxis: XZ
+      delays:
+      - 0.3
+      - 0.5
+      - 0.2
+      - 0.4
+  description: Original roof accessory artwork and timing. Mount height follows admitted structural geometry. Housing
+    and post depths are inferred.
+- type: cmu3DModel
+  id: CMU3DFittingRMCPrefabGreeble2
+  label: RMCPrefabGreeble2
+  status: draft
+  sourcePrototypes:
+  - RMCPrefabGreeble2
+  referencePrototype: RMCPrefabGreeble2
+  referenceRsi: _RMC14/Structures/prefab_greebles.rsi
+  referenceState: antenna2
+  sourceDirections: 1
+  useEntityRotation: true
+  sourceSpriteRotates: true
+  sourceSpriteOffset: 0,0
+  parts: &id005
+  - label: Upright
+    min: -0.0625, -0.4375, 0.71875
+    max: 0.03125, -0.3775, 0.84375
+    color: '#1B1716'
+  - label: Upright
+    min: -0.28125, -0.4375, 0.65625
+    max: 0.25, -0.3775, 0.71875
+    color: '#383838'
+  - label: Upright
+    min: -0.0625, -0.4375, 0.53125
+    max: 0.03125, -0.3775, 0.65625
+    color: '#383838'
+  - label: Upright
+    min: -0.28125, -0.4375, 0.46875
+    max: 0.25, -0.3775, 0.53125
+    color: '#383838'
+  - label: Upright
+    min: -0.0625, -0.4375, 0.125
+    max: 0.03125, -0.3775, 0.46875
+    color: '#383838'
+  - label: Mounting foot
+    min: -0.125, -0.4375, 0
+    max: 0.09375, -0.2775, 0.125
+    color: '#383838'
+  - label: Original face
+    min: -0.28125, -0.4395, 0
+    max: 0.25, -0.4375, 0.84375
+    color: '#FFFFFF'
+    surface: CMU3DFittingPaintb81e3f47d5fe31419784
+    surfaceAxis: XZ
+  spriteStates:
+    antenna2:
+      frames:
+      - parts: *id005
+      delays:
+      - 1
+  description: Original roof accessory artwork and timing. Mount height follows admitted structural geometry. Housing
+    and post depths are inferred.
+- type: cmu3DModel
+  id: CMU3DFittingRMCPrefabGreeble3
+  label: RMCPrefabGreeble3
+  status: draft
+  sourcePrototypes:
+  - RMCPrefabGreeble3
+  referencePrototype: RMCPrefabGreeble3
+  referenceRsi: _RMC14/Structures/prefab_greebles.rsi
+  referenceState: flagpole
+  sourceDirections: 1
+  useEntityRotation: true
+  sourceSpriteRotates: true
+  sourceSpriteOffset: 0,0
+  parts: &id006
+  - label: Upright
+    min: -0.3125, -0.5, 0.21875
+    max: -0.21875, -0.44, 1
+    color: '#504B4B'
+  - label: Mounting foot
+    min: -0.40625, -0.5, 0
+    max: -0.125, -0.34, 0.21875
+    color: '#504B4B'
+  - label: Original face
+    min: -0.40625, -0.502, 0
+    max: -0.125, -0.5, 1
+    color: '#FFFFFF'
+    surface: CMU3DFittingPainteb403ba9618e15c03427
+    surfaceAxis: XZ
+  spriteStates:
+    flagpole:
+      frames:
+      - parts: *id006
+      delays:
+      - 1
+  description: Original roof accessory artwork and timing. Mount height follows admitted structural geometry. Housing
+    and post depths are inferred.
+- type: cmu3DModel
+  id: CMU3DFittingRMCPrefabGreeble4
+  label: RMCPrefabGreeble4
+  status: draft
+  sourcePrototypes:
+  - RMCPrefabGreeble4
+  referencePrototype: RMCPrefabGreeble4
+  referenceRsi: _RMC14/Structures/prefab_greebles.rsi
+  referenceState: smokestack
+  sourceDirections: 1
+  useEntityRotation: true
+  sourceSpriteRotates: true
+  sourceSpriteOffset: 0,0
+  parts: &id007
+  - label: Upright
+    min: -0.0625, -0.5, 0.90625
+    max: 0.0625, -0.25, 0.9375
+    color: '#292826'
+  - label: Upright
+    min: -0.09375, -0.5, 0.21875
+    max: 0.09375, -0.25, 0.90625
+    color: '#504B4B'
+  - label: Upright
+    min: -0.125, -0.5, 0.1875
+    max: 0.125, -0.25, 0.21875
+    color: '#30302F'
+  - label: Upright
+    min: -0.15625, -0.5, 0.15625
+    max: 0.15625, -0.25, 0.1875
+    color: '#383838'
+  - label: Upright
+    min: -0.1875, -0.5, 0.0625
+    max: 0.1875, -0.25, 0.15625
+    color: '#292826'
+  - label: Upright
+    min: -0.15625, -0.5, 0.03125
+    max: 0.15625, -0.25, 0.0625
+    color: '#979191'
+  - label: Mounting foot
+    min: -0.125, -0.5, 0
+    max: 0.125, -0.25, 0.03125
+    color: '#292826'
+  - label: Original face
+    min: -0.1875, -0.502, 0
+    max: 0.1875, -0.5, 0.9375
+    color: '#FFFFFF'
+    surface: CMU3DFittingPaint7216f5e376ce9084a880
+    surfaceAxis: XZ
+  spriteStates:
+    smokestack:
+      frames:
+      - parts: *id007
+      delays:
+      - 1
+  description: Original roof accessory artwork and timing. Mount height follows admitted structural geometry. Housing
+    and post depths are inferred.
+- type: cmu3DModel
+  id: CMU3DFittingRMCPrefabGreeble5
+  label: RMCPrefabGreeble5
+  status: draft
+  sourcePrototypes:
+  - RMCPrefabGreeble5
+  referencePrototype: RMCPrefabGreeble5
+  referenceRsi: _RMC14/Structures/prefab_greebles.rsi
+  referenceState: solarpanel1
+  sourceDirections: 1
+  useEntityRotation: true
+  sourceSpriteRotates: true
+  sourceSpriteOffset: 0,0
+  parts: &id008
+  - label: Module housing
+    min: -0.40625, -0.21875, 0
+    max: 0.40625, 0.28125, 0.12
+    color: '#FFFFFF'
+    surface: CMU3DFittingPaint4388df96a7f4099ac5fa
+    surfaceAxis: XY
+  - label: Module housing
+    min: -0.40625, -0.3125, 0
+    max: 0.40625, -0.21875, 0.078
+    color: '#FFFFFF'
+    surface: CMU3DFittingPaintaee4672bbfbe97c1924b
+    surfaceAxis: XY
+  spriteStates:
+    solarpanel1:
+      frames:
+      - parts: *id008
+      - parts:
+        - label: Module housing
+          min: -0.40625, -0.21875, 0
+          max: 0.40625, 0.28125, 0.12
+          color: '#FFFFFF'
+          surface: CMU3DFittingPaint4388df96a7f4099ac5fa
+          surfaceAxis: XY
+        - label: Module housing
+          min: -0.40625, -0.3125, 0
+          max: 0.40625, -0.21875, 0.078
+          color: '#FFFFFF'
+          surface: CMU3DFittingPaint7daa527a4c68c15adb51
+          surfaceAxis: XY
+      delays:
+      - 0.5
+      - 0.5
+  description: Original roof accessory artwork and timing. Mount height follows admitted structural geometry. Housing
+    and post depths are inferred.
+- type: cmu3DModel
+  id: CMU3DFittingRMCPrefabGreeble6
+  label: RMCPrefabGreeble6
+  status: draft
+  sourcePrototypes:
+  - RMCPrefabGreeble6
+  referencePrototype: RMCPrefabGreeble6
+  referenceRsi: _RMC14/Structures/prefab_greebles.rsi
+  referenceState: solarpanel2
+  sourceDirections: 1
+  useEntityRotation: true
+  sourceSpriteRotates: true
+  sourceSpriteOffset: 0,0
+  parts: &id009
+  - label: Module housing
+    min: -0.40625, -0.15625, 0
+    max: 0.40625, 0.21875, 0.12
+    color: '#FFFFFF'
+    surface: CMU3DFittingPaint2c3b78a32d1b975a4306
+    surfaceAxis: XY
+  - label: Module housing
+    min: -0.40625, -0.25, 0
+    max: 0.40625, -0.15625, 0.078
+    color: '#FFFFFF'
+    surface: CMU3DFittingPaintaee4672bbfbe97c1924b
+    surfaceAxis: XY
+  spriteStates:
+    solarpanel2:
+      frames:
+      - parts: *id009
+      - parts:
+        - label: Module housing
+          min: -0.40625, -0.15625, 0
+          max: 0.40625, 0.21875, 0.12
+          color: '#FFFFFF'
+          surface: CMU3DFittingPaint2c3b78a32d1b975a4306
+          surfaceAxis: XY
+        - label: Module housing
+          min: -0.40625, -0.25, 0
+          max: 0.40625, -0.15625, 0.078
+          color: '#FFFFFF'
+          surface: CMU3DFittingPaint7daa527a4c68c15adb51
+          surfaceAxis: XY
+      delays:
+      - 0.5
+      - 0.5
+  description: Original roof accessory artwork and timing. Mount height follows admitted structural geometry. Housing
+    and post depths are inferred.
+- type: cmu3DModel
+  id: CMU3DFittingRMCPrefabGreeble7
+  label: RMCPrefabGreeble7
+  status: draft
+  sourcePrototypes:
+  - RMCPrefabGreeble7
+  referencePrototype: RMCPrefabGreeble7
+  referenceRsi: _RMC14/Structures/prefab_greebles.rsi
+  referenceState: vent1
+  sourceDirections: 1
+  useEntityRotation: true
+  sourceSpriteRotates: true
+  sourceSpriteOffset: 0,0
+  parts: &id010
+  - label: Module housing
+    min: -0.03125, 0.125, 0
+    max: 0.0625, 0.15625, 0.21
+    color: '#FFFFFF'
+    surface: CMU3DFittingPaint62eb1c7603311e054d0f
+    surfaceAxis: XY
+  - label: Module housing
+    min: -0.09375, 0.09375, 0
+    max: 0.125, 0.125, 0.21
+    color: '#FFFFFF'
+    surface: CMU3DFittingPaint4cbd254c021a519879d8
+    surfaceAxis: XY
+  - label: Module housing
+    min: -0.1875, 0.0625, 0
+    max: 0.21875, 0.09375, 0.21
+    color: '#FFFFFF'
+    surface: CMU3DFittingPaintd8e46b8ca48a54dc3185
+    surfaceAxis: XY
+  - label: Module housing
+    min: -0.21875, 0, 0
+    max: 0.25, 0.0625, 0.21
+    color: '#FFFFFF'
+    surface: CMU3DFittingPainta17cfd95f245d01627e3
+    surfaceAxis: XY
+  - label: Module housing
+    min: -0.25, -0.09375, 0
+    max: 0.28125, 0, 0.21
+    color: '#FFFFFF'
+    surface: CMU3DFittingPaintf9e47d237242adf19813
+    surfaceAxis: XY
+  - label: Module housing
+    min: -0.21875, -0.15625, 0
+    max: 0.25, -0.09375, 0.21
+    color: '#FFFFFF'
+    surface: CMU3DFittingPaint56d5aa5ad560f77b3b42
+    surfaceAxis: XY
+  - label: Module housing
+    min: -0.1875, -0.1875, 0
+    max: 0.21875, -0.15625, 0.21
+    color: '#FFFFFF'
+    surface: CMU3DFittingPaint824a722899c1c47afcf1
+    surfaceAxis: XY
+  - label: Module housing
+    min: -0.125, -0.21875, 0
+    max: 0.15625, -0.1875, 0.21
+    color: '#FFFFFF'
+    surface: CMU3DFittingPaintf27617fe7f867656b2bc
+    surfaceAxis: XY
+  - label: Module housing
+    min: -0.1875, -0.25, 0
+    max: 0.21875, -0.21875, 0.21
+    color: '#FFFFFF'
+    surface: CMU3DFittingPaint7915a3321c8b5682e93f
+    surfaceAxis: XY
+  - label: Module housing
+    min: -0.21875, -0.375, 0
+    max: 0.25, -0.25, 0.21
+    color: '#FFFFFF'
+    surface: CMU3DFittingPaint697c6c615f2672e7f7a5
+    surfaceAxis: XY
+  - label: Module housing
+    min: -0.21875, -0.40625, 0
+    max: 0.25, -0.375, 0.1365
+    color: '#FFFFFF'
+    surface: CMU3DFittingPaint68443939c8347b773cd4
+    surfaceAxis: XY
+  - label: Module housing
+    min: -0.1875, -0.4375, 0
+    max: 0.21875, -0.40625, 0.1365
+    color: '#FFFFFF'
+    surface: CMU3DFittingPaintcf3c4f5fe91174942307
+    surfaceAxis: XY
+  - label: Module housing
+    min: -0.15625, -0.46875, 0
+    max: 0.1875, -0.4375, 0.1365
+    color: '#FFFFFF'
+    surface: CMU3DFittingPaintb3f023164ea9c2bf68e3
+    surfaceAxis: XY
+  spriteStates:
+    vent1:
+      frames:
+      - parts: *id010
+      - parts:
+        - label: Module housing
+          min: -0.03125, 0.125, 0
+          max: 0.0625, 0.15625, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DFittingPaint62eb1c7603311e054d0f
+          surfaceAxis: XY
+        - label: Module housing
+          min: -0.09375, 0.09375, 0
+          max: 0.125, 0.125, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DFittingPaint4cbd254c021a519879d8
+          surfaceAxis: XY
+        - label: Module housing
+          min: -0.1875, 0.0625, 0
+          max: 0.21875, 0.09375, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DFittingPaintfe11196f51767b94c02a
+          surfaceAxis: XY
+        - label: Module housing
+          min: -0.21875, 0, 0
+          max: 0.25, 0.0625, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DFittingPaint6b5543c4c7bb3c8b2b46
+          surfaceAxis: XY
+        - label: Module housing
+          min: -0.25, -0.09375, 0
+          max: 0.28125, 0, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DFittingPaint3951f7daa468aa81746d
+          surfaceAxis: XY
+        - label: Module housing
+          min: -0.21875, -0.15625, 0
+          max: 0.25, -0.09375, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DFittingPaint911953fdbc714fdbcf2f
+          surfaceAxis: XY
+        - label: Module housing
+          min: -0.1875, -0.1875, 0
+          max: 0.21875, -0.15625, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DFittingPaint92a26a2a4b5b2b8e7541
+          surfaceAxis: XY
+        - label: Module housing
+          min: -0.125, -0.21875, 0
+          max: 0.15625, -0.1875, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DFittingPaintf27617fe7f867656b2bc
+          surfaceAxis: XY
+        - label: Module housing
+          min: -0.1875, -0.25, 0
+          max: 0.21875, -0.21875, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DFittingPaint7915a3321c8b5682e93f
+          surfaceAxis: XY
+        - label: Module housing
+          min: -0.21875, -0.375, 0
+          max: 0.25, -0.25, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DFittingPaint697c6c615f2672e7f7a5
+          surfaceAxis: XY
+        - label: Module housing
+          min: -0.21875, -0.40625, 0
+          max: 0.25, -0.375, 0.1365
+          color: '#FFFFFF'
+          surface: CMU3DFittingPaint68443939c8347b773cd4
+          surfaceAxis: XY
+        - label: Module housing
+          min: -0.1875, -0.4375, 0
+          max: 0.21875, -0.40625, 0.1365
+          color: '#FFFFFF'
+          surface: CMU3DFittingPaintcf3c4f5fe91174942307
+          surfaceAxis: XY
+        - label: Module housing
+          min: -0.15625, -0.46875, 0
+          max: 0.1875, -0.4375, 0.1365
+          color: '#FFFFFF'
+          surface: CMU3DFittingPaintb3f023164ea9c2bf68e3
+          surfaceAxis: XY
+      delays:
+      - 0.2
+      - 0.2
+  description: Original roof accessory artwork and timing. Mount height follows admitted structural geometry. Housing
+    and post depths are inferred.
+- type: cmu3DModel
+  id: CMU3DFittingRMCPrefabGreeble8
+  label: RMCPrefabGreeble8
+  status: draft
+  sourcePrototypes:
+  - RMCPrefabGreeble8
+  referencePrototype: RMCPrefabGreeble8
+  referenceRsi: _RMC14/Structures/prefab_greebles.rsi
+  referenceState: vent2
+  sourceDirections: 1
+  useEntityRotation: true
+  sourceSpriteRotates: true
+  sourceSpriteOffset: 0,0
+  parts: &id011
+  - label: Module housing
+    min: -0.25, -0.25, 0
+    max: 0.25, 0.03125, 0.21
+    color: '#FFFFFF'
+    surface: CMU3DFittingPaint54e3df183d6d37e896f5
+    surfaceAxis: XY
+  - label: Module housing
+    min: -0.3125, -0.40625, 0
+    max: 0.3125, -0.25, 0.21
+    color: '#FFFFFF'
+    surface: CMU3DFittingPaintacb45c624eca9316f419
+    surfaceAxis: XY
+  - label: Module housing
+    min: -0.3125, -0.5, 0
+    max: 0.3125, -0.40625, 0.1365
+    color: '#FFFFFF'
+    surface: CMU3DFittingPaint0dbb690ebd27f5629e87
+    surfaceAxis: XY
+  spriteStates:
+    vent2:
+      frames:
+      - parts: *id011
+      delays:
+      - 1
+  description: Original roof accessory artwork and timing. Mount height follows admitted structural geometry. Housing
+    and post depths are inferred.
+- type: cmu3DModel
+  id: CMU3DFittingRMCPrefabGreeble9
+  label: RMCPrefabGreeble9
+  status: draft
+  sourcePrototypes:
+  - RMCPrefabGreeble9
+  referencePrototype: RMCPrefabGreeble9
+  referenceRsi: _RMC14/Structures/prefab_greebles.rsi
+  referenceState: vent3
+  sourceDirections: 1
+  useEntityRotation: true
+  sourceSpriteRotates: true
+  sourceSpriteOffset: 0,0
+  parts: &id012
+  - label: Module housing
+    min: -0.375, -0.1875, 0
+    max: 0.375, 0.15625, 0.21
+    color: '#FFFFFF'
+    surface: CMU3DFittingPainteea61ac9b534b56ea14f
+    surfaceAxis: XY
+  - label: Module housing
+    min: -0.4375, -0.375, 0
+    max: 0.4375, -0.1875, 0.21
+    color: '#FFFFFF'
+    surface: CMU3DFittingPaint20e3c1c35cdd9434d512
+    surfaceAxis: XY
+  - label: Module housing
+    min: -0.4375, -0.46875, 0
+    max: 0.4375, -0.375, 0.1365
+    color: '#FFFFFF'
+    surface: CMU3DFittingPaint1d939b6a576093829135
+    surfaceAxis: XY
+  spriteStates:
+    vent3:
+      frames:
+      - parts: *id012
+      - parts:
+        - label: Module housing
+          min: -0.375, -0.1875, 0
+          max: 0.375, 0.15625, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DFittingPaint584e0a6cb2b08aa0a69b
+          surfaceAxis: XY
+        - label: Module housing
+          min: -0.4375, -0.375, 0
+          max: 0.4375, -0.1875, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DFittingPaintcf466b0e6336ddffd4e7
+          surfaceAxis: XY
+        - label: Module housing
+          min: -0.4375, -0.46875, 0
+          max: 0.4375, -0.375, 0.1365
+          color: '#FFFFFF'
+          surface: CMU3DFittingPaint1d939b6a576093829135
+          surfaceAxis: XY
+      delays:
+      - 0.1
+      - 0.1
+  description: Original roof accessory artwork and timing. Mount height follows admitted structural geometry. Housing
+    and post depths are inferred.
+- type: cmu3DSurface
+  id: CMU3DFittingPaintdc731c20c7b5d969736b
+  atlasIndex: 9483
+  texture: /Textures/CMU14/ThreeD/PrefabFittings/CMU3DFittingPaintdc731c20c7b5d969736b.png
+- type: cmu3DSurface
+  id: CMU3DFittingPaintfbfee6cf4f40ddbd9558
+  atlasIndex: 9484
+  texture: /Textures/CMU14/ThreeD/PrefabFittings/CMU3DFittingPaintfbfee6cf4f40ddbd9558.png
+- type: cmu3DSurface
+  id: CMU3DFittingPaint1cef44a9021972e015ab
+  atlasIndex: 9485
+  texture: /Textures/CMU14/ThreeD/PrefabFittings/CMU3DFittingPaint1cef44a9021972e015ab.png
+- type: cmu3DSurface
+  id: CMU3DFittingPaint0dbb690ebd27f5629e87
+  atlasIndex: 9486
+  texture: /Textures/CMU14/ThreeD/PrefabFittings/CMU3DFittingPaint0dbb690ebd27f5629e87.png
+- type: cmu3DSurface
+  id: CMU3DFittingPaint88a008d3af68f06877a6
+  atlasIndex: 9487
+  texture: /Textures/CMU14/ThreeD/PrefabFittings/CMU3DFittingPaint88a008d3af68f06877a6.png
+- type: cmu3DSurface
+  id: CMU3DFittingPaint1aba660ed40958a57bd7
+  atlasIndex: 9488
+  texture: /Textures/CMU14/ThreeD/PrefabFittings/CMU3DFittingPaint1aba660ed40958a57bd7.png
+- type: cmu3DSurface
+  id: CMU3DFittingPaint9fc51f72295372b037b4
+  atlasIndex: 9489
+  texture: /Textures/CMU14/ThreeD/PrefabFittings/CMU3DFittingPaint9fc51f72295372b037b4.png
+- type: cmu3DSurface
+  id: CMU3DFittingPaintaaee0a6a3fc4b9398a47
+  atlasIndex: 9490
+  texture: /Textures/CMU14/ThreeD/PrefabFittings/CMU3DFittingPaintaaee0a6a3fc4b9398a47.png
+- type: cmu3DSurface
+  id: CMU3DFittingPaint57ea51870c39c6cca8a6
+  atlasIndex: 9491
+  texture: /Textures/CMU14/ThreeD/PrefabFittings/CMU3DFittingPaint57ea51870c39c6cca8a6.png
+- type: cmu3DSurface
+  id: CMU3DFittingPaintdd18111e9a330a81b404
+  atlasIndex: 9492
+  texture: /Textures/CMU14/ThreeD/PrefabFittings/CMU3DFittingPaintdd18111e9a330a81b404.png
+- type: cmu3DSurface
+  id: CMU3DFittingPaintbeecd051fc353586feea
+  atlasIndex: 9493
+  texture: /Textures/CMU14/ThreeD/PrefabFittings/CMU3DFittingPaintbeecd051fc353586feea.png
+- type: cmu3DSurface
+  id: CMU3DFittingPaintcd4fb974f82037ba57d5
+  atlasIndex: 9494
+  texture: /Textures/CMU14/ThreeD/PrefabFittings/CMU3DFittingPaintcd4fb974f82037ba57d5.png
+- type: cmu3DSurface
+  id: CMU3DFittingPaint1b34f47a715b072f0a58
+  atlasIndex: 9495
+  texture: /Textures/CMU14/ThreeD/PrefabFittings/CMU3DFittingPaint1b34f47a715b072f0a58.png
+- type: cmu3DSurface
+  id: CMU3DFittingPaint70b463a8090d3eaf595d
+  atlasIndex: 9496
+  texture: /Textures/CMU14/ThreeD/PrefabFittings/CMU3DFittingPaint70b463a8090d3eaf595d.png
+- type: cmu3DSurface
+  id: CMU3DFittingPaintb81e3f47d5fe31419784
+  atlasIndex: 9497
+  texture: /Textures/CMU14/ThreeD/PrefabFittings/CMU3DFittingPaintb81e3f47d5fe31419784.png
+- type: cmu3DSurface
+  id: CMU3DFittingPainteb403ba9618e15c03427
+  atlasIndex: 9498
+  texture: /Textures/CMU14/ThreeD/PrefabFittings/CMU3DFittingPainteb403ba9618e15c03427.png
+- type: cmu3DSurface
+  id: CMU3DFittingPaint7216f5e376ce9084a880
+  atlasIndex: 9499
+  texture: /Textures/CMU14/ThreeD/PrefabFittings/CMU3DFittingPaint7216f5e376ce9084a880.png
+- type: cmu3DSurface
+  id: CMU3DFittingPaint4388df96a7f4099ac5fa
+  atlasIndex: 9586
+  texture: /Textures/CMU14/ThreeD/PrefabFittings/CMU3DFittingPaint4388df96a7f4099ac5fa.png
+- type: cmu3DSurface
+  id: CMU3DFittingPaintaee4672bbfbe97c1924b
+  atlasIndex: 9587
+  texture: /Textures/CMU14/ThreeD/PrefabFittings/CMU3DFittingPaintaee4672bbfbe97c1924b.png
+- type: cmu3DSurface
+  id: CMU3DFittingPaint7daa527a4c68c15adb51
+  atlasIndex: 9588
+  texture: /Textures/CMU14/ThreeD/PrefabFittings/CMU3DFittingPaint7daa527a4c68c15adb51.png
+- type: cmu3DSurface
+  id: CMU3DFittingPaint2c3b78a32d1b975a4306
+  atlasIndex: 9589
+  texture: /Textures/CMU14/ThreeD/PrefabFittings/CMU3DFittingPaint2c3b78a32d1b975a4306.png
+- type: cmu3DSurface
+  id: CMU3DFittingPaint62eb1c7603311e054d0f
+  atlasIndex: 9590
+  texture: /Textures/CMU14/ThreeD/PrefabFittings/CMU3DFittingPaint62eb1c7603311e054d0f.png
+- type: cmu3DSurface
+  id: CMU3DFittingPaint4cbd254c021a519879d8
+  atlasIndex: 9591
+  texture: /Textures/CMU14/ThreeD/PrefabFittings/CMU3DFittingPaint4cbd254c021a519879d8.png
+- type: cmu3DSurface
+  id: CMU3DFittingPaintd8e46b8ca48a54dc3185
+  atlasIndex: 9592
+  texture: /Textures/CMU14/ThreeD/PrefabFittings/CMU3DFittingPaintd8e46b8ca48a54dc3185.png
+- type: cmu3DSurface
+  id: CMU3DFittingPainta17cfd95f245d01627e3
+  atlasIndex: 9593
+  texture: /Textures/CMU14/ThreeD/PrefabFittings/CMU3DFittingPainta17cfd95f245d01627e3.png
+- type: cmu3DSurface
+  id: CMU3DFittingPaintf9e47d237242adf19813
+  atlasIndex: 9594
+  texture: /Textures/CMU14/ThreeD/PrefabFittings/CMU3DFittingPaintf9e47d237242adf19813.png
+- type: cmu3DSurface
+  id: CMU3DFittingPaint56d5aa5ad560f77b3b42
+  atlasIndex: 9595
+  texture: /Textures/CMU14/ThreeD/PrefabFittings/CMU3DFittingPaint56d5aa5ad560f77b3b42.png
+- type: cmu3DSurface
+  id: CMU3DFittingPaint824a722899c1c47afcf1
+  atlasIndex: 9596
+  texture: /Textures/CMU14/ThreeD/PrefabFittings/CMU3DFittingPaint824a722899c1c47afcf1.png
+- type: cmu3DSurface
+  id: CMU3DFittingPaintf27617fe7f867656b2bc
+  atlasIndex: 9597
+  texture: /Textures/CMU14/ThreeD/PrefabFittings/CMU3DFittingPaintf27617fe7f867656b2bc.png
+- type: cmu3DSurface
+  id: CMU3DFittingPaint7915a3321c8b5682e93f
+  atlasIndex: 9598
+  texture: /Textures/CMU14/ThreeD/PrefabFittings/CMU3DFittingPaint7915a3321c8b5682e93f.png
+- type: cmu3DSurface
+  id: CMU3DFittingPaint697c6c615f2672e7f7a5
+  atlasIndex: 9599
+  texture: /Textures/CMU14/ThreeD/PrefabFittings/CMU3DFittingPaint697c6c615f2672e7f7a5.png
+- type: cmu3DSurface
+  id: CMU3DFittingPaint68443939c8347b773cd4
+  atlasIndex: 9600
+  texture: /Textures/CMU14/ThreeD/PrefabFittings/CMU3DFittingPaint68443939c8347b773cd4.png
+- type: cmu3DSurface
+  id: CMU3DFittingPaintcf3c4f5fe91174942307
+  atlasIndex: 9601
+  texture: /Textures/CMU14/ThreeD/PrefabFittings/CMU3DFittingPaintcf3c4f5fe91174942307.png
+- type: cmu3DSurface
+  id: CMU3DFittingPaintb3f023164ea9c2bf68e3
+  atlasIndex: 9602
+  texture: /Textures/CMU14/ThreeD/PrefabFittings/CMU3DFittingPaintb3f023164ea9c2bf68e3.png
+- type: cmu3DSurface
+  id: CMU3DFittingPaintfe11196f51767b94c02a
+  atlasIndex: 9603
+  texture: /Textures/CMU14/ThreeD/PrefabFittings/CMU3DFittingPaintfe11196f51767b94c02a.png
+- type: cmu3DSurface
+  id: CMU3DFittingPaint6b5543c4c7bb3c8b2b46
+  atlasIndex: 9604
+  texture: /Textures/CMU14/ThreeD/PrefabFittings/CMU3DFittingPaint6b5543c4c7bb3c8b2b46.png
+- type: cmu3DSurface
+  id: CMU3DFittingPaint3951f7daa468aa81746d
+  atlasIndex: 9605
+  texture: /Textures/CMU14/ThreeD/PrefabFittings/CMU3DFittingPaint3951f7daa468aa81746d.png
+- type: cmu3DSurface
+  id: CMU3DFittingPaint911953fdbc714fdbcf2f
+  atlasIndex: 9606
+  texture: /Textures/CMU14/ThreeD/PrefabFittings/CMU3DFittingPaint911953fdbc714fdbcf2f.png
+- type: cmu3DSurface
+  id: CMU3DFittingPaint92a26a2a4b5b2b8e7541
+  atlasIndex: 9607
+  texture: /Textures/CMU14/ThreeD/PrefabFittings/CMU3DFittingPaint92a26a2a4b5b2b8e7541.png
+- type: cmu3DSurface
+  id: CMU3DFittingPaint54e3df183d6d37e896f5
+  atlasIndex: 9608
+  texture: /Textures/CMU14/ThreeD/PrefabFittings/CMU3DFittingPaint54e3df183d6d37e896f5.png
+- type: cmu3DSurface
+  id: CMU3DFittingPaintacb45c624eca9316f419
+  atlasIndex: 9609
+  texture: /Textures/CMU14/ThreeD/PrefabFittings/CMU3DFittingPaintacb45c624eca9316f419.png
+- type: cmu3DSurface
+  id: CMU3DFittingPainteea61ac9b534b56ea14f
+  atlasIndex: 9610
+  texture: /Textures/CMU14/ThreeD/PrefabFittings/CMU3DFittingPainteea61ac9b534b56ea14f.png
+- type: cmu3DSurface
+  id: CMU3DFittingPaint20e3c1c35cdd9434d512
+  atlasIndex: 9611
+  texture: /Textures/CMU14/ThreeD/PrefabFittings/CMU3DFittingPaint20e3c1c35cdd9434d512.png
+- type: cmu3DSurface
+  id: CMU3DFittingPaint1d939b6a576093829135
+  atlasIndex: 9612
+  texture: /Textures/CMU14/ThreeD/PrefabFittings/CMU3DFittingPaint1d939b6a576093829135.png
+- type: cmu3DSurface
+  id: CMU3DFittingPaint584e0a6cb2b08aa0a69b
+  atlasIndex: 9613
+  texture: /Textures/CMU14/ThreeD/PrefabFittings/CMU3DFittingPaint584e0a6cb2b08aa0a69b.png
+- type: cmu3DSurface
+  id: CMU3DFittingPaintcf466b0e6336ddffd4e7
+  atlasIndex: 9614
+  texture: /Textures/CMU14/ThreeD/PrefabFittings/CMU3DFittingPaintcf466b0e6336ddffd4e7.png

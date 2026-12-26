@@ -24,7 +24,9 @@ public sealed partial class WaterTestMapSystem : EntitySystem
     public override void Initialize()
     {
         SubscribeLocalEvent<PlayerBeforeSpawnEvent>(OnBeforeSpawn);
-        SubscribeLocalEvent<WaterTestSubjectComponent, MapInitEvent>(OnSubjectMapInit);
+        // Apply test invulnerability after xenos initialize their legacy spawn mute.
+        SubscribeLocalEvent<WaterTestSubjectComponent, MapInitEvent>(OnSubjectMapInit,
+            after: [typeof(XenoSystem)]);
     }
 
     private void OnBeforeSpawn(PlayerBeforeSpawnEvent args)

@@ -1,0 +1,5 @@
+# Wheelchairs
+
+RMCWheelchair retains the original four wheelchair views, including low-alpha fringe pixels. The stock direction selects the corresponding upright assembly. Wheel spacing, seat depth and hidden frame faces are inferred. West has one transparent bottom row, so its painted tire contacts the floor one pixel below the unadjusted frame. All six saved chairs have only transforms. Stock systems continue to own straps, pilot movement and rider visibility. No rider is baked into the chair.
+
+_RMC14/Structures/Furniture/chairs.rsi. CC-BY-SA-3.0. Taken from cmss13 at https://github.com/cmss13-devs/cmss13/blob/9dd2c0d0a1c21e3c9bddbad1321c63fd886f61cf/icons/obj/objects.dmi, https://github.com/cmss13-devs/cmss13/blob/6a955a3c180f3efcf3b997c230fff4d634eb0629/icons/obj/structures/machinery/yautja_machines.dmi, ai_interface_chair taken from cmss13-pve at https://github.com/cmss13-devs/cmss13-pve/blob/master/icons/obj/objects.dmi, comfychair_echo and _foxtrot by CatAndHats (github) based on comfychair_delta

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Inventory Garrison's saved entities and sprite resources without loading huge map YAML.
+"""Inventory configured game maps' saved entities and sprite resources without loading huge map YAML.
 
 Requires PyYAML (``python -m pip install PyYAML==6.0.3``). This is a static art
 planning tool, not a replacement for Robust's prototype loader. Component fields
@@ -107,13 +107,43 @@ class Resolver:
         return result
 
 
-def load_prototypes(root: Path) -> tuple[dict[str, dict[str, dict]], list[dict], int]:
+def expand_variants(prototype: dict) -> list[dict]:
+    """Select matching CreateVariants fields at each ID index before resolving parents."""
+    identifier = prototype.get("id")
+    if not isinstance(identifier, dict) or identifier.get("__type_tag__") != "CreateVariants":
+        return [prototype]
+    ids = identifier.get("values")
+    if not isinstance(ids, list) or not all(isinstance(uid, str) for uid in ids):
+        raise ValueError("CreateVariants id requires a list of prototype names")
+
+    def select(node, index):
+        if isinstance(node, list):
+            return [select(child, index) for child in node]
+        if not isinstance(node, dict):
+            return node
+        result = {}
+        for key, value in node.items():
+            if isinstance(value, dict) and value.get("__type_tag__") == "CreateVariants":
+                choices = value.get("sequences", value.get("values"))
+                if not isinstance(choices, list) or index >= len(choices):
+                    raise ValueError(f"{ids[index]} has no variant for field {key}")
+                result[key] = deepcopy(choices[index])
+            else:
+                result[key] = select(value, index)
+        return result
+
+    return [select(prototype, index) for index in range(len(ids))]
+
+
+def load_prototypes(root: Path, *, include_art: bool = True) -> tuple[dict[str, dict[str, dict]], list[dict], int]:
     kinds: dict[str, dict[str, dict]] = defaultdict(dict)
     issues: list[dict] = []
     file_count = 0
-    # Authoring tools need both optional libraries even though gameplay loads them on demand.
-    for prototype_root in (root / "Resources/Prototypes", root / "Content.CMU/Resources/Prototypes",
-                           root / "Content.CMU/Resources/ThreeD/Prototypes"):
+    prototype_roots = [root / "RobustToolbox/Resources/EnginePrototypes", root / "Resources/Prototypes",
+                       root / "Content.CMU/Resources/Prototypes"]
+    if include_art:
+        prototype_roots.append(root / "Content.CMU/Resources/ThreeD/Prototypes")
+    for prototype_root in prototype_roots:
         for path in sorted(prototype_root.rglob("*.yml")):
             file_count += 1
             relative = path.relative_to(root).as_posix()
@@ -124,17 +154,27 @@ def load_prototypes(root: Path) -> tuple[dict[str, dict[str, dict]], list[dict],
                 continue
             if not isinstance(documents, list):
                 continue
-            for item in documents:
-                if not isinstance(item, dict) or not isinstance(item.get("id"), str):
+            for declaration in documents:
+                if not isinstance(declaration, dict):
                     continue
-                kind, prototype_id = item.get("type"), item["id"]
-                if not isinstance(kind, str):
+                try:
+                    variants = expand_variants(declaration)
+                except ValueError as error:
+                    issues.append({"kind": "variant_error", "source": relative, "message": str(error)})
                     continue
-                if prototype_id in kinds[kind]:
-                    issues.append({"kind": "duplicate_prototype", "type": kind, "id": prototype_id,
-                                   "sources": [kinds[kind][prototype_id]["_source"], relative]})
-                item["_source"] = relative
-                kinds[kind][prototype_id] = item
+                for item in variants:
+                    if item.get("type") == "decal" and type(item.get("id")) is int:
+                        item["id"] = str(item["id"])
+                    if not isinstance(item.get("id"), str):
+                        continue
+                    kind, prototype_id = item.get("type"), item["id"]
+                    if not isinstance(kind, str):
+                        continue
+                    if prototype_id in kinds[kind]:
+                        issues.append({"kind": "duplicate_prototype", "type": kind, "id": prototype_id,
+                                       "sources": [kinds[kind][prototype_id]["_source"], relative]})
+                    item["_source"] = relative
+                    kinds[kind][prototype_id] = item
     return dict(kinds), issues, file_count
 
 
@@ -142,7 +182,7 @@ def resource_path(root: Path, reference: str) -> Path | None:
     relative = reference.replace("\\", "/").lstrip("/")
     if ".." in Path(relative).parts:
         return None
-    for resource_root in (root / "Content.CMU/Resources", root / "Resources"):
+    for resource_root in (root / "Content.CMU/Resources", root / "Resources", root / "RobustToolbox/Resources"):
         path = resource_root / relative
         if path.exists():
             return path
@@ -244,24 +284,76 @@ def classification(components: dict[str, dict]) -> str:
     return "visual"
 
 
-def build_inventory(root: Path) -> dict:
-    kinds, issues, file_count = load_prototypes(root)
+GARRISON_MAPS = {"classic": "stablegarrison", "redux": "StableGarrisonRedux"}
+
+
+def map_sources(root: Path, game_maps: dict, names: list[str] | None, all_cmu_maps: bool) -> dict:
+    """Return selected gameMap definitions and standalone CMU map/grid resources."""
+    resource_root = root / "Content.CMU/Resources"
+    if all_cmu_maps:
+        selected = {uid: entry for uid, entry in sorted(game_maps.items())
+                    if entry["_source"].startswith("Content.CMU/Resources/Prototypes/")}
+        configured = {path for entry in selected.values() for path in
+                      [entry["mapPath"], *entry.get("mapsBelow", []), *entry.get("mapsAbove", [])]}
+        for file in sorted((resource_root / "Maps").rglob("*.yml")):
+            reference = "/" + file.relative_to(resource_root).as_posix()
+            if reference not in configured:
+                selected[reference] = {"mapPath": reference, "mapName": file.stem}
+        return selected
+
+    selected = {}
+    for name in names or GARRISON_MAPS:
+        if name.startswith("/Maps/") and name.endswith(".yml") and resource_path(root, name):
+            selected[name] = {"mapPath": name, "mapName": Path(name).stem}
+        elif GARRISON_MAPS.get(name, name) in game_maps:
+            selected[name] = game_maps[GARRISON_MAPS.get(name, name)]
+        else:
+            raise ValueError(f"Unknown gameMap prototype or map resource: {name}")
+    return selected
+
+
+def build_inventory(root: Path, *, map_ids: list[str] | None = None, all_cmu_maps: bool = False) -> dict:
+    kinds, issues, file_count = load_prototypes(root, include_art=False)
     entities = Resolver(kinds.get("entity", {}))
     totals: Counter[str] = Counter()
     variants: dict[str, Counter] = {}
     maps: list[dict] = []
     all_tiles: set[str] = set()
-    for variant, prototype_id in (("classic", "stablegarrison"), ("redux", "StableGarrisonRedux")):
-        definition = kinds["gameMap"][prototype_id]
+    selected = map_sources(root, kinds["gameMap"], map_ids, all_cmu_maps)
+    migration_file = resource_path(root, "/migration.yml")
+    migrations = {}
+    if migration_file:
+        # MapMigrationSystem consumes scalar node text, including quoted empty strings and "null".
+        with migration_file.open(encoding="utf-8-sig") as stream:
+            mapping = next(yaml.load_all(stream, Loader=yaml.BaseLoader), None) or {}
+        migrations = {key: value if value.strip() and value != "null" else None
+                      for key, value in mapping.items() if isinstance(value, str)}
+    used_migrations = {}
+    tile_aliases = {key: alias["target"] for key, alias in kinds.get("tileAlias", {}).items()}
+    used_tile_aliases = {}
+    deleted_counts = Counter()
+    scans = {}
+    for variant, definition in selected.items():
         variant_counts: Counter[str] = Counter()
         paths = [definition["mapPath"], *definition.get("mapsBelow", []), *definition.get("mapsAbove", [])]
         for reference in paths:
             path = resource_path(root, reference)
             if path is None:
                 raise FileNotFoundError(reference)
-            scanned = scan_map(path)
-            scanned.update({"variant": variant, "path": path.relative_to(root).as_posix()})
-            variant_counts.update(scanned["prototypeCounts"])
+            if path not in scans:
+                scans[path] = scan_map(path)
+            scanned = {**scans[path], "variant": variant, "path": path.relative_to(root).as_posix()}
+            for saved_id, count in scanned["prototypeCounts"].items():
+                target = migrations.get(saved_id, saved_id)
+                if target != saved_id:
+                    used_migrations[saved_id] = target
+                if target is None:
+                    deleted_counts[variant] += count
+                else:
+                    variant_counts[target] += count
+            saved_tiles = scanned["tilePalette"]
+            used_tile_aliases.update((tile, tile_aliases[tile]) for tile in saved_tiles if tile in tile_aliases)
+            scanned["tilePalette"] = sorted({tile_aliases.get(tile, tile) for tile in saved_tiles})
             all_tiles.update(scanned["tilePalette"])
             maps.append(scanned)
         variants[variant] = variant_counts
@@ -300,6 +392,8 @@ def build_inventory(root: Path) -> dict:
                       "ancestors": effective["_ancestors"], "classification": classification(components),
                       "sprite": sprite, "icon": icon, "resources": references,
                       "components": sorted(components)})
+        if "RandomSprite" in components:
+            entry["randomSpriteChoices"] = components["RandomSprite"].get("available", [])
         for reference in sorted(set(references + sprite_resources(icon))):
             if reference not in resources:
                 resources[reference] = inspect_resource(root, reference)
@@ -320,7 +414,7 @@ def build_inventory(root: Path) -> dict:
             # Family is a resource grouping, NOT a claim that these entities share one model.
             key = "|".join(references) if references else "dynamic:" + prototype_id
             family = families.setdefault(key, {"id": key, "resources": references, "prototypeIds": [],
-                                              "instanceCount": 0, "instanceCounts": {"classic": 0, "redux": 0}})
+                                              "instanceCount": 0, "instanceCounts": dict.fromkeys(variants, 0)})
             family["prototypeIds"].append(prototype_id)
             family["instanceCount"] += count
             for variant in variants:
@@ -332,7 +426,8 @@ def build_inventory(root: Path) -> dict:
         try:
             tile = tile_resolver.resolve(tile_id)
             entry = {"id": tile_id, "source": tile["_source"], "sprite": tile.get("sprite"),
-                     "edgeSprites": tile.get("edgeSprites", {}), "variants": tile.get("variants", 1),
+                     "edgeSprites": tile.get("edgeSprites", {}), "edgeSpritePriority": tile.get("edgeSpritePriority", 0),
+                     "variants": tile.get("variants", 1),
                      "allowRotationMirror": tile.get("allowRotationMirror", False),
                      "isSubfloor": tile.get("isSubfloor", False)}
             references = [entry["sprite"], *entry["edgeSprites"].values()]
@@ -349,7 +444,8 @@ def build_inventory(root: Path) -> dict:
     category_instances = Counter()
     for entry in prototypes:
         category_instances[entry["classification"]] += entry["instanceCount"]
-    return {"schemaVersion": 1,
+    from planet_grid_decals import source_definitions
+    return {"schemaVersion": 1, "decalDefinitions":source_definitions(kinds),
             "scope": {"runtimeSpawnClosureCovered": False, "mapInstanceSpriteOverridesApplied": False,
                       "entityInheritance": "child fields, then first-parent fields; components merged by type",
                       "limitations": [
@@ -361,8 +457,9 @@ def build_inventory(root: Path) -> dict:
                           "Tile palettes can contain unused entries; tile occurrence counts are not measured.",
                           "Anonymous saved entities are counted but their custom sprites are not inventoried."]},
             "summary": {"prototypeFilesRead": file_count, "entityPrototypesIndexed": len(entities.prototypes),
-                        "mapFilesRead": len(maps), "namedPrototypeCount": len(prototypes),
-                        "savedEntityCount": sum(totals.values()), "anonymousEntityCount": totals.get("", 0),
+                        "mapFilesRead": len(scans), "namedPrototypeCount": len(prototypes),
+                        "savedEntityCount": sum(totals.values()) + sum(deleted_counts.values()),
+                        "deletedByMapMigration": sum(deleted_counts.values()), "anonymousEntityCount": totals.get("", 0),
                         "classificationPrototypeCounts": dict(sorted(category_counts.items())),
                         "classificationInstanceCounts": dict(sorted(category_instances.items())),
                         "spriteFamilyCount": len(families), "tilePaletteCount": len(tiles),
@@ -371,8 +468,9 @@ def build_inventory(root: Path) -> dict:
                         "prototypeLoadIssueCount": len(issues),
                         "mapMetadataCountMismatches": sum(not item["metadataCountMatches"] for item in maps),
                         "variants": {variant: {"namedPrototypeCount": len([key for key in counts if key]),
-                                               "savedEntityCount": sum(counts.values())}
+                                               "savedEntityCount": sum(counts.values()) + deleted_counts[variant]}
                                      for variant, counts in variants.items()}},
+            "mapPrototypeMigrations": used_migrations, "mapTileMigrations": used_tile_aliases,
             "maps": maps, "prototypes": prototypes, "knownEntityPrototypeIds": sorted(entities.prototypes),
             "families": ordered_families, "tiles": tiles,
             "resources": dict(sorted(resources.items())), "loadIssues": issues}
@@ -380,9 +478,9 @@ def build_inventory(root: Path) -> dict:
 
 def markdown_summary(inventory: dict) -> str:
     summary = inventory["summary"]
-    lines = ["# Garrison static 3D asset inventory", "",
+    lines = ["# Static 3D map asset inventory", "",
              "Generated by `python Tools/three_d/inventory.py`; do not edit by hand.", "",
-             f"Scanned {summary['mapFilesRead']} currently configured map files and "
+             f"Scanned {summary['mapFilesRead']} distinct saved map and grid files and "
              f"{summary['prototypeFilesRead']} prototype files. "
              f"{summary['savedEntityCount']:,} saved entities reference "
              f"{summary['namedPrototypeCount']:,} distinct named entity prototypes.", "",
@@ -429,8 +527,13 @@ def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--root", type=Path, default=Path(__file__).resolve().parents[2])
     parser.add_argument("--output", type=Path, default=Path(__file__).resolve().parent / "generated")
+    selection = parser.add_mutually_exclusive_group()
+    selection.add_argument("--map", dest="map_ids", metavar="GAME_MAP", action="append",
+                           help="Inventory a gameMap ID or /Maps/ resource path (repeatable). Defaults to classic and redux.")
+    selection.add_argument("--all-cmu-maps", action="store_true",
+                           help="Inventory CMU gameMap definitions and all remaining CMU saved maps and grids.")
     args = parser.parse_args()
-    inventory = build_inventory(args.root.resolve())
+    inventory = build_inventory(args.root.resolve(), map_ids=args.map_ids, all_cmu_maps=args.all_cmu_maps)
     args.output.mkdir(parents=True, exist_ok=True)
     (args.output / "inventory.json").write_text(json.dumps(inventory, indent=2, ensure_ascii=False) + "\n",
                                                encoding="utf-8")

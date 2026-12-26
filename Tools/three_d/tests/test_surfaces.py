@@ -46,7 +46,8 @@ class SurfaceTests(unittest.TestCase):
                 self.assertEqual(document['samplers'][0]['magFilter'], 9728)
 
     def test_fractional_source_or_paint_alpha_exports_blending_with_original_pixels(self):
-        for source_alpha, paint in ((128, '#FFFFFF'), (255, '#FFFFFF80')):
+        for source_alpha, paint in ((1, '#FFFFFF'), (64, '#FFFFFF'), (127, '#FFFFFF'),
+                                    (128, '#FFFFFF'), (255, '#FFFFFF80')):
             with self.subTest(source_alpha=source_alpha, paint=paint):
                 self.image.putpixel((0, 0), (0, 0, 0, source_alpha))
                 model = self.model()

@@ -88,6 +88,16 @@ public static partial class PoolManager
     {
         var pair = await Instance.GetPair(settings, testContext);
         pair.MarkBorrowed(); // CMU14: so a stale double dispose from the last borrower can't kill this test's pair
+        // CMU14: share the immutable 3D assets only between compatible test cases.
+        try
+        {
+            await pair.PrepareThreeDLibrary(testContext?.FullName);
+        }
+        catch
+        {
+            await pair.DisposeAsync();
+            throw;
+        }
         return pair;
     }
 

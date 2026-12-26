@@ -1,0 +1,1879 @@
+- type: cmu3DModel
+  id: CMU3DShipLockerCargo
+  label: Cargo locker
+  status: draft
+  sourcePrototypes:
+  - CMLockerCargo
+  referencePrototype: CMLockerCargo
+  referenceRsi: _RMC14/Structures/Storage/Lockers/cargo.rsi
+  referenceState: locked
+  sourceDirections: 1
+  sourceSpriteOffset: 0,0
+  spriteStates:
+    locked:
+      frames:
+      - parts: &id015
+        - &id001
+          label: Left stile
+          min: -0.25, -0.11, 0.0
+          max: -0.1875, 0.286, 1.7647058823529411
+          color: '#3D4044'
+          shape: Box
+        - &id002
+          label: Left stile paint
+          min: -0.25, -0.11045, 0.0
+          max: -0.1875, -0.11, 1.7647058823529411
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArtb3d43d71ca6a576125c6
+          surfaceAxis: XZ
+        - &id003
+          label: Right stile
+          min: 0.15625, -0.11, 0.0
+          max: 0.21875, 0.286, 1.7647058823529411
+          color: '#3D4044'
+          shape: Box
+        - &id004
+          label: Right stile paint
+          min: 0.15625, -0.11045, 0.0
+          max: 0.21875, -0.11, 1.7647058823529411
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArtb92462d3b4461d26f01e
+          surfaceAxis: XZ
+        - &id005
+          label: Folded header
+          min: -0.1875, -0.11, 1.411764705882353
+          max: 0.15625, 0.286, 1.7647058823529411
+          color: '#6F7274'
+          shape: Box
+        - &id006
+          label: Folded header paint
+          min: -0.1875, -0.11045, 1.411764705882353
+          max: 0.15625, -0.11, 1.7647058823529411
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArtf93ec624d8f1f00d7a1d
+          surfaceAxis: XZ
+        - &id007
+          label: Bottom sill
+          min: -0.1875, -0.11, 0.0
+          max: 0.15625, 0.286, 0.11764705882352941
+          color: '#414348'
+          shape: Box
+        - &id008
+          label: Bottom sill paint
+          min: -0.1875, -0.11045, 0.0
+          max: 0.15625, -0.11, 0.11764705882352941
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArtaa25f9da39b9ced08de2
+          surfaceAxis: XZ
+        - &id009
+          label: Recessed back
+          min: -0.1875, 0.2725, 0.11764705882352941
+          max: 0.15625, 0.286, 1.411764705882353
+          color: '#494B4C'
+          shape: Box
+        - &id010
+          label: Recessed back paint
+          min: -0.1875, 0.27205, 0.11764705882352941
+          max: 0.15625, 0.2725, 1.411764705882353
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArt1a979aa1ef491d0874fd
+          surfaceAxis: XZ
+        - &id011
+          label: Shelf 12
+          min: -0.1875, -0.1001, 1.0
+          max: 0.15625, 0.2725, 1.0588235294117647
+          color: '#545758'
+          shape: Box
+        - &id012
+          label: Shelf 12 paint
+          min: -0.1875, -0.10055, 1.0
+          max: 0.15625, -0.1001, 1.0588235294117647
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArtbc999b677c8f609361a1
+          surfaceAxis: XZ
+        - &id013
+          label: Steel door
+          min: -0.1875, -0.12215, 0.11764705882352941
+          max: 0.15625, -0.1091, 1.411764705882353
+          color: '#4F3914'
+          shape: Box
+        - &id014
+          label: Steel door paint
+          min: -0.1875, -0.1226, 0.11764705882352941
+          max: 0.15625, -0.12215, 1.411764705882353
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArt02be2c344469d01ffbd9
+          surfaceAxis: XZ
+        - label: Lock lamp
+          min: 0.09375, -0.1235, 0.7058823529411765
+          max: 0.15625, -0.12305, 0.8235294117647058
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArtf64b18cfda2c0b41619c
+          surfaceAxis: XZ
+          unshaded: true
+        - label: Divider
+          min: -0.0625, -0.1001, 0.17647058823529413
+          max: -0.03125, 0.2725, 1.0
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArt71435a830498ca3770a5
+          surfaceAxis: XZ
+        - label: Short shelf
+          min: -0.1875, -0.1001, 0.5882352941176471
+          max: -0.0625, 0.2725, 0.6470588235294118
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArtd051a9259c0d005ee575
+          surfaceAxis: XZ
+      delays:
+      - 1
+    unlocked:
+      frames:
+      - parts:
+        - *id001
+        - *id002
+        - *id003
+        - *id004
+        - *id005
+        - *id006
+        - *id007
+        - *id008
+        - *id009
+        - *id010
+        - *id011
+        - *id012
+        - *id013
+        - *id014
+        - label: Lock lamp
+          min: 0.09375, -0.1235, 0.7058823529411765
+          max: 0.15625, -0.12305, 0.8235294117647058
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArtf084749824467c8e509d
+          surfaceAxis: XZ
+          unshaded: true
+        - label: Divider
+          min: -0.0625, -0.1001, 0.17647058823529413
+          max: -0.03125, 0.2725, 1.0
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArt71435a830498ca3770a5
+          surfaceAxis: XZ
+        - label: Short shelf
+          min: -0.1875, -0.1001, 0.5882352941176471
+          max: -0.0625, 0.2725, 0.6470588235294118
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArtd051a9259c0d005ee575
+          surfaceAxis: XZ
+      delays:
+      - 1
+    open:
+      frames:
+      - parts:
+        - *id001
+        - *id002
+        - *id003
+        - *id004
+        - *id005
+        - *id006
+        - *id007
+        - *id008
+        - *id009
+        - *id010
+        - *id011
+        - *id012
+        - label: Open door
+          min: 0.2, -0.1626186, 0.17647058823529416
+          max: 0.26875, -0.1446186, 1.411764705882353
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArt013db54cacbd3d29bfeb
+          surfaceAxis: XZ
+          yaw: -62.96430821058772
+        - label: Open door
+          min: 0.23125, -0.2238559, 0.17647058823529416
+          max: 0.3, -0.2058559, 1.411764705882353
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArt013db54cacbd3d29bfeb
+          surfaceAxis: XZ
+          yaw: -62.96430821058772
+        - label: Open door
+          min: 0.2625, -0.2850931, 0.17647058823529416
+          max: 0.33125, -0.2670931, 1.411764705882353
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArt013db54cacbd3d29bfeb
+          surfaceAxis: XZ
+          yaw: -62.96430821058772
+        - label: Open door
+          min: 0.29375, -0.3463304, 0.17647058823529416
+          max: 0.3625, -0.3283304, 1.411764705882353
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArt51aa37cbb3fa7da53ff8
+          surfaceAxis: XZ
+          yaw: -62.96430821058772
+        - label: Open door
+          min: 0.325, -0.4075676, 0.23529411764705888
+          max: 0.39375, -0.3895676, 1.411764705882353
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArt0484c3fa75b30c4cd36c
+          surfaceAxis: XZ
+          yaw: -62.96430821058772
+        - label: Divider
+          min: -0.0625, -0.1001, 0.17647058823529413
+          max: -0.03125, 0.2725, 1.0
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArt71435a830498ca3770a5
+          surfaceAxis: XZ
+        - label: Short shelf
+          min: -0.1875, -0.1001, 0.5882352941176471
+          max: -0.0625, 0.2725, 0.6470588235294118
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArtd051a9259c0d005ee575
+          surfaceAxis: XZ
+      delays:
+      - 1
+  parts: *id015
+  description: Inferred .41 deep shell and 17 source rows per vertical tile. Shelf rows (12,). Projected open leaf
+    width sets hinge angle.
+- type: cmu3DModel
+  id: CMU3DShipLockerCMO
+  label: CMO locker
+  status: draft
+  sourcePrototypes:
+  - CMLockerCMO
+  referencePrototype: CMLockerCMO
+  referenceRsi: _RMC14/Structures/Storage/Lockers/cmo.rsi
+  referenceState: locked
+  sourceDirections: 1
+  sourceSpriteOffset: 0,0
+  spriteStates:
+    locked:
+      frames:
+      - parts: &id030
+        - &id016
+          label: Left stile
+          min: -0.25, -0.11, 0.0
+          max: -0.1875, 0.286, 1.7647058823529411
+          color: '#3D4044'
+          shape: Box
+        - &id017
+          label: Left stile paint
+          min: -0.25, -0.11045, 0.0
+          max: -0.1875, -0.11, 1.7647058823529411
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArt8c1bad53bd6bcb458ebd
+          surfaceAxis: XZ
+        - &id018
+          label: Right stile
+          min: 0.15625, -0.11, 0.0
+          max: 0.21875, 0.286, 1.7647058823529411
+          color: '#3D4044'
+          shape: Box
+        - &id019
+          label: Right stile paint
+          min: 0.15625, -0.11045, 0.0
+          max: 0.21875, -0.11, 1.7647058823529411
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArtdb64febac892970a8b51
+          surfaceAxis: XZ
+        - &id020
+          label: Folded header
+          min: -0.1875, -0.11, 1.411764705882353
+          max: 0.15625, 0.286, 1.7647058823529411
+          color: '#6F7274'
+          shape: Box
+        - &id021
+          label: Folded header paint
+          min: -0.1875, -0.11045, 1.411764705882353
+          max: 0.15625, -0.11, 1.7647058823529411
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArt1cde9c3f5a08a787ee0f
+          surfaceAxis: XZ
+        - &id022
+          label: Bottom sill
+          min: -0.1875, -0.11, 0.0
+          max: 0.15625, 0.286, 0.11764705882352941
+          color: '#414348'
+          shape: Box
+        - &id023
+          label: Bottom sill paint
+          min: -0.1875, -0.11045, 0.0
+          max: 0.15625, -0.11, 0.11764705882352941
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArt153b88aeb23e969f6fd2
+          surfaceAxis: XZ
+        - &id024
+          label: Recessed back
+          min: -0.1875, 0.2725, 0.11764705882352941
+          max: 0.15625, 0.286, 1.411764705882353
+          color: '#494B4C'
+          shape: Box
+        - &id025
+          label: Recessed back paint
+          min: -0.1875, 0.27205, 0.11764705882352941
+          max: 0.15625, 0.2725, 1.411764705882353
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArta5ec84f777a765e0f57e
+          surfaceAxis: XZ
+        - &id026
+          label: Shelf 7
+          min: -0.1875, -0.1001, 1.2941176470588236
+          max: 0.15625, 0.2725, 1.3529411764705883
+          color: '#545758'
+          shape: Box
+        - &id027
+          label: Shelf 7 paint
+          min: -0.1875, -0.10055, 1.2941176470588236
+          max: 0.15625, -0.1001, 1.3529411764705883
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArt5b3e1f2bd74ace37141e
+          surfaceAxis: XZ
+        - &id028
+          label: Steel door
+          min: -0.1875, -0.12215, 0.11764705882352941
+          max: 0.15625, -0.1091, 1.411764705882353
+          color: '#384640'
+          shape: Box
+        - &id029
+          label: Steel door paint
+          min: -0.1875, -0.1226, 0.11764705882352941
+          max: 0.15625, -0.12215, 1.411764705882353
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArtca93aa7f65ddbf3a4dba
+          surfaceAxis: XZ
+        - label: Lock lamp
+          min: 0.09375, -0.1235, 0.7058823529411765
+          max: 0.15625, -0.12305, 0.8235294117647058
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArtf64b18cfda2c0b41619c
+          surfaceAxis: XZ
+          unshaded: true
+      delays:
+      - 1
+    unlocked:
+      frames:
+      - parts:
+        - *id016
+        - *id017
+        - *id018
+        - *id019
+        - *id020
+        - *id021
+        - *id022
+        - *id023
+        - *id024
+        - *id025
+        - *id026
+        - *id027
+        - *id028
+        - *id029
+        - label: Lock lamp
+          min: 0.09375, -0.1235, 0.7058823529411765
+          max: 0.15625, -0.12305, 0.8235294117647058
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArtf084749824467c8e509d
+          surfaceAxis: XZ
+          unshaded: true
+      delays:
+      - 1
+    open:
+      frames:
+      - parts:
+        - *id016
+        - *id017
+        - *id018
+        - *id019
+        - *id020
+        - *id021
+        - *id022
+        - *id023
+        - *id024
+        - *id025
+        - *id026
+        - *id027
+        - label: Open door
+          min: 0.2, -0.1626186, 0.17647058823529416
+          max: 0.26875, -0.1446186, 1.411764705882353
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArt9dd9c56eead613aba7aa
+          surfaceAxis: XZ
+          yaw: -62.96430821058772
+        - label: Open door
+          min: 0.23125, -0.2238559, 0.17647058823529416
+          max: 0.3, -0.2058559, 1.411764705882353
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArt9dd9c56eead613aba7aa
+          surfaceAxis: XZ
+          yaw: -62.96430821058772
+        - label: Open door
+          min: 0.2625, -0.2850931, 0.17647058823529416
+          max: 0.33125, -0.2670931, 1.411764705882353
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArt9dd9c56eead613aba7aa
+          surfaceAxis: XZ
+          yaw: -62.96430821058772
+        - label: Open door
+          min: 0.29375, -0.3463304, 0.17647058823529416
+          max: 0.3625, -0.3283304, 1.411764705882353
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArt51aa37cbb3fa7da53ff8
+          surfaceAxis: XZ
+          yaw: -62.96430821058772
+        - label: Open door
+          min: 0.325, -0.4075676, 0.23529411764705888
+          max: 0.39375, -0.3895676, 1.411764705882353
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArt0484c3fa75b30c4cd36c
+          surfaceAxis: XZ
+          yaw: -62.96430821058772
+      delays:
+      - 1
+  parts: *id030
+  description: Inferred .41 deep shell and 17 source rows per vertical tile. Shelf rows (7,). Projected open leaf
+    width sets hinge angle.
+- type: cmu3DModel
+  id: CMU3DShipLockerCMP
+  label: CMP locker
+  status: draft
+  sourcePrototypes:
+  - CMLockerCMP
+  referencePrototype: CMLockerCMP
+  referenceRsi: _RMC14/Structures/Storage/Lockers/cmp.rsi
+  referenceState: locked
+  sourceDirections: 1
+  sourceSpriteOffset: 0,0
+  spriteStates:
+    locked:
+      frames:
+      - parts: &id045
+        - &id031
+          label: Left stile
+          min: -0.25, -0.11, 0.0
+          max: -0.1875, 0.286, 1.7647058823529411
+          color: '#3D4044'
+          shape: Box
+        - &id032
+          label: Left stile paint
+          min: -0.25, -0.11045, 0.0
+          max: -0.1875, -0.11, 1.7647058823529411
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArt43e1ee0165bb3448a32f
+          surfaceAxis: XZ
+        - &id033
+          label: Right stile
+          min: 0.15625, -0.11, 0.0
+          max: 0.21875, 0.286, 1.7647058823529411
+          color: '#3D4044'
+          shape: Box
+        - &id034
+          label: Right stile paint
+          min: 0.15625, -0.11045, 0.0
+          max: 0.21875, -0.11, 1.7647058823529411
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArt863fe8c2f21d20d90e2c
+          surfaceAxis: XZ
+        - &id035
+          label: Folded header
+          min: -0.1875, -0.11, 1.411764705882353
+          max: 0.15625, 0.286, 1.7647058823529411
+          color: '#6F7274'
+          shape: Box
+        - &id036
+          label: Folded header paint
+          min: -0.1875, -0.11045, 1.411764705882353
+          max: 0.15625, -0.11, 1.7647058823529411
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArt42a6d0171d50a09d4c09
+          surfaceAxis: XZ
+        - &id037
+          label: Bottom sill
+          min: -0.1875, -0.11, 0.0
+          max: 0.15625, 0.286, 0.11764705882352941
+          color: '#414348'
+          shape: Box
+        - &id038
+          label: Bottom sill paint
+          min: -0.1875, -0.11045, 0.0
+          max: 0.15625, -0.11, 0.11764705882352941
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArta8eb08c1ab50511173f8
+          surfaceAxis: XZ
+        - &id039
+          label: Recessed back
+          min: -0.1875, 0.2725, 0.11764705882352941
+          max: 0.15625, 0.286, 1.411764705882353
+          color: '#494B4C'
+          shape: Box
+        - &id040
+          label: Recessed back paint
+          min: -0.1875, 0.27205, 0.11764705882352941
+          max: 0.15625, 0.2725, 1.411764705882353
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArt10d805dd51608fa2aaae
+          surfaceAxis: XZ
+        - &id041
+          label: Shelf 13
+          min: -0.1875, -0.1001, 0.9411764705882353
+          max: 0.15625, 0.2725, 1.0
+          color: '#545758'
+          shape: Box
+        - &id042
+          label: Shelf 13 paint
+          min: -0.1875, -0.10055, 0.9411764705882353
+          max: 0.15625, -0.1001, 1.0
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArtbc999b677c8f609361a1
+          surfaceAxis: XZ
+        - &id043
+          label: Steel door
+          min: -0.1875, -0.12215, 0.11764705882352941
+          max: 0.15625, -0.1091, 1.411764705882353
+          color: '#543636'
+          shape: Box
+        - &id044
+          label: Steel door paint
+          min: -0.1875, -0.1226, 0.11764705882352941
+          max: 0.15625, -0.12215, 1.411764705882353
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArt811ae2339c4b282dac2b
+          surfaceAxis: XZ
+        - label: Lock lamp
+          min: 0.09375, -0.1235, 0.7058823529411765
+          max: 0.15625, -0.12305, 0.8235294117647058
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArtf64b18cfda2c0b41619c
+          surfaceAxis: XZ
+          unshaded: true
+      delays:
+      - 1
+    unlocked:
+      frames:
+      - parts:
+        - *id031
+        - *id032
+        - *id033
+        - *id034
+        - *id035
+        - *id036
+        - *id037
+        - *id038
+        - *id039
+        - *id040
+        - *id041
+        - *id042
+        - *id043
+        - *id044
+        - label: Lock lamp
+          min: 0.09375, -0.1235, 0.7058823529411765
+          max: 0.15625, -0.12305, 0.8235294117647058
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArtf084749824467c8e509d
+          surfaceAxis: XZ
+          unshaded: true
+      delays:
+      - 1
+    open:
+      frames:
+      - parts:
+        - *id031
+        - *id032
+        - *id033
+        - *id034
+        - *id035
+        - *id036
+        - *id037
+        - *id038
+        - *id039
+        - *id040
+        - *id041
+        - *id042
+        - label: Open door
+          min: 0.2, -0.1626186, 0.17647058823529416
+          max: 0.26875, -0.1446186, 1.411764705882353
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArt013db54cacbd3d29bfeb
+          surfaceAxis: XZ
+          yaw: -62.96430821058772
+        - label: Open door
+          min: 0.23125, -0.2238559, 0.17647058823529416
+          max: 0.3, -0.2058559, 1.411764705882353
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArt013db54cacbd3d29bfeb
+          surfaceAxis: XZ
+          yaw: -62.96430821058772
+        - label: Open door
+          min: 0.2625, -0.2850931, 0.17647058823529416
+          max: 0.33125, -0.2670931, 1.411764705882353
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArt013db54cacbd3d29bfeb
+          surfaceAxis: XZ
+          yaw: -62.96430821058772
+        - label: Open door
+          min: 0.29375, -0.3463304, 0.17647058823529416
+          max: 0.3625, -0.3283304, 1.411764705882353
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArt51aa37cbb3fa7da53ff8
+          surfaceAxis: XZ
+          yaw: -62.96430821058772
+        - label: Open door
+          min: 0.325, -0.4075676, 0.23529411764705888
+          max: 0.39375, -0.3895676, 1.411764705882353
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArt0484c3fa75b30c4cd36c
+          surfaceAxis: XZ
+          yaw: -62.96430821058772
+      delays:
+      - 1
+  parts: *id045
+  description: Inferred .41 deep shell and 17 source rows per vertical tile. Shelf rows (13,). Projected open leaf
+    width sets hinge angle.
+- type: cmu3DModel
+  id: CMU3DShipLockerCommander
+  label: Commander locker
+  status: draft
+  sourcePrototypes:
+  - CMLockerCommander
+  referencePrototype: CMLockerCommander
+  referenceRsi: _RMC14/Structures/Storage/Lockers/commander.rsi
+  referenceState: locked
+  sourceDirections: 1
+  sourceSpriteOffset: 0,0
+  spriteStates:
+    locked:
+      frames:
+      - parts: &id060
+        - &id046
+          label: Left stile
+          min: -0.25, -0.11, 0.0
+          max: -0.1875, 0.286, 1.7058823529411764
+          color: '#3D4044'
+          shape: Box
+        - &id047
+          label: Left stile paint
+          min: -0.25, -0.11045, 0.0
+          max: -0.1875, -0.11, 1.7058823529411764
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArtcfb4ee3559a06026b31f
+          surfaceAxis: XZ
+        - &id048
+          label: Right stile
+          min: 0.15625, -0.11, 0.0
+          max: 0.21875, 0.286, 1.7058823529411764
+          color: '#3D4044'
+          shape: Box
+        - &id049
+          label: Right stile paint
+          min: 0.15625, -0.11045, 0.0
+          max: 0.21875, -0.11, 1.7058823529411764
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArt9784f902c350bc2b8f58
+          surfaceAxis: XZ
+        - &id050
+          label: Folded header
+          min: -0.1875, -0.11, 1.3529411764705883
+          max: 0.15625, 0.286, 1.7058823529411764
+          color: '#6F7274'
+          shape: Box
+        - &id051
+          label: Folded header paint
+          min: -0.1875, -0.11045, 1.3529411764705883
+          max: 0.15625, -0.11, 1.7058823529411764
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArt3a5971112ba825a4d2da
+          surfaceAxis: XZ
+        - &id052
+          label: Bottom sill
+          min: -0.1875, -0.11, 0.0
+          max: 0.15625, 0.286, 0.058823529411764705
+          color: '#414348'
+          shape: Box
+        - &id053
+          label: Bottom sill paint
+          min: -0.1875, -0.11045, 0.0
+          max: 0.15625, -0.11, 0.058823529411764705
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArt35906cbade66edea52f6
+          surfaceAxis: XZ
+        - &id054
+          label: Recessed back
+          min: -0.1875, 0.2725, 0.058823529411764705
+          max: 0.15625, 0.286, 1.3529411764705883
+          color: '#494B4C'
+          shape: Box
+        - &id055
+          label: Recessed back paint
+          min: -0.1875, 0.27205, 0.058823529411764705
+          max: 0.15625, 0.2725, 1.3529411764705883
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArtd007d2dab55a8d3298a4
+          surfaceAxis: XZ
+        - &id056
+          label: Shelf 12
+          min: -0.1875, -0.1001, 0.9411764705882353
+          max: 0.15625, 0.2725, 1.0
+          color: '#545758'
+          shape: Box
+        - &id057
+          label: Shelf 12 paint
+          min: -0.1875, -0.10055, 0.9411764705882353
+          max: 0.15625, -0.1001, 1.0
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArtbc999b677c8f609361a1
+          surfaceAxis: XZ
+        - &id058
+          label: Steel door
+          min: -0.1875, -0.12215, 0.058823529411764705
+          max: 0.15625, -0.1091, 1.3529411764705883
+          color: '#1C2A3B'
+          shape: Box
+        - &id059
+          label: Steel door paint
+          min: -0.1875, -0.1226, 0.058823529411764705
+          max: 0.15625, -0.12215, 1.3529411764705883
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArte275a9d54e9b2415b184
+          surfaceAxis: XZ
+        - label: Lock lamp
+          min: 0.09375, -0.1235, 0.6470588235294118
+          max: 0.15625, -0.12305, 0.7647058823529411
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArtf64b18cfda2c0b41619c
+          surfaceAxis: XZ
+          unshaded: true
+      delays:
+      - 1
+    unlocked:
+      frames:
+      - parts:
+        - *id046
+        - *id047
+        - *id048
+        - *id049
+        - *id050
+        - *id051
+        - *id052
+        - *id053
+        - *id054
+        - *id055
+        - *id056
+        - *id057
+        - *id058
+        - *id059
+        - label: Lock lamp
+          min: 0.09375, -0.1235, 0.6470588235294118
+          max: 0.15625, -0.12305, 0.7647058823529411
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArtf084749824467c8e509d
+          surfaceAxis: XZ
+          unshaded: true
+      delays:
+      - 1
+    open:
+      frames:
+      - parts:
+        - *id046
+        - *id047
+        - *id048
+        - *id049
+        - *id050
+        - *id051
+        - *id052
+        - *id053
+        - *id054
+        - *id055
+        - *id056
+        - *id057
+        - label: Open door
+          min: 0.2, -0.1626186, 0.11764705882352944
+          max: 0.26875, -0.1446186, 1.3529411764705883
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArt9dd9c56eead613aba7aa
+          surfaceAxis: XZ
+          yaw: -62.96430821058772
+        - label: Open door
+          min: 0.23125, -0.2238559, 0.11764705882352944
+          max: 0.3, -0.2058559, 1.3529411764705883
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArt9dd9c56eead613aba7aa
+          surfaceAxis: XZ
+          yaw: -62.96430821058772
+        - label: Open door
+          min: 0.2625, -0.2850931, 0.11764705882352944
+          max: 0.33125, -0.2670931, 1.3529411764705883
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArt9dd9c56eead613aba7aa
+          surfaceAxis: XZ
+          yaw: -62.96430821058772
+        - label: Open door
+          min: 0.29375, -0.3463304, 0.11764705882352944
+          max: 0.3625, -0.3283304, 1.3529411764705883
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArt51aa37cbb3fa7da53ff8
+          surfaceAxis: XZ
+          yaw: -62.96430821058772
+        - label: Open door
+          min: 0.325, -0.4075676, 0.17647058823529416
+          max: 0.39375, -0.3895676, 1.3529411764705883
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArt0484c3fa75b30c4cd36c
+          surfaceAxis: XZ
+          yaw: -62.96430821058772
+      delays:
+      - 1
+  parts: *id060
+  description: Inferred .41 deep shell and 17 source rows per vertical tile. Shelf rows (12,). Projected open leaf
+    width sets hinge angle.
+- parts: &id061
+  - &id062
+    label: Upper drawer
+    min: -0.19, 0.044, 1.0
+    max: 0.41, 0.4238, 1.55
+    color: '#FFFFFF'
+    shape: Box
+    surface: CMU3DShipLockerArt6536a361fbe4880586c5
+    surfaceAxis: XZ
+  - &id063
+    label: Left jamb
+    min: -0.19, 0.044, 0.15
+    max: -0.14, 0.4238, 1.0
+    color: '#FFFFFF'
+    shape: Box
+    surface: CMU3DShipLockerArtf62097987c622cfa81a5
+    surfaceAxis: XZ
+  - &id064
+    label: Right jamb
+    min: 0.36, 0.044, 0.15
+    max: 0.41, 0.4238, 1.0
+    color: '#FFFFFF'
+    shape: Box
+    surface: CMU3DShipLockerArtf309acace93f8801c548
+    surfaceAxis: XZ
+  - &id065
+    label: Sill
+    min: -0.19, 0.044, 0.0
+    max: 0.41, 0.4238, 0.15
+    color: '#FFFFFF'
+    shape: Box
+    surface: CMU3DShipLockerArte8eb515edd1719b818ba
+    surfaceAxis: XZ
+  - &id066
+    label: Recess
+    min: -0.14, 0.40985, 0.15
+    max: 0.36, 0.4238, 1.0
+    color: '#FFFFFF'
+    shape: Box
+    surface: CMU3DShipLockerArtd85e07a2055f54155c91
+    surfaceAxis: XZ
+  - label: Vault door
+    min: -0.14, 0.02645, 0.15
+    max: 0.36, 0.044, 1.0
+    color: '#FFFFFF'
+    shape: Box
+    surface: CMU3DShipLockerArt4e91eb671e077b29983e
+    surfaceAxis: XZ
+  spriteStates:
+    locked:
+      frames:
+      - parts: *id061
+      delays:
+      - 1
+    unlocked:
+      frames:
+      - parts: *id061
+      delays:
+      - 1
+    open:
+      frames:
+      - parts:
+        - *id062
+        - *id063
+        - *id064
+        - *id065
+        - *id066
+        - label: Open door
+          min: -0.3191667, -0.4114221, 0.2
+          max: -0.2358333, -0.3970221, 0.9
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArtd78a1c2f90ddcbf39fe0
+          surfaceAxis: XZ
+          yaw: 72.54239687627792
+        - label: Open door
+          min: -0.2941667, -0.3319272, 0.15
+          max: -0.2108333, -0.3175272, 0.9
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArt740c53c05ab2b4adb9d7
+          surfaceAxis: XZ
+          yaw: 72.54239687627792
+        - label: Open door
+          min: -0.2691667, -0.2524323, 0.1
+          max: -0.1858333, -0.2380323, 0.9
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArt750c766128fc2a96dacb
+          surfaceAxis: XZ
+          yaw: 72.54239687627792
+        - label: Open door
+          min: -0.2441667, -0.1729373, 0.05
+          max: -0.1608333, -0.1585373, 0.9
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArtc2b65b72fc74ee3bf26d
+          surfaceAxis: XZ
+          yaw: 72.54239687627792
+        - label: Open door
+          min: -0.2191667, -0.0934424, 0.0
+          max: -0.1358333, -0.0790424, 0.9
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArt25130d52382f00feb966
+          surfaceAxis: XZ
+          yaw: 72.54239687627792
+        - label: Open door
+          min: -0.1941667, -0.0139475, 0.05
+          max: -0.1108333, 0.0004525, 0.9
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArtc2b65b72fc74ee3bf26d
+          surfaceAxis: XZ
+          yaw: 72.54239687627792
+        - label: Hinge
+          min: -0.14, 0.03455, 0.1
+          max: -0.115, 0.044, 0.9
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArtfd9bd31ea78a11ea3f5a
+          surfaceAxis: XZ
+        - label: Hinge
+          min: -0.115, 0.03455, 0.1
+          max: -0.09, 0.044, 0.15
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArtdb723026609cc6bdac72
+          surfaceAxis: XZ
+      delays:
+      - 1
+  type: cmu3DModel
+  id: CMU3DShipLockerCommanderSecure
+  label: CommanderSecure locker
+  status: draft
+  sourcePrototypes:
+  - CMLockerCommanderSecure
+  - CMLockerCommanderSecureFilled
+  referencePrototype: CMLockerCommanderSecure
+  referenceRsi: _RMC14/Structures/Storage/Lockers/safe.rsi
+  referenceState: locked
+  sourceDirections: 1
+  sourceSpriteOffset: 0,0
+  description: Transparent lock layers. Inferred .60 width, .397 depth and 1.55 height with .11 rightward case setback
+    for the left-hand hinge at the rail. Projected open leaf width sets hinge angle.
+- type: cmu3DModel
+  id: CMU3DShipLockerPilot
+  label: Pilot locker
+  status: draft
+  sourcePrototypes:
+  - CMLockerPilot
+  referencePrototype: CMLockerPilot
+  referenceRsi: _RMC14/Structures/Storage/Lockers/pilot.rsi
+  referenceState: locked
+  sourceDirections: 1
+  sourceSpriteOffset: 0,0
+  spriteStates:
+    locked:
+      frames:
+      - parts: &id079
+        - &id067
+          label: Left stile
+          min: -0.25, -0.11, 0.0
+          max: -0.1875, 0.286, 1.7647058823529411
+          color: '#3D4044'
+          shape: Box
+        - &id068
+          label: Left stile paint
+          min: -0.25, -0.11045, 0.0
+          max: -0.1875, -0.11, 1.7647058823529411
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArt99ad339edef81cab7db1
+          surfaceAxis: XZ
+        - &id069
+          label: Right stile
+          min: 0.15625, -0.11, 0.0
+          max: 0.21875, 0.286, 1.7647058823529411
+          color: '#3D4044'
+          shape: Box
+        - &id070
+          label: Right stile paint
+          min: 0.15625, -0.11045, 0.0
+          max: 0.21875, -0.11, 1.7647058823529411
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArt10d99d322ae2866f2d0f
+          surfaceAxis: XZ
+        - &id071
+          label: Folded header
+          min: -0.1875, -0.11, 1.411764705882353
+          max: 0.15625, 0.286, 1.7647058823529411
+          color: '#6F7274'
+          shape: Box
+        - &id072
+          label: Folded header paint
+          min: -0.1875, -0.11045, 1.411764705882353
+          max: 0.15625, -0.11, 1.7647058823529411
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArt80487009310ae0ed6ba0
+          surfaceAxis: XZ
+        - &id073
+          label: Bottom sill
+          min: -0.1875, -0.11, 0.0
+          max: 0.15625, 0.286, 0.11764705882352941
+          color: '#414348'
+          shape: Box
+        - &id074
+          label: Bottom sill paint
+          min: -0.1875, -0.11045, 0.0
+          max: 0.15625, -0.11, 0.11764705882352941
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArt85caa18cb01c32015ea9
+          surfaceAxis: XZ
+        - &id075
+          label: Recessed back
+          min: -0.1875, 0.2725, 0.11764705882352941
+          max: 0.15625, 0.286, 1.411764705882353
+          color: '#494B4C'
+          shape: Box
+        - &id076
+          label: Recessed back paint
+          min: -0.1875, 0.27205, 0.11764705882352941
+          max: 0.15625, 0.2725, 1.411764705882353
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArt29e0dfc38bf035cc68c8
+          surfaceAxis: XZ
+        - &id077
+          label: Steel door
+          min: -0.1875, -0.12215, 0.11764705882352941
+          max: 0.15625, -0.1091, 1.411764705882353
+          color: '#2F3034'
+          shape: Box
+        - &id078
+          label: Steel door paint
+          min: -0.1875, -0.1226, 0.11764705882352941
+          max: 0.15625, -0.12215, 1.411764705882353
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArt03bfbb913932bb0a0b34
+          surfaceAxis: XZ
+        - label: Lock lamp
+          min: 0.09375, -0.1235, 0.7058823529411765
+          max: 0.15625, -0.12305, 0.8235294117647058
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArtf64b18cfda2c0b41619c
+          surfaceAxis: XZ
+          unshaded: true
+      delays:
+      - 1
+    unlocked:
+      frames:
+      - parts:
+        - *id067
+        - *id068
+        - *id069
+        - *id070
+        - *id071
+        - *id072
+        - *id073
+        - *id074
+        - *id075
+        - *id076
+        - *id077
+        - *id078
+        - label: Lock lamp
+          min: 0.09375, -0.1235, 0.7058823529411765
+          max: 0.15625, -0.12305, 0.8235294117647058
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArtf084749824467c8e509d
+          surfaceAxis: XZ
+          unshaded: true
+      delays:
+      - 1
+    open:
+      frames:
+      - parts:
+        - *id067
+        - *id068
+        - *id069
+        - *id070
+        - *id071
+        - *id072
+        - *id073
+        - *id074
+        - *id075
+        - *id076
+        - label: Open door
+          min: 0.2, -0.1626186, 0.17647058823529416
+          max: 0.26875, -0.1446186, 1.411764705882353
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArt9dd9c56eead613aba7aa
+          surfaceAxis: XZ
+          yaw: -62.96430821058772
+        - label: Open door
+          min: 0.23125, -0.2238559, 0.17647058823529416
+          max: 0.3, -0.2058559, 1.411764705882353
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArt9dd9c56eead613aba7aa
+          surfaceAxis: XZ
+          yaw: -62.96430821058772
+        - label: Open door
+          min: 0.2625, -0.2850931, 0.17647058823529416
+          max: 0.33125, -0.2670931, 1.411764705882353
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArt9dd9c56eead613aba7aa
+          surfaceAxis: XZ
+          yaw: -62.96430821058772
+        - label: Open door
+          min: 0.29375, -0.3463304, 0.17647058823529416
+          max: 0.3625, -0.3283304, 1.411764705882353
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArt51aa37cbb3fa7da53ff8
+          surfaceAxis: XZ
+          yaw: -62.96430821058772
+        - label: Open door
+          min: 0.325, -0.4075676, 0.23529411764705888
+          max: 0.39375, -0.3895676, 1.411764705882353
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArt0484c3fa75b30c4cd36c
+          surfaceAxis: XZ
+          yaw: -62.96430821058772
+      delays:
+      - 1
+  parts: *id079
+  description: Inferred .41 deep shell and 17 source rows per vertical tile. Shelf rows (). Projected open leaf
+    width sets hinge angle.
+- type: cmu3DModel
+  id: CMU3DShipLockerQM
+  label: QM locker
+  status: draft
+  sourcePrototypes:
+  - CMLockerQM
+  referencePrototype: CMLockerQM
+  referenceRsi: _RMC14/Structures/Storage/Lockers/qm.rsi
+  referenceState: locked
+  sourceDirections: 1
+  sourceSpriteOffset: 0,0
+  spriteStates:
+    locked:
+      frames:
+      - parts: &id096
+        - &id080
+          label: Left stile
+          min: -0.25, -0.11, 0.0
+          max: -0.1875, 0.286, 1.7647058823529411
+          color: '#3D4044'
+          shape: Box
+        - &id081
+          label: Left stile paint
+          min: -0.25, -0.11045, 0.0
+          max: -0.1875, -0.11, 1.7647058823529411
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArtb3d43d71ca6a576125c6
+          surfaceAxis: XZ
+        - &id082
+          label: Right stile
+          min: 0.15625, -0.11, 0.0
+          max: 0.21875, 0.286, 1.7647058823529411
+          color: '#3D4044'
+          shape: Box
+        - &id083
+          label: Right stile paint
+          min: 0.15625, -0.11045, 0.0
+          max: 0.21875, -0.11, 1.7647058823529411
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArtabc6073f36671875b397
+          surfaceAxis: XZ
+        - &id084
+          label: Folded header
+          min: -0.1875, -0.11, 1.411764705882353
+          max: 0.15625, 0.286, 1.7647058823529411
+          color: '#6F7274'
+          shape: Box
+        - &id085
+          label: Folded header paint
+          min: -0.1875, -0.11045, 1.411764705882353
+          max: 0.15625, -0.11, 1.7647058823529411
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArtf93ec624d8f1f00d7a1d
+          surfaceAxis: XZ
+        - &id086
+          label: Bottom sill
+          min: -0.1875, -0.11, 0.0
+          max: 0.15625, 0.286, 0.11764705882352941
+          color: '#414348'
+          shape: Box
+        - &id087
+          label: Bottom sill paint
+          min: -0.1875, -0.11045, 0.0
+          max: 0.15625, -0.11, 0.11764705882352941
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArtaa25f9da39b9ced08de2
+          surfaceAxis: XZ
+        - &id088
+          label: Recessed back
+          min: -0.1875, 0.2725, 0.11764705882352941
+          max: 0.15625, 0.286, 1.411764705882353
+          color: '#494B4C'
+          shape: Box
+        - &id089
+          label: Recessed back paint
+          min: -0.1875, 0.27205, 0.11764705882352941
+          max: 0.15625, 0.2725, 1.411764705882353
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArt110903ab39cbe1839e68
+          surfaceAxis: XZ
+        - &id090
+          label: Shelf 18
+          min: -0.1875, -0.1001, 0.6470588235294118
+          max: 0.15625, 0.2725, 0.7058823529411765
+          color: '#545758'
+          shape: Box
+        - &id091
+          label: Shelf 18 paint
+          min: -0.1875, -0.10055, 0.6470588235294118
+          max: 0.15625, -0.1001, 0.7058823529411765
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArtbc999b677c8f609361a1
+          surfaceAxis: XZ
+        - &id092
+          label: Shelf 21
+          min: -0.1875, -0.1001, 0.47058823529411764
+          max: 0.15625, 0.2725, 0.5294117647058824
+          color: '#545758'
+          shape: Box
+        - &id093
+          label: Shelf 21 paint
+          min: -0.1875, -0.10055, 0.47058823529411764
+          max: 0.15625, -0.1001, 0.5294117647058824
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArtbc999b677c8f609361a1
+          surfaceAxis: XZ
+        - &id094
+          label: Steel door
+          min: -0.1875, -0.12215, 0.11764705882352941
+          max: 0.15625, -0.1091, 1.411764705882353
+          color: '#4F3914'
+          shape: Box
+        - &id095
+          label: Steel door paint
+          min: -0.1875, -0.1226, 0.11764705882352941
+          max: 0.15625, -0.12215, 1.411764705882353
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArt4212b834b97a873307cb
+          surfaceAxis: XZ
+        - label: Lock lamp
+          min: 0.09375, -0.1235, 0.7058823529411765
+          max: 0.15625, -0.12305, 0.8235294117647058
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArtf64b18cfda2c0b41619c
+          surfaceAxis: XZ
+          unshaded: true
+      delays:
+      - 1
+    unlocked:
+      frames:
+      - parts:
+        - *id080
+        - *id081
+        - *id082
+        - *id083
+        - *id084
+        - *id085
+        - *id086
+        - *id087
+        - *id088
+        - *id089
+        - *id090
+        - *id091
+        - *id092
+        - *id093
+        - *id094
+        - *id095
+        - label: Lock lamp
+          min: 0.09375, -0.1235, 0.7058823529411765
+          max: 0.15625, -0.12305, 0.8235294117647058
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArtf084749824467c8e509d
+          surfaceAxis: XZ
+          unshaded: true
+      delays:
+      - 1
+    open:
+      frames:
+      - parts:
+        - *id080
+        - *id081
+        - *id082
+        - *id083
+        - *id084
+        - *id085
+        - *id086
+        - *id087
+        - *id088
+        - *id089
+        - *id090
+        - *id091
+        - *id092
+        - *id093
+        - label: Open door
+          min: 0.2, -0.1626186, 0.17647058823529416
+          max: 0.26875, -0.1446186, 1.411764705882353
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArt5d086b29d0f5cc33e0b3
+          surfaceAxis: XZ
+          yaw: -62.96430821058772
+        - label: Open door
+          min: 0.23125, -0.2238559, 0.17647058823529416
+          max: 0.3, -0.2058559, 1.411764705882353
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArt5d086b29d0f5cc33e0b3
+          surfaceAxis: XZ
+          yaw: -62.96430821058772
+        - label: Open door
+          min: 0.2625, -0.2850931, 0.17647058823529416
+          max: 0.33125, -0.2670931, 1.411764705882353
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArt5d086b29d0f5cc33e0b3
+          surfaceAxis: XZ
+          yaw: -62.96430821058772
+        - label: Open door
+          min: 0.29375, -0.3463304, 0.17647058823529416
+          max: 0.3625, -0.3283304, 1.411764705882353
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArt60fd806f167f7c8d69e7
+          surfaceAxis: XZ
+          yaw: -62.96430821058772
+        - label: Open door
+          min: 0.325, -0.4075676, 0.23529411764705888
+          max: 0.39375, -0.3895676, 1.411764705882353
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArt0484c3fa75b30c4cd36c
+          surfaceAxis: XZ
+          yaw: -62.96430821058772
+      delays:
+      - 1
+  parts: *id096
+  description: Inferred .41 deep shell and 17 source rows per vertical tile. Shelf rows (18, 21). Projected open
+    leaf width sets hinge angle.
+- type: cmu3DModel
+  id: CMU3DShipLockerStaff
+  label: Staff locker
+  status: draft
+  sourcePrototypes:
+  - CMLockerStaff
+  referencePrototype: CMLockerStaff
+  referenceRsi: _RMC14/Structures/Storage/Lockers/staff.rsi
+  referenceState: locked
+  sourceDirections: 1
+  sourceSpriteOffset: 0,0
+  spriteStates:
+    locked:
+      frames:
+      - parts: &id109
+        - &id097
+          label: Left stile
+          min: -0.25, -0.11, 0.0
+          max: -0.1875, 0.286, 1.7647058823529411
+          color: '#3D4044'
+          shape: Box
+        - &id098
+          label: Left stile paint
+          min: -0.25, -0.11045, 0.0
+          max: -0.1875, -0.11, 1.7647058823529411
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArt99ad339edef81cab7db1
+          surfaceAxis: XZ
+        - &id099
+          label: Right stile
+          min: 0.15625, -0.11, 0.0
+          max: 0.21875, 0.286, 1.7647058823529411
+          color: '#3D4044'
+          shape: Box
+        - &id100
+          label: Right stile paint
+          min: 0.15625, -0.11045, 0.0
+          max: 0.21875, -0.11, 1.7647058823529411
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArt10d99d322ae2866f2d0f
+          surfaceAxis: XZ
+        - &id101
+          label: Folded header
+          min: -0.1875, -0.11, 1.411764705882353
+          max: 0.15625, 0.286, 1.7647058823529411
+          color: '#6F7274'
+          shape: Box
+        - &id102
+          label: Folded header paint
+          min: -0.1875, -0.11045, 1.411764705882353
+          max: 0.15625, -0.11, 1.7647058823529411
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArt80487009310ae0ed6ba0
+          surfaceAxis: XZ
+        - &id103
+          label: Bottom sill
+          min: -0.1875, -0.11, 0.0
+          max: 0.15625, 0.286, 0.11764705882352941
+          color: '#414348'
+          shape: Box
+        - &id104
+          label: Bottom sill paint
+          min: -0.1875, -0.11045, 0.0
+          max: 0.15625, -0.11, 0.11764705882352941
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArt85caa18cb01c32015ea9
+          surfaceAxis: XZ
+        - &id105
+          label: Recessed back
+          min: -0.1875, 0.2725, 0.11764705882352941
+          max: 0.15625, 0.286, 1.411764705882353
+          color: '#494B4C'
+          shape: Box
+        - &id106
+          label: Recessed back paint
+          min: -0.1875, 0.27205, 0.11764705882352941
+          max: 0.15625, 0.2725, 1.411764705882353
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArt22965edc0824b72a6c0b
+          surfaceAxis: XZ
+        - &id107
+          label: Steel door
+          min: -0.1875, -0.12215, 0.11764705882352941
+          max: 0.15625, -0.1091, 1.411764705882353
+          color: '#2F3034'
+          shape: Box
+        - &id108
+          label: Steel door paint
+          min: -0.1875, -0.1226, 0.11764705882352941
+          max: 0.15625, -0.12215, 1.411764705882353
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArt872583e9e09117ec5d1f
+          surfaceAxis: XZ
+        - label: Lock lamp
+          min: 0.09375, -0.1235, 0.7058823529411765
+          max: 0.15625, -0.12305, 0.8235294117647058
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArtf64b18cfda2c0b41619c
+          surfaceAxis: XZ
+          unshaded: true
+      delays:
+      - 1
+    unlocked:
+      frames:
+      - parts:
+        - *id097
+        - *id098
+        - *id099
+        - *id100
+        - *id101
+        - *id102
+        - *id103
+        - *id104
+        - *id105
+        - *id106
+        - *id107
+        - *id108
+        - label: Lock lamp
+          min: 0.09375, -0.1235, 0.7058823529411765
+          max: 0.15625, -0.12305, 0.8235294117647058
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArtf084749824467c8e509d
+          surfaceAxis: XZ
+          unshaded: true
+      delays:
+      - 1
+    open:
+      frames:
+      - parts:
+        - *id097
+        - *id098
+        - *id099
+        - *id100
+        - *id101
+        - *id102
+        - *id103
+        - *id104
+        - *id105
+        - *id106
+        - label: Open door
+          min: 0.2, -0.1626186, 0.17647058823529416
+          max: 0.26875, -0.1446186, 1.411764705882353
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArt9dd9c56eead613aba7aa
+          surfaceAxis: XZ
+          yaw: -62.96430821058772
+        - label: Open door
+          min: 0.23125, -0.2238559, 0.17647058823529416
+          max: 0.3, -0.2058559, 1.411764705882353
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArt9dd9c56eead613aba7aa
+          surfaceAxis: XZ
+          yaw: -62.96430821058772
+        - label: Open door
+          min: 0.2625, -0.2850931, 0.17647058823529416
+          max: 0.33125, -0.2670931, 1.411764705882353
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArt9dd9c56eead613aba7aa
+          surfaceAxis: XZ
+          yaw: -62.96430821058772
+        - label: Open door
+          min: 0.29375, -0.3463304, 0.17647058823529416
+          max: 0.3625, -0.3283304, 1.411764705882353
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArt51aa37cbb3fa7da53ff8
+          surfaceAxis: XZ
+          yaw: -62.96430821058772
+        - label: Open door
+          min: 0.325, -0.4075676, 0.23529411764705888
+          max: 0.39375, -0.3895676, 1.411764705882353
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipLockerArt0484c3fa75b30c4cd36c
+          surfaceAxis: XZ
+          yaw: -62.96430821058772
+      delays:
+      - 1
+  parts: *id109
+  description: Inferred .41 deep shell and 17 source rows per vertical tile. Shelf rows (). Projected open leaf
+    width sets hinge angle.
+- type: cmu3DSurface
+  id: CMU3DShipLockerArtb3d43d71ca6a576125c6
+  atlasIndex: 24204
+  texture: /Textures/CMU14/ThreeD/ShipLockers/CMU3DShipLockerArtb3d43d71ca6a576125c6.png
+- type: cmu3DSurface
+  id: CMU3DShipLockerArtb92462d3b4461d26f01e
+  atlasIndex: 24205
+  texture: /Textures/CMU14/ThreeD/ShipLockers/CMU3DShipLockerArtb92462d3b4461d26f01e.png
+- type: cmu3DSurface
+  id: CMU3DShipLockerArtf93ec624d8f1f00d7a1d
+  atlasIndex: 24206
+  texture: /Textures/CMU14/ThreeD/ShipLockers/CMU3DShipLockerArtf93ec624d8f1f00d7a1d.png
+- type: cmu3DSurface
+  id: CMU3DShipLockerArtaa25f9da39b9ced08de2
+  atlasIndex: 24207
+  texture: /Textures/CMU14/ThreeD/ShipLockers/CMU3DShipLockerArtaa25f9da39b9ced08de2.png
+- type: cmu3DSurface
+  id: CMU3DShipLockerArt1a979aa1ef491d0874fd
+  atlasIndex: 24208
+  texture: /Textures/CMU14/ThreeD/ShipLockers/CMU3DShipLockerArt1a979aa1ef491d0874fd.png
+- type: cmu3DSurface
+  id: CMU3DShipLockerArtbc999b677c8f609361a1
+  atlasIndex: 24209
+  texture: /Textures/CMU14/ThreeD/ShipLockers/CMU3DShipLockerArtbc999b677c8f609361a1.png
+- type: cmu3DSurface
+  id: CMU3DShipLockerArt02be2c344469d01ffbd9
+  atlasIndex: 24210
+  texture: /Textures/CMU14/ThreeD/ShipLockers/CMU3DShipLockerArt02be2c344469d01ffbd9.png
+- type: cmu3DSurface
+  id: CMU3DShipLockerArtf64b18cfda2c0b41619c
+  atlasIndex: 24211
+  texture: /Textures/CMU14/ThreeD/ShipLockers/CMU3DShipLockerArtf64b18cfda2c0b41619c.png
+- type: cmu3DSurface
+  id: CMU3DShipLockerArtf084749824467c8e509d
+  atlasIndex: 24212
+  texture: /Textures/CMU14/ThreeD/ShipLockers/CMU3DShipLockerArtf084749824467c8e509d.png
+- type: cmu3DSurface
+  id: CMU3DShipLockerArt013db54cacbd3d29bfeb
+  atlasIndex: 24213
+  texture: /Textures/CMU14/ThreeD/ShipLockers/CMU3DShipLockerArt013db54cacbd3d29bfeb.png
+- type: cmu3DSurface
+  id: CMU3DShipLockerArt51aa37cbb3fa7da53ff8
+  atlasIndex: 24214
+  texture: /Textures/CMU14/ThreeD/ShipLockers/CMU3DShipLockerArt51aa37cbb3fa7da53ff8.png
+- type: cmu3DSurface
+  id: CMU3DShipLockerArt0484c3fa75b30c4cd36c
+  atlasIndex: 24215
+  texture: /Textures/CMU14/ThreeD/ShipLockers/CMU3DShipLockerArt0484c3fa75b30c4cd36c.png
+- type: cmu3DSurface
+  id: CMU3DShipLockerArt71435a830498ca3770a5
+  atlasIndex: 24216
+  texture: /Textures/CMU14/ThreeD/ShipLockers/CMU3DShipLockerArt71435a830498ca3770a5.png
+- type: cmu3DSurface
+  id: CMU3DShipLockerArtd051a9259c0d005ee575
+  atlasIndex: 24217
+  texture: /Textures/CMU14/ThreeD/ShipLockers/CMU3DShipLockerArtd051a9259c0d005ee575.png
+- type: cmu3DSurface
+  id: CMU3DShipLockerArt8c1bad53bd6bcb458ebd
+  atlasIndex: 24218
+  texture: /Textures/CMU14/ThreeD/ShipLockers/CMU3DShipLockerArt8c1bad53bd6bcb458ebd.png
+- type: cmu3DSurface
+  id: CMU3DShipLockerArtdb64febac892970a8b51
+  atlasIndex: 24219
+  texture: /Textures/CMU14/ThreeD/ShipLockers/CMU3DShipLockerArtdb64febac892970a8b51.png
+- type: cmu3DSurface
+  id: CMU3DShipLockerArt1cde9c3f5a08a787ee0f
+  atlasIndex: 24220
+  texture: /Textures/CMU14/ThreeD/ShipLockers/CMU3DShipLockerArt1cde9c3f5a08a787ee0f.png
+- type: cmu3DSurface
+  id: CMU3DShipLockerArt153b88aeb23e969f6fd2
+  atlasIndex: 24221
+  texture: /Textures/CMU14/ThreeD/ShipLockers/CMU3DShipLockerArt153b88aeb23e969f6fd2.png
+- type: cmu3DSurface
+  id: CMU3DShipLockerArta5ec84f777a765e0f57e
+  atlasIndex: 24222
+  texture: /Textures/CMU14/ThreeD/ShipLockers/CMU3DShipLockerArta5ec84f777a765e0f57e.png
+- type: cmu3DSurface
+  id: CMU3DShipLockerArt5b3e1f2bd74ace37141e
+  atlasIndex: 24223
+  texture: /Textures/CMU14/ThreeD/ShipLockers/CMU3DShipLockerArt5b3e1f2bd74ace37141e.png
+- type: cmu3DSurface
+  id: CMU3DShipLockerArtca93aa7f65ddbf3a4dba
+  atlasIndex: 24224
+  texture: /Textures/CMU14/ThreeD/ShipLockers/CMU3DShipLockerArtca93aa7f65ddbf3a4dba.png
+- type: cmu3DSurface
+  id: CMU3DShipLockerArt9dd9c56eead613aba7aa
+  atlasIndex: 24225
+  texture: /Textures/CMU14/ThreeD/ShipLockers/CMU3DShipLockerArt9dd9c56eead613aba7aa.png
+- type: cmu3DSurface
+  id: CMU3DShipLockerArt43e1ee0165bb3448a32f
+  atlasIndex: 24226
+  texture: /Textures/CMU14/ThreeD/ShipLockers/CMU3DShipLockerArt43e1ee0165bb3448a32f.png
+- type: cmu3DSurface
+  id: CMU3DShipLockerArt863fe8c2f21d20d90e2c
+  atlasIndex: 24227
+  texture: /Textures/CMU14/ThreeD/ShipLockers/CMU3DShipLockerArt863fe8c2f21d20d90e2c.png
+- type: cmu3DSurface
+  id: CMU3DShipLockerArt42a6d0171d50a09d4c09
+  atlasIndex: 24228
+  texture: /Textures/CMU14/ThreeD/ShipLockers/CMU3DShipLockerArt42a6d0171d50a09d4c09.png
+- type: cmu3DSurface
+  id: CMU3DShipLockerArta8eb08c1ab50511173f8
+  atlasIndex: 24229
+  texture: /Textures/CMU14/ThreeD/ShipLockers/CMU3DShipLockerArta8eb08c1ab50511173f8.png
+- type: cmu3DSurface
+  id: CMU3DShipLockerArt10d805dd51608fa2aaae
+  atlasIndex: 24230
+  texture: /Textures/CMU14/ThreeD/ShipLockers/CMU3DShipLockerArt10d805dd51608fa2aaae.png
+- type: cmu3DSurface
+  id: CMU3DShipLockerArt811ae2339c4b282dac2b
+  atlasIndex: 24231
+  texture: /Textures/CMU14/ThreeD/ShipLockers/CMU3DShipLockerArt811ae2339c4b282dac2b.png
+- type: cmu3DSurface
+  id: CMU3DShipLockerArtcfb4ee3559a06026b31f
+  atlasIndex: 24232
+  texture: /Textures/CMU14/ThreeD/ShipLockers/CMU3DShipLockerArtcfb4ee3559a06026b31f.png
+- type: cmu3DSurface
+  id: CMU3DShipLockerArt9784f902c350bc2b8f58
+  atlasIndex: 24233
+  texture: /Textures/CMU14/ThreeD/ShipLockers/CMU3DShipLockerArt9784f902c350bc2b8f58.png
+- type: cmu3DSurface
+  id: CMU3DShipLockerArt3a5971112ba825a4d2da
+  atlasIndex: 24234
+  texture: /Textures/CMU14/ThreeD/ShipLockers/CMU3DShipLockerArt3a5971112ba825a4d2da.png
+- type: cmu3DSurface
+  id: CMU3DShipLockerArt35906cbade66edea52f6
+  atlasIndex: 24235
+  texture: /Textures/CMU14/ThreeD/ShipLockers/CMU3DShipLockerArt35906cbade66edea52f6.png
+- type: cmu3DSurface
+  id: CMU3DShipLockerArtd007d2dab55a8d3298a4
+  atlasIndex: 24236
+  texture: /Textures/CMU14/ThreeD/ShipLockers/CMU3DShipLockerArtd007d2dab55a8d3298a4.png
+- type: cmu3DSurface
+  id: CMU3DShipLockerArte275a9d54e9b2415b184
+  atlasIndex: 24237
+  texture: /Textures/CMU14/ThreeD/ShipLockers/CMU3DShipLockerArte275a9d54e9b2415b184.png
+- type: cmu3DSurface
+  id: CMU3DShipLockerArt6536a361fbe4880586c5
+  atlasIndex: 24238
+  texture: /Textures/CMU14/ThreeD/ShipLockers/CMU3DShipLockerArt6536a361fbe4880586c5.png
+- type: cmu3DSurface
+  id: CMU3DShipLockerArtf62097987c622cfa81a5
+  atlasIndex: 24239
+  texture: /Textures/CMU14/ThreeD/ShipLockers/CMU3DShipLockerArtf62097987c622cfa81a5.png
+- type: cmu3DSurface
+  id: CMU3DShipLockerArtf309acace93f8801c548
+  atlasIndex: 24240
+  texture: /Textures/CMU14/ThreeD/ShipLockers/CMU3DShipLockerArtf309acace93f8801c548.png
+- type: cmu3DSurface
+  id: CMU3DShipLockerArte8eb515edd1719b818ba
+  atlasIndex: 24241
+  texture: /Textures/CMU14/ThreeD/ShipLockers/CMU3DShipLockerArte8eb515edd1719b818ba.png
+- type: cmu3DSurface
+  id: CMU3DShipLockerArtd85e07a2055f54155c91
+  atlasIndex: 24242
+  texture: /Textures/CMU14/ThreeD/ShipLockers/CMU3DShipLockerArtd85e07a2055f54155c91.png
+- type: cmu3DSurface
+  id: CMU3DShipLockerArt4e91eb671e077b29983e
+  atlasIndex: 24243
+  texture: /Textures/CMU14/ThreeD/ShipLockers/CMU3DShipLockerArt4e91eb671e077b29983e.png
+- type: cmu3DSurface
+  id: CMU3DShipLockerArtd78a1c2f90ddcbf39fe0
+  atlasIndex: 24244
+  texture: /Textures/CMU14/ThreeD/ShipLockers/CMU3DShipLockerArtd78a1c2f90ddcbf39fe0.png
+- type: cmu3DSurface
+  id: CMU3DShipLockerArt740c53c05ab2b4adb9d7
+  atlasIndex: 24245
+  texture: /Textures/CMU14/ThreeD/ShipLockers/CMU3DShipLockerArt740c53c05ab2b4adb9d7.png
+- type: cmu3DSurface
+  id: CMU3DShipLockerArt750c766128fc2a96dacb
+  atlasIndex: 24246
+  texture: /Textures/CMU14/ThreeD/ShipLockers/CMU3DShipLockerArt750c766128fc2a96dacb.png
+- type: cmu3DSurface
+  id: CMU3DShipLockerArtc2b65b72fc74ee3bf26d
+  atlasIndex: 24247
+  texture: /Textures/CMU14/ThreeD/ShipLockers/CMU3DShipLockerArtc2b65b72fc74ee3bf26d.png
+- type: cmu3DSurface
+  id: CMU3DShipLockerArt25130d52382f00feb966
+  atlasIndex: 24248
+  texture: /Textures/CMU14/ThreeD/ShipLockers/CMU3DShipLockerArt25130d52382f00feb966.png
+- type: cmu3DSurface
+  id: CMU3DShipLockerArtfd9bd31ea78a11ea3f5a
+  atlasIndex: 24249
+  texture: /Textures/CMU14/ThreeD/ShipLockers/CMU3DShipLockerArtfd9bd31ea78a11ea3f5a.png
+- type: cmu3DSurface
+  id: CMU3DShipLockerArtdb723026609cc6bdac72
+  atlasIndex: 24250
+  texture: /Textures/CMU14/ThreeD/ShipLockers/CMU3DShipLockerArtdb723026609cc6bdac72.png
+- type: cmu3DSurface
+  id: CMU3DShipLockerArt99ad339edef81cab7db1
+  atlasIndex: 24251
+  texture: /Textures/CMU14/ThreeD/ShipLockers/CMU3DShipLockerArt99ad339edef81cab7db1.png
+- type: cmu3DSurface
+  id: CMU3DShipLockerArt10d99d322ae2866f2d0f
+  atlasIndex: 24252
+  texture: /Textures/CMU14/ThreeD/ShipLockers/CMU3DShipLockerArt10d99d322ae2866f2d0f.png
+- type: cmu3DSurface
+  id: CMU3DShipLockerArt80487009310ae0ed6ba0
+  atlasIndex: 24253
+  texture: /Textures/CMU14/ThreeD/ShipLockers/CMU3DShipLockerArt80487009310ae0ed6ba0.png
+- type: cmu3DSurface
+  id: CMU3DShipLockerArt85caa18cb01c32015ea9
+  atlasIndex: 24254
+  texture: /Textures/CMU14/ThreeD/ShipLockers/CMU3DShipLockerArt85caa18cb01c32015ea9.png
+- type: cmu3DSurface
+  id: CMU3DShipLockerArt29e0dfc38bf035cc68c8
+  atlasIndex: 24255
+  texture: /Textures/CMU14/ThreeD/ShipLockers/CMU3DShipLockerArt29e0dfc38bf035cc68c8.png
+- type: cmu3DSurface
+  id: CMU3DShipLockerArt03bfbb913932bb0a0b34
+  atlasIndex: 24256
+  texture: /Textures/CMU14/ThreeD/ShipLockers/CMU3DShipLockerArt03bfbb913932bb0a0b34.png
+- type: cmu3DSurface
+  id: CMU3DShipLockerArtabc6073f36671875b397
+  atlasIndex: 24257
+  texture: /Textures/CMU14/ThreeD/ShipLockers/CMU3DShipLockerArtabc6073f36671875b397.png
+- type: cmu3DSurface
+  id: CMU3DShipLockerArt110903ab39cbe1839e68
+  atlasIndex: 24258
+  texture: /Textures/CMU14/ThreeD/ShipLockers/CMU3DShipLockerArt110903ab39cbe1839e68.png
+- type: cmu3DSurface
+  id: CMU3DShipLockerArt4212b834b97a873307cb
+  atlasIndex: 24259
+  texture: /Textures/CMU14/ThreeD/ShipLockers/CMU3DShipLockerArt4212b834b97a873307cb.png
+- type: cmu3DSurface
+  id: CMU3DShipLockerArt5d086b29d0f5cc33e0b3
+  atlasIndex: 24260
+  texture: /Textures/CMU14/ThreeD/ShipLockers/CMU3DShipLockerArt5d086b29d0f5cc33e0b3.png
+- type: cmu3DSurface
+  id: CMU3DShipLockerArt60fd806f167f7c8d69e7
+  atlasIndex: 24261
+  texture: /Textures/CMU14/ThreeD/ShipLockers/CMU3DShipLockerArt60fd806f167f7c8d69e7.png
+- type: cmu3DSurface
+  id: CMU3DShipLockerArt22965edc0824b72a6c0b
+  atlasIndex: 24262
+  texture: /Textures/CMU14/ThreeD/ShipLockers/CMU3DShipLockerArt22965edc0824b72a6c0b.png
+- type: cmu3DSurface
+  id: CMU3DShipLockerArt872583e9e09117ec5d1f
+  atlasIndex: 24263
+  texture: /Textures/CMU14/ThreeD/ShipLockers/CMU3DShipLockerArt872583e9e09117ec5d1f.png

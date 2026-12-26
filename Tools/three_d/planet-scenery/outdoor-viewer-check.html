@@ -1,0 +1,290 @@
+<!doctype html>
+<meta charset="utf-8">
+<canvas width="160" height="160" style="width:160px;height:160px"></canvas>
+<pre id="result">pending</pre>
+<script type="module">
+import {Renderer} from './viewer/renderer.js';
+import {buildEntityGeometry} from './viewer/region-geometry.js';
+import {OrbitCamera} from './viewer/math.js';
+import {decalModels} from './viewer/grid-decals.js';
+import {appendTile} from './viewer/terrain.js';
+try {
+    const lowAlpha = await (await fetch('./low-alpha.json')).json();
+    const edges = await (await fetch('./edge-fixture.json')).json();
+    const models = new Map((await (await fetch('./models.json')).json()).map(m => [m.id,m]));
+    const renderer = new Renderer(document.querySelector('canvas'));
+    const sourceDecals = {'decal:Dirt':{textureUrl:'./dirt.png',size:[32,32]}};
+    const order=await (await fetch('./stain-order.json')).json();
+    Object.assign(sourceDecals,order.art);
+    if (order.layers) sourceDecals['decal:stain-order']={textureUrl:'./composed-stain.png',size:[64,96]};
+    for (const state of ['grassb2','flowersbr3'])
+        sourceDecals['decal:'+state]={textureUrl:'./'+state+'.png',size:[32,32]};
+    for (const [key,model] of decalModels(sourceDecals)) models.set(key,model);
+    await renderer.loadSurfaces('./surfaces.json',sourceDecals);
+    const camera = new OrbitCamera();
+    camera.distance = 2.5;
+    camera.pitch = .2;
+    camera.target = [0,0,.5];
+    const frame = (entity, seconds, variants={}, view=camera) => {
+        const geometry = buildEntityGeometry(Array.isArray(entity) ? entity : entity ? [entity] : [], models, variants, renderer.surfaces, {
+            center:[0,0],radius:8,showKinds:new Set(['exact']),cutaway:false,focusLevel:0});
+        renderer.outdoor = geometry.outdoor;
+        renderer.setGeometry(geometry.values,geometry.rounded,geometry.cylinders,geometry.wedges,geometry.reverseWedges,geometry.slanted,geometry.foliage);
+        renderer.draw(view,false,seconds);
+        const gl=renderer.gl, pixels=new Uint8Array(renderer.width*renderer.height*4);
+        gl.readPixels(0,0,renderer.width,renderer.height,gl.RGBA,gl.UNSIGNED_BYTE,pixels);
+        if (gl.getError() !== gl.NO_ERROR) throw new Error('WebGL error');
+        return pixels;
+    };
+    const different = (a,b) => a.some((v,i) => v!==b[i]);
+    const item = {position:[0,0,0],_kind:'exact',_pickId:1};
+    const foamContact = await (await fetch('./foam-contact.json')).json();
+    if (foamContact) {
+        // Shiva ash 6 and foam 13940 occupy the same tile. Keep a second pile
+        // beside the foam so the foam-only control uses the same presentation.
+        const ash = {...item, id:6, modelId:'CMU3DPlanetAsh'};
+        const control = {...ash, position:[1,0,0]};
+        const foam = {...item, id:13940, modelId:foamContact.modelId, prototype:'RMCFoamedAluminiumMetal',
+            geometryKey:'mask12', foamPose:{edgeMask:12,spriteTint:'#FFFFFFCC'}, _pickId:2};
+        const variants = {mask12:foamContact.parts};
+        let checked = 0, changed = 0, worst = 0;
+        for (let dy=0; dy<4; dy++) for (let dx=0; dx<4; dx++) {
+            const view = {eye:[0,0,2],target:[0,0,0],matrix:()=>new Float32Array([
+                .4,0,0,0,0,.4,0,0,0,0,-.25,0,dx/80,dy/80,0,1])};
+            const blank = frame(control,0,variants,view), pile = frame([control,ash],0,variants,view);
+            const cover = frame([control,foam],0,variants,view), both = frame([control,foam,ash],0,variants,view);
+            for (let y=64; y<96; y++) for (let x=64; x<96; x++) {
+                const i = 4*((y+dy)*renderer.width+x+dx);
+                const delta = [0,1,2].map(c=>pile[i+c]-blank[i+c]);
+                const c = delta.map(Math.abs).indexOf(Math.max(...delta.map(Math.abs)));
+                if (Math.abs(delta[c]) < 10) continue;
+                const error = Math.abs(both[i+c]-cover[i+c]-.2*delta[c]);
+                checked++;
+                if (error>1.2) changed++;
+                worst = Math.max(worst,error);
+            }
+        }
+        if (checked!==71*16 || changed) throw new Error('Shiva foam transmission '+JSON.stringify({checked,changed,worst}));
+        const view = {eye:[0,0,2],target:[0,0,0],matrix:()=>new Float32Array([
+            .4,0,0,0,0,.4,0,0,0,0,-.25,0,0,0,0,1])};
+        // Change only the smoke RGB. Its transmission can then be measured
+        // independently of the foam paint, sprite alpha and background color.
+        const sideView={eye:[0,-3,.5],target:[0,0,.5],matrix:()=>new Float32Array([
+            .4,0,0,0,0,0,.25,0,0,.4,0,0,0,-.2,0,1])};
+        const farFoam={...foam,id:20001,position:[0,1.8,0],_pickId:4};
+        for (const [y,walls,transmission] of [
+            [-1.25,[foam],1],[1.25,[foam],.2],[.9,[foam,farFoam],.2],[2.9,[foam,farFoam],.04]]) {
+            const smoke={...item,id:74004,modelId:'CMU3DPlanetSmokeSouth',
+                outdoorPresentation:'source atmosphere',position:[0,y,0]};
+            const dark={...smoke,decalTint:'#000000'};
+            const smokeOnly=frame([control,smoke],.01,variants,sideView);
+            const darkOnly=frame([control,dark],.01,variants,sideView);
+            const mixed=frame([control,...walls,smoke],.01,variants,sideView);
+            const darkMixed=frame([control,...walls,dark],.01,variants,sideView);
+            let samples=0;
+            for(let row=72;row<84;row++) for(let x=68;x<92;x++){
+                const i=4*(row*renderer.width+x), signal=smokeOnly[i]-darkOnly[i];
+                if(signal<10) continue;
+                samples++;
+                if(Math.abs(mixed[i]-darkMixed[i]-transmission*signal)>1.65)
+                    throw new Error('Outdoor smoke transmission '+[x,row,y,transmission,signal,mixed[i]-darkMixed[i]]);
+            }
+            if(samples!==288) throw new Error('Outdoor smoke sample count '+samples);
+        }
+        const raised = {...ash,position:[0,0,1.5],_pickId:3};
+        const blank = frame(null,0,{},view), foreground = frame(raised,0,{},view);
+        const scene = frame([control,foam,raised],0,variants,view);
+        let hit;
+        for (let i=0; i<foreground.length; i+=4) {
+            if (!different(blank.subarray(i,i+3),foreground.subarray(i,i+3))) continue;
+            if (different(foreground.subarray(i,i+3),scene.subarray(i,i+3))) throw new Error('Foam hid foreground');
+            hit = i/4;
+        }
+        const rect = renderer.canvas.getBoundingClientRect();
+        const px = rect.left + (hit%renderer.width+.5)*rect.width/renderer.width;
+        const py = rect.bottom - (Math.floor(hit/renderer.width)+.5)*rect.height/renderer.height;
+        if (renderer.pick(view,px,py) !== 3) throw new Error('Foam intercepted foreground picking');
+        frame([control,foam,ash],0,variants,view);
+        if (renderer.pick(view,px,py) !== 2) throw new Error('Covered ash intercepted foam picking');
+        // A second independent owner contributes a second coat of paint.
+        const highFoam = {...foam,id:20000,level:0,position:[0,0,1],_pickId:4};
+        const coats = frame([control,foam,highFoam],0,variants,view);
+        const covered = frame([control,highFoam,ash,foam],0,variants,view);
+        const pile = frame(ash,0,variants,view);
+        for (let i=0; i<pile.length; i+=4) {
+            for (let c=0; c<3; c++) {
+                if (Math.abs(pile[i+c]-blank[i+c]) < 10) continue;
+                if (Math.abs(covered[i+c]-coats[i+c]-.04*(pile[i+c]-blank[i+c]))>1.3)
+                    throw new Error('Two independent foam coats '+[i,c]);
+            }
+        }
+    }
+    for (const witness of await (await fetch('./discarded.json')).json()) {
+        const scale=witness.scale || .4;
+        const view={eye:witness.oblique?[0,-2,2]:witness.front?[0,-2,0]:[0,0,2],target:[0,0,0],matrix:()=>new Float32Array(witness.oblique?
+            [scale,0,0,0,0,scale,.125,0,0,scale,-.125,0,0,0,0,1]:witness.front?
+            [.8,0,0,0,0,0,.25,0,0,.8,0,0,0,0,0,1]:[scale,0,0,0,0,scale,0,0,0,0,-.25,0,0,0,0,1])};
+        const entities=witness.entities?.map(e=>({...e,_kind:'exact',_pickId:e.id})) ??
+            {...item,yaw:(witness.turn || 0)*Math.PI/2,modelId:witness.id,geometryKey:witness.parts?'saved':undefined};
+        const shown=frame(entities,witness.seconds ?? 0,witness.variants ?? (witness.parts?{saved:witness.parts}:{}),view);
+        const blank=frame(null,0,{},view);
+        for(const [x,y,rgba,frontFace,normalDot] of witness.samples) {
+            const light=.52+.48*(normalDot ?? witness.normalDot ?? ((frontFace ?? witness.front) ? .6 : 1))/Math.sqrt(1+.4*.4+.6*.6);
+            const offset=4*(y*renderer.width+x);
+            if(witness.sideSilhouette) {
+                if(!different(shown.subarray(offset,offset+3),blank.subarray(offset,offset+3))) throw new Error('Missing lattice side');
+                continue;
+            }
+            for(let c=0;c<3;c++) {
+                const alpha=rgba[3]/255;
+                const expected=rgba[c]*light*alpha+blank[offset+c]*(1-alpha);
+                if(Math.abs(shown[offset+c]-expected)>1)
+                    throw new Error('Discarded scenery '+[witness.id,x,y,c,shown[offset+c],expected]);
+            }
+        }
+    }
+    for (const witness of await (await fetch('./cave-boards.json')).json()) {
+        const view={eye:[0,0,2],target:[0,0,0],matrix:()=>new Float32Array([
+            .4,0,0,0,0,.4,0,0,0,0,-.25,0,0,0,0,1])};
+        const boards={...witness.board,...item},cover={...witness.item,...item};
+        const shown=frame([cover,boards],0,{[cover.geometryKey]:witness.parts},view);
+        const clear=frame({...cover,position:[0,0,.25],geometryKey:undefined},0,{},view);
+        for(const [x,y] of witness.pixels) {
+            const offset=4*((95-y)*renderer.width+64+x);
+            for(let c=0;c<3;c++) if(shown[offset+c]!==clear[offset+c])
+                throw new Error('Timber contact '+[cover.id,x,y,c,shown[offset+c],clear[offset+c]]);
+        }
+    }
+    for (const witness of await (await fetch('./hunter-glows.json')).json()) {
+        const view={eye:[0,0,2],target:[0,0,0],matrix:()=>new Float32Array([
+            .4,0,0,0,0,.4,0,0,0,0,-.25,0,0,0,0,1])};
+        const [ox,oy]=witness.offset;
+        function local(e) {
+            return {...e,_kind:'exact',_pickId:e.id,position:[
+                e.position[0]-witness.glow.position[0]-ox-.5/32,
+                e.position[1]-witness.glow.position[1]-oy,0]};
+        }
+        const glow=local(witness.glow),deck=witness.deck.map(local);
+        const flat=deck.map(e=>({...e,glowCoverParts:undefined}));
+        const placed=frame([...deck,glow],0,witness.variants,view);
+        const clear=frame([...flat,{...glow,geometryKey:undefined,position:[...glow.position.slice(0,2),.5]}],0,{},view);
+        const blank=frame(flat,0,{},view);
+        for (const [x,y,cover] of witness.checks) {
+            const offset=4*((125-y)*renderer.width+20+x),alpha=cover[3]/255;
+            for (let c=0;c<3;c++) {
+                const shade=.52+.48/Math.sqrt(1+.4*.4+.6*.6);
+                const expected=alpha===1?blank[offset+c]:clear[offset+c]*(1-alpha)+cover[c]*shade*alpha;
+                if(Math.abs(placed[offset+c]-expected)>1.1)
+                    throw new Error('Hunter deck readback '+[glow.id,x,y,c,placed[offset+c],expected,cover[3]]);
+            }
+        }
+    }
+    const remains=await (await fetch('./remains.json')).json();
+    if (remains.body) {
+        const view={eye:[0,0,2],target:[0,0,0],matrix:()=>new Float32Array([
+            .4,0,0,0,0,.4,0,0,0,0,-.25,0,0,0,0,1])};
+        const stair={...remains.stair,...item}, body={...remains.body,...item};
+        models.set(stair.modelId,{parts:remains.steps});
+        const shown=frame([body,stair],0,{[body.geometryKey]:remains.fragments},view);
+        const clear=frame(body,0,{},view), hidden=frame([body,stair],0,{},view);
+        for (const [x,y] of remains.pixels) {
+            const off=4*((95-y)*renderer.width+64+x);
+            const rgb=data=>data.slice(off,off+3).join(',');
+            if(rgb(shown)!==rgb(clear) || rgb(hidden)===rgb(clear))
+                throw new Error('Remains tread pixel '+[x,y,rgb(shown),rgb(clear),rgb(hidden)]);
+        }
+    }
+    if (order.layers) {
+        const view={eye:[0,0,2],target:[0,0,0],matrix:()=>new Float32Array([
+            .4,0,0,0,0,.4,0,0,0,0,-.25,0,0,0,0,1])};
+        const layers=order.layers.map(e=>({...e,...item})).sort((a,b)=>b.id-a.id);
+        const result=frame(layers,0,{},view);
+        const reference=frame({...item,modelId:'decal:stain-order',outdoorPresentation:'saved grid decal'},0,{},view);
+        for (const [x,y] of order.shared) {
+            const i=4*((127-y)*renderer.width+48+x);
+            const delta=Math.max(...Array.from(result.slice(i,i+4),(v,n)=>Math.abs(v-reference[i+n])));
+            const exact=order.different.some(([u,v])=>x===u&&y===v);
+            if (reference[i]<75 || delta>(exact?0:1)) throw new Error('Fort McNeil pixel '+[x,y,delta,reference[i]]);
+        }
+    }
+    for (const {entity,fragments} of await (await fetch('./wall-stains.json')).json()) {
+        const stain={...entity,...item}, key=stain.geometryKey;
+        camera.pitch=1.45;
+        camera.target=[.013,-.021,0];
+        camera.distance=5;
+        const flat = fragments.map(p=>({...p,min:[...p.min.slice(0,2),.011],max:[...p.max.slice(0,2),.012]}));
+        const before=frame(stain,0), split=frame(stain,0,{[key]:flat}), projected=frame(stain,0,{[key]:fragments});
+        if (different(before,split) || !different(split,projected))
+            throw new Error('Stain '+stain.id+' split channel differences '+before.reduce((n,v,i)=>n+(v!==split[i]),0)+
+                ', projection channel differences '+split.reduce((n,v,i)=>n+(v!==projected[i]),0)+', first differences '+
+                Array.from(before, (v,i)=>v!==split[i]?[i,v,split[i]]:null).filter(Boolean).slice(0,10).join(';'));
+    }
+    camera.pitch=.2;
+    camera.distance=2.5;
+    camera.target=[0,0,.5];
+    const fog = {...item, modelId:'CMU3DPlanetSmokeSouth',outdoorPresentation:'source atmosphere'};
+    for (const yaw of [0,Math.PI/2]) {
+        camera.yaw=yaw;
+        const empty=frame(null,0), first=frame(fog,.01);
+        if (!different(first,empty) || !different(first,frame(fog,.31)) ||
+            !different(first,frame({...fog,yaw:Math.PI},.01)) ||
+            different(first,frame(fog,1.21))) throw new Error('Fog direction, visibility or animation wrap');
+    }
+    camera.pitch=1.45;
+    camera.target=[0,0,0];
+    for (const uid of ['CMU3DPlanetFloorLavaEntity','CMU3DPlanetFloorWaterEntity']) {
+        const liquid={...item,modelId:uid,cornerStates:[7,7,7,7]};
+        const first=frame(liquid,.01);
+        if (!different(first,frame(liquid,.36)) || different(first,frame(liquid,1.41)) ||
+            !different(first,frame({...liquid,cornerStates:[0,0,0,0]},.01))) throw new Error(uid);
+    }
+    const spider={...item,modelId:'CMU3DPlanetSavedSpiderling',outdoorPresentation:'saved sprite layer'};
+    if (!different(frame(null,0),frame(spider,0))) throw new Error('Spiderling footprint');
+    const chasm={...item,modelId:'CMU3DPlanetChasm',outdoorPresentation:'chasm surface'};
+    if (!different(frame(chasm,0),frame({...chasm,cornerStates:[7,7,7,7]},0))) throw new Error('Chasm rim');
+    const flower={...item,modelId:'CMU3DPlanetDecalFlowersbr1',outdoorPresentation:'saved flora decal',decalGridYaw:0};
+    if (!different(frame(flower,0),frame(null,0)) ||
+        !different(frame(flower,0),frame({...flower,decalTint:'#FF000077'},0)) ||
+        !different(frame(flower,0),frame({...flower,yaw:Math.PI/2},0))) throw new Error('Flower tint or rotation');
+    const dirt={...item,modelId:'decal:Dirt',outdoorPresentation:'saved grid decal'};
+    if (!different(frame(null,0),frame(dirt,0)) || !different(frame(dirt,0),frame({...dirt,decalTint:'#FF000080'},0)))
+        throw new Error('Source decal image or saved tint');
+    const grass={...dirt,modelId:'decal:grassb2',decalGrid:1,decalZIndex:0,decalIndex:[-2,6,1760]};
+    const petals={...grass,modelId:'decal:flowersbr3',decalIndex:[-2,6,1775]};
+    const stock=frame([grass,petals],0);
+    if (different(stock,frame([petals,grass],0)) ||
+        !different(stock,frame([petals,{...grass,decalIndex:[-2,6,1780]}],0)) ||
+        !different(stock,frame([{...petals,decalIndex:[-3,7,2000]},grass],0)) ||
+        !different(stock,frame([petals,{...grass,decalZIndex:1}],0))) throw new Error('Stock decal overlay order');
+    const mushroom={...item,modelId:'CMU3DPlanetRMCGlowshroom',outdoorPresentation:'unshaded mushroom caps'};
+    for (const [id,maximum] of Object.entries(lowAlpha)) {
+        const entity={...item,modelId:id,outdoorPresentation:'mapped floor decal'};
+        const background=frame(null,0), ink=frame(entity,0);
+        const half=frame({...entity,decalTint:models.get(id).parts[0].color.slice(0,7)+'80'},0);
+        if (!different(background,ink)) throw new Error('Invisible ground decal '+id);
+        if (different(ink,frame({...item,modelId:id},0))) throw new Error('Ground decal model preview '+id);
+        for (let i=0;i<ink.length;i++) {
+            if (Math.abs(ink[i]-background[i])>maximum+1 ||
+                Math.abs(half[i]-(background[i]+ink[i])/2)>2) throw new Error('Ground decal alpha '+id);
+        }
+    }
+    if (!different(frame(null,0),frame(mushroom,0))) throw new Error('Glowshroom caps');
+    camera.pitch=.25;
+    const flamingo={...item,modelId:'CMU3DPlanetFlamingoSouth',outdoorPresentation:'saved garden flamingo'};
+    if (!different(frame(flamingo,0),frame({...flamingo,sourceOffset:[.45,.3]},0)) ||
+        !different(frame(flamingo,0),frame({...flamingo,yaw:Math.PI/4},0))) throw new Error('Flamingo offset or pose');
+    camera.pitch=1.45;
+    await renderer.terrain.load(edges);
+    const edgeFrame = id => {
+        const vertices=[];
+        appendTile(vertices,{x:-.5,y:-.5,z:0},renderer.terrain.rects.get(id+':0'),[1,1,1]);
+        renderer.terrain.setGeometry(vertices);
+        return frame(null,0);
+    };
+    if (!different(edgeFrame('0'),edgeFrame('1')) || !different(edgeFrame('1'),edgeFrame('2')))
+        throw new Error('Planet edge source pixels or edge rotation');
+    renderer.dispose();
+    document.querySelector('#result').textContent='PASS';
+} catch (error) { document.querySelector('#result').textContent=String(error.stack || error); }
+await fetch('/result',{method:'POST',body:document.querySelector('#result').textContent});
+</script>

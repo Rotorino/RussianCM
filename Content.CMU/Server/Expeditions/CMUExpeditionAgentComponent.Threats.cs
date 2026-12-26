@@ -4,6 +4,8 @@ namespace Content.Server.CMU14.Expeditions;
 
 public sealed partial class CMUExpeditionAgentComponent
 {
+    // A designation belongs to this body only. It must never follow a player into a new character.
+    public EntityUid? Focus;
     public readonly Dictionary<EntityUid, TimeSpan> RecentShooters = new();
     public readonly CMUExpeditionThreat?[] ThreatSectors = new CMUExpeditionThreat?[8];
     public readonly Dictionary<EntityCoordinates, float> ExposureScores = new();

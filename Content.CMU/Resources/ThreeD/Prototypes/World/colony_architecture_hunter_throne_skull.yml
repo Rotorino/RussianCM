@@ -1,0 +1,53 @@
+- type: cmu3DModel
+  id: CMU3DGalleryCMUHunterShipObjItemSkullDroneDroneSkullSouth
+  label: Hunter gallery drone skull
+  status: draft
+  sourcePrototypes:
+  - CMUHunterShipObjItemSkullDroneDroneSkullSouth
+  referencePrototype: CMUHunterShipObjItemSkullDroneDroneSkullSouth
+  referenceRsi: CMU14/HunterShip/obj/items/hunter/prey_items.rsi
+  referenceState: drone_skull
+  referenceDirection: 0
+  sourceDirections: 1
+  sourcePinnedFacing: true
+  sourceSpriteOffset: 0,0
+  groundOffset: 0,1
+  parts: &id001
+  - label: painted relief
+    min: -0.03125, -0.57175, 0.61625
+    max: 0.0625, -0.478, 0.6475
+    color: '#FFFFFF'
+    surface: CMU3DHunterGalleryTrophyArtc56bbe51c5be7aa5dbd8
+    surfaceAxis: XZ
+  - label: painted relief
+    min: -0.0625, -0.57175, 0.585
+    max: 0.09375, -0.478, 0.61625
+    color: '#FFFFFF'
+    surface: CMU3DHunterGalleryTrophyArtc60ba047d86c42ad6d2c
+    surfaceAxis: XZ
+  - label: painted relief
+    min: -0.0625, -0.57175, 0.335
+    max: 0.09375, -0.478, 0.42875
+    color: '#FFFFFF'
+    surface: CMU3DHunterGalleryTrophyArt0202902ca94769ca90b6
+    surfaceAxis: XZ
+  - label: painted relief
+    min: -0.03125, -0.57175, 0.30375
+    max: 0.0625, -0.478, 0.335
+    color: '#FFFFFF'
+    surface: CMU3DHunterGalleryTrophyArt7968c4e9458173e323e0
+    surfaceAxis: XZ
+  - label: painted relief
+    min: -0.0625, -0.63425, 0.42875
+    max: 0.09375, -0.478, 0.585
+    color: '#FFFFFF'
+    surface: CMU3DHunterGalleryTrophyArt44ade11815d3695d0568
+    surfaceAxis: XZ
+  spriteStates:
+    drone_skull:
+      frames:
+      - parts: *id001
+      delays:
+      - 1
+  description: Existing gallery drone skull placed low on the hull beside the throne. Elevation and relief depth
+    are inferred.

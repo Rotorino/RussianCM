@@ -1,0 +1,82 @@
+- type: cmu3DElevation
+  id: CMUBosenmoriNorthApproach
+  regions:
+  - bounds: 75, 203, 79, 204
+    height: 0.39
+  - bounds: 75, 204, 79, 205
+    height: 0.39
+  - bounds: 75, 205, 79, 206
+    height: 0.39
+  - bounds: 75, 206, 76, 207
+    height: 0.39
+  - bounds: 78, 206, 79, 207
+    height: 0.39
+  ramps:
+  - tile: 75, 202
+    direction: 1, 1
+    bottom: 0.0
+    top: 0.39
+    treadScale: 0.75
+    sourcePrototype: RMCHybrisaStairsPerspective
+    treadYaw: 315
+    treads:
+    - bounds: -0.5, 0.25, 0.5, 0.5
+      height: 0.39
+    - bounds: -0.5, 0, 0.5, 0.25
+      height: 0.2925
+    - bounds: -0.5, -0.25, 0.5, 0
+      height: 0.195
+    - bounds: -0.5, -0.5, 0.5, -0.25
+      height: 0.0975
+    baseTrim:
+    - CMPlatform
+  - tile: 76, 202
+    direction: 0, 1
+    bottom: 0.0
+    top: 0.39
+    treadScale: 0.75
+    sourcePrototype: RMCHybrisaStairsPerspective
+    treadYaw: 0
+    treads:
+    - bounds: -0.5, 0.25, 0.5, 0.5
+      height: 0.39
+    - bounds: -0.5, 0, 0.5, 0.25
+      height: 0.2925
+    - bounds: -0.5, -0.25, 0.5, 0
+      height: 0.195
+    - bounds: -0.5, -0.5, 0.5, -0.25
+      height: 0.0975
+  - tile: 77, 202
+    direction: 0, 1
+    bottom: 0.0
+    top: 0.39
+    treadScale: 0.75
+    sourcePrototype: RMCHybrisaStairsPerspective
+    treadYaw: 0
+    treads:
+    - bounds: -0.5, 0.25, 0.5, 0.5
+      height: 0.39
+    - bounds: -0.5, 0, 0.5, 0.25
+      height: 0.2925
+    - bounds: -0.5, -0.25, 0.5, 0
+      height: 0.195
+    - bounds: -0.5, -0.5, 0.5, -0.25
+      height: 0.0975
+  - tile: 78, 202
+    direction: -1, 1
+    bottom: 0.0
+    top: 0.39
+    treadScale: 0.75
+    sourcePrototype: RMCHybrisaStairsPerspective
+    treadYaw: 45
+    treads:
+    - bounds: -0.5, 0.25, 0.5, 0.5
+      height: 0.39
+    - bounds: -0.5, 0, 0.5, 0.25
+      height: 0.2925
+    - bounds: -0.5, -0.25, 0.5, 0
+      height: 0.195
+    - bounds: -0.5, -0.5, 0.5, -0.25
+      height: 0.0975
+    baseTrim:
+    - CMPlatform

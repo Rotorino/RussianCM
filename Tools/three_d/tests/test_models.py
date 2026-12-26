@@ -6,6 +6,7 @@ import struct
 import sys
 import tempfile
 import unittest
+from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).parents[1]))
 SPEC = importlib.util.spec_from_file_location("build_models", Path(__file__).parents[1] / "build_models.py")
@@ -31,6 +32,43 @@ def unpack(blob):
     return document, blob[offset + 8:]
 
 class ExportTests(unittest.TestCase):
+    def test_review_resolves_inherited_sprite_outside_selected_maps(self):
+        with tempfile.TemporaryDirectory() as directory, patch.object(models, 'ROOT', Path(directory)):
+            root = Path(directory)
+            prototypes = root / 'Resources/Prototypes'
+            prototypes.mkdir(parents=True)
+            (prototypes / 'fixtures.yml').write_text(
+                '- type: entity\n  id: BaseFixture\n  components:\n'
+                '  - type: Sprite\n    texture: fixture.png\n'
+                '- type: entity\n  id: UnplacedFixture\n  parent: BaseFixture\n', encoding='utf-8')
+            textures = root / 'Resources/Textures'
+            textures.mkdir()
+            models.Image.new('RGBA', (1, 1), (42, 57, 99, 255)).save(textures / 'fixture.png')
+            model = dict(sample(), sourcePrototypes=['UnplacedFixture'])
+            map_inventory = {'ExistingFixture': {'id': 'ExistingFixture'}}
+            references = models.reference_inventory([model], map_inventory, root)
+            frame, info = models.review_reference(model, references)
+            self.assertEqual(frame.getpixel((0, 0)), (42, 57, 99, 255))
+            self.assertEqual(info['prototype'], 'UnplacedFixture')
+            self.assertEqual(set(map_inventory), {'ExistingFixture'})
+
+
+    def test_review_uses_visible_equipment_direction_and_preserves_explicit_references(self):
+        model = {"id": "WornPack", "equipmentOnly": True, "sourcePrototypes": [],
+                 "referenceRsi": "pack.rsi", "referenceState": "worn", "sourceDirections": 4}
+        with tempfile.TemporaryDirectory() as directory, patch.object(models, "ROOT", Path(directory)):
+            rsi = Path(directory) / "Resources/Textures/pack.rsi"
+            rsi.mkdir(parents=True)
+            (rsi / "meta.json").write_text(json.dumps({"size": {"x": 1, "y": 1},
+                "states": [{"name": "worn", "directions": 4}]}), encoding="utf-8")
+            sheet = models.Image.new("RGBA", (4, 1))
+            sheet.putpixel((1, 0), (100, 80, 60, 255))
+            sheet.save(rsi / "worn.png")
+            chosen, info = models.review_reference(model, {})
+            self.assertEqual((chosen.getpixel((0, 0)), info["direction"]), ((100, 80, 60, 255), 1))
+            exact, info = models.review_reference({**model, "referenceDirection": 0}, {})
+            self.assertIsNone(exact.getbbox())
+            self.assertEqual(info["direction"], 0)
 
     def test_cylinders_have_closed_caps_outward_winding_and_distinct_axis_meshes(self):
         np = models.np
@@ -96,6 +134,12 @@ class ExportTests(unittest.TestCase):
             closed = {'type': 'cmu3DModel', 'id': 'Closed', 'label': 'Closed',
                       'alternateDoorModel': 'Open', 'parts': [{'min': '0,0,0', 'max': '1,1,1'}]}
             opened = {**closed, 'id': 'Open', 'doorState': 'Open', 'alternateDoorModel': 'Closed'}
+            # A saved scene with the closed pose needs only that mesh. The full library still checks its alternate.
+            (root / 'pose.yml').write_text(json.dumps([closed]))
+            self.assertEqual([m['id'] for m in models.load_models(root, scene_model_ids={'Closed'})], ['Closed'])
+            with self.assertRaisesRegex(ValueError, 'reciprocal'):
+                models.load_models(root)
+            (root / 'pose.yml').unlink()
             for bad in ({**opened, 'doorState': 'Closed'}, {**opened, 'alternateDoorModel': 'Missing'}):
                 (root / 'poses.yml').write_text(models.yaml.safe_dump([closed, bad]))
                 with self.assertRaisesRegex(ValueError, 'reciprocal opposite pose'):

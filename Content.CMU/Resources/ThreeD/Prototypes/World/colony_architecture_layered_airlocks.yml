@@ -1,0 +1,6601 @@
+- type: cmu3DModel
+  id: CMU3DLayeredCMAirlockSecureClosedSouth
+  label: CMAirlockSecure Closed
+  status: draft
+  referencePrototype: CMAirlockSecure
+  sourcePrototypes:
+  - CMAirlockSecure
+  - CMAirlockSecureLockedColony
+  - CMAirlockSecureLockedCommand
+  referenceRsi: _RMC14/Structures/Doors/Airlocks/secure_door.rsi
+  referenceState: closed
+  sourceDirections: 4
+  referenceDirection: 0
+  useEntityRotation: true
+  directionalModels: &id001
+  - CMU3DLayeredCMAirlockSecureClosedSouth
+  - CMU3DLayeredCMAirlockSecureClosedNorth
+  - CMU3DLayeredCMAirlockSecureClosedEast
+  - CMU3DLayeredCMAirlockSecureClosedWest
+  doorState: Closed
+  alternateDoorModel: CMU3DLayeredCMAirlockSecureOpenSouth
+  pinnedAirlock: false
+  groundOffset: 0, 0
+  rotateGroundOffset: false
+  airlockLayers:
+    closed:
+      frames:
+      - parts:
+        - label: closed
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin6acb917b7e52ccc411c2
+          surfaceAxis: XZ
+      delays:
+      - 1
+    locked:
+      frames:
+      - parts:
+        - label: locked
+          min: 0.375, -0.065, 0.85
+          max: 0.4375, 0.065, 1.02
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin2307f0ab42751b839261
+          surfaceAxis: XZ
+          unshaded: true
+      delays:
+      - 1
+    unlit:
+      frames:
+      - parts: []
+      delays:
+      - 1
+    opening:
+      frames:
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkined4fe076c9ebe987ada5
+          surfaceAxis: XZ
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin7fe62f600b262caea8dd
+          surfaceAxis: XZ
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin1e54e911c4389bbec1aa
+          surfaceAxis: XZ
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkina909c44225775ececd1f
+          surfaceAxis: XZ
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin295151b3f64cf794aa1a
+          surfaceAxis: XZ
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.2
+    deny:
+      frames:
+      - parts:
+        - label: deny
+          min: 0.375, -0.065, 0.85
+          max: 0.4375, 0.065, 1.02
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin2307f0ab42751b839261
+          surfaceAxis: XZ
+      - parts:
+        - label: deny
+          min: 0.375, -0.065, 0.85
+          max: 0.4375, 0.065, 1.02
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinac4af928e757c40008d1
+          surfaceAxis: XZ
+      - parts:
+        - label: deny
+          min: 0.375, -0.065, 0.85
+          max: 0.4375, 0.065, 1.02
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin2307f0ab42751b839261
+          surfaceAxis: XZ
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+    closing:
+      frames:
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin295151b3f64cf794aa1a
+          surfaceAxis: XZ
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkina909c44225775ececd1f
+          surfaceAxis: XZ
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin1e54e911c4389bbec1aa
+          surfaceAxis: XZ
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin7fe62f600b262caea8dd
+          surfaceAxis: XZ
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkined4fe076c9ebe987ada5
+          surfaceAxis: XZ
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.2
+    open:
+      frames:
+      - parts:
+        - label: open
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin295151b3f64cf794aa1a
+          surfaceAxis: XZ
+      delays:
+      - 1
+    spark:
+      frames:
+      - parts:
+        - label: spark
+          min: 0.375, -0.065, 0.85
+          max: 0.4375, 0.065, 1.02
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkine06d8af292c9b93dbfa0
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: spark
+          min: 0.375, -0.065, 0.85
+          max: 0.4375, 0.065, 1.02
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin3f179694313f2dd00f2a
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: spark
+          min: 0.375, -0.065, 0.85
+          max: 0.4375, 0.065, 1.02
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkine06d8af292c9b93dbfa0
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: spark
+          min: 0.375, -0.065, 0.85
+          max: 0.4375, 0.065, 1.02
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin2307f0ab42751b839261
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: spark
+          min: 0.375, -0.065, 0.85
+          max: 0.4375, 0.065, 1.02
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkine06d8af292c9b93dbfa0
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: spark
+          min: 0.375, -0.065, 0.85
+          max: 0.4375, 0.065, 1.02
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin3f179694313f2dd00f2a
+          surfaceAxis: XZ
+          unshaded: true
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+    panel_open:
+      frames:
+      - parts:
+        - label: panel_open
+          min: 0.34375, -0.065, 0.51
+          max: 0.46875, 0.065, 1.105
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin0381beea39512025b426
+          surfaceAxis: XZ
+      delays:
+      - 1
+    welded:
+      frames:
+      - parts:
+        - label: welded
+          min: -0.0625, -0.065, 0.34
+          max: 0.0625, 0.065, 2.04
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin989de98dc5c494f5e557
+          surfaceAxis: XZ
+      delays:
+      - 1
+  parts:
+  - label: closed
+    min: -0.5, -0.065, 0
+    max: 0.5, 0.065, 2.72
+    color: '#FFFFFF'
+    surface: CMU3DAirlockSkin6acb917b7e52ccc411c2
+    surfaceAxis: XZ
+  description: Original directional base and overlay frames on the door leaf. Height, depth and reverse view are
+    inferred.
+- type: cmu3DModel
+  id: CMU3DLayeredCMAirlockSecureOpenSouth
+  label: CMAirlockSecure Open
+  status: draft
+  referencePrototype: CMAirlockSecure
+  sourcePrototypes: []
+  referenceRsi: _RMC14/Structures/Doors/Airlocks/secure_door.rsi
+  referenceState: open
+  sourceDirections: 4
+  referenceDirection: 0
+  useEntityRotation: true
+  directionalModels: &id002
+  - CMU3DLayeredCMAirlockSecureOpenSouth
+  - CMU3DLayeredCMAirlockSecureOpenNorth
+  - CMU3DLayeredCMAirlockSecureOpenEast
+  - CMU3DLayeredCMAirlockSecureOpenWest
+  doorState: Open
+  alternateDoorModel: CMU3DLayeredCMAirlockSecureClosedSouth
+  pinnedAirlock: false
+  groundOffset: 0, 0
+  rotateGroundOffset: false
+  airlockLayers:
+    closed:
+      frames:
+      - parts:
+        - label: closed
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin6acb917b7e52ccc411c2
+          surfaceAxis: XZ
+      delays:
+      - 1
+    locked:
+      frames:
+      - parts:
+        - label: locked
+          min: 0.375, -0.065, 0.85
+          max: 0.4375, 0.065, 1.02
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin2307f0ab42751b839261
+          surfaceAxis: XZ
+          unshaded: true
+      delays:
+      - 1
+    unlit:
+      frames:
+      - parts: []
+      delays:
+      - 1
+    opening:
+      frames:
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkined4fe076c9ebe987ada5
+          surfaceAxis: XZ
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin7fe62f600b262caea8dd
+          surfaceAxis: XZ
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin1e54e911c4389bbec1aa
+          surfaceAxis: XZ
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkina909c44225775ececd1f
+          surfaceAxis: XZ
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin295151b3f64cf794aa1a
+          surfaceAxis: XZ
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.2
+    deny:
+      frames:
+      - parts:
+        - label: deny
+          min: 0.375, -0.065, 0.85
+          max: 0.4375, 0.065, 1.02
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin2307f0ab42751b839261
+          surfaceAxis: XZ
+      - parts:
+        - label: deny
+          min: 0.375, -0.065, 0.85
+          max: 0.4375, 0.065, 1.02
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinac4af928e757c40008d1
+          surfaceAxis: XZ
+      - parts:
+        - label: deny
+          min: 0.375, -0.065, 0.85
+          max: 0.4375, 0.065, 1.02
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin2307f0ab42751b839261
+          surfaceAxis: XZ
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+    closing:
+      frames:
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin295151b3f64cf794aa1a
+          surfaceAxis: XZ
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkina909c44225775ececd1f
+          surfaceAxis: XZ
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin1e54e911c4389bbec1aa
+          surfaceAxis: XZ
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin7fe62f600b262caea8dd
+          surfaceAxis: XZ
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkined4fe076c9ebe987ada5
+          surfaceAxis: XZ
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.2
+    open:
+      frames:
+      - parts:
+        - label: open
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin295151b3f64cf794aa1a
+          surfaceAxis: XZ
+      delays:
+      - 1
+    spark:
+      frames:
+      - parts:
+        - label: spark
+          min: 0.375, -0.065, 0.85
+          max: 0.4375, 0.065, 1.02
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkine06d8af292c9b93dbfa0
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: spark
+          min: 0.375, -0.065, 0.85
+          max: 0.4375, 0.065, 1.02
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin3f179694313f2dd00f2a
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: spark
+          min: 0.375, -0.065, 0.85
+          max: 0.4375, 0.065, 1.02
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkine06d8af292c9b93dbfa0
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: spark
+          min: 0.375, -0.065, 0.85
+          max: 0.4375, 0.065, 1.02
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin2307f0ab42751b839261
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: spark
+          min: 0.375, -0.065, 0.85
+          max: 0.4375, 0.065, 1.02
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkine06d8af292c9b93dbfa0
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: spark
+          min: 0.375, -0.065, 0.85
+          max: 0.4375, 0.065, 1.02
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin3f179694313f2dd00f2a
+          surfaceAxis: XZ
+          unshaded: true
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+    panel_open:
+      frames:
+      - parts:
+        - label: panel_open
+          min: 0.34375, -0.065, 0.51
+          max: 0.46875, 0.065, 1.105
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin0381beea39512025b426
+          surfaceAxis: XZ
+      delays:
+      - 1
+    welded:
+      frames:
+      - parts:
+        - label: welded
+          min: -0.0625, -0.065, 0.34
+          max: 0.0625, 0.065, 2.04
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin989de98dc5c494f5e557
+          surfaceAxis: XZ
+      delays:
+      - 1
+  parts:
+  - label: open
+    min: -0.5, -0.065, 0
+    max: 0.5, 0.065, 2.72
+    color: '#FFFFFF'
+    surface: CMU3DAirlockSkin295151b3f64cf794aa1a
+    surfaceAxis: XZ
+  description: Original directional base and overlay frames on the door leaf. Height, depth and reverse view are
+    inferred.
+- type: cmu3DModel
+  id: CMU3DLayeredCMAirlockSecureClosedNorth
+  label: CMAirlockSecure Closed
+  status: draft
+  referencePrototype: CMAirlockSecure
+  sourcePrototypes: []
+  referenceRsi: _RMC14/Structures/Doors/Airlocks/secure_door.rsi
+  referenceState: closed
+  sourceDirections: 4
+  referenceDirection: 1
+  useEntityRotation: true
+  directionalModels: *id001
+  doorState: Closed
+  alternateDoorModel: CMU3DLayeredCMAirlockSecureOpenNorth
+  pinnedAirlock: false
+  groundOffset: 0, 0
+  rotateGroundOffset: false
+  airlockLayers:
+    closed:
+      frames:
+      - parts:
+        - label: closed
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin009152c08646950d0844
+          surfaceAxis: XZ
+      delays:
+      - 1
+    locked:
+      frames:
+      - parts:
+        - label: locked
+          min: -0.4375, -0.065, 1.7
+          max: -0.375, 0.065, 1.87
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin2307f0ab42751b839261
+          surfaceAxis: XZ
+          unshaded: true
+      delays:
+      - 1
+    unlit:
+      frames:
+      - parts: []
+      delays:
+      - 1
+    opening:
+      frames:
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin775c09998cddb5ca71ca
+          surfaceAxis: XZ
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkine7b905dbdee13223da6c
+          surfaceAxis: XZ
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinae083b97fa5817441019
+          surfaceAxis: XZ
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin67f5c7161d12cfd88e85
+          surfaceAxis: XZ
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin2690dbd4455e7ca8bfc8
+          surfaceAxis: XZ
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.2
+    deny:
+      frames:
+      - parts:
+        - label: deny
+          min: -0.4375, -0.065, 1.7
+          max: -0.375, 0.065, 1.87
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin2307f0ab42751b839261
+          surfaceAxis: XZ
+      - parts:
+        - label: deny
+          min: -0.4375, -0.065, 1.7
+          max: -0.375, 0.065, 1.87
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinac4af928e757c40008d1
+          surfaceAxis: XZ
+      - parts:
+        - label: deny
+          min: -0.4375, -0.065, 1.7
+          max: -0.375, 0.065, 1.87
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin2307f0ab42751b839261
+          surfaceAxis: XZ
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+    closing:
+      frames:
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin2690dbd4455e7ca8bfc8
+          surfaceAxis: XZ
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin67f5c7161d12cfd88e85
+          surfaceAxis: XZ
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinae083b97fa5817441019
+          surfaceAxis: XZ
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkine7b905dbdee13223da6c
+          surfaceAxis: XZ
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin775c09998cddb5ca71ca
+          surfaceAxis: XZ
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.2
+    open:
+      frames:
+      - parts:
+        - label: open
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin2690dbd4455e7ca8bfc8
+          surfaceAxis: XZ
+      delays:
+      - 1
+    spark:
+      frames:
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 1.7
+          max: -0.375, 0.065, 1.87
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkine06d8af292c9b93dbfa0
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 1.7
+          max: -0.375, 0.065, 1.87
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin3f179694313f2dd00f2a
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 1.7
+          max: -0.375, 0.065, 1.87
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkine06d8af292c9b93dbfa0
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 1.7
+          max: -0.375, 0.065, 1.87
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin2307f0ab42751b839261
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 1.7
+          max: -0.375, 0.065, 1.87
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkine06d8af292c9b93dbfa0
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 1.7
+          max: -0.375, 0.065, 1.87
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin3f179694313f2dd00f2a
+          surfaceAxis: XZ
+          unshaded: true
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+    panel_open:
+      frames:
+      - parts:
+        - label: panel_open
+          min: -0.46875, -0.065, 1.615
+          max: -0.34375, 0.065, 2.21
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin546cd6daec4ee849afc8
+          surfaceAxis: XZ
+      delays:
+      - 1
+    welded:
+      frames:
+      - parts:
+        - label: welded
+          min: -0.0625, -0.065, 0.68
+          max: 0.0625, 0.065, 2.38
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin18613f9233b75c49ed4b
+          surfaceAxis: XZ
+      delays:
+      - 1
+  parts:
+  - label: closed
+    min: -0.5, -0.065, 0
+    max: 0.5, 0.065, 2.72
+    color: '#FFFFFF'
+    surface: CMU3DAirlockSkin009152c08646950d0844
+    surfaceAxis: XZ
+  description: Original directional base and overlay frames on the door leaf. Height, depth and reverse view are
+    inferred.
+- type: cmu3DModel
+  id: CMU3DLayeredCMAirlockSecureOpenNorth
+  label: CMAirlockSecure Open
+  status: draft
+  referencePrototype: CMAirlockSecure
+  sourcePrototypes: []
+  referenceRsi: _RMC14/Structures/Doors/Airlocks/secure_door.rsi
+  referenceState: open
+  sourceDirections: 4
+  referenceDirection: 1
+  useEntityRotation: true
+  directionalModels: *id002
+  doorState: Open
+  alternateDoorModel: CMU3DLayeredCMAirlockSecureClosedNorth
+  pinnedAirlock: false
+  groundOffset: 0, 0
+  rotateGroundOffset: false
+  airlockLayers:
+    closed:
+      frames:
+      - parts:
+        - label: closed
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin009152c08646950d0844
+          surfaceAxis: XZ
+      delays:
+      - 1
+    locked:
+      frames:
+      - parts:
+        - label: locked
+          min: -0.4375, -0.065, 1.7
+          max: -0.375, 0.065, 1.87
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin2307f0ab42751b839261
+          surfaceAxis: XZ
+          unshaded: true
+      delays:
+      - 1
+    unlit:
+      frames:
+      - parts: []
+      delays:
+      - 1
+    opening:
+      frames:
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin775c09998cddb5ca71ca
+          surfaceAxis: XZ
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkine7b905dbdee13223da6c
+          surfaceAxis: XZ
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinae083b97fa5817441019
+          surfaceAxis: XZ
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin67f5c7161d12cfd88e85
+          surfaceAxis: XZ
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin2690dbd4455e7ca8bfc8
+          surfaceAxis: XZ
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.2
+    deny:
+      frames:
+      - parts:
+        - label: deny
+          min: -0.4375, -0.065, 1.7
+          max: -0.375, 0.065, 1.87
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin2307f0ab42751b839261
+          surfaceAxis: XZ
+      - parts:
+        - label: deny
+          min: -0.4375, -0.065, 1.7
+          max: -0.375, 0.065, 1.87
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinac4af928e757c40008d1
+          surfaceAxis: XZ
+      - parts:
+        - label: deny
+          min: -0.4375, -0.065, 1.7
+          max: -0.375, 0.065, 1.87
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin2307f0ab42751b839261
+          surfaceAxis: XZ
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+    closing:
+      frames:
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin2690dbd4455e7ca8bfc8
+          surfaceAxis: XZ
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin67f5c7161d12cfd88e85
+          surfaceAxis: XZ
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinae083b97fa5817441019
+          surfaceAxis: XZ
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkine7b905dbdee13223da6c
+          surfaceAxis: XZ
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin775c09998cddb5ca71ca
+          surfaceAxis: XZ
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.2
+    open:
+      frames:
+      - parts:
+        - label: open
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin2690dbd4455e7ca8bfc8
+          surfaceAxis: XZ
+      delays:
+      - 1
+    spark:
+      frames:
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 1.7
+          max: -0.375, 0.065, 1.87
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkine06d8af292c9b93dbfa0
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 1.7
+          max: -0.375, 0.065, 1.87
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin3f179694313f2dd00f2a
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 1.7
+          max: -0.375, 0.065, 1.87
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkine06d8af292c9b93dbfa0
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 1.7
+          max: -0.375, 0.065, 1.87
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin2307f0ab42751b839261
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 1.7
+          max: -0.375, 0.065, 1.87
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkine06d8af292c9b93dbfa0
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 1.7
+          max: -0.375, 0.065, 1.87
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin3f179694313f2dd00f2a
+          surfaceAxis: XZ
+          unshaded: true
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+    panel_open:
+      frames:
+      - parts:
+        - label: panel_open
+          min: -0.46875, -0.065, 1.615
+          max: -0.34375, 0.065, 2.21
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin546cd6daec4ee849afc8
+          surfaceAxis: XZ
+      delays:
+      - 1
+    welded:
+      frames:
+      - parts:
+        - label: welded
+          min: -0.0625, -0.065, 0.68
+          max: 0.0625, 0.065, 2.38
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin18613f9233b75c49ed4b
+          surfaceAxis: XZ
+      delays:
+      - 1
+  parts:
+  - label: open
+    min: -0.5, -0.065, 0
+    max: 0.5, 0.065, 2.72
+    color: '#FFFFFF'
+    surface: CMU3DAirlockSkin2690dbd4455e7ca8bfc8
+    surfaceAxis: XZ
+  description: Original directional base and overlay frames on the door leaf. Height, depth and reverse view are
+    inferred.
+- type: cmu3DModel
+  id: CMU3DLayeredCMAirlockSecureClosedEast
+  label: CMAirlockSecure Closed
+  status: draft
+  referencePrototype: CMAirlockSecure
+  sourcePrototypes: []
+  referenceRsi: _RMC14/Structures/Doors/Airlocks/secure_door.rsi
+  referenceState: closed
+  sourceDirections: 4
+  referenceDirection: 2
+  useEntityRotation: true
+  directionalModels: *id001
+  doorState: Closed
+  alternateDoorModel: CMU3DLayeredCMAirlockSecureOpenEast
+  pinnedAirlock: false
+  groundOffset: 0, 0
+  rotateGroundOffset: false
+  airlockLayers:
+    closed:
+      frames:
+      - parts:
+        - label: closed
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinbb0bb95c33e6cbf6e1b2
+          surfaceAxis: XZ
+      delays:
+      - 1
+    locked:
+      frames:
+      - parts:
+        - label: locked
+          min: -0.4375, -0.065, 0.425
+          max: 0.4375, 0.065, 2.295
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinb2bd731e5e63b9f14e4b
+          surfaceAxis: XZ
+          unshaded: true
+      delays:
+      - 1
+    unlit:
+      frames:
+      - parts: []
+      delays:
+      - 1
+    opening:
+      frames:
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin2f41e4c28a3e3ab34839
+          surfaceAxis: XZ
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinc7ee0f7ad874e9d5b126
+          surfaceAxis: XZ
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin9092cebdb4a339e4115a
+          surfaceAxis: XZ
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin1b5372c36f7e8ea8e50f
+          surfaceAxis: XZ
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin8a14187293330d7ad86d
+          surfaceAxis: XZ
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.2
+    deny:
+      frames:
+      - parts:
+        - label: deny
+          min: -0.4375, -0.065, 0.425
+          max: 0.4375, 0.065, 2.295
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinb2bd731e5e63b9f14e4b
+          surfaceAxis: XZ
+      - parts:
+        - label: deny
+          min: -0.4375, -0.065, 0.425
+          max: 0.4375, 0.065, 2.295
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkina5f61c18a6fec192f5f1
+          surfaceAxis: XZ
+      - parts:
+        - label: deny
+          min: -0.4375, -0.065, 0.425
+          max: 0.4375, 0.065, 2.295
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinb2bd731e5e63b9f14e4b
+          surfaceAxis: XZ
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+    closing:
+      frames:
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin8a14187293330d7ad86d
+          surfaceAxis: XZ
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin1b5372c36f7e8ea8e50f
+          surfaceAxis: XZ
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin9092cebdb4a339e4115a
+          surfaceAxis: XZ
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinc7ee0f7ad874e9d5b126
+          surfaceAxis: XZ
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin2f41e4c28a3e3ab34839
+          surfaceAxis: XZ
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.2
+    open:
+      frames:
+      - parts:
+        - label: open
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin8a14187293330d7ad86d
+          surfaceAxis: XZ
+      delays:
+      - 1
+    spark:
+      frames:
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 0.425
+          max: 0.4375, 0.065, 2.295
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin00fc19abd6426ca02846
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 0.425
+          max: 0.4375, 0.065, 2.295
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkina1397e5a1484c20a608d
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 0.425
+          max: 0.4375, 0.065, 2.295
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin00fc19abd6426ca02846
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 0.425
+          max: 0.4375, 0.065, 2.295
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinb2bd731e5e63b9f14e4b
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 0.425
+          max: 0.4375, 0.065, 2.295
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin00fc19abd6426ca02846
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 0.425
+          max: 0.4375, 0.065, 2.295
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkina1397e5a1484c20a608d
+          surfaceAxis: XZ
+          unshaded: true
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+    panel_open:
+      frames:
+      - parts:
+        - label: panel_open
+          min: -0.46875, -0.065, 0.085
+          max: 0.46875, 0.065, 2.635
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinb5af8b685cfbdfdaa707
+          surfaceAxis: XZ
+      delays:
+      - 1
+    welded:
+      frames:
+      - parts:
+        - label: welded
+          min: -0.0625, -0.065, 0.085
+          max: 0.0625, 0.065, 2.635
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin68d1f6ddfc77394adb1f
+          surfaceAxis: XZ
+      delays:
+      - 1
+  parts:
+  - label: closed
+    min: -0.5, -0.065, 0
+    max: 0.5, 0.065, 2.72
+    color: '#FFFFFF'
+    surface: CMU3DAirlockSkinbb0bb95c33e6cbf6e1b2
+    surfaceAxis: XZ
+  description: Original directional base and overlay frames on the door leaf. Height, depth and reverse view are
+    inferred.
+- type: cmu3DModel
+  id: CMU3DLayeredCMAirlockSecureOpenEast
+  label: CMAirlockSecure Open
+  status: draft
+  referencePrototype: CMAirlockSecure
+  sourcePrototypes: []
+  referenceRsi: _RMC14/Structures/Doors/Airlocks/secure_door.rsi
+  referenceState: open
+  sourceDirections: 4
+  referenceDirection: 2
+  useEntityRotation: true
+  directionalModels: *id002
+  doorState: Open
+  alternateDoorModel: CMU3DLayeredCMAirlockSecureClosedEast
+  pinnedAirlock: false
+  groundOffset: 0, 0
+  rotateGroundOffset: false
+  airlockLayers:
+    closed:
+      frames:
+      - parts:
+        - label: closed
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinbb0bb95c33e6cbf6e1b2
+          surfaceAxis: XZ
+      delays:
+      - 1
+    locked:
+      frames:
+      - parts:
+        - label: locked
+          min: -0.4375, -0.065, 0.425
+          max: 0.4375, 0.065, 2.295
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinb2bd731e5e63b9f14e4b
+          surfaceAxis: XZ
+          unshaded: true
+      delays:
+      - 1
+    unlit:
+      frames:
+      - parts: []
+      delays:
+      - 1
+    opening:
+      frames:
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin2f41e4c28a3e3ab34839
+          surfaceAxis: XZ
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinc7ee0f7ad874e9d5b126
+          surfaceAxis: XZ
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin9092cebdb4a339e4115a
+          surfaceAxis: XZ
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin1b5372c36f7e8ea8e50f
+          surfaceAxis: XZ
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin8a14187293330d7ad86d
+          surfaceAxis: XZ
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.2
+    deny:
+      frames:
+      - parts:
+        - label: deny
+          min: -0.4375, -0.065, 0.425
+          max: 0.4375, 0.065, 2.295
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinb2bd731e5e63b9f14e4b
+          surfaceAxis: XZ
+      - parts:
+        - label: deny
+          min: -0.4375, -0.065, 0.425
+          max: 0.4375, 0.065, 2.295
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkina5f61c18a6fec192f5f1
+          surfaceAxis: XZ
+      - parts:
+        - label: deny
+          min: -0.4375, -0.065, 0.425
+          max: 0.4375, 0.065, 2.295
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinb2bd731e5e63b9f14e4b
+          surfaceAxis: XZ
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+    closing:
+      frames:
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin8a14187293330d7ad86d
+          surfaceAxis: XZ
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin1b5372c36f7e8ea8e50f
+          surfaceAxis: XZ
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin9092cebdb4a339e4115a
+          surfaceAxis: XZ
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinc7ee0f7ad874e9d5b126
+          surfaceAxis: XZ
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin2f41e4c28a3e3ab34839
+          surfaceAxis: XZ
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.2
+    open:
+      frames:
+      - parts:
+        - label: open
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin8a14187293330d7ad86d
+          surfaceAxis: XZ
+      delays:
+      - 1
+    spark:
+      frames:
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 0.425
+          max: 0.4375, 0.065, 2.295
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin00fc19abd6426ca02846
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 0.425
+          max: 0.4375, 0.065, 2.295
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkina1397e5a1484c20a608d
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 0.425
+          max: 0.4375, 0.065, 2.295
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin00fc19abd6426ca02846
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 0.425
+          max: 0.4375, 0.065, 2.295
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinb2bd731e5e63b9f14e4b
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 0.425
+          max: 0.4375, 0.065, 2.295
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin00fc19abd6426ca02846
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 0.425
+          max: 0.4375, 0.065, 2.295
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkina1397e5a1484c20a608d
+          surfaceAxis: XZ
+          unshaded: true
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+    panel_open:
+      frames:
+      - parts:
+        - label: panel_open
+          min: -0.46875, -0.065, 0.085
+          max: 0.46875, 0.065, 2.635
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinb5af8b685cfbdfdaa707
+          surfaceAxis: XZ
+      delays:
+      - 1
+    welded:
+      frames:
+      - parts:
+        - label: welded
+          min: -0.0625, -0.065, 0.085
+          max: 0.0625, 0.065, 2.635
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin68d1f6ddfc77394adb1f
+          surfaceAxis: XZ
+      delays:
+      - 1
+  parts:
+  - label: open
+    min: -0.5, -0.065, 0
+    max: 0.5, 0.065, 2.72
+    color: '#FFFFFF'
+    surface: CMU3DAirlockSkin8a14187293330d7ad86d
+    surfaceAxis: XZ
+  description: Original directional base and overlay frames on the door leaf. Height, depth and reverse view are
+    inferred.
+- type: cmu3DModel
+  id: CMU3DLayeredCMAirlockSecureClosedWest
+  label: CMAirlockSecure Closed
+  status: draft
+  referencePrototype: CMAirlockSecure
+  sourcePrototypes: []
+  referenceRsi: _RMC14/Structures/Doors/Airlocks/secure_door.rsi
+  referenceState: closed
+  sourceDirections: 4
+  referenceDirection: 3
+  useEntityRotation: true
+  directionalModels: *id001
+  doorState: Closed
+  alternateDoorModel: CMU3DLayeredCMAirlockSecureOpenWest
+  pinnedAirlock: false
+  groundOffset: 0, 0
+  rotateGroundOffset: false
+  airlockLayers:
+    closed:
+      frames:
+      - parts:
+        - label: closed
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin099224b8489d9c8a6270
+          surfaceAxis: XZ
+      delays:
+      - 1
+    locked:
+      frames:
+      - parts:
+        - label: locked
+          min: -0.4375, -0.065, 0.425
+          max: 0.4375, 0.065, 2.295
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin6bebb59f228ff7b99121
+          surfaceAxis: XZ
+          unshaded: true
+      delays:
+      - 1
+    unlit:
+      frames:
+      - parts: []
+      delays:
+      - 1
+    opening:
+      frames:
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinc968b6bb4455a9c51adb
+          surfaceAxis: XZ
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinf7f6e69582165e8a1981
+          surfaceAxis: XZ
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin358ddf1e36ded04db71f
+          surfaceAxis: XZ
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin1309f43a054a66d1b767
+          surfaceAxis: XZ
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin5d140a98b84414ae2882
+          surfaceAxis: XZ
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.2
+    deny:
+      frames:
+      - parts:
+        - label: deny
+          min: -0.4375, -0.065, 0.425
+          max: 0.4375, 0.065, 2.295
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin6bebb59f228ff7b99121
+          surfaceAxis: XZ
+      - parts:
+        - label: deny
+          min: -0.4375, -0.065, 0.425
+          max: 0.4375, 0.065, 2.295
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkina5f61c18a6fec192f5f1
+          surfaceAxis: XZ
+      - parts:
+        - label: deny
+          min: -0.4375, -0.065, 0.425
+          max: 0.4375, 0.065, 2.295
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin6bebb59f228ff7b99121
+          surfaceAxis: XZ
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+    closing:
+      frames:
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin5d140a98b84414ae2882
+          surfaceAxis: XZ
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin1309f43a054a66d1b767
+          surfaceAxis: XZ
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin358ddf1e36ded04db71f
+          surfaceAxis: XZ
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinf7f6e69582165e8a1981
+          surfaceAxis: XZ
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinc968b6bb4455a9c51adb
+          surfaceAxis: XZ
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.2
+    open:
+      frames:
+      - parts:
+        - label: open
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin5d140a98b84414ae2882
+          surfaceAxis: XZ
+      delays:
+      - 1
+    spark:
+      frames:
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 0.425
+          max: 0.4375, 0.065, 2.295
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinb26a7ac7f3598eb9a488
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 0.425
+          max: 0.4375, 0.065, 2.295
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin266ed5dbd39c18f9a479
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 0.425
+          max: 0.4375, 0.065, 2.295
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinb26a7ac7f3598eb9a488
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 0.425
+          max: 0.4375, 0.065, 2.295
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin6bebb59f228ff7b99121
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 0.425
+          max: 0.4375, 0.065, 2.295
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinb26a7ac7f3598eb9a488
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 0.425
+          max: 0.4375, 0.065, 2.295
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin266ed5dbd39c18f9a479
+          surfaceAxis: XZ
+          unshaded: true
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+    panel_open:
+      frames:
+      - parts:
+        - label: panel_open
+          min: -0.46875, -0.065, 0.085
+          max: 0.46875, 0.065, 2.635
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinbcd5f3210fe9ccbd6bec
+          surfaceAxis: XZ
+      delays:
+      - 1
+    welded:
+      frames:
+      - parts:
+        - label: welded
+          min: -0.0625, -0.065, 0.085
+          max: 0.0625, 0.065, 2.635
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin18192d126f52282d15d4
+          surfaceAxis: XZ
+      delays:
+      - 1
+  parts:
+  - label: closed
+    min: -0.5, -0.065, 0
+    max: 0.5, 0.065, 2.72
+    color: '#FFFFFF'
+    surface: CMU3DAirlockSkin099224b8489d9c8a6270
+    surfaceAxis: XZ
+  description: Original directional base and overlay frames on the door leaf. Height, depth and reverse view are
+    inferred.
+- type: cmu3DModel
+  id: CMU3DLayeredCMAirlockSecureOpenWest
+  label: CMAirlockSecure Open
+  status: draft
+  referencePrototype: CMAirlockSecure
+  sourcePrototypes: []
+  referenceRsi: _RMC14/Structures/Doors/Airlocks/secure_door.rsi
+  referenceState: open
+  sourceDirections: 4
+  referenceDirection: 3
+  useEntityRotation: true
+  directionalModels: *id002
+  doorState: Open
+  alternateDoorModel: CMU3DLayeredCMAirlockSecureClosedWest
+  pinnedAirlock: false
+  groundOffset: 0, 0
+  rotateGroundOffset: false
+  airlockLayers:
+    closed:
+      frames:
+      - parts:
+        - label: closed
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin099224b8489d9c8a6270
+          surfaceAxis: XZ
+      delays:
+      - 1
+    locked:
+      frames:
+      - parts:
+        - label: locked
+          min: -0.4375, -0.065, 0.425
+          max: 0.4375, 0.065, 2.295
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin6bebb59f228ff7b99121
+          surfaceAxis: XZ
+          unshaded: true
+      delays:
+      - 1
+    unlit:
+      frames:
+      - parts: []
+      delays:
+      - 1
+    opening:
+      frames:
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinc968b6bb4455a9c51adb
+          surfaceAxis: XZ
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinf7f6e69582165e8a1981
+          surfaceAxis: XZ
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin358ddf1e36ded04db71f
+          surfaceAxis: XZ
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin1309f43a054a66d1b767
+          surfaceAxis: XZ
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin5d140a98b84414ae2882
+          surfaceAxis: XZ
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.2
+    deny:
+      frames:
+      - parts:
+        - label: deny
+          min: -0.4375, -0.065, 0.425
+          max: 0.4375, 0.065, 2.295
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin6bebb59f228ff7b99121
+          surfaceAxis: XZ
+      - parts:
+        - label: deny
+          min: -0.4375, -0.065, 0.425
+          max: 0.4375, 0.065, 2.295
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkina5f61c18a6fec192f5f1
+          surfaceAxis: XZ
+      - parts:
+        - label: deny
+          min: -0.4375, -0.065, 0.425
+          max: 0.4375, 0.065, 2.295
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin6bebb59f228ff7b99121
+          surfaceAxis: XZ
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+    closing:
+      frames:
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin5d140a98b84414ae2882
+          surfaceAxis: XZ
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin1309f43a054a66d1b767
+          surfaceAxis: XZ
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin358ddf1e36ded04db71f
+          surfaceAxis: XZ
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinf7f6e69582165e8a1981
+          surfaceAxis: XZ
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinc968b6bb4455a9c51adb
+          surfaceAxis: XZ
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.2
+    open:
+      frames:
+      - parts:
+        - label: open
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin5d140a98b84414ae2882
+          surfaceAxis: XZ
+      delays:
+      - 1
+    spark:
+      frames:
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 0.425
+          max: 0.4375, 0.065, 2.295
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinb26a7ac7f3598eb9a488
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 0.425
+          max: 0.4375, 0.065, 2.295
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin266ed5dbd39c18f9a479
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 0.425
+          max: 0.4375, 0.065, 2.295
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinb26a7ac7f3598eb9a488
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 0.425
+          max: 0.4375, 0.065, 2.295
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin6bebb59f228ff7b99121
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 0.425
+          max: 0.4375, 0.065, 2.295
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinb26a7ac7f3598eb9a488
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 0.425
+          max: 0.4375, 0.065, 2.295
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin266ed5dbd39c18f9a479
+          surfaceAxis: XZ
+          unshaded: true
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+    panel_open:
+      frames:
+      - parts:
+        - label: panel_open
+          min: -0.46875, -0.065, 0.085
+          max: 0.46875, 0.065, 2.635
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinbcd5f3210fe9ccbd6bec
+          surfaceAxis: XZ
+      delays:
+      - 1
+    welded:
+      frames:
+      - parts:
+        - label: welded
+          min: -0.0625, -0.065, 0.085
+          max: 0.0625, 0.065, 2.635
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin18192d126f52282d15d4
+          surfaceAxis: XZ
+      delays:
+      - 1
+  parts:
+  - label: open
+    min: -0.5, -0.065, 0
+    max: 0.5, 0.065, 2.72
+    color: '#FFFFFF'
+    surface: CMU3DAirlockSkin5d140a98b84414ae2882
+    surfaceAxis: XZ
+  description: Original directional base and overlay frames on the door leaf. Height, depth and reverse view are
+    inferred.
+- type: cmu3DModel
+  id: CMU3DLayeredRMCAirlockRustedClosedSouth
+  label: RMCAirlockRusted Closed
+  status: draft
+  referencePrototype: RMCAirlockRusted
+  sourcePrototypes:
+  - RMCAirlockRusted
+  referenceRsi: _RMC14/Structures/Doors/Airlocks/rusted_door.rsi
+  referenceState: closed
+  sourceDirections: 4
+  referenceDirection: 0
+  useEntityRotation: true
+  directionalModels: &id003
+  - CMU3DLayeredRMCAirlockRustedClosedSouth
+  - CMU3DLayeredRMCAirlockRustedClosedNorth
+  - CMU3DLayeredRMCAirlockRustedClosedEast
+  - CMU3DLayeredRMCAirlockRustedClosedWest
+  doorState: Closed
+  alternateDoorModel: CMU3DLayeredRMCAirlockRustedOpenSouth
+  pinnedAirlock: false
+  groundOffset: 0, 0
+  rotateGroundOffset: false
+  airlockLayers:
+    closed:
+      frames:
+      - parts:
+        - label: closed
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkineee315191ce421f5cd86
+          surfaceAxis: XZ
+      delays:
+      - 1
+    open:
+      frames:
+      - parts:
+        - label: open
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin4f884155c00fa9b5acb0
+          surfaceAxis: XZ
+      delays:
+      - 1
+    locked:
+      frames:
+      - parts:
+        - label: locked
+          min: -0.4375, -0.065, 1.53
+          max: 0.4375, 0.065, 1.7
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin119760efc1f7427a3c94
+          surfaceAxis: XZ
+          unshaded: true
+      delays:
+      - 1
+    opening:
+      frames:
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkincbc29b9d800ef831d051
+          surfaceAxis: XZ
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin23fbb3423e746ec18ffc
+          surfaceAxis: XZ
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin4f884155c00fa9b5acb0
+          surfaceAxis: XZ
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin4672e56b6369fbb81eb5
+          surfaceAxis: XZ
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin4f884155c00fa9b5acb0
+          surfaceAxis: XZ
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.2
+    closing:
+      frames:
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin4f884155c00fa9b5acb0
+          surfaceAxis: XZ
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin4672e56b6369fbb81eb5
+          surfaceAxis: XZ
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin4f884155c00fa9b5acb0
+          surfaceAxis: XZ
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin23fbb3423e746ec18ffc
+          surfaceAxis: XZ
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkincbc29b9d800ef831d051
+          surfaceAxis: XZ
+      delays:
+      - 0.2
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+    panel_open:
+      frames:
+      - parts:
+        - label: panel_open
+          min: 0.34375, -0.065, 1.275
+          max: 0.46875, 0.065, 1.785
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin19c1169bddbc6151bdfb
+          surfaceAxis: XZ
+      delays:
+      - 1
+    deny:
+      frames:
+      - parts:
+        - label: deny
+          min: -0.4375, -0.065, 1.53
+          max: 0.4375, 0.065, 1.7
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin66a934aa06d641353493
+          surfaceAxis: XZ
+      - parts:
+        - label: deny
+          min: -0.4375, -0.065, 1.53
+          max: 0.4375, 0.065, 1.7
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin119760efc1f7427a3c94
+          surfaceAxis: XZ
+      - parts:
+        - label: deny
+          min: -0.4375, -0.065, 1.53
+          max: 0.4375, 0.065, 1.7
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin66a934aa06d641353493
+          surfaceAxis: XZ
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+    spark:
+      frames:
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 1.53
+          max: 0.4375, 0.065, 1.7
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin66a934aa06d641353493
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 1.53
+          max: 0.4375, 0.065, 1.7
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin119760efc1f7427a3c94
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 1.53
+          max: 0.4375, 0.065, 1.7
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinc43633c9093cc72f41c3
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 1.53
+          max: 0.4375, 0.065, 1.7
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin7cd92ee5a71b6ec69f87
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 1.53
+          max: 0.4375, 0.065, 1.7
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin66a934aa06d641353493
+          surfaceAxis: XZ
+          unshaded: true
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+    welded:
+      frames:
+      - parts:
+        - label: welded
+          min: -0.0625, -0.065, 0.34
+          max: 0.0625, 0.065, 2.04
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin7def53d807ecbd02cc9a
+          surfaceAxis: XZ
+      delays:
+      - 1
+    unlit:
+      frames:
+      - parts: []
+      delays:
+      - 1
+  parts:
+  - label: closed
+    min: -0.5, -0.065, 0
+    max: 0.5, 0.065, 2.72
+    color: '#FFFFFF'
+    surface: CMU3DAirlockSkineee315191ce421f5cd86
+    surfaceAxis: XZ
+  description: Original directional base and overlay frames on the door leaf. Height, depth and reverse view are
+    inferred.
+- type: cmu3DModel
+  id: CMU3DLayeredRMCAirlockRustedOpenSouth
+  label: RMCAirlockRusted Open
+  status: draft
+  referencePrototype: RMCAirlockRusted
+  sourcePrototypes: []
+  referenceRsi: _RMC14/Structures/Doors/Airlocks/rusted_door.rsi
+  referenceState: open
+  sourceDirections: 4
+  referenceDirection: 0
+  useEntityRotation: true
+  directionalModels: &id004
+  - CMU3DLayeredRMCAirlockRustedOpenSouth
+  - CMU3DLayeredRMCAirlockRustedOpenNorth
+  - CMU3DLayeredRMCAirlockRustedOpenEast
+  - CMU3DLayeredRMCAirlockRustedOpenWest
+  doorState: Open
+  alternateDoorModel: CMU3DLayeredRMCAirlockRustedClosedSouth
+  pinnedAirlock: false
+  groundOffset: 0, 0
+  rotateGroundOffset: false
+  airlockLayers:
+    closed:
+      frames:
+      - parts:
+        - label: closed
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkineee315191ce421f5cd86
+          surfaceAxis: XZ
+      delays:
+      - 1
+    open:
+      frames:
+      - parts:
+        - label: open
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin4f884155c00fa9b5acb0
+          surfaceAxis: XZ
+      delays:
+      - 1
+    locked:
+      frames:
+      - parts:
+        - label: locked
+          min: -0.4375, -0.065, 1.53
+          max: 0.4375, 0.065, 1.7
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin119760efc1f7427a3c94
+          surfaceAxis: XZ
+          unshaded: true
+      delays:
+      - 1
+    opening:
+      frames:
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkincbc29b9d800ef831d051
+          surfaceAxis: XZ
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin23fbb3423e746ec18ffc
+          surfaceAxis: XZ
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin4f884155c00fa9b5acb0
+          surfaceAxis: XZ
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin4672e56b6369fbb81eb5
+          surfaceAxis: XZ
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin4f884155c00fa9b5acb0
+          surfaceAxis: XZ
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.2
+    closing:
+      frames:
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin4f884155c00fa9b5acb0
+          surfaceAxis: XZ
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin4672e56b6369fbb81eb5
+          surfaceAxis: XZ
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin4f884155c00fa9b5acb0
+          surfaceAxis: XZ
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin23fbb3423e746ec18ffc
+          surfaceAxis: XZ
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkincbc29b9d800ef831d051
+          surfaceAxis: XZ
+      delays:
+      - 0.2
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+    panel_open:
+      frames:
+      - parts:
+        - label: panel_open
+          min: 0.34375, -0.065, 1.275
+          max: 0.46875, 0.065, 1.785
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin19c1169bddbc6151bdfb
+          surfaceAxis: XZ
+      delays:
+      - 1
+    deny:
+      frames:
+      - parts:
+        - label: deny
+          min: -0.4375, -0.065, 1.53
+          max: 0.4375, 0.065, 1.7
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin66a934aa06d641353493
+          surfaceAxis: XZ
+      - parts:
+        - label: deny
+          min: -0.4375, -0.065, 1.53
+          max: 0.4375, 0.065, 1.7
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin119760efc1f7427a3c94
+          surfaceAxis: XZ
+      - parts:
+        - label: deny
+          min: -0.4375, -0.065, 1.53
+          max: 0.4375, 0.065, 1.7
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin66a934aa06d641353493
+          surfaceAxis: XZ
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+    spark:
+      frames:
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 1.53
+          max: 0.4375, 0.065, 1.7
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin66a934aa06d641353493
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 1.53
+          max: 0.4375, 0.065, 1.7
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin119760efc1f7427a3c94
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 1.53
+          max: 0.4375, 0.065, 1.7
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinc43633c9093cc72f41c3
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 1.53
+          max: 0.4375, 0.065, 1.7
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin7cd92ee5a71b6ec69f87
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 1.53
+          max: 0.4375, 0.065, 1.7
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin66a934aa06d641353493
+          surfaceAxis: XZ
+          unshaded: true
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+    welded:
+      frames:
+      - parts:
+        - label: welded
+          min: -0.0625, -0.065, 0.34
+          max: 0.0625, 0.065, 2.04
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin7def53d807ecbd02cc9a
+          surfaceAxis: XZ
+      delays:
+      - 1
+    unlit:
+      frames:
+      - parts: []
+      delays:
+      - 1
+  parts:
+  - label: open
+    min: -0.5, -0.065, 0
+    max: 0.5, 0.065, 2.72
+    color: '#FFFFFF'
+    surface: CMU3DAirlockSkin4f884155c00fa9b5acb0
+    surfaceAxis: XZ
+  description: Original directional base and overlay frames on the door leaf. Height, depth and reverse view are
+    inferred.
+- type: cmu3DModel
+  id: CMU3DLayeredRMCAirlockRustedClosedNorth
+  label: RMCAirlockRusted Closed
+  status: draft
+  referencePrototype: RMCAirlockRusted
+  sourcePrototypes: []
+  referenceRsi: _RMC14/Structures/Doors/Airlocks/rusted_door.rsi
+  referenceState: closed
+  sourceDirections: 4
+  referenceDirection: 1
+  useEntityRotation: true
+  directionalModels: *id003
+  doorState: Closed
+  alternateDoorModel: CMU3DLayeredRMCAirlockRustedOpenNorth
+  pinnedAirlock: false
+  groundOffset: 0, 0
+  rotateGroundOffset: false
+  airlockLayers:
+    closed:
+      frames:
+      - parts:
+        - label: closed
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin00b9e64e41b62066728f
+          surfaceAxis: XZ
+      delays:
+      - 1
+    open:
+      frames:
+      - parts:
+        - label: open
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin6976ff1d352cd545bae6
+          surfaceAxis: XZ
+      delays:
+      - 1
+    locked:
+      frames:
+      - parts:
+        - label: locked
+          min: -0.4375, -0.065, 1.02
+          max: 0.4375, 0.065, 1.19
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin119760efc1f7427a3c94
+          surfaceAxis: XZ
+          unshaded: true
+      delays:
+      - 1
+    opening:
+      frames:
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin190a2c62e624eb2cde4b
+          surfaceAxis: XZ
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin3287514e8f60194bbaa3
+          surfaceAxis: XZ
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin6976ff1d352cd545bae6
+          surfaceAxis: XZ
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin50649e06c2d78494edec
+          surfaceAxis: XZ
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin6976ff1d352cd545bae6
+          surfaceAxis: XZ
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.2
+    closing:
+      frames:
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin6976ff1d352cd545bae6
+          surfaceAxis: XZ
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin50649e06c2d78494edec
+          surfaceAxis: XZ
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin6976ff1d352cd545bae6
+          surfaceAxis: XZ
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin3287514e8f60194bbaa3
+          surfaceAxis: XZ
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin190a2c62e624eb2cde4b
+          surfaceAxis: XZ
+      delays:
+      - 0.2
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+    panel_open:
+      frames:
+      - parts:
+        - label: panel_open
+          min: -0.46875, -0.065, 0.935
+          max: -0.34375, 0.065, 1.445
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin6fdd58d11f7cf1bddbb4
+          surfaceAxis: XZ
+      delays:
+      - 1
+    deny:
+      frames:
+      - parts:
+        - label: deny
+          min: -0.4375, -0.065, 1.02
+          max: 0.4375, 0.065, 1.19
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin66a934aa06d641353493
+          surfaceAxis: XZ
+      - parts:
+        - label: deny
+          min: -0.4375, -0.065, 1.02
+          max: 0.4375, 0.065, 1.19
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin119760efc1f7427a3c94
+          surfaceAxis: XZ
+      - parts:
+        - label: deny
+          min: -0.4375, -0.065, 1.02
+          max: 0.4375, 0.065, 1.19
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin66a934aa06d641353493
+          surfaceAxis: XZ
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+    spark:
+      frames:
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 1.02
+          max: 0.4375, 0.065, 1.19
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin66a934aa06d641353493
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 1.02
+          max: 0.4375, 0.065, 1.19
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin119760efc1f7427a3c94
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 1.02
+          max: 0.4375, 0.065, 1.19
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinc43633c9093cc72f41c3
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 1.02
+          max: 0.4375, 0.065, 1.19
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin7cd92ee5a71b6ec69f87
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 1.02
+          max: 0.4375, 0.065, 1.19
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin66a934aa06d641353493
+          surfaceAxis: XZ
+          unshaded: true
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+    welded:
+      frames:
+      - parts:
+        - label: welded
+          min: -0.0625, -0.065, 0.68
+          max: 0.0625, 0.065, 2.38
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinddf96b67de6493c4d41c
+          surfaceAxis: XZ
+      delays:
+      - 1
+    unlit:
+      frames:
+      - parts: []
+      delays:
+      - 1
+  parts:
+  - label: closed
+    min: -0.5, -0.065, 0
+    max: 0.5, 0.065, 2.72
+    color: '#FFFFFF'
+    surface: CMU3DAirlockSkin00b9e64e41b62066728f
+    surfaceAxis: XZ
+  description: Original directional base and overlay frames on the door leaf. Height, depth and reverse view are
+    inferred.
+- type: cmu3DModel
+  id: CMU3DLayeredRMCAirlockRustedOpenNorth
+  label: RMCAirlockRusted Open
+  status: draft
+  referencePrototype: RMCAirlockRusted
+  sourcePrototypes: []
+  referenceRsi: _RMC14/Structures/Doors/Airlocks/rusted_door.rsi
+  referenceState: open
+  sourceDirections: 4
+  referenceDirection: 1
+  useEntityRotation: true
+  directionalModels: *id004
+  doorState: Open
+  alternateDoorModel: CMU3DLayeredRMCAirlockRustedClosedNorth
+  pinnedAirlock: false
+  groundOffset: 0, 0
+  rotateGroundOffset: false
+  airlockLayers:
+    closed:
+      frames:
+      - parts:
+        - label: closed
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin00b9e64e41b62066728f
+          surfaceAxis: XZ
+      delays:
+      - 1
+    open:
+      frames:
+      - parts:
+        - label: open
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin6976ff1d352cd545bae6
+          surfaceAxis: XZ
+      delays:
+      - 1
+    locked:
+      frames:
+      - parts:
+        - label: locked
+          min: -0.4375, -0.065, 1.02
+          max: 0.4375, 0.065, 1.19
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin119760efc1f7427a3c94
+          surfaceAxis: XZ
+          unshaded: true
+      delays:
+      - 1
+    opening:
+      frames:
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin190a2c62e624eb2cde4b
+          surfaceAxis: XZ
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin3287514e8f60194bbaa3
+          surfaceAxis: XZ
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin6976ff1d352cd545bae6
+          surfaceAxis: XZ
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin50649e06c2d78494edec
+          surfaceAxis: XZ
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin6976ff1d352cd545bae6
+          surfaceAxis: XZ
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.2
+    closing:
+      frames:
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin6976ff1d352cd545bae6
+          surfaceAxis: XZ
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin50649e06c2d78494edec
+          surfaceAxis: XZ
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin6976ff1d352cd545bae6
+          surfaceAxis: XZ
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin3287514e8f60194bbaa3
+          surfaceAxis: XZ
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin190a2c62e624eb2cde4b
+          surfaceAxis: XZ
+      delays:
+      - 0.2
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+    panel_open:
+      frames:
+      - parts:
+        - label: panel_open
+          min: -0.46875, -0.065, 0.935
+          max: -0.34375, 0.065, 1.445
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin6fdd58d11f7cf1bddbb4
+          surfaceAxis: XZ
+      delays:
+      - 1
+    deny:
+      frames:
+      - parts:
+        - label: deny
+          min: -0.4375, -0.065, 1.02
+          max: 0.4375, 0.065, 1.19
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin66a934aa06d641353493
+          surfaceAxis: XZ
+      - parts:
+        - label: deny
+          min: -0.4375, -0.065, 1.02
+          max: 0.4375, 0.065, 1.19
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin119760efc1f7427a3c94
+          surfaceAxis: XZ
+      - parts:
+        - label: deny
+          min: -0.4375, -0.065, 1.02
+          max: 0.4375, 0.065, 1.19
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin66a934aa06d641353493
+          surfaceAxis: XZ
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+    spark:
+      frames:
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 1.02
+          max: 0.4375, 0.065, 1.19
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin66a934aa06d641353493
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 1.02
+          max: 0.4375, 0.065, 1.19
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin119760efc1f7427a3c94
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 1.02
+          max: 0.4375, 0.065, 1.19
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinc43633c9093cc72f41c3
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 1.02
+          max: 0.4375, 0.065, 1.19
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin7cd92ee5a71b6ec69f87
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 1.02
+          max: 0.4375, 0.065, 1.19
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin66a934aa06d641353493
+          surfaceAxis: XZ
+          unshaded: true
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+    welded:
+      frames:
+      - parts:
+        - label: welded
+          min: -0.0625, -0.065, 0.68
+          max: 0.0625, 0.065, 2.38
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinddf96b67de6493c4d41c
+          surfaceAxis: XZ
+      delays:
+      - 1
+    unlit:
+      frames:
+      - parts: []
+      delays:
+      - 1
+  parts:
+  - label: open
+    min: -0.5, -0.065, 0
+    max: 0.5, 0.065, 2.72
+    color: '#FFFFFF'
+    surface: CMU3DAirlockSkin6976ff1d352cd545bae6
+    surfaceAxis: XZ
+  description: Original directional base and overlay frames on the door leaf. Height, depth and reverse view are
+    inferred.
+- type: cmu3DModel
+  id: CMU3DLayeredRMCAirlockRustedClosedEast
+  label: RMCAirlockRusted Closed
+  status: draft
+  referencePrototype: RMCAirlockRusted
+  sourcePrototypes: []
+  referenceRsi: _RMC14/Structures/Doors/Airlocks/rusted_door.rsi
+  referenceState: closed
+  sourceDirections: 4
+  referenceDirection: 2
+  useEntityRotation: true
+  directionalModels: *id003
+  doorState: Closed
+  alternateDoorModel: CMU3DLayeredRMCAirlockRustedOpenEast
+  pinnedAirlock: false
+  groundOffset: 0, 0
+  rotateGroundOffset: false
+  airlockLayers:
+    closed:
+      frames:
+      - parts:
+        - label: closed
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin4e95e8abbca970f779f8
+          surfaceAxis: XZ
+      delays:
+      - 1
+    open:
+      frames:
+      - parts:
+        - label: open
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin0d260c344e299c915bf4
+          surfaceAxis: XZ
+      delays:
+      - 1
+    locked:
+      frames:
+      - parts:
+        - label: locked
+          min: -0.4375, -0.065, 0.595
+          max: 0.4375, 0.065, 2.125
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin66d821539b0c1472c104
+          surfaceAxis: XZ
+          unshaded: true
+      delays:
+      - 1
+    opening:
+      frames:
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkind6cac7f4b3d7da28804a
+          surfaceAxis: XZ
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin3fb086f37c0280602411
+          surfaceAxis: XZ
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin0d260c344e299c915bf4
+          surfaceAxis: XZ
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin1a90a2a48fc17b049d5a
+          surfaceAxis: XZ
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin0d260c344e299c915bf4
+          surfaceAxis: XZ
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.2
+    closing:
+      frames:
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin0d260c344e299c915bf4
+          surfaceAxis: XZ
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin1a90a2a48fc17b049d5a
+          surfaceAxis: XZ
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin0d260c344e299c915bf4
+          surfaceAxis: XZ
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin3fb086f37c0280602411
+          surfaceAxis: XZ
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkind6cac7f4b3d7da28804a
+          surfaceAxis: XZ
+      delays:
+      - 0.2
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+    panel_open:
+      frames:
+      - parts:
+        - label: panel_open
+          min: -0.46875, -0.065, 0.34
+          max: 0.46875, 0.065, 2.38
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinc0c5a0da6e91cb7585ad
+          surfaceAxis: XZ
+      delays:
+      - 1
+    deny:
+      frames:
+      - parts:
+        - label: deny
+          min: -0.4375, -0.065, 0.595
+          max: 0.4375, 0.065, 2.125
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin210ed60eb9f910f5719f
+          surfaceAxis: XZ
+      - parts:
+        - label: deny
+          min: -0.4375, -0.065, 0.595
+          max: 0.4375, 0.065, 2.125
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin66d821539b0c1472c104
+          surfaceAxis: XZ
+      - parts:
+        - label: deny
+          min: -0.4375, -0.065, 0.595
+          max: 0.4375, 0.065, 2.125
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin210ed60eb9f910f5719f
+          surfaceAxis: XZ
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+    spark:
+      frames:
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 0.595
+          max: 0.4375, 0.065, 2.125
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin210ed60eb9f910f5719f
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 0.595
+          max: 0.4375, 0.065, 2.125
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin66d821539b0c1472c104
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 0.595
+          max: 0.4375, 0.065, 2.125
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkind6bb085678d4ca4fb53d
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 0.595
+          max: 0.4375, 0.065, 2.125
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin2eabe9f889379b4a2ed2
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 0.595
+          max: 0.4375, 0.065, 2.125
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin210ed60eb9f910f5719f
+          surfaceAxis: XZ
+          unshaded: true
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+    welded:
+      frames:
+      - parts:
+        - label: welded
+          min: -0.0625, -0.065, 0.085
+          max: 0.0625, 0.065, 2.635
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin0772ee947488ccc63c4f
+          surfaceAxis: XZ
+      delays:
+      - 1
+    unlit:
+      frames:
+      - parts: []
+      delays:
+      - 1
+  parts:
+  - label: closed
+    min: -0.5, -0.065, 0
+    max: 0.5, 0.065, 2.72
+    color: '#FFFFFF'
+    surface: CMU3DAirlockSkin4e95e8abbca970f779f8
+    surfaceAxis: XZ
+  description: Original directional base and overlay frames on the door leaf. Height, depth and reverse view are
+    inferred.
+- type: cmu3DModel
+  id: CMU3DLayeredRMCAirlockRustedOpenEast
+  label: RMCAirlockRusted Open
+  status: draft
+  referencePrototype: RMCAirlockRusted
+  sourcePrototypes: []
+  referenceRsi: _RMC14/Structures/Doors/Airlocks/rusted_door.rsi
+  referenceState: open
+  sourceDirections: 4
+  referenceDirection: 2
+  useEntityRotation: true
+  directionalModels: *id004
+  doorState: Open
+  alternateDoorModel: CMU3DLayeredRMCAirlockRustedClosedEast
+  pinnedAirlock: false
+  groundOffset: 0, 0
+  rotateGroundOffset: false
+  airlockLayers:
+    closed:
+      frames:
+      - parts:
+        - label: closed
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin4e95e8abbca970f779f8
+          surfaceAxis: XZ
+      delays:
+      - 1
+    open:
+      frames:
+      - parts:
+        - label: open
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin0d260c344e299c915bf4
+          surfaceAxis: XZ
+      delays:
+      - 1
+    locked:
+      frames:
+      - parts:
+        - label: locked
+          min: -0.4375, -0.065, 0.595
+          max: 0.4375, 0.065, 2.125
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin66d821539b0c1472c104
+          surfaceAxis: XZ
+          unshaded: true
+      delays:
+      - 1
+    opening:
+      frames:
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkind6cac7f4b3d7da28804a
+          surfaceAxis: XZ
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin3fb086f37c0280602411
+          surfaceAxis: XZ
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin0d260c344e299c915bf4
+          surfaceAxis: XZ
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin1a90a2a48fc17b049d5a
+          surfaceAxis: XZ
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin0d260c344e299c915bf4
+          surfaceAxis: XZ
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.2
+    closing:
+      frames:
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin0d260c344e299c915bf4
+          surfaceAxis: XZ
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin1a90a2a48fc17b049d5a
+          surfaceAxis: XZ
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin0d260c344e299c915bf4
+          surfaceAxis: XZ
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin3fb086f37c0280602411
+          surfaceAxis: XZ
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkind6cac7f4b3d7da28804a
+          surfaceAxis: XZ
+      delays:
+      - 0.2
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+    panel_open:
+      frames:
+      - parts:
+        - label: panel_open
+          min: -0.46875, -0.065, 0.34
+          max: 0.46875, 0.065, 2.38
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinc0c5a0da6e91cb7585ad
+          surfaceAxis: XZ
+      delays:
+      - 1
+    deny:
+      frames:
+      - parts:
+        - label: deny
+          min: -0.4375, -0.065, 0.595
+          max: 0.4375, 0.065, 2.125
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin210ed60eb9f910f5719f
+          surfaceAxis: XZ
+      - parts:
+        - label: deny
+          min: -0.4375, -0.065, 0.595
+          max: 0.4375, 0.065, 2.125
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin66d821539b0c1472c104
+          surfaceAxis: XZ
+      - parts:
+        - label: deny
+          min: -0.4375, -0.065, 0.595
+          max: 0.4375, 0.065, 2.125
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin210ed60eb9f910f5719f
+          surfaceAxis: XZ
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+    spark:
+      frames:
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 0.595
+          max: 0.4375, 0.065, 2.125
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin210ed60eb9f910f5719f
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 0.595
+          max: 0.4375, 0.065, 2.125
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin66d821539b0c1472c104
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 0.595
+          max: 0.4375, 0.065, 2.125
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkind6bb085678d4ca4fb53d
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 0.595
+          max: 0.4375, 0.065, 2.125
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin2eabe9f889379b4a2ed2
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 0.595
+          max: 0.4375, 0.065, 2.125
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin210ed60eb9f910f5719f
+          surfaceAxis: XZ
+          unshaded: true
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+    welded:
+      frames:
+      - parts:
+        - label: welded
+          min: -0.0625, -0.065, 0.085
+          max: 0.0625, 0.065, 2.635
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin0772ee947488ccc63c4f
+          surfaceAxis: XZ
+      delays:
+      - 1
+    unlit:
+      frames:
+      - parts: []
+      delays:
+      - 1
+  parts:
+  - label: open
+    min: -0.5, -0.065, 0
+    max: 0.5, 0.065, 2.72
+    color: '#FFFFFF'
+    surface: CMU3DAirlockSkin0d260c344e299c915bf4
+    surfaceAxis: XZ
+  description: Original directional base and overlay frames on the door leaf. Height, depth and reverse view are
+    inferred.
+- type: cmu3DModel
+  id: CMU3DLayeredRMCAirlockRustedClosedWest
+  label: RMCAirlockRusted Closed
+  status: draft
+  referencePrototype: RMCAirlockRusted
+  sourcePrototypes: []
+  referenceRsi: _RMC14/Structures/Doors/Airlocks/rusted_door.rsi
+  referenceState: closed
+  sourceDirections: 4
+  referenceDirection: 3
+  useEntityRotation: true
+  directionalModels: *id003
+  doorState: Closed
+  alternateDoorModel: CMU3DLayeredRMCAirlockRustedOpenWest
+  pinnedAirlock: false
+  groundOffset: 0, 0
+  rotateGroundOffset: false
+  airlockLayers:
+    closed:
+      frames:
+      - parts:
+        - label: closed
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkina974c35844884c099a2a
+          surfaceAxis: XZ
+      delays:
+      - 1
+    open:
+      frames:
+      - parts:
+        - label: open
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin2abd6718d58761bbfc50
+          surfaceAxis: XZ
+      delays:
+      - 1
+    locked:
+      frames:
+      - parts:
+        - label: locked
+          min: -0.4375, -0.065, 0.595
+          max: 0.4375, 0.065, 2.125
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin66d821539b0c1472c104
+          surfaceAxis: XZ
+          unshaded: true
+      delays:
+      - 1
+    opening:
+      frames:
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin2035302d4b509112daa5
+          surfaceAxis: XZ
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinef5e7a4ebaf18491f92b
+          surfaceAxis: XZ
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin2abd6718d58761bbfc50
+          surfaceAxis: XZ
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin0f41b0186fe88bc2c0c8
+          surfaceAxis: XZ
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin2abd6718d58761bbfc50
+          surfaceAxis: XZ
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.2
+    closing:
+      frames:
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin2abd6718d58761bbfc50
+          surfaceAxis: XZ
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin0f41b0186fe88bc2c0c8
+          surfaceAxis: XZ
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin2abd6718d58761bbfc50
+          surfaceAxis: XZ
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinef5e7a4ebaf18491f92b
+          surfaceAxis: XZ
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin2035302d4b509112daa5
+          surfaceAxis: XZ
+      delays:
+      - 0.2
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+    panel_open:
+      frames:
+      - parts:
+        - label: panel_open
+          min: -0.46875, -0.065, 0.34
+          max: 0.46875, 0.065, 2.38
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin67566ebc200b838f50b4
+          surfaceAxis: XZ
+      delays:
+      - 1
+    deny:
+      frames:
+      - parts:
+        - label: deny
+          min: -0.4375, -0.065, 0.595
+          max: 0.4375, 0.065, 2.125
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin210ed60eb9f910f5719f
+          surfaceAxis: XZ
+      - parts:
+        - label: deny
+          min: -0.4375, -0.065, 0.595
+          max: 0.4375, 0.065, 2.125
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin66d821539b0c1472c104
+          surfaceAxis: XZ
+      - parts:
+        - label: deny
+          min: -0.4375, -0.065, 0.595
+          max: 0.4375, 0.065, 2.125
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin210ed60eb9f910f5719f
+          surfaceAxis: XZ
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+    spark:
+      frames:
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 0.595
+          max: 0.4375, 0.065, 2.125
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin210ed60eb9f910f5719f
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 0.595
+          max: 0.4375, 0.065, 2.125
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin66d821539b0c1472c104
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 0.595
+          max: 0.4375, 0.065, 2.125
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkind6bb085678d4ca4fb53d
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 0.595
+          max: 0.4375, 0.065, 2.125
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin2eabe9f889379b4a2ed2
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 0.595
+          max: 0.4375, 0.065, 2.125
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin210ed60eb9f910f5719f
+          surfaceAxis: XZ
+          unshaded: true
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+    welded:
+      frames:
+      - parts:
+        - label: welded
+          min: -0.0625, -0.065, 0.085
+          max: 0.0625, 0.065, 2.635
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkince4a2800870d25ea305a
+          surfaceAxis: XZ
+      delays:
+      - 1
+    unlit:
+      frames:
+      - parts: []
+      delays:
+      - 1
+  parts:
+  - label: closed
+    min: -0.5, -0.065, 0
+    max: 0.5, 0.065, 2.72
+    color: '#FFFFFF'
+    surface: CMU3DAirlockSkina974c35844884c099a2a
+    surfaceAxis: XZ
+  description: Original directional base and overlay frames on the door leaf. Height, depth and reverse view are
+    inferred.
+- type: cmu3DModel
+  id: CMU3DLayeredRMCAirlockRustedOpenWest
+  label: RMCAirlockRusted Open
+  status: draft
+  referencePrototype: RMCAirlockRusted
+  sourcePrototypes: []
+  referenceRsi: _RMC14/Structures/Doors/Airlocks/rusted_door.rsi
+  referenceState: open
+  sourceDirections: 4
+  referenceDirection: 3
+  useEntityRotation: true
+  directionalModels: *id004
+  doorState: Open
+  alternateDoorModel: CMU3DLayeredRMCAirlockRustedClosedWest
+  pinnedAirlock: false
+  groundOffset: 0, 0
+  rotateGroundOffset: false
+  airlockLayers:
+    closed:
+      frames:
+      - parts:
+        - label: closed
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkina974c35844884c099a2a
+          surfaceAxis: XZ
+      delays:
+      - 1
+    open:
+      frames:
+      - parts:
+        - label: open
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin2abd6718d58761bbfc50
+          surfaceAxis: XZ
+      delays:
+      - 1
+    locked:
+      frames:
+      - parts:
+        - label: locked
+          min: -0.4375, -0.065, 0.595
+          max: 0.4375, 0.065, 2.125
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin66d821539b0c1472c104
+          surfaceAxis: XZ
+          unshaded: true
+      delays:
+      - 1
+    opening:
+      frames:
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin2035302d4b509112daa5
+          surfaceAxis: XZ
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinef5e7a4ebaf18491f92b
+          surfaceAxis: XZ
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin2abd6718d58761bbfc50
+          surfaceAxis: XZ
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin0f41b0186fe88bc2c0c8
+          surfaceAxis: XZ
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin2abd6718d58761bbfc50
+          surfaceAxis: XZ
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.2
+    closing:
+      frames:
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin2abd6718d58761bbfc50
+          surfaceAxis: XZ
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin0f41b0186fe88bc2c0c8
+          surfaceAxis: XZ
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin2abd6718d58761bbfc50
+          surfaceAxis: XZ
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinef5e7a4ebaf18491f92b
+          surfaceAxis: XZ
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin2035302d4b509112daa5
+          surfaceAxis: XZ
+      delays:
+      - 0.2
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+    panel_open:
+      frames:
+      - parts:
+        - label: panel_open
+          min: -0.46875, -0.065, 0.34
+          max: 0.46875, 0.065, 2.38
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin67566ebc200b838f50b4
+          surfaceAxis: XZ
+      delays:
+      - 1
+    deny:
+      frames:
+      - parts:
+        - label: deny
+          min: -0.4375, -0.065, 0.595
+          max: 0.4375, 0.065, 2.125
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin210ed60eb9f910f5719f
+          surfaceAxis: XZ
+      - parts:
+        - label: deny
+          min: -0.4375, -0.065, 0.595
+          max: 0.4375, 0.065, 2.125
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin66d821539b0c1472c104
+          surfaceAxis: XZ
+      - parts:
+        - label: deny
+          min: -0.4375, -0.065, 0.595
+          max: 0.4375, 0.065, 2.125
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin210ed60eb9f910f5719f
+          surfaceAxis: XZ
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+    spark:
+      frames:
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 0.595
+          max: 0.4375, 0.065, 2.125
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin210ed60eb9f910f5719f
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 0.595
+          max: 0.4375, 0.065, 2.125
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin66d821539b0c1472c104
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 0.595
+          max: 0.4375, 0.065, 2.125
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkind6bb085678d4ca4fb53d
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 0.595
+          max: 0.4375, 0.065, 2.125
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin2eabe9f889379b4a2ed2
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 0.595
+          max: 0.4375, 0.065, 2.125
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin210ed60eb9f910f5719f
+          surfaceAxis: XZ
+          unshaded: true
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+    welded:
+      frames:
+      - parts:
+        - label: welded
+          min: -0.0625, -0.065, 0.085
+          max: 0.0625, 0.065, 2.635
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkince4a2800870d25ea305a
+          surfaceAxis: XZ
+      delays:
+      - 1
+    unlit:
+      frames:
+      - parts: []
+      delays:
+      - 1
+  parts:
+  - label: open
+    min: -0.5, -0.065, 0
+    max: 0.5, 0.065, 2.72
+    color: '#FFFFFF'
+    surface: CMU3DAirlockSkin2abd6718d58761bbfc50
+    surfaceAxis: XZ
+  description: Original directional base and overlay frames on the door leaf. Height, depth and reverse view are
+    inferred.
+- type: cmu3DModel
+  id: CMU3DLayeredRMCAirlockRustedWhiteClosedSouth
+  label: RMCAirlockRustedWhite Closed
+  status: draft
+  referencePrototype: RMCAirlockRustedWhite
+  sourcePrototypes:
+  - RMCAirlockRustedWhite
+  referenceRsi: _RMC14/Structures/Doors/Airlocks/rusted_white_door.rsi
+  referenceState: closed
+  sourceDirections: 4
+  referenceDirection: 0
+  useEntityRotation: true
+  directionalModels: &id005
+  - CMU3DLayeredRMCAirlockRustedWhiteClosedSouth
+  - CMU3DLayeredRMCAirlockRustedWhiteClosedNorth
+  - CMU3DLayeredRMCAirlockRustedWhiteClosedEast
+  - CMU3DLayeredRMCAirlockRustedWhiteClosedWest
+  doorState: Closed
+  alternateDoorModel: CMU3DLayeredRMCAirlockRustedWhiteOpenSouth
+  pinnedAirlock: false
+  groundOffset: 0, 0
+  rotateGroundOffset: false
+  airlockLayers:
+    closed:
+      frames:
+      - parts:
+        - label: closed
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin1c5bb8d2c58ced80a2d2
+          surfaceAxis: XZ
+      delays:
+      - 1
+    open:
+      frames:
+      - parts:
+        - label: open
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinad3ef26118170844729c
+          surfaceAxis: XZ
+      delays:
+      - 1
+    locked:
+      frames:
+      - parts:
+        - label: locked
+          min: -0.4375, -0.065, 1.53
+          max: 0.4375, 0.065, 1.7
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin119760efc1f7427a3c94
+          surfaceAxis: XZ
+          unshaded: true
+      delays:
+      - 1
+    opening:
+      frames:
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin4e7916b6cc18fa9b0ded
+          surfaceAxis: XZ
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin0a9df12bc55fd329f506
+          surfaceAxis: XZ
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin203a76598b14702d5a71
+          surfaceAxis: XZ
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin307c2f6a872b8776a9b8
+          surfaceAxis: XZ
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin32d5b574765e4f7761b8
+          surfaceAxis: XZ
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.2
+    closing:
+      frames:
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinba9bbc506c395a168d41
+          surfaceAxis: XZ
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin87fc05482039fde55570
+          surfaceAxis: XZ
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin81c593609d336689a714
+          surfaceAxis: XZ
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin734a31025f7b0bd257f4
+          surfaceAxis: XZ
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin8ca3d8e792fec83cfea6
+          surfaceAxis: XZ
+      delays:
+      - 0.2
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+    panel_open:
+      frames:
+      - parts:
+        - label: panel_open
+          min: 0.34375, -0.065, 1.275
+          max: 0.46875, 0.065, 1.785
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin19c1169bddbc6151bdfb
+          surfaceAxis: XZ
+      delays:
+      - 1
+    deny:
+      frames:
+      - parts:
+        - label: deny
+          min: -0.4375, -0.065, 1.53
+          max: 0.4375, 0.065, 1.7
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin66a934aa06d641353493
+          surfaceAxis: XZ
+      - parts:
+        - label: deny
+          min: -0.4375, -0.065, 1.53
+          max: 0.4375, 0.065, 1.7
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin119760efc1f7427a3c94
+          surfaceAxis: XZ
+      - parts:
+        - label: deny
+          min: -0.4375, -0.065, 1.53
+          max: 0.4375, 0.065, 1.7
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin66a934aa06d641353493
+          surfaceAxis: XZ
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+    spark:
+      frames:
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 1.53
+          max: 0.4375, 0.065, 1.7
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin66a934aa06d641353493
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 1.53
+          max: 0.4375, 0.065, 1.7
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin119760efc1f7427a3c94
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 1.53
+          max: 0.4375, 0.065, 1.7
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinc43633c9093cc72f41c3
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 1.53
+          max: 0.4375, 0.065, 1.7
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin7cd92ee5a71b6ec69f87
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 1.53
+          max: 0.4375, 0.065, 1.7
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin66a934aa06d641353493
+          surfaceAxis: XZ
+          unshaded: true
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+    welded:
+      frames:
+      - parts:
+        - label: welded
+          min: -0.0625, -0.065, 0.34
+          max: 0.0625, 0.065, 2.04
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinb161686e6ea7d11166af
+          surfaceAxis: XZ
+      delays:
+      - 1
+    unlit:
+      frames:
+      - parts: []
+      delays:
+      - 1
+  parts:
+  - label: closed
+    min: -0.5, -0.065, 0
+    max: 0.5, 0.065, 2.72
+    color: '#FFFFFF'
+    surface: CMU3DAirlockSkin1c5bb8d2c58ced80a2d2
+    surfaceAxis: XZ
+  description: Original directional base and overlay frames on the door leaf. Height, depth and reverse view are
+    inferred.
+- type: cmu3DModel
+  id: CMU3DLayeredRMCAirlockRustedWhiteOpenSouth
+  label: RMCAirlockRustedWhite Open
+  status: draft
+  referencePrototype: RMCAirlockRustedWhite
+  sourcePrototypes: []
+  referenceRsi: _RMC14/Structures/Doors/Airlocks/rusted_white_door.rsi
+  referenceState: open
+  sourceDirections: 4
+  referenceDirection: 0
+  useEntityRotation: true
+  directionalModels: &id006
+  - CMU3DLayeredRMCAirlockRustedWhiteOpenSouth
+  - CMU3DLayeredRMCAirlockRustedWhiteOpenNorth
+  - CMU3DLayeredRMCAirlockRustedWhiteOpenEast
+  - CMU3DLayeredRMCAirlockRustedWhiteOpenWest
+  doorState: Open
+  alternateDoorModel: CMU3DLayeredRMCAirlockRustedWhiteClosedSouth
+  pinnedAirlock: false
+  groundOffset: 0, 0
+  rotateGroundOffset: false
+  airlockLayers:
+    closed:
+      frames:
+      - parts:
+        - label: closed
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin1c5bb8d2c58ced80a2d2
+          surfaceAxis: XZ
+      delays:
+      - 1
+    open:
+      frames:
+      - parts:
+        - label: open
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinad3ef26118170844729c
+          surfaceAxis: XZ
+      delays:
+      - 1
+    locked:
+      frames:
+      - parts:
+        - label: locked
+          min: -0.4375, -0.065, 1.53
+          max: 0.4375, 0.065, 1.7
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin119760efc1f7427a3c94
+          surfaceAxis: XZ
+          unshaded: true
+      delays:
+      - 1
+    opening:
+      frames:
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin4e7916b6cc18fa9b0ded
+          surfaceAxis: XZ
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin0a9df12bc55fd329f506
+          surfaceAxis: XZ
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin203a76598b14702d5a71
+          surfaceAxis: XZ
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin307c2f6a872b8776a9b8
+          surfaceAxis: XZ
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin32d5b574765e4f7761b8
+          surfaceAxis: XZ
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.2
+    closing:
+      frames:
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinba9bbc506c395a168d41
+          surfaceAxis: XZ
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin87fc05482039fde55570
+          surfaceAxis: XZ
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin81c593609d336689a714
+          surfaceAxis: XZ
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin734a31025f7b0bd257f4
+          surfaceAxis: XZ
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin8ca3d8e792fec83cfea6
+          surfaceAxis: XZ
+      delays:
+      - 0.2
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+    panel_open:
+      frames:
+      - parts:
+        - label: panel_open
+          min: 0.34375, -0.065, 1.275
+          max: 0.46875, 0.065, 1.785
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin19c1169bddbc6151bdfb
+          surfaceAxis: XZ
+      delays:
+      - 1
+    deny:
+      frames:
+      - parts:
+        - label: deny
+          min: -0.4375, -0.065, 1.53
+          max: 0.4375, 0.065, 1.7
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin66a934aa06d641353493
+          surfaceAxis: XZ
+      - parts:
+        - label: deny
+          min: -0.4375, -0.065, 1.53
+          max: 0.4375, 0.065, 1.7
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin119760efc1f7427a3c94
+          surfaceAxis: XZ
+      - parts:
+        - label: deny
+          min: -0.4375, -0.065, 1.53
+          max: 0.4375, 0.065, 1.7
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin66a934aa06d641353493
+          surfaceAxis: XZ
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+    spark:
+      frames:
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 1.53
+          max: 0.4375, 0.065, 1.7
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin66a934aa06d641353493
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 1.53
+          max: 0.4375, 0.065, 1.7
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin119760efc1f7427a3c94
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 1.53
+          max: 0.4375, 0.065, 1.7
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinc43633c9093cc72f41c3
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 1.53
+          max: 0.4375, 0.065, 1.7
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin7cd92ee5a71b6ec69f87
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 1.53
+          max: 0.4375, 0.065, 1.7
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin66a934aa06d641353493
+          surfaceAxis: XZ
+          unshaded: true
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+    welded:
+      frames:
+      - parts:
+        - label: welded
+          min: -0.0625, -0.065, 0.34
+          max: 0.0625, 0.065, 2.04
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinb161686e6ea7d11166af
+          surfaceAxis: XZ
+      delays:
+      - 1
+    unlit:
+      frames:
+      - parts: []
+      delays:
+      - 1
+  parts:
+  - label: open
+    min: -0.5, -0.065, 0
+    max: 0.5, 0.065, 2.72
+    color: '#FFFFFF'
+    surface: CMU3DAirlockSkinad3ef26118170844729c
+    surfaceAxis: XZ
+  description: Original directional base and overlay frames on the door leaf. Height, depth and reverse view are
+    inferred.
+- type: cmu3DModel
+  id: CMU3DLayeredRMCAirlockRustedWhiteClosedNorth
+  label: RMCAirlockRustedWhite Closed
+  status: draft
+  referencePrototype: RMCAirlockRustedWhite
+  sourcePrototypes: []
+  referenceRsi: _RMC14/Structures/Doors/Airlocks/rusted_white_door.rsi
+  referenceState: closed
+  sourceDirections: 4
+  referenceDirection: 1
+  useEntityRotation: true
+  directionalModels: *id005
+  doorState: Closed
+  alternateDoorModel: CMU3DLayeredRMCAirlockRustedWhiteOpenNorth
+  pinnedAirlock: false
+  groundOffset: 0, 0
+  rotateGroundOffset: false
+  airlockLayers:
+    closed:
+      frames:
+      - parts:
+        - label: closed
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin5ce71bb917d3b7e0784f
+          surfaceAxis: XZ
+      delays:
+      - 1
+    open:
+      frames:
+      - parts:
+        - label: open
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin8395ec224058d31ff9af
+          surfaceAxis: XZ
+      delays:
+      - 1
+    locked:
+      frames:
+      - parts:
+        - label: locked
+          min: -0.4375, -0.065, 1.02
+          max: 0.4375, 0.065, 1.19
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin119760efc1f7427a3c94
+          surfaceAxis: XZ
+          unshaded: true
+      delays:
+      - 1
+    opening:
+      frames:
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkind6f390c8c1234cb3731f
+          surfaceAxis: XZ
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin658f3191767beb6362a3
+          surfaceAxis: XZ
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin1b60120a3fd1d47199b0
+          surfaceAxis: XZ
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin548942cb9403ec27aaa8
+          surfaceAxis: XZ
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin63ccc32548a26749f0a2
+          surfaceAxis: XZ
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.2
+    closing:
+      frames:
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkina8fd2559b2c05cc3cfc3
+          surfaceAxis: XZ
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkine2e587d23fbabd170943
+          surfaceAxis: XZ
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkind4c5b567a1dc95f20a76
+          surfaceAxis: XZ
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin3604c490cc4a67eb93a9
+          surfaceAxis: XZ
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin685a317916f4a7fab9a6
+          surfaceAxis: XZ
+      delays:
+      - 0.2
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+    panel_open:
+      frames:
+      - parts:
+        - label: panel_open
+          min: -0.46875, -0.065, 0.935
+          max: -0.34375, 0.065, 1.445
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin6fdd58d11f7cf1bddbb4
+          surfaceAxis: XZ
+      delays:
+      - 1
+    deny:
+      frames:
+      - parts:
+        - label: deny
+          min: -0.4375, -0.065, 1.02
+          max: 0.4375, 0.065, 1.19
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin66a934aa06d641353493
+          surfaceAxis: XZ
+      - parts:
+        - label: deny
+          min: -0.4375, -0.065, 1.02
+          max: 0.4375, 0.065, 1.19
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin119760efc1f7427a3c94
+          surfaceAxis: XZ
+      - parts:
+        - label: deny
+          min: -0.4375, -0.065, 1.02
+          max: 0.4375, 0.065, 1.19
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin66a934aa06d641353493
+          surfaceAxis: XZ
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+    spark:
+      frames:
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 1.02
+          max: 0.4375, 0.065, 1.19
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin66a934aa06d641353493
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 1.02
+          max: 0.4375, 0.065, 1.19
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin119760efc1f7427a3c94
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 1.02
+          max: 0.4375, 0.065, 1.19
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinc43633c9093cc72f41c3
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 1.02
+          max: 0.4375, 0.065, 1.19
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin7cd92ee5a71b6ec69f87
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 1.02
+          max: 0.4375, 0.065, 1.19
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin66a934aa06d641353493
+          surfaceAxis: XZ
+          unshaded: true
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+    welded:
+      frames:
+      - parts:
+        - label: welded
+          min: -0.0625, -0.065, 0.68
+          max: 0.0625, 0.065, 2.38
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinf69ae86dfc45b0484e89
+          surfaceAxis: XZ
+      delays:
+      - 1
+    unlit:
+      frames:
+      - parts: []
+      delays:
+      - 1
+  parts:
+  - label: closed
+    min: -0.5, -0.065, 0
+    max: 0.5, 0.065, 2.72
+    color: '#FFFFFF'
+    surface: CMU3DAirlockSkin5ce71bb917d3b7e0784f
+    surfaceAxis: XZ
+  description: Original directional base and overlay frames on the door leaf. Height, depth and reverse view are
+    inferred.
+- type: cmu3DModel
+  id: CMU3DLayeredRMCAirlockRustedWhiteOpenNorth
+  label: RMCAirlockRustedWhite Open
+  status: draft
+  referencePrototype: RMCAirlockRustedWhite
+  sourcePrototypes: []
+  referenceRsi: _RMC14/Structures/Doors/Airlocks/rusted_white_door.rsi
+  referenceState: open
+  sourceDirections: 4
+  referenceDirection: 1
+  useEntityRotation: true
+  directionalModels: *id006
+  doorState: Open
+  alternateDoorModel: CMU3DLayeredRMCAirlockRustedWhiteClosedNorth
+  pinnedAirlock: false
+  groundOffset: 0, 0
+  rotateGroundOffset: false
+  airlockLayers:
+    closed:
+      frames:
+      - parts:
+        - label: closed
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin5ce71bb917d3b7e0784f
+          surfaceAxis: XZ
+      delays:
+      - 1
+    open:
+      frames:
+      - parts:
+        - label: open
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin8395ec224058d31ff9af
+          surfaceAxis: XZ
+      delays:
+      - 1
+    locked:
+      frames:
+      - parts:
+        - label: locked
+          min: -0.4375, -0.065, 1.02
+          max: 0.4375, 0.065, 1.19
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin119760efc1f7427a3c94
+          surfaceAxis: XZ
+          unshaded: true
+      delays:
+      - 1
+    opening:
+      frames:
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkind6f390c8c1234cb3731f
+          surfaceAxis: XZ
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin658f3191767beb6362a3
+          surfaceAxis: XZ
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin1b60120a3fd1d47199b0
+          surfaceAxis: XZ
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin548942cb9403ec27aaa8
+          surfaceAxis: XZ
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin63ccc32548a26749f0a2
+          surfaceAxis: XZ
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.2
+    closing:
+      frames:
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkina8fd2559b2c05cc3cfc3
+          surfaceAxis: XZ
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkine2e587d23fbabd170943
+          surfaceAxis: XZ
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkind4c5b567a1dc95f20a76
+          surfaceAxis: XZ
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin3604c490cc4a67eb93a9
+          surfaceAxis: XZ
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin685a317916f4a7fab9a6
+          surfaceAxis: XZ
+      delays:
+      - 0.2
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+    panel_open:
+      frames:
+      - parts:
+        - label: panel_open
+          min: -0.46875, -0.065, 0.935
+          max: -0.34375, 0.065, 1.445
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin6fdd58d11f7cf1bddbb4
+          surfaceAxis: XZ
+      delays:
+      - 1
+    deny:
+      frames:
+      - parts:
+        - label: deny
+          min: -0.4375, -0.065, 1.02
+          max: 0.4375, 0.065, 1.19
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin66a934aa06d641353493
+          surfaceAxis: XZ
+      - parts:
+        - label: deny
+          min: -0.4375, -0.065, 1.02
+          max: 0.4375, 0.065, 1.19
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin119760efc1f7427a3c94
+          surfaceAxis: XZ
+      - parts:
+        - label: deny
+          min: -0.4375, -0.065, 1.02
+          max: 0.4375, 0.065, 1.19
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin66a934aa06d641353493
+          surfaceAxis: XZ
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+    spark:
+      frames:
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 1.02
+          max: 0.4375, 0.065, 1.19
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin66a934aa06d641353493
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 1.02
+          max: 0.4375, 0.065, 1.19
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin119760efc1f7427a3c94
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 1.02
+          max: 0.4375, 0.065, 1.19
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinc43633c9093cc72f41c3
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 1.02
+          max: 0.4375, 0.065, 1.19
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin7cd92ee5a71b6ec69f87
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 1.02
+          max: 0.4375, 0.065, 1.19
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin66a934aa06d641353493
+          surfaceAxis: XZ
+          unshaded: true
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+    welded:
+      frames:
+      - parts:
+        - label: welded
+          min: -0.0625, -0.065, 0.68
+          max: 0.0625, 0.065, 2.38
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinf69ae86dfc45b0484e89
+          surfaceAxis: XZ
+      delays:
+      - 1
+    unlit:
+      frames:
+      - parts: []
+      delays:
+      - 1
+  parts:
+  - label: open
+    min: -0.5, -0.065, 0
+    max: 0.5, 0.065, 2.72
+    color: '#FFFFFF'
+    surface: CMU3DAirlockSkin8395ec224058d31ff9af
+    surfaceAxis: XZ
+  description: Original directional base and overlay frames on the door leaf. Height, depth and reverse view are
+    inferred.
+- type: cmu3DModel
+  id: CMU3DLayeredRMCAirlockRustedWhiteClosedEast
+  label: RMCAirlockRustedWhite Closed
+  status: draft
+  referencePrototype: RMCAirlockRustedWhite
+  sourcePrototypes: []
+  referenceRsi: _RMC14/Structures/Doors/Airlocks/rusted_white_door.rsi
+  referenceState: closed
+  sourceDirections: 4
+  referenceDirection: 2
+  useEntityRotation: true
+  directionalModels: *id005
+  doorState: Closed
+  alternateDoorModel: CMU3DLayeredRMCAirlockRustedWhiteOpenEast
+  pinnedAirlock: false
+  groundOffset: 0, 0
+  rotateGroundOffset: false
+  airlockLayers:
+    closed:
+      frames:
+      - parts:
+        - label: closed
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkina7e30c435634027acc32
+          surfaceAxis: XZ
+      delays:
+      - 1
+    open:
+      frames:
+      - parts:
+        - label: open
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin02041684391d7fd7f614
+          surfaceAxis: XZ
+      delays:
+      - 1
+    locked:
+      frames:
+      - parts:
+        - label: locked
+          min: -0.4375, -0.065, 0.595
+          max: 0.4375, 0.065, 2.125
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin66d821539b0c1472c104
+          surfaceAxis: XZ
+          unshaded: true
+      delays:
+      - 1
+    opening:
+      frames:
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin2d28415353750585d7f0
+          surfaceAxis: XZ
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinc9a454e4a14464f970f7
+          surfaceAxis: XZ
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkind5b30c0e5f59cd22891b
+          surfaceAxis: XZ
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin2e1cef0fbafbf7f0b72d
+          surfaceAxis: XZ
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinb7bc1f86e14527eb270b
+          surfaceAxis: XZ
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.2
+    closing:
+      frames:
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin5d25a7a10ebcf11c80a6
+          surfaceAxis: XZ
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin615364c67cbe3f733fbe
+          surfaceAxis: XZ
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkincfe76d498c5eaca2d286
+          surfaceAxis: XZ
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkine6efe2dfd31ad5143dca
+          surfaceAxis: XZ
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinb1684ca152090fec5b33
+          surfaceAxis: XZ
+      delays:
+      - 0.2
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+    panel_open:
+      frames:
+      - parts:
+        - label: panel_open
+          min: -0.46875, -0.065, 0.34
+          max: 0.46875, 0.065, 2.38
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinc0c5a0da6e91cb7585ad
+          surfaceAxis: XZ
+      delays:
+      - 1
+    deny:
+      frames:
+      - parts:
+        - label: deny
+          min: -0.4375, -0.065, 0.595
+          max: 0.4375, 0.065, 2.125
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin210ed60eb9f910f5719f
+          surfaceAxis: XZ
+      - parts:
+        - label: deny
+          min: -0.4375, -0.065, 0.595
+          max: 0.4375, 0.065, 2.125
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin66d821539b0c1472c104
+          surfaceAxis: XZ
+      - parts:
+        - label: deny
+          min: -0.4375, -0.065, 0.595
+          max: 0.4375, 0.065, 2.125
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin210ed60eb9f910f5719f
+          surfaceAxis: XZ
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+    spark:
+      frames:
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 0.595
+          max: 0.4375, 0.065, 2.125
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin210ed60eb9f910f5719f
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 0.595
+          max: 0.4375, 0.065, 2.125
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin66d821539b0c1472c104
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 0.595
+          max: 0.4375, 0.065, 2.125
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkind6bb085678d4ca4fb53d
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 0.595
+          max: 0.4375, 0.065, 2.125
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin2eabe9f889379b4a2ed2
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 0.595
+          max: 0.4375, 0.065, 2.125
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin210ed60eb9f910f5719f
+          surfaceAxis: XZ
+          unshaded: true
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+    welded:
+      frames:
+      - parts:
+        - label: welded
+          min: -0.0625, -0.065, 0.085
+          max: 0.0625, 0.065, 2.635
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin272a5c453eeacd4db029
+          surfaceAxis: XZ
+      delays:
+      - 1
+    unlit:
+      frames:
+      - parts: []
+      delays:
+      - 1
+  parts:
+  - label: closed
+    min: -0.5, -0.065, 0
+    max: 0.5, 0.065, 2.72
+    color: '#FFFFFF'
+    surface: CMU3DAirlockSkina7e30c435634027acc32
+    surfaceAxis: XZ
+  description: Original directional base and overlay frames on the door leaf. Height, depth and reverse view are
+    inferred.
+- type: cmu3DModel
+  id: CMU3DLayeredRMCAirlockRustedWhiteOpenEast
+  label: RMCAirlockRustedWhite Open
+  status: draft
+  referencePrototype: RMCAirlockRustedWhite
+  sourcePrototypes: []
+  referenceRsi: _RMC14/Structures/Doors/Airlocks/rusted_white_door.rsi
+  referenceState: open
+  sourceDirections: 4
+  referenceDirection: 2
+  useEntityRotation: true
+  directionalModels: *id006
+  doorState: Open
+  alternateDoorModel: CMU3DLayeredRMCAirlockRustedWhiteClosedEast
+  pinnedAirlock: false
+  groundOffset: 0, 0
+  rotateGroundOffset: false
+  airlockLayers:
+    closed:
+      frames:
+      - parts:
+        - label: closed
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkina7e30c435634027acc32
+          surfaceAxis: XZ
+      delays:
+      - 1
+    open:
+      frames:
+      - parts:
+        - label: open
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin02041684391d7fd7f614
+          surfaceAxis: XZ
+      delays:
+      - 1
+    locked:
+      frames:
+      - parts:
+        - label: locked
+          min: -0.4375, -0.065, 0.595
+          max: 0.4375, 0.065, 2.125
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin66d821539b0c1472c104
+          surfaceAxis: XZ
+          unshaded: true
+      delays:
+      - 1
+    opening:
+      frames:
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin2d28415353750585d7f0
+          surfaceAxis: XZ
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinc9a454e4a14464f970f7
+          surfaceAxis: XZ
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkind5b30c0e5f59cd22891b
+          surfaceAxis: XZ
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin2e1cef0fbafbf7f0b72d
+          surfaceAxis: XZ
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinb7bc1f86e14527eb270b
+          surfaceAxis: XZ
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.2
+    closing:
+      frames:
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin5d25a7a10ebcf11c80a6
+          surfaceAxis: XZ
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin615364c67cbe3f733fbe
+          surfaceAxis: XZ
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkincfe76d498c5eaca2d286
+          surfaceAxis: XZ
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkine6efe2dfd31ad5143dca
+          surfaceAxis: XZ
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinb1684ca152090fec5b33
+          surfaceAxis: XZ
+      delays:
+      - 0.2
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+    panel_open:
+      frames:
+      - parts:
+        - label: panel_open
+          min: -0.46875, -0.065, 0.34
+          max: 0.46875, 0.065, 2.38
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinc0c5a0da6e91cb7585ad
+          surfaceAxis: XZ
+      delays:
+      - 1
+    deny:
+      frames:
+      - parts:
+        - label: deny
+          min: -0.4375, -0.065, 0.595
+          max: 0.4375, 0.065, 2.125
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin210ed60eb9f910f5719f
+          surfaceAxis: XZ
+      - parts:
+        - label: deny
+          min: -0.4375, -0.065, 0.595
+          max: 0.4375, 0.065, 2.125
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin66d821539b0c1472c104
+          surfaceAxis: XZ
+      - parts:
+        - label: deny
+          min: -0.4375, -0.065, 0.595
+          max: 0.4375, 0.065, 2.125
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin210ed60eb9f910f5719f
+          surfaceAxis: XZ
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+    spark:
+      frames:
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 0.595
+          max: 0.4375, 0.065, 2.125
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin210ed60eb9f910f5719f
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 0.595
+          max: 0.4375, 0.065, 2.125
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin66d821539b0c1472c104
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 0.595
+          max: 0.4375, 0.065, 2.125
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkind6bb085678d4ca4fb53d
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 0.595
+          max: 0.4375, 0.065, 2.125
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin2eabe9f889379b4a2ed2
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 0.595
+          max: 0.4375, 0.065, 2.125
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin210ed60eb9f910f5719f
+          surfaceAxis: XZ
+          unshaded: true
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+    welded:
+      frames:
+      - parts:
+        - label: welded
+          min: -0.0625, -0.065, 0.085
+          max: 0.0625, 0.065, 2.635
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin272a5c453eeacd4db029
+          surfaceAxis: XZ
+      delays:
+      - 1
+    unlit:
+      frames:
+      - parts: []
+      delays:
+      - 1
+  parts:
+  - label: open
+    min: -0.5, -0.065, 0
+    max: 0.5, 0.065, 2.72
+    color: '#FFFFFF'
+    surface: CMU3DAirlockSkin02041684391d7fd7f614
+    surfaceAxis: XZ
+  description: Original directional base and overlay frames on the door leaf. Height, depth and reverse view are
+    inferred.
+- type: cmu3DModel
+  id: CMU3DLayeredRMCAirlockRustedWhiteClosedWest
+  label: RMCAirlockRustedWhite Closed
+  status: draft
+  referencePrototype: RMCAirlockRustedWhite
+  sourcePrototypes: []
+  referenceRsi: _RMC14/Structures/Doors/Airlocks/rusted_white_door.rsi
+  referenceState: closed
+  sourceDirections: 4
+  referenceDirection: 3
+  useEntityRotation: true
+  directionalModels: *id005
+  doorState: Closed
+  alternateDoorModel: CMU3DLayeredRMCAirlockRustedWhiteOpenWest
+  pinnedAirlock: false
+  groundOffset: 0, 0
+  rotateGroundOffset: false
+  airlockLayers:
+    closed:
+      frames:
+      - parts:
+        - label: closed
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin4130fda1f5fc7b21ee37
+          surfaceAxis: XZ
+      delays:
+      - 1
+    open:
+      frames:
+      - parts:
+        - label: open
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkindbd5dc4c013533cb25de
+          surfaceAxis: XZ
+      delays:
+      - 1
+    locked:
+      frames:
+      - parts:
+        - label: locked
+          min: -0.4375, -0.065, 0.595
+          max: 0.4375, 0.065, 2.125
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin66d821539b0c1472c104
+          surfaceAxis: XZ
+          unshaded: true
+      delays:
+      - 1
+    opening:
+      frames:
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin74f768251b092850dbd1
+          surfaceAxis: XZ
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinf94416c9003df5e0e71c
+          surfaceAxis: XZ
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin941df5a5da6d7b974d7c
+          surfaceAxis: XZ
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin380779a71848d570bad1
+          surfaceAxis: XZ
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin4a4cf866a4231fbb675e
+          surfaceAxis: XZ
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.2
+    closing:
+      frames:
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin022fe5c19ea2a6255b99
+          surfaceAxis: XZ
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkine73d42dd8c67d28f006a
+          surfaceAxis: XZ
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkine30f1d319ad8724f3555
+          surfaceAxis: XZ
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkina2efc2f6b7bf020ba70a
+          surfaceAxis: XZ
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin36f30bba9443f91d8625
+          surfaceAxis: XZ
+      delays:
+      - 0.2
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+    panel_open:
+      frames:
+      - parts:
+        - label: panel_open
+          min: -0.46875, -0.065, 0.34
+          max: 0.46875, 0.065, 2.38
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin67566ebc200b838f50b4
+          surfaceAxis: XZ
+      delays:
+      - 1
+    deny:
+      frames:
+      - parts:
+        - label: deny
+          min: -0.4375, -0.065, 0.595
+          max: 0.4375, 0.065, 2.125
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin210ed60eb9f910f5719f
+          surfaceAxis: XZ
+      - parts:
+        - label: deny
+          min: -0.4375, -0.065, 0.595
+          max: 0.4375, 0.065, 2.125
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin66d821539b0c1472c104
+          surfaceAxis: XZ
+      - parts:
+        - label: deny
+          min: -0.4375, -0.065, 0.595
+          max: 0.4375, 0.065, 2.125
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin210ed60eb9f910f5719f
+          surfaceAxis: XZ
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+    spark:
+      frames:
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 0.595
+          max: 0.4375, 0.065, 2.125
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin210ed60eb9f910f5719f
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 0.595
+          max: 0.4375, 0.065, 2.125
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin66d821539b0c1472c104
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 0.595
+          max: 0.4375, 0.065, 2.125
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkind6bb085678d4ca4fb53d
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 0.595
+          max: 0.4375, 0.065, 2.125
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin2eabe9f889379b4a2ed2
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 0.595
+          max: 0.4375, 0.065, 2.125
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin210ed60eb9f910f5719f
+          surfaceAxis: XZ
+          unshaded: true
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+    welded:
+      frames:
+      - parts:
+        - label: welded
+          min: -0.0625, -0.065, 0.085
+          max: 0.0625, 0.065, 2.635
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinb02fd27e7ac291ee2959
+          surfaceAxis: XZ
+      delays:
+      - 1
+    unlit:
+      frames:
+      - parts: []
+      delays:
+      - 1
+  parts:
+  - label: closed
+    min: -0.5, -0.065, 0
+    max: 0.5, 0.065, 2.72
+    color: '#FFFFFF'
+    surface: CMU3DAirlockSkin4130fda1f5fc7b21ee37
+    surfaceAxis: XZ
+  description: Original directional base and overlay frames on the door leaf. Height, depth and reverse view are
+    inferred.
+- type: cmu3DModel
+  id: CMU3DLayeredRMCAirlockRustedWhiteOpenWest
+  label: RMCAirlockRustedWhite Open
+  status: draft
+  referencePrototype: RMCAirlockRustedWhite
+  sourcePrototypes: []
+  referenceRsi: _RMC14/Structures/Doors/Airlocks/rusted_white_door.rsi
+  referenceState: open
+  sourceDirections: 4
+  referenceDirection: 3
+  useEntityRotation: true
+  directionalModels: *id006
+  doorState: Open
+  alternateDoorModel: CMU3DLayeredRMCAirlockRustedWhiteClosedWest
+  pinnedAirlock: false
+  groundOffset: 0, 0
+  rotateGroundOffset: false
+  airlockLayers:
+    closed:
+      frames:
+      - parts:
+        - label: closed
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin4130fda1f5fc7b21ee37
+          surfaceAxis: XZ
+      delays:
+      - 1
+    open:
+      frames:
+      - parts:
+        - label: open
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkindbd5dc4c013533cb25de
+          surfaceAxis: XZ
+      delays:
+      - 1
+    locked:
+      frames:
+      - parts:
+        - label: locked
+          min: -0.4375, -0.065, 0.595
+          max: 0.4375, 0.065, 2.125
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin66d821539b0c1472c104
+          surfaceAxis: XZ
+          unshaded: true
+      delays:
+      - 1
+    opening:
+      frames:
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin74f768251b092850dbd1
+          surfaceAxis: XZ
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinf94416c9003df5e0e71c
+          surfaceAxis: XZ
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin941df5a5da6d7b974d7c
+          surfaceAxis: XZ
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin380779a71848d570bad1
+          surfaceAxis: XZ
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin4a4cf866a4231fbb675e
+          surfaceAxis: XZ
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.2
+    closing:
+      frames:
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin022fe5c19ea2a6255b99
+          surfaceAxis: XZ
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkine73d42dd8c67d28f006a
+          surfaceAxis: XZ
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkine30f1d319ad8724f3555
+          surfaceAxis: XZ
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkina2efc2f6b7bf020ba70a
+          surfaceAxis: XZ
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin36f30bba9443f91d8625
+          surfaceAxis: XZ
+      delays:
+      - 0.2
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+    panel_open:
+      frames:
+      - parts:
+        - label: panel_open
+          min: -0.46875, -0.065, 0.34
+          max: 0.46875, 0.065, 2.38
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin67566ebc200b838f50b4
+          surfaceAxis: XZ
+      delays:
+      - 1
+    deny:
+      frames:
+      - parts:
+        - label: deny
+          min: -0.4375, -0.065, 0.595
+          max: 0.4375, 0.065, 2.125
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin210ed60eb9f910f5719f
+          surfaceAxis: XZ
+      - parts:
+        - label: deny
+          min: -0.4375, -0.065, 0.595
+          max: 0.4375, 0.065, 2.125
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin66d821539b0c1472c104
+          surfaceAxis: XZ
+      - parts:
+        - label: deny
+          min: -0.4375, -0.065, 0.595
+          max: 0.4375, 0.065, 2.125
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin210ed60eb9f910f5719f
+          surfaceAxis: XZ
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+    spark:
+      frames:
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 0.595
+          max: 0.4375, 0.065, 2.125
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin210ed60eb9f910f5719f
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 0.595
+          max: 0.4375, 0.065, 2.125
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin66d821539b0c1472c104
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 0.595
+          max: 0.4375, 0.065, 2.125
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkind6bb085678d4ca4fb53d
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 0.595
+          max: 0.4375, 0.065, 2.125
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin2eabe9f889379b4a2ed2
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: spark
+          min: -0.4375, -0.065, 0.595
+          max: 0.4375, 0.065, 2.125
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkin210ed60eb9f910f5719f
+          surfaceAxis: XZ
+          unshaded: true
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+    welded:
+      frames:
+      - parts:
+        - label: welded
+          min: -0.0625, -0.065, 0.085
+          max: 0.0625, 0.065, 2.635
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinb02fd27e7ac291ee2959
+          surfaceAxis: XZ
+      delays:
+      - 1
+    unlit:
+      frames:
+      - parts: []
+      delays:
+      - 1
+  parts:
+  - label: open
+    min: -0.5, -0.065, 0
+    max: 0.5, 0.065, 2.72
+    color: '#FFFFFF'
+    surface: CMU3DAirlockSkindbd5dc4c013533cb25de
+    surfaceAxis: XZ
+  description: Original directional base and overlay frames on the door leaf. Height, depth and reverse view are
+    inferred.
+- type: cmu3DSurface
+  id: CMU3DAirlockSkin6acb917b7e52ccc411c2
+  atlasIndex: 15769
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkin6acb917b7e52ccc411c2.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkin2307f0ab42751b839261
+  atlasIndex: 15770
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkin2307f0ab42751b839261.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkined4fe076c9ebe987ada5
+  atlasIndex: 15771
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkined4fe076c9ebe987ada5.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkin7fe62f600b262caea8dd
+  atlasIndex: 15772
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkin7fe62f600b262caea8dd.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkin1e54e911c4389bbec1aa
+  atlasIndex: 15773
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkin1e54e911c4389bbec1aa.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkina909c44225775ececd1f
+  atlasIndex: 15774
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkina909c44225775ececd1f.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkin295151b3f64cf794aa1a
+  atlasIndex: 15775
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkin295151b3f64cf794aa1a.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkinac4af928e757c40008d1
+  atlasIndex: 15776
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkinac4af928e757c40008d1.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkine06d8af292c9b93dbfa0
+  atlasIndex: 15777
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkine06d8af292c9b93dbfa0.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkin3f179694313f2dd00f2a
+  atlasIndex: 15778
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkin3f179694313f2dd00f2a.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkin0381beea39512025b426
+  atlasIndex: 15779
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkin0381beea39512025b426.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkin989de98dc5c494f5e557
+  atlasIndex: 15780
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkin989de98dc5c494f5e557.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkin009152c08646950d0844
+  atlasIndex: 15781
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkin009152c08646950d0844.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkin775c09998cddb5ca71ca
+  atlasIndex: 15782
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkin775c09998cddb5ca71ca.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkine7b905dbdee13223da6c
+  atlasIndex: 15783
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkine7b905dbdee13223da6c.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkinae083b97fa5817441019
+  atlasIndex: 15784
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkinae083b97fa5817441019.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkin67f5c7161d12cfd88e85
+  atlasIndex: 15785
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkin67f5c7161d12cfd88e85.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkin2690dbd4455e7ca8bfc8
+  atlasIndex: 15786
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkin2690dbd4455e7ca8bfc8.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkin546cd6daec4ee849afc8
+  atlasIndex: 15787
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkin546cd6daec4ee849afc8.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkin18613f9233b75c49ed4b
+  atlasIndex: 15788
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkin18613f9233b75c49ed4b.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkinbb0bb95c33e6cbf6e1b2
+  atlasIndex: 15789
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkinbb0bb95c33e6cbf6e1b2.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkinb2bd731e5e63b9f14e4b
+  atlasIndex: 15790
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkinb2bd731e5e63b9f14e4b.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkin2f41e4c28a3e3ab34839
+  atlasIndex: 15791
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkin2f41e4c28a3e3ab34839.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkinc7ee0f7ad874e9d5b126
+  atlasIndex: 15792
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkinc7ee0f7ad874e9d5b126.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkin9092cebdb4a339e4115a
+  atlasIndex: 15793
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkin9092cebdb4a339e4115a.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkin1b5372c36f7e8ea8e50f
+  atlasIndex: 15794
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkin1b5372c36f7e8ea8e50f.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkin8a14187293330d7ad86d
+  atlasIndex: 15795
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkin8a14187293330d7ad86d.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkina5f61c18a6fec192f5f1
+  atlasIndex: 15796
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkina5f61c18a6fec192f5f1.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkin00fc19abd6426ca02846
+  atlasIndex: 15797
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkin00fc19abd6426ca02846.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkina1397e5a1484c20a608d
+  atlasIndex: 15798
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkina1397e5a1484c20a608d.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkinb5af8b685cfbdfdaa707
+  atlasIndex: 15799
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkinb5af8b685cfbdfdaa707.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkin68d1f6ddfc77394adb1f
+  atlasIndex: 15800
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkin68d1f6ddfc77394adb1f.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkin099224b8489d9c8a6270
+  atlasIndex: 15801
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkin099224b8489d9c8a6270.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkin6bebb59f228ff7b99121
+  atlasIndex: 15802
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkin6bebb59f228ff7b99121.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkinc968b6bb4455a9c51adb
+  atlasIndex: 15803
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkinc968b6bb4455a9c51adb.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkinf7f6e69582165e8a1981
+  atlasIndex: 15804
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkinf7f6e69582165e8a1981.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkin358ddf1e36ded04db71f
+  atlasIndex: 15805
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkin358ddf1e36ded04db71f.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkin1309f43a054a66d1b767
+  atlasIndex: 15806
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkin1309f43a054a66d1b767.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkin5d140a98b84414ae2882
+  atlasIndex: 15807
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkin5d140a98b84414ae2882.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkinb26a7ac7f3598eb9a488
+  atlasIndex: 15808
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkinb26a7ac7f3598eb9a488.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkin266ed5dbd39c18f9a479
+  atlasIndex: 15809
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkin266ed5dbd39c18f9a479.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkinbcd5f3210fe9ccbd6bec
+  atlasIndex: 15810
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkinbcd5f3210fe9ccbd6bec.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkin18192d126f52282d15d4
+  atlasIndex: 15811
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkin18192d126f52282d15d4.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkineee315191ce421f5cd86
+  atlasIndex: 15812
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkineee315191ce421f5cd86.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkin4f884155c00fa9b5acb0
+  atlasIndex: 15813
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkin4f884155c00fa9b5acb0.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkin119760efc1f7427a3c94
+  atlasIndex: 15814
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkin119760efc1f7427a3c94.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkincbc29b9d800ef831d051
+  atlasIndex: 15815
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkincbc29b9d800ef831d051.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkin23fbb3423e746ec18ffc
+  atlasIndex: 15816
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkin23fbb3423e746ec18ffc.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkin4672e56b6369fbb81eb5
+  atlasIndex: 15817
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkin4672e56b6369fbb81eb5.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkin19c1169bddbc6151bdfb
+  atlasIndex: 15818
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkin19c1169bddbc6151bdfb.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkin66a934aa06d641353493
+  atlasIndex: 15819
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkin66a934aa06d641353493.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkinc43633c9093cc72f41c3
+  atlasIndex: 15820
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkinc43633c9093cc72f41c3.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkin7cd92ee5a71b6ec69f87
+  atlasIndex: 15821
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkin7cd92ee5a71b6ec69f87.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkin7def53d807ecbd02cc9a
+  atlasIndex: 15822
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkin7def53d807ecbd02cc9a.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkin00b9e64e41b62066728f
+  atlasIndex: 15823
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkin00b9e64e41b62066728f.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkin6976ff1d352cd545bae6
+  atlasIndex: 15824
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkin6976ff1d352cd545bae6.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkin190a2c62e624eb2cde4b
+  atlasIndex: 15825
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkin190a2c62e624eb2cde4b.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkin3287514e8f60194bbaa3
+  atlasIndex: 15826
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkin3287514e8f60194bbaa3.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkin50649e06c2d78494edec
+  atlasIndex: 15827
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkin50649e06c2d78494edec.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkin6fdd58d11f7cf1bddbb4
+  atlasIndex: 15828
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkin6fdd58d11f7cf1bddbb4.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkinddf96b67de6493c4d41c
+  atlasIndex: 15829
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkinddf96b67de6493c4d41c.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkin4e95e8abbca970f779f8
+  atlasIndex: 15830
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkin4e95e8abbca970f779f8.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkin0d260c344e299c915bf4
+  atlasIndex: 15831
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkin0d260c344e299c915bf4.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkin66d821539b0c1472c104
+  atlasIndex: 15832
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkin66d821539b0c1472c104.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkind6cac7f4b3d7da28804a
+  atlasIndex: 15833
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkind6cac7f4b3d7da28804a.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkin3fb086f37c0280602411
+  atlasIndex: 15834
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkin3fb086f37c0280602411.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkin1a90a2a48fc17b049d5a
+  atlasIndex: 15835
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkin1a90a2a48fc17b049d5a.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkinc0c5a0da6e91cb7585ad
+  atlasIndex: 15836
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkinc0c5a0da6e91cb7585ad.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkin210ed60eb9f910f5719f
+  atlasIndex: 15837
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkin210ed60eb9f910f5719f.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkind6bb085678d4ca4fb53d
+  atlasIndex: 15838
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkind6bb085678d4ca4fb53d.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkin2eabe9f889379b4a2ed2
+  atlasIndex: 15839
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkin2eabe9f889379b4a2ed2.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkin0772ee947488ccc63c4f
+  atlasIndex: 15840
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkin0772ee947488ccc63c4f.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkina974c35844884c099a2a
+  atlasIndex: 15841
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkina974c35844884c099a2a.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkin2abd6718d58761bbfc50
+  atlasIndex: 15842
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkin2abd6718d58761bbfc50.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkin2035302d4b509112daa5
+  atlasIndex: 15843
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkin2035302d4b509112daa5.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkinef5e7a4ebaf18491f92b
+  atlasIndex: 15844
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkinef5e7a4ebaf18491f92b.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkin0f41b0186fe88bc2c0c8
+  atlasIndex: 15845
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkin0f41b0186fe88bc2c0c8.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkin67566ebc200b838f50b4
+  atlasIndex: 15846
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkin67566ebc200b838f50b4.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkince4a2800870d25ea305a
+  atlasIndex: 15847
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkince4a2800870d25ea305a.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkin1c5bb8d2c58ced80a2d2
+  atlasIndex: 15848
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkin1c5bb8d2c58ced80a2d2.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkinad3ef26118170844729c
+  atlasIndex: 15849
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkinad3ef26118170844729c.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkin4e7916b6cc18fa9b0ded
+  atlasIndex: 15850
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkin4e7916b6cc18fa9b0ded.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkin0a9df12bc55fd329f506
+  atlasIndex: 15851
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkin0a9df12bc55fd329f506.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkin203a76598b14702d5a71
+  atlasIndex: 15852
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkin203a76598b14702d5a71.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkin307c2f6a872b8776a9b8
+  atlasIndex: 15853
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkin307c2f6a872b8776a9b8.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkin32d5b574765e4f7761b8
+  atlasIndex: 15854
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkin32d5b574765e4f7761b8.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkinba9bbc506c395a168d41
+  atlasIndex: 15855
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkinba9bbc506c395a168d41.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkin87fc05482039fde55570
+  atlasIndex: 15856
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkin87fc05482039fde55570.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkin81c593609d336689a714
+  atlasIndex: 15857
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkin81c593609d336689a714.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkin734a31025f7b0bd257f4
+  atlasIndex: 15858
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkin734a31025f7b0bd257f4.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkin8ca3d8e792fec83cfea6
+  atlasIndex: 15859
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkin8ca3d8e792fec83cfea6.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkinb161686e6ea7d11166af
+  atlasIndex: 15860
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkinb161686e6ea7d11166af.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkin5ce71bb917d3b7e0784f
+  atlasIndex: 15861
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkin5ce71bb917d3b7e0784f.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkin8395ec224058d31ff9af
+  atlasIndex: 15862
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkin8395ec224058d31ff9af.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkind6f390c8c1234cb3731f
+  atlasIndex: 15863
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkind6f390c8c1234cb3731f.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkin658f3191767beb6362a3
+  atlasIndex: 15864
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkin658f3191767beb6362a3.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkin1b60120a3fd1d47199b0
+  atlasIndex: 15865
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkin1b60120a3fd1d47199b0.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkin548942cb9403ec27aaa8
+  atlasIndex: 15866
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkin548942cb9403ec27aaa8.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkin63ccc32548a26749f0a2
+  atlasIndex: 15867
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkin63ccc32548a26749f0a2.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkina8fd2559b2c05cc3cfc3
+  atlasIndex: 15868
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkina8fd2559b2c05cc3cfc3.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkine2e587d23fbabd170943
+  atlasIndex: 15869
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkine2e587d23fbabd170943.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkind4c5b567a1dc95f20a76
+  atlasIndex: 15870
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkind4c5b567a1dc95f20a76.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkin3604c490cc4a67eb93a9
+  atlasIndex: 15871
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkin3604c490cc4a67eb93a9.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkin685a317916f4a7fab9a6
+  atlasIndex: 15872
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkin685a317916f4a7fab9a6.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkinf69ae86dfc45b0484e89
+  atlasIndex: 15873
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkinf69ae86dfc45b0484e89.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkina7e30c435634027acc32
+  atlasIndex: 15874
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkina7e30c435634027acc32.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkin02041684391d7fd7f614
+  atlasIndex: 15875
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkin02041684391d7fd7f614.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkin2d28415353750585d7f0
+  atlasIndex: 15876
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkin2d28415353750585d7f0.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkinc9a454e4a14464f970f7
+  atlasIndex: 15877
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkinc9a454e4a14464f970f7.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkind5b30c0e5f59cd22891b
+  atlasIndex: 15878
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkind5b30c0e5f59cd22891b.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkin2e1cef0fbafbf7f0b72d
+  atlasIndex: 15879
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkin2e1cef0fbafbf7f0b72d.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkinb7bc1f86e14527eb270b
+  atlasIndex: 15880
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkinb7bc1f86e14527eb270b.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkin5d25a7a10ebcf11c80a6
+  atlasIndex: 15881
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkin5d25a7a10ebcf11c80a6.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkin615364c67cbe3f733fbe
+  atlasIndex: 15882
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkin615364c67cbe3f733fbe.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkincfe76d498c5eaca2d286
+  atlasIndex: 15883
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkincfe76d498c5eaca2d286.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkine6efe2dfd31ad5143dca
+  atlasIndex: 15884
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkine6efe2dfd31ad5143dca.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkinb1684ca152090fec5b33
+  atlasIndex: 15885
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkinb1684ca152090fec5b33.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkin272a5c453eeacd4db029
+  atlasIndex: 15886
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkin272a5c453eeacd4db029.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkin4130fda1f5fc7b21ee37
+  atlasIndex: 15887
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkin4130fda1f5fc7b21ee37.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkindbd5dc4c013533cb25de
+  atlasIndex: 15888
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkindbd5dc4c013533cb25de.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkin74f768251b092850dbd1
+  atlasIndex: 15889
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkin74f768251b092850dbd1.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkinf94416c9003df5e0e71c
+  atlasIndex: 15890
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkinf94416c9003df5e0e71c.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkin941df5a5da6d7b974d7c
+  atlasIndex: 15891
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkin941df5a5da6d7b974d7c.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkin380779a71848d570bad1
+  atlasIndex: 15892
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkin380779a71848d570bad1.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkin4a4cf866a4231fbb675e
+  atlasIndex: 15893
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkin4a4cf866a4231fbb675e.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkin022fe5c19ea2a6255b99
+  atlasIndex: 15894
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkin022fe5c19ea2a6255b99.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkine73d42dd8c67d28f006a
+  atlasIndex: 15895
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkine73d42dd8c67d28f006a.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkine30f1d319ad8724f3555
+  atlasIndex: 15896
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkine30f1d319ad8724f3555.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkina2efc2f6b7bf020ba70a
+  atlasIndex: 15897
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkina2efc2f6b7bf020ba70a.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkin36f30bba9443f91d8625
+  atlasIndex: 15898
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkin36f30bba9443f91d8625.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkinb02fd27e7ac291ee2959
+  atlasIndex: 15899
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocks/CMU3DAirlockSkinb02fd27e7ac291ee2959.png

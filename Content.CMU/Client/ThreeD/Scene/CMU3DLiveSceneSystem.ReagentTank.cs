@@ -37,16 +37,17 @@ public sealed partial class CMU3DLiveSceneSystem
 
     private float ReagentTankFloorOffset(EntityUid uid, CMU3DModelPrototype model)
     {
-        if (model.ReagentTankAppearance == null || !TryComp(uid, out TransformComponent? xform) ||
+        var cabinet = CMU3DReagentTankPlacement.IsShopCabinet(model) || model.ID == "CMU3DMapWardrobeMining";
+        if (model.ReagentTankAppearance == null && !cabinet || !TryComp(uid, out TransformComponent? xform) ||
             !TryComp(xform.GridUid, out MapGridComponent? grid))
             return 0;
         var position = _transform.GetWorldPosition(xform);
         var tile = _map.TileIndicesFor(xform.GridUid.Value, grid, xform.Coordinates);
-        var best = float.PositiveInfinity;
+        var best = cabinet ? 0f : float.PositiveInfinity;
         foreach (var other in _map.GetAnchoredEntities(xform.GridUid.Value, grid, tile))
         {
             if (other == uid || !TryComp(other, out MetaDataComponent? meta) || meta.EntityPrototype is not { } prototype ||
-                prototype.ID is not ("CMCatwalk" or "CMCatwalkPrison" or "RMCCatwalkHybrisaElevator") ||
+                !CMU3DReagentTankPlacement.AcceptsFloor(model, prototype.ID) ||
                 _catalog?.Resolve(prototype.ID) is not { Exact: true } match || !TryComp(other, out SpriteComponent? sprite) ||
                 !sprite.Visible || sprite.Offset != Vector2.Zero || sprite.Scale != Vector2.One || sprite.Rotation != Angle.Zero)
                 continue;
@@ -55,7 +56,7 @@ public sealed partial class CMU3DLiveSceneSystem
             var offset = CMU3DReagentTankPlacement.Offset(model, match.Model, prototype.ID,
                 position - _transform.GetWorldPosition(other), yaw);
             if (offset > 0)
-                best = Math.Min(best, offset);
+                best = cabinet ? Math.Max(best, offset) : Math.Min(best, offset);
         }
         return float.IsFinite(best) ? best : 0;
     }

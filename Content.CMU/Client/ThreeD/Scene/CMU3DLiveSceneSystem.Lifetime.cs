@@ -32,7 +32,13 @@ public sealed partial class CMU3DLiveSceneSystem
         ReleaseBuffer(_surfaceOffsets);
         ReleaseBuffer(_elevationOffsets);
         ReleaseBuffer(_surfaceProps);
+        ReleaseBuffer(_closedLids);
+        ReleaseBuffer(_crateItems);
+        ReleaseBuffer(_sheetContacts);
+        ReleaseBuffer(_statuePedestals);
+        ReleaseBuffer(_pedestalStatues);
         ReleaseBuffer(_surfaceRearWalls);
+        ReleaseBuffer(_cashSnackVendors);
         ReleaseBuffer(_surfaceMountFallbacks);
         ReleaseBuffer(_geometryCache);
         ReleaseBuffer(_geometryUsed);

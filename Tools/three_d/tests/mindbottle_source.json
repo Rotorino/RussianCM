@@ -1,0 +1,88 @@
+{
+  "source": {
+    "RMCBottleMindbreaker": {
+      "Solution": {
+        "type": "Solution",
+        "id": "drink",
+        "solution": {
+          "maxVol": 60,
+          "reagents": [
+            {
+              "ReagentId": "RMCMindbreakerToxin",
+              "Quantity": 60
+            }
+          ]
+        }
+      },
+      "Item": {
+        "type": "Item",
+        "size": "Small",
+        "sprite": "_RMC14/Objects/Chemistry/bottles.rsi"
+      },
+      "Sprite": {
+        "type": "Sprite",
+        "sprite": "_RMC14/Objects/Chemistry/bottles.rsi",
+        "layers": [
+          {
+            "state": "bottle-1"
+          },
+          {
+            "state": "bottle-1-1",
+            "map": [
+              "enum.SolutionContainerLayers.Fill"
+            ],
+            "visible": false
+          },
+          {
+            "state": "lid_bottle-1",
+            "map": [
+              "enum.OpenableVisuals.Layer"
+            ],
+            "visible": false
+          }
+        ],
+        "drawdepth": "Items",
+        "noRot": false
+      },
+      "SolutionContainerVisuals": {
+        "type": "SolutionContainerVisuals",
+        "maxFillLevels": 5,
+        "fillBaseName": "bottle-1-"
+      },
+      "Openable": {
+        "type": "Openable",
+        "opened": true,
+        "closeable": true,
+        "examineText": "rmc-bottle-closed",
+        "openVerbText": "rmc-bottle-remove-lid",
+        "closeVerbText": "rmc-bottle-put-lid",
+        "sound": null
+      },
+      "GenericVisualizer": {
+        "type": "GenericVisualizer",
+        "visuals": {
+          "enum.OpenableVisuals.Opened": {
+            "enum.OpenableVisuals.Layer": {
+              "true": {
+                "visible": false
+              },
+              "false": {
+                "visible": true
+              }
+            }
+          }
+        }
+      },
+      "Clothing": {
+        "type": "Clothing",
+        "quickEquip": false,
+        "slots": [
+          "suitstorage"
+        ]
+      },
+      "Appearance": {
+        "type": "Appearance"
+      }
+    }
+  }
+}

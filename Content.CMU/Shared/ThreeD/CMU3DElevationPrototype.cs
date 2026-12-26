@@ -56,6 +56,25 @@ public sealed partial class CMU3DElevationRamp
     [DataField]
     public string SourcePrototype = string.Empty;
 
+    /// <summary>Source tread tops relative to the tile center, before render yaw.</summary>
+    [DataField]
+    public List<CMU3DElevationRegion> Treads = [];
+
+    [DataField]
+    public float TreadYaw;
+
+    /// <summary>Vertical fit from the source tread to a measured retaining cap.</summary>
+    [DataField]
+    public float TreadScale = 1;
+
+    /// <summary>Grid-aligned fractions of this tile between its top tread and the landing.</summary>
+    [DataField]
+    public List<Box2> LandingStrips = [];
+
+    /// <summary>Retaining trim sharing the base of a source stair.</summary>
+    [DataField]
+    public List<string> BaseTrim = [];
+
     /// <summary>False for the camera-only copy on the other logical map.</summary>
     [DataField]
     public bool Geometry = true;

@@ -1,0 +1,1258 @@
+- type: cmu3DModel
+  id: CMU3DPlanetTerrainCave
+  label: Cave terrain wall
+  status: draft
+  sourcePrototypes:
+  - CMWallRock
+  - rockwallremovein
+  referencePrototype: CMWallRock
+  referenceRsi: _RMC14/Structures/Walls/cave.rsi
+  referenceState: cavewall
+  sourceDirections: 1
+  referenceTint: '#826161'
+  bakedSpriteTint: '#826161'
+  cornerSurfaces:
+  - CMU3DPlanetTerrainSurface1491
+  - CMU3DPlanetTerrainSurface1492
+  - CMU3DPlanetTerrainSurface1493
+  - CMU3DPlanetTerrainSurface1494
+  - CMU3DPlanetTerrainSurface1495
+  - CMU3DPlanetTerrainSurface1496
+  - CMU3DPlanetTerrainSurface1497
+  - CMU3DPlanetTerrainSurface1498
+  - CMU3DPlanetTerrainSurface1491
+  - CMU3DPlanetTerrainSurface1492
+  - CMU3DPlanetTerrainSurface1493
+  - CMU3DPlanetTerrainSurface1494
+  - CMU3DPlanetTerrainSurface1495
+  - CMU3DPlanetTerrainSurface1496
+  - CMU3DPlanetTerrainSurface1497
+  - CMU3DPlanetTerrainSurface1498
+  - CMU3DPlanetTerrainSurface1499
+  - CMU3DPlanetTerrainSurface1500
+  - CMU3DPlanetTerrainSurface1501
+  - CMU3DPlanetTerrainSurface1502
+  - CMU3DPlanetTerrainSurface1503
+  - CMU3DPlanetTerrainSurface1504
+  - CMU3DPlanetTerrainSurface1505
+  - CMU3DPlanetTerrainSurface1506
+  - CMU3DPlanetTerrainSurface1499
+  - CMU3DPlanetTerrainSurface1500
+  - CMU3DPlanetTerrainSurface1501
+  - CMU3DPlanetTerrainSurface1502
+  - CMU3DPlanetTerrainSurface1507
+  - CMU3DPlanetTerrainSurface1508
+  - CMU3DPlanetTerrainSurface1509
+  - CMU3DPlanetTerrainSurface1510
+  parts:
+  - label: SE crown
+    min: 0, -0.5, 2.382
+    max: 0.5, 0.3125, 2.4
+    color: '#826161'
+    surface: CMU3DPlanetTerrainSurface1491
+    surfaceAxis: XY
+  - label: NE crown
+    min: 0, 0.3125, 2.382
+    max: 0.5, 0.5, 2.4
+    color: '#826161'
+    surface: CMU3DPlanetTerrainSurface1493
+    surfaceAxis: XY
+  - label: NW crown
+    min: -0.5, 0.3125, 2.382
+    max: 0, 0.5, 2.4
+    color: '#826161'
+    surface: CMU3DPlanetTerrainSurface1492
+    surfaceAxis: XY
+  - label: SW crown
+    min: -0.5, -0.5, 2.382
+    max: 0, 0.3125, 2.4
+    color: '#826161'
+    surface: CMU3DPlanetTerrainSurface1494
+    surfaceAxis: XY
+  - label: solid geological backing
+    min: -0.494, -0.494, 0
+    max: 0.494, 0.494, 2.382
+    color: '#5B4444'
+  - label: south rock face
+    min: -0.494, -0.5, 0
+    max: 0.494, -0.494, 2.382
+    color: '#826161'
+    surface: CMU3DPlanetTerrainSurface1511
+    surfaceAxis: XZ
+  - label: north rock face
+    min: -0.494, 0.494, 0
+    max: 0.494, 0.5, 2.382
+    color: '#826161'
+    surface: CMU3DPlanetTerrainSurface1511
+    surfaceAxis: XZ
+  - label: west outcrop face
+    min: -0.5, -0.5, 0
+    max: -0.494, 0.5, 2.382
+    color: '#826161'
+    surface: CMU3DPlanetTerrainSurface1511
+    surfaceAxis: YZ
+  - label: east outcrop face
+    min: 0.494, -0.5, 0
+    max: 0.5, 0.5, 2.382
+    color: '#826161'
+    surface: CMU3DPlanetTerrainSurface1511
+    surfaceAxis: YZ
+- type: cmu3DModel
+  id: CMU3DPlanetTerrainTrijent
+  label: Trijent terrain wall
+  status: draft
+  sourcePrototypes:
+  - RMCWallRockTrijent
+  referencePrototype: RMCWallRockTrijent
+  referenceRsi: _RMC14/Structures/Walls/cave.rsi
+  referenceState: cavewall
+  sourceDirections: 1
+  referenceTint: '#994A16'
+  bakedSpriteTint: '#994A16'
+  cornerSurfaces:
+  - CMU3DPlanetTerrainSurface1491
+  - CMU3DPlanetTerrainSurface1492
+  - CMU3DPlanetTerrainSurface1493
+  - CMU3DPlanetTerrainSurface1494
+  - CMU3DPlanetTerrainSurface1495
+  - CMU3DPlanetTerrainSurface1496
+  - CMU3DPlanetTerrainSurface1497
+  - CMU3DPlanetTerrainSurface1498
+  - CMU3DPlanetTerrainSurface1491
+  - CMU3DPlanetTerrainSurface1492
+  - CMU3DPlanetTerrainSurface1493
+  - CMU3DPlanetTerrainSurface1494
+  - CMU3DPlanetTerrainSurface1495
+  - CMU3DPlanetTerrainSurface1496
+  - CMU3DPlanetTerrainSurface1497
+  - CMU3DPlanetTerrainSurface1498
+  - CMU3DPlanetTerrainSurface1499
+  - CMU3DPlanetTerrainSurface1500
+  - CMU3DPlanetTerrainSurface1501
+  - CMU3DPlanetTerrainSurface1502
+  - CMU3DPlanetTerrainSurface1503
+  - CMU3DPlanetTerrainSurface1504
+  - CMU3DPlanetTerrainSurface1505
+  - CMU3DPlanetTerrainSurface1506
+  - CMU3DPlanetTerrainSurface1499
+  - CMU3DPlanetTerrainSurface1500
+  - CMU3DPlanetTerrainSurface1501
+  - CMU3DPlanetTerrainSurface1502
+  - CMU3DPlanetTerrainSurface1507
+  - CMU3DPlanetTerrainSurface1508
+  - CMU3DPlanetTerrainSurface1509
+  - CMU3DPlanetTerrainSurface1510
+  parts:
+  - label: SE crown
+    min: 0, -0.5, 2.382
+    max: 0.5, 0.3125, 2.4
+    color: '#994A16'
+    surface: CMU3DPlanetTerrainSurface1491
+    surfaceAxis: XY
+  - label: NE crown
+    min: 0, 0.3125, 2.382
+    max: 0.5, 0.5, 2.4
+    color: '#994A16'
+    surface: CMU3DPlanetTerrainSurface1493
+    surfaceAxis: XY
+  - label: NW crown
+    min: -0.5, 0.3125, 2.382
+    max: 0, 0.5, 2.4
+    color: '#994A16'
+    surface: CMU3DPlanetTerrainSurface1492
+    surfaceAxis: XY
+  - label: SW crown
+    min: -0.5, -0.5, 2.382
+    max: 0, 0.3125, 2.4
+    color: '#994A16'
+    surface: CMU3DPlanetTerrainSurface1494
+    surfaceAxis: XY
+  - label: solid geological backing
+    min: -0.494, -0.494, 0
+    max: 0.494, 0.494, 2.382
+    color: '#6B340F'
+  - label: south rock face
+    min: -0.494, -0.5, 0
+    max: 0.494, -0.494, 2.382
+    color: '#994A16'
+    surface: CMU3DPlanetTerrainSurface1511
+    surfaceAxis: XZ
+  - label: north rock face
+    min: -0.494, 0.494, 0
+    max: 0.494, 0.5, 2.382
+    color: '#994A16'
+    surface: CMU3DPlanetTerrainSurface1511
+    surfaceAxis: XZ
+  - label: west outcrop face
+    min: -0.5, -0.5, 0
+    max: -0.494, 0.5, 2.382
+    color: '#994A16'
+    surface: CMU3DPlanetTerrainSurface1511
+    surfaceAxis: YZ
+  - label: east outcrop face
+    min: 0.494, -0.5, 0
+    max: 0.5, 0.5, 2.382
+    color: '#994A16'
+    surface: CMU3DPlanetTerrainSurface1511
+    surfaceAxis: YZ
+- type: cmu3DModel
+  id: CMU3DPlanetTerrainSolaris
+  label: Solaris terrain wall
+  status: draft
+  sourcePrototypes:
+  - CMWallSolarisRock
+  - RMCWallSolarisRockTimed
+  referencePrototype: CMWallSolarisRock
+  referenceRsi: _RMC14/Structures/Walls/solaris_rock.rsi
+  referenceState: solaris_rock
+  sourceDirections: 1
+  referenceTint: '#FFFFFF'
+  bakedSpriteTint: '#FFFFFF'
+  cornerSurfaces:
+  - CMU3DPlanetTerrainSurface4049
+  - CMU3DPlanetTerrainSurface4050
+  - CMU3DPlanetTerrainSurface4051
+  - CMU3DPlanetTerrainSurface4052
+  - CMU3DPlanetTerrainSurface4053
+  - CMU3DPlanetTerrainSurface4054
+  - CMU3DPlanetTerrainSurface4055
+  - CMU3DPlanetTerrainSurface4056
+  - CMU3DPlanetTerrainSurface4049
+  - CMU3DPlanetTerrainSurface4050
+  - CMU3DPlanetTerrainSurface4051
+  - CMU3DPlanetTerrainSurface4052
+  - CMU3DPlanetTerrainSurface4053
+  - CMU3DPlanetTerrainSurface4054
+  - CMU3DPlanetTerrainSurface4055
+  - CMU3DPlanetTerrainSurface4056
+  - CMU3DPlanetTerrainSurface4057
+  - CMU3DPlanetTerrainSurface4058
+  - CMU3DPlanetTerrainSurface4059
+  - CMU3DPlanetTerrainSurface4060
+  - CMU3DPlanetTerrainSurface4061
+  - CMU3DPlanetTerrainSurface4062
+  - CMU3DPlanetTerrainSurface4063
+  - CMU3DPlanetTerrainSurface4064
+  - CMU3DPlanetTerrainSurface4057
+  - CMU3DPlanetTerrainSurface4058
+  - CMU3DPlanetTerrainSurface4059
+  - CMU3DPlanetTerrainSurface4060
+  - CMU3DPlanetTerrainSurface4065
+  - CMU3DPlanetTerrainSurface4066
+  - CMU3DPlanetTerrainSurface4066
+  - CMU3DPlanetTerrainSurface4065
+  parts:
+  - label: SE crown
+    min: 0, -0.5, 2.332
+    max: 0.5, 0.3125, 2.35
+    color: '#FFFFFF'
+    surface: CMU3DPlanetTerrainSurface4049
+    surfaceAxis: XY
+  - label: NE crown
+    min: 0, 0.3125, 2.332
+    max: 0.5, 0.5, 2.35
+    color: '#FFFFFF'
+    surface: CMU3DPlanetTerrainSurface4051
+    surfaceAxis: XY
+  - label: NW crown
+    min: -0.5, 0.3125, 2.332
+    max: 0, 0.5, 2.35
+    color: '#FFFFFF'
+    surface: CMU3DPlanetTerrainSurface4050
+    surfaceAxis: XY
+  - label: SW crown
+    min: -0.5, -0.5, 2.332
+    max: 0, 0.3125, 2.35
+    color: '#FFFFFF'
+    surface: CMU3DPlanetTerrainSurface4052
+    surfaceAxis: XY
+  - label: solid geological backing
+    min: -0.494, -0.494, 0
+    max: 0.494, 0.494, 2.332
+    color: '#4A2719'
+  - label: south rock face
+    min: -0.494, -0.5, 0
+    max: 0.494, -0.494, 2.332
+    color: '#FFFFFF'
+    surface: CMU3DPlanetTerrainSurface4067
+    surfaceAxis: XZ
+  - label: north rock face
+    min: -0.494, 0.494, 0
+    max: 0.494, 0.5, 2.332
+    color: '#FFFFFF'
+    surface: CMU3DPlanetTerrainSurface4067
+    surfaceAxis: XZ
+  - label: west outcrop face
+    min: -0.5, -0.5, 0
+    max: -0.494, 0.5, 2.332
+    color: '#FFFFFF'
+    surface: CMU3DPlanetTerrainSurface4067
+    surfaceAxis: YZ
+  - label: east outcrop face
+    min: 0.494, -0.5, 0
+    max: 0.5, 0.5, 2.332
+    color: '#FFFFFF'
+    surface: CMU3DPlanetTerrainSurface4067
+    surfaceAxis: YZ
+- type: cmu3DModel
+  id: CMU3DPlanetTerrainStrataRock
+  label: StrataRock terrain wall
+  status: draft
+  sourcePrototypes:
+  - RMCWallStrataRock
+  - RMCWallStrataRockTimed
+  referencePrototype: RMCWallStrataRock
+  referenceRsi: _RMC14/Structures/Walls/strata_rock.rsi
+  referenceState: strata_rock
+  sourceDirections: 1
+  referenceTint: '#FFFFFF'
+  bakedSpriteTint: '#FFFFFF'
+  cornerSurfaces:
+  - CMU3DPlanetTerrainSurface4068
+  - CMU3DPlanetTerrainSurface4069
+  - CMU3DPlanetTerrainSurface4070
+  - CMU3DPlanetTerrainSurface4071
+  - CMU3DPlanetTerrainSurface4072
+  - CMU3DPlanetTerrainSurface4073
+  - CMU3DPlanetTerrainSurface4074
+  - CMU3DPlanetTerrainSurface4075
+  - CMU3DPlanetTerrainSurface4068
+  - CMU3DPlanetTerrainSurface4069
+  - CMU3DPlanetTerrainSurface4070
+  - CMU3DPlanetTerrainSurface4071
+  - CMU3DPlanetTerrainSurface4072
+  - CMU3DPlanetTerrainSurface4073
+  - CMU3DPlanetTerrainSurface4074
+  - CMU3DPlanetTerrainSurface4075
+  - CMU3DPlanetTerrainSurface4076
+  - CMU3DPlanetTerrainSurface4077
+  - CMU3DPlanetTerrainSurface4078
+  - CMU3DPlanetTerrainSurface4072
+  - CMU3DPlanetTerrainSurface4079
+  - CMU3DPlanetTerrainSurface4080
+  - CMU3DPlanetTerrainSurface4081
+  - CMU3DPlanetTerrainSurface4082
+  - CMU3DPlanetTerrainSurface4076
+  - CMU3DPlanetTerrainSurface4077
+  - CMU3DPlanetTerrainSurface4078
+  - CMU3DPlanetTerrainSurface4072
+  - CMU3DPlanetTerrainSurface4083
+  - CMU3DPlanetTerrainSurface4084
+  - CMU3DPlanetTerrainSurface4084
+  - CMU3DPlanetTerrainSurface4083
+  parts:
+  - label: SE crown
+    min: 0, -0.5, 2.462
+    max: 0.5, 0.3125, 2.48
+    color: '#FFFFFF'
+    surface: CMU3DPlanetTerrainSurface4068
+    surfaceAxis: XY
+  - label: NE crown
+    min: 0, 0.3125, 2.462
+    max: 0.5, 0.5, 2.48
+    color: '#FFFFFF'
+    surface: CMU3DPlanetTerrainSurface4070
+    surfaceAxis: XY
+  - label: NW crown
+    min: -0.5, 0.3125, 2.462
+    max: 0, 0.5, 2.48
+    color: '#FFFFFF'
+    surface: CMU3DPlanetTerrainSurface4069
+    surfaceAxis: XY
+  - label: SW crown
+    min: -0.5, -0.5, 2.462
+    max: 0, 0.3125, 2.48
+    color: '#FFFFFF'
+    surface: CMU3DPlanetTerrainSurface4071
+    surfaceAxis: XY
+  - label: solid geological backing
+    min: -0.494, -0.494, 0
+    max: 0.494, 0.494, 2.462
+    color: '#3A2A24'
+  - label: south rock face
+    min: -0.494, -0.5, 0
+    max: 0.494, -0.494, 2.462
+    color: '#FFFFFF'
+    surface: CMU3DPlanetTerrainSurface4085
+    surfaceAxis: XZ
+  - label: north rock face
+    min: -0.494, 0.494, 0
+    max: 0.494, 0.5, 2.462
+    color: '#FFFFFF'
+    surface: CMU3DPlanetTerrainSurface4085
+    surfaceAxis: XZ
+  - label: west outcrop face
+    min: -0.5, -0.5, 0
+    max: -0.494, 0.5, 2.462
+    color: '#FFFFFF'
+    surface: CMU3DPlanetTerrainSurface4085
+    surfaceAxis: YZ
+  - label: east outcrop face
+    min: 0.494, -0.5, 0
+    max: 0.5, 0.5, 2.462
+    color: '#FFFFFF'
+    surface: CMU3DPlanetTerrainSurface4085
+    surfaceAxis: YZ
+- type: cmu3DModel
+  id: CMU3DPlanetTerrainStrataIce
+  label: StrataIce terrain wall
+  status: draft
+  sourcePrototypes:
+  - RMCWallStrataIce
+  - CMUWallLamentRock
+  referencePrototype: RMCWallStrataIce
+  referenceRsi: _RMC14/Structures/Walls/strata_ice.rsi
+  referenceState: strata_ice
+  sourceDirections: 1
+  referenceTint: '#FFFFFF'
+  bakedSpriteTint: '#FFFFFF'
+  cornerSurfaces:
+  - CMU3DPlanetTerrainSurface1548
+  - CMU3DPlanetTerrainSurface1549
+  - CMU3DPlanetTerrainSurface1550
+  - CMU3DPlanetTerrainSurface1551
+  - CMU3DPlanetTerrainSurface1552
+  - CMU3DPlanetTerrainSurface1553
+  - CMU3DPlanetTerrainSurface1554
+  - CMU3DPlanetTerrainSurface1555
+  - CMU3DPlanetTerrainSurface1548
+  - CMU3DPlanetTerrainSurface1549
+  - CMU3DPlanetTerrainSurface1550
+  - CMU3DPlanetTerrainSurface1551
+  - CMU3DPlanetTerrainSurface1552
+  - CMU3DPlanetTerrainSurface1553
+  - CMU3DPlanetTerrainSurface1554
+  - CMU3DPlanetTerrainSurface1555
+  - CMU3DPlanetTerrainSurface1556
+  - CMU3DPlanetTerrainSurface1557
+  - CMU3DPlanetTerrainSurface1558
+  - CMU3DPlanetTerrainSurface1552
+  - CMU3DPlanetTerrainSurface1559
+  - CMU3DPlanetTerrainSurface1560
+  - CMU3DPlanetTerrainSurface1561
+  - CMU3DPlanetTerrainSurface1562
+  - CMU3DPlanetTerrainSurface1556
+  - CMU3DPlanetTerrainSurface1557
+  - CMU3DPlanetTerrainSurface1558
+  - CMU3DPlanetTerrainSurface1552
+  - CMU3DPlanetTerrainSurface1563
+  - CMU3DPlanetTerrainSurface1564
+  - CMU3DPlanetTerrainSurface1564
+  - CMU3DPlanetTerrainSurface1563
+  parts:
+  - label: SE crown
+    min: 0, -0.5, 2.532
+    max: 0.5, 0.3125, 2.55
+    color: '#FFFFFF'
+    surface: CMU3DPlanetTerrainSurface1548
+    surfaceAxis: XY
+  - label: NE crown
+    min: 0, 0.3125, 2.532
+    max: 0.5, 0.5, 2.55
+    color: '#FFFFFF'
+    surface: CMU3DPlanetTerrainSurface1550
+    surfaceAxis: XY
+  - label: NW crown
+    min: -0.5, 0.3125, 2.532
+    max: 0, 0.5, 2.55
+    color: '#FFFFFF'
+    surface: CMU3DPlanetTerrainSurface1549
+    surfaceAxis: XY
+  - label: SW crown
+    min: -0.5, -0.5, 2.532
+    max: 0, 0.3125, 2.55
+    color: '#FFFFFF'
+    surface: CMU3DPlanetTerrainSurface1551
+    surfaceAxis: XY
+  - label: solid geological backing
+    min: -0.494, -0.494, 0
+    max: 0.494, 0.494, 2.532
+    color: '#313A43'
+  - label: south rock face
+    min: -0.494, -0.5, 0
+    max: 0.494, -0.494, 2.532
+    color: '#FFFFFF'
+    surface: CMU3DPlanetTerrainSurface1565
+    surfaceAxis: XZ
+  - label: north rock face
+    min: -0.494, 0.494, 0
+    max: 0.494, 0.5, 2.532
+    color: '#FFFFFF'
+    surface: CMU3DPlanetTerrainSurface1565
+    surfaceAxis: XZ
+  - label: west outcrop face
+    min: -0.5, -0.5, 0
+    max: -0.494, 0.5, 2.532
+    color: '#FFFFFF'
+    surface: CMU3DPlanetTerrainSurface1565
+    surfaceAxis: YZ
+  - label: east outcrop face
+    min: 0.494, -0.5, 0
+    max: 0.5, 0.5, 2.532
+    color: '#FFFFFF'
+    surface: CMU3DPlanetTerrainSurface1565
+    surfaceAxis: YZ
+- type: cmu3DModel
+  id: CMU3DPlanetTerrainStrataDirtyIce
+  label: StrataDirtyIce terrain wall
+  status: draft
+  sourcePrototypes:
+  - RMCWallStrataIceDirty
+  - CMUWallLamentRockDark
+  referencePrototype: RMCWallStrataIceDirty
+  referenceRsi: _RMC14/Structures/Walls/strata_ice_dirty.rsi
+  referenceState: strata_ice_dirty
+  sourceDirections: 1
+  referenceTint: '#FFFFFF'
+  bakedSpriteTint: '#FFFFFF'
+  cornerSurfaces:
+  - CMU3DPlanetTerrainSurface2072
+  - CMU3DPlanetTerrainSurface2073
+  - CMU3DPlanetTerrainSurface2074
+  - CMU3DPlanetTerrainSurface2075
+  - CMU3DPlanetTerrainSurface2076
+  - CMU3DPlanetTerrainSurface2077
+  - CMU3DPlanetTerrainSurface2078
+  - CMU3DPlanetTerrainSurface2079
+  - CMU3DPlanetTerrainSurface2072
+  - CMU3DPlanetTerrainSurface2073
+  - CMU3DPlanetTerrainSurface2074
+  - CMU3DPlanetTerrainSurface2075
+  - CMU3DPlanetTerrainSurface2076
+  - CMU3DPlanetTerrainSurface2077
+  - CMU3DPlanetTerrainSurface2078
+  - CMU3DPlanetTerrainSurface2079
+  - CMU3DPlanetTerrainSurface2080
+  - CMU3DPlanetTerrainSurface2081
+  - CMU3DPlanetTerrainSurface2082
+  - CMU3DPlanetTerrainSurface2076
+  - CMU3DPlanetTerrainSurface2083
+  - CMU3DPlanetTerrainSurface2084
+  - CMU3DPlanetTerrainSurface2085
+  - CMU3DPlanetTerrainSurface2086
+  - CMU3DPlanetTerrainSurface2080
+  - CMU3DPlanetTerrainSurface2081
+  - CMU3DPlanetTerrainSurface2082
+  - CMU3DPlanetTerrainSurface2076
+  - CMU3DPlanetTerrainSurface2087
+  - CMU3DPlanetTerrainSurface2088
+  - CMU3DPlanetTerrainSurface2088
+  - CMU3DPlanetTerrainSurface2087
+  parts:
+  - label: SE crown
+    min: 0, -0.5, 2.532
+    max: 0.5, 0.3125, 2.55
+    color: '#FFFFFF'
+    surface: CMU3DPlanetTerrainSurface2072
+    surfaceAxis: XY
+  - label: NE crown
+    min: 0, 0.3125, 2.532
+    max: 0.5, 0.5, 2.55
+    color: '#FFFFFF'
+    surface: CMU3DPlanetTerrainSurface2074
+    surfaceAxis: XY
+  - label: NW crown
+    min: -0.5, 0.3125, 2.532
+    max: 0, 0.5, 2.55
+    color: '#FFFFFF'
+    surface: CMU3DPlanetTerrainSurface2073
+    surfaceAxis: XY
+  - label: SW crown
+    min: -0.5, -0.5, 2.532
+    max: 0, 0.3125, 2.55
+    color: '#FFFFFF'
+    surface: CMU3DPlanetTerrainSurface2075
+    surfaceAxis: XY
+  - label: solid geological backing
+    min: -0.494, -0.494, 0
+    max: 0.494, 0.494, 2.532
+    color: '#3C271F'
+  - label: south rock face
+    min: -0.494, -0.5, 0
+    max: 0.494, -0.494, 2.532
+    color: '#FFFFFF'
+    surface: CMU3DPlanetTerrainSurface2089
+    surfaceAxis: XZ
+  - label: north rock face
+    min: -0.494, 0.494, 0
+    max: 0.494, 0.5, 2.532
+    color: '#FFFFFF'
+    surface: CMU3DPlanetTerrainSurface2089
+    surfaceAxis: XZ
+  - label: west outcrop face
+    min: -0.5, -0.5, 0
+    max: -0.494, 0.5, 2.532
+    color: '#FFFFFF'
+    surface: CMU3DPlanetTerrainSurface2089
+    surfaceAxis: YZ
+  - label: east outcrop face
+    min: 0.494, -0.5, 0
+    max: 0.5, 0.5, 2.532
+    color: '#FFFFFF'
+    surface: CMU3DPlanetTerrainSurface2089
+    surfaceAxis: YZ
+- type: cmu3DModel
+  id: CMU3DPlanetTerrainJungle
+  label: Jungle terrain wall
+  status: draft
+  sourcePrototypes:
+  - CMWallJungle
+  referencePrototype: CMWallJungle
+  referenceRsi: _RMC14/Structures/Walls/jungle.rsi
+  referenceState: jungle_veg
+  sourceDirections: 1
+  referenceTint: '#FFFFFF'
+  bakedSpriteTint: '#FFFFFF'
+  cornerSurfaces:
+  - CMU3DPlanetTerrainSurface2551
+  - CMU3DPlanetTerrainSurface2552
+  - CMU3DPlanetTerrainSurface2553
+  - CMU3DPlanetTerrainSurface2554
+  - CMU3DPlanetTerrainSurface2555
+  - CMU3DPlanetTerrainSurface2556
+  - CMU3DPlanetTerrainSurface2557
+  - CMU3DPlanetTerrainSurface2558
+  - CMU3DPlanetTerrainSurface2551
+  - CMU3DPlanetTerrainSurface2552
+  - CMU3DPlanetTerrainSurface2553
+  - CMU3DPlanetTerrainSurface2554
+  - CMU3DPlanetTerrainSurface2555
+  - CMU3DPlanetTerrainSurface2556
+  - CMU3DPlanetTerrainSurface2557
+  - CMU3DPlanetTerrainSurface2558
+  - CMU3DPlanetTerrainSurface2559
+  - CMU3DPlanetTerrainSurface2560
+  - CMU3DPlanetTerrainSurface2561
+  - CMU3DPlanetTerrainSurface2562
+  - CMU3DPlanetTerrainSurface2563
+  - CMU3DPlanetTerrainSurface2564
+  - CMU3DPlanetTerrainSurface2565
+  - CMU3DPlanetTerrainSurface2566
+  - CMU3DPlanetTerrainSurface2559
+  - CMU3DPlanetTerrainSurface2560
+  - CMU3DPlanetTerrainSurface2561
+  - CMU3DPlanetTerrainSurface2562
+  - CMU3DPlanetTerrainSurface2567
+  - CMU3DPlanetTerrainSurface2568
+  - CMU3DPlanetTerrainSurface2568
+  - CMU3DPlanetTerrainSurface2567
+  parts:
+  - label: SE crown
+    min: 0, -0.5, 2.032
+    max: 0.5, 0.3125, 2.05
+    color: '#FFFFFF'
+    surface: CMU3DPlanetTerrainSurface2551
+    surfaceAxis: XY
+  - label: NE crown
+    min: 0, 0.3125, 2.032
+    max: 0.5, 0.5, 2.05
+    color: '#FFFFFF'
+    surface: CMU3DPlanetTerrainSurface2553
+    surfaceAxis: XY
+  - label: NW crown
+    min: -0.5, 0.3125, 2.032
+    max: 0, 0.5, 2.05
+    color: '#FFFFFF'
+    surface: CMU3DPlanetTerrainSurface2552
+    surfaceAxis: XY
+  - label: SW crown
+    min: -0.5, -0.5, 2.032
+    max: 0, 0.3125, 2.05
+    color: '#FFFFFF'
+    surface: CMU3DPlanetTerrainSurface2554
+    surfaceAxis: XY
+  - label: canopy front and rear
+    min: -0.434, -0.44, 0
+    max: 0.434, 0.44, 2.032
+    color: '#FFFFFF'
+    surface: CMU3DPlanetTerrainSurface2569
+    surfaceAxis: XZ
+  - label: west foliage face
+    min: -0.44, -0.44, 0
+    max: -0.434, 0.44, 2.032
+    color: '#FFFFFF'
+    surface: CMU3DPlanetTerrainSurface2569
+    surfaceAxis: YZ
+  - label: east foliage face
+    min: 0.434, -0.44, 0
+    max: 0.44, 0.44, 2.032
+    color: '#FFFFFF'
+    surface: CMU3DPlanetTerrainSurface2569
+    surfaceAxis: YZ
+  - label: south foliage relief 1
+    min: -0.123125, -0.5, 1.71
+    max: -0.033125, -0.38, 1.95
+    shape: Ellipsoid
+    color: '#303828'
+    yaw: 0
+  - label: west foliage relief 1
+    min: -0.485, 0.018125, 1.71
+    max: -0.395, 0.138125, 1.95
+    shape: Ellipsoid
+    color: '#303828'
+    yaw: -90
+  - label: north foliage relief 1
+    min: 0.033125, 0.38, 1.71
+    max: 0.123125, 0.5, 1.95
+    shape: Ellipsoid
+    color: '#303828'
+    yaw: 180
+  - label: east foliage relief 1
+    min: 0.395, -0.138125, 1.71
+    max: 0.485, -0.018125, 1.95
+    shape: Ellipsoid
+    color: '#303828'
+    yaw: 90
+  - label: south foliage relief 2
+    min: 0.345625, -0.5, 1.50212
+    max: 0.435625, -0.38, 1.74212
+    shape: Ellipsoid
+    color: '#303828'
+    yaw: 0
+  - label: west foliage relief 2
+    min: -0.485, -0.450625, 1.50212
+    max: -0.395, -0.330625, 1.74212
+    shape: Ellipsoid
+    color: '#303828'
+    yaw: -90
+  - label: north foliage relief 2
+    min: -0.435625, 0.38, 1.50212
+    max: -0.345625, 0.5, 1.74212
+    shape: Ellipsoid
+    color: '#303828'
+    yaw: 180
+  - label: east foliage relief 2
+    min: 0.395, 0.330625, 1.50212
+    max: 0.485, 0.450625, 1.74212
+    shape: Ellipsoid
+    color: '#303828'
+    yaw: 90
+- type: cmu3DModel
+  id: CMU3DPlanetTerrainStrataJungle
+  label: StrataJungle terrain wall
+  status: draft
+  sourcePrototypes:
+  - RMCWallJungleStrata
+  referencePrototype: RMCWallJungleStrata
+  referenceRsi: _RMC14/Structures/Walls/strata_jungle.rsi
+  referenceState: strata_jungle
+  sourceDirections: 1
+  referenceTint: '#FFFFFF'
+  bakedSpriteTint: '#FFFFFF'
+  cornerSurfaces:
+  - CMU3DPlanetTerrainSurface2661
+  - CMU3DPlanetTerrainSurface2662
+  - CMU3DPlanetTerrainSurface2663
+  - CMU3DPlanetTerrainSurface2664
+  - CMU3DPlanetTerrainSurface2665
+  - CMU3DPlanetTerrainSurface2666
+  - CMU3DPlanetTerrainSurface2667
+  - CMU3DPlanetTerrainSurface2668
+  - CMU3DPlanetTerrainSurface2661
+  - CMU3DPlanetTerrainSurface2662
+  - CMU3DPlanetTerrainSurface2663
+  - CMU3DPlanetTerrainSurface2664
+  - CMU3DPlanetTerrainSurface2665
+  - CMU3DPlanetTerrainSurface2666
+  - CMU3DPlanetTerrainSurface2667
+  - CMU3DPlanetTerrainSurface2668
+  - CMU3DPlanetTerrainSurface2669
+  - CMU3DPlanetTerrainSurface2670
+  - CMU3DPlanetTerrainSurface2671
+  - CMU3DPlanetTerrainSurface2672
+  - CMU3DPlanetTerrainSurface2673
+  - CMU3DPlanetTerrainSurface2666
+  - CMU3DPlanetTerrainSurface2671
+  - CMU3DPlanetTerrainSurface2674
+  - CMU3DPlanetTerrainSurface2669
+  - CMU3DPlanetTerrainSurface2670
+  - CMU3DPlanetTerrainSurface2671
+  - CMU3DPlanetTerrainSurface2672
+  - CMU3DPlanetTerrainSurface2675
+  - CMU3DPlanetTerrainSurface2676
+  - CMU3DPlanetTerrainSurface2676
+  - CMU3DPlanetTerrainSurface2675
+  parts:
+  - label: SE crown
+    min: 0, -0.5, 2.032
+    max: 0.5, 0.3125, 2.05
+    color: '#FFFFFF'
+    surface: CMU3DPlanetTerrainSurface2661
+    surfaceAxis: XY
+  - label: NE crown
+    min: 0, 0.3125, 2.032
+    max: 0.5, 0.5, 2.05
+    color: '#FFFFFF'
+    surface: CMU3DPlanetTerrainSurface2663
+    surfaceAxis: XY
+  - label: NW crown
+    min: -0.5, 0.3125, 2.032
+    max: 0, 0.5, 2.05
+    color: '#FFFFFF'
+    surface: CMU3DPlanetTerrainSurface2662
+    surfaceAxis: XY
+  - label: SW crown
+    min: -0.5, -0.5, 2.032
+    max: 0, 0.3125, 2.05
+    color: '#FFFFFF'
+    surface: CMU3DPlanetTerrainSurface2664
+    surfaceAxis: XY
+  - label: canopy front and rear
+    min: -0.434, -0.44, 0
+    max: 0.434, 0.44, 2.032
+    color: '#FFFFFF'
+    surface: CMU3DPlanetTerrainSurface2677
+    surfaceAxis: XZ
+  - label: west foliage face
+    min: -0.44, -0.44, 0
+    max: -0.434, 0.44, 2.032
+    color: '#FFFFFF'
+    surface: CMU3DPlanetTerrainSurface2677
+    surfaceAxis: YZ
+  - label: east foliage face
+    min: 0.434, -0.44, 0
+    max: 0.44, 0.44, 2.032
+    color: '#FFFFFF'
+    surface: CMU3DPlanetTerrainSurface2677
+    surfaceAxis: YZ
+  - label: south foliage relief 1
+    min: -0.373125, -0.5, 1.18673
+    max: -0.283125, -0.38, 1.42673
+    shape: Ellipsoid
+    color: '#405030'
+    yaw: 0
+  - label: west foliage relief 1
+    min: -0.485, 0.268125, 1.18673
+    max: -0.395, 0.388125, 1.42673
+    shape: Ellipsoid
+    color: '#405030'
+    yaw: -90
+  - label: north foliage relief 1
+    min: 0.283125, 0.38, 1.18673
+    max: 0.373125, 0.5, 1.42673
+    shape: Ellipsoid
+    color: '#405030'
+    yaw: 180
+  - label: east foliage relief 1
+    min: 0.395, -0.388125, 1.18673
+    max: 0.485, -0.268125, 1.42673
+    shape: Ellipsoid
+    color: '#405030'
+    yaw: 90
+  - label: south foliage relief 2
+    min: 0.158125, -0.5, 1.58096
+    max: 0.248125, -0.38, 1.82096
+    shape: Ellipsoid
+    color: '#405030'
+    yaw: 0
+  - label: west foliage relief 2
+    min: -0.485, -0.263125, 1.58096
+    max: -0.395, -0.143125, 1.82096
+    shape: Ellipsoid
+    color: '#405030'
+    yaw: -90
+  - label: north foliage relief 2
+    min: -0.248125, 0.38, 1.58096
+    max: -0.158125, 0.5, 1.82096
+    shape: Ellipsoid
+    color: '#405030'
+    yaw: 180
+  - label: east foliage relief 2
+    min: 0.395, 0.143125, 1.58096
+    max: 0.485, 0.263125, 1.82096
+    shape: Ellipsoid
+    color: '#405030'
+    yaw: 90
+- type: cmu3DModel
+  id: CMU3DPlanetTerrainPreserve
+  label: Preserve terrain wall
+  status: draft
+  sourcePrototypes:
+  - CMUYautjaPreserveRock
+  - WallRock
+  referencePrototype: CMUYautjaPreserveRock
+  referenceRsi: Structures/Walls/stone-dirt.rsi
+  referenceState: full
+  sourceDirections: 1
+  referenceTint: '#FFFFFF'
+  bakedSpriteTint: '#FFFFFF'
+  cornerSurfaces:
+  - CMU3DPlanetTerrainSurface2475
+  - CMU3DPlanetTerrainSurface2476
+  - CMU3DPlanetTerrainSurface2477
+  - CMU3DPlanetTerrainSurface2478
+  - CMU3DPlanetTerrainSurface2479
+  - CMU3DPlanetTerrainSurface2480
+  - CMU3DPlanetTerrainSurface2481
+  - CMU3DPlanetTerrainSurface2482
+  - CMU3DPlanetTerrainSurface2475
+  - CMU3DPlanetTerrainSurface2476
+  - CMU3DPlanetTerrainSurface2477
+  - CMU3DPlanetTerrainSurface2478
+  - CMU3DPlanetTerrainSurface2483
+  - CMU3DPlanetTerrainSurface2484
+  - CMU3DPlanetTerrainSurface2481
+  - CMU3DPlanetTerrainSurface2482
+  - CMU3DPlanetTerrainSurface2485
+  - CMU3DPlanetTerrainSurface2486
+  - CMU3DPlanetTerrainSurface2487
+  - CMU3DPlanetTerrainSurface2488
+  - CMU3DPlanetTerrainSurface2489
+  - CMU3DPlanetTerrainSurface2490
+  - CMU3DPlanetTerrainSurface2491
+  - CMU3DPlanetTerrainSurface2492
+  - CMU3DPlanetTerrainSurface2485
+  - CMU3DPlanetTerrainSurface2486
+  - CMU3DPlanetTerrainSurface2487
+  - CMU3DPlanetTerrainSurface2493
+  - CMU3DPlanetTerrainSurface2494
+  - CMU3DPlanetTerrainSurface2494
+  - CMU3DPlanetTerrainSurface2494
+  - CMU3DPlanetTerrainSurface2494
+  parts:
+  - label: SE crown
+    min: 0, -0.5, 2.422
+    max: 0.5, 0, 2.44
+    color: '#FFFFFF'
+    surface: CMU3DPlanetTerrainSurface2475
+    surfaceAxis: XY
+  - label: NE crown
+    min: 0, 0, 2.422
+    max: 0.5, 0.5, 2.44
+    color: '#FFFFFF'
+    surface: CMU3DPlanetTerrainSurface2477
+    surfaceAxis: XY
+  - label: NW crown
+    min: -0.5, 0, 2.422
+    max: 0, 0.5, 2.44
+    color: '#FFFFFF'
+    surface: CMU3DPlanetTerrainSurface2476
+    surfaceAxis: XY
+  - label: SW crown
+    min: -0.5, -0.5, 2.422
+    max: 0, 0, 2.44
+    color: '#FFFFFF'
+    surface: CMU3DPlanetTerrainSurface2478
+    surfaceAxis: XY
+  - label: solid geological backing
+    min: -0.494, -0.494, 0
+    max: 0.494, 0.494, 2.422
+    color: '#342023'
+  - label: south rock face
+    min: -0.494, -0.5, 0
+    max: 0.494, -0.494, 2.422
+    color: '#FFFFFF'
+    surface: CMU3DPlanetTerrainSurface2495
+    surfaceAxis: XZ
+  - label: north rock face
+    min: -0.494, 0.494, 0
+    max: 0.494, 0.5, 2.422
+    color: '#FFFFFF'
+    surface: CMU3DPlanetTerrainSurface2495
+    surfaceAxis: XZ
+  - label: west outcrop face
+    min: -0.5, -0.5, 0
+    max: -0.494, 0.5, 2.422
+    color: '#FFFFFF'
+    surface: CMU3DPlanetTerrainSurface2495
+    surfaceAxis: YZ
+  - label: east outcrop face
+    min: 0.494, -0.5, 0
+    max: 0.5, 0.5, 2.422
+    color: '#FFFFFF'
+    surface: CMU3DPlanetTerrainSurface2495
+    surfaceAxis: YZ
+- type: cmu3DModel
+  id: CMU3DPlanetTerrainLamentFragile
+  label: LamentFragile terrain wall
+  status: draft
+  sourcePrototypes:
+  - CMUWallMineableLV376
+  referencePrototype: CMUWallMineableLV376
+  referenceRsi: CMU14/Structures/Walls/fragile_rock.rsi
+  referenceState: strata_ice
+  sourceDirections: 1
+  referenceTint: '#FFFFFF'
+  bakedSpriteTint: '#FFFFFF'
+  cornerSurfaces:
+  - CMU3DPlanetTerrainSurface20480
+  - CMU3DPlanetTerrainSurface20481
+  - CMU3DPlanetTerrainSurface20482
+  - CMU3DPlanetTerrainSurface20483
+  - CMU3DPlanetTerrainSurface20484
+  - CMU3DPlanetTerrainSurface20485
+  - CMU3DPlanetTerrainSurface20486
+  - CMU3DPlanetTerrainSurface20487
+  - CMU3DPlanetTerrainSurface20480
+  - CMU3DPlanetTerrainSurface20481
+  - CMU3DPlanetTerrainSurface20482
+  - CMU3DPlanetTerrainSurface20483
+  - CMU3DPlanetTerrainSurface20484
+  - CMU3DPlanetTerrainSurface20485
+  - CMU3DPlanetTerrainSurface20486
+  - CMU3DPlanetTerrainSurface20487
+  - CMU3DPlanetTerrainSurface20488
+  - CMU3DPlanetTerrainSurface20489
+  - CMU3DPlanetTerrainSurface20490
+  - CMU3DPlanetTerrainSurface20484
+  - CMU3DPlanetTerrainSurface20491
+  - CMU3DPlanetTerrainSurface20492
+  - CMU3DPlanetTerrainSurface20493
+  - CMU3DPlanetTerrainSurface20494
+  - CMU3DPlanetTerrainSurface20488
+  - CMU3DPlanetTerrainSurface20489
+  - CMU3DPlanetTerrainSurface20490
+  - CMU3DPlanetTerrainSurface20484
+  - CMU3DPlanetTerrainSurface20495
+  - CMU3DPlanetTerrainSurface20496
+  - CMU3DPlanetTerrainSurface20496
+  - CMU3DPlanetTerrainSurface20495
+  parts:
+  - label: SE crown
+    min: 0, -0.5, 2.532
+    max: 0.5, 0.3125, 2.55
+    color: '#FFFFFF'
+    surface: CMU3DPlanetTerrainSurface20480
+    surfaceAxis: XY
+  - label: NE crown
+    min: 0, 0.3125, 2.532
+    max: 0.5, 0.5, 2.55
+    color: '#FFFFFF'
+    surface: CMU3DPlanetTerrainSurface20482
+    surfaceAxis: XY
+  - label: NW crown
+    min: -0.5, 0.3125, 2.532
+    max: 0, 0.5, 2.55
+    color: '#FFFFFF'
+    surface: CMU3DPlanetTerrainSurface20481
+    surfaceAxis: XY
+  - label: SW crown
+    min: -0.5, -0.5, 2.532
+    max: 0, 0.3125, 2.55
+    color: '#FFFFFF'
+    surface: CMU3DPlanetTerrainSurface20483
+    surfaceAxis: XY
+  - label: solid geological backing
+    min: -0.494, -0.494, 0
+    max: 0.494, 0.494, 2.532
+    color: '#404E5C'
+  - label: south rock face
+    min: -0.494, -0.5, 0
+    max: 0.494, -0.494, 2.532
+    color: '#FFFFFF'
+    surface: CMU3DPlanetTerrainSurface20497
+    surfaceAxis: XZ
+  - label: north rock face
+    min: -0.494, 0.494, 0
+    max: 0.494, 0.5, 2.532
+    color: '#FFFFFF'
+    surface: CMU3DPlanetTerrainSurface20497
+    surfaceAxis: XZ
+  - label: west outcrop face
+    min: -0.5, -0.5, 0
+    max: -0.494, 0.5, 2.532
+    color: '#FFFFFF'
+    surface: CMU3DPlanetTerrainSurface20497
+    surfaceAxis: YZ
+  - label: east outcrop face
+    min: 0.494, -0.5, 0
+    max: 0.5, 0.5, 2.532
+    color: '#FFFFFF'
+    surface: CMU3DPlanetTerrainSurface20497
+    surfaceAxis: YZ
+- type: cmu3DModel
+  id: CMU3DPlanetTerrainHybrisaTimed
+  label: HybrisaTimed terrain wall
+  status: draft
+  sourcePrototypes:
+  - RMCWallHybrisaRockTimed
+  referencePrototype: RMCWallHybrisaRockTimed
+  referenceRsi: _RMC14/Structures/Walls/hybrisa_rock.rsi
+  referenceState: rock
+  sourceDirections: 1
+  referenceTint: '#FFFFFF'
+  bakedSpriteTint: '#FFFFFF'
+  cornerSurfaces:
+  - CMU3DPlanetTerrainSurface20530
+  - CMU3DPlanetTerrainSurface20531
+  - CMU3DPlanetTerrainSurface20532
+  - CMU3DPlanetTerrainSurface20533
+  - CMU3DPlanetTerrainSurface20534
+  - CMU3DPlanetTerrainSurface20535
+  - CMU3DPlanetTerrainSurface20536
+  - CMU3DPlanetTerrainSurface20537
+  - CMU3DPlanetTerrainSurface20530
+  - CMU3DPlanetTerrainSurface20531
+  - CMU3DPlanetTerrainSurface20538
+  - CMU3DPlanetTerrainSurface20539
+  - CMU3DPlanetTerrainSurface20534
+  - CMU3DPlanetTerrainSurface20540
+  - CMU3DPlanetTerrainSurface20541
+  - CMU3DPlanetTerrainSurface20537
+  - CMU3DPlanetTerrainSurface20542
+  - CMU3DPlanetTerrainSurface20543
+  - CMU3DPlanetTerrainSurface20544
+  - CMU3DPlanetTerrainSurface20545
+  - CMU3DPlanetTerrainSurface20546
+  - CMU3DPlanetTerrainSurface20547
+  - CMU3DPlanetTerrainSurface20548
+  - CMU3DPlanetTerrainSurface20549
+  - CMU3DPlanetTerrainSurface20550
+  - CMU3DPlanetTerrainSurface20543
+  - CMU3DPlanetTerrainSurface20544
+  - CMU3DPlanetTerrainSurface20551
+  - CMU3DPlanetTerrainSurface20552
+  - CMU3DPlanetTerrainSurface20553
+  - CMU3DPlanetTerrainSurface20554
+  - CMU3DPlanetTerrainSurface20555
+  parts:
+  - label: SE crown
+    min: 0, -0.5, 2.462
+    max: 0.5, 0.3125, 2.48
+    color: '#FFFFFF'
+    surface: CMU3DPlanetTerrainSurface20530
+    surfaceAxis: XY
+  - label: NE crown
+    min: 0, 0.3125, 2.462
+    max: 0.5, 0.5, 2.48
+    color: '#FFFFFF'
+    surface: CMU3DPlanetTerrainSurface20532
+    surfaceAxis: XY
+  - label: NW crown
+    min: -0.5, 0.3125, 2.462
+    max: 0, 0.5, 2.48
+    color: '#FFFFFF'
+    surface: CMU3DPlanetTerrainSurface20531
+    surfaceAxis: XY
+  - label: SW crown
+    min: -0.5, -0.5, 2.462
+    max: 0, 0.3125, 2.48
+    color: '#FFFFFF'
+    surface: CMU3DPlanetTerrainSurface20533
+    surfaceAxis: XY
+  - label: solid geological backing
+    min: -0.494, -0.494, 0
+    max: 0.494, 0.494, 2.462
+    color: '#323536'
+  - label: south rock face
+    min: -0.494, -0.5, 0
+    max: 0.494, -0.494, 2.462
+    color: '#FFFFFF'
+    surface: CMU3DPlanetTerrainSurface20556
+    surfaceAxis: XZ
+  - label: north rock face
+    min: -0.494, 0.494, 0
+    max: 0.494, 0.5, 2.462
+    color: '#FFFFFF'
+    surface: CMU3DPlanetTerrainSurface20556
+    surfaceAxis: XZ
+  - label: west outcrop face
+    min: -0.5, -0.5, 0
+    max: -0.494, 0.5, 2.462
+    color: '#FFFFFF'
+    surface: CMU3DPlanetTerrainSurface20556
+    surfaceAxis: YZ
+  - label: east outcrop face
+    min: 0.494, -0.5, 0
+    max: 0.5, 0.5, 2.462
+    color: '#FFFFFF'
+    surface: CMU3DPlanetTerrainSurface20556
+    surfaceAxis: YZ
+- type: cmu3DModel
+  id: CMU3DPlanetTerrainShivaBlackIce
+  label: ShivaBlackIce terrain wall
+  status: draft
+  sourcePrototypes:
+  - RCMWallShivaIce
+  referencePrototype: RCMWallShivaIce
+  referenceRsi: _RMC14/Structures/Walls/shiva_ice.rsi
+  referenceState: shiva_ice
+  sourceDirections: 1
+  referenceTint: '#FFFFFF'
+  bakedSpriteTint: '#FFFFFF'
+  cornerSurfaces:
+  - CMU3DPlanetTerrainSurface20600
+  - CMU3DPlanetTerrainSurface20601
+  - CMU3DPlanetTerrainSurface20602
+  - CMU3DPlanetTerrainSurface20603
+  - CMU3DPlanetTerrainSurface20604
+  - CMU3DPlanetTerrainSurface20605
+  - CMU3DPlanetTerrainSurface20606
+  - CMU3DPlanetTerrainSurface20607
+  - CMU3DPlanetTerrainSurface20600
+  - CMU3DPlanetTerrainSurface20601
+  - CMU3DPlanetTerrainSurface20602
+  - CMU3DPlanetTerrainSurface20603
+  - CMU3DPlanetTerrainSurface20604
+  - CMU3DPlanetTerrainSurface20605
+  - CMU3DPlanetTerrainSurface20606
+  - CMU3DPlanetTerrainSurface20607
+  - CMU3DPlanetTerrainSurface20608
+  - CMU3DPlanetTerrainSurface20609
+  - CMU3DPlanetTerrainSurface20610
+  - CMU3DPlanetTerrainSurface20611
+  - CMU3DPlanetTerrainSurface20612
+  - CMU3DPlanetTerrainSurface20613
+  - CMU3DPlanetTerrainSurface20614
+  - CMU3DPlanetTerrainSurface20615
+  - CMU3DPlanetTerrainSurface20608
+  - CMU3DPlanetTerrainSurface20609
+  - CMU3DPlanetTerrainSurface20610
+  - CMU3DPlanetTerrainSurface20611
+  - CMU3DPlanetTerrainSurface20616
+  - CMU3DPlanetTerrainSurface20617
+  - CMU3DPlanetTerrainSurface20617
+  - CMU3DPlanetTerrainSurface20616
+  parts:
+  - label: SE crown
+    min: 0, -0.5, 2.532
+    max: 0.5, 0.3125, 2.55
+    color: '#FFFFFF'
+    surface: CMU3DPlanetTerrainSurface20600
+    surfaceAxis: XY
+  - label: NE crown
+    min: 0, 0.3125, 2.532
+    max: 0.5, 0.5, 2.55
+    color: '#FFFFFF'
+    surface: CMU3DPlanetTerrainSurface20602
+    surfaceAxis: XY
+  - label: NW crown
+    min: -0.5, 0.3125, 2.532
+    max: 0, 0.5, 2.55
+    color: '#FFFFFF'
+    surface: CMU3DPlanetTerrainSurface20601
+    surfaceAxis: XY
+  - label: SW crown
+    min: -0.5, -0.5, 2.532
+    max: 0, 0.3125, 2.55
+    color: '#FFFFFF'
+    surface: CMU3DPlanetTerrainSurface20603
+    surfaceAxis: XY
+  - label: solid geological backing
+    min: -0.494, -0.494, 0
+    max: 0.494, 0.494, 2.532
+    color: '#241F1B'
+  - label: south rock face
+    min: -0.494, -0.5, 0
+    max: 0.494, -0.494, 2.532
+    color: '#FFFFFF'
+    surface: CMU3DPlanetTerrainSurface20618
+    surfaceAxis: XZ
+  - label: north rock face
+    min: -0.494, 0.494, 0
+    max: 0.494, 0.5, 2.532
+    color: '#FFFFFF'
+    surface: CMU3DPlanetTerrainSurface20618
+    surfaceAxis: XZ
+  - label: west outcrop face
+    min: -0.5, -0.5, 0
+    max: -0.494, 0.5, 2.532
+    color: '#FFFFFF'
+    surface: CMU3DPlanetTerrainSurface20618
+    surfaceAxis: YZ
+  - label: east outcrop face
+    min: 0.494, -0.5, 0
+    max: 0.5, 0.5, 2.532
+    color: '#FFFFFF'
+    surface: CMU3DPlanetTerrainSurface20618
+    surfaceAxis: YZ

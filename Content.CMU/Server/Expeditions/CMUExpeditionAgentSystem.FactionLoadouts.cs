@@ -106,11 +106,14 @@ public sealed partial class CMUExpeditionAgentSystem
 
     private bool ApplySpawnArmament(EntityUid uid, CMUExpeditionAgentComponent agent, string outfit, int variantIndex)
     {
-        if (!FactionLoadouts.TryGetValue(outfit, out var faction) || !_guns.TryGetGun(uid, out var original) ||
-            !_hands.IsHolding(uid, original.Owner, out var originalHand))
-            return false;
-        var armament = SelectSpawnArmament(faction, agent, variantIndex);
-        if (!ProtoMan.HasIndex(armament.Weapon) || !ProtoMan.HasIndex(armament.Ammunition))
+        return FactionLoadouts.TryGetValue(outfit, out var faction) &&
+            EquipArmament(uid, agent, SelectSpawnArmament(faction, agent, variantIndex));
+    }
+
+    private bool EquipArmament(EntityUid uid, CMUExpeditionAgentComponent agent, SpawnArmament armament)
+    {
+        if (!_guns.TryGetGun(uid, out var original) || !_hands.IsHolding(uid, original.Owner, out var originalHand) ||
+            !ProtoMan.HasIndex(armament.Weapon) || !ProtoMan.HasIndex(armament.Ammunition))
             return false;
         var weapon = Spawn(armament.Weapon, Transform(uid).Coordinates);
         var replacements = new List<EntityUid> { weapon };

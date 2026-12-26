@@ -1,0 +1,850 @@
+- type: cmu3DModel
+  id: CMU3DMapRationRMCMREWeYa
+  status: draft
+  label: WeYa ration
+  referencePrototype: RMCMREWeYa
+  sourcePrototypes:
+  - RMCMREWeYa
+  referenceRsi: _RMC14/Objects/Consumable/Food/mre_weya.rsi
+  referenceState: closed
+  sourceDirections: 1
+  sourceSpriteOffset: 0,0
+  sourceSpriteRotates: true
+  useEntityRotation: true
+  placement: surface
+  parts:
+  - label: Crimp
+    min: -0.052,-0.0119,0.176
+    max: 0.052,0.0119,0.184
+    color: '#FFFFFF'
+    surface: CMU3DRationArt61084
+    surfaceAxis: XZ
+  - label: Fold
+    min: -0.052,-0.0231,0.152
+    max: 0.052,0.0231,0.176
+    color: '#FFFFFF'
+    surface: CMU3DRationArt61085
+    surfaceAxis: XZ
+  - label: Gusset
+    min: -0.052,-0.0224,0.016
+    max: -0.044,0.0224,0.152
+    color: '#FFFFFF'
+    surface: CMU3DRationArt61086
+    surfaceAxis: XZ
+  - label: Packet
+    min: -0.044,-0.0273,0.016
+    max: 0.044,0.0273,0.152
+    color: '#FFFFFF'
+    surface: CMU3DRationArt61087
+    surfaceAxis: XZ
+  - label: Gusset
+    min: 0.044,-0.0224,0.016
+    max: 0.052,0.0224,0.152
+    color: '#FFFFFF'
+    surface: CMU3DRationArt61088
+    surfaceAxis: XZ
+  - label: Foot
+    min: -0.052,-0.0287,0
+    max: 0.052,0.0287,0.016
+    color: '#FFFFFF'
+    surface: CMU3DRationArt61089
+    surfaceAxis: XZ
+  spriteStates:
+    closed:
+      frames:
+      - parts:
+        - label: Crimp
+          min: -0.052,-0.0119,0.176
+          max: 0.052,0.0119,0.184
+          color: '#FFFFFF'
+          surface: CMU3DRationArt61084
+          surfaceAxis: XZ
+        - label: Fold
+          min: -0.052,-0.0231,0.152
+          max: 0.052,0.0231,0.176
+          color: '#FFFFFF'
+          surface: CMU3DRationArt61085
+          surfaceAxis: XZ
+        - label: Gusset
+          min: -0.052,-0.0224,0.016
+          max: -0.044,0.0224,0.152
+          color: '#FFFFFF'
+          surface: CMU3DRationArt61086
+          surfaceAxis: XZ
+        - label: Packet
+          min: -0.044,-0.0273,0.016
+          max: 0.044,0.0273,0.152
+          color: '#FFFFFF'
+          surface: CMU3DRationArt61087
+          surfaceAxis: XZ
+        - label: Gusset
+          min: 0.044,-0.0224,0.016
+          max: 0.052,0.0224,0.152
+          color: '#FFFFFF'
+          surface: CMU3DRationArt61088
+          surfaceAxis: XZ
+        - label: Foot
+          min: -0.052,-0.0287,0
+          max: 0.052,0.0287,0.016
+          color: '#FFFFFF'
+          surface: CMU3DRationArt61089
+          surfaceAxis: XZ
+      delays:
+      - 1
+    open:
+      frames:
+      - parts:
+        - label: Raised flap
+          min: -0.036,0.0189,0.176
+          max: 0.036,0.0287,0.224
+          color: '#FFFFFF'
+          surface: CMU3DRationArt61090
+          surfaceAxis: XZ
+        - label: Raised flap
+          min: -0.044,0.0189,0.176
+          max: -0.036,0.0287,0.216
+          color: '#FFFFFF'
+          surface: CMU3DRationArt61091
+          surfaceAxis: XZ
+        - label: Raised flap
+          min: 0.036,0.0189,0.176
+          max: 0.044,0.0287,0.216
+          color: '#FFFFFF'
+          surface: CMU3DRationArt61091
+          surfaceAxis: XZ
+        - label: Folded tab
+          min: -0.084,-0.0084,0.168
+          max: -0.068,0.0245,0.2
+          color: '#FFFFFF'
+          surface: CMU3DRationArt61092
+          surfaceAxis: XZ
+        - label: Raised flap
+          min: -0.052,0.0189,0.176
+          max: -0.044,0.0287,0.2
+          color: '#FFFFFF'
+          surface: CMU3DRationArt61093
+          surfaceAxis: XZ
+        - label: Raised flap
+          min: 0.044,0.0189,0.176
+          max: 0.052,0.0287,0.2
+          color: '#FFFFFF'
+          surface: CMU3DRationArt61093
+          surfaceAxis: XZ
+        - label: Folded tab
+          min: 0.068,-0.0084,0.168
+          max: 0.084,0.0245,0.2
+          color: '#FFFFFF'
+          surface: CMU3DRationArt61094
+          surfaceAxis: XZ
+        - label: Folded tab
+          min: -0.068,-0.0084,0.152
+          max: -0.06,0.0245,0.192
+          color: '#FFFFFF'
+          surface: CMU3DRationArt61095
+          surfaceAxis: XZ
+        - label: Folded tab
+          min: 0.06,-0.0084,0.152
+          max: 0.068,0.0245,0.192
+          color: '#FFFFFF'
+          surface: CMU3DRationArt61095
+          surfaceAxis: XZ
+        - label: Folded tab
+          min: -0.06,-0.0084,0.144
+          max: -0.052,0.0245,0.184
+          color: '#FFFFFF'
+          surface: CMU3DRationArt61095
+          surfaceAxis: XZ
+        - label: Folded tab
+          min: 0.052,-0.0084,0.144
+          max: 0.06,0.0245,0.184
+          color: '#FFFFFF'
+          surface: CMU3DRationArt61095
+          surfaceAxis: XZ
+        - label: Side fold
+          min: -0.052,-0.0252,0.152
+          max: -0.036,0.0287,0.176
+          color: '#FFFFFF'
+          surface: CMU3DRationArt61096
+          surfaceAxis: XZ
+        - label: Inside
+          min: -0.036,0.0112,0.152
+          max: 0.036,0.0259,0.176
+          color: '#FFFFFF'
+          surface: CMU3DRationArt61097
+          surfaceAxis: XZ
+        - label: Side fold
+          min: 0.036,-0.0252,0.152
+          max: 0.052,0.0287,0.176
+          color: '#FFFFFF'
+          surface: CMU3DRationArt61098
+          surfaceAxis: XZ
+        - label: Folded tab
+          min: -0.076,-0.0084,0.16
+          max: -0.068,0.0245,0.168
+          color: '#28231A'
+        - label: Folded tab
+          min: 0.068,-0.0084,0.16
+          max: 0.076,0.0245,0.168
+          color: '#28231A'
+        - label: Front rim
+          min: -0.052,-0.0301,0.144
+          max: 0.052,0.0287,0.152
+          color: '#FFFFFF'
+          surface: CMU3DRationArt61099
+          surfaceAxis: XZ
+        - label: Gusset
+          min: -0.052,-0.0224,0.016
+          max: -0.044,0.0224,0.144
+          color: '#FFFFFF'
+          surface: CMU3DRationArt61100
+          surfaceAxis: XZ
+        - label: Packet
+          min: -0.044,-0.0273,0.016
+          max: 0.044,0.0273,0.144
+          color: '#FFFFFF'
+          surface: CMU3DRationArt61101
+          surfaceAxis: XZ
+        - label: Gusset
+          min: 0.044,-0.0224,0.016
+          max: 0.052,0.0224,0.144
+          color: '#FFFFFF'
+          surface: CMU3DRationArt61102
+          surfaceAxis: XZ
+        - label: Foot
+          min: -0.052,-0.0287,0
+          max: 0.052,0.0287,0.016
+          color: '#FFFFFF'
+          surface: CMU3DRationArt61089
+          surfaceAxis: XZ
+      delays:
+      - 1
+  description: Original field ration layers. See SOURCES_FIELD_RATIONS.md.
+- type: cmu3DModel
+  id: CMU3DMapRationRMCMREWeYaPMC
+  status: draft
+  label: WeYa PMC ration
+  referencePrototype: RMCMREWeYaPMC
+  sourcePrototypes:
+  - RMCMREWeYaPMC
+  referenceRsi: _RMC14/Objects/Consumable/Food/mre_weya_pmc.rsi
+  referenceState: closed
+  sourceDirections: 1
+  sourceSpriteOffset: 0,0
+  sourceSpriteRotates: true
+  useEntityRotation: true
+  placement: surface
+  parts:
+  - label: Crimp
+    min: -0.068,-0.0119,0.152
+    max: 0.06,0.0119,0.168
+    color: '#FFFFFF'
+    surface: CMU3DRationArt61103
+    surfaceAxis: XZ
+  - label: Fold
+    min: -0.068,-0.0231,0.128
+    max: 0.06,0.0231,0.152
+    color: '#FFFFFF'
+    surface: CMU3DRationArt61104
+    surfaceAxis: XZ
+  - label: Fold
+    min: 0.06,-0.0231,0.128
+    max: 0.068,0.0231,0.144
+    color: '#262A2E'
+  - label: Gusset
+    min: -0.068,-0.0224,0.016
+    max: -0.06,0.0224,0.128
+    color: '#FFFFFF'
+    surface: CMU3DRationArt61105
+    surfaceAxis: XZ
+  - label: Packet
+    min: -0.06,-0.0273,0.016
+    max: 0.06,0.0273,0.128
+    color: '#FFFFFF'
+    surface: CMU3DRationArt61106
+    surfaceAxis: XZ
+  - label: Gusset
+    min: 0.06,-0.0224,0.12
+    max: 0.068,0.0224,0.128
+    color: '#262A2E'
+  - label: Foot
+    min: -0.068,-0.0287,0.008
+    max: 0.06,0.0287,0.016
+    color: '#FFFFFF'
+    surface: CMU3DRationArt61107
+    surfaceAxis: XZ
+  - label: Foot
+    min: -0.044,-0.0287,0
+    max: 0.036,0.0287,0.008
+    color: '#35393D'
+  spriteStates:
+    closed:
+      frames:
+      - parts:
+        - label: Crimp
+          min: -0.068,-0.0119,0.152
+          max: 0.06,0.0119,0.168
+          color: '#FFFFFF'
+          surface: CMU3DRationArt61103
+          surfaceAxis: XZ
+        - label: Fold
+          min: -0.068,-0.0231,0.128
+          max: 0.06,0.0231,0.152
+          color: '#FFFFFF'
+          surface: CMU3DRationArt61104
+          surfaceAxis: XZ
+        - label: Fold
+          min: 0.06,-0.0231,0.128
+          max: 0.068,0.0231,0.144
+          color: '#262A2E'
+        - label: Gusset
+          min: -0.068,-0.0224,0.016
+          max: -0.06,0.0224,0.128
+          color: '#FFFFFF'
+          surface: CMU3DRationArt61105
+          surfaceAxis: XZ
+        - label: Packet
+          min: -0.06,-0.0273,0.016
+          max: 0.06,0.0273,0.128
+          color: '#FFFFFF'
+          surface: CMU3DRationArt61106
+          surfaceAxis: XZ
+        - label: Gusset
+          min: 0.06,-0.0224,0.12
+          max: 0.068,0.0224,0.128
+          color: '#262A2E'
+        - label: Foot
+          min: -0.068,-0.0287,0.008
+          max: 0.06,0.0287,0.016
+          color: '#FFFFFF'
+          surface: CMU3DRationArt61107
+          surfaceAxis: XZ
+        - label: Foot
+          min: -0.044,-0.0287,0
+          max: 0.036,0.0287,0.008
+          color: '#35393D'
+      delays:
+      - 1
+    open:
+      frames:
+      - parts:
+        - label: Raised flap
+          min: -0.068,0.0189,0.152
+          max: 0.06,0.0287,0.168
+          color: '#FFFFFF'
+          surface: CMU3DRationArt61108
+          surfaceAxis: XZ
+        - label: Side fold
+          min: -0.068,-0.0252,0.128
+          max: -0.052,0.0287,0.152
+          color: '#FFFFFF'
+          surface: CMU3DRationArt61109
+          surfaceAxis: XZ
+        - label: Front rim
+          min: -0.068,-0.0301,0.12
+          max: 0.068,0.0287,0.128
+          color: '#FFFFFF'
+          surface: CMU3DRationArt61110
+          surfaceAxis: XZ
+        - label: Gusset
+          min: -0.068,-0.0224,0.016
+          max: -0.06,0.0224,0.12
+          color: '#FFFFFF'
+          surface: CMU3DRationArt61111
+          surfaceAxis: XZ
+        - label: Foot
+          min: -0.068,-0.0287,0.008
+          max: 0.06,0.0287,0.016
+          color: '#FFFFFF'
+          surface: CMU3DRationArt61107
+          surfaceAxis: XZ
+        - label: Raised flap
+          min: -0.06,0.0189,0.168
+          max: 0.052,0.0287,0.184
+          color: '#FFFFFF'
+          surface: CMU3DRationArt61112
+          surfaceAxis: XZ
+        - label: Packet
+          min: -0.06,-0.0273,0.016
+          max: 0.06,0.0273,0.12
+          color: '#FFFFFF'
+          surface: CMU3DRationArt61113
+          surfaceAxis: XZ
+        - label: Inside
+          min: -0.052,0.0112,0.128
+          max: 0.052,0.0259,0.152
+          color: '#FFFFFF'
+          surface: CMU3DRationArt61114
+          surfaceAxis: XZ
+        - label: Foot
+          min: -0.044,-0.0287,0
+          max: 0.036,0.0287,0.008
+          color: '#35393D'
+        - label: Raised flap
+          min: -0.036,0.0189,0.184
+          max: 0.028,0.0287,0.192
+          color: '#81848B'
+        - label: Side fold
+          min: 0.052,-0.0252,0.128
+          max: 0.06,0.0287,0.152
+          color: '#35393D'
+        - label: Side fold
+          min: 0.06,-0.0252,0.128
+          max: 0.068,0.0287,0.144
+          color: '#262A2E'
+      delays:
+      - 1
+  description: Original field ration layers. See SOURCES_FIELD_RATIONS.md.
+- type: cmu3DModel
+  id: CMU3DMapRationCMUMREFSR
+  status: draft
+  label: First Strike ration
+  referencePrototype: CMUMREFSR
+  sourcePrototypes:
+  - CMUMREFSR
+  referenceRsi: CMU14/Objects/Consumable/MRE/mre_fsr.rsi
+  referenceState: closed
+  sourceDirections: 1
+  sourceSpriteOffset: 0,0
+  sourceSpriteRotates: true
+  useEntityRotation: true
+  placement: surface
+  parts:
+  - label: Crimp
+    min: -0.064,-0.0119,0.144
+    max: 0.064,0.0119,0.16
+    color: '#FFFFFF'
+    surface: CMU3DPortableAlpha61115
+    surfaceAxis: XZ
+  - label: Crimp
+    min: -0.064,-0.0119,0.128
+    max: 0.064,0.0119,0.136
+    color: '#FFFFFF'
+    surface: CMU3DRationArt61116
+    surfaceAxis: XZ
+  - label: Fold
+    min: -0.064,-0.0231,0.104
+    max: 0.064,0.0231,0.128
+    color: '#FFFFFF'
+    surface: CMU3DRationArt61117
+    surfaceAxis: XZ
+  - label: Gusset
+    min: -0.064,-0.0224,0.016
+    max: -0.056,0.0224,0.104
+    color: '#FFFFFF'
+    surface: CMU3DRationArt61118
+    surfaceAxis: XZ
+  - label: Foot
+    min: -0.064,-0.0287,0.008
+    max: 0.064,0.0287,0.016
+    color: '#FFFFFF'
+    surface: CMU3DPortableAlpha61119
+    surfaceAxis: XZ
+  - label: Crimp
+    min: -0.056,-0.0119,0.136
+    max: 0.056,0.0119,0.144
+    color: '#FFFFFF'
+    surface: CMU3DPortableAlpha61120
+    surfaceAxis: XZ
+  - label: Packet
+    min: -0.056,-0.0273,0.016
+    max: 0.056,0.0273,0.104
+    color: '#FFFFFF'
+    surface: CMU3DRationArt61121
+    surfaceAxis: XZ
+  - label: Foot
+    min: -0.056,-0.0287,0
+    max: 0.056,0.0287,0.008
+    color: '#FFFFFF'
+    surface: CMU3DPortableAlpha61122
+    surfaceAxis: XZ
+  - label: Gusset
+    min: 0.056,-0.0224,0.016
+    max: 0.064,0.0224,0.104
+    color: '#FFFFFF'
+    surface: CMU3DRationArt61123
+    surfaceAxis: XZ
+  spriteStates:
+    closed:
+      frames:
+      - parts:
+        - label: Crimp
+          min: -0.064,-0.0119,0.144
+          max: 0.064,0.0119,0.16
+          color: '#FFFFFF'
+          surface: CMU3DPortableAlpha61115
+          surfaceAxis: XZ
+        - label: Crimp
+          min: -0.064,-0.0119,0.128
+          max: 0.064,0.0119,0.136
+          color: '#FFFFFF'
+          surface: CMU3DRationArt61116
+          surfaceAxis: XZ
+        - label: Fold
+          min: -0.064,-0.0231,0.104
+          max: 0.064,0.0231,0.128
+          color: '#FFFFFF'
+          surface: CMU3DRationArt61117
+          surfaceAxis: XZ
+        - label: Gusset
+          min: -0.064,-0.0224,0.016
+          max: -0.056,0.0224,0.104
+          color: '#FFFFFF'
+          surface: CMU3DRationArt61118
+          surfaceAxis: XZ
+        - label: Foot
+          min: -0.064,-0.0287,0.008
+          max: 0.064,0.0287,0.016
+          color: '#FFFFFF'
+          surface: CMU3DPortableAlpha61119
+          surfaceAxis: XZ
+        - label: Crimp
+          min: -0.056,-0.0119,0.136
+          max: 0.056,0.0119,0.144
+          color: '#FFFFFF'
+          surface: CMU3DPortableAlpha61120
+          surfaceAxis: XZ
+        - label: Packet
+          min: -0.056,-0.0273,0.016
+          max: 0.056,0.0273,0.104
+          color: '#FFFFFF'
+          surface: CMU3DRationArt61121
+          surfaceAxis: XZ
+        - label: Foot
+          min: -0.056,-0.0287,0
+          max: 0.056,0.0287,0.008
+          color: '#FFFFFF'
+          surface: CMU3DPortableAlpha61122
+          surfaceAxis: XZ
+        - label: Gusset
+          min: 0.056,-0.0224,0.016
+          max: 0.064,0.0224,0.104
+          color: '#FFFFFF'
+          surface: CMU3DRationArt61123
+          surfaceAxis: XZ
+      delays:
+      - 1
+    open:
+      frames:
+      - parts:
+        - label: Folded tab
+          min: -0.088,-0.0084,0.136
+          max: -0.064,0.0245,0.144
+          color: '#FFFFFF'
+          surface: CMU3DPortableAlpha61124
+          surfaceAxis: XZ
+        - label: Folded tab
+          min: -0.08,-0.0084,0.144
+          max: -0.064,0.0245,0.152
+          color: '#A6C1BD'
+        - label: Folded tab
+          min: -0.08,-0.0084,0.128
+          max: -0.064,0.0245,0.136
+          color: '#FFFFFF'
+          surface: CMU3DPortableAlpha61125
+          surfaceAxis: XZ
+        - label: Folded tab
+          min: -0.072,-0.0084,0.152
+          max: -0.064,0.0245,0.16
+          color: '#FFFFFF'
+          surface: CMU3DPortableAlpha61126
+          surfaceAxis: XZ
+        - label: Folded tab
+          min: -0.072,-0.0084,0.112
+          max: -0.064,0.0245,0.128
+          color: '#A6C1BD'
+        - label: Raised flap
+          min: -0.064,0.0189,0.128
+          max: 0.056,0.0287,0.16
+          color: '#FFFFFF'
+          surface: CMU3DPortableAlpha61127
+          surfaceAxis: XZ
+        - label: Side fold
+          min: -0.064,-0.0252,0.104
+          max: -0.048,0.0287,0.128
+          color: '#FFFFFF'
+          surface: CMU3DRationArt61128
+          surfaceAxis: XZ
+        - label: Front rim
+          min: -0.064,-0.0301,0.096
+          max: 0.064,0.0287,0.104
+          color: '#FFFFFF'
+          surface: CMU3DRationArt61129
+          surfaceAxis: XZ
+        - label: Gusset
+          min: -0.064,-0.0224,0.016
+          max: -0.056,0.0224,0.096
+          color: '#FFFFFF'
+          surface: CMU3DRationArt61130
+          surfaceAxis: XZ
+        - label: Foot
+          min: -0.064,-0.0287,0.008
+          max: 0.064,0.0287,0.016
+          color: '#FFFFFF'
+          surface: CMU3DPortableAlpha61119
+          surfaceAxis: XZ
+        - label: Raised flap
+          min: -0.056,0.0189,0.16
+          max: 0.048,0.0287,0.168
+          color: '#FFFFFF'
+          surface: CMU3DPortableAlpha61131
+          surfaceAxis: XZ
+        - label: Packet
+          min: -0.056,-0.0273,0.016
+          max: 0.056,0.0273,0.096
+          color: '#FFFFFF'
+          surface: CMU3DRationArt61132
+          surfaceAxis: XZ
+        - label: Foot
+          min: -0.056,-0.0287,0
+          max: 0.056,0.0287,0.008
+          color: '#FFFFFF'
+          surface: CMU3DPortableAlpha61122
+          surfaceAxis: XZ
+        - label: Raised flap
+          min: -0.048,0.0189,0.168
+          max: 0,0.0287,0.176
+          color: '#FFFFFF'
+          surface: CMU3DPortableAlpha61133
+          surfaceAxis: XZ
+        - label: Inside
+          min: -0.048,0.0112,0.104
+          max: 0.048,0.0259,0.128
+          color: '#FFFFFF'
+          surface: CMU3DRationArt61134
+          surfaceAxis: XZ
+        - label: Raised flap
+          min: -0.04,0.0189,0.176
+          max: 0,0.0287,0.184
+          color: '#FFFFFF'
+          surface: CMU3DPortableAlpha61135
+          surfaceAxis: XZ
+        - label: Raised flap
+          min: -0.032,0.0189,0.184
+          max: 0.008,0.0287,0.2
+          color: '#FFFFFF'
+          surface: CMU3DPortableAlpha61136
+          surfaceAxis: XZ
+        - label: Raised flap
+          min: -0.024,0.0189,0.2
+          max: 0.008,0.0287,0.208
+          color: '#FFFFFF'
+          surface: CMU3DPortableAlpha61137
+          surfaceAxis: XZ
+        - label: Raised flap
+          min: -0.016,0.0189,0.208
+          max: 0,0.0287,0.216
+          color: '#FFFFFF'
+          surface: CMU3DPortableAlpha61138
+          surfaceAxis: XZ
+        - label: Raised flap
+          min: 0.008,0.0189,0.168
+          max: 0.048,0.0287,0.176
+          color: '#FFFFFF'
+          surface: CMU3DRationArt61139
+          surfaceAxis: XZ
+        - label: Raised flap
+          min: 0.024,0.0189,0.176
+          max: 0.04,0.0287,0.184
+          color: '#FFFFFF'
+          surface: CMU3DRationArt61140
+          surfaceAxis: XZ
+        - label: Side fold
+          min: 0.048,-0.0252,0.104
+          max: 0.064,0.0287,0.128
+          color: '#FFFFFF'
+          surface: CMU3DRationArt61141
+          surfaceAxis: XZ
+        - label: Raised flap
+          min: 0.056,0.0189,0.144
+          max: 0.064,0.0287,0.16
+          color: '#FFFFFF'
+          surface: CMU3DPortableAlpha61142
+          surfaceAxis: XZ
+        - label: Raised flap
+          min: 0.056,0.0189,0.128
+          max: 0.064,0.0287,0.136
+          color: '#A6C1BD'
+        - label: Gusset
+          min: 0.056,-0.0224,0.016
+          max: 0.064,0.0224,0.096
+          color: '#FFFFFF'
+          surface: CMU3DRationArt61130
+          surfaceAxis: XZ
+      delays:
+      - 1
+  description: Original field ration layers. See SOURCES_FIELD_RATIONS.md.
+- type: cmu3DModel
+  id: CMU3DMapRationAU14MREUPP
+  status: draft
+  label: UPP ration
+  referencePrototype: AU14MREUPP
+  sourcePrototypes:
+  - AU14MREUPP
+  referenceRsi: _RMC14/Objects/Consumable/Food/mre_spp.rsi
+  referenceState: closed
+  sourceDirections: 1
+  sourceSpriteOffset: 0,0
+  sourceSpriteRotates: true
+  useEntityRotation: true
+  placement: surface
+  parts:
+  - label: Crimp
+    min: -0.068,-0.0119,0.152
+    max: 0.06,0.0119,0.168
+    color: '#FFFFFF'
+    surface: CMU3DRationArt61143
+    surfaceAxis: XZ
+  - label: Fold
+    min: -0.068,-0.0231,0.128
+    max: 0.06,0.0231,0.152
+    color: '#FFFFFF'
+    surface: CMU3DRationArt61144
+    surfaceAxis: XZ
+  - label: Fold
+    min: 0.06,-0.0231,0.128
+    max: 0.068,0.0231,0.144
+    color: '#262617'
+  - label: Gusset
+    min: -0.068,-0.0224,0.016
+    max: -0.06,0.0224,0.128
+    color: '#FFFFFF'
+    surface: CMU3DRationArt61145
+    surfaceAxis: XZ
+  - label: Packet
+    min: -0.06,-0.0273,0.016
+    max: 0.06,0.0273,0.128
+    color: '#FFFFFF'
+    surface: CMU3DRationArt61146
+    surfaceAxis: XZ
+  - label: Gusset
+    min: 0.06,-0.0224,0.12
+    max: 0.068,0.0224,0.128
+    color: '#262617'
+  - label: Foot
+    min: -0.068,-0.0287,0.008
+    max: 0.06,0.0287,0.016
+    color: '#FFFFFF'
+    surface: CMU3DRationArt61147
+    surfaceAxis: XZ
+  - label: Foot
+    min: -0.044,-0.0287,0
+    max: 0.036,0.0287,0.008
+    color: '#363624'
+  spriteStates:
+    closed:
+      frames:
+      - parts:
+        - label: Crimp
+          min: -0.068,-0.0119,0.152
+          max: 0.06,0.0119,0.168
+          color: '#FFFFFF'
+          surface: CMU3DRationArt61143
+          surfaceAxis: XZ
+        - label: Fold
+          min: -0.068,-0.0231,0.128
+          max: 0.06,0.0231,0.152
+          color: '#FFFFFF'
+          surface: CMU3DRationArt61144
+          surfaceAxis: XZ
+        - label: Fold
+          min: 0.06,-0.0231,0.128
+          max: 0.068,0.0231,0.144
+          color: '#262617'
+        - label: Gusset
+          min: -0.068,-0.0224,0.016
+          max: -0.06,0.0224,0.128
+          color: '#FFFFFF'
+          surface: CMU3DRationArt61145
+          surfaceAxis: XZ
+        - label: Packet
+          min: -0.06,-0.0273,0.016
+          max: 0.06,0.0273,0.128
+          color: '#FFFFFF'
+          surface: CMU3DRationArt61146
+          surfaceAxis: XZ
+        - label: Gusset
+          min: 0.06,-0.0224,0.12
+          max: 0.068,0.0224,0.128
+          color: '#262617'
+        - label: Foot
+          min: -0.068,-0.0287,0.008
+          max: 0.06,0.0287,0.016
+          color: '#FFFFFF'
+          surface: CMU3DRationArt61147
+          surfaceAxis: XZ
+        - label: Foot
+          min: -0.044,-0.0287,0
+          max: 0.036,0.0287,0.008
+          color: '#363624'
+      delays:
+      - 1
+    open:
+      frames:
+      - parts:
+        - label: Raised flap
+          min: -0.068,0.0189,0.152
+          max: 0.06,0.0287,0.168
+          color: '#FFFFFF'
+          surface: CMU3DRationArt61148
+          surfaceAxis: XZ
+        - label: Side fold
+          min: -0.068,-0.0252,0.128
+          max: -0.052,0.0287,0.152
+          color: '#FFFFFF'
+          surface: CMU3DRationArt61149
+          surfaceAxis: XZ
+        - label: Front rim
+          min: -0.068,-0.0301,0.12
+          max: 0.068,0.0287,0.128
+          color: '#FFFFFF'
+          surface: CMU3DRationArt61150
+          surfaceAxis: XZ
+        - label: Gusset
+          min: -0.068,-0.0224,0.016
+          max: -0.06,0.0224,0.12
+          color: '#FFFFFF'
+          surface: CMU3DRationArt61151
+          surfaceAxis: XZ
+        - label: Foot
+          min: -0.068,-0.0287,0.008
+          max: 0.06,0.0287,0.016
+          color: '#FFFFFF'
+          surface: CMU3DRationArt61147
+          surfaceAxis: XZ
+        - label: Raised flap
+          min: -0.06,0.0189,0.168
+          max: 0.052,0.0287,0.184
+          color: '#FFFFFF'
+          surface: CMU3DRationArt61152
+          surfaceAxis: XZ
+        - label: Packet
+          min: -0.06,-0.0273,0.016
+          max: 0.06,0.0273,0.12
+          color: '#FFFFFF'
+          surface: CMU3DRationArt61153
+          surfaceAxis: XZ
+        - label: Inside
+          min: -0.052,0.0112,0.128
+          max: 0.052,0.0259,0.152
+          color: '#FFFFFF'
+          surface: CMU3DRationArt61154
+          surfaceAxis: XZ
+        - label: Foot
+          min: -0.044,-0.0287,0
+          max: 0.036,0.0287,0.008
+          color: '#363624'
+        - label: Raised flap
+          min: -0.036,0.0189,0.184
+          max: 0.028,0.0287,0.192
+          color: '#52523A'
+        - label: Side fold
+          min: 0.052,-0.0252,0.128
+          max: 0.06,0.0287,0.152
+          color: '#363624'
+        - label: Side fold
+          min: 0.06,-0.0252,0.128
+          max: 0.068,0.0287,0.144
+          color: '#262617'
+      delays:
+      - 1
+  description: Original field ration layers. See SOURCES_FIELD_RATIONS.md.

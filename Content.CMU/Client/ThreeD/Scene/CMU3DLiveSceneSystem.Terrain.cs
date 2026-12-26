@@ -85,6 +85,13 @@ public sealed partial class CMU3DLiveSceneSystem
                 break;
             }
         }
+        // CMU14 - cut fragments no longer span a tile. Keep the existing solid
+        // distant alcove instead of stretching a complete wall strip over each piece.
+        if (_terrainVolumes.Count > 0 && parts.Count == 1 && parts[0].Label == "distant geological shell")
+        {
+            var shell = parts[0];
+            parts = [new CMU3DModelPart { Min = shell.Min, Max = shell.Max, Color = shell.Color }];
+        }
         return _terrainVolumes.Count > 0 && CMU3DTerrainCutout.TryClip(parts, position, yaw, _terrainVolumes, out var clipped) ? clipped : parts;
     }
 }

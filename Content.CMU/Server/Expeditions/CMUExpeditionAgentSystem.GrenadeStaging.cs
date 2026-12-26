@@ -76,7 +76,8 @@ public sealed partial class CMUExpeditionAgentSystem
 
         // If no covered HE stance exists, screen the reachable near side of the angle.
         // The cloud may hide the enemy too, so this remains disabled for melee contacts.
-        if (Grenade(uid, true) is { } smoke && CornerSmokePoint(uid, agent, smoke, frozen) is { } screen &&
+        if (!agent.HoldPosition && !agent.Entrench && GrenadeDecisionAvailable(uid, agent, now, smoke: true) &&
+            Grenade(uid, true) is { } smoke && CornerSmokePoint(uid, agent, smoke, frozen) is { } screen &&
             FindSmokeWithdrawal(uid, agent, screen, frozen, out var withdrawal))
         {
             agent.SmokeWithdrawalDestination = withdrawal;

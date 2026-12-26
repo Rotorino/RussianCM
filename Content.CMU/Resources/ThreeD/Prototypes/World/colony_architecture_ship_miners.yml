@@ -1,0 +1,914 @@
+- type: cmu3DModel
+  id: CMU3DShipPortableMiner
+  label: Portable extractor
+  status: draft
+  sourcePrototypes:
+  - CMUGasMinerNitrogenPortable
+  - CMUGasMinerOxygenPortable
+  referencePrototype: CMUGasMinerNitrogenPortable
+  referenceRsi: Structures/Piping/Atmospherics/miners.rsi
+  referenceState: miner
+  sourceDirections: 1
+  sourceSpriteRotates: true
+  useEntityRotation: true
+  sourceSpriteOffset: 0,0
+  parts: &id001
+  - label: Hub
+    min: -0.053333, 0.08, 0
+    max: 0.053333, 0.106667, 0.085
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArt02ff11171fbdcfb52e80
+    surfaceAxis: XY
+  - label: Hub
+    min: -0.08, 0.053333, 0
+    max: 0.08, 0.08, 0.085
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArt0d4791348f65e2ec58d8
+    surfaceAxis: XY
+  - label: Hub
+    min: -0.106667, -0.053333, 0
+    max: 0.106667, 0.053333, 0.085
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArtdc639aa8d39c0632b521
+    surfaceAxis: XY
+  - label: Hub
+    min: -0.08, -0.08, 0
+    max: 0.08, -0.053333, 0.085
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArt0d4791348f65e2ec58d8
+    surfaceAxis: XY
+  - label: Hub
+    min: -0.053333, -0.106667, 0
+    max: 0.053333, -0.08, 0.085
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArt02ff11171fbdcfb52e80
+    surfaceAxis: XY
+  - label: Intake
+    min: -0.053333, 0.133333, 0
+    max: 0.053333, 0.16, 0.071
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArt03701762010ba4a85bd2
+    surfaceAxis: XY
+  - label: Intake
+    min: -0.106667, 0.106667, 0
+    max: 0.106667, 0.133333, 0.071
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArta6a0692d994439e83b40
+    surfaceAxis: XY
+  - label: Intake
+    min: -0.133333, 0.08, 0
+    max: -0.053333, 0.106667, 0.071
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArt61dc90f9ed1745b9c554
+    surfaceAxis: XY
+  - label: Intake
+    min: 0.053333, 0.08, 0
+    max: 0.133333, 0.106667, 0.071
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArtddc973598bf70f8f14f4
+    surfaceAxis: XY
+  - label: Intake
+    min: -0.133333, 0.053333, 0
+    max: -0.08, 0.08, 0.071
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArt18a9acdca99de222d14d
+    surfaceAxis: XY
+  - label: Intake
+    min: 0.08, 0.053333, 0
+    max: 0.133333, 0.08, 0.071
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArtaee6827c619ab495fd38
+    surfaceAxis: XY
+  - label: Intake
+    min: -0.16, -0.053333, 0
+    max: -0.106667, 0.053333, 0.071
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArt51e3c32de4b390c9e178
+    surfaceAxis: XY
+  - label: Intake
+    min: 0.106667, -0.053333, 0
+    max: 0.16, 0.053333, 0.071
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArtede18617df35983a321c
+    surfaceAxis: XY
+  - label: Intake
+    min: -0.133333, -0.08, 0
+    max: -0.08, -0.053333, 0.071
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArt18a9acdca99de222d14d
+    surfaceAxis: XY
+  - label: Intake
+    min: 0.08, -0.08, 0
+    max: 0.133333, -0.053333, 0.071
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArtaee6827c619ab495fd38
+    surfaceAxis: XY
+  - label: Intake
+    min: -0.133333, -0.106667, 0
+    max: -0.053333, -0.08, 0.071
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArt61dc90f9ed1745b9c554
+    surfaceAxis: XY
+  - label: Intake
+    min: 0.053333, -0.106667, 0
+    max: 0.133333, -0.08, 0.071
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArtddc973598bf70f8f14f4
+    surfaceAxis: XY
+  - label: Intake
+    min: -0.106667, -0.133333, 0
+    max: 0.106667, -0.106667, 0.071
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArta6a0692d994439e83b40
+    surfaceAxis: XY
+  - label: Intake
+    min: -0.053333, -0.16, 0
+    max: 0.053333, -0.133333, 0.071
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArt03701762010ba4a85bd2
+    surfaceAxis: XY
+  - label: Collar
+    min: -0.08, 0.186667, 0
+    max: 0.08, 0.213333, 0.119
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArtc518b8b00fca07b1143e
+    surfaceAxis: XY
+  - label: Collar
+    min: -0.133333, 0.16, 0
+    max: 0.133333, 0.186667, 0.119
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArt0630f96ee0fb6fdf4683
+    surfaceAxis: XY
+  - label: Collar
+    min: -0.16, 0.133333, 0
+    max: -0.053333, 0.16, 0.119
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArt9b46499f3e86608e1f23
+    surfaceAxis: XY
+  - label: Collar
+    min: 0.053333, 0.133333, 0
+    max: 0.16, 0.16, 0.119
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArteb71db76b74422804549
+    surfaceAxis: XY
+  - label: Collar
+    min: -0.186667, 0.106667, 0
+    max: -0.106667, 0.133333, 0.119
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArt3318f9f9532705edf3a0
+    surfaceAxis: XY
+  - label: Collar
+    min: 0.106667, 0.106667, 0
+    max: 0.186667, 0.133333, 0.119
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArtdf9a19154229418b3799
+    surfaceAxis: XY
+  - label: Collar
+    min: -0.186667, 0.08, 0
+    max: -0.133333, 0.106667, 0.119
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArt97c5f45e275e8fa8c8e5
+    surfaceAxis: XY
+  - label: Collar
+    min: 0.133333, 0.08, 0
+    max: 0.186667, 0.106667, 0.119
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArt9729733e53ad9037400e
+    surfaceAxis: XY
+  - label: Collar
+    min: -0.213333, 0.053333, 0
+    max: -0.133333, 0.08, 0.119
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArt3318f9f9532705edf3a0
+    surfaceAxis: XY
+  - label: Collar
+    min: 0.133333, 0.053333, 0
+    max: 0.213333, 0.08, 0.119
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArtdf9a19154229418b3799
+    surfaceAxis: XY
+  - label: Collar
+    min: -0.213333, -0.053333, 0
+    max: -0.16, 0.053333, 0.119
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArt27d9f297fcea691a0c0c
+    surfaceAxis: XY
+  - label: Collar
+    min: 0.16, -0.053333, 0
+    max: 0.213333, 0.053333, 0.119
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArt717f7b262b0df1f9e8ad
+    surfaceAxis: XY
+  - label: Collar
+    min: -0.213333, -0.08, 0
+    max: -0.133333, -0.053333, 0.119
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArt3318f9f9532705edf3a0
+    surfaceAxis: XY
+  - label: Collar
+    min: 0.133333, -0.08, 0
+    max: 0.213333, -0.053333, 0.119
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArtdf9a19154229418b3799
+    surfaceAxis: XY
+  - label: Collar
+    min: -0.186667, -0.106667, 0
+    max: -0.133333, -0.08, 0.119
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArt97c5f45e275e8fa8c8e5
+    surfaceAxis: XY
+  - label: Collar
+    min: 0.133333, -0.106667, 0
+    max: 0.186667, -0.08, 0.119
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArt9729733e53ad9037400e
+    surfaceAxis: XY
+  - label: Collar
+    min: -0.186667, -0.133333, 0
+    max: -0.106667, -0.106667, 0.119
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArt3318f9f9532705edf3a0
+    surfaceAxis: XY
+  - label: Collar
+    min: 0.106667, -0.133333, 0
+    max: 0.186667, -0.106667, 0.119
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArtdf9a19154229418b3799
+    surfaceAxis: XY
+  - label: Collar
+    min: -0.16, -0.16, 0
+    max: -0.053333, -0.133333, 0.119
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArt9b46499f3e86608e1f23
+    surfaceAxis: XY
+  - label: Collar
+    min: 0.053333, -0.16, 0
+    max: 0.16, -0.133333, 0.119
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArteb71db76b74422804549
+    surfaceAxis: XY
+  - label: Collar
+    min: -0.133333, -0.186667, 0
+    max: 0.133333, -0.16, 0.119
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArt0630f96ee0fb6fdf4683
+    surfaceAxis: XY
+  - label: Collar
+    min: -0.08, -0.213333, 0
+    max: 0.08, -0.186667, 0.119
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArtc518b8b00fca07b1143e
+    surfaceAxis: XY
+  - label: Field
+    min: -0.08, 0.32, 0
+    max: 0.08, 0.346667, 0.091
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArte849d91b8d3fac95c6bf
+    surfaceAxis: XY
+  - label: Field
+    min: -0.16, 0.293333, 0
+    max: 0.16, 0.32, 0.091
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArt5e291b8d0bdef7cf3410
+    surfaceAxis: XY
+  - label: Field
+    min: -0.186667, 0.266667, 0
+    max: 0.186667, 0.293333, 0.091
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArt7495678dd54760c163cd
+    surfaceAxis: XY
+  - label: Field
+    min: -0.24, 0.24, 0
+    max: 0.24, 0.266667, 0.091
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArtd177e214abb173fe837d
+    surfaceAxis: XY
+  - label: Field
+    min: -0.266667, 0.213333, 0
+    max: 0.266667, 0.24, 0.091
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArtef902f3ca263f828c74d
+    surfaceAxis: XY
+  - label: Field
+    min: -0.266667, 0.186667, 0
+    max: -0.08, 0.213333, 0.091
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArt3c109627a86bbdace9f9
+    surfaceAxis: XY
+  - label: Field
+    min: 0.08, 0.186667, 0
+    max: 0.266667, 0.213333, 0.091
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArt1df7b3e27d1505c2819f
+    surfaceAxis: XY
+  - label: Field
+    min: -0.293333, 0.16, 0
+    max: -0.133333, 0.186667, 0.091
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArt397fa66ed6fc9a8a0851
+    surfaceAxis: XY
+  - label: Field
+    min: 0.133333, 0.16, 0
+    max: 0.293333, 0.186667, 0.091
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArta21a57a8a43aa7ea8e93
+    surfaceAxis: XY
+  - label: Field
+    min: -0.32, 0.133333, 0
+    max: -0.16, 0.16, 0.091
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArtbcb360b8a811b4bd5373
+    surfaceAxis: XY
+  - label: Field
+    min: 0.16, 0.133333, 0
+    max: 0.32, 0.16, 0.091
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArt7fcbfb872417de92f851
+    surfaceAxis: XY
+  - label: Field
+    min: -0.32, 0.08, 0
+    max: -0.186667, 0.133333, 0.091
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArtc193f83553ba7fe132be
+    surfaceAxis: XY
+  - label: Field
+    min: 0.186667, 0.08, 0
+    max: 0.32, 0.133333, 0.091
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArtf6cf34910c7593a8da1a
+    surfaceAxis: XY
+  - label: Field
+    min: -0.346667, -0.08, 0
+    max: -0.213333, 0.08, 0.091
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArt6a705bf0320068053177
+    surfaceAxis: XY
+  - label: Field
+    min: 0.213333, -0.08, 0
+    max: 0.346667, 0.08, 0.091
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArt716f514f6966e5069bcd
+    surfaceAxis: XY
+  - label: Field
+    min: -0.32, -0.133333, 0
+    max: -0.186667, -0.08, 0.091
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArt0afac9cc653af026a43a
+    surfaceAxis: XY
+  - label: Field
+    min: 0.186667, -0.133333, 0
+    max: 0.32, -0.08, 0.091
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArtecc12dcb5762729a094c
+    surfaceAxis: XY
+  - label: Field
+    min: -0.32, -0.16, 0
+    max: -0.16, -0.133333, 0.091
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArtbcb360b8a811b4bd5373
+    surfaceAxis: XY
+  - label: Field
+    min: 0.16, -0.16, 0
+    max: 0.32, -0.133333, 0.091
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArt7fcbfb872417de92f851
+    surfaceAxis: XY
+  - label: Field
+    min: -0.293333, -0.186667, 0
+    max: -0.133333, -0.16, 0.091
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArt397fa66ed6fc9a8a0851
+    surfaceAxis: XY
+  - label: Field
+    min: 0.133333, -0.186667, 0
+    max: 0.293333, -0.16, 0.091
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArta21a57a8a43aa7ea8e93
+    surfaceAxis: XY
+  - label: Field
+    min: -0.266667, -0.213333, 0
+    max: -0.08, -0.186667, 0.091
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArt3c109627a86bbdace9f9
+    surfaceAxis: XY
+  - label: Field
+    min: 0.08, -0.213333, 0
+    max: 0.266667, -0.186667, 0.091
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArt1df7b3e27d1505c2819f
+    surfaceAxis: XY
+  - label: Field
+    min: -0.266667, -0.24, 0
+    max: 0.266667, -0.213333, 0.091
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArtef902f3ca263f828c74d
+    surfaceAxis: XY
+  - label: Field
+    min: -0.24, -0.266667, 0
+    max: 0.24, -0.24, 0.091
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArtd177e214abb173fe837d
+    surfaceAxis: XY
+  - label: Field
+    min: -0.186667, -0.293333, 0
+    max: 0.186667, -0.266667, 0.091
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArt7495678dd54760c163cd
+    surfaceAxis: XY
+  - label: Field
+    min: -0.16, -0.32, 0
+    max: 0.16, -0.293333, 0.091
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArt5e291b8d0bdef7cf3410
+    surfaceAxis: XY
+  - label: Field
+    min: -0.08, -0.346667, 0
+    max: 0.08, -0.32, 0.091
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArte849d91b8d3fac95c6bf
+    surfaceAxis: XY
+  - label: Casing
+    min: -0.106667, 0.373333, 0
+    max: 0.106667, 0.4, 0.112
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArt4247febf097922f722a9
+    surfaceAxis: XY
+  - label: Casing
+    min: -0.186667, 0.346667, 0
+    max: 0.186667, 0.373333, 0.112
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArte17469cf5db7af8a457c
+    surfaceAxis: XY
+  - label: Casing
+    min: -0.213333, 0.32, 0
+    max: -0.08, 0.346667, 0.112
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArtd908d4e3cb01a9a045cd
+    surfaceAxis: XY
+  - label: Casing
+    min: 0.08, 0.32, 0
+    max: 0.213333, 0.346667, 0.112
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArt4e3c713ec45731ea2387
+    surfaceAxis: XY
+  - label: Casing
+    min: -0.266667, 0.293333, 0
+    max: -0.16, 0.32, 0.112
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArtcc31732c6f9936aefb89
+    surfaceAxis: XY
+  - label: Casing
+    min: 0.16, 0.293333, 0
+    max: 0.266667, 0.32, 0.112
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArt68afe2f3d5b139b77d05
+    surfaceAxis: XY
+  - label: Casing
+    min: -0.293333, 0.266667, 0
+    max: -0.186667, 0.293333, 0.112
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArt98a3db68e8e95e511da3
+    surfaceAxis: XY
+  - label: Casing
+    min: 0.186667, 0.266667, 0
+    max: 0.293333, 0.293333, 0.112
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArtd0037463a7333bb3cb38
+    surfaceAxis: XY
+  - label: Casing
+    min: -0.32, 0.24, 0
+    max: -0.24, 0.266667, 0.112
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArt19dfe7e5f8a23c8cee59
+    surfaceAxis: XY
+  - label: Casing
+    min: 0.24, 0.24, 0
+    max: 0.32, 0.266667, 0.112
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArtb07daf3b7618c9c06066
+    surfaceAxis: XY
+  - label: Casing
+    min: -0.32, 0.213333, 0
+    max: -0.266667, 0.24, 0.112
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArt028a51f8d30ed485a12b
+    surfaceAxis: XY
+  - label: Casing
+    min: 0.266667, 0.213333, 0
+    max: 0.32, 0.24, 0.112
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArtc13da0ec0c6c02b6ac7b
+    surfaceAxis: XY
+  - label: Casing
+    min: -0.346667, 0.186667, 0
+    max: -0.266667, 0.213333, 0.112
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArt66fca017c038d44af032
+    surfaceAxis: XY
+  - label: Casing
+    min: 0.266667, 0.186667, 0
+    max: 0.346667, 0.213333, 0.112
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArt2e8f2c1a8c87263bcb6e
+    surfaceAxis: XY
+  - label: Casing
+    min: -0.373333, 0.16, 0
+    max: -0.293333, 0.186667, 0.112
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArt19dfe7e5f8a23c8cee59
+    surfaceAxis: XY
+  - label: Casing
+    min: 0.293333, 0.16, 0
+    max: 0.373333, 0.186667, 0.112
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArtb07daf3b7618c9c06066
+    surfaceAxis: XY
+  - label: Casing
+    min: -0.373333, 0.106667, 0
+    max: -0.32, 0.16, 0.112
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArt3ace2adc99a204abbc75
+    surfaceAxis: XY
+  - label: Casing
+    min: 0.32, 0.106667, 0
+    max: 0.373333, 0.16, 0.112
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArtdd517f44617c292ea18f
+    surfaceAxis: XY
+  - label: Casing
+    min: -0.4, 0.08, 0
+    max: -0.32, 0.106667, 0.112
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArt66fca017c038d44af032
+    surfaceAxis: XY
+  - label: Casing
+    min: 0.32, 0.08, 0
+    max: 0.4, 0.106667, 0.112
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArt2e8f2c1a8c87263bcb6e
+    surfaceAxis: XY
+  - label: Casing
+    min: -0.4, -0.08, 0
+    max: -0.346667, 0.08, 0.112
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArt0061c10202c2589deddc
+    surfaceAxis: XY
+  - label: Casing
+    min: 0.346667, -0.08, 0
+    max: 0.4, 0.08, 0.112
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArt53061f752fbcd35f0d3f
+    surfaceAxis: XY
+  - label: Casing
+    min: -0.4, -0.106667, 0
+    max: -0.32, -0.08, 0.112
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArt66fca017c038d44af032
+    surfaceAxis: XY
+  - label: Casing
+    min: 0.32, -0.106667, 0
+    max: 0.4, -0.08, 0.112
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArt2e8f2c1a8c87263bcb6e
+    surfaceAxis: XY
+  - label: Casing
+    min: -0.373333, -0.16, 0
+    max: -0.32, -0.106667, 0.112
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArt3ace2adc99a204abbc75
+    surfaceAxis: XY
+  - label: Casing
+    min: 0.32, -0.16, 0
+    max: 0.373333, -0.106667, 0.112
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArtdd517f44617c292ea18f
+    surfaceAxis: XY
+  - label: Casing
+    min: -0.373333, -0.186667, 0
+    max: -0.293333, -0.16, 0.112
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArt19dfe7e5f8a23c8cee59
+    surfaceAxis: XY
+  - label: Casing
+    min: 0.293333, -0.186667, 0
+    max: 0.373333, -0.16, 0.112
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArtb07daf3b7618c9c06066
+    surfaceAxis: XY
+  - label: Casing
+    min: -0.346667, -0.213333, 0
+    max: -0.266667, -0.186667, 0.112
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArt66fca017c038d44af032
+    surfaceAxis: XY
+  - label: Casing
+    min: 0.266667, -0.213333, 0
+    max: 0.346667, -0.186667, 0.112
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArt2e8f2c1a8c87263bcb6e
+    surfaceAxis: XY
+  - label: Casing
+    min: -0.32, -0.24, 0
+    max: -0.266667, -0.213333, 0.112
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArt028a51f8d30ed485a12b
+    surfaceAxis: XY
+  - label: Casing
+    min: 0.266667, -0.24, 0
+    max: 0.32, -0.213333, 0.112
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArtc13da0ec0c6c02b6ac7b
+    surfaceAxis: XY
+  - label: Casing
+    min: -0.32, -0.266667, 0
+    max: -0.24, -0.24, 0.112
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArt19dfe7e5f8a23c8cee59
+    surfaceAxis: XY
+  - label: Casing
+    min: 0.24, -0.266667, 0
+    max: 0.32, -0.24, 0.112
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArtb07daf3b7618c9c06066
+    surfaceAxis: XY
+  - label: Casing
+    min: -0.293333, -0.293333, 0
+    max: -0.186667, -0.266667, 0.112
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArt98a3db68e8e95e511da3
+    surfaceAxis: XY
+  - label: Casing
+    min: 0.186667, -0.293333, 0
+    max: 0.293333, -0.266667, 0.112
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArtd0037463a7333bb3cb38
+    surfaceAxis: XY
+  - label: Casing
+    min: -0.266667, -0.32, 0
+    max: -0.16, -0.293333, 0.112
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArtcc31732c6f9936aefb89
+    surfaceAxis: XY
+  - label: Casing
+    min: 0.16, -0.32, 0
+    max: 0.266667, -0.293333, 0.112
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArt68afe2f3d5b139b77d05
+    surfaceAxis: XY
+  - label: Casing
+    min: -0.213333, -0.346667, 0
+    max: -0.08, -0.32, 0.112
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArtd908d4e3cb01a9a045cd
+    surfaceAxis: XY
+  - label: Casing
+    min: 0.08, -0.346667, 0
+    max: 0.213333, -0.32, 0.112
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArt4e3c713ec45731ea2387
+    surfaceAxis: XY
+  - label: Casing
+    min: -0.186667, -0.373333, 0
+    max: 0.186667, -0.346667, 0.112
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArte17469cf5db7af8a457c
+    surfaceAxis: XY
+  - label: Casing
+    min: -0.106667, -0.4, 0
+    max: 0.106667, -0.373333, 0.112
+    color: '#FFFFFF'
+    surface: CMU3DShipMinerArt4247febf097922f722a9
+    surfaceAxis: XY
+  spriteStates:
+    miner:
+      delays:
+      - 1
+      frames:
+      - parts: *id001
+  placement: floor
+  description: Stock floor intake with fixture radius .4. Concentric grate levels and .119 housing height inferred.
+    Both portable variants use only the miner state.
+- type: cmu3DSurface
+  id: CMU3DShipMinerArt02ff11171fbdcfb52e80
+  atlasIndex: 31000
+  texture: /Textures/CMU14/ThreeD/ShipMiners/CMU3DShipMinerArt02ff11171fbdcfb52e80.png
+- type: cmu3DSurface
+  id: CMU3DShipMinerArt0d4791348f65e2ec58d8
+  atlasIndex: 31001
+  texture: /Textures/CMU14/ThreeD/ShipMiners/CMU3DShipMinerArt0d4791348f65e2ec58d8.png
+- type: cmu3DSurface
+  id: CMU3DShipMinerArtdc639aa8d39c0632b521
+  atlasIndex: 31002
+  texture: /Textures/CMU14/ThreeD/ShipMiners/CMU3DShipMinerArtdc639aa8d39c0632b521.png
+- type: cmu3DSurface
+  id: CMU3DShipMinerArt03701762010ba4a85bd2
+  atlasIndex: 31003
+  texture: /Textures/CMU14/ThreeD/ShipMiners/CMU3DShipMinerArt03701762010ba4a85bd2.png
+- type: cmu3DSurface
+  id: CMU3DShipMinerArta6a0692d994439e83b40
+  atlasIndex: 31004
+  texture: /Textures/CMU14/ThreeD/ShipMiners/CMU3DShipMinerArta6a0692d994439e83b40.png
+- type: cmu3DSurface
+  id: CMU3DShipMinerArt61dc90f9ed1745b9c554
+  atlasIndex: 31005
+  texture: /Textures/CMU14/ThreeD/ShipMiners/CMU3DShipMinerArt61dc90f9ed1745b9c554.png
+- type: cmu3DSurface
+  id: CMU3DShipMinerArtddc973598bf70f8f14f4
+  atlasIndex: 31006
+  texture: /Textures/CMU14/ThreeD/ShipMiners/CMU3DShipMinerArtddc973598bf70f8f14f4.png
+- type: cmu3DSurface
+  id: CMU3DShipMinerArt18a9acdca99de222d14d
+  atlasIndex: 31007
+  texture: /Textures/CMU14/ThreeD/ShipMiners/CMU3DShipMinerArt18a9acdca99de222d14d.png
+- type: cmu3DSurface
+  id: CMU3DShipMinerArtaee6827c619ab495fd38
+  atlasIndex: 31008
+  texture: /Textures/CMU14/ThreeD/ShipMiners/CMU3DShipMinerArtaee6827c619ab495fd38.png
+- type: cmu3DSurface
+  id: CMU3DShipMinerArt51e3c32de4b390c9e178
+  atlasIndex: 31009
+  texture: /Textures/CMU14/ThreeD/ShipMiners/CMU3DShipMinerArt51e3c32de4b390c9e178.png
+- type: cmu3DSurface
+  id: CMU3DShipMinerArtede18617df35983a321c
+  atlasIndex: 31010
+  texture: /Textures/CMU14/ThreeD/ShipMiners/CMU3DShipMinerArtede18617df35983a321c.png
+- type: cmu3DSurface
+  id: CMU3DShipMinerArtc518b8b00fca07b1143e
+  atlasIndex: 31011
+  texture: /Textures/CMU14/ThreeD/ShipMiners/CMU3DShipMinerArtc518b8b00fca07b1143e.png
+- type: cmu3DSurface
+  id: CMU3DShipMinerArt0630f96ee0fb6fdf4683
+  atlasIndex: 31012
+  texture: /Textures/CMU14/ThreeD/ShipMiners/CMU3DShipMinerArt0630f96ee0fb6fdf4683.png
+- type: cmu3DSurface
+  id: CMU3DShipMinerArt9b46499f3e86608e1f23
+  atlasIndex: 31013
+  texture: /Textures/CMU14/ThreeD/ShipMiners/CMU3DShipMinerArt9b46499f3e86608e1f23.png
+- type: cmu3DSurface
+  id: CMU3DShipMinerArteb71db76b74422804549
+  atlasIndex: 31014
+  texture: /Textures/CMU14/ThreeD/ShipMiners/CMU3DShipMinerArteb71db76b74422804549.png
+- type: cmu3DSurface
+  id: CMU3DShipMinerArt3318f9f9532705edf3a0
+  atlasIndex: 31015
+  texture: /Textures/CMU14/ThreeD/ShipMiners/CMU3DShipMinerArt3318f9f9532705edf3a0.png
+- type: cmu3DSurface
+  id: CMU3DShipMinerArtdf9a19154229418b3799
+  atlasIndex: 31016
+  texture: /Textures/CMU14/ThreeD/ShipMiners/CMU3DShipMinerArtdf9a19154229418b3799.png
+- type: cmu3DSurface
+  id: CMU3DShipMinerArt97c5f45e275e8fa8c8e5
+  atlasIndex: 31017
+  texture: /Textures/CMU14/ThreeD/ShipMiners/CMU3DShipMinerArt97c5f45e275e8fa8c8e5.png
+- type: cmu3DSurface
+  id: CMU3DShipMinerArt9729733e53ad9037400e
+  atlasIndex: 31018
+  texture: /Textures/CMU14/ThreeD/ShipMiners/CMU3DShipMinerArt9729733e53ad9037400e.png
+- type: cmu3DSurface
+  id: CMU3DShipMinerArt27d9f297fcea691a0c0c
+  atlasIndex: 31019
+  texture: /Textures/CMU14/ThreeD/ShipMiners/CMU3DShipMinerArt27d9f297fcea691a0c0c.png
+- type: cmu3DSurface
+  id: CMU3DShipMinerArt717f7b262b0df1f9e8ad
+  atlasIndex: 31020
+  texture: /Textures/CMU14/ThreeD/ShipMiners/CMU3DShipMinerArt717f7b262b0df1f9e8ad.png
+- type: cmu3DSurface
+  id: CMU3DShipMinerArte849d91b8d3fac95c6bf
+  atlasIndex: 31021
+  texture: /Textures/CMU14/ThreeD/ShipMiners/CMU3DShipMinerArte849d91b8d3fac95c6bf.png
+- type: cmu3DSurface
+  id: CMU3DShipMinerArt5e291b8d0bdef7cf3410
+  atlasIndex: 31022
+  texture: /Textures/CMU14/ThreeD/ShipMiners/CMU3DShipMinerArt5e291b8d0bdef7cf3410.png
+- type: cmu3DSurface
+  id: CMU3DShipMinerArt7495678dd54760c163cd
+  atlasIndex: 31023
+  texture: /Textures/CMU14/ThreeD/ShipMiners/CMU3DShipMinerArt7495678dd54760c163cd.png
+- type: cmu3DSurface
+  id: CMU3DShipMinerArtd177e214abb173fe837d
+  atlasIndex: 31024
+  texture: /Textures/CMU14/ThreeD/ShipMiners/CMU3DShipMinerArtd177e214abb173fe837d.png
+- type: cmu3DSurface
+  id: CMU3DShipMinerArtef902f3ca263f828c74d
+  atlasIndex: 31025
+  texture: /Textures/CMU14/ThreeD/ShipMiners/CMU3DShipMinerArtef902f3ca263f828c74d.png
+- type: cmu3DSurface
+  id: CMU3DShipMinerArt3c109627a86bbdace9f9
+  atlasIndex: 31026
+  texture: /Textures/CMU14/ThreeD/ShipMiners/CMU3DShipMinerArt3c109627a86bbdace9f9.png
+- type: cmu3DSurface
+  id: CMU3DShipMinerArt1df7b3e27d1505c2819f
+  atlasIndex: 31027
+  texture: /Textures/CMU14/ThreeD/ShipMiners/CMU3DShipMinerArt1df7b3e27d1505c2819f.png
+- type: cmu3DSurface
+  id: CMU3DShipMinerArt397fa66ed6fc9a8a0851
+  atlasIndex: 31028
+  texture: /Textures/CMU14/ThreeD/ShipMiners/CMU3DShipMinerArt397fa66ed6fc9a8a0851.png
+- type: cmu3DSurface
+  id: CMU3DShipMinerArta21a57a8a43aa7ea8e93
+  atlasIndex: 31029
+  texture: /Textures/CMU14/ThreeD/ShipMiners/CMU3DShipMinerArta21a57a8a43aa7ea8e93.png
+- type: cmu3DSurface
+  id: CMU3DShipMinerArtbcb360b8a811b4bd5373
+  atlasIndex: 31030
+  texture: /Textures/CMU14/ThreeD/ShipMiners/CMU3DShipMinerArtbcb360b8a811b4bd5373.png
+- type: cmu3DSurface
+  id: CMU3DShipMinerArt7fcbfb872417de92f851
+  atlasIndex: 31031
+  texture: /Textures/CMU14/ThreeD/ShipMiners/CMU3DShipMinerArt7fcbfb872417de92f851.png
+- type: cmu3DSurface
+  id: CMU3DShipMinerArtc193f83553ba7fe132be
+  atlasIndex: 31032
+  texture: /Textures/CMU14/ThreeD/ShipMiners/CMU3DShipMinerArtc193f83553ba7fe132be.png
+- type: cmu3DSurface
+  id: CMU3DShipMinerArtf6cf34910c7593a8da1a
+  atlasIndex: 31033
+  texture: /Textures/CMU14/ThreeD/ShipMiners/CMU3DShipMinerArtf6cf34910c7593a8da1a.png
+- type: cmu3DSurface
+  id: CMU3DShipMinerArt6a705bf0320068053177
+  atlasIndex: 31034
+  texture: /Textures/CMU14/ThreeD/ShipMiners/CMU3DShipMinerArt6a705bf0320068053177.png
+- type: cmu3DSurface
+  id: CMU3DShipMinerArt716f514f6966e5069bcd
+  atlasIndex: 31035
+  texture: /Textures/CMU14/ThreeD/ShipMiners/CMU3DShipMinerArt716f514f6966e5069bcd.png
+- type: cmu3DSurface
+  id: CMU3DShipMinerArt0afac9cc653af026a43a
+  atlasIndex: 31036
+  texture: /Textures/CMU14/ThreeD/ShipMiners/CMU3DShipMinerArt0afac9cc653af026a43a.png
+- type: cmu3DSurface
+  id: CMU3DShipMinerArtecc12dcb5762729a094c
+  atlasIndex: 31037
+  texture: /Textures/CMU14/ThreeD/ShipMiners/CMU3DShipMinerArtecc12dcb5762729a094c.png
+- type: cmu3DSurface
+  id: CMU3DShipMinerArt4247febf097922f722a9
+  atlasIndex: 31038
+  texture: /Textures/CMU14/ThreeD/ShipMiners/CMU3DShipMinerArt4247febf097922f722a9.png
+- type: cmu3DSurface
+  id: CMU3DShipMinerArte17469cf5db7af8a457c
+  atlasIndex: 31039
+  texture: /Textures/CMU14/ThreeD/ShipMiners/CMU3DShipMinerArte17469cf5db7af8a457c.png
+- type: cmu3DSurface
+  id: CMU3DShipMinerArtd908d4e3cb01a9a045cd
+  atlasIndex: 31040
+  texture: /Textures/CMU14/ThreeD/ShipMiners/CMU3DShipMinerArtd908d4e3cb01a9a045cd.png
+- type: cmu3DSurface
+  id: CMU3DShipMinerArt4e3c713ec45731ea2387
+  atlasIndex: 31041
+  texture: /Textures/CMU14/ThreeD/ShipMiners/CMU3DShipMinerArt4e3c713ec45731ea2387.png
+- type: cmu3DSurface
+  id: CMU3DShipMinerArtcc31732c6f9936aefb89
+  atlasIndex: 31042
+  texture: /Textures/CMU14/ThreeD/ShipMiners/CMU3DShipMinerArtcc31732c6f9936aefb89.png
+- type: cmu3DSurface
+  id: CMU3DShipMinerArt68afe2f3d5b139b77d05
+  atlasIndex: 31043
+  texture: /Textures/CMU14/ThreeD/ShipMiners/CMU3DShipMinerArt68afe2f3d5b139b77d05.png
+- type: cmu3DSurface
+  id: CMU3DShipMinerArt98a3db68e8e95e511da3
+  atlasIndex: 31044
+  texture: /Textures/CMU14/ThreeD/ShipMiners/CMU3DShipMinerArt98a3db68e8e95e511da3.png
+- type: cmu3DSurface
+  id: CMU3DShipMinerArtd0037463a7333bb3cb38
+  atlasIndex: 31045
+  texture: /Textures/CMU14/ThreeD/ShipMiners/CMU3DShipMinerArtd0037463a7333bb3cb38.png
+- type: cmu3DSurface
+  id: CMU3DShipMinerArt19dfe7e5f8a23c8cee59
+  atlasIndex: 31046
+  texture: /Textures/CMU14/ThreeD/ShipMiners/CMU3DShipMinerArt19dfe7e5f8a23c8cee59.png
+- type: cmu3DSurface
+  id: CMU3DShipMinerArtb07daf3b7618c9c06066
+  atlasIndex: 31047
+  texture: /Textures/CMU14/ThreeD/ShipMiners/CMU3DShipMinerArtb07daf3b7618c9c06066.png
+- type: cmu3DSurface
+  id: CMU3DShipMinerArt028a51f8d30ed485a12b
+  atlasIndex: 31048
+  texture: /Textures/CMU14/ThreeD/ShipMiners/CMU3DShipMinerArt028a51f8d30ed485a12b.png
+- type: cmu3DSurface
+  id: CMU3DShipMinerArtc13da0ec0c6c02b6ac7b
+  atlasIndex: 31049
+  texture: /Textures/CMU14/ThreeD/ShipMiners/CMU3DShipMinerArtc13da0ec0c6c02b6ac7b.png
+- type: cmu3DSurface
+  id: CMU3DShipMinerArt66fca017c038d44af032
+  atlasIndex: 31050
+  texture: /Textures/CMU14/ThreeD/ShipMiners/CMU3DShipMinerArt66fca017c038d44af032.png
+- type: cmu3DSurface
+  id: CMU3DShipMinerArt2e8f2c1a8c87263bcb6e
+  atlasIndex: 31051
+  texture: /Textures/CMU14/ThreeD/ShipMiners/CMU3DShipMinerArt2e8f2c1a8c87263bcb6e.png
+- type: cmu3DSurface
+  id: CMU3DShipMinerArt3ace2adc99a204abbc75
+  atlasIndex: 31052
+  texture: /Textures/CMU14/ThreeD/ShipMiners/CMU3DShipMinerArt3ace2adc99a204abbc75.png
+- type: cmu3DSurface
+  id: CMU3DShipMinerArtdd517f44617c292ea18f
+  atlasIndex: 31053
+  texture: /Textures/CMU14/ThreeD/ShipMiners/CMU3DShipMinerArtdd517f44617c292ea18f.png
+- type: cmu3DSurface
+  id: CMU3DShipMinerArt0061c10202c2589deddc
+  atlasIndex: 31054
+  texture: /Textures/CMU14/ThreeD/ShipMiners/CMU3DShipMinerArt0061c10202c2589deddc.png
+- type: cmu3DSurface
+  id: CMU3DShipMinerArt53061f752fbcd35f0d3f
+  atlasIndex: 31055
+  texture: /Textures/CMU14/ThreeD/ShipMiners/CMU3DShipMinerArt53061f752fbcd35f0d3f.png

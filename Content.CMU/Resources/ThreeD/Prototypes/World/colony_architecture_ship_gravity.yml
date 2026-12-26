@@ -1,0 +1,2666 @@
+- type: cmu3DModel
+  id: CMU3DBushGravityGenerator
+  label: Bush gravity generator
+  status: draft
+  sourcePrototypes:
+  - CMUShipGravityGenerator
+  referencePrototype: CMUShipGravityGenerator
+  referenceRsi: Structures/Machines/gravity_generator.rsi
+  referenceState: 'on'
+  sourceDirections: 1
+  sourceSpriteOffset: 0,0
+  parts: &id001
+  - &id002
+    label: Field head
+    min: -0.03125, -0.31, 2.593824
+    max: 0.03125, 0.32, 2.623235
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArtb8fea3cf40b53aa51529
+    surfaceAxis: XZ
+  - &id003
+    label: Field head
+    min: -0.0625, -0.31, 2.564412
+    max: 0.0625, 0.32, 2.593824
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArta312812e8812d7f0cf42
+    surfaceAxis: XZ
+  - &id004
+    label: Field head
+    min: -0.09375, -0.31, 2.535
+    max: 0.09375, 0.32, 2.564412
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArtebb9c34107a6b180629c
+    surfaceAxis: XZ
+  - &id005
+    label: Field head
+    min: -0.125, -0.31, 2.505588
+    max: 0.125, 0.32, 2.535
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArt72885764ca51def62756
+    surfaceAxis: XZ
+  - &id006
+    label: Field head
+    min: -0.15625, -0.31, 2.387941
+    max: 0.15625, 0.32, 2.505588
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArt300d7b6577718878b0ce
+    surfaceAxis: XZ
+  - &id007
+    label: Field head
+    min: -0.1875, -0.31, 2.358529
+    max: 0.1875, 0.32, 2.387941
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArtee6d7afb618fa72b918d
+    surfaceAxis: XZ
+  - &id008
+    label: Field head
+    min: -0.21875, -0.31, 2.329118
+    max: 0.21875, 0.32, 2.358529
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArt664f88d02d82d65901fd
+    surfaceAxis: XZ
+  - &id009
+    label: Field head
+    min: -0.25, -0.31, 2.211471
+    max: 0.25, 0.32, 2.329118
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArt32f3122dea96f979f477
+    surfaceAxis: XZ
+  - &id010
+    label: Field head
+    min: -0.21875, -0.31, 2.182059
+    max: 0.21875, 0.32, 2.211471
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArt1e2d0affe6077be06441
+    surfaceAxis: XZ
+  - &id011
+    label: Coil
+    min: -0.59375, -0.62, 2.005588
+    max: -0.5, 0.59, 2.035
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArte57dc22ad6998cc775d9
+    surfaceAxis: XZ
+  - &id012
+    label: Coil
+    min: 0.5, -0.62, 2.005588
+    max: 0.59375, 0.59, 2.035
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArte57dc22ad6998cc775d9
+    surfaceAxis: XZ
+  - &id013
+    label: Coil
+    min: -0.59375, -0.62, 1.976176
+    max: -0.46875, 0.59, 2.005588
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArt13eb5730b585fd388d17
+    surfaceAxis: XZ
+  - &id014
+    label: Coil
+    min: 0.46875, -0.62, 1.976176
+    max: 0.59375, 0.59, 2.005588
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArt7818bce6f44a5a227e33
+    surfaceAxis: XZ
+  - &id015
+    label: Coil
+    min: -0.625, -0.62, 1.917353
+    max: -0.46875, 0.59, 1.976176
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArtbb5ce3b5ca0f13c44ab5
+    surfaceAxis: XZ
+  - &id016
+    label: Field head
+    min: -0.25, -0.31, 1.917353
+    max: 0.25, 0.32, 2.182059
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArt2a96cb2be9b5f418aadd
+    surfaceAxis: XZ
+  - &id017
+    label: Coil
+    min: 0.46875, -0.62, 1.917353
+    max: 0.625, 0.59, 1.976176
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArt2fe6daea85dffe8ef8af
+    surfaceAxis: XZ
+  - &id018
+    label: Coil
+    min: -0.8125, -0.62, 1.887941
+    max: -0.75, 0.59, 1.917353
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArt586e8c18b44f444177d5
+    surfaceAxis: XZ
+  - &id019
+    label: Coil
+    min: -0.65625, -0.62, 1.887941
+    max: -0.46875, 0.59, 1.917353
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArt7e22a69beddabcf7ad35
+    surfaceAxis: XZ
+  - &id020
+    label: Field head
+    min: -0.21875, -0.31, 1.887941
+    max: 0.21875, 0.32, 1.917353
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArt1e2d0affe6077be06441
+    surfaceAxis: XZ
+  - &id021
+    label: Coil
+    min: 0.46875, -0.62, 1.887941
+    max: 0.65625, 0.59, 1.917353
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArta1ba044b383a9d25f8c4
+    surfaceAxis: XZ
+  - &id022
+    label: Coil
+    min: 0.75, -0.62, 1.887941
+    max: 0.8125, 0.59, 1.917353
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArt586e8c18b44f444177d5
+    surfaceAxis: XZ
+  - &id023
+    label: Coil
+    min: -1.28125, -0.62, 1.829118
+    max: -1.1875, 0.59, 1.858529
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArt2c73de1b998026e0d434
+    surfaceAxis: XZ
+  - &id024
+    label: Coil
+    min: -1.125, -0.62, 1.829118
+    max: -1.0625, 0.59, 1.858529
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArtb8fea3cf40b53aa51529
+    surfaceAxis: XZ
+  - &id025
+    label: Coil
+    min: -1, -0.62, 1.829118
+    max: -0.90625, 0.59, 1.858529
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArt2c73de1b998026e0d434
+    surfaceAxis: XZ
+  - &id026
+    label: Coil
+    min: 0.90625, -0.62, 1.829118
+    max: 1, 0.59, 1.858529
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArt2c73de1b998026e0d434
+    surfaceAxis: XZ
+  - &id027
+    label: Coil
+    min: 1.0625, -0.62, 1.829118
+    max: 1.125, 0.59, 1.858529
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArtb8fea3cf40b53aa51529
+    surfaceAxis: XZ
+  - &id028
+    label: Coil
+    min: 1.1875, -0.62, 1.829118
+    max: 1.28125, 0.59, 1.858529
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArt2c73de1b998026e0d434
+    surfaceAxis: XZ
+  - &id029
+    label: Field head
+    min: -0.25, -0.31, 1.770294
+    max: 0.25, 0.32, 1.887941
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArtf0ebe12026671590ce71
+    surfaceAxis: XZ
+  - &id030
+    label: Field head
+    min: -0.21875, -0.31, 1.740882
+    max: 0.21875, 0.32, 1.770294
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArt1e2d0affe6077be06441
+    surfaceAxis: XZ
+  - &id031
+    label: Coil
+    min: -1.3125, -0.62, 1.652647
+    max: -0.875, 0.59, 1.829118
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArt1e731709c3bc3b599532
+    surfaceAxis: XZ
+  - &id032
+    label: Coil
+    min: -0.84375, -0.62, 1.652647
+    max: -0.46875, 0.59, 1.887941
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArtc5ae3f575ed5ec885e0d
+    surfaceAxis: XZ
+  - &id033
+    label: Field head
+    min: -0.1875, -0.31, 1.652647
+    max: 0.1875, 0.32, 1.740882
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArt904910b5fc6277d8a28d
+    surfaceAxis: XZ
+  - &id034
+    label: Coil
+    min: 0.46875, -0.62, 1.652647
+    max: 0.84375, 0.59, 1.887941
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArtdcbe86fba589b13618a1
+    surfaceAxis: XZ
+  - &id035
+    label: Coil
+    min: 0.875, -0.62, 1.652647
+    max: 1.3125, 0.59, 1.829118
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArt1e731709c3bc3b599532
+    surfaceAxis: XZ
+  - &id036
+    label: Coil
+    min: -1.34375, -0.62, 1.623235
+    max: -0.46875, 0.59, 1.652647
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArte13a138b3145f4102051
+    surfaceAxis: XZ
+  - &id037
+    label: Coil
+    min: 0.46875, -0.62, 1.623235
+    max: 1.34375, 0.59, 1.652647
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArt5edd2771ec7707c38158
+    surfaceAxis: XZ
+  - &id038
+    label: Field head
+    min: -0.15625, -0.31, 1.593824
+    max: 0.15625, 0.32, 1.652647
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArtb066f7b2f7abbe2590f5
+    surfaceAxis: XZ
+  - &id039
+    label: Spindle
+    min: -0.1875, -0.54, 1.476176
+    max: 0.1875, 0.55, 1.593824
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArt0865d57f62467692cad3
+    surfaceAxis: XZ
+  - &id040
+    label: Spindle
+    min: -0.28125, -0.54, 1.387941
+    max: 0.28125, 0.55, 1.476176
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArt72d50de6f9b79db39fff
+    surfaceAxis: XZ
+  - &id041
+    label: Spindle
+    min: -0.3125, -0.54, 1.358529
+    max: 0.3125, 0.55, 1.387941
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArt1a4abbee00f247d283dc
+    surfaceAxis: XZ
+  - &id042
+    label: Coil
+    min: -1.375, -0.62, 1.270294
+    max: -0.46875, 0.59, 1.623235
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArt260d385ca3a64e6f09de
+    surfaceAxis: XZ
+  - &id043
+    label: Spindle
+    min: -0.34375, -0.54, 1.270294
+    max: 0.34375, 0.55, 1.358529
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArtf3519bdd17fc9c0d0814
+    surfaceAxis: XZ
+  - &id044
+    label: Coil
+    min: 0.46875, -0.62, 1.270294
+    max: 1.375, 0.59, 1.623235
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArt2849965000d5c8eae70a
+    surfaceAxis: XZ
+  - &id045
+    label: Spindle
+    min: -0.375, -0.54, 1.240882
+    max: 0.375, 0.55, 1.270294
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArt2a026c06956bf66f3a86
+    surfaceAxis: XZ
+  - &id046
+    label: Column
+    min: -1.28125, -0.48, 1.182059
+    max: -0.46875, 0.41, 1.270294
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArtcc5f233927051b36afa4
+    surfaceAxis: XZ
+  - &id047
+    label: Column
+    min: 0.46875, -0.48, 1.182059
+    max: 1.28125, 0.41, 1.270294
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArte288e6ccd67a9779210e
+    surfaceAxis: XZ
+  - &id048
+    label: Column
+    min: -1.1875, -0.48, 1.152647
+    max: -0.84375, 0.41, 1.182059
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArtfb90796fa52a588a3b5f
+    surfaceAxis: XZ
+  - &id049
+    label: Column
+    min: -0.65625, -0.48, 1.152647
+    max: -0.46875, 0.41, 1.182059
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArtc28b79aa86f16733828b
+    surfaceAxis: XZ
+  - &id050
+    label: Column
+    min: 0.46875, -0.48, 1.152647
+    max: 0.65625, 0.41, 1.182059
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArt825942ad3965af27649d
+    surfaceAxis: XZ
+  - &id051
+    label: Column
+    min: 0.84375, -0.48, 1.152647
+    max: 1.21875, 0.41, 1.182059
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArt6eadff728c9b91f1da45
+    surfaceAxis: XZ
+  - &id052
+    label: Column
+    min: -0.625, -0.48, 1.093824
+    max: -0.46875, 0.41, 1.152647
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArt9606f6fc7f81e3a69c69
+    surfaceAxis: XZ
+  - &id053
+    label: Spindle
+    min: -0.40625, -0.54, 1.093824
+    max: 0.40625, 0.55, 1.240882
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArtde2a9677b3a8d60f0c84
+    surfaceAxis: XZ
+  - &id054
+    label: Column
+    min: 0.46875, -0.48, 1.093824
+    max: 0.625, 0.41, 1.152647
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArtaecc824e9897d2d48511
+    surfaceAxis: XZ
+  - &id055
+    label: Column
+    min: -1.09375, -0.48, 1.064412
+    max: -0.84375, 0.41, 1.152647
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArt1fe0354196715fbf9469
+    surfaceAxis: XZ
+  - &id056
+    label: Column
+    min: -0.59375, -0.48, 1.064412
+    max: -0.5, 0.41, 1.093824
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArte57dc22ad6998cc775d9
+    surfaceAxis: XZ
+  - &id057
+    label: Spindle
+    min: -0.375, -0.54, 1.064412
+    max: 0.375, 0.55, 1.093824
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArte04f6f2ba50fbbf2cb43
+    surfaceAxis: XZ
+  - &id058
+    label: Column
+    min: 0.5, -0.48, 1.064412
+    max: 0.59375, 0.41, 1.093824
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArte57dc22ad6998cc775d9
+    surfaceAxis: XZ
+  - &id059
+    label: Column
+    min: 0.84375, -0.48, 1.064412
+    max: 1.09375, 0.41, 1.152647
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArtc40bf1070fced72f9ef0
+    surfaceAxis: XZ
+  - &id060
+    label: Column
+    min: -1.0625, -0.48, 1.035
+    max: -0.84375, 0.41, 1.064412
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArt3c5943c884bb76a2f4a2
+    surfaceAxis: XZ
+  - &id061
+    label: Column
+    min: -0.78125, -0.48, 1.035
+    max: -0.6875, 0.41, 1.182059
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArt89e0ed5554be0cf06562
+    surfaceAxis: XZ
+  - &id062
+    label: Column
+    min: 0.6875, -0.48, 1.035
+    max: 0.78125, 0.41, 1.182059
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArt08705337de50c67a5599
+    surfaceAxis: XZ
+  - &id063
+    label: Column
+    min: 0.84375, -0.48, 1.035
+    max: 1.0625, 0.41, 1.064412
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArt5fa78a94c927fb921afd
+    surfaceAxis: XZ
+  - &id064
+    label: Column
+    min: -1.0625, -0.48, 0.976176
+    max: -0.6875, 0.41, 1.035
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArtf09596206eba9e783f83
+    surfaceAxis: XZ
+  - &id065
+    label: Spindle
+    min: -0.40625, -0.54, 0.976176
+    max: 0.40625, 0.55, 1.064412
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArt41795c0a1761d434bbda
+    surfaceAxis: XZ
+  - &id066
+    label: Column
+    min: 0.6875, -0.48, 0.976176
+    max: 1.0625, 0.41, 1.035
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArte8025888bb7da6c5c04c
+    surfaceAxis: XZ
+  - &id067
+    label: Column
+    min: -1.125, -0.48, 0.917353
+    max: -0.65625, 0.41, 0.976176
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArt5daff5784071012f3861
+    surfaceAxis: XZ
+  - &id068
+    label: Spindle
+    min: -0.34375, -0.54, 0.917353
+    max: 0.34375, 0.55, 0.976176
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArt53142644fd44d14340eb
+    surfaceAxis: XZ
+  - &id069
+    label: Column
+    min: 0.65625, -0.48, 0.917353
+    max: 1.125, 0.41, 0.976176
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArt09965c99e5a38b18f610
+    surfaceAxis: XZ
+  - &id070
+    label: Spindle
+    min: -0.375, -0.54, 0.887941
+    max: 0.375, 0.55, 0.917353
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArt0345a2e1792f01868492
+    surfaceAxis: XZ
+  - &id071
+    label: Column
+    min: -1.125, -0.48, 0.858529
+    max: -0.6875, 0.41, 0.917353
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArt16e957b73b07e26634a1
+    surfaceAxis: XZ
+  - &id072
+    label: Column
+    min: 0.6875, -0.48, 0.858529
+    max: 1.125, 0.41, 0.917353
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArt300647d83276e66a19c8
+    surfaceAxis: XZ
+  - &id073
+    label: Column
+    min: -1.125, -0.48, 0.799706
+    max: -0.71875, 0.41, 0.858529
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArt0900b8104fbdd1d99691
+    surfaceAxis: XZ
+  - &id074
+    label: Spindle
+    min: -0.40625, -0.54, 0.799706
+    max: 0.40625, 0.55, 0.887941
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArt2cff1fcc698e3c5c6f35
+    surfaceAxis: XZ
+  - &id075
+    label: Column
+    min: 0.71875, -0.48, 0.799706
+    max: 1.125, 0.41, 0.858529
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArt2bedc624fae2ff6e7cb5
+    surfaceAxis: XZ
+  - &id076
+    label: Side bearing
+    min: -1.125, -0.78, 0.770294
+    max: -0.75, 0.67, 0.799706
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArt8a19dbf2bd5928c111e3
+    surfaceAxis: XZ
+  - &id077
+    label: Spindle
+    min: -0.34375, -0.54, 0.770294
+    max: 0.34375, 0.55, 0.799706
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArtd8f1a0a1e5c895129aeb
+    surfaceAxis: XZ
+  - &id078
+    label: Side bearing
+    min: 0.75, -0.78, 0.770294
+    max: 1.125, 0.67, 0.799706
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArt8a19dbf2bd5928c111e3
+    surfaceAxis: XZ
+  - &id079
+    label: Side bearing
+    min: -1.34375, -0.78, 0.740882
+    max: -1.21875, 0.67, 0.770294
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArtcda5369d43170de52a1c
+    surfaceAxis: XZ
+  - &id080
+    label: Side bearing
+    min: -1.15625, -0.78, 0.740882
+    max: -0.625, 0.67, 0.770294
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArt90f616b830cf5775dc3a
+    surfaceAxis: XZ
+  - &id081
+    label: Spindle
+    min: -0.28125, -0.54, 0.740882
+    max: 0.28125, 0.55, 0.770294
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArta17e037f3e2df30cacc6
+    surfaceAxis: XZ
+  - &id082
+    label: Side bearing
+    min: 0.625, -0.78, 0.740882
+    max: 1.15625, 0.67, 0.770294
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArtc1f048dd7ca27d382c77
+    surfaceAxis: XZ
+  - &id083
+    label: Side bearing
+    min: 1.21875, -0.78, 0.740882
+    max: 1.34375, 0.67, 0.770294
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArtcda5369d43170de52a1c
+    surfaceAxis: XZ
+  - &id084
+    label: Side bearing
+    min: -1.375, -0.78, 0.711471
+    max: -1.21875, 0.67, 0.740882
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArtb0ccbe08ff79a9a199bb
+    surfaceAxis: XZ
+  - &id085
+    label: Side bearing
+    min: -1.1875, -0.78, 0.711471
+    max: -0.59375, 0.67, 0.740882
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArt405999852ffa00f19b10
+    surfaceAxis: XZ
+  - &id086
+    label: Spindle
+    min: -0.25, -0.54, 0.711471
+    max: 0.25, 0.55, 0.740882
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArta401780d5f9f86ab8da1
+    surfaceAxis: XZ
+  - &id087
+    label: Side bearing
+    min: 0.59375, -0.78, 0.711471
+    max: 1.1875, 0.67, 0.740882
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArt6499df2fdccc5f46e1e2
+    surfaceAxis: XZ
+  - &id088
+    label: Side bearing
+    min: 1.21875, -0.78, 0.711471
+    max: 1.375, 0.67, 0.740882
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArtb7b3a29d63701063b15f
+    surfaceAxis: XZ
+  - &id089
+    label: Spindle
+    min: -0.28125, -0.54, 0.652647
+    max: 0.28125, 0.55, 0.711471
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArt929dca184ea669b95fff
+    surfaceAxis: XZ
+  - &id090
+    label: Center foot
+    min: -0.3125, -0.74, 0.535
+    max: 0.3125, 0.74, 0.652647
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArt5a84dac78ef0e8b5b8c1
+    surfaceAxis: XZ
+  - &id091
+    label: Center foot
+    min: -0.375, -0.74, 0.505588
+    max: 0.375, 0.74, 0.535
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArt232fc5c14aa4890f823c
+    surfaceAxis: XZ
+  - &id092
+    label: Side bearing
+    min: -1.375, -0.78, 0.446765
+    max: -0.5625, 0.67, 0.711471
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArt665f93b5342153a60966
+    surfaceAxis: XZ
+  - &id093
+    label: Side bearing
+    min: 0.5625, -0.78, 0.446765
+    max: 1.375, 0.67, 0.711471
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArt6dfd934be79b89ad7c04
+    surfaceAxis: XZ
+  - &id094
+    label: Side bearing
+    min: -1.4375, -0.78, 0.417353
+    max: -0.5, 0.67, 0.446765
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArtb56b88498229e00b6607
+    surfaceAxis: XZ
+  - &id095
+    label: Side bearing
+    min: 0.5, -0.78, 0.417353
+    max: 1.4375, 0.67, 0.446765
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArt07272e637d984e71f229
+    surfaceAxis: XZ
+  - &id096
+    label: Side bearing
+    min: -1.46875, -0.78, 0.329118
+    max: -0.46875, 0.67, 0.417353
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArtd4be0fb79d7c45ed5081
+    surfaceAxis: XZ
+  - &id097
+    label: Side bearing
+    min: 0.46875, -0.78, 0.329118
+    max: 1.46875, 0.67, 0.417353
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArt025cd5a36b069afad79e
+    surfaceAxis: XZ
+  - &id098
+    label: Side bearing
+    min: -1.375, -0.78, 0.270294
+    max: -0.5625, -0.26, 0.329118
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArta613e32dd0f998398e5b
+    surfaceAxis: XZ
+  - &id099
+    label: Side bearing
+    min: 0.5625, -0.78, 0.270294
+    max: 1.375, -0.26, 0.329118
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArt5fb1cd80fbb314cab012
+    surfaceAxis: XZ
+  - &id100
+    label: Side bearing
+    min: -1.4375, -0.78, 0.240882
+    max: -0.5, -0.26, 0.270294
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArt22376b029f3eff3af813
+    surfaceAxis: XZ
+  - &id101
+    label: Side bearing
+    min: 0.5, -0.78, 0.240882
+    max: 1.4375, -0.26, 0.270294
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArtf0dcc4b4ed189a079a14
+    surfaceAxis: XZ
+  - &id102
+    label: Center foot
+    min: -0.40625, -0.74, 0.211471
+    max: 0.40625, -0.53, 0.505588
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArt3f48570f32954a74fb47
+    surfaceAxis: XZ
+  - &id103
+    label: Center foot
+    min: -0.40625, -0.74, 0.182059
+    max: -0.21875, -0.53, 0.211471
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArtc3ff34467acee73b146d
+    surfaceAxis: XZ
+  - &id104
+    label: Center foot
+    min: 0.21875, -0.74, 0.182059
+    max: 0.40625, -0.53, 0.211471
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArt005d342de8542a091dab
+    surfaceAxis: XZ
+  - &id105
+    label: Side bearing
+    min: -1.46875, -0.78, 0.152647
+    max: -0.46875, -0.26, 0.240882
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArtc846a674458f1b188e80
+    surfaceAxis: XZ
+  - &id106
+    label: Side bearing
+    min: 0.46875, -0.78, 0.152647
+    max: 1.46875, -0.26, 0.240882
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArtfc4a556f66444a84be46
+    surfaceAxis: XZ
+  - &id107
+    label: Side bearing
+    min: -1.375, -0.78, 0.123235
+    max: -0.5625, -0.26, 0.152647
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArt8c1e228ff6690becf7db
+    surfaceAxis: XZ
+  - &id108
+    label: Side bearing
+    min: 0.5625, -0.78, 0.123235
+    max: 1.375, -0.26, 0.152647
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArt3f149109276ecf900fb9
+    surfaceAxis: XZ
+  - &id109
+    label: Side bearing
+    min: -1.34375, -0.78, 0.093824
+    max: -0.59375, -0.26, 0.123235
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArtb886cdbd94fd4c37a259
+    surfaceAxis: XZ
+  - &id110
+    label: Side bearing
+    min: 0.59375, -0.78, 0.093824
+    max: 1.34375, -0.26, 0.123235
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArt28ec7b1f850b325232ea
+    surfaceAxis: XZ
+  - &id111
+    label: Side bearing
+    min: -1.28125, -0.78, 0.064412
+    max: -0.625, -0.26, 0.093824
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArta1795f4a4a6161e06ebd
+    surfaceAxis: XZ
+  - &id112
+    label: Side bearing
+    min: 0.625, -0.78, 0.064412
+    max: 1.28125, -0.26, 0.093824
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArta1795f4a4a6161e06ebd
+    surfaceAxis: XZ
+  - &id113
+    label: Side bearing
+    min: -1.28125, -0.78, 0.035
+    max: -1.125, -0.26, 0.064412
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArte0b37b6bec2789d0cc57
+    surfaceAxis: XZ
+  - &id114
+    label: Rear foot
+    min: -1.28125, 0.26, 0.035
+    max: -1.125, 0.64, 0.329118
+    color: '#35363E'
+  - &id115
+    label: Side bearing
+    min: -0.78125, -0.78, 0.035
+    max: -0.625, -0.26, 0.064412
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArte0b37b6bec2789d0cc57
+    surfaceAxis: XZ
+  - &id116
+    label: Rear foot
+    min: -0.78125, 0.26, 0.035
+    max: -0.625, 0.64, 0.329118
+    color: '#35363E'
+  - &id117
+    label: Center foot
+    min: -0.40625, -0.74, 0.035
+    max: -0.28125, -0.53, 0.182059
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArtc2cd1693d9ed5b47fdd7
+    surfaceAxis: XZ
+  - &id118
+    label: Rear foot
+    min: -0.40625, 0.26, 0.035
+    max: -0.28125, 0.64, 0.505588
+    color: '#35363E'
+  - &id119
+    label: Center foot
+    min: 0.28125, -0.74, 0.035
+    max: 0.40625, -0.53, 0.182059
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArt2fb76370c3c91c2445aa
+    surfaceAxis: XZ
+  - &id120
+    label: Rear foot
+    min: 0.28125, 0.26, 0.035
+    max: 0.40625, 0.64, 0.505588
+    color: '#35363E'
+  - &id121
+    label: Side bearing
+    min: 0.625, -0.78, 0.035
+    max: 0.78125, -0.26, 0.064412
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArte0b37b6bec2789d0cc57
+    surfaceAxis: XZ
+  - &id122
+    label: Rear foot
+    min: 0.625, 0.26, 0.035
+    max: 0.78125, 0.64, 0.329118
+    color: '#35363E'
+  - &id123
+    label: Side bearing
+    min: 1.125, -0.78, 0.035
+    max: 1.28125, -0.26, 0.064412
+    color: '#FFFFFF'
+    surface: CMU3DBushGravityArte0b37b6bec2789d0cc57
+    surfaceAxis: XZ
+  - &id124
+    label: Rear foot
+    min: 1.125, 0.26, 0.035
+    max: 1.28125, 0.64, 0.329118
+    color: '#35363E'
+  - label: Field glow
+    min: -0.5, -0.575, 1.623235
+    max: 0.5, -0.565, 1.917353
+    color: '#FFFFFF'
+    unshaded: true
+    surface: CMU3DBushGravityArt5cc153c818ab070b5e48
+    surfaceAxis: XZ
+  - label: Field glow
+    min: -0.5, -0.575, 1.270294
+    max: -0.1875, -0.565, 1.623235
+    color: '#FFFFFF'
+    unshaded: true
+    surface: CMU3DBushGravityArta86e2f6fc3939f1081e2
+    surfaceAxis: XZ
+  - label: Field glow
+    min: 0.1875, -0.575, 1.270294
+    max: 0.5, -0.565, 1.623235
+    color: '#FFFFFF'
+    unshaded: true
+    surface: CMU3DBushGravityArt4edb526cd7c59d7b6900
+    surfaceAxis: XZ
+  - label: Field glow
+    min: -0.5, -0.575, 0.976176
+    max: 0.5, -0.565, 1.270294
+    color: '#FFFFFF'
+    unshaded: true
+    surface: CMU3DBushGravityArt071b11074566caa19712
+    surfaceAxis: XZ
+  spriteStates:
+    'on':
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      frames:
+      - parts: *id001
+      - parts:
+        - *id002
+        - *id003
+        - *id004
+        - *id005
+        - *id006
+        - *id007
+        - *id008
+        - *id009
+        - *id010
+        - *id011
+        - *id012
+        - *id013
+        - *id014
+        - *id015
+        - *id016
+        - *id017
+        - *id018
+        - *id019
+        - *id020
+        - *id021
+        - *id022
+        - *id023
+        - *id024
+        - *id025
+        - *id026
+        - *id027
+        - *id028
+        - *id029
+        - *id030
+        - *id031
+        - *id032
+        - *id033
+        - *id034
+        - *id035
+        - *id036
+        - *id037
+        - *id038
+        - *id039
+        - *id040
+        - *id041
+        - *id042
+        - *id043
+        - *id044
+        - *id045
+        - *id046
+        - *id047
+        - *id048
+        - *id049
+        - *id050
+        - *id051
+        - *id052
+        - *id053
+        - *id054
+        - *id055
+        - *id056
+        - *id057
+        - *id058
+        - *id059
+        - *id060
+        - *id061
+        - *id062
+        - *id063
+        - *id064
+        - *id065
+        - *id066
+        - *id067
+        - *id068
+        - *id069
+        - *id070
+        - *id071
+        - *id072
+        - *id073
+        - *id074
+        - *id075
+        - *id076
+        - *id077
+        - *id078
+        - *id079
+        - *id080
+        - *id081
+        - *id082
+        - *id083
+        - *id084
+        - *id085
+        - *id086
+        - *id087
+        - *id088
+        - *id089
+        - *id090
+        - *id091
+        - *id092
+        - *id093
+        - *id094
+        - *id095
+        - *id096
+        - *id097
+        - *id098
+        - *id099
+        - *id100
+        - *id101
+        - *id102
+        - *id103
+        - *id104
+        - *id105
+        - *id106
+        - *id107
+        - *id108
+        - *id109
+        - *id110
+        - *id111
+        - *id112
+        - *id113
+        - *id114
+        - *id115
+        - *id116
+        - *id117
+        - *id118
+        - *id119
+        - *id120
+        - *id121
+        - *id122
+        - *id123
+        - *id124
+        - label: Field glow
+          min: -0.5, -0.575, 1.623235
+          max: 0.5, -0.565, 1.917353
+          color: '#FFFFFF'
+          unshaded: true
+          surface: CMU3DBushGravityArtb241f3fbd50a1753960a
+          surfaceAxis: XZ
+        - label: Field glow
+          min: -0.5, -0.575, 1.270294
+          max: -0.1875, -0.565, 1.623235
+          color: '#FFFFFF'
+          unshaded: true
+          surface: CMU3DBushGravityArtc460a2cd6eb792a57ff4
+          surfaceAxis: XZ
+        - label: Field glow
+          min: 0.1875, -0.575, 1.270294
+          max: 0.5, -0.565, 1.623235
+          color: '#FFFFFF'
+          unshaded: true
+          surface: CMU3DBushGravityArtffdd71c303d148619337
+          surfaceAxis: XZ
+        - label: Field glow
+          min: -0.5, -0.575, 0.976176
+          max: 0.5, -0.565, 1.270294
+          color: '#FFFFFF'
+          unshaded: true
+          surface: CMU3DBushGravityArt435e1bfb85423e5b9898
+          surfaceAxis: XZ
+      - parts:
+        - *id002
+        - *id003
+        - *id004
+        - *id005
+        - *id006
+        - *id007
+        - *id008
+        - *id009
+        - *id010
+        - *id011
+        - *id012
+        - *id013
+        - *id014
+        - *id015
+        - *id016
+        - *id017
+        - *id018
+        - *id019
+        - *id020
+        - *id021
+        - *id022
+        - *id023
+        - *id024
+        - *id025
+        - *id026
+        - *id027
+        - *id028
+        - *id029
+        - *id030
+        - *id031
+        - *id032
+        - *id033
+        - *id034
+        - *id035
+        - *id036
+        - *id037
+        - *id038
+        - *id039
+        - *id040
+        - *id041
+        - *id042
+        - *id043
+        - *id044
+        - *id045
+        - *id046
+        - *id047
+        - *id048
+        - *id049
+        - *id050
+        - *id051
+        - *id052
+        - *id053
+        - *id054
+        - *id055
+        - *id056
+        - *id057
+        - *id058
+        - *id059
+        - *id060
+        - *id061
+        - *id062
+        - *id063
+        - *id064
+        - *id065
+        - *id066
+        - *id067
+        - *id068
+        - *id069
+        - *id070
+        - *id071
+        - *id072
+        - *id073
+        - *id074
+        - *id075
+        - *id076
+        - *id077
+        - *id078
+        - *id079
+        - *id080
+        - *id081
+        - *id082
+        - *id083
+        - *id084
+        - *id085
+        - *id086
+        - *id087
+        - *id088
+        - *id089
+        - *id090
+        - *id091
+        - *id092
+        - *id093
+        - *id094
+        - *id095
+        - *id096
+        - *id097
+        - *id098
+        - *id099
+        - *id100
+        - *id101
+        - *id102
+        - *id103
+        - *id104
+        - *id105
+        - *id106
+        - *id107
+        - *id108
+        - *id109
+        - *id110
+        - *id111
+        - *id112
+        - *id113
+        - *id114
+        - *id115
+        - *id116
+        - *id117
+        - *id118
+        - *id119
+        - *id120
+        - *id121
+        - *id122
+        - *id123
+        - *id124
+        - label: Field glow
+          min: -0.5, -0.575, 1.623235
+          max: 0.5, -0.565, 1.917353
+          color: '#FFFFFF'
+          unshaded: true
+          surface: CMU3DBushGravityArtfcccdbd90c6b93ca9cf1
+          surfaceAxis: XZ
+        - label: Field glow
+          min: -0.5, -0.575, 1.270294
+          max: -0.1875, -0.565, 1.623235
+          color: '#FFFFFF'
+          unshaded: true
+          surface: CMU3DBushGravityArt41acc1e2c4468c09b98a
+          surfaceAxis: XZ
+        - label: Field glow
+          min: 0.1875, -0.575, 1.270294
+          max: 0.5, -0.565, 1.623235
+          color: '#FFFFFF'
+          unshaded: true
+          surface: CMU3DBushGravityArt08e56c91b5d9d7b7a3e3
+          surfaceAxis: XZ
+        - label: Field glow
+          min: -0.5, -0.575, 0.976176
+          max: 0.5, -0.565, 1.270294
+          color: '#FFFFFF'
+          unshaded: true
+          surface: CMU3DBushGravityArt69fcd54f766854bbf661
+          surfaceAxis: XZ
+      - parts:
+        - *id002
+        - *id003
+        - *id004
+        - *id005
+        - *id006
+        - *id007
+        - *id008
+        - *id009
+        - *id010
+        - *id011
+        - *id012
+        - *id013
+        - *id014
+        - *id015
+        - *id016
+        - *id017
+        - *id018
+        - *id019
+        - *id020
+        - *id021
+        - *id022
+        - *id023
+        - *id024
+        - *id025
+        - *id026
+        - *id027
+        - *id028
+        - *id029
+        - *id030
+        - *id031
+        - *id032
+        - *id033
+        - *id034
+        - *id035
+        - *id036
+        - *id037
+        - *id038
+        - *id039
+        - *id040
+        - *id041
+        - *id042
+        - *id043
+        - *id044
+        - *id045
+        - *id046
+        - *id047
+        - *id048
+        - *id049
+        - *id050
+        - *id051
+        - *id052
+        - *id053
+        - *id054
+        - *id055
+        - *id056
+        - *id057
+        - *id058
+        - *id059
+        - *id060
+        - *id061
+        - *id062
+        - *id063
+        - *id064
+        - *id065
+        - *id066
+        - *id067
+        - *id068
+        - *id069
+        - *id070
+        - *id071
+        - *id072
+        - *id073
+        - *id074
+        - *id075
+        - *id076
+        - *id077
+        - *id078
+        - *id079
+        - *id080
+        - *id081
+        - *id082
+        - *id083
+        - *id084
+        - *id085
+        - *id086
+        - *id087
+        - *id088
+        - *id089
+        - *id090
+        - *id091
+        - *id092
+        - *id093
+        - *id094
+        - *id095
+        - *id096
+        - *id097
+        - *id098
+        - *id099
+        - *id100
+        - *id101
+        - *id102
+        - *id103
+        - *id104
+        - *id105
+        - *id106
+        - *id107
+        - *id108
+        - *id109
+        - *id110
+        - *id111
+        - *id112
+        - *id113
+        - *id114
+        - *id115
+        - *id116
+        - *id117
+        - *id118
+        - *id119
+        - *id120
+        - *id121
+        - *id122
+        - *id123
+        - *id124
+        - label: Field glow
+          min: -0.5, -0.575, 1.623235
+          max: 0.5, -0.565, 1.917353
+          color: '#FFFFFF'
+          unshaded: true
+          surface: CMU3DBushGravityArtfa3be21deeaaffbe97b4
+          surfaceAxis: XZ
+        - label: Field glow
+          min: -0.5, -0.575, 1.270294
+          max: -0.1875, -0.565, 1.623235
+          color: '#FFFFFF'
+          unshaded: true
+          surface: CMU3DBushGravityArt3e7e25cee0fbd9aee652
+          surfaceAxis: XZ
+        - label: Field glow
+          min: 0.1875, -0.575, 1.270294
+          max: 0.5, -0.565, 1.623235
+          color: '#FFFFFF'
+          unshaded: true
+          surface: CMU3DBushGravityArt00196156f6d8669d6e8a
+          surfaceAxis: XZ
+        - label: Field glow
+          min: -0.5, -0.575, 0.976176
+          max: 0.5, -0.565, 1.270294
+          color: '#FFFFFF'
+          unshaded: true
+          surface: CMU3DBushGravityArt9a6f07f0cc03460381ea
+          surfaceAxis: XZ
+    'off':
+      delays:
+      - 1
+      frames:
+      - parts:
+        - label: Field head
+          min: -0.03125, -0.31, 2.623235
+          max: 0.03125, 0.32, 2.652647
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArtb8fea3cf40b53aa51529
+          surfaceAxis: XZ
+        - label: Field head
+          min: -0.0625, -0.31, 2.593824
+          max: 0.0625, 0.32, 2.623235
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArta312812e8812d7f0cf42
+          surfaceAxis: XZ
+        - label: Field head
+          min: -0.09375, -0.31, 2.564412
+          max: 0.09375, 0.32, 2.593824
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArtebb9c34107a6b180629c
+          surfaceAxis: XZ
+        - label: Field head
+          min: -0.125, -0.31, 2.535
+          max: 0.125, 0.32, 2.564412
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArt72885764ca51def62756
+          surfaceAxis: XZ
+        - label: Field head
+          min: -0.15625, -0.31, 2.417353
+          max: 0.15625, 0.32, 2.535
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArt300d7b6577718878b0ce
+          surfaceAxis: XZ
+        - label: Field head
+          min: -0.1875, -0.31, 2.387941
+          max: 0.1875, 0.32, 2.417353
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArtee6d7afb618fa72b918d
+          surfaceAxis: XZ
+        - label: Field head
+          min: -0.21875, -0.31, 2.358529
+          max: 0.21875, 0.32, 2.387941
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArt664f88d02d82d65901fd
+          surfaceAxis: XZ
+        - label: Field head
+          min: -0.25, -0.31, 2.240882
+          max: 0.25, 0.32, 2.358529
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArt8f8a9b95896c1dfe1b57
+          surfaceAxis: XZ
+        - label: Field head
+          min: -0.21875, -0.31, 2.211471
+          max: 0.21875, 0.32, 2.240882
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArta94e15d19c8f9e4139af
+          surfaceAxis: XZ
+        - label: Coil
+          min: -0.59375, -0.62, 2.035
+          max: -0.5, 0.59, 2.064412
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArte57dc22ad6998cc775d9
+          surfaceAxis: XZ
+        - label: Coil
+          min: 0.5, -0.62, 2.035
+          max: 0.59375, 0.59, 2.064412
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArte57dc22ad6998cc775d9
+          surfaceAxis: XZ
+        - label: Coil
+          min: -0.59375, -0.62, 2.005588
+          max: -0.46875, 0.59, 2.035
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArtb35740b12102408c997e
+          surfaceAxis: XZ
+        - label: Coil
+          min: 0.46875, -0.62, 2.005588
+          max: 0.59375, 0.59, 2.035
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArt3dc63913bf0e25740b04
+          surfaceAxis: XZ
+        - label: Coil
+          min: -0.625, -0.62, 1.946765
+          max: -0.46875, 0.59, 2.005588
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArt6e4f1a8e171af4897c68
+          surfaceAxis: XZ
+        - label: Field head
+          min: -0.25, -0.31, 1.946765
+          max: 0.25, 0.32, 2.211471
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArta748a36dd55b52157d80
+          surfaceAxis: XZ
+        - label: Coil
+          min: 0.46875, -0.62, 1.946765
+          max: 0.625, 0.59, 2.005588
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArt5a1abc0c797b5d64f873
+          surfaceAxis: XZ
+        - label: Coil
+          min: -0.8125, -0.62, 1.917353
+          max: -0.75, 0.59, 1.946765
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArt586e8c18b44f444177d5
+          surfaceAxis: XZ
+        - label: Coil
+          min: -0.65625, -0.62, 1.917353
+          max: -0.46875, 0.59, 1.946765
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArt78024020b36ec2db0d14
+          surfaceAxis: XZ
+        - label: Field head
+          min: -0.21875, -0.31, 1.917353
+          max: 0.21875, 0.32, 1.946765
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArta94e15d19c8f9e4139af
+          surfaceAxis: XZ
+        - label: Coil
+          min: 0.46875, -0.62, 1.917353
+          max: 0.65625, 0.59, 1.946765
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArt8cc9a03268d04433b6c0
+          surfaceAxis: XZ
+        - label: Coil
+          min: 0.75, -0.62, 1.917353
+          max: 0.8125, 0.59, 1.946765
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArt586e8c18b44f444177d5
+          surfaceAxis: XZ
+        - label: Coil
+          min: -1.28125, -0.62, 1.858529
+          max: -1.1875, 0.59, 1.887941
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArt2c73de1b998026e0d434
+          surfaceAxis: XZ
+        - label: Coil
+          min: -1.125, -0.62, 1.858529
+          max: -1.0625, 0.59, 1.887941
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArtb8fea3cf40b53aa51529
+          surfaceAxis: XZ
+        - label: Coil
+          min: -1, -0.62, 1.858529
+          max: -0.90625, 0.59, 1.887941
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArt2c73de1b998026e0d434
+          surfaceAxis: XZ
+        - label: Coil
+          min: 0.90625, -0.62, 1.858529
+          max: 1, 0.59, 1.887941
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArt2c73de1b998026e0d434
+          surfaceAxis: XZ
+        - label: Coil
+          min: 1.0625, -0.62, 1.858529
+          max: 1.125, 0.59, 1.887941
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArtb8fea3cf40b53aa51529
+          surfaceAxis: XZ
+        - label: Coil
+          min: 1.1875, -0.62, 1.858529
+          max: 1.28125, 0.59, 1.887941
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArt2c73de1b998026e0d434
+          surfaceAxis: XZ
+        - label: Field head
+          min: -0.25, -0.31, 1.799706
+          max: 0.25, 0.32, 1.917353
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArt578612559dec2222ae89
+          surfaceAxis: XZ
+        - label: Field head
+          min: -0.21875, -0.31, 1.770294
+          max: 0.21875, 0.32, 1.799706
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArta94e15d19c8f9e4139af
+          surfaceAxis: XZ
+        - label: Coil
+          min: -1.3125, -0.62, 1.682059
+          max: -0.875, 0.59, 1.858529
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArt1e731709c3bc3b599532
+          surfaceAxis: XZ
+        - label: Coil
+          min: -0.84375, -0.62, 1.682059
+          max: -0.46875, 0.59, 1.917353
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArt3bf4dba60714e451ef04
+          surfaceAxis: XZ
+        - label: Field head
+          min: -0.1875, -0.31, 1.682059
+          max: 0.1875, 0.32, 1.770294
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArtf011123362bbacdf6d16
+          surfaceAxis: XZ
+        - label: Coil
+          min: 0.46875, -0.62, 1.682059
+          max: 0.84375, 0.59, 1.917353
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArt011145d07874a1d14541
+          surfaceAxis: XZ
+        - label: Coil
+          min: 0.875, -0.62, 1.682059
+          max: 1.3125, 0.59, 1.858529
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArt1e731709c3bc3b599532
+          surfaceAxis: XZ
+        - label: Coil
+          min: -1.34375, -0.62, 1.652647
+          max: -0.46875, 0.59, 1.682059
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArt0ce7ca468d3c41f0cd9b
+          surfaceAxis: XZ
+        - label: Coil
+          min: 0.46875, -0.62, 1.652647
+          max: 1.34375, 0.59, 1.682059
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArt574c521c3c46ff7cfb34
+          surfaceAxis: XZ
+        - label: Field head
+          min: -0.15625, -0.31, 1.623235
+          max: 0.15625, 0.32, 1.682059
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArtb066f7b2f7abbe2590f5
+          surfaceAxis: XZ
+        - label: Spindle
+          min: -0.1875, -0.54, 1.505588
+          max: 0.1875, 0.55, 1.623235
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArt0865d57f62467692cad3
+          surfaceAxis: XZ
+        - label: Spindle
+          min: -0.28125, -0.54, 1.417353
+          max: 0.28125, 0.55, 1.505588
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArt72d50de6f9b79db39fff
+          surfaceAxis: XZ
+        - label: Spindle
+          min: -0.3125, -0.54, 1.387941
+          max: 0.3125, 0.55, 1.417353
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArt1a4abbee00f247d283dc
+          surfaceAxis: XZ
+        - label: Coil
+          min: -1.375, -0.62, 1.299706
+          max: -0.46875, 0.59, 1.652647
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArtadc0f656ced9be570a30
+          surfaceAxis: XZ
+        - label: Spindle
+          min: -0.34375, -0.54, 1.299706
+          max: 0.34375, 0.55, 1.387941
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArtf3519bdd17fc9c0d0814
+          surfaceAxis: XZ
+        - label: Coil
+          min: 0.46875, -0.62, 1.299706
+          max: 1.375, 0.59, 1.652647
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArt7364affb57f1de8f80c2
+          surfaceAxis: XZ
+        - label: Spindle
+          min: -0.375, -0.54, 1.270294
+          max: 0.375, 0.55, 1.299706
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArt2a026c06956bf66f3a86
+          surfaceAxis: XZ
+        - label: Coil
+          min: -1.28125, -0.62, 1.211471
+          max: -0.46875, 0.59, 1.299706
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArt1c0abb3ffc666f5bf03b
+          surfaceAxis: XZ
+        - label: Coil
+          min: 0.46875, -0.62, 1.211471
+          max: 1.28125, 0.59, 1.299706
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArt8d9a00cdc9a6fc096e8c
+          surfaceAxis: XZ
+        - label: Column
+          min: -1.1875, -0.48, 1.182059
+          max: -0.84375, 0.41, 1.211471
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArtfb90796fa52a588a3b5f
+          surfaceAxis: XZ
+        - label: Column
+          min: -0.65625, -0.48, 1.182059
+          max: -0.46875, 0.41, 1.211471
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArta543b798ce3fb45056ae
+          surfaceAxis: XZ
+        - label: Column
+          min: 0.46875, -0.48, 1.182059
+          max: 0.65625, 0.41, 1.211471
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArt5525a7fe5d1ace0086e5
+          surfaceAxis: XZ
+        - label: Column
+          min: 0.84375, -0.48, 1.182059
+          max: 1.21875, 0.41, 1.211471
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArt6eadff728c9b91f1da45
+          surfaceAxis: XZ
+        - label: Column
+          min: -0.625, -0.48, 1.123235
+          max: -0.46875, 0.41, 1.182059
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArt3fea7c607c12011eb6d0
+          surfaceAxis: XZ
+        - label: Spindle
+          min: -0.40625, -0.54, 1.123235
+          max: 0.40625, 0.55, 1.270294
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArtde2a9677b3a8d60f0c84
+          surfaceAxis: XZ
+        - label: Column
+          min: 0.46875, -0.48, 1.123235
+          max: 0.625, 0.41, 1.182059
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArtc703b1a7e0ee85ba8cc3
+          surfaceAxis: XZ
+        - label: Column
+          min: -1.09375, -0.48, 1.093824
+          max: -0.84375, 0.41, 1.182059
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArt1fe0354196715fbf9469
+          surfaceAxis: XZ
+        - label: Column
+          min: -0.59375, -0.48, 1.093824
+          max: -0.5, 0.41, 1.123235
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArte57dc22ad6998cc775d9
+          surfaceAxis: XZ
+        - label: Spindle
+          min: -0.375, -0.54, 1.093824
+          max: 0.375, 0.55, 1.123235
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArte04f6f2ba50fbbf2cb43
+          surfaceAxis: XZ
+        - label: Column
+          min: 0.5, -0.48, 1.093824
+          max: 0.59375, 0.41, 1.123235
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArte57dc22ad6998cc775d9
+          surfaceAxis: XZ
+        - label: Column
+          min: 0.84375, -0.48, 1.093824
+          max: 1.09375, 0.41, 1.182059
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArtc40bf1070fced72f9ef0
+          surfaceAxis: XZ
+        - label: Column
+          min: -1.0625, -0.48, 1.064412
+          max: -0.84375, 0.41, 1.093824
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArt3c5943c884bb76a2f4a2
+          surfaceAxis: XZ
+        - label: Column
+          min: -0.78125, -0.48, 1.064412
+          max: -0.6875, 0.41, 1.211471
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArt89e0ed5554be0cf06562
+          surfaceAxis: XZ
+        - label: Column
+          min: 0.6875, -0.48, 1.064412
+          max: 0.78125, 0.41, 1.211471
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArt08705337de50c67a5599
+          surfaceAxis: XZ
+        - label: Column
+          min: 0.84375, -0.48, 1.064412
+          max: 1.0625, 0.41, 1.093824
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArt5fa78a94c927fb921afd
+          surfaceAxis: XZ
+        - label: Spindle
+          min: -0.40625, -0.54, 1.005588
+          max: 0.40625, 0.55, 1.093824
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArt41795c0a1761d434bbda
+          surfaceAxis: XZ
+        - label: Column
+          min: 0.6875, -0.48, 1.005588
+          max: 1.0625, 0.41, 1.064412
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArte8025888bb7da6c5c04c
+          surfaceAxis: XZ
+        - label: Column
+          min: -1.0625, -0.48, 0.976176
+          max: -0.6875, 0.41, 1.064412
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArt231fe3ae62ba9550a6e0
+          surfaceAxis: XZ
+        - label: Column
+          min: 0.6875, -0.48, 0.976176
+          max: 1.09375, 0.41, 1.005588
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArtc2bae281a6ad641cf995
+          surfaceAxis: XZ
+        - label: Column
+          min: -1.125, -0.48, 0.917353
+          max: -0.65625, 0.41, 0.976176
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArt5daff5784071012f3861
+          surfaceAxis: XZ
+        - label: Spindle
+          min: -0.34375, -0.54, 0.917353
+          max: 0.34375, 0.55, 1.005588
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArtc5b7dfebe0ebfd4faf92
+          surfaceAxis: XZ
+        - label: Column
+          min: 0.65625, -0.48, 0.917353
+          max: 1.125, 0.41, 0.976176
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArt09965c99e5a38b18f610
+          surfaceAxis: XZ
+        - label: Spindle
+          min: -0.375, -0.54, 0.887941
+          max: 0.375, 0.55, 0.917353
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArt0345a2e1792f01868492
+          surfaceAxis: XZ
+        - label: Column
+          min: -1.125, -0.48, 0.858529
+          max: -0.6875, 0.41, 0.917353
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArt16e957b73b07e26634a1
+          surfaceAxis: XZ
+        - label: Column
+          min: 0.6875, -0.48, 0.858529
+          max: 1.125, 0.41, 0.917353
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArt300647d83276e66a19c8
+          surfaceAxis: XZ
+        - label: Column
+          min: -1.125, -0.48, 0.799706
+          max: -0.71875, 0.41, 0.858529
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArt0900b8104fbdd1d99691
+          surfaceAxis: XZ
+        - label: Spindle
+          min: -0.40625, -0.54, 0.799706
+          max: 0.40625, 0.55, 0.887941
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArt2cff1fcc698e3c5c6f35
+          surfaceAxis: XZ
+        - label: Column
+          min: 0.71875, -0.48, 0.799706
+          max: 1.125, 0.41, 0.858529
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArt2bedc624fae2ff6e7cb5
+          surfaceAxis: XZ
+        - label: Side bearing
+          min: -1.125, -0.78, 0.770294
+          max: -0.75, 0.67, 0.799706
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArt8a19dbf2bd5928c111e3
+          surfaceAxis: XZ
+        - label: Spindle
+          min: -0.34375, -0.54, 0.770294
+          max: 0.34375, 0.55, 0.799706
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArtd8f1a0a1e5c895129aeb
+          surfaceAxis: XZ
+        - label: Side bearing
+          min: 0.75, -0.78, 0.770294
+          max: 1.125, 0.67, 0.799706
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArt8a19dbf2bd5928c111e3
+          surfaceAxis: XZ
+        - label: Side bearing
+          min: -1.34375, -0.78, 0.740882
+          max: -1.21875, 0.67, 0.770294
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArtcda5369d43170de52a1c
+          surfaceAxis: XZ
+        - label: Side bearing
+          min: -1.15625, -0.78, 0.740882
+          max: -0.625, 0.67, 0.770294
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArt90f616b830cf5775dc3a
+          surfaceAxis: XZ
+        - label: Spindle
+          min: -0.28125, -0.54, 0.740882
+          max: 0.28125, 0.55, 0.770294
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArta17e037f3e2df30cacc6
+          surfaceAxis: XZ
+        - label: Side bearing
+          min: 0.625, -0.78, 0.740882
+          max: 1.15625, 0.67, 0.770294
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArtc1f048dd7ca27d382c77
+          surfaceAxis: XZ
+        - label: Side bearing
+          min: 1.21875, -0.78, 0.740882
+          max: 1.34375, 0.67, 0.770294
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArtcda5369d43170de52a1c
+          surfaceAxis: XZ
+        - label: Side bearing
+          min: -1.375, -0.78, 0.711471
+          max: -1.21875, 0.67, 0.740882
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArtb0ccbe08ff79a9a199bb
+          surfaceAxis: XZ
+        - label: Side bearing
+          min: -1.1875, -0.78, 0.711471
+          max: -0.59375, 0.67, 0.740882
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArt405999852ffa00f19b10
+          surfaceAxis: XZ
+        - label: Spindle
+          min: -0.25, -0.54, 0.711471
+          max: 0.25, 0.55, 0.740882
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArta401780d5f9f86ab8da1
+          surfaceAxis: XZ
+        - label: Side bearing
+          min: 0.59375, -0.78, 0.711471
+          max: 1.1875, 0.67, 0.740882
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArt6499df2fdccc5f46e1e2
+          surfaceAxis: XZ
+        - label: Side bearing
+          min: 1.21875, -0.78, 0.711471
+          max: 1.375, 0.67, 0.740882
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArtb7b3a29d63701063b15f
+          surfaceAxis: XZ
+        - label: Spindle
+          min: -0.28125, -0.54, 0.652647
+          max: 0.28125, 0.55, 0.711471
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArt929dca184ea669b95fff
+          surfaceAxis: XZ
+        - label: Center foot
+          min: -0.3125, -0.74, 0.535
+          max: 0.3125, 0.74, 0.652647
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArt5a84dac78ef0e8b5b8c1
+          surfaceAxis: XZ
+        - label: Center foot
+          min: -0.375, -0.74, 0.505588
+          max: 0.375, 0.74, 0.535
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArt232fc5c14aa4890f823c
+          surfaceAxis: XZ
+        - label: Side bearing
+          min: -1.375, -0.78, 0.446765
+          max: -0.5625, 0.67, 0.711471
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArt665f93b5342153a60966
+          surfaceAxis: XZ
+        - label: Side bearing
+          min: 0.5625, -0.78, 0.446765
+          max: 1.375, 0.67, 0.711471
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArt6dfd934be79b89ad7c04
+          surfaceAxis: XZ
+        - label: Side bearing
+          min: -1.4375, -0.78, 0.417353
+          max: -0.5, 0.67, 0.446765
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArtb56b88498229e00b6607
+          surfaceAxis: XZ
+        - label: Side bearing
+          min: 0.5, -0.78, 0.417353
+          max: 1.4375, 0.67, 0.446765
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArt07272e637d984e71f229
+          surfaceAxis: XZ
+        - label: Side bearing
+          min: -1.46875, -0.78, 0.329118
+          max: -0.46875, 0.67, 0.417353
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArt2fdbec8b692d52afb64a
+          surfaceAxis: XZ
+        - label: Side bearing
+          min: 0.46875, -0.78, 0.329118
+          max: 1.46875, 0.67, 0.417353
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArtf2915d3e73d63583e0e2
+          surfaceAxis: XZ
+        - label: Side bearing
+          min: -1.375, -0.78, 0.270294
+          max: -0.5625, -0.26, 0.329118
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArta613e32dd0f998398e5b
+          surfaceAxis: XZ
+        - label: Side bearing
+          min: 0.5625, -0.78, 0.270294
+          max: 1.375, -0.26, 0.329118
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArt5fb1cd80fbb314cab012
+          surfaceAxis: XZ
+        - label: Side bearing
+          min: -1.4375, -0.78, 0.240882
+          max: -0.5, -0.26, 0.270294
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArt22376b029f3eff3af813
+          surfaceAxis: XZ
+        - label: Side bearing
+          min: 0.5, -0.78, 0.240882
+          max: 1.4375, -0.26, 0.270294
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArtf0dcc4b4ed189a079a14
+          surfaceAxis: XZ
+        - label: Center foot
+          min: -0.40625, -0.74, 0.211471
+          max: 0.40625, -0.53, 0.505588
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArt3f48570f32954a74fb47
+          surfaceAxis: XZ
+        - label: Center foot
+          min: -0.40625, -0.74, 0.182059
+          max: -0.21875, -0.53, 0.211471
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArtc3ff34467acee73b146d
+          surfaceAxis: XZ
+        - label: Center foot
+          min: 0.21875, -0.74, 0.182059
+          max: 0.40625, -0.53, 0.211471
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArt005d342de8542a091dab
+          surfaceAxis: XZ
+        - label: Side bearing
+          min: -1.46875, -0.78, 0.152647
+          max: -0.46875, -0.26, 0.240882
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArtc846a674458f1b188e80
+          surfaceAxis: XZ
+        - label: Side bearing
+          min: 0.46875, -0.78, 0.152647
+          max: 1.46875, -0.26, 0.240882
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArtfc4a556f66444a84be46
+          surfaceAxis: XZ
+        - label: Side bearing
+          min: -1.375, -0.78, 0.123235
+          max: -0.5625, -0.26, 0.152647
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArt8c1e228ff6690becf7db
+          surfaceAxis: XZ
+        - label: Side bearing
+          min: 0.5625, -0.78, 0.123235
+          max: 1.375, -0.26, 0.152647
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArt3f149109276ecf900fb9
+          surfaceAxis: XZ
+        - label: Side bearing
+          min: -1.34375, -0.78, 0.093824
+          max: -0.59375, -0.26, 0.123235
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArtb886cdbd94fd4c37a259
+          surfaceAxis: XZ
+        - label: Side bearing
+          min: 0.59375, -0.78, 0.093824
+          max: 1.34375, -0.26, 0.123235
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArt28ec7b1f850b325232ea
+          surfaceAxis: XZ
+        - label: Side bearing
+          min: -1.28125, -0.78, 0.064412
+          max: -0.625, -0.26, 0.093824
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArta1795f4a4a6161e06ebd
+          surfaceAxis: XZ
+        - label: Side bearing
+          min: 0.625, -0.78, 0.064412
+          max: 1.28125, -0.26, 0.093824
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArta1795f4a4a6161e06ebd
+          surfaceAxis: XZ
+        - label: Side bearing
+          min: -1.28125, -0.78, 0.035
+          max: -1.125, -0.26, 0.064412
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArte0b37b6bec2789d0cc57
+          surfaceAxis: XZ
+        - label: Rear foot
+          min: -1.28125, 0.26, 0.035
+          max: -1.125, 0.64, 0.329118
+          color: '#35363E'
+        - label: Side bearing
+          min: -0.78125, -0.78, 0.035
+          max: -0.625, -0.26, 0.064412
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArte0b37b6bec2789d0cc57
+          surfaceAxis: XZ
+        - label: Rear foot
+          min: -0.78125, 0.26, 0.035
+          max: -0.625, 0.64, 0.329118
+          color: '#35363E'
+        - label: Center foot
+          min: -0.40625, -0.74, 0.035
+          max: -0.28125, -0.53, 0.182059
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArtc2cd1693d9ed5b47fdd7
+          surfaceAxis: XZ
+        - label: Rear foot
+          min: -0.40625, 0.26, 0.035
+          max: -0.28125, 0.64, 0.505588
+          color: '#35363E'
+        - label: Center foot
+          min: 0.28125, -0.74, 0.035
+          max: 0.40625, -0.53, 0.182059
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArt2fb76370c3c91c2445aa
+          surfaceAxis: XZ
+        - label: Rear foot
+          min: 0.28125, 0.26, 0.035
+          max: 0.40625, 0.64, 0.505588
+          color: '#35363E'
+        - label: Side bearing
+          min: 0.625, -0.78, 0.035
+          max: 0.78125, -0.26, 0.064412
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArte0b37b6bec2789d0cc57
+          surfaceAxis: XZ
+        - label: Rear foot
+          min: 0.625, 0.26, 0.035
+          max: 0.78125, 0.64, 0.329118
+          color: '#35363E'
+        - label: Side bearing
+          min: 1.125, -0.78, 0.035
+          max: 1.28125, -0.26, 0.064412
+          color: '#FFFFFF'
+          surface: CMU3DBushGravityArte0b37b6bec2789d0cc57
+          surfaceAxis: XZ
+        - label: Rear foot
+          min: 1.125, 0.26, 0.035
+          max: 1.28125, 0.64, 0.329118
+          color: '#35363E'
+  description: Stock three-tile housing, bearings and luminous core on the .035 catwalk. Depth inferred from the
+    three-tile footprint, .63 to 1.48 tiles by segment. The split front and rear feet straddle the cable and crossing
+    sleeves. Vertical scale 34 pixels per tile under the ceiling.
+- type: cmu3DSurface
+  id: CMU3DBushGravityArtb8fea3cf40b53aa51529
+  atlasIndex: 24416
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArtb8fea3cf40b53aa51529.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArta312812e8812d7f0cf42
+  atlasIndex: 24417
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArta312812e8812d7f0cf42.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArtebb9c34107a6b180629c
+  atlasIndex: 24418
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArtebb9c34107a6b180629c.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArt72885764ca51def62756
+  atlasIndex: 24419
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArt72885764ca51def62756.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArt300d7b6577718878b0ce
+  atlasIndex: 24420
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArt300d7b6577718878b0ce.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArtee6d7afb618fa72b918d
+  atlasIndex: 24421
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArtee6d7afb618fa72b918d.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArt664f88d02d82d65901fd
+  atlasIndex: 24422
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArt664f88d02d82d65901fd.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArt32f3122dea96f979f477
+  atlasIndex: 24423
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArt32f3122dea96f979f477.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArt1e2d0affe6077be06441
+  atlasIndex: 24424
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArt1e2d0affe6077be06441.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArte57dc22ad6998cc775d9
+  atlasIndex: 24425
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArte57dc22ad6998cc775d9.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArt13eb5730b585fd388d17
+  atlasIndex: 24426
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArt13eb5730b585fd388d17.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArt7818bce6f44a5a227e33
+  atlasIndex: 24427
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArt7818bce6f44a5a227e33.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArtbb5ce3b5ca0f13c44ab5
+  atlasIndex: 24428
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArtbb5ce3b5ca0f13c44ab5.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArt2a96cb2be9b5f418aadd
+  atlasIndex: 24429
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArt2a96cb2be9b5f418aadd.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArt2fe6daea85dffe8ef8af
+  atlasIndex: 24430
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArt2fe6daea85dffe8ef8af.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArt586e8c18b44f444177d5
+  atlasIndex: 24431
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArt586e8c18b44f444177d5.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArt7e22a69beddabcf7ad35
+  atlasIndex: 24432
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArt7e22a69beddabcf7ad35.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArta1ba044b383a9d25f8c4
+  atlasIndex: 24433
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArta1ba044b383a9d25f8c4.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArt2c73de1b998026e0d434
+  atlasIndex: 24434
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArt2c73de1b998026e0d434.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArtf0ebe12026671590ce71
+  atlasIndex: 24435
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArtf0ebe12026671590ce71.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArt1e731709c3bc3b599532
+  atlasIndex: 24436
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArt1e731709c3bc3b599532.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArtc5ae3f575ed5ec885e0d
+  atlasIndex: 24437
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArtc5ae3f575ed5ec885e0d.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArt904910b5fc6277d8a28d
+  atlasIndex: 24438
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArt904910b5fc6277d8a28d.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArtdcbe86fba589b13618a1
+  atlasIndex: 24439
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArtdcbe86fba589b13618a1.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArte13a138b3145f4102051
+  atlasIndex: 24440
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArte13a138b3145f4102051.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArt5edd2771ec7707c38158
+  atlasIndex: 24441
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArt5edd2771ec7707c38158.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArtb066f7b2f7abbe2590f5
+  atlasIndex: 24442
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArtb066f7b2f7abbe2590f5.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArt0865d57f62467692cad3
+  atlasIndex: 24443
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArt0865d57f62467692cad3.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArt72d50de6f9b79db39fff
+  atlasIndex: 24444
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArt72d50de6f9b79db39fff.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArt1a4abbee00f247d283dc
+  atlasIndex: 24445
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArt1a4abbee00f247d283dc.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArt260d385ca3a64e6f09de
+  atlasIndex: 24446
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArt260d385ca3a64e6f09de.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArtf3519bdd17fc9c0d0814
+  atlasIndex: 24447
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArtf3519bdd17fc9c0d0814.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArt2849965000d5c8eae70a
+  atlasIndex: 24448
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArt2849965000d5c8eae70a.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArt2a026c06956bf66f3a86
+  atlasIndex: 24449
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArt2a026c06956bf66f3a86.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArtcc5f233927051b36afa4
+  atlasIndex: 24450
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArtcc5f233927051b36afa4.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArte288e6ccd67a9779210e
+  atlasIndex: 24451
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArte288e6ccd67a9779210e.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArtfb90796fa52a588a3b5f
+  atlasIndex: 24452
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArtfb90796fa52a588a3b5f.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArtc28b79aa86f16733828b
+  atlasIndex: 24453
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArtc28b79aa86f16733828b.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArt825942ad3965af27649d
+  atlasIndex: 24454
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArt825942ad3965af27649d.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArt6eadff728c9b91f1da45
+  atlasIndex: 24455
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArt6eadff728c9b91f1da45.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArt9606f6fc7f81e3a69c69
+  atlasIndex: 24456
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArt9606f6fc7f81e3a69c69.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArtde2a9677b3a8d60f0c84
+  atlasIndex: 24457
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArtde2a9677b3a8d60f0c84.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArtaecc824e9897d2d48511
+  atlasIndex: 24458
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArtaecc824e9897d2d48511.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArt1fe0354196715fbf9469
+  atlasIndex: 24459
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArt1fe0354196715fbf9469.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArte04f6f2ba50fbbf2cb43
+  atlasIndex: 24460
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArte04f6f2ba50fbbf2cb43.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArtc40bf1070fced72f9ef0
+  atlasIndex: 24461
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArtc40bf1070fced72f9ef0.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArt3c5943c884bb76a2f4a2
+  atlasIndex: 24462
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArt3c5943c884bb76a2f4a2.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArt89e0ed5554be0cf06562
+  atlasIndex: 24463
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArt89e0ed5554be0cf06562.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArt08705337de50c67a5599
+  atlasIndex: 24464
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArt08705337de50c67a5599.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArt5fa78a94c927fb921afd
+  atlasIndex: 24465
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArt5fa78a94c927fb921afd.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArtf09596206eba9e783f83
+  atlasIndex: 24466
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArtf09596206eba9e783f83.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArt41795c0a1761d434bbda
+  atlasIndex: 24467
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArt41795c0a1761d434bbda.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArte8025888bb7da6c5c04c
+  atlasIndex: 24468
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArte8025888bb7da6c5c04c.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArt5daff5784071012f3861
+  atlasIndex: 24469
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArt5daff5784071012f3861.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArt53142644fd44d14340eb
+  atlasIndex: 24470
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArt53142644fd44d14340eb.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArt09965c99e5a38b18f610
+  atlasIndex: 24471
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArt09965c99e5a38b18f610.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArt0345a2e1792f01868492
+  atlasIndex: 24472
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArt0345a2e1792f01868492.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArt16e957b73b07e26634a1
+  atlasIndex: 24473
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArt16e957b73b07e26634a1.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArt300647d83276e66a19c8
+  atlasIndex: 24474
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArt300647d83276e66a19c8.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArt0900b8104fbdd1d99691
+  atlasIndex: 24475
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArt0900b8104fbdd1d99691.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArt2cff1fcc698e3c5c6f35
+  atlasIndex: 24476
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArt2cff1fcc698e3c5c6f35.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArt2bedc624fae2ff6e7cb5
+  atlasIndex: 24477
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArt2bedc624fae2ff6e7cb5.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArt8a19dbf2bd5928c111e3
+  atlasIndex: 24478
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArt8a19dbf2bd5928c111e3.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArtd8f1a0a1e5c895129aeb
+  atlasIndex: 24479
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArtd8f1a0a1e5c895129aeb.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArtcda5369d43170de52a1c
+  atlasIndex: 24480
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArtcda5369d43170de52a1c.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArt90f616b830cf5775dc3a
+  atlasIndex: 24481
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArt90f616b830cf5775dc3a.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArta17e037f3e2df30cacc6
+  atlasIndex: 24482
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArta17e037f3e2df30cacc6.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArtc1f048dd7ca27d382c77
+  atlasIndex: 24483
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArtc1f048dd7ca27d382c77.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArtb0ccbe08ff79a9a199bb
+  atlasIndex: 24484
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArtb0ccbe08ff79a9a199bb.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArt405999852ffa00f19b10
+  atlasIndex: 24485
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArt405999852ffa00f19b10.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArta401780d5f9f86ab8da1
+  atlasIndex: 24486
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArta401780d5f9f86ab8da1.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArt6499df2fdccc5f46e1e2
+  atlasIndex: 24487
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArt6499df2fdccc5f46e1e2.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArtb7b3a29d63701063b15f
+  atlasIndex: 24488
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArtb7b3a29d63701063b15f.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArt929dca184ea669b95fff
+  atlasIndex: 24489
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArt929dca184ea669b95fff.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArt5a84dac78ef0e8b5b8c1
+  atlasIndex: 24490
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArt5a84dac78ef0e8b5b8c1.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArt232fc5c14aa4890f823c
+  atlasIndex: 24491
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArt232fc5c14aa4890f823c.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArt665f93b5342153a60966
+  atlasIndex: 24492
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArt665f93b5342153a60966.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArt6dfd934be79b89ad7c04
+  atlasIndex: 24493
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArt6dfd934be79b89ad7c04.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArtb56b88498229e00b6607
+  atlasIndex: 24494
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArtb56b88498229e00b6607.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArt07272e637d984e71f229
+  atlasIndex: 24495
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArt07272e637d984e71f229.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArtd4be0fb79d7c45ed5081
+  atlasIndex: 24496
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArtd4be0fb79d7c45ed5081.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArt025cd5a36b069afad79e
+  atlasIndex: 24497
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArt025cd5a36b069afad79e.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArta613e32dd0f998398e5b
+  atlasIndex: 24498
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArta613e32dd0f998398e5b.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArt5fb1cd80fbb314cab012
+  atlasIndex: 24499
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArt5fb1cd80fbb314cab012.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArt22376b029f3eff3af813
+  atlasIndex: 24500
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArt22376b029f3eff3af813.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArtf0dcc4b4ed189a079a14
+  atlasIndex: 24501
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArtf0dcc4b4ed189a079a14.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArt3f48570f32954a74fb47
+  atlasIndex: 24502
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArt3f48570f32954a74fb47.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArtc3ff34467acee73b146d
+  atlasIndex: 24503
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArtc3ff34467acee73b146d.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArt005d342de8542a091dab
+  atlasIndex: 24504
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArt005d342de8542a091dab.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArtc846a674458f1b188e80
+  atlasIndex: 24505
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArtc846a674458f1b188e80.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArtfc4a556f66444a84be46
+  atlasIndex: 24506
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArtfc4a556f66444a84be46.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArt8c1e228ff6690becf7db
+  atlasIndex: 24507
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArt8c1e228ff6690becf7db.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArt3f149109276ecf900fb9
+  atlasIndex: 24508
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArt3f149109276ecf900fb9.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArtb886cdbd94fd4c37a259
+  atlasIndex: 24509
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArtb886cdbd94fd4c37a259.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArt28ec7b1f850b325232ea
+  atlasIndex: 24510
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArt28ec7b1f850b325232ea.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArta1795f4a4a6161e06ebd
+  atlasIndex: 24511
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArta1795f4a4a6161e06ebd.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArte0b37b6bec2789d0cc57
+  atlasIndex: 24512
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArte0b37b6bec2789d0cc57.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArtc2cd1693d9ed5b47fdd7
+  atlasIndex: 24513
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArtc2cd1693d9ed5b47fdd7.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArt2fb76370c3c91c2445aa
+  atlasIndex: 24514
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArt2fb76370c3c91c2445aa.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArt8f8a9b95896c1dfe1b57
+  atlasIndex: 24515
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArt8f8a9b95896c1dfe1b57.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArta94e15d19c8f9e4139af
+  atlasIndex: 24516
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArta94e15d19c8f9e4139af.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArtb35740b12102408c997e
+  atlasIndex: 24517
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArtb35740b12102408c997e.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArt3dc63913bf0e25740b04
+  atlasIndex: 24518
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArt3dc63913bf0e25740b04.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArt6e4f1a8e171af4897c68
+  atlasIndex: 24519
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArt6e4f1a8e171af4897c68.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArta748a36dd55b52157d80
+  atlasIndex: 24520
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArta748a36dd55b52157d80.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArt5a1abc0c797b5d64f873
+  atlasIndex: 24521
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArt5a1abc0c797b5d64f873.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArt78024020b36ec2db0d14
+  atlasIndex: 24522
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArt78024020b36ec2db0d14.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArt8cc9a03268d04433b6c0
+  atlasIndex: 24523
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArt8cc9a03268d04433b6c0.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArt578612559dec2222ae89
+  atlasIndex: 24524
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArt578612559dec2222ae89.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArt3bf4dba60714e451ef04
+  atlasIndex: 24525
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArt3bf4dba60714e451ef04.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArtf011123362bbacdf6d16
+  atlasIndex: 24526
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArtf011123362bbacdf6d16.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArt011145d07874a1d14541
+  atlasIndex: 24527
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArt011145d07874a1d14541.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArt0ce7ca468d3c41f0cd9b
+  atlasIndex: 24528
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArt0ce7ca468d3c41f0cd9b.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArt574c521c3c46ff7cfb34
+  atlasIndex: 24529
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArt574c521c3c46ff7cfb34.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArtadc0f656ced9be570a30
+  atlasIndex: 24530
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArtadc0f656ced9be570a30.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArt7364affb57f1de8f80c2
+  atlasIndex: 24531
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArt7364affb57f1de8f80c2.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArt1c0abb3ffc666f5bf03b
+  atlasIndex: 24532
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArt1c0abb3ffc666f5bf03b.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArt8d9a00cdc9a6fc096e8c
+  atlasIndex: 24533
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArt8d9a00cdc9a6fc096e8c.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArta543b798ce3fb45056ae
+  atlasIndex: 24534
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArta543b798ce3fb45056ae.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArt5525a7fe5d1ace0086e5
+  atlasIndex: 24535
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArt5525a7fe5d1ace0086e5.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArt3fea7c607c12011eb6d0
+  atlasIndex: 24536
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArt3fea7c607c12011eb6d0.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArtc703b1a7e0ee85ba8cc3
+  atlasIndex: 24537
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArtc703b1a7e0ee85ba8cc3.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArt231fe3ae62ba9550a6e0
+  atlasIndex: 24538
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArt231fe3ae62ba9550a6e0.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArtc2bae281a6ad641cf995
+  atlasIndex: 24539
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArtc2bae281a6ad641cf995.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArtc5b7dfebe0ebfd4faf92
+  atlasIndex: 24540
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArtc5b7dfebe0ebfd4faf92.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArt2fdbec8b692d52afb64a
+  atlasIndex: 24541
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArt2fdbec8b692d52afb64a.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArtf2915d3e73d63583e0e2
+  atlasIndex: 24542
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArtf2915d3e73d63583e0e2.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArt5cc153c818ab070b5e48
+  atlasIndex: 24571
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArt5cc153c818ab070b5e48.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArta86e2f6fc3939f1081e2
+  atlasIndex: 24572
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArta86e2f6fc3939f1081e2.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArt4edb526cd7c59d7b6900
+  atlasIndex: 24573
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArt4edb526cd7c59d7b6900.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArt071b11074566caa19712
+  atlasIndex: 24574
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArt071b11074566caa19712.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArtb241f3fbd50a1753960a
+  atlasIndex: 24575
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArtb241f3fbd50a1753960a.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArtc460a2cd6eb792a57ff4
+  atlasIndex: 24576
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArtc460a2cd6eb792a57ff4.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArtffdd71c303d148619337
+  atlasIndex: 24577
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArtffdd71c303d148619337.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArt435e1bfb85423e5b9898
+  atlasIndex: 24578
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArt435e1bfb85423e5b9898.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArtfcccdbd90c6b93ca9cf1
+  atlasIndex: 24579
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArtfcccdbd90c6b93ca9cf1.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArt41acc1e2c4468c09b98a
+  atlasIndex: 24580
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArt41acc1e2c4468c09b98a.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArt08e56c91b5d9d7b7a3e3
+  atlasIndex: 24581
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArt08e56c91b5d9d7b7a3e3.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArt69fcd54f766854bbf661
+  atlasIndex: 24582
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArt69fcd54f766854bbf661.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArtfa3be21deeaaffbe97b4
+  atlasIndex: 24583
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArtfa3be21deeaaffbe97b4.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArt3e7e25cee0fbd9aee652
+  atlasIndex: 24584
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArt3e7e25cee0fbd9aee652.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArt00196156f6d8669d6e8a
+  atlasIndex: 24585
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArt00196156f6d8669d6e8a.png
+- type: cmu3DSurface
+  id: CMU3DBushGravityArt9a6f07f0cc03460381ea
+  atlasIndex: 24586
+  texture: /Textures/CMU14/ThreeD/BushGravity/CMU3DBushGravityArt9a6f07f0cc03460381ea.png

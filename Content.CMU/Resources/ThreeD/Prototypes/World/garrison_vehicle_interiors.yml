@@ -115,11 +115,11 @@
   description: Source-referenced cabin solids with inferred depth; see SOURCES_VEHICLE_INTERIORS.md.
 - type: cmu3DModel
   id: CMU3DInteriorCMDefibrillator
-  label: AU14CMDefibrillator
+  label: CMDefibrillator
   status: draft
   sourcePrototypes:
-  - AU14CMDefibrillator
-  referencePrototype: AU14CMDefibrillator
+  - CMDefibrillator
+  referencePrototype: CMDefibrillator
   useEntityRotation: true
   parts:
   - label: portable body
@@ -463,13 +463,44 @@
   id: CMU3DInteriorCMStasisBagFolded
   label: CMStasisBag
   status: draft
-  sourcePrototypes: []
+  sourcePrototypes:
+  - CMStasisBagFolded
   referencePrototype: CMStasisBag
   useEntityRotation: true
   parts:
-  - label: folded equipment
-    min: -0.1875, -0.28125, 0.01
-    max: 0.28125, 0.25, 0.12
+  - label: folded wrap
+    min: -0.15625, -0.25, 0
+    max: 0.15625, 0.25, 0.12
+    color: '#24292C'
+    shape: Box
+  - label: folded wrap
+    min: -0.1875, -0.25, 0
+    max: -0.15625, 0.21875, 0.12
+    color: '#24292C'
+    shape: Box
+  - label: folded wrap
+    min: 0.15625, -0.21875, 0
+    max: 0.1875, 0.21875, 0.12
+    color: '#24292C'
+    shape: Box
+  - label: folded wrap
+    min: 0.1875, -0.15625, 0
+    max: 0.21875, 0.125, 0.12
+    color: '#24292C'
+    shape: Box
+  - label: folded wrap
+    min: 0.21875, -0.125, 0
+    max: 0.25, 0.09375, 0.12
+    color: '#24292C'
+    shape: Box
+  - label: folded wrap
+    min: 0.25, -0.09375, 0
+    max: 0.28125, 0.0625, 0.12
+    color: '#24292C'
+    shape: Box
+  - label: folded wrap
+    min: -0.15625, -0.28125, 0
+    max: 0.125, -0.25, 0.12
     color: '#24292C'
     shape: Box
   - label: folded equipment source finish
@@ -479,7 +510,7 @@
     shape: Box
     surface: CMU3DInteriorSurface4029
     surfaceAxis: XY
-  placement: floor
+  placement: surface
   groundOffset: 0, 0
   description: Source-referenced cabin solids with inferred depth; see SOURCES_VEHICLE_INTERIORS.md.
   referenceRsi: /Textures/_RMC14/Objects/Medical/stasisbag.rsi
@@ -496,13 +527,63 @@
   useEntityRotation: true
   parts:
   - label: sealed patient bag
-    min: -0.35, -0.76, 0.015
-    max: 0.35, 0.76, 0.21
-    color: '#3C7778'
+    min: -0.21875, -0.34375, 0
+    max: 0.21875, 0.125, 0.21
+    color: '#24292C'
+    shape: Box
+  - label: sealed patient bag
+    min: -0.3125, -0.34375, 0
+    max: -0.21875, 0.09375, 0.21
+    color: '#24292C'
+    shape: Box
+  - label: sealed patient bag
+    min: 0.21875, -0.34375, 0
+    max: 0.3125, 0.09375, 0.21
+    color: '#24292C'
+    shape: Box
+  - label: sealed patient bag
+    min: -0.375, -0.34375, 0
+    max: -0.3125, 0.0625, 0.21
+    color: '#24292C'
+    shape: Box
+  - label: sealed patient bag
+    min: 0.3125, -0.34375, 0
+    max: 0.375, 0.0625, 0.21
+    color: '#24292C'
+    shape: Box
+  - label: sealed patient bag
+    min: -0.40625, -0.3125, 0
+    max: -0.375, 0.03125, 0.21
+    color: '#24292C'
+    shape: Box
+  - label: sealed patient bag
+    min: 0.375, -0.3125, 0
+    max: 0.40625, 0.03125, 0.21
+    color: '#24292C'
+    shape: Box
+  - label: sealed patient bag
+    min: -0.4375, -0.3125, 0
+    max: -0.40625, 0, 0.21
+    color: '#24292C'
+    shape: Box
+  - label: sealed patient bag
+    min: 0.40625, -0.3125, 0
+    max: 0.4375, 0, 0.21
+    color: '#24292C'
+    shape: Box
+  - label: sealed patient bag
+    min: -0.46875, -0.28125, 0
+    max: -0.4375, -0.03125, 0.21
+    color: '#24292C'
+    shape: Box
+  - label: sealed patient bag
+    min: 0.4375, -0.28125, 0
+    max: 0.46875, -0.03125, 0.21
+    color: '#24292C'
     shape: Box
   - label: source stasis cover
-    min: -0.35, -0.76, 0.21
-    max: 0.35, 0.76, 0.214
+    min: -0.46875, -0.34375, 0.21
+    max: 0.46875, 0.125, 0.214
     color: '#FFFFFF'
     shape: Box
     surface: CMU3DInteriorSurface3662

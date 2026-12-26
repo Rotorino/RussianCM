@@ -1,0 +1,865 @@
+- type: cmu3DModel
+  id: CMU3DShipSupplyBankSouth
+  label: SupplyBankSouth
+  status: draft
+  referencePrototype: RMCChemStorageGroundWeYu
+  sourcePrototypes:
+  - RMCChemStorageGroundWeYu
+  sourceDirections: 4
+  referenceRsi: _RMC14/Structures/Machines/chemical_storage.rsi
+  referenceState: chemstorage
+  referenceDirection: 0
+  directionalModels: &id002
+  - CMU3DShipSupplyBankSouth
+  - CMU3DShipSupplyBankNorth
+  - CMU3DShipSupplyBankEast
+  - CMU3DShipSupplyBankWest
+  sourceSpriteOffset: 0.5,0
+  groundOffset: 0.5,0
+  sourceSpriteRotates: true
+  useEntityRotation: true
+  yawOffset: 0
+  placement: floor
+  parts: &id001
+  - label: Side
+    min: -0.9375, -0.263, 1.25
+    max: -0.90625, 0.317, 1.333333
+    color: '#FFFFFF'
+    surface: CMU3DShipSupplyBankArt71d4c9282a6dafa7f444
+    surfaceAxis: XZ
+  - label: Side
+    min: -1, -0.263, 0.875
+    max: -0.90625, 0.317, 1.25
+    color: '#FFFFFF'
+    surface: CMU3DShipSupplyBankArt5500b4c21c3a7648d2fa
+    surfaceAxis: XZ
+  - label: Side
+    min: -0.9375, -0.263, 0.833333
+    max: -0.90625, 0.317, 0.875
+    color: '#FFFFFF'
+    surface: CMU3DShipSupplyBankArtdaaaacbb771d819a057c
+    surfaceAxis: XZ
+  - label: Side
+    min: -1, -0.263, 0.5
+    max: -0.90625, 0.317, 0.833333
+    color: '#FFFFFF'
+    surface: CMU3DShipSupplyBankArt8e6c54f2166e896bd08b
+    surfaceAxis: XZ
+  - label: Side
+    min: -0.9375, -0.263, 0.25
+    max: -0.90625, 0.317, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DShipSupplyBankArt2faa77da4b3fbe5b1b36
+    surfaceAxis: XZ
+  - label: Upper pipes
+    min: -0.90625, -0.323, 0.875
+    max: -0.1875, 0.317, 1.333333
+    color: '#FFFFFF'
+    surface: CMU3DShipSupplyBankArtaf1dd04e3e98e21d9f8d
+    surfaceAxis: XZ
+  - label: Controls
+    min: -0.90625, -0.32, 0.458333
+    max: -0.71875, 0.317, 0.875
+    color: '#FFFFFF'
+    surface: CMU3DShipSupplyBankArte8f4831e8be5076b70b1
+    surfaceAxis: XZ
+  - label: Frame
+    min: -0.71875, -0.354, 0.791667
+    max: -0.21875, 0.317, 0.875
+    color: '#FFFFFF'
+    surface: CMU3DShipSupplyBankArt00b9bcf49350dcfe9a0d
+    surfaceAxis: XZ
+  - label: Meter
+    min: -0.71875, -0.327, 0.5
+    max: -0.21875, 0.317, 0.791667
+    color: '#FFFFFF'
+    surface: CMU3DShipSupplyBankArt6032d05e01ada34e730c
+    surfaceAxis: XZ
+  - label: Key shelf
+    min: -0.71875, -0.364, 0.458333
+    max: -0.21875, 0.317, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DShipSupplyBankArtdc038ea959ec0da85edd
+    surfaceAxis: XZ
+  - label: Divider
+    min: -0.21875, -0.354, 0.458333
+    max: -0.1875, 0.317, 0.875
+    color: '#FFFFFF'
+    surface: CMU3DShipSupplyBankArtc6e1d1cd5e7b935056ea
+    surfaceAxis: XZ
+  - label: Service base
+    min: -0.90625, -0.322, 0
+    max: -0.71875, 0.317, 0.458333
+    color: '#FFFFFF'
+    surface: CMU3DShipSupplyBankArt1bf27b0a38d76aa41c24
+    surfaceAxis: XZ
+  - label: Terminal
+    min: -0.71875, -0.381, 0
+    max: -0.1875, 0.317, 0.458333
+    color: '#FFFFFF'
+    surface: CMU3DShipSupplyBankArt7325c829763a62475889
+    surfaceAxis: XZ
+  - label: Join
+    min: -0.1875, -0.29, 0.083333
+    max: -0.09375, 0.317, 1.333333
+    color: '#FFFFFF'
+    surface: CMU3DShipSupplyBankArt84579be9e2035a06c2fe
+    surfaceAxis: XZ
+  - label: Manifold
+    min: -0.09375, -0.34, 0.375
+    max: 0.21875, 0.317, 1.333333
+    color: '#FFFFFF'
+    surface: CMU3DShipSupplyBankArt0e99df1dcb7a62014fa4
+    surfaceAxis: XZ
+  - label: Lower grill
+    min: -0.09375, -0.316, 0.083333
+    max: 0.21875, 0.317, 0.375
+    color: '#FFFFFF'
+    surface: CMU3DShipSupplyBankArt400373eb46c209460aa4
+    surfaceAxis: XZ
+  - label: Tubes
+    min: 0.21875, -0.322, 1.291667
+    max: 0.96875, 0.317, 1.333333
+    color: '#FFFFFF'
+    surface: CMU3DShipSupplyBankArtc34d1955d303d43388d0
+    surfaceAxis: XZ
+  - label: Tubes
+    min: 0.21875, -0.322, 0.75
+    max: 1, 0.317, 1.291667
+    color: '#FFFFFF'
+    surface: CMU3DShipSupplyBankArt704587e5da517159fbe6
+    surfaceAxis: XZ
+  - label: Rim
+    min: 0.21875, -0.345, 0.583333
+    max: 1, 0.317, 0.75
+    color: '#FFFFFF'
+    surface: CMU3DShipSupplyBankArtf340e11ecd7189fe8937
+    surfaceAxis: XZ
+  - label: Fins
+    min: 0.21875, -0.314, 0.166667
+    max: 1, 0.317, 0.583333
+    color: '#FFFFFF'
+    surface: CMU3DShipSupplyBankArt7ba7eee9cb658f935880
+    surfaceAxis: XZ
+  - label: Plinth
+    min: 0.21875, -0.344, 0.083333
+    max: 1, 0.317, 0.166667
+    color: '#FFFFFF'
+    surface: CMU3DShipSupplyBankArt4f3f3a42af9d8e679835
+    surfaceAxis: XZ
+  - label: Feet
+    min: -0.03125, -0.216, 0.041667
+    max: 0.0625, 0.317, 0.083333
+    color: '#FFFFFF'
+    surface: CMU3DShipSupplyBankArtbf6b53132a1a716302f8
+    surfaceAxis: XZ
+  - label: Feet
+    min: 0.78125, -0.216, 0.041667
+    max: 0.875, 0.317, 0.083333
+    color: '#FFFFFF'
+    surface: CMU3DShipSupplyBankArt5915638840adfcd5d3ed
+    surfaceAxis: XZ
+  - label: Feet
+    min: -0.03125, -0.216, 0
+    max: 0.03125, 0.317, 0.041667
+    color: '#FFFFFF'
+    surface: CMU3DShipSupplyBankArt7019dd838f03d209c0f3
+    surfaceAxis: XZ
+  - label: Feet
+    min: 0.8125, -0.216, 0
+    max: 0.875, 0.317, 0.041667
+    color: '#FFFFFF'
+    surface: CMU3DShipSupplyBankArt7019dd838f03d209c0f3
+    surfaceAxis: XZ
+  spriteStates:
+    chemstorage:
+      delays:
+      - 1
+      frames:
+      - parts: *id001
+  description: Stock .5 tile right offset from the left bay. Inferred .698 tile depth. Bush upper shares identical
+    paint and pivot across six network owners. Hold that assembly for master overlap review.
+- type: cmu3DModel
+  id: CMU3DShipSupplyBankNorth
+  label: SupplyBankNorth
+  status: draft
+  referencePrototype: RMCChemStorageGroundWeYu
+  sourcePrototypes: []
+  sourceDirections: 4
+  referenceRsi: _RMC14/Structures/Machines/chemical_storage.rsi
+  referenceState: chemstorage
+  referenceDirection: 1
+  directionalModels: *id002
+  sourceSpriteOffset: 0.5,0
+  groundOffset: 0.5,0
+  sourceSpriteRotates: true
+  useEntityRotation: true
+  yawOffset: -180
+  placement: floor
+  parts: &id003
+  - label: Side
+    min: 0.90625, -0.263, 1.25
+    max: 0.9375, 0.317, 1.333333
+    color: '#FFFFFF'
+    surface: CMU3DShipSupplyBankArt71d4c9282a6dafa7f444
+    surfaceAxis: XZ
+  - label: Side
+    min: 0.90625, -0.263, 0.875
+    max: 1, 0.317, 1.25
+    color: '#FFFFFF'
+    surface: CMU3DShipSupplyBankArt5193ecc0398e6f84f7f7
+    surfaceAxis: XZ
+  - label: Side
+    min: 0.90625, -0.263, 0.833333
+    max: 0.9375, 0.317, 0.875
+    color: '#FFFFFF'
+    surface: CMU3DShipSupplyBankArtdaaaacbb771d819a057c
+    surfaceAxis: XZ
+  - label: Side
+    min: 0.90625, -0.263, 0.5
+    max: 1, 0.317, 0.833333
+    color: '#FFFFFF'
+    surface: CMU3DShipSupplyBankArt205b5bafd7c9e087e371
+    surfaceAxis: XZ
+  - label: Side
+    min: 0.90625, -0.263, 0.25
+    max: 0.9375, 0.317, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DShipSupplyBankArt2faa77da4b3fbe5b1b36
+    surfaceAxis: XZ
+  - label: Upper pipes
+    min: 0.1875, -0.323, 0.875
+    max: 0.90625, 0.317, 1.333333
+    color: '#FFFFFF'
+    surface: CMU3DShipSupplyBankArt105ecfd14e06653da6c7
+    surfaceAxis: XZ
+  - label: Controls
+    min: 0.71875, -0.32, 0.458333
+    max: 0.90625, 0.317, 0.875
+    color: '#FFFFFF'
+    surface: CMU3DShipSupplyBankArtf3c7c901792fdcfcc596
+    surfaceAxis: XZ
+  - label: Frame
+    min: 0.21875, -0.354, 0.791667
+    max: 0.71875, 0.317, 0.875
+    color: '#FFFFFF'
+    surface: CMU3DShipSupplyBankArt00b9bcf49350dcfe9a0d
+    surfaceAxis: XZ
+  - label: Meter
+    min: 0.21875, -0.327, 0.5
+    max: 0.71875, 0.317, 0.791667
+    color: '#FFFFFF'
+    surface: CMU3DShipSupplyBankArt559adc5a07fe72aca5f9
+    surfaceAxis: XZ
+  - label: Key shelf
+    min: 0.21875, -0.364, 0.458333
+    max: 0.71875, 0.317, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DShipSupplyBankArtdc038ea959ec0da85edd
+    surfaceAxis: XZ
+  - label: Divider
+    min: 0.1875, -0.354, 0.458333
+    max: 0.21875, 0.317, 0.875
+    color: '#FFFFFF'
+    surface: CMU3DShipSupplyBankArtc6e1d1cd5e7b935056ea
+    surfaceAxis: XZ
+  - label: Service base
+    min: 0.71875, -0.322, 0
+    max: 0.90625, 0.317, 0.458333
+    color: '#FFFFFF'
+    surface: CMU3DShipSupplyBankArt83d72bca24251bfa08c6
+    surfaceAxis: XZ
+  - label: Terminal
+    min: 0.1875, -0.381, 0
+    max: 0.71875, 0.317, 0.458333
+    color: '#FFFFFF'
+    surface: CMU3DShipSupplyBankArt75a40e5349a7964db9bd
+    surfaceAxis: XZ
+  - label: Join
+    min: 0.09375, -0.29, 0.083333
+    max: 0.1875, 0.317, 1.333333
+    color: '#FFFFFF'
+    surface: CMU3DShipSupplyBankArt93b989d1e0471381d938
+    surfaceAxis: XZ
+  - label: Manifold
+    min: -0.21875, -0.34, 0.375
+    max: 0.09375, 0.317, 1.333333
+    color: '#FFFFFF'
+    surface: CMU3DShipSupplyBankArt02f8265e3a5bd34e9eb5
+    surfaceAxis: XZ
+  - label: Lower grill
+    min: -0.21875, -0.316, 0.083333
+    max: 0.09375, 0.317, 0.375
+    color: '#FFFFFF'
+    surface: CMU3DShipSupplyBankArted5f0a38564a6a2131fb
+    surfaceAxis: XZ
+  - label: Tubes
+    min: -0.96875, -0.322, 1.291667
+    max: -0.21875, 0.317, 1.333333
+    color: '#FFFFFF'
+    surface: CMU3DShipSupplyBankArtc34d1955d303d43388d0
+    surfaceAxis: XZ
+  - label: Tubes
+    min: -1, -0.322, 0.75
+    max: -0.21875, 0.317, 1.291667
+    color: '#FFFFFF'
+    surface: CMU3DShipSupplyBankArt56fc5fa3308a42d1b574
+    surfaceAxis: XZ
+  - label: Rim
+    min: -1, -0.345, 0.583333
+    max: -0.21875, 0.317, 0.75
+    color: '#FFFFFF'
+    surface: CMU3DShipSupplyBankArt283d4600a0228035dc8c
+    surfaceAxis: XZ
+  - label: Fins
+    min: -1, -0.314, 0.166667
+    max: -0.21875, 0.317, 0.583333
+    color: '#FFFFFF'
+    surface: CMU3DShipSupplyBankArteb079fa8d8a116030408
+    surfaceAxis: XZ
+  - label: Plinth
+    min: -1, -0.344, 0.083333
+    max: -0.21875, 0.317, 0.166667
+    color: '#FFFFFF'
+    surface: CMU3DShipSupplyBankArt4558397d3e40f48d2553
+    surfaceAxis: XZ
+  - label: Feet
+    min: -0.875, -0.216, 0.041667
+    max: -0.78125, 0.317, 0.083333
+    color: '#FFFFFF'
+    surface: CMU3DShipSupplyBankArtbf6b53132a1a716302f8
+    surfaceAxis: XZ
+  - label: Feet
+    min: -0.0625, -0.216, 0.041667
+    max: 0.03125, 0.317, 0.083333
+    color: '#FFFFFF'
+    surface: CMU3DShipSupplyBankArt5915638840adfcd5d3ed
+    surfaceAxis: XZ
+  - label: Feet
+    min: -0.875, -0.216, 0
+    max: -0.8125, 0.317, 0.041667
+    color: '#FFFFFF'
+    surface: CMU3DShipSupplyBankArt7019dd838f03d209c0f3
+    surfaceAxis: XZ
+  - label: Feet
+    min: -0.03125, -0.216, 0
+    max: 0.03125, 0.317, 0.041667
+    color: '#FFFFFF'
+    surface: CMU3DShipSupplyBankArt7019dd838f03d209c0f3
+    surfaceAxis: XZ
+  spriteStates:
+    chemstorage:
+      delays:
+      - 1
+      frames:
+      - parts: *id003
+  description: Stock .5 tile right offset from the left bay. Inferred .698 tile depth. Bush upper shares identical
+    paint and pivot across six network owners. Hold that assembly for master overlap review.
+- type: cmu3DModel
+  id: CMU3DShipSupplyBankEast
+  label: SupplyBankEast
+  status: draft
+  referencePrototype: RMCChemStorageGroundWeYu
+  sourcePrototypes: []
+  sourceDirections: 4
+  referenceRsi: _RMC14/Structures/Machines/chemical_storage.rsi
+  referenceState: chemstorage
+  referenceDirection: 2
+  directionalModels: *id002
+  sourceSpriteOffset: 0.5,0
+  groundOffset: 0.5,0
+  sourceSpriteRotates: true
+  useEntityRotation: true
+  yawOffset: -90
+  placement: floor
+  parts: &id004
+  - label: Side
+    min: -0.9375, -0.263, 1.25
+    max: -0.90625, 0.317, 1.333333
+    color: '#FFFFFF'
+    surface: CMU3DShipSupplyBankArt71d4c9282a6dafa7f444
+    surfaceAxis: XZ
+  - label: Side
+    min: -1, -0.263, 0.875
+    max: -0.90625, 0.317, 1.25
+    color: '#FFFFFF'
+    surface: CMU3DShipSupplyBankArt5500b4c21c3a7648d2fa
+    surfaceAxis: XZ
+  - label: Side
+    min: -0.9375, -0.263, 0.833333
+    max: -0.90625, 0.317, 0.875
+    color: '#FFFFFF'
+    surface: CMU3DShipSupplyBankArtdaaaacbb771d819a057c
+    surfaceAxis: XZ
+  - label: Side
+    min: -1, -0.263, 0.5
+    max: -0.90625, 0.317, 0.833333
+    color: '#FFFFFF'
+    surface: CMU3DShipSupplyBankArt8e6c54f2166e896bd08b
+    surfaceAxis: XZ
+  - label: Side
+    min: -0.9375, -0.263, 0.25
+    max: -0.90625, 0.317, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DShipSupplyBankArt2faa77da4b3fbe5b1b36
+    surfaceAxis: XZ
+  - label: Upper pipes
+    min: -0.90625, -0.323, 0.875
+    max: -0.1875, 0.317, 1.333333
+    color: '#FFFFFF'
+    surface: CMU3DShipSupplyBankArtaf1dd04e3e98e21d9f8d
+    surfaceAxis: XZ
+  - label: Controls
+    min: -0.90625, -0.32, 0.458333
+    max: -0.71875, 0.317, 0.875
+    color: '#FFFFFF'
+    surface: CMU3DShipSupplyBankArte8f4831e8be5076b70b1
+    surfaceAxis: XZ
+  - label: Frame
+    min: -0.71875, -0.354, 0.791667
+    max: -0.21875, 0.317, 0.875
+    color: '#FFFFFF'
+    surface: CMU3DShipSupplyBankArt00b9bcf49350dcfe9a0d
+    surfaceAxis: XZ
+  - label: Meter
+    min: -0.71875, -0.327, 0.5
+    max: -0.21875, 0.317, 0.791667
+    color: '#FFFFFF'
+    surface: CMU3DShipSupplyBankArt6032d05e01ada34e730c
+    surfaceAxis: XZ
+  - label: Key shelf
+    min: -0.71875, -0.364, 0.458333
+    max: -0.21875, 0.317, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DShipSupplyBankArtdc038ea959ec0da85edd
+    surfaceAxis: XZ
+  - label: Divider
+    min: -0.21875, -0.354, 0.458333
+    max: -0.1875, 0.317, 0.875
+    color: '#FFFFFF'
+    surface: CMU3DShipSupplyBankArtc6e1d1cd5e7b935056ea
+    surfaceAxis: XZ
+  - label: Service base
+    min: -0.90625, -0.322, 0
+    max: -0.71875, 0.317, 0.458333
+    color: '#FFFFFF'
+    surface: CMU3DShipSupplyBankArt1bf27b0a38d76aa41c24
+    surfaceAxis: XZ
+  - label: Terminal
+    min: -0.71875, -0.381, 0
+    max: -0.1875, 0.317, 0.458333
+    color: '#FFFFFF'
+    surface: CMU3DShipSupplyBankArt7daaaa3540fca48fb2b1
+    surfaceAxis: XZ
+  - label: Join
+    min: -0.1875, -0.29, 0.083333
+    max: -0.09375, 0.317, 1.333333
+    color: '#FFFFFF'
+    surface: CMU3DShipSupplyBankArt84579be9e2035a06c2fe
+    surfaceAxis: XZ
+  - label: Manifold
+    min: -0.09375, -0.34, 0.375
+    max: 0.21875, 0.317, 1.333333
+    color: '#FFFFFF'
+    surface: CMU3DShipSupplyBankArt0e99df1dcb7a62014fa4
+    surfaceAxis: XZ
+  - label: Lower grill
+    min: -0.09375, -0.316, 0.083333
+    max: 0.21875, 0.317, 0.375
+    color: '#FFFFFF'
+    surface: CMU3DShipSupplyBankArt400373eb46c209460aa4
+    surfaceAxis: XZ
+  - label: Tubes
+    min: 0.21875, -0.322, 1.291667
+    max: 0.96875, 0.317, 1.333333
+    color: '#FFFFFF'
+    surface: CMU3DShipSupplyBankArtc34d1955d303d43388d0
+    surfaceAxis: XZ
+  - label: Tubes
+    min: 0.21875, -0.322, 0.75
+    max: 1, 0.317, 1.291667
+    color: '#FFFFFF'
+    surface: CMU3DShipSupplyBankArt704587e5da517159fbe6
+    surfaceAxis: XZ
+  - label: Rim
+    min: 0.21875, -0.345, 0.583333
+    max: 1, 0.317, 0.75
+    color: '#FFFFFF'
+    surface: CMU3DShipSupplyBankArtf340e11ecd7189fe8937
+    surfaceAxis: XZ
+  - label: Fins
+    min: 0.21875, -0.314, 0.166667
+    max: 1, 0.317, 0.583333
+    color: '#FFFFFF'
+    surface: CMU3DShipSupplyBankArt7ba7eee9cb658f935880
+    surfaceAxis: XZ
+  - label: Plinth
+    min: 0.21875, -0.344, 0.083333
+    max: 1, 0.317, 0.166667
+    color: '#FFFFFF'
+    surface: CMU3DShipSupplyBankArt4f3f3a42af9d8e679835
+    surfaceAxis: XZ
+  - label: Feet
+    min: -0.03125, -0.216, 0.041667
+    max: 0.0625, 0.317, 0.083333
+    color: '#FFFFFF'
+    surface: CMU3DShipSupplyBankArtbf6b53132a1a716302f8
+    surfaceAxis: XZ
+  - label: Feet
+    min: 0.78125, -0.216, 0.041667
+    max: 0.875, 0.317, 0.083333
+    color: '#FFFFFF'
+    surface: CMU3DShipSupplyBankArt5915638840adfcd5d3ed
+    surfaceAxis: XZ
+  - label: Feet
+    min: -0.03125, -0.216, 0
+    max: 0.03125, 0.317, 0.041667
+    color: '#FFFFFF'
+    surface: CMU3DShipSupplyBankArt7019dd838f03d209c0f3
+    surfaceAxis: XZ
+  - label: Feet
+    min: 0.8125, -0.216, 0
+    max: 0.875, 0.317, 0.041667
+    color: '#FFFFFF'
+    surface: CMU3DShipSupplyBankArt7019dd838f03d209c0f3
+    surfaceAxis: XZ
+  spriteStates:
+    chemstorage:
+      delays:
+      - 1
+      frames:
+      - parts: *id004
+  description: Stock .5 tile right offset from the left bay. Inferred .698 tile depth. Bush upper shares identical
+    paint and pivot across six network owners. Hold that assembly for master overlap review.
+- type: cmu3DModel
+  id: CMU3DShipSupplyBankWest
+  label: SupplyBankWest
+  status: draft
+  referencePrototype: RMCChemStorageGroundWeYu
+  sourcePrototypes: []
+  sourceDirections: 4
+  referenceRsi: _RMC14/Structures/Machines/chemical_storage.rsi
+  referenceState: chemstorage
+  referenceDirection: 3
+  directionalModels: *id002
+  sourceSpriteOffset: 0.5,0
+  groundOffset: 0.5,0
+  sourceSpriteRotates: true
+  useEntityRotation: true
+  yawOffset: 90
+  placement: floor
+  parts: &id005
+  - label: Side
+    min: 0.90625, -0.263, 1.25
+    max: 0.9375, 0.317, 1.333333
+    color: '#FFFFFF'
+    surface: CMU3DShipSupplyBankArt71d4c9282a6dafa7f444
+    surfaceAxis: XZ
+  - label: Side
+    min: 0.90625, -0.263, 0.875
+    max: 1, 0.317, 1.25
+    color: '#FFFFFF'
+    surface: CMU3DShipSupplyBankArt5193ecc0398e6f84f7f7
+    surfaceAxis: XZ
+  - label: Side
+    min: 0.90625, -0.263, 0.833333
+    max: 0.9375, 0.317, 0.875
+    color: '#FFFFFF'
+    surface: CMU3DShipSupplyBankArtdaaaacbb771d819a057c
+    surfaceAxis: XZ
+  - label: Side
+    min: 0.90625, -0.263, 0.5
+    max: 1, 0.317, 0.833333
+    color: '#FFFFFF'
+    surface: CMU3DShipSupplyBankArt205b5bafd7c9e087e371
+    surfaceAxis: XZ
+  - label: Side
+    min: 0.90625, -0.263, 0.25
+    max: 0.9375, 0.317, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DShipSupplyBankArt2faa77da4b3fbe5b1b36
+    surfaceAxis: XZ
+  - label: Upper pipes
+    min: 0.1875, -0.323, 0.875
+    max: 0.90625, 0.317, 1.333333
+    color: '#FFFFFF'
+    surface: CMU3DShipSupplyBankArt105ecfd14e06653da6c7
+    surfaceAxis: XZ
+  - label: Controls
+    min: 0.71875, -0.32, 0.458333
+    max: 0.90625, 0.317, 0.875
+    color: '#FFFFFF'
+    surface: CMU3DShipSupplyBankArtf3c7c901792fdcfcc596
+    surfaceAxis: XZ
+  - label: Frame
+    min: 0.21875, -0.354, 0.791667
+    max: 0.71875, 0.317, 0.875
+    color: '#FFFFFF'
+    surface: CMU3DShipSupplyBankArt00b9bcf49350dcfe9a0d
+    surfaceAxis: XZ
+  - label: Meter
+    min: 0.21875, -0.327, 0.5
+    max: 0.71875, 0.317, 0.791667
+    color: '#FFFFFF'
+    surface: CMU3DShipSupplyBankArt559adc5a07fe72aca5f9
+    surfaceAxis: XZ
+  - label: Key shelf
+    min: 0.21875, -0.364, 0.458333
+    max: 0.71875, 0.317, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DShipSupplyBankArtdc038ea959ec0da85edd
+    surfaceAxis: XZ
+  - label: Divider
+    min: 0.1875, -0.354, 0.458333
+    max: 0.21875, 0.317, 0.875
+    color: '#FFFFFF'
+    surface: CMU3DShipSupplyBankArtc6e1d1cd5e7b935056ea
+    surfaceAxis: XZ
+  - label: Service base
+    min: 0.71875, -0.322, 0
+    max: 0.90625, 0.317, 0.458333
+    color: '#FFFFFF'
+    surface: CMU3DShipSupplyBankArt83d72bca24251bfa08c6
+    surfaceAxis: XZ
+  - label: Terminal
+    min: 0.1875, -0.381, 0
+    max: 0.71875, 0.317, 0.458333
+    color: '#FFFFFF'
+    surface: CMU3DShipSupplyBankArt75a40e5349a7964db9bd
+    surfaceAxis: XZ
+  - label: Join
+    min: 0.09375, -0.29, 0.083333
+    max: 0.1875, 0.317, 1.333333
+    color: '#FFFFFF'
+    surface: CMU3DShipSupplyBankArt93b989d1e0471381d938
+    surfaceAxis: XZ
+  - label: Manifold
+    min: -0.21875, -0.34, 0.375
+    max: 0.09375, 0.317, 1.333333
+    color: '#FFFFFF'
+    surface: CMU3DShipSupplyBankArt02f8265e3a5bd34e9eb5
+    surfaceAxis: XZ
+  - label: Lower grill
+    min: -0.21875, -0.316, 0.083333
+    max: 0.09375, 0.317, 0.375
+    color: '#FFFFFF'
+    surface: CMU3DShipSupplyBankArted5f0a38564a6a2131fb
+    surfaceAxis: XZ
+  - label: Tubes
+    min: -0.96875, -0.322, 1.291667
+    max: -0.21875, 0.317, 1.333333
+    color: '#FFFFFF'
+    surface: CMU3DShipSupplyBankArtc34d1955d303d43388d0
+    surfaceAxis: XZ
+  - label: Tubes
+    min: -1, -0.322, 0.75
+    max: -0.21875, 0.317, 1.291667
+    color: '#FFFFFF'
+    surface: CMU3DShipSupplyBankArt56fc5fa3308a42d1b574
+    surfaceAxis: XZ
+  - label: Rim
+    min: -1, -0.345, 0.583333
+    max: -0.21875, 0.317, 0.75
+    color: '#FFFFFF'
+    surface: CMU3DShipSupplyBankArt283d4600a0228035dc8c
+    surfaceAxis: XZ
+  - label: Fins
+    min: -1, -0.314, 0.166667
+    max: -0.21875, 0.317, 0.583333
+    color: '#FFFFFF'
+    surface: CMU3DShipSupplyBankArteb079fa8d8a116030408
+    surfaceAxis: XZ
+  - label: Plinth
+    min: -1, -0.344, 0.083333
+    max: -0.21875, 0.317, 0.166667
+    color: '#FFFFFF'
+    surface: CMU3DShipSupplyBankArt4558397d3e40f48d2553
+    surfaceAxis: XZ
+  - label: Feet
+    min: -0.875, -0.216, 0.041667
+    max: -0.78125, 0.317, 0.083333
+    color: '#FFFFFF'
+    surface: CMU3DShipSupplyBankArtbf6b53132a1a716302f8
+    surfaceAxis: XZ
+  - label: Feet
+    min: -0.0625, -0.216, 0.041667
+    max: 0.03125, 0.317, 0.083333
+    color: '#FFFFFF'
+    surface: CMU3DShipSupplyBankArt5915638840adfcd5d3ed
+    surfaceAxis: XZ
+  - label: Feet
+    min: -0.875, -0.216, 0
+    max: -0.8125, 0.317, 0.041667
+    color: '#FFFFFF'
+    surface: CMU3DShipSupplyBankArt7019dd838f03d209c0f3
+    surfaceAxis: XZ
+  - label: Feet
+    min: -0.03125, -0.216, 0
+    max: 0.03125, 0.317, 0.041667
+    color: '#FFFFFF'
+    surface: CMU3DShipSupplyBankArt7019dd838f03d209c0f3
+    surfaceAxis: XZ
+  spriteStates:
+    chemstorage:
+      delays:
+      - 1
+      frames:
+      - parts: *id005
+  description: Stock .5 tile right offset from the left bay. Inferred .698 tile depth. Bush upper shares identical
+    paint and pivot across six network owners. Hold that assembly for master overlap review.
+- type: cmu3DSurface
+  id: CMU3DShipSupplyBankArt71d4c9282a6dafa7f444
+  atlasIndex: 47720
+  texture: /Textures/CMU14/ThreeD/ShipSupplyBank/CMU3DShipSupplyBankArt71d4c9282a6dafa7f444.png
+- type: cmu3DSurface
+  id: CMU3DShipSupplyBankArt5500b4c21c3a7648d2fa
+  atlasIndex: 47721
+  texture: /Textures/CMU14/ThreeD/ShipSupplyBank/CMU3DShipSupplyBankArt5500b4c21c3a7648d2fa.png
+- type: cmu3DSurface
+  id: CMU3DShipSupplyBankArtdaaaacbb771d819a057c
+  atlasIndex: 47722
+  texture: /Textures/CMU14/ThreeD/ShipSupplyBank/CMU3DShipSupplyBankArtdaaaacbb771d819a057c.png
+- type: cmu3DSurface
+  id: CMU3DShipSupplyBankArt8e6c54f2166e896bd08b
+  atlasIndex: 47723
+  texture: /Textures/CMU14/ThreeD/ShipSupplyBank/CMU3DShipSupplyBankArt8e6c54f2166e896bd08b.png
+- type: cmu3DSurface
+  id: CMU3DShipSupplyBankArt2faa77da4b3fbe5b1b36
+  atlasIndex: 47724
+  texture: /Textures/CMU14/ThreeD/ShipSupplyBank/CMU3DShipSupplyBankArt2faa77da4b3fbe5b1b36.png
+- type: cmu3DSurface
+  id: CMU3DShipSupplyBankArtaf1dd04e3e98e21d9f8d
+  atlasIndex: 47725
+  texture: /Textures/CMU14/ThreeD/ShipSupplyBank/CMU3DShipSupplyBankArtaf1dd04e3e98e21d9f8d.png
+- type: cmu3DSurface
+  id: CMU3DShipSupplyBankArte8f4831e8be5076b70b1
+  atlasIndex: 47726
+  texture: /Textures/CMU14/ThreeD/ShipSupplyBank/CMU3DShipSupplyBankArte8f4831e8be5076b70b1.png
+- type: cmu3DSurface
+  id: CMU3DShipSupplyBankArt00b9bcf49350dcfe9a0d
+  atlasIndex: 47727
+  texture: /Textures/CMU14/ThreeD/ShipSupplyBank/CMU3DShipSupplyBankArt00b9bcf49350dcfe9a0d.png
+- type: cmu3DSurface
+  id: CMU3DShipSupplyBankArt6032d05e01ada34e730c
+  atlasIndex: 47728
+  texture: /Textures/CMU14/ThreeD/ShipSupplyBank/CMU3DShipSupplyBankArt6032d05e01ada34e730c.png
+- type: cmu3DSurface
+  id: CMU3DShipSupplyBankArtdc038ea959ec0da85edd
+  atlasIndex: 47729
+  texture: /Textures/CMU14/ThreeD/ShipSupplyBank/CMU3DShipSupplyBankArtdc038ea959ec0da85edd.png
+- type: cmu3DSurface
+  id: CMU3DShipSupplyBankArtc6e1d1cd5e7b935056ea
+  atlasIndex: 47730
+  texture: /Textures/CMU14/ThreeD/ShipSupplyBank/CMU3DShipSupplyBankArtc6e1d1cd5e7b935056ea.png
+- type: cmu3DSurface
+  id: CMU3DShipSupplyBankArt1bf27b0a38d76aa41c24
+  atlasIndex: 47731
+  texture: /Textures/CMU14/ThreeD/ShipSupplyBank/CMU3DShipSupplyBankArt1bf27b0a38d76aa41c24.png
+- type: cmu3DSurface
+  id: CMU3DShipSupplyBankArt7325c829763a62475889
+  atlasIndex: 47732
+  texture: /Textures/CMU14/ThreeD/ShipSupplyBank/CMU3DShipSupplyBankArt7325c829763a62475889.png
+- type: cmu3DSurface
+  id: CMU3DShipSupplyBankArt84579be9e2035a06c2fe
+  atlasIndex: 47733
+  texture: /Textures/CMU14/ThreeD/ShipSupplyBank/CMU3DShipSupplyBankArt84579be9e2035a06c2fe.png
+- type: cmu3DSurface
+  id: CMU3DShipSupplyBankArt0e99df1dcb7a62014fa4
+  atlasIndex: 47734
+  texture: /Textures/CMU14/ThreeD/ShipSupplyBank/CMU3DShipSupplyBankArt0e99df1dcb7a62014fa4.png
+- type: cmu3DSurface
+  id: CMU3DShipSupplyBankArt400373eb46c209460aa4
+  atlasIndex: 47735
+  texture: /Textures/CMU14/ThreeD/ShipSupplyBank/CMU3DShipSupplyBankArt400373eb46c209460aa4.png
+- type: cmu3DSurface
+  id: CMU3DShipSupplyBankArtc34d1955d303d43388d0
+  atlasIndex: 47736
+  texture: /Textures/CMU14/ThreeD/ShipSupplyBank/CMU3DShipSupplyBankArtc34d1955d303d43388d0.png
+- type: cmu3DSurface
+  id: CMU3DShipSupplyBankArt704587e5da517159fbe6
+  atlasIndex: 47737
+  texture: /Textures/CMU14/ThreeD/ShipSupplyBank/CMU3DShipSupplyBankArt704587e5da517159fbe6.png
+- type: cmu3DSurface
+  id: CMU3DShipSupplyBankArtf340e11ecd7189fe8937
+  atlasIndex: 47738
+  texture: /Textures/CMU14/ThreeD/ShipSupplyBank/CMU3DShipSupplyBankArtf340e11ecd7189fe8937.png
+- type: cmu3DSurface
+  id: CMU3DShipSupplyBankArt7ba7eee9cb658f935880
+  atlasIndex: 47739
+  texture: /Textures/CMU14/ThreeD/ShipSupplyBank/CMU3DShipSupplyBankArt7ba7eee9cb658f935880.png
+- type: cmu3DSurface
+  id: CMU3DShipSupplyBankArt4f3f3a42af9d8e679835
+  atlasIndex: 47740
+  texture: /Textures/CMU14/ThreeD/ShipSupplyBank/CMU3DShipSupplyBankArt4f3f3a42af9d8e679835.png
+- type: cmu3DSurface
+  id: CMU3DShipSupplyBankArtbf6b53132a1a716302f8
+  atlasIndex: 47741
+  texture: /Textures/CMU14/ThreeD/ShipSupplyBank/CMU3DShipSupplyBankArtbf6b53132a1a716302f8.png
+- type: cmu3DSurface
+  id: CMU3DShipSupplyBankArt5915638840adfcd5d3ed
+  atlasIndex: 47742
+  texture: /Textures/CMU14/ThreeD/ShipSupplyBank/CMU3DShipSupplyBankArt5915638840adfcd5d3ed.png
+- type: cmu3DSurface
+  id: CMU3DShipSupplyBankArt7019dd838f03d209c0f3
+  atlasIndex: 47743
+  texture: /Textures/CMU14/ThreeD/ShipSupplyBank/CMU3DShipSupplyBankArt7019dd838f03d209c0f3.png
+- type: cmu3DSurface
+  id: CMU3DShipSupplyBankArt5193ecc0398e6f84f7f7
+  atlasIndex: 47744
+  texture: /Textures/CMU14/ThreeD/ShipSupplyBank/CMU3DShipSupplyBankArt5193ecc0398e6f84f7f7.png
+- type: cmu3DSurface
+  id: CMU3DShipSupplyBankArt205b5bafd7c9e087e371
+  atlasIndex: 47745
+  texture: /Textures/CMU14/ThreeD/ShipSupplyBank/CMU3DShipSupplyBankArt205b5bafd7c9e087e371.png
+- type: cmu3DSurface
+  id: CMU3DShipSupplyBankArt105ecfd14e06653da6c7
+  atlasIndex: 47746
+  texture: /Textures/CMU14/ThreeD/ShipSupplyBank/CMU3DShipSupplyBankArt105ecfd14e06653da6c7.png
+- type: cmu3DSurface
+  id: CMU3DShipSupplyBankArtf3c7c901792fdcfcc596
+  atlasIndex: 47747
+  texture: /Textures/CMU14/ThreeD/ShipSupplyBank/CMU3DShipSupplyBankArtf3c7c901792fdcfcc596.png
+- type: cmu3DSurface
+  id: CMU3DShipSupplyBankArt559adc5a07fe72aca5f9
+  atlasIndex: 47748
+  texture: /Textures/CMU14/ThreeD/ShipSupplyBank/CMU3DShipSupplyBankArt559adc5a07fe72aca5f9.png
+- type: cmu3DSurface
+  id: CMU3DShipSupplyBankArt83d72bca24251bfa08c6
+  atlasIndex: 47749
+  texture: /Textures/CMU14/ThreeD/ShipSupplyBank/CMU3DShipSupplyBankArt83d72bca24251bfa08c6.png
+- type: cmu3DSurface
+  id: CMU3DShipSupplyBankArt75a40e5349a7964db9bd
+  atlasIndex: 47750
+  texture: /Textures/CMU14/ThreeD/ShipSupplyBank/CMU3DShipSupplyBankArt75a40e5349a7964db9bd.png
+- type: cmu3DSurface
+  id: CMU3DShipSupplyBankArt93b989d1e0471381d938
+  atlasIndex: 47751
+  texture: /Textures/CMU14/ThreeD/ShipSupplyBank/CMU3DShipSupplyBankArt93b989d1e0471381d938.png
+- type: cmu3DSurface
+  id: CMU3DShipSupplyBankArt02f8265e3a5bd34e9eb5
+  atlasIndex: 47752
+  texture: /Textures/CMU14/ThreeD/ShipSupplyBank/CMU3DShipSupplyBankArt02f8265e3a5bd34e9eb5.png
+- type: cmu3DSurface
+  id: CMU3DShipSupplyBankArted5f0a38564a6a2131fb
+  atlasIndex: 47753
+  texture: /Textures/CMU14/ThreeD/ShipSupplyBank/CMU3DShipSupplyBankArted5f0a38564a6a2131fb.png
+- type: cmu3DSurface
+  id: CMU3DShipSupplyBankArt56fc5fa3308a42d1b574
+  atlasIndex: 47754
+  texture: /Textures/CMU14/ThreeD/ShipSupplyBank/CMU3DShipSupplyBankArt56fc5fa3308a42d1b574.png
+- type: cmu3DSurface
+  id: CMU3DShipSupplyBankArt283d4600a0228035dc8c
+  atlasIndex: 47755
+  texture: /Textures/CMU14/ThreeD/ShipSupplyBank/CMU3DShipSupplyBankArt283d4600a0228035dc8c.png
+- type: cmu3DSurface
+  id: CMU3DShipSupplyBankArteb079fa8d8a116030408
+  atlasIndex: 47756
+  texture: /Textures/CMU14/ThreeD/ShipSupplyBank/CMU3DShipSupplyBankArteb079fa8d8a116030408.png
+- type: cmu3DSurface
+  id: CMU3DShipSupplyBankArt4558397d3e40f48d2553
+  atlasIndex: 47757
+  texture: /Textures/CMU14/ThreeD/ShipSupplyBank/CMU3DShipSupplyBankArt4558397d3e40f48d2553.png
+- type: cmu3DSurface
+  id: CMU3DShipSupplyBankArt7daaaa3540fca48fb2b1
+  atlasIndex: 47758
+  texture: /Textures/CMU14/ThreeD/ShipSupplyBank/CMU3DShipSupplyBankArt7daaaa3540fca48fb2b1.png

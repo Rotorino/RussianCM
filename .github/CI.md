@@ -21,6 +21,12 @@ Pushes and merge queue entries always take the full path.
 | Gameplay shards | Restore the integration assembly and runtime after Build. Each shard reports its own test failures. |
 | Required Checks | Verifies job results and fresh evidence for every planned test group. |
 
+<!-- CMU14: keep the expanded 3D integration suite within the gameplay job budget. -->
+The 3D tests run in separate groups for model behavior, live views, Hunter fixtures
+and saved ship layouts. The ship groups split the large desk fixture by method
+prefix. New desk cases outside those prefixes run in the fittings group.
+Every group still runs on PRs with the usual 30-minute limit.
+
 The gameplay planner splits long groups using recorded fixture timings.
 The serial gameplay group uses two fixture partitions when enough work is
 available. Each partition still uses one NUnit worker. Broad change hints

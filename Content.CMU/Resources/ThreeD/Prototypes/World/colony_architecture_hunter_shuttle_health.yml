@@ -1,0 +1,3643 @@
+- type: cmu3DModel
+  id: CMU3DHunterShuttleHealthSouth
+  status: draft
+  label: Hunter shuttle health monitor
+  referencePrototype: CMUYautjaHunterShuttleHealthMonitor
+  sourcePrototypes:
+  - CMUYautjaHunterShuttleHealthMonitor
+  referenceRsi: CMU14/Yautja/Structures/yautja_machines.rsi
+  referenceState: crew
+  sourceDirections: 4
+  referenceDirection: 0
+  directionalModels: &id001
+  - CMU3DHunterShuttleHealthSouth
+  - CMU3DHunterShuttleHealthNorth
+  - CMU3DHunterShuttleHealthEast
+  - CMU3DHunterShuttleHealthWest
+  useEntityRotation: true
+  sourceSpriteRotates: true
+  sourceSpriteOffset: -0.25,0
+  groundOffset: -0.25,0
+  yawOffset: 0
+  placement: surface
+  parts:
+  - label: monitor foot
+    min: -0.21875, -0.1875, 0
+    max: 0.3125, 0.4375, 0.0625
+    color: '#28272B'
+  - label: display housing 0
+    min: -0.28125, 0.46875, 0.0625
+    max: 0.28125, 0.5, 0.242188
+    color: '#FFFFFF'
+    surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+    surfaceAxis: XY
+  - label: display housing 1
+    min: -0.3125, 0.09375, 0.0625
+    max: 0.3125, 0.46875, 0.242188
+    color: '#FFFFFF'
+    surface: CMU3DHunterHealthArt6726cc43a36a0b038562
+    surfaceAxis: XY
+  - label: display housing 2
+    min: 0.34375, 0.09375, 0.0625
+    max: 0.46875, 0.125, 0.242188
+    color: '#FFFFFF'
+    surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+    surfaceAxis: XY
+  - label: display housing face 0
+    min: -0.28125, 0.46875, 0.242188
+    max: 0.28125, 0.5, 0.25
+    color: '#FFFFFF'
+    surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+    surfaceAxis: XY
+    unshaded: true
+  - label: display housing face 1
+    min: -0.3125, 0.09375, 0.242188
+    max: 0.3125, 0.46875, 0.25
+    color: '#FFFFFF'
+    surface: CMU3DHunterHealthArt6726cc43a36a0b038562
+    surfaceAxis: XY
+    unshaded: true
+  - label: display housing face 2
+    min: 0.34375, 0.09375, 0.242188
+    max: 0.46875, 0.125, 0.25
+    color: '#FFFFFF'
+    surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+    surfaceAxis: XY
+    unshaded: true
+  - label: lower controls 0
+    min: -0.3125, -0.1875, 0.0625
+    max: 0.5, 0.09375, 0.117188
+    color: '#FFFFFF'
+    surface: CMU3DHunterHealthArt550ced2c1f2f7fe5e4b7
+    surfaceAxis: XY
+  - label: lower controls 1
+    min: -0.28125, -0.21875, 0.0625
+    max: 0.28125, -0.1875, 0.117188
+    color: '#FFFFFF'
+    surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+    surfaceAxis: XY
+  - label: lower controls 2
+    min: 0.34375, -0.21875, 0.0625
+    max: 0.46875, -0.1875, 0.117188
+    color: '#FFFFFF'
+    surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+    surfaceAxis: XY
+  - label: lower controls face 0
+    min: -0.3125, -0.1875, 0.117188
+    max: 0.5, 0.09375, 0.125
+    color: '#FFFFFF'
+    surface: CMU3DHunterHealthArt550ced2c1f2f7fe5e4b7
+    surfaceAxis: XY
+    unshaded: true
+  - label: lower controls face 1
+    min: -0.28125, -0.21875, 0.117188
+    max: 0.28125, -0.1875, 0.125
+    color: '#FFFFFF'
+    surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+    surfaceAxis: XY
+    unshaded: true
+  - label: lower controls face 2
+    min: 0.34375, -0.21875, 0.117188
+    max: 0.46875, -0.1875, 0.125
+    color: '#FFFFFF'
+    surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+    surfaceAxis: XY
+    unshaded: true
+  spriteStates:
+    crew:
+      frames:
+      - parts:
+        - label: monitor foot
+          min: -0.21875, -0.1875, 0
+          max: 0.3125, 0.4375, 0.0625
+          color: '#28272B'
+        - label: display housing 0
+          min: -0.28125, 0.46875, 0.0625
+          max: 0.28125, 0.5, 0.242188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+        - label: display housing 1
+          min: -0.3125, 0.09375, 0.0625
+          max: 0.3125, 0.46875, 0.242188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt6726cc43a36a0b038562
+          surfaceAxis: XY
+        - label: display housing 2
+          min: 0.34375, 0.09375, 0.0625
+          max: 0.46875, 0.125, 0.242188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: display housing face 0
+          min: -0.28125, 0.46875, 0.242188
+          max: 0.28125, 0.5, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+          unshaded: true
+        - label: display housing face 1
+          min: -0.3125, 0.09375, 0.242188
+          max: 0.3125, 0.46875, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt6726cc43a36a0b038562
+          surfaceAxis: XY
+          unshaded: true
+        - label: display housing face 2
+          min: 0.34375, 0.09375, 0.242188
+          max: 0.46875, 0.125, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls 0
+          min: -0.3125, -0.1875, 0.0625
+          max: 0.5, 0.09375, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt550ced2c1f2f7fe5e4b7
+          surfaceAxis: XY
+        - label: lower controls 1
+          min: -0.28125, -0.21875, 0.0625
+          max: 0.28125, -0.1875, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+        - label: lower controls 2
+          min: 0.34375, -0.21875, 0.0625
+          max: 0.46875, -0.1875, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: lower controls face 0
+          min: -0.3125, -0.1875, 0.117188
+          max: 0.5, 0.09375, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt550ced2c1f2f7fe5e4b7
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls face 1
+          min: -0.28125, -0.21875, 0.117188
+          max: 0.28125, -0.1875, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls face 2
+          min: 0.34375, -0.21875, 0.117188
+          max: 0.46875, -0.1875, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+      - parts:
+        - label: monitor foot
+          min: -0.21875, -0.1875, 0
+          max: 0.3125, 0.4375, 0.0625
+          color: '#28272B'
+        - label: display housing 0
+          min: -0.28125, 0.46875, 0.0625
+          max: 0.28125, 0.5, 0.242188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+        - label: display housing 1
+          min: -0.3125, 0.09375, 0.0625
+          max: 0.3125, 0.46875, 0.242188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt98dc3fd47d575936fb31
+          surfaceAxis: XY
+        - label: display housing 2
+          min: 0.34375, 0.09375, 0.0625
+          max: 0.46875, 0.125, 0.242188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: display housing face 0
+          min: -0.28125, 0.46875, 0.242188
+          max: 0.28125, 0.5, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+          unshaded: true
+        - label: display housing face 1
+          min: -0.3125, 0.09375, 0.242188
+          max: 0.3125, 0.46875, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt98dc3fd47d575936fb31
+          surfaceAxis: XY
+          unshaded: true
+        - label: display housing face 2
+          min: 0.34375, 0.09375, 0.242188
+          max: 0.46875, 0.125, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls 0
+          min: -0.3125, -0.1875, 0.0625
+          max: 0.5, 0.09375, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt550ced2c1f2f7fe5e4b7
+          surfaceAxis: XY
+        - label: lower controls 1
+          min: -0.28125, -0.21875, 0.0625
+          max: 0.28125, -0.1875, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+        - label: lower controls 2
+          min: 0.34375, -0.21875, 0.0625
+          max: 0.46875, -0.1875, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: lower controls face 0
+          min: -0.3125, -0.1875, 0.117188
+          max: 0.5, 0.09375, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt550ced2c1f2f7fe5e4b7
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls face 1
+          min: -0.28125, -0.21875, 0.117188
+          max: 0.28125, -0.1875, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls face 2
+          min: 0.34375, -0.21875, 0.117188
+          max: 0.46875, -0.1875, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+      - parts:
+        - label: monitor foot
+          min: -0.21875, -0.1875, 0
+          max: 0.3125, 0.4375, 0.0625
+          color: '#28272B'
+        - label: display housing 0
+          min: -0.28125, 0.46875, 0.0625
+          max: 0.28125, 0.5, 0.242188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+        - label: display housing 1
+          min: -0.3125, 0.09375, 0.0625
+          max: 0.3125, 0.46875, 0.242188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt01d481a2a34458de80a1
+          surfaceAxis: XY
+        - label: display housing 2
+          min: 0.34375, 0.09375, 0.0625
+          max: 0.46875, 0.125, 0.242188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: display housing face 0
+          min: -0.28125, 0.46875, 0.242188
+          max: 0.28125, 0.5, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+          unshaded: true
+        - label: display housing face 1
+          min: -0.3125, 0.09375, 0.242188
+          max: 0.3125, 0.46875, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt01d481a2a34458de80a1
+          surfaceAxis: XY
+          unshaded: true
+        - label: display housing face 2
+          min: 0.34375, 0.09375, 0.242188
+          max: 0.46875, 0.125, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls 0
+          min: -0.3125, -0.1875, 0.0625
+          max: 0.5, 0.09375, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt550ced2c1f2f7fe5e4b7
+          surfaceAxis: XY
+        - label: lower controls 1
+          min: -0.28125, -0.21875, 0.0625
+          max: 0.28125, -0.1875, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+        - label: lower controls 2
+          min: 0.34375, -0.21875, 0.0625
+          max: 0.46875, -0.1875, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: lower controls face 0
+          min: -0.3125, -0.1875, 0.117188
+          max: 0.5, 0.09375, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt550ced2c1f2f7fe5e4b7
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls face 1
+          min: -0.28125, -0.21875, 0.117188
+          max: 0.28125, -0.1875, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls face 2
+          min: 0.34375, -0.21875, 0.117188
+          max: 0.46875, -0.1875, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+      - parts:
+        - label: monitor foot
+          min: -0.21875, -0.1875, 0
+          max: 0.3125, 0.4375, 0.0625
+          color: '#28272B'
+        - label: display housing 0
+          min: -0.28125, 0.46875, 0.0625
+          max: 0.28125, 0.5, 0.242188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+        - label: display housing 1
+          min: -0.3125, 0.09375, 0.0625
+          max: 0.3125, 0.46875, 0.242188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt0b0bf72f0e97eb7bdb53
+          surfaceAxis: XY
+        - label: display housing 2
+          min: 0.34375, 0.09375, 0.0625
+          max: 0.46875, 0.125, 0.242188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: display housing face 0
+          min: -0.28125, 0.46875, 0.242188
+          max: 0.28125, 0.5, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+          unshaded: true
+        - label: display housing face 1
+          min: -0.3125, 0.09375, 0.242188
+          max: 0.3125, 0.46875, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt0b0bf72f0e97eb7bdb53
+          surfaceAxis: XY
+          unshaded: true
+        - label: display housing face 2
+          min: 0.34375, 0.09375, 0.242188
+          max: 0.46875, 0.125, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls 0
+          min: -0.3125, -0.1875, 0.0625
+          max: 0.5, 0.09375, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt550ced2c1f2f7fe5e4b7
+          surfaceAxis: XY
+        - label: lower controls 1
+          min: -0.28125, -0.21875, 0.0625
+          max: 0.28125, -0.1875, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+        - label: lower controls 2
+          min: 0.34375, -0.21875, 0.0625
+          max: 0.46875, -0.1875, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: lower controls face 0
+          min: -0.3125, -0.1875, 0.117188
+          max: 0.5, 0.09375, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt550ced2c1f2f7fe5e4b7
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls face 1
+          min: -0.28125, -0.21875, 0.117188
+          max: 0.28125, -0.1875, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls face 2
+          min: 0.34375, -0.21875, 0.117188
+          max: 0.46875, -0.1875, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+      - parts:
+        - label: monitor foot
+          min: -0.21875, -0.1875, 0
+          max: 0.3125, 0.4375, 0.0625
+          color: '#28272B'
+        - label: display housing 0
+          min: -0.28125, 0.46875, 0.0625
+          max: 0.28125, 0.5, 0.242188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+        - label: display housing 1
+          min: -0.3125, 0.09375, 0.0625
+          max: 0.3125, 0.46875, 0.242188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtbd9fbeb6540036568560
+          surfaceAxis: XY
+        - label: display housing 2
+          min: 0.34375, 0.09375, 0.0625
+          max: 0.46875, 0.125, 0.242188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: display housing face 0
+          min: -0.28125, 0.46875, 0.242188
+          max: 0.28125, 0.5, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+          unshaded: true
+        - label: display housing face 1
+          min: -0.3125, 0.09375, 0.242188
+          max: 0.3125, 0.46875, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtbd9fbeb6540036568560
+          surfaceAxis: XY
+          unshaded: true
+        - label: display housing face 2
+          min: 0.34375, 0.09375, 0.242188
+          max: 0.46875, 0.125, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls 0
+          min: -0.3125, -0.1875, 0.0625
+          max: 0.5, 0.09375, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt550ced2c1f2f7fe5e4b7
+          surfaceAxis: XY
+        - label: lower controls 1
+          min: -0.28125, -0.21875, 0.0625
+          max: 0.28125, -0.1875, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+        - label: lower controls 2
+          min: 0.34375, -0.21875, 0.0625
+          max: 0.46875, -0.1875, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: lower controls face 0
+          min: -0.3125, -0.1875, 0.117188
+          max: 0.5, 0.09375, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt550ced2c1f2f7fe5e4b7
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls face 1
+          min: -0.28125, -0.21875, 0.117188
+          max: 0.28125, -0.1875, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls face 2
+          min: 0.34375, -0.21875, 0.117188
+          max: 0.46875, -0.1875, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+      - parts:
+        - label: monitor foot
+          min: -0.21875, -0.1875, 0
+          max: 0.3125, 0.4375, 0.0625
+          color: '#28272B'
+        - label: display housing 0
+          min: -0.28125, 0.46875, 0.0625
+          max: 0.28125, 0.5, 0.242188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+        - label: display housing 1
+          min: -0.3125, 0.09375, 0.0625
+          max: 0.3125, 0.46875, 0.242188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt7ea6d452ad2d360c01da
+          surfaceAxis: XY
+        - label: display housing 2
+          min: 0.34375, 0.09375, 0.0625
+          max: 0.46875, 0.125, 0.242188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: display housing face 0
+          min: -0.28125, 0.46875, 0.242188
+          max: 0.28125, 0.5, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+          unshaded: true
+        - label: display housing face 1
+          min: -0.3125, 0.09375, 0.242188
+          max: 0.3125, 0.46875, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt7ea6d452ad2d360c01da
+          surfaceAxis: XY
+          unshaded: true
+        - label: display housing face 2
+          min: 0.34375, 0.09375, 0.242188
+          max: 0.46875, 0.125, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls 0
+          min: -0.3125, -0.1875, 0.0625
+          max: 0.5, 0.09375, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt550ced2c1f2f7fe5e4b7
+          surfaceAxis: XY
+        - label: lower controls 1
+          min: -0.28125, -0.21875, 0.0625
+          max: 0.28125, -0.1875, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+        - label: lower controls 2
+          min: 0.34375, -0.21875, 0.0625
+          max: 0.46875, -0.1875, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: lower controls face 0
+          min: -0.3125, -0.1875, 0.117188
+          max: 0.5, 0.09375, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt550ced2c1f2f7fe5e4b7
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls face 1
+          min: -0.28125, -0.21875, 0.117188
+          max: 0.28125, -0.1875, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls face 2
+          min: 0.34375, -0.21875, 0.117188
+          max: 0.46875, -0.1875, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+      - parts:
+        - label: monitor foot
+          min: -0.21875, -0.1875, 0
+          max: 0.3125, 0.4375, 0.0625
+          color: '#28272B'
+        - label: display housing 0
+          min: -0.28125, 0.46875, 0.0625
+          max: 0.28125, 0.5, 0.242188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+        - label: display housing 1
+          min: -0.3125, 0.09375, 0.0625
+          max: 0.3125, 0.46875, 0.242188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt4a0a104c817553ee6748
+          surfaceAxis: XY
+        - label: display housing 2
+          min: 0.34375, 0.09375, 0.0625
+          max: 0.46875, 0.125, 0.242188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: display housing face 0
+          min: -0.28125, 0.46875, 0.242188
+          max: 0.28125, 0.5, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+          unshaded: true
+        - label: display housing face 1
+          min: -0.3125, 0.09375, 0.242188
+          max: 0.3125, 0.46875, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt4a0a104c817553ee6748
+          surfaceAxis: XY
+          unshaded: true
+        - label: display housing face 2
+          min: 0.34375, 0.09375, 0.242188
+          max: 0.46875, 0.125, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls 0
+          min: -0.3125, -0.1875, 0.0625
+          max: 0.5, 0.09375, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt550ced2c1f2f7fe5e4b7
+          surfaceAxis: XY
+        - label: lower controls 1
+          min: -0.28125, -0.21875, 0.0625
+          max: 0.28125, -0.1875, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+        - label: lower controls 2
+          min: 0.34375, -0.21875, 0.0625
+          max: 0.46875, -0.1875, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: lower controls face 0
+          min: -0.3125, -0.1875, 0.117188
+          max: 0.5, 0.09375, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt550ced2c1f2f7fe5e4b7
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls face 1
+          min: -0.28125, -0.21875, 0.117188
+          max: 0.28125, -0.1875, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls face 2
+          min: 0.34375, -0.21875, 0.117188
+          max: 0.46875, -0.1875, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+      - parts:
+        - label: monitor foot
+          min: -0.21875, -0.1875, 0
+          max: 0.3125, 0.4375, 0.0625
+          color: '#28272B'
+        - label: display housing 0
+          min: -0.28125, 0.46875, 0.0625
+          max: 0.28125, 0.5, 0.242188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+        - label: display housing 1
+          min: -0.3125, 0.09375, 0.0625
+          max: 0.3125, 0.46875, 0.242188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtd9ab0c3446cc8f6bf403
+          surfaceAxis: XY
+        - label: display housing 2
+          min: 0.34375, 0.09375, 0.0625
+          max: 0.46875, 0.125, 0.242188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: display housing face 0
+          min: -0.28125, 0.46875, 0.242188
+          max: 0.28125, 0.5, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+          unshaded: true
+        - label: display housing face 1
+          min: -0.3125, 0.09375, 0.242188
+          max: 0.3125, 0.46875, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtd9ab0c3446cc8f6bf403
+          surfaceAxis: XY
+          unshaded: true
+        - label: display housing face 2
+          min: 0.34375, 0.09375, 0.242188
+          max: 0.46875, 0.125, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls 0
+          min: -0.3125, -0.1875, 0.0625
+          max: 0.5, 0.09375, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt550ced2c1f2f7fe5e4b7
+          surfaceAxis: XY
+        - label: lower controls 1
+          min: -0.28125, -0.21875, 0.0625
+          max: 0.28125, -0.1875, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+        - label: lower controls 2
+          min: 0.34375, -0.21875, 0.0625
+          max: 0.46875, -0.1875, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: lower controls face 0
+          min: -0.3125, -0.1875, 0.117188
+          max: 0.5, 0.09375, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt550ced2c1f2f7fe5e4b7
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls face 1
+          min: -0.28125, -0.21875, 0.117188
+          max: 0.28125, -0.1875, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls face 2
+          min: 0.34375, -0.21875, 0.117188
+          max: 0.46875, -0.1875, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+      - parts:
+        - label: monitor foot
+          min: -0.21875, -0.1875, 0
+          max: 0.3125, 0.4375, 0.0625
+          color: '#28272B'
+        - label: display housing 0
+          min: -0.28125, 0.46875, 0.0625
+          max: 0.28125, 0.5, 0.242188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+        - label: display housing 1
+          min: -0.3125, 0.09375, 0.0625
+          max: 0.3125, 0.46875, 0.242188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt01b7172930b724891f1b
+          surfaceAxis: XY
+        - label: display housing 2
+          min: 0.34375, 0.09375, 0.0625
+          max: 0.46875, 0.125, 0.242188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: display housing face 0
+          min: -0.28125, 0.46875, 0.242188
+          max: 0.28125, 0.5, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+          unshaded: true
+        - label: display housing face 1
+          min: -0.3125, 0.09375, 0.242188
+          max: 0.3125, 0.46875, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt01b7172930b724891f1b
+          surfaceAxis: XY
+          unshaded: true
+        - label: display housing face 2
+          min: 0.34375, 0.09375, 0.242188
+          max: 0.46875, 0.125, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls 0
+          min: -0.3125, -0.1875, 0.0625
+          max: 0.5, 0.09375, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt550ced2c1f2f7fe5e4b7
+          surfaceAxis: XY
+        - label: lower controls 1
+          min: -0.28125, -0.21875, 0.0625
+          max: 0.28125, -0.1875, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+        - label: lower controls 2
+          min: 0.34375, -0.21875, 0.0625
+          max: 0.46875, -0.1875, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: lower controls face 0
+          min: -0.3125, -0.1875, 0.117188
+          max: 0.5, 0.09375, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt550ced2c1f2f7fe5e4b7
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls face 1
+          min: -0.28125, -0.21875, 0.117188
+          max: 0.28125, -0.1875, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls face 2
+          min: 0.34375, -0.21875, 0.117188
+          max: 0.46875, -0.1875, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+      delays:
+      - 0.2
+      - 0.2
+      - 0.2
+      - 0.2
+      - 0.2
+      - 0.2
+      - 0.2
+      - 0.2
+      - 0.2
+  description: Saved South foot measured on the right table. Foot thickness, case, control heights and face thickness
+    are inferred. The highest visible stock layer supplies the unshaded paint.
+- type: cmu3DModel
+  id: CMU3DHunterShuttleHealthNorth
+  status: draft
+  label: Hunter shuttle health monitor
+  referencePrototype: CMUYautjaHunterShuttleHealthMonitor
+  sourcePrototypes: []
+  referenceRsi: CMU14/Yautja/Structures/yautja_machines.rsi
+  referenceState: crew
+  sourceDirections: 4
+  referenceDirection: 1
+  directionalModels: *id001
+  useEntityRotation: true
+  sourceSpriteRotates: true
+  sourceSpriteOffset: -0.25,0
+  groundOffset: -0.25,0
+  yawOffset: -180
+  placement: surface
+  parts:
+  - label: monitor foot
+    min: -0.28125, -0.21875, 0
+    max: 0.28125, 0.375, 0.0625
+    color: '#28272B'
+  - label: display housing 0
+    min: -0.28125, 0.34375, 0.0625
+    max: 0.28125, 0.375, 0.242188
+    color: '#FFFFFF'
+    surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+    surfaceAxis: XY
+  - label: display housing 1
+    min: -0.3125, 0.125, 0.0625
+    max: 0.3125, 0.34375, 0.242188
+    color: '#FFFFFF'
+    surface: CMU3DHunterHealthArt943e9a68b17f1937aeea
+    surfaceAxis: XY
+  - label: display housing 2
+    min: -0.4375, 0.09375, 0.0625
+    max: 0.4375, 0.125, 0.242188
+    color: '#FFFFFF'
+    surface: CMU3DHunterHealthArt4c2d45b87c43fbed5fc6
+    surfaceAxis: XY
+  - label: display housing face 0
+    min: -0.28125, 0.34375, 0.242188
+    max: 0.28125, 0.375, 0.25
+    color: '#FFFFFF'
+    surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+    surfaceAxis: XY
+    unshaded: true
+  - label: display housing face 1
+    min: -0.3125, 0.125, 0.242188
+    max: 0.3125, 0.34375, 0.25
+    color: '#FFFFFF'
+    surface: CMU3DHunterHealthArt943e9a68b17f1937aeea
+    surfaceAxis: XY
+    unshaded: true
+  - label: display housing face 2
+    min: -0.4375, 0.09375, 0.242188
+    max: 0.4375, 0.125, 0.25
+    color: '#FFFFFF'
+    surface: CMU3DHunterHealthArt4c2d45b87c43fbed5fc6
+    surfaceAxis: XY
+    unshaded: true
+  - label: lower controls 0
+    min: -0.46875, -0.1875, 0.0625
+    max: 0.46875, 0.09375, 0.117188
+    color: '#FFFFFF'
+    surface: CMU3DHunterHealthArt5d2dca480089246c4e58
+    surfaceAxis: XY
+  - label: lower controls 1
+    min: -0.4375, -0.21875, 0.0625
+    max: -0.3125, -0.1875, 0.117188
+    color: '#FFFFFF'
+    surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+    surfaceAxis: XY
+  - label: lower controls 2
+    min: -0.28125, -0.21875, 0.0625
+    max: 0.28125, -0.1875, 0.117188
+    color: '#FFFFFF'
+    surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+    surfaceAxis: XY
+  - label: lower controls 3
+    min: 0.3125, -0.21875, 0.0625
+    max: 0.4375, -0.1875, 0.117188
+    color: '#FFFFFF'
+    surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+    surfaceAxis: XY
+  - label: lower controls face 0
+    min: -0.46875, -0.1875, 0.117188
+    max: 0.46875, 0.09375, 0.125
+    color: '#FFFFFF'
+    surface: CMU3DHunterHealthArt5d2dca480089246c4e58
+    surfaceAxis: XY
+    unshaded: true
+  - label: lower controls face 1
+    min: -0.4375, -0.21875, 0.117188
+    max: -0.3125, -0.1875, 0.125
+    color: '#FFFFFF'
+    surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+    surfaceAxis: XY
+    unshaded: true
+  - label: lower controls face 2
+    min: -0.28125, -0.21875, 0.117188
+    max: 0.28125, -0.1875, 0.125
+    color: '#FFFFFF'
+    surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+    surfaceAxis: XY
+    unshaded: true
+  - label: lower controls face 3
+    min: 0.3125, -0.21875, 0.117188
+    max: 0.4375, -0.1875, 0.125
+    color: '#FFFFFF'
+    surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+    surfaceAxis: XY
+    unshaded: true
+  spriteStates:
+    crew:
+      frames:
+      - parts:
+        - label: monitor foot
+          min: -0.28125, -0.21875, 0
+          max: 0.28125, 0.375, 0.0625
+          color: '#28272B'
+        - label: display housing 0
+          min: -0.28125, 0.34375, 0.0625
+          max: 0.28125, 0.375, 0.242188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+        - label: display housing 1
+          min: -0.3125, 0.125, 0.0625
+          max: 0.3125, 0.34375, 0.242188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt943e9a68b17f1937aeea
+          surfaceAxis: XY
+        - label: display housing 2
+          min: -0.4375, 0.09375, 0.0625
+          max: 0.4375, 0.125, 0.242188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt4c2d45b87c43fbed5fc6
+          surfaceAxis: XY
+        - label: display housing face 0
+          min: -0.28125, 0.34375, 0.242188
+          max: 0.28125, 0.375, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+          unshaded: true
+        - label: display housing face 1
+          min: -0.3125, 0.125, 0.242188
+          max: 0.3125, 0.34375, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt943e9a68b17f1937aeea
+          surfaceAxis: XY
+          unshaded: true
+        - label: display housing face 2
+          min: -0.4375, 0.09375, 0.242188
+          max: 0.4375, 0.125, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt4c2d45b87c43fbed5fc6
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls 0
+          min: -0.46875, -0.1875, 0.0625
+          max: 0.46875, 0.09375, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt5d2dca480089246c4e58
+          surfaceAxis: XY
+        - label: lower controls 1
+          min: -0.4375, -0.21875, 0.0625
+          max: -0.3125, -0.1875, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: lower controls 2
+          min: -0.28125, -0.21875, 0.0625
+          max: 0.28125, -0.1875, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+        - label: lower controls 3
+          min: 0.3125, -0.21875, 0.0625
+          max: 0.4375, -0.1875, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: lower controls face 0
+          min: -0.46875, -0.1875, 0.117188
+          max: 0.46875, 0.09375, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt5d2dca480089246c4e58
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls face 1
+          min: -0.4375, -0.21875, 0.117188
+          max: -0.3125, -0.1875, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls face 2
+          min: -0.28125, -0.21875, 0.117188
+          max: 0.28125, -0.1875, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls face 3
+          min: 0.3125, -0.21875, 0.117188
+          max: 0.4375, -0.1875, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+      - parts:
+        - label: monitor foot
+          min: -0.28125, -0.21875, 0
+          max: 0.28125, 0.375, 0.0625
+          color: '#28272B'
+        - label: display housing 0
+          min: -0.28125, 0.34375, 0.0625
+          max: 0.28125, 0.375, 0.242188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+        - label: display housing 1
+          min: -0.3125, 0.125, 0.0625
+          max: 0.3125, 0.34375, 0.242188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt943e9a68b17f1937aeea
+          surfaceAxis: XY
+        - label: display housing 2
+          min: -0.4375, 0.09375, 0.0625
+          max: 0.4375, 0.125, 0.242188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt4c2d45b87c43fbed5fc6
+          surfaceAxis: XY
+        - label: display housing face 0
+          min: -0.28125, 0.34375, 0.242188
+          max: 0.28125, 0.375, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+          unshaded: true
+        - label: display housing face 1
+          min: -0.3125, 0.125, 0.242188
+          max: 0.3125, 0.34375, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt943e9a68b17f1937aeea
+          surfaceAxis: XY
+          unshaded: true
+        - label: display housing face 2
+          min: -0.4375, 0.09375, 0.242188
+          max: 0.4375, 0.125, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt4c2d45b87c43fbed5fc6
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls 0
+          min: -0.46875, -0.1875, 0.0625
+          max: 0.46875, 0.09375, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt5d2dca480089246c4e58
+          surfaceAxis: XY
+        - label: lower controls 1
+          min: -0.4375, -0.21875, 0.0625
+          max: -0.3125, -0.1875, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: lower controls 2
+          min: -0.28125, -0.21875, 0.0625
+          max: 0.28125, -0.1875, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+        - label: lower controls 3
+          min: 0.3125, -0.21875, 0.0625
+          max: 0.4375, -0.1875, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: lower controls face 0
+          min: -0.46875, -0.1875, 0.117188
+          max: 0.46875, 0.09375, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt5d2dca480089246c4e58
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls face 1
+          min: -0.4375, -0.21875, 0.117188
+          max: -0.3125, -0.1875, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls face 2
+          min: -0.28125, -0.21875, 0.117188
+          max: 0.28125, -0.1875, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls face 3
+          min: 0.3125, -0.21875, 0.117188
+          max: 0.4375, -0.1875, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+      - parts:
+        - label: monitor foot
+          min: -0.28125, -0.21875, 0
+          max: 0.28125, 0.375, 0.0625
+          color: '#28272B'
+        - label: display housing 0
+          min: -0.28125, 0.34375, 0.0625
+          max: 0.28125, 0.375, 0.242188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+        - label: display housing 1
+          min: -0.3125, 0.125, 0.0625
+          max: 0.3125, 0.34375, 0.242188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt943e9a68b17f1937aeea
+          surfaceAxis: XY
+        - label: display housing 2
+          min: -0.4375, 0.09375, 0.0625
+          max: 0.4375, 0.125, 0.242188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt4c2d45b87c43fbed5fc6
+          surfaceAxis: XY
+        - label: display housing face 0
+          min: -0.28125, 0.34375, 0.242188
+          max: 0.28125, 0.375, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+          unshaded: true
+        - label: display housing face 1
+          min: -0.3125, 0.125, 0.242188
+          max: 0.3125, 0.34375, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt943e9a68b17f1937aeea
+          surfaceAxis: XY
+          unshaded: true
+        - label: display housing face 2
+          min: -0.4375, 0.09375, 0.242188
+          max: 0.4375, 0.125, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt4c2d45b87c43fbed5fc6
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls 0
+          min: -0.46875, -0.1875, 0.0625
+          max: 0.46875, 0.09375, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt5d2dca480089246c4e58
+          surfaceAxis: XY
+        - label: lower controls 1
+          min: -0.4375, -0.21875, 0.0625
+          max: -0.3125, -0.1875, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: lower controls 2
+          min: -0.28125, -0.21875, 0.0625
+          max: 0.28125, -0.1875, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+        - label: lower controls 3
+          min: 0.3125, -0.21875, 0.0625
+          max: 0.4375, -0.1875, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: lower controls face 0
+          min: -0.46875, -0.1875, 0.117188
+          max: 0.46875, 0.09375, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt5d2dca480089246c4e58
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls face 1
+          min: -0.4375, -0.21875, 0.117188
+          max: -0.3125, -0.1875, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls face 2
+          min: -0.28125, -0.21875, 0.117188
+          max: 0.28125, -0.1875, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls face 3
+          min: 0.3125, -0.21875, 0.117188
+          max: 0.4375, -0.1875, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+      - parts:
+        - label: monitor foot
+          min: -0.28125, -0.21875, 0
+          max: 0.28125, 0.375, 0.0625
+          color: '#28272B'
+        - label: display housing 0
+          min: -0.28125, 0.34375, 0.0625
+          max: 0.28125, 0.375, 0.242188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+        - label: display housing 1
+          min: -0.3125, 0.125, 0.0625
+          max: 0.3125, 0.34375, 0.242188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt943e9a68b17f1937aeea
+          surfaceAxis: XY
+        - label: display housing 2
+          min: -0.4375, 0.09375, 0.0625
+          max: 0.4375, 0.125, 0.242188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt4c2d45b87c43fbed5fc6
+          surfaceAxis: XY
+        - label: display housing face 0
+          min: -0.28125, 0.34375, 0.242188
+          max: 0.28125, 0.375, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+          unshaded: true
+        - label: display housing face 1
+          min: -0.3125, 0.125, 0.242188
+          max: 0.3125, 0.34375, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt943e9a68b17f1937aeea
+          surfaceAxis: XY
+          unshaded: true
+        - label: display housing face 2
+          min: -0.4375, 0.09375, 0.242188
+          max: 0.4375, 0.125, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt4c2d45b87c43fbed5fc6
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls 0
+          min: -0.46875, -0.1875, 0.0625
+          max: 0.46875, 0.09375, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt5d2dca480089246c4e58
+          surfaceAxis: XY
+        - label: lower controls 1
+          min: -0.4375, -0.21875, 0.0625
+          max: -0.3125, -0.1875, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: lower controls 2
+          min: -0.28125, -0.21875, 0.0625
+          max: 0.28125, -0.1875, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+        - label: lower controls 3
+          min: 0.3125, -0.21875, 0.0625
+          max: 0.4375, -0.1875, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: lower controls face 0
+          min: -0.46875, -0.1875, 0.117188
+          max: 0.46875, 0.09375, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt5d2dca480089246c4e58
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls face 1
+          min: -0.4375, -0.21875, 0.117188
+          max: -0.3125, -0.1875, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls face 2
+          min: -0.28125, -0.21875, 0.117188
+          max: 0.28125, -0.1875, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls face 3
+          min: 0.3125, -0.21875, 0.117188
+          max: 0.4375, -0.1875, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+      - parts:
+        - label: monitor foot
+          min: -0.28125, -0.21875, 0
+          max: 0.28125, 0.375, 0.0625
+          color: '#28272B'
+        - label: display housing 0
+          min: -0.28125, 0.34375, 0.0625
+          max: 0.28125, 0.375, 0.242188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+        - label: display housing 1
+          min: -0.3125, 0.125, 0.0625
+          max: 0.3125, 0.34375, 0.242188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt943e9a68b17f1937aeea
+          surfaceAxis: XY
+        - label: display housing 2
+          min: -0.4375, 0.09375, 0.0625
+          max: 0.4375, 0.125, 0.242188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt4c2d45b87c43fbed5fc6
+          surfaceAxis: XY
+        - label: display housing face 0
+          min: -0.28125, 0.34375, 0.242188
+          max: 0.28125, 0.375, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+          unshaded: true
+        - label: display housing face 1
+          min: -0.3125, 0.125, 0.242188
+          max: 0.3125, 0.34375, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt943e9a68b17f1937aeea
+          surfaceAxis: XY
+          unshaded: true
+        - label: display housing face 2
+          min: -0.4375, 0.09375, 0.242188
+          max: 0.4375, 0.125, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt4c2d45b87c43fbed5fc6
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls 0
+          min: -0.46875, -0.1875, 0.0625
+          max: 0.46875, 0.09375, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt5d2dca480089246c4e58
+          surfaceAxis: XY
+        - label: lower controls 1
+          min: -0.4375, -0.21875, 0.0625
+          max: -0.3125, -0.1875, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: lower controls 2
+          min: -0.28125, -0.21875, 0.0625
+          max: 0.28125, -0.1875, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+        - label: lower controls 3
+          min: 0.3125, -0.21875, 0.0625
+          max: 0.4375, -0.1875, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: lower controls face 0
+          min: -0.46875, -0.1875, 0.117188
+          max: 0.46875, 0.09375, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt5d2dca480089246c4e58
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls face 1
+          min: -0.4375, -0.21875, 0.117188
+          max: -0.3125, -0.1875, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls face 2
+          min: -0.28125, -0.21875, 0.117188
+          max: 0.28125, -0.1875, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls face 3
+          min: 0.3125, -0.21875, 0.117188
+          max: 0.4375, -0.1875, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+      - parts:
+        - label: monitor foot
+          min: -0.28125, -0.21875, 0
+          max: 0.28125, 0.375, 0.0625
+          color: '#28272B'
+        - label: display housing 0
+          min: -0.28125, 0.34375, 0.0625
+          max: 0.28125, 0.375, 0.242188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+        - label: display housing 1
+          min: -0.3125, 0.125, 0.0625
+          max: 0.3125, 0.34375, 0.242188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt943e9a68b17f1937aeea
+          surfaceAxis: XY
+        - label: display housing 2
+          min: -0.4375, 0.09375, 0.0625
+          max: 0.4375, 0.125, 0.242188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt4c2d45b87c43fbed5fc6
+          surfaceAxis: XY
+        - label: display housing face 0
+          min: -0.28125, 0.34375, 0.242188
+          max: 0.28125, 0.375, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+          unshaded: true
+        - label: display housing face 1
+          min: -0.3125, 0.125, 0.242188
+          max: 0.3125, 0.34375, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt943e9a68b17f1937aeea
+          surfaceAxis: XY
+          unshaded: true
+        - label: display housing face 2
+          min: -0.4375, 0.09375, 0.242188
+          max: 0.4375, 0.125, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt4c2d45b87c43fbed5fc6
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls 0
+          min: -0.46875, -0.1875, 0.0625
+          max: 0.46875, 0.09375, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt5d2dca480089246c4e58
+          surfaceAxis: XY
+        - label: lower controls 1
+          min: -0.4375, -0.21875, 0.0625
+          max: -0.3125, -0.1875, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: lower controls 2
+          min: -0.28125, -0.21875, 0.0625
+          max: 0.28125, -0.1875, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+        - label: lower controls 3
+          min: 0.3125, -0.21875, 0.0625
+          max: 0.4375, -0.1875, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: lower controls face 0
+          min: -0.46875, -0.1875, 0.117188
+          max: 0.46875, 0.09375, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt5d2dca480089246c4e58
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls face 1
+          min: -0.4375, -0.21875, 0.117188
+          max: -0.3125, -0.1875, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls face 2
+          min: -0.28125, -0.21875, 0.117188
+          max: 0.28125, -0.1875, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls face 3
+          min: 0.3125, -0.21875, 0.117188
+          max: 0.4375, -0.1875, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+      - parts:
+        - label: monitor foot
+          min: -0.28125, -0.21875, 0
+          max: 0.28125, 0.375, 0.0625
+          color: '#28272B'
+        - label: display housing 0
+          min: -0.28125, 0.34375, 0.0625
+          max: 0.28125, 0.375, 0.242188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+        - label: display housing 1
+          min: -0.3125, 0.125, 0.0625
+          max: 0.3125, 0.34375, 0.242188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt943e9a68b17f1937aeea
+          surfaceAxis: XY
+        - label: display housing 2
+          min: -0.4375, 0.09375, 0.0625
+          max: 0.4375, 0.125, 0.242188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt4c2d45b87c43fbed5fc6
+          surfaceAxis: XY
+        - label: display housing face 0
+          min: -0.28125, 0.34375, 0.242188
+          max: 0.28125, 0.375, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+          unshaded: true
+        - label: display housing face 1
+          min: -0.3125, 0.125, 0.242188
+          max: 0.3125, 0.34375, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt943e9a68b17f1937aeea
+          surfaceAxis: XY
+          unshaded: true
+        - label: display housing face 2
+          min: -0.4375, 0.09375, 0.242188
+          max: 0.4375, 0.125, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt4c2d45b87c43fbed5fc6
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls 0
+          min: -0.46875, -0.1875, 0.0625
+          max: 0.46875, 0.09375, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt5d2dca480089246c4e58
+          surfaceAxis: XY
+        - label: lower controls 1
+          min: -0.4375, -0.21875, 0.0625
+          max: -0.3125, -0.1875, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: lower controls 2
+          min: -0.28125, -0.21875, 0.0625
+          max: 0.28125, -0.1875, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+        - label: lower controls 3
+          min: 0.3125, -0.21875, 0.0625
+          max: 0.4375, -0.1875, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: lower controls face 0
+          min: -0.46875, -0.1875, 0.117188
+          max: 0.46875, 0.09375, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt5d2dca480089246c4e58
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls face 1
+          min: -0.4375, -0.21875, 0.117188
+          max: -0.3125, -0.1875, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls face 2
+          min: -0.28125, -0.21875, 0.117188
+          max: 0.28125, -0.1875, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls face 3
+          min: 0.3125, -0.21875, 0.117188
+          max: 0.4375, -0.1875, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+      - parts:
+        - label: monitor foot
+          min: -0.28125, -0.21875, 0
+          max: 0.28125, 0.375, 0.0625
+          color: '#28272B'
+        - label: display housing 0
+          min: -0.28125, 0.34375, 0.0625
+          max: 0.28125, 0.375, 0.242188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+        - label: display housing 1
+          min: -0.3125, 0.125, 0.0625
+          max: 0.3125, 0.34375, 0.242188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt943e9a68b17f1937aeea
+          surfaceAxis: XY
+        - label: display housing 2
+          min: -0.4375, 0.09375, 0.0625
+          max: 0.4375, 0.125, 0.242188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt4c2d45b87c43fbed5fc6
+          surfaceAxis: XY
+        - label: display housing face 0
+          min: -0.28125, 0.34375, 0.242188
+          max: 0.28125, 0.375, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+          unshaded: true
+        - label: display housing face 1
+          min: -0.3125, 0.125, 0.242188
+          max: 0.3125, 0.34375, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt943e9a68b17f1937aeea
+          surfaceAxis: XY
+          unshaded: true
+        - label: display housing face 2
+          min: -0.4375, 0.09375, 0.242188
+          max: 0.4375, 0.125, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt4c2d45b87c43fbed5fc6
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls 0
+          min: -0.46875, -0.1875, 0.0625
+          max: 0.46875, 0.09375, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt5d2dca480089246c4e58
+          surfaceAxis: XY
+        - label: lower controls 1
+          min: -0.4375, -0.21875, 0.0625
+          max: -0.3125, -0.1875, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: lower controls 2
+          min: -0.28125, -0.21875, 0.0625
+          max: 0.28125, -0.1875, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+        - label: lower controls 3
+          min: 0.3125, -0.21875, 0.0625
+          max: 0.4375, -0.1875, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: lower controls face 0
+          min: -0.46875, -0.1875, 0.117188
+          max: 0.46875, 0.09375, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt5d2dca480089246c4e58
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls face 1
+          min: -0.4375, -0.21875, 0.117188
+          max: -0.3125, -0.1875, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls face 2
+          min: -0.28125, -0.21875, 0.117188
+          max: 0.28125, -0.1875, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls face 3
+          min: 0.3125, -0.21875, 0.117188
+          max: 0.4375, -0.1875, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+      - parts:
+        - label: monitor foot
+          min: -0.28125, -0.21875, 0
+          max: 0.28125, 0.375, 0.0625
+          color: '#28272B'
+        - label: display housing 0
+          min: -0.28125, 0.34375, 0.0625
+          max: 0.28125, 0.375, 0.242188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+        - label: display housing 1
+          min: -0.3125, 0.125, 0.0625
+          max: 0.3125, 0.34375, 0.242188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt943e9a68b17f1937aeea
+          surfaceAxis: XY
+        - label: display housing 2
+          min: -0.4375, 0.09375, 0.0625
+          max: 0.4375, 0.125, 0.242188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt4c2d45b87c43fbed5fc6
+          surfaceAxis: XY
+        - label: display housing face 0
+          min: -0.28125, 0.34375, 0.242188
+          max: 0.28125, 0.375, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+          unshaded: true
+        - label: display housing face 1
+          min: -0.3125, 0.125, 0.242188
+          max: 0.3125, 0.34375, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt943e9a68b17f1937aeea
+          surfaceAxis: XY
+          unshaded: true
+        - label: display housing face 2
+          min: -0.4375, 0.09375, 0.242188
+          max: 0.4375, 0.125, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt4c2d45b87c43fbed5fc6
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls 0
+          min: -0.46875, -0.1875, 0.0625
+          max: 0.46875, 0.09375, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt5d2dca480089246c4e58
+          surfaceAxis: XY
+        - label: lower controls 1
+          min: -0.4375, -0.21875, 0.0625
+          max: -0.3125, -0.1875, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: lower controls 2
+          min: -0.28125, -0.21875, 0.0625
+          max: 0.28125, -0.1875, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+        - label: lower controls 3
+          min: 0.3125, -0.21875, 0.0625
+          max: 0.4375, -0.1875, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: lower controls face 0
+          min: -0.46875, -0.1875, 0.117188
+          max: 0.46875, 0.09375, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt5d2dca480089246c4e58
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls face 1
+          min: -0.4375, -0.21875, 0.117188
+          max: -0.3125, -0.1875, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls face 2
+          min: -0.28125, -0.21875, 0.117188
+          max: 0.28125, -0.1875, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls face 3
+          min: 0.3125, -0.21875, 0.117188
+          max: 0.4375, -0.1875, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+      delays:
+      - 0.2
+      - 0.2
+      - 0.2
+      - 0.2
+      - 0.2
+      - 0.2
+      - 0.2
+      - 0.2
+      - 0.2
+  description: Saved South foot measured on the right table. Foot thickness, case, control heights and face thickness
+    are inferred. The highest visible stock layer supplies the unshaded paint.
+- type: cmu3DModel
+  id: CMU3DHunterShuttleHealthEast
+  status: draft
+  label: Hunter shuttle health monitor
+  referencePrototype: CMUYautjaHunterShuttleHealthMonitor
+  sourcePrototypes: []
+  referenceRsi: CMU14/Yautja/Structures/yautja_machines.rsi
+  referenceState: crew
+  sourceDirections: 4
+  referenceDirection: 2
+  directionalModels: *id001
+  useEntityRotation: true
+  sourceSpriteRotates: true
+  sourceSpriteOffset: -0.25,0
+  groundOffset: -0.25,0
+  yawOffset: -90
+  placement: surface
+  parts:
+  - label: monitor foot
+    min: -0.3125, -0.1875, 0
+    max: 0.3125, 0.46875, 0.0625
+    color: '#28272B'
+  - label: display housing 0
+    min: -0.28125, 0.46875, 0.0625
+    max: 0.28125, 0.5, 0.242188
+    color: '#FFFFFF'
+    surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+    surfaceAxis: XY
+  - label: display housing 1
+    min: -0.3125, 0.09375, 0.0625
+    max: 0.3125, 0.46875, 0.242188
+    color: '#FFFFFF'
+    surface: CMU3DHunterHealthArt6726cc43a36a0b038562
+    surfaceAxis: XY
+  - label: display housing 2
+    min: 0.34375, 0.09375, 0.0625
+    max: 0.46875, 0.125, 0.242188
+    color: '#FFFFFF'
+    surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+    surfaceAxis: XY
+  - label: display housing face 0
+    min: -0.28125, 0.46875, 0.242188
+    max: 0.28125, 0.5, 0.25
+    color: '#FFFFFF'
+    surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+    surfaceAxis: XY
+    unshaded: true
+  - label: display housing face 1
+    min: -0.3125, 0.09375, 0.242188
+    max: 0.3125, 0.46875, 0.25
+    color: '#FFFFFF'
+    surface: CMU3DHunterHealthArt6726cc43a36a0b038562
+    surfaceAxis: XY
+    unshaded: true
+  - label: display housing face 2
+    min: 0.34375, 0.09375, 0.242188
+    max: 0.46875, 0.125, 0.25
+    color: '#FFFFFF'
+    surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+    surfaceAxis: XY
+    unshaded: true
+  - label: lower controls 0
+    min: -0.3125, -0.1875, 0.0625
+    max: 0.5, 0.09375, 0.117188
+    color: '#FFFFFF'
+    surface: CMU3DHunterHealthArt550ced2c1f2f7fe5e4b7
+    surfaceAxis: XY
+  - label: lower controls 1
+    min: -0.28125, -0.21875, 0.0625
+    max: 0.28125, -0.1875, 0.117188
+    color: '#FFFFFF'
+    surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+    surfaceAxis: XY
+  - label: lower controls 2
+    min: 0.34375, -0.21875, 0.0625
+    max: 0.46875, -0.1875, 0.117188
+    color: '#FFFFFF'
+    surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+    surfaceAxis: XY
+  - label: lower controls face 0
+    min: -0.3125, -0.1875, 0.117188
+    max: 0.5, 0.09375, 0.125
+    color: '#FFFFFF'
+    surface: CMU3DHunterHealthArt550ced2c1f2f7fe5e4b7
+    surfaceAxis: XY
+    unshaded: true
+  - label: lower controls face 1
+    min: -0.28125, -0.21875, 0.117188
+    max: 0.28125, -0.1875, 0.125
+    color: '#FFFFFF'
+    surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+    surfaceAxis: XY
+    unshaded: true
+  - label: lower controls face 2
+    min: 0.34375, -0.21875, 0.117188
+    max: 0.46875, -0.1875, 0.125
+    color: '#FFFFFF'
+    surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+    surfaceAxis: XY
+    unshaded: true
+  spriteStates:
+    crew:
+      frames:
+      - parts:
+        - label: monitor foot
+          min: -0.3125, -0.1875, 0
+          max: 0.3125, 0.46875, 0.0625
+          color: '#28272B'
+        - label: display housing 0
+          min: -0.28125, 0.46875, 0.0625
+          max: 0.28125, 0.5, 0.242188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+        - label: display housing 1
+          min: -0.3125, 0.09375, 0.0625
+          max: 0.3125, 0.46875, 0.242188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt6726cc43a36a0b038562
+          surfaceAxis: XY
+        - label: display housing 2
+          min: 0.34375, 0.09375, 0.0625
+          max: 0.46875, 0.125, 0.242188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: display housing face 0
+          min: -0.28125, 0.46875, 0.242188
+          max: 0.28125, 0.5, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+          unshaded: true
+        - label: display housing face 1
+          min: -0.3125, 0.09375, 0.242188
+          max: 0.3125, 0.46875, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt6726cc43a36a0b038562
+          surfaceAxis: XY
+          unshaded: true
+        - label: display housing face 2
+          min: 0.34375, 0.09375, 0.242188
+          max: 0.46875, 0.125, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls 0
+          min: -0.3125, -0.1875, 0.0625
+          max: 0.5, 0.09375, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt550ced2c1f2f7fe5e4b7
+          surfaceAxis: XY
+        - label: lower controls 1
+          min: -0.28125, -0.21875, 0.0625
+          max: 0.28125, -0.1875, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+        - label: lower controls 2
+          min: 0.34375, -0.21875, 0.0625
+          max: 0.46875, -0.1875, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: lower controls face 0
+          min: -0.3125, -0.1875, 0.117188
+          max: 0.5, 0.09375, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt550ced2c1f2f7fe5e4b7
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls face 1
+          min: -0.28125, -0.21875, 0.117188
+          max: 0.28125, -0.1875, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls face 2
+          min: 0.34375, -0.21875, 0.117188
+          max: 0.46875, -0.1875, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+      - parts:
+        - label: monitor foot
+          min: -0.3125, -0.1875, 0
+          max: 0.3125, 0.46875, 0.0625
+          color: '#28272B'
+        - label: display housing 0
+          min: -0.28125, 0.46875, 0.0625
+          max: 0.28125, 0.5, 0.242188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+        - label: display housing 1
+          min: -0.3125, 0.09375, 0.0625
+          max: 0.3125, 0.46875, 0.242188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt98dc3fd47d575936fb31
+          surfaceAxis: XY
+        - label: display housing 2
+          min: 0.34375, 0.09375, 0.0625
+          max: 0.46875, 0.125, 0.242188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: display housing face 0
+          min: -0.28125, 0.46875, 0.242188
+          max: 0.28125, 0.5, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+          unshaded: true
+        - label: display housing face 1
+          min: -0.3125, 0.09375, 0.242188
+          max: 0.3125, 0.46875, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt98dc3fd47d575936fb31
+          surfaceAxis: XY
+          unshaded: true
+        - label: display housing face 2
+          min: 0.34375, 0.09375, 0.242188
+          max: 0.46875, 0.125, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls 0
+          min: -0.3125, -0.1875, 0.0625
+          max: 0.5, 0.09375, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt550ced2c1f2f7fe5e4b7
+          surfaceAxis: XY
+        - label: lower controls 1
+          min: -0.28125, -0.21875, 0.0625
+          max: 0.28125, -0.1875, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+        - label: lower controls 2
+          min: 0.34375, -0.21875, 0.0625
+          max: 0.46875, -0.1875, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: lower controls face 0
+          min: -0.3125, -0.1875, 0.117188
+          max: 0.5, 0.09375, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt550ced2c1f2f7fe5e4b7
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls face 1
+          min: -0.28125, -0.21875, 0.117188
+          max: 0.28125, -0.1875, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls face 2
+          min: 0.34375, -0.21875, 0.117188
+          max: 0.46875, -0.1875, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+      - parts:
+        - label: monitor foot
+          min: -0.3125, -0.1875, 0
+          max: 0.3125, 0.46875, 0.0625
+          color: '#28272B'
+        - label: display housing 0
+          min: -0.28125, 0.46875, 0.0625
+          max: 0.28125, 0.5, 0.242188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+        - label: display housing 1
+          min: -0.3125, 0.09375, 0.0625
+          max: 0.3125, 0.46875, 0.242188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt01d481a2a34458de80a1
+          surfaceAxis: XY
+        - label: display housing 2
+          min: 0.34375, 0.09375, 0.0625
+          max: 0.46875, 0.125, 0.242188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: display housing face 0
+          min: -0.28125, 0.46875, 0.242188
+          max: 0.28125, 0.5, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+          unshaded: true
+        - label: display housing face 1
+          min: -0.3125, 0.09375, 0.242188
+          max: 0.3125, 0.46875, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt01d481a2a34458de80a1
+          surfaceAxis: XY
+          unshaded: true
+        - label: display housing face 2
+          min: 0.34375, 0.09375, 0.242188
+          max: 0.46875, 0.125, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls 0
+          min: -0.3125, -0.1875, 0.0625
+          max: 0.5, 0.09375, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt550ced2c1f2f7fe5e4b7
+          surfaceAxis: XY
+        - label: lower controls 1
+          min: -0.28125, -0.21875, 0.0625
+          max: 0.28125, -0.1875, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+        - label: lower controls 2
+          min: 0.34375, -0.21875, 0.0625
+          max: 0.46875, -0.1875, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: lower controls face 0
+          min: -0.3125, -0.1875, 0.117188
+          max: 0.5, 0.09375, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt550ced2c1f2f7fe5e4b7
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls face 1
+          min: -0.28125, -0.21875, 0.117188
+          max: 0.28125, -0.1875, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls face 2
+          min: 0.34375, -0.21875, 0.117188
+          max: 0.46875, -0.1875, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+      - parts:
+        - label: monitor foot
+          min: -0.3125, -0.1875, 0
+          max: 0.3125, 0.46875, 0.0625
+          color: '#28272B'
+        - label: display housing 0
+          min: -0.28125, 0.46875, 0.0625
+          max: 0.28125, 0.5, 0.242188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+        - label: display housing 1
+          min: -0.3125, 0.09375, 0.0625
+          max: 0.3125, 0.46875, 0.242188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt0b0bf72f0e97eb7bdb53
+          surfaceAxis: XY
+        - label: display housing 2
+          min: 0.34375, 0.09375, 0.0625
+          max: 0.46875, 0.125, 0.242188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: display housing face 0
+          min: -0.28125, 0.46875, 0.242188
+          max: 0.28125, 0.5, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+          unshaded: true
+        - label: display housing face 1
+          min: -0.3125, 0.09375, 0.242188
+          max: 0.3125, 0.46875, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt0b0bf72f0e97eb7bdb53
+          surfaceAxis: XY
+          unshaded: true
+        - label: display housing face 2
+          min: 0.34375, 0.09375, 0.242188
+          max: 0.46875, 0.125, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls 0
+          min: -0.3125, -0.1875, 0.0625
+          max: 0.5, 0.09375, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt550ced2c1f2f7fe5e4b7
+          surfaceAxis: XY
+        - label: lower controls 1
+          min: -0.28125, -0.21875, 0.0625
+          max: 0.28125, -0.1875, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+        - label: lower controls 2
+          min: 0.34375, -0.21875, 0.0625
+          max: 0.46875, -0.1875, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: lower controls face 0
+          min: -0.3125, -0.1875, 0.117188
+          max: 0.5, 0.09375, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt550ced2c1f2f7fe5e4b7
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls face 1
+          min: -0.28125, -0.21875, 0.117188
+          max: 0.28125, -0.1875, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls face 2
+          min: 0.34375, -0.21875, 0.117188
+          max: 0.46875, -0.1875, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+      - parts:
+        - label: monitor foot
+          min: -0.3125, -0.1875, 0
+          max: 0.3125, 0.46875, 0.0625
+          color: '#28272B'
+        - label: display housing 0
+          min: -0.28125, 0.46875, 0.0625
+          max: 0.28125, 0.5, 0.242188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+        - label: display housing 1
+          min: -0.3125, 0.09375, 0.0625
+          max: 0.3125, 0.46875, 0.242188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtbd9fbeb6540036568560
+          surfaceAxis: XY
+        - label: display housing 2
+          min: 0.34375, 0.09375, 0.0625
+          max: 0.46875, 0.125, 0.242188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: display housing face 0
+          min: -0.28125, 0.46875, 0.242188
+          max: 0.28125, 0.5, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+          unshaded: true
+        - label: display housing face 1
+          min: -0.3125, 0.09375, 0.242188
+          max: 0.3125, 0.46875, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtbd9fbeb6540036568560
+          surfaceAxis: XY
+          unshaded: true
+        - label: display housing face 2
+          min: 0.34375, 0.09375, 0.242188
+          max: 0.46875, 0.125, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls 0
+          min: -0.3125, -0.1875, 0.0625
+          max: 0.5, 0.09375, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt550ced2c1f2f7fe5e4b7
+          surfaceAxis: XY
+        - label: lower controls 1
+          min: -0.28125, -0.21875, 0.0625
+          max: 0.28125, -0.1875, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+        - label: lower controls 2
+          min: 0.34375, -0.21875, 0.0625
+          max: 0.46875, -0.1875, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: lower controls face 0
+          min: -0.3125, -0.1875, 0.117188
+          max: 0.5, 0.09375, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt550ced2c1f2f7fe5e4b7
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls face 1
+          min: -0.28125, -0.21875, 0.117188
+          max: 0.28125, -0.1875, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls face 2
+          min: 0.34375, -0.21875, 0.117188
+          max: 0.46875, -0.1875, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+      - parts:
+        - label: monitor foot
+          min: -0.3125, -0.1875, 0
+          max: 0.3125, 0.46875, 0.0625
+          color: '#28272B'
+        - label: display housing 0
+          min: -0.28125, 0.46875, 0.0625
+          max: 0.28125, 0.5, 0.242188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+        - label: display housing 1
+          min: -0.3125, 0.09375, 0.0625
+          max: 0.3125, 0.46875, 0.242188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt7ea6d452ad2d360c01da
+          surfaceAxis: XY
+        - label: display housing 2
+          min: 0.34375, 0.09375, 0.0625
+          max: 0.46875, 0.125, 0.242188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: display housing face 0
+          min: -0.28125, 0.46875, 0.242188
+          max: 0.28125, 0.5, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+          unshaded: true
+        - label: display housing face 1
+          min: -0.3125, 0.09375, 0.242188
+          max: 0.3125, 0.46875, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt7ea6d452ad2d360c01da
+          surfaceAxis: XY
+          unshaded: true
+        - label: display housing face 2
+          min: 0.34375, 0.09375, 0.242188
+          max: 0.46875, 0.125, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls 0
+          min: -0.3125, -0.1875, 0.0625
+          max: 0.5, 0.09375, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt550ced2c1f2f7fe5e4b7
+          surfaceAxis: XY
+        - label: lower controls 1
+          min: -0.28125, -0.21875, 0.0625
+          max: 0.28125, -0.1875, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+        - label: lower controls 2
+          min: 0.34375, -0.21875, 0.0625
+          max: 0.46875, -0.1875, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: lower controls face 0
+          min: -0.3125, -0.1875, 0.117188
+          max: 0.5, 0.09375, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt550ced2c1f2f7fe5e4b7
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls face 1
+          min: -0.28125, -0.21875, 0.117188
+          max: 0.28125, -0.1875, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls face 2
+          min: 0.34375, -0.21875, 0.117188
+          max: 0.46875, -0.1875, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+      - parts:
+        - label: monitor foot
+          min: -0.3125, -0.1875, 0
+          max: 0.3125, 0.46875, 0.0625
+          color: '#28272B'
+        - label: display housing 0
+          min: -0.28125, 0.46875, 0.0625
+          max: 0.28125, 0.5, 0.242188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+        - label: display housing 1
+          min: -0.3125, 0.09375, 0.0625
+          max: 0.3125, 0.46875, 0.242188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt4a0a104c817553ee6748
+          surfaceAxis: XY
+        - label: display housing 2
+          min: 0.34375, 0.09375, 0.0625
+          max: 0.46875, 0.125, 0.242188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: display housing face 0
+          min: -0.28125, 0.46875, 0.242188
+          max: 0.28125, 0.5, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+          unshaded: true
+        - label: display housing face 1
+          min: -0.3125, 0.09375, 0.242188
+          max: 0.3125, 0.46875, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt4a0a104c817553ee6748
+          surfaceAxis: XY
+          unshaded: true
+        - label: display housing face 2
+          min: 0.34375, 0.09375, 0.242188
+          max: 0.46875, 0.125, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls 0
+          min: -0.3125, -0.1875, 0.0625
+          max: 0.5, 0.09375, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt550ced2c1f2f7fe5e4b7
+          surfaceAxis: XY
+        - label: lower controls 1
+          min: -0.28125, -0.21875, 0.0625
+          max: 0.28125, -0.1875, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+        - label: lower controls 2
+          min: 0.34375, -0.21875, 0.0625
+          max: 0.46875, -0.1875, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: lower controls face 0
+          min: -0.3125, -0.1875, 0.117188
+          max: 0.5, 0.09375, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt550ced2c1f2f7fe5e4b7
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls face 1
+          min: -0.28125, -0.21875, 0.117188
+          max: 0.28125, -0.1875, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls face 2
+          min: 0.34375, -0.21875, 0.117188
+          max: 0.46875, -0.1875, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+      - parts:
+        - label: monitor foot
+          min: -0.3125, -0.1875, 0
+          max: 0.3125, 0.46875, 0.0625
+          color: '#28272B'
+        - label: display housing 0
+          min: -0.28125, 0.46875, 0.0625
+          max: 0.28125, 0.5, 0.242188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+        - label: display housing 1
+          min: -0.3125, 0.09375, 0.0625
+          max: 0.3125, 0.46875, 0.242188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtd9ab0c3446cc8f6bf403
+          surfaceAxis: XY
+        - label: display housing 2
+          min: 0.34375, 0.09375, 0.0625
+          max: 0.46875, 0.125, 0.242188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: display housing face 0
+          min: -0.28125, 0.46875, 0.242188
+          max: 0.28125, 0.5, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+          unshaded: true
+        - label: display housing face 1
+          min: -0.3125, 0.09375, 0.242188
+          max: 0.3125, 0.46875, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtd9ab0c3446cc8f6bf403
+          surfaceAxis: XY
+          unshaded: true
+        - label: display housing face 2
+          min: 0.34375, 0.09375, 0.242188
+          max: 0.46875, 0.125, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls 0
+          min: -0.3125, -0.1875, 0.0625
+          max: 0.5, 0.09375, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt550ced2c1f2f7fe5e4b7
+          surfaceAxis: XY
+        - label: lower controls 1
+          min: -0.28125, -0.21875, 0.0625
+          max: 0.28125, -0.1875, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+        - label: lower controls 2
+          min: 0.34375, -0.21875, 0.0625
+          max: 0.46875, -0.1875, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: lower controls face 0
+          min: -0.3125, -0.1875, 0.117188
+          max: 0.5, 0.09375, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt550ced2c1f2f7fe5e4b7
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls face 1
+          min: -0.28125, -0.21875, 0.117188
+          max: 0.28125, -0.1875, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls face 2
+          min: 0.34375, -0.21875, 0.117188
+          max: 0.46875, -0.1875, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+      - parts:
+        - label: monitor foot
+          min: -0.3125, -0.1875, 0
+          max: 0.3125, 0.46875, 0.0625
+          color: '#28272B'
+        - label: display housing 0
+          min: -0.28125, 0.46875, 0.0625
+          max: 0.28125, 0.5, 0.242188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+        - label: display housing 1
+          min: -0.3125, 0.09375, 0.0625
+          max: 0.3125, 0.46875, 0.242188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt01b7172930b724891f1b
+          surfaceAxis: XY
+        - label: display housing 2
+          min: 0.34375, 0.09375, 0.0625
+          max: 0.46875, 0.125, 0.242188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: display housing face 0
+          min: -0.28125, 0.46875, 0.242188
+          max: 0.28125, 0.5, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+          unshaded: true
+        - label: display housing face 1
+          min: -0.3125, 0.09375, 0.242188
+          max: 0.3125, 0.46875, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt01b7172930b724891f1b
+          surfaceAxis: XY
+          unshaded: true
+        - label: display housing face 2
+          min: 0.34375, 0.09375, 0.242188
+          max: 0.46875, 0.125, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls 0
+          min: -0.3125, -0.1875, 0.0625
+          max: 0.5, 0.09375, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt550ced2c1f2f7fe5e4b7
+          surfaceAxis: XY
+        - label: lower controls 1
+          min: -0.28125, -0.21875, 0.0625
+          max: 0.28125, -0.1875, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+        - label: lower controls 2
+          min: 0.34375, -0.21875, 0.0625
+          max: 0.46875, -0.1875, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: lower controls face 0
+          min: -0.3125, -0.1875, 0.117188
+          max: 0.5, 0.09375, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt550ced2c1f2f7fe5e4b7
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls face 1
+          min: -0.28125, -0.21875, 0.117188
+          max: 0.28125, -0.1875, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls face 2
+          min: 0.34375, -0.21875, 0.117188
+          max: 0.46875, -0.1875, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+      delays:
+      - 0.2
+      - 0.2
+      - 0.2
+      - 0.2
+      - 0.2
+      - 0.2
+      - 0.2
+      - 0.2
+      - 0.2
+  description: Saved South foot measured on the right table. Foot thickness, case, control heights and face thickness
+    are inferred. The highest visible stock layer supplies the unshaded paint.
+- type: cmu3DModel
+  id: CMU3DHunterShuttleHealthWest
+  status: draft
+  label: Hunter shuttle health monitor
+  referencePrototype: CMUYautjaHunterShuttleHealthMonitor
+  sourcePrototypes: []
+  referenceRsi: CMU14/Yautja/Structures/yautja_machines.rsi
+  referenceState: crew
+  sourceDirections: 4
+  referenceDirection: 3
+  directionalModels: *id001
+  useEntityRotation: true
+  sourceSpriteRotates: true
+  sourceSpriteOffset: -0.25,0
+  groundOffset: -0.25,0
+  yawOffset: 90
+  placement: surface
+  parts:
+  - label: monitor foot
+    min: -0.3125, -0.1875, 0
+    max: 0.3125, 0.46875, 0.0625
+    color: '#28272B'
+  - label: display housing 0
+    min: -0.28125, 0.46875, 0.0625
+    max: 0.28125, 0.5, 0.242188
+    color: '#FFFFFF'
+    surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+    surfaceAxis: XY
+  - label: display housing 1
+    min: -0.3125, 0.09375, 0.0625
+    max: 0.3125, 0.46875, 0.242188
+    color: '#FFFFFF'
+    surface: CMU3DHunterHealthArt6726cc43a36a0b038562
+    surfaceAxis: XY
+  - label: display housing 2
+    min: 0.34375, 0.09375, 0.0625
+    max: 0.46875, 0.125, 0.242188
+    color: '#FFFFFF'
+    surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+    surfaceAxis: XY
+  - label: display housing face 0
+    min: -0.28125, 0.46875, 0.242188
+    max: 0.28125, 0.5, 0.25
+    color: '#FFFFFF'
+    surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+    surfaceAxis: XY
+    unshaded: true
+  - label: display housing face 1
+    min: -0.3125, 0.09375, 0.242188
+    max: 0.3125, 0.46875, 0.25
+    color: '#FFFFFF'
+    surface: CMU3DHunterHealthArt6726cc43a36a0b038562
+    surfaceAxis: XY
+    unshaded: true
+  - label: display housing face 2
+    min: 0.34375, 0.09375, 0.242188
+    max: 0.46875, 0.125, 0.25
+    color: '#FFFFFF'
+    surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+    surfaceAxis: XY
+    unshaded: true
+  - label: lower controls 0
+    min: -0.3125, -0.1875, 0.0625
+    max: 0.5, 0.09375, 0.117188
+    color: '#FFFFFF'
+    surface: CMU3DHunterHealthArt550ced2c1f2f7fe5e4b7
+    surfaceAxis: XY
+  - label: lower controls 1
+    min: -0.28125, -0.21875, 0.0625
+    max: 0.28125, -0.1875, 0.117188
+    color: '#FFFFFF'
+    surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+    surfaceAxis: XY
+  - label: lower controls 2
+    min: 0.34375, -0.21875, 0.0625
+    max: 0.46875, -0.1875, 0.117188
+    color: '#FFFFFF'
+    surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+    surfaceAxis: XY
+  - label: lower controls face 0
+    min: -0.3125, -0.1875, 0.117188
+    max: 0.5, 0.09375, 0.125
+    color: '#FFFFFF'
+    surface: CMU3DHunterHealthArt550ced2c1f2f7fe5e4b7
+    surfaceAxis: XY
+    unshaded: true
+  - label: lower controls face 1
+    min: -0.28125, -0.21875, 0.117188
+    max: 0.28125, -0.1875, 0.125
+    color: '#FFFFFF'
+    surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+    surfaceAxis: XY
+    unshaded: true
+  - label: lower controls face 2
+    min: 0.34375, -0.21875, 0.117188
+    max: 0.46875, -0.1875, 0.125
+    color: '#FFFFFF'
+    surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+    surfaceAxis: XY
+    unshaded: true
+  spriteStates:
+    crew:
+      frames:
+      - parts:
+        - label: monitor foot
+          min: -0.3125, -0.1875, 0
+          max: 0.3125, 0.46875, 0.0625
+          color: '#28272B'
+        - label: display housing 0
+          min: -0.28125, 0.46875, 0.0625
+          max: 0.28125, 0.5, 0.242188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+        - label: display housing 1
+          min: -0.3125, 0.09375, 0.0625
+          max: 0.3125, 0.46875, 0.242188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt6726cc43a36a0b038562
+          surfaceAxis: XY
+        - label: display housing 2
+          min: 0.34375, 0.09375, 0.0625
+          max: 0.46875, 0.125, 0.242188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: display housing face 0
+          min: -0.28125, 0.46875, 0.242188
+          max: 0.28125, 0.5, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+          unshaded: true
+        - label: display housing face 1
+          min: -0.3125, 0.09375, 0.242188
+          max: 0.3125, 0.46875, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt6726cc43a36a0b038562
+          surfaceAxis: XY
+          unshaded: true
+        - label: display housing face 2
+          min: 0.34375, 0.09375, 0.242188
+          max: 0.46875, 0.125, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls 0
+          min: -0.3125, -0.1875, 0.0625
+          max: 0.5, 0.09375, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt550ced2c1f2f7fe5e4b7
+          surfaceAxis: XY
+        - label: lower controls 1
+          min: -0.28125, -0.21875, 0.0625
+          max: 0.28125, -0.1875, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+        - label: lower controls 2
+          min: 0.34375, -0.21875, 0.0625
+          max: 0.46875, -0.1875, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: lower controls face 0
+          min: -0.3125, -0.1875, 0.117188
+          max: 0.5, 0.09375, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt550ced2c1f2f7fe5e4b7
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls face 1
+          min: -0.28125, -0.21875, 0.117188
+          max: 0.28125, -0.1875, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls face 2
+          min: 0.34375, -0.21875, 0.117188
+          max: 0.46875, -0.1875, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+      - parts:
+        - label: monitor foot
+          min: -0.3125, -0.1875, 0
+          max: 0.3125, 0.46875, 0.0625
+          color: '#28272B'
+        - label: display housing 0
+          min: -0.28125, 0.46875, 0.0625
+          max: 0.28125, 0.5, 0.242188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+        - label: display housing 1
+          min: -0.3125, 0.09375, 0.0625
+          max: 0.3125, 0.46875, 0.242188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt98dc3fd47d575936fb31
+          surfaceAxis: XY
+        - label: display housing 2
+          min: 0.34375, 0.09375, 0.0625
+          max: 0.46875, 0.125, 0.242188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: display housing face 0
+          min: -0.28125, 0.46875, 0.242188
+          max: 0.28125, 0.5, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+          unshaded: true
+        - label: display housing face 1
+          min: -0.3125, 0.09375, 0.242188
+          max: 0.3125, 0.46875, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt98dc3fd47d575936fb31
+          surfaceAxis: XY
+          unshaded: true
+        - label: display housing face 2
+          min: 0.34375, 0.09375, 0.242188
+          max: 0.46875, 0.125, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls 0
+          min: -0.3125, -0.1875, 0.0625
+          max: 0.5, 0.09375, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt550ced2c1f2f7fe5e4b7
+          surfaceAxis: XY
+        - label: lower controls 1
+          min: -0.28125, -0.21875, 0.0625
+          max: 0.28125, -0.1875, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+        - label: lower controls 2
+          min: 0.34375, -0.21875, 0.0625
+          max: 0.46875, -0.1875, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: lower controls face 0
+          min: -0.3125, -0.1875, 0.117188
+          max: 0.5, 0.09375, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt550ced2c1f2f7fe5e4b7
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls face 1
+          min: -0.28125, -0.21875, 0.117188
+          max: 0.28125, -0.1875, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls face 2
+          min: 0.34375, -0.21875, 0.117188
+          max: 0.46875, -0.1875, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+      - parts:
+        - label: monitor foot
+          min: -0.3125, -0.1875, 0
+          max: 0.3125, 0.46875, 0.0625
+          color: '#28272B'
+        - label: display housing 0
+          min: -0.28125, 0.46875, 0.0625
+          max: 0.28125, 0.5, 0.242188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+        - label: display housing 1
+          min: -0.3125, 0.09375, 0.0625
+          max: 0.3125, 0.46875, 0.242188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt01d481a2a34458de80a1
+          surfaceAxis: XY
+        - label: display housing 2
+          min: 0.34375, 0.09375, 0.0625
+          max: 0.46875, 0.125, 0.242188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: display housing face 0
+          min: -0.28125, 0.46875, 0.242188
+          max: 0.28125, 0.5, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+          unshaded: true
+        - label: display housing face 1
+          min: -0.3125, 0.09375, 0.242188
+          max: 0.3125, 0.46875, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt01d481a2a34458de80a1
+          surfaceAxis: XY
+          unshaded: true
+        - label: display housing face 2
+          min: 0.34375, 0.09375, 0.242188
+          max: 0.46875, 0.125, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls 0
+          min: -0.3125, -0.1875, 0.0625
+          max: 0.5, 0.09375, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt550ced2c1f2f7fe5e4b7
+          surfaceAxis: XY
+        - label: lower controls 1
+          min: -0.28125, -0.21875, 0.0625
+          max: 0.28125, -0.1875, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+        - label: lower controls 2
+          min: 0.34375, -0.21875, 0.0625
+          max: 0.46875, -0.1875, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: lower controls face 0
+          min: -0.3125, -0.1875, 0.117188
+          max: 0.5, 0.09375, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt550ced2c1f2f7fe5e4b7
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls face 1
+          min: -0.28125, -0.21875, 0.117188
+          max: 0.28125, -0.1875, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls face 2
+          min: 0.34375, -0.21875, 0.117188
+          max: 0.46875, -0.1875, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+      - parts:
+        - label: monitor foot
+          min: -0.3125, -0.1875, 0
+          max: 0.3125, 0.46875, 0.0625
+          color: '#28272B'
+        - label: display housing 0
+          min: -0.28125, 0.46875, 0.0625
+          max: 0.28125, 0.5, 0.242188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+        - label: display housing 1
+          min: -0.3125, 0.09375, 0.0625
+          max: 0.3125, 0.46875, 0.242188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt0b0bf72f0e97eb7bdb53
+          surfaceAxis: XY
+        - label: display housing 2
+          min: 0.34375, 0.09375, 0.0625
+          max: 0.46875, 0.125, 0.242188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: display housing face 0
+          min: -0.28125, 0.46875, 0.242188
+          max: 0.28125, 0.5, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+          unshaded: true
+        - label: display housing face 1
+          min: -0.3125, 0.09375, 0.242188
+          max: 0.3125, 0.46875, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt0b0bf72f0e97eb7bdb53
+          surfaceAxis: XY
+          unshaded: true
+        - label: display housing face 2
+          min: 0.34375, 0.09375, 0.242188
+          max: 0.46875, 0.125, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls 0
+          min: -0.3125, -0.1875, 0.0625
+          max: 0.5, 0.09375, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt550ced2c1f2f7fe5e4b7
+          surfaceAxis: XY
+        - label: lower controls 1
+          min: -0.28125, -0.21875, 0.0625
+          max: 0.28125, -0.1875, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+        - label: lower controls 2
+          min: 0.34375, -0.21875, 0.0625
+          max: 0.46875, -0.1875, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: lower controls face 0
+          min: -0.3125, -0.1875, 0.117188
+          max: 0.5, 0.09375, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt550ced2c1f2f7fe5e4b7
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls face 1
+          min: -0.28125, -0.21875, 0.117188
+          max: 0.28125, -0.1875, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls face 2
+          min: 0.34375, -0.21875, 0.117188
+          max: 0.46875, -0.1875, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+      - parts:
+        - label: monitor foot
+          min: -0.3125, -0.1875, 0
+          max: 0.3125, 0.46875, 0.0625
+          color: '#28272B'
+        - label: display housing 0
+          min: -0.28125, 0.46875, 0.0625
+          max: 0.28125, 0.5, 0.242188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+        - label: display housing 1
+          min: -0.3125, 0.09375, 0.0625
+          max: 0.3125, 0.46875, 0.242188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtbd9fbeb6540036568560
+          surfaceAxis: XY
+        - label: display housing 2
+          min: 0.34375, 0.09375, 0.0625
+          max: 0.46875, 0.125, 0.242188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: display housing face 0
+          min: -0.28125, 0.46875, 0.242188
+          max: 0.28125, 0.5, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+          unshaded: true
+        - label: display housing face 1
+          min: -0.3125, 0.09375, 0.242188
+          max: 0.3125, 0.46875, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtbd9fbeb6540036568560
+          surfaceAxis: XY
+          unshaded: true
+        - label: display housing face 2
+          min: 0.34375, 0.09375, 0.242188
+          max: 0.46875, 0.125, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls 0
+          min: -0.3125, -0.1875, 0.0625
+          max: 0.5, 0.09375, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt550ced2c1f2f7fe5e4b7
+          surfaceAxis: XY
+        - label: lower controls 1
+          min: -0.28125, -0.21875, 0.0625
+          max: 0.28125, -0.1875, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+        - label: lower controls 2
+          min: 0.34375, -0.21875, 0.0625
+          max: 0.46875, -0.1875, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: lower controls face 0
+          min: -0.3125, -0.1875, 0.117188
+          max: 0.5, 0.09375, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt550ced2c1f2f7fe5e4b7
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls face 1
+          min: -0.28125, -0.21875, 0.117188
+          max: 0.28125, -0.1875, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls face 2
+          min: 0.34375, -0.21875, 0.117188
+          max: 0.46875, -0.1875, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+      - parts:
+        - label: monitor foot
+          min: -0.3125, -0.1875, 0
+          max: 0.3125, 0.46875, 0.0625
+          color: '#28272B'
+        - label: display housing 0
+          min: -0.28125, 0.46875, 0.0625
+          max: 0.28125, 0.5, 0.242188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+        - label: display housing 1
+          min: -0.3125, 0.09375, 0.0625
+          max: 0.3125, 0.46875, 0.242188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt7ea6d452ad2d360c01da
+          surfaceAxis: XY
+        - label: display housing 2
+          min: 0.34375, 0.09375, 0.0625
+          max: 0.46875, 0.125, 0.242188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: display housing face 0
+          min: -0.28125, 0.46875, 0.242188
+          max: 0.28125, 0.5, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+          unshaded: true
+        - label: display housing face 1
+          min: -0.3125, 0.09375, 0.242188
+          max: 0.3125, 0.46875, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt7ea6d452ad2d360c01da
+          surfaceAxis: XY
+          unshaded: true
+        - label: display housing face 2
+          min: 0.34375, 0.09375, 0.242188
+          max: 0.46875, 0.125, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls 0
+          min: -0.3125, -0.1875, 0.0625
+          max: 0.5, 0.09375, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt550ced2c1f2f7fe5e4b7
+          surfaceAxis: XY
+        - label: lower controls 1
+          min: -0.28125, -0.21875, 0.0625
+          max: 0.28125, -0.1875, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+        - label: lower controls 2
+          min: 0.34375, -0.21875, 0.0625
+          max: 0.46875, -0.1875, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: lower controls face 0
+          min: -0.3125, -0.1875, 0.117188
+          max: 0.5, 0.09375, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt550ced2c1f2f7fe5e4b7
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls face 1
+          min: -0.28125, -0.21875, 0.117188
+          max: 0.28125, -0.1875, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls face 2
+          min: 0.34375, -0.21875, 0.117188
+          max: 0.46875, -0.1875, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+      - parts:
+        - label: monitor foot
+          min: -0.3125, -0.1875, 0
+          max: 0.3125, 0.46875, 0.0625
+          color: '#28272B'
+        - label: display housing 0
+          min: -0.28125, 0.46875, 0.0625
+          max: 0.28125, 0.5, 0.242188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+        - label: display housing 1
+          min: -0.3125, 0.09375, 0.0625
+          max: 0.3125, 0.46875, 0.242188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt4a0a104c817553ee6748
+          surfaceAxis: XY
+        - label: display housing 2
+          min: 0.34375, 0.09375, 0.0625
+          max: 0.46875, 0.125, 0.242188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: display housing face 0
+          min: -0.28125, 0.46875, 0.242188
+          max: 0.28125, 0.5, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+          unshaded: true
+        - label: display housing face 1
+          min: -0.3125, 0.09375, 0.242188
+          max: 0.3125, 0.46875, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt4a0a104c817553ee6748
+          surfaceAxis: XY
+          unshaded: true
+        - label: display housing face 2
+          min: 0.34375, 0.09375, 0.242188
+          max: 0.46875, 0.125, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls 0
+          min: -0.3125, -0.1875, 0.0625
+          max: 0.5, 0.09375, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt550ced2c1f2f7fe5e4b7
+          surfaceAxis: XY
+        - label: lower controls 1
+          min: -0.28125, -0.21875, 0.0625
+          max: 0.28125, -0.1875, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+        - label: lower controls 2
+          min: 0.34375, -0.21875, 0.0625
+          max: 0.46875, -0.1875, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: lower controls face 0
+          min: -0.3125, -0.1875, 0.117188
+          max: 0.5, 0.09375, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt550ced2c1f2f7fe5e4b7
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls face 1
+          min: -0.28125, -0.21875, 0.117188
+          max: 0.28125, -0.1875, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls face 2
+          min: 0.34375, -0.21875, 0.117188
+          max: 0.46875, -0.1875, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+      - parts:
+        - label: monitor foot
+          min: -0.3125, -0.1875, 0
+          max: 0.3125, 0.46875, 0.0625
+          color: '#28272B'
+        - label: display housing 0
+          min: -0.28125, 0.46875, 0.0625
+          max: 0.28125, 0.5, 0.242188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+        - label: display housing 1
+          min: -0.3125, 0.09375, 0.0625
+          max: 0.3125, 0.46875, 0.242188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtd9ab0c3446cc8f6bf403
+          surfaceAxis: XY
+        - label: display housing 2
+          min: 0.34375, 0.09375, 0.0625
+          max: 0.46875, 0.125, 0.242188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: display housing face 0
+          min: -0.28125, 0.46875, 0.242188
+          max: 0.28125, 0.5, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+          unshaded: true
+        - label: display housing face 1
+          min: -0.3125, 0.09375, 0.242188
+          max: 0.3125, 0.46875, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtd9ab0c3446cc8f6bf403
+          surfaceAxis: XY
+          unshaded: true
+        - label: display housing face 2
+          min: 0.34375, 0.09375, 0.242188
+          max: 0.46875, 0.125, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls 0
+          min: -0.3125, -0.1875, 0.0625
+          max: 0.5, 0.09375, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt550ced2c1f2f7fe5e4b7
+          surfaceAxis: XY
+        - label: lower controls 1
+          min: -0.28125, -0.21875, 0.0625
+          max: 0.28125, -0.1875, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+        - label: lower controls 2
+          min: 0.34375, -0.21875, 0.0625
+          max: 0.46875, -0.1875, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: lower controls face 0
+          min: -0.3125, -0.1875, 0.117188
+          max: 0.5, 0.09375, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt550ced2c1f2f7fe5e4b7
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls face 1
+          min: -0.28125, -0.21875, 0.117188
+          max: 0.28125, -0.1875, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls face 2
+          min: 0.34375, -0.21875, 0.117188
+          max: 0.46875, -0.1875, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+      - parts:
+        - label: monitor foot
+          min: -0.3125, -0.1875, 0
+          max: 0.3125, 0.46875, 0.0625
+          color: '#28272B'
+        - label: display housing 0
+          min: -0.28125, 0.46875, 0.0625
+          max: 0.28125, 0.5, 0.242188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+        - label: display housing 1
+          min: -0.3125, 0.09375, 0.0625
+          max: 0.3125, 0.46875, 0.242188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt01b7172930b724891f1b
+          surfaceAxis: XY
+        - label: display housing 2
+          min: 0.34375, 0.09375, 0.0625
+          max: 0.46875, 0.125, 0.242188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: display housing face 0
+          min: -0.28125, 0.46875, 0.242188
+          max: 0.28125, 0.5, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+          unshaded: true
+        - label: display housing face 1
+          min: -0.3125, 0.09375, 0.242188
+          max: 0.3125, 0.46875, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt01b7172930b724891f1b
+          surfaceAxis: XY
+          unshaded: true
+        - label: display housing face 2
+          min: 0.34375, 0.09375, 0.242188
+          max: 0.46875, 0.125, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls 0
+          min: -0.3125, -0.1875, 0.0625
+          max: 0.5, 0.09375, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt550ced2c1f2f7fe5e4b7
+          surfaceAxis: XY
+        - label: lower controls 1
+          min: -0.28125, -0.21875, 0.0625
+          max: 0.28125, -0.1875, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+        - label: lower controls 2
+          min: 0.34375, -0.21875, 0.0625
+          max: 0.46875, -0.1875, 0.117188
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: lower controls face 0
+          min: -0.3125, -0.1875, 0.117188
+          max: 0.5, 0.09375, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt550ced2c1f2f7fe5e4b7
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls face 1
+          min: -0.28125, -0.21875, 0.117188
+          max: 0.28125, -0.1875, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+          unshaded: true
+        - label: lower controls face 2
+          min: 0.34375, -0.21875, 0.117188
+          max: 0.46875, -0.1875, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterHealthArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+      delays:
+      - 0.2
+      - 0.2
+      - 0.2
+      - 0.2
+      - 0.2
+      - 0.2
+      - 0.2
+      - 0.2
+      - 0.2
+  description: Saved South foot measured on the right table. Foot thickness, case, control heights and face thickness
+    are inferred. The highest visible stock layer supplies the unshaded paint.
+- type: cmu3DSurface
+  id: CMU3DHunterHealthArtddfb1ba86be0f65e62cf
+  atlasIndex: 13941
+  texture: /Textures/CMU14/ThreeD/HunterShuttleHealth/CMU3DHunterHealthArtddfb1ba86be0f65e62cf.png
+- type: cmu3DSurface
+  id: CMU3DHunterHealthArt6726cc43a36a0b038562
+  atlasIndex: 13942
+  texture: /Textures/CMU14/ThreeD/HunterShuttleHealth/CMU3DHunterHealthArt6726cc43a36a0b038562.png
+- type: cmu3DSurface
+  id: CMU3DHunterHealthArt84571591b2fba69d74f1
+  atlasIndex: 13943
+  texture: /Textures/CMU14/ThreeD/HunterShuttleHealth/CMU3DHunterHealthArt84571591b2fba69d74f1.png
+- type: cmu3DSurface
+  id: CMU3DHunterHealthArt550ced2c1f2f7fe5e4b7
+  atlasIndex: 13944
+  texture: /Textures/CMU14/ThreeD/HunterShuttleHealth/CMU3DHunterHealthArt550ced2c1f2f7fe5e4b7.png
+- type: cmu3DSurface
+  id: CMU3DHunterHealthArt98dc3fd47d575936fb31
+  atlasIndex: 13945
+  texture: /Textures/CMU14/ThreeD/HunterShuttleHealth/CMU3DHunterHealthArt98dc3fd47d575936fb31.png
+- type: cmu3DSurface
+  id: CMU3DHunterHealthArt01d481a2a34458de80a1
+  atlasIndex: 13946
+  texture: /Textures/CMU14/ThreeD/HunterShuttleHealth/CMU3DHunterHealthArt01d481a2a34458de80a1.png
+- type: cmu3DSurface
+  id: CMU3DHunterHealthArt0b0bf72f0e97eb7bdb53
+  atlasIndex: 13947
+  texture: /Textures/CMU14/ThreeD/HunterShuttleHealth/CMU3DHunterHealthArt0b0bf72f0e97eb7bdb53.png
+- type: cmu3DSurface
+  id: CMU3DHunterHealthArtbd9fbeb6540036568560
+  atlasIndex: 13948
+  texture: /Textures/CMU14/ThreeD/HunterShuttleHealth/CMU3DHunterHealthArtbd9fbeb6540036568560.png
+- type: cmu3DSurface
+  id: CMU3DHunterHealthArt7ea6d452ad2d360c01da
+  atlasIndex: 13949
+  texture: /Textures/CMU14/ThreeD/HunterShuttleHealth/CMU3DHunterHealthArt7ea6d452ad2d360c01da.png
+- type: cmu3DSurface
+  id: CMU3DHunterHealthArt4a0a104c817553ee6748
+  atlasIndex: 13950
+  texture: /Textures/CMU14/ThreeD/HunterShuttleHealth/CMU3DHunterHealthArt4a0a104c817553ee6748.png
+- type: cmu3DSurface
+  id: CMU3DHunterHealthArtd9ab0c3446cc8f6bf403
+  atlasIndex: 13951
+  texture: /Textures/CMU14/ThreeD/HunterShuttleHealth/CMU3DHunterHealthArtd9ab0c3446cc8f6bf403.png
+- type: cmu3DSurface
+  id: CMU3DHunterHealthArt01b7172930b724891f1b
+  atlasIndex: 13952
+  texture: /Textures/CMU14/ThreeD/HunterShuttleHealth/CMU3DHunterHealthArt01b7172930b724891f1b.png
+- type: cmu3DSurface
+  id: CMU3DHunterHealthArt943e9a68b17f1937aeea
+  atlasIndex: 13953
+  texture: /Textures/CMU14/ThreeD/HunterShuttleHealth/CMU3DHunterHealthArt943e9a68b17f1937aeea.png
+- type: cmu3DSurface
+  id: CMU3DHunterHealthArt4c2d45b87c43fbed5fc6
+  atlasIndex: 13954
+  texture: /Textures/CMU14/ThreeD/HunterShuttleHealth/CMU3DHunterHealthArt4c2d45b87c43fbed5fc6.png
+- type: cmu3DSurface
+  id: CMU3DHunterHealthArt5d2dca480089246c4e58
+  atlasIndex: 13955
+  texture: /Textures/CMU14/ThreeD/HunterShuttleHealth/CMU3DHunterHealthArt5d2dca480089246c4e58.png

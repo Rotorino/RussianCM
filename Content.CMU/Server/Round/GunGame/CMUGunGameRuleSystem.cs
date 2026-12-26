@@ -5,6 +5,7 @@ using Content.Server.CMU14.Cmtv;
 using Content.Server.Administration.Managers;
 using Content.Server.GameTicking;
 using Content.Server.GameTicking.Rules;
+using Content.Server.Ghost;
 using Content.Server.Ghost.Roles.Components;
 using Content.Server.Mind;
 using Content.Server.NPC.HTN;
@@ -51,6 +52,8 @@ public sealed partial class CMUGunGameRuleSystem : GameRuleSystem<CMUGunGameRule
     [Dependency] private IAdminManager _admins = default!;
     [Dependency] private IConfigurationManager _config = default!;
     [Dependency] private CmtvSystem _broadcast = default!;
+    [Dependency] private GhostSystem _ghost = default!;
+    [Dependency] private ISharedPlayerManager _players = default!;
     [Dependency] private MindSystem _mind = default!;
     [Dependency] private SharedRoleSystem _roles = default!;
     [Dependency] private SharedXenoHiveSystem _hive = default!;
@@ -111,22 +114,22 @@ public sealed partial class CMUGunGameRuleSystem : GameRuleSystem<CMUGunGameRule
         var opener = RobustRandom.Pick(rule.Pistols);
         var weapons = rule.Weapons.Concat(rule.Pistols).Where(s => s != opener).ToList();
         var threats = rule.Threats.ToList();
-        var xenos = rule.Xenos.SkipLast(1).ToList();
+        var xenos = rule.Xenos.ToList();
         RobustRandom.Shuffle(weapons);
         RobustRandom.Shuffle(threats);
         RobustRandom.Shuffle(xenos);
 
-        // Use distinct gaps between weapons, leaving a weapon immediately before the finale.
+        // Reserve the first shuffled xeno for the finale. Place the rest between guns.
         var ladder = new List<CMUGunGameStage>(32) { opener };
-        ladder.AddRange(weapons.Take(21));
+        ladder.AddRange(weapons.Take(23));
         var gaps = Enumerable.Range(1, ladder.Count - 1).ToList();
         RobustRandom.Shuffle(gaps);
-        var creatures = threats.Take(4).Concat(xenos.Take(5)).ToList();
+        var creatures = threats.Take(4).Concat(xenos.Skip(1).Take(3)).ToList();
         RobustRandom.Shuffle(creatures);
         var index = 0;
         foreach (var gap in gaps.Take(creatures.Count).OrderDescending())
             ladder.Insert(gap, creatures[index++]);
-        ladder.Add(rule.Xenos[^1]);
+        ladder.Add(xenos[0]);
         return ladder;
     }
 
@@ -240,7 +243,21 @@ public sealed partial class CMUGunGameRuleSystem : GameRuleSystem<CMUGunGameRule
         if (PickSpawn(rule.Comp, player) is { } at)
             SpawnStage(rule, player, at);
         else
-            player.Respawning = true;
+            WaitForSpawn(rule.Comp, player, joining: true);
+    }
+
+    private void WaitForSpawn(CMUGunGameRuleComponent rule, CMUGunGamePlayer player, bool joining = false)
+    {
+        player.Respawning = true;
+        var mind = Comp<MindComponent>(player.Mind);
+        var observing = HasComp<GhostComponent>(mind.CurrentEntity);
+        if ((!joining && observing) || !_players.TryGetSessionById(mind.UserId, out var session))
+            return;
+
+        // Joined players need an eye until ActiveTick can transfer them to a fighter.
+        if (!observing)
+            _ghost.SpawnGhost((player.Mind, mind), rule.Center);
+        ChatManager.DispatchServerMessage(session, Loc.GetString("cmu-gun-game-waiting"));
     }
 
     private void SpawnStage(Entity<CMUGunGameRuleComponent> rule, CMUGunGamePlayer player, EntityCoordinates at)
@@ -439,6 +456,8 @@ public sealed partial class CMUGunGameRuleSystem : GameRuleSystem<CMUGunGameRule
             var at = player.Respawning || missing ? PickSpawn(rule, player) : _transform.GetMoverCoordinates(player.Body);
             if (at is { } position)
                 SpawnStage((uid, rule), player, position);
+            else
+                WaitForSpawn(rule, player);
         }
 
         if (Timing.CurTime >= rule.NextRadarScan)

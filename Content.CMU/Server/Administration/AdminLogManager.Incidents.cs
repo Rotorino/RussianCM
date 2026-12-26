@@ -3,6 +3,7 @@ using System.Threading;
 using System.Threading.Tasks;
 using Content.Shared.Administration.Logs;
 using Content.Shared.Database;
+using Content.Shared.Verbs;
 using Content.Shared.FixedPoint;
 using Content.Shared.Mobs;
 using Robust.Server.GameObjects;
@@ -66,6 +67,19 @@ public sealed partial class AdminLogManager
             float damage => damage > 0,
             _ => false,
         };
+
+    internal static bool CMUSendChatAlert(LogType type, Dictionary<string, object?> values)
+    {
+        if (type == LogType.Stripping)
+            return false;
+
+        // VerbSystem records the localized category and action together in the verb field.
+        if (type != LogType.Verb || !values.TryGetValue("verb", out var value) || value is not string verb)
+            return true;
+
+        return !verb.StartsWith(VerbCategory.Admin.Text + " ", StringComparison.Ordinal) &&
+               !verb.StartsWith(VerbCategory.Smite.Text + " ", StringComparison.Ordinal);
+    }
 
     internal LogImpact CMUImpact(LogType type, LogImpact impact, Dictionary<string, object?> values)
     {

@@ -1,0 +1,948 @@
+- type: cmu3DModel
+  id: CMU3DF84CMNormandyWall32HullSouth
+  label: CMNormandyWall32 hull
+  status: draft
+  sourcePrototypes:
+  - CMNormandyWall32
+  referencePrototype: CMNormandyWall32
+  referenceRsi: _RMC14/Structures/Dropships/normandy.rsi
+  referenceState: '32'
+  referenceDirection: 0
+  directionalModels: &id001
+  - CMU3DF84CMNormandyWall32HullSouth
+  - CMU3DF84CMNormandyWall32HullNorth
+  - CMU3DF84CMNormandyWall32HullEast
+  - CMU3DF84CMNormandyWall32HullWest
+  sourceDirections: 4
+  useEntityRotation: true
+  yawOffset: 0
+  parts:
+  - label: hull frame 0.0
+    min: -0.5, -0.5, 0
+    max: 0.5, 0.5, 2.73
+    color: '#495257'
+  - label: original exterior
+    min: -0.5, -0.5, 2.73
+    max: 0.5, 0.5, 2.75
+    color: '#FFFFFF'
+    surface: CMU3DF84Skinae8f5f5db568af3e9f5f
+    surfaceAxis: XY
+  description: Directional source skin on a solid hatch footprint. Clear source frames and the opening follow the
+    original. Height and hidden surfaces are inferred. See SOURCES_F84_NORMANDY.md.
+- type: cmu3DModel
+  id: CMU3DF84CMNormandyWall32HullNorth
+  label: CMNormandyWall32 hull
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: CMNormandyWall32
+  referenceRsi: _RMC14/Structures/Dropships/normandy.rsi
+  referenceState: '32'
+  referenceDirection: 1
+  directionalModels: *id001
+  sourceDirections: 4
+  useEntityRotation: true
+  yawOffset: -180
+  parts:
+  - label: hull frame 0.0
+    min: -0.5, -0.5, 0
+    max: 0.5, 0.5, 2.73
+    color: '#495257'
+  - label: original exterior
+    min: -0.5, -0.5, 2.73
+    max: 0.5, 0.5, 2.75
+    color: '#FFFFFF'
+    surface: CMU3DF84Skin411416289b744094641d
+    surfaceAxis: XY
+  description: Directional source skin on a solid hatch footprint. Clear source frames and the opening follow the
+    original. Height and hidden surfaces are inferred. See SOURCES_F84_NORMANDY.md.
+- type: cmu3DModel
+  id: CMU3DF84CMNormandyWall32HullEast
+  label: CMNormandyWall32 hull
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: CMNormandyWall32
+  referenceRsi: _RMC14/Structures/Dropships/normandy.rsi
+  referenceState: '32'
+  referenceDirection: 2
+  directionalModels: *id001
+  sourceDirections: 4
+  useEntityRotation: true
+  yawOffset: -90
+  parts:
+  - label: clear source pose
+    min: -0.001, -0.001, 0
+    max: 0.001, 0.001, 0.002
+    color: '#FFFFFF00'
+  description: Directional source skin on a solid hatch footprint. Clear source frames and the opening follow the
+    original. Height and hidden surfaces are inferred. See SOURCES_F84_NORMANDY.md.
+- type: cmu3DModel
+  id: CMU3DF84CMNormandyWall32HullWest
+  label: CMNormandyWall32 hull
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: CMNormandyWall32
+  referenceRsi: _RMC14/Structures/Dropships/normandy.rsi
+  referenceState: '32'
+  referenceDirection: 3
+  directionalModels: *id001
+  sourceDirections: 4
+  useEntityRotation: true
+  yawOffset: 90
+  parts:
+  - label: clear source pose
+    min: -0.001, -0.001, 0
+    max: 0.001, 0.001, 0.002
+    color: '#FFFFFF00'
+  description: Directional source skin on a solid hatch footprint. Clear source frames and the opening follow the
+    original. Height and hidden surfaces are inferred. See SOURCES_F84_NORMANDY.md.
+- type: cmu3DModel
+  id: CMU3DF84CMNormandyCockpitClosedSouth
+  label: CMNormandyCockpit closed
+  status: draft
+  sourcePrototypes:
+  - CMNormandyCockpit
+  referencePrototype: CMNormandyCockpit
+  referenceRsi: _RMC14/Structures/Dropships/normandy.rsi
+  referenceState: pilot_door_closed
+  referenceDirection: 0
+  directionalModels: &id002
+  - CMU3DF84CMNormandyCockpitClosedSouth
+  - CMU3DF84CMNormandyCockpitClosedNorth
+  - CMU3DF84CMNormandyCockpitClosedEast
+  - CMU3DF84CMNormandyCockpitClosedWest
+  sourceDirections: 4
+  useEntityRotation: true
+  yawOffset: 0
+  parts:
+  - label: hull frame 0.0
+    min: -0.5, -0.5, 0
+    max: 0.5, 0.5, 2.73
+    color: '#2C3539'
+  - label: original exterior
+    min: -0.5, -0.5, 2.73
+    max: 0.5, 0.5, 2.75
+    color: '#FFFFFF'
+    surface: CMU3DF84Skin3c31dfa2e46367a4bfd1
+    surfaceAxis: XY
+  description: Directional source skin on a solid hatch footprint. Clear source frames and the opening follow the
+    original. Height and hidden surfaces are inferred. See SOURCES_F84_NORMANDY.md.
+  doorState: Closed
+  alternateDoorModel: CMU3DF84CMNormandyCockpitOpenSouth
+- type: cmu3DModel
+  id: CMU3DF84CMNormandyCockpitClosedNorth
+  label: CMNormandyCockpit closed
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: CMNormandyCockpit
+  referenceRsi: _RMC14/Structures/Dropships/normandy.rsi
+  referenceState: pilot_door_closed
+  referenceDirection: 1
+  directionalModels: *id002
+  sourceDirections: 4
+  useEntityRotation: true
+  yawOffset: -180
+  parts:
+  - label: hull frame 0.0
+    min: -0.5, -0.5, 0
+    max: 0.5, 0.5, 2.73
+    color: '#2C3539'
+  - label: original exterior
+    min: -0.5, -0.5, 2.73
+    max: 0.5, 0.5, 2.75
+    color: '#FFFFFF'
+    surface: CMU3DF84Skin3c31dfa2e46367a4bfd1
+    surfaceAxis: XY
+  description: Directional source skin on a solid hatch footprint. Clear source frames and the opening follow the
+    original. Height and hidden surfaces are inferred. See SOURCES_F84_NORMANDY.md.
+  doorState: Closed
+  alternateDoorModel: CMU3DF84CMNormandyCockpitOpenNorth
+- type: cmu3DModel
+  id: CMU3DF84CMNormandyCockpitClosedEast
+  label: CMNormandyCockpit closed
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: CMNormandyCockpit
+  referenceRsi: _RMC14/Structures/Dropships/normandy.rsi
+  referenceState: pilot_door_closed
+  referenceDirection: 2
+  directionalModels: *id002
+  sourceDirections: 4
+  useEntityRotation: true
+  yawOffset: -90
+  parts:
+  - label: hull frame 0.0
+    min: -0.5, -0.5, 0
+    max: 0.5, 0.5, 2.73
+    color: '#2C3539'
+  - label: original exterior
+    min: -0.5, -0.5, 2.73
+    max: 0.5, 0.5, 2.75
+    color: '#FFFFFF'
+    surface: CMU3DF84Skind36c95ac9ae2fa24b52e
+    surfaceAxis: XY
+  description: Directional source skin on a solid hatch footprint. Clear source frames and the opening follow the
+    original. Height and hidden surfaces are inferred. See SOURCES_F84_NORMANDY.md.
+  doorState: Closed
+  alternateDoorModel: CMU3DF84CMNormandyCockpitOpenEast
+- type: cmu3DModel
+  id: CMU3DF84CMNormandyCockpitClosedWest
+  label: CMNormandyCockpit closed
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: CMNormandyCockpit
+  referenceRsi: _RMC14/Structures/Dropships/normandy.rsi
+  referenceState: pilot_door_closed
+  referenceDirection: 3
+  directionalModels: *id002
+  sourceDirections: 4
+  useEntityRotation: true
+  yawOffset: 90
+  parts:
+  - label: hull frame 0.0
+    min: -0.5, -0.5, 0
+    max: 0.5, 0.5, 2.73
+    color: '#2C3539'
+  - label: original exterior
+    min: -0.5, -0.5, 2.73
+    max: 0.5, 0.5, 2.75
+    color: '#FFFFFF'
+    surface: CMU3DF84Skind36c95ac9ae2fa24b52e
+    surfaceAxis: XY
+  description: Directional source skin on a solid hatch footprint. Clear source frames and the opening follow the
+    original. Height and hidden surfaces are inferred. See SOURCES_F84_NORMANDY.md.
+  doorState: Closed
+  alternateDoorModel: CMU3DF84CMNormandyCockpitOpenWest
+- type: cmu3DModel
+  id: CMU3DF84CMNormandyCockpitOpenSouth
+  label: CMNormandyCockpit open
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: CMNormandyCockpit
+  referenceRsi: _RMC14/Structures/Dropships/normandy.rsi
+  referenceState: pilot_door_open
+  referenceDirection: 0
+  directionalModels: &id003
+  - CMU3DF84CMNormandyCockpitOpenSouth
+  - CMU3DF84CMNormandyCockpitOpenNorth
+  - CMU3DF84CMNormandyCockpitOpenEast
+  - CMU3DF84CMNormandyCockpitOpenWest
+  sourceDirections: 4
+  useEntityRotation: true
+  yawOffset: 0
+  parts:
+  - label: hull frame 0.0
+    min: -0.5, -0.0625, 0
+    max: -0.375, 0.5, 2.73
+    color: '#182125'
+  - label: hull frame 28.0
+    min: 0.375, -0.0625, 0
+    max: 0.5, 0.5, 2.73
+    color: '#182125'
+  - label: hull frame 0.18
+    min: -0.5, -0.5, 0
+    max: 0.5, -0.0625, 2.73
+    color: '#495257'
+  - label: original exterior
+    min: -0.5, -0.5, 2.73
+    max: 0.5, 0.5, 2.75
+    color: '#FFFFFF'
+    surface: CMU3DF84Skin06b2d64affde1cb6640c
+    surfaceAxis: XY
+  description: Directional source skin on a solid hatch footprint. Clear source frames and the opening follow the
+    original. Height and hidden surfaces are inferred. See SOURCES_F84_NORMANDY.md.
+  doorState: Open
+  alternateDoorModel: CMU3DF84CMNormandyCockpitClosedSouth
+- type: cmu3DModel
+  id: CMU3DF84CMNormandyCockpitOpenNorth
+  label: CMNormandyCockpit open
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: CMNormandyCockpit
+  referenceRsi: _RMC14/Structures/Dropships/normandy.rsi
+  referenceState: pilot_door_open
+  referenceDirection: 1
+  directionalModels: *id003
+  sourceDirections: 4
+  useEntityRotation: true
+  yawOffset: -180
+  parts:
+  - label: hull frame 0.0
+    min: -0.5, -0.0625, 0
+    max: -0.375, 0.5, 2.73
+    color: '#182125'
+  - label: hull frame 28.0
+    min: 0.375, -0.0625, 0
+    max: 0.5, 0.5, 2.73
+    color: '#182125'
+  - label: hull frame 0.18
+    min: -0.5, -0.5, 0
+    max: 0.5, -0.0625, 2.73
+    color: '#495257'
+  - label: original exterior
+    min: -0.5, -0.5, 2.73
+    max: 0.5, 0.5, 2.75
+    color: '#FFFFFF'
+    surface: CMU3DF84Skin06b2d64affde1cb6640c
+    surfaceAxis: XY
+  description: Directional source skin on a solid hatch footprint. Clear source frames and the opening follow the
+    original. Height and hidden surfaces are inferred. See SOURCES_F84_NORMANDY.md.
+  doorState: Open
+  alternateDoorModel: CMU3DF84CMNormandyCockpitClosedNorth
+- type: cmu3DModel
+  id: CMU3DF84CMNormandyCockpitOpenEast
+  label: CMNormandyCockpit open
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: CMNormandyCockpit
+  referenceRsi: _RMC14/Structures/Dropships/normandy.rsi
+  referenceState: pilot_door_open
+  referenceDirection: 2
+  directionalModels: *id003
+  sourceDirections: 4
+  useEntityRotation: true
+  yawOffset: -90
+  parts:
+  - label: hull frame 0.0
+    min: -0.5, 0.375, 0
+    max: 0.5, 0.5, 2.73
+    color: '#182125'
+  - label: hull frame 10.4
+    min: -0.1875, -0.375, 0
+    max: 0.1875, 0.375, 2.73
+    color: '#495257'
+  - label: hull frame 0.28
+    min: -0.5, -0.5, 0
+    max: 0.5, -0.375, 2.73
+    color: '#182125'
+  - label: original exterior
+    min: -0.5, -0.5, 2.73
+    max: 0.5, 0.5, 2.75
+    color: '#FFFFFF'
+    surface: CMU3DF84Skin521827bec4d09f7ab074
+    surfaceAxis: XY
+  description: Directional source skin on a solid hatch footprint. Clear source frames and the opening follow the
+    original. Height and hidden surfaces are inferred. See SOURCES_F84_NORMANDY.md.
+  doorState: Open
+  alternateDoorModel: CMU3DF84CMNormandyCockpitClosedEast
+- type: cmu3DModel
+  id: CMU3DF84CMNormandyCockpitOpenWest
+  label: CMNormandyCockpit open
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: CMNormandyCockpit
+  referenceRsi: _RMC14/Structures/Dropships/normandy.rsi
+  referenceState: pilot_door_open
+  referenceDirection: 3
+  directionalModels: *id003
+  sourceDirections: 4
+  useEntityRotation: true
+  yawOffset: 90
+  parts:
+  - label: hull frame 0.0
+    min: -0.5, 0.375, 0
+    max: 0.5, 0.5, 2.73
+    color: '#182125'
+  - label: hull frame 10.4
+    min: -0.1875, -0.375, 0
+    max: 0.1875, 0.375, 2.73
+    color: '#495257'
+  - label: hull frame 0.28
+    min: -0.5, -0.5, 0
+    max: 0.5, -0.375, 2.73
+    color: '#182125'
+  - label: original exterior
+    min: -0.5, -0.5, 2.73
+    max: 0.5, 0.5, 2.75
+    color: '#FFFFFF'
+    surface: CMU3DF84Skin521827bec4d09f7ab074
+    surfaceAxis: XY
+  description: Directional source skin on a solid hatch footprint. Clear source frames and the opening follow the
+    original. Height and hidden surfaces are inferred. See SOURCES_F84_NORMANDY.md.
+  doorState: Open
+  alternateDoorModel: CMU3DF84CMNormandyCockpitClosedWest
+- type: cmu3DModel
+  id: CMU3DF84CMNormandyDoorClosedSouth
+  label: CMNormandyDoor closed
+  status: draft
+  sourcePrototypes:
+  - CMNormandyDoor
+  referencePrototype: CMNormandyDoor
+  referenceRsi: _RMC14/Structures/Dropships/normandy.rsi
+  referenceState: door_closed
+  referenceDirection: 0
+  directionalModels: &id004
+  - CMU3DF84CMNormandyDoorClosedSouth
+  - CMU3DF84CMNormandyDoorClosedNorth
+  - CMU3DF84CMNormandyDoorClosedEast
+  - CMU3DF84CMNormandyDoorClosedWest
+  sourceDirections: 4
+  useEntityRotation: true
+  yawOffset: 0
+  parts:
+  - label: hull frame 0.0
+    min: -0.5, -0.5, 0
+    max: 0.5, 0.5, 2.73
+    color: '#2C3539'
+  - label: original exterior
+    min: -0.5, -0.5, 2.73
+    max: 0.5, 0.5, 2.75
+    color: '#FFFFFF'
+    surface: CMU3DF84Skin39a42fea3e2da1aef542
+    surfaceAxis: XY
+  description: Directional source skin on a solid hatch footprint. Clear source frames and the opening follow the
+    original. Height and hidden surfaces are inferred. See SOURCES_F84_NORMANDY.md.
+  doorState: Closed
+  alternateDoorModel: CMU3DF84CMNormandyDoorOpenSouth
+- type: cmu3DModel
+  id: CMU3DF84CMNormandyDoorClosedNorth
+  label: CMNormandyDoor closed
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: CMNormandyDoor
+  referenceRsi: _RMC14/Structures/Dropships/normandy.rsi
+  referenceState: door_closed
+  referenceDirection: 1
+  directionalModels: *id004
+  sourceDirections: 4
+  useEntityRotation: true
+  yawOffset: -180
+  parts:
+  - label: hull frame 0.0
+    min: -0.5, -0.5, 0
+    max: 0.5, 0.5, 2.73
+    color: '#2C3539'
+  - label: original exterior
+    min: -0.5, -0.5, 2.73
+    max: 0.5, 0.5, 2.75
+    color: '#FFFFFF'
+    surface: CMU3DF84Skin39a42fea3e2da1aef542
+    surfaceAxis: XY
+  description: Directional source skin on a solid hatch footprint. Clear source frames and the opening follow the
+    original. Height and hidden surfaces are inferred. See SOURCES_F84_NORMANDY.md.
+  doorState: Closed
+  alternateDoorModel: CMU3DF84CMNormandyDoorOpenNorth
+- type: cmu3DModel
+  id: CMU3DF84CMNormandyDoorClosedEast
+  label: CMNormandyDoor closed
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: CMNormandyDoor
+  referenceRsi: _RMC14/Structures/Dropships/normandy.rsi
+  referenceState: door_closed
+  referenceDirection: 2
+  directionalModels: *id004
+  sourceDirections: 4
+  useEntityRotation: true
+  yawOffset: -90
+  parts:
+  - label: hull frame 0.0
+    min: -0.5, -0.5, 0
+    max: 0.5, 0.5, 2.73
+    color: '#222B2F'
+  - label: original exterior
+    min: -0.5, -0.5, 2.73
+    max: 0.5, 0.5, 2.75
+    color: '#FFFFFF'
+    surface: CMU3DF84Skin5735d8efc510af071ad5
+    surfaceAxis: XY
+  description: Directional source skin on a solid hatch footprint. Clear source frames and the opening follow the
+    original. Height and hidden surfaces are inferred. See SOURCES_F84_NORMANDY.md.
+  doorState: Closed
+  alternateDoorModel: CMU3DF84CMNormandyDoorOpenEast
+- type: cmu3DModel
+  id: CMU3DF84CMNormandyDoorClosedWest
+  label: CMNormandyDoor closed
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: CMNormandyDoor
+  referenceRsi: _RMC14/Structures/Dropships/normandy.rsi
+  referenceState: door_closed
+  referenceDirection: 3
+  directionalModels: *id004
+  sourceDirections: 4
+  useEntityRotation: true
+  yawOffset: 90
+  parts:
+  - label: hull frame 0.0
+    min: -0.5, -0.5, 0
+    max: 0.5, 0.5, 2.73
+    color: '#222B2F'
+  - label: original exterior
+    min: -0.5, -0.5, 2.73
+    max: 0.5, 0.5, 2.75
+    color: '#FFFFFF'
+    surface: CMU3DF84Skin417698613f1fa3aaacd3
+    surfaceAxis: XY
+  description: Directional source skin on a solid hatch footprint. Clear source frames and the opening follow the
+    original. Height and hidden surfaces are inferred. See SOURCES_F84_NORMANDY.md.
+  doorState: Closed
+  alternateDoorModel: CMU3DF84CMNormandyDoorOpenWest
+- type: cmu3DModel
+  id: CMU3DF84CMNormandyDoorOpenSouth
+  label: CMNormandyDoor open
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: CMNormandyDoor
+  referenceRsi: _RMC14/Structures/Dropships/normandy.rsi
+  referenceState: door_open
+  referenceDirection: 0
+  directionalModels: &id005
+  - CMU3DF84CMNormandyDoorOpenSouth
+  - CMU3DF84CMNormandyDoorOpenNorth
+  - CMU3DF84CMNormandyDoorOpenEast
+  - CMU3DF84CMNormandyDoorOpenWest
+  sourceDirections: 4
+  useEntityRotation: true
+  yawOffset: 0
+  parts:
+  - label: hull frame 0.0
+    min: -0.5, -0.25, 0
+    max: -0.25, 0.5, 2.73
+    color: '#2C3539'
+  - label: hull frame 24.0
+    min: 0.25, -0.25, 0
+    max: 0.5, 0.5, 2.73
+    color: '#0E171B'
+  - label: hull frame 0.24
+    min: -0.5, -0.5, 0
+    max: 0.5, -0.25, 2.73
+    color: '#470E07'
+  - label: original exterior
+    min: -0.5, -0.5, 2.73
+    max: 0.5, 0.5, 2.75
+    color: '#FFFFFF'
+    surface: CMU3DF84Skin32eac4d13eeaefc510ec
+    surfaceAxis: XY
+  description: Directional source skin on a solid hatch footprint. Clear source frames and the opening follow the
+    original. Height and hidden surfaces are inferred. See SOURCES_F84_NORMANDY.md.
+  doorState: Open
+  alternateDoorModel: CMU3DF84CMNormandyDoorClosedSouth
+- type: cmu3DModel
+  id: CMU3DF84CMNormandyDoorOpenNorth
+  label: CMNormandyDoor open
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: CMNormandyDoor
+  referenceRsi: _RMC14/Structures/Dropships/normandy.rsi
+  referenceState: door_open
+  referenceDirection: 1
+  directionalModels: *id005
+  sourceDirections: 4
+  useEntityRotation: true
+  yawOffset: -180
+  parts:
+  - label: hull frame 0.0
+    min: -0.5, -0.25, 0
+    max: -0.25, 0.5, 2.73
+    color: '#2C3539'
+  - label: hull frame 24.0
+    min: 0.25, -0.25, 0
+    max: 0.5, 0.5, 2.73
+    color: '#0E171B'
+  - label: hull frame 0.24
+    min: -0.5, -0.5, 0
+    max: 0.5, -0.25, 2.73
+    color: '#470E07'
+  - label: original exterior
+    min: -0.5, -0.5, 2.73
+    max: 0.5, 0.5, 2.75
+    color: '#FFFFFF'
+    surface: CMU3DF84Skin32eac4d13eeaefc510ec
+    surfaceAxis: XY
+  description: Directional source skin on a solid hatch footprint. Clear source frames and the opening follow the
+    original. Height and hidden surfaces are inferred. See SOURCES_F84_NORMANDY.md.
+  doorState: Open
+  alternateDoorModel: CMU3DF84CMNormandyDoorClosedNorth
+- type: cmu3DModel
+  id: CMU3DF84CMNormandyDoorOpenEast
+  label: CMNormandyDoor open
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: CMNormandyDoor
+  referenceRsi: _RMC14/Structures/Dropships/normandy.rsi
+  referenceState: door_open
+  referenceDirection: 2
+  directionalModels: *id005
+  sourceDirections: 4
+  useEntityRotation: true
+  yawOffset: -90
+  parts:
+  - label: hull frame 0.0
+    min: -0.5, 0.375, 0
+    max: 0.5, 0.5, 2.73
+    color: '#0E171B'
+  - label: hull frame 0.28
+    min: -0.5, -0.5, 0
+    max: 0.5, -0.375, 2.73
+    color: '#0E171B'
+  - label: original exterior
+    min: -0.5, -0.5, 2.73
+    max: 0.5, 0.5, 2.75
+    color: '#FFFFFF'
+    surface: CMU3DF84Skin9eec9e8410d007f1d670
+    surfaceAxis: XY
+  description: Directional source skin on a solid hatch footprint. Clear source frames and the opening follow the
+    original. Height and hidden surfaces are inferred. See SOURCES_F84_NORMANDY.md.
+  doorState: Open
+  alternateDoorModel: CMU3DF84CMNormandyDoorClosedEast
+- type: cmu3DModel
+  id: CMU3DF84CMNormandyDoorOpenWest
+  label: CMNormandyDoor open
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: CMNormandyDoor
+  referenceRsi: _RMC14/Structures/Dropships/normandy.rsi
+  referenceState: door_open
+  referenceDirection: 3
+  directionalModels: *id005
+  sourceDirections: 4
+  useEntityRotation: true
+  yawOffset: 90
+  parts:
+  - label: hull frame 0.0
+    min: -0.5, 0.375, 0
+    max: 0.5, 0.5, 2.73
+    color: '#0E171B'
+  - label: hull frame 0.28
+    min: -0.5, -0.5, 0
+    max: 0.5, -0.375, 2.73
+    color: '#0E171B'
+  - label: original exterior
+    min: -0.5, -0.5, 2.73
+    max: 0.5, 0.5, 2.75
+    color: '#FFFFFF'
+    surface: CMU3DF84Skin20a25ef050fc191f0a19
+    surfaceAxis: XY
+  description: Directional source skin on a solid hatch footprint. Clear source frames and the opening follow the
+    original. Height and hidden surfaces are inferred. See SOURCES_F84_NORMANDY.md.
+  doorState: Open
+  alternateDoorModel: CMU3DF84CMNormandyDoorClosedWest
+- type: cmu3DModel
+  id: CMU3DF84CMNormandyDoorAftClosedSouth
+  label: CMNormandyDoorAft closed
+  status: draft
+  sourcePrototypes:
+  - CMNormandyDoorAft
+  referencePrototype: CMNormandyDoorAft
+  referenceRsi: _RMC14/Structures/Dropships/Airlocks/normandy_cargo.rsi
+  referenceState: door_closed
+  referenceDirection: 0
+  directionalModels: &id006
+  - CMU3DF84CMNormandyDoorAftClosedSouth
+  - CMU3DF84CMNormandyDoorAftClosedNorth
+  - CMU3DF84CMNormandyDoorAftClosedEast
+  - CMU3DF84CMNormandyDoorAftClosedWest
+  sourceDirections: 4
+  useEntityRotation: true
+  yawOffset: 0
+  parts:
+  - label: hull frame 32.0
+    min: -0.5, -1.5, 0
+    max: 0.5, 1.5, 2.73
+    color: '#2C3539'
+  - label: original exterior
+    min: -0.5, -1.5, 2.73
+    max: 0.5, 1.5, 2.75
+    color: '#FFFFFF'
+    surface: CMU3DF84Skinf103752aadc14a7d1d28
+    surfaceAxis: XY
+  description: Directional source skin on a solid hatch footprint. Clear source frames and the opening follow the
+    original. Height and hidden surfaces are inferred. See SOURCES_F84_NORMANDY.md.
+  doorState: Closed
+  alternateDoorModel: CMU3DF84CMNormandyDoorAftOpenSouth
+- type: cmu3DModel
+  id: CMU3DF84CMNormandyDoorAftClosedNorth
+  label: CMNormandyDoorAft closed
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: CMNormandyDoorAft
+  referenceRsi: _RMC14/Structures/Dropships/Airlocks/normandy_cargo.rsi
+  referenceState: door_closed
+  referenceDirection: 1
+  directionalModels: *id006
+  sourceDirections: 4
+  useEntityRotation: true
+  yawOffset: -180
+  parts:
+  - label: hull frame 32.0
+    min: -0.5, -1.5, 0
+    max: 0.5, 1.5, 2.73
+    color: '#2C3539'
+  - label: original exterior
+    min: -0.5, -1.5, 2.73
+    max: 0.5, 1.5, 2.75
+    color: '#FFFFFF'
+    surface: CMU3DF84Skinf103752aadc14a7d1d28
+    surfaceAxis: XY
+  description: Directional source skin on a solid hatch footprint. Clear source frames and the opening follow the
+    original. Height and hidden surfaces are inferred. See SOURCES_F84_NORMANDY.md.
+  doorState: Closed
+  alternateDoorModel: CMU3DF84CMNormandyDoorAftOpenNorth
+- type: cmu3DModel
+  id: CMU3DF84CMNormandyDoorAftClosedEast
+  label: CMNormandyDoorAft closed
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: CMNormandyDoorAft
+  referenceRsi: _RMC14/Structures/Dropships/Airlocks/normandy_cargo.rsi
+  referenceState: door_closed
+  referenceDirection: 2
+  directionalModels: *id006
+  sourceDirections: 4
+  useEntityRotation: true
+  yawOffset: -90
+  parts:
+  - label: hull frame 0.32
+    min: -1.5, -0.5, 0
+    max: 1.5, 0.5, 2.73
+    color: '#2C3539'
+  - label: original exterior
+    min: -1.5, -0.5, 2.73
+    max: 1.5, 0.5, 2.75
+    color: '#FFFFFF'
+    surface: CMU3DF84Skin464f82be2966372d6627
+    surfaceAxis: XY
+  description: Directional source skin on a solid hatch footprint. Clear source frames and the opening follow the
+    original. Height and hidden surfaces are inferred. See SOURCES_F84_NORMANDY.md.
+  doorState: Closed
+  alternateDoorModel: CMU3DF84CMNormandyDoorAftOpenEast
+- type: cmu3DModel
+  id: CMU3DF84CMNormandyDoorAftClosedWest
+  label: CMNormandyDoorAft closed
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: CMNormandyDoorAft
+  referenceRsi: _RMC14/Structures/Dropships/Airlocks/normandy_cargo.rsi
+  referenceState: door_closed
+  referenceDirection: 3
+  directionalModels: *id006
+  sourceDirections: 4
+  useEntityRotation: true
+  yawOffset: 90
+  parts:
+  - label: hull frame 0.32
+    min: -1.5, -0.5, 0
+    max: 1.5, 0.5, 2.73
+    color: '#2C3539'
+  - label: original exterior
+    min: -1.5, -0.5, 2.73
+    max: 1.5, 0.5, 2.75
+    color: '#FFFFFF'
+    surface: CMU3DF84Skin464f82be2966372d6627
+    surfaceAxis: XY
+  description: Directional source skin on a solid hatch footprint. Clear source frames and the opening follow the
+    original. Height and hidden surfaces are inferred. See SOURCES_F84_NORMANDY.md.
+  doorState: Closed
+  alternateDoorModel: CMU3DF84CMNormandyDoorAftOpenWest
+- type: cmu3DModel
+  id: CMU3DF84CMNormandyDoorAftOpenSouth
+  label: CMNormandyDoorAft open
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: CMNormandyDoorAft
+  referenceRsi: _RMC14/Structures/Dropships/Airlocks/normandy_cargo.rsi
+  referenceState: door_open
+  referenceDirection: 0
+  directionalModels: &id007
+  - CMU3DF84CMNormandyDoorAftOpenSouth
+  - CMU3DF84CMNormandyDoorAftOpenNorth
+  - CMU3DF84CMNormandyDoorAftOpenEast
+  - CMU3DF84CMNormandyDoorAftOpenWest
+  sourceDirections: 4
+  useEntityRotation: true
+  yawOffset: 0
+  parts:
+  - label: hull frame 32.0
+    min: -0.5, 1.375, 0
+    max: 0.5, 1.5, 2.73
+    color: '#182125'
+  - label: hull frame 42.4
+    min: -0.1875, -1.375, 0
+    max: 0.1875, 1.375, 2.73
+    color: '#495257'
+  - label: hull frame 32.92
+    min: -0.5, -1.5, 0
+    max: 0.5, -1.375, 2.73
+    color: '#182125'
+  - label: original exterior
+    min: -0.5, -1.5, 2.73
+    max: 0.5, 1.5, 2.75
+    color: '#FFFFFF'
+    surface: CMU3DF84Skin55a898978f29c3c926c2
+    surfaceAxis: XY
+  description: Directional source skin on a solid hatch footprint. Clear source frames and the opening follow the
+    original. Height and hidden surfaces are inferred. See SOURCES_F84_NORMANDY.md.
+  doorState: Open
+  alternateDoorModel: CMU3DF84CMNormandyDoorAftClosedSouth
+- type: cmu3DModel
+  id: CMU3DF84CMNormandyDoorAftOpenNorth
+  label: CMNormandyDoorAft open
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: CMNormandyDoorAft
+  referenceRsi: _RMC14/Structures/Dropships/Airlocks/normandy_cargo.rsi
+  referenceState: door_open
+  referenceDirection: 1
+  directionalModels: *id007
+  sourceDirections: 4
+  useEntityRotation: true
+  yawOffset: -180
+  parts:
+  - label: hull frame 32.0
+    min: -0.5, 1.375, 0
+    max: 0.5, 1.5, 2.73
+    color: '#182125'
+  - label: hull frame 42.4
+    min: -0.1875, -1.375, 0
+    max: 0.1875, 1.375, 2.73
+    color: '#495257'
+  - label: hull frame 32.92
+    min: -0.5, -1.5, 0
+    max: 0.5, -1.375, 2.73
+    color: '#182125'
+  - label: original exterior
+    min: -0.5, -1.5, 2.73
+    max: 0.5, 1.5, 2.75
+    color: '#FFFFFF'
+    surface: CMU3DF84Skin55a898978f29c3c926c2
+    surfaceAxis: XY
+  description: Directional source skin on a solid hatch footprint. Clear source frames and the opening follow the
+    original. Height and hidden surfaces are inferred. See SOURCES_F84_NORMANDY.md.
+  doorState: Open
+  alternateDoorModel: CMU3DF84CMNormandyDoorAftClosedNorth
+- type: cmu3DModel
+  id: CMU3DF84CMNormandyDoorAftOpenEast
+  label: CMNormandyDoorAft open
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: CMNormandyDoorAft
+  referenceRsi: _RMC14/Structures/Dropships/Airlocks/normandy_cargo.rsi
+  referenceState: door_open
+  referenceDirection: 2
+  directionalModels: *id007
+  sourceDirections: 4
+  useEntityRotation: true
+  yawOffset: -90
+  parts:
+  - label: hull frame 0.32
+    min: -1.5, -0.03125, 0
+    max: -1.375, 0.5, 2.73
+    color: '#182125'
+  - label: hull frame 92.32
+    min: 1.375, -0.03125, 0
+    max: 1.5, 0.5, 2.73
+    color: '#182125'
+  - label: hull frame 0.49
+    min: -1.5, -0.5, 0
+    max: 1.5, -0.03125, 2.73
+    color: '#495257'
+  - label: original exterior
+    min: -1.5, -0.5, 2.73
+    max: 1.5, 0.5, 2.75
+    color: '#FFFFFF'
+    surface: CMU3DF84Skin645516ad152934a0b388
+    surfaceAxis: XY
+  description: Directional source skin on a solid hatch footprint. Clear source frames and the opening follow the
+    original. Height and hidden surfaces are inferred. See SOURCES_F84_NORMANDY.md.
+  doorState: Open
+  alternateDoorModel: CMU3DF84CMNormandyDoorAftClosedEast
+- type: cmu3DModel
+  id: CMU3DF84CMNormandyDoorAftOpenWest
+  label: CMNormandyDoorAft open
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: CMNormandyDoorAft
+  referenceRsi: _RMC14/Structures/Dropships/Airlocks/normandy_cargo.rsi
+  referenceState: door_open
+  referenceDirection: 3
+  directionalModels: *id007
+  sourceDirections: 4
+  useEntityRotation: true
+  yawOffset: 90
+  parts:
+  - label: hull frame 0.32
+    min: -1.5, -0.03125, 0
+    max: -1.375, 0.5, 2.73
+    color: '#182125'
+  - label: hull frame 92.32
+    min: 1.375, -0.03125, 0
+    max: 1.5, 0.5, 2.73
+    color: '#182125'
+  - label: hull frame 0.49
+    min: -1.5, -0.5, 0
+    max: 1.5, -0.03125, 2.73
+    color: '#495257'
+  - label: original exterior
+    min: -1.5, -0.5, 2.73
+    max: 1.5, 0.5, 2.75
+    color: '#FFFFFF'
+    surface: CMU3DF84Skin645516ad152934a0b388
+    surfaceAxis: XY
+  description: Directional source skin on a solid hatch footprint. Clear source frames and the opening follow the
+    original. Height and hidden surfaces are inferred. See SOURCES_F84_NORMANDY.md.
+  doorState: Open
+  alternateDoorModel: CMU3DF84CMNormandyDoorAftClosedWest
+- type: cmu3DSurface
+  id: CMU3DF84Skinae8f5f5db568af3e9f5f
+  atlasIndex: 19600
+  texture: /Textures/CMU14/ThreeD/NormandyHatches/CMU3DF84Skinae8f5f5db568af3e9f5f.png
+- type: cmu3DSurface
+  id: CMU3DF84Skin411416289b744094641d
+  atlasIndex: 19601
+  texture: /Textures/CMU14/ThreeD/NormandyHatches/CMU3DF84Skin411416289b744094641d.png
+- type: cmu3DSurface
+  id: CMU3DF84Skin3c31dfa2e46367a4bfd1
+  atlasIndex: 19602
+  texture: /Textures/CMU14/ThreeD/NormandyHatches/CMU3DF84Skin3c31dfa2e46367a4bfd1.png
+- type: cmu3DSurface
+  id: CMU3DF84Skind36c95ac9ae2fa24b52e
+  atlasIndex: 19603
+  texture: /Textures/CMU14/ThreeD/NormandyHatches/CMU3DF84Skind36c95ac9ae2fa24b52e.png
+- type: cmu3DSurface
+  id: CMU3DF84Skin06b2d64affde1cb6640c
+  atlasIndex: 19604
+  texture: /Textures/CMU14/ThreeD/NormandyHatches/CMU3DF84Skin06b2d64affde1cb6640c.png
+- type: cmu3DSurface
+  id: CMU3DF84Skin521827bec4d09f7ab074
+  atlasIndex: 19605
+  texture: /Textures/CMU14/ThreeD/NormandyHatches/CMU3DF84Skin521827bec4d09f7ab074.png
+- type: cmu3DSurface
+  id: CMU3DF84Skin39a42fea3e2da1aef542
+  atlasIndex: 19606
+  texture: /Textures/CMU14/ThreeD/NormandyHatches/CMU3DF84Skin39a42fea3e2da1aef542.png
+- type: cmu3DSurface
+  id: CMU3DF84Skin5735d8efc510af071ad5
+  atlasIndex: 19607
+  texture: /Textures/CMU14/ThreeD/NormandyHatches/CMU3DF84Skin5735d8efc510af071ad5.png
+- type: cmu3DSurface
+  id: CMU3DF84Skin417698613f1fa3aaacd3
+  atlasIndex: 19608
+  texture: /Textures/CMU14/ThreeD/NormandyHatches/CMU3DF84Skin417698613f1fa3aaacd3.png
+- type: cmu3DSurface
+  id: CMU3DF84Skin32eac4d13eeaefc510ec
+  atlasIndex: 19609
+  texture: /Textures/CMU14/ThreeD/NormandyHatches/CMU3DF84Skin32eac4d13eeaefc510ec.png
+- type: cmu3DSurface
+  id: CMU3DF84Skin9eec9e8410d007f1d670
+  atlasIndex: 19610
+  texture: /Textures/CMU14/ThreeD/NormandyHatches/CMU3DF84Skin9eec9e8410d007f1d670.png
+- type: cmu3DSurface
+  id: CMU3DF84Skin20a25ef050fc191f0a19
+  atlasIndex: 19611
+  texture: /Textures/CMU14/ThreeD/NormandyHatches/CMU3DF84Skin20a25ef050fc191f0a19.png
+- type: cmu3DSurface
+  id: CMU3DF84Skinf103752aadc14a7d1d28
+  atlasIndex: 19612
+  texture: /Textures/CMU14/ThreeD/NormandyHatches/CMU3DF84Skinf103752aadc14a7d1d28.png
+- type: cmu3DSurface
+  id: CMU3DF84Skin464f82be2966372d6627
+  atlasIndex: 19613
+  texture: /Textures/CMU14/ThreeD/NormandyHatches/CMU3DF84Skin464f82be2966372d6627.png
+- type: cmu3DSurface
+  id: CMU3DF84Skin55a898978f29c3c926c2
+  atlasIndex: 19614
+  texture: /Textures/CMU14/ThreeD/NormandyHatches/CMU3DF84Skin55a898978f29c3c926c2.png
+- type: cmu3DSurface
+  id: CMU3DF84Skin645516ad152934a0b388
+  atlasIndex: 19615
+  texture: /Textures/CMU14/ThreeD/NormandyHatches/CMU3DF84Skin645516ad152934a0b388.png

@@ -1,0 +1,747 @@
+- type: cmu3DModel
+  id: CMU3DBushMappingTower
+  label: MappingTower
+  status: draft
+  referencePrototype: CMUTechTreeConsoleShipGovfor
+  sourcePrototypes:
+  - CMUTechTreeConsoleShipGovfor
+  referenceRsi: _RMC14/Structures/hybrisa_computer_props.rsi
+  referenceState: blackmapping_comp
+  sourceDirections: 1
+  sourceSpriteOffset: 0,0
+  useEntityRotation: true
+  sourceSpriteRotates: true
+  description: Twin panel console. Inferred height 32/18 and .555 tile base depth.
+  parts: &id001
+  - label: Long display
+    min: -0.40625, -0.232, 0.444444
+    max: -0.0625, 0.265, 1.388889
+    color: '#FFFFFF'
+    surface: CMU3DBushControlArt68ad3abfdb73f73c9187
+    surfaceAxis: XZ
+  - label: Left bezel
+    min: -0.46875, -0.261, 0.444444
+    max: -0.40625, 0.265, 1.388889
+    color: '#FFFFFF'
+    surface: CMU3DBushControlArtf028fdeb6f68b0d6910a
+    surfaceAxis: XZ
+  - label: Tower divider
+    min: -0.0625, -0.261, 0.444444
+    max: 0, 0.265, 1.388889
+    color: '#FFFFFF'
+    surface: CMU3DBushControlArtf8aaa82282d25f6c8fef
+    surfaceAxis: XZ
+  - label: Cap
+    min: -0.03125, -0.265, 1.611111
+    max: 0.5, 0.265, 1.777778
+    color: '#FFFFFF'
+    surface: CMU3DBushControlArt6fe22b39b896f0ca2407
+    surfaceAxis: XZ
+  - label: Cap
+    min: -0.46875, -0.265, 1.388889
+    max: 0.5, 0.265, 1.611111
+    color: '#FFFFFF'
+    surface: CMU3DBushControlArt8a8ac056cb19e1fc3629
+    surfaceAxis: XZ
+  - label: Upper panel
+    min: 0, -0.26, 1.277778
+    max: 0.5, 0.265, 1.388889
+    color: '#FFFFFF'
+    surface: CMU3DBushControlArt656696b7a9968e7abe12
+    surfaceAxis: XZ
+  - label: Status glass
+    min: 0.15625, -0.231, 0.833333
+    max: 0.40625, 0.265, 1.277778
+    color: '#FFFFFF'
+    surface: CMU3DBushControlArtdeb956ae489a4bc06f3a
+    surfaceAxis: XZ
+  - label: Left rail
+    min: 0, -0.26, 0.833333
+    max: 0.15625, 0.265, 1.277778
+    color: '#FFFFFF'
+    surface: CMU3DBushControlArte08e44720966bd4c4f70
+    surfaceAxis: XZ
+  - label: Right rail
+    min: 0.40625, -0.26, 0.833333
+    max: 0.5, 0.265, 1.277778
+    color: '#FFFFFF'
+    surface: CMU3DBushControlArt46011def89dc22c58537
+    surfaceAxis: XZ
+  - label: Lower panel
+    min: 0, -0.26, 0.444444
+    max: 0.5, 0.265, 0.833333
+    color: '#FFFFFF'
+    surface: CMU3DBushControlArtcf28f1234dfbf2badc11
+    surfaceAxis: XZ
+  - label: Base
+    min: -0.46875, -0.29, 0
+    max: 0.5, 0.265, 0.444444
+    color: '#FFFFFF'
+    surface: CMU3DBushControlArt5d2cf9a64227ad36e14e
+    surfaceAxis: XZ
+  spriteStates:
+    blackmapping_comp:
+      delays:
+      - 1.5
+      - 1.5
+      - 1.5
+      - 1.5
+      frames:
+      - parts: *id001
+      - parts:
+        - label: Long display
+          min: -0.40625, -0.232, 0.444444
+          max: -0.0625, 0.265, 1.388889
+          color: '#FFFFFF'
+          surface: CMU3DBushControlArt68ad3abfdb73f73c9187
+          surfaceAxis: XZ
+        - label: Left bezel
+          min: -0.46875, -0.261, 0.444444
+          max: -0.40625, 0.265, 1.388889
+          color: '#FFFFFF'
+          surface: CMU3DBushControlArtf028fdeb6f68b0d6910a
+          surfaceAxis: XZ
+        - label: Tower divider
+          min: -0.0625, -0.261, 0.444444
+          max: 0, 0.265, 1.388889
+          color: '#FFFFFF'
+          surface: CMU3DBushControlArtf8aaa82282d25f6c8fef
+          surfaceAxis: XZ
+        - label: Cap
+          min: -0.03125, -0.265, 1.611111
+          max: 0.5, 0.265, 1.777778
+          color: '#FFFFFF'
+          surface: CMU3DBushControlArt6fe22b39b896f0ca2407
+          surfaceAxis: XZ
+        - label: Cap
+          min: -0.46875, -0.265, 1.388889
+          max: 0.5, 0.265, 1.611111
+          color: '#FFFFFF'
+          surface: CMU3DBushControlArt8a8ac056cb19e1fc3629
+          surfaceAxis: XZ
+        - label: Upper panel
+          min: 0, -0.26, 1.277778
+          max: 0.5, 0.265, 1.388889
+          color: '#FFFFFF'
+          surface: CMU3DBushControlArt656696b7a9968e7abe12
+          surfaceAxis: XZ
+        - label: Status glass
+          min: 0.15625, -0.231, 0.833333
+          max: 0.40625, 0.265, 1.277778
+          color: '#FFFFFF'
+          surface: CMU3DBushControlArtdeb956ae489a4bc06f3a
+          surfaceAxis: XZ
+        - label: Left rail
+          min: 0, -0.26, 0.833333
+          max: 0.15625, 0.265, 1.277778
+          color: '#FFFFFF'
+          surface: CMU3DBushControlArte08e44720966bd4c4f70
+          surfaceAxis: XZ
+        - label: Right rail
+          min: 0.40625, -0.26, 0.833333
+          max: 0.5, 0.265, 1.277778
+          color: '#FFFFFF'
+          surface: CMU3DBushControlArt46011def89dc22c58537
+          surfaceAxis: XZ
+        - label: Lower panel
+          min: 0, -0.26, 0.444444
+          max: 0.5, 0.265, 0.833333
+          color: '#FFFFFF'
+          surface: CMU3DBushControlArtcf28f1234dfbf2badc11
+          surfaceAxis: XZ
+        - label: Base
+          min: -0.46875, -0.29, 0
+          max: 0.5, 0.265, 0.444444
+          color: '#FFFFFF'
+          surface: CMU3DBushControlArt5d2cf9a64227ad36e14e
+          surfaceAxis: XZ
+      - parts:
+        - label: Long display
+          min: -0.40625, -0.232, 0.444444
+          max: -0.0625, 0.265, 1.388889
+          color: '#FFFFFF'
+          surface: CMU3DBushControlArtda9a2b937341f85a3114
+          surfaceAxis: XZ
+        - label: Left bezel
+          min: -0.46875, -0.261, 0.444444
+          max: -0.40625, 0.265, 1.388889
+          color: '#FFFFFF'
+          surface: CMU3DBushControlArtf028fdeb6f68b0d6910a
+          surfaceAxis: XZ
+        - label: Tower divider
+          min: -0.0625, -0.261, 0.444444
+          max: 0, 0.265, 1.388889
+          color: '#FFFFFF'
+          surface: CMU3DBushControlArtf8aaa82282d25f6c8fef
+          surfaceAxis: XZ
+        - label: Cap
+          min: -0.03125, -0.265, 1.611111
+          max: 0.5, 0.265, 1.777778
+          color: '#FFFFFF'
+          surface: CMU3DBushControlArt6fe22b39b896f0ca2407
+          surfaceAxis: XZ
+        - label: Cap
+          min: -0.46875, -0.265, 1.388889
+          max: 0.5, 0.265, 1.611111
+          color: '#FFFFFF'
+          surface: CMU3DBushControlArt8a8ac056cb19e1fc3629
+          surfaceAxis: XZ
+        - label: Upper panel
+          min: 0, -0.26, 1.277778
+          max: 0.5, 0.265, 1.388889
+          color: '#FFFFFF'
+          surface: CMU3DBushControlArt656696b7a9968e7abe12
+          surfaceAxis: XZ
+        - label: Status glass
+          min: 0.15625, -0.231, 0.833333
+          max: 0.40625, 0.265, 1.277778
+          color: '#FFFFFF'
+          surface: CMU3DBushControlArt06805047972545c1aec4
+          surfaceAxis: XZ
+        - label: Left rail
+          min: 0, -0.26, 0.833333
+          max: 0.15625, 0.265, 1.277778
+          color: '#FFFFFF'
+          surface: CMU3DBushControlArte08e44720966bd4c4f70
+          surfaceAxis: XZ
+        - label: Right rail
+          min: 0.40625, -0.26, 0.833333
+          max: 0.5, 0.265, 1.277778
+          color: '#FFFFFF'
+          surface: CMU3DBushControlArt46011def89dc22c58537
+          surfaceAxis: XZ
+        - label: Lower panel
+          min: 0, -0.26, 0.444444
+          max: 0.5, 0.265, 0.833333
+          color: '#FFFFFF'
+          surface: CMU3DBushControlArtcf28f1234dfbf2badc11
+          surfaceAxis: XZ
+        - label: Base
+          min: -0.46875, -0.29, 0
+          max: 0.5, 0.265, 0.444444
+          color: '#FFFFFF'
+          surface: CMU3DBushControlArt5d2cf9a64227ad36e14e
+          surfaceAxis: XZ
+      - parts:
+        - label: Long display
+          min: -0.40625, -0.232, 0.444444
+          max: -0.0625, 0.265, 1.388889
+          color: '#FFFFFF'
+          surface: CMU3DBushControlArtd9970edf48ce79c14f0d
+          surfaceAxis: XZ
+        - label: Left bezel
+          min: -0.46875, -0.261, 0.444444
+          max: -0.40625, 0.265, 1.388889
+          color: '#FFFFFF'
+          surface: CMU3DBushControlArtf028fdeb6f68b0d6910a
+          surfaceAxis: XZ
+        - label: Tower divider
+          min: -0.0625, -0.261, 0.444444
+          max: 0, 0.265, 1.388889
+          color: '#FFFFFF'
+          surface: CMU3DBushControlArtf8aaa82282d25f6c8fef
+          surfaceAxis: XZ
+        - label: Cap
+          min: -0.03125, -0.265, 1.611111
+          max: 0.5, 0.265, 1.777778
+          color: '#FFFFFF'
+          surface: CMU3DBushControlArt6fe22b39b896f0ca2407
+          surfaceAxis: XZ
+        - label: Cap
+          min: -0.46875, -0.265, 1.388889
+          max: 0.5, 0.265, 1.611111
+          color: '#FFFFFF'
+          surface: CMU3DBushControlArt8a8ac056cb19e1fc3629
+          surfaceAxis: XZ
+        - label: Upper panel
+          min: 0, -0.26, 1.277778
+          max: 0.5, 0.265, 1.388889
+          color: '#FFFFFF'
+          surface: CMU3DBushControlArt656696b7a9968e7abe12
+          surfaceAxis: XZ
+        - label: Status glass
+          min: 0.15625, -0.231, 0.833333
+          max: 0.40625, 0.265, 1.277778
+          color: '#FFFFFF'
+          surface: CMU3DBushControlArt01553e8e58c6fea81fd8
+          surfaceAxis: XZ
+        - label: Left rail
+          min: 0, -0.26, 0.833333
+          max: 0.15625, 0.265, 1.277778
+          color: '#FFFFFF'
+          surface: CMU3DBushControlArte08e44720966bd4c4f70
+          surfaceAxis: XZ
+        - label: Right rail
+          min: 0.40625, -0.26, 0.833333
+          max: 0.5, 0.265, 1.277778
+          color: '#FFFFFF'
+          surface: CMU3DBushControlArt46011def89dc22c58537
+          surfaceAxis: XZ
+        - label: Lower panel
+          min: 0, -0.26, 0.444444
+          max: 0.5, 0.265, 0.833333
+          color: '#FFFFFF'
+          surface: CMU3DBushControlArtcf28f1234dfbf2badc11
+          surfaceAxis: XZ
+        - label: Base
+          min: -0.46875, -0.29, 0
+          max: 0.5, 0.265, 0.444444
+          color: '#FFFFFF'
+          surface: CMU3DBushControlArt47abc63a0bbf175bf390
+          surfaceAxis: XZ
+- type: cmu3DModel
+  id: CMU3DBushKitchenSwitch
+  label: KitchenSwitch
+  status: draft
+  referencePrototype: CMUButtonKitchenOpenForBusiness
+  sourcePrototypes:
+  - CMUButtonKitchenOpenForBusiness
+  referenceRsi: _RMC14/Objects/door_button_br.rsi
+  referenceState: doorctrl
+  sourceDirections: 1
+  sourceSpriteOffset: 0,0
+  useEntityRotation: true
+  sourceSpriteRotates: true
+  description: Saved north facing. Inferred .06 case depth against the recessed wall and 1.335 center height.
+  parts: &id002
+  - label: Painted switch
+    min: -0.1875, 0.14029, 1.24125
+    max: 0.15625, 0.20029, 1.5225
+    color: '#FFFFFF'
+    surface: CMU3DBushControlArt8bb64048658e2ee0c51e
+    surfaceAxis: XZ
+  - label: Painted switch
+    min: -0.15625, 0.14029, 1.21
+    max: 0.125, 0.20029, 1.24125
+    color: '#FFFFFF'
+    surface: CMU3DBushControlArt65f080d05d339517d22a
+    surfaceAxis: XZ
+  - label: Painted switch
+    min: -0.125, 0.14029, 1.17875
+    max: 0.09375, 0.20029, 1.21
+    color: '#FFFFFF'
+    surface: CMU3DBushControlArt7e4b07ed193c0b95c7e6
+    surfaceAxis: XZ
+  - label: Painted switch
+    min: -0.09375, 0.14029, 1.1475
+    max: 0.0625, 0.20029, 1.17875
+    color: '#FFFFFF'
+    surface: CMU3DBushControlArt340726f985a84f31ed5d
+    surfaceAxis: XZ
+  spriteStates:
+    doorctrl:
+      delays:
+      - 1
+      frames:
+      - parts: *id002
+    doorctrl0:
+      delays:
+      - 1
+      frames:
+      - parts:
+        - label: Painted switch
+          min: -0.1875, 0.14029, 1.24125
+          max: 0.15625, 0.20029, 1.5225
+          color: '#FFFFFF'
+          surface: CMU3DBushControlArt8bb64048658e2ee0c51e
+          surfaceAxis: XZ
+        - label: Painted switch
+          min: -0.15625, 0.14029, 1.21
+          max: 0.125, 0.20029, 1.24125
+          color: '#FFFFFF'
+          surface: CMU3DBushControlArt65f080d05d339517d22a
+          surfaceAxis: XZ
+        - label: Painted switch
+          min: -0.125, 0.14029, 1.17875
+          max: 0.09375, 0.20029, 1.21
+          color: '#FFFFFF'
+          surface: CMU3DBushControlArt7e4b07ed193c0b95c7e6
+          surfaceAxis: XZ
+        - label: Painted switch
+          min: -0.09375, 0.14029, 1.1475
+          max: 0.0625, 0.20029, 1.17875
+          color: '#FFFFFF'
+          surface: CMU3DBushControlArt340726f985a84f31ed5d
+          surfaceAxis: XZ
+    doorctrl1:
+      delays:
+      - 0.2
+      - 0.2
+      - 0.2
+      - 0.2
+      - 0.2
+      - 0.2
+      - 0.1
+      frames:
+      - parts:
+        - label: Painted switch
+          min: -0.1875, 0.14029, 1.24125
+          max: 0.15625, 0.20029, 1.5225
+          color: '#FFFFFF'
+          surface: CMU3DBushControlArtf460be270bdc651e56bd
+          surfaceAxis: XZ
+        - label: Painted switch
+          min: -0.15625, 0.14029, 1.21
+          max: 0.125, 0.20029, 1.24125
+          color: '#FFFFFF'
+          surface: CMU3DBushControlArt65f080d05d339517d22a
+          surfaceAxis: XZ
+        - label: Painted switch
+          min: -0.125, 0.14029, 1.17875
+          max: 0.09375, 0.20029, 1.21
+          color: '#FFFFFF'
+          surface: CMU3DBushControlArt7e4b07ed193c0b95c7e6
+          surfaceAxis: XZ
+        - label: Painted switch
+          min: -0.09375, 0.14029, 1.1475
+          max: 0.0625, 0.20029, 1.17875
+          color: '#FFFFFF'
+          surface: CMU3DBushControlArt340726f985a84f31ed5d
+          surfaceAxis: XZ
+      - parts:
+        - label: Painted switch
+          min: -0.1875, 0.14029, 1.24125
+          max: 0.15625, 0.20029, 1.5225
+          color: '#FFFFFF'
+          surface: CMU3DBushControlArtbfe604031fb458cc1b9f
+          surfaceAxis: XZ
+        - label: Painted switch
+          min: -0.15625, 0.14029, 1.21
+          max: 0.125, 0.20029, 1.24125
+          color: '#FFFFFF'
+          surface: CMU3DBushControlArt65f080d05d339517d22a
+          surfaceAxis: XZ
+        - label: Painted switch
+          min: -0.125, 0.14029, 1.1475
+          max: 0.09375, 0.20029, 1.21
+          color: '#FFFFFF'
+          surface: CMU3DBushControlArtef590180a4fd9c0f4dbf
+          surfaceAxis: XZ
+        - label: Painted switch
+          min: -0.09375, 0.14029, 1.11625
+          max: 0.0625, 0.20029, 1.1475
+          color: '#FFFFFF'
+          surface: CMU3DBushControlArt340726f985a84f31ed5d
+          surfaceAxis: XZ
+      - parts:
+        - label: Painted switch
+          min: -0.1875, 0.14029, 1.24125
+          max: 0.15625, 0.20029, 1.5225
+          color: '#FFFFFF'
+          surface: CMU3DBushControlArtf460be270bdc651e56bd
+          surfaceAxis: XZ
+        - label: Painted switch
+          min: -0.15625, 0.14029, 1.21
+          max: 0.125, 0.20029, 1.24125
+          color: '#FFFFFF'
+          surface: CMU3DBushControlArt65f080d05d339517d22a
+          surfaceAxis: XZ
+        - label: Painted switch
+          min: -0.125, 0.14029, 1.17875
+          max: 0.09375, 0.20029, 1.21
+          color: '#FFFFFF'
+          surface: CMU3DBushControlArt7e4b07ed193c0b95c7e6
+          surfaceAxis: XZ
+        - label: Painted switch
+          min: -0.09375, 0.14029, 1.1475
+          max: 0.0625, 0.20029, 1.17875
+          color: '#FFFFFF'
+          surface: CMU3DBushControlArt340726f985a84f31ed5d
+          surfaceAxis: XZ
+      - parts:
+        - label: Painted switch
+          min: -0.1875, 0.14029, 1.24125
+          max: 0.15625, 0.20029, 1.5225
+          color: '#FFFFFF'
+          surface: CMU3DBushControlArt70e2827867e270369de4
+          surfaceAxis: XZ
+        - label: Painted switch
+          min: -0.15625, 0.14029, 1.21
+          max: 0.125, 0.20029, 1.24125
+          color: '#FFFFFF'
+          surface: CMU3DBushControlArt65f080d05d339517d22a
+          surfaceAxis: XZ
+        - label: Painted switch
+          min: -0.09375, 0.14029, 1.17875
+          max: 0.0625, 0.20029, 1.21
+          color: '#FFFFFF'
+          surface: CMU3DBushControlArt340726f985a84f31ed5d
+          surfaceAxis: XZ
+      - parts:
+        - label: Painted switch
+          min: -0.1875, 0.14029, 1.24125
+          max: 0.15625, 0.20029, 1.5225
+          color: '#FFFFFF'
+          surface: CMU3DBushControlArt4a217e40260cd3866bac
+          surfaceAxis: XZ
+        - label: Painted switch
+          min: -0.15625, 0.14029, 1.21
+          max: 0.125, 0.20029, 1.24125
+          color: '#FFFFFF'
+          surface: CMU3DBushControlArt64dac7f34301876ecc4c
+          surfaceAxis: XZ
+      - parts:
+        - label: Painted switch
+          min: -0.1875, 0.14029, 1.24125
+          max: 0.15625, 0.20029, 1.5225
+          color: '#FFFFFF'
+          surface: CMU3DBushControlArt70e2827867e270369de4
+          surfaceAxis: XZ
+        - label: Painted switch
+          min: -0.15625, 0.14029, 1.21
+          max: 0.125, 0.20029, 1.24125
+          color: '#FFFFFF'
+          surface: CMU3DBushControlArt65f080d05d339517d22a
+          surfaceAxis: XZ
+        - label: Painted switch
+          min: -0.09375, 0.14029, 1.17875
+          max: 0.0625, 0.20029, 1.21
+          color: '#FFFFFF'
+          surface: CMU3DBushControlArt340726f985a84f31ed5d
+          surfaceAxis: XZ
+      - parts:
+        - label: Painted switch
+          min: -0.1875, 0.14029, 1.24125
+          max: 0.15625, 0.20029, 1.5225
+          color: '#FFFFFF'
+          surface: CMU3DBushControlArtf460be270bdc651e56bd
+          surfaceAxis: XZ
+        - label: Painted switch
+          min: -0.15625, 0.14029, 1.21
+          max: 0.125, 0.20029, 1.24125
+          color: '#FFFFFF'
+          surface: CMU3DBushControlArt65f080d05d339517d22a
+          surfaceAxis: XZ
+        - label: Painted switch
+          min: -0.125, 0.14029, 1.17875
+          max: 0.09375, 0.20029, 1.21
+          color: '#FFFFFF'
+          surface: CMU3DBushControlArt7e4b07ed193c0b95c7e6
+          surfaceAxis: XZ
+        - label: Painted switch
+          min: -0.09375, 0.14029, 1.1475
+          max: 0.0625, 0.20029, 1.17875
+          color: '#FFFFFF'
+          surface: CMU3DBushControlArt340726f985a84f31ed5d
+          surfaceAxis: XZ
+    doorctrl-denied:
+      delays:
+      - 0.2
+      - 0.2
+      frames:
+      - parts:
+        - label: Painted switch
+          min: -0.1875, 0.14029, 1.24125
+          max: 0.15625, 0.20029, 1.5225
+          color: '#FFFFFF'
+          surface: CMU3DBushControlArt1b13c60bfcd1f767d5d1
+          surfaceAxis: XZ
+        - label: Painted switch
+          min: -0.15625, 0.14029, 1.21
+          max: 0.125, 0.20029, 1.24125
+          color: '#FFFFFF'
+          surface: CMU3DBushControlArt65f080d05d339517d22a
+          surfaceAxis: XZ
+        - label: Painted switch
+          min: -0.125, 0.14029, 1.17875
+          max: 0.09375, 0.20029, 1.21
+          color: '#FFFFFF'
+          surface: CMU3DBushControlArt7e4b07ed193c0b95c7e6
+          surfaceAxis: XZ
+        - label: Painted switch
+          min: -0.09375, 0.14029, 1.1475
+          max: 0.0625, 0.20029, 1.17875
+          color: '#FFFFFF'
+          surface: CMU3DBushControlArt340726f985a84f31ed5d
+          surfaceAxis: XZ
+      - parts:
+        - label: Painted switch
+          min: -0.1875, 0.14029, 1.24125
+          max: 0.15625, 0.20029, 1.5225
+          color: '#FFFFFF'
+          surface: CMU3DBushControlArtbdb26cac47ef987a6139
+          surfaceAxis: XZ
+        - label: Painted switch
+          min: -0.15625, 0.14029, 1.21
+          max: 0.125, 0.20029, 1.24125
+          color: '#FFFFFF'
+          surface: CMU3DBushControlArt65f080d05d339517d22a
+          surfaceAxis: XZ
+        - label: Painted switch
+          min: -0.125, 0.14029, 1.17875
+          max: 0.09375, 0.20029, 1.21
+          color: '#FFFFFF'
+          surface: CMU3DBushControlArt7e4b07ed193c0b95c7e6
+          surfaceAxis: XZ
+        - label: Painted switch
+          min: -0.09375, 0.14029, 1.1475
+          max: 0.0625, 0.20029, 1.17875
+          color: '#FFFFFF'
+          surface: CMU3DBushControlArt340726f985a84f31ed5d
+          surfaceAxis: XZ
+    doorctrl-p:
+      delays:
+      - 1
+      frames:
+      - parts:
+        - label: Painted switch
+          min: -0.1875, 0.14029, 1.24125
+          max: 0.15625, 0.20029, 1.5225
+          color: '#FFFFFF'
+          surface: CMU3DBushControlArt8bb64048658e2ee0c51e
+          surfaceAxis: XZ
+        - label: Painted switch
+          min: -0.15625, 0.14029, 1.21
+          max: 0.125, 0.20029, 1.24125
+          color: '#FFFFFF'
+          surface: CMU3DBushControlArt65f080d05d339517d22a
+          surfaceAxis: XZ
+        - label: Painted switch
+          min: -0.125, 0.14029, 1.17875
+          max: 0.09375, 0.20029, 1.21
+          color: '#FFFFFF'
+          surface: CMU3DBushControlArt7e4b07ed193c0b95c7e6
+          surfaceAxis: XZ
+        - label: Painted switch
+          min: -0.09375, 0.14029, 1.1475
+          max: 0.0625, 0.20029, 1.17875
+          color: '#FFFFFF'
+          surface: CMU3DBushControlArt340726f985a84f31ed5d
+          surfaceAxis: XZ
+    doorctrl-open:
+      delays:
+      - 1
+      frames:
+      - parts:
+        - label: Painted switch
+          min: -0.125, 0.14029, 1.24125
+          max: 0.09375, 0.20029, 1.42875
+          color: '#FFFFFF'
+          surface: CMU3DBushControlArt6db05db823b693e8398f
+          surfaceAxis: XZ
+        - label: Painted switch
+          min: -0.125, 0.14029, 1.0225
+          max: 0.125, 0.20029, 1.24125
+          color: '#FFFFFF'
+          surface: CMU3DBushControlArt79081e5e8cfef7c8126b
+          surfaceAxis: XZ
+- type: cmu3DSurface
+  id: CMU3DBushControlArt68ad3abfdb73f73c9187
+  atlasIndex: 24386
+  texture: /Textures/CMU14/ThreeD/BushControlCases/CMU3DBushControlArt68ad3abfdb73f73c9187.png
+- type: cmu3DSurface
+  id: CMU3DBushControlArtf028fdeb6f68b0d6910a
+  atlasIndex: 24387
+  texture: /Textures/CMU14/ThreeD/BushControlCases/CMU3DBushControlArtf028fdeb6f68b0d6910a.png
+- type: cmu3DSurface
+  id: CMU3DBushControlArtf8aaa82282d25f6c8fef
+  atlasIndex: 24388
+  texture: /Textures/CMU14/ThreeD/BushControlCases/CMU3DBushControlArtf8aaa82282d25f6c8fef.png
+- type: cmu3DSurface
+  id: CMU3DBushControlArt6fe22b39b896f0ca2407
+  atlasIndex: 24389
+  texture: /Textures/CMU14/ThreeD/BushControlCases/CMU3DBushControlArt6fe22b39b896f0ca2407.png
+- type: cmu3DSurface
+  id: CMU3DBushControlArt8a8ac056cb19e1fc3629
+  atlasIndex: 24390
+  texture: /Textures/CMU14/ThreeD/BushControlCases/CMU3DBushControlArt8a8ac056cb19e1fc3629.png
+- type: cmu3DSurface
+  id: CMU3DBushControlArt656696b7a9968e7abe12
+  atlasIndex: 24391
+  texture: /Textures/CMU14/ThreeD/BushControlCases/CMU3DBushControlArt656696b7a9968e7abe12.png
+- type: cmu3DSurface
+  id: CMU3DBushControlArtdeb956ae489a4bc06f3a
+  atlasIndex: 24392
+  texture: /Textures/CMU14/ThreeD/BushControlCases/CMU3DBushControlArtdeb956ae489a4bc06f3a.png
+- type: cmu3DSurface
+  id: CMU3DBushControlArte08e44720966bd4c4f70
+  atlasIndex: 24393
+  texture: /Textures/CMU14/ThreeD/BushControlCases/CMU3DBushControlArte08e44720966bd4c4f70.png
+- type: cmu3DSurface
+  id: CMU3DBushControlArt46011def89dc22c58537
+  atlasIndex: 24394
+  texture: /Textures/CMU14/ThreeD/BushControlCases/CMU3DBushControlArt46011def89dc22c58537.png
+- type: cmu3DSurface
+  id: CMU3DBushControlArtcf28f1234dfbf2badc11
+  atlasIndex: 24395
+  texture: /Textures/CMU14/ThreeD/BushControlCases/CMU3DBushControlArtcf28f1234dfbf2badc11.png
+- type: cmu3DSurface
+  id: CMU3DBushControlArt5d2cf9a64227ad36e14e
+  atlasIndex: 24396
+  texture: /Textures/CMU14/ThreeD/BushControlCases/CMU3DBushControlArt5d2cf9a64227ad36e14e.png
+- type: cmu3DSurface
+  id: CMU3DBushControlArtda9a2b937341f85a3114
+  atlasIndex: 24397
+  texture: /Textures/CMU14/ThreeD/BushControlCases/CMU3DBushControlArtda9a2b937341f85a3114.png
+- type: cmu3DSurface
+  id: CMU3DBushControlArt06805047972545c1aec4
+  atlasIndex: 24398
+  texture: /Textures/CMU14/ThreeD/BushControlCases/CMU3DBushControlArt06805047972545c1aec4.png
+- type: cmu3DSurface
+  id: CMU3DBushControlArtd9970edf48ce79c14f0d
+  atlasIndex: 24399
+  texture: /Textures/CMU14/ThreeD/BushControlCases/CMU3DBushControlArtd9970edf48ce79c14f0d.png
+- type: cmu3DSurface
+  id: CMU3DBushControlArt01553e8e58c6fea81fd8
+  atlasIndex: 24400
+  texture: /Textures/CMU14/ThreeD/BushControlCases/CMU3DBushControlArt01553e8e58c6fea81fd8.png
+- type: cmu3DSurface
+  id: CMU3DBushControlArt47abc63a0bbf175bf390
+  atlasIndex: 24401
+  texture: /Textures/CMU14/ThreeD/BushControlCases/CMU3DBushControlArt47abc63a0bbf175bf390.png
+- type: cmu3DSurface
+  id: CMU3DBushControlArt8bb64048658e2ee0c51e
+  atlasIndex: 24402
+  texture: /Textures/CMU14/ThreeD/BushControlCases/CMU3DBushControlArt8bb64048658e2ee0c51e.png
+- type: cmu3DSurface
+  id: CMU3DBushControlArt65f080d05d339517d22a
+  atlasIndex: 24403
+  texture: /Textures/CMU14/ThreeD/BushControlCases/CMU3DBushControlArt65f080d05d339517d22a.png
+- type: cmu3DSurface
+  id: CMU3DBushControlArt7e4b07ed193c0b95c7e6
+  atlasIndex: 24404
+  texture: /Textures/CMU14/ThreeD/BushControlCases/CMU3DBushControlArt7e4b07ed193c0b95c7e6.png
+- type: cmu3DSurface
+  id: CMU3DBushControlArt340726f985a84f31ed5d
+  atlasIndex: 24405
+  texture: /Textures/CMU14/ThreeD/BushControlCases/CMU3DBushControlArt340726f985a84f31ed5d.png
+- type: cmu3DSurface
+  id: CMU3DBushControlArtf460be270bdc651e56bd
+  atlasIndex: 24406
+  texture: /Textures/CMU14/ThreeD/BushControlCases/CMU3DBushControlArtf460be270bdc651e56bd.png
+- type: cmu3DSurface
+  id: CMU3DBushControlArtbfe604031fb458cc1b9f
+  atlasIndex: 24407
+  texture: /Textures/CMU14/ThreeD/BushControlCases/CMU3DBushControlArtbfe604031fb458cc1b9f.png
+- type: cmu3DSurface
+  id: CMU3DBushControlArtef590180a4fd9c0f4dbf
+  atlasIndex: 24408
+  texture: /Textures/CMU14/ThreeD/BushControlCases/CMU3DBushControlArtef590180a4fd9c0f4dbf.png
+- type: cmu3DSurface
+  id: CMU3DBushControlArt70e2827867e270369de4
+  atlasIndex: 24409
+  texture: /Textures/CMU14/ThreeD/BushControlCases/CMU3DBushControlArt70e2827867e270369de4.png
+- type: cmu3DSurface
+  id: CMU3DBushControlArt4a217e40260cd3866bac
+  atlasIndex: 24410
+  texture: /Textures/CMU14/ThreeD/BushControlCases/CMU3DBushControlArt4a217e40260cd3866bac.png
+- type: cmu3DSurface
+  id: CMU3DBushControlArt64dac7f34301876ecc4c
+  atlasIndex: 24411
+  texture: /Textures/CMU14/ThreeD/BushControlCases/CMU3DBushControlArt64dac7f34301876ecc4c.png
+- type: cmu3DSurface
+  id: CMU3DBushControlArt1b13c60bfcd1f767d5d1
+  atlasIndex: 24412
+  texture: /Textures/CMU14/ThreeD/BushControlCases/CMU3DBushControlArt1b13c60bfcd1f767d5d1.png
+- type: cmu3DSurface
+  id: CMU3DBushControlArtbdb26cac47ef987a6139
+  atlasIndex: 24413
+  texture: /Textures/CMU14/ThreeD/BushControlCases/CMU3DBushControlArtbdb26cac47ef987a6139.png
+- type: cmu3DSurface
+  id: CMU3DBushControlArt6db05db823b693e8398f
+  atlasIndex: 24414
+  texture: /Textures/CMU14/ThreeD/BushControlCases/CMU3DBushControlArt6db05db823b693e8398f.png
+- type: cmu3DSurface
+  id: CMU3DBushControlArt79081e5e8cfef7c8126b
+  atlasIndex: 24415
+  texture: /Textures/CMU14/ThreeD/BushControlCases/CMU3DBushControlArt79081e5e8cfef7c8126b.png

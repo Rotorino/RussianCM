@@ -1,0 +1,1185 @@
+- type: cmu3DModel
+  id: CMU3DCharonRampSouth
+  label: Charon ramp South
+  status: draft
+  sourcePrototypes:
+  - CMUStairsRamp
+  referencePrototype: CMUStairsRamp
+  referenceRsi: CMU14/Structures/CharonsCrucible/perspective_stairs_ramp.rsi
+  referenceState: ramp_multi
+  sourceDirections: 8
+  referenceDirection: 0
+  directionalModels: &id001
+  - CMU3DCharonRampSouth
+  - CMU3DCharonRampNorth
+  - CMU3DCharonRampEast
+  - CMU3DCharonRampWest
+  - CMU3DCharonRampSouthEast
+  - CMU3DCharonRampSouthWest
+  - CMU3DCharonRampNorthEast
+  - CMU3DCharonRampNorthWest
+  useEntityRotation: true
+  yawOffset: 0
+  description: Decorative relief inferred from the connected run. The map controls elevation.
+  parts:
+  - label: riser 0.0.0
+    min: -0.5,-0.5,0
+    max: -0.25,0.5,0.118
+    color: '#353936'
+  - label: tread 0.0.0
+    min: -0.5,-0.5,0.118
+    max: -0.25,0.5,0.13
+    color: '#FFFFFF'
+    surface: CMU3DCharonTread36aab2ec48357e7a2de9
+    surfaceAxis: XY
+  - label: riser 1.0.0
+    min: -0.25,-0.5,0
+    max: 0.0,0.5,0.248
+    color: '#353936'
+  - label: tread 1.0.0
+    min: -0.25,-0.5,0.248
+    max: 0.0,0.5,0.26
+    color: '#FFFFFF'
+    surface: CMU3DCharonTread36aab2ec48357e7a2de9
+    surfaceAxis: XY
+  - label: riser 2.0.0
+    min: 0.0,-0.5,0
+    max: 0.25,0.5,0.378
+    color: '#353936'
+  - label: tread 2.0.0
+    min: 0.0,-0.5,0.378
+    max: 0.25,0.5,0.39
+    color: '#FFFFFF'
+    surface: CMU3DCharonTread36aab2ec48357e7a2de9
+    surfaceAxis: XY
+  - label: riser 3.0.0
+    min: 0.25,-0.5,0
+    max: 0.5,0.5,0.508
+    color: '#353936'
+  - label: tread 3.0.0
+    min: 0.25,-0.5,0.508
+    max: 0.5,0.5,0.52
+    color: '#FFFFFF'
+    surface: CMU3DCharonTread36aab2ec48357e7a2de9
+    surfaceAxis: XY
+- type: cmu3DModel
+  id: CMU3DCharonRampNorth
+  label: Charon ramp North
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: CMUStairsRamp
+  referenceRsi: CMU14/Structures/CharonsCrucible/perspective_stairs_ramp.rsi
+  referenceState: ramp_multi
+  sourceDirections: 8
+  referenceDirection: 1
+  directionalModels: *id001
+  useEntityRotation: true
+  yawOffset: -180
+  description: Decorative relief inferred from the connected run. The map controls elevation.
+  parts:
+  - label: riser 0.0.0
+    min: -0.5,-0.5,0
+    max: -0.25,0.5,0.508
+    color: '#353936'
+  - label: tread 0.0.0
+    min: -0.5,-0.5,0.508
+    max: -0.25,0.5,0.52
+    color: '#FFFFFF'
+    surface: CMU3DCharonTread36aab2ec48357e7a2de9
+    surfaceAxis: XY
+  - label: riser 1.0.0
+    min: -0.25,-0.5,0
+    max: 0.0,0.5,0.378
+    color: '#353936'
+  - label: tread 1.0.0
+    min: -0.25,-0.5,0.378
+    max: 0.0,0.5,0.39
+    color: '#FFFFFF'
+    surface: CMU3DCharonTread36aab2ec48357e7a2de9
+    surfaceAxis: XY
+  - label: riser 2.0.0
+    min: 0.0,-0.5,0
+    max: 0.25,0.5,0.248
+    color: '#353936'
+  - label: tread 2.0.0
+    min: 0.0,-0.5,0.248
+    max: 0.25,0.5,0.26
+    color: '#FFFFFF'
+    surface: CMU3DCharonTread36aab2ec48357e7a2de9
+    surfaceAxis: XY
+  - label: riser 3.0.0
+    min: 0.25,-0.5,0
+    max: 0.5,0.5,0.118
+    color: '#353936'
+  - label: tread 3.0.0
+    min: 0.25,-0.5,0.118
+    max: 0.5,0.5,0.13
+    color: '#FFFFFF'
+    surface: CMU3DCharonTread36aab2ec48357e7a2de9
+    surfaceAxis: XY
+- type: cmu3DModel
+  id: CMU3DCharonRampEast
+  label: Charon ramp East
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: CMUStairsRamp
+  referenceRsi: CMU14/Structures/CharonsCrucible/perspective_stairs_ramp.rsi
+  referenceState: ramp_multi
+  sourceDirections: 8
+  referenceDirection: 2
+  directionalModels: *id001
+  useEntityRotation: true
+  yawOffset: -90
+  description: Decorative relief inferred from the connected run. The map controls elevation.
+  parts:
+  - label: riser 0.0.0
+    min: -0.5,-0.5,0
+    max: -0.25,0.5,0.508
+    color: '#353936'
+  - label: tread 0.0.0
+    min: -0.5,-0.5,0.508
+    max: -0.25,0.5,0.52
+    color: '#FFFFFF'
+    surface: CMU3DCharonTread3bfd5011d501cbfb0e6f
+    surfaceAxis: XY
+  - label: riser 1.0.0
+    min: -0.25,-0.5,0
+    max: 0.0,0.5,0.378
+    color: '#353936'
+  - label: tread 1.0.0
+    min: -0.25,-0.5,0.378
+    max: 0.0,0.5,0.39
+    color: '#FFFFFF'
+    surface: CMU3DCharonTread8e14f734c1a0ed913bf1
+    surfaceAxis: XY
+  - label: riser 2.0.0
+    min: 0.0,-0.5,0
+    max: 0.25,0.5,0.248
+    color: '#353936'
+  - label: tread 2.0.0
+    min: 0.0,-0.5,0.248
+    max: 0.25,0.5,0.26
+    color: '#FFFFFF'
+    surface: CMU3DCharonTreade99a73238cf31dac3f7b
+    surfaceAxis: XY
+  - label: riser 3.0.0
+    min: 0.25,-0.5,0
+    max: 0.5,0.5,0.118
+    color: '#353936'
+  - label: tread 3.0.0
+    min: 0.25,-0.5,0.118
+    max: 0.5,0.5,0.13
+    color: '#FFFFFF'
+    surface: CMU3DCharonTreadb347ee5a2f873912a09b
+    surfaceAxis: XY
+- type: cmu3DModel
+  id: CMU3DCharonRampWest
+  label: Charon ramp West
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: CMUStairsRamp
+  referenceRsi: CMU14/Structures/CharonsCrucible/perspective_stairs_ramp.rsi
+  referenceState: ramp_multi
+  sourceDirections: 8
+  referenceDirection: 3
+  directionalModels: *id001
+  useEntityRotation: true
+  yawOffset: 90
+  description: Decorative relief inferred from the connected run. The map controls elevation.
+  parts:
+  - label: riser 0.0.0
+    min: -0.5,-0.5,0
+    max: -0.25,0.5,0.118
+    color: '#353936'
+  - label: tread 0.0.0
+    min: -0.5,-0.5,0.118
+    max: -0.25,0.5,0.13
+    color: '#FFFFFF'
+    surface: CMU3DCharonTread3e08565e9047dca7985d
+    surfaceAxis: XY
+  - label: riser 1.0.0
+    min: -0.25,-0.5,0
+    max: 0.0,0.5,0.248
+    color: '#353936'
+  - label: tread 1.0.0
+    min: -0.25,-0.5,0.248
+    max: 0.0,0.5,0.26
+    color: '#FFFFFF'
+    surface: CMU3DCharonTread3771b78acbe703e0d07c
+    surfaceAxis: XY
+  - label: riser 2.0.0
+    min: 0.0,-0.5,0
+    max: 0.25,0.5,0.378
+    color: '#353936'
+  - label: tread 2.0.0
+    min: 0.0,-0.5,0.378
+    max: 0.25,0.5,0.39
+    color: '#FFFFFF'
+    surface: CMU3DCharonTread78093d7f86b3d1d0c92c
+    surfaceAxis: XY
+  - label: riser 3.0.0
+    min: 0.25,-0.5,0
+    max: 0.5,0.5,0.508
+    color: '#353936'
+  - label: tread 3.0.0
+    min: 0.25,-0.5,0.508
+    max: 0.5,0.5,0.52
+    color: '#FFFFFF'
+    surface: CMU3DCharonTread7708613b0f4dc6d5f490
+    surfaceAxis: XY
+- type: cmu3DModel
+  id: CMU3DCharonRampSouthEast
+  label: Charon ramp SouthEast
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: CMUStairsRamp
+  referenceRsi: CMU14/Structures/CharonsCrucible/perspective_stairs_ramp.rsi
+  referenceState: ramp_multi
+  sourceDirections: 8
+  referenceDirection: 4
+  directionalModels: *id001
+  useEntityRotation: true
+  yawOffset: -45
+  description: Decorative relief inferred from the connected run. The map controls elevation.
+  parts:
+  - label: riser 0.0.0
+    min: -0.5,0.46875,0
+    max: -0.46875,0.5,0.508
+    color: '#353936'
+  - label: tread 0.0.0
+    min: -0.5,0.46875,0.508
+    max: -0.46875,0.5,0.52
+    color: '#FFFFFF'
+    surface: CMU3DCharonTreadd8b7ac66274fc8008c29
+    surfaceAxis: XY
+  - label: riser 0.0.1
+    min: -0.5,0.4375,0
+    max: -0.40625,0.46875,0.508
+    color: '#353936'
+  - label: tread 0.0.1
+    min: -0.5,0.4375,0.508
+    max: -0.40625,0.46875,0.52
+    color: '#FFFFFF'
+    surface: CMU3DCharonTread88b02e2924f6d06da2a5
+    surfaceAxis: XY
+  - label: riser 0.0.2
+    min: -0.5,0.40625,0
+    max: -0.34375,0.4375,0.508
+    color: '#353936'
+  - label: tread 0.0.2
+    min: -0.5,0.40625,0.508
+    max: -0.34375,0.4375,0.52
+    color: '#FFFFFF'
+    surface: CMU3DCharonTread257dfe451c83f1e91fd2
+    surfaceAxis: XY
+  - label: riser 0.0.3
+    min: -0.5,0.375,0
+    max: -0.28125,0.40625,0.508
+    color: '#353936'
+  - label: tread 0.0.3
+    min: -0.5,0.375,0.508
+    max: -0.28125,0.40625,0.52
+    color: '#FFFFFF'
+    surface: CMU3DCharonTread1d0e9c555521517ea4da
+    surfaceAxis: XY
+  - label: riser 0.0.4
+    min: -0.5,-0.5,0
+    max: -0.25,0.375,0.508
+    color: '#353936'
+  - label: tread 0.0.4
+    min: -0.5,-0.5,0.508
+    max: -0.25,0.375,0.52
+    color: '#FFFFFF'
+    surface: CMU3DCharonTread0714df5522a10bf4882e
+    surfaceAxis: XY
+  - label: riser 1.0.4
+    min: -0.25,0.34375,0
+    max: -0.21875,0.375,0.378
+    color: '#353936'
+  - label: tread 1.0.4
+    min: -0.25,0.34375,0.378
+    max: -0.21875,0.375,0.39
+    color: '#FFFFFF'
+    surface: CMU3DCharonTreadd8b7ac66274fc8008c29
+    surfaceAxis: XY
+  - label: riser 1.0.5
+    min: -0.25,0.3125,0
+    max: -0.15625,0.34375,0.378
+    color: '#353936'
+  - label: tread 1.0.5
+    min: -0.25,0.3125,0.378
+    max: -0.15625,0.34375,0.39
+    color: '#FFFFFF'
+    surface: CMU3DCharonTread88b02e2924f6d06da2a5
+    surfaceAxis: XY
+  - label: riser 1.0.6
+    min: -0.25,0.28125,0
+    max: -0.09375,0.3125,0.378
+    color: '#353936'
+  - label: tread 1.0.6
+    min: -0.25,0.28125,0.378
+    max: -0.09375,0.3125,0.39
+    color: '#FFFFFF'
+    surface: CMU3DCharonTread257dfe451c83f1e91fd2
+    surfaceAxis: XY
+  - label: riser 1.0.7
+    min: -0.25,0.25,0
+    max: -0.03125,0.28125,0.378
+    color: '#353936'
+  - label: tread 1.0.7
+    min: -0.25,0.25,0.378
+    max: -0.03125,0.28125,0.39
+    color: '#FFFFFF'
+    surface: CMU3DCharonTread1d0e9c555521517ea4da
+    surfaceAxis: XY
+  - label: riser 1.0.8
+    min: -0.25,-0.5,0
+    max: 0.0,0.25,0.378
+    color: '#353936'
+  - label: tread 1.0.8
+    min: -0.25,-0.5,0.378
+    max: 0.0,0.25,0.39
+    color: '#FFFFFF'
+    surface: CMU3DCharonTreade17014357a6079bb07f1
+    surfaceAxis: XY
+  - label: riser 2.0.8
+    min: 0.0,0.21875,0
+    max: 0.03125,0.25,0.248
+    color: '#353936'
+  - label: tread 2.0.8
+    min: 0.0,0.21875,0.248
+    max: 0.03125,0.25,0.26
+    color: '#FFFFFF'
+    surface: CMU3DCharonTreadd8b7ac66274fc8008c29
+    surfaceAxis: XY
+  - label: riser 2.0.9
+    min: 0.0,0.1875,0
+    max: 0.09375,0.21875,0.248
+    color: '#353936'
+  - label: tread 2.0.9
+    min: 0.0,0.1875,0.248
+    max: 0.09375,0.21875,0.26
+    color: '#FFFFFF'
+    surface: CMU3DCharonTread88b02e2924f6d06da2a5
+    surfaceAxis: XY
+  - label: riser 2.0.10
+    min: 0.0,0.15625,0
+    max: 0.15625,0.1875,0.248
+    color: '#353936'
+  - label: tread 2.0.10
+    min: 0.0,0.15625,0.248
+    max: 0.15625,0.1875,0.26
+    color: '#FFFFFF'
+    surface: CMU3DCharonTread257dfe451c83f1e91fd2
+    surfaceAxis: XY
+  - label: riser 2.0.11
+    min: 0.0,0.125,0
+    max: 0.21875,0.15625,0.248
+    color: '#353936'
+  - label: tread 2.0.11
+    min: 0.0,0.125,0.248
+    max: 0.21875,0.15625,0.26
+    color: '#FFFFFF'
+    surface: CMU3DCharonTread1d0e9c555521517ea4da
+    surfaceAxis: XY
+  - label: riser 2.0.12
+    min: 0.0,-0.5,0
+    max: 0.25,0.125,0.248
+    color: '#353936'
+  - label: tread 2.0.12
+    min: 0.0,-0.5,0.248
+    max: 0.25,0.125,0.26
+    color: '#FFFFFF'
+    surface: CMU3DCharonTread035e91cd2e1267572500
+    surfaceAxis: XY
+  - label: riser 3.0.12
+    min: 0.25,0.09375,0
+    max: 0.28125,0.125,0.118
+    color: '#353936'
+  - label: tread 3.0.12
+    min: 0.25,0.09375,0.118
+    max: 0.28125,0.125,0.13
+    color: '#FFFFFF'
+    surface: CMU3DCharonTreadd8b7ac66274fc8008c29
+    surfaceAxis: XY
+  - label: riser 3.0.13
+    min: 0.25,0.0625,0
+    max: 0.34375,0.09375,0.118
+    color: '#353936'
+  - label: tread 3.0.13
+    min: 0.25,0.0625,0.118
+    max: 0.34375,0.09375,0.13
+    color: '#FFFFFF'
+    surface: CMU3DCharonTread88b02e2924f6d06da2a5
+    surfaceAxis: XY
+  - label: riser 3.0.14
+    min: 0.25,0.03125,0
+    max: 0.40625,0.0625,0.118
+    color: '#353936'
+  - label: tread 3.0.14
+    min: 0.25,0.03125,0.118
+    max: 0.40625,0.0625,0.13
+    color: '#FFFFFF'
+    surface: CMU3DCharonTread257dfe451c83f1e91fd2
+    surfaceAxis: XY
+  - label: riser 3.0.15
+    min: 0.25,0.0,0
+    max: 0.46875,0.03125,0.118
+    color: '#353936'
+  - label: tread 3.0.15
+    min: 0.25,0.0,0.118
+    max: 0.46875,0.03125,0.13
+    color: '#FFFFFF'
+    surface: CMU3DCharonTread1d0e9c555521517ea4da
+    surfaceAxis: XY
+  - label: riser 3.0.16
+    min: 0.25,-0.5,0
+    max: 0.5,0.0,0.118
+    color: '#353936'
+  - label: tread 3.0.16
+    min: 0.25,-0.5,0.118
+    max: 0.5,0.0,0.13
+    color: '#FFFFFF'
+    surface: CMU3DCharonTreadeefe7d23ec3a1cf5089d
+    surfaceAxis: XY
+- type: cmu3DModel
+  id: CMU3DCharonRampSouthWest
+  label: Charon ramp SouthWest
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: CMUStairsRamp
+  referenceRsi: CMU14/Structures/CharonsCrucible/perspective_stairs_ramp.rsi
+  referenceState: ramp_multi
+  sourceDirections: 8
+  referenceDirection: 5
+  directionalModels: *id001
+  useEntityRotation: true
+  yawOffset: 45
+  description: Decorative relief inferred from the connected run. The map controls elevation.
+  parts:
+  - label: riser 0.7.12
+    min: -0.28125,0.09375,0
+    max: -0.25,0.125,0.118
+    color: '#353936'
+  - label: tread 0.7.12
+    min: -0.28125,0.09375,0.118
+    max: -0.25,0.125,0.13
+    color: '#FFFFFF'
+    surface: CMU3DCharonTreadd8b7ac66274fc8008c29
+    surfaceAxis: XY
+  - label: riser 0.5.13
+    min: -0.34375,0.0625,0
+    max: -0.25,0.09375,0.118
+    color: '#353936'
+  - label: tread 0.5.13
+    min: -0.34375,0.0625,0.118
+    max: -0.25,0.09375,0.13
+    color: '#FFFFFF'
+    surface: CMU3DCharonTread88b02e2924f6d06da2a5
+    surfaceAxis: XY
+  - label: riser 0.3.14
+    min: -0.40625,0.03125,0
+    max: -0.25,0.0625,0.118
+    color: '#353936'
+  - label: tread 0.3.14
+    min: -0.40625,0.03125,0.118
+    max: -0.25,0.0625,0.13
+    color: '#FFFFFF'
+    surface: CMU3DCharonTreadad127886aba3826937fd
+    surfaceAxis: XY
+  - label: riser 0.1.15
+    min: -0.46875,0.0,0
+    max: -0.25,0.03125,0.118
+    color: '#353936'
+  - label: tread 0.1.15
+    min: -0.46875,0.0,0.118
+    max: -0.25,0.03125,0.13
+    color: '#FFFFFF'
+    surface: CMU3DCharonTreadaa071568b9380f7af3d9
+    surfaceAxis: XY
+  - label: riser 0.0.16
+    min: -0.5,-0.5,0
+    max: -0.25,0.0,0.118
+    color: '#353936'
+  - label: tread 0.0.16
+    min: -0.5,-0.5,0.118
+    max: -0.25,0.0,0.13
+    color: '#FFFFFF'
+    surface: CMU3DCharonTread20d10a837548a6395a4b
+    surfaceAxis: XY
+  - label: riser 1.7.8
+    min: -0.03125,0.21875,0
+    max: 0.0,0.25,0.248
+    color: '#353936'
+  - label: tread 1.7.8
+    min: -0.03125,0.21875,0.248
+    max: 0.0,0.25,0.26
+    color: '#FFFFFF'
+    surface: CMU3DCharonTreadd8b7ac66274fc8008c29
+    surfaceAxis: XY
+  - label: riser 1.5.9
+    min: -0.09375,0.1875,0
+    max: 0.0,0.21875,0.248
+    color: '#353936'
+  - label: tread 1.5.9
+    min: -0.09375,0.1875,0.248
+    max: 0.0,0.21875,0.26
+    color: '#FFFFFF'
+    surface: CMU3DCharonTread88b02e2924f6d06da2a5
+    surfaceAxis: XY
+  - label: riser 1.3.10
+    min: -0.15625,0.15625,0
+    max: 0.0,0.1875,0.248
+    color: '#353936'
+  - label: tread 1.3.10
+    min: -0.15625,0.15625,0.248
+    max: 0.0,0.1875,0.26
+    color: '#FFFFFF'
+    surface: CMU3DCharonTreadad127886aba3826937fd
+    surfaceAxis: XY
+  - label: riser 1.1.11
+    min: -0.21875,0.125,0
+    max: 0.0,0.15625,0.248
+    color: '#353936'
+  - label: tread 1.1.11
+    min: -0.21875,0.125,0.248
+    max: 0.0,0.15625,0.26
+    color: '#FFFFFF'
+    surface: CMU3DCharonTreadaa071568b9380f7af3d9
+    surfaceAxis: XY
+  - label: riser 1.0.12
+    min: -0.25,-0.5,0
+    max: 0.0,0.125,0.248
+    color: '#353936'
+  - label: tread 1.0.12
+    min: -0.25,-0.5,0.248
+    max: 0.0,0.125,0.26
+    color: '#FFFFFF'
+    surface: CMU3DCharonTread28a92ce9efa7bdc4d4c2
+    surfaceAxis: XY
+  - label: riser 2.7.4
+    min: 0.21875,0.34375,0
+    max: 0.25,0.375,0.378
+    color: '#353936'
+  - label: tread 2.7.4
+    min: 0.21875,0.34375,0.378
+    max: 0.25,0.375,0.39
+    color: '#FFFFFF'
+    surface: CMU3DCharonTreadd8b7ac66274fc8008c29
+    surfaceAxis: XY
+  - label: riser 2.5.5
+    min: 0.15625,0.3125,0
+    max: 0.25,0.34375,0.378
+    color: '#353936'
+  - label: tread 2.5.5
+    min: 0.15625,0.3125,0.378
+    max: 0.25,0.34375,0.39
+    color: '#FFFFFF'
+    surface: CMU3DCharonTread88b02e2924f6d06da2a5
+    surfaceAxis: XY
+  - label: riser 2.3.6
+    min: 0.09375,0.28125,0
+    max: 0.25,0.3125,0.378
+    color: '#353936'
+  - label: tread 2.3.6
+    min: 0.09375,0.28125,0.378
+    max: 0.25,0.3125,0.39
+    color: '#FFFFFF'
+    surface: CMU3DCharonTreadad127886aba3826937fd
+    surfaceAxis: XY
+  - label: riser 2.1.7
+    min: 0.03125,0.25,0
+    max: 0.25,0.28125,0.378
+    color: '#353936'
+  - label: tread 2.1.7
+    min: 0.03125,0.25,0.378
+    max: 0.25,0.28125,0.39
+    color: '#FFFFFF'
+    surface: CMU3DCharonTreadaa071568b9380f7af3d9
+    surfaceAxis: XY
+  - label: riser 2.0.8
+    min: 0.0,-0.5,0
+    max: 0.25,0.25,0.378
+    color: '#353936'
+  - label: tread 2.0.8
+    min: 0.0,-0.5,0.378
+    max: 0.25,0.25,0.39
+    color: '#FFFFFF'
+    surface: CMU3DCharonTread586d584be3d7707e9c71
+    surfaceAxis: XY
+  - label: riser 3.7.0
+    min: 0.46875,0.46875,0
+    max: 0.5,0.5,0.508
+    color: '#353936'
+  - label: tread 3.7.0
+    min: 0.46875,0.46875,0.508
+    max: 0.5,0.5,0.52
+    color: '#FFFFFF'
+    surface: CMU3DCharonTreadd8b7ac66274fc8008c29
+    surfaceAxis: XY
+  - label: riser 3.5.1
+    min: 0.40625,0.4375,0
+    max: 0.5,0.46875,0.508
+    color: '#353936'
+  - label: tread 3.5.1
+    min: 0.40625,0.4375,0.508
+    max: 0.5,0.46875,0.52
+    color: '#FFFFFF'
+    surface: CMU3DCharonTread88b02e2924f6d06da2a5
+    surfaceAxis: XY
+  - label: riser 3.3.2
+    min: 0.34375,0.40625,0
+    max: 0.5,0.4375,0.508
+    color: '#353936'
+  - label: tread 3.3.2
+    min: 0.34375,0.40625,0.508
+    max: 0.5,0.4375,0.52
+    color: '#FFFFFF'
+    surface: CMU3DCharonTreadad127886aba3826937fd
+    surfaceAxis: XY
+  - label: riser 3.1.3
+    min: 0.28125,0.375,0
+    max: 0.5,0.40625,0.508
+    color: '#353936'
+  - label: tread 3.1.3
+    min: 0.28125,0.375,0.508
+    max: 0.5,0.40625,0.52
+    color: '#FFFFFF'
+    surface: CMU3DCharonTreadaa071568b9380f7af3d9
+    surfaceAxis: XY
+  - label: riser 3.0.4
+    min: 0.25,-0.5,0
+    max: 0.5,0.375,0.508
+    color: '#353936'
+  - label: tread 3.0.4
+    min: 0.25,-0.5,0.508
+    max: 0.5,0.375,0.52
+    color: '#FFFFFF'
+    surface: CMU3DCharonTread4362c9a0e633ca0629d8
+    surfaceAxis: XY
+- type: cmu3DModel
+  id: CMU3DCharonRampNorthEast
+  label: Charon ramp NorthEast
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: CMUStairsRamp
+  referenceRsi: CMU14/Structures/CharonsCrucible/perspective_stairs_ramp.rsi
+  referenceState: ramp_multi
+  sourceDirections: 8
+  referenceDirection: 6
+  directionalModels: *id001
+  useEntityRotation: true
+  yawOffset: -135
+  description: Decorative relief inferred from the connected run. The map controls elevation.
+  parts:
+  - label: riser 0.0.16
+    min: -0.5,-0.03125,0
+    max: -0.46875,0.0,0.508
+    color: '#353936'
+  - label: tread 0.0.16
+    min: -0.5,-0.03125,0.508
+    max: -0.46875,0.0,0.52
+    color: '#FFFFFF'
+    surface: CMU3DCharonTreadd8b7ac66274fc8008c29
+    surfaceAxis: XY
+  - label: riser 0.0.17
+    min: -0.5,-0.0625,0
+    max: -0.40625,-0.03125,0.508
+    color: '#353936'
+  - label: tread 0.0.17
+    min: -0.5,-0.0625,0.508
+    max: -0.40625,-0.03125,0.52
+    color: '#FFFFFF'
+    surface: CMU3DCharonTread88b02e2924f6d06da2a5
+    surfaceAxis: XY
+  - label: riser 0.0.18
+    min: -0.5,-0.09375,0
+    max: -0.34375,-0.0625,0.508
+    color: '#353936'
+  - label: tread 0.0.18
+    min: -0.5,-0.09375,0.508
+    max: -0.34375,-0.0625,0.52
+    color: '#FFFFFF'
+    surface: CMU3DCharonTread257dfe451c83f1e91fd2
+    surfaceAxis: XY
+  - label: riser 0.0.19
+    min: -0.5,-0.125,0
+    max: -0.28125,-0.09375,0.508
+    color: '#353936'
+  - label: tread 0.0.19
+    min: -0.5,-0.125,0.508
+    max: -0.28125,-0.09375,0.52
+    color: '#FFFFFF'
+    surface: CMU3DCharonTread1d0e9c555521517ea4da
+    surfaceAxis: XY
+  - label: riser 0.0.20
+    min: -0.5,-0.5,0
+    max: -0.25,-0.125,0.508
+    color: '#353936'
+  - label: tread 0.0.20
+    min: -0.5,-0.5,0.508
+    max: -0.25,-0.125,0.52
+    color: '#FFFFFF'
+    surface: CMU3DCharonTreadf677b3cdc76d4c678cff
+    surfaceAxis: XY
+  - label: riser 1.0.20
+    min: -0.25,-0.15625,0
+    max: -0.21875,-0.125,0.378
+    color: '#353936'
+  - label: tread 1.0.20
+    min: -0.25,-0.15625,0.378
+    max: -0.21875,-0.125,0.39
+    color: '#FFFFFF'
+    surface: CMU3DCharonTreadd8b7ac66274fc8008c29
+    surfaceAxis: XY
+  - label: riser 1.0.21
+    min: -0.25,-0.1875,0
+    max: -0.15625,-0.15625,0.378
+    color: '#353936'
+  - label: tread 1.0.21
+    min: -0.25,-0.1875,0.378
+    max: -0.15625,-0.15625,0.39
+    color: '#FFFFFF'
+    surface: CMU3DCharonTread88b02e2924f6d06da2a5
+    surfaceAxis: XY
+  - label: riser 1.0.22
+    min: -0.25,-0.21875,0
+    max: -0.09375,-0.1875,0.378
+    color: '#353936'
+  - label: tread 1.0.22
+    min: -0.25,-0.21875,0.378
+    max: -0.09375,-0.1875,0.39
+    color: '#FFFFFF'
+    surface: CMU3DCharonTread257dfe451c83f1e91fd2
+    surfaceAxis: XY
+  - label: riser 1.0.23
+    min: -0.25,-0.25,0
+    max: -0.03125,-0.21875,0.378
+    color: '#353936'
+  - label: tread 1.0.23
+    min: -0.25,-0.25,0.378
+    max: -0.03125,-0.21875,0.39
+    color: '#FFFFFF'
+    surface: CMU3DCharonTread1d0e9c555521517ea4da
+    surfaceAxis: XY
+  - label: riser 1.0.24
+    min: -0.25,-0.5,0
+    max: 0.0,-0.25,0.378
+    color: '#353936'
+  - label: tread 1.0.24
+    min: -0.25,-0.5,0.378
+    max: 0.0,-0.25,0.39
+    color: '#FFFFFF'
+    surface: CMU3DCharonTreadb458762d4db4f356c688
+    surfaceAxis: XY
+  - label: riser 2.0.24
+    min: 0.0,-0.28125,0
+    max: 0.03125,-0.25,0.248
+    color: '#353936'
+  - label: tread 2.0.24
+    min: 0.0,-0.28125,0.248
+    max: 0.03125,-0.25,0.26
+    color: '#FFFFFF'
+    surface: CMU3DCharonTreadd8b7ac66274fc8008c29
+    surfaceAxis: XY
+  - label: riser 2.0.25
+    min: 0.0,-0.3125,0
+    max: 0.09375,-0.28125,0.248
+    color: '#353936'
+  - label: tread 2.0.25
+    min: 0.0,-0.3125,0.248
+    max: 0.09375,-0.28125,0.26
+    color: '#FFFFFF'
+    surface: CMU3DCharonTread88b02e2924f6d06da2a5
+    surfaceAxis: XY
+  - label: riser 2.0.26
+    min: 0.0,-0.34375,0
+    max: 0.15625,-0.3125,0.248
+    color: '#353936'
+  - label: tread 2.0.26
+    min: 0.0,-0.34375,0.248
+    max: 0.15625,-0.3125,0.26
+    color: '#FFFFFF'
+    surface: CMU3DCharonTread257dfe451c83f1e91fd2
+    surfaceAxis: XY
+  - label: riser 2.0.27
+    min: 0.0,-0.375,0
+    max: 0.21875,-0.34375,0.248
+    color: '#353936'
+  - label: tread 2.0.27
+    min: 0.0,-0.375,0.248
+    max: 0.21875,-0.34375,0.26
+    color: '#FFFFFF'
+    surface: CMU3DCharonTread1d0e9c555521517ea4da
+    surfaceAxis: XY
+  - label: riser 2.0.28
+    min: 0.0,-0.5,0
+    max: 0.25,-0.375,0.248
+    color: '#353936'
+  - label: tread 2.0.28
+    min: 0.0,-0.5,0.248
+    max: 0.25,-0.375,0.26
+    color: '#FFFFFF'
+    surface: CMU3DCharonTreadf0c5414108834dcd9dc8
+    surfaceAxis: XY
+  - label: riser 3.0.28
+    min: 0.25,-0.40625,0
+    max: 0.28125,-0.375,0.118
+    color: '#353936'
+  - label: tread 3.0.28
+    min: 0.25,-0.40625,0.118
+    max: 0.28125,-0.375,0.13
+    color: '#FFFFFF'
+    surface: CMU3DCharonTreadd8b7ac66274fc8008c29
+    surfaceAxis: XY
+  - label: riser 3.0.29
+    min: 0.25,-0.4375,0
+    max: 0.34375,-0.40625,0.118
+    color: '#353936'
+  - label: tread 3.0.29
+    min: 0.25,-0.4375,0.118
+    max: 0.34375,-0.40625,0.13
+    color: '#FFFFFF'
+    surface: CMU3DCharonTread88b02e2924f6d06da2a5
+    surfaceAxis: XY
+  - label: riser 3.0.30
+    min: 0.25,-0.46875,0
+    max: 0.40625,-0.4375,0.118
+    color: '#353936'
+  - label: tread 3.0.30
+    min: 0.25,-0.46875,0.118
+    max: 0.40625,-0.4375,0.13
+    color: '#FFFFFF'
+    surface: CMU3DCharonTread257dfe451c83f1e91fd2
+    surfaceAxis: XY
+  - label: riser 3.0.31
+    min: 0.25,-0.5,0
+    max: 0.46875,-0.46875,0.118
+    color: '#353936'
+  - label: tread 3.0.31
+    min: 0.25,-0.5,0.118
+    max: 0.46875,-0.46875,0.13
+    color: '#FFFFFF'
+    surface: CMU3DCharonTread1d0e9c555521517ea4da
+    surfaceAxis: XY
+- type: cmu3DModel
+  id: CMU3DCharonRampNorthWest
+  label: Charon ramp NorthWest
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: CMUStairsRamp
+  referenceRsi: CMU14/Structures/CharonsCrucible/perspective_stairs_ramp.rsi
+  referenceState: ramp_multi
+  sourceDirections: 8
+  referenceDirection: 7
+  directionalModels: *id001
+  useEntityRotation: true
+  yawOffset: 135
+  description: Decorative relief inferred from the connected run. The map controls elevation.
+  parts:
+  - label: riser 0.7.28
+    min: -0.28125,-0.40625,0
+    max: -0.25,-0.375,0.118
+    color: '#353936'
+  - label: tread 0.7.28
+    min: -0.28125,-0.40625,0.118
+    max: -0.25,-0.375,0.13
+    color: '#FFFFFF'
+    surface: CMU3DCharonTreadd8b7ac66274fc8008c29
+    surfaceAxis: XY
+  - label: riser 0.5.29
+    min: -0.34375,-0.4375,0
+    max: -0.25,-0.40625,0.118
+    color: '#353936'
+  - label: tread 0.5.29
+    min: -0.34375,-0.4375,0.118
+    max: -0.25,-0.40625,0.13
+    color: '#FFFFFF'
+    surface: CMU3DCharonTread88b02e2924f6d06da2a5
+    surfaceAxis: XY
+  - label: riser 0.3.30
+    min: -0.40625,-0.46875,0
+    max: -0.25,-0.4375,0.118
+    color: '#353936'
+  - label: tread 0.3.30
+    min: -0.40625,-0.46875,0.118
+    max: -0.25,-0.4375,0.13
+    color: '#FFFFFF'
+    surface: CMU3DCharonTreadad127886aba3826937fd
+    surfaceAxis: XY
+  - label: riser 0.1.31
+    min: -0.46875,-0.5,0
+    max: -0.25,-0.46875,0.118
+    color: '#353936'
+  - label: tread 0.1.31
+    min: -0.46875,-0.5,0.118
+    max: -0.25,-0.46875,0.13
+    color: '#FFFFFF'
+    surface: CMU3DCharonTreadaa071568b9380f7af3d9
+    surfaceAxis: XY
+  - label: riser 1.7.24
+    min: -0.03125,-0.28125,0
+    max: 0.0,-0.25,0.248
+    color: '#353936'
+  - label: tread 1.7.24
+    min: -0.03125,-0.28125,0.248
+    max: 0.0,-0.25,0.26
+    color: '#FFFFFF'
+    surface: CMU3DCharonTreadd8b7ac66274fc8008c29
+    surfaceAxis: XY
+  - label: riser 1.5.25
+    min: -0.09375,-0.3125,0
+    max: 0.0,-0.28125,0.248
+    color: '#353936'
+  - label: tread 1.5.25
+    min: -0.09375,-0.3125,0.248
+    max: 0.0,-0.28125,0.26
+    color: '#FFFFFF'
+    surface: CMU3DCharonTread88b02e2924f6d06da2a5
+    surfaceAxis: XY
+  - label: riser 1.3.26
+    min: -0.15625,-0.34375,0
+    max: 0.0,-0.3125,0.248
+    color: '#353936'
+  - label: tread 1.3.26
+    min: -0.15625,-0.34375,0.248
+    max: 0.0,-0.3125,0.26
+    color: '#FFFFFF'
+    surface: CMU3DCharonTreadad127886aba3826937fd
+    surfaceAxis: XY
+  - label: riser 1.1.27
+    min: -0.21875,-0.375,0
+    max: 0.0,-0.34375,0.248
+    color: '#353936'
+  - label: tread 1.1.27
+    min: -0.21875,-0.375,0.248
+    max: 0.0,-0.34375,0.26
+    color: '#FFFFFF'
+    surface: CMU3DCharonTreadaa071568b9380f7af3d9
+    surfaceAxis: XY
+  - label: riser 1.0.28
+    min: -0.25,-0.5,0
+    max: 0.0,-0.375,0.248
+    color: '#353936'
+  - label: tread 1.0.28
+    min: -0.25,-0.5,0.248
+    max: 0.0,-0.375,0.26
+    color: '#FFFFFF'
+    surface: CMU3DCharonTread1a6eb932ff2e66ca2f62
+    surfaceAxis: XY
+  - label: riser 2.7.20
+    min: 0.21875,-0.15625,0
+    max: 0.25,-0.125,0.378
+    color: '#353936'
+  - label: tread 2.7.20
+    min: 0.21875,-0.15625,0.378
+    max: 0.25,-0.125,0.39
+    color: '#FFFFFF'
+    surface: CMU3DCharonTreadd8b7ac66274fc8008c29
+    surfaceAxis: XY
+  - label: riser 2.5.21
+    min: 0.15625,-0.1875,0
+    max: 0.25,-0.15625,0.378
+    color: '#353936'
+  - label: tread 2.5.21
+    min: 0.15625,-0.1875,0.378
+    max: 0.25,-0.15625,0.39
+    color: '#FFFFFF'
+    surface: CMU3DCharonTread88b02e2924f6d06da2a5
+    surfaceAxis: XY
+  - label: riser 2.3.22
+    min: 0.09375,-0.21875,0
+    max: 0.25,-0.1875,0.378
+    color: '#353936'
+  - label: tread 2.3.22
+    min: 0.09375,-0.21875,0.378
+    max: 0.25,-0.1875,0.39
+    color: '#FFFFFF'
+    surface: CMU3DCharonTreadad127886aba3826937fd
+    surfaceAxis: XY
+  - label: riser 2.1.23
+    min: 0.03125,-0.25,0
+    max: 0.25,-0.21875,0.378
+    color: '#353936'
+  - label: tread 2.1.23
+    min: 0.03125,-0.25,0.378
+    max: 0.25,-0.21875,0.39
+    color: '#FFFFFF'
+    surface: CMU3DCharonTreadaa071568b9380f7af3d9
+    surfaceAxis: XY
+  - label: riser 2.0.24
+    min: 0.0,-0.5,0
+    max: 0.25,-0.25,0.378
+    color: '#353936'
+  - label: tread 2.0.24
+    min: 0.0,-0.5,0.378
+    max: 0.25,-0.25,0.39
+    color: '#FFFFFF'
+    surface: CMU3DCharonTread5b6bd3113789003e6072
+    surfaceAxis: XY
+  - label: riser 3.7.16
+    min: 0.46875,-0.03125,0
+    max: 0.5,0.0,0.508
+    color: '#353936'
+  - label: tread 3.7.16
+    min: 0.46875,-0.03125,0.508
+    max: 0.5,0.0,0.52
+    color: '#FFFFFF'
+    surface: CMU3DCharonTreadd8b7ac66274fc8008c29
+    surfaceAxis: XY
+  - label: riser 3.5.17
+    min: 0.40625,-0.0625,0
+    max: 0.5,-0.03125,0.508
+    color: '#353936'
+  - label: tread 3.5.17
+    min: 0.40625,-0.0625,0.508
+    max: 0.5,-0.03125,0.52
+    color: '#FFFFFF'
+    surface: CMU3DCharonTread88b02e2924f6d06da2a5
+    surfaceAxis: XY
+  - label: riser 3.3.18
+    min: 0.34375,-0.09375,0
+    max: 0.5,-0.0625,0.508
+    color: '#353936'
+  - label: tread 3.3.18
+    min: 0.34375,-0.09375,0.508
+    max: 0.5,-0.0625,0.52
+    color: '#FFFFFF'
+    surface: CMU3DCharonTreadad127886aba3826937fd
+    surfaceAxis: XY
+  - label: riser 3.1.19
+    min: 0.28125,-0.125,0
+    max: 0.5,-0.09375,0.508
+    color: '#353936'
+  - label: tread 3.1.19
+    min: 0.28125,-0.125,0.508
+    max: 0.5,-0.09375,0.52
+    color: '#FFFFFF'
+    surface: CMU3DCharonTreadaa071568b9380f7af3d9
+    surfaceAxis: XY
+  - label: riser 3.0.20
+    min: 0.25,-0.5,0
+    max: 0.5,-0.125,0.508
+    color: '#353936'
+  - label: tread 3.0.20
+    min: 0.25,-0.5,0.508
+    max: 0.5,-0.125,0.52
+    color: '#FFFFFF'
+    surface: CMU3DCharonTread3111b3e3224937c6b4ae
+    surfaceAxis: XY
+- type: cmu3DSurface
+  id: CMU3DCharonTread36aab2ec48357e7a2de9
+  atlasIndex: 53654
+  texture: /Textures/CMU14/ThreeD/CharonRamps/CMU3DCharonTread36aab2ec48357e7a2de9.png
+- type: cmu3DSurface
+  id: CMU3DCharonTread3bfd5011d501cbfb0e6f
+  atlasIndex: 53655
+  texture: /Textures/CMU14/ThreeD/CharonRamps/CMU3DCharonTread3bfd5011d501cbfb0e6f.png
+- type: cmu3DSurface
+  id: CMU3DCharonTread8e14f734c1a0ed913bf1
+  atlasIndex: 53656
+  texture: /Textures/CMU14/ThreeD/CharonRamps/CMU3DCharonTread8e14f734c1a0ed913bf1.png
+- type: cmu3DSurface
+  id: CMU3DCharonTreade99a73238cf31dac3f7b
+  atlasIndex: 53657
+  texture: /Textures/CMU14/ThreeD/CharonRamps/CMU3DCharonTreade99a73238cf31dac3f7b.png
+- type: cmu3DSurface
+  id: CMU3DCharonTreadb347ee5a2f873912a09b
+  atlasIndex: 53658
+  texture: /Textures/CMU14/ThreeD/CharonRamps/CMU3DCharonTreadb347ee5a2f873912a09b.png
+- type: cmu3DSurface
+  id: CMU3DCharonTread3e08565e9047dca7985d
+  atlasIndex: 53659
+  texture: /Textures/CMU14/ThreeD/CharonRamps/CMU3DCharonTread3e08565e9047dca7985d.png
+- type: cmu3DSurface
+  id: CMU3DCharonTread3771b78acbe703e0d07c
+  atlasIndex: 53660
+  texture: /Textures/CMU14/ThreeD/CharonRamps/CMU3DCharonTread3771b78acbe703e0d07c.png
+- type: cmu3DSurface
+  id: CMU3DCharonTread78093d7f86b3d1d0c92c
+  atlasIndex: 53661
+  texture: /Textures/CMU14/ThreeD/CharonRamps/CMU3DCharonTread78093d7f86b3d1d0c92c.png
+- type: cmu3DSurface
+  id: CMU3DCharonTread7708613b0f4dc6d5f490
+  atlasIndex: 53662
+  texture: /Textures/CMU14/ThreeD/CharonRamps/CMU3DCharonTread7708613b0f4dc6d5f490.png
+- type: cmu3DSurface
+  id: CMU3DCharonTreadd8b7ac66274fc8008c29
+  atlasIndex: 53663
+  texture: /Textures/CMU14/ThreeD/CharonRamps/CMU3DCharonTreadd8b7ac66274fc8008c29.png
+- type: cmu3DSurface
+  id: CMU3DCharonTread88b02e2924f6d06da2a5
+  atlasIndex: 53664
+  texture: /Textures/CMU14/ThreeD/CharonRamps/CMU3DCharonTread88b02e2924f6d06da2a5.png
+- type: cmu3DSurface
+  id: CMU3DCharonTread257dfe451c83f1e91fd2
+  atlasIndex: 53665
+  texture: /Textures/CMU14/ThreeD/CharonRamps/CMU3DCharonTread257dfe451c83f1e91fd2.png
+- type: cmu3DSurface
+  id: CMU3DCharonTread1d0e9c555521517ea4da
+  atlasIndex: 53666
+  texture: /Textures/CMU14/ThreeD/CharonRamps/CMU3DCharonTread1d0e9c555521517ea4da.png
+- type: cmu3DSurface
+  id: CMU3DCharonTread0714df5522a10bf4882e
+  atlasIndex: 53667
+  texture: /Textures/CMU14/ThreeD/CharonRamps/CMU3DCharonTread0714df5522a10bf4882e.png
+- type: cmu3DSurface
+  id: CMU3DCharonTreade17014357a6079bb07f1
+  atlasIndex: 53668
+  texture: /Textures/CMU14/ThreeD/CharonRamps/CMU3DCharonTreade17014357a6079bb07f1.png
+- type: cmu3DSurface
+  id: CMU3DCharonTread035e91cd2e1267572500
+  atlasIndex: 53669
+  texture: /Textures/CMU14/ThreeD/CharonRamps/CMU3DCharonTread035e91cd2e1267572500.png
+- type: cmu3DSurface
+  id: CMU3DCharonTreadeefe7d23ec3a1cf5089d
+  atlasIndex: 53670
+  texture: /Textures/CMU14/ThreeD/CharonRamps/CMU3DCharonTreadeefe7d23ec3a1cf5089d.png
+- type: cmu3DSurface
+  id: CMU3DCharonTreadad127886aba3826937fd
+  atlasIndex: 53671
+  texture: /Textures/CMU14/ThreeD/CharonRamps/CMU3DCharonTreadad127886aba3826937fd.png
+- type: cmu3DSurface
+  id: CMU3DCharonTreadaa071568b9380f7af3d9
+  atlasIndex: 53672
+  texture: /Textures/CMU14/ThreeD/CharonRamps/CMU3DCharonTreadaa071568b9380f7af3d9.png
+- type: cmu3DSurface
+  id: CMU3DCharonTread20d10a837548a6395a4b
+  atlasIndex: 53673
+  texture: /Textures/CMU14/ThreeD/CharonRamps/CMU3DCharonTread20d10a837548a6395a4b.png
+- type: cmu3DSurface
+  id: CMU3DCharonTread28a92ce9efa7bdc4d4c2
+  atlasIndex: 53674
+  texture: /Textures/CMU14/ThreeD/CharonRamps/CMU3DCharonTread28a92ce9efa7bdc4d4c2.png
+- type: cmu3DSurface
+  id: CMU3DCharonTread586d584be3d7707e9c71
+  atlasIndex: 53675
+  texture: /Textures/CMU14/ThreeD/CharonRamps/CMU3DCharonTread586d584be3d7707e9c71.png
+- type: cmu3DSurface
+  id: CMU3DCharonTread4362c9a0e633ca0629d8
+  atlasIndex: 53676
+  texture: /Textures/CMU14/ThreeD/CharonRamps/CMU3DCharonTread4362c9a0e633ca0629d8.png
+- type: cmu3DSurface
+  id: CMU3DCharonTreadf677b3cdc76d4c678cff
+  atlasIndex: 53677
+  texture: /Textures/CMU14/ThreeD/CharonRamps/CMU3DCharonTreadf677b3cdc76d4c678cff.png
+- type: cmu3DSurface
+  id: CMU3DCharonTreadb458762d4db4f356c688
+  atlasIndex: 53678
+  texture: /Textures/CMU14/ThreeD/CharonRamps/CMU3DCharonTreadb458762d4db4f356c688.png
+- type: cmu3DSurface
+  id: CMU3DCharonTreadf0c5414108834dcd9dc8
+  atlasIndex: 53679
+  texture: /Textures/CMU14/ThreeD/CharonRamps/CMU3DCharonTreadf0c5414108834dcd9dc8.png
+- type: cmu3DSurface
+  id: CMU3DCharonTread1a6eb932ff2e66ca2f62
+  atlasIndex: 53680
+  texture: /Textures/CMU14/ThreeD/CharonRamps/CMU3DCharonTread1a6eb932ff2e66ca2f62.png
+- type: cmu3DSurface
+  id: CMU3DCharonTread5b6bd3113789003e6072
+  atlasIndex: 53681
+  texture: /Textures/CMU14/ThreeD/CharonRamps/CMU3DCharonTread5b6bd3113789003e6072.png
+- type: cmu3DSurface
+  id: CMU3DCharonTread3111b3e3224937c6b4ae
+  atlasIndex: 53682
+  texture: /Textures/CMU14/ThreeD/CharonRamps/CMU3DCharonTread3111b3e3224937c6b4ae.png

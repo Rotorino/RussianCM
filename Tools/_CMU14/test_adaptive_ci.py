@@ -21,6 +21,24 @@ from adaptive_ci import (ACCOUNT_SLOTS, LANE_BUDGET, LANE_LIMIT, POOL_RUN_LIMIT,
 
 
 class AdaptiveCiTests(unittest.TestCase):
+    # CMU14: the desk layout fixture spans several jobs, including future methods.
+    def test_three_d_methods_have_exactly_one_required_group(self):
+        shards = json.loads(Path(__file__).with_name("ci-shards.json").read_text(encoding="utf-8"))
+        for method, expected in {
+            "CMU3DArchitectureAppearanceTest.AttachmentHullTracksEmptySourceLayers": "cmu_3d_models",
+            "CMU3DLiveSceneTest.PlayerSeesSavedFixtureInFirstPerson": "cmu_3d_live",
+            "CMU3DAccessTest.PlayerCanToggleOnUnmarkedMapsAndDetachingRevokesSubscription": "cmu_3d_live",
+            "CMU3DModelLoadingTest.OptionalLibraryLoadsOnlyOnClientAndCanReloadAfterPrototypeReset": "cmu_3d_live",
+            "CMU3DHunterBedsTest.SavedBed": "cmu_3d_hunter",
+            "CMU3DShipDeskRowsTest.SavedHunterRugs": "cmu_3d_decks",
+            "CMU3DShipDeskRowsTest.SavedShipTelevisions": "cmu_3d_cabins",
+            "CMU3DShipDeskRowsTest.FutureCheck": "cmu_3d_fittings",
+            "FutureTest.Check": "cmu_3d_models",
+        }.items():
+            with self.subTest(method=method):
+                name = "Content.IntegrationTests.CMU14.ThreeD." + method
+                self.assertEqual([s["name"] for s in shards if may_select(s["filter"], name)], [expected])
+
     def test_preset_votes_are_selected_once_in_their_own_shard(self):
         shards = json.loads(Path(__file__).with_name("ci-shards.json").read_text(encoding="utf-8"))
         fixture = "Content.IntegrationTests._CMU14.Round.CMUPresetVoteTest"

@@ -127,7 +127,7 @@ public sealed partial class CMUExpeditionAgentSystem
 
     private EntityCoordinates? CrossfireStep(EntityUid uid, CMUExpeditionAgentComponent agent, EntityCoordinates start)
     {
-        if (agent.Target is not { } target || !Visible(uid, target, agent.FireRange))
+        if (agent.Target is not { } target || !Visible(uid, target, WeaponFireRange(uid, agent)))
             return null;
         var threat = Transform(target).Coordinates;
         var currentExposure = ExposureScore(uid, agent, start);
@@ -145,7 +145,7 @@ public sealed partial class CMUExpeditionAgentSystem
             if (agent.Home is not { } home || !_transform.InRange(home, candidate, agent.LeashRange) ||
                 Reserved(uid, candidate) || !TraversablePassage(uid, start, candidate) ||
                 !ClearLane(uid, start, candidate, 0.35f, movement: true) ||
-                !FiringLaneClear(uid, candidate, threat) || !_transform.InRange(candidate, threat, agent.FireRange - 0.5f) ||
+                !FiringLaneClear(uid, candidate, threat) || !_transform.InRange(candidate, threat, WeaponFireRange(uid, agent) - 0.5f) ||
                 agent.FailedPosition is { } failed && _timing.CurTime < agent.AvoidPositionUntil && _transform.InRange(candidate, failed, 1) ||
                 MeleeClearance(agent, candidate) < agent.MeleeStandoffRange)
                 continue;

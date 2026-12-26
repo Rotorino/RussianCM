@@ -1,0 +1,1997 @@
+- type: cmu3DModel
+  id: CMU3DShipLabScanner
+  label: LabScanner
+  status: draft
+  description: Reinforced worktop support with inferred .489 depth, .043 inset optics and side sample holder.
+  referencePrototype: CMUXRFScannerGovfor
+  sourcePrototypes:
+  - CMUXRFScannerGovfor
+  sourceDirections: 1
+  referenceRsi: _RMC14/Structures/Machines/Science/reagent_analyzer.rsi
+  referenceState: base
+  sourceSpriteOffset: 0,0
+  useEntityRotation: false
+  sourceSpriteRotates: false
+  placement: surface
+  spriteStates:
+    processing:
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      frames:
+      - parts:
+        - label: Cover
+          min: -0.34375, -0.225, 0.6875
+          max: 0.28125, 0.224, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt6d9362f40fdf513f0409
+          surfaceAxis: XZ
+        - label: Cover
+          min: -0.375, -0.225, 0.625
+          max: 0.3125, 0.224, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt2860608ef51ec5364293
+          surfaceAxis: XZ
+        - label: Left
+          min: -0.375, -0.25, 0.375
+          max: -0.3125, 0.224, 0.625
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt43233c62ae943389c8b3
+          surfaceAxis: XZ
+        - label: Optics
+          min: -0.3125, -0.207, 0.375
+          max: -0.09375, 0.224, 0.625
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArta7df65eb61e2253c0970
+          surfaceAxis: XZ
+        - label: Divider
+          min: -0.09375, -0.25, 0.375
+          max: -0.0625, 0.224, 0.625
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArta625f0329c36f0b8b9d0
+          surfaceAxis: XZ
+        - label: Louvers
+          min: -0.0625, -0.235, 0.5
+          max: 0.3125, 0.224, 0.625
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt553873ab275ddedc1604
+          surfaceAxis: XZ
+        - label: Meter
+          min: -0.0625, -0.216, 0.375
+          max: 0.3125, 0.224, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt97a1091b15f5bda87eb5
+          surfaceAxis: XZ
+        - label: Front
+          min: -0.375, -0.25, 0.25
+          max: 0.3125, 0.224, 0.375
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt852d064c3d138fd363b9
+          surfaceAxis: XZ
+        - label: Lower bay
+          min: -0.375, -0.265, 0
+          max: -0.03125, 0.224, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArtba00d17ef3abdf8c68c2
+          surfaceAxis: XZ
+        - label: Display
+          min: -0.03125, -0.238, 0.09375
+          max: 0.3125, 0.224, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArtf76e5166d5303f09728f
+          surfaceAxis: XZ
+        - label: Sample holder
+          min: 0.3125, -0.142, 0.4375
+          max: 0.40625, 0.126, 0.46875
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt7dc08ead550425384b5b
+          surfaceAxis: XZ
+        - label: Sample holder
+          min: 0.3125, -0.142, 0.21875
+          max: 0.4375, 0.126, 0.4375
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt0bcd182dd2ab25974619
+          surfaceAxis: XZ
+        - label: Sample holder
+          min: 0.3125, -0.142, 0.1875
+          max: 0.40625, 0.126, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt7dc08ead550425384b5b
+          surfaceAxis: XZ
+      - parts:
+        - label: Cover
+          min: -0.34375, -0.225, 0.6875
+          max: 0.28125, 0.224, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt6d9362f40fdf513f0409
+          surfaceAxis: XZ
+        - label: Cover
+          min: -0.375, -0.225, 0.625
+          max: 0.3125, 0.224, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt2860608ef51ec5364293
+          surfaceAxis: XZ
+        - label: Left
+          min: -0.375, -0.25, 0.375
+          max: -0.3125, 0.224, 0.625
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt43233c62ae943389c8b3
+          surfaceAxis: XZ
+        - label: Optics
+          min: -0.3125, -0.207, 0.375
+          max: -0.09375, 0.224, 0.625
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArta7df65eb61e2253c0970
+          surfaceAxis: XZ
+        - label: Divider
+          min: -0.09375, -0.25, 0.375
+          max: -0.0625, 0.224, 0.625
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArta625f0329c36f0b8b9d0
+          surfaceAxis: XZ
+        - label: Louvers
+          min: -0.0625, -0.235, 0.5
+          max: 0.3125, 0.224, 0.625
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt553873ab275ddedc1604
+          surfaceAxis: XZ
+        - label: Meter
+          min: -0.0625, -0.216, 0.375
+          max: 0.3125, 0.224, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt97a1091b15f5bda87eb5
+          surfaceAxis: XZ
+        - label: Front
+          min: -0.375, -0.25, 0.25
+          max: 0.3125, 0.224, 0.375
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt4d99cf830f05398c5b80
+          surfaceAxis: XZ
+        - label: Lower bay
+          min: -0.375, -0.265, 0
+          max: -0.03125, 0.224, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArtba00d17ef3abdf8c68c2
+          surfaceAxis: XZ
+        - label: Display
+          min: -0.03125, -0.238, 0.09375
+          max: 0.3125, 0.224, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArtf76e5166d5303f09728f
+          surfaceAxis: XZ
+        - label: Sample holder
+          min: 0.3125, -0.142, 0.4375
+          max: 0.40625, 0.126, 0.46875
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt7dc08ead550425384b5b
+          surfaceAxis: XZ
+        - label: Sample holder
+          min: 0.3125, -0.142, 0.21875
+          max: 0.4375, 0.126, 0.4375
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt0bcd182dd2ab25974619
+          surfaceAxis: XZ
+        - label: Sample holder
+          min: 0.3125, -0.142, 0.1875
+          max: 0.40625, 0.126, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt7dc08ead550425384b5b
+          surfaceAxis: XZ
+      - parts:
+        - label: Cover
+          min: -0.34375, -0.225, 0.6875
+          max: 0.28125, 0.224, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt6d9362f40fdf513f0409
+          surfaceAxis: XZ
+        - label: Cover
+          min: -0.375, -0.225, 0.625
+          max: 0.3125, 0.224, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt2860608ef51ec5364293
+          surfaceAxis: XZ
+        - label: Left
+          min: -0.375, -0.25, 0.375
+          max: -0.3125, 0.224, 0.625
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt43233c62ae943389c8b3
+          surfaceAxis: XZ
+        - label: Optics
+          min: -0.3125, -0.207, 0.375
+          max: -0.09375, 0.224, 0.625
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArta7df65eb61e2253c0970
+          surfaceAxis: XZ
+        - label: Divider
+          min: -0.09375, -0.25, 0.375
+          max: -0.0625, 0.224, 0.625
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArta625f0329c36f0b8b9d0
+          surfaceAxis: XZ
+        - label: Louvers
+          min: -0.0625, -0.235, 0.5
+          max: 0.3125, 0.224, 0.625
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt553873ab275ddedc1604
+          surfaceAxis: XZ
+        - label: Meter
+          min: -0.0625, -0.216, 0.375
+          max: 0.3125, 0.224, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt97a1091b15f5bda87eb5
+          surfaceAxis: XZ
+        - label: Front
+          min: -0.375, -0.25, 0.25
+          max: 0.3125, 0.224, 0.375
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArtc01778fd69c2f727a02b
+          surfaceAxis: XZ
+        - label: Lower bay
+          min: -0.375, -0.265, 0
+          max: -0.03125, 0.224, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArtba00d17ef3abdf8c68c2
+          surfaceAxis: XZ
+        - label: Display
+          min: -0.03125, -0.238, 0.09375
+          max: 0.3125, 0.224, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArtf76e5166d5303f09728f
+          surfaceAxis: XZ
+        - label: Sample holder
+          min: 0.3125, -0.142, 0.4375
+          max: 0.40625, 0.126, 0.46875
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt7dc08ead550425384b5b
+          surfaceAxis: XZ
+        - label: Sample holder
+          min: 0.3125, -0.142, 0.21875
+          max: 0.4375, 0.126, 0.4375
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt0bcd182dd2ab25974619
+          surfaceAxis: XZ
+        - label: Sample holder
+          min: 0.3125, -0.142, 0.1875
+          max: 0.40625, 0.126, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt7dc08ead550425384b5b
+          surfaceAxis: XZ
+      - parts:
+        - label: Cover
+          min: -0.34375, -0.225, 0.6875
+          max: 0.28125, 0.224, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt6d9362f40fdf513f0409
+          surfaceAxis: XZ
+        - label: Cover
+          min: -0.375, -0.225, 0.625
+          max: 0.3125, 0.224, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt2860608ef51ec5364293
+          surfaceAxis: XZ
+        - label: Left
+          min: -0.375, -0.25, 0.375
+          max: -0.3125, 0.224, 0.625
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt43233c62ae943389c8b3
+          surfaceAxis: XZ
+        - label: Optics
+          min: -0.3125, -0.207, 0.375
+          max: -0.09375, 0.224, 0.625
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArta7df65eb61e2253c0970
+          surfaceAxis: XZ
+        - label: Divider
+          min: -0.09375, -0.25, 0.375
+          max: -0.0625, 0.224, 0.625
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArta625f0329c36f0b8b9d0
+          surfaceAxis: XZ
+        - label: Louvers
+          min: -0.0625, -0.235, 0.5
+          max: 0.3125, 0.224, 0.625
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt553873ab275ddedc1604
+          surfaceAxis: XZ
+        - label: Meter
+          min: -0.0625, -0.216, 0.375
+          max: 0.3125, 0.224, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt97a1091b15f5bda87eb5
+          surfaceAxis: XZ
+        - label: Front
+          min: -0.375, -0.25, 0.25
+          max: 0.3125, 0.224, 0.375
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt3a0b67f8cef17302781d
+          surfaceAxis: XZ
+        - label: Lower bay
+          min: -0.375, -0.265, 0
+          max: -0.03125, 0.224, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArtba00d17ef3abdf8c68c2
+          surfaceAxis: XZ
+        - label: Display
+          min: -0.03125, -0.238, 0.09375
+          max: 0.3125, 0.224, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArtf76e5166d5303f09728f
+          surfaceAxis: XZ
+        - label: Sample holder
+          min: 0.3125, -0.142, 0.4375
+          max: 0.40625, 0.126, 0.46875
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt7dc08ead550425384b5b
+          surfaceAxis: XZ
+        - label: Sample holder
+          min: 0.3125, -0.142, 0.21875
+          max: 0.4375, 0.126, 0.4375
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt0bcd182dd2ab25974619
+          surfaceAxis: XZ
+        - label: Sample holder
+          min: 0.3125, -0.142, 0.1875
+          max: 0.40625, 0.126, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt7dc08ead550425384b5b
+          surfaceAxis: XZ
+      - parts:
+        - label: Cover
+          min: -0.34375, -0.225, 0.6875
+          max: 0.28125, 0.224, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt6d9362f40fdf513f0409
+          surfaceAxis: XZ
+        - label: Cover
+          min: -0.375, -0.225, 0.625
+          max: 0.3125, 0.224, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt2860608ef51ec5364293
+          surfaceAxis: XZ
+        - label: Left
+          min: -0.375, -0.25, 0.375
+          max: -0.3125, 0.224, 0.625
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt43233c62ae943389c8b3
+          surfaceAxis: XZ
+        - label: Optics
+          min: -0.3125, -0.207, 0.375
+          max: -0.09375, 0.224, 0.625
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArta7df65eb61e2253c0970
+          surfaceAxis: XZ
+        - label: Divider
+          min: -0.09375, -0.25, 0.375
+          max: -0.0625, 0.224, 0.625
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArta625f0329c36f0b8b9d0
+          surfaceAxis: XZ
+        - label: Louvers
+          min: -0.0625, -0.235, 0.5
+          max: 0.3125, 0.224, 0.625
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt553873ab275ddedc1604
+          surfaceAxis: XZ
+        - label: Meter
+          min: -0.0625, -0.216, 0.375
+          max: 0.3125, 0.224, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt97a1091b15f5bda87eb5
+          surfaceAxis: XZ
+        - label: Front
+          min: -0.375, -0.25, 0.25
+          max: 0.3125, 0.224, 0.375
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArta40f86cb03fa168ad563
+          surfaceAxis: XZ
+        - label: Lower bay
+          min: -0.375, -0.265, 0
+          max: -0.03125, 0.224, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArtba00d17ef3abdf8c68c2
+          surfaceAxis: XZ
+        - label: Display
+          min: -0.03125, -0.238, 0.09375
+          max: 0.3125, 0.224, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArtf76e5166d5303f09728f
+          surfaceAxis: XZ
+        - label: Sample holder
+          min: 0.3125, -0.142, 0.4375
+          max: 0.40625, 0.126, 0.46875
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt7dc08ead550425384b5b
+          surfaceAxis: XZ
+        - label: Sample holder
+          min: 0.3125, -0.142, 0.21875
+          max: 0.4375, 0.126, 0.4375
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt0bcd182dd2ab25974619
+          surfaceAxis: XZ
+        - label: Sample holder
+          min: 0.3125, -0.142, 0.1875
+          max: 0.40625, 0.126, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt7dc08ead550425384b5b
+          surfaceAxis: XZ
+      - parts:
+        - label: Cover
+          min: -0.34375, -0.225, 0.6875
+          max: 0.28125, 0.224, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt6d9362f40fdf513f0409
+          surfaceAxis: XZ
+        - label: Cover
+          min: -0.375, -0.225, 0.625
+          max: 0.3125, 0.224, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt2860608ef51ec5364293
+          surfaceAxis: XZ
+        - label: Left
+          min: -0.375, -0.25, 0.375
+          max: -0.3125, 0.224, 0.625
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt43233c62ae943389c8b3
+          surfaceAxis: XZ
+        - label: Optics
+          min: -0.3125, -0.207, 0.375
+          max: -0.09375, 0.224, 0.625
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArta7df65eb61e2253c0970
+          surfaceAxis: XZ
+        - label: Divider
+          min: -0.09375, -0.25, 0.375
+          max: -0.0625, 0.224, 0.625
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArta625f0329c36f0b8b9d0
+          surfaceAxis: XZ
+        - label: Louvers
+          min: -0.0625, -0.235, 0.5
+          max: 0.3125, 0.224, 0.625
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt553873ab275ddedc1604
+          surfaceAxis: XZ
+        - label: Meter
+          min: -0.0625, -0.216, 0.375
+          max: 0.3125, 0.224, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArtd4e184c81c449d28a2fb
+          surfaceAxis: XZ
+        - label: Front
+          min: -0.375, -0.25, 0.25
+          max: 0.3125, 0.224, 0.375
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt852d064c3d138fd363b9
+          surfaceAxis: XZ
+        - label: Lower bay
+          min: -0.375, -0.265, 0
+          max: -0.03125, 0.224, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArtba00d17ef3abdf8c68c2
+          surfaceAxis: XZ
+        - label: Display
+          min: -0.03125, -0.238, 0.09375
+          max: 0.3125, 0.224, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArtf76e5166d5303f09728f
+          surfaceAxis: XZ
+        - label: Sample holder
+          min: 0.3125, -0.142, 0.4375
+          max: 0.40625, 0.126, 0.46875
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt7dc08ead550425384b5b
+          surfaceAxis: XZ
+        - label: Sample holder
+          min: 0.3125, -0.142, 0.21875
+          max: 0.4375, 0.126, 0.4375
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt0bcd182dd2ab25974619
+          surfaceAxis: XZ
+        - label: Sample holder
+          min: 0.3125, -0.142, 0.1875
+          max: 0.40625, 0.126, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt7dc08ead550425384b5b
+          surfaceAxis: XZ
+      - parts:
+        - label: Cover
+          min: -0.34375, -0.225, 0.6875
+          max: 0.28125, 0.224, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt6d9362f40fdf513f0409
+          surfaceAxis: XZ
+        - label: Cover
+          min: -0.375, -0.225, 0.625
+          max: 0.3125, 0.224, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt2860608ef51ec5364293
+          surfaceAxis: XZ
+        - label: Left
+          min: -0.375, -0.25, 0.375
+          max: -0.3125, 0.224, 0.625
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt43233c62ae943389c8b3
+          surfaceAxis: XZ
+        - label: Optics
+          min: -0.3125, -0.207, 0.375
+          max: -0.09375, 0.224, 0.625
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArta7df65eb61e2253c0970
+          surfaceAxis: XZ
+        - label: Divider
+          min: -0.09375, -0.25, 0.375
+          max: -0.0625, 0.224, 0.625
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArta625f0329c36f0b8b9d0
+          surfaceAxis: XZ
+        - label: Louvers
+          min: -0.0625, -0.235, 0.5
+          max: 0.3125, 0.224, 0.625
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt553873ab275ddedc1604
+          surfaceAxis: XZ
+        - label: Meter
+          min: -0.0625, -0.216, 0.375
+          max: 0.3125, 0.224, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt920cfb410ec539c93cd7
+          surfaceAxis: XZ
+        - label: Front
+          min: -0.375, -0.25, 0.25
+          max: 0.3125, 0.224, 0.375
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt852d064c3d138fd363b9
+          surfaceAxis: XZ
+        - label: Lower bay
+          min: -0.375, -0.265, 0
+          max: -0.03125, 0.224, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArtba00d17ef3abdf8c68c2
+          surfaceAxis: XZ
+        - label: Display
+          min: -0.03125, -0.238, 0.09375
+          max: 0.3125, 0.224, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArtf76e5166d5303f09728f
+          surfaceAxis: XZ
+        - label: Sample holder
+          min: 0.3125, -0.142, 0.4375
+          max: 0.40625, 0.126, 0.46875
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt7dc08ead550425384b5b
+          surfaceAxis: XZ
+        - label: Sample holder
+          min: 0.3125, -0.142, 0.21875
+          max: 0.4375, 0.126, 0.4375
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt0bcd182dd2ab25974619
+          surfaceAxis: XZ
+        - label: Sample holder
+          min: 0.3125, -0.142, 0.1875
+          max: 0.40625, 0.126, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt7dc08ead550425384b5b
+          surfaceAxis: XZ
+      - parts:
+        - label: Cover
+          min: -0.34375, -0.225, 0.6875
+          max: 0.28125, 0.224, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt6d9362f40fdf513f0409
+          surfaceAxis: XZ
+        - label: Cover
+          min: -0.375, -0.225, 0.625
+          max: 0.3125, 0.224, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt2860608ef51ec5364293
+          surfaceAxis: XZ
+        - label: Left
+          min: -0.375, -0.25, 0.375
+          max: -0.3125, 0.224, 0.625
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt43233c62ae943389c8b3
+          surfaceAxis: XZ
+        - label: Optics
+          min: -0.3125, -0.207, 0.375
+          max: -0.09375, 0.224, 0.625
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArta7df65eb61e2253c0970
+          surfaceAxis: XZ
+        - label: Divider
+          min: -0.09375, -0.25, 0.375
+          max: -0.0625, 0.224, 0.625
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArta625f0329c36f0b8b9d0
+          surfaceAxis: XZ
+        - label: Louvers
+          min: -0.0625, -0.235, 0.5
+          max: 0.3125, 0.224, 0.625
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt553873ab275ddedc1604
+          surfaceAxis: XZ
+        - label: Meter
+          min: -0.0625, -0.216, 0.375
+          max: 0.3125, 0.224, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArta1f5b0ab10237cf930bd
+          surfaceAxis: XZ
+        - label: Front
+          min: -0.375, -0.25, 0.25
+          max: 0.3125, 0.224, 0.375
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt852d064c3d138fd363b9
+          surfaceAxis: XZ
+        - label: Lower bay
+          min: -0.375, -0.265, 0
+          max: -0.03125, 0.224, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArtba00d17ef3abdf8c68c2
+          surfaceAxis: XZ
+        - label: Display
+          min: -0.03125, -0.238, 0.09375
+          max: 0.3125, 0.224, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArtf76e5166d5303f09728f
+          surfaceAxis: XZ
+        - label: Sample holder
+          min: 0.3125, -0.142, 0.4375
+          max: 0.40625, 0.126, 0.46875
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt7dc08ead550425384b5b
+          surfaceAxis: XZ
+        - label: Sample holder
+          min: 0.3125, -0.142, 0.21875
+          max: 0.4375, 0.126, 0.4375
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt0bcd182dd2ab25974619
+          surfaceAxis: XZ
+        - label: Sample holder
+          min: 0.3125, -0.142, 0.1875
+          max: 0.40625, 0.126, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt7dc08ead550425384b5b
+          surfaceAxis: XZ
+      - parts:
+        - label: Cover
+          min: -0.34375, -0.225, 0.6875
+          max: 0.28125, 0.224, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt6d9362f40fdf513f0409
+          surfaceAxis: XZ
+        - label: Cover
+          min: -0.375, -0.225, 0.625
+          max: 0.3125, 0.224, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt2860608ef51ec5364293
+          surfaceAxis: XZ
+        - label: Left
+          min: -0.375, -0.25, 0.375
+          max: -0.3125, 0.224, 0.625
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt43233c62ae943389c8b3
+          surfaceAxis: XZ
+        - label: Optics
+          min: -0.3125, -0.207, 0.375
+          max: -0.09375, 0.224, 0.625
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArta7df65eb61e2253c0970
+          surfaceAxis: XZ
+        - label: Divider
+          min: -0.09375, -0.25, 0.375
+          max: -0.0625, 0.224, 0.625
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArta625f0329c36f0b8b9d0
+          surfaceAxis: XZ
+        - label: Louvers
+          min: -0.0625, -0.235, 0.5
+          max: 0.3125, 0.224, 0.625
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt553873ab275ddedc1604
+          surfaceAxis: XZ
+        - label: Meter
+          min: -0.0625, -0.216, 0.375
+          max: 0.3125, 0.224, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt8cacda108d8432c49729
+          surfaceAxis: XZ
+        - label: Front
+          min: -0.375, -0.25, 0.25
+          max: 0.3125, 0.224, 0.375
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt852d064c3d138fd363b9
+          surfaceAxis: XZ
+        - label: Lower bay
+          min: -0.375, -0.265, 0
+          max: -0.03125, 0.224, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArtba00d17ef3abdf8c68c2
+          surfaceAxis: XZ
+        - label: Display
+          min: -0.03125, -0.238, 0.09375
+          max: 0.3125, 0.224, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArtf76e5166d5303f09728f
+          surfaceAxis: XZ
+        - label: Sample holder
+          min: 0.3125, -0.142, 0.4375
+          max: 0.40625, 0.126, 0.46875
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt7dc08ead550425384b5b
+          surfaceAxis: XZ
+        - label: Sample holder
+          min: 0.3125, -0.142, 0.21875
+          max: 0.4375, 0.126, 0.4375
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt0bcd182dd2ab25974619
+          surfaceAxis: XZ
+        - label: Sample holder
+          min: 0.3125, -0.142, 0.1875
+          max: 0.40625, 0.126, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt7dc08ead550425384b5b
+          surfaceAxis: XZ
+    base:
+      delays:
+      - 1
+      frames:
+      - parts: &id001
+        - label: Cover
+          min: -0.34375, -0.225, 0.6875
+          max: 0.28125, 0.224, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt6d9362f40fdf513f0409
+          surfaceAxis: XZ
+        - label: Cover
+          min: -0.375, -0.225, 0.625
+          max: 0.3125, 0.224, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt2860608ef51ec5364293
+          surfaceAxis: XZ
+        - label: Left
+          min: -0.375, -0.25, 0.375
+          max: -0.3125, 0.224, 0.625
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt43233c62ae943389c8b3
+          surfaceAxis: XZ
+        - label: Optics
+          min: -0.3125, -0.207, 0.375
+          max: -0.09375, 0.224, 0.625
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArtc07d9fb223bc733d1bb5
+          surfaceAxis: XZ
+        - label: Divider
+          min: -0.09375, -0.25, 0.375
+          max: -0.0625, 0.224, 0.625
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArta625f0329c36f0b8b9d0
+          surfaceAxis: XZ
+        - label: Louvers
+          min: -0.0625, -0.235, 0.5
+          max: 0.3125, 0.224, 0.625
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt553873ab275ddedc1604
+          surfaceAxis: XZ
+        - label: Meter
+          min: -0.0625, -0.216, 0.375
+          max: 0.3125, 0.224, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt0f18ab622d1e01925404
+          surfaceAxis: XZ
+        - label: Front
+          min: -0.375, -0.25, 0.25
+          max: 0.3125, 0.224, 0.375
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt4f44d098484137621dd4
+          surfaceAxis: XZ
+        - label: Lower bay
+          min: -0.375, -0.265, 0
+          max: -0.03125, 0.224, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArtba00d17ef3abdf8c68c2
+          surfaceAxis: XZ
+        - label: Display
+          min: -0.03125, -0.238, 0.09375
+          max: 0.3125, 0.224, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArtf76e5166d5303f09728f
+          surfaceAxis: XZ
+        - label: Sample holder
+          min: 0.3125, -0.142, 0.4375
+          max: 0.40625, 0.126, 0.46875
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt7dc08ead550425384b5b
+          surfaceAxis: XZ
+        - label: Sample holder
+          min: 0.3125, -0.142, 0.21875
+          max: 0.4375, 0.126, 0.4375
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt27c5df1e023c3553fdc7
+          surfaceAxis: XZ
+        - label: Sample holder
+          min: 0.3125, -0.142, 0.1875
+          max: 0.40625, 0.126, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt7dc08ead550425384b5b
+          surfaceAxis: XZ
+    sample:
+      delays:
+      - 1
+      frames:
+      - parts:
+        - label: Cover
+          min: -0.34375, -0.225, 0.6875
+          max: 0.28125, 0.224, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt6d9362f40fdf513f0409
+          surfaceAxis: XZ
+        - label: Cover
+          min: -0.375, -0.225, 0.625
+          max: 0.3125, 0.224, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt2860608ef51ec5364293
+          surfaceAxis: XZ
+        - label: Left
+          min: -0.375, -0.25, 0.375
+          max: -0.3125, 0.224, 0.625
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt43233c62ae943389c8b3
+          surfaceAxis: XZ
+        - label: Optics
+          min: -0.3125, -0.207, 0.375
+          max: -0.09375, 0.224, 0.625
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArtc07d9fb223bc733d1bb5
+          surfaceAxis: XZ
+        - label: Divider
+          min: -0.09375, -0.25, 0.375
+          max: -0.0625, 0.224, 0.625
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArta625f0329c36f0b8b9d0
+          surfaceAxis: XZ
+        - label: Louvers
+          min: -0.0625, -0.235, 0.5
+          max: 0.3125, 0.224, 0.625
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt553873ab275ddedc1604
+          surfaceAxis: XZ
+        - label: Meter
+          min: -0.0625, -0.216, 0.375
+          max: 0.3125, 0.224, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt0f18ab622d1e01925404
+          surfaceAxis: XZ
+        - label: Front
+          min: -0.375, -0.25, 0.25
+          max: 0.3125, 0.224, 0.375
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt4f44d098484137621dd4
+          surfaceAxis: XZ
+        - label: Lower bay
+          min: -0.375, -0.265, 0
+          max: -0.03125, 0.224, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArtba00d17ef3abdf8c68c2
+          surfaceAxis: XZ
+        - label: Display
+          min: -0.03125, -0.238, 0.09375
+          max: 0.3125, 0.224, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArtf76e5166d5303f09728f
+          surfaceAxis: XZ
+        - label: Sample holder
+          min: 0.3125, -0.142, 0.4375
+          max: 0.40625, 0.126, 0.46875
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt7dc08ead550425384b5b
+          surfaceAxis: XZ
+        - label: Sample holder
+          min: 0.3125, -0.142, 0.21875
+          max: 0.4375, 0.126, 0.4375
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt0bcd182dd2ab25974619
+          surfaceAxis: XZ
+        - label: Sample holder
+          min: 0.3125, -0.142, 0.1875
+          max: 0.40625, 0.126, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt7dc08ead550425384b5b
+          surfaceAxis: XZ
+    error:
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      frames:
+      - parts:
+        - label: Cover
+          min: -0.34375, -0.225, 0.6875
+          max: 0.28125, 0.224, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt6d9362f40fdf513f0409
+          surfaceAxis: XZ
+        - label: Cover
+          min: -0.375, -0.225, 0.625
+          max: 0.3125, 0.224, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt2860608ef51ec5364293
+          surfaceAxis: XZ
+        - label: Left
+          min: -0.375, -0.25, 0.375
+          max: -0.3125, 0.224, 0.625
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt43233c62ae943389c8b3
+          surfaceAxis: XZ
+        - label: Optics
+          min: -0.3125, -0.207, 0.375
+          max: -0.09375, 0.224, 0.625
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt780cab705b592c030e8c
+          surfaceAxis: XZ
+        - label: Divider
+          min: -0.09375, -0.25, 0.375
+          max: -0.0625, 0.224, 0.625
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArta625f0329c36f0b8b9d0
+          surfaceAxis: XZ
+        - label: Louvers
+          min: -0.0625, -0.235, 0.5
+          max: 0.3125, 0.224, 0.625
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt553873ab275ddedc1604
+          surfaceAxis: XZ
+        - label: Meter
+          min: -0.0625, -0.216, 0.375
+          max: 0.3125, 0.224, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt7bc6cfd1a3c9192d690d
+          surfaceAxis: XZ
+        - label: Front
+          min: -0.375, -0.25, 0.25
+          max: 0.3125, 0.224, 0.375
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArtc01778fd69c2f727a02b
+          surfaceAxis: XZ
+        - label: Lower bay
+          min: -0.375, -0.265, 0
+          max: -0.03125, 0.224, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArtba00d17ef3abdf8c68c2
+          surfaceAxis: XZ
+        - label: Display
+          min: -0.03125, -0.238, 0.09375
+          max: 0.3125, 0.224, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArtf76e5166d5303f09728f
+          surfaceAxis: XZ
+        - label: Sample holder
+          min: 0.3125, -0.142, 0.4375
+          max: 0.40625, 0.126, 0.46875
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt7dc08ead550425384b5b
+          surfaceAxis: XZ
+        - label: Sample holder
+          min: 0.3125, -0.142, 0.21875
+          max: 0.4375, 0.126, 0.4375
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt0bcd182dd2ab25974619
+          surfaceAxis: XZ
+        - label: Sample holder
+          min: 0.3125, -0.142, 0.1875
+          max: 0.40625, 0.126, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt7dc08ead550425384b5b
+          surfaceAxis: XZ
+      - parts:
+        - label: Cover
+          min: -0.34375, -0.225, 0.6875
+          max: 0.28125, 0.224, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt6d9362f40fdf513f0409
+          surfaceAxis: XZ
+        - label: Cover
+          min: -0.375, -0.225, 0.625
+          max: 0.3125, 0.224, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt2860608ef51ec5364293
+          surfaceAxis: XZ
+        - label: Left
+          min: -0.375, -0.25, 0.375
+          max: -0.3125, 0.224, 0.625
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt43233c62ae943389c8b3
+          surfaceAxis: XZ
+        - label: Optics
+          min: -0.3125, -0.207, 0.375
+          max: -0.09375, 0.224, 0.625
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt780cab705b592c030e8c
+          surfaceAxis: XZ
+        - label: Divider
+          min: -0.09375, -0.25, 0.375
+          max: -0.0625, 0.224, 0.625
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArta625f0329c36f0b8b9d0
+          surfaceAxis: XZ
+        - label: Louvers
+          min: -0.0625, -0.235, 0.5
+          max: 0.3125, 0.224, 0.625
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt553873ab275ddedc1604
+          surfaceAxis: XZ
+        - label: Meter
+          min: -0.0625, -0.216, 0.375
+          max: 0.3125, 0.224, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt843505c223277318d63b
+          surfaceAxis: XZ
+        - label: Front
+          min: -0.375, -0.25, 0.25
+          max: 0.3125, 0.224, 0.375
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt50f44b02fcb38e4d27a0
+          surfaceAxis: XZ
+        - label: Lower bay
+          min: -0.375, -0.265, 0
+          max: -0.03125, 0.224, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArtba00d17ef3abdf8c68c2
+          surfaceAxis: XZ
+        - label: Display
+          min: -0.03125, -0.238, 0.09375
+          max: 0.3125, 0.224, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArtf76e5166d5303f09728f
+          surfaceAxis: XZ
+        - label: Sample holder
+          min: 0.3125, -0.142, 0.4375
+          max: 0.40625, 0.126, 0.46875
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt7dc08ead550425384b5b
+          surfaceAxis: XZ
+        - label: Sample holder
+          min: 0.3125, -0.142, 0.21875
+          max: 0.4375, 0.126, 0.4375
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt0bcd182dd2ab25974619
+          surfaceAxis: XZ
+        - label: Sample holder
+          min: 0.3125, -0.142, 0.1875
+          max: 0.40625, 0.126, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt7dc08ead550425384b5b
+          surfaceAxis: XZ
+      - parts:
+        - label: Cover
+          min: -0.34375, -0.225, 0.6875
+          max: 0.28125, 0.224, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt6d9362f40fdf513f0409
+          surfaceAxis: XZ
+        - label: Cover
+          min: -0.375, -0.225, 0.625
+          max: 0.3125, 0.224, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt2860608ef51ec5364293
+          surfaceAxis: XZ
+        - label: Left
+          min: -0.375, -0.25, 0.375
+          max: -0.3125, 0.224, 0.625
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt43233c62ae943389c8b3
+          surfaceAxis: XZ
+        - label: Optics
+          min: -0.3125, -0.207, 0.375
+          max: -0.09375, 0.224, 0.625
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt780cab705b592c030e8c
+          surfaceAxis: XZ
+        - label: Divider
+          min: -0.09375, -0.25, 0.375
+          max: -0.0625, 0.224, 0.625
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArta625f0329c36f0b8b9d0
+          surfaceAxis: XZ
+        - label: Louvers
+          min: -0.0625, -0.235, 0.5
+          max: 0.3125, 0.224, 0.625
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt553873ab275ddedc1604
+          surfaceAxis: XZ
+        - label: Meter
+          min: -0.0625, -0.216, 0.375
+          max: 0.3125, 0.224, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArtd4e184c81c449d28a2fb
+          surfaceAxis: XZ
+        - label: Front
+          min: -0.375, -0.25, 0.25
+          max: 0.3125, 0.224, 0.375
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArtd64cb6b05b0c1334acf1
+          surfaceAxis: XZ
+        - label: Lower bay
+          min: -0.375, -0.265, 0
+          max: -0.03125, 0.224, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArtba00d17ef3abdf8c68c2
+          surfaceAxis: XZ
+        - label: Display
+          min: -0.03125, -0.238, 0.09375
+          max: 0.3125, 0.224, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArtf76e5166d5303f09728f
+          surfaceAxis: XZ
+        - label: Sample holder
+          min: 0.3125, -0.142, 0.4375
+          max: 0.40625, 0.126, 0.46875
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt7dc08ead550425384b5b
+          surfaceAxis: XZ
+        - label: Sample holder
+          min: 0.3125, -0.142, 0.21875
+          max: 0.4375, 0.126, 0.4375
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt0bcd182dd2ab25974619
+          surfaceAxis: XZ
+        - label: Sample holder
+          min: 0.3125, -0.142, 0.1875
+          max: 0.40625, 0.126, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt7dc08ead550425384b5b
+          surfaceAxis: XZ
+      - parts:
+        - label: Cover
+          min: -0.34375, -0.225, 0.6875
+          max: 0.28125, 0.224, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt6d9362f40fdf513f0409
+          surfaceAxis: XZ
+        - label: Cover
+          min: -0.375, -0.225, 0.625
+          max: 0.3125, 0.224, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt2860608ef51ec5364293
+          surfaceAxis: XZ
+        - label: Left
+          min: -0.375, -0.25, 0.375
+          max: -0.3125, 0.224, 0.625
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt43233c62ae943389c8b3
+          surfaceAxis: XZ
+        - label: Optics
+          min: -0.3125, -0.207, 0.375
+          max: -0.09375, 0.224, 0.625
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt780cab705b592c030e8c
+          surfaceAxis: XZ
+        - label: Divider
+          min: -0.09375, -0.25, 0.375
+          max: -0.0625, 0.224, 0.625
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArta625f0329c36f0b8b9d0
+          surfaceAxis: XZ
+        - label: Louvers
+          min: -0.0625, -0.235, 0.5
+          max: 0.3125, 0.224, 0.625
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt553873ab275ddedc1604
+          surfaceAxis: XZ
+        - label: Meter
+          min: -0.0625, -0.216, 0.375
+          max: 0.3125, 0.224, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArta1f5b0ab10237cf930bd
+          surfaceAxis: XZ
+        - label: Front
+          min: -0.375, -0.25, 0.25
+          max: 0.3125, 0.224, 0.375
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArtc06ee9195ef9b15dc1f3
+          surfaceAxis: XZ
+        - label: Lower bay
+          min: -0.375, -0.265, 0
+          max: -0.03125, 0.224, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArtba00d17ef3abdf8c68c2
+          surfaceAxis: XZ
+        - label: Display
+          min: -0.03125, -0.238, 0.09375
+          max: 0.3125, 0.224, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArtf76e5166d5303f09728f
+          surfaceAxis: XZ
+        - label: Sample holder
+          min: 0.3125, -0.142, 0.4375
+          max: 0.40625, 0.126, 0.46875
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt7dc08ead550425384b5b
+          surfaceAxis: XZ
+        - label: Sample holder
+          min: 0.3125, -0.142, 0.21875
+          max: 0.4375, 0.126, 0.4375
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt0bcd182dd2ab25974619
+          surfaceAxis: XZ
+        - label: Sample holder
+          min: 0.3125, -0.142, 0.1875
+          max: 0.40625, 0.126, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt7dc08ead550425384b5b
+          surfaceAxis: XZ
+    failed:
+      delays:
+      - 1
+      frames:
+      - parts:
+        - label: Cover
+          min: -0.34375, -0.225, 0.6875
+          max: 0.28125, 0.224, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt6d9362f40fdf513f0409
+          surfaceAxis: XZ
+        - label: Cover
+          min: -0.375, -0.225, 0.625
+          max: 0.3125, 0.224, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt2860608ef51ec5364293
+          surfaceAxis: XZ
+        - label: Left
+          min: -0.375, -0.25, 0.375
+          max: -0.3125, 0.224, 0.625
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt43233c62ae943389c8b3
+          surfaceAxis: XZ
+        - label: Optics
+          min: -0.3125, -0.207, 0.375
+          max: -0.09375, 0.224, 0.625
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt780cab705b592c030e8c
+          surfaceAxis: XZ
+        - label: Divider
+          min: -0.09375, -0.25, 0.375
+          max: -0.0625, 0.224, 0.625
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArta625f0329c36f0b8b9d0
+          surfaceAxis: XZ
+        - label: Louvers
+          min: -0.0625, -0.235, 0.5
+          max: 0.3125, 0.224, 0.625
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt553873ab275ddedc1604
+          surfaceAxis: XZ
+        - label: Meter
+          min: -0.0625, -0.216, 0.375
+          max: 0.3125, 0.224, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt0f18ab622d1e01925404
+          surfaceAxis: XZ
+        - label: Front
+          min: -0.375, -0.25, 0.25
+          max: 0.3125, 0.224, 0.375
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt4f44d098484137621dd4
+          surfaceAxis: XZ
+        - label: Lower bay
+          min: -0.375, -0.265, 0
+          max: -0.03125, 0.224, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArtba00d17ef3abdf8c68c2
+          surfaceAxis: XZ
+        - label: Display
+          min: -0.03125, -0.238, 0.09375
+          max: 0.3125, 0.224, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArtf76e5166d5303f09728f
+          surfaceAxis: XZ
+        - label: Sample holder
+          min: 0.3125, -0.142, 0.4375
+          max: 0.40625, 0.126, 0.46875
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt7dc08ead550425384b5b
+          surfaceAxis: XZ
+        - label: Sample holder
+          min: 0.3125, -0.142, 0.21875
+          max: 0.4375, 0.126, 0.4375
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt0bcd182dd2ab25974619
+          surfaceAxis: XZ
+        - label: Sample holder
+          min: 0.3125, -0.142, 0.1875
+          max: 0.40625, 0.126, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt7dc08ead550425384b5b
+          surfaceAxis: XZ
+    finished:
+      delays:
+      - 1
+      frames:
+      - parts:
+        - label: Cover
+          min: -0.34375, -0.225, 0.6875
+          max: 0.28125, 0.224, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt6d9362f40fdf513f0409
+          surfaceAxis: XZ
+        - label: Cover
+          min: -0.375, -0.225, 0.625
+          max: 0.3125, 0.224, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt2860608ef51ec5364293
+          surfaceAxis: XZ
+        - label: Left
+          min: -0.375, -0.25, 0.375
+          max: -0.3125, 0.224, 0.625
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt43233c62ae943389c8b3
+          surfaceAxis: XZ
+        - label: Optics
+          min: -0.3125, -0.207, 0.375
+          max: -0.09375, 0.224, 0.625
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArta7df65eb61e2253c0970
+          surfaceAxis: XZ
+        - label: Divider
+          min: -0.09375, -0.25, 0.375
+          max: -0.0625, 0.224, 0.625
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArta625f0329c36f0b8b9d0
+          surfaceAxis: XZ
+        - label: Louvers
+          min: -0.0625, -0.235, 0.5
+          max: 0.3125, 0.224, 0.625
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt553873ab275ddedc1604
+          surfaceAxis: XZ
+        - label: Meter
+          min: -0.0625, -0.216, 0.375
+          max: 0.3125, 0.224, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt0f18ab622d1e01925404
+          surfaceAxis: XZ
+        - label: Front
+          min: -0.375, -0.25, 0.25
+          max: 0.3125, 0.224, 0.375
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt4f44d098484137621dd4
+          surfaceAxis: XZ
+        - label: Lower bay
+          min: -0.375, -0.265, 0
+          max: -0.03125, 0.224, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArtba00d17ef3abdf8c68c2
+          surfaceAxis: XZ
+        - label: Display
+          min: -0.03125, -0.238, 0.09375
+          max: 0.3125, 0.224, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArtf76e5166d5303f09728f
+          surfaceAxis: XZ
+        - label: Sample holder
+          min: 0.3125, -0.142, 0.4375
+          max: 0.40625, 0.126, 0.46875
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt7dc08ead550425384b5b
+          surfaceAxis: XZ
+        - label: Sample holder
+          min: 0.3125, -0.142, 0.21875
+          max: 0.4375, 0.126, 0.4375
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt0bcd182dd2ab25974619
+          surfaceAxis: XZ
+        - label: Sample holder
+          min: 0.3125, -0.142, 0.1875
+          max: 0.40625, 0.126, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt7dc08ead550425384b5b
+          surfaceAxis: XZ
+  parts: *id001
+- type: cmu3DModel
+  id: CMU3DShipLabDispenser
+  label: LabDispenser
+  status: draft
+  description: Inferred .744 deep case with a recessed .145 tray. The five status pixels alone are unshaded when
+    lit.
+  referencePrototype: CMUChemDispenserEngineeringMedbay
+  sourcePrototypes:
+  - CMUChemDispenserEngineeringMedbay
+  - CMUChemDispenserEngineeringResearch
+  sourceDirections: 1
+  referenceRsi: _RMC14/Structures/Machines/Science/dispenser.rsi
+  referenceState: base
+  sourceSpriteOffset: 0,0
+  useEntityRotation: false
+  sourceSpriteRotates: true
+  placement: floor
+  spriteStates:
+    base:
+      delays:
+      - 1
+      frames:
+      - parts: &id002
+        - label: Lid
+          min: -0.375, -0.322, 1.2
+          max: 0.40625, 0.35, 1.6
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArtf7d1c26f6cbf1dd974fc
+          surfaceAxis: XZ
+        - label: Fascia
+          min: -0.375, -0.351, 1.1
+          max: 0.40625, 0.35, 1.2
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArte6a6561ccbd83d5b15fe
+          surfaceAxis: XZ
+        - label: Control strip
+          min: -0.375, -0.351, 1.05
+          max: 0.15625, 0.35, 1.1
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArte1226a722910b32dc138
+          surfaceAxis: XZ
+        - label: Screen
+          min: 0.15625, -0.33, 1.05
+          max: 0.3125, 0.35, 1.1
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt28ded067161abfd98812
+          surfaceAxis: XZ
+        - label: Rim
+          min: 0.3125, -0.351, 1.05
+          max: 0.40625, 0.35, 1.1
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArtf066e07f4a0a57261bf7
+          surfaceAxis: XZ
+        - label: Separator
+          min: -0.375, -0.351, 0.95
+          max: 0.40625, 0.35, 1.05
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt193a182b524d92e58d2e
+          surfaceAxis: XZ
+        - label: Selectors
+          min: -0.375, -0.367, 0.75
+          max: 0.40625, 0.35, 0.95
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt22548bec757d1fee6253
+          surfaceAxis: XZ
+        - label: Nozzles
+          min: -0.375, -0.354, 0.6
+          max: 0.40625, 0.35, 0.75
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt05b140aea0a7fa5e55f8
+          surfaceAxis: XZ
+        - label: Left column
+          min: -0.375, -0.354, 0.4
+          max: -0.3125, 0.35, 0.6
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt769d874199268f1f859f
+          surfaceAxis: XZ
+        - label: Tray
+          min: -0.3125, -0.209, 0.4
+          max: 0.34375, 0.35, 0.6
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt6089febc4155c376ed77
+          surfaceAxis: XZ
+        - label: Right column
+          min: 0.34375, -0.354, 0.4
+          max: 0.40625, 0.35, 0.6
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt266568d28c3bad709e05
+          surfaceAxis: XZ
+        - label: Shelf
+          min: -0.375, -0.394, 0.3
+          max: 0.40625, 0.35, 0.4
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt7c859ee469de8d79227c
+          surfaceAxis: XZ
+        - label: Skirt
+          min: -0.375, -0.355, 0
+          max: 0.40625, 0.35, 0.3
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt28a0c8e7660b1c2088a8
+          surfaceAxis: XZ
+    onlight:
+      delays:
+      - 1
+      frames:
+      - parts:
+        - label: Lid
+          min: -0.375, -0.322, 1.2
+          max: 0.40625, 0.35, 1.6
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArtf7d1c26f6cbf1dd974fc
+          surfaceAxis: XZ
+        - label: Fascia
+          min: -0.375, -0.351, 1.1
+          max: 0.40625, 0.35, 1.2
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArte6a6561ccbd83d5b15fe
+          surfaceAxis: XZ
+        - label: Control strip
+          min: -0.375, -0.351, 1.05
+          max: 0.15625, 0.35, 1.1
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArte1226a722910b32dc138
+          surfaceAxis: XZ
+        - label: Screen
+          min: 0.15625, -0.33, 1.05
+          max: 0.3125, 0.35, 1.1
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt75ca5862c7827366d206
+          surfaceAxis: XZ
+          unshaded: true
+        - label: Rim
+          min: 0.3125, -0.351, 1.05
+          max: 0.40625, 0.35, 1.1
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArtf066e07f4a0a57261bf7
+          surfaceAxis: XZ
+        - label: Separator
+          min: -0.375, -0.351, 0.95
+          max: 0.40625, 0.35, 1.05
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt193a182b524d92e58d2e
+          surfaceAxis: XZ
+        - label: Selectors
+          min: -0.375, -0.367, 0.75
+          max: 0.40625, 0.35, 0.95
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt22548bec757d1fee6253
+          surfaceAxis: XZ
+        - label: Nozzles
+          min: -0.375, -0.354, 0.6
+          max: 0.40625, 0.35, 0.75
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt05b140aea0a7fa5e55f8
+          surfaceAxis: XZ
+        - label: Left column
+          min: -0.375, -0.354, 0.4
+          max: -0.3125, 0.35, 0.6
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt769d874199268f1f859f
+          surfaceAxis: XZ
+        - label: Tray
+          min: -0.3125, -0.209, 0.4
+          max: 0.34375, 0.35, 0.6
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt6089febc4155c376ed77
+          surfaceAxis: XZ
+        - label: Right column
+          min: 0.34375, -0.354, 0.4
+          max: 0.40625, 0.35, 0.6
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt266568d28c3bad709e05
+          surfaceAxis: XZ
+        - label: Shelf
+          min: -0.375, -0.394, 0.3
+          max: 0.40625, 0.35, 0.4
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt7c859ee469de8d79227c
+          surfaceAxis: XZ
+        - label: Skirt
+          min: -0.375, -0.355, 0
+          max: 0.40625, 0.35, 0.3
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt28a0c8e7660b1c2088a8
+          surfaceAxis: XZ
+  parts: *id002
+- type: cmu3DModel
+  id: CMU3DShipLabStim
+  label: LabStim
+  status: draft
+  description: Same stock industrial shell and .73 inferred depth. The screen follows its own power owner.
+  referencePrototype: CMUStimmaster
+  sourcePrototypes:
+  - CMUStimmaster
+  sourceDirections: 1
+  referenceRsi: _RMC14/Structures/Machines/Science/industry_dispenser.rsi
+  referenceState: industry_mixer0_nopower
+  sourceSpriteOffset: 0,0
+  useEntityRotation: true
+  sourceSpriteRotates: true
+  placement: floor
+  spriteStates:
+    industry_mixer0_nopower:
+      delays:
+      - 1
+      frames:
+      - parts: &id003
+        - label: Feed cover
+          min: -0.4375, -0.311, 1.1
+          max: -0.15625, 0.35, 1.5
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArta557f25c9e9ed8e8c374
+          surfaceAxis: XZ
+        - label: Fluted bay
+          min: -0.4375, -0.276, 0.65
+          max: -0.15625, 0.35, 1.1
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArta542a4ff91517bd05517
+          surfaceAxis: XZ
+        - label: Bay controls
+          min: -0.4375, -0.362, 0.4
+          max: -0.15625, 0.35, 0.65
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArtd9d42efaf36f842447c1
+          surfaceAxis: XZ
+        - label: Instrument hood
+          min: -0.15625, -0.35, 1.1
+          max: 0.4375, 0.35, 1.5
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt1bbc57ac08ff8ae417c5
+          surfaceAxis: XZ
+        - label: Left rail
+          min: -0.15625, -0.35, 0.7
+          max: -0.0625, 0.35, 1.1
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt1d609d791c78dbdb5121
+          surfaceAxis: XZ
+        - label: Screen
+          min: -0.0625, -0.328, 0.7
+          max: 0.3125, 0.35, 1.1
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArtc340490ec963a73264e3
+          surfaceAxis: XZ
+        - label: Right rail
+          min: 0.3125, -0.35, 0.7
+          max: 0.4375, 0.35, 1.1
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt7acd8ea53776eb23e315
+          surfaceAxis: XZ
+        - label: Separator
+          min: -0.15625, -0.35, 0.65
+          max: 0.4375, 0.35, 0.7
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArtc6dd74c39ecc3fcda502
+          surfaceAxis: XZ
+        - label: Tray left
+          min: -0.15625, -0.35, 0.55
+          max: -0.0625, 0.35, 0.65
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArta9f62270ad9b557d43ea
+          surfaceAxis: XZ
+        - label: Tray
+          min: -0.0625, -0.281, 0.55
+          max: 0.3125, 0.35, 0.65
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt8b5231c681788cc1ebb9
+          surfaceAxis: XZ
+        - label: Tray right
+          min: 0.3125, -0.35, 0.55
+          max: 0.4375, 0.35, 0.65
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt1f178cb3cfb9166b1ec4
+          surfaceAxis: XZ
+        - label: Lip
+          min: -0.15625, -0.37, 0.4
+          max: 0.4375, 0.35, 0.55
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArte4bfbe658a8a075e60d7
+          surfaceAxis: XZ
+        - label: Service base
+          min: -0.4375, -0.38, 0
+          max: 0.4375, 0.35, 0.4
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt53bb019bb20340044a68
+          surfaceAxis: XZ
+    industry_mixer0_screen:
+      delays:
+      - 1
+      frames:
+      - parts:
+        - label: Feed cover
+          min: -0.4375, -0.311, 1.1
+          max: -0.15625, 0.35, 1.5
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArta557f25c9e9ed8e8c374
+          surfaceAxis: XZ
+        - label: Fluted bay
+          min: -0.4375, -0.276, 0.65
+          max: -0.15625, 0.35, 1.1
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArta542a4ff91517bd05517
+          surfaceAxis: XZ
+        - label: Bay controls
+          min: -0.4375, -0.362, 0.4
+          max: -0.15625, 0.35, 0.65
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArtd9d42efaf36f842447c1
+          surfaceAxis: XZ
+        - label: Instrument hood
+          min: -0.15625, -0.35, 1.1
+          max: 0.4375, 0.35, 1.5
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt1bbc57ac08ff8ae417c5
+          surfaceAxis: XZ
+        - label: Left rail
+          min: -0.15625, -0.35, 0.7
+          max: -0.0625, 0.35, 1.1
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt1d609d791c78dbdb5121
+          surfaceAxis: XZ
+        - label: Screen
+          min: -0.0625, -0.328, 0.7
+          max: 0.3125, 0.35, 1.1
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArtb24f2d157ef95995f629
+          surfaceAxis: XZ
+          unshaded: true
+        - label: Right rail
+          min: 0.3125, -0.35, 0.7
+          max: 0.4375, 0.35, 1.1
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt7acd8ea53776eb23e315
+          surfaceAxis: XZ
+        - label: Separator
+          min: -0.15625, -0.35, 0.65
+          max: 0.4375, 0.35, 0.7
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArtc6dd74c39ecc3fcda502
+          surfaceAxis: XZ
+        - label: Tray left
+          min: -0.15625, -0.35, 0.55
+          max: -0.0625, 0.35, 0.65
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArta9f62270ad9b557d43ea
+          surfaceAxis: XZ
+        - label: Tray
+          min: -0.0625, -0.281, 0.55
+          max: 0.3125, 0.35, 0.65
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt8b5231c681788cc1ebb9
+          surfaceAxis: XZ
+        - label: Tray right
+          min: 0.3125, -0.35, 0.55
+          max: 0.4375, 0.35, 0.65
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt1f178cb3cfb9166b1ec4
+          surfaceAxis: XZ
+        - label: Lip
+          min: -0.15625, -0.37, 0.4
+          max: 0.4375, 0.35, 0.55
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArte4bfbe658a8a075e60d7
+          surfaceAxis: XZ
+        - label: Service base
+          min: -0.4375, -0.38, 0
+          max: 0.4375, 0.35, 0.4
+          color: '#FFFFFF'
+          surface: CMU3DShipLabArt53bb019bb20340044a68
+          surfaceAxis: XZ
+  parts: *id003
+- type: cmu3DSurface
+  id: CMU3DShipLabArt6d9362f40fdf513f0409
+  atlasIndex: 47622
+  texture: /Textures/CMU14/ThreeD/ShipLab/CMU3DShipLabArt6d9362f40fdf513f0409.png
+- type: cmu3DSurface
+  id: CMU3DShipLabArt2860608ef51ec5364293
+  atlasIndex: 47623
+  texture: /Textures/CMU14/ThreeD/ShipLab/CMU3DShipLabArt2860608ef51ec5364293.png
+- type: cmu3DSurface
+  id: CMU3DShipLabArt43233c62ae943389c8b3
+  atlasIndex: 47624
+  texture: /Textures/CMU14/ThreeD/ShipLab/CMU3DShipLabArt43233c62ae943389c8b3.png
+- type: cmu3DSurface
+  id: CMU3DShipLabArta7df65eb61e2253c0970
+  atlasIndex: 47625
+  texture: /Textures/CMU14/ThreeD/ShipLab/CMU3DShipLabArta7df65eb61e2253c0970.png
+- type: cmu3DSurface
+  id: CMU3DShipLabArta625f0329c36f0b8b9d0
+  atlasIndex: 47626
+  texture: /Textures/CMU14/ThreeD/ShipLab/CMU3DShipLabArta625f0329c36f0b8b9d0.png
+- type: cmu3DSurface
+  id: CMU3DShipLabArt553873ab275ddedc1604
+  atlasIndex: 47627
+  texture: /Textures/CMU14/ThreeD/ShipLab/CMU3DShipLabArt553873ab275ddedc1604.png
+- type: cmu3DSurface
+  id: CMU3DShipLabArt97a1091b15f5bda87eb5
+  atlasIndex: 47628
+  texture: /Textures/CMU14/ThreeD/ShipLab/CMU3DShipLabArt97a1091b15f5bda87eb5.png
+- type: cmu3DSurface
+  id: CMU3DShipLabArt852d064c3d138fd363b9
+  atlasIndex: 47629
+  texture: /Textures/CMU14/ThreeD/ShipLab/CMU3DShipLabArt852d064c3d138fd363b9.png
+- type: cmu3DSurface
+  id: CMU3DShipLabArtba00d17ef3abdf8c68c2
+  atlasIndex: 47630
+  texture: /Textures/CMU14/ThreeD/ShipLab/CMU3DShipLabArtba00d17ef3abdf8c68c2.png
+- type: cmu3DSurface
+  id: CMU3DShipLabArtf76e5166d5303f09728f
+  atlasIndex: 47631
+  texture: /Textures/CMU14/ThreeD/ShipLab/CMU3DShipLabArtf76e5166d5303f09728f.png
+- type: cmu3DSurface
+  id: CMU3DShipLabArt7dc08ead550425384b5b
+  atlasIndex: 47632
+  texture: /Textures/CMU14/ThreeD/ShipLab/CMU3DShipLabArt7dc08ead550425384b5b.png
+- type: cmu3DSurface
+  id: CMU3DShipLabArt0bcd182dd2ab25974619
+  atlasIndex: 47633
+  texture: /Textures/CMU14/ThreeD/ShipLab/CMU3DShipLabArt0bcd182dd2ab25974619.png
+- type: cmu3DSurface
+  id: CMU3DShipLabArt4d99cf830f05398c5b80
+  atlasIndex: 47634
+  texture: /Textures/CMU14/ThreeD/ShipLab/CMU3DShipLabArt4d99cf830f05398c5b80.png
+- type: cmu3DSurface
+  id: CMU3DShipLabArtc01778fd69c2f727a02b
+  atlasIndex: 47635
+  texture: /Textures/CMU14/ThreeD/ShipLab/CMU3DShipLabArtc01778fd69c2f727a02b.png
+- type: cmu3DSurface
+  id: CMU3DShipLabArt3a0b67f8cef17302781d
+  atlasIndex: 47636
+  texture: /Textures/CMU14/ThreeD/ShipLab/CMU3DShipLabArt3a0b67f8cef17302781d.png
+- type: cmu3DSurface
+  id: CMU3DShipLabArta40f86cb03fa168ad563
+  atlasIndex: 47637
+  texture: /Textures/CMU14/ThreeD/ShipLab/CMU3DShipLabArta40f86cb03fa168ad563.png
+- type: cmu3DSurface
+  id: CMU3DShipLabArtd4e184c81c449d28a2fb
+  atlasIndex: 47638
+  texture: /Textures/CMU14/ThreeD/ShipLab/CMU3DShipLabArtd4e184c81c449d28a2fb.png
+- type: cmu3DSurface
+  id: CMU3DShipLabArt920cfb410ec539c93cd7
+  atlasIndex: 47639
+  texture: /Textures/CMU14/ThreeD/ShipLab/CMU3DShipLabArt920cfb410ec539c93cd7.png
+- type: cmu3DSurface
+  id: CMU3DShipLabArta1f5b0ab10237cf930bd
+  atlasIndex: 47640
+  texture: /Textures/CMU14/ThreeD/ShipLab/CMU3DShipLabArta1f5b0ab10237cf930bd.png
+- type: cmu3DSurface
+  id: CMU3DShipLabArt8cacda108d8432c49729
+  atlasIndex: 47641
+  texture: /Textures/CMU14/ThreeD/ShipLab/CMU3DShipLabArt8cacda108d8432c49729.png
+- type: cmu3DSurface
+  id: CMU3DShipLabArtc07d9fb223bc733d1bb5
+  atlasIndex: 47642
+  texture: /Textures/CMU14/ThreeD/ShipLab/CMU3DShipLabArtc07d9fb223bc733d1bb5.png
+- type: cmu3DSurface
+  id: CMU3DShipLabArt0f18ab622d1e01925404
+  atlasIndex: 47643
+  texture: /Textures/CMU14/ThreeD/ShipLab/CMU3DShipLabArt0f18ab622d1e01925404.png
+- type: cmu3DSurface
+  id: CMU3DShipLabArt4f44d098484137621dd4
+  atlasIndex: 47644
+  texture: /Textures/CMU14/ThreeD/ShipLab/CMU3DShipLabArt4f44d098484137621dd4.png
+- type: cmu3DSurface
+  id: CMU3DShipLabArt27c5df1e023c3553fdc7
+  atlasIndex: 47645
+  texture: /Textures/CMU14/ThreeD/ShipLab/CMU3DShipLabArt27c5df1e023c3553fdc7.png
+- type: cmu3DSurface
+  id: CMU3DShipLabArt780cab705b592c030e8c
+  atlasIndex: 47646
+  texture: /Textures/CMU14/ThreeD/ShipLab/CMU3DShipLabArt780cab705b592c030e8c.png
+- type: cmu3DSurface
+  id: CMU3DShipLabArt7bc6cfd1a3c9192d690d
+  atlasIndex: 47647
+  texture: /Textures/CMU14/ThreeD/ShipLab/CMU3DShipLabArt7bc6cfd1a3c9192d690d.png
+- type: cmu3DSurface
+  id: CMU3DShipLabArt843505c223277318d63b
+  atlasIndex: 47648
+  texture: /Textures/CMU14/ThreeD/ShipLab/CMU3DShipLabArt843505c223277318d63b.png
+- type: cmu3DSurface
+  id: CMU3DShipLabArt50f44b02fcb38e4d27a0
+  atlasIndex: 47649
+  texture: /Textures/CMU14/ThreeD/ShipLab/CMU3DShipLabArt50f44b02fcb38e4d27a0.png
+- type: cmu3DSurface
+  id: CMU3DShipLabArtd64cb6b05b0c1334acf1
+  atlasIndex: 47650
+  texture: /Textures/CMU14/ThreeD/ShipLab/CMU3DShipLabArtd64cb6b05b0c1334acf1.png
+- type: cmu3DSurface
+  id: CMU3DShipLabArtc06ee9195ef9b15dc1f3
+  atlasIndex: 47651
+  texture: /Textures/CMU14/ThreeD/ShipLab/CMU3DShipLabArtc06ee9195ef9b15dc1f3.png
+- type: cmu3DSurface
+  id: CMU3DShipLabArtf7d1c26f6cbf1dd974fc
+  atlasIndex: 47652
+  texture: /Textures/CMU14/ThreeD/ShipLab/CMU3DShipLabArtf7d1c26f6cbf1dd974fc.png
+- type: cmu3DSurface
+  id: CMU3DShipLabArte6a6561ccbd83d5b15fe
+  atlasIndex: 47653
+  texture: /Textures/CMU14/ThreeD/ShipLab/CMU3DShipLabArte6a6561ccbd83d5b15fe.png
+- type: cmu3DSurface
+  id: CMU3DShipLabArte1226a722910b32dc138
+  atlasIndex: 47654
+  texture: /Textures/CMU14/ThreeD/ShipLab/CMU3DShipLabArte1226a722910b32dc138.png
+- type: cmu3DSurface
+  id: CMU3DShipLabArt28ded067161abfd98812
+  atlasIndex: 47655
+  texture: /Textures/CMU14/ThreeD/ShipLab/CMU3DShipLabArt28ded067161abfd98812.png
+- type: cmu3DSurface
+  id: CMU3DShipLabArtf066e07f4a0a57261bf7
+  atlasIndex: 47656
+  texture: /Textures/CMU14/ThreeD/ShipLab/CMU3DShipLabArtf066e07f4a0a57261bf7.png
+- type: cmu3DSurface
+  id: CMU3DShipLabArt193a182b524d92e58d2e
+  atlasIndex: 47657
+  texture: /Textures/CMU14/ThreeD/ShipLab/CMU3DShipLabArt193a182b524d92e58d2e.png
+- type: cmu3DSurface
+  id: CMU3DShipLabArt22548bec757d1fee6253
+  atlasIndex: 47658
+  texture: /Textures/CMU14/ThreeD/ShipLab/CMU3DShipLabArt22548bec757d1fee6253.png
+- type: cmu3DSurface
+  id: CMU3DShipLabArt05b140aea0a7fa5e55f8
+  atlasIndex: 47659
+  texture: /Textures/CMU14/ThreeD/ShipLab/CMU3DShipLabArt05b140aea0a7fa5e55f8.png
+- type: cmu3DSurface
+  id: CMU3DShipLabArt769d874199268f1f859f
+  atlasIndex: 47660
+  texture: /Textures/CMU14/ThreeD/ShipLab/CMU3DShipLabArt769d874199268f1f859f.png
+- type: cmu3DSurface
+  id: CMU3DShipLabArt6089febc4155c376ed77
+  atlasIndex: 47661
+  texture: /Textures/CMU14/ThreeD/ShipLab/CMU3DShipLabArt6089febc4155c376ed77.png
+- type: cmu3DSurface
+  id: CMU3DShipLabArt266568d28c3bad709e05
+  atlasIndex: 47662
+  texture: /Textures/CMU14/ThreeD/ShipLab/CMU3DShipLabArt266568d28c3bad709e05.png
+- type: cmu3DSurface
+  id: CMU3DShipLabArt7c859ee469de8d79227c
+  atlasIndex: 47663
+  texture: /Textures/CMU14/ThreeD/ShipLab/CMU3DShipLabArt7c859ee469de8d79227c.png
+- type: cmu3DSurface
+  id: CMU3DShipLabArt28a0c8e7660b1c2088a8
+  atlasIndex: 47664
+  texture: /Textures/CMU14/ThreeD/ShipLab/CMU3DShipLabArt28a0c8e7660b1c2088a8.png
+- type: cmu3DSurface
+  id: CMU3DShipLabArt75ca5862c7827366d206
+  atlasIndex: 47665
+  texture: /Textures/CMU14/ThreeD/ShipLab/CMU3DShipLabArt75ca5862c7827366d206.png
+- type: cmu3DSurface
+  id: CMU3DShipLabArta557f25c9e9ed8e8c374
+  atlasIndex: 47666
+  texture: /Textures/CMU14/ThreeD/ShipLab/CMU3DShipLabArta557f25c9e9ed8e8c374.png
+- type: cmu3DSurface
+  id: CMU3DShipLabArta542a4ff91517bd05517
+  atlasIndex: 47667
+  texture: /Textures/CMU14/ThreeD/ShipLab/CMU3DShipLabArta542a4ff91517bd05517.png
+- type: cmu3DSurface
+  id: CMU3DShipLabArtd9d42efaf36f842447c1
+  atlasIndex: 47668
+  texture: /Textures/CMU14/ThreeD/ShipLab/CMU3DShipLabArtd9d42efaf36f842447c1.png
+- type: cmu3DSurface
+  id: CMU3DShipLabArt1bbc57ac08ff8ae417c5
+  atlasIndex: 47669
+  texture: /Textures/CMU14/ThreeD/ShipLab/CMU3DShipLabArt1bbc57ac08ff8ae417c5.png
+- type: cmu3DSurface
+  id: CMU3DShipLabArt1d609d791c78dbdb5121
+  atlasIndex: 47670
+  texture: /Textures/CMU14/ThreeD/ShipLab/CMU3DShipLabArt1d609d791c78dbdb5121.png
+- type: cmu3DSurface
+  id: CMU3DShipLabArtc340490ec963a73264e3
+  atlasIndex: 47671
+  texture: /Textures/CMU14/ThreeD/ShipLab/CMU3DShipLabArtc340490ec963a73264e3.png
+- type: cmu3DSurface
+  id: CMU3DShipLabArt7acd8ea53776eb23e315
+  atlasIndex: 47672
+  texture: /Textures/CMU14/ThreeD/ShipLab/CMU3DShipLabArt7acd8ea53776eb23e315.png
+- type: cmu3DSurface
+  id: CMU3DShipLabArtc6dd74c39ecc3fcda502
+  atlasIndex: 47673
+  texture: /Textures/CMU14/ThreeD/ShipLab/CMU3DShipLabArtc6dd74c39ecc3fcda502.png
+- type: cmu3DSurface
+  id: CMU3DShipLabArta9f62270ad9b557d43ea
+  atlasIndex: 47674
+  texture: /Textures/CMU14/ThreeD/ShipLab/CMU3DShipLabArta9f62270ad9b557d43ea.png
+- type: cmu3DSurface
+  id: CMU3DShipLabArt8b5231c681788cc1ebb9
+  atlasIndex: 47675
+  texture: /Textures/CMU14/ThreeD/ShipLab/CMU3DShipLabArt8b5231c681788cc1ebb9.png
+- type: cmu3DSurface
+  id: CMU3DShipLabArt1f178cb3cfb9166b1ec4
+  atlasIndex: 47676
+  texture: /Textures/CMU14/ThreeD/ShipLab/CMU3DShipLabArt1f178cb3cfb9166b1ec4.png
+- type: cmu3DSurface
+  id: CMU3DShipLabArte4bfbe658a8a075e60d7
+  atlasIndex: 47677
+  texture: /Textures/CMU14/ThreeD/ShipLab/CMU3DShipLabArte4bfbe658a8a075e60d7.png
+- type: cmu3DSurface
+  id: CMU3DShipLabArt53bb019bb20340044a68
+  atlasIndex: 47678
+  texture: /Textures/CMU14/ThreeD/ShipLab/CMU3DShipLabArt53bb019bb20340044a68.png
+- type: cmu3DSurface
+  id: CMU3DShipLabArtb24f2d157ef95995f629
+  atlasIndex: 47679
+  texture: /Textures/CMU14/ThreeD/ShipLab/CMU3DShipLabArtb24f2d157ef95995f629.png

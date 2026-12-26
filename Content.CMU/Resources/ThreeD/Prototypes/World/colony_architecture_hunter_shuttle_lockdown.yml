@@ -1,0 +1,353 @@
+- type: cmu3DModel
+  id: CMU3DHunterShuttleLockdown
+  status: draft
+  label: Hunter shuttle lockdown control
+  sourcePrototypes:
+  - CMUYautjaHunterShuttleLockdownButton
+  referencePrototype: CMUYautjaHunterShuttleLockdownButton
+  referenceRsi: CMU14/Yautja/Structures/yautja_machines.rsi
+  referenceState: doorctrl
+  sourceDirections: 1
+  placement: surface
+  groundOffset: 0,0
+  useEntityRotation: true
+  parts:
+  - label: case 0
+    min: -0.15625, -0.125, 0
+    max: 0.125, 0.0625, 0.03125
+    color: '#FFFFFF'
+    surface: CMU3DHunterLockdownArt8cf3548f435a6bc5b9b3
+    surfaceAxis: XY
+  - label: button 0
+    min: -0.09375, -0.0625, 0.03125
+    max: 0.0625, 0.03125, 0.046875
+    color: '#FFFFFF'
+    surface: CMU3DHunterLockdownArt985b9e92935ea907cee1
+    surfaceAxis: XY
+  doorButtonStates:
+    doorctrl:
+      frames:
+      - parts:
+        - label: case 0
+          min: -0.15625, -0.125, 0
+          max: 0.125, 0.0625, 0.03125
+          color: '#FFFFFF'
+          surface: CMU3DHunterLockdownArt8cf3548f435a6bc5b9b3
+          surfaceAxis: XY
+        - label: button 0
+          min: -0.09375, -0.0625, 0.03125
+          max: 0.0625, 0.03125, 0.046875
+          color: '#FFFFFF'
+          surface: CMU3DHunterLockdownArt985b9e92935ea907cee1
+          surfaceAxis: XY
+      unpoweredFrames:
+      - parts:
+        - label: case 0
+          min: -0.15625, -0.125, 0
+          max: 0.125, 0.0625, 0.03125
+          color: '#FFFFFF'
+          surface: CMU3DHunterLockdownArtc98e05444ef4b6d86223
+          surfaceAxis: XY
+        - label: button 0
+          min: -0.09375, -0.0625, 0.03125
+          max: 0.0625, 0.03125, 0.046875
+          color: '#FFFFFF'
+          surface: CMU3DHunterLockdownArtb82b61f29988d5525f1b
+          surfaceAxis: XY
+    doorctrl1:
+      frames:
+      - parts:
+        - label: case 0
+          min: -0.15625, -0.125, 0
+          max: 0.125, 0.0625, 0.03125
+          color: '#FFFFFF'
+          surface: CMU3DHunterLockdownArt3eb496398690b8fc53aa
+          surfaceAxis: XY
+        - label: button 0
+          min: -0.09375, -0.0625, 0.03125
+          max: 0.0625, 0.03125, 0.046875
+          color: '#FFFFFF'
+          surface: CMU3DHunterLockdownArt313e9e9599fa6c56eaa0
+          surfaceAxis: XY
+      - parts:
+        - label: case 0
+          min: -0.15625, -0.125, 0
+          max: 0.125, 0.0625, 0.03125
+          color: '#FFFFFF'
+          surface: CMU3DHunterLockdownArt5b200b486e4178189c18
+          surfaceAxis: XY
+        - label: button 0
+          min: -0.09375, -0.0625, 0.03125
+          max: 0.0625, 0.03125, 0.046875
+          color: '#FFFFFF'
+          surface: CMU3DHunterLockdownArt83ad5a5ae61c7313227e
+          surfaceAxis: XY
+      - parts:
+        - label: case 0
+          min: -0.15625, -0.125, 0
+          max: 0.125, 0.0625, 0.03125
+          color: '#FFFFFF'
+          surface: CMU3DHunterLockdownArt3eb496398690b8fc53aa
+          surfaceAxis: XY
+        - label: button 0
+          min: -0.09375, -0.0625, 0.03125
+          max: 0.0625, 0.03125, 0.046875
+          color: '#FFFFFF'
+          surface: CMU3DHunterLockdownArt313e9e9599fa6c56eaa0
+          surfaceAxis: XY
+      unpoweredFrames:
+      - parts:
+        - label: case 0
+          min: -0.15625, -0.125, 0
+          max: 0.125, 0.0625, 0.03125
+          color: '#FFFFFF'
+          surface: CMU3DHunterLockdownArtc98e05444ef4b6d86223
+          surfaceAxis: XY
+        - label: button 0
+          min: -0.09375, -0.0625, 0.03125
+          max: 0.0625, 0.03125, 0.046875
+          color: '#FFFFFF'
+          surface: CMU3DHunterLockdownArtb82b61f29988d5525f1b
+          surfaceAxis: XY
+      - parts:
+        - label: case 0
+          min: -0.15625, -0.125, 0
+          max: 0.125, 0.0625, 0.03125
+          color: '#FFFFFF'
+          surface: CMU3DHunterLockdownArtc98e05444ef4b6d86223
+          surfaceAxis: XY
+        - label: button 0
+          min: -0.09375, -0.0625, 0.03125
+          max: 0.0625, 0.03125, 0.046875
+          color: '#FFFFFF'
+          surface: CMU3DHunterLockdownArtb82b61f29988d5525f1b
+          surfaceAxis: XY
+      - parts:
+        - label: case 0
+          min: -0.15625, -0.125, 0
+          max: 0.125, 0.0625, 0.03125
+          color: '#FFFFFF'
+          surface: CMU3DHunterLockdownArtc98e05444ef4b6d86223
+          surfaceAxis: XY
+        - label: button 0
+          min: -0.09375, -0.0625, 0.03125
+          max: 0.0625, 0.03125, 0.046875
+          color: '#FFFFFF'
+          surface: CMU3DHunterLockdownArtb82b61f29988d5525f1b
+          surfaceAxis: XY
+    doorctrl-denied:
+      frames:
+      - parts:
+        - label: case 0
+          min: -0.15625, -0.125, 0
+          max: 0.125, 0.0625, 0.03125
+          color: '#FFFFFF'
+          surface: CMU3DHunterLockdownArt8cf3548f435a6bc5b9b3
+          surfaceAxis: XY
+        - label: button 0
+          min: -0.09375, -0.0625, 0.03125
+          max: 0.0625, 0.03125, 0.046875
+          color: '#FFFFFF'
+          surface: CMU3DHunterLockdownArt985b9e92935ea907cee1
+          surfaceAxis: XY
+      - parts:
+        - label: case 0
+          min: -0.15625, -0.125, 0
+          max: 0.125, 0.0625, 0.03125
+          color: '#FFFFFF'
+          surface: CMU3DHunterLockdownArt64562cc22d6654a64086
+          surfaceAxis: XY
+        - label: button 0
+          min: -0.09375, -0.0625, 0.03125
+          max: 0.0625, 0.03125, 0.046875
+          color: '#FFFFFF'
+          surface: CMU3DHunterLockdownArt9fe9ba78328dc3f1f013
+          surfaceAxis: XY
+      unpoweredFrames:
+      - parts:
+        - label: case 0
+          min: -0.15625, -0.125, 0
+          max: 0.125, 0.0625, 0.03125
+          color: '#FFFFFF'
+          surface: CMU3DHunterLockdownArtc98e05444ef4b6d86223
+          surfaceAxis: XY
+        - label: button 0
+          min: -0.09375, -0.0625, 0.03125
+          max: 0.0625, 0.03125, 0.046875
+          color: '#FFFFFF'
+          surface: CMU3DHunterLockdownArtb82b61f29988d5525f1b
+          surfaceAxis: XY
+      - parts:
+        - label: case 0
+          min: -0.15625, -0.125, 0
+          max: 0.125, 0.0625, 0.03125
+          color: '#FFFFFF'
+          surface: CMU3DHunterLockdownArtc98e05444ef4b6d86223
+          surfaceAxis: XY
+        - label: button 0
+          min: -0.09375, -0.0625, 0.03125
+          max: 0.0625, 0.03125, 0.046875
+          color: '#FFFFFF'
+          surface: CMU3DHunterLockdownArtb82b61f29988d5525f1b
+          surfaceAxis: XY
+  frameAnimations:
+    Idle:
+    - time: 0
+      state: doorctrl
+      frame: 0
+      unpowered: false
+    - time: 1.25
+      state: doorctrl
+      frame: 0
+      unpowered: false
+    IdleUnpowered:
+    - time: 0
+      state: doorctrl
+      frame: 0
+      unpowered: true
+    - time: 1.25
+      state: doorctrl
+      frame: 0
+      unpowered: true
+    Press:
+    - time: 0.0
+      state: doorctrl1
+      frame: 0
+      unpowered: false
+    - time: 0.2
+      state: doorctrl1
+      frame: 1
+      unpowered: false
+    - time: 0.4
+      state: doorctrl1
+      frame: 2
+      unpowered: false
+    - time: 0.5
+      state: doorctrl1
+      frame: 0
+      unpowered: false
+    - time: 0.7
+      state: doorctrl1
+      frame: 1
+      unpowered: false
+    - time: 0.9
+      state: doorctrl1
+      frame: 2
+      unpowered: false
+    - time: 1.25
+      state: doorctrl
+      frame: 0
+      unpowered: false
+    PressUnpowered:
+    - time: 0.0
+      state: doorctrl1
+      frame: 0
+      unpowered: true
+    - time: 0.2
+      state: doorctrl1
+      frame: 1
+      unpowered: true
+    - time: 0.4
+      state: doorctrl1
+      frame: 2
+      unpowered: true
+    - time: 0.5
+      state: doorctrl1
+      frame: 0
+      unpowered: true
+    - time: 0.7
+      state: doorctrl1
+      frame: 1
+      unpowered: true
+    - time: 0.9
+      state: doorctrl1
+      frame: 2
+      unpowered: true
+    - time: 1.25
+      state: doorctrl
+      frame: 0
+      unpowered: true
+    Denied:
+    - time: 0.0
+      state: doorctrl-denied
+      frame: 0
+      unpowered: false
+    - time: 0.2
+      state: doorctrl-denied
+      frame: 1
+      unpowered: false
+    - time: 0.5
+      state: doorctrl-denied
+      frame: 0
+      unpowered: false
+    - time: 0.7
+      state: doorctrl-denied
+      frame: 1
+      unpowered: false
+    - time: 1.25
+      state: doorctrl
+      frame: 0
+      unpowered: false
+    DeniedUnpowered:
+    - time: 0.0
+      state: doorctrl-denied
+      frame: 0
+      unpowered: true
+    - time: 0.2
+      state: doorctrl-denied
+      frame: 1
+      unpowered: true
+    - time: 0.5
+      state: doorctrl-denied
+      frame: 0
+      unpowered: true
+    - time: 0.7
+      state: doorctrl-denied
+      frame: 1
+      unpowered: true
+    - time: 1.25
+      state: doorctrl
+      frame: 0
+      unpowered: true
+  description: The full case footprint rests on the cargo table. Case thickness of one source pixel and raised button
+    relief of half a pixel are inferred.
+- type: cmu3DSurface
+  id: CMU3DHunterLockdownArt8cf3548f435a6bc5b9b3
+  atlasIndex: 13931
+  texture: /Textures/CMU14/ThreeD/HunterShuttleLockdown/CMU3DHunterLockdownArt8cf3548f435a6bc5b9b3.png
+- type: cmu3DSurface
+  id: CMU3DHunterLockdownArt985b9e92935ea907cee1
+  atlasIndex: 13932
+  texture: /Textures/CMU14/ThreeD/HunterShuttleLockdown/CMU3DHunterLockdownArt985b9e92935ea907cee1.png
+- type: cmu3DSurface
+  id: CMU3DHunterLockdownArtc98e05444ef4b6d86223
+  atlasIndex: 13933
+  texture: /Textures/CMU14/ThreeD/HunterShuttleLockdown/CMU3DHunterLockdownArtc98e05444ef4b6d86223.png
+- type: cmu3DSurface
+  id: CMU3DHunterLockdownArtb82b61f29988d5525f1b
+  atlasIndex: 13934
+  texture: /Textures/CMU14/ThreeD/HunterShuttleLockdown/CMU3DHunterLockdownArtb82b61f29988d5525f1b.png
+- type: cmu3DSurface
+  id: CMU3DHunterLockdownArt3eb496398690b8fc53aa
+  atlasIndex: 13935
+  texture: /Textures/CMU14/ThreeD/HunterShuttleLockdown/CMU3DHunterLockdownArt3eb496398690b8fc53aa.png
+- type: cmu3DSurface
+  id: CMU3DHunterLockdownArt313e9e9599fa6c56eaa0
+  atlasIndex: 13936
+  texture: /Textures/CMU14/ThreeD/HunterShuttleLockdown/CMU3DHunterLockdownArt313e9e9599fa6c56eaa0.png
+- type: cmu3DSurface
+  id: CMU3DHunterLockdownArt5b200b486e4178189c18
+  atlasIndex: 13937
+  texture: /Textures/CMU14/ThreeD/HunterShuttleLockdown/CMU3DHunterLockdownArt5b200b486e4178189c18.png
+- type: cmu3DSurface
+  id: CMU3DHunterLockdownArt83ad5a5ae61c7313227e
+  atlasIndex: 13938
+  texture: /Textures/CMU14/ThreeD/HunterShuttleLockdown/CMU3DHunterLockdownArt83ad5a5ae61c7313227e.png
+- type: cmu3DSurface
+  id: CMU3DHunterLockdownArt64562cc22d6654a64086
+  atlasIndex: 13939
+  texture: /Textures/CMU14/ThreeD/HunterShuttleLockdown/CMU3DHunterLockdownArt64562cc22d6654a64086.png
+- type: cmu3DSurface
+  id: CMU3DHunterLockdownArt9fe9ba78328dc3f1f013
+  atlasIndex: 13940
+  texture: /Textures/CMU14/ThreeD/HunterShuttleLockdown/CMU3DHunterLockdownArt9fe9ba78328dc3f1f013.png

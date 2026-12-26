@@ -1,0 +1,322 @@
+- type: cmu3DModel
+  id: CMU3DShipLockerArmoryBank
+  label: Ship locker bank
+  status: draft
+  sourcePrototypes:
+  - RMCArmoryLockerBlueFilled
+  - CMUArmoryLockerRedM890FilledCommand
+  referencePrototype: RMCArmoryLockerBlueFilled
+  referenceRsi: _RMC14/Structures/Storage/Lockers/armory_locker.rsi
+  referenceState: locked
+  sourceDirections: 1
+  sourceSpriteOffset: 0,0
+  placement: floor
+  parts:
+  - label: Left jamb
+    min: -0.34375, 0.012, 0
+    max: -0.28125, 0.452, 1.764706
+    color: '#FFFFFF'
+    shape: Box
+    surface: CMU3DShipBankLockerArtb837bfdb603ba8294cd0
+    surfaceAxis: XZ
+  - label: Right jamb
+    min: 0.25, 0.012, 0
+    max: 0.3125, 0.452, 1.764706
+    color: '#FFFFFF'
+    shape: Box
+    surface: CMU3DShipBankLockerArtdfe3af9424e889aeafa2
+    surfaceAxis: XZ
+  - label: Header
+    min: -0.28125, 0.014, 1.411765
+    max: 0.25, 0.452, 1.764706
+    color: '#FFFFFF'
+    shape: Box
+    surface: CMU3DShipBankLockerArtcf4b19f6035dcbbd140f
+    surfaceAxis: XZ
+  - label: Sill
+    min: -0.28125, 0.012, 0
+    max: 0.25, 0.452, 0.117647
+    color: '#FFFFFF'
+    shape: Box
+    surface: CMU3DShipBankLockerArta2015d07b1d06df7e310
+    surfaceAxis: XZ
+  - label: Recess
+    min: -0.28125, 0.422, 0.117647
+    max: 0.25, 0.452, 1.411765
+    color: '#FFFFFF'
+    shape: Box
+    surface: CMU3DShipBankLockerArtfab7964874ef99db166d
+    surfaceAxis: XZ
+  - label: Door
+    min: -0.28125, -0.009, 0.117647
+    max: 0.25, 0.012, 1.411765
+    color: '#FFFFFF'
+    shape: Box
+    surface: CMU3DShipBankLockerArt6c34c891aff4a2cadb35
+    surfaceAxis: XZ
+  - label: Lock lamp
+    min: 0.15625, -0.011, 0.705882
+    max: 0.25, -0.009, 0.882353
+    color: '#FFFFFF'
+    shape: Box
+    surface: CMU3DShipBankLockerArtdcbd9328a056dbba3258
+    surfaceAxis: XZ
+    unshaded: true
+  spriteStates:
+    locked:
+      delays:
+      - 1
+      frames:
+      - parts:
+        - label: Left jamb
+          min: -0.34375, 0.012, 0
+          max: -0.28125, 0.452, 1.764706
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipBankLockerArtb837bfdb603ba8294cd0
+          surfaceAxis: XZ
+        - label: Right jamb
+          min: 0.25, 0.012, 0
+          max: 0.3125, 0.452, 1.764706
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipBankLockerArtdfe3af9424e889aeafa2
+          surfaceAxis: XZ
+        - label: Header
+          min: -0.28125, 0.014, 1.411765
+          max: 0.25, 0.452, 1.764706
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipBankLockerArtcf4b19f6035dcbbd140f
+          surfaceAxis: XZ
+        - label: Sill
+          min: -0.28125, 0.012, 0
+          max: 0.25, 0.452, 0.117647
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipBankLockerArta2015d07b1d06df7e310
+          surfaceAxis: XZ
+        - label: Recess
+          min: -0.28125, 0.422, 0.117647
+          max: 0.25, 0.452, 1.411765
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipBankLockerArtfab7964874ef99db166d
+          surfaceAxis: XZ
+        - label: Door
+          min: -0.28125, -0.009, 0.117647
+          max: 0.25, 0.012, 1.411765
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipBankLockerArt6c34c891aff4a2cadb35
+          surfaceAxis: XZ
+        - label: Lock lamp
+          min: 0.15625, -0.011, 0.705882
+          max: 0.25, -0.009, 0.882353
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipBankLockerArtdcbd9328a056dbba3258
+          surfaceAxis: XZ
+          unshaded: true
+    unlocked:
+      delays:
+      - 1
+      frames:
+      - parts:
+        - label: Left jamb
+          min: -0.34375, 0.012, 0
+          max: -0.28125, 0.452, 1.764706
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipBankLockerArtb837bfdb603ba8294cd0
+          surfaceAxis: XZ
+        - label: Right jamb
+          min: 0.25, 0.012, 0
+          max: 0.3125, 0.452, 1.764706
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipBankLockerArtdfe3af9424e889aeafa2
+          surfaceAxis: XZ
+        - label: Header
+          min: -0.28125, 0.014, 1.411765
+          max: 0.25, 0.452, 1.764706
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipBankLockerArtcf4b19f6035dcbbd140f
+          surfaceAxis: XZ
+        - label: Sill
+          min: -0.28125, 0.012, 0
+          max: 0.25, 0.452, 0.117647
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipBankLockerArta2015d07b1d06df7e310
+          surfaceAxis: XZ
+        - label: Recess
+          min: -0.28125, 0.422, 0.117647
+          max: 0.25, 0.452, 1.411765
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipBankLockerArtfab7964874ef99db166d
+          surfaceAxis: XZ
+        - label: Door
+          min: -0.28125, -0.009, 0.117647
+          max: 0.25, 0.012, 1.411765
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipBankLockerArt6c34c891aff4a2cadb35
+          surfaceAxis: XZ
+        - label: Lock lamp
+          min: 0.15625, -0.011, 0.705882
+          max: 0.25, -0.009, 0.882353
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipBankLockerArt2b30423afa2a15a80941
+          surfaceAxis: XZ
+          unshaded: true
+    open:
+      delays:
+      - 1
+      frames:
+      - parts:
+        - label: Left jamb
+          min: -0.34375, 0.012, 0
+          max: -0.28125, 0.452, 1.764706
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipBankLockerArtb837bfdb603ba8294cd0
+          surfaceAxis: XZ
+        - label: Right jamb
+          min: 0.25, 0.012, 0
+          max: 0.3125, 0.452, 1.764706
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipBankLockerArtdfe3af9424e889aeafa2
+          surfaceAxis: XZ
+        - label: Header
+          min: -0.28125, 0.014, 1.411765
+          max: 0.25, 0.452, 1.764706
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipBankLockerArtcf4b19f6035dcbbd140f
+          surfaceAxis: XZ
+        - label: Sill
+          min: -0.28125, 0.012, 0
+          max: 0.25, 0.452, 0.117647
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipBankLockerArta2015d07b1d06df7e310
+          surfaceAxis: XZ
+        - label: Recess
+          min: -0.28125, 0.422, 0.117647
+          max: 0.25, 0.452, 1.411765
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipBankLockerArtfab7964874ef99db166d
+          surfaceAxis: XZ
+        - label: Open door
+          min: -0.522146, -0.44864, 0.117647
+          max: -0.433604, -0.43864, 1.411765
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipBankLockerArtcc38a894fe499919898a
+          surfaceAxis: XZ
+          yaw: 69.33268350648737
+        - label: Open door
+          min: -0.490896, -0.365796, 0.117647
+          max: -0.402354, -0.355796, 1.411765
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipBankLockerArtaefc70800f2216997231
+          surfaceAxis: XZ
+          yaw: 69.33268350648737
+        - label: Open door
+          min: -0.459646, -0.282953, 0.117647
+          max: -0.371104, -0.272953, 1.411765
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipBankLockerArt44b9ba0a024acb062d28
+          surfaceAxis: XZ
+          yaw: 69.33268350648737
+        - label: Open door
+          min: -0.428396, -0.200109, 0.117647
+          max: -0.339854, -0.190109, 1.411765
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipBankLockerArt5cbbfca8051ad9a1e507
+          surfaceAxis: XZ
+          yaw: 69.33268350648737
+        - label: Open door
+          min: -0.397146, -0.117265, 0.117647
+          max: -0.308604, -0.107265, 1.411765
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipBankLockerArtf2412f82ea23284c9502
+          surfaceAxis: XZ
+          yaw: 69.33268350648737
+        - label: Open door
+          min: -0.365896, -0.034422, 0.117647
+          max: -0.277354, -0.024422, 1.411765
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipBankLockerArtcecbe9e34c51fd5d8007
+          surfaceAxis: XZ
+          yaw: 69.33268350648737
+  description: Open strips span the same 22 pixels of physical height as the closed leaf, removing painted perspective.
+    Both stock IDs share all five layers. Front set .012 behind pivot with .0065 hinge inset for adjacent walls.
+    Inferred .44 depth leaves the original 17-pixel door width clear in the inline Almayer pair.
+- type: cmu3DSurface
+  id: CMU3DShipBankLockerArtb837bfdb603ba8294cd0
+  atlasIndex: 26337
+  texture: /Textures/CMU14/ThreeD/ShipBankLockers/CMU3DShipBankLockerArtb837bfdb603ba8294cd0.png
+- type: cmu3DSurface
+  id: CMU3DShipBankLockerArtdfe3af9424e889aeafa2
+  atlasIndex: 26338
+  texture: /Textures/CMU14/ThreeD/ShipBankLockers/CMU3DShipBankLockerArtdfe3af9424e889aeafa2.png
+- type: cmu3DSurface
+  id: CMU3DShipBankLockerArtcf4b19f6035dcbbd140f
+  atlasIndex: 26339
+  texture: /Textures/CMU14/ThreeD/ShipBankLockers/CMU3DShipBankLockerArtcf4b19f6035dcbbd140f.png
+- type: cmu3DSurface
+  id: CMU3DShipBankLockerArta2015d07b1d06df7e310
+  atlasIndex: 26340
+  texture: /Textures/CMU14/ThreeD/ShipBankLockers/CMU3DShipBankLockerArta2015d07b1d06df7e310.png
+- type: cmu3DSurface
+  id: CMU3DShipBankLockerArtfab7964874ef99db166d
+  atlasIndex: 26341
+  texture: /Textures/CMU14/ThreeD/ShipBankLockers/CMU3DShipBankLockerArtfab7964874ef99db166d.png
+- type: cmu3DSurface
+  id: CMU3DShipBankLockerArt6c34c891aff4a2cadb35
+  atlasIndex: 26342
+  texture: /Textures/CMU14/ThreeD/ShipBankLockers/CMU3DShipBankLockerArt6c34c891aff4a2cadb35.png
+- type: cmu3DSurface
+  id: CMU3DShipBankLockerArtdcbd9328a056dbba3258
+  atlasIndex: 26343
+  texture: /Textures/CMU14/ThreeD/ShipBankLockers/CMU3DShipBankLockerArtdcbd9328a056dbba3258.png
+- type: cmu3DSurface
+  id: CMU3DShipBankLockerArt2b30423afa2a15a80941
+  atlasIndex: 26344
+  texture: /Textures/CMU14/ThreeD/ShipBankLockers/CMU3DShipBankLockerArt2b30423afa2a15a80941.png
+- type: cmu3DSurface
+  id: CMU3DShipBankLockerArtcc38a894fe499919898a
+  atlasIndex: 26345
+  texture: /Textures/CMU14/ThreeD/ShipBankLockers/CMU3DShipBankLockerArtcc38a894fe499919898a.png
+- type: cmu3DSurface
+  id: CMU3DShipBankLockerArtaefc70800f2216997231
+  atlasIndex: 26346
+  texture: /Textures/CMU14/ThreeD/ShipBankLockers/CMU3DShipBankLockerArtaefc70800f2216997231.png
+- type: cmu3DSurface
+  id: CMU3DShipBankLockerArt44b9ba0a024acb062d28
+  atlasIndex: 26347
+  texture: /Textures/CMU14/ThreeD/ShipBankLockers/CMU3DShipBankLockerArt44b9ba0a024acb062d28.png
+- type: cmu3DSurface
+  id: CMU3DShipBankLockerArt5cbbfca8051ad9a1e507
+  atlasIndex: 26348
+  texture: /Textures/CMU14/ThreeD/ShipBankLockers/CMU3DShipBankLockerArt5cbbfca8051ad9a1e507.png
+- type: cmu3DSurface
+  id: CMU3DShipBankLockerArtf2412f82ea23284c9502
+  atlasIndex: 26349
+  texture: /Textures/CMU14/ThreeD/ShipBankLockers/CMU3DShipBankLockerArtf2412f82ea23284c9502.png
+- type: cmu3DSurface
+  id: CMU3DShipBankLockerArtcecbe9e34c51fd5d8007
+  atlasIndex: 26350
+  texture: /Textures/CMU14/ThreeD/ShipBankLockers/CMU3DShipBankLockerArtcecbe9e34c51fd5d8007.png

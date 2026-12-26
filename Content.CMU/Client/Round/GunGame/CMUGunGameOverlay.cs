@@ -5,6 +5,7 @@ using Content.Shared.GameTicking;
 using Robust.Client.Graphics;
 using Robust.Client.Player;
 using Robust.Client.ResourceManagement;
+using Robust.Client.UserInterface;
 using Robust.Shared.Enums;
 using Robust.Shared.Timing;
 
@@ -69,8 +70,15 @@ public sealed class CMUGunGameOverlay(IEntityManager entities, IPlayerManager pl
 {
     private static readonly Color Safe = Color.FromHex("#72EDC4");
     private static readonly Color Warning = Color.FromHex("#FFBE58");
-    internal const float RadarInset = 16;
-    internal static float RadarRadius(float width) => Math.Clamp(width * 0.058f, 46f, 76f);
+    internal UIBox2? RadarBounds { get; private set; }
+
+    internal static UIBox2 GetRadarBounds(UIBox2i view)
+    {
+        const float inset = 16;
+        var diameter = 2 * Math.Clamp(view.Width * 0.058f, 46f, 76f);
+        return UIBox2.FromDimensions(view.Right - inset - diameter, view.Top + inset, diameter, diameter);
+    }
+
     private readonly CMUGunGameRings _worldRings = new();
     public override OverlaySpace Space => OverlaySpace.ScreenSpace;
 
@@ -90,8 +98,12 @@ public sealed class CMUGunGameOverlay(IEntityManager entities, IPlayerManager pl
         var position = entities.System<SharedTransformSystem>().GetMapCoordinates(uid);
         if (entities.TryGetComponent(uid, out CMUGunGameRadarComponent? radar))
         {
-            var radius = RadarRadius(bounds.Width);
-            var origin = new Vector2(bounds.Right - radius - RadarInset, bounds.Top + radius + RadarInset);
+            // The rendered world can be letterboxed or clipped within the HUD panel.
+            var visible = view is Control control ? bounds.Intersection(control.GlobalPixelRect) ?? bounds : bounds;
+            var box = GetRadarBounds(visible);
+            RadarBounds = box;
+            var radius = box.Width / 2;
+            var origin = box.Center;
             var grid = Safe.WithAlpha(0.35f);
             handle.DrawCircle(origin, radius, Color.FromHex("#04191ED4"));
             handle.DrawCircle(origin, radius, Safe.WithAlpha(0.8f), false);

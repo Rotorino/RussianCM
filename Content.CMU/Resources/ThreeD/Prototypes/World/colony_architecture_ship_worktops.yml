@@ -1,0 +1,591 @@
+- type: cmu3DModel
+  id: CMU3DShipWorktopFlag
+  label: Ship desk flag
+  status: draft
+  sourcePrototypes:
+  - RMCDeskFlag
+  referencePrototype: RMCDeskFlag
+  referenceRsi: _RMC14/Objects/Misc/desk_flag.rsi
+  referenceState: usmcflag2
+  sourceDirections: 1
+  sourceSpriteOffset: 0,0
+  groundOffset: 0,0
+  placement: surface
+  sourceSpriteRotates: true
+  useEntityRotation: true
+  parts: &id001
+  - label: Foot
+    min: -0.0625, -0.05, 0
+    max: 0.0625, 0.05, 0.0625
+    color: '#FFFFFF'
+    surface: CMU3DShipWorktopArt239d2645f4c50a17096f
+    surfaceAxis: XZ
+  - label: Staff
+    min: -0.03125, -0.021, 0.0625
+    max: 0.03125, 0.021, 0.625
+    color: '#FFFFFF'
+    surface: CMU3DShipWorktopArt5766c8fd3633853c4d13
+    surfaceAxis: XZ
+  - label: Cloth
+    min: 0.03125, -0.007, 0.5
+    max: 0.0625, 0.007, 0.5625
+    color: '#FFFFFF'
+    surface: CMU3DShipWorktopArtf1c7c9ac57e6da94130f
+    surfaceAxis: XZ
+  - label: Cloth
+    min: 0.03125, -0.007, 0.46875
+    max: 0.09375, 0.007, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DShipWorktopArtf255505627f7818ac1de
+    surfaceAxis: XZ
+  - label: Cloth
+    min: 0.03125, -0.007, 0.40625
+    max: 0.125, 0.007, 0.46875
+    color: '#FFFFFF'
+    surface: CMU3DShipWorktopArt3b52af2018532e8c11a8
+    surfaceAxis: XZ
+  - label: Cloth
+    min: 0.03125, -0.007, 0.34375
+    max: 0.15625, 0.007, 0.40625
+    color: '#FFFFFF'
+    surface: CMU3DShipWorktopArtddbec698b00ef7a5eb36
+    surfaceAxis: XZ
+  - label: Cloth
+    min: 0.03125, -0.007, 0.1875
+    max: 0.1875, 0.007, 0.34375
+    color: '#FFFFFF'
+    surface: CMU3DShipWorktopArt84aad5c7ab431c63a12e
+    surfaceAxis: XZ
+  - label: Cloth
+    min: 0.0625, -0.007, 0.15625
+    max: 0.1875, 0.007, 0.1875
+    color: '#FFFFFF'
+    surface: CMU3DShipWorktopArtc327009e824ff74b3fad
+    surfaceAxis: XZ
+  - label: Cloth
+    min: 0.09375, -0.007, 0.0625
+    max: 0.1875, 0.007, 0.15625
+    color: '#FFFFFF'
+    surface: CMU3DShipWorktopArtc06e47a2990b93766fe6
+    surfaceAxis: XZ
+  - label: Cloth
+    min: 0.03125, -0.007, 0.03125
+    max: 0.0625, 0.007, 0.0625
+    color: '#FFFFFF'
+    surface: CMU3DShipWorktopArt4e04f4d9d753e3db98d9
+    surfaceAxis: XZ
+  - label: Cloth
+    min: 0.09375, -0.007, 0.03125
+    max: 0.15625, 0.007, 0.0625
+    color: '#FFFFFF'
+    surface: CMU3DShipWorktopArta4f9396f639b9fa4abd3
+    surfaceAxis: XZ
+  spriteStates:
+    usmcflag2:
+      delays:
+      - 1
+      frames:
+      - parts: *id001
+  description: Inferred depth .10 at the weighted base, .042 on the staff and .014 in the hanging cloth.
+- type: cmu3DModel
+  id: CMU3DShipWorktopTablet
+  label: Ship desk tablet
+  status: draft
+  sourcePrototypes:
+  - AU14TabletGovfor
+  referencePrototype: AU14TabletGovfor
+  referenceRsi: _RMC14/Objects/Devices/command_tablet.rsi
+  referenceState: cotablet
+  sourceDirections: 1
+  sourceSpriteOffset: 0,0
+  groundOffset: 0,0
+  placement: surface
+  sourceSpriteRotates: true
+  useEntityRotation: true
+  parts: &id002
+  - label: Rim
+    min: -0.22, 0.2, 0
+    max: -0.2, 0.24, 0.04
+    color: '#FFFFFF'
+    surface: CMU3DShipWorktopArtdcd9bef968b5bbcb7cbd
+    surfaceAxis: XY
+  - label: Rim
+    min: -0.22, 0.14, 0
+    max: -0.2, 0.2, 0.04
+    color: '#FFFFFF'
+    surface: CMU3DShipWorktopArt9e9932e7a3c0bd9a4f5c
+    surfaceAxis: XY
+  - label: Rim
+    min: -0.24, -0.02, 0
+    max: -0.2, 0.14, 0.04
+    color: '#FFFFFF'
+    surface: CMU3DShipWorktopArt056523bfb4923bf149e5
+    surfaceAxis: XY
+  - label: Rim
+    min: -0.22, -0.2, 0
+    max: -0.2, -0.02, 0.04
+    color: '#FFFFFF'
+    surface: CMU3DShipWorktopArtb989014cec9bdca4da58
+    surfaceAxis: XY
+  - label: Rim
+    min: -0.22, -0.24, 0
+    max: -0.2, -0.2, 0.04
+    color: '#FFFFFF'
+    surface: CMU3DShipWorktopArtcf6ec88dff6cda3c1743
+    surfaceAxis: XY
+  - label: Rim
+    min: -0.2, 0.2, 0
+    max: 0.16, 0.24, 0.04
+    color: '#FFFFFF'
+    surface: CMU3DShipWorktopArt7130b2bb135b40690d7f
+    surfaceAxis: XY
+  - label: Inset
+    min: -0.2, 0.14, 0
+    max: 0.16, 0.2, 0.034
+    color: '#FFFFFF'
+    surface: CMU3DShipWorktopArtb255771a78efdb778731
+    surfaceAxis: XY
+  - label: Inset
+    min: -0.2, -0.02, 0
+    max: 0.1, 0.14, 0.034
+    color: '#FFFFFF'
+    surface: CMU3DShipWorktopArt929f2d9b993bc20a5580
+    surfaceAxis: XY
+  - label: Inset
+    min: 0.14, -0.02, 0
+    max: 0.16, 0.14, 0.034
+    color: '#FFFFFF'
+    surface: CMU3DShipWorktopArte134a1b8766a89f3629d
+    surfaceAxis: XY
+  - label: Inset
+    min: -0.2, -0.2, 0
+    max: 0.16, -0.02, 0.034
+    color: '#FFFFFF'
+    surface: CMU3DShipWorktopArt48cb29f6caadebf56893
+    surfaceAxis: XY
+  - label: Rim
+    min: -0.2, -0.24, 0
+    max: 0.16, -0.2, 0.04
+    color: '#FFFFFF'
+    surface: CMU3DShipWorktopArt4f7dcd8f17d5c8d3c74e
+    surfaceAxis: XY
+  - label: Rim
+    min: 0.02, -0.26, 0
+    max: 0.16, -0.24, 0.04
+    color: '#FFFFFF'
+    surface: CMU3DShipWorktopArt3107177bcfb2fa8500ca
+    surfaceAxis: XY
+  - label: Rim
+    min: 0.04, -0.28, 0
+    max: 0.14, -0.26, 0.04
+    color: '#FFFFFF'
+    surface: CMU3DShipWorktopArtb7a2eed676b85e4baf4f
+    surfaceAxis: XY
+  - label: Rim
+    min: 0.16, 0.2, 0
+    max: 0.2, 0.24, 0.04
+    color: '#FFFFFF'
+    surface: CMU3DShipWorktopArt54348347baf18e339650
+    surfaceAxis: XY
+  - label: Rim
+    min: 0.16, -0.2, 0
+    max: 0.2, 0.2, 0.04
+    color: '#FFFFFF'
+    surface: CMU3DShipWorktopArt367441fa5919d685f6b1
+    surfaceAxis: XY
+  - label: Rim
+    min: 0.16, -0.24, 0
+    max: 0.2, -0.2, 0.04
+    color: '#FFFFFF'
+    surface: CMU3DShipWorktopArtbcbd66dd80aae698d870
+    surfaceAxis: XY
+  spriteStates:
+    cotablet:
+      delays:
+      - 1
+      frames:
+      - parts: *id002
+  description: Inferred 50 pixels per tile. Screen recessed .006 behind a .04 rim.
+- type: cmu3DModel
+  id: CMU3DShipWorktopLaptop
+  label: Ship desk laptop
+  status: draft
+  sourcePrototypes:
+  - AU14ItemLaptopCallsignGOVFOR
+  referencePrototype: AU14ItemLaptopCallsignGOVFOR
+  referenceRsi: CMU14/Items/laptop.rsi
+  referenceState: laptop_off_govfor
+  sourceDirections: 1
+  sourceSpriteOffset: 0,0
+  groundOffset: 0,0
+  placement: surface
+  sourceSpriteRotates: true
+  useEntityRotation: true
+  parts: &id003
+  - label: Top bezel
+    min: -0.28125, 0.14, 0.3625
+    max: 0.28125, 0.17, 0.39375
+    color: '#FFFFFF'
+    surface: CMU3DShipWorktopArt3ca6c880e695a7909b4a
+    surfaceAxis: XZ
+  - label: Top bezel
+    min: -0.3125, 0.14, 0.33125
+    max: 0.3125, 0.17, 0.3625
+    color: '#FFFFFF'
+    surface: CMU3DShipWorktopArt6bcfa1c8a045e54cac67
+    surfaceAxis: XZ
+  - label: Left bezel
+    min: -0.3125, 0.14, 0.1125
+    max: -0.25, 0.17, 0.33125
+    color: '#FFFFFF'
+    surface: CMU3DShipWorktopArtda7972fa4ddad6eefb51
+    surfaceAxis: XZ
+  - label: Display
+    min: -0.25, 0.147, 0.1125
+    max: 0.25, 0.17, 0.33125
+    color: '#FFFFFF'
+    surface: CMU3DShipWorktopArtb7a2a5dc539053c35139
+    surfaceAxis: XZ
+  - label: Right bezel
+    min: 0.25, 0.14, 0.1125
+    max: 0.3125, 0.17, 0.33125
+    color: '#FFFFFF'
+    surface: CMU3DShipWorktopArt368dfc08b541e5817382
+    surfaceAxis: XZ
+  - label: LED strip
+    min: -0.3125, 0.14, 0.08125
+    max: 0.3125, 0.17, 0.1125
+    color: '#FFFFFF'
+    surface: CMU3DShipWorktopArt735faa95b46ce9495225
+    surfaceAxis: XZ
+  - label: Hinge
+    min: -0.3125, 0.133, 0.05
+    max: 0.3125, 0.17, 0.08125
+    color: '#FFFFFF'
+    surface: CMU3DShipWorktopArtf7d2ffa00d90b429bac3
+    surfaceAxis: XZ
+  - label: Function row
+    min: -0.3125, 0.109375, 0
+    max: 0.3125, 0.140625, 0.05
+    color: '#FFFFFF'
+    surface: CMU3DShipWorktopArt5421400a53c9d004b8d4
+    surfaceAxis: XY
+  - label: Keys
+    min: -0.3125, -0.046875, 0
+    max: 0.3125, 0.109375, 0.054
+    color: '#FFFFFF'
+    surface: CMU3DShipWorktopArt27644c9b2a549b293ab1
+    surfaceAxis: XY
+  - label: Palm rest
+    min: -0.3125, -0.109375, 0
+    max: 0.3125, -0.046875, 0.048
+    color: '#FFFFFF'
+    surface: CMU3DShipWorktopArtbdcf5a4492dc920ad45f
+    surfaceAxis: XY
+  - label: Palm rest
+    min: -0.28125, -0.140625, 0
+    max: 0.28125, -0.109375, 0.048
+    color: '#FFFFFF'
+    surface: CMU3DShipWorktopArt9b829ce78b6e9f8b32cc
+    surfaceAxis: XY
+  spriteStates:
+    laptop_off_govfor:
+      delays:
+      - 1
+      frames:
+      - parts: *id003
+  description: Inferred upright display depth .03 behind the stock hinge. Keyboard row heights .048 to .054.
+- type: cmu3DModel
+  id: CMU3DShipWorktopVials
+  label: Ship desk vials
+  status: draft
+  sourcePrototypes:
+  - CMUBosenmoriExact2056adc5992958f8
+  referencePrototype: CMUBosenmoriExact2056adc5992958f8
+  referenceRsi: CMU14/Bosenmori/Exact/00b0bc6030959750a65f.rsi
+  referenceState: source
+  sourceDirections: 1
+  sourceSpriteOffset: 0,0.0625
+  groundOffset: 0,0.0625
+  placement: surface
+  sourceSpriteRotates: false
+  useEntityRotation: false
+  parts: &id004
+  - label: Rim
+    min: -0.21875, 0.1875, 0
+    max: -0.1875, 0.21875, 0.046
+    color: '#FFFFFF'
+    surface: CMU3DShipWorktopArt1a245c1e43d0051ac542
+    surfaceAxis: XY
+  - label: Rim
+    min: -0.25, 0.15625, 0
+    max: -0.1875, 0.1875, 0.046
+    color: '#FFFFFF'
+    surface: CMU3DShipWorktopArt61e91fcf0844ab4f1a3c
+    surfaceAxis: XY
+  - label: Rim
+    min: -0.25, -0.0625, 0
+    max: -0.1875, 0.15625, 0.046
+    color: '#FFFFFF'
+    surface: CMU3DShipWorktopArtcaf204982172fc32979a
+    surfaceAxis: XY
+  - label: Rim
+    min: -0.25, -0.21875, 0
+    max: -0.1875, -0.0625, 0.046
+    color: '#FFFFFF'
+    surface: CMU3DShipWorktopArt68c66e43b2dc741b6edc
+    surfaceAxis: XY
+  - label: Rim
+    min: -0.21875, -0.25, 0
+    max: -0.1875, -0.21875, 0.046
+    color: '#FFFFFF'
+    surface: CMU3DShipWorktopArt1a245c1e43d0051ac542
+    surfaceAxis: XY
+  - label: Rim
+    min: -0.1875, 0.15625, 0
+    max: 0.1875, 0.21875, 0.046
+    color: '#FFFFFF'
+    surface: CMU3DShipWorktopArtb5555cb550ff8b7287ee
+    surfaceAxis: XY
+  - label: Inset
+    min: -0.1875, -0.0625, 0
+    max: 0.1875, 0.15625, 0.04
+    color: '#FFFFFF'
+    surface: CMU3DShipWorktopArt85013310dd3deb26d56a
+    surfaceAxis: XY
+  - label: Rim
+    min: -0.1875, -0.25, 0
+    max: 0.1875, -0.0625, 0.046
+    color: '#FFFFFF'
+    surface: CMU3DShipWorktopArt2885ee75f357bd497b76
+    surfaceAxis: XY
+  - label: Rim
+    min: 0.1875, 0.1875, 0
+    max: 0.21875, 0.21875, 0.046
+    color: '#FFFFFF'
+    surface: CMU3DShipWorktopArt1a245c1e43d0051ac542
+    surfaceAxis: XY
+  - label: Rim
+    min: 0.1875, 0.15625, 0
+    max: 0.25, 0.1875, 0.046
+    color: '#FFFFFF'
+    surface: CMU3DShipWorktopArt7d48be8232114cbb75c7
+    surfaceAxis: XY
+  - label: Rim
+    min: 0.1875, -0.0625, 0
+    max: 0.25, 0.15625, 0.046
+    color: '#FFFFFF'
+    surface: CMU3DShipWorktopArt431ba54a285e40b61d8a
+    surfaceAxis: XY
+  - label: Rim
+    min: 0.1875, -0.21875, 0
+    max: 0.25, -0.0625, 0.046
+    color: '#FFFFFF'
+    surface: CMU3DShipWorktopArtdb05eff50120bb7fd613
+    surfaceAxis: XY
+  - label: Rim
+    min: 0.1875, -0.25, 0
+    max: 0.21875, -0.21875, 0.046
+    color: '#FFFFFF'
+    surface: CMU3DShipWorktopArt1a245c1e43d0051ac542
+    surfaceAxis: XY
+  spriteStates:
+    source:
+      delays:
+      - 1
+      frames:
+      - parts: *id004
+  description: Inferred case height .046 to fit four beneath the saved control. Socket mouths sit .006 below the
+    rim.
+- type: cmu3DSurface
+  id: CMU3DShipWorktopArt239d2645f4c50a17096f
+  atlasIndex: 3493
+  texture: /Textures/CMU14/ThreeD/ShipWorktops/CMU3DShipWorktopArt239d2645f4c50a17096f.png
+- type: cmu3DSurface
+  id: CMU3DShipWorktopArt5766c8fd3633853c4d13
+  atlasIndex: 3494
+  texture: /Textures/CMU14/ThreeD/ShipWorktops/CMU3DShipWorktopArt5766c8fd3633853c4d13.png
+- type: cmu3DSurface
+  id: CMU3DShipWorktopArtf1c7c9ac57e6da94130f
+  atlasIndex: 3495
+  texture: /Textures/CMU14/ThreeD/ShipWorktops/CMU3DShipWorktopArtf1c7c9ac57e6da94130f.png
+- type: cmu3DSurface
+  id: CMU3DShipWorktopArtf255505627f7818ac1de
+  atlasIndex: 3496
+  texture: /Textures/CMU14/ThreeD/ShipWorktops/CMU3DShipWorktopArtf255505627f7818ac1de.png
+- type: cmu3DSurface
+  id: CMU3DShipWorktopArt3b52af2018532e8c11a8
+  atlasIndex: 3497
+  texture: /Textures/CMU14/ThreeD/ShipWorktops/CMU3DShipWorktopArt3b52af2018532e8c11a8.png
+- type: cmu3DSurface
+  id: CMU3DShipWorktopArtddbec698b00ef7a5eb36
+  atlasIndex: 3498
+  texture: /Textures/CMU14/ThreeD/ShipWorktops/CMU3DShipWorktopArtddbec698b00ef7a5eb36.png
+- type: cmu3DSurface
+  id: CMU3DShipWorktopArt84aad5c7ab431c63a12e
+  atlasIndex: 3499
+  texture: /Textures/CMU14/ThreeD/ShipWorktops/CMU3DShipWorktopArt84aad5c7ab431c63a12e.png
+- type: cmu3DSurface
+  id: CMU3DShipWorktopArtc327009e824ff74b3fad
+  atlasIndex: 3561
+  texture: /Textures/CMU14/ThreeD/ShipWorktops/CMU3DShipWorktopArtc327009e824ff74b3fad.png
+- type: cmu3DSurface
+  id: CMU3DShipWorktopArtc06e47a2990b93766fe6
+  atlasIndex: 3562
+  texture: /Textures/CMU14/ThreeD/ShipWorktops/CMU3DShipWorktopArtc06e47a2990b93766fe6.png
+- type: cmu3DSurface
+  id: CMU3DShipWorktopArt4e04f4d9d753e3db98d9
+  atlasIndex: 3563
+  texture: /Textures/CMU14/ThreeD/ShipWorktops/CMU3DShipWorktopArt4e04f4d9d753e3db98d9.png
+- type: cmu3DSurface
+  id: CMU3DShipWorktopArta4f9396f639b9fa4abd3
+  atlasIndex: 3564
+  texture: /Textures/CMU14/ThreeD/ShipWorktops/CMU3DShipWorktopArta4f9396f639b9fa4abd3.png
+- type: cmu3DSurface
+  id: CMU3DShipWorktopArtdcd9bef968b5bbcb7cbd
+  atlasIndex: 3565
+  texture: /Textures/CMU14/ThreeD/ShipWorktops/CMU3DShipWorktopArtdcd9bef968b5bbcb7cbd.png
+- type: cmu3DSurface
+  id: CMU3DShipWorktopArt9e9932e7a3c0bd9a4f5c
+  atlasIndex: 3566
+  texture: /Textures/CMU14/ThreeD/ShipWorktops/CMU3DShipWorktopArt9e9932e7a3c0bd9a4f5c.png
+- type: cmu3DSurface
+  id: CMU3DShipWorktopArt056523bfb4923bf149e5
+  atlasIndex: 3567
+  texture: /Textures/CMU14/ThreeD/ShipWorktops/CMU3DShipWorktopArt056523bfb4923bf149e5.png
+- type: cmu3DSurface
+  id: CMU3DShipWorktopArtb989014cec9bdca4da58
+  atlasIndex: 3568
+  texture: /Textures/CMU14/ThreeD/ShipWorktops/CMU3DShipWorktopArtb989014cec9bdca4da58.png
+- type: cmu3DSurface
+  id: CMU3DShipWorktopArtcf6ec88dff6cda3c1743
+  atlasIndex: 3569
+  texture: /Textures/CMU14/ThreeD/ShipWorktops/CMU3DShipWorktopArtcf6ec88dff6cda3c1743.png
+- type: cmu3DSurface
+  id: CMU3DShipWorktopArt7130b2bb135b40690d7f
+  atlasIndex: 3570
+  texture: /Textures/CMU14/ThreeD/ShipWorktops/CMU3DShipWorktopArt7130b2bb135b40690d7f.png
+- type: cmu3DSurface
+  id: CMU3DShipWorktopArtb255771a78efdb778731
+  atlasIndex: 3571
+  texture: /Textures/CMU14/ThreeD/ShipWorktops/CMU3DShipWorktopArtb255771a78efdb778731.png
+- type: cmu3DSurface
+  id: CMU3DShipWorktopArt929f2d9b993bc20a5580
+  atlasIndex: 3572
+  texture: /Textures/CMU14/ThreeD/ShipWorktops/CMU3DShipWorktopArt929f2d9b993bc20a5580.png
+- type: cmu3DSurface
+  id: CMU3DShipWorktopArte134a1b8766a89f3629d
+  atlasIndex: 3573
+  texture: /Textures/CMU14/ThreeD/ShipWorktops/CMU3DShipWorktopArte134a1b8766a89f3629d.png
+- type: cmu3DSurface
+  id: CMU3DShipWorktopArt48cb29f6caadebf56893
+  atlasIndex: 3574
+  texture: /Textures/CMU14/ThreeD/ShipWorktops/CMU3DShipWorktopArt48cb29f6caadebf56893.png
+- type: cmu3DSurface
+  id: CMU3DShipWorktopArt4f7dcd8f17d5c8d3c74e
+  atlasIndex: 3575
+  texture: /Textures/CMU14/ThreeD/ShipWorktops/CMU3DShipWorktopArt4f7dcd8f17d5c8d3c74e.png
+- type: cmu3DSurface
+  id: CMU3DShipWorktopArt3107177bcfb2fa8500ca
+  atlasIndex: 3576
+  texture: /Textures/CMU14/ThreeD/ShipWorktops/CMU3DShipWorktopArt3107177bcfb2fa8500ca.png
+- type: cmu3DSurface
+  id: CMU3DShipWorktopArtb7a2eed676b85e4baf4f
+  atlasIndex: 3577
+  texture: /Textures/CMU14/ThreeD/ShipWorktops/CMU3DShipWorktopArtb7a2eed676b85e4baf4f.png
+- type: cmu3DSurface
+  id: CMU3DShipWorktopArt54348347baf18e339650
+  atlasIndex: 3578
+  texture: /Textures/CMU14/ThreeD/ShipWorktops/CMU3DShipWorktopArt54348347baf18e339650.png
+- type: cmu3DSurface
+  id: CMU3DShipWorktopArt367441fa5919d685f6b1
+  atlasIndex: 3579
+  texture: /Textures/CMU14/ThreeD/ShipWorktops/CMU3DShipWorktopArt367441fa5919d685f6b1.png
+- type: cmu3DSurface
+  id: CMU3DShipWorktopArtbcbd66dd80aae698d870
+  atlasIndex: 3580
+  texture: /Textures/CMU14/ThreeD/ShipWorktops/CMU3DShipWorktopArtbcbd66dd80aae698d870.png
+- type: cmu3DSurface
+  id: CMU3DShipWorktopArt3ca6c880e695a7909b4a
+  atlasIndex: 3581
+  texture: /Textures/CMU14/ThreeD/ShipWorktops/CMU3DShipWorktopArt3ca6c880e695a7909b4a.png
+- type: cmu3DSurface
+  id: CMU3DShipWorktopArt6bcfa1c8a045e54cac67
+  atlasIndex: 3582
+  texture: /Textures/CMU14/ThreeD/ShipWorktops/CMU3DShipWorktopArt6bcfa1c8a045e54cac67.png
+- type: cmu3DSurface
+  id: CMU3DShipWorktopArtda7972fa4ddad6eefb51
+  atlasIndex: 3583
+  texture: /Textures/CMU14/ThreeD/ShipWorktops/CMU3DShipWorktopArtda7972fa4ddad6eefb51.png
+- type: cmu3DSurface
+  id: CMU3DShipWorktopArtb7a2a5dc539053c35139
+  atlasIndex: 3584
+  texture: /Textures/CMU14/ThreeD/ShipWorktops/CMU3DShipWorktopArtb7a2a5dc539053c35139.png
+- type: cmu3DSurface
+  id: CMU3DShipWorktopArt368dfc08b541e5817382
+  atlasIndex: 3585
+  texture: /Textures/CMU14/ThreeD/ShipWorktops/CMU3DShipWorktopArt368dfc08b541e5817382.png
+- type: cmu3DSurface
+  id: CMU3DShipWorktopArt735faa95b46ce9495225
+  atlasIndex: 3586
+  texture: /Textures/CMU14/ThreeD/ShipWorktops/CMU3DShipWorktopArt735faa95b46ce9495225.png
+- type: cmu3DSurface
+  id: CMU3DShipWorktopArtf7d2ffa00d90b429bac3
+  atlasIndex: 3587
+  texture: /Textures/CMU14/ThreeD/ShipWorktops/CMU3DShipWorktopArtf7d2ffa00d90b429bac3.png
+- type: cmu3DSurface
+  id: CMU3DShipWorktopArt5421400a53c9d004b8d4
+  atlasIndex: 3588
+  texture: /Textures/CMU14/ThreeD/ShipWorktops/CMU3DShipWorktopArt5421400a53c9d004b8d4.png
+- type: cmu3DSurface
+  id: CMU3DShipWorktopArt27644c9b2a549b293ab1
+  atlasIndex: 3589
+  texture: /Textures/CMU14/ThreeD/ShipWorktops/CMU3DShipWorktopArt27644c9b2a549b293ab1.png
+- type: cmu3DSurface
+  id: CMU3DShipWorktopArtbdcf5a4492dc920ad45f
+  atlasIndex: 3590
+  texture: /Textures/CMU14/ThreeD/ShipWorktops/CMU3DShipWorktopArtbdcf5a4492dc920ad45f.png
+- type: cmu3DSurface
+  id: CMU3DShipWorktopArt9b829ce78b6e9f8b32cc
+  atlasIndex: 3591
+  texture: /Textures/CMU14/ThreeD/ShipWorktops/CMU3DShipWorktopArt9b829ce78b6e9f8b32cc.png
+- type: cmu3DSurface
+  id: CMU3DShipWorktopArt1a245c1e43d0051ac542
+  atlasIndex: 3592
+  texture: /Textures/CMU14/ThreeD/ShipWorktops/CMU3DShipWorktopArt1a245c1e43d0051ac542.png
+- type: cmu3DSurface
+  id: CMU3DShipWorktopArt61e91fcf0844ab4f1a3c
+  atlasIndex: 3593
+  texture: /Textures/CMU14/ThreeD/ShipWorktops/CMU3DShipWorktopArt61e91fcf0844ab4f1a3c.png
+- type: cmu3DSurface
+  id: CMU3DShipWorktopArtcaf204982172fc32979a
+  atlasIndex: 3594
+  texture: /Textures/CMU14/ThreeD/ShipWorktops/CMU3DShipWorktopArtcaf204982172fc32979a.png
+- type: cmu3DSurface
+  id: CMU3DShipWorktopArt68c66e43b2dc741b6edc
+  atlasIndex: 3595
+  texture: /Textures/CMU14/ThreeD/ShipWorktops/CMU3DShipWorktopArt68c66e43b2dc741b6edc.png
+- type: cmu3DSurface
+  id: CMU3DShipWorktopArtb5555cb550ff8b7287ee
+  atlasIndex: 3596
+  texture: /Textures/CMU14/ThreeD/ShipWorktops/CMU3DShipWorktopArtb5555cb550ff8b7287ee.png
+- type: cmu3DSurface
+  id: CMU3DShipWorktopArt85013310dd3deb26d56a
+  atlasIndex: 3597
+  texture: /Textures/CMU14/ThreeD/ShipWorktops/CMU3DShipWorktopArt85013310dd3deb26d56a.png
+- type: cmu3DSurface
+  id: CMU3DShipWorktopArt2885ee75f357bd497b76
+  atlasIndex: 3598
+  texture: /Textures/CMU14/ThreeD/ShipWorktops/CMU3DShipWorktopArt2885ee75f357bd497b76.png
+- type: cmu3DSurface
+  id: CMU3DShipWorktopArt7d48be8232114cbb75c7
+  atlasIndex: 3599
+  texture: /Textures/CMU14/ThreeD/ShipWorktops/CMU3DShipWorktopArt7d48be8232114cbb75c7.png
+- type: cmu3DSurface
+  id: CMU3DShipWorktopArt431ba54a285e40b61d8a
+  atlasIndex: 30914
+  texture: /Textures/CMU14/ThreeD/ShipWorktops/CMU3DShipWorktopArt431ba54a285e40b61d8a.png
+- type: cmu3DSurface
+  id: CMU3DShipWorktopArtdb05eff50120bb7fd613
+  atlasIndex: 30915
+  texture: /Textures/CMU14/ThreeD/ShipWorktops/CMU3DShipWorktopArtdb05eff50120bb7fd613.png

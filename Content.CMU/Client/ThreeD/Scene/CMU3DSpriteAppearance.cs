@@ -6,13 +6,22 @@ namespace Content.Client.CMU14.ThreeD.Scene;
 /// <summary>Use the current source RSI frame without replacing its timing, fade owner or unknown layers.</summary>
 public static class CMU3DSpriteAppearance
 {
+    public static Vector2 RotateOffset(Vector2 local, float entityYaw)
+    {
+        var (sin, cos) = MathF.SinCos(entityYaw);
+        return new Vector2(local.X * cos - local.Y * sin, local.X * sin + local.Y * cos);
+    }
+
     /// <summary>Keep rotating-source support explicit; unknown source rendering still uses the sprite.</summary>
     public static bool SupportsRotation(CMU3DModelPrototype model, bool noRotation, bool snapCardinals,
         bool specialRendering)
     {
         var opening = model.FloorOpening != null || model.CeilingOpening != null;
         if (model.SourceSpriteRotates)
-            return !opening && model.SpriteStates.Count > 0 && !noRotation && !snapCardinals && !specialRendering;
+            return !opening && model.SpriteStates.Count > 0 && !noRotation && !specialRendering &&
+                   snapCardinals == (model.ID.StartsWith("CMU3DMapDeckStand", StringComparison.Ordinal) ||
+                                     model.ID is "CMU3DMapRMCComputerFrameUnfinished" or "CMU3DShipMedbayDispenser" or "CMU3DShipLabDispenser" or "CMU3DShipCellCharger" or "CMU3DShipMicrowave" or "CMU3DShipSmartFridge" or "CMU3DShipPrintCMPosterMissApril35" or "CMU3DMapShipGrinderLarge" or
+                                         "CMU3DMapSkidGenerator");
         return noRotation || opening;
     }
 
@@ -23,9 +32,10 @@ public static class CMU3DSpriteAppearance
         parts = [];
         key = string.Empty;
         if (model.BakedSpriteTint != Color.White || extraVisibleLayer || offset != model.SourceSpriteOffset || scale != Vector2.One || rotation != 0 ||
-            !layer.Visible || !layer.IdentityTransform || layer.Color != Color.White ||
-            model.SourceDirections is not (1 or 4) || directions != model.SourceDirections ||
-            model.SourceDirections == 4 && (model.ReferenceDirection is not (>= 0 and < 4) || model.DirectionalModels.Length != 4) ||
+            !layer.Visible || !layer.IdentityTransform || layer.Color != (model.SourcePinnedFacing ? model.ReferenceTint : Color.White) ||
+            model.SourceDirections is not (1 or 4 or 8) || directions != model.SourceDirections ||
+            directions > 1 && (model.ReferenceDirection == null || model.ReferenceDirection < 0 ||
+                               model.ReferenceDirection >= directions || !model.SourcePinnedFacing && model.DirectionalModels.Length != directions) ||
             string.IsNullOrEmpty(model.ReferenceRsi) || layer.Rsi == null ||
             !CMU3DSourceReference.Matches(layer.Rsi, model.ReferenceRsi) ||
             layer.State == null || model.SpriteStates.Count is < 1 or > 32 ||

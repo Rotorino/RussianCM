@@ -21,6 +21,7 @@ import subprocess
 import struct
 import statistics
 import sys
+import tempfile
 
 
 def render_smoke(gl, program, smoke, native_srgb, uniform_buffers):
@@ -123,11 +124,13 @@ def render_smoke(gl, program, smoke, native_srgb, uniform_buffers):
         upload_texture(atlas_width,atlas_height,bytes(atlas))
         uniform1i(uniform('sceneSurfaces'),3)
         uniform2f(uniform('surfaceAtlasSize'),atlas_width,atlas_height)
-        info = base64.b64decode(smoke['surfaceInformation'], validate=True) if 'surfaceInformation' in smoke else bytes(4096*4)
-        if len(info) != 4096 * 4:
+        info_height = 64  # Model and tile dimensions followed by their packed origins.
+        info = base64.b64decode(smoke['surfaceInformation'], validate=True) if 'surfaceInformation' in smoke else bytes(4096 * 4 * info_height)
+        info_stride = 4096 * 4
+        if len(info) != info_stride * info_height:
             raise RuntimeError('Unexpected actual surface information dimensions.')
         active_texture(0x84C4)
-        upload_texture(4096,1,bytes(info))
+        upload_texture(4096, info_height, b''.join(info[row*info_stride:(row+1)*info_stride] for row in reversed(range(info_height))))
         uniform1i(uniform('sceneSurfaceInfo'),4)
         for name, key in (('cameraOrigin', 'origin'), ('cameraForward', 'forward'), ('cameraRight', 'right'), ('cameraUp', 'up')):
             uniform3f(uniform(name), *smoke[key])
@@ -142,30 +145,52 @@ def render_smoke(gl, program, smoke, native_srgb, uniform_buffers):
         uniform1f(uniform('brightness'), 1)
         uniform1f(uniform('billboardCount'), 0)
         if 'billboard' in smoke:
-            billboard = smoke['billboard']
-            packed = struct.pack('<8H', *(round(v * 1024 + 32768) for v in (billboard.get('x', 0), billboard['y'], billboard.get('z', 1.3), 1, 2,
-                                                                       billboard.get('yaw', 0), billboard.get('tilt', 0), billboard.get('emissive', 0))))
-            slot = billboard.get('slot', 0)
-            columns = 16 if slot >= 64 else 8
-            capacity = columns * columns
+            planes = [smoke['billboard'], *smoke.get('additionalBillboards', [])]
+            last = max(p.get('slot', 0) for p in planes)
+            # CMU14 - Exercise expanded decal atlas slots.
+            # CMU14 prior: columns = 16 if last >= 64 else 8
+            # CMU14 prior: capacity = columns * columns * (2 if last >= 256 else 1)
+            if last >= 1024:
+                raise ValueError("Billboard exceeds the native atlas")
+            if last >= 512:
+                columns = 32
+                capacity = (last // 128 + 1) * 128
+            else:
+                columns = 16 if last >= 64 else 8
+                capacity = columns * columns * (2 if last >= 256 else 1)
             data = bytearray(capacity * 4 * 4)
-            data[slot * 16:slot * 16 + len(packed)] = packed
+            cell_size = smoke.get('spriteCell', 2)
+            atlas_size = columns * cell_size
+            atlas_height = capacity // columns * cell_size
+            atlas = bytearray(atlas_size * atlas_height * 4)
+            for plane in planes:
+                slot = plane.get('slot', 0)
+                pose = (plane.get('x', 0), plane['y'], plane.get('z', 1.3), plane.get('width',1), plane.get('height',2),
+                        plane.get('yaw', 0), plane.get('tilt', 0), plane.get('emissive', 0))
+                data[slot*16:(slot+1)*16] = struct.pack('<8H', *(round(v*1024+32768) for v in pose))
+                alpha = plane.get('alpha', 255)
+                rgb = plane.get('rgb', (0, alpha if plane.get('emissive', 0)<0 else 255, 0))
+                if 'rgbaPixels' in plane:
+                    pixels = plane['rgbaPixels']
+                    assert len(pixels) == cell_size*cell_size*4
+                    for y in range(cell_size):
+                        offset = ((atlas_height-1-slot//columns*cell_size-y)*atlas_size+slot%columns*cell_size)*4
+                        atlas[offset:offset+4*cell_size] = pixels[y*4*cell_size:(y+1)*4*cell_size]
+                    continue
+                for y in range(2):
+                    for x in range(2):
+                        if plane.get('cutout') and x == 1:
+                            continue
+                        offset = ((atlas_height - 1 - (slot // columns) * 2 - y) * atlas_size + (slot % columns) * 2 + x) * 4
+                        atlas[offset:offset + 4] = bytes((*rgb,alpha))
             active_texture(0x84C5)
             upload_texture(capacity * 4, 1, bytes(data))
             uniform2f(uniform('billboardLayout'), columns, capacity * 4)
             uniform1i(uniform('billboardData'), 5)
-            atlas_size = columns * 2
-            atlas = bytearray(atlas_size * atlas_size * 4)
-            for y in range(2):
-                for x in range(2):
-                    if billboard.get('cutout') and x == 1:
-                        continue
-                    offset = ((atlas_size - 1 - (slot // columns) * 2 - y) * atlas_size + (slot % columns) * 2 + x) * 4
-                    atlas[offset:offset + 4] = bytes((0, 255, 0, billboard.get('alpha', 255)))
             active_texture(0x84C6)
-            upload_texture(atlas_size, atlas_size, bytes(atlas))
+            upload_texture(atlas_size, atlas_height, bytes(atlas), 0x8C43 if smoke.get('spriteAtlasSrgb') else 0x8058)
             uniform1i(uniform('spriteAtlas'), 6)
-            uniform1f(uniform('billboardCount'), slot + 1)
+            uniform1f(uniform('billboardCount'), last + 1)
         if smoke.get('darkLight'):
             active_texture(0x84C7)
             upload_texture(1, 1, bytes((0, 0, 0, 255)))
@@ -220,16 +245,29 @@ def render_smoke(gl, program, smoke, native_srgb, uniform_buffers):
             timing.update({'gpuMillisecondsMedian': statistics.median(elapsed), 'gpuMillisecondsMax': max(elapsed),
                            'gpuSamples': len(elapsed)})
         results = []
+        frame = None
+        if len(smoke['samples']) > 32:
+            frame = (ct.c_ubyte * (4*width*height))()
+            read_pixels(0,0,width,height,0x1908,0x1401,frame)
         for sample in smoke['samples']:
-            color = (ct.c_ubyte * 4)()
-            read_pixels(*sample['pixel'], 1, 1, 0x1908, 0x1401, color)
-            rgba = list(color)
+            if frame is None:
+                color = (ct.c_ubyte * 4)()
+                read_pixels(*sample['pixel'], 1, 1, 0x1908, 0x1401, color)
+                rgba = list(color)
+            else:
+                x,y = sample['pixel']
+                assert 0 <= x < width and 0 <= y < height
+                start = 4*(y*width+x)
+                rgba = frame[start:start+4]
             expected = sample['cpuBoxIndex']
             passed = (rgba[0] > 80 and max(rgba[1:3]) < 8) if expected == 1 else (
                 rgba[2] > 80 and max(rgba[:2]) < 8) if expected == 0 else max(rgba[:3]) < 60
             if 'expectedRGB' in sample:
                 passed = all(actual > 80 if wanted else actual < 8
                              for actual,wanted in zip(rgba[:3],sample['expectedRGB']))
+            if 'greenRange' in sample:
+                low,high = sample['greenRange']
+                passed = low <= rgba[1] <= high
             if not passed or rgba[3] != 255:
                 raise RuntimeError(f'GPU/CPU smoke mismatch at {sample["name"]}: CPU box {expected}, GPU RGBA {rgba}')
             results.append({**sample, 'rgba': rgba, 'passed': True})
@@ -249,14 +287,36 @@ def render_smoke(gl, program, smoke, native_srgb, uniform_buffers):
 
 
 def validate(root: Path, powershell: str, sdl_path: Path, benchmark: bool = False,
-             scene_path: Path | None = None, shader: str | None = None) -> dict:
+             scene_path: Path | None = None, shader: str | None = None, stain_order: bool = False,
+             remains_treads: bool = False, hunter_glows: bool = False, cave_boards: bool = False,
+             hunter_pelts: bool = False, fountain_shadows: bool = False, foam_contact: bool = False) -> dict:
     command = [powershell, '-NoLogo', '-NoProfile', '-File',
                str(root / 'Tools/three_d/parse_native_shader.ps1'), '-Root', str(root)]
     if benchmark:
         command.append('-Benchmark')
+    if stain_order:
+        command.append('-StainOrderCheck')
+    if cave_boards:
+        from verify_planet_cave_planks import receiver_boxes
+        command.extend(["-CaveBoards",json.dumps(receiver_boxes())])
+    if remains_treads:
+        from verify_planet_remains_treads import tread_boxes
+        command.extend(['-TreadBoxes',json.dumps(tread_boxes())])
+    if hunter_glows:
+        command.append('-HunterGlows')
+    if hunter_pelts:
+        command.append('-HunterPelts')
     if shader:
         command.extend(['-Shader', shader])
-    process = subprocess.run(command, capture_output=True, text=True, timeout=120)
+    if foam_contact:
+        from verify_planet_native_foam import fixture
+        with tempfile.TemporaryDirectory() as staging:
+            path = Path(staging) / "foam.json"
+            path.write_text(json.dumps(fixture()))
+            command.extend(["-FoamContact", str(path)])
+            process = subprocess.run(command, capture_output=True, text=True, timeout=120)
+    else:
+        process = subprocess.run(command, capture_output=True, text=True, timeout=120)
     if process.returncode:
         raise RuntimeError(f'Robust shader parsing/code generation failed:\n{process.stderr}')
     parsed = json.loads(process.stdout)
@@ -401,15 +461,30 @@ def validate(root: Path, powershell: str, sdl_path: Path, benchmark: bool = Fals
                 late_sprite = dict(parsed['smoke'], name='sprite-beyond-old-budget', billboard={'y': -2, 'slot': 200},
                                    samples=[{'name': 'sprite-beyond-old-budget', 'pixel': [32, 32], 'cpuBoxIndex': 1, 'expectedRGB': (0, 255, 0)}])
                 billboard_smokes.append(render_smoke(gl, program, late_sprite, native_srgb, uniform_buffers))
+                # CMU14 - Exercise expanded decal atlas slots.
+                for slot in (512, 1023):
+                    name = f'dense-decal-atlas-slot-{slot}'
+                    late = dict(parsed['smoke'], name=name, billboard={'y': -2, 'slot': slot},
+                                samples=[{'name': name, 'pixel': [32, 32], 'cpuBoxIndex': 1, 'expectedRGB': (0, 255, 0)}])
+                    billboard_smokes.append(render_smoke(gl, program, late, native_srgb, uniform_buffers))
                 for name, settings, dark in (
                     ('combat-tilted-plane', {'tilt': .785398163}, False),
                     ('combat-emissive-in-darkness', {'emissive': 1}, True),
+                    ('glowshroom-source-in-darkness', {'emissive': -2}, True),
                     ('combat-fade-below-half-alpha', {'alpha': 80}, False),
                 ):
                     scene = dict(parsed['smoke'], name=name, billboard=dict(y=-2, **settings), darkLight=dark,
                                  samples=[{'name': name, 'pixel': [32, 32], 'cpuBoxIndex': 1, 'expectedRGB': (0, 255, 0)}])
                     billboard_smokes.append(render_smoke(gl, program, scene, native_srgb, uniform_buffers))
                 variants[-1]['billboardSmokes'] = billboard_smokes
+                for name, y, alpha, color in (
+                    ('fog-translucent-over-solid', -2, 128, (255, 255, 0)),
+                    ('fog-fully-hidden', -2, 0, (255, 0, 0)),
+                    ('fog-occluded-by-solid', 1, 128, (255, 0, 0)),
+                ):
+                    fog = dict(parsed['smoke'], name=name, billboard=dict(y=y, emissive=-1, alpha=alpha),
+                               samples=[dict(name=name, pixel=[32,32], cpuBoxIndex=1, expectedRGB=color)])
+                    billboard_smokes.append(render_smoke(gl, program, fog, native_srgb, uniform_buffers))
                 ground_sprite = dict(parsed['smoke'], name='ground-sprite',
                                      origin=[0, -2, 2], forward=[0, 0, -1], right=[1, 0, 0], up=[0, 1, 0],
                                      billboard={'y': -2, 'z': .01, 'tilt': -1.570796327, 'cutout': True},
@@ -417,6 +492,90 @@ def validate(root: Path, powershell: str, sdl_path: Path, benchmark: bool = Fals
                                                'expectedRGB': (0, 255, 0)},
                                               {'name': 'transparent-ground-pixel', 'pixel': [39, 32], 'cpuBoxIndex': -1}])
                 variants[-1]['groundSpriteSmoke'] = render_smoke(gl, program, ground_sprite, native_srgb, uniform_buffers)
+                last_page = dict(ground_sprite,name='last-grid-decal-page',
+                                 billboard=dict(ground_sprite['billboard'],slot=511,emissive=-.75))
+                variants[-1]['lastDecalPageSmoke'] = render_smoke(gl, program, last_page, native_srgb, uniform_buffers)
+                crown = parsed['wallStain']
+                crown_cases = []
+                for name, settings, green in (
+                    ('wall-stain-crown', {}, [180,240]),
+                    ('ordinary-stain-under-wall', {'emissive':-1}, [0,8]),
+                    ('stain-from-lower-deck', {'z':-2.99}, [0,8]),
+                ):
+                    case = dict(crown, name=name, billboard={**crown['billboard'], **settings},
+                                samples=[dict(crown['samples'][0], greenRange=green)])
+                    crown_cases.append(render_smoke(gl,program,case,native_srgb,uniform_buffers))
+                variants[-1]['wallStainSmokes'] = crown_cases
+                if hunter_glows:
+                    checks = []
+                    for case in parsed['hunterGlows']:
+                        threshold = max(map(int,case['name'].split('overlap-')[1].split('-')))
+                        for rank in (0,1):
+                            pose = dict(case['billboard'],emissive=-3-rank/256,z=.06)
+                            shot = dict(case,origin=[0,0,2.42],billboard=pose,
+                                        samples=[dict(case['samples'][0],greenRange=[180,240] if rank>=threshold else [0,8])])
+                            checks.append(render_smoke(gl,program,shot,native_srgb,uniform_buffers))
+                    variants[-1]['hunterGlowSmokes'] = checks
+                    later = next(case for case in parsed['hunterGlows'] if case['name'].endswith('overlap-1'))
+                    atlas = bytearray(base64.b64decode(later['surfacePixels']))
+                    for channel in range(3,len(atlas),4):
+                        if atlas[channel]:
+                            atlas[channel] = 65
+                    pose = dict(later['billboard'],emissive=-3,z=.06,alpha=255)
+                    shot = dict(later,origin=[0,0,2.42],billboard=pose,surfacePixels=base64.b64encode(atlas).decode(),
+                                samples=[dict(later['samples'][0],greenRange=[220,228])])
+                    blend = render_smoke(gl,program,shot,native_srgb,uniform_buffers)
+                    red,green,blue,_ = blend['samples'][0]['rgba']
+                    assert 128 <= red <= 141 and blue <= 1,(red,green,blue)
+                    variants[-1]['hunterGlowFractionalCover'] = blend
+                if hunter_pelts:
+                    samples=[]
+                    for case in parsed["hunterPelts"]:
+                        atlas=bytearray(base64.b64decode(case["surfacePixels"]))
+                        for i in range(3,len(atlas),4):
+                            if atlas[i]:
+                                atlas[i]=65
+                        shot=dict(case,origin=[0,0,2.42],surfacePixels=base64.b64encode(atlas).decode(),
+                                  samples=[dict(case["samples"][0],greenRange=[0,255])])
+                        samples.append(render_smoke(gl,program,shot,native_srgb,uniform_buffers)["samples"][0]["rgba"])
+                    (red,green,blue,_),front=samples
+                    assert 120<=red<=145 and 210<=green<=232 and blue<=1 and front[0]<=1 and front[1]>240,samples
+                    variants[-1]["hunterPeltFractionalCover"]=samples
+                if cave_boards:
+                    from verify_planet_cave_planks import native_replay
+                    variants[-1]["caveBoards"] = native_replay(parsed["caveBoards"],
+                        lambda case: render_smoke(gl,program,case,native_srgb,uniform_buffers))
+                if remains_treads:
+                    from verify_planet_remains_treads import native_replay
+                    variants[-1]['remainsTreads'] = native_replay(parsed['remainsTreads'][0],
+                        lambda case: render_smoke(gl,program,case,native_srgb,uniform_buffers))
+                if stain_order:
+                    from verify_planet_stain_order import native_replay
+                    variants[-1]['coincidentStains'] = native_replay(root,parsed['coincidentStainOrder'],parsed['smoke'],
+                        lambda case: render_smoke(gl,program,case,native_srgb,uniform_buffers),native_srgb)
+                actor=dict(ground_sprite['billboard'],slot=255,z=.6,cutout=False,rgb=(0,0,255))
+                front=dict(last_page,name='actor-over-grid-decal-page',additionalBillboards=[actor],
+                           samples=[dict(name='last-actor-occludes-page',pixel=[32,32],cpuBoxIndex=0,expectedRGB=(0,0,255))])
+                variants[-1]['decalActorSmoke']=render_smoke(gl,program,front,native_srgb,uniform_buffers)
+                if fountain_shadows:
+                    from verify_planet_fountains import native_shadows
+                    variants[-1]['fountainShadows'] = native_shadows(ground_sprite,
+                        lambda case: render_smoke(gl,program,case,native_srgb,uniform_buffers))
+                if foam_contact:
+                    from verify_planet_native_foam import replay
+                    variants[-1]['foamTransmission'] = replay(parsed['foamContact'],
+                        lambda case: render_smoke(gl,program,case,native_srgb,uniform_buffers),native_srgb)
+                # The Hunter dirt and grime source texels have maxima of 36, 40 and 59.
+                # Exercise the premultiplied ground-plane pass down to its 12/255 dirt texels.
+                levels=[]
+                for alpha in (0,12,36,40,59,255):
+                    smoke=dict(ground_sprite,name=f'ground-alpha-{alpha}',
+                               billboard=dict(ground_sprite['billboard'],alpha=alpha,emissive=-1),
+                               samples=[dict(name='ground-alpha',pixel=[25,32],cpuBoxIndex=-1,greenRange=[0,255])])
+                    levels.append(render_smoke(gl,program,smoke,native_srgb,uniform_buffers)['samples'][0]['rgba'][1])
+                if levels != sorted(set(levels)):
+                    raise ValueError(f'Ground alpha levels lost in shader output: {levels}')
+                variants[-1]['groundAlphaGreenLevels']=levels
                 dark = dict(parsed['smoke'], name='live-light-darkness', darkLight=True,
                             samples=[{'name': 'dark-lit-surface', 'pixel': [32, 32], 'cpuBoxIndex': 1, 'expectedRGB': [0, 0, 0]}])
                 variants[-1]['lightingSmoke'] = render_smoke(gl, program, dark, native_srgb, uniform_buffers)
@@ -443,17 +602,31 @@ def main():
     parser.add_argument('--powershell', default=shutil.which('pwsh'))
     parser.add_argument('--sdl', type=Path, help='Override the built client SDL3 native library.')
     parser.add_argument('--benchmark', action='store_true', help='Measure the production shader on stacked scenes using GPU timer queries.')
+    parser.add_argument('--stain-order', action='store_true', help='Replay the saved Fort McNeil RSI overlap on the GPU (requires Pillow).')
+    parser.add_argument('--fountain-shadows',action='store_true',help='Replay both original carved fountain cast shadows.')
+    parser.add_argument('--foam-contact',action='store_true',help='Measure native foam transmission above Shiva ash 6.')
+    parser.add_argument('--cave-boards', action='store_true', help='Replay Solaris floor litter at both timber heights.')
+    parser.add_argument('--remains-treads', action='store_true', help='Replay the Bosenmori stair and remains on the GPU.')
+    parser.add_argument('--hunter-glows', action='store_true', help='Replay ordered Hunter platform and unshaded glow overlaps.')
+    parser.add_argument('--hunter-pelts', action='store_true', help='Replay a solid Hunter pelt in front of and behind fractional deck trim.')
     parser.add_argument('--scene', type=Path, help='Benchmark an exported native packed scene fixture.')
     parser.add_argument('--shader', help='Shader source path relative to root, for before/after comparisons.')
     arguments = parser.parse_args()
     if not arguments.powershell:
         parser.error('PowerShell 7 is required; pass --powershell with its executable path.')
+    if arguments.foam_contact and (arguments.benchmark or arguments.scene):
+        parser.error('--foam-contact requires the rendered comparison path')
     machine = platform.machine().lower()
     architecture = 'arm64' if machine in ('arm64', 'aarch64') else 'x64'
     system, name = ('win', 'SDL3.dll') if sys.platform == 'win32' else ('osx', 'libSDL3.0.dylib') if sys.platform == 'darwin' else ('linux', 'libSDL3.so.0')
     sdl = arguments.sdl or arguments.root / f'bin/Content.Client/runtimes/{system}-{architecture}/native/{name}'
-    print(json.dumps(validate(arguments.root.resolve(), arguments.powershell, sdl.resolve(), arguments.benchmark,
-                              arguments.scene, arguments.shader), indent=2))
+    result = validate(arguments.root.resolve(), arguments.powershell, sdl.resolve(), arguments.benchmark,
+                              arguments.scene, arguments.shader, arguments.stain_order, arguments.remains_treads,
+                              arguments.hunter_glows, arguments.cave_boards, arguments.hunter_pelts, arguments.fountain_shadows,
+                              arguments.foam_contact)
+    print(json.dumps(result, indent=2))
+    if arguments.foam_contact and not all(v['foamTransmission']['passed'] for v in result['variants']):
+        raise SystemExit(1)
 
 
 if __name__ == '__main__':

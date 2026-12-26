@@ -134,7 +134,10 @@ def build(rows):
         parts=[]
         for rsi,state,visible,layer in layers:
             if visible:parts.extend(geometry(row,rsi,state))
-        rsi,state,_,_=next((l for l in layers if 'weed' not in l[1] and 'indicator' not in l[1]),layers[0])
+        if kind == 'door':
+            rsi, state, _, _ = next(layer for layer in layers if 'enum.DoorVisualLayers.Base' in layer[3].get('map', ()))
+        else:
+            rsi,state,_,_=next((l for l in layers if 'weed' not in l[1] and 'indicator' not in l[1]),layers[0])
         model=dict(type='cmu3DModel',id='CMU3DHive'+row['id'],label=str(row['name']),status='draft',
                    sourcePrototypes=[row['id']],referencePrototype=row['id'],referenceRsi=inventory.texture_reference(rsi),
                    referenceState=state,placement='floor',groundOffset=[0,0],useEntityRotation=True,parts=parts,

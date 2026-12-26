@@ -1,0 +1,4808 @@
+- type: cmu3DModel
+  id: CMU3DMohawkFlightDeckMidwayCenter
+  label: Midway flight deck Center
+  status: draft
+  sourcePrototypes:
+  - CMUMohawkMidwayMidway6a168ad015
+  referencePrototype: CMUMohawkMidwayMidway6a168ad015
+  referenceRsi: CMU14/Dropships/Mohawk/obj/structures/machinery/midway/controls.rsi
+  referenceState: console
+  referenceDirection: 0
+  sourceDirections: 1
+  sourceSpriteRotates: true
+  sourceSpriteOffset: -0.03125,0.1875
+  groundOffset: 0,0.32
+  rotateGroundOffset: true
+  useEntityRotation: true
+  parts: &id001
+  - label: plinth
+    min: -0.29, -0.12, 0
+    max: 0.29, 0.18, 0.1
+    color: '#323236'
+  - label: housing
+    min: -0.25, -0.08, 0.1
+    max: 0.25, 0.18, 0.41
+    color: '#41434A'
+  - label: instrument fascia
+    min: -0.368421, -0.105, 1.333077
+    max: 0.236842, 0.18, 1.358718
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt072f7e4c5ac8b577aa8e
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: -0.394737, -0.105, 1.204872
+    max: 0.236842, 0.18, 1.333077
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt8d4e903b8cf67f1b3de1
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: 0.236842, -0.105, 1.333077
+    max: 0.368421, 0.18, 1.358718
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArtd3d3ac30aad84c5e0bb4
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: 0.236842, -0.105, 1.204872
+    max: 0.394737, 0.18, 1.333077
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArtd108ddcadc038ba634c1
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: -0.394737, -0.134, 0.692051
+    max: 0.236842, 0.18, 1.204872
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArte6ffdc52a471af4d3519
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: -0.368421, -0.134, 0.66641
+    max: 0.236842, 0.18, 0.692051
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArtda9d4434452352691765
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: -0.157895, -0.134, 0.640769
+    max: 0.157895, 0.18, 0.66641
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt7905015c24f341820419
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: 0.236842, -0.134, 0.692051
+    max: 0.394737, 0.18, 1.204872
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt84853c34dc6076cd05c2
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: 0.236842, -0.134, 0.66641
+    max: 0.368421, 0.18, 0.692051
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArtd3d3ac30aad84c5e0bb4
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: -0.157895, -0.18, 0.41
+    max: 0.157895, 0.18, 0.640769
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt2590d4ba9986ab152d58
+    surfaceAxis: XZ
+  spriteStates:
+    console:
+      frames:
+      - parts: *id001
+      - parts:
+        - label: plinth
+          min: -0.29, -0.12, 0
+          max: 0.29, 0.18, 0.1
+          color: '#323236'
+        - label: housing
+          min: -0.25, -0.08, 0.1
+          max: 0.25, 0.18, 0.41
+          color: '#41434A'
+        - label: instrument fascia
+          min: -0.368421, -0.105, 1.333077
+          max: 0.236842, 0.18, 1.358718
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt072f7e4c5ac8b577aa8e
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.394737, -0.105, 1.204872
+          max: 0.236842, 0.18, 1.333077
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt8d4e903b8cf67f1b3de1
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.236842, -0.105, 1.333077
+          max: 0.368421, 0.18, 1.358718
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArtd3d3ac30aad84c5e0bb4
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.236842, -0.105, 1.204872
+          max: 0.394737, 0.18, 1.333077
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArtd108ddcadc038ba634c1
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.394737, -0.134, 0.692051
+          max: 0.236842, 0.18, 1.204872
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArtb59c45c69328fb61e137
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.368421, -0.134, 0.66641
+          max: 0.236842, 0.18, 0.692051
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArtda9d4434452352691765
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.157895, -0.134, 0.640769
+          max: 0.157895, 0.18, 0.66641
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt7905015c24f341820419
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.236842, -0.134, 0.692051
+          max: 0.394737, 0.18, 1.204872
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt84853c34dc6076cd05c2
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.236842, -0.134, 0.66641
+          max: 0.368421, 0.18, 0.692051
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArtd3d3ac30aad84c5e0bb4
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.157895, -0.18, 0.41
+          max: 0.157895, 0.18, 0.640769
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt2590d4ba9986ab152d58
+          surfaceAxis: XZ
+      - parts:
+        - label: plinth
+          min: -0.29, -0.12, 0
+          max: 0.29, 0.18, 0.1
+          color: '#323236'
+        - label: housing
+          min: -0.25, -0.08, 0.1
+          max: 0.25, 0.18, 0.41
+          color: '#41434A'
+        - label: instrument fascia
+          min: -0.368421, -0.105, 1.333077
+          max: 0.236842, 0.18, 1.358718
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt072f7e4c5ac8b577aa8e
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.394737, -0.105, 1.204872
+          max: 0.236842, 0.18, 1.333077
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt8d4e903b8cf67f1b3de1
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.236842, -0.105, 1.333077
+          max: 0.368421, 0.18, 1.358718
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArtd3d3ac30aad84c5e0bb4
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.236842, -0.105, 1.204872
+          max: 0.394737, 0.18, 1.333077
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArtd108ddcadc038ba634c1
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.394737, -0.134, 0.692051
+          max: 0.236842, 0.18, 1.204872
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt07a7e9a77daba2c1efc3
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.368421, -0.134, 0.66641
+          max: 0.236842, 0.18, 0.692051
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArtda9d4434452352691765
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.157895, -0.134, 0.640769
+          max: 0.157895, 0.18, 0.66641
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt7905015c24f341820419
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.236842, -0.134, 0.692051
+          max: 0.394737, 0.18, 1.204872
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt84853c34dc6076cd05c2
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.236842, -0.134, 0.66641
+          max: 0.368421, 0.18, 0.692051
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArtd3d3ac30aad84c5e0bb4
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.157895, -0.18, 0.41
+          max: 0.157895, 0.18, 0.640769
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt2590d4ba9986ab152d58
+          surfaceAxis: XZ
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+  description: Inferred stepped panel and support. Registered against the inside nose at y=10, behind the saved
+    seats. Painted width at 38 pixels per tile and height at 39 keep all three stations separate.
+- type: cmu3DModel
+  id: CMU3DMohawkFlightDeckMidwayRight
+  label: Midway flight deck Right
+  status: draft
+  sourcePrototypes:
+  - CMUMohawkMidwayDropshipMidway4eef289d79
+  referencePrototype: CMUMohawkMidwayDropshipMidway4eef289d79
+  referenceRsi: CMU14/Dropships/Mohawk/obj/structures/machinery/midway/controls.rsi
+  referenceState: system_monitor
+  referenceDirection: 0
+  sourceDirections: 1
+  sourceSpriteRotates: true
+  sourceSpriteOffset: -0.03125,0.25
+  groundOffset: 0,0.32
+  rotateGroundOffset: true
+  useEntityRotation: true
+  parts: &id002
+  - label: plinth
+    min: -0.29, -0.12, 0
+    max: 0.29, 0.18, 0.1
+    color: '#323236'
+  - label: housing
+    min: -0.25, -0.08, 0.1
+    max: 0.25, 0.18, 0.41
+    color: '#41434A'
+  - label: instrument fascia
+    min: -0.144737, -0.105, 1.204872
+    max: 0.171053, 0.18, 1.230513
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt7a480ea9a4a1983c0d87
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: -0.302632, -0.105, 1.179231
+    max: 0.171053, 0.18, 1.204872
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt4e21830b4bb5e0ebcdec
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: -0.328947, -0.105, 1.15359
+    max: 0.171053, 0.18, 1.179231
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArtfad8cf9b2a4924261d6e
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: -0.355263, -0.105, 1.076667
+    max: 0.171053, 0.18, 1.15359
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArtf41aec15f02277cb1e90
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: 0.171053, -0.105, 1.204872
+    max: 0.25, 0.18, 1.230513
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt58cbdb5e55d9f50a0cba
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: 0.171053, -0.105, 1.076667
+    max: 0.276316, 0.18, 1.204872
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArtf9493fc5c92a6a0f0342
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: -0.355263, -0.134, 1.051026
+    max: 0.171053, 0.18, 1.076667
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArtd124ede85cd56f6ec24b
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: -0.381579, -0.134, 1.025385
+    max: 0.171053, 0.18, 1.051026
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArte7d4fff8e11b811d83a1
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: -0.407895, -0.134, 0.999744
+    max: 0.171053, 0.18, 1.025385
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArte03c2cb8bd6edf9551d0
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: -0.434211, -0.134, 0.974103
+    max: 0.171053, 0.18, 0.999744
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt68b90a50088f3b132d22
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: -0.460526, -0.134, 0.768974
+    max: 0.171053, 0.18, 0.974103
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArtbb1898637fb134ce6530
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: -0.460526, -0.134, 0.743333
+    max: -0.25, 0.18, 0.768974
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt853c1a3ebccd15c046d4
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: -0.460526, -0.134, 0.640769
+    max: -0.276316, 0.18, 0.743333
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt02b77de5aff985ade1f0
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: 0.171053, -0.134, 1.051026
+    max: 0.328947, 0.18, 1.076667
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArta45783d329813c370518
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: 0.171053, -0.134, 1.025385
+    max: 0.355263, 0.18, 1.051026
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArtf60d1825628cb4c9cf37
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: 0.171053, -0.134, 0.999744
+    max: 0.381579, 0.18, 1.025385
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArtd1f4e19365c9754d82be
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: 0.171053, -0.134, 0.974103
+    max: 0.407895, 0.18, 0.999744
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArte16d8626fe41b0f7ecd3
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: 0.171053, -0.134, 0.948462
+    max: 0.434211, 0.18, 0.974103
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt59ba01bcaded136d906f
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: 0.171053, -0.134, 0.794615
+    max: 0.460526, 0.18, 0.948462
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArtf18267190d3e60328174
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: 0.171053, -0.134, 0.768974
+    max: 0.434211, 0.18, 0.794615
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt630617d4cc95349a2443
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: 0.223684, -0.134, 0.743333
+    max: 0.434211, 0.18, 0.768974
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt45d9633b7e09903ebb1a
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: 0.25, -0.134, 0.640769
+    max: 0.434211, 0.18, 0.743333
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArtfc52beb4b1ffa6488e6f
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: -0.460526, -0.18, 0.41
+    max: -0.276316, 0.18, 0.640769
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt936fdd81066342d7ea5c
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: 0.25, -0.18, 0.41
+    max: 0.434211, 0.18, 0.640769
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt50f256658f63021dc7d2
+    surfaceAxis: XZ
+  spriteStates:
+    system_monitor:
+      frames:
+      - parts: *id002
+      - parts:
+        - label: plinth
+          min: -0.29, -0.12, 0
+          max: 0.29, 0.18, 0.1
+          color: '#323236'
+        - label: housing
+          min: -0.25, -0.08, 0.1
+          max: 0.25, 0.18, 0.41
+          color: '#41434A'
+        - label: instrument fascia
+          min: -0.144737, -0.105, 1.204872
+          max: 0.171053, 0.18, 1.230513
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt7a480ea9a4a1983c0d87
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.302632, -0.105, 1.179231
+          max: 0.171053, 0.18, 1.204872
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt4e21830b4bb5e0ebcdec
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.328947, -0.105, 1.15359
+          max: 0.171053, 0.18, 1.179231
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArtfad8cf9b2a4924261d6e
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.355263, -0.105, 1.076667
+          max: 0.171053, 0.18, 1.15359
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt0edff54fda00ce408daa
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.171053, -0.105, 1.204872
+          max: 0.25, 0.18, 1.230513
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt58cbdb5e55d9f50a0cba
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.171053, -0.105, 1.076667
+          max: 0.276316, 0.18, 1.204872
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArtf9493fc5c92a6a0f0342
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.355263, -0.134, 1.051026
+          max: 0.171053, 0.18, 1.076667
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt1cb1b8184c7bfbc4e29e
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.381579, -0.134, 1.025385
+          max: 0.171053, 0.18, 1.051026
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArte7d4fff8e11b811d83a1
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.407895, -0.134, 0.999744
+          max: 0.171053, 0.18, 1.025385
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArte03c2cb8bd6edf9551d0
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.434211, -0.134, 0.974103
+          max: 0.171053, 0.18, 0.999744
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt68b90a50088f3b132d22
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.460526, -0.134, 0.768974
+          max: 0.171053, 0.18, 0.974103
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArtbb1898637fb134ce6530
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.460526, -0.134, 0.743333
+          max: -0.25, 0.18, 0.768974
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt853c1a3ebccd15c046d4
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.460526, -0.134, 0.640769
+          max: -0.276316, 0.18, 0.743333
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt02b77de5aff985ade1f0
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.171053, -0.134, 1.051026
+          max: 0.328947, 0.18, 1.076667
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArta45783d329813c370518
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.171053, -0.134, 1.025385
+          max: 0.355263, 0.18, 1.051026
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArtf60d1825628cb4c9cf37
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.171053, -0.134, 0.999744
+          max: 0.381579, 0.18, 1.025385
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArtd1f4e19365c9754d82be
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.171053, -0.134, 0.974103
+          max: 0.407895, 0.18, 0.999744
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArte16d8626fe41b0f7ecd3
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.171053, -0.134, 0.948462
+          max: 0.434211, 0.18, 0.974103
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt59ba01bcaded136d906f
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.171053, -0.134, 0.794615
+          max: 0.460526, 0.18, 0.948462
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArtf18267190d3e60328174
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.171053, -0.134, 0.768974
+          max: 0.434211, 0.18, 0.794615
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt630617d4cc95349a2443
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.223684, -0.134, 0.743333
+          max: 0.434211, 0.18, 0.768974
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt45d9633b7e09903ebb1a
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.25, -0.134, 0.640769
+          max: 0.434211, 0.18, 0.743333
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArtfc52beb4b1ffa6488e6f
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.460526, -0.18, 0.41
+          max: -0.276316, 0.18, 0.640769
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt936fdd81066342d7ea5c
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.25, -0.18, 0.41
+          max: 0.434211, 0.18, 0.640769
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt50f256658f63021dc7d2
+          surfaceAxis: XZ
+      - parts:
+        - label: plinth
+          min: -0.29, -0.12, 0
+          max: 0.29, 0.18, 0.1
+          color: '#323236'
+        - label: housing
+          min: -0.25, -0.08, 0.1
+          max: 0.25, 0.18, 0.41
+          color: '#41434A'
+        - label: instrument fascia
+          min: -0.144737, -0.105, 1.204872
+          max: 0.171053, 0.18, 1.230513
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt7a480ea9a4a1983c0d87
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.302632, -0.105, 1.179231
+          max: 0.171053, 0.18, 1.204872
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt4e21830b4bb5e0ebcdec
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.328947, -0.105, 1.15359
+          max: 0.171053, 0.18, 1.179231
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArtfad8cf9b2a4924261d6e
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.355263, -0.105, 1.076667
+          max: 0.171053, 0.18, 1.15359
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArtf41aec15f02277cb1e90
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.171053, -0.105, 1.204872
+          max: 0.25, 0.18, 1.230513
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt58cbdb5e55d9f50a0cba
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.171053, -0.105, 1.076667
+          max: 0.276316, 0.18, 1.204872
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArtf9493fc5c92a6a0f0342
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.355263, -0.134, 1.051026
+          max: 0.171053, 0.18, 1.076667
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArtd124ede85cd56f6ec24b
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.381579, -0.134, 1.025385
+          max: 0.171053, 0.18, 1.051026
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArte7d4fff8e11b811d83a1
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.407895, -0.134, 0.999744
+          max: 0.171053, 0.18, 1.025385
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArte03c2cb8bd6edf9551d0
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.434211, -0.134, 0.974103
+          max: 0.171053, 0.18, 0.999744
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt68b90a50088f3b132d22
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.460526, -0.134, 0.768974
+          max: 0.171053, 0.18, 0.974103
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArtbb1898637fb134ce6530
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.460526, -0.134, 0.743333
+          max: -0.25, 0.18, 0.768974
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt853c1a3ebccd15c046d4
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.460526, -0.134, 0.640769
+          max: -0.276316, 0.18, 0.743333
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt02b77de5aff985ade1f0
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.171053, -0.134, 1.051026
+          max: 0.328947, 0.18, 1.076667
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArta45783d329813c370518
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.171053, -0.134, 1.025385
+          max: 0.355263, 0.18, 1.051026
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArtf60d1825628cb4c9cf37
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.171053, -0.134, 0.999744
+          max: 0.381579, 0.18, 1.025385
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArtd1f4e19365c9754d82be
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.171053, -0.134, 0.974103
+          max: 0.407895, 0.18, 0.999744
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArte16d8626fe41b0f7ecd3
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.171053, -0.134, 0.948462
+          max: 0.434211, 0.18, 0.974103
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt59ba01bcaded136d906f
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.171053, -0.134, 0.794615
+          max: 0.460526, 0.18, 0.948462
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArtf18267190d3e60328174
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.171053, -0.134, 0.768974
+          max: 0.434211, 0.18, 0.794615
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt630617d4cc95349a2443
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.223684, -0.134, 0.743333
+          max: 0.434211, 0.18, 0.768974
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt45d9633b7e09903ebb1a
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.25, -0.134, 0.640769
+          max: 0.434211, 0.18, 0.743333
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArtfc52beb4b1ffa6488e6f
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.460526, -0.18, 0.41
+          max: -0.276316, 0.18, 0.640769
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt936fdd81066342d7ea5c
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.25, -0.18, 0.41
+          max: 0.434211, 0.18, 0.640769
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt50f256658f63021dc7d2
+          surfaceAxis: XZ
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+  description: Inferred stepped panel and support. Registered against the inside nose at y=10, behind the saved
+    seats. Painted width at 38 pixels per tile and height at 39 keep all three stations separate.
+- type: cmu3DModel
+  id: CMU3DMohawkFlightDeckMidwayLeft
+  label: Midway flight deck Left
+  status: draft
+  sourcePrototypes:
+  - CMUMohawkMidwayMidwayd883d96d87
+  referencePrototype: CMUMohawkMidwayMidwayd883d96d87
+  referenceRsi: CMU14/Dropships/Mohawk/obj/structures/machinery/midway/controls.rsi
+  referenceState: weapons_console
+  referenceDirection: 0
+  sourceDirections: 1
+  sourceSpriteRotates: true
+  sourceSpriteOffset: 0,0.3125
+  groundOffset: 0,0.32
+  rotateGroundOffset: true
+  useEntityRotation: true
+  parts: &id003
+  - label: plinth
+    min: -0.29, -0.12, 0
+    max: 0.29, 0.18, 0.1
+    color: '#323236'
+  - label: housing
+    min: -0.25, -0.08, 0.1
+    max: 0.25, 0.18, 0.41
+    color: '#41434A'
+  - label: instrument fascia
+    min: -0.236842, -0.105, 1.127949
+    max: 0.157895, 0.18, 1.15359
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt17e6e8e998494138cc97
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: -0.263158, -0.105, 1.102308
+    max: 0.157895, 0.18, 1.127949
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt002692e89db4f24bb651
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: -0.289474, -0.105, 1.076667
+    max: 0.157895, 0.18, 1.102308
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt78526fffa8bacb820ce9
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: -0.342105, -0.105, 1.051026
+    max: 0.157895, 0.18, 1.076667
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArtb80921234557b40262bd
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: -0.368421, -0.105, 1.025385
+    max: 0.157895, 0.18, 1.051026
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArtb78273eef33c439b791a
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: -0.394737, -0.105, 0.999744
+    max: 0.157895, 0.18, 1.025385
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArtcb33ddd0fb1d41476e7c
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: 0.157895, -0.105, 1.127949
+    max: 0.236842, 0.18, 1.15359
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt58cbdb5e55d9f50a0cba
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: 0.157895, -0.105, 1.102308
+    max: 0.263158, 0.18, 1.127949
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt386a1ecbba4a9afd0dad
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: 0.157895, -0.105, 1.076667
+    max: 0.289474, 0.18, 1.102308
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt5af495be8272c799f715
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: 0.157895, -0.105, 1.051026
+    max: 0.342105, 0.18, 1.076667
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArtf7fe97fcacf8479872d8
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: 0.157895, -0.105, 1.025385
+    max: 0.368421, 0.18, 1.051026
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt0150a284cb920c4b37e9
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: 0.157895, -0.105, 0.999744
+    max: 0.394737, 0.18, 1.025385
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArtfef14e7ac70ad12d3ef4
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: -0.421053, -0.134, 0.974103
+    max: 0.157895, 0.18, 0.999744
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArtdd1e06a7d1ce714968f2
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: -0.447368, -0.134, 0.948462
+    max: 0.157895, 0.18, 0.974103
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArtcbff0c260a9234e61d77
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: -0.473684, -0.134, 0.794615
+    max: 0.157895, 0.18, 0.948462
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArtce2d22dcafa0f24845da
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: -0.447368, -0.134, 0.768974
+    max: 0.157895, 0.18, 0.794615
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArtc6263846fff255d48f89
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: -0.447368, -0.134, 0.743333
+    max: -0.236842, 0.18, 0.768974
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt853c1a3ebccd15c046d4
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: -0.447368, -0.134, 0.640769
+    max: -0.263158, 0.18, 0.743333
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArtc25583752601abdca75c
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: 0.157895, -0.134, 0.974103
+    max: 0.421053, 0.18, 0.999744
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArtf1d5560264f4dfd223c6
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: 0.157895, -0.134, 0.948462
+    max: 0.447368, 0.18, 0.974103
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt4f75a64bfaca70082213
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: 0.157895, -0.134, 0.794615
+    max: 0.473684, 0.18, 0.948462
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArtbed122c1192139ebda5d
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: 0.157895, -0.134, 0.768974
+    max: 0.447368, 0.18, 0.794615
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt69317db4957c6265bdf8
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: 0.236842, -0.134, 0.743333
+    max: 0.447368, 0.18, 0.768974
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt45d9633b7e09903ebb1a
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: 0.263158, -0.134, 0.640769
+    max: 0.447368, 0.18, 0.743333
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArtfc52beb4b1ffa6488e6f
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: -0.447368, -0.18, 0.41
+    max: -0.263158, 0.18, 0.640769
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArtb993be71c44aa9dff8e9
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: 0.263158, -0.18, 0.41
+    max: 0.447368, 0.18, 0.640769
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt50f256658f63021dc7d2
+    surfaceAxis: XZ
+  spriteStates:
+    weapons_console:
+      frames:
+      - parts: *id003
+      - parts:
+        - label: plinth
+          min: -0.29, -0.12, 0
+          max: 0.29, 0.18, 0.1
+          color: '#323236'
+        - label: housing
+          min: -0.25, -0.08, 0.1
+          max: 0.25, 0.18, 0.41
+          color: '#41434A'
+        - label: instrument fascia
+          min: -0.236842, -0.105, 1.127949
+          max: 0.157895, 0.18, 1.15359
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt17e6e8e998494138cc97
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.263158, -0.105, 1.102308
+          max: 0.157895, 0.18, 1.127949
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt002692e89db4f24bb651
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.289474, -0.105, 1.076667
+          max: 0.157895, 0.18, 1.102308
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt78526fffa8bacb820ce9
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.342105, -0.105, 1.051026
+          max: 0.157895, 0.18, 1.076667
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArtc7643a2028755247a6f7
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.368421, -0.105, 1.025385
+          max: 0.157895, 0.18, 1.051026
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt99e6c1c534a04c418888
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.394737, -0.105, 0.999744
+          max: 0.157895, 0.18, 1.025385
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt8fb1828e697e06ff7b01
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.157895, -0.105, 1.127949
+          max: 0.236842, 0.18, 1.15359
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt58cbdb5e55d9f50a0cba
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.157895, -0.105, 1.102308
+          max: 0.263158, 0.18, 1.127949
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt386a1ecbba4a9afd0dad
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.157895, -0.105, 1.076667
+          max: 0.289474, 0.18, 1.102308
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt5af495be8272c799f715
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.157895, -0.105, 1.051026
+          max: 0.342105, 0.18, 1.076667
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt31213d6dd852ab130e4e
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.157895, -0.105, 1.025385
+          max: 0.368421, 0.18, 1.051026
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt3da04587ecbc368c81f5
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.157895, -0.105, 0.999744
+          max: 0.394737, 0.18, 1.025385
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt7f96f9e7205e7dbcce8e
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.421053, -0.134, 0.974103
+          max: 0.157895, 0.18, 0.999744
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArtdcd9641d3b8712aa4d6f
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.447368, -0.134, 0.948462
+          max: 0.157895, 0.18, 0.974103
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt618137c016416aafea71
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.473684, -0.134, 0.794615
+          max: 0.157895, 0.18, 0.948462
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArtce2d22dcafa0f24845da
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.447368, -0.134, 0.768974
+          max: 0.157895, 0.18, 0.794615
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArtc6263846fff255d48f89
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.447368, -0.134, 0.743333
+          max: -0.236842, 0.18, 0.768974
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt853c1a3ebccd15c046d4
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.447368, -0.134, 0.640769
+          max: -0.263158, 0.18, 0.743333
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArtc25583752601abdca75c
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.157895, -0.134, 0.974103
+          max: 0.421053, 0.18, 0.999744
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt8342c8339c8c08ed6f80
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.157895, -0.134, 0.948462
+          max: 0.447368, 0.18, 0.974103
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt470d1ef762d7152fdc23
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.157895, -0.134, 0.794615
+          max: 0.473684, 0.18, 0.948462
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArtbed122c1192139ebda5d
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.157895, -0.134, 0.768974
+          max: 0.447368, 0.18, 0.794615
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt69317db4957c6265bdf8
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.236842, -0.134, 0.743333
+          max: 0.447368, 0.18, 0.768974
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt45d9633b7e09903ebb1a
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.263158, -0.134, 0.640769
+          max: 0.447368, 0.18, 0.743333
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArtfc52beb4b1ffa6488e6f
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.447368, -0.18, 0.41
+          max: -0.263158, 0.18, 0.640769
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArtb993be71c44aa9dff8e9
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.263158, -0.18, 0.41
+          max: 0.447368, 0.18, 0.640769
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt50f256658f63021dc7d2
+          surfaceAxis: XZ
+      - parts:
+        - label: plinth
+          min: -0.29, -0.12, 0
+          max: 0.29, 0.18, 0.1
+          color: '#323236'
+        - label: housing
+          min: -0.25, -0.08, 0.1
+          max: 0.25, 0.18, 0.41
+          color: '#41434A'
+        - label: instrument fascia
+          min: -0.236842, -0.105, 1.127949
+          max: 0.157895, 0.18, 1.15359
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt17e6e8e998494138cc97
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.263158, -0.105, 1.102308
+          max: 0.157895, 0.18, 1.127949
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt002692e89db4f24bb651
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.289474, -0.105, 1.076667
+          max: 0.157895, 0.18, 1.102308
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt78526fffa8bacb820ce9
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.342105, -0.105, 1.051026
+          max: 0.157895, 0.18, 1.076667
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArtc7643a2028755247a6f7
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.368421, -0.105, 1.025385
+          max: 0.157895, 0.18, 1.051026
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArtb0f101635125680997fe
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.394737, -0.105, 0.999744
+          max: 0.157895, 0.18, 1.025385
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt30788f88fb57bc7baf33
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.157895, -0.105, 1.127949
+          max: 0.236842, 0.18, 1.15359
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt58cbdb5e55d9f50a0cba
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.157895, -0.105, 1.102308
+          max: 0.263158, 0.18, 1.127949
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt386a1ecbba4a9afd0dad
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.157895, -0.105, 1.076667
+          max: 0.289474, 0.18, 1.102308
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt5af495be8272c799f715
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.157895, -0.105, 1.051026
+          max: 0.342105, 0.18, 1.076667
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt31213d6dd852ab130e4e
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.157895, -0.105, 1.025385
+          max: 0.368421, 0.18, 1.051026
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt3da04587ecbc368c81f5
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.157895, -0.105, 0.999744
+          max: 0.394737, 0.18, 1.025385
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt7f96f9e7205e7dbcce8e
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.421053, -0.134, 0.974103
+          max: 0.157895, 0.18, 0.999744
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArtb201918c2c19ef70b03c
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.447368, -0.134, 0.948462
+          max: 0.157895, 0.18, 0.974103
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt1d9e9887144b62982087
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.473684, -0.134, 0.794615
+          max: 0.157895, 0.18, 0.948462
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArtce2d22dcafa0f24845da
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.447368, -0.134, 0.768974
+          max: 0.157895, 0.18, 0.794615
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArtc6263846fff255d48f89
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.447368, -0.134, 0.743333
+          max: -0.236842, 0.18, 0.768974
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt853c1a3ebccd15c046d4
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.447368, -0.134, 0.640769
+          max: -0.263158, 0.18, 0.743333
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArtc25583752601abdca75c
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.157895, -0.134, 0.974103
+          max: 0.421053, 0.18, 0.999744
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt8342c8339c8c08ed6f80
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.157895, -0.134, 0.948462
+          max: 0.447368, 0.18, 0.974103
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt470d1ef762d7152fdc23
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.157895, -0.134, 0.794615
+          max: 0.473684, 0.18, 0.948462
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArtbed122c1192139ebda5d
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.157895, -0.134, 0.768974
+          max: 0.447368, 0.18, 0.794615
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt69317db4957c6265bdf8
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.236842, -0.134, 0.743333
+          max: 0.447368, 0.18, 0.768974
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt45d9633b7e09903ebb1a
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.263158, -0.134, 0.640769
+          max: 0.447368, 0.18, 0.743333
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArtfc52beb4b1ffa6488e6f
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.447368, -0.18, 0.41
+          max: -0.263158, 0.18, 0.640769
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArtb993be71c44aa9dff8e9
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.263158, -0.18, 0.41
+          max: 0.447368, 0.18, 0.640769
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt50f256658f63021dc7d2
+          surfaceAxis: XZ
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+  description: Inferred stepped panel and support. Registered against the inside nose at y=10, behind the saved
+    seats. Painted width at 38 pixels per tile and height at 39 keep all three stations separate.
+- type: cmu3DModel
+  id: CMU3DMohawkFlightDeckMohawkNavyCenterLow
+  label: MohawkNavy flight deck CenterLow
+  status: draft
+  sourcePrototypes:
+  - CMUMohawkOmahaNavyOmahac853dc36ee
+  referencePrototype: CMUMohawkOmahaNavyOmahac853dc36ee
+  referenceRsi: CMU14/Dropships/Mohawk/obj/structures/machinery/mohawk_navy/controls.rsi
+  referenceState: console
+  referenceDirection: 0
+  sourceDirections: 1
+  sourceSpriteRotates: true
+  sourceSpriteOffset: -0.03125,0.0625
+  groundOffset: 0,0.32
+  rotateGroundOffset: true
+  useEntityRotation: true
+  parts: &id004
+  - label: plinth
+    min: -0.29, -0.12, 0
+    max: 0.29, 0.18, 0.1
+    color: '#323236'
+  - label: housing
+    min: -0.25, -0.08, 0.1
+    max: 0.25, 0.18, 0.41
+    color: '#41434A'
+  - label: instrument fascia
+    min: -0.368421, -0.105, 1.333077
+    max: 0.236842, 0.18, 1.358718
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArtf08f05557df1130ffb11
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: -0.394737, -0.105, 1.204872
+    max: 0.236842, 0.18, 1.333077
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt2f4ec675a97412480d53
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: 0.236842, -0.105, 1.333077
+    max: 0.368421, 0.18, 1.358718
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt0b254de09656cb867b94
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: 0.236842, -0.105, 1.204872
+    max: 0.394737, 0.18, 1.333077
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt08b26da3a229294b2114
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: -0.394737, -0.134, 0.692051
+    max: 0.236842, 0.18, 1.204872
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt17abb24b301aa509e6ac
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: -0.368421, -0.134, 0.66641
+    max: 0.236842, 0.18, 0.692051
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArtd8db1cfc6e9e2a31a053
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: -0.157895, -0.134, 0.640769
+    max: 0.157895, 0.18, 0.66641
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt48056b6c8d358b101266
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: 0.236842, -0.134, 0.692051
+    max: 0.394737, 0.18, 1.204872
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt8dd5498efa9c670a435f
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: 0.236842, -0.134, 0.66641
+    max: 0.368421, 0.18, 0.692051
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt0b254de09656cb867b94
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: -0.157895, -0.18, 0.41
+    max: 0.157895, 0.18, 0.640769
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt49c753b77f5b0aa74d54
+    surfaceAxis: XZ
+  spriteStates:
+    console:
+      frames:
+      - parts: *id004
+      - parts:
+        - label: plinth
+          min: -0.29, -0.12, 0
+          max: 0.29, 0.18, 0.1
+          color: '#323236'
+        - label: housing
+          min: -0.25, -0.08, 0.1
+          max: 0.25, 0.18, 0.41
+          color: '#41434A'
+        - label: instrument fascia
+          min: -0.368421, -0.105, 1.333077
+          max: 0.236842, 0.18, 1.358718
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArtf08f05557df1130ffb11
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.394737, -0.105, 1.204872
+          max: 0.236842, 0.18, 1.333077
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt2f4ec675a97412480d53
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.236842, -0.105, 1.333077
+          max: 0.368421, 0.18, 1.358718
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt0b254de09656cb867b94
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.236842, -0.105, 1.204872
+          max: 0.394737, 0.18, 1.333077
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt08b26da3a229294b2114
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.394737, -0.134, 0.692051
+          max: 0.236842, 0.18, 1.204872
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt7b0d9a5e2f4025003e36
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.368421, -0.134, 0.66641
+          max: 0.236842, 0.18, 0.692051
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArtd8db1cfc6e9e2a31a053
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.157895, -0.134, 0.640769
+          max: 0.157895, 0.18, 0.66641
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt48056b6c8d358b101266
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.236842, -0.134, 0.692051
+          max: 0.394737, 0.18, 1.204872
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt8dd5498efa9c670a435f
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.236842, -0.134, 0.66641
+          max: 0.368421, 0.18, 0.692051
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt0b254de09656cb867b94
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.157895, -0.18, 0.41
+          max: 0.157895, 0.18, 0.640769
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt49c753b77f5b0aa74d54
+          surfaceAxis: XZ
+      - parts:
+        - label: plinth
+          min: -0.29, -0.12, 0
+          max: 0.29, 0.18, 0.1
+          color: '#323236'
+        - label: housing
+          min: -0.25, -0.08, 0.1
+          max: 0.25, 0.18, 0.41
+          color: '#41434A'
+        - label: instrument fascia
+          min: -0.368421, -0.105, 1.333077
+          max: 0.236842, 0.18, 1.358718
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArtf08f05557df1130ffb11
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.394737, -0.105, 1.204872
+          max: 0.236842, 0.18, 1.333077
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt2f4ec675a97412480d53
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.236842, -0.105, 1.333077
+          max: 0.368421, 0.18, 1.358718
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt0b254de09656cb867b94
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.236842, -0.105, 1.204872
+          max: 0.394737, 0.18, 1.333077
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt08b26da3a229294b2114
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.394737, -0.134, 0.692051
+          max: 0.236842, 0.18, 1.204872
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt9b92943e94a117aab589
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.368421, -0.134, 0.66641
+          max: 0.236842, 0.18, 0.692051
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArtd8db1cfc6e9e2a31a053
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.157895, -0.134, 0.640769
+          max: 0.157895, 0.18, 0.66641
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt48056b6c8d358b101266
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.236842, -0.134, 0.692051
+          max: 0.394737, 0.18, 1.204872
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt8dd5498efa9c670a435f
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.236842, -0.134, 0.66641
+          max: 0.368421, 0.18, 0.692051
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt0b254de09656cb867b94
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.157895, -0.18, 0.41
+          max: 0.157895, 0.18, 0.640769
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt49c753b77f5b0aa74d54
+          surfaceAxis: XZ
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+  description: Inferred stepped panel and support. Registered against the inside nose at y=10, behind the saved
+    seats. Painted width at 38 pixels per tile and height at 39 keep all three stations separate.
+- type: cmu3DModel
+  id: CMU3DMohawkFlightDeckMohawkNavyCenter
+  label: MohawkNavy flight deck Center
+  status: draft
+  sourcePrototypes:
+  - CMUMohawkMidwayNavyMidway6a168ad015
+  referencePrototype: CMUMohawkMidwayNavyMidway6a168ad015
+  referenceRsi: CMU14/Dropships/Mohawk/obj/structures/machinery/mohawk_navy/controls.rsi
+  referenceState: console
+  referenceDirection: 0
+  sourceDirections: 1
+  sourceSpriteRotates: true
+  sourceSpriteOffset: -0.03125,0.1875
+  groundOffset: 0,0.32
+  rotateGroundOffset: true
+  useEntityRotation: true
+  parts: &id005
+  - label: plinth
+    min: -0.29, -0.12, 0
+    max: 0.29, 0.18, 0.1
+    color: '#323236'
+  - label: housing
+    min: -0.25, -0.08, 0.1
+    max: 0.25, 0.18, 0.41
+    color: '#41434A'
+  - label: instrument fascia
+    min: -0.368421, -0.105, 1.333077
+    max: 0.236842, 0.18, 1.358718
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArtf08f05557df1130ffb11
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: -0.394737, -0.105, 1.204872
+    max: 0.236842, 0.18, 1.333077
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt2f4ec675a97412480d53
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: 0.236842, -0.105, 1.333077
+    max: 0.368421, 0.18, 1.358718
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt0b254de09656cb867b94
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: 0.236842, -0.105, 1.204872
+    max: 0.394737, 0.18, 1.333077
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt08b26da3a229294b2114
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: -0.394737, -0.134, 0.692051
+    max: 0.236842, 0.18, 1.204872
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt17abb24b301aa509e6ac
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: -0.368421, -0.134, 0.66641
+    max: 0.236842, 0.18, 0.692051
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArtd8db1cfc6e9e2a31a053
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: -0.157895, -0.134, 0.640769
+    max: 0.157895, 0.18, 0.66641
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt48056b6c8d358b101266
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: 0.236842, -0.134, 0.692051
+    max: 0.394737, 0.18, 1.204872
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt8dd5498efa9c670a435f
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: 0.236842, -0.134, 0.66641
+    max: 0.368421, 0.18, 0.692051
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt0b254de09656cb867b94
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: -0.157895, -0.18, 0.41
+    max: 0.157895, 0.18, 0.640769
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt49c753b77f5b0aa74d54
+    surfaceAxis: XZ
+  spriteStates:
+    console:
+      frames:
+      - parts: *id005
+      - parts:
+        - label: plinth
+          min: -0.29, -0.12, 0
+          max: 0.29, 0.18, 0.1
+          color: '#323236'
+        - label: housing
+          min: -0.25, -0.08, 0.1
+          max: 0.25, 0.18, 0.41
+          color: '#41434A'
+        - label: instrument fascia
+          min: -0.368421, -0.105, 1.333077
+          max: 0.236842, 0.18, 1.358718
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArtf08f05557df1130ffb11
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.394737, -0.105, 1.204872
+          max: 0.236842, 0.18, 1.333077
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt2f4ec675a97412480d53
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.236842, -0.105, 1.333077
+          max: 0.368421, 0.18, 1.358718
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt0b254de09656cb867b94
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.236842, -0.105, 1.204872
+          max: 0.394737, 0.18, 1.333077
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt08b26da3a229294b2114
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.394737, -0.134, 0.692051
+          max: 0.236842, 0.18, 1.204872
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt7b0d9a5e2f4025003e36
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.368421, -0.134, 0.66641
+          max: 0.236842, 0.18, 0.692051
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArtd8db1cfc6e9e2a31a053
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.157895, -0.134, 0.640769
+          max: 0.157895, 0.18, 0.66641
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt48056b6c8d358b101266
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.236842, -0.134, 0.692051
+          max: 0.394737, 0.18, 1.204872
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt8dd5498efa9c670a435f
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.236842, -0.134, 0.66641
+          max: 0.368421, 0.18, 0.692051
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt0b254de09656cb867b94
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.157895, -0.18, 0.41
+          max: 0.157895, 0.18, 0.640769
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt49c753b77f5b0aa74d54
+          surfaceAxis: XZ
+      - parts:
+        - label: plinth
+          min: -0.29, -0.12, 0
+          max: 0.29, 0.18, 0.1
+          color: '#323236'
+        - label: housing
+          min: -0.25, -0.08, 0.1
+          max: 0.25, 0.18, 0.41
+          color: '#41434A'
+        - label: instrument fascia
+          min: -0.368421, -0.105, 1.333077
+          max: 0.236842, 0.18, 1.358718
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArtf08f05557df1130ffb11
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.394737, -0.105, 1.204872
+          max: 0.236842, 0.18, 1.333077
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt2f4ec675a97412480d53
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.236842, -0.105, 1.333077
+          max: 0.368421, 0.18, 1.358718
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt0b254de09656cb867b94
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.236842, -0.105, 1.204872
+          max: 0.394737, 0.18, 1.333077
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt08b26da3a229294b2114
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.394737, -0.134, 0.692051
+          max: 0.236842, 0.18, 1.204872
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt9b92943e94a117aab589
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.368421, -0.134, 0.66641
+          max: 0.236842, 0.18, 0.692051
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArtd8db1cfc6e9e2a31a053
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.157895, -0.134, 0.640769
+          max: 0.157895, 0.18, 0.66641
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt48056b6c8d358b101266
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.236842, -0.134, 0.692051
+          max: 0.394737, 0.18, 1.204872
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt8dd5498efa9c670a435f
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.236842, -0.134, 0.66641
+          max: 0.368421, 0.18, 0.692051
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt0b254de09656cb867b94
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.157895, -0.18, 0.41
+          max: 0.157895, 0.18, 0.640769
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt49c753b77f5b0aa74d54
+          surfaceAxis: XZ
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+  description: Inferred stepped panel and support. Registered against the inside nose at y=10, behind the saved
+    seats. Painted width at 38 pixels per tile and height at 39 keep all three stations separate.
+- type: cmu3DModel
+  id: CMU3DMohawkFlightDeckMohawkNavyRight
+  label: MohawkNavy flight deck Right
+  status: draft
+  sourcePrototypes:
+  - CMUMohawkMidwayNavyDropshipMidway4eef289d79
+  - CMUMohawkOmahaNavyDropshipOmahab722f7bee0
+  referencePrototype: CMUMohawkMidwayNavyDropshipMidway4eef289d79
+  referenceRsi: CMU14/Dropships/Mohawk/obj/structures/machinery/mohawk_navy/controls.rsi
+  referenceState: system_monitor
+  referenceDirection: 0
+  sourceDirections: 1
+  sourceSpriteRotates: true
+  sourceSpriteOffset: -0.03125,0.25
+  groundOffset: 0,0.32
+  rotateGroundOffset: true
+  useEntityRotation: true
+  parts: &id006
+  - label: plinth
+    min: -0.29, -0.12, 0
+    max: 0.29, 0.18, 0.1
+    color: '#323236'
+  - label: housing
+    min: -0.25, -0.08, 0.1
+    max: 0.25, 0.18, 0.41
+    color: '#41434A'
+  - label: instrument fascia
+    min: -0.144737, -0.105, 1.204872
+    max: 0.171053, 0.18, 1.230513
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt9662ac6ca57fe2d09741
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: -0.302632, -0.105, 1.179231
+    max: 0.171053, 0.18, 1.204872
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt4204fde5382820a28542
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: -0.328947, -0.105, 1.15359
+    max: 0.171053, 0.18, 1.179231
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArtbecfff5020ceb99fa456
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: -0.355263, -0.105, 1.076667
+    max: 0.171053, 0.18, 1.15359
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArtd150ed60cf15f7427c46
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: 0.171053, -0.105, 1.204872
+    max: 0.25, 0.18, 1.230513
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt00cf5d3e87b34c0c338f
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: 0.171053, -0.105, 1.076667
+    max: 0.276316, 0.18, 1.204872
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt3202d52922e9b61ac30b
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: -0.355263, -0.134, 1.051026
+    max: 0.171053, 0.18, 1.076667
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArtded8bff8862ba7a11f15
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: -0.381579, -0.134, 1.025385
+    max: 0.171053, 0.18, 1.051026
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt7b5501bac0cdbd190c97
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: -0.407895, -0.134, 0.999744
+    max: 0.171053, 0.18, 1.025385
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArtfc20df6b83fb69611f81
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: -0.434211, -0.134, 0.974103
+    max: 0.171053, 0.18, 0.999744
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt412ab3fb29508eed3d4a
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: -0.460526, -0.134, 0.768974
+    max: 0.171053, 0.18, 0.974103
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt0f869bca20419bcbb22b
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: -0.460526, -0.134, 0.743333
+    max: -0.25, 0.18, 0.768974
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt2cc165a59249eda16480
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: -0.460526, -0.134, 0.640769
+    max: -0.276316, 0.18, 0.743333
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArtfe07304c0a1d1a923cc8
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: 0.171053, -0.134, 1.051026
+    max: 0.328947, 0.18, 1.076667
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt303ff01bdfe674044422
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: 0.171053, -0.134, 1.025385
+    max: 0.355263, 0.18, 1.051026
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArtaaad70cb37b763da9aa3
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: 0.171053, -0.134, 0.999744
+    max: 0.381579, 0.18, 1.025385
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt23474ac79da812d9fdba
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: 0.171053, -0.134, 0.974103
+    max: 0.407895, 0.18, 0.999744
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt43ee1fb6f1f26182aafe
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: 0.171053, -0.134, 0.948462
+    max: 0.434211, 0.18, 0.974103
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArtf19215a89a244f73f610
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: 0.171053, -0.134, 0.794615
+    max: 0.460526, 0.18, 0.948462
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt23656b125c6d40589192
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: 0.171053, -0.134, 0.768974
+    max: 0.434211, 0.18, 0.794615
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt7a03d9f131b492423da8
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: 0.223684, -0.134, 0.743333
+    max: 0.434211, 0.18, 0.768974
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt30bd60e24e4f7167f7b6
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: 0.25, -0.134, 0.640769
+    max: 0.434211, 0.18, 0.743333
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt399304a4cf521561dbfe
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: -0.460526, -0.18, 0.41
+    max: -0.276316, 0.18, 0.640769
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt593026c45aef0cbefbc5
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: 0.25, -0.18, 0.41
+    max: 0.434211, 0.18, 0.640769
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArtdb05c71fffb554a05d32
+    surfaceAxis: XZ
+  spriteStates:
+    system_monitor:
+      frames:
+      - parts: *id006
+      - parts:
+        - label: plinth
+          min: -0.29, -0.12, 0
+          max: 0.29, 0.18, 0.1
+          color: '#323236'
+        - label: housing
+          min: -0.25, -0.08, 0.1
+          max: 0.25, 0.18, 0.41
+          color: '#41434A'
+        - label: instrument fascia
+          min: -0.144737, -0.105, 1.204872
+          max: 0.171053, 0.18, 1.230513
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt9662ac6ca57fe2d09741
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.302632, -0.105, 1.179231
+          max: 0.171053, 0.18, 1.204872
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt4204fde5382820a28542
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.328947, -0.105, 1.15359
+          max: 0.171053, 0.18, 1.179231
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArtbecfff5020ceb99fa456
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.355263, -0.105, 1.076667
+          max: 0.171053, 0.18, 1.15359
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt2ac9d29d12c55a049fbd
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.171053, -0.105, 1.204872
+          max: 0.25, 0.18, 1.230513
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt00cf5d3e87b34c0c338f
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.171053, -0.105, 1.076667
+          max: 0.276316, 0.18, 1.204872
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt3202d52922e9b61ac30b
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.355263, -0.134, 1.051026
+          max: 0.171053, 0.18, 1.076667
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArtded8bff8862ba7a11f15
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.381579, -0.134, 1.025385
+          max: 0.171053, 0.18, 1.051026
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt7b5501bac0cdbd190c97
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.407895, -0.134, 0.999744
+          max: 0.171053, 0.18, 1.025385
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArtfc20df6b83fb69611f81
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.434211, -0.134, 0.974103
+          max: 0.171053, 0.18, 0.999744
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt412ab3fb29508eed3d4a
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.460526, -0.134, 0.768974
+          max: 0.171053, 0.18, 0.974103
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt0f869bca20419bcbb22b
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.460526, -0.134, 0.743333
+          max: -0.25, 0.18, 0.768974
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt2cc165a59249eda16480
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.460526, -0.134, 0.640769
+          max: -0.276316, 0.18, 0.743333
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArtfe07304c0a1d1a923cc8
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.171053, -0.134, 1.051026
+          max: 0.328947, 0.18, 1.076667
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt303ff01bdfe674044422
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.171053, -0.134, 1.025385
+          max: 0.355263, 0.18, 1.051026
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArtaaad70cb37b763da9aa3
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.171053, -0.134, 0.999744
+          max: 0.381579, 0.18, 1.025385
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt23474ac79da812d9fdba
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.171053, -0.134, 0.974103
+          max: 0.407895, 0.18, 0.999744
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt43ee1fb6f1f26182aafe
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.171053, -0.134, 0.948462
+          max: 0.434211, 0.18, 0.974103
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArtf19215a89a244f73f610
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.171053, -0.134, 0.794615
+          max: 0.460526, 0.18, 0.948462
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt23656b125c6d40589192
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.171053, -0.134, 0.768974
+          max: 0.434211, 0.18, 0.794615
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt7a03d9f131b492423da8
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.223684, -0.134, 0.743333
+          max: 0.434211, 0.18, 0.768974
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt30bd60e24e4f7167f7b6
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.25, -0.134, 0.640769
+          max: 0.434211, 0.18, 0.743333
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt399304a4cf521561dbfe
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.460526, -0.18, 0.41
+          max: -0.276316, 0.18, 0.640769
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt593026c45aef0cbefbc5
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.25, -0.18, 0.41
+          max: 0.434211, 0.18, 0.640769
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArtdb05c71fffb554a05d32
+          surfaceAxis: XZ
+      - parts:
+        - label: plinth
+          min: -0.29, -0.12, 0
+          max: 0.29, 0.18, 0.1
+          color: '#323236'
+        - label: housing
+          min: -0.25, -0.08, 0.1
+          max: 0.25, 0.18, 0.41
+          color: '#41434A'
+        - label: instrument fascia
+          min: -0.144737, -0.105, 1.204872
+          max: 0.171053, 0.18, 1.230513
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt9662ac6ca57fe2d09741
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.302632, -0.105, 1.179231
+          max: 0.171053, 0.18, 1.204872
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt4204fde5382820a28542
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.328947, -0.105, 1.15359
+          max: 0.171053, 0.18, 1.179231
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArtbecfff5020ceb99fa456
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.355263, -0.105, 1.076667
+          max: 0.171053, 0.18, 1.15359
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt3527767a0d2ab50634cd
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.171053, -0.105, 1.204872
+          max: 0.25, 0.18, 1.230513
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt00cf5d3e87b34c0c338f
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.171053, -0.105, 1.076667
+          max: 0.276316, 0.18, 1.204872
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt3202d52922e9b61ac30b
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.355263, -0.134, 1.051026
+          max: 0.171053, 0.18, 1.076667
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt42b6c02472a893b8af1f
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.381579, -0.134, 1.025385
+          max: 0.171053, 0.18, 1.051026
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt7b5501bac0cdbd190c97
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.407895, -0.134, 0.999744
+          max: 0.171053, 0.18, 1.025385
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArtfc20df6b83fb69611f81
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.434211, -0.134, 0.974103
+          max: 0.171053, 0.18, 0.999744
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt412ab3fb29508eed3d4a
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.460526, -0.134, 0.768974
+          max: 0.171053, 0.18, 0.974103
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt0f869bca20419bcbb22b
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.460526, -0.134, 0.743333
+          max: -0.25, 0.18, 0.768974
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt2cc165a59249eda16480
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.460526, -0.134, 0.640769
+          max: -0.276316, 0.18, 0.743333
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArtfe07304c0a1d1a923cc8
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.171053, -0.134, 1.051026
+          max: 0.328947, 0.18, 1.076667
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt303ff01bdfe674044422
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.171053, -0.134, 1.025385
+          max: 0.355263, 0.18, 1.051026
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArtaaad70cb37b763da9aa3
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.171053, -0.134, 0.999744
+          max: 0.381579, 0.18, 1.025385
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt23474ac79da812d9fdba
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.171053, -0.134, 0.974103
+          max: 0.407895, 0.18, 0.999744
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt43ee1fb6f1f26182aafe
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.171053, -0.134, 0.948462
+          max: 0.434211, 0.18, 0.974103
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArtf19215a89a244f73f610
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.171053, -0.134, 0.794615
+          max: 0.460526, 0.18, 0.948462
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt23656b125c6d40589192
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.171053, -0.134, 0.768974
+          max: 0.434211, 0.18, 0.794615
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt7a03d9f131b492423da8
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.223684, -0.134, 0.743333
+          max: 0.434211, 0.18, 0.768974
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt30bd60e24e4f7167f7b6
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.25, -0.134, 0.640769
+          max: 0.434211, 0.18, 0.743333
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt399304a4cf521561dbfe
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.460526, -0.18, 0.41
+          max: -0.276316, 0.18, 0.640769
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt593026c45aef0cbefbc5
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.25, -0.18, 0.41
+          max: 0.434211, 0.18, 0.640769
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArtdb05c71fffb554a05d32
+          surfaceAxis: XZ
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+  description: Inferred stepped panel and support. Registered against the inside nose at y=10, behind the saved
+    seats. Painted width at 38 pixels per tile and height at 39 keep all three stations separate.
+- type: cmu3DModel
+  id: CMU3DMohawkFlightDeckMohawkNavyLeft
+  label: MohawkNavy flight deck Left
+  status: draft
+  sourcePrototypes:
+  - CMUMohawkMidwayNavyMidwayd883d96d87
+  - CMUMohawkOmahaNavyOmaha48279cda78
+  referencePrototype: CMUMohawkMidwayNavyMidwayd883d96d87
+  referenceRsi: CMU14/Dropships/Mohawk/obj/structures/machinery/mohawk_navy/controls.rsi
+  referenceState: weapons_console
+  referenceDirection: 0
+  sourceDirections: 1
+  sourceSpriteRotates: true
+  sourceSpriteOffset: 0,0.3125
+  groundOffset: 0,0.32
+  rotateGroundOffset: true
+  useEntityRotation: true
+  parts: &id007
+  - label: plinth
+    min: -0.29, -0.12, 0
+    max: 0.29, 0.18, 0.1
+    color: '#323236'
+  - label: housing
+    min: -0.25, -0.08, 0.1
+    max: 0.25, 0.18, 0.41
+    color: '#41434A'
+  - label: instrument fascia
+    min: -0.236842, -0.105, 1.127949
+    max: 0.157895, 0.18, 1.15359
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArta5f063c58a58609ca223
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: -0.263158, -0.105, 1.102308
+    max: 0.157895, 0.18, 1.127949
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt2ef1702be7133192b6da
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: -0.289474, -0.105, 1.076667
+    max: 0.157895, 0.18, 1.102308
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt754a9c5a0a563d6140b6
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: -0.342105, -0.105, 1.051026
+    max: 0.157895, 0.18, 1.076667
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArtdc768e56d527f8619f46
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: -0.368421, -0.105, 1.025385
+    max: 0.157895, 0.18, 1.051026
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt61b184586cff7ae4fa13
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: -0.394737, -0.105, 0.999744
+    max: 0.157895, 0.18, 1.025385
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt65a930341f92f39ffcc4
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: 0.157895, -0.105, 1.127949
+    max: 0.236842, 0.18, 1.15359
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt00cf5d3e87b34c0c338f
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: 0.157895, -0.105, 1.102308
+    max: 0.263158, 0.18, 1.127949
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt3a8df3aa10d3176b081e
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: 0.157895, -0.105, 1.076667
+    max: 0.289474, 0.18, 1.102308
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt1da23896998f81a1ad6c
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: 0.157895, -0.105, 1.051026
+    max: 0.342105, 0.18, 1.076667
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArtea1943bd32d60cf64ab5
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: 0.157895, -0.105, 1.025385
+    max: 0.368421, 0.18, 1.051026
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt135eb5291793fff712cb
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: 0.157895, -0.105, 0.999744
+    max: 0.394737, 0.18, 1.025385
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArtcc3bc2369e3a2f7b9794
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: -0.421053, -0.134, 0.974103
+    max: 0.157895, 0.18, 0.999744
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArtaa5b165efa9bff6b2da3
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: -0.447368, -0.134, 0.948462
+    max: 0.157895, 0.18, 0.974103
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArta83fb95d0e2ca4974eda
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: -0.473684, -0.134, 0.794615
+    max: 0.157895, 0.18, 0.948462
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArtaba6dbe86143b1c5e27f
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: -0.447368, -0.134, 0.768974
+    max: 0.157895, 0.18, 0.794615
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArtd4f9f337da537fbf4f45
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: -0.447368, -0.134, 0.743333
+    max: -0.236842, 0.18, 0.768974
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt07fdc981120c6d1ea902
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: -0.447368, -0.134, 0.640769
+    max: -0.263158, 0.18, 0.743333
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArtfe07304c0a1d1a923cc8
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: 0.157895, -0.134, 0.974103
+    max: 0.421053, 0.18, 0.999744
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt334fd59f873d2b719e30
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: 0.157895, -0.134, 0.948462
+    max: 0.447368, 0.18, 0.974103
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt90a947ef77e03e3aa28c
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: 0.157895, -0.134, 0.794615
+    max: 0.473684, 0.18, 0.948462
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt1dffb31e5b265efc9585
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: 0.157895, -0.134, 0.768974
+    max: 0.447368, 0.18, 0.794615
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt30fe811ac36db7746275
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: 0.236842, -0.134, 0.743333
+    max: 0.447368, 0.18, 0.768974
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt30bd60e24e4f7167f7b6
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: 0.263158, -0.134, 0.640769
+    max: 0.447368, 0.18, 0.743333
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt399304a4cf521561dbfe
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: -0.447368, -0.18, 0.41
+    max: -0.263158, 0.18, 0.640769
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt593026c45aef0cbefbc5
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: 0.263158, -0.18, 0.41
+    max: 0.447368, 0.18, 0.640769
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArtdb05c71fffb554a05d32
+    surfaceAxis: XZ
+  spriteStates:
+    weapons_console:
+      frames:
+      - parts: *id007
+      - parts:
+        - label: plinth
+          min: -0.29, -0.12, 0
+          max: 0.29, 0.18, 0.1
+          color: '#323236'
+        - label: housing
+          min: -0.25, -0.08, 0.1
+          max: 0.25, 0.18, 0.41
+          color: '#41434A'
+        - label: instrument fascia
+          min: -0.236842, -0.105, 1.127949
+          max: 0.157895, 0.18, 1.15359
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArta5f063c58a58609ca223
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.263158, -0.105, 1.102308
+          max: 0.157895, 0.18, 1.127949
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt2ef1702be7133192b6da
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.289474, -0.105, 1.076667
+          max: 0.157895, 0.18, 1.102308
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt754a9c5a0a563d6140b6
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.342105, -0.105, 1.051026
+          max: 0.157895, 0.18, 1.076667
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArtdc768e56d527f8619f46
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.368421, -0.105, 1.025385
+          max: 0.157895, 0.18, 1.051026
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt7df02a1966cb48e60f0c
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.394737, -0.105, 0.999744
+          max: 0.157895, 0.18, 1.025385
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArtedcd307873829b1ce0ee
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.157895, -0.105, 1.127949
+          max: 0.236842, 0.18, 1.15359
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt00cf5d3e87b34c0c338f
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.157895, -0.105, 1.102308
+          max: 0.263158, 0.18, 1.127949
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt3a8df3aa10d3176b081e
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.157895, -0.105, 1.076667
+          max: 0.289474, 0.18, 1.102308
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt1da23896998f81a1ad6c
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.157895, -0.105, 1.051026
+          max: 0.342105, 0.18, 1.076667
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArtea1943bd32d60cf64ab5
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.157895, -0.105, 1.025385
+          max: 0.368421, 0.18, 1.051026
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt150c97bb1aebed060056
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.157895, -0.105, 0.999744
+          max: 0.394737, 0.18, 1.025385
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArtd79f1dfe97a8c99da07d
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.421053, -0.134, 0.974103
+          max: 0.157895, 0.18, 0.999744
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt9e89c59e5de8637a75b9
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.447368, -0.134, 0.948462
+          max: 0.157895, 0.18, 0.974103
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt19d19d5896d96c441b99
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.473684, -0.134, 0.794615
+          max: 0.157895, 0.18, 0.948462
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArtaba6dbe86143b1c5e27f
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.447368, -0.134, 0.768974
+          max: 0.157895, 0.18, 0.794615
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArtd4f9f337da537fbf4f45
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.447368, -0.134, 0.743333
+          max: -0.236842, 0.18, 0.768974
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt07fdc981120c6d1ea902
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.447368, -0.134, 0.640769
+          max: -0.263158, 0.18, 0.743333
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArtfe07304c0a1d1a923cc8
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.157895, -0.134, 0.974103
+          max: 0.421053, 0.18, 0.999744
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt7e4f0cd740415dcf00cf
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.157895, -0.134, 0.948462
+          max: 0.447368, 0.18, 0.974103
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArtac5595d927a3964f1509
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.157895, -0.134, 0.794615
+          max: 0.473684, 0.18, 0.948462
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt1dffb31e5b265efc9585
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.157895, -0.134, 0.768974
+          max: 0.447368, 0.18, 0.794615
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt30fe811ac36db7746275
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.236842, -0.134, 0.743333
+          max: 0.447368, 0.18, 0.768974
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt30bd60e24e4f7167f7b6
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.263158, -0.134, 0.640769
+          max: 0.447368, 0.18, 0.743333
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt399304a4cf521561dbfe
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.447368, -0.18, 0.41
+          max: -0.263158, 0.18, 0.640769
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt593026c45aef0cbefbc5
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.263158, -0.18, 0.41
+          max: 0.447368, 0.18, 0.640769
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArtdb05c71fffb554a05d32
+          surfaceAxis: XZ
+      - parts:
+        - label: plinth
+          min: -0.29, -0.12, 0
+          max: 0.29, 0.18, 0.1
+          color: '#323236'
+        - label: housing
+          min: -0.25, -0.08, 0.1
+          max: 0.25, 0.18, 0.41
+          color: '#41434A'
+        - label: instrument fascia
+          min: -0.236842, -0.105, 1.127949
+          max: 0.157895, 0.18, 1.15359
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArta5f063c58a58609ca223
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.263158, -0.105, 1.102308
+          max: 0.157895, 0.18, 1.127949
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt2ef1702be7133192b6da
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.289474, -0.105, 1.076667
+          max: 0.157895, 0.18, 1.102308
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt754a9c5a0a563d6140b6
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.342105, -0.105, 1.051026
+          max: 0.157895, 0.18, 1.076667
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArtdc768e56d527f8619f46
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.368421, -0.105, 1.025385
+          max: 0.157895, 0.18, 1.051026
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArtefb2119b6a3e834487f0
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.394737, -0.105, 0.999744
+          max: 0.157895, 0.18, 1.025385
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArteba1e66f81295dab2f51
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.157895, -0.105, 1.127949
+          max: 0.236842, 0.18, 1.15359
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt00cf5d3e87b34c0c338f
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.157895, -0.105, 1.102308
+          max: 0.263158, 0.18, 1.127949
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt3a8df3aa10d3176b081e
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.157895, -0.105, 1.076667
+          max: 0.289474, 0.18, 1.102308
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt1da23896998f81a1ad6c
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.157895, -0.105, 1.051026
+          max: 0.342105, 0.18, 1.076667
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArtea1943bd32d60cf64ab5
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.157895, -0.105, 1.025385
+          max: 0.368421, 0.18, 1.051026
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt150c97bb1aebed060056
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.157895, -0.105, 0.999744
+          max: 0.394737, 0.18, 1.025385
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArtd79f1dfe97a8c99da07d
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.421053, -0.134, 0.974103
+          max: 0.157895, 0.18, 0.999744
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArtd8ec525b113bd7c1b5d1
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.447368, -0.134, 0.948462
+          max: 0.157895, 0.18, 0.974103
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt1e83f15607b84cf49c5e
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.473684, -0.134, 0.794615
+          max: 0.157895, 0.18, 0.948462
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArtaba6dbe86143b1c5e27f
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.447368, -0.134, 0.768974
+          max: 0.157895, 0.18, 0.794615
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArtd4f9f337da537fbf4f45
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.447368, -0.134, 0.743333
+          max: -0.236842, 0.18, 0.768974
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt07fdc981120c6d1ea902
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.447368, -0.134, 0.640769
+          max: -0.263158, 0.18, 0.743333
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArtfe07304c0a1d1a923cc8
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.157895, -0.134, 0.974103
+          max: 0.421053, 0.18, 0.999744
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt7e4f0cd740415dcf00cf
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.157895, -0.134, 0.948462
+          max: 0.447368, 0.18, 0.974103
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArtac5595d927a3964f1509
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.157895, -0.134, 0.794615
+          max: 0.473684, 0.18, 0.948462
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt1dffb31e5b265efc9585
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.157895, -0.134, 0.768974
+          max: 0.447368, 0.18, 0.794615
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt30fe811ac36db7746275
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.236842, -0.134, 0.743333
+          max: 0.447368, 0.18, 0.768974
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt30bd60e24e4f7167f7b6
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.263158, -0.134, 0.640769
+          max: 0.447368, 0.18, 0.743333
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt399304a4cf521561dbfe
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.447368, -0.18, 0.41
+          max: -0.263158, 0.18, 0.640769
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt593026c45aef0cbefbc5
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.263158, -0.18, 0.41
+          max: 0.447368, 0.18, 0.640769
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArtdb05c71fffb554a05d32
+          surfaceAxis: XZ
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+  description: Inferred stepped panel and support. Registered against the inside nose at y=10, behind the saved
+    seats. Painted width at 38 pixels per tile and height at 39 keep all three stations separate.
+- type: cmu3DModel
+  id: CMU3DMohawkFlightDeckOmahaCenterLow
+  label: Omaha flight deck CenterLow
+  status: draft
+  sourcePrototypes:
+  - CMUMohawkOmahaOmahac853dc36ee
+  referencePrototype: CMUMohawkOmahaOmahac853dc36ee
+  referenceRsi: CMU14/Dropships/Mohawk/obj/structures/machinery/omaha/controls.rsi
+  referenceState: console
+  referenceDirection: 0
+  sourceDirections: 1
+  sourceSpriteRotates: true
+  sourceSpriteOffset: -0.03125,0.0625
+  groundOffset: 0,0.32
+  rotateGroundOffset: true
+  useEntityRotation: true
+  parts: &id008
+  - label: plinth
+    min: -0.29, -0.12, 0
+    max: 0.29, 0.18, 0.1
+    color: '#323236'
+  - label: housing
+    min: -0.25, -0.08, 0.1
+    max: 0.25, 0.18, 0.41
+    color: '#41434A'
+  - label: instrument fascia
+    min: -0.368421, -0.105, 1.333077
+    max: 0.236842, 0.18, 1.358718
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt04ae9b05621b735bfbf5
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: -0.394737, -0.105, 1.204872
+    max: 0.236842, 0.18, 1.333077
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArtae3b28cc2849426b20c7
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: 0.236842, -0.105, 1.333077
+    max: 0.368421, 0.18, 1.358718
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt514244a1c50ba2081589
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: 0.236842, -0.105, 1.204872
+    max: 0.394737, 0.18, 1.333077
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArta2b966b21e4f7290cc15
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: -0.394737, -0.134, 0.692051
+    max: 0.236842, 0.18, 1.204872
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArtaa57edb6ca2d53c9cc14
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: -0.368421, -0.134, 0.66641
+    max: 0.236842, 0.18, 0.692051
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt54f545e3c12ef1a29ecb
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: -0.157895, -0.134, 0.640769
+    max: 0.157895, 0.18, 0.66641
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt5d725dc8755aae9b6af5
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: 0.236842, -0.134, 0.692051
+    max: 0.394737, 0.18, 1.204872
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt6990e34c95722d2d5e4d
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: 0.236842, -0.134, 0.66641
+    max: 0.368421, 0.18, 0.692051
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt514244a1c50ba2081589
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: -0.157895, -0.18, 0.41
+    max: 0.157895, 0.18, 0.640769
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt20d9bffeb71261f41bbf
+    surfaceAxis: XZ
+  spriteStates:
+    console:
+      frames:
+      - parts: *id008
+      - parts:
+        - label: plinth
+          min: -0.29, -0.12, 0
+          max: 0.29, 0.18, 0.1
+          color: '#323236'
+        - label: housing
+          min: -0.25, -0.08, 0.1
+          max: 0.25, 0.18, 0.41
+          color: '#41434A'
+        - label: instrument fascia
+          min: -0.368421, -0.105, 1.333077
+          max: 0.236842, 0.18, 1.358718
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt04ae9b05621b735bfbf5
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.394737, -0.105, 1.204872
+          max: 0.236842, 0.18, 1.333077
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArtae3b28cc2849426b20c7
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.236842, -0.105, 1.333077
+          max: 0.368421, 0.18, 1.358718
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt514244a1c50ba2081589
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.236842, -0.105, 1.204872
+          max: 0.394737, 0.18, 1.333077
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArta2b966b21e4f7290cc15
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.394737, -0.134, 0.692051
+          max: 0.236842, 0.18, 1.204872
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt8bdbec4058957628f20a
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.368421, -0.134, 0.66641
+          max: 0.236842, 0.18, 0.692051
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt54f545e3c12ef1a29ecb
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.157895, -0.134, 0.640769
+          max: 0.157895, 0.18, 0.66641
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt5d725dc8755aae9b6af5
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.236842, -0.134, 0.692051
+          max: 0.394737, 0.18, 1.204872
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt6990e34c95722d2d5e4d
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.236842, -0.134, 0.66641
+          max: 0.368421, 0.18, 0.692051
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt514244a1c50ba2081589
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.157895, -0.18, 0.41
+          max: 0.157895, 0.18, 0.640769
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt20d9bffeb71261f41bbf
+          surfaceAxis: XZ
+      - parts:
+        - label: plinth
+          min: -0.29, -0.12, 0
+          max: 0.29, 0.18, 0.1
+          color: '#323236'
+        - label: housing
+          min: -0.25, -0.08, 0.1
+          max: 0.25, 0.18, 0.41
+          color: '#41434A'
+        - label: instrument fascia
+          min: -0.368421, -0.105, 1.333077
+          max: 0.236842, 0.18, 1.358718
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt04ae9b05621b735bfbf5
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.394737, -0.105, 1.204872
+          max: 0.236842, 0.18, 1.333077
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArtae3b28cc2849426b20c7
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.236842, -0.105, 1.333077
+          max: 0.368421, 0.18, 1.358718
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt514244a1c50ba2081589
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.236842, -0.105, 1.204872
+          max: 0.394737, 0.18, 1.333077
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArta2b966b21e4f7290cc15
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.394737, -0.134, 0.692051
+          max: 0.236842, 0.18, 1.204872
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt19be6dc50b510b188f2b
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.368421, -0.134, 0.66641
+          max: 0.236842, 0.18, 0.692051
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt54f545e3c12ef1a29ecb
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.157895, -0.134, 0.640769
+          max: 0.157895, 0.18, 0.66641
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt5d725dc8755aae9b6af5
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.236842, -0.134, 0.692051
+          max: 0.394737, 0.18, 1.204872
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt6990e34c95722d2d5e4d
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.236842, -0.134, 0.66641
+          max: 0.368421, 0.18, 0.692051
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt514244a1c50ba2081589
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.157895, -0.18, 0.41
+          max: 0.157895, 0.18, 0.640769
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt20d9bffeb71261f41bbf
+          surfaceAxis: XZ
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+  description: Inferred stepped panel and support. Registered against the inside nose at y=10, behind the saved
+    seats. Painted width at 38 pixels per tile and height at 39 keep all three stations separate.
+- type: cmu3DModel
+  id: CMU3DMohawkFlightDeckOmahaRight
+  label: Omaha flight deck Right
+  status: draft
+  sourcePrototypes:
+  - CMUMohawkOmahaDropshipOmahab722f7bee0
+  referencePrototype: CMUMohawkOmahaDropshipOmahab722f7bee0
+  referenceRsi: CMU14/Dropships/Mohawk/obj/structures/machinery/omaha/controls.rsi
+  referenceState: system_monitor
+  referenceDirection: 0
+  sourceDirections: 1
+  sourceSpriteRotates: true
+  sourceSpriteOffset: -0.03125,0.25
+  groundOffset: 0,0.32
+  rotateGroundOffset: true
+  useEntityRotation: true
+  parts: &id009
+  - label: plinth
+    min: -0.29, -0.12, 0
+    max: 0.29, 0.18, 0.1
+    color: '#323236'
+  - label: housing
+    min: -0.25, -0.08, 0.1
+    max: 0.25, 0.18, 0.41
+    color: '#41434A'
+  - label: instrument fascia
+    min: -0.144737, -0.105, 1.204872
+    max: 0.171053, 0.18, 1.230513
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt1a8ad049569bb55bce7c
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: -0.302632, -0.105, 1.179231
+    max: 0.171053, 0.18, 1.204872
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArte77831302451538cac24
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: -0.328947, -0.105, 1.15359
+    max: 0.171053, 0.18, 1.179231
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArtc399c5446371ee92cf7d
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: -0.355263, -0.105, 1.076667
+    max: 0.171053, 0.18, 1.15359
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt0d3648013cc53dec4130
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: 0.171053, -0.105, 1.204872
+    max: 0.25, 0.18, 1.230513
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt4ed33fb6795dbf2474ab
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: 0.171053, -0.105, 1.076667
+    max: 0.276316, 0.18, 1.204872
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt6e35cb4b8cbf01573eb3
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: -0.355263, -0.134, 1.051026
+    max: 0.171053, 0.18, 1.076667
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArtdaefc7d26c9fbed2d599
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: -0.381579, -0.134, 1.025385
+    max: 0.171053, 0.18, 1.051026
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt84cd780c138765093283
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: -0.407895, -0.134, 0.999744
+    max: 0.171053, 0.18, 1.025385
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt6df303d59bfbf07f0be9
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: -0.434211, -0.134, 0.974103
+    max: 0.171053, 0.18, 0.999744
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArtc3abfa59782e300e4d60
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: -0.460526, -0.134, 0.768974
+    max: 0.171053, 0.18, 0.974103
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArtfd643df5974891f30d8b
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: -0.460526, -0.134, 0.743333
+    max: -0.25, 0.18, 0.768974
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArta1d4d0d60fef7b376a22
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: -0.460526, -0.134, 0.640769
+    max: -0.276316, 0.18, 0.743333
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArtfb45ed0180c4dcb7539b
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: 0.171053, -0.134, 1.051026
+    max: 0.328947, 0.18, 1.076667
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArta618c52e6ee46b196abf
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: 0.171053, -0.134, 1.025385
+    max: 0.355263, 0.18, 1.051026
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt789bcb274911aa465852
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: 0.171053, -0.134, 0.999744
+    max: 0.381579, 0.18, 1.025385
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt6e114fd23f1ad279e405
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: 0.171053, -0.134, 0.974103
+    max: 0.407895, 0.18, 0.999744
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt37663e470200324e9420
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: 0.171053, -0.134, 0.948462
+    max: 0.434211, 0.18, 0.974103
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArta105b91d6071ae4058ca
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: 0.171053, -0.134, 0.794615
+    max: 0.460526, 0.18, 0.948462
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt6e1ed85e43f6916492ad
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: 0.171053, -0.134, 0.768974
+    max: 0.434211, 0.18, 0.794615
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt23f6c2f72ecdd72eb02d
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: 0.223684, -0.134, 0.743333
+    max: 0.434211, 0.18, 0.768974
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt9bc4df1612ac72a00cb2
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: 0.25, -0.134, 0.640769
+    max: 0.434211, 0.18, 0.743333
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt768e5456f1c0a5492ca3
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: -0.460526, -0.18, 0.41
+    max: -0.276316, 0.18, 0.640769
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArtb82b04ad3fe39745aec9
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: 0.25, -0.18, 0.41
+    max: 0.434211, 0.18, 0.640769
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt65ae86decf9315c48e9b
+    surfaceAxis: XZ
+  spriteStates:
+    system_monitor:
+      frames:
+      - parts: *id009
+      - parts:
+        - label: plinth
+          min: -0.29, -0.12, 0
+          max: 0.29, 0.18, 0.1
+          color: '#323236'
+        - label: housing
+          min: -0.25, -0.08, 0.1
+          max: 0.25, 0.18, 0.41
+          color: '#41434A'
+        - label: instrument fascia
+          min: -0.144737, -0.105, 1.204872
+          max: 0.171053, 0.18, 1.230513
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt1a8ad049569bb55bce7c
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.302632, -0.105, 1.179231
+          max: 0.171053, 0.18, 1.204872
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArte77831302451538cac24
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.328947, -0.105, 1.15359
+          max: 0.171053, 0.18, 1.179231
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArtc399c5446371ee92cf7d
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.355263, -0.105, 1.076667
+          max: 0.171053, 0.18, 1.15359
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt4dc593626624d8f23949
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.171053, -0.105, 1.204872
+          max: 0.25, 0.18, 1.230513
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt4ed33fb6795dbf2474ab
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.171053, -0.105, 1.076667
+          max: 0.276316, 0.18, 1.204872
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt6e35cb4b8cbf01573eb3
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.355263, -0.134, 1.051026
+          max: 0.171053, 0.18, 1.076667
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArte26844671fd028d2ac9e
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.381579, -0.134, 1.025385
+          max: 0.171053, 0.18, 1.051026
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt84cd780c138765093283
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.407895, -0.134, 0.999744
+          max: 0.171053, 0.18, 1.025385
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt6df303d59bfbf07f0be9
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.434211, -0.134, 0.974103
+          max: 0.171053, 0.18, 0.999744
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArtc3abfa59782e300e4d60
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.460526, -0.134, 0.768974
+          max: 0.171053, 0.18, 0.974103
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArtfd643df5974891f30d8b
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.460526, -0.134, 0.743333
+          max: -0.25, 0.18, 0.768974
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArta1d4d0d60fef7b376a22
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.460526, -0.134, 0.640769
+          max: -0.276316, 0.18, 0.743333
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArtfb45ed0180c4dcb7539b
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.171053, -0.134, 1.051026
+          max: 0.328947, 0.18, 1.076667
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArta618c52e6ee46b196abf
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.171053, -0.134, 1.025385
+          max: 0.355263, 0.18, 1.051026
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt789bcb274911aa465852
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.171053, -0.134, 0.999744
+          max: 0.381579, 0.18, 1.025385
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt6e114fd23f1ad279e405
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.171053, -0.134, 0.974103
+          max: 0.407895, 0.18, 0.999744
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt37663e470200324e9420
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.171053, -0.134, 0.948462
+          max: 0.434211, 0.18, 0.974103
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArta105b91d6071ae4058ca
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.171053, -0.134, 0.794615
+          max: 0.460526, 0.18, 0.948462
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt6e1ed85e43f6916492ad
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.171053, -0.134, 0.768974
+          max: 0.434211, 0.18, 0.794615
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt23f6c2f72ecdd72eb02d
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.223684, -0.134, 0.743333
+          max: 0.434211, 0.18, 0.768974
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt9bc4df1612ac72a00cb2
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.25, -0.134, 0.640769
+          max: 0.434211, 0.18, 0.743333
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt768e5456f1c0a5492ca3
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.460526, -0.18, 0.41
+          max: -0.276316, 0.18, 0.640769
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArtb82b04ad3fe39745aec9
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.25, -0.18, 0.41
+          max: 0.434211, 0.18, 0.640769
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt65ae86decf9315c48e9b
+          surfaceAxis: XZ
+      - parts:
+        - label: plinth
+          min: -0.29, -0.12, 0
+          max: 0.29, 0.18, 0.1
+          color: '#323236'
+        - label: housing
+          min: -0.25, -0.08, 0.1
+          max: 0.25, 0.18, 0.41
+          color: '#41434A'
+        - label: instrument fascia
+          min: -0.144737, -0.105, 1.204872
+          max: 0.171053, 0.18, 1.230513
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt1a8ad049569bb55bce7c
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.302632, -0.105, 1.179231
+          max: 0.171053, 0.18, 1.204872
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArte77831302451538cac24
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.328947, -0.105, 1.15359
+          max: 0.171053, 0.18, 1.179231
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArtc399c5446371ee92cf7d
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.355263, -0.105, 1.076667
+          max: 0.171053, 0.18, 1.15359
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt0d3648013cc53dec4130
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.171053, -0.105, 1.204872
+          max: 0.25, 0.18, 1.230513
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt4ed33fb6795dbf2474ab
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.171053, -0.105, 1.076667
+          max: 0.276316, 0.18, 1.204872
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt6e35cb4b8cbf01573eb3
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.355263, -0.134, 1.051026
+          max: 0.171053, 0.18, 1.076667
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArtdaefc7d26c9fbed2d599
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.381579, -0.134, 1.025385
+          max: 0.171053, 0.18, 1.051026
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt84cd780c138765093283
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.407895, -0.134, 0.999744
+          max: 0.171053, 0.18, 1.025385
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt6df303d59bfbf07f0be9
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.434211, -0.134, 0.974103
+          max: 0.171053, 0.18, 0.999744
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArtc3abfa59782e300e4d60
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.460526, -0.134, 0.768974
+          max: 0.171053, 0.18, 0.974103
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArtfd643df5974891f30d8b
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.460526, -0.134, 0.743333
+          max: -0.25, 0.18, 0.768974
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArta1d4d0d60fef7b376a22
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.460526, -0.134, 0.640769
+          max: -0.276316, 0.18, 0.743333
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArtfb45ed0180c4dcb7539b
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.171053, -0.134, 1.051026
+          max: 0.328947, 0.18, 1.076667
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArta618c52e6ee46b196abf
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.171053, -0.134, 1.025385
+          max: 0.355263, 0.18, 1.051026
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt789bcb274911aa465852
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.171053, -0.134, 0.999744
+          max: 0.381579, 0.18, 1.025385
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt6e114fd23f1ad279e405
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.171053, -0.134, 0.974103
+          max: 0.407895, 0.18, 0.999744
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt37663e470200324e9420
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.171053, -0.134, 0.948462
+          max: 0.434211, 0.18, 0.974103
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArta105b91d6071ae4058ca
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.171053, -0.134, 0.794615
+          max: 0.460526, 0.18, 0.948462
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt6e1ed85e43f6916492ad
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.171053, -0.134, 0.768974
+          max: 0.434211, 0.18, 0.794615
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt23f6c2f72ecdd72eb02d
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.223684, -0.134, 0.743333
+          max: 0.434211, 0.18, 0.768974
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt9bc4df1612ac72a00cb2
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.25, -0.134, 0.640769
+          max: 0.434211, 0.18, 0.743333
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt768e5456f1c0a5492ca3
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.460526, -0.18, 0.41
+          max: -0.276316, 0.18, 0.640769
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArtb82b04ad3fe39745aec9
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.25, -0.18, 0.41
+          max: 0.434211, 0.18, 0.640769
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt65ae86decf9315c48e9b
+          surfaceAxis: XZ
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+  description: Inferred stepped panel and support. Registered against the inside nose at y=10, behind the saved
+    seats. Painted width at 38 pixels per tile and height at 39 keep all three stations separate.
+- type: cmu3DModel
+  id: CMU3DMohawkFlightDeckOmahaLeft
+  label: Omaha flight deck Left
+  status: draft
+  sourcePrototypes:
+  - CMUMohawkOmahaOmaha48279cda78
+  referencePrototype: CMUMohawkOmahaOmaha48279cda78
+  referenceRsi: CMU14/Dropships/Mohawk/obj/structures/machinery/omaha/controls.rsi
+  referenceState: weapons_console
+  referenceDirection: 0
+  sourceDirections: 1
+  sourceSpriteRotates: true
+  sourceSpriteOffset: 0,0.3125
+  groundOffset: 0,0.32
+  rotateGroundOffset: true
+  useEntityRotation: true
+  parts: &id010
+  - label: plinth
+    min: -0.29, -0.12, 0
+    max: 0.29, 0.18, 0.1
+    color: '#323236'
+  - label: housing
+    min: -0.25, -0.08, 0.1
+    max: 0.25, 0.18, 0.41
+    color: '#41434A'
+  - label: instrument fascia
+    min: -0.236842, -0.105, 1.127949
+    max: 0.157895, 0.18, 1.15359
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt973ca369da5ebe534d54
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: -0.263158, -0.105, 1.102308
+    max: 0.157895, 0.18, 1.127949
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt4db5230c4974baf3b841
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: -0.289474, -0.105, 1.076667
+    max: 0.157895, 0.18, 1.102308
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt58f7e85c512fdb95ff33
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: -0.342105, -0.105, 1.051026
+    max: 0.157895, 0.18, 1.076667
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArte35c6297577b630a1c89
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: -0.368421, -0.105, 1.025385
+    max: 0.157895, 0.18, 1.051026
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt24f0a032aebe66b15498
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: -0.394737, -0.105, 0.999744
+    max: 0.157895, 0.18, 1.025385
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt11cf94121e01bbaf0ac0
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: 0.157895, -0.105, 1.127949
+    max: 0.236842, 0.18, 1.15359
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt4ed33fb6795dbf2474ab
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: 0.157895, -0.105, 1.102308
+    max: 0.263158, 0.18, 1.127949
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt8fef76d44322b27c6acd
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: 0.157895, -0.105, 1.076667
+    max: 0.289474, 0.18, 1.102308
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt29cdaceef729f22091da
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: 0.157895, -0.105, 1.051026
+    max: 0.342105, 0.18, 1.076667
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt5fa51a65b40fd59e0f14
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: 0.157895, -0.105, 1.025385
+    max: 0.368421, 0.18, 1.051026
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArtc5af6c0f1c7f2637ed2d
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: 0.157895, -0.105, 0.999744
+    max: 0.394737, 0.18, 1.025385
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt4312b00e6e146776963e
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: -0.421053, -0.134, 0.974103
+    max: 0.157895, 0.18, 0.999744
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt06ff9b069ed97831fd10
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: -0.447368, -0.134, 0.948462
+    max: 0.157895, 0.18, 0.974103
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt3940f60a0628f791fcac
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: -0.473684, -0.134, 0.794615
+    max: 0.157895, 0.18, 0.948462
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt8908bc499fc5df5d8397
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: -0.447368, -0.134, 0.768974
+    max: 0.157895, 0.18, 0.794615
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArtc977bc2e90053a74fada
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: -0.447368, -0.134, 0.743333
+    max: -0.236842, 0.18, 0.768974
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArta1d4d0d60fef7b376a22
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: -0.447368, -0.134, 0.640769
+    max: -0.263158, 0.18, 0.743333
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt05f0308701894873113b
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: 0.157895, -0.134, 0.974103
+    max: 0.421053, 0.18, 0.999744
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArtd07de78b1f0ba8088c6f
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: 0.157895, -0.134, 0.948462
+    max: 0.447368, 0.18, 0.974103
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArtaba418609bf7cb2321a3
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: 0.157895, -0.134, 0.794615
+    max: 0.473684, 0.18, 0.948462
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt4bbf6463508dff053431
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: 0.157895, -0.134, 0.768974
+    max: 0.447368, 0.18, 0.794615
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt1c10e2b7292a713fadaf
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: 0.236842, -0.134, 0.743333
+    max: 0.447368, 0.18, 0.768974
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt9bc4df1612ac72a00cb2
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: 0.263158, -0.134, 0.640769
+    max: 0.447368, 0.18, 0.743333
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt768e5456f1c0a5492ca3
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: -0.447368, -0.18, 0.41
+    max: -0.263158, 0.18, 0.640769
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt47c01358de99d8cc3f21
+    surfaceAxis: XZ
+  - label: instrument fascia
+    min: 0.263158, -0.18, 0.41
+    max: 0.447368, 0.18, 0.640769
+    color: '#FFFFFF'
+    surface: CMU3DMohawkFlightDeckArt65ae86decf9315c48e9b
+    surfaceAxis: XZ
+  spriteStates:
+    weapons_console:
+      frames:
+      - parts: *id010
+      - parts:
+        - label: plinth
+          min: -0.29, -0.12, 0
+          max: 0.29, 0.18, 0.1
+          color: '#323236'
+        - label: housing
+          min: -0.25, -0.08, 0.1
+          max: 0.25, 0.18, 0.41
+          color: '#41434A'
+        - label: instrument fascia
+          min: -0.236842, -0.105, 1.127949
+          max: 0.157895, 0.18, 1.15359
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt973ca369da5ebe534d54
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.263158, -0.105, 1.102308
+          max: 0.157895, 0.18, 1.127949
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt4db5230c4974baf3b841
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.289474, -0.105, 1.076667
+          max: 0.157895, 0.18, 1.102308
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt58f7e85c512fdb95ff33
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.342105, -0.105, 1.051026
+          max: 0.157895, 0.18, 1.076667
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt803083738a8f338cca71
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.368421, -0.105, 1.025385
+          max: 0.157895, 0.18, 1.051026
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt8c82b0be6aa42eb8d836
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.394737, -0.105, 0.999744
+          max: 0.157895, 0.18, 1.025385
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt183bf5576d3d8831a3a7
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.157895, -0.105, 1.127949
+          max: 0.236842, 0.18, 1.15359
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt4ed33fb6795dbf2474ab
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.157895, -0.105, 1.102308
+          max: 0.263158, 0.18, 1.127949
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt8fef76d44322b27c6acd
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.157895, -0.105, 1.076667
+          max: 0.289474, 0.18, 1.102308
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt29cdaceef729f22091da
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.157895, -0.105, 1.051026
+          max: 0.342105, 0.18, 1.076667
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt909fe745602e1f235b99
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.157895, -0.105, 1.025385
+          max: 0.368421, 0.18, 1.051026
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArtfb8824fbbf0ee2980013
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.157895, -0.105, 0.999744
+          max: 0.394737, 0.18, 1.025385
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArtb43054959a9030030ade
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.421053, -0.134, 0.974103
+          max: 0.157895, 0.18, 0.999744
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt077e16ae164a3d11442b
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.447368, -0.134, 0.948462
+          max: 0.157895, 0.18, 0.974103
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt00ed22d2075458268c7c
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.473684, -0.134, 0.794615
+          max: 0.157895, 0.18, 0.948462
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt8908bc499fc5df5d8397
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.447368, -0.134, 0.768974
+          max: 0.157895, 0.18, 0.794615
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArtc977bc2e90053a74fada
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.447368, -0.134, 0.743333
+          max: -0.236842, 0.18, 0.768974
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArta1d4d0d60fef7b376a22
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.447368, -0.134, 0.640769
+          max: -0.263158, 0.18, 0.743333
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt05f0308701894873113b
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.157895, -0.134, 0.974103
+          max: 0.421053, 0.18, 0.999744
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArtfe9f73c51bc9a67eb96a
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.157895, -0.134, 0.948462
+          max: 0.447368, 0.18, 0.974103
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt840f1815ff0036395966
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.157895, -0.134, 0.794615
+          max: 0.473684, 0.18, 0.948462
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt4bbf6463508dff053431
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.157895, -0.134, 0.768974
+          max: 0.447368, 0.18, 0.794615
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt1c10e2b7292a713fadaf
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.236842, -0.134, 0.743333
+          max: 0.447368, 0.18, 0.768974
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt9bc4df1612ac72a00cb2
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.263158, -0.134, 0.640769
+          max: 0.447368, 0.18, 0.743333
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt768e5456f1c0a5492ca3
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.447368, -0.18, 0.41
+          max: -0.263158, 0.18, 0.640769
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt47c01358de99d8cc3f21
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.263158, -0.18, 0.41
+          max: 0.447368, 0.18, 0.640769
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt65ae86decf9315c48e9b
+          surfaceAxis: XZ
+      - parts:
+        - label: plinth
+          min: -0.29, -0.12, 0
+          max: 0.29, 0.18, 0.1
+          color: '#323236'
+        - label: housing
+          min: -0.25, -0.08, 0.1
+          max: 0.25, 0.18, 0.41
+          color: '#41434A'
+        - label: instrument fascia
+          min: -0.236842, -0.105, 1.127949
+          max: 0.157895, 0.18, 1.15359
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt973ca369da5ebe534d54
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.263158, -0.105, 1.102308
+          max: 0.157895, 0.18, 1.127949
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt4db5230c4974baf3b841
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.289474, -0.105, 1.076667
+          max: 0.157895, 0.18, 1.102308
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt58f7e85c512fdb95ff33
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.342105, -0.105, 1.051026
+          max: 0.157895, 0.18, 1.076667
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt803083738a8f338cca71
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.368421, -0.105, 1.025385
+          max: 0.157895, 0.18, 1.051026
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArtacb7ff096896b79f77ed
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.394737, -0.105, 0.999744
+          max: 0.157895, 0.18, 1.025385
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt2b9424f18e8c38ba4a16
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.157895, -0.105, 1.127949
+          max: 0.236842, 0.18, 1.15359
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt4ed33fb6795dbf2474ab
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.157895, -0.105, 1.102308
+          max: 0.263158, 0.18, 1.127949
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt8fef76d44322b27c6acd
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.157895, -0.105, 1.076667
+          max: 0.289474, 0.18, 1.102308
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt29cdaceef729f22091da
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.157895, -0.105, 1.051026
+          max: 0.342105, 0.18, 1.076667
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt909fe745602e1f235b99
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.157895, -0.105, 1.025385
+          max: 0.368421, 0.18, 1.051026
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArtfb8824fbbf0ee2980013
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.157895, -0.105, 0.999744
+          max: 0.394737, 0.18, 1.025385
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArtb43054959a9030030ade
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.421053, -0.134, 0.974103
+          max: 0.157895, 0.18, 0.999744
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt68dc6b233ac5b1b7b462
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.447368, -0.134, 0.948462
+          max: 0.157895, 0.18, 0.974103
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt4efaaec949af9b5f0f5b
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.473684, -0.134, 0.794615
+          max: 0.157895, 0.18, 0.948462
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt8908bc499fc5df5d8397
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.447368, -0.134, 0.768974
+          max: 0.157895, 0.18, 0.794615
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArtc977bc2e90053a74fada
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.447368, -0.134, 0.743333
+          max: -0.236842, 0.18, 0.768974
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArta1d4d0d60fef7b376a22
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.447368, -0.134, 0.640769
+          max: -0.263158, 0.18, 0.743333
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt05f0308701894873113b
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.157895, -0.134, 0.974103
+          max: 0.421053, 0.18, 0.999744
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArtfe9f73c51bc9a67eb96a
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.157895, -0.134, 0.948462
+          max: 0.447368, 0.18, 0.974103
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt840f1815ff0036395966
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.157895, -0.134, 0.794615
+          max: 0.473684, 0.18, 0.948462
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt4bbf6463508dff053431
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.157895, -0.134, 0.768974
+          max: 0.447368, 0.18, 0.794615
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt1c10e2b7292a713fadaf
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.236842, -0.134, 0.743333
+          max: 0.447368, 0.18, 0.768974
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt9bc4df1612ac72a00cb2
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.263158, -0.134, 0.640769
+          max: 0.447368, 0.18, 0.743333
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt768e5456f1c0a5492ca3
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: -0.447368, -0.18, 0.41
+          max: -0.263158, 0.18, 0.640769
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt47c01358de99d8cc3f21
+          surfaceAxis: XZ
+        - label: instrument fascia
+          min: 0.263158, -0.18, 0.41
+          max: 0.447368, 0.18, 0.640769
+          color: '#FFFFFF'
+          surface: CMU3DMohawkFlightDeckArt65ae86decf9315c48e9b
+          surfaceAxis: XZ
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+  description: Inferred stepped panel and support. Registered against the inside nose at y=10, behind the saved
+    seats. Painted width at 38 pixels per tile and height at 39 keep all three stations separate.
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt072f7e4c5ac8b577aa8e
+  atlasIndex: 23525
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt072f7e4c5ac8b577aa8e.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt8d4e903b8cf67f1b3de1
+  atlasIndex: 23526
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt8d4e903b8cf67f1b3de1.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArtd3d3ac30aad84c5e0bb4
+  atlasIndex: 23527
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArtd3d3ac30aad84c5e0bb4.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArtd108ddcadc038ba634c1
+  atlasIndex: 23528
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArtd108ddcadc038ba634c1.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArte6ffdc52a471af4d3519
+  atlasIndex: 23529
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArte6ffdc52a471af4d3519.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArtda9d4434452352691765
+  atlasIndex: 23530
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArtda9d4434452352691765.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt7905015c24f341820419
+  atlasIndex: 23531
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt7905015c24f341820419.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt84853c34dc6076cd05c2
+  atlasIndex: 23532
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt84853c34dc6076cd05c2.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt2590d4ba9986ab152d58
+  atlasIndex: 23533
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt2590d4ba9986ab152d58.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArtb59c45c69328fb61e137
+  atlasIndex: 23534
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArtb59c45c69328fb61e137.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt07a7e9a77daba2c1efc3
+  atlasIndex: 23535
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt07a7e9a77daba2c1efc3.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt7a480ea9a4a1983c0d87
+  atlasIndex: 23536
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt7a480ea9a4a1983c0d87.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt4e21830b4bb5e0ebcdec
+  atlasIndex: 23537
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt4e21830b4bb5e0ebcdec.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArtfad8cf9b2a4924261d6e
+  atlasIndex: 23538
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArtfad8cf9b2a4924261d6e.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArtf41aec15f02277cb1e90
+  atlasIndex: 23539
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArtf41aec15f02277cb1e90.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt58cbdb5e55d9f50a0cba
+  atlasIndex: 23540
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt58cbdb5e55d9f50a0cba.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArtf9493fc5c92a6a0f0342
+  atlasIndex: 23541
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArtf9493fc5c92a6a0f0342.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArtd124ede85cd56f6ec24b
+  atlasIndex: 23542
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArtd124ede85cd56f6ec24b.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArte7d4fff8e11b811d83a1
+  atlasIndex: 23543
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArte7d4fff8e11b811d83a1.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArte03c2cb8bd6edf9551d0
+  atlasIndex: 23544
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArte03c2cb8bd6edf9551d0.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt68b90a50088f3b132d22
+  atlasIndex: 23545
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt68b90a50088f3b132d22.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArtbb1898637fb134ce6530
+  atlasIndex: 23546
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArtbb1898637fb134ce6530.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt853c1a3ebccd15c046d4
+  atlasIndex: 23547
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt853c1a3ebccd15c046d4.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt02b77de5aff985ade1f0
+  atlasIndex: 23548
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt02b77de5aff985ade1f0.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArta45783d329813c370518
+  atlasIndex: 23549
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArta45783d329813c370518.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArtf60d1825628cb4c9cf37
+  atlasIndex: 23550
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArtf60d1825628cb4c9cf37.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArtd1f4e19365c9754d82be
+  atlasIndex: 23551
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArtd1f4e19365c9754d82be.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArte16d8626fe41b0f7ecd3
+  atlasIndex: 23552
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArte16d8626fe41b0f7ecd3.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt59ba01bcaded136d906f
+  atlasIndex: 23553
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt59ba01bcaded136d906f.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArtf18267190d3e60328174
+  atlasIndex: 23554
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArtf18267190d3e60328174.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt630617d4cc95349a2443
+  atlasIndex: 23555
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt630617d4cc95349a2443.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt45d9633b7e09903ebb1a
+  atlasIndex: 23556
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt45d9633b7e09903ebb1a.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArtfc52beb4b1ffa6488e6f
+  atlasIndex: 23557
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArtfc52beb4b1ffa6488e6f.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt936fdd81066342d7ea5c
+  atlasIndex: 23558
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt936fdd81066342d7ea5c.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt50f256658f63021dc7d2
+  atlasIndex: 23559
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt50f256658f63021dc7d2.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt0edff54fda00ce408daa
+  atlasIndex: 23560
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt0edff54fda00ce408daa.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt1cb1b8184c7bfbc4e29e
+  atlasIndex: 23561
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt1cb1b8184c7bfbc4e29e.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt17e6e8e998494138cc97
+  atlasIndex: 23562
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt17e6e8e998494138cc97.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt002692e89db4f24bb651
+  atlasIndex: 23563
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt002692e89db4f24bb651.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt78526fffa8bacb820ce9
+  atlasIndex: 23564
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt78526fffa8bacb820ce9.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArtb80921234557b40262bd
+  atlasIndex: 23565
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArtb80921234557b40262bd.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArtb78273eef33c439b791a
+  atlasIndex: 23566
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArtb78273eef33c439b791a.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArtcb33ddd0fb1d41476e7c
+  atlasIndex: 23567
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArtcb33ddd0fb1d41476e7c.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt386a1ecbba4a9afd0dad
+  atlasIndex: 23568
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt386a1ecbba4a9afd0dad.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt5af495be8272c799f715
+  atlasIndex: 23569
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt5af495be8272c799f715.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArtf7fe97fcacf8479872d8
+  atlasIndex: 23570
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArtf7fe97fcacf8479872d8.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt0150a284cb920c4b37e9
+  atlasIndex: 23571
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt0150a284cb920c4b37e9.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArtfef14e7ac70ad12d3ef4
+  atlasIndex: 23572
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArtfef14e7ac70ad12d3ef4.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArtdd1e06a7d1ce714968f2
+  atlasIndex: 23573
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArtdd1e06a7d1ce714968f2.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArtcbff0c260a9234e61d77
+  atlasIndex: 23574
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArtcbff0c260a9234e61d77.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArtce2d22dcafa0f24845da
+  atlasIndex: 23575
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArtce2d22dcafa0f24845da.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArtc6263846fff255d48f89
+  atlasIndex: 23576
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArtc6263846fff255d48f89.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArtc25583752601abdca75c
+  atlasIndex: 23577
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArtc25583752601abdca75c.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArtf1d5560264f4dfd223c6
+  atlasIndex: 23578
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArtf1d5560264f4dfd223c6.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt4f75a64bfaca70082213
+  atlasIndex: 23579
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt4f75a64bfaca70082213.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArtbed122c1192139ebda5d
+  atlasIndex: 23580
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArtbed122c1192139ebda5d.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt69317db4957c6265bdf8
+  atlasIndex: 23581
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt69317db4957c6265bdf8.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArtb993be71c44aa9dff8e9
+  atlasIndex: 23582
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArtb993be71c44aa9dff8e9.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArtc7643a2028755247a6f7
+  atlasIndex: 23583
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArtc7643a2028755247a6f7.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt99e6c1c534a04c418888
+  atlasIndex: 23584
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt99e6c1c534a04c418888.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt8fb1828e697e06ff7b01
+  atlasIndex: 23585
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt8fb1828e697e06ff7b01.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt31213d6dd852ab130e4e
+  atlasIndex: 23586
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt31213d6dd852ab130e4e.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt3da04587ecbc368c81f5
+  atlasIndex: 23587
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt3da04587ecbc368c81f5.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt7f96f9e7205e7dbcce8e
+  atlasIndex: 23588
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt7f96f9e7205e7dbcce8e.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArtdcd9641d3b8712aa4d6f
+  atlasIndex: 23589
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArtdcd9641d3b8712aa4d6f.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt618137c016416aafea71
+  atlasIndex: 23590
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt618137c016416aafea71.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt8342c8339c8c08ed6f80
+  atlasIndex: 23591
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt8342c8339c8c08ed6f80.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt470d1ef762d7152fdc23
+  atlasIndex: 23592
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt470d1ef762d7152fdc23.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArtb0f101635125680997fe
+  atlasIndex: 23593
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArtb0f101635125680997fe.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt30788f88fb57bc7baf33
+  atlasIndex: 23594
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt30788f88fb57bc7baf33.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArtb201918c2c19ef70b03c
+  atlasIndex: 23595
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArtb201918c2c19ef70b03c.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt1d9e9887144b62982087
+  atlasIndex: 23596
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt1d9e9887144b62982087.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArtf08f05557df1130ffb11
+  atlasIndex: 23597
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArtf08f05557df1130ffb11.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt2f4ec675a97412480d53
+  atlasIndex: 23598
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt2f4ec675a97412480d53.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt0b254de09656cb867b94
+  atlasIndex: 23599
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt0b254de09656cb867b94.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt08b26da3a229294b2114
+  atlasIndex: 23600
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt08b26da3a229294b2114.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt17abb24b301aa509e6ac
+  atlasIndex: 23601
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt17abb24b301aa509e6ac.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArtd8db1cfc6e9e2a31a053
+  atlasIndex: 23602
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArtd8db1cfc6e9e2a31a053.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt48056b6c8d358b101266
+  atlasIndex: 23603
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt48056b6c8d358b101266.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt8dd5498efa9c670a435f
+  atlasIndex: 23604
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt8dd5498efa9c670a435f.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt49c753b77f5b0aa74d54
+  atlasIndex: 23605
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt49c753b77f5b0aa74d54.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt7b0d9a5e2f4025003e36
+  atlasIndex: 23606
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt7b0d9a5e2f4025003e36.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt9b92943e94a117aab589
+  atlasIndex: 23607
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt9b92943e94a117aab589.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt9662ac6ca57fe2d09741
+  atlasIndex: 23608
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt9662ac6ca57fe2d09741.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt4204fde5382820a28542
+  atlasIndex: 23609
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt4204fde5382820a28542.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArtbecfff5020ceb99fa456
+  atlasIndex: 23610
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArtbecfff5020ceb99fa456.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArtd150ed60cf15f7427c46
+  atlasIndex: 23611
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArtd150ed60cf15f7427c46.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt00cf5d3e87b34c0c338f
+  atlasIndex: 23612
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt00cf5d3e87b34c0c338f.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt3202d52922e9b61ac30b
+  atlasIndex: 23613
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt3202d52922e9b61ac30b.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArtded8bff8862ba7a11f15
+  atlasIndex: 23614
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArtded8bff8862ba7a11f15.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt7b5501bac0cdbd190c97
+  atlasIndex: 23615
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt7b5501bac0cdbd190c97.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArtfc20df6b83fb69611f81
+  atlasIndex: 23616
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArtfc20df6b83fb69611f81.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt412ab3fb29508eed3d4a
+  atlasIndex: 23617
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt412ab3fb29508eed3d4a.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt0f869bca20419bcbb22b
+  atlasIndex: 23618
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt0f869bca20419bcbb22b.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt2cc165a59249eda16480
+  atlasIndex: 23619
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt2cc165a59249eda16480.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArtfe07304c0a1d1a923cc8
+  atlasIndex: 23620
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArtfe07304c0a1d1a923cc8.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt303ff01bdfe674044422
+  atlasIndex: 23621
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt303ff01bdfe674044422.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArtaaad70cb37b763da9aa3
+  atlasIndex: 23622
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArtaaad70cb37b763da9aa3.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt23474ac79da812d9fdba
+  atlasIndex: 23623
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt23474ac79da812d9fdba.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt43ee1fb6f1f26182aafe
+  atlasIndex: 23624
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt43ee1fb6f1f26182aafe.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArtf19215a89a244f73f610
+  atlasIndex: 23625
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArtf19215a89a244f73f610.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt23656b125c6d40589192
+  atlasIndex: 23626
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt23656b125c6d40589192.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt7a03d9f131b492423da8
+  atlasIndex: 23627
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt7a03d9f131b492423da8.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt30bd60e24e4f7167f7b6
+  atlasIndex: 23628
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt30bd60e24e4f7167f7b6.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt399304a4cf521561dbfe
+  atlasIndex: 23629
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt399304a4cf521561dbfe.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt593026c45aef0cbefbc5
+  atlasIndex: 23630
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt593026c45aef0cbefbc5.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArtdb05c71fffb554a05d32
+  atlasIndex: 23631
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArtdb05c71fffb554a05d32.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt2ac9d29d12c55a049fbd
+  atlasIndex: 23632
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt2ac9d29d12c55a049fbd.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt3527767a0d2ab50634cd
+  atlasIndex: 23633
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt3527767a0d2ab50634cd.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt42b6c02472a893b8af1f
+  atlasIndex: 23634
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt42b6c02472a893b8af1f.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArta5f063c58a58609ca223
+  atlasIndex: 23635
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArta5f063c58a58609ca223.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt2ef1702be7133192b6da
+  atlasIndex: 23636
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt2ef1702be7133192b6da.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt754a9c5a0a563d6140b6
+  atlasIndex: 23637
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt754a9c5a0a563d6140b6.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArtdc768e56d527f8619f46
+  atlasIndex: 23638
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArtdc768e56d527f8619f46.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt61b184586cff7ae4fa13
+  atlasIndex: 23639
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt61b184586cff7ae4fa13.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt65a930341f92f39ffcc4
+  atlasIndex: 23640
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt65a930341f92f39ffcc4.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt3a8df3aa10d3176b081e
+  atlasIndex: 23641
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt3a8df3aa10d3176b081e.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt1da23896998f81a1ad6c
+  atlasIndex: 23642
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt1da23896998f81a1ad6c.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArtea1943bd32d60cf64ab5
+  atlasIndex: 23643
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArtea1943bd32d60cf64ab5.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt135eb5291793fff712cb
+  atlasIndex: 23644
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt135eb5291793fff712cb.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArtcc3bc2369e3a2f7b9794
+  atlasIndex: 23645
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArtcc3bc2369e3a2f7b9794.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArtaa5b165efa9bff6b2da3
+  atlasIndex: 23646
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArtaa5b165efa9bff6b2da3.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArta83fb95d0e2ca4974eda
+  atlasIndex: 23647
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArta83fb95d0e2ca4974eda.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArtaba6dbe86143b1c5e27f
+  atlasIndex: 23648
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArtaba6dbe86143b1c5e27f.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArtd4f9f337da537fbf4f45
+  atlasIndex: 23649
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArtd4f9f337da537fbf4f45.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt07fdc981120c6d1ea902
+  atlasIndex: 23650
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt07fdc981120c6d1ea902.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt334fd59f873d2b719e30
+  atlasIndex: 23651
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt334fd59f873d2b719e30.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt90a947ef77e03e3aa28c
+  atlasIndex: 23652
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt90a947ef77e03e3aa28c.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt1dffb31e5b265efc9585
+  atlasIndex: 23653
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt1dffb31e5b265efc9585.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt30fe811ac36db7746275
+  atlasIndex: 23654
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt30fe811ac36db7746275.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt7df02a1966cb48e60f0c
+  atlasIndex: 23655
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt7df02a1966cb48e60f0c.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArtedcd307873829b1ce0ee
+  atlasIndex: 23656
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArtedcd307873829b1ce0ee.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt150c97bb1aebed060056
+  atlasIndex: 23657
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt150c97bb1aebed060056.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArtd79f1dfe97a8c99da07d
+  atlasIndex: 23658
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArtd79f1dfe97a8c99da07d.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt9e89c59e5de8637a75b9
+  atlasIndex: 23659
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt9e89c59e5de8637a75b9.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt19d19d5896d96c441b99
+  atlasIndex: 23660
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt19d19d5896d96c441b99.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt7e4f0cd740415dcf00cf
+  atlasIndex: 23661
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt7e4f0cd740415dcf00cf.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArtac5595d927a3964f1509
+  atlasIndex: 23662
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArtac5595d927a3964f1509.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArtefb2119b6a3e834487f0
+  atlasIndex: 23663
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArtefb2119b6a3e834487f0.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArteba1e66f81295dab2f51
+  atlasIndex: 23664
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArteba1e66f81295dab2f51.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArtd8ec525b113bd7c1b5d1
+  atlasIndex: 23665
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArtd8ec525b113bd7c1b5d1.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt1e83f15607b84cf49c5e
+  atlasIndex: 23666
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt1e83f15607b84cf49c5e.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt04ae9b05621b735bfbf5
+  atlasIndex: 23667
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt04ae9b05621b735bfbf5.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArtae3b28cc2849426b20c7
+  atlasIndex: 23668
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArtae3b28cc2849426b20c7.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt514244a1c50ba2081589
+  atlasIndex: 23669
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt514244a1c50ba2081589.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArta2b966b21e4f7290cc15
+  atlasIndex: 23670
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArta2b966b21e4f7290cc15.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArtaa57edb6ca2d53c9cc14
+  atlasIndex: 23671
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArtaa57edb6ca2d53c9cc14.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt54f545e3c12ef1a29ecb
+  atlasIndex: 23672
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt54f545e3c12ef1a29ecb.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt5d725dc8755aae9b6af5
+  atlasIndex: 23673
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt5d725dc8755aae9b6af5.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt6990e34c95722d2d5e4d
+  atlasIndex: 23674
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt6990e34c95722d2d5e4d.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt20d9bffeb71261f41bbf
+  atlasIndex: 23675
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt20d9bffeb71261f41bbf.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt8bdbec4058957628f20a
+  atlasIndex: 23676
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt8bdbec4058957628f20a.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt19be6dc50b510b188f2b
+  atlasIndex: 23677
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt19be6dc50b510b188f2b.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt1a8ad049569bb55bce7c
+  atlasIndex: 23678
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt1a8ad049569bb55bce7c.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArte77831302451538cac24
+  atlasIndex: 23679
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArte77831302451538cac24.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArtc399c5446371ee92cf7d
+  atlasIndex: 23680
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArtc399c5446371ee92cf7d.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt0d3648013cc53dec4130
+  atlasIndex: 23681
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt0d3648013cc53dec4130.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt4ed33fb6795dbf2474ab
+  atlasIndex: 23682
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt4ed33fb6795dbf2474ab.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt6e35cb4b8cbf01573eb3
+  atlasIndex: 23683
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt6e35cb4b8cbf01573eb3.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArtdaefc7d26c9fbed2d599
+  atlasIndex: 23684
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArtdaefc7d26c9fbed2d599.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt84cd780c138765093283
+  atlasIndex: 23685
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt84cd780c138765093283.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt6df303d59bfbf07f0be9
+  atlasIndex: 23686
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt6df303d59bfbf07f0be9.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArtc3abfa59782e300e4d60
+  atlasIndex: 23687
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArtc3abfa59782e300e4d60.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArtfd643df5974891f30d8b
+  atlasIndex: 23688
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArtfd643df5974891f30d8b.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArta1d4d0d60fef7b376a22
+  atlasIndex: 23689
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArta1d4d0d60fef7b376a22.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArtfb45ed0180c4dcb7539b
+  atlasIndex: 23690
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArtfb45ed0180c4dcb7539b.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArta618c52e6ee46b196abf
+  atlasIndex: 23691
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArta618c52e6ee46b196abf.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt789bcb274911aa465852
+  atlasIndex: 23692
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt789bcb274911aa465852.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt6e114fd23f1ad279e405
+  atlasIndex: 23693
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt6e114fd23f1ad279e405.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt37663e470200324e9420
+  atlasIndex: 23694
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt37663e470200324e9420.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArta105b91d6071ae4058ca
+  atlasIndex: 23695
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArta105b91d6071ae4058ca.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt6e1ed85e43f6916492ad
+  atlasIndex: 23696
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt6e1ed85e43f6916492ad.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt23f6c2f72ecdd72eb02d
+  atlasIndex: 23697
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt23f6c2f72ecdd72eb02d.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt9bc4df1612ac72a00cb2
+  atlasIndex: 23698
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt9bc4df1612ac72a00cb2.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt768e5456f1c0a5492ca3
+  atlasIndex: 23699
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt768e5456f1c0a5492ca3.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArtb82b04ad3fe39745aec9
+  atlasIndex: 23700
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArtb82b04ad3fe39745aec9.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt65ae86decf9315c48e9b
+  atlasIndex: 23701
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt65ae86decf9315c48e9b.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt4dc593626624d8f23949
+  atlasIndex: 23702
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt4dc593626624d8f23949.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArte26844671fd028d2ac9e
+  atlasIndex: 23703
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArte26844671fd028d2ac9e.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt973ca369da5ebe534d54
+  atlasIndex: 23704
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt973ca369da5ebe534d54.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt4db5230c4974baf3b841
+  atlasIndex: 23705
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt4db5230c4974baf3b841.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt58f7e85c512fdb95ff33
+  atlasIndex: 23706
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt58f7e85c512fdb95ff33.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArte35c6297577b630a1c89
+  atlasIndex: 23707
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArte35c6297577b630a1c89.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt24f0a032aebe66b15498
+  atlasIndex: 23708
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt24f0a032aebe66b15498.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt11cf94121e01bbaf0ac0
+  atlasIndex: 23709
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt11cf94121e01bbaf0ac0.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt8fef76d44322b27c6acd
+  atlasIndex: 23710
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt8fef76d44322b27c6acd.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt29cdaceef729f22091da
+  atlasIndex: 23711
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt29cdaceef729f22091da.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt5fa51a65b40fd59e0f14
+  atlasIndex: 23712
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt5fa51a65b40fd59e0f14.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArtc5af6c0f1c7f2637ed2d
+  atlasIndex: 23713
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArtc5af6c0f1c7f2637ed2d.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt4312b00e6e146776963e
+  atlasIndex: 23714
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt4312b00e6e146776963e.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt06ff9b069ed97831fd10
+  atlasIndex: 23715
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt06ff9b069ed97831fd10.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt3940f60a0628f791fcac
+  atlasIndex: 23716
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt3940f60a0628f791fcac.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt8908bc499fc5df5d8397
+  atlasIndex: 23717
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt8908bc499fc5df5d8397.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArtc977bc2e90053a74fada
+  atlasIndex: 23718
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArtc977bc2e90053a74fada.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt05f0308701894873113b
+  atlasIndex: 23719
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt05f0308701894873113b.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArtd07de78b1f0ba8088c6f
+  atlasIndex: 23720
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArtd07de78b1f0ba8088c6f.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArtaba418609bf7cb2321a3
+  atlasIndex: 23721
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArtaba418609bf7cb2321a3.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt4bbf6463508dff053431
+  atlasIndex: 23722
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt4bbf6463508dff053431.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt1c10e2b7292a713fadaf
+  atlasIndex: 23723
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt1c10e2b7292a713fadaf.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt47c01358de99d8cc3f21
+  atlasIndex: 23724
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt47c01358de99d8cc3f21.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt803083738a8f338cca71
+  atlasIndex: 23725
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt803083738a8f338cca71.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt8c82b0be6aa42eb8d836
+  atlasIndex: 23726
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt8c82b0be6aa42eb8d836.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt183bf5576d3d8831a3a7
+  atlasIndex: 23727
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt183bf5576d3d8831a3a7.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt909fe745602e1f235b99
+  atlasIndex: 23728
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt909fe745602e1f235b99.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArtfb8824fbbf0ee2980013
+  atlasIndex: 23729
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArtfb8824fbbf0ee2980013.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArtb43054959a9030030ade
+  atlasIndex: 23730
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArtb43054959a9030030ade.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt077e16ae164a3d11442b
+  atlasIndex: 23731
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt077e16ae164a3d11442b.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt00ed22d2075458268c7c
+  atlasIndex: 23732
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt00ed22d2075458268c7c.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArtfe9f73c51bc9a67eb96a
+  atlasIndex: 23733
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArtfe9f73c51bc9a67eb96a.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt840f1815ff0036395966
+  atlasIndex: 23734
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt840f1815ff0036395966.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArtacb7ff096896b79f77ed
+  atlasIndex: 23735
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArtacb7ff096896b79f77ed.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt2b9424f18e8c38ba4a16
+  atlasIndex: 23736
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt2b9424f18e8c38ba4a16.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt68dc6b233ac5b1b7b462
+  atlasIndex: 23737
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt68dc6b233ac5b1b7b462.png
+- type: cmu3DSurface
+  id: CMU3DMohawkFlightDeckArt4efaaec949af9b5f0f5b
+  atlasIndex: 23738
+  texture: /Textures/CMU14/ThreeD/MohawkFlightDeck/CMU3DMohawkFlightDeckArt4efaaec949af9b5f0f5b.png

@@ -1,0 +1,2172 @@
+- type: cmu3DModel
+  id: CMU3DShipGymBench
+  label: Gym Bench
+  status: draft
+  referencePrototype: CMUFitnessWeightsBench
+  sourcePrototypes:
+  - CMUFitnessWeightsBench
+  referenceRsi: CMU14/Structures/Gym/fitness.rsi
+  referenceState: fitnessweight
+  sourceDirections: 1
+  sourceSpriteOffset: 0,0
+  useEntityRotation: false
+  sourceSpriteRotates: false
+  parts: &id001
+  - label: weight bar
+    min: -0.5, -0.39, 0.7
+    max: 0.46875, 0.39, 0.9
+    color: '#FFFFFF'
+    surface: CMU3DShipGymArt4b2826bb802b11a952c1
+    surfaceAxis: XZ
+  - label: cushion
+    min: -0.15625, -0.355, 1.15
+    max: 0.125, 0.355, 1.2
+    color: '#FFFFFF'
+    surface: CMU3DShipGymArt0b19a278c5e8bcb17c4e
+    surfaceAxis: XZ
+  - label: cushion
+    min: -0.1875, -0.355, 0.9
+    max: 0.15625, 0.355, 1.15
+    color: '#FFFFFF'
+    surface: CMU3DShipGymArt4b663663f3e4171d92ae
+    surfaceAxis: XZ
+  - label: cushion
+    min: -0.15625, -0.355, 0.65
+    max: 0.125, 0.355, 0.7
+    color: '#FFFFFF'
+    surface: CMU3DShipGymArt72a9703298f7f81e5e7a
+    surfaceAxis: XZ
+  - label: cushion
+    min: -0.1875, -0.355, 0.25
+    max: 0.15625, 0.355, 0.65
+    color: '#FFFFFF'
+    surface: CMU3DShipGymArtf393c01c7a838ecf24f2
+    surfaceAxis: XZ
+  - label: cushion
+    min: -0.1875, -0.355, 0.1
+    max: -0.09375, 0.355, 0.25
+    color: '#FFFFFF'
+    surface: CMU3DShipGymArta5280abe031cdaf5e2b0
+    surfaceAxis: XZ
+  - label: cushion
+    min: 0.0625, -0.355, 0.1
+    max: 0.15625, 0.355, 0.25
+    color: '#FFFFFF'
+    surface: CMU3DShipGymArta5280abe031cdaf5e2b0
+    surfaceAxis: XZ
+  - label: cushion
+    min: -0.15625, -0.355, 0.05
+    max: -0.125, 0.355, 0.1
+    color: '#FFFFFF'
+    surface: CMU3DShipGymArt51222ffa3ca2a7fce8b7
+    surfaceAxis: XZ
+  - label: cushion
+    min: 0.09375, -0.355, 0.05
+    max: 0.125, 0.355, 0.1
+    color: '#FFFFFF'
+    surface: CMU3DShipGymArt51222ffa3ca2a7fce8b7
+    surfaceAxis: XZ
+  - label: rack
+    min: -0.3125, -0.132, 1.1
+    max: -0.28125, 0.132, 1.15
+    color: '#FFFFFF'
+    surface: CMU3DShipGymArt2ad9ebb0da7071c61faa
+    surfaceAxis: XZ
+  - label: rack
+    min: 0.25, -0.132, 1.1
+    max: 0.28125, 0.132, 1.15
+    color: '#FFFFFF'
+    surface: CMU3DShipGymArt2ad9ebb0da7071c61faa
+    surfaceAxis: XZ
+  - label: rack
+    min: -0.4375, -0.132, 1
+    max: -0.375, 0.132, 1.1
+    color: '#FFFFFF'
+    surface: CMU3DShipGymArt8086c0b8161c1550eeaa
+    surfaceAxis: XZ
+  - label: rack
+    min: 0.34375, -0.132, 1
+    max: 0.40625, 0.132, 1.1
+    color: '#FFFFFF'
+    surface: CMU3DShipGymArt8086c0b8161c1550eeaa
+    surfaceAxis: XZ
+  - label: rack
+    min: -0.5, -0.132, 0.9
+    max: -0.375, 0.132, 1
+    color: '#FFFFFF'
+    surface: CMU3DShipGymArt2a696d8877cb7d2357d8
+    surfaceAxis: XZ
+  - label: rack
+    min: -0.34375, -0.132, 0.9
+    max: -0.25, 0.132, 1.1
+    color: '#FFFFFF'
+    surface: CMU3DShipGymArtc465b3d3934097d11d8b
+    surfaceAxis: XZ
+  - label: rack
+    min: 0.21875, -0.132, 0.9
+    max: 0.3125, 0.132, 1.1
+    color: '#FFFFFF'
+    surface: CMU3DShipGymArtc465b3d3934097d11d8b
+    surfaceAxis: XZ
+  - label: rack
+    min: 0.34375, -0.132, 0.9
+    max: 0.46875, 0.132, 1
+    color: '#FFFFFF'
+    surface: CMU3DShipGymArt060a2ba198773c25a2fc
+    surfaceAxis: XZ
+  - label: rack
+    min: -0.5, -0.132, 0.6
+    max: -0.375, 0.132, 0.7
+    color: '#FFFFFF'
+    surface: CMU3DShipGymArt8d6a6d1218f5d8accd6e
+    surfaceAxis: XZ
+  - label: rack
+    min: 0.34375, -0.132, 0.6
+    max: 0.46875, 0.132, 0.7
+    color: '#FFFFFF'
+    surface: CMU3DShipGymArt7c526d264d16de7fe369
+    surfaceAxis: XZ
+  - label: rack
+    min: -0.4375, -0.132, 0.5
+    max: -0.375, 0.132, 0.6
+    color: '#FFFFFF'
+    surface: CMU3DShipGymArt79dd76792f12e102329f
+    surfaceAxis: XZ
+  - label: rack
+    min: 0.34375, -0.132, 0.5
+    max: 0.40625, 0.132, 0.6
+    color: '#FFFFFF'
+    surface: CMU3DShipGymArt79dd76792f12e102329f
+    surfaceAxis: XZ
+  - label: rack
+    min: -0.34375, -0.132, 0.05
+    max: -0.25, 0.132, 0.7
+    color: '#FFFFFF'
+    surface: CMU3DShipGymArtbc967e8b12fece3122e6
+    surfaceAxis: XZ
+  - label: rack
+    min: 0.21875, -0.132, 0.05
+    max: 0.3125, 0.132, 0.7
+    color: '#FFFFFF'
+    surface: CMU3DShipGymArtbc967e8b12fece3122e6
+    surfaceAxis: XZ
+  - label: rack
+    min: -0.3125, -0.132, 0
+    max: -0.28125, 0.132, 0.05
+    color: '#FFFFFF'
+    surface: CMU3DShipGymArt51222ffa3ca2a7fce8b7
+    surfaceAxis: XZ
+  - label: rack
+    min: 0.25, -0.132, 0
+    max: 0.28125, 0.132, 0.05
+    color: '#FFFFFF'
+    surface: CMU3DShipGymArt51222ffa3ca2a7fce8b7
+    surfaceAxis: XZ
+  spriteStates:
+    fitnessweight:
+      frames:
+      - parts: *id001
+      delays:
+      - 1
+    fitnessweight-c:
+      frames:
+      - parts:
+        - label: weight bar
+          min: -0.34375, -0.39, 0.7
+          max: -0.25, 0.39, 0.9
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt7663d972f46744a180fd
+          surfaceAxis: XZ
+        - label: weight bar
+          min: -0.1875, -0.39, 0.7
+          max: 0.15625, 0.39, 0.9
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt9eea6019e94bb837a058
+          surfaceAxis: XZ
+        - label: weight bar
+          min: 0.21875, -0.39, 0.7
+          max: 0.3125, 0.39, 0.9
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt7663d972f46744a180fd
+          surfaceAxis: XZ
+        - label: cushion
+          min: -0.15625, -0.355, 1.15
+          max: 0.125, 0.355, 1.2
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt0b19a278c5e8bcb17c4e
+          surfaceAxis: XZ
+        - label: cushion
+          min: -0.1875, -0.355, 0.9
+          max: 0.15625, 0.355, 1.15
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt4b663663f3e4171d92ae
+          surfaceAxis: XZ
+        - label: cushion
+          min: -0.15625, -0.355, 0.65
+          max: 0.125, 0.355, 0.7
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt72a9703298f7f81e5e7a
+          surfaceAxis: XZ
+        - label: cushion
+          min: -0.1875, -0.355, 0.25
+          max: 0.15625, 0.355, 0.65
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArtf393c01c7a838ecf24f2
+          surfaceAxis: XZ
+        - label: cushion
+          min: -0.1875, -0.355, 0.1
+          max: -0.09375, 0.355, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArta5280abe031cdaf5e2b0
+          surfaceAxis: XZ
+        - label: cushion
+          min: 0.0625, -0.355, 0.1
+          max: 0.15625, 0.355, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArta5280abe031cdaf5e2b0
+          surfaceAxis: XZ
+        - label: cushion
+          min: -0.15625, -0.355, 0.05
+          max: -0.125, 0.355, 0.1
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt51222ffa3ca2a7fce8b7
+          surfaceAxis: XZ
+        - label: cushion
+          min: 0.09375, -0.355, 0.05
+          max: 0.125, 0.355, 0.1
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt51222ffa3ca2a7fce8b7
+          surfaceAxis: XZ
+        - label: rack
+          min: -0.3125, -0.132, 1.1
+          max: -0.28125, 0.132, 1.15
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt2ad9ebb0da7071c61faa
+          surfaceAxis: XZ
+        - label: rack
+          min: 0.25, -0.132, 1.1
+          max: 0.28125, 0.132, 1.15
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt2ad9ebb0da7071c61faa
+          surfaceAxis: XZ
+        - label: rack
+          min: -0.34375, -0.132, 0.9
+          max: -0.25, 0.132, 1.1
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArtc465b3d3934097d11d8b
+          surfaceAxis: XZ
+        - label: rack
+          min: 0.21875, -0.132, 0.9
+          max: 0.3125, 0.132, 1.1
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArtc465b3d3934097d11d8b
+          surfaceAxis: XZ
+        - label: rack
+          min: -0.34375, -0.132, 0.05
+          max: -0.25, 0.132, 0.7
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArtbc967e8b12fece3122e6
+          surfaceAxis: XZ
+        - label: rack
+          min: 0.21875, -0.132, 0.05
+          max: 0.3125, 0.132, 0.7
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArtbc967e8b12fece3122e6
+          surfaceAxis: XZ
+        - label: rack
+          min: -0.3125, -0.132, 0
+          max: -0.28125, 0.132, 0.05
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt51222ffa3ca2a7fce8b7
+          surfaceAxis: XZ
+        - label: rack
+          min: 0.25, -0.132, 0
+          max: 0.28125, 0.132, 0.05
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt51222ffa3ca2a7fce8b7
+          surfaceAxis: XZ
+      delays:
+      - 1
+  description: Source exercise states. Seat, frame and arm depth inferred. Bag suspension rises to the inferred
+    2.75 ceiling. The active bench leaves the held bar to the user overlay.
+- type: cmu3DModel
+  id: CMU3DShipGymBag
+  label: Gym Bag
+  status: draft
+  referencePrototype: CMUFitnessPunchingBag
+  sourcePrototypes:
+  - CMUFitnessPunchingBag
+  referenceRsi: CMU14/Structures/Gym/fitness.rsi
+  referenceState: punchingbag
+  sourceDirections: 1
+  sourceSpriteOffset: 0,0
+  useEntityRotation: true
+  sourceSpriteRotates: true
+  parts: &id003
+  - label: suspension
+    min: -0.03125, -0.045, 2.678571
+    max: 0, 0.045, 2.75
+    color: '#FFFFFF'
+    surface: CMU3DShipGymArt5d75ae14732c31267ffc
+    surfaceAxis: XZ
+  - label: suspension
+    min: -0.0625, -0.045, 2.607143
+    max: 0.03125, 0.045, 2.678571
+    color: '#FFFFFF'
+    surface: CMU3DShipGymArt371d43a6b28aef2fd28d
+    surfaceAxis: XZ
+  - label: suspension
+    min: -0.03125, -0.045, 2.535714
+    max: 0, 0.045, 2.607143
+    color: '#FFFFFF'
+    surface: CMU3DShipGymArt3b47d4b552c072ef22f7
+    surfaceAxis: XZ
+  - label: suspension
+    min: -0.09375, -0.045, 2.392857
+    max: -0.0625, 0.045, 2.607143
+    color: '#FFFFFF'
+    surface: CMU3DShipGymArte2ed9c9e0a3face6ca33
+    surfaceAxis: XZ
+  - label: suspension
+    min: 0.03125, -0.045, 2.392857
+    max: 0.0625, 0.045, 2.607143
+    color: '#FFFFFF'
+    surface: CMU3DShipGymArte2ed9c9e0a3face6ca33
+    surfaceAxis: XZ
+  - label: suspension
+    min: -0.0625, -0.045, 2.321429
+    max: 0.03125, 0.045, 2.392857
+    color: '#FFFFFF'
+    surface: CMU3DShipGymArt51ed6353663585fea5b8
+    surfaceAxis: XZ
+  - label: suspension
+    min: -0.09375, -0.045, 2.25
+    max: 0.0625, 0.045, 2.321429
+    color: '#FFFFFF'
+    surface: CMU3DShipGymArt93d8b2a023302f491870
+    surfaceAxis: XZ
+  - label: suspension
+    min: -0.125, -0.045, 2.178571
+    max: 0.09375, 0.045, 2.25
+    color: '#FFFFFF'
+    surface: CMU3DShipGymArt58fffd5c9fce2d20cd8f
+    surfaceAxis: XZ
+  - label: cap
+    min: -0.15625, -0.135, 2.107143
+    max: 0.125, 0.135, 2.178571
+    color: '#FFFFFF'
+    surface: CMU3DShipGymArte0a9f6b04dd388a4f9c0
+    surfaceAxis: XZ
+  - label: cap
+    min: -0.1875, -0.135, 1.964286
+    max: 0.15625, 0.135, 2.107143
+    color: '#FFFFFF'
+    surface: CMU3DShipGymArte029cf57bacfc46b7992
+    surfaceAxis: XZ
+  - label: cap
+    min: -0.15625, -0.135, 0.678571
+    max: 0.125, 0.135, 0.75
+    color: '#FFFFFF'
+    surface: CMU3DShipGymArtdda39c58b9ea1629f4a5
+    surfaceAxis: XZ
+  - label: cap
+    min: -0.125, -0.135, 0.607143
+    max: 0.09375, 0.135, 0.678571
+    color: '#FFFFFF'
+    surface: CMU3DShipGymArt01f025e6c7446610e32a
+    surfaceAxis: XZ
+  - label: side seam
+    min: -0.1875, -0.11, 0.75
+    max: -0.15625, 0.11, 1.964286
+    color: '#FFFFFF'
+    surface: CMU3DShipGymArtf186eb2e1c23d84896f4
+    surfaceAxis: XZ
+  - label: side seam
+    min: 0.125, -0.11, 0.75
+    max: 0.15625, 0.11, 1.964286
+    color: '#FFFFFF'
+    surface: CMU3DShipGymArtf186eb2e1c23d84896f4
+    surfaceAxis: XZ
+  - label: bag
+    min: -0.15625, -0.16, 0.75
+    max: 0.125, 0.16, 1.964286
+    color: '#FFFFFF'
+    surface: CMU3DShipGymArt0efcaee3da7fd31546f7
+    surfaceAxis: XZ
+  spriteStates:
+    punchingbag:
+      frames:
+      - parts: *id003
+      delays:
+      - 1
+    punchingbag2:
+      frames:
+      - parts:
+        - label: suspension
+          min: -0.03125, -0.045, 2.678571
+          max: 0, 0.045, 2.75
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt5d75ae14732c31267ffc
+          surfaceAxis: XZ
+        - label: suspension
+          min: -0.0625, -0.045, 2.607143
+          max: 0.03125, 0.045, 2.678571
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt371d43a6b28aef2fd28d
+          surfaceAxis: XZ
+        - label: suspension
+          min: -0.03125, -0.045, 2.535714
+          max: 0, 0.045, 2.607143
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt3b47d4b552c072ef22f7
+          surfaceAxis: XZ
+        - label: suspension
+          min: -0.09375, -0.045, 2.392857
+          max: -0.0625, 0.045, 2.607143
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArte2ed9c9e0a3face6ca33
+          surfaceAxis: XZ
+        - label: suspension
+          min: 0.03125, -0.045, 2.392857
+          max: 0.0625, 0.045, 2.607143
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArte2ed9c9e0a3face6ca33
+          surfaceAxis: XZ
+        - label: suspension
+          min: -0.0625, -0.045, 2.321429
+          max: 0.03125, 0.045, 2.392857
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt51ed6353663585fea5b8
+          surfaceAxis: XZ
+        - label: suspension
+          min: -0.09375, -0.045, 2.25
+          max: 0.0625, 0.045, 2.321429
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt93d8b2a023302f491870
+          surfaceAxis: XZ
+        - label: suspension
+          min: -0.125, -0.045, 2.178571
+          max: 0.09375, 0.045, 2.25
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt58fffd5c9fce2d20cd8f
+          surfaceAxis: XZ
+        - label: cap
+          min: -0.15625, -0.135, 2.107143
+          max: 0.125, 0.135, 2.178571
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArte0a9f6b04dd388a4f9c0
+          surfaceAxis: XZ
+        - label: cap
+          min: -0.1875, -0.135, 1.964286
+          max: 0.15625, 0.135, 2.107143
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArte029cf57bacfc46b7992
+          surfaceAxis: XZ
+        - label: cap
+          min: -0.15625, -0.135, 0.678571
+          max: 0.125, 0.135, 0.75
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArtdda39c58b9ea1629f4a5
+          surfaceAxis: XZ
+        - label: cap
+          min: -0.125, -0.135, 0.607143
+          max: 0.09375, 0.135, 0.678571
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt01f025e6c7446610e32a
+          surfaceAxis: XZ
+        - label: side seam
+          min: -0.1875, -0.11, 0.75
+          max: -0.15625, 0.11, 1.964286
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArtf186eb2e1c23d84896f4
+          surfaceAxis: XZ
+        - label: side seam
+          min: 0.125, -0.11, 0.75
+          max: 0.15625, 0.11, 1.964286
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArtf186eb2e1c23d84896f4
+          surfaceAxis: XZ
+        - label: bag
+          min: -0.15625, -0.16, 0.75
+          max: 0.125, 0.16, 1.964286
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt0efcaee3da7fd31546f7
+          surfaceAxis: XZ
+      - parts:
+        - label: suspension
+          min: -0.03125, -0.045, 2.678571
+          max: 0, 0.045, 2.75
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt5d75ae14732c31267ffc
+          surfaceAxis: XZ
+        - label: suspension
+          min: -0.0625, -0.045, 2.607143
+          max: 0.03125, 0.045, 2.678571
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt371d43a6b28aef2fd28d
+          surfaceAxis: XZ
+        - label: suspension
+          min: -0.03125, -0.045, 2.535714
+          max: 0, 0.045, 2.607143
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt3b47d4b552c072ef22f7
+          surfaceAxis: XZ
+        - label: suspension
+          min: -0.09375, -0.045, 2.392857
+          max: -0.0625, 0.045, 2.607143
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArte2ed9c9e0a3face6ca33
+          surfaceAxis: XZ
+        - label: suspension
+          min: 0.03125, -0.045, 2.392857
+          max: 0.0625, 0.045, 2.607143
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArte2ed9c9e0a3face6ca33
+          surfaceAxis: XZ
+        - label: suspension
+          min: -0.0625, -0.045, 2.321429
+          max: 0.03125, 0.045, 2.392857
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt51ed6353663585fea5b8
+          surfaceAxis: XZ
+        - label: suspension
+          min: -0.09375, -0.045, 2.25
+          max: 0.0625, 0.045, 2.321429
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt93d8b2a023302f491870
+          surfaceAxis: XZ
+        - label: suspension
+          min: -0.09375, -0.045, 2.178571
+          max: 0.09375, 0.045, 2.25
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArtb916170f3e7203301a07
+          surfaceAxis: XZ
+        - label: cap
+          min: -0.125, -0.135, 2.107143
+          max: 0.15625, 0.135, 2.178571
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArte0a9f6b04dd388a4f9c0
+          surfaceAxis: XZ
+        - label: cap
+          min: -0.15625, -0.135, 1.964286
+          max: 0.1875, 0.135, 2.107143
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArte029cf57bacfc46b7992
+          surfaceAxis: XZ
+        - label: cap
+          min: -0.1875, -0.135, 0.678571
+          max: 0.09375, 0.135, 0.75
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArtdda39c58b9ea1629f4a5
+          surfaceAxis: XZ
+        - label: cap
+          min: -0.15625, -0.135, 0.607143
+          max: 0.0625, 0.135, 0.678571
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt01f025e6c7446610e32a
+          surfaceAxis: XZ
+        - label: side seam
+          min: 0.125, -0.11, 1.75
+          max: 0.1875, 0.11, 1.964286
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt78ba1f79b81ae359bb09
+          surfaceAxis: XZ
+        - label: side seam
+          min: -0.1875, -0.11, 1.178571
+          max: -0.15625, 0.11, 1.75
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt434f1b81c85afc3717d3
+          surfaceAxis: XZ
+        - label: side seam
+          min: 0.125, -0.11, 1.178571
+          max: 0.15625, 0.11, 1.75
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt434f1b81c85afc3717d3
+          surfaceAxis: XZ
+        - label: side seam
+          min: -0.21875, -0.11, 0.75
+          max: -0.15625, 0.11, 1.178571
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt6e14f46b73cb28b46788
+          surfaceAxis: XZ
+        - label: bag
+          min: -0.15625, -0.16, 0.75
+          max: 0.125, 0.16, 1.964286
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt47259189eea1e85449a3
+          surfaceAxis: XZ
+      - parts:
+        - label: suspension
+          min: -0.03125, -0.045, 2.678571
+          max: 0, 0.045, 2.75
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt5d75ae14732c31267ffc
+          surfaceAxis: XZ
+        - label: suspension
+          min: -0.0625, -0.045, 2.607143
+          max: 0.03125, 0.045, 2.678571
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt371d43a6b28aef2fd28d
+          surfaceAxis: XZ
+        - label: suspension
+          min: -0.03125, -0.045, 2.535714
+          max: 0, 0.045, 2.607143
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt3b47d4b552c072ef22f7
+          surfaceAxis: XZ
+        - label: suspension
+          min: -0.09375, -0.045, 2.392857
+          max: -0.0625, 0.045, 2.607143
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArte2ed9c9e0a3face6ca33
+          surfaceAxis: XZ
+        - label: suspension
+          min: 0.03125, -0.045, 2.392857
+          max: 0.0625, 0.045, 2.607143
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArte2ed9c9e0a3face6ca33
+          surfaceAxis: XZ
+        - label: suspension
+          min: -0.0625, -0.045, 2.321429
+          max: 0.03125, 0.045, 2.392857
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt51ed6353663585fea5b8
+          surfaceAxis: XZ
+        - label: suspension
+          min: -0.09375, -0.045, 2.25
+          max: 0.0625, 0.045, 2.321429
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt93d8b2a023302f491870
+          surfaceAxis: XZ
+        - label: suspension
+          min: -0.125, -0.045, 2.178571
+          max: 0.09375, 0.045, 2.25
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt58fffd5c9fce2d20cd8f
+          surfaceAxis: XZ
+        - label: cap
+          min: -0.15625, -0.135, 2.107143
+          max: 0.125, 0.135, 2.178571
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArte0a9f6b04dd388a4f9c0
+          surfaceAxis: XZ
+        - label: cap
+          min: -0.1875, -0.135, 1.964286
+          max: 0.15625, 0.135, 2.107143
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArte029cf57bacfc46b7992
+          surfaceAxis: XZ
+        - label: cap
+          min: -0.25, -0.135, 0.678571
+          max: 0.03125, 0.135, 0.75
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArtdda39c58b9ea1629f4a5
+          surfaceAxis: XZ
+        - label: cap
+          min: -0.21875, -0.135, 0.607143
+          max: 0, 0.135, 0.678571
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt01f025e6c7446610e32a
+          surfaceAxis: XZ
+        - label: side seam
+          min: -0.1875, -0.11, 1.75
+          max: -0.15625, 0.11, 1.964286
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt08c20a712fe79efceabc
+          surfaceAxis: XZ
+        - label: side seam
+          min: 0.125, -0.11, 1.75
+          max: 0.15625, 0.11, 1.964286
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt08c20a712fe79efceabc
+          surfaceAxis: XZ
+        - label: side seam
+          min: -0.21875, -0.11, 1.464286
+          max: -0.15625, 0.11, 1.75
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt59d2f7c1454b5304d7e2
+          surfaceAxis: XZ
+        - label: side seam
+          min: -0.25, -0.11, 1.178571
+          max: -0.15625, 0.11, 1.464286
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt71c725eeb9578872e396
+          surfaceAxis: XZ
+        - label: side seam
+          min: -0.28125, -0.11, 0.75
+          max: -0.15625, 0.11, 1.178571
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt51ae3b561eb60ddb7d3b
+          surfaceAxis: XZ
+        - label: bag
+          min: -0.15625, -0.16, 1.464286
+          max: 0.125, 0.16, 1.964286
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt97d78c0aa8d21dbd631b
+          surfaceAxis: XZ
+        - label: bag
+          min: -0.15625, -0.16, 1.178571
+          max: 0.09375, 0.16, 1.464286
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArtb1326beb7fe2e1ede984
+          surfaceAxis: XZ
+        - label: bag
+          min: -0.15625, -0.16, 0.75
+          max: 0.0625, 0.16, 1.178571
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArtfa706ff3b5a9ded81cca
+          surfaceAxis: XZ
+      - parts:
+        - label: suspension
+          min: -0.03125, -0.045, 2.678571
+          max: 0, 0.045, 2.75
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt5d75ae14732c31267ffc
+          surfaceAxis: XZ
+        - label: suspension
+          min: -0.0625, -0.045, 2.607143
+          max: 0.03125, 0.045, 2.678571
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt371d43a6b28aef2fd28d
+          surfaceAxis: XZ
+        - label: suspension
+          min: -0.03125, -0.045, 2.535714
+          max: 0, 0.045, 2.607143
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt3b47d4b552c072ef22f7
+          surfaceAxis: XZ
+        - label: suspension
+          min: -0.09375, -0.045, 2.392857
+          max: -0.0625, 0.045, 2.607143
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArte2ed9c9e0a3face6ca33
+          surfaceAxis: XZ
+        - label: suspension
+          min: 0.03125, -0.045, 2.392857
+          max: 0.0625, 0.045, 2.607143
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArte2ed9c9e0a3face6ca33
+          surfaceAxis: XZ
+        - label: suspension
+          min: -0.0625, -0.045, 2.321429
+          max: 0.03125, 0.045, 2.392857
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt51ed6353663585fea5b8
+          surfaceAxis: XZ
+        - label: suspension
+          min: -0.09375, -0.045, 2.25
+          max: 0.0625, 0.045, 2.321429
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt93d8b2a023302f491870
+          surfaceAxis: XZ
+        - label: suspension
+          min: -0.125, -0.045, 2.178571
+          max: 0.09375, 0.045, 2.25
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt58fffd5c9fce2d20cd8f
+          surfaceAxis: XZ
+        - label: cap
+          min: -0.15625, -0.135, 2.107143
+          max: 0.125, 0.135, 2.178571
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArte0a9f6b04dd388a4f9c0
+          surfaceAxis: XZ
+        - label: cap
+          min: -0.1875, -0.135, 1.964286
+          max: 0.15625, 0.135, 2.107143
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArte029cf57bacfc46b7992
+          surfaceAxis: XZ
+        - label: cap
+          min: -0.21875, -0.135, 0.678571
+          max: 0.0625, 0.135, 0.75
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArtdda39c58b9ea1629f4a5
+          surfaceAxis: XZ
+        - label: cap
+          min: -0.1875, -0.135, 0.607143
+          max: 0.03125, 0.135, 0.678571
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt01f025e6c7446610e32a
+          surfaceAxis: XZ
+        - label: side seam
+          min: -0.1875, -0.11, 1.75
+          max: -0.15625, 0.11, 1.964286
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt08c20a712fe79efceabc
+          surfaceAxis: XZ
+        - label: side seam
+          min: 0.125, -0.11, 1.75
+          max: 0.15625, 0.11, 1.964286
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt08c20a712fe79efceabc
+          surfaceAxis: XZ
+        - label: side seam
+          min: -0.21875, -0.11, 1.178571
+          max: -0.15625, 0.11, 1.75
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArtae4a17b16e94743ccce9
+          surfaceAxis: XZ
+        - label: side seam
+          min: -0.25, -0.11, 0.75
+          max: -0.15625, 0.11, 1.178571
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt078c76b1236b1e2e1af1
+          surfaceAxis: XZ
+        - label: bag
+          min: -0.15625, -0.16, 1.178571
+          max: 0.125, 0.16, 1.964286
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArtfe130832aae37424a4ae
+          surfaceAxis: XZ
+        - label: bag
+          min: -0.15625, -0.16, 0.75
+          max: 0.09375, 0.16, 1.178571
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArtd4f929d00360e3cab439
+          surfaceAxis: XZ
+      - parts:
+        - label: suspension
+          min: -0.03125, -0.045, 2.678571
+          max: 0, 0.045, 2.75
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt5d75ae14732c31267ffc
+          surfaceAxis: XZ
+        - label: suspension
+          min: -0.0625, -0.045, 2.607143
+          max: 0.03125, 0.045, 2.678571
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt371d43a6b28aef2fd28d
+          surfaceAxis: XZ
+        - label: suspension
+          min: -0.03125, -0.045, 2.535714
+          max: 0, 0.045, 2.607143
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt3b47d4b552c072ef22f7
+          surfaceAxis: XZ
+        - label: suspension
+          min: -0.09375, -0.045, 2.392857
+          max: -0.0625, 0.045, 2.607143
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArte2ed9c9e0a3face6ca33
+          surfaceAxis: XZ
+        - label: suspension
+          min: 0.03125, -0.045, 2.392857
+          max: 0.0625, 0.045, 2.607143
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArte2ed9c9e0a3face6ca33
+          surfaceAxis: XZ
+        - label: suspension
+          min: -0.0625, -0.045, 2.321429
+          max: 0.03125, 0.045, 2.392857
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt51ed6353663585fea5b8
+          surfaceAxis: XZ
+        - label: suspension
+          min: -0.09375, -0.045, 2.25
+          max: 0.0625, 0.045, 2.321429
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt93d8b2a023302f491870
+          surfaceAxis: XZ
+        - label: suspension
+          min: -0.125, -0.045, 2.178571
+          max: 0.09375, 0.045, 2.25
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt58fffd5c9fce2d20cd8f
+          surfaceAxis: XZ
+        - label: cap
+          min: -0.15625, -0.135, 2.107143
+          max: 0.125, 0.135, 2.178571
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArte0a9f6b04dd388a4f9c0
+          surfaceAxis: XZ
+        - label: cap
+          min: -0.1875, -0.135, 1.964286
+          max: 0.15625, 0.135, 2.107143
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArte029cf57bacfc46b7992
+          surfaceAxis: XZ
+        - label: cap
+          min: -0.15625, -0.135, 0.678571
+          max: 0.125, 0.135, 0.75
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArtdda39c58b9ea1629f4a5
+          surfaceAxis: XZ
+        - label: cap
+          min: -0.125, -0.135, 0.607143
+          max: 0.09375, 0.135, 0.678571
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt01f025e6c7446610e32a
+          surfaceAxis: XZ
+        - label: side seam
+          min: -0.1875, -0.11, 0.75
+          max: -0.15625, 0.11, 1.964286
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArtf186eb2e1c23d84896f4
+          surfaceAxis: XZ
+        - label: side seam
+          min: 0.125, -0.11, 0.75
+          max: 0.15625, 0.11, 1.964286
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArtf186eb2e1c23d84896f4
+          surfaceAxis: XZ
+        - label: bag
+          min: -0.15625, -0.16, 0.75
+          max: 0.125, 0.16, 1.964286
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt0efcaee3da7fd31546f7
+          surfaceAxis: XZ
+      - parts:
+        - label: suspension
+          min: -0.03125, -0.045, 2.678571
+          max: 0, 0.045, 2.75
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt5d75ae14732c31267ffc
+          surfaceAxis: XZ
+        - label: suspension
+          min: -0.0625, -0.045, 2.607143
+          max: 0.03125, 0.045, 2.678571
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt371d43a6b28aef2fd28d
+          surfaceAxis: XZ
+        - label: suspension
+          min: -0.03125, -0.045, 2.535714
+          max: 0, 0.045, 2.607143
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt3b47d4b552c072ef22f7
+          surfaceAxis: XZ
+        - label: suspension
+          min: -0.09375, -0.045, 2.392857
+          max: -0.0625, 0.045, 2.607143
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArte2ed9c9e0a3face6ca33
+          surfaceAxis: XZ
+        - label: suspension
+          min: 0.03125, -0.045, 2.392857
+          max: 0.0625, 0.045, 2.607143
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArte2ed9c9e0a3face6ca33
+          surfaceAxis: XZ
+        - label: suspension
+          min: -0.0625, -0.045, 2.321429
+          max: 0.03125, 0.045, 2.392857
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt51ed6353663585fea5b8
+          surfaceAxis: XZ
+        - label: suspension
+          min: -0.09375, -0.045, 2.25
+          max: 0.0625, 0.045, 2.321429
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt93d8b2a023302f491870
+          surfaceAxis: XZ
+        - label: suspension
+          min: -0.125, -0.045, 2.178571
+          max: 0.0625, 0.045, 2.25
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt1dd85b7a4d6dc741df90
+          surfaceAxis: XZ
+        - label: cap
+          min: -0.1875, -0.135, 2.107143
+          max: 0.09375, 0.135, 2.178571
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArte0a9f6b04dd388a4f9c0
+          surfaceAxis: XZ
+        - label: cap
+          min: -0.21875, -0.135, 1.964286
+          max: 0.125, 0.135, 2.107143
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArte029cf57bacfc46b7992
+          surfaceAxis: XZ
+        - label: cap
+          min: -0.125, -0.135, 0.678571
+          max: 0.15625, 0.135, 0.75
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArtdda39c58b9ea1629f4a5
+          surfaceAxis: XZ
+        - label: cap
+          min: -0.09375, -0.135, 0.607143
+          max: 0.125, 0.135, 0.678571
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt01f025e6c7446610e32a
+          surfaceAxis: XZ
+        - label: side seam
+          min: -0.21875, -0.11, 1.75
+          max: -0.15625, 0.11, 1.964286
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt5c81bd21befbc31d3107
+          surfaceAxis: XZ
+        - label: side seam
+          min: -0.1875, -0.11, 1.178571
+          max: -0.15625, 0.11, 1.75
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt434f1b81c85afc3717d3
+          surfaceAxis: XZ
+        - label: side seam
+          min: 0.125, -0.11, 1.178571
+          max: 0.15625, 0.11, 1.75
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt434f1b81c85afc3717d3
+          surfaceAxis: XZ
+        - label: side seam
+          min: 0.125, -0.11, 0.75
+          max: 0.1875, 0.11, 1.178571
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt22708263bdc870cb2934
+          surfaceAxis: XZ
+        - label: bag
+          min: -0.15625, -0.16, 0.75
+          max: 0.125, 0.16, 1.964286
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt220cc1364621645e3c37
+          surfaceAxis: XZ
+      - parts:
+        - label: suspension
+          min: -0.03125, -0.045, 2.678571
+          max: 0, 0.045, 2.75
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt5d75ae14732c31267ffc
+          surfaceAxis: XZ
+        - label: suspension
+          min: -0.0625, -0.045, 2.607143
+          max: 0.03125, 0.045, 2.678571
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt371d43a6b28aef2fd28d
+          surfaceAxis: XZ
+        - label: suspension
+          min: -0.03125, -0.045, 2.535714
+          max: 0, 0.045, 2.607143
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt3b47d4b552c072ef22f7
+          surfaceAxis: XZ
+        - label: suspension
+          min: -0.09375, -0.045, 2.392857
+          max: -0.0625, 0.045, 2.607143
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArte2ed9c9e0a3face6ca33
+          surfaceAxis: XZ
+        - label: suspension
+          min: 0.03125, -0.045, 2.392857
+          max: 0.0625, 0.045, 2.607143
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArte2ed9c9e0a3face6ca33
+          surfaceAxis: XZ
+        - label: suspension
+          min: -0.0625, -0.045, 2.321429
+          max: 0.03125, 0.045, 2.392857
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt51ed6353663585fea5b8
+          surfaceAxis: XZ
+        - label: suspension
+          min: -0.09375, -0.045, 2.25
+          max: 0.0625, 0.045, 2.321429
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt93d8b2a023302f491870
+          surfaceAxis: XZ
+        - label: suspension
+          min: -0.125, -0.045, 2.178571
+          max: 0.09375, 0.045, 2.25
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt58fffd5c9fce2d20cd8f
+          surfaceAxis: XZ
+        - label: cap
+          min: -0.15625, -0.135, 2.107143
+          max: 0.125, 0.135, 2.178571
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArte0a9f6b04dd388a4f9c0
+          surfaceAxis: XZ
+        - label: cap
+          min: -0.1875, -0.135, 1.964286
+          max: 0.15625, 0.135, 2.107143
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArte029cf57bacfc46b7992
+          surfaceAxis: XZ
+        - label: cap
+          min: -0.0625, -0.135, 0.678571
+          max: 0.21875, 0.135, 0.75
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArtdda39c58b9ea1629f4a5
+          surfaceAxis: XZ
+        - label: cap
+          min: -0.03125, -0.135, 0.607143
+          max: 0.1875, 0.135, 0.678571
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt01f025e6c7446610e32a
+          surfaceAxis: XZ
+        - label: side seam
+          min: -0.1875, -0.11, 1.75
+          max: -0.15625, 0.11, 1.964286
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt08c20a712fe79efceabc
+          surfaceAxis: XZ
+        - label: side seam
+          min: 0.125, -0.11, 1.75
+          max: 0.15625, 0.11, 1.964286
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt08c20a712fe79efceabc
+          surfaceAxis: XZ
+        - label: side seam
+          min: 0.125, -0.11, 1.464286
+          max: 0.1875, 0.11, 1.75
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArtf4c612225cf9b0b01757
+          surfaceAxis: XZ
+        - label: side seam
+          min: 0.125, -0.11, 1.178571
+          max: 0.21875, 0.11, 1.464286
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArtcbc214f0e65a5755ad42
+          surfaceAxis: XZ
+        - label: side seam
+          min: 0.125, -0.11, 0.75
+          max: 0.25, 0.11, 1.178571
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArtc6ac39d01d037341b3c7
+          surfaceAxis: XZ
+        - label: bag
+          min: -0.15625, -0.16, 1.464286
+          max: 0.125, 0.16, 1.964286
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt869b24df6e8fecb3c140
+          surfaceAxis: XZ
+        - label: bag
+          min: -0.125, -0.16, 1.178571
+          max: 0.125, 0.16, 1.464286
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArtaf316ece6b1c1c57ecc3
+          surfaceAxis: XZ
+        - label: bag
+          min: -0.09375, -0.16, 0.75
+          max: 0.125, 0.16, 1.178571
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArte5c4e9571bd310370910
+          surfaceAxis: XZ
+      - parts:
+        - label: suspension
+          min: -0.03125, -0.045, 2.678571
+          max: 0, 0.045, 2.75
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt5d75ae14732c31267ffc
+          surfaceAxis: XZ
+        - label: suspension
+          min: -0.0625, -0.045, 2.607143
+          max: 0.03125, 0.045, 2.678571
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt371d43a6b28aef2fd28d
+          surfaceAxis: XZ
+        - label: suspension
+          min: -0.03125, -0.045, 2.535714
+          max: 0, 0.045, 2.607143
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt3b47d4b552c072ef22f7
+          surfaceAxis: XZ
+        - label: suspension
+          min: -0.09375, -0.045, 2.392857
+          max: -0.0625, 0.045, 2.607143
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArte2ed9c9e0a3face6ca33
+          surfaceAxis: XZ
+        - label: suspension
+          min: 0.03125, -0.045, 2.392857
+          max: 0.0625, 0.045, 2.607143
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArte2ed9c9e0a3face6ca33
+          surfaceAxis: XZ
+        - label: suspension
+          min: -0.0625, -0.045, 2.321429
+          max: 0.03125, 0.045, 2.392857
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt51ed6353663585fea5b8
+          surfaceAxis: XZ
+        - label: suspension
+          min: -0.09375, -0.045, 2.25
+          max: 0.0625, 0.045, 2.321429
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt93d8b2a023302f491870
+          surfaceAxis: XZ
+        - label: suspension
+          min: -0.125, -0.045, 2.178571
+          max: 0.09375, 0.045, 2.25
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt58fffd5c9fce2d20cd8f
+          surfaceAxis: XZ
+        - label: cap
+          min: -0.15625, -0.135, 2.107143
+          max: 0.125, 0.135, 2.178571
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArte0a9f6b04dd388a4f9c0
+          surfaceAxis: XZ
+        - label: cap
+          min: -0.1875, -0.135, 1.964286
+          max: 0.15625, 0.135, 2.107143
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArte029cf57bacfc46b7992
+          surfaceAxis: XZ
+        - label: cap
+          min: -0.09375, -0.135, 0.678571
+          max: 0.1875, 0.135, 0.75
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArtdda39c58b9ea1629f4a5
+          surfaceAxis: XZ
+        - label: cap
+          min: -0.0625, -0.135, 0.607143
+          max: 0.15625, 0.135, 0.678571
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt01f025e6c7446610e32a
+          surfaceAxis: XZ
+        - label: side seam
+          min: -0.1875, -0.11, 1.75
+          max: -0.15625, 0.11, 1.964286
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt08c20a712fe79efceabc
+          surfaceAxis: XZ
+        - label: side seam
+          min: 0.125, -0.11, 1.75
+          max: 0.15625, 0.11, 1.964286
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt08c20a712fe79efceabc
+          surfaceAxis: XZ
+        - label: side seam
+          min: 0.125, -0.11, 1.178571
+          max: 0.1875, 0.11, 1.75
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt0b8b592650fd04c4a4d6
+          surfaceAxis: XZ
+        - label: side seam
+          min: 0.125, -0.11, 0.75
+          max: 0.21875, 0.11, 1.178571
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt8d491793eb0a192183bf
+          surfaceAxis: XZ
+        - label: bag
+          min: -0.15625, -0.16, 1.178571
+          max: 0.125, 0.16, 1.964286
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt93ca080e136808f654a3
+          surfaceAxis: XZ
+        - label: bag
+          min: -0.125, -0.16, 0.75
+          max: 0.125, 0.16, 1.178571
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt0380e14cf8b0b8d5d1c6
+          surfaceAxis: XZ
+      - parts:
+        - label: suspension
+          min: -0.03125, -0.045, 2.678571
+          max: 0, 0.045, 2.75
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt5d75ae14732c31267ffc
+          surfaceAxis: XZ
+        - label: suspension
+          min: -0.0625, -0.045, 2.607143
+          max: 0.03125, 0.045, 2.678571
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt371d43a6b28aef2fd28d
+          surfaceAxis: XZ
+        - label: suspension
+          min: -0.03125, -0.045, 2.535714
+          max: 0, 0.045, 2.607143
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt3b47d4b552c072ef22f7
+          surfaceAxis: XZ
+        - label: suspension
+          min: -0.09375, -0.045, 2.392857
+          max: -0.0625, 0.045, 2.607143
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArte2ed9c9e0a3face6ca33
+          surfaceAxis: XZ
+        - label: suspension
+          min: 0.03125, -0.045, 2.392857
+          max: 0.0625, 0.045, 2.607143
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArte2ed9c9e0a3face6ca33
+          surfaceAxis: XZ
+        - label: suspension
+          min: -0.0625, -0.045, 2.321429
+          max: 0.03125, 0.045, 2.392857
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt51ed6353663585fea5b8
+          surfaceAxis: XZ
+        - label: suspension
+          min: -0.09375, -0.045, 2.25
+          max: 0.0625, 0.045, 2.321429
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt93d8b2a023302f491870
+          surfaceAxis: XZ
+        - label: suspension
+          min: -0.125, -0.045, 2.178571
+          max: 0.09375, 0.045, 2.25
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt58fffd5c9fce2d20cd8f
+          surfaceAxis: XZ
+        - label: cap
+          min: -0.15625, -0.135, 2.107143
+          max: 0.125, 0.135, 2.178571
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArte0a9f6b04dd388a4f9c0
+          surfaceAxis: XZ
+        - label: cap
+          min: -0.1875, -0.135, 1.964286
+          max: 0.15625, 0.135, 2.107143
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArte029cf57bacfc46b7992
+          surfaceAxis: XZ
+        - label: cap
+          min: -0.15625, -0.135, 0.678571
+          max: 0.125, 0.135, 0.75
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArtdda39c58b9ea1629f4a5
+          surfaceAxis: XZ
+        - label: cap
+          min: -0.125, -0.135, 0.607143
+          max: 0.09375, 0.135, 0.678571
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt01f025e6c7446610e32a
+          surfaceAxis: XZ
+        - label: side seam
+          min: -0.1875, -0.11, 0.75
+          max: -0.15625, 0.11, 1.964286
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArtf186eb2e1c23d84896f4
+          surfaceAxis: XZ
+        - label: side seam
+          min: 0.125, -0.11, 0.75
+          max: 0.15625, 0.11, 1.964286
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArtf186eb2e1c23d84896f4
+          surfaceAxis: XZ
+        - label: bag
+          min: -0.15625, -0.16, 0.75
+          max: 0.125, 0.16, 1.964286
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt0efcaee3da7fd31546f7
+          surfaceAxis: XZ
+      - parts:
+        - label: suspension
+          min: -0.03125, -0.045, 2.678571
+          max: 0, 0.045, 2.75
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt5d75ae14732c31267ffc
+          surfaceAxis: XZ
+        - label: suspension
+          min: -0.0625, -0.045, 2.607143
+          max: 0.03125, 0.045, 2.678571
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt371d43a6b28aef2fd28d
+          surfaceAxis: XZ
+        - label: suspension
+          min: -0.03125, -0.045, 2.535714
+          max: 0, 0.045, 2.607143
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt3b47d4b552c072ef22f7
+          surfaceAxis: XZ
+        - label: suspension
+          min: -0.09375, -0.045, 2.392857
+          max: -0.0625, 0.045, 2.607143
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArte2ed9c9e0a3face6ca33
+          surfaceAxis: XZ
+        - label: suspension
+          min: 0.03125, -0.045, 2.392857
+          max: 0.0625, 0.045, 2.607143
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArte2ed9c9e0a3face6ca33
+          surfaceAxis: XZ
+        - label: suspension
+          min: -0.0625, -0.045, 2.321429
+          max: 0.03125, 0.045, 2.392857
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt51ed6353663585fea5b8
+          surfaceAxis: XZ
+        - label: suspension
+          min: -0.09375, -0.045, 2.25
+          max: 0.0625, 0.045, 2.321429
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt93d8b2a023302f491870
+          surfaceAxis: XZ
+        - label: suspension
+          min: -0.125, -0.045, 2.178571
+          max: 0.09375, 0.045, 2.25
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt58fffd5c9fce2d20cd8f
+          surfaceAxis: XZ
+        - label: cap
+          min: -0.15625, -0.135, 2.107143
+          max: 0.125, 0.135, 2.178571
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArte0a9f6b04dd388a4f9c0
+          surfaceAxis: XZ
+        - label: cap
+          min: -0.1875, -0.135, 1.964286
+          max: 0.15625, 0.135, 2.107143
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArte029cf57bacfc46b7992
+          surfaceAxis: XZ
+        - label: cap
+          min: -0.21875, -0.135, 0.678571
+          max: 0.0625, 0.135, 0.75
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArtdda39c58b9ea1629f4a5
+          surfaceAxis: XZ
+        - label: cap
+          min: -0.1875, -0.135, 0.607143
+          max: 0.03125, 0.135, 0.678571
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt01f025e6c7446610e32a
+          surfaceAxis: XZ
+        - label: side seam
+          min: -0.1875, -0.11, 1.75
+          max: -0.15625, 0.11, 1.964286
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt08c20a712fe79efceabc
+          surfaceAxis: XZ
+        - label: side seam
+          min: 0.125, -0.11, 1.75
+          max: 0.15625, 0.11, 1.964286
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt08c20a712fe79efceabc
+          surfaceAxis: XZ
+        - label: side seam
+          min: -0.21875, -0.11, 1.178571
+          max: -0.15625, 0.11, 1.75
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArtae4a17b16e94743ccce9
+          surfaceAxis: XZ
+        - label: side seam
+          min: -0.25, -0.11, 0.75
+          max: -0.15625, 0.11, 1.178571
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt078c76b1236b1e2e1af1
+          surfaceAxis: XZ
+        - label: bag
+          min: -0.15625, -0.16, 1.178571
+          max: 0.125, 0.16, 1.964286
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArtfe130832aae37424a4ae
+          surfaceAxis: XZ
+        - label: bag
+          min: -0.15625, -0.16, 0.75
+          max: 0.09375, 0.16, 1.178571
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArtd4f929d00360e3cab439
+          surfaceAxis: XZ
+      - parts:
+        - label: suspension
+          min: -0.03125, -0.045, 2.678571
+          max: 0, 0.045, 2.75
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt5d75ae14732c31267ffc
+          surfaceAxis: XZ
+        - label: suspension
+          min: -0.0625, -0.045, 2.607143
+          max: 0.03125, 0.045, 2.678571
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt371d43a6b28aef2fd28d
+          surfaceAxis: XZ
+        - label: suspension
+          min: -0.03125, -0.045, 2.535714
+          max: 0, 0.045, 2.607143
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt3b47d4b552c072ef22f7
+          surfaceAxis: XZ
+        - label: suspension
+          min: -0.09375, -0.045, 2.392857
+          max: -0.0625, 0.045, 2.607143
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArte2ed9c9e0a3face6ca33
+          surfaceAxis: XZ
+        - label: suspension
+          min: 0.03125, -0.045, 2.392857
+          max: 0.0625, 0.045, 2.607143
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArte2ed9c9e0a3face6ca33
+          surfaceAxis: XZ
+        - label: suspension
+          min: -0.0625, -0.045, 2.321429
+          max: 0.03125, 0.045, 2.392857
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt51ed6353663585fea5b8
+          surfaceAxis: XZ
+        - label: suspension
+          min: -0.09375, -0.045, 2.25
+          max: 0.0625, 0.045, 2.321429
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt93d8b2a023302f491870
+          surfaceAxis: XZ
+        - label: suspension
+          min: -0.125, -0.045, 2.178571
+          max: 0.09375, 0.045, 2.25
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt58fffd5c9fce2d20cd8f
+          surfaceAxis: XZ
+        - label: cap
+          min: -0.15625, -0.135, 2.107143
+          max: 0.125, 0.135, 2.178571
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArte0a9f6b04dd388a4f9c0
+          surfaceAxis: XZ
+        - label: cap
+          min: -0.1875, -0.135, 1.964286
+          max: 0.15625, 0.135, 2.107143
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArte029cf57bacfc46b7992
+          surfaceAxis: XZ
+        - label: cap
+          min: -0.15625, -0.135, 0.678571
+          max: 0.125, 0.135, 0.75
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArtdda39c58b9ea1629f4a5
+          surfaceAxis: XZ
+        - label: cap
+          min: -0.125, -0.135, 0.607143
+          max: 0.09375, 0.135, 0.678571
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArt01f025e6c7446610e32a
+          surfaceAxis: XZ
+        - label: side seam
+          min: -0.1875, -0.11, 0.75
+          max: -0.15625, 0.11, 1.964286
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArtf186eb2e1c23d84896f4
+          surfaceAxis: XZ
+        - label: side seam
+          min: 0.125, -0.11, 0.75
+          max: 0.15625, 0.11, 1.964286
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArtf186eb2e1c23d84896f4
+          surfaceAxis: XZ
+        - label: bag
+          min: -0.15625, -0.16, 0.75
+          max: 0.125, 0.16, 1.964286
+          color: '#FFFFFF'
+          surface: CMU3DShipGymArte9e194f5d89b9063d47c
+          surfaceAxis: XZ
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+  description: Source exercise states. Seat, frame and arm depth inferred. Bag suspension rises to the inferred
+    2.75 ceiling. The active bench leaves the held bar to the user overlay.
+- type: cmu3DSurface
+  id: CMU3DShipGymArt4b2826bb802b11a952c1
+  atlasIndex: 23985
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArt4b2826bb802b11a952c1.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArt0b19a278c5e8bcb17c4e
+  atlasIndex: 23986
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArt0b19a278c5e8bcb17c4e.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArt4b663663f3e4171d92ae
+  atlasIndex: 23987
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArt4b663663f3e4171d92ae.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArt72a9703298f7f81e5e7a
+  atlasIndex: 23988
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArt72a9703298f7f81e5e7a.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArtf393c01c7a838ecf24f2
+  atlasIndex: 23989
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArtf393c01c7a838ecf24f2.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArta5280abe031cdaf5e2b0
+  atlasIndex: 23990
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArta5280abe031cdaf5e2b0.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArt51222ffa3ca2a7fce8b7
+  atlasIndex: 23991
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArt51222ffa3ca2a7fce8b7.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArt2ad9ebb0da7071c61faa
+  atlasIndex: 23992
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArt2ad9ebb0da7071c61faa.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArt8086c0b8161c1550eeaa
+  atlasIndex: 23993
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArt8086c0b8161c1550eeaa.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArt2a696d8877cb7d2357d8
+  atlasIndex: 23994
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArt2a696d8877cb7d2357d8.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArtc465b3d3934097d11d8b
+  atlasIndex: 23995
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArtc465b3d3934097d11d8b.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArt060a2ba198773c25a2fc
+  atlasIndex: 23996
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArt060a2ba198773c25a2fc.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArt8d6a6d1218f5d8accd6e
+  atlasIndex: 23997
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArt8d6a6d1218f5d8accd6e.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArt7c526d264d16de7fe369
+  atlasIndex: 23998
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArt7c526d264d16de7fe369.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArt79dd76792f12e102329f
+  atlasIndex: 23999
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArt79dd76792f12e102329f.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArtbc967e8b12fece3122e6
+  atlasIndex: 24000
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArtbc967e8b12fece3122e6.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArt7663d972f46744a180fd
+  atlasIndex: 24001
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArt7663d972f46744a180fd.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArt9eea6019e94bb837a058
+  atlasIndex: 24002
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArt9eea6019e94bb837a058.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArtf10aabdb3dce9e76f36a
+  atlasIndex: 24003
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArtf10aabdb3dce9e76f36a.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArt078db5b5b16ea3422706
+  atlasIndex: 24004
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArt078db5b5b16ea3422706.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArt8292cfedda00fe3456ab
+  atlasIndex: 24005
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArt8292cfedda00fe3456ab.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArtca7ed8215fbb2aabaebe
+  atlasIndex: 24006
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArtca7ed8215fbb2aabaebe.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArt8d939a87b6844e2f63c1
+  atlasIndex: 24007
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArt8d939a87b6844e2f63c1.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArt4660c5550ef678218307
+  atlasIndex: 24008
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArt4660c5550ef678218307.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArt40ceb3c8a3aef49fd137
+  atlasIndex: 24009
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArt40ceb3c8a3aef49fd137.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArt53d9ea2c1a5174b92b42
+  atlasIndex: 24010
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArt53d9ea2c1a5174b92b42.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArt37344cd8a97756f84292
+  atlasIndex: 24011
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArt37344cd8a97756f84292.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArt40e127df03f2c43fb054
+  atlasIndex: 24012
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArt40e127df03f2c43fb054.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArta9c4e91bb426096fce69
+  atlasIndex: 24013
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArta9c4e91bb426096fce69.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArte091aab988dc466b0666
+  atlasIndex: 24014
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArte091aab988dc466b0666.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArta4143cb61b94f1b81143
+  atlasIndex: 24015
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArta4143cb61b94f1b81143.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArtf8b43fe905d1850001eb
+  atlasIndex: 24016
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArtf8b43fe905d1850001eb.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArtc2c7b8245acc83f27604
+  atlasIndex: 24017
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArtc2c7b8245acc83f27604.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArt7392356079dbf0cccb4f
+  atlasIndex: 24018
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArt7392356079dbf0cccb4f.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArt6b8bccd34ac8d1814a5d
+  atlasIndex: 24019
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArt6b8bccd34ac8d1814a5d.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArt39dba6dab4f8ea8df666
+  atlasIndex: 24020
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArt39dba6dab4f8ea8df666.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArt47bed35d335c9c2913f6
+  atlasIndex: 24021
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArt47bed35d335c9c2913f6.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArt1e53f4d329564ca7bafc
+  atlasIndex: 24022
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArt1e53f4d329564ca7bafc.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArtf2658d6e3fa590b66129
+  atlasIndex: 24023
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArtf2658d6e3fa590b66129.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArt84f7c409f1ec8e6c2963
+  atlasIndex: 24024
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArt84f7c409f1ec8e6c2963.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArt2098e27d9ac1814d80f9
+  atlasIndex: 24025
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArt2098e27d9ac1814d80f9.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArt38d7f8a842ac168dca0c
+  atlasIndex: 24026
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArt38d7f8a842ac168dca0c.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArtdead4889c5634f88a666
+  atlasIndex: 24027
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArtdead4889c5634f88a666.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArt93bb526a061b09d6b1a7
+  atlasIndex: 24028
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArt93bb526a061b09d6b1a7.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArtbbe901dbefcef8b8872e
+  atlasIndex: 24029
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArtbbe901dbefcef8b8872e.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArt2e69b027e336735eb38d
+  atlasIndex: 24030
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArt2e69b027e336735eb38d.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArtb4029ee91fbc9a48ea0e
+  atlasIndex: 24031
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArtb4029ee91fbc9a48ea0e.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArt63fc6119805ab4985040
+  atlasIndex: 24032
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArt63fc6119805ab4985040.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArtc135aeda5ac0fb918aa3
+  atlasIndex: 24033
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArtc135aeda5ac0fb918aa3.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArtba35f7bdf79512ff4e32
+  atlasIndex: 24034
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArtba35f7bdf79512ff4e32.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArt8758d61c3631415bd984
+  atlasIndex: 24035
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArt8758d61c3631415bd984.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArt920142eaeaf1269672f1
+  atlasIndex: 24036
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArt920142eaeaf1269672f1.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArt21e1fe04c9f54ce66bfb
+  atlasIndex: 24037
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArt21e1fe04c9f54ce66bfb.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArte1b7c5a86b40be32cdff
+  atlasIndex: 24038
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArte1b7c5a86b40be32cdff.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArtbfdad5029d9364a1cbf1
+  atlasIndex: 24039
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArtbfdad5029d9364a1cbf1.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArtbfda409d2f1335841e71
+  atlasIndex: 24040
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArtbfda409d2f1335841e71.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArtcbbac6868a2197bbba46
+  atlasIndex: 24041
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArtcbbac6868a2197bbba46.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArt9a81f0e155644df84bdf
+  atlasIndex: 24042
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArt9a81f0e155644df84bdf.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArt90f34d0253bf4f3b39bf
+  atlasIndex: 24043
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArt90f34d0253bf4f3b39bf.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArte477fdddb5a819421ce3
+  atlasIndex: 24044
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArte477fdddb5a819421ce3.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArtb668006f324cd5380142
+  atlasIndex: 24045
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArtb668006f324cd5380142.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArt9076d9efb1919ca71979
+  atlasIndex: 24046
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArt9076d9efb1919ca71979.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArt61d924f1f10207220909
+  atlasIndex: 24047
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArt61d924f1f10207220909.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArt3e767fd3b7895687a10c
+  atlasIndex: 24048
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArt3e767fd3b7895687a10c.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArt591f66d24a4833a74a44
+  atlasIndex: 24049
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArt591f66d24a4833a74a44.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArt0a81450c549243898643
+  atlasIndex: 24050
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArt0a81450c549243898643.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArtc8f73a7df0b989c5cf7a
+  atlasIndex: 24051
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArtc8f73a7df0b989c5cf7a.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArt63701a1981f5ad1f5710
+  atlasIndex: 24052
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArt63701a1981f5ad1f5710.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArta7a2fc7ce756e3e9b74c
+  atlasIndex: 24053
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArta7a2fc7ce756e3e9b74c.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArt6d0bca26d9fe3a80e857
+  atlasIndex: 24054
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArt6d0bca26d9fe3a80e857.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArt1a17431661b537e19f55
+  atlasIndex: 24055
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArt1a17431661b537e19f55.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArt0b86483eca1af36766fd
+  atlasIndex: 24056
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArt0b86483eca1af36766fd.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArt9694a11d62976fdcf267
+  atlasIndex: 24057
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArt9694a11d62976fdcf267.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArt6c894b6d14e1aec46394
+  atlasIndex: 24058
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArt6c894b6d14e1aec46394.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArtd5ceec8eb5dc626e2c2b
+  atlasIndex: 24059
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArtd5ceec8eb5dc626e2c2b.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArteea1a8fbae07d3cb3a35
+  atlasIndex: 24060
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArteea1a8fbae07d3cb3a35.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArt4de26faf537f10b76c9a
+  atlasIndex: 24061
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArt4de26faf537f10b76c9a.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArt08d003595882ee0b3e73
+  atlasIndex: 24062
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArt08d003595882ee0b3e73.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArtce24a13e64f8e9e45b76
+  atlasIndex: 24063
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArtce24a13e64f8e9e45b76.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArt8d596dc11e4d829f7e8b
+  atlasIndex: 24064
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArt8d596dc11e4d829f7e8b.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArt70a2875935eaac4e5d6f
+  atlasIndex: 24065
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArt70a2875935eaac4e5d6f.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArt524a5036068171cda11e
+  atlasIndex: 24066
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArt524a5036068171cda11e.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArt942a57b8128a54808973
+  atlasIndex: 24067
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArt942a57b8128a54808973.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArt1ef48c4983effa1ff9b5
+  atlasIndex: 24068
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArt1ef48c4983effa1ff9b5.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArtd5703aa0119d144d37a7
+  atlasIndex: 24069
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArtd5703aa0119d144d37a7.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArt0b2b92bafc38df9e1166
+  atlasIndex: 24070
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArt0b2b92bafc38df9e1166.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArt2339cd4c1cf526be257a
+  atlasIndex: 24071
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArt2339cd4c1cf526be257a.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArtf4c4ff66615520e8d1fc
+  atlasIndex: 24072
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArtf4c4ff66615520e8d1fc.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArt32c39b082fb80952ae77
+  atlasIndex: 24073
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArt32c39b082fb80952ae77.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArt4aee5a6c004056c018d8
+  atlasIndex: 24074
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArt4aee5a6c004056c018d8.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArtbb26f2948bc4ea3b38bf
+  atlasIndex: 24075
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArtbb26f2948bc4ea3b38bf.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArt6ada2871137d04af874c
+  atlasIndex: 24076
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArt6ada2871137d04af874c.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArtdcf7d713e337327a058a
+  atlasIndex: 24077
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArtdcf7d713e337327a058a.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArt9ca71c7d7fb9f58a0687
+  atlasIndex: 24078
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArt9ca71c7d7fb9f58a0687.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArta6ab4620bf5b59d12e16
+  atlasIndex: 24079
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArta6ab4620bf5b59d12e16.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArtb693551c91a1bafd7a98
+  atlasIndex: 24080
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArtb693551c91a1bafd7a98.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArta0df7f3e2af2a8c3e3f7
+  atlasIndex: 24081
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArta0df7f3e2af2a8c3e3f7.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArte5fda769251bb9ed06d1
+  atlasIndex: 24082
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArte5fda769251bb9ed06d1.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArt6458f3fc35f7d1e56417
+  atlasIndex: 24083
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArt6458f3fc35f7d1e56417.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArt31215eb5463614d2de63
+  atlasIndex: 24084
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArt31215eb5463614d2de63.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArt93e0634c93cfe7dc4658
+  atlasIndex: 24085
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArt93e0634c93cfe7dc4658.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArte9d04ca2388789a95506
+  atlasIndex: 24086
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArte9d04ca2388789a95506.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArt9c26b30ff59f62b8ddcc
+  atlasIndex: 24087
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArt9c26b30ff59f62b8ddcc.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArted4b58a1d08572ff6f56
+  atlasIndex: 24088
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArted4b58a1d08572ff6f56.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArt5c35bfb764b2fd504222
+  atlasIndex: 24089
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArt5c35bfb764b2fd504222.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArtdd9f13dc3720144cc368
+  atlasIndex: 24090
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArtdd9f13dc3720144cc368.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArtdedb2cde80a9d7e973a7
+  atlasIndex: 24091
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArtdedb2cde80a9d7e973a7.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArt7fb56b28a31dce5ec4bb
+  atlasIndex: 24092
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArt7fb56b28a31dce5ec4bb.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArt47385bb8222f04599fe8
+  atlasIndex: 24093
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArt47385bb8222f04599fe8.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArt1ed27c2a5127adf3b2fc
+  atlasIndex: 24094
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArt1ed27c2a5127adf3b2fc.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArt5d75ae14732c31267ffc
+  atlasIndex: 24095
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArt5d75ae14732c31267ffc.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArt371d43a6b28aef2fd28d
+  atlasIndex: 24096
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArt371d43a6b28aef2fd28d.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArt3b47d4b552c072ef22f7
+  atlasIndex: 24097
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArt3b47d4b552c072ef22f7.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArte2ed9c9e0a3face6ca33
+  atlasIndex: 24098
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArte2ed9c9e0a3face6ca33.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArt51ed6353663585fea5b8
+  atlasIndex: 24099
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArt51ed6353663585fea5b8.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArt93d8b2a023302f491870
+  atlasIndex: 24100
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArt93d8b2a023302f491870.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArt58fffd5c9fce2d20cd8f
+  atlasIndex: 24101
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArt58fffd5c9fce2d20cd8f.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArte0a9f6b04dd388a4f9c0
+  atlasIndex: 24102
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArte0a9f6b04dd388a4f9c0.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArte029cf57bacfc46b7992
+  atlasIndex: 24103
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArte029cf57bacfc46b7992.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArtdda39c58b9ea1629f4a5
+  atlasIndex: 24104
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArtdda39c58b9ea1629f4a5.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArt01f025e6c7446610e32a
+  atlasIndex: 24105
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArt01f025e6c7446610e32a.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArtf186eb2e1c23d84896f4
+  atlasIndex: 24106
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArtf186eb2e1c23d84896f4.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArt0efcaee3da7fd31546f7
+  atlasIndex: 24107
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArt0efcaee3da7fd31546f7.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArtb916170f3e7203301a07
+  atlasIndex: 24108
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArtb916170f3e7203301a07.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArt78ba1f79b81ae359bb09
+  atlasIndex: 24109
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArt78ba1f79b81ae359bb09.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArt434f1b81c85afc3717d3
+  atlasIndex: 24110
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArt434f1b81c85afc3717d3.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArt6e14f46b73cb28b46788
+  atlasIndex: 24111
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArt6e14f46b73cb28b46788.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArt47259189eea1e85449a3
+  atlasIndex: 24112
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArt47259189eea1e85449a3.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArt08c20a712fe79efceabc
+  atlasIndex: 24113
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArt08c20a712fe79efceabc.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArt59d2f7c1454b5304d7e2
+  atlasIndex: 24114
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArt59d2f7c1454b5304d7e2.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArt71c725eeb9578872e396
+  atlasIndex: 24115
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArt71c725eeb9578872e396.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArt51ae3b561eb60ddb7d3b
+  atlasIndex: 24116
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArt51ae3b561eb60ddb7d3b.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArt97d78c0aa8d21dbd631b
+  atlasIndex: 24117
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArt97d78c0aa8d21dbd631b.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArtb1326beb7fe2e1ede984
+  atlasIndex: 24118
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArtb1326beb7fe2e1ede984.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArtfa706ff3b5a9ded81cca
+  atlasIndex: 24119
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArtfa706ff3b5a9ded81cca.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArtae4a17b16e94743ccce9
+  atlasIndex: 24120
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArtae4a17b16e94743ccce9.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArt078c76b1236b1e2e1af1
+  atlasIndex: 24121
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArt078c76b1236b1e2e1af1.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArtfe130832aae37424a4ae
+  atlasIndex: 24122
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArtfe130832aae37424a4ae.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArtd4f929d00360e3cab439
+  atlasIndex: 24123
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArtd4f929d00360e3cab439.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArt1dd85b7a4d6dc741df90
+  atlasIndex: 24124
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArt1dd85b7a4d6dc741df90.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArt5c81bd21befbc31d3107
+  atlasIndex: 24125
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArt5c81bd21befbc31d3107.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArt22708263bdc870cb2934
+  atlasIndex: 24126
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArt22708263bdc870cb2934.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArt220cc1364621645e3c37
+  atlasIndex: 24127
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArt220cc1364621645e3c37.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArtf4c612225cf9b0b01757
+  atlasIndex: 24128
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArtf4c612225cf9b0b01757.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArtcbc214f0e65a5755ad42
+  atlasIndex: 24129
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArtcbc214f0e65a5755ad42.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArtc6ac39d01d037341b3c7
+  atlasIndex: 24130
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArtc6ac39d01d037341b3c7.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArt869b24df6e8fecb3c140
+  atlasIndex: 24131
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArt869b24df6e8fecb3c140.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArtaf316ece6b1c1c57ecc3
+  atlasIndex: 24132
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArtaf316ece6b1c1c57ecc3.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArte5c4e9571bd310370910
+  atlasIndex: 24133
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArte5c4e9571bd310370910.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArt0b8b592650fd04c4a4d6
+  atlasIndex: 24134
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArt0b8b592650fd04c4a4d6.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArt8d491793eb0a192183bf
+  atlasIndex: 24135
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArt8d491793eb0a192183bf.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArt93ca080e136808f654a3
+  atlasIndex: 24136
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArt93ca080e136808f654a3.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArt0380e14cf8b0b8d5d1c6
+  atlasIndex: 24137
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArt0380e14cf8b0b8d5d1c6.png
+- type: cmu3DSurface
+  id: CMU3DShipGymArte9e194f5d89b9063d47c
+  atlasIndex: 24138
+  texture: /Textures/CMU14/ThreeD/ShipGym/CMU3DShipGymArte9e194f5d89b9063d47c.png
