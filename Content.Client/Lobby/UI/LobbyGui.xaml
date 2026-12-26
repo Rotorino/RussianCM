@@ -9,7 +9,9 @@
     xmlns:lineup="clr-namespace:Content.Client.CMU14.Lobby"
     xmlns:info="clr-namespace:Content.Client.Info"
     xmlns:widgets="clr-namespace:Content.Client.UserInterface.Systems.Chat.Widgets"
+    xmlns:polls="clr-namespace:Content.Client.RUMC.CommunityPolls"
     xmlns:cmu="clr-namespace:Content.Client.CMU14.Interface">
+    <!-- CMU14: RuCM changes. The name generator resolves the polls namespace on the root. -->
     <!-- Background -->
     <TextureRect Access="Public" VerticalExpand="True" HorizontalExpand="True" Name="Background"
                  Stretch="KeepAspectCovered" />
@@ -96,6 +98,8 @@
                                             Visible="False" />
                                     </BoxContainer>
                                     <!-- CMU14 End -->
+                                    <!-- CMU14: RuCM changes. The desktop moves this shortcut into the left dock. -->
+                                    <polls:CommunityPollButton Name="PollShortcut" MinWidth="118" MinHeight="30" />
                                     <BoxContainer Name="HuntSlot" Access="Public" Orientation="Vertical" />
                                     <!-- CMU14: available before readying and during late join. -->
                                     <lineup:CMUEventLobbyButtons Name="EventButtons" />
