@@ -1,6 +1,5 @@
 using System.Numerics;
 using Robust.Client.Graphics;
-using Robust.Client.ResourceManagement;
 using Robust.Client.UserInterface;
 using Robust.Shared.Graphics;
 using Robust.Shared.Prototypes;
@@ -17,7 +16,6 @@ public sealed partial class CMU3DSceneControl : Control
 {
     private static readonly ProtoId<ShaderPrototype> ShaderId = "CMU3DLocalScene";
     [Dependency] private CMU3DModelLibrary _modelLibrary = default!;
-    [Dependency] private IResourceCache _resources = default!;
     [Dependency] private IClyde _clyde = default!;
     [Dependency] private IPrototypeManager _prototypes = default!;
     [Dependency] private IGameTiming _gameTiming = default!;
@@ -30,7 +28,7 @@ public sealed partial class CMU3DSceneControl : Control
     private OwnedTexture? _surfaceTexture;
     private OwnedTexture? _surfaceInfoTexture;
     private CMU3DSceneSurfaces? _surfaces;
-    internal CMU3DSceneSurfaces SurfaceLibrary => _surfaces ??= _modelLibrary.GetSurfaces(_resources);
+    internal CMU3DSceneSurfaces SurfaceLibrary => _surfaces ??= _modelLibrary.GetSurfaces();
     private IRenderTexture? _target;
     private ShaderInstance? _shader;
     private bool _released;
@@ -284,6 +282,9 @@ public sealed partial class CMU3DSceneControl : Control
     /// <summary>Refresh source artwork after prototype/resource edits without retaining old atlas slots.</summary>
     public void InvalidateSurfaces()
     {
+        foreach (var texture in _planeTextures.Values)
+            texture.Dispose();
+        _planeTextures.Clear();
         _surfaceTexture?.Dispose();
         _surfaceInfoTexture?.Dispose();
         _surfaceTexture = _surfaceInfoTexture = null;

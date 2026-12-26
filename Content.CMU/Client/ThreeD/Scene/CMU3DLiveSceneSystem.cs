@@ -5,6 +5,7 @@ using System.Linq;
 using Content.Client.Administration.Managers;
 using Content.Client.IconSmoothing;
 using Content.Client.Power;
+using Content.Client.UserInterface.Controls;
 using Content.Shared._RMC14.Doors;
 using Content.Shared._RMC14.Damage;
 using Content.Shared._RMC14.Entrenching;
@@ -138,7 +139,15 @@ public sealed partial class CMU3DLiveSceneSystem : EntitySystem
         }
         _window.OpenCentered();
         _untilRefresh = 0;
-        Refresh();
+        try
+        {
+            Refresh();
+        }
+        catch
+        {
+            Close();
+            throw;
+        }
         return true;
     }
 
@@ -222,6 +231,15 @@ public sealed partial class CMU3DLiveSceneSystem : EntitySystem
     public override void FrameUpdate(float frameTime)
     {
         base.FrameUpdate(frameTime);
+        if (IsLoading)
+        {
+            if (!_network.IsConnected || !TryContext(out _, out _, firstPerson: true) ||
+                _ui.ActiveScreen?.GetWidget<MainViewport>() != _firstPersonHost)
+                SuspendView();
+            else
+                AdvanceOpening();
+            return;
+        }
         if (_resumeFirstPerson && !_network.IsConnected)
             CancelFirstPersonRequest();
         if (!IsOpen && (_resumeFirstPerson || _viewConfig.GetCVar(CMU3DViewSettings.Enabled)))

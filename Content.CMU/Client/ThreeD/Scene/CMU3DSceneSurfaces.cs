@@ -1,3 +1,5 @@
+using System.IO;
+using System.IO.Compression;
 using System.Numerics;
 using System.Linq;
 using Content.Shared.CMU14.ThreeD;
@@ -109,6 +111,13 @@ public sealed class CMU3DSceneSurfaces
     public static CMU3DSceneSurfaces Load(IPrototypeManager prototypes, IResourceCache resources)
     {
         var result = new CMU3DSceneSurfaces();
+        foreach (var _ in LoadSteps(prototypes, resources, result)) { }
+        return result;
+    }
+
+    internal static IEnumerable<int> LoadSteps(IPrototypeManager prototypes, IResourceCache resources,
+        CMU3DSceneSurfaces result)
+    {
         // These models share texture directories with unrelated effects.
         var coverage = new HashSet<ProtoId<CMU3DSurfacePrototype>>();
         foreach (var id in new[] { "CMU3DPlanetSpiderWeb", "CMU3DPlanetCobweb1", "CMU3DPlanetCobweb2", "CMU3DPlanetRMCPlanterBox" })
@@ -124,17 +133,39 @@ public sealed class CMU3DSceneSurfaces
             }
         }
 
-        foreach (var surface in prototypes.EnumeratePrototypes<CMU3DSurfacePrototype>())
+        byte[]? scratch = null;
+        var pages = prototypes.EnumeratePrototypes<CMU3DSurfacePrototype>().GroupBy(s => s.AtlasIndex >> 8).ToArray();
+        var completed = 0;
+        foreach (var page in pages)
         {
-            using var stream = resources.ContentFileRead(surface.Texture);
-            using var image = Image.Load<Rgba32>(stream);
-            var pixels = new Rgba32[image.Width * image.Height];
-            image.GetPixelSpan().CopyTo(pixels);
-            result.Add(surface.AtlasIndex, image.Width, image.Height, pixels);
+            if (resources.TryContentFileRead($"/ThreeD/Surfaces/{page.Key}.bin", out var packed))
+            {
+                using (packed)
+                    result.ReadPage(packed, page.Select(s => s.AtlasIndex).Order(),
+                        scratch ??= new byte[MaximumImageSize * MaximumImageSize * 4]);
+            }
+            else
+            {
+                // Developer checkouts have editable PNGs, including the original RSI states.
+                foreach (var surface in page)
+                {
+                    if (result._images.Count % 16 == 0)
+                        yield return completed * 100 / pages.Length;
+                    using var stream = resources.ContentFileRead(surface.Texture);
+                    using var image = Image.Load<Rgba32>(stream);
+                    var pixels = new Rgba32[image.Width * image.Height];
+                    image.GetPixelSpan().CopyTo(pixels);
+                    result.Add(surface.AtlasIndex, image.Width, image.Height, pixels);
+                }
+            }
             // The dimension row's blue byte selects ordered coverage for translucent model art.
             // Keep CPU picking at the original half-alpha threshold.
-            if (coverage.Contains(surface.ID) || PreservesModelAlpha(surface.ID))
-                result._information[surface.AtlasIndex - 1].B = 255;
+            foreach (var surface in page)
+            {
+                if (coverage.Contains(surface.ID) || PreservesModelAlpha(surface.ID))
+                    result._information[surface.AtlasIndex - 1].B = 255;
+            }
+            yield return ++completed * 100 / pages.Length;
         }
         // Tile art already ships with the client. Share each source strip across every tile using it.
         var nextTile = 1;
@@ -215,8 +246,34 @@ public sealed class CMU3DSceneSurfaces
                 result._intakeFaces.Add(CMU3DTerrainCutout.IntakeLabel(i), id);
             }
         }
-        return result;
     }
+
+    // Pages contain up to 256 original RGBA images in ascending slot order.
+    // Check the slots before use so stale assets cannot silently substitute the wrong art.
+    internal void ReadPage(Stream stream, IEnumerable<ushort> slots, byte[] bytes)
+    {
+        using var input = new DeflateStream(stream, CompressionMode.Decompress, leaveOpen: true);
+        using var reader = new BinaryReader(input);
+        foreach (var index in slots)
+        {
+            if (reader.ReadUInt16() != index)
+                throw new InvalidDataException($"Mismatched CMU3D surface slot {index}.");
+            var width = reader.ReadByte() + 1;
+            var height = reader.ReadByte() + 1;
+            var pixels = new Rgba32[width * height];
+            input.ReadExactly(bytes, 0, pixels.Length * 4);
+            for (var i = 0; i < pixels.Length; i++)
+            {
+                var offset = i * 4;
+                pixels[i] = new Rgba32(bytes[offset], bytes[offset + 1], bytes[offset + 2], bytes[offset + 3]);
+            }
+            Add(index, width, height, pixels);
+        }
+        if (input.ReadByte() != -1)
+            throw new InvalidDataException("Unexpected extra CMU3D surfaces in page.");
+    }
+
+    internal (int Width, int Height, Rgba32[] Pixels) ImageData(ushort index) => _images[index];
 
     private static int EdgeQuarterTurns(Direction direction) => direction switch
     {

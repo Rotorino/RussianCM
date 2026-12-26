@@ -5,6 +5,7 @@ using Content.Client.UserInterface.Controls;
 using Content.Shared.Movement.Components;
 using Content.Shared.Movement.Systems;
 using Robust.Client.UserInterface;
+using Robust.Client.UserInterface.Controls;
 using Robust.Shared.Configuration;
 using Robust.Client.Graphics;
 using Robust.Client.Input;
@@ -47,6 +48,9 @@ public sealed partial class CMU3DLiveSceneSystem
     private int ViewPartLimit => _mapPartLimit;
     private CMU3DSceneControl? _firstPersonView;
     private MainViewport? _firstPersonHost;
+    private Label? _loadProgress;
+    private bool _showControlsOnOpen;
+    internal bool IsLoading => _loadProgress != null;
     private bool _worldWasVisible;
     private Vector2 _sceneOrigin;
     private CMU3DSceneControl? View => _firstPersonView ?? _window?.View;
@@ -57,7 +61,7 @@ public sealed partial class CMU3DLiveSceneSystem
 
     private void SuspendView()
     {
-        if (_firstPersonView == null || !_network.IsConnected)
+        if ((_firstPersonView == null && !IsLoading) || !_network.IsConnected)
         {
             Close();
             return;
@@ -69,7 +73,7 @@ public sealed partial class CMU3DLiveSceneSystem
 
     public bool ToggleFirstPerson()
     {
-        if (_firstPersonView == null && !_resumeFirstPerson)
+        if (_firstPersonView == null && !IsLoading && !_resumeFirstPerson)
             return OpenFirstPerson();
         Close();
         return true;
@@ -79,12 +83,47 @@ public sealed partial class CMU3DLiveSceneSystem
     {
         if (!TryContext(out _, out _, firstPerson: true) || _ui.ActiveScreen?.GetWidget<MainViewport>() is not { } viewport)
             return false;
-        if (_firstPersonView != null)
+        if (_firstPersonView != null || IsLoading)
             return true;
-        var resuming = _resumeFirstPerson;
+        _showControlsOnOpen = !_resumeFirstPerson;
         Close();
-        _modelLease = _modelLibrary.AcquireWorld();
+        // Leave the 2D viewport, input and network subscription alone until the assets are ready.
+        _loadProgress = new Label
+        {
+            HorizontalAlignment = Control.HAlignment.Center,
+            VerticalAlignment = Control.VAlignment.Top,
+            MouseFilter = Control.MouseFilterMode.Ignore,
+        };
         _firstPersonHost = viewport;
+        viewport.AddChild(_loadProgress);
+        _modelLease = _modelLibrary.BeginWorld();
+        AdvanceOpening();
+        return true;
+    }
+
+    private void AdvanceOpening()
+    {
+        try
+        {
+            if (!_modelLease!.AdvanceWorld(out var textures, out var percent))
+            {
+                _loadProgress!.Text = Loc.GetString(textures ? "cmu-3d-loading-textures" : "cmu-3d-loading-models",
+                    ("percent", percent));
+                return;
+            }
+
+            ActivateFirstPerson(_firstPersonHost!);
+        }
+        catch
+        {
+            // Restore the normal viewport and release the lease instead of retrying a broken catalog every frame.
+            Close();
+            throw;
+        }
+    }
+
+    private void ActivateFirstPerson(MainViewport viewport)
+    {
         _worldWasVisible = viewport.Viewport.Visible;
         _firstPersonView = new CMU3DSceneControl(true)
         {
@@ -92,6 +131,8 @@ public sealed partial class CMU3DLiveSceneSystem
             VerticalExpand = true,
             MapProjection = viewport.Viewport,
         };
+        _loadProgress!.Orphan();
+        _loadProgress = null;
         _firstPersonView.LookStarted += _cameraRotation.StartRelativeLook;
         _firstPersonView.LookEnded += _cameraRotation.StopRotating;
         _firstPersonView.LookDelta += OnFirstPersonLookDelta;
@@ -106,14 +147,21 @@ public sealed partial class CMU3DLiveSceneSystem
         _untilRefresh = 0;
         Refresh();
         UpdateFirstPersonCamera();
-        if (!resuming && _firstPersonView != null)
+        if (_showControlsOnOpen && _firstPersonView != null)
             ShowCaptureControls();
         Log.Info($"First-person 3D enabled: {_boxes.Count} scene solids, {_spriteEntities.Count} sprite candidates, {ViewRadius} tile radius.");
-        return true;
     }
 
     private void CloseFirstPerson()
     {
+        if (_loadProgress != null)
+        {
+            _loadProgress.Orphan();
+            _loadProgress = null;
+            _firstPersonHost = null;
+            ReleaseSceneData();
+            return;
+        }
         if (_firstPersonView == null)
             return;
         CloseCaptureControls();

@@ -17,6 +17,7 @@ public sealed partial class TestPair
         var reuse = test != null &&
                     test.StartsWith(prefix, StringComparison.Ordinal) &&
                     !test.StartsWith(prefix + nameof(CMU3DAccessTest) + ".", StringComparison.Ordinal) &&
+                    !test.StartsWith(prefix + nameof(CMU3DPackagingTest) + ".", StringComparison.Ordinal) &&
                     !test.StartsWith(prefix + nameof(CMU3DModelLoadingTest) + ".", StringComparison.Ordinal);
         if (!reuse && _threeDLibrary == null)
             return Task.CompletedTask;
@@ -25,8 +26,11 @@ public sealed partial class TestPair
         {
             if (reuse)
             {
-                _threeDLibrary ??= Client.ResolveDependency<CMU3DModelLibrary>().AcquireWorld();
+                var library = Client.ResolveDependency<CMU3DModelLibrary>();
+                _threeDLibrary ??= library.AcquireWorld();
                 _threeDLibrary.EnsureLoaded();
+                // Scene tests expect a warm view on the first frame, including the texture pages.
+                library.GetSurfaces();
                 return;
             }
 

@@ -11,7 +11,6 @@ using Content.Shared.Projectiles;
 using Robust.Client.GameObjects;
 using Robust.Client.Graphics;
 using Robust.Client.Player;
-using Robust.Client.ResourceManagement;
 using Robust.Shared.Graphics;
 using Robust.Shared.Graphics.RSI;
 using Robust.Shared.Map;
@@ -318,7 +317,7 @@ public sealed partial class CMU3DSceneControl
                 elevation.PhysicalHeight(cord.Uid,SceneDepth))+offset;
             _billboardCandidates.Add(cord with { Offset=offset, Center=center, PlaneYaw=MathF.PI/2,
                 Ground=false, Tilt=0, Size=new Vector2(part.Max.Y-part.Min.Y,part.Max.Z-part.Min.Z),
-                ShadowTexture=_resources.GetResource<TextureResource>(art.Texture).Texture });
+                ShadowTexture=PlaneTexture(art.AtlasIndex) });
         }
     }
 

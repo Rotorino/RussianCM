@@ -2,13 +2,12 @@ using System.Numerics;
 using Content.Shared.CMU14.ThreeD;
 using Robust.Client.GameObjects;
 using Robust.Client.Graphics;
-using Robust.Client.ResourceManagement;
 using Robust.Shared.Prototypes;
-using Robust.Shared.Utility;
+using SixLabors.ImageSharp.PixelFormats;
 
 namespace Content.Client.CMU14.ThreeD.Scene;
 
-internal readonly record struct CMU3DSourcePlane(EntityUid Source, Vector3 Offset, Vector2 Size, ResPath Texture,
+internal readonly record struct CMU3DSourcePlane(EntityUid Source, Vector3 Offset, Vector2 Size, ushort Surface,
     CMU3DOutdoorSprite Kind, float Yaw = 0);
 
 public sealed partial class CMU3DLiveSceneSystem
@@ -69,7 +68,7 @@ public sealed partial class CMU3DLiveSceneSystem
         var center = (part.Min + part.Max)/2;
         var xy = anchorOffset + CMU3DSpriteAppearance.RotateOffset(new Vector2(center.X,part.Min.Y),yaw);
         _landingSignDetails.Add(new(uid,new Vector3(xy,center.Z),new Vector2(part.Max.X-part.Min.X,part.Max.Z-part.Min.Z),
-            artwork.Texture,CMU3DOutdoorSprite.LandingSignDetail,yaw));
+            artwork.AtlasIndex,CMU3DOutdoorSprite.LandingSignDetail,yaw));
     }
 
     private void CollectFountainShadow(EntityUid uid, CMU3DModelPrototype model, IReadOnlyList<CMU3DModelPart>? frame)
@@ -81,13 +80,29 @@ public sealed partial class CMU3DLiveSceneSystem
         var center = (shadow.Min+shadow.Max)/2;
         var offset = new Vector3(model.GroundOffset+new Vector2(center.X,center.Y),shadow.Max.Z);
         var size = new Vector2(shadow.Max.X-shadow.Min.X,shadow.Max.Y-shadow.Min.Y);
-        _fountainShadows.Add(new(uid,offset,size,artwork.Texture,CMU3DOutdoorSprite.FountainShadow));
+        _fountainShadows.Add(new(uid,offset,size,artwork.AtlasIndex,CMU3DOutdoorSprite.FountainShadow));
     }
 }
 
 public sealed partial class CMU3DSceneControl
 {
     private readonly List<CMU3DSourcePlane> _sourcePlanes = [];
+    private readonly Dictionary<ushort, OwnedTexture> _planeTextures = [];
+
+    // These few billboard details need normal sRGB sampling, unlike the raw scene atlas.
+    // Reuse the source pixels even when no individual PNG exists in the client package.
+    private Texture PlaneTexture(ushort index)
+    {
+        if (_planeTextures.TryGetValue(index, out var texture))
+            return texture;
+
+        var (width, height, pixels) = SurfaceLibrary.ImageData(index);
+        var size = new Vector2i(width, height);
+        texture = _clyde.CreateBlankTexture<Rgba32>(size, "cmu-3d-plane");
+        _planeTextures.Add(index, texture);
+        texture.SetSubImage(Vector2i.Zero, size, pixels);
+        return texture;
+    }
 
     internal void SetSourcePlanes(List<CMU3DSourcePlane> shadows,List<CMU3DSourcePlane> details)
     {
@@ -110,7 +125,7 @@ public sealed partial class CMU3DSceneControl
             var center = new Vector3(transforms.GetWorldPosition(xform)-SceneOrigin,elevation.PhysicalHeight(shadow.Source,SceneDepth))+shadow.Offset;
             if (!camera.IntersectsSphere(center,shadow.Size.Length()/2))
                 continue;
-            var texture = _resources.GetResource<TextureResource>(shadow.Texture).Texture;
+            var texture = PlaneTexture(shadow.Surface);
             var ground = shadow.Kind == CMU3DOutdoorSprite.FountainShadow;
             _billboardCandidates.Add(new(shadow.Source,sprite,xform,default,Angle.Zero,shadow.Yaw,Vector2.One,shadow.Size,
                 center,shadow.Offset,false,false,false,ground,shadow.Kind,ground ? -MathF.PI/2 : 0,null,ShadowTexture:texture));

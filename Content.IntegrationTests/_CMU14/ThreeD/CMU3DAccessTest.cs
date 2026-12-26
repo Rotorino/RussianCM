@@ -55,12 +55,31 @@ public sealed class CMU3DAccessTest : GameTest
             await RunTicksSync(1);
             var eyes = Client.ResolveDependency<IEyeManager>();
             var previous = eyes.MainViewport;
+            // CMU14 - drive the same staged startup as the render loop, without a graphical client.
+            void FinishLoading()
+            {
+                var scene = Client.System<CMU3DLiveSceneSystem>();
+                for (var i = 0; scene.IsLoading && i < 10000; i++)
+                    scene.FrameUpdate(1f / 60);
+                Assert.That(scene.IsLoading, Is.False);
+            }
+
             await Client.WaitAssertion(() =>
             {
                 var admins = Client.ResolveDependency<IClientAdminManager>();
                 Assert.That(admins.HasFlag(AdminFlags.Debug), Is.False);
                 Assert.That(admins.CanCommand("cmu3d"), Is.True, "The toggle must be available to ordinary players.");
+                // CMU14 - cancellation during parsing leaves 2D active and permits a clean retry.
+                var scene = Client.System<CMU3DLiveSceneSystem>();
                 Client.ResolveDependency<IConsoleHost>().ExecuteCommand("cmu3d");
+                Assert.That(scene.IsLoading, Is.True);
+                Assert.That(eyes.MainViewport, Is.SameAs(previous));
+                Client.ResolveDependency<IConsoleHost>().ExecuteCommand("cmu3d");
+                Assert.That(scene.IsLoading, Is.False);
+                Assert.That(scene.IsOpen, Is.False);
+                Assert.That(eyes.MainViewport, Is.SameAs(previous));
+                Client.ResolveDependency<IConsoleHost>().ExecuteCommand("cmu3d");
+                FinishLoading();
                 Assert.That(eyes.MainViewport, Is.TypeOf<CMU3DSceneControl>());
                 viewportMemory = new WeakReference(eyes.MainViewport);
                 Assert.That(Client.System<CMU3DLiveSceneSystem>().IsOpen, Is.True);
@@ -102,6 +121,7 @@ public sealed class CMU3DAccessTest : GameTest
             Assert.That(mappingMemory!.IsAlive, Is.False, "Raw YAML must be reclaimable along with the model objects.");
             Assert.That(viewportMemory!.IsAlive, Is.False, "The closed viewport and its scene encoders must be reclaimable.");
             await Client.WaitPost(() => Client.ResolveDependency<IConsoleHost>().ExecuteCommand("cmu3d"));
+            await Client.WaitAssertion(FinishLoading); // CMU14
             await RunTicksSync(10);
             await Server.WaitAssertion(() =>
             {
@@ -147,6 +167,7 @@ public sealed class CMU3DAccessTest : GameTest
             {
                 var scene = Client.System<CMU3DLiveSceneSystem>();
                 scene.FrameUpdate(1);
+                FinishLoading(); // CMU14
                 Assert.That(scene.IsOpen, Is.True, "Regaining control must resume first person without another command.");
                 Assert.That(eyes.MainViewport, Is.TypeOf<CMU3DSceneControl>());
             });

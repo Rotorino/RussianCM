@@ -82,7 +82,12 @@ public static class ClientPackaging
         };
         dropSvgPass.AddDependency(graph.Input).AddBefore(graph.PresetPasses);
 
-        AssetGraph.CalculateGraph([pass, dropSvgPass, ..graph.AllPasses], logger);
+        // CMU14: capture pixels before the standard packer merges RSI states.
+        var models = new CMU3DAssetPass { Name = "CMU3DAssetPass" };
+        models.AddDependency(graph.Input).AddBefore(graph.PresetPasses);
+        graph.PresetPasses.AddDependency(models);
+        // CMU14: AssetGraph.CalculateGraph([pass, dropSvgPass, ..graph.AllPasses], logger);
+        AssetGraph.CalculateGraph([pass, dropSvgPass, models, ..graph.AllPasses], logger);
 
         var inputPass = graph.Input;
 
