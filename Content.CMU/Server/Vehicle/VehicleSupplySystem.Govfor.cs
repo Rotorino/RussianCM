@@ -30,24 +30,40 @@ public sealed partial class VehicleSupplySystem
     private VehicleUnlock[] GovforUnlocks => Insurgency ? InsurgencyUnlocks : DistressUnlocks;
     private int VehiclePopulation => _round.VehiclePopulation ?? (Insurgency ? 0 : int.MaxValue);
 
+    // RuMC edit start: filter the live Govfor tree on creation and when the lobby selection is applied.
     // The same faction prototypes can be used by Opfor. Edit only the live Govfor tree.
-    private void ConfigureGovforCallIns(IntelTechTree tree)
+    private bool ConfigureGovforCallIns(IntelTechTree tree)
     {
-        tree.Options[1].RemoveAll(o => o.Name is "cmu-tech-govfor-uacg-patrol" or "cmu-tech-twe-nspa"
-            or "cmu-tech-upp-td-patrol" or "cmu-tech-prodigy-lawyer");
-        tree.Options[2].RemoveAll(o => o.Name is "cmu-tech-govfor-uscm-mp" or "cmu-tech-twe-wy-security"
-            or "cmu-tech-upp-kommissar" or "cmu-tech-prodigy-extraction");
-        SyncVehicleUnlocks(tree);
+        var removed = 0;
+        if (Insurgency)
+        {
+            foreach (var tier in tree.Options)
+            {
+                removed += tier.RemoveAll(option => option.Events.Exists(ev =>
+                    ev is TechPartySpawnEvent or TechCryoMarinesEvent or TechCryoSpecEvent));
+            }
+        }
+        else if (tree.Options.Count > 2)
+        {
+            removed += tree.Options[1].RemoveAll(o => o.Name is "cmu-tech-govfor-uacg-patrol" or "cmu-tech-twe-nspa"
+                or "cmu-tech-upp-td-patrol" or "cmu-tech-prodigy-lawyer");
+            removed += tree.Options[2].RemoveAll(o => o.Name is "cmu-tech-govfor-uscm-mp" or "cmu-tech-twe-wy-security"
+                or "cmu-tech-upp-kommissar" or "cmu-tech-prodigy-extraction");
+        }
+
+        return SyncVehicleUnlocks(tree) || removed > 0;
     }
 
     private void RefreshGovforCallIns()
     {
-        if (_intel.TryGetTechTree(Team.GovFor, out var tree) && SyncVehicleUnlocks(tree.Value.Comp.Tree))
+        if (_intel.TryGetTechTree(Team.GovFor, out var tree) && ConfigureGovforCallIns(tree.Value.Comp.Tree))
         {
             Dirty(tree.Value);
             _intel.UpdateTree(tree.Value);
         }
     }
+
+    // RuMC edit end
 
     private bool NeedsGovforUnlock(VehicleUnlock unlock)
     {
