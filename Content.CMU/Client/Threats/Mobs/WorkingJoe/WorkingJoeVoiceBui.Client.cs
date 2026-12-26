@@ -43,7 +43,7 @@ public sealed partial class WorkingJoeVoiceBui : BoundUserInterface
             });
         }
 
-        _window.SetLines(lines);
+        _window.SetLines(lines, _proto.Index(WorkingJoeVoiceComponent.RussianSounds)); // RuMC edit
         _window.OpenCentered();
     }
 

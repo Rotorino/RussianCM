@@ -5,6 +5,7 @@ using Content.Server.CMU14.Threats.Mobs.WorkingJoe;
 using Content.Server.GameTicking.Presets;
 using Content.Server.Ghost.Roles.Components;
 using Content.Shared.CCVar;
+using Content.Shared.Chat.Prototypes; // RuMC edit
 using Content.Shared.CMU14.Threats;
 using Content.Shared.NPC;
 using Robust.UnitTesting.Pool;
@@ -727,7 +728,10 @@ public sealed class CMUWorkingJoeHostileTest
             var entMan = server.EntMan;
             joe = entMan.SpawnEntity("CMUMobWorkingJoeHostile", map.GridCoords.Offset(new Vector2(0.5f, 0.5f)));
             entMan.SpawnEntity("CMUMobWorkingJoeHostile", map.GridCoords.Offset(new Vector2(-2.5f, 0.5f)));
-            Assert.That(entMan.GetComponent<CMUHostileWorkingJoeComponent>(joe).SynthLines, Does.Contain(new ProtoId<Content.Shared.Chat.Prototypes.EmotePrototype>("WorkingJoeSynthRegistered")));
+            // RuMC edit start: CM-13's Russian set greets the detected synthetic instead of reading a registration notice.
+            Assert.That(entMan.GetComponent<CMUHostileWorkingJoeComponent>(joe).SynthLines,
+                Is.EquivalentTo(new ProtoId<EmotePrototype>[] { "WorkingJoeHello", "WorkingJoeGoodDay" }));
+            // RuMC edit end
         });
 
         await pair.RunTicksSync(90);
@@ -743,7 +747,7 @@ public sealed class CMUWorkingJoeHostileTest
         {
             var comp = server.EntMan.GetComponent<CMUHostileWorkingJoeComponent>(joe);
             Assert.That(comp.KnownSynths.ContainsKey(synth), "Joe should notice the synthetic");
-            Assert.That(comp.NextSynth, Is.GreaterThan(TimeSpan.Zero), "Joe should say its synthetic registered line");
+            Assert.That(comp.NextSynth, Is.GreaterThan(TimeSpan.Zero), "Joe should greet the registered synthetic"); // RuMC edit
         });
 
         await pair.CleanReturnAsync();
