@@ -12,7 +12,7 @@ public sealed partial class VehicleSupplySystem
 
     private void OnIntelTreeCreated(ref CMUIntelTreeCreatedEvent ev)
     {
-        if (!string.Equals(ev.Team, Team.GovFor, StringComparison.OrdinalIgnoreCase) || ev.Tree.Options.Count <= 2)
+        if (!string.Equals(ev.Team, Team.GovFor, StringComparison.OrdinalIgnoreCase))
             return;
 
         ConfigureGovforCallIns(ev.Tree);

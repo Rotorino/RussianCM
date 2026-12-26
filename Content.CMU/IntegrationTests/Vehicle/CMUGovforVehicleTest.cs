@@ -23,6 +23,8 @@ namespace Content.IntegrationTests.CMU14.Vehicle;
 public sealed class CMUGovforVehicleTest : GameTest
 {
     private static readonly ProtoId<PlatoonPrototype> USCM = "USCM";
+    private static readonly ProtoId<GamePresetPrototype> DistressSignal = "DistressSignal";
+    private static readonly ProtoId<GamePresetPrototype> Insurgency = "Insurgency";
 
     // Recycling a map retains the selected preset, platoons and tech tree overrides.
     public override PoolSettings PoolSettings => new() { Destructive = true };
@@ -124,6 +126,53 @@ public sealed class CMUGovforVehicleTest : GameTest
                 field.SetValue(ticker, original);
             }
         });
+    }
+
+    [Test]
+    public async Task InsurgencyRemovesOnlyGovforReinforcementsAcrossAllTiers()
+    {
+        var map = await Pair.CreateTestMap();
+        await Server.WaitAssertion(() =>
+        {
+            var intel = Server.System<IntelSystem>();
+            var round = Server.System<AuRoundSystem>();
+            round.SetPreset(SProtoMan.Index(DistressSignal));
+            var console = SSpawnAtPosition("RMCTechTreeConsoleGovfor", map.GridCoords);
+            var display = SComp<TechControlConsoleComponent>(console);
+            var early = intel.EnsureTechTree(Team.GovFor);
+            intel.UpdateTree(early);
+            Assert.That(display.Tree.Options.SelectMany(t => t).Any(IsReinforcement), Is.True);
+
+            round.SetPreset(SProtoMan.Index(Insurgency));
+            Server.System<VehicleSupplySystem>().ReapplySupplyCatalogs();
+            Assert.That(early.Comp.Tree.Options.SelectMany(t => t).Any(IsReinforcement), Is.False);
+            Assert.That(display.Tree.Options.SelectMany(t => t).Any(IsReinforcement), Is.False);
+            SEntMan.DeleteEntity(early.Owner);
+
+            Assert.That(intel.EnsureTechTree(Team.CLF).Comp.Tree.Options.SelectMany(t => t).Any(IsReinforcement), Is.True);
+            round.LockVehiclePopulation(200);
+            foreach (var id in new[] { "USCM", "UPP", "RMC", "ProdigySF" })
+            {
+                var platoon = SProtoMan.Index<PlatoonPrototype>(id);
+                intel.SetTeamTechTreeOverride(Team.GovFor, platoon.TechTree);
+                intel.SetTeamTechTreeOverride(Team.OpFor, platoon.TechTree);
+                var gov = intel.EnsureTechTree(Team.GovFor);
+                var op = intel.EnsureTechTree(Team.OpFor);
+                Assert.That(op.Comp.Tree.Options.SelectMany(t => t).Any(IsReinforcement), Is.True, id);
+                Assert.That(gov.Comp.Tree.Options, Has.Count.EqualTo(op.Comp.Tree.Options.Count), id);
+                for (var tier = 0; tier < op.Comp.Tree.Options.Count; tier++)
+                {
+                    var expected = op.Comp.Tree.Options[tier].Where(o => !IsReinforcement(o)).Select(o => o.Name);
+                    Assert.That(gov.Comp.Tree.Options[tier].Select(o => o.Name), Is.EqualTo(expected), $"{id} tier {tier}");
+                }
+
+                SEntMan.DeleteEntity(gov.Owner);
+                SEntMan.DeleteEntity(op.Owner);
+            }
+        });
+
+        static bool IsReinforcement(TechOption option) =>
+            option.Events.Any(e => e is TechPartySpawnEvent or TechCryoMarinesEvent or TechCryoSpecEvent);
     }
 
     [Test]
