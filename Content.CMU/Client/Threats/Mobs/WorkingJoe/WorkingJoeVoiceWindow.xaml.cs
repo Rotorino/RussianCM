@@ -36,7 +36,19 @@ public sealed partial class WorkingJoeVoiceWindow : DefaultWindow
 
     public event Action<string>? OnLineSelected;
 
-    public void SetLines(List<WorkingJoeVoiceLine> lines)
+    public void SetLines(List<WorkingJoeVoiceLine> russian, List<WorkingJoeVoiceLine> english)
+    {
+        EnglishRecordings.Visible = russian.Count > 0 && english.Count > 0;
+        EnglishRecordings.OnToggled += args =>
+        {
+            _selectedCategory = null;
+            _showFavorites = false;
+            ShowLines(args.Pressed ? english : russian);
+        };
+        ShowLines(russian.Count > 0 ? russian : english);
+    }
+
+    private void ShowLines(List<WorkingJoeVoiceLine> lines)
     {
         _allLines = lines.OrderBy(l => l.Category).ThenBy(l => l.DisplayName).ToList();
         RebuildCategories();
@@ -147,7 +159,8 @@ public sealed partial class WorkingJoeVoiceWindow : DefaultWindow
     {
         var button = new Button
         {
-            Text = category,
+            Name = category,
+            Text = Loc.GetString($"cmu-joe-voice-category-{category.ToLowerInvariant()}"),
             HorizontalExpand = true,
             ToggleMode = true,
             Pressed = _selectedCategory == category
@@ -176,7 +189,7 @@ public sealed partial class WorkingJoeVoiceWindow : DefaultWindow
             else if (btn.Name == RecentButtonName)
                 btn.Pressed = _selectedCategory == "__recent";
             else
-                btn.Pressed = btn.Text == _selectedCategory;
+                btn.Pressed = btn.Name == _selectedCategory;
         }
     }
 

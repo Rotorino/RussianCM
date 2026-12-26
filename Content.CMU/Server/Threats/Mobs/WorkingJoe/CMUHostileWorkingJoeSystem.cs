@@ -1,5 +1,4 @@
 using Content.Server._RMC14.Humanoid.Markings;
-using Content.Server.Chat.Systems;
 using Content.Server.NPC;
 using Content.Server.NPC.Events;
 using Content.Server.NPC.HTN;
@@ -10,7 +9,6 @@ using Content.Shared._RMC14.Input;
 using Content.Shared._RMC14.Synth;
 using Content.Shared._RMC14.Weapons.Melee;
 using Content.Shared._RMC14.Xenonids;
-using Content.Shared.Chat;
 using Content.Shared.Chat.Prototypes;
 using Content.Shared.CMU14.Threats.Mobs.WorkingJoe;
 using Content.Shared.Damage.Systems;
@@ -25,7 +23,6 @@ using Content.Shared.Movement.Pulling.Systems;
 using Content.Shared.NPC.Components;
 using Content.Shared.NPC.Systems;
 using Content.Shared.Weapons.Melee.Events;
-using Robust.Shared.Audio;
 using Robust.Shared.Audio.Systems;
 using Robust.Shared.Map;
 using Robust.Shared.Player;
@@ -59,9 +56,8 @@ public sealed partial class CMUHostileWorkingJoeSystem : EntitySystem
     [Dependency] private SharedTransformSystem _transform = default!;
     [Dependency] private SharedAudioSystem _audio = default!;
     [Dependency] private NPCSteeringSystem _steering = default!;
-    [Dependency] private ChatSystem _chat = default!;
+    [Dependency] private WorkingJoeVoiceSystem _voice = default!;
     [Dependency] private ExamineSystemShared _examine = default!;
-    [Dependency] private IPrototypeManager _prototype = default!;
     [Dependency] private PullingSystem _pulling = default!;
     [Dependency] private MobThresholdSystem _thresholds = default!;
     [Dependency] private SharedHandsSystem _hands = default!;
@@ -498,27 +494,11 @@ public sealed partial class CMUHostileWorkingJoeSystem : EntitySystem
         if (lines.Count == 0 || now < ent.Comp.NextLine)
             return false;
 
-        var id = _random.Pick(lines);
-        if (!_prototype.TryIndex(id, out var emote))
+        if (!TryComp<WorkingJoeVoiceComponent>(ent.Owner, out var voice) ||
+            !_voice.TryPlayLine((ent.Owner, voice), _random.Pick(lines)))
             return false;
 
         ent.Comp.NextLine = now + ent.Comp.LineSpacing;
-
-        if (emote.ChatMessages.Count > 0)
-        {
-            _chat.TrySendInGameICMessage(ent.Owner,
-                Loc.GetString(_random.Pick(emote.ChatMessages)),
-                InGameICChatType.Speak,
-                ChatTransmitRange.Normal);
-        }
-
-        _audio.PlayPvs(new SoundCollectionSpecifier(WorkingJoeLineSound(id)), ent.Owner);
         return true;
-    }
-
-    /// <summary>Recordings for a Working Joe emote line live in a sound collection named after it.</summary>
-    public static string WorkingJoeLineSound(ProtoId<EmotePrototype> emote)
-    {
-        return "AU14" + emote.Id;
     }
 }

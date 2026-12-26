@@ -231,3 +231,22 @@ emote-name-workingjoe-silence-var2 = Silence.
 emote-name-workingjoe-silence-var3 = Silence.
 emote-name-workingjoe-silence-var4 = Silence.
 emote-name-workingjoe-to-sleep-perchance-to-dream-var1 = To sleep, perchance to dream.
+
+# CM-SS13 UPP Joe
+cmu-joe-heat-tolerance = I can withstand temperatures of up to 600 degrees.
+cmu-joe-disapproval = Oh dear. That’s not good.
+cmu-joe-sceptical = Well, well.
+cmu-joe-just-a-mistake = Surely this is just a mistake.
+cmu-joe-clever-device = I am an ingenious device.
+cmu-joe-had-enough = I’ve had enough.
+cmu-joe-increased-security = We have to tighten security at this time.
+cmu-joe-reproach = Tsk, tsk, tsk.
+cmu-joe-deal-with-you = I’ll deal with you.
+cmu-joe-be-of-service = How may I be of service?
+cmu-joe-is-that-you = Is that you? I want to help.
+cmu-joe-only-wanted-to-help = I only wanted to help.
+cmu-joe-who-did-this = Who did this?
+cmu-joe-is-that-enough = Is that enough?
+cmu-joe-what-is-your-goal = What are you trying to achieve?
+cmu-joe-wont-follow = I’m not climbing in there after you.
+cmu-joe-leave-the-vent = Come out of the ventilation duct.
