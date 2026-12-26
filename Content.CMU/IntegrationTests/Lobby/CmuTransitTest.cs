@@ -88,6 +88,7 @@ public sealed class CmuTransitTest : GameTest
             ui.StateRoot.AddChild(menu);
             try
             {
+                cfg.SetCVar(CCVars.CMULobbyTerminal, true);
                 menu.AddressBox.Text = "host.invalid:1212";
                 menu.UsernameBox.Text = "Example";
                 menu.ShowConnecting(true);

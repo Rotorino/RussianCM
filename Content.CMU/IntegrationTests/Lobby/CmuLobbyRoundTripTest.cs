@@ -132,6 +132,7 @@ public sealed class CmuLobbyRoundTripTest : GameTest
     [Test]
     public async Task OpeningPersonnelDropsBothReadyFlagsJustLikeUnready()
     {
+        await Client.WaitPost(() => Client.CfgMan.SetCVar(CCVars.CMULobbyTerminal, true));
         var player = Pair.Player!;
         var round = Server.System<YautjaPredatorRoundSystem>();
         var ticker = Server.System<GameTicker>();
@@ -177,6 +178,7 @@ public sealed class CmuLobbyRoundTripTest : GameTest
     [Test]
     public async Task TwoVotesSurviveThemeSwitchAndReleaseSubscriptions()
     {
+        await Client.WaitPost(() => Client.CfgMan.SetCVar(CCVars.CMULobbyTerminal, true));
         var lobby = ((LobbyState) Client.ResolveDependency<IStateManager>().CurrentState).Lobby!;
         var votes = Server.ResolveDependency<IVoteManager>();
         IVoteHandle first = null!;
@@ -256,6 +258,7 @@ public sealed class CmuLobbyRoundTripTest : GameTest
     [Test]
     public async Task LiveLateJoinChangesPreserveFactionChoicesAndJobRequirements()
     {
+        await Client.WaitPost(() => Client.CfgMan.SetCVar(CCVars.CMULobbyTerminal, true));
         var ui = Client.ResolveDependency<IUserInterfaceManager>();
         var lobby = ((LobbyState) Client.ResolveDependency<IStateManager>().CurrentState).Lobby!;
         await Server.WaitPost(() => Server.System<GameTicker>().StartRound());
@@ -369,6 +372,16 @@ public sealed class CmuLobbyRoundTripTest : GameTest
         var ui = Client.ResolveDependency<IUserInterfaceManager>();
         var state = Client.ResolveDependency<IStateManager>();
         var lobby = ((LobbyState) state.CurrentState).Lobby!;
+        var mode = lobby.FindControl<Button>("TerminalMode");
+        var desktop = lobby.FindControl<Control>("DesktopFrame");
+        await Client.WaitAssertion(() =>
+        {
+            Assert.That(desktop.VisibleInTree, Is.False);
+            Assert.That(mode.VisibleInTree, Is.True);
+        });
+        await Click(mode);
+        await Client.WaitAssertion(() => Assert.That(desktop.VisibleInTree, Is.True));
+
         Server.CfgMan.SetCVar(CCVars.GameMap, "CmuTerminalMap");
         await Pair.SetJobPriorities(("CmuTerminalFallback", JobPriority.High));
         await Server.WaitPost(() =>

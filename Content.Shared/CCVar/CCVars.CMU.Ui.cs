@@ -6,7 +6,7 @@ public sealed partial class CCVars
 {
     // CMU14 Lobby Begin: the desktop and its signal are independent of in-round settings.
     public static readonly CVarDef<bool> CMULobbyTerminal =
-        CVarDef.Create("cmu.lobby_terminal", true, CVar.CLIENTONLY | CVar.ARCHIVE);
+        CVarDef.Create("cmu.lobby_terminal", false, CVar.CLIENTONLY | CVar.ARCHIVE);
 
     public static readonly CVarDef<bool> CMULobbyKeyTones =
         CVarDef.Create("cmu.lobby_key_tones", true, CVar.CLIENTONLY | CVar.ARCHIVE);
