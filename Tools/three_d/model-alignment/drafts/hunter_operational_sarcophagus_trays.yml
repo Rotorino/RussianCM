@@ -1,0 +1,114 @@
+- type: cmu3DModel
+  id: CMU3DHunterExtendedTrayNorth
+  label: Hunter extended sarcophagus tray
+  status: draft
+  sourcePrototypes:
+  - CMUHunterShipPlacedCMUYautjaStructureSarcophagusSarcophagus1NorthOffset0x3
+  referencePrototype: CMUHunterShipPlacedCMUYautjaStructureSarcophagusSarcophagus1NorthOffset0x3
+  referenceRsi: CMU14/Yautja/Structures/sarcophagus.rsi
+  referenceState: sarcomat
+  referenceDirection: 1
+  sourceDirections: 4
+  sourcePinnedFacing: true
+  sourceSpriteOffset: 0,0.0938
+  groundOffset: 0,0.09375
+  parts: &id001
+  - label: tray bed
+    min: -0.1875, 1.4375, 0.255
+    max: 0.21875, 1.46875, 0.3175
+    color: '#4A4A4A'
+  - label: tray bed
+    min: -0.21875, 1.40625, 0.255
+    max: 0.25, 1.4375, 0.3175
+    color: '#4A4A4A'
+  - label: tray bed
+    min: -0.25, 1.375, 0.255
+    max: 0.28125, 1.40625, 0.3175
+    color: '#4A4A4A'
+  - label: tray bed
+    min: -0.15625, 0.84375, 0.255
+    max: 0.1875, 1.375, 0.3175
+    color: '#4A4A4A'
+  - label: tray bed
+    min: -0.28125, 0.75, 0.255
+    max: 0.3125, 0.84375, 0.3175
+    color: '#4A4A4A'
+  - label: tray side rail
+    min: -0.28125, 0.84375, 0.255
+    max: -0.15625, 1.375, 0.34875
+    color: '#393939'
+  - label: tray side rail
+    min: 0.1875, 0.84375, 0.255
+    max: 0.3125, 1.375, 0.34875
+    color: '#393939'
+  - label: concealed slide tongue
+    min: -0.078125, 0.6875, 0.255
+    max: 0.109375, 0.75, 0.28625
+    color: '#393939'
+  spriteStates:
+    sarcomat:
+      frames:
+      - parts: *id001
+      delays:
+      - 1
+  description: Open tray study using the saved door-layer displacement. Bed thickness, rail height, concealed tongue
+    and finish are inferred.
+- type: cmu3DModel
+  id: CMU3DHunterExtendedTraySouth
+  label: Hunter extended sarcophagus tray
+  status: draft
+  sourcePrototypes:
+  - CMUHunterShipPlacedCMUYautjaStructureSarcophagusSarcophagus1SouthOffset0x4
+  referencePrototype: CMUHunterShipPlacedCMUYautjaStructureSarcophagusSarcophagus1SouthOffset0x4
+  referenceRsi: CMU14/Yautja/Structures/sarcophagus.rsi
+  referenceState: sarcomat
+  referenceDirection: 0
+  sourceDirections: 4
+  sourcePinnedFacing: true
+  sourceSpriteOffset: 0,0.125
+  groundOffset: 0,0.125
+  parts: &id002
+  - label: tray bed
+    min: -0.21875, -0.5, 0.255
+    max: 0.25, -0.46875, 0.3175
+    color: '#4A4A4A'
+  - label: tray bed
+    min: -0.25, -0.53125, 0.255
+    max: 0.28125, -0.5, 0.3175
+    color: '#4A4A4A'
+  - label: tray bed
+    min: -0.28125, -0.5625, 0.255
+    max: 0.3125, -0.53125, 0.3175
+    color: '#4A4A4A'
+  - label: tray bed
+    min: -0.15625, -1.375, 0.255
+    max: 0.1875, -0.5625, 0.3175
+    color: '#4A4A4A'
+  - label: tray bed
+    min: -0.28125, -1.40625, 0.255
+    max: 0.3125, -1.375, 0.3175
+    color: '#4A4A4A'
+  - label: tray bed
+    min: -0.25, -1.4375, 0.255
+    max: 0.28125, -1.40625, 0.3175
+    color: '#4A4A4A'
+  - label: tray bed
+    min: -0.21875, -1.46875, 0.255
+    max: 0.25, -1.4375, 0.3175
+    color: '#4A4A4A'
+  - label: tray side rail
+    min: -0.28125, -1.375, 0.255
+    max: -0.15625, -0.5625, 0.34875
+    color: '#393939'
+  - label: tray side rail
+    min: 0.1875, -1.375, 0.255
+    max: 0.3125, -0.5625, 0.34875
+    color: '#393939'
+  spriteStates:
+    sarcomat:
+      frames:
+      - parts: *id002
+      delays:
+      - 1
+  description: Open tray study using the saved door-layer displacement. Bed thickness, rail height, concealed tongue
+    and finish are inferred.

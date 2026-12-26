@@ -213,65 +213,77 @@ public sealed partial class CMUExpeditionAgentSystem
         if (agent.LastSeen is not { } threat || transform.GridUid is not { } grid)
             return null;
         var currentRange = Vector2.Distance(_transform.GetWorldPosition(uid), _transform.ToMapCoordinates(threat).Position);
-        var usableStance = !retreat && currentRange <= WeaponFireRange(uid, agent) &&
-            _guns.TryGetGun(uid, out var gun) && SafeShot(uid, agent, gun, threat);
+        var armed = _guns.TryGetGun(uid, out var gun);
+        var maximumRange = armed ? EngagementRange(uid, agent, gun) : OrdinaryFireRange;
+        var preferredRange = armed ? PreferredGunRange(uid, agent, gun) : agent.PreferredFireRange;
+        var usableStance = !retreat && currentRange <= maximumRange &&
+            armed && SafeShot(uid, agent, gun, threat);
         if (usableStance && _timing.CurTime < agent.PositionCommittedUntil)
             return null;
         var currentScore = -ExposureScore(uid, agent, transform.Coordinates) * 2 -
-            Math.Abs(currentRange - agent.PreferredFireRange) * 0.5f;
+            Math.Abs(currentRange - preferredRange) * 0.5f;
         var started = Stopwatch.GetTimestamp();
         var origin = _transform.GetGridOrMapTilePosition(uid, transform);
-        var pending = new Queue<(int X, int Y, int Steps)>();
-        var visited = new HashSet<Vector2i>();
-        var candidates = new List<(EntityCoordinates Position, int Steps)>();
-        pending.Enqueue((origin.X, origin.Y, 0));
-        // Fixed work bound per search; native steering handles live pathfinding and failure.
-        while (pending.TryDequeue(out var point) && visited.Count < 256)
-        {
-            if (point.Steps > 8 || !visited.Add(new Vector2i(point.X, point.Y)))
-                continue;
-            var coordinates = new EntityCoordinates(grid, new Vector2(point.X + 0.5f, point.Y + 0.5f));
-            if (!RoutePoint(uid, coordinates))
-                continue;
-            if (agent.Home is not { } home || !_transform.InRange(home, coordinates, agent.LeashRange))
-                continue;
-            // Search beyond usable doors without choosing a stance inside a closed one.
-            if (BodyFits(uid, coordinates))
-                candidates.Add((coordinates, point.Steps));
-            foreach (var (dx, dy) in Neighbors)
-                pending.Enqueue((point.X + dx, point.Y + dy, point.Steps + 1));
-        }
-
-        var anchors = new List<(EntityCoordinates Position, int Steps)>();
+        var paths = SquadPaths(uid, agent, grid);
+        var pending = new PriorityQueue<(Vector2i Cell, int Steps), (float Cost, int Tie)>();
+        var visited = new HashSet<Vector2i> { origin };
+        var anchors = new List<(EntityCoordinates Position, float Cost)>();
         var peeks = new List<(EntityCoordinates Position, float Exposure)>();
         var threatPosition = _transform.ToMapCoordinates(threat).Position;
-        foreach (var candidate in candidates)
+        pending.Enqueue((origin, 0), (0, 0));
+        // One bounded least-cost flood for all stances. A cell's cost is independent of
+        // its predecessor, so the first passable edge from the cheapest frontier wins.
+        while (pending.TryDequeue(out var node, out var priority) && visited.Count <= 256)
         {
-            if (CoverHistoryCost(agent, candidate.Position) >= 6 || KnownDangerCost(agent, candidate.Position) >= 5 ||
-                GrenadeDanger(candidate.Position) || Reserved(uid, candidate.Position) || agent.FailedPosition is { } failed &&
-                _timing.CurTime < agent.AvoidPositionUntil && _transform.InRange(candidate.Position, failed, 1.4f))
+            var point = Center(node.Cell);
+            if (agent.Home is not { } home || !_transform.InRange(home, point, agent.LeashRange))
                 continue;
-            if (ShelteredFromKnownThreats(uid, agent, candidate.Position))
+
+            if (node.Steps < 8)
             {
-                // Breadth-first candidates are ordered by travel distance; the first shelter is the shortest retreat.
+                var from = node.Steps == 0 ? transform.Coordinates : point;
+                foreach (var (dx, dy) in Neighbors)
+                {
+                    var cell = node.Cell + new Vector2i(dx, dy);
+                    var next = Center(cell);
+                    if (visited.Contains(cell) || !_transform.InRange(home, next, agent.LeashRange)
+                        || !RoutePoint(uid, next) || !KnownDangerPassage(uid, agent, from, next)
+                        || !RoutePassage(uid, from, next))
+                        continue;
+
+                    visited.Add(cell);
+                    var cost = priority.Cost + 1 + (BodyFits(uid, next) ? 0 : 2) + KnownDangerCost(agent, next)
+                        + CombatTravelCost(uid, agent, next, paths, investigating: false);
+                    pending.Enqueue((cell, node.Steps + 1), (cost, visited.Count));
+                }
+            }
+
+            // Search through usable doors, but never choose a stance inside one.
+            if (!BodyFits(uid, point) || !GroundSafe(point) || CoverHistoryCost(agent, point) >= 6
+                || KnownDangerCost(agent, point) >= 5 || Reserved(uid, point)
+                || agent.FailedPosition is { } failed && _timing.CurTime < agent.AvoidPositionUntil
+                && _transform.InRange(point, failed, 1.4f))
+                continue;
+            if (ShelteredFromKnownThreats(uid, agent, point))
+            {
                 if (retreat)
                 {
                     SearchMetrics(agent, visited.Count, started);
-                    return (candidate.Position, null);
+                    return (point, null);
                 }
-                anchors.Add(candidate);
+                anchors.Add((point, priority.Cost));
             }
             else if (!retreat)
             {
-                var distance = Vector2.Distance(_transform.ToMapCoordinates(candidate.Position).Position, threatPosition);
+                var distance = Vector2.Distance(_transform.ToMapCoordinates(point).Position, threatPosition);
                 // Leave room for the target's movement and the body's sub-tile arrival offset.
-                if (distance >= agent.MinimumFireRange && distance <= WeaponFireRange(uid, agent) - 0.75f &&
-                    FiringLaneClear(uid, candidate.Position, threat))
+                if (distance >= Math.Min(preferredRange, agent.MinimumFireRange) && distance <= maximumRange - 0.75f &&
+                    FiringLaneClear(uid, point, threat))
                 {
                     // Score a bounded set of attack bearings. Shelter eligibility above
                     // still checks every visible threat; a cheap score never certifies safety.
-                    var exposure = ExposureScore(uid, agent, candidate.Position) * 2;
-                    peeks.Add((candidate.Position, exposure));
+                    var exposure = ExposureScore(uid, agent, point) * 2 + SquadPathCost(paths, point.Position);
+                    peeks.Add((point, exposure));
                 }
             }
         }
@@ -285,8 +297,8 @@ public sealed partial class CMUExpeditionAgentSystem
                 if (stepOut < 0.9f || stepOut > 3.2f)
                     continue;
                 var range = Vector2.Distance(_transform.ToMapCoordinates(peek).Position, threatPosition);
-                var preferredRange = agent.PreferredFireRange + agent.Stress * 2;
-                var score = -anchor.Steps * 0.6f - stepOut - Math.Abs(range - preferredRange) * 0.5f - exposure;
+                var fightingRange = preferredRange + agent.Stress * 2;
+                var score = -anchor.Cost * 0.6f - stepOut - Math.Abs(range - fightingRange) * 0.5f - exposure;
                 // A usable firing position needs a material gain to justify travel. Shelter
                 // contributes two points, but cosmetic changes of angle do not beat the margin.
                 const float shelterValue = 2;
@@ -294,7 +306,10 @@ public sealed partial class CMUExpeditionAgentSystem
                 if (usableStance && score + shelterValue < currentScore + improvementMargin)
                     continue;
                 // Reject inferior pairs before their expensive corridor casts; exposure is cached once per peek.
-                if (score <= bestScore || !TraversablePassage(uid, anchor.Position, peek) || !ClearLane(uid, anchor.Position, peek, 0.35f, movement: true))
+                if (score <= bestScore || !KnownDangerPassage(uid, agent, anchor.Position, peek)
+                    || !KnownDangerPassage(uid, agent, peek, anchor.Position)
+                    || !TraversablePassage(uid, anchor.Position, peek)
+                    || !ClearLane(uid, anchor.Position, peek, 0.35f, movement: true))
                     continue;
                 bestScore = score;
                 best = (anchor.Position, peek);
@@ -302,6 +317,8 @@ public sealed partial class CMUExpeditionAgentSystem
         }
         SearchMetrics(agent, visited.Count, started);
         return best;
+
+        EntityCoordinates Center(Vector2i cell) => new(grid, cell.X + 0.5f, cell.Y + 0.5f);
     }
 
     private static void SearchMetrics(CMUExpeditionAgentComponent agent, int cells, long started)

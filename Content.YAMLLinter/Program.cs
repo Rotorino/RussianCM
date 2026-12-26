@@ -68,6 +68,22 @@ namespace Content.YAMLLinter
             await using var pair = await PoolManager.GetServerClient(testContext: TestContext);
             var client = pair.Client;
             var result = await ValidateInstance(client);
+            // CMU14 - include model IDs introduced by the on-demand world files.
+            // Keep the integration pool's existing test-only IDs out of the disk set.
+            await client.WaitPost(() =>
+            {
+                var kind = typeof(Content.Shared.CMU14.ThreeD.CMU3DModelPrototype);
+                var manager = client.ResolveDependency<IPrototypeManager>();
+                using var lease = client.ResolveDependency<Content.Client.CMU14.ThreeD.CMU3DModelLibrary>().AcquireWorld();
+                var worldIds = manager.EnumeratePrototypes(kind).Select(model => model.ID).ToHashSet();
+                var loaded = result.LoadedPrototypes[kind];
+                worldIds.ExceptWith(loaded);
+                loaded.UnionWith(worldIds);
+                if (result.DiskPrototypes.TryGetValue(kind, out var disk))
+                    disk.UnionWith(worldIds);
+                else
+                    result.DiskPrototypes.Add(kind, worldIds);
+            });
             await pair.CleanReturnAsync();
             return result;
         }

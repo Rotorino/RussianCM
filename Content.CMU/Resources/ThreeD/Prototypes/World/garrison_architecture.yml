@@ -491,81 +491,6 @@
     color: '#96721F'
     label: diagonal yellow warning
 - type: cmu3DModel
-  id: CMU3DFlightStairs
-  label: Flight stairs
-  sourcePrototypes:
-  - AU14FlightStairs
-  status: draft
-  description: Four source-visible treads in one tile; local ascent is toward +Y. Corner treads turn toward -X where
-    present. This is decorative geometry, not a multi-level staircase. Static draft; hidden surfaces and physical
-    heights are inferred.
-  sourceDirections: 4
-  parts:
-  - min: -0.5, -0.5, 0
-    max: 0.5, -0.25, 0.13
-    color: '#5E6261'
-    label: ascending tread
-  - min: -0.5, -0.5, 0.105
-    max: 0.5, -0.472, 0.13
-    color: '#757B79'
-    label: tread front lip
-  - min: -0.5, -0.5, 0.13
-    max: -0.45, -0.25, 0.155
-    color: '#414443'
-    label: side tread rim
-  - min: 0.45, -0.5, 0.13
-    max: 0.5, -0.25, 0.155
-    color: '#414443'
-    label: side tread rim
-  - min: -0.5, -0.25, 0
-    max: 0.5, 0, 0.26
-    color: '#5E6261'
-    label: ascending tread
-  - min: -0.5, -0.25, 0.235
-    max: 0.5, -0.222, 0.26
-    color: '#757B79'
-    label: tread front lip
-  - min: -0.5, -0.25, 0.26
-    max: -0.45, 0, 0.285
-    color: '#414443'
-    label: side tread rim
-  - min: 0.45, -0.25, 0.26
-    max: 0.5, 0, 0.285
-    color: '#414443'
-    label: side tread rim
-  - min: -0.5, 0, 0
-    max: 0.5, 0.25, 0.39
-    color: '#5E6261'
-    label: ascending tread
-  - min: -0.5, 0, 0.365
-    max: 0.5, 0.028, 0.39
-    color: '#757B79'
-    label: tread front lip
-  - min: -0.5, 0, 0.39
-    max: -0.45, 0.25, 0.415
-    color: '#414443'
-    label: side tread rim
-  - min: 0.45, 0, 0.39
-    max: 0.5, 0.25, 0.415
-    color: '#414443'
-    label: side tread rim
-  - min: -0.5, 0.25, 0
-    max: 0.5, 0.5, 0.52
-    color: '#5E6261'
-    label: ascending tread
-  - min: -0.5, 0.25, 0.495
-    max: 0.5, 0.278, 0.52
-    color: '#757B79'
-    label: tread front lip
-  - min: -0.5, 0.25, 0.52
-    max: -0.45, 0.5, 0.545
-    color: '#414443'
-    label: side tread rim
-  - min: 0.45, 0.25, 0.52
-    max: 0.5, 0.5, 0.545
-    color: '#414443'
-    label: side tread rim
-- type: cmu3DModel
   id: CMU3DAlmayerStairsTop
   label: Almayer stairsTop
   sourcePrototypes:
@@ -640,92 +565,6 @@
     max: 0.5, 0.5, 0.545
     color: '#646464'
     label: side tread rim
-- type: cmu3DModel
-  id: CMU3DHybrisaPerspectiveStairs
-  label: HybrisaPerspective stairs
-  sourcePrototypes:
-  - RMCHybrisaStairsPerspective
-  status: draft
-  description: Four source-visible treads in one tile; local ascent is toward +Y. Corner treads turn toward -X where
-    present. This is decorative geometry, not a multi-level staircase. Static draft; hidden surfaces and physical
-    heights are inferred.
-  sourceDirections: 4
-  parts:
-  - min: -0.5, -0.5, 0
-    max: 0.5, -0.25, 0.13
-    color: '#3E3E3E'
-    label: ascending tread
-  - min: -0.5, -0.5, 0.105
-    max: 0.5, -0.472, 0.13
-    color: '#4E4E4E'
-    label: tread front lip
-  - min: -0.5, -0.25, 0
-    max: 0.5, 0, 0.26
-    color: '#3E3E3E'
-    label: ascending tread
-  - min: -0.5, -0.25, 0.235
-    max: 0.5, -0.222, 0.26
-    color: '#4E4E4E'
-    label: tread front lip
-  - min: -0.5, 0, 0
-    max: 0.5, 0.25, 0.39
-    color: '#3E3E3E'
-    label: ascending tread
-  - min: -0.5, 0, 0.365
-    max: 0.5, 0.028, 0.39
-    color: '#4E4E4E'
-    label: tread front lip
-  - min: -0.5, 0.25, 0
-    max: 0.5, 0.5, 0.52
-    color: '#3E3E3E'
-    label: ascending tread
-  - min: -0.5, 0.25, 0.495
-    max: 0.5, 0.278, 0.52
-    color: '#4E4E4E'
-    label: tread front lip
-- type: cmu3DModel
-  id: CMU3DSoroStairs
-  label: Soro stairs
-  sourcePrototypes:
-  - RMCSoroStairs
-  status: draft
-  description: Four source-visible treads in one tile; local ascent is toward +Y. Corner treads turn toward -X where
-    present. This is decorative geometry, not a multi-level staircase. Static draft; hidden surfaces and physical
-    heights are inferred.
-  sourceDirections: 4
-  parts:
-  - min: -0.5, -0.5, 0
-    max: 0.5, -0.25, 0.13
-    color: '#3E3E3E'
-    label: ascending tread
-  - min: -0.5, -0.5, 0.105
-    max: 0.5, -0.472, 0.13
-    color: '#4E4E4E'
-    label: tread front lip
-  - min: -0.5, -0.25, 0
-    max: 0.5, 0, 0.26
-    color: '#3E3E3E'
-    label: ascending tread
-  - min: -0.5, -0.25, 0.235
-    max: 0.5, -0.222, 0.26
-    color: '#4E4E4E'
-    label: tread front lip
-  - min: -0.5, 0, 0
-    max: 0.5, 0.25, 0.39
-    color: '#3E3E3E'
-    label: ascending tread
-  - min: -0.5, 0, 0.365
-    max: 0.5, 0.028, 0.39
-    color: '#4E4E4E'
-    label: tread front lip
-  - min: -0.5, 0.25, 0
-    max: 0.5, 0.5, 0.52
-    color: '#3E3E3E'
-    label: ascending tread
-  - min: -0.5, 0.25, 0.495
-    max: 0.5, 0.278, 0.52
-    color: '#4E4E4E'
-    label: tread front lip
 - type: cmu3DModel
   id: CMU3DGrayStairs
   label: Gray stairs
@@ -1750,90 +1589,126 @@
 - type: cmu3DModel
   id: CMU3DPlatformKutjevoRock
   label: PlatformKutjevoRock
+  status: draft
   sourcePrototypes:
   - RMCPlatformKutjevoRock
-  status: draft
-  description: Source-specific low platform border. South fascia and east return use collider bounds; small decorative
-    cap belongs at northwest. Stair-edge labels remain narrow border pieces, not full flights. No adjacent floor elevation
-    is inferred. Static draft; hidden surfaces and physical heights are inferred.
+  referencePrototype: RMCPlatformKutjevoRock
+  referenceRsi: _RMC14/Structures/platforms.rsi
+  referenceState: kutjevo_rock
   sourceDirections: 4
+  referenceDirection: 0
+  directionalModels:
+  - CMU3DPlatformKutjevoRock
+  - CMU3DPlatformKutjevoRockNorth
+  - CMU3DPlatformKutjevoRockEast
+  - CMU3DPlatformKutjevoRockWest
+  useEntityRotation: true
+  yawOffset: 0
+  description: Directional raised rock border. The stepped profile and thickness are
+    inferred.
   parts:
-  - min: -0.5, -0.5, 0
-    max: 0.5, -0.32, 0.27
-    color: '#695440'
-    label: rock edge core
-  - min: -0.5, -0.508, 0.19
-    max: -0.37989, -0.32, 0.31
-    color: '#695440'
-    label: broken rock crown
-  - min: -0.5, -0.521, 0.025
-    max: -0.40889, -0.5, 0.19
-    color: '#4C3B2A'
-    label: fractured rock face
-  - min: -0.38889, -0.508, 0.19
-    max: -0.26878, -0.32, 0.342
-    color: '#8A745B'
-    label: broken rock crown
-  - min: -0.38889, -0.521, 0.085
-    max: -0.29778, -0.5, 0.215
-    color: '#A18A6B'
-    label: fractured rock face
-  - min: -0.27778, -0.508, 0.19
-    max: -0.15767, -0.32, 0.374
-    color: '#4C3B2A'
-    label: broken rock crown
-  - min: -0.27778, -0.521, 0.025
-    max: -0.18667, -0.5, 0.24
-    color: '#695440'
-    label: fractured rock face
-  - min: -0.16667, -0.508, 0.19
-    max: -0.04656, -0.32, 0.31
-    color: '#A18A6B'
-    label: broken rock crown
-  - min: -0.16667, -0.521, 0.085
-    max: -0.07556, -0.5, 0.19
-    color: '#8A745B'
-    label: fractured rock face
-  - min: -0.05556, -0.508, 0.19
-    max: 0.06456, -0.32, 0.342
-    color: '#695440'
-    label: broken rock crown
-  - min: -0.05556, -0.521, 0.025
-    max: 0.03556, -0.5, 0.215
-    color: '#4C3B2A'
-    label: fractured rock face
-  - min: 0.05556, -0.508, 0.19
-    max: 0.17567, -0.32, 0.374
-    color: '#8A745B'
-    label: broken rock crown
-  - min: 0.05556, -0.521, 0.085
-    max: 0.14667, -0.5, 0.24
-    color: '#A18A6B'
-    label: fractured rock face
-  - min: 0.16667, -0.508, 0.19
-    max: 0.28678, -0.32, 0.31
-    color: '#4C3B2A'
-    label: broken rock crown
-  - min: 0.16667, -0.521, 0.025
-    max: 0.25778, -0.5, 0.19
-    color: '#695440'
-    label: fractured rock face
-  - min: 0.27778, -0.508, 0.19
-    max: 0.39789, -0.32, 0.342
-    color: '#A18A6B'
-    label: broken rock crown
-  - min: 0.27778, -0.521, 0.085
-    max: 0.36889, -0.5, 0.215
-    color: '#8A745B'
-    label: fractured rock face
-  - min: 0.38889, -0.508, 0.19
-    max: 0.509, -0.32, 0.374
-    color: '#695440'
-    label: broken rock crown
-  - min: 0.38889, -0.521, 0.025
-    max: 0.48, -0.5, 0.24
-    color: '#4C3B2A'
-    label: fractured rock face
+  - label: rock edge 1.26
+    min: -0.46875, -0.5, 0
+    max: -0.375, -0.3125, 0.17
+    color: '#FFFFFF'
+    surface: CMU3DPlanetKutjevoEdgeSurface36763
+    surfaceAxis: XY
+  - label: rock edge 6.26
+    min: -0.3125, -0.5, 0
+    max: -0.21875, -0.3125, 0.17
+    color: '#FFFFFF'
+    surface: CMU3DPlanetKutjevoEdgeSurface36764
+    surfaceAxis: XY
+  - label: rock edge 11.26
+    min: -0.15625, -0.5, 0
+    max: -0.0625, -0.3125, 0.17
+    color: '#FFFFFF'
+    surface: CMU3DPlanetKutjevoEdgeSurface36765
+    surfaceAxis: XY
+  - label: rock edge 16.26
+    min: 0, -0.5, 0
+    max: 0.125, -0.3125, 0.17
+    color: '#FFFFFF'
+    surface: CMU3DPlanetKutjevoEdgeSurface36766
+    surfaceAxis: XY
+  - label: rock edge 21.26
+    min: 0.15625, -0.5, 0
+    max: 0.28125, -0.3125, 0.17
+    color: '#FFFFFF'
+    surface: CMU3DPlanetKutjevoEdgeSurface36767
+    surfaceAxis: XY
+  - label: rock edge 26.26
+    min: 0.3125, -0.46875, 0
+    max: 0.4375, -0.3125, 0.17
+    color: '#FFFFFF'
+    surface: CMU3DPlanetKutjevoEdgeSurface36768
+    surfaceAxis: XY
+  - label: rock edge 0.27
+    min: -0.5, -0.5, 0
+    max: -0.46875, -0.34375, 0.17
+    color: '#FFFFFF'
+    surface: CMU3DPlanetKutjevoEdgeSurface36769
+    surfaceAxis: XY
+  - label: rock edge 4.27
+    min: -0.375, -0.46875, 0
+    max: -0.3125, -0.34375, 0.17
+    color: '#FFFFFF'
+    surface: CMU3DPlanetKutjevoEdgeSurface36770
+    surfaceAxis: XY
+  - label: rock edge 9.27
+    min: -0.21875, -0.5, 0
+    max: -0.15625, -0.34375, 0.17
+    color: '#FFFFFF'
+    surface: CMU3DPlanetKutjevoEdgeSurface36771
+    surfaceAxis: XY
+  - label: rock edge 14.27
+    min: -0.0625, -0.5, 0
+    max: 0, -0.34375, 0.17
+    color: '#FFFFFF'
+    surface: CMU3DPlanetKutjevoEdgeSurface36772
+    surfaceAxis: XY
+  - label: rock edge 20.27
+    min: 0.125, -0.5, 0
+    max: 0.15625, -0.34375, 0.17
+    color: '#FFFFFF'
+    surface: CMU3DPlanetKutjevoEdgeSurface36773
+    surfaceAxis: XY
+  - label: rock edge 25.27
+    min: 0.28125, -0.5, 0
+    max: 0.3125, -0.34375, 0.17
+    color: '#FFFFFF'
+    surface: CMU3DPlanetKutjevoEdgeSurface36774
+    surfaceAxis: XY
+  - label: rock edge 30.27
+    min: 0.4375, -0.5, 0
+    max: 0.5, -0.34375, 0.17
+    color: '#FFFFFF'
+    surface: CMU3DPlanetKutjevoEdgeSurface36775
+    surfaceAxis: XY
+  - label: rock edge 4.31
+    min: -0.375, -0.5, 0
+    max: -0.34375, -0.46875, 0.17
+    color: '#FFFFFF'
+    surface: CMU3DPlanetKutjevoEdgeSurface36776
+    surfaceAxis: XY
+  - label: rock edge 5.31
+    min: -0.34375, -0.5, 0
+    max: -0.3125, -0.46875, 0.17
+    color: '#FFFFFF'
+    surface: CMU3DPlanetKutjevoEdgeSurface36777
+    surfaceAxis: XY
+  - label: rock edge 26.31
+    min: 0.3125, -0.5, 0
+    max: 0.34375, -0.46875, 0.17
+    color: '#FFFFFF'
+    surface: CMU3DPlanetKutjevoEdgeSurface36778
+    surfaceAxis: XY
+  - label: rock edge 27.31
+    min: 0.34375, -0.5, 0
+    max: 0.4375, -0.46875, 0.17
+    color: '#FFFFFF'
+    surface: CMU3DPlanetKutjevoEdgeSurface36779
+    surfaceAxis: XY
 - type: cmu3DModel
   id: CMU3DPlatformKutjevoRockCornerSmall
   label: PlatformKutjevoRockCornerSmall
@@ -1931,29 +1806,6 @@
     max: 0.512, 0.5, 0.135
     color: '#30271D'
     label: east lower seam
-- type: cmu3DModel
-  id: CMU3DPlatformSandstone
-  label: PlatformSandstone
-  sourcePrototypes:
-  - RMCPlatformSandstone
-  status: draft
-  description: Source-specific low platform border. South fascia and east return use collider bounds; small decorative
-    cap belongs at northwest. Stair-edge labels remain narrow border pieces, not full flights. No adjacent floor elevation
-    is inferred. Static draft; hidden surfaces and physical heights are inferred.
-  sourceDirections: 4
-  parts:
-  - min: -0.5, -0.5, 0
-    max: 0.5, -0.36, 0.31
-    color: '#969899'
-    label: south edge fascia
-  - min: -0.5, -0.51, 0.31
-    max: 0.5, -0.34, 0.38
-    color: '#B4B5B4'
-    label: south edge cap
-  - min: -0.5, -0.512, 0.075
-    max: 0.5, -0.5, 0.135
-    color: '#727475'
-    label: front lower seam
 - type: cmu3DModel
   id: CMU3DPlatformStairLeft
   label: PlatformStairLeft
@@ -2933,6 +2785,8 @@
   - RMCPodDoorButton
   - RMCPodDoorButtonCommand
   - RMCPodDoorButtonShip
+  - CMUPodDoorButtonMP
+  - RMCPodDoorButtonWeYa
   status: draft
   description: Source-pixel solids for each door-control frame and the power-loss overlay. The native debug scene reads the existing
     sprite visualizer; GLB exports carry press and denied clips. Width, height, pivot and colors follow original pixels; shallow depth,

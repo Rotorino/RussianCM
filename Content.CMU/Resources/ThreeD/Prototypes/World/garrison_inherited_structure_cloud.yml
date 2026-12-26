@@ -320,78 +320,246 @@
   referenceState: shiva_catwalk
   sourceDirections: 1
   parts:
-  - label: heavy shiva perimeter (0, 0, 32, 5)
-    min: -0.5, 0.34375, 0
+  - label: north rim
+    min: -0.5, 0.3125, 0
     max: 0.5, 0.5, 0.035
-    color: '#4C4A4A'
-  - label: heavy shiva perimeter (0, 27, 32, 32)
+    color: '#FFFFFF'
+    surface: CMU3DPlanetShivaGrateSurface36728
+    surfaceAxis: XY
+  - label: south rim
     min: -0.5, -0.5, 0
-    max: 0.5, -0.34375, 0.035
-    color: '#4C4A4A'
-  - label: heavy shiva perimeter (0, 5, 5, 27)
-    min: -0.5, -0.34375, 0
-    max: -0.34375, 0.34375, 0.035
-    color: '#4C4A4A'
-  - label: heavy shiva perimeter (27, 5, 32, 27)
-    min: 0.34375, -0.34375, 0
-    max: 0.5, 0.34375, 0.035
-    color: '#4C4A4A'
-  - label: grid longitudinal 6
-    min: -0.3125, -0.34375, 0.01
-    max: -0.28125, 0.34375, 0.03
-    color: '#404040'
-  - label: grid transverse 6
-    min: -0.34375, 0.28125, 0.01
-    max: 0.34375, 0.3125, 0.03
-    color: '#404040'
-  - label: grid longitudinal 10
-    min: -0.1875, -0.34375, 0.01
-    max: -0.15625, 0.34375, 0.03
-    color: '#404040'
-  - label: grid transverse 10
-    min: -0.34375, 0.15625, 0.01
-    max: 0.34375, 0.1875, 0.03
-    color: '#404040'
-  - label: grid longitudinal 14
-    min: -0.0625, -0.34375, 0.01
-    max: -0.03125, 0.34375, 0.03
-    color: '#404040'
-  - label: grid transverse 14
-    min: -0.34375, 0.03125, 0.01
-    max: 0.34375, 0.0625, 0.03
-    color: '#404040'
-  - label: grid longitudinal 18
-    min: 0.0625, -0.34375, 0.01
-    max: 0.09375, 0.34375, 0.03
-    color: '#404040'
-  - label: grid transverse 18
-    min: -0.34375, -0.09375, 0.01
-    max: 0.34375, -0.0625, 0.03
-    color: '#404040'
-  - label: grid longitudinal 22
-    min: 0.1875, -0.34375, 0.01
-    max: 0.21875, 0.34375, 0.03
-    color: '#404040'
-  - label: grid transverse 22
-    min: -0.34375, -0.21875, 0.01
-    max: 0.34375, -0.1875, 0.03
-    color: '#404040'
-  - label: grid longitudinal 26
-    min: 0.3125, -0.34375, 0.01
-    max: 0.34375, 0.34375, 0.03
-    color: '#404040'
-  - label: grid transverse 26
-    min: -0.34375, -0.34375, 0.01
-    max: 0.34375, -0.3125, 0.03
-    color: '#404040'
-  description: Heavy broad square rim and coarse square through-grating. Ground deck
-    only; no invented raised foundation. Hidden depth/construction remain inferred.
-    All draft; no native, map-contact, state-completeness or fidelity approval.
+    max: 0.5, -0.3125, 0.035
+    color: '#FFFFFF'
+    surface: CMU3DPlanetShivaGrateSurface36729
+    surfaceAxis: XY
+  - label: west rim
+    min: -0.5, -0.3125, 0
+    max: -0.3125, 0.3125, 0.035
+    color: '#FFFFFF'
+    surface: CMU3DPlanetShivaGrateSurface36730
+    surfaceAxis: XY
+  - label: east rim
+    min: 0.3125, -0.3125, 0
+    max: 0.5, 0.3125, 0.035
+    color: '#FFFFFF'
+    surface: CMU3DPlanetShivaGrateSurface36731
+    surfaceAxis: XY
+  - label: longitudinal bar 7
+    min: -0.28125, -0.3125, 0.01
+    max: -0.21875, 0.3125, 0.03
+    color: '#FFFFFF'
+    surface: CMU3DPlanetShivaGrateSurface36732
+    surfaceAxis: XY
+  - label: longitudinal bar 11
+    min: -0.15625, -0.3125, 0.01
+    max: -0.09375, 0.3125, 0.03
+    color: '#FFFFFF'
+    surface: CMU3DPlanetShivaGrateSurface36732
+    surfaceAxis: XY
+  - label: longitudinal bar 15
+    min: -0.03125, -0.3125, 0.01
+    max: 0.03125, 0.3125, 0.03
+    color: '#FFFFFF'
+    surface: CMU3DPlanetShivaGrateSurface36732
+    surfaceAxis: XY
+  - label: longitudinal bar 19
+    min: 0.09375, -0.3125, 0.01
+    max: 0.15625, 0.3125, 0.03
+    color: '#FFFFFF'
+    surface: CMU3DPlanetShivaGrateSurface36732
+    surfaceAxis: XY
+  - label: longitudinal bar 23
+    min: 0.21875, -0.3125, 0.01
+    max: 0.28125, 0.3125, 0.03
+    color: '#FFFFFF'
+    surface: CMU3DPlanetShivaGrateSurface36732
+    surfaceAxis: XY
+  - label: transverse bar 7 at 6
+    min: -0.3125, 0.21875, 0.01
+    max: -0.28125, 0.28125, 0.03
+    color: '#FFFFFF'
+    surface: CMU3DPlanetShivaGrateSurface36733
+    surfaceAxis: XY
+  - label: transverse bar 7 at 9
+    min: -0.21875, 0.21875, 0.01
+    max: -0.15625, 0.28125, 0.03
+    color: '#FFFFFF'
+    surface: CMU3DPlanetShivaGrateSurface36734
+    surfaceAxis: XY
+  - label: transverse bar 7 at 13
+    min: -0.09375, 0.21875, 0.01
+    max: -0.03125, 0.28125, 0.03
+    color: '#FFFFFF'
+    surface: CMU3DPlanetShivaGrateSurface36734
+    surfaceAxis: XY
+  - label: transverse bar 7 at 17
+    min: 0.03125, 0.21875, 0.01
+    max: 0.09375, 0.28125, 0.03
+    color: '#FFFFFF'
+    surface: CMU3DPlanetShivaGrateSurface36734
+    surfaceAxis: XY
+  - label: transverse bar 7 at 21
+    min: 0.15625, 0.21875, 0.01
+    max: 0.21875, 0.28125, 0.03
+    color: '#FFFFFF'
+    surface: CMU3DPlanetShivaGrateSurface36734
+    surfaceAxis: XY
+  - label: transverse bar 7 at 25
+    min: 0.28125, 0.21875, 0.01
+    max: 0.3125, 0.28125, 0.03
+    color: '#FFFFFF'
+    surface: CMU3DPlanetShivaGrateSurface36735
+    surfaceAxis: XY
+  - label: transverse bar 11 at 6
+    min: -0.3125, 0.09375, 0.01
+    max: -0.28125, 0.15625, 0.03
+    color: '#FFFFFF'
+    surface: CMU3DPlanetShivaGrateSurface36733
+    surfaceAxis: XY
+  - label: transverse bar 11 at 9
+    min: -0.21875, 0.09375, 0.01
+    max: -0.15625, 0.15625, 0.03
+    color: '#FFFFFF'
+    surface: CMU3DPlanetShivaGrateSurface36734
+    surfaceAxis: XY
+  - label: transverse bar 11 at 13
+    min: -0.09375, 0.09375, 0.01
+    max: -0.03125, 0.15625, 0.03
+    color: '#FFFFFF'
+    surface: CMU3DPlanetShivaGrateSurface36734
+    surfaceAxis: XY
+  - label: transverse bar 11 at 17
+    min: 0.03125, 0.09375, 0.01
+    max: 0.09375, 0.15625, 0.03
+    color: '#FFFFFF'
+    surface: CMU3DPlanetShivaGrateSurface36734
+    surfaceAxis: XY
+  - label: transverse bar 11 at 21
+    min: 0.15625, 0.09375, 0.01
+    max: 0.21875, 0.15625, 0.03
+    color: '#FFFFFF'
+    surface: CMU3DPlanetShivaGrateSurface36734
+    surfaceAxis: XY
+  - label: transverse bar 11 at 25
+    min: 0.28125, 0.09375, 0.01
+    max: 0.3125, 0.15625, 0.03
+    color: '#FFFFFF'
+    surface: CMU3DPlanetShivaGrateSurface36735
+    surfaceAxis: XY
+  - label: transverse bar 15 at 6
+    min: -0.3125, -0.03125, 0.01
+    max: -0.28125, 0.03125, 0.03
+    color: '#FFFFFF'
+    surface: CMU3DPlanetShivaGrateSurface36733
+    surfaceAxis: XY
+  - label: transverse bar 15 at 9
+    min: -0.21875, -0.03125, 0.01
+    max: -0.15625, 0.03125, 0.03
+    color: '#FFFFFF'
+    surface: CMU3DPlanetShivaGrateSurface36734
+    surfaceAxis: XY
+  - label: transverse bar 15 at 13
+    min: -0.09375, -0.03125, 0.01
+    max: -0.03125, 0.03125, 0.03
+    color: '#FFFFFF'
+    surface: CMU3DPlanetShivaGrateSurface36734
+    surfaceAxis: XY
+  - label: transverse bar 15 at 17
+    min: 0.03125, -0.03125, 0.01
+    max: 0.09375, 0.03125, 0.03
+    color: '#FFFFFF'
+    surface: CMU3DPlanetShivaGrateSurface36734
+    surfaceAxis: XY
+  - label: transverse bar 15 at 21
+    min: 0.15625, -0.03125, 0.01
+    max: 0.21875, 0.03125, 0.03
+    color: '#FFFFFF'
+    surface: CMU3DPlanetShivaGrateSurface36734
+    surfaceAxis: XY
+  - label: transverse bar 15 at 25
+    min: 0.28125, -0.03125, 0.01
+    max: 0.3125, 0.03125, 0.03
+    color: '#FFFFFF'
+    surface: CMU3DPlanetShivaGrateSurface36735
+    surfaceAxis: XY
+  - label: transverse bar 19 at 6
+    min: -0.3125, -0.15625, 0.01
+    max: -0.28125, -0.09375, 0.03
+    color: '#FFFFFF'
+    surface: CMU3DPlanetShivaGrateSurface36733
+    surfaceAxis: XY
+  - label: transverse bar 19 at 9
+    min: -0.21875, -0.15625, 0.01
+    max: -0.15625, -0.09375, 0.03
+    color: '#FFFFFF'
+    surface: CMU3DPlanetShivaGrateSurface36734
+    surfaceAxis: XY
+  - label: transverse bar 19 at 13
+    min: -0.09375, -0.15625, 0.01
+    max: -0.03125, -0.09375, 0.03
+    color: '#FFFFFF'
+    surface: CMU3DPlanetShivaGrateSurface36734
+    surfaceAxis: XY
+  - label: transverse bar 19 at 17
+    min: 0.03125, -0.15625, 0.01
+    max: 0.09375, -0.09375, 0.03
+    color: '#FFFFFF'
+    surface: CMU3DPlanetShivaGrateSurface36734
+    surfaceAxis: XY
+  - label: transverse bar 19 at 21
+    min: 0.15625, -0.15625, 0.01
+    max: 0.21875, -0.09375, 0.03
+    color: '#FFFFFF'
+    surface: CMU3DPlanetShivaGrateSurface36734
+    surfaceAxis: XY
+  - label: transverse bar 19 at 25
+    min: 0.28125, -0.15625, 0.01
+    max: 0.3125, -0.09375, 0.03
+    color: '#FFFFFF'
+    surface: CMU3DPlanetShivaGrateSurface36735
+    surfaceAxis: XY
+  - label: transverse bar 23 at 6
+    min: -0.3125, -0.28125, 0.01
+    max: -0.28125, -0.21875, 0.03
+    color: '#FFFFFF'
+    surface: CMU3DPlanetShivaGrateSurface36733
+    surfaceAxis: XY
+  - label: transverse bar 23 at 9
+    min: -0.21875, -0.28125, 0.01
+    max: -0.15625, -0.21875, 0.03
+    color: '#FFFFFF'
+    surface: CMU3DPlanetShivaGrateSurface36734
+    surfaceAxis: XY
+  - label: transverse bar 23 at 13
+    min: -0.09375, -0.28125, 0.01
+    max: -0.03125, -0.21875, 0.03
+    color: '#FFFFFF'
+    surface: CMU3DPlanetShivaGrateSurface36734
+    surfaceAxis: XY
+  - label: transverse bar 23 at 17
+    min: 0.03125, -0.28125, 0.01
+    max: 0.09375, -0.21875, 0.03
+    color: '#FFFFFF'
+    surface: CMU3DPlanetShivaGrateSurface36734
+    surfaceAxis: XY
+  - label: transverse bar 23 at 21
+    min: 0.15625, -0.28125, 0.01
+    max: 0.21875, -0.21875, 0.03
+    color: '#FFFFFF'
+    surface: CMU3DPlanetShivaGrateSurface36734
+    surfaceAxis: XY
+  - label: transverse bar 23 at 25
+    min: 0.28125, -0.28125, 0.01
+    max: 0.3125, -0.21875, 0.03
+    color: '#FFFFFF'
+    surface: CMU3DPlanetShivaGrateSurface36735
+    surfaceAxis: XY
+  description: Original Shiva rim and through-grating. Vertical thickness is inferred.
   placement: floor
   useEntityRotation: true
 - type: cmu3DModel
   id: CMU3DInheritedStructureRMCCatwalkHybrisaCloud
-  label: RMCCatwalkHybrisa source-specific draft
+  label: Hybrisa metal mesh
   status: draft
   sourcePrototypes:
   - RMCCatwalkHybrisa
@@ -399,222 +567,149 @@
   referenceRsi: /Textures/_RMC14/Structures/catwalk.rsi
   referenceState: solidgrate1
   sourceDirections: 1
-  parts:
-  - label: diagonal lattice -1 4
-    min: -0.5258883, 0.4285, 0.009
-    max: -0.3491117, 0.4465, 0.027
-    color: '#43423B'
-    yaw: 45.0
-    pitch: 0.0
-    shape: CylinderX
-  - label: diagonal lattice -1 8
-    min: -0.5517767, 0.366, 0.009
-    max: -0.1982233, 0.384, 0.027
-    color: '#43423B'
-    yaw: 45.0
-    pitch: 0.0
-    shape: CylinderX
-  - label: diagonal lattice -1 12
-    min: -0.577665, 0.3035, 0.009
-    max: -0.047335, 0.3215, 0.027
-    color: '#43423B'
-    yaw: 45.0
-    pitch: 0.0
-    shape: CylinderX
-  - label: diagonal lattice -1 16
-    min: -0.6035534, 0.241, 0.009
-    max: 0.1035534, 0.259, 0.027
-    color: '#43423B'
-    yaw: 45.0
-    pitch: 0.0
-    shape: CylinderX
-  - label: diagonal lattice -1 20
-    min: -0.6294417, 0.1785, 0.009
-    max: 0.2544417, 0.1965, 0.027
-    color: '#43423B'
-    yaw: 45.0
-    pitch: 0.0
-    shape: CylinderX
-  - label: diagonal lattice -1 24
-    min: -0.6553301, 0.116, 0.009
-    max: 0.4053301, 0.134, 0.027
-    color: '#43423B'
-    yaw: 45.0
-    pitch: 0.0
-    shape: CylinderX
-  - label: diagonal lattice -1 28
-    min: -0.6812184, 0.0535, 0.009
-    max: 0.5562184, 0.0715, 0.027
-    color: '#43423B'
-    yaw: 45.0
-    pitch: 0.0
-    shape: CylinderX
-  - label: diagonal lattice -1 32
-    min: -0.7071068, -0.009, 0.009
-    max: 0.7071068, 0.009, 0.027
-    color: '#43423B'
-    yaw: 45.0
-    pitch: 0.0
-    shape: CylinderX
-  - label: diagonal lattice -1 36
-    min: -0.5562184, -0.0715, 0.009
-    max: 0.6812184, -0.0535, 0.027
-    color: '#43423B'
-    yaw: -135.0
-    pitch: 0.0
-    shape: CylinderX
-  - label: diagonal lattice -1 40
-    min: -0.4053301, -0.134, 0.009
-    max: 0.6553301, -0.116, 0.027
-    color: '#43423B'
-    yaw: -135.0
-    pitch: 0.0
-    shape: CylinderX
-  - label: diagonal lattice -1 44
-    min: -0.2544417, -0.1965, 0.009
-    max: 0.6294417, -0.1785, 0.027
-    color: '#43423B'
-    yaw: -135.0
-    pitch: 0.0
-    shape: CylinderX
-  - label: diagonal lattice -1 48
-    min: -0.1035534, -0.259, 0.009
-    max: 0.6035534, -0.241, 0.027
-    color: '#43423B'
-    yaw: -135.0
-    pitch: 0.0
-    shape: CylinderX
-  - label: diagonal lattice -1 52
-    min: 0.047335, -0.3215, 0.009
-    max: 0.577665, -0.3035, 0.027
-    color: '#43423B'
-    yaw: -135.0
-    pitch: 0.0
-    shape: CylinderX
-  - label: diagonal lattice -1 56
-    min: 0.1982233, -0.384, 0.009
-    max: 0.5517767, -0.366, 0.027
-    color: '#43423B'
-    yaw: -135.0
-    pitch: 0.0
-    shape: CylinderX
-  - label: diagonal lattice -1 60
-    min: 0.3491117, -0.4465, 0.009
-    max: 0.5258883, -0.4285, 0.027
-    color: '#43423B'
-    yaw: -135.0
-    pitch: 0.0
-    shape: CylinderX
-  - label: diagonal lattice 1 -28
-    min: 0.3491117, 0.4285, 0.009
-    max: 0.5258883, 0.4465, 0.027
-    color: '#43423B'
-    yaw: 135.0
-    pitch: 0.0
-    shape: CylinderX
-  - label: diagonal lattice 1 -24
-    min: 0.1982233, 0.366, 0.009
-    max: 0.5517767, 0.384, 0.027
-    color: '#43423B'
-    yaw: 135.0
-    pitch: 0.0
-    shape: CylinderX
-  - label: diagonal lattice 1 -20
-    min: 0.047335, 0.3035, 0.009
-    max: 0.577665, 0.3215, 0.027
-    color: '#43423B'
-    yaw: 135.0
-    pitch: 0.0
-    shape: CylinderX
-  - label: diagonal lattice 1 -16
-    min: -0.1035534, 0.241, 0.009
-    max: 0.6035534, 0.259, 0.027
-    color: '#43423B'
-    yaw: 135.0
-    pitch: 0.0
-    shape: CylinderX
-  - label: diagonal lattice 1 -12
-    min: -0.2544417, 0.1785, 0.009
-    max: 0.6294417, 0.1965, 0.027
-    color: '#43423B'
-    yaw: 135.0
-    pitch: 0.0
-    shape: CylinderX
-  - label: diagonal lattice 1 -8
-    min: -0.4053301, 0.116, 0.009
-    max: 0.6553301, 0.134, 0.027
-    color: '#43423B'
-    yaw: 135.0
-    pitch: 0.0
-    shape: CylinderX
-  - label: diagonal lattice 1 -4
-    min: -0.5562184, 0.0535, 0.009
-    max: 0.6812184, 0.0715, 0.027
-    color: '#43423B'
-    yaw: 135.0
-    pitch: 0.0
-    shape: CylinderX
-  - label: diagonal lattice 1 0
-    min: -0.7071068, -0.009, 0.009
-    max: 0.7071068, 0.009, 0.027
-    color: '#43423B'
-    yaw: -45.0
-    pitch: 0.0
-    shape: CylinderX
-  - label: diagonal lattice 1 4
-    min: -0.6812184, -0.0715, 0.009
-    max: 0.5562184, -0.0535, 0.027
-    color: '#43423B'
-    yaw: -45.0
-    pitch: 0.0
-    shape: CylinderX
-  - label: diagonal lattice 1 8
-    min: -0.6553301, -0.134, 0.009
-    max: 0.4053301, -0.116, 0.027
-    color: '#43423B'
-    yaw: -45.0
-    pitch: 0.0
-    shape: CylinderX
-  - label: diagonal lattice 1 12
-    min: -0.6294417, -0.1965, 0.009
-    max: 0.2544417, -0.1785, 0.027
-    color: '#43423B'
-    yaw: -45.0
-    pitch: 0.0
-    shape: CylinderX
-  - label: diagonal lattice 1 16
-    min: -0.6035534, -0.259, 0.009
-    max: 0.1035534, -0.241, 0.027
-    color: '#43423B'
-    yaw: -45.0
-    pitch: 0.0
-    shape: CylinderX
-  - label: diagonal lattice 1 20
-    min: -0.577665, -0.3215, 0.009
-    max: -0.047335, -0.3035, 0.027
-    color: '#43423B'
-    yaw: -45.0
-    pitch: 0.0
-    shape: CylinderX
-  - label: diagonal lattice 1 24
-    min: -0.5517767, -0.384, 0.009
-    max: -0.1982233, -0.366, 0.027
-    color: '#43423B'
-    yaw: -45.0
-    pitch: 0.0
-    shape: CylinderX
-  - label: diagonal lattice 1 28
-    min: -0.5258883, -0.4465, 0.009
-    max: -0.3491117, -0.4285, 0.027
-    color: '#43423B'
-    yaw: -45.0
-    pitch: 0.0
-    shape: CylinderX
-  description: Borderless fine diamond-pattern grate with two crossing families of
-    physical wires and true apertures. Hidden depth/construction remain inferred.
-    All draft; no native, map-contact, state-completeness or fidelity approval.
   placement: floor
   useEntityRotation: true
+  parts:
+  - label: Mesh shadow
+    min: -0.5, -0.5, 0.007
+    max: 0.5, 0.5, 0.009
+    color: '#FFFFFF1C'
+    surface: CMU3DPlanetHybrisaMeshShadow
+    surfaceAxis: XY
+    singleSided: true
+  - label: Rail 1
+    min: -0.46875, -0.5, 0.009
+    max: -0.4375, 0.5, 0.018
+    color: '#FFFFFF'
+    surface: CMU3DPlanetHybrisaMeshRail
+    surfaceAxis: XY
+  - label: Rail 4
+    min: -0.375, -0.5, 0.009
+    max: -0.34375, 0.5, 0.018
+    color: '#FFFFFF'
+    surface: CMU3DPlanetHybrisaMeshRail
+    surfaceAxis: XY
+  - label: Rail 7
+    min: -0.28125, -0.5, 0.009
+    max: -0.25, 0.5, 0.018
+    color: '#FFFFFF'
+    surface: CMU3DPlanetHybrisaMeshRail
+    surfaceAxis: XY
+  - label: Rail 10
+    min: -0.1875, -0.5, 0.009
+    max: -0.15625, 0.5, 0.018
+    color: '#FFFFFF'
+    surface: CMU3DPlanetHybrisaMeshRail
+    surfaceAxis: XY
+  - label: Rail 13
+    min: -0.09375, -0.5, 0.009
+    max: -0.0625, 0.5, 0.018
+    color: '#FFFFFF'
+    surface: CMU3DPlanetHybrisaMeshRail
+    surfaceAxis: XY
+  - label: Rail 16
+    min: 0, -0.5, 0.009
+    max: 0.03125, 0.5, 0.018
+    color: '#FFFFFF'
+    surface: CMU3DPlanetHybrisaMeshRail
+    surfaceAxis: XY
+  - label: Rail 19
+    min: 0.09375, -0.5, 0.009
+    max: 0.125, 0.5, 0.018
+    color: '#FFFFFF'
+    surface: CMU3DPlanetHybrisaMeshRail
+    surfaceAxis: XY
+  - label: Rail 22
+    min: 0.1875, -0.5, 0.009
+    max: 0.21875, 0.5, 0.018
+    color: '#FFFFFF'
+    surface: CMU3DPlanetHybrisaMeshRail
+    surfaceAxis: XY
+  - label: Rail 25
+    min: 0.28125, -0.5, 0.009
+    max: 0.3125, 0.5, 0.018
+    color: '#FFFFFF'
+    surface: CMU3DPlanetHybrisaMeshRail
+    surfaceAxis: XY
+  - label: Rail 28
+    min: 0.375, -0.5, 0.009
+    max: 0.40625, 0.5, 0.018
+    color: '#FFFFFF'
+    surface: CMU3DPlanetHybrisaMeshRail
+    surfaceAxis: XY
+  - label: Rail 31
+    min: 0.46875, -0.5, 0.009
+    max: 0.5, 0.5, 0.018
+    color: '#FFFFFF'
+    surface: CMU3DPlanetHybrisaMeshRail
+    surfaceAxis: XY
+  - label: Crossbar 1
+    min: -0.5, 0.4375, 0.018
+    max: 0.5, 0.46875, 0.027
+    color: '#FFFFFF'
+    surface: CMU3DPlanetHybrisaMeshCrossbar
+    surfaceAxis: XY
+  - label: Crossbar 4
+    min: -0.5, 0.34375, 0.018
+    max: 0.5, 0.375, 0.027
+    color: '#FFFFFF'
+    surface: CMU3DPlanetHybrisaMeshCrossbar
+    surfaceAxis: XY
+  - label: Crossbar 7
+    min: -0.5, 0.25, 0.018
+    max: 0.5, 0.28125, 0.027
+    color: '#FFFFFF'
+    surface: CMU3DPlanetHybrisaMeshCrossbar
+    surfaceAxis: XY
+  - label: Crossbar 10
+    min: -0.5, 0.15625, 0.018
+    max: 0.5, 0.1875, 0.027
+    color: '#FFFFFF'
+    surface: CMU3DPlanetHybrisaMeshCrossbar
+    surfaceAxis: XY
+  - label: Crossbar 13
+    min: -0.5, 0.0625, 0.018
+    max: 0.5, 0.09375, 0.027
+    color: '#FFFFFF'
+    surface: CMU3DPlanetHybrisaMeshCrossbar
+    surfaceAxis: XY
+  - label: Crossbar 16
+    min: -0.5, -0.03125, 0.018
+    max: 0.5, 0, 0.027
+    color: '#FFFFFF'
+    surface: CMU3DPlanetHybrisaMeshCrossbar
+    surfaceAxis: XY
+  - label: Crossbar 19
+    min: -0.5, -0.125, 0.018
+    max: 0.5, -0.09375, 0.027
+    color: '#FFFFFF'
+    surface: CMU3DPlanetHybrisaMeshCrossbar
+    surfaceAxis: XY
+  - label: Crossbar 22
+    min: -0.5, -0.21875, 0.018
+    max: 0.5, -0.1875, 0.027
+    color: '#FFFFFF'
+    surface: CMU3DPlanetHybrisaMeshCrossbar
+    surfaceAxis: XY
+  - label: Crossbar 25
+    min: -0.5, -0.3125, 0.018
+    max: 0.5, -0.28125, 0.027
+    color: '#FFFFFF'
+    surface: CMU3DPlanetHybrisaMeshCrossbar
+    surfaceAxis: XY
+  - label: Crossbar 28
+    min: -0.5, -0.40625, 0.018
+    max: 0.5, -0.375, 0.027
+    color: '#FFFFFF'
+    surface: CMU3DPlanetHybrisaMeshCrossbar
+    surfaceAxis: XY
+  - label: Crossbar 31
+    min: -0.5, -0.5, 0.018
+    max: 0.5, -0.46875, 0.027
+    color: '#FFFFFF'
+    surface: CMU3DPlanetHybrisaMeshCrossbar
+    surfaceAxis: XY
+  description: Original crossed steel grate above its translucent source shadow.
 - type: cmu3DModel
   id: CMU3DInheritedStructureCMChairOfficeWhiteCloud
   label: CMChairOfficeWhite source-specific draft

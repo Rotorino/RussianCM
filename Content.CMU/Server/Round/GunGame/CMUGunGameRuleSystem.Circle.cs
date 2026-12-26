@@ -166,8 +166,11 @@ public sealed partial class CMUGunGameRuleSystem
                 occupied.Add(position);
         }
 
-        // Search one tile of depth at a time. Never trade the minimum clearance for cover.
+        // Keep the most widely separated fallback in the same pass. A full tile of
+        // clearance rules out sharing a spawn even with a fighter off the tile center.
         var spacing = rule.SpawnSpacing * rule.SpawnSpacing;
+        var fallbackDistance = 0f;
+        EntityCoordinates? fallback = null;
         const float sight = ExamineSystemShared.ExamineRange;
         var bestVisible = int.MaxValue;
         EntityCoordinates? best = null;
@@ -180,16 +183,23 @@ public sealed partial class CMUGunGameRuleSystem
             {
                 var at = band[(first + i) % band.Count];
                 var target = _transform.ToMapCoordinates(at);
-                var clear = true;
+                var nearest = float.MaxValue;
                 foreach (var other in occupied)
                 {
-                    if (Vector2.DistanceSquared(other.Position, target.Position) >= spacing)
-                        continue;
-                    clear = false;
-                    break;
+                    nearest = MathF.Min(nearest, Vector2.DistanceSquared(other.Position, target.Position));
+                    if (nearest < spacing && (best != null || nearest <= fallbackDistance || nearest < 1f))
+                        break;
                 }
-                if (!clear)
+                if (nearest < spacing)
+                {
+                    if (best == null && nearest >= 1f && nearest > fallbackDistance
+                        && Walkable((grid, tiles), _maps.CoordinatesToTile(grid, tiles, at)))
+                    {
+                        fallbackDistance = nearest;
+                        fallback = at;
+                    }
                     continue;
+                }
 
                 var visible = 0;
                 foreach (var other in occupied)
@@ -210,7 +220,8 @@ public sealed partial class CMUGunGameRuleSystem
             }
         }
 
-        // A completely full area must not stack players or trigger a full search for every queued player each tick.
+        // Only relax spacing after exhausting the entire rim, including exposed spots.
+        best ??= fallback;
         if (best == null)
             rule.RetrySpawnAt = Timing.CurTime + TimeSpan.FromSeconds(0.5);
         return best;

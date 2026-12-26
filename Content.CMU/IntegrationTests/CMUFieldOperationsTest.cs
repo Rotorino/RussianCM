@@ -160,31 +160,29 @@ public sealed class CMUFieldOperationsTest : GameTest
         });
     }
 
-    [Test]
-    public async Task HumanCritGraceExpiresAndNeverDelaysDeath()
+    [TestCase("CMMobHuman")]
+    [TestCase("CMXenoDrone")]
+    public async Task CriticalAndLethalHitsTakeEffectImmediately(string prototype)
     {
         var map = await Pair.CreateTestMap();
-        EntityUid human = default;
         await Server.WaitAssertion(() =>
         {
-            human = SSpawnAtPosition("CMMobHuman", map.GridCoords);
-            var lethal = SSpawnAtPosition("CMMobHuman", map.GridCoords);
+            var mob = SSpawnAtPosition(prototype, map.GridCoords);
+            var lethal = SSpawnAtPosition(prototype, map.GridCoords);
             var threshold = Server.System<MobThresholdSystem>();
             var damage = Server.System<DamageableSystem>();
             var state = Server.System<MobStateSystem>();
-            Assert.That(threshold.TryGetThresholdForState(human, MobState.Critical, out var crit), Is.True);
+            Assert.That(threshold.TryGetThresholdForState(mob, MobState.Critical, out var crit), Is.True);
             Assert.That(threshold.TryGetThresholdForState(lethal, MobState.Dead, out var dead), Is.True);
             var hit = new DamageSpecifier();
             hit.DamageDict["Blunt"] = crit!.Value + 5;
-            damage.TryChangeDamage(human, hit, ignoreResistances: true);
-            Assert.That(state.IsAlive(human), Is.True);
-            Assert.That(SEntMan.HasComponent<InCriticalGraceComponent>(human), Is.True);
+            damage.TryChangeDamage(mob, hit, ignoreResistances: true);
+            Assert.That(state.IsCritical(mob), Is.True);
+            Assert.That(SEntMan.HasComponent<InCriticalGraceComponent>(mob), Is.False);
             hit.DamageDict["Blunt"] = dead!.Value + 5;
             damage.TryChangeDamage(lethal, hit, ignoreResistances: true);
             Assert.That(state.IsDead(lethal), Is.True);
         });
-        await Pair.RunTicksSync(90);
-        await Server.WaitAssertion(() => Assert.That(Server.System<MobStateSystem>().IsCritical(human), Is.True));
     }
 
     [Test]

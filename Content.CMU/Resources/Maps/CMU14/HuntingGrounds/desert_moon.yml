@@ -5,7 +5,7 @@ meta:
   forkId: cmu14
   forkVersion: yautja-hunting-grounds-source-port
   time: "2026-05-29T00:00:00.000Z"
-  entityCount: 6692
+  entityCount: 6693
 maps:
 - 1
 grids:
@@ -37,11 +37,6 @@ entities:
     - type: GridTree
     - type: MapLight
       ambientLightColor: '#FFFFFFFF'
-    - type: AmbientSound
-      sound:
-        collection: CMUYautjaHuntingGroundCaves
-      range: 512
-      volume: -8
     - type: Broadphase
     - type: OccluderTree
   - uid: 2
@@ -320,6 +315,17 @@ entities:
       data:
         chunkSize: 4
     - type: GasTileOverlay
+  - uid: 6694
+    components:
+    - type: Transform
+      parent: 1
+      gridTraversal: false
+    - type: CMUPvsOverride
+    - type: AmbientSound
+      sound:
+        collection: CMUYautjaHuntingGroundCaves
+      range: 512
+      volume: -8
 - proto: CMUYautjaHuntPreySpawn
   entities:
   - uid: 3

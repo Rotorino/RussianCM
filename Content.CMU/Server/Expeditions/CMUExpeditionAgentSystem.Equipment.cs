@@ -204,7 +204,7 @@ public sealed partial class CMUExpeditionAgentSystem
                 agent.Reloads++;
                 // Under contact, one live shell is enough to return fire. Top off only
                 // without a visible target; otherwise a shotgun can spend the whole fight loading.
-                var returnFire = agent.Target is { } contact && Visible(ent, contact, agent.FireRange)
+                var returnFire = agent.Target is { } contact && Visible(ent, contact, EngagementRange(ent, agent, tubeGun))
                     && WeaponAmmo(tubeGun) > 0;
                 if (!returnFire && ReloadAmmunition(ent, tubeGun) is { } next && _timing.CurTime < agent.ActionUntil)
                 {
@@ -225,17 +225,20 @@ public sealed partial class CMUExpeditionAgentSystem
                 if (success)
                 {
                     agent.GrenadesThrown++;
-                    agent.LastGrenade = _timing.CurTime;
                     agent.GrenadeReservationUntil = TimeSpan.Zero;
-                    agent.NextGrenade = _timing.CurTime + TimeSpan.FromSeconds(35);
+                    agent.NextGrenade = _timing.CurTime + TimeSpan.FromSeconds(4);
                     var grenade = Comp<CMUExpeditionGrenadeComponent>(item);
                     if (grenade.Smoke)
                     {
+                        agent.LastSmoke = _timing.CurTime;
                         agent.SmokesThrown++;
                         _smokeScreens.Add((target, _timing.CurTime + TimeSpan.FromSeconds(35)));
                     }
                     else
+                    {
+                        agent.LastBlast = _timing.CurTime;
                         _grenadeHazards.Add((target, _timing.CurTime + Comp<TimerTriggerComponent>(item).Delay + TimeSpan.FromSeconds(2), grenade.SafeRadius));
+                    }
                 }
             }
         }

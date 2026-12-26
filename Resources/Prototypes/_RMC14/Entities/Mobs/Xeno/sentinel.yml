@@ -26,8 +26,8 @@
   - type: MobThresholds
     thresholds:
       0: Alive
-      520: Critical
-      620: Dead
+      500: Critical
+      600: Dead
   - type: Tag
     tags:
     - DoorBumpOpener
@@ -48,7 +48,6 @@
     maxPlasma: 400
     plasmaRegenOnWeeds: 3
   - type: CMArmor
-    xenoArmor: 5
     explosionArmor: 10
   - type: XenoEvolution
     canEvolveWithoutGranter: true
@@ -176,7 +175,7 @@
     maxPlasma: 600
     plasmaRegenOnWeeds: 3
   - type: CMArmor
-    xenoArmor: 15
+    xenoArmor: 10
     explosionArmor: 10
   - type: XenoAcid
   - type: XenoToxicSpit
@@ -185,9 +184,9 @@
   - type: MeleeWeapon
     damage:
       types:
-        Blunt: 9
-        Slash: 9
-        Piercing: 9
+        Blunt: 8.33
+        Slash: 8.33
+        Piercing: 8.34
   - type: XenoStrain
     name: rmc-xeno-toxic-name
     baseCaste: CMXenoSentinel # CMU14: allow returning to the unstrained caste.

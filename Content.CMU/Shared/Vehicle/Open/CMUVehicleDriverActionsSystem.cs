@@ -1,3 +1,4 @@
+using Content.Shared.CMU14.Boats;
 using Content.Shared._RMC14.Vehicle;
 using Content.Shared.Actions;
 using Content.Shared.Containers.ItemSlots;
@@ -46,7 +47,8 @@ public sealed class CMUVehicleDriverActionsSystem : EntitySystem
 
         var actions = EnsureComp<CMUVehicleDriverActionsComponent>(ent);
         RemoveActions(actions);
-        if (args.NewOperator is not { } driver)
+        // Boats have no horn or lights.
+        if (args.NewOperator is not { } driver || HasComp<BoatComponent>(ent))
             return;
 
         _actions.AddAction(driver, ref actions.HazardsActionEntity, actions.HazardsAction);

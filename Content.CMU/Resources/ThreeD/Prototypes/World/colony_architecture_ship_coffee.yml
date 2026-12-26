@@ -1,0 +1,568 @@
+- type: cmu3DModel
+  id: CMU3DCoffeeMachineCloud
+  label: Countertop coffee machine
+  status: draft
+  sourcePrototypes:
+  - RMCCoffeeMachine
+  referencePrototype: RMCCoffeeMachine
+  referenceRsi: CMU14/Structures/Furniture/coffee_machine.rsi
+  referenceState: coffee_empty_on
+  sourceDirections: 1
+  sourceSpriteOffset: 0,0
+  sourceSpriteRotates: false
+  useEntityRotation: false
+  placement: surface
+  parts: &id001
+  - label: Housing
+    min: -0.222222, -0.16, 0.65625
+    max: 0.194444, 0.18, 0.6875
+    color: '#FFFFFF'
+    surface: CMU3DShipCoffeeArtbfc0558b36deb1ceeb8a
+    surfaceAxis: XZ
+  - label: Housing
+    min: -0.25, -0.16, 0.4375
+    max: 0.222222, 0.18, 0.65625
+    color: '#FFFFFF'
+    surface: CMU3DShipCoffeeArtc23fc632fe3ce94acac4
+    surfaceAxis: XZ
+  - label: Grille
+    min: -0.25, -0.175, 0.34375
+    max: 0.222222, 0.18, 0.4375
+    color: '#FFFFFF'
+    surface: CMU3DShipCoffeeArt8b71dcc810a56867216a
+    surfaceAxis: XZ
+  - label: Reservoir
+    min: -0.25, -0.17, 0.125
+    max: 0.027778, 0.18, 0.34375
+    color: '#FFFFFF'
+    surface: CMU3DShipCoffeeArt3db2fa30aa7d5e216cc9
+    surfaceAxis: XZ
+  - label: Dispensing head
+    min: 0.027778, -0.145, 0.3125
+    max: 0.222222, 0.18, 0.34375
+    color: '#FFFFFF'
+    surface: CMU3DShipCoffeeArt41cc25cf532938bc8c69
+    surfaceAxis: XZ
+  - label: Bay back
+    min: 0.027778, 0.11, 0.15625
+    max: 0.055556, 0.18, 0.21875
+    color: '#FFFFFF'
+    surface: CMU3DShipCoffeeArt5385c05b1abef7954561
+    surfaceAxis: XZ
+  - label: Cup and tray
+    min: 0.055556, -0.185, 0.21875
+    max: 0.194444, 0.09, 0.25
+    color: '#FFFFFF'
+    surface: CMU3DShipCoffeeArt6ecc0546c8fe6539b0d3
+    surfaceAxis: XZ
+  - label: Cup and tray
+    min: 0.055556, -0.185, 0.15625
+    max: 0.222222, 0.09, 0.21875
+    color: '#FFFFFF'
+    surface: CMU3DShipCoffeeArtc48b97f347989f77f68a
+    surfaceAxis: XZ
+  - label: Bay sill
+    min: 0.027778, -0.19, 0.125
+    max: 0.222222, 0.18, 0.15625
+    color: '#FFFFFF'
+    surface: CMU3DShipCoffeeArt56778c27f20fd4ee42f7
+    surfaceAxis: XZ
+  - label: Controls
+    min: -0.25, -0.2, 0.03125
+    max: 0.222222, 0.18, 0.125
+    color: '#FFFFFF'
+    surface: CMU3DShipCoffeeArt97e46e223b158685c42c
+    surfaceAxis: XZ
+  - label: Feet
+    min: -0.222222, -0.16, 0
+    max: -0.111111, 0.16, 0.03125
+    color: '#FFFFFF'
+    surface: CMU3DShipCoffeeArtffd04a3c2218fca0f21f
+    surfaceAxis: XZ
+  - label: Feet
+    min: 0.111111, -0.16, 0
+    max: 0.194444, 0.16, 0.03125
+    color: '#FFFFFF'
+    surface: CMU3DShipCoffeeArtd33ede0e0b5adbcab50f
+    surfaceAxis: XZ
+  spriteStates:
+    coffee_empty_on:
+      delays:
+      - 1
+      frames:
+      - parts: *id001
+    coffee_cup:
+      delays:
+      - 1
+      frames:
+      - parts:
+        - label: Housing
+          min: -0.222222, -0.16, 0.65625
+          max: 0.194444, 0.18, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoffeeArtbfc0558b36deb1ceeb8a
+          surfaceAxis: XZ
+        - label: Housing
+          min: -0.25, -0.16, 0.4375
+          max: 0.222222, 0.18, 0.65625
+          color: '#FFFFFF'
+          surface: CMU3DShipCoffeeArtc23fc632fe3ce94acac4
+          surfaceAxis: XZ
+        - label: Grille
+          min: -0.25, -0.175, 0.34375
+          max: 0.222222, 0.18, 0.4375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoffeeArt8b71dcc810a56867216a
+          surfaceAxis: XZ
+        - label: Reservoir
+          min: -0.25, -0.17, 0.125
+          max: 0.027778, 0.18, 0.34375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoffeeArt3db2fa30aa7d5e216cc9
+          surfaceAxis: XZ
+        - label: Dispensing head
+          min: 0.027778, -0.145, 0.3125
+          max: 0.222222, 0.18, 0.34375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoffeeArt41cc25cf532938bc8c69
+          surfaceAxis: XZ
+        - label: Bay back
+          min: 0.027778, 0.11, 0.15625
+          max: 0.055556, 0.18, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoffeeArt5385c05b1abef7954561
+          surfaceAxis: XZ
+        - label: Cup and tray
+          min: 0.055556, -0.185, 0.21875
+          max: 0.194444, 0.09, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DShipCoffeeArt041e952dc690acaacfe9
+          surfaceAxis: XZ
+        - label: Cup and tray
+          min: 0.055556, -0.185, 0.15625
+          max: 0.222222, 0.09, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoffeeArt2217abf1d4fa34ae1bba
+          surfaceAxis: XZ
+        - label: Bay sill
+          min: 0.027778, -0.19, 0.125
+          max: 0.222222, 0.18, 0.15625
+          color: '#FFFFFF'
+          surface: CMU3DShipCoffeeArt56778c27f20fd4ee42f7
+          surfaceAxis: XZ
+        - label: Controls
+          min: -0.25, -0.2, 0.03125
+          max: 0.222222, 0.18, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DShipCoffeeArt97e46e223b158685c42c
+          surfaceAxis: XZ
+        - label: Feet
+          min: -0.222222, -0.16, 0
+          max: -0.111111, 0.16, 0.03125
+          color: '#FFFFFF'
+          surface: CMU3DShipCoffeeArtffd04a3c2218fca0f21f
+          surfaceAxis: XZ
+        - label: Feet
+          min: 0.111111, -0.16, 0
+          max: 0.194444, 0.16, 0.03125
+          color: '#FFFFFF'
+          surface: CMU3DShipCoffeeArtd33ede0e0b5adbcab50f
+          surfaceAxis: XZ
+    coffee_cup_generic:
+      delays:
+      - 1
+      frames:
+      - parts:
+        - label: Housing
+          min: -0.222222, -0.16, 0.65625
+          max: 0.194444, 0.18, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoffeeArtbfc0558b36deb1ceeb8a
+          surfaceAxis: XZ
+        - label: Housing
+          min: -0.25, -0.16, 0.4375
+          max: 0.222222, 0.18, 0.65625
+          color: '#FFFFFF'
+          surface: CMU3DShipCoffeeArtc23fc632fe3ce94acac4
+          surfaceAxis: XZ
+        - label: Grille
+          min: -0.25, -0.175, 0.34375
+          max: 0.222222, 0.18, 0.4375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoffeeArt8b71dcc810a56867216a
+          surfaceAxis: XZ
+        - label: Reservoir
+          min: -0.25, -0.17, 0.125
+          max: 0.027778, 0.18, 0.34375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoffeeArt3db2fa30aa7d5e216cc9
+          surfaceAxis: XZ
+        - label: Dispensing head
+          min: 0.027778, -0.145, 0.3125
+          max: 0.222222, 0.18, 0.34375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoffeeArt41cc25cf532938bc8c69
+          surfaceAxis: XZ
+        - label: Bay back
+          min: 0.027778, 0.11, 0.15625
+          max: 0.055556, 0.18, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoffeeArt5385c05b1abef7954561
+          surfaceAxis: XZ
+        - label: Cup and tray
+          min: 0.055556, -0.185, 0.21875
+          max: 0.194444, 0.09, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DShipCoffeeArt21ba13990f8646b5e9cd
+          surfaceAxis: XZ
+        - label: Cup and tray
+          min: 0.055556, -0.185, 0.15625
+          max: 0.222222, 0.09, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoffeeArt59e97509d5f2c2d8f721
+          surfaceAxis: XZ
+        - label: Bay sill
+          min: 0.027778, -0.19, 0.125
+          max: 0.222222, 0.18, 0.15625
+          color: '#FFFFFF'
+          surface: CMU3DShipCoffeeArt56778c27f20fd4ee42f7
+          surfaceAxis: XZ
+        - label: Controls
+          min: -0.25, -0.2, 0.03125
+          max: 0.222222, 0.18, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DShipCoffeeArt97e46e223b158685c42c
+          surfaceAxis: XZ
+        - label: Feet
+          min: -0.222222, -0.16, 0
+          max: -0.111111, 0.16, 0.03125
+          color: '#FFFFFF'
+          surface: CMU3DShipCoffeeArtffd04a3c2218fca0f21f
+          surfaceAxis: XZ
+        - label: Feet
+          min: 0.111111, -0.16, 0
+          max: 0.194444, 0.16, 0.03125
+          color: '#FFFFFF'
+          surface: CMU3DShipCoffeeArtd33ede0e0b5adbcab50f
+          surfaceAxis: XZ
+    coffee_mug:
+      delays:
+      - 1
+      frames:
+      - parts:
+        - label: Housing
+          min: -0.222222, -0.16, 0.65625
+          max: 0.194444, 0.18, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoffeeArtbfc0558b36deb1ceeb8a
+          surfaceAxis: XZ
+        - label: Housing
+          min: -0.25, -0.16, 0.4375
+          max: 0.222222, 0.18, 0.65625
+          color: '#FFFFFF'
+          surface: CMU3DShipCoffeeArtc23fc632fe3ce94acac4
+          surfaceAxis: XZ
+        - label: Grille
+          min: -0.25, -0.175, 0.34375
+          max: 0.222222, 0.18, 0.4375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoffeeArt8b71dcc810a56867216a
+          surfaceAxis: XZ
+        - label: Reservoir
+          min: -0.25, -0.17, 0.125
+          max: 0.027778, 0.18, 0.34375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoffeeArt3db2fa30aa7d5e216cc9
+          surfaceAxis: XZ
+        - label: Dispensing head
+          min: 0.027778, -0.145, 0.3125
+          max: 0.222222, 0.18, 0.34375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoffeeArt41cc25cf532938bc8c69
+          surfaceAxis: XZ
+        - label: Bay back
+          min: 0.027778, 0.11, 0.15625
+          max: 0.055556, 0.18, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoffeeArt5385c05b1abef7954561
+          surfaceAxis: XZ
+        - label: Cup and tray
+          min: 0.055556, -0.185, 0.21875
+          max: 0.25, 0.09, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DShipCoffeeArtf991d3cb66ae49af0532
+          surfaceAxis: XZ
+        - label: Cup and tray
+          min: 0.055556, -0.185, 0.15625
+          max: 0.222222, 0.09, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoffeeArt947f9c288b9e73e497a8
+          surfaceAxis: XZ
+        - label: Bay sill
+          min: 0.027778, -0.19, 0.125
+          max: 0.222222, 0.18, 0.15625
+          color: '#FFFFFF'
+          surface: CMU3DShipCoffeeArt56778c27f20fd4ee42f7
+          surfaceAxis: XZ
+        - label: Controls
+          min: -0.25, -0.2, 0.03125
+          max: 0.222222, 0.18, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DShipCoffeeArt97e46e223b158685c42c
+          surfaceAxis: XZ
+        - label: Feet
+          min: -0.222222, -0.16, 0
+          max: -0.111111, 0.16, 0.03125
+          color: '#FFFFFF'
+          surface: CMU3DShipCoffeeArtffd04a3c2218fca0f21f
+          surfaceAxis: XZ
+        - label: Feet
+          min: 0.111111, -0.16, 0
+          max: 0.194444, 0.16, 0.03125
+          color: '#FFFFFF'
+          surface: CMU3DShipCoffeeArtd33ede0e0b5adbcab50f
+          surfaceAxis: XZ
+    coffee_mug_wy:
+      delays:
+      - 1
+      frames:
+      - parts:
+        - label: Housing
+          min: -0.222222, -0.16, 0.65625
+          max: 0.194444, 0.18, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoffeeArtbfc0558b36deb1ceeb8a
+          surfaceAxis: XZ
+        - label: Housing
+          min: -0.25, -0.16, 0.4375
+          max: 0.222222, 0.18, 0.65625
+          color: '#FFFFFF'
+          surface: CMU3DShipCoffeeArtc23fc632fe3ce94acac4
+          surfaceAxis: XZ
+        - label: Grille
+          min: -0.25, -0.175, 0.34375
+          max: 0.222222, 0.18, 0.4375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoffeeArt8b71dcc810a56867216a
+          surfaceAxis: XZ
+        - label: Reservoir
+          min: -0.25, -0.17, 0.125
+          max: 0.027778, 0.18, 0.34375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoffeeArt3db2fa30aa7d5e216cc9
+          surfaceAxis: XZ
+        - label: Dispensing head
+          min: 0.027778, -0.145, 0.3125
+          max: 0.222222, 0.18, 0.34375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoffeeArt41cc25cf532938bc8c69
+          surfaceAxis: XZ
+        - label: Bay back
+          min: 0.027778, 0.11, 0.15625
+          max: 0.055556, 0.18, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoffeeArt5385c05b1abef7954561
+          surfaceAxis: XZ
+        - label: Cup and tray
+          min: 0.055556, -0.185, 0.21875
+          max: 0.25, 0.09, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DShipCoffeeArtd4b30a40a829313073ea
+          surfaceAxis: XZ
+        - label: Cup and tray
+          min: 0.055556, -0.185, 0.15625
+          max: 0.222222, 0.09, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoffeeArt4935b6bfb838573469d9
+          surfaceAxis: XZ
+        - label: Bay sill
+          min: 0.027778, -0.19, 0.125
+          max: 0.222222, 0.18, 0.15625
+          color: '#FFFFFF'
+          surface: CMU3DShipCoffeeArt56778c27f20fd4ee42f7
+          surfaceAxis: XZ
+        - label: Controls
+          min: -0.25, -0.2, 0.03125
+          max: 0.222222, 0.18, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DShipCoffeeArt97e46e223b158685c42c
+          surfaceAxis: XZ
+        - label: Feet
+          min: -0.222222, -0.16, 0
+          max: -0.111111, 0.16, 0.03125
+          color: '#FFFFFF'
+          surface: CMU3DShipCoffeeArtffd04a3c2218fca0f21f
+          surfaceAxis: XZ
+        - label: Feet
+          min: 0.111111, -0.16, 0
+          max: 0.194444, 0.16, 0.03125
+          color: '#FFFFFF'
+          surface: CMU3DShipCoffeeArtd33ede0e0b5adbcab50f
+          surfaceAxis: XZ
+    coffee_mug_uscm:
+      delays:
+      - 1
+      frames:
+      - parts:
+        - label: Housing
+          min: -0.222222, -0.16, 0.65625
+          max: 0.194444, 0.18, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoffeeArtbfc0558b36deb1ceeb8a
+          surfaceAxis: XZ
+        - label: Housing
+          min: -0.25, -0.16, 0.4375
+          max: 0.222222, 0.18, 0.65625
+          color: '#FFFFFF'
+          surface: CMU3DShipCoffeeArtc23fc632fe3ce94acac4
+          surfaceAxis: XZ
+        - label: Grille
+          min: -0.25, -0.175, 0.34375
+          max: 0.222222, 0.18, 0.4375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoffeeArt8b71dcc810a56867216a
+          surfaceAxis: XZ
+        - label: Reservoir
+          min: -0.25, -0.17, 0.125
+          max: 0.027778, 0.18, 0.34375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoffeeArt3db2fa30aa7d5e216cc9
+          surfaceAxis: XZ
+        - label: Dispensing head
+          min: 0.027778, -0.145, 0.3125
+          max: 0.222222, 0.18, 0.34375
+          color: '#FFFFFF'
+          surface: CMU3DShipCoffeeArt41cc25cf532938bc8c69
+          surfaceAxis: XZ
+        - label: Bay back
+          min: 0.027778, 0.11, 0.15625
+          max: 0.055556, 0.18, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoffeeArt5385c05b1abef7954561
+          surfaceAxis: XZ
+        - label: Cup and tray
+          min: 0.055556, -0.185, 0.21875
+          max: 0.25, 0.09, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DShipCoffeeArt2e6fea4184d5d2835011
+          surfaceAxis: XZ
+        - label: Cup and tray
+          min: 0.055556, -0.185, 0.15625
+          max: 0.222222, 0.09, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipCoffeeArt50652736b89402378626
+          surfaceAxis: XZ
+        - label: Bay sill
+          min: 0.027778, -0.19, 0.125
+          max: 0.222222, 0.18, 0.15625
+          color: '#FFFFFF'
+          surface: CMU3DShipCoffeeArt56778c27f20fd4ee42f7
+          surfaceAxis: XZ
+        - label: Controls
+          min: -0.25, -0.2, 0.03125
+          max: 0.222222, 0.18, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DShipCoffeeArt97e46e223b158685c42c
+          surfaceAxis: XZ
+        - label: Feet
+          min: -0.222222, -0.16, 0
+          max: -0.111111, 0.16, 0.03125
+          color: '#FFFFFF'
+          surface: CMU3DShipCoffeeArtffd04a3c2218fca0f21f
+          surfaceAxis: XZ
+        - label: Feet
+          min: 0.111111, -0.16, 0
+          max: 0.194444, 0.16, 0.03125
+          color: '#FFFFFF'
+          surface: CMU3DShipCoffeeArtd33ede0e0b5adbcab50f
+          surfaceAxis: XZ
+  description: Stock CMU coffee machine and six displayed cup states. Inferred .38 tile cabinet depth, recessed
+    bay and 36 pixels per tile horizontally for paired counter runs.
+- type: cmu3DSurface
+  id: CMU3DShipCoffeeArtbfc0558b36deb1ceeb8a
+  atlasIndex: 24318
+  texture: /Textures/CMU14/ThreeD/BushCoffee/CMU3DShipCoffeeArtbfc0558b36deb1ceeb8a.png
+- type: cmu3DSurface
+  id: CMU3DShipCoffeeArtc23fc632fe3ce94acac4
+  atlasIndex: 24319
+  texture: /Textures/CMU14/ThreeD/BushCoffee/CMU3DShipCoffeeArtc23fc632fe3ce94acac4.png
+- type: cmu3DSurface
+  id: CMU3DShipCoffeeArt8b71dcc810a56867216a
+  atlasIndex: 24320
+  texture: /Textures/CMU14/ThreeD/BushCoffee/CMU3DShipCoffeeArt8b71dcc810a56867216a.png
+- type: cmu3DSurface
+  id: CMU3DShipCoffeeArt3db2fa30aa7d5e216cc9
+  atlasIndex: 24321
+  texture: /Textures/CMU14/ThreeD/BushCoffee/CMU3DShipCoffeeArt3db2fa30aa7d5e216cc9.png
+- type: cmu3DSurface
+  id: CMU3DShipCoffeeArt41cc25cf532938bc8c69
+  atlasIndex: 24322
+  texture: /Textures/CMU14/ThreeD/BushCoffee/CMU3DShipCoffeeArt41cc25cf532938bc8c69.png
+- type: cmu3DSurface
+  id: CMU3DShipCoffeeArt5385c05b1abef7954561
+  atlasIndex: 24323
+  texture: /Textures/CMU14/ThreeD/BushCoffee/CMU3DShipCoffeeArt5385c05b1abef7954561.png
+- type: cmu3DSurface
+  id: CMU3DShipCoffeeArt6ecc0546c8fe6539b0d3
+  atlasIndex: 24324
+  texture: /Textures/CMU14/ThreeD/BushCoffee/CMU3DShipCoffeeArt6ecc0546c8fe6539b0d3.png
+- type: cmu3DSurface
+  id: CMU3DShipCoffeeArtc48b97f347989f77f68a
+  atlasIndex: 24325
+  texture: /Textures/CMU14/ThreeD/BushCoffee/CMU3DShipCoffeeArtc48b97f347989f77f68a.png
+- type: cmu3DSurface
+  id: CMU3DShipCoffeeArt56778c27f20fd4ee42f7
+  atlasIndex: 24326
+  texture: /Textures/CMU14/ThreeD/BushCoffee/CMU3DShipCoffeeArt56778c27f20fd4ee42f7.png
+- type: cmu3DSurface
+  id: CMU3DShipCoffeeArt97e46e223b158685c42c
+  atlasIndex: 24327
+  texture: /Textures/CMU14/ThreeD/BushCoffee/CMU3DShipCoffeeArt97e46e223b158685c42c.png
+- type: cmu3DSurface
+  id: CMU3DShipCoffeeArtffd04a3c2218fca0f21f
+  atlasIndex: 24328
+  texture: /Textures/CMU14/ThreeD/BushCoffee/CMU3DShipCoffeeArtffd04a3c2218fca0f21f.png
+- type: cmu3DSurface
+  id: CMU3DShipCoffeeArtd33ede0e0b5adbcab50f
+  atlasIndex: 24329
+  texture: /Textures/CMU14/ThreeD/BushCoffee/CMU3DShipCoffeeArtd33ede0e0b5adbcab50f.png
+- type: cmu3DSurface
+  id: CMU3DShipCoffeeArt041e952dc690acaacfe9
+  atlasIndex: 24330
+  texture: /Textures/CMU14/ThreeD/BushCoffee/CMU3DShipCoffeeArt041e952dc690acaacfe9.png
+- type: cmu3DSurface
+  id: CMU3DShipCoffeeArt2217abf1d4fa34ae1bba
+  atlasIndex: 24331
+  texture: /Textures/CMU14/ThreeD/BushCoffee/CMU3DShipCoffeeArt2217abf1d4fa34ae1bba.png
+- type: cmu3DSurface
+  id: CMU3DShipCoffeeArt21ba13990f8646b5e9cd
+  atlasIndex: 24332
+  texture: /Textures/CMU14/ThreeD/BushCoffee/CMU3DShipCoffeeArt21ba13990f8646b5e9cd.png
+- type: cmu3DSurface
+  id: CMU3DShipCoffeeArt59e97509d5f2c2d8f721
+  atlasIndex: 24333
+  texture: /Textures/CMU14/ThreeD/BushCoffee/CMU3DShipCoffeeArt59e97509d5f2c2d8f721.png
+- type: cmu3DSurface
+  id: CMU3DShipCoffeeArtf991d3cb66ae49af0532
+  atlasIndex: 24334
+  texture: /Textures/CMU14/ThreeD/BushCoffee/CMU3DShipCoffeeArtf991d3cb66ae49af0532.png
+- type: cmu3DSurface
+  id: CMU3DShipCoffeeArt947f9c288b9e73e497a8
+  atlasIndex: 24335
+  texture: /Textures/CMU14/ThreeD/BushCoffee/CMU3DShipCoffeeArt947f9c288b9e73e497a8.png
+- type: cmu3DSurface
+  id: CMU3DShipCoffeeArtd4b30a40a829313073ea
+  atlasIndex: 24336
+  texture: /Textures/CMU14/ThreeD/BushCoffee/CMU3DShipCoffeeArtd4b30a40a829313073ea.png
+- type: cmu3DSurface
+  id: CMU3DShipCoffeeArt4935b6bfb838573469d9
+  atlasIndex: 24337
+  texture: /Textures/CMU14/ThreeD/BushCoffee/CMU3DShipCoffeeArt4935b6bfb838573469d9.png
+- type: cmu3DSurface
+  id: CMU3DShipCoffeeArt2e6fea4184d5d2835011
+  atlasIndex: 24338
+  texture: /Textures/CMU14/ThreeD/BushCoffee/CMU3DShipCoffeeArt2e6fea4184d5d2835011.png
+- type: cmu3DSurface
+  id: CMU3DShipCoffeeArt50652736b89402378626
+  atlasIndex: 24339
+  texture: /Textures/CMU14/ThreeD/BushCoffee/CMU3DShipCoffeeArt50652736b89402378626.png

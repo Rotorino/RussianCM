@@ -1,0 +1,668 @@
+- type: cmu3DModel
+  id: CMU3DShipHangarCooler
+  label: Hangar service module
+  status: draft
+  sourcePrototypes:
+  - RMCDropshipAttachmentCoolingSystem
+  referencePrototype: RMCDropshipAttachmentCoolingSystem
+  referenceRsi: _RMC14/Objects/dropship_attachments.rsi
+  referenceState: cooling_system
+  sourceDirections: 1
+  sourceSpriteOffset: 0.5,0.5
+  useEntityRotation: true
+  sourceSpriteRotates: true
+  parts: &id001
+  - label: Housing
+    min: -0.40625, -0.168, 0.8125
+    max: -0.3125, 0.168, 0.84375
+    color: '#FFFFFF'
+    surface: CMU3DShipBayArtf25cb1bd2b44660dc1db
+    surfaceAxis: XZ
+  - label: Housing
+    min: -0.4375, -0.168, 0.71875
+    max: -0.3125, 0.168, 0.8125
+    color: '#FFFFFF'
+    surface: CMU3DShipBayArt8795282fd5b9b1c58a2b
+    surfaceAxis: XZ
+  - label: Housing
+    min: -0.40625, -0.168, 0.6875
+    max: -0.3125, 0.168, 0.71875
+    color: '#FFFFFF'
+    surface: CMU3DShipBayArtf25cb1bd2b44660dc1db
+    surfaceAxis: XZ
+  - label: Top
+    min: -0.28125, -0.18, 0.9375
+    max: -0.125, 0.18, 0.96875
+    color: '#FFFFFF'
+    surface: CMU3DShipBayArtfc053bdbb14001a71a43
+    surfaceAxis: XZ
+  - label: Top
+    min: -0.3125, -0.18, 0.875
+    max: -0.125, 0.18, 0.9375
+    color: '#FFFFFF'
+    surface: CMU3DShipBayArtb4574861f233fcd77e7e
+    surfaceAxis: XZ
+  - label: Housing
+    min: -0.3125, -0.28, 0.5625
+    max: -0.125, 0.28, 0.875
+    color: '#FFFFFF'
+    surface: CMU3DShipBayArt0a3cceefa218d9b53191
+    surfaceAxis: XZ
+  - label: Belt
+    min: -0.3125, -0.24, 0.4375
+    max: -0.125, 0.24, 0.5625
+    color: '#FFFFFF'
+    surface: CMU3DShipBayArt1f194aa4f8f239eab792
+    surfaceAxis: XZ
+  - label: Lower case
+    min: -0.3125, -0.22, 0.1875
+    max: -0.125, 0.22, 0.4375
+    color: '#FFFFFF'
+    surface: CMU3DShipBayArt3e85b1b72d6414abd427
+    surfaceAxis: XZ
+  - label: Skids
+    min: -0.3125, -0.26, 0.15625
+    max: -0.125, 0.26, 0.1875
+    color: '#FFFFFF'
+    surface: CMU3DShipBayArt173c436f633143414f60
+    surfaceAxis: XZ
+  - label: Skids
+    min: -0.25, -0.26, 0.09375
+    max: -0.125, 0.26, 0.15625
+    color: '#FFFFFF'
+    surface: CMU3DShipBayArt3e481de67f4a01236fc6
+    surfaceAxis: XZ
+  - label: Skids
+    min: -0.21875, -0.26, 0.0625
+    max: -0.125, 0.26, 0.09375
+    color: '#FFFFFF'
+    surface: CMU3DShipBayArt655ed0e998796355b7bc
+    surfaceAxis: XZ
+  - label: Top
+    min: -0.125, -0.18, 0.875
+    max: 0.15625, 0.18, 0.96875
+    color: '#FFFFFF'
+    surface: CMU3DShipBayArt544c46293af75b61043b
+    surfaceAxis: XZ
+  - label: Housing
+    min: -0.125, -0.28, 0.5625
+    max: 0.15625, 0.28, 0.875
+    color: '#FFFFFF'
+    surface: CMU3DShipBayArt08bb534e4fcc9fedcc85
+    surfaceAxis: XZ
+  - label: Belt
+    min: -0.125, -0.24, 0.4375
+    max: 0.15625, 0.24, 0.5625
+    color: '#FFFFFF'
+    surface: CMU3DShipBayArt9f929cf9d184d32aa976
+    surfaceAxis: XZ
+  - label: Lower case
+    min: -0.125, -0.19, 0.1875
+    max: 0.15625, 0.19, 0.4375
+    color: '#FFFFFF'
+    surface: CMU3DShipBayArt16bd5748e075bd3fa932
+    surfaceAxis: XZ
+  - label: Skids
+    min: -0.125, -0.26, 0.15625
+    max: 0.15625, 0.26, 0.1875
+    color: '#FFFFFF'
+    surface: CMU3DShipBayArt9006151b139eb7ad0135
+    surfaceAxis: XZ
+  - label: Skids
+    min: -0.125, -0.26, 0.09375
+    max: -0.09375, 0.26, 0.15625
+    color: '#FFFFFF'
+    surface: CMU3DShipBayArtc173389847c9750bb5a7
+    surfaceAxis: XZ
+  - label: Top
+    min: 0.15625, -0.18, 0.9375
+    max: 0.28125, 0.18, 0.96875
+    color: '#FFFFFF'
+    surface: CMU3DShipBayArt1a6d966a3accdbe9dbb2
+    surfaceAxis: XZ
+  - label: Top
+    min: 0.15625, -0.18, 0.875
+    max: 0.3125, 0.18, 0.9375
+    color: '#FFFFFF'
+    surface: CMU3DShipBayArt0f69fa376327868e9f77
+    surfaceAxis: XZ
+  - label: Housing
+    min: 0.15625, -0.28, 0.5625
+    max: 0.3125, 0.28, 0.875
+    color: '#FFFFFF'
+    surface: CMU3DShipBayArtf87f66a5b699e9541cfe
+    surfaceAxis: XZ
+  - label: Belt
+    min: 0.15625, -0.24, 0.4375
+    max: 0.3125, 0.24, 0.5625
+    color: '#FFFFFF'
+    surface: CMU3DShipBayArt82acf9406906b0308b43
+    surfaceAxis: XZ
+  - label: Lower case
+    min: 0.15625, -0.22, 0.1875
+    max: 0.3125, 0.22, 0.4375
+    color: '#FFFFFF'
+    surface: CMU3DShipBayArt862323927e351768189d
+    surfaceAxis: XZ
+  - label: Skids
+    min: 0.15625, -0.26, 0.15625
+    max: 0.3125, 0.26, 0.1875
+    color: '#FFFFFF'
+    surface: CMU3DShipBayArt589162edad9ae0a54944
+    surfaceAxis: XZ
+  - label: Skids
+    min: 0.15625, -0.26, 0.125
+    max: 0.28125, 0.26, 0.15625
+    color: '#FFFFFF'
+    surface: CMU3DShipBayArtce70d6c91b51f6c8ad1a
+    surfaceAxis: XZ
+  - label: Skids
+    min: 0.15625, -0.26, 0.03125
+    max: 0.3125, 0.26, 0.125
+    color: '#FFFFFF'
+    surface: CMU3DShipBayArt90e45ec0d5cfce4848bc
+    surfaceAxis: XZ
+  - label: Skids
+    min: 0.1875, -0.26, 0
+    max: 0.3125, 0.26, 0.03125
+    color: '#FFFFFF'
+    surface: CMU3DShipBayArt04749d7c90965316f80e
+    surfaceAxis: XZ
+  - label: Skids
+    min: 0.3125, -0.156, 0.09375
+    max: 0.375, 0.156, 0.125
+    color: '#FFFFFF'
+    surface: CMU3DShipBayArt27d29b53a7a61617efd2
+    surfaceAxis: XZ
+  - label: Skids
+    min: 0.3125, -0.156, 0.03125
+    max: 0.40625, 0.156, 0.09375
+    color: '#FFFFFF'
+    surface: CMU3DShipBayArt6762968aa7dc4417067a
+    surfaceAxis: XZ
+  - label: Skids
+    min: 0.3125, -0.156, 0
+    max: 0.375, 0.156, 0.03125
+    color: '#FFFFFF'
+    surface: CMU3DShipBayArt27d29b53a7a61617efd2
+    surfaceAxis: XZ
+  spriteStates:
+    cooling_system:
+      delays:
+      - 1
+      frames:
+      - parts: *id001
+  description: Lower left quadrant of 64 px frame with half-tile source offset. Front projection 32 pixels per tile.
+    Inferred .56 tile housing depth and narrower lower section.
+- type: cmu3DModel
+  id: CMU3DShipHangarBooster
+  label: Hangar service module
+  status: draft
+  sourcePrototypes:
+  - RMCDropshipAttachmentFuelEnhancer
+  referencePrototype: RMCDropshipAttachmentFuelEnhancer
+  referenceRsi: _RMC14/Objects/dropship_attachments.rsi
+  referenceState: fuel_enhancer
+  sourceDirections: 1
+  sourceSpriteOffset: 0.5,0.5
+  useEntityRotation: true
+  sourceSpriteRotates: true
+  parts: &id002
+  - label: Housing
+    min: -0.34375, -0.168, 0.6875
+    max: -0.3125, 0.168, 0.75
+    color: '#FFFFFF'
+    surface: CMU3DShipBayArtd40c587292fdd3c58baf
+    surfaceAxis: XZ
+  - label: Belt
+    min: -0.34375, -0.144, 0.4375
+    max: -0.3125, 0.144, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DShipBayArt502d7ddf3b83ae938f5d
+    surfaceAxis: XZ
+  - label: Skids
+    min: -0.46875, -0.156, 0.03125
+    max: -0.3125, 0.156, 0.125
+    color: '#FFFFFF'
+    surface: CMU3DShipBayArt79b821812de0e3f43645
+    surfaceAxis: XZ
+  - label: Housing
+    min: -0.28125, -0.28, 0.78125
+    max: -0.125, 0.28, 0.8125
+    color: '#FFFFFF'
+    surface: CMU3DShipBayArte59cf56162d28229b940
+    surfaceAxis: XZ
+  - label: Housing
+    min: -0.3125, -0.28, 0.5
+    max: -0.125, 0.28, 0.78125
+    color: '#FFFFFF'
+    surface: CMU3DShipBayArt67c81212f066604c74c5
+    surfaceAxis: XZ
+  - label: Belt
+    min: -0.3125, -0.24, 0.4375
+    max: -0.125, 0.24, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DShipBayArt542012ce934f753b8ebc
+    surfaceAxis: XZ
+  - label: Belt
+    min: -0.28125, -0.24, 0.40625
+    max: -0.125, 0.24, 0.4375
+    color: '#FFFFFF'
+    surface: CMU3DShipBayArt9ddfe8093cec022b5656
+    surfaceAxis: XZ
+  - label: Belt
+    min: -0.25, -0.24, 0.375
+    max: -0.125, 0.24, 0.40625
+    color: '#FFFFFF'
+    surface: CMU3DShipBayArt14a65b944f76a107a1f0
+    surfaceAxis: XZ
+  - label: Lower case
+    min: -0.25, -0.22, 0.1875
+    max: -0.125, 0.22, 0.375
+    color: '#FFFFFF'
+    surface: CMU3DShipBayArt5174d1bac4b5654e8d22
+    surfaceAxis: XZ
+  - label: Lower case
+    min: -0.28125, -0.22, 0.15625
+    max: -0.125, 0.22, 0.1875
+    color: '#FFFFFF'
+    surface: CMU3DShipBayArt8c7a3884a0c8d5d386dc
+    surfaceAxis: XZ
+  - label: Lower case
+    min: -0.3125, -0.22, 0.125
+    max: -0.15625, 0.22, 0.15625
+    color: '#FFFFFF'
+    surface: CMU3DShipBayArt8c7a3884a0c8d5d386dc
+    surfaceAxis: XZ
+  - label: Skids
+    min: -0.3125, -0.26, 0.09375
+    max: -0.1875, 0.26, 0.125
+    color: '#FFFFFF'
+    surface: CMU3DShipBayArta18d49a1eacda8e90710
+    surfaceAxis: XZ
+  - label: Skids
+    min: -0.3125, -0.26, 0.0625
+    max: -0.21875, 0.26, 0.09375
+    color: '#FFFFFF'
+    surface: CMU3DShipBayArt5f4569d1b20a35b04d25
+    surfaceAxis: XZ
+  - label: Skids
+    min: -0.3125, -0.26, 0.03125
+    max: -0.25, 0.26, 0.0625
+    color: '#FFFFFF'
+    surface: CMU3DShipBayArt3f4aed3702803797217e
+    surfaceAxis: XZ
+  - label: Top
+    min: 0.0625, -0.18, 0.875
+    max: 0.125, 0.18, 0.90625
+    color: '#FFFFFF'
+    surface: CMU3DShipBayArt3f4aed3702803797217e
+    surfaceAxis: XZ
+  - label: Top
+    min: 0.03125, -0.18, 0.8125
+    max: 0.15625, 0.18, 0.875
+    color: '#FFFFFF'
+    surface: CMU3DShipBayArt478d69c98b3276526240
+    surfaceAxis: XZ
+  - label: Housing
+    min: -0.125, -0.28, 0.5
+    max: 0.15625, 0.28, 0.8125
+    color: '#FFFFFF'
+    surface: CMU3DShipBayArtd9e3c0e443691aee156e
+    surfaceAxis: XZ
+  - label: Belt
+    min: -0.125, -0.24, 0.40625
+    max: 0.15625, 0.24, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DShipBayArt74f870b0819ab4aeace4
+    surfaceAxis: XZ
+  - label: Belt
+    min: -0.09375, -0.24, 0.375
+    max: 0.15625, 0.24, 0.40625
+    color: '#FFFFFF'
+    surface: CMU3DShipBayArt099ae8845677f729dce9
+    surfaceAxis: XZ
+  - label: Lower case
+    min: -0.09375, -0.22, 0.1875
+    max: 0.15625, 0.22, 0.375
+    color: '#FFFFFF'
+    surface: CMU3DShipBayArt6918c9b1638770cee18f
+    surfaceAxis: XZ
+  - label: Lower case
+    min: -0.0625, -0.22, 0.125
+    max: 0.15625, 0.22, 0.1875
+    color: '#FFFFFF'
+    surface: CMU3DShipBayArt748e8bad931fa95ee648
+    surfaceAxis: XZ
+  - label: Skids
+    min: -0.03125, -0.26, 0.09375
+    max: 0.15625, 0.26, 0.125
+    color: '#FFFFFF'
+    surface: CMU3DShipBayArtcd3ef8e706013862ade9
+    surfaceAxis: XZ
+  - label: Skids
+    min: 0.09375, -0.26, 0
+    max: 0.15625, 0.26, 0.09375
+    color: '#FFFFFF'
+    surface: CMU3DShipBayArt6d684fa96586c7f2a005
+    surfaceAxis: XZ
+  - label: Housing
+    min: 0.15625, -0.28, 0.78125
+    max: 0.28125, 0.28, 0.8125
+    color: '#FFFFFF'
+    surface: CMU3DShipBayArte7128975a53fbfe64917
+    surfaceAxis: XZ
+  - label: Housing
+    min: 0.15625, -0.28, 0.5
+    max: 0.3125, 0.28, 0.78125
+    color: '#FFFFFF'
+    surface: CMU3DShipBayArt33375d15ecab6e246ada
+    surfaceAxis: XZ
+  - label: Belt
+    min: 0.15625, -0.24, 0.4375
+    max: 0.3125, 0.24, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DShipBayArt7d3c176fe05cd4faccd9
+    surfaceAxis: XZ
+  - label: Belt
+    min: 0.15625, -0.24, 0.40625
+    max: 0.28125, 0.24, 0.4375
+    color: '#FFFFFF'
+    surface: CMU3DShipBayArt9ade5416a7d6087c20bc
+    surfaceAxis: XZ
+  - label: Belt
+    min: 0.15625, -0.24, 0.375
+    max: 0.25, 0.24, 0.40625
+    color: '#FFFFFF'
+    surface: CMU3DShipBayArta4186240a667199e6354
+    surfaceAxis: XZ
+  - label: Lower case
+    min: 0.15625, -0.22, 0.125
+    max: 0.3125, 0.22, 0.375
+    color: '#FFFFFF'
+    surface: CMU3DShipBayArt135d838736f191927dbb
+    surfaceAxis: XZ
+  - label: Skids
+    min: 0.15625, -0.26, 0
+    max: 0.3125, 0.26, 0.125
+    color: '#FFFFFF'
+    surface: CMU3DShipBayArt5a989bb595cce5750f1d
+    surfaceAxis: XZ
+  - label: Housing
+    min: 0.3125, -0.168, 0.71875
+    max: 0.34375, 0.168, 0.75
+    color: '#FFFFFF'
+    surface: CMU3DShipBayArt7f3790259f7a39a188ed
+    surfaceAxis: XZ
+  - label: Housing
+    min: 0.3125, -0.168, 0.53125
+    max: 0.375, 0.168, 0.71875
+    color: '#FFFFFF'
+    surface: CMU3DShipBayArt827ad7b0d0e98c8a9bf2
+    surfaceAxis: XZ
+  - label: Housing
+    min: 0.3125, -0.168, 0.5
+    max: 0.34375, 0.168, 0.53125
+    color: '#FFFFFF'
+    surface: CMU3DShipBayArt075bba8f79453a59a733
+    surfaceAxis: XZ
+  - label: Lower case
+    min: 0.3125, -0.132, 0.125
+    max: 0.34375, 0.132, 0.34375
+    color: '#FFFFFF'
+    surface: CMU3DShipBayArt72627036de779441545d
+    surfaceAxis: XZ
+  - label: Skids
+    min: 0.3125, -0.156, 0
+    max: 0.34375, 0.156, 0.125
+    color: '#FFFFFF'
+    surface: CMU3DShipBayArt9d42b978dfca563de5e1
+    surfaceAxis: XZ
+  spriteStates:
+    fuel_enhancer:
+      delays:
+      - 1
+      frames:
+      - parts: *id002
+  description: Lower left quadrant of 64 px frame with half-tile source offset. Front projection 32 pixels per tile.
+    Inferred .56 tile housing depth and narrower lower section.
+- type: cmu3DSurface
+  id: CMU3DShipBayArtf25cb1bd2b44660dc1db
+  atlasIndex: 48674
+  texture: /Textures/CMU14/ThreeD/ShipBay/CMU3DShipBayArtf25cb1bd2b44660dc1db.png
+- type: cmu3DSurface
+  id: CMU3DShipBayArt8795282fd5b9b1c58a2b
+  atlasIndex: 48675
+  texture: /Textures/CMU14/ThreeD/ShipBay/CMU3DShipBayArt8795282fd5b9b1c58a2b.png
+- type: cmu3DSurface
+  id: CMU3DShipBayArtfc053bdbb14001a71a43
+  atlasIndex: 48676
+  texture: /Textures/CMU14/ThreeD/ShipBay/CMU3DShipBayArtfc053bdbb14001a71a43.png
+- type: cmu3DSurface
+  id: CMU3DShipBayArtb4574861f233fcd77e7e
+  atlasIndex: 48677
+  texture: /Textures/CMU14/ThreeD/ShipBay/CMU3DShipBayArtb4574861f233fcd77e7e.png
+- type: cmu3DSurface
+  id: CMU3DShipBayArt0a3cceefa218d9b53191
+  atlasIndex: 48678
+  texture: /Textures/CMU14/ThreeD/ShipBay/CMU3DShipBayArt0a3cceefa218d9b53191.png
+- type: cmu3DSurface
+  id: CMU3DShipBayArt1f194aa4f8f239eab792
+  atlasIndex: 48679
+  texture: /Textures/CMU14/ThreeD/ShipBay/CMU3DShipBayArt1f194aa4f8f239eab792.png
+- type: cmu3DSurface
+  id: CMU3DShipBayArt3e85b1b72d6414abd427
+  atlasIndex: 48680
+  texture: /Textures/CMU14/ThreeD/ShipBay/CMU3DShipBayArt3e85b1b72d6414abd427.png
+- type: cmu3DSurface
+  id: CMU3DShipBayArt173c436f633143414f60
+  atlasIndex: 48681
+  texture: /Textures/CMU14/ThreeD/ShipBay/CMU3DShipBayArt173c436f633143414f60.png
+- type: cmu3DSurface
+  id: CMU3DShipBayArt3e481de67f4a01236fc6
+  atlasIndex: 48682
+  texture: /Textures/CMU14/ThreeD/ShipBay/CMU3DShipBayArt3e481de67f4a01236fc6.png
+- type: cmu3DSurface
+  id: CMU3DShipBayArt655ed0e998796355b7bc
+  atlasIndex: 48683
+  texture: /Textures/CMU14/ThreeD/ShipBay/CMU3DShipBayArt655ed0e998796355b7bc.png
+- type: cmu3DSurface
+  id: CMU3DShipBayArt544c46293af75b61043b
+  atlasIndex: 48684
+  texture: /Textures/CMU14/ThreeD/ShipBay/CMU3DShipBayArt544c46293af75b61043b.png
+- type: cmu3DSurface
+  id: CMU3DShipBayArt08bb534e4fcc9fedcc85
+  atlasIndex: 48685
+  texture: /Textures/CMU14/ThreeD/ShipBay/CMU3DShipBayArt08bb534e4fcc9fedcc85.png
+- type: cmu3DSurface
+  id: CMU3DShipBayArt9f929cf9d184d32aa976
+  atlasIndex: 48686
+  texture: /Textures/CMU14/ThreeD/ShipBay/CMU3DShipBayArt9f929cf9d184d32aa976.png
+- type: cmu3DSurface
+  id: CMU3DShipBayArt16bd5748e075bd3fa932
+  atlasIndex: 48687
+  texture: /Textures/CMU14/ThreeD/ShipBay/CMU3DShipBayArt16bd5748e075bd3fa932.png
+- type: cmu3DSurface
+  id: CMU3DShipBayArt9006151b139eb7ad0135
+  atlasIndex: 48688
+  texture: /Textures/CMU14/ThreeD/ShipBay/CMU3DShipBayArt9006151b139eb7ad0135.png
+- type: cmu3DSurface
+  id: CMU3DShipBayArtc173389847c9750bb5a7
+  atlasIndex: 48689
+  texture: /Textures/CMU14/ThreeD/ShipBay/CMU3DShipBayArtc173389847c9750bb5a7.png
+- type: cmu3DSurface
+  id: CMU3DShipBayArt1a6d966a3accdbe9dbb2
+  atlasIndex: 48690
+  texture: /Textures/CMU14/ThreeD/ShipBay/CMU3DShipBayArt1a6d966a3accdbe9dbb2.png
+- type: cmu3DSurface
+  id: CMU3DShipBayArt0f69fa376327868e9f77
+  atlasIndex: 48691
+  texture: /Textures/CMU14/ThreeD/ShipBay/CMU3DShipBayArt0f69fa376327868e9f77.png
+- type: cmu3DSurface
+  id: CMU3DShipBayArtf87f66a5b699e9541cfe
+  atlasIndex: 48775
+  texture: /Textures/CMU14/ThreeD/ShipBay/CMU3DShipBayArtf87f66a5b699e9541cfe.png
+- type: cmu3DSurface
+  id: CMU3DShipBayArt82acf9406906b0308b43
+  atlasIndex: 48776
+  texture: /Textures/CMU14/ThreeD/ShipBay/CMU3DShipBayArt82acf9406906b0308b43.png
+- type: cmu3DSurface
+  id: CMU3DShipBayArt862323927e351768189d
+  atlasIndex: 48777
+  texture: /Textures/CMU14/ThreeD/ShipBay/CMU3DShipBayArt862323927e351768189d.png
+- type: cmu3DSurface
+  id: CMU3DShipBayArt589162edad9ae0a54944
+  atlasIndex: 48778
+  texture: /Textures/CMU14/ThreeD/ShipBay/CMU3DShipBayArt589162edad9ae0a54944.png
+- type: cmu3DSurface
+  id: CMU3DShipBayArtce70d6c91b51f6c8ad1a
+  atlasIndex: 48779
+  texture: /Textures/CMU14/ThreeD/ShipBay/CMU3DShipBayArtce70d6c91b51f6c8ad1a.png
+- type: cmu3DSurface
+  id: CMU3DShipBayArt90e45ec0d5cfce4848bc
+  atlasIndex: 48780
+  texture: /Textures/CMU14/ThreeD/ShipBay/CMU3DShipBayArt90e45ec0d5cfce4848bc.png
+- type: cmu3DSurface
+  id: CMU3DShipBayArt04749d7c90965316f80e
+  atlasIndex: 48781
+  texture: /Textures/CMU14/ThreeD/ShipBay/CMU3DShipBayArt04749d7c90965316f80e.png
+- type: cmu3DSurface
+  id: CMU3DShipBayArt27d29b53a7a61617efd2
+  atlasIndex: 48782
+  texture: /Textures/CMU14/ThreeD/ShipBay/CMU3DShipBayArt27d29b53a7a61617efd2.png
+- type: cmu3DSurface
+  id: CMU3DShipBayArt6762968aa7dc4417067a
+  atlasIndex: 48783
+  texture: /Textures/CMU14/ThreeD/ShipBay/CMU3DShipBayArt6762968aa7dc4417067a.png
+- type: cmu3DSurface
+  id: CMU3DShipBayArtd40c587292fdd3c58baf
+  atlasIndex: 48784
+  texture: /Textures/CMU14/ThreeD/ShipBay/CMU3DShipBayArtd40c587292fdd3c58baf.png
+- type: cmu3DSurface
+  id: CMU3DShipBayArt502d7ddf3b83ae938f5d
+  atlasIndex: 48785
+  texture: /Textures/CMU14/ThreeD/ShipBay/CMU3DShipBayArt502d7ddf3b83ae938f5d.png
+- type: cmu3DSurface
+  id: CMU3DShipBayArt79b821812de0e3f43645
+  atlasIndex: 48786
+  texture: /Textures/CMU14/ThreeD/ShipBay/CMU3DShipBayArt79b821812de0e3f43645.png
+- type: cmu3DSurface
+  id: CMU3DShipBayArte59cf56162d28229b940
+  atlasIndex: 48787
+  texture: /Textures/CMU14/ThreeD/ShipBay/CMU3DShipBayArte59cf56162d28229b940.png
+- type: cmu3DSurface
+  id: CMU3DShipBayArt67c81212f066604c74c5
+  atlasIndex: 48788
+  texture: /Textures/CMU14/ThreeD/ShipBay/CMU3DShipBayArt67c81212f066604c74c5.png
+- type: cmu3DSurface
+  id: CMU3DShipBayArt542012ce934f753b8ebc
+  atlasIndex: 48789
+  texture: /Textures/CMU14/ThreeD/ShipBay/CMU3DShipBayArt542012ce934f753b8ebc.png
+- type: cmu3DSurface
+  id: CMU3DShipBayArt9ddfe8093cec022b5656
+  atlasIndex: 48790
+  texture: /Textures/CMU14/ThreeD/ShipBay/CMU3DShipBayArt9ddfe8093cec022b5656.png
+- type: cmu3DSurface
+  id: CMU3DShipBayArt14a65b944f76a107a1f0
+  atlasIndex: 48791
+  texture: /Textures/CMU14/ThreeD/ShipBay/CMU3DShipBayArt14a65b944f76a107a1f0.png
+- type: cmu3DSurface
+  id: CMU3DShipBayArt5174d1bac4b5654e8d22
+  atlasIndex: 48792
+  texture: /Textures/CMU14/ThreeD/ShipBay/CMU3DShipBayArt5174d1bac4b5654e8d22.png
+- type: cmu3DSurface
+  id: CMU3DShipBayArt8c7a3884a0c8d5d386dc
+  atlasIndex: 48793
+  texture: /Textures/CMU14/ThreeD/ShipBay/CMU3DShipBayArt8c7a3884a0c8d5d386dc.png
+- type: cmu3DSurface
+  id: CMU3DShipBayArta18d49a1eacda8e90710
+  atlasIndex: 48794
+  texture: /Textures/CMU14/ThreeD/ShipBay/CMU3DShipBayArta18d49a1eacda8e90710.png
+- type: cmu3DSurface
+  id: CMU3DShipBayArt5f4569d1b20a35b04d25
+  atlasIndex: 48795
+  texture: /Textures/CMU14/ThreeD/ShipBay/CMU3DShipBayArt5f4569d1b20a35b04d25.png
+- type: cmu3DSurface
+  id: CMU3DShipBayArt3f4aed3702803797217e
+  atlasIndex: 48796
+  texture: /Textures/CMU14/ThreeD/ShipBay/CMU3DShipBayArt3f4aed3702803797217e.png
+- type: cmu3DSurface
+  id: CMU3DShipBayArt478d69c98b3276526240
+  atlasIndex: 48797
+  texture: /Textures/CMU14/ThreeD/ShipBay/CMU3DShipBayArt478d69c98b3276526240.png
+- type: cmu3DSurface
+  id: CMU3DShipBayArtd9e3c0e443691aee156e
+  atlasIndex: 48798
+  texture: /Textures/CMU14/ThreeD/ShipBay/CMU3DShipBayArtd9e3c0e443691aee156e.png
+- type: cmu3DSurface
+  id: CMU3DShipBayArt74f870b0819ab4aeace4
+  atlasIndex: 48799
+  texture: /Textures/CMU14/ThreeD/ShipBay/CMU3DShipBayArt74f870b0819ab4aeace4.png
+- type: cmu3DSurface
+  id: CMU3DShipBayArt099ae8845677f729dce9
+  atlasIndex: 48805
+  texture: /Textures/CMU14/ThreeD/ShipBay/CMU3DShipBayArt099ae8845677f729dce9.png
+- type: cmu3DSurface
+  id: CMU3DShipBayArt6918c9b1638770cee18f
+  atlasIndex: 48806
+  texture: /Textures/CMU14/ThreeD/ShipBay/CMU3DShipBayArt6918c9b1638770cee18f.png
+- type: cmu3DSurface
+  id: CMU3DShipBayArt748e8bad931fa95ee648
+  atlasIndex: 48807
+  texture: /Textures/CMU14/ThreeD/ShipBay/CMU3DShipBayArt748e8bad931fa95ee648.png
+- type: cmu3DSurface
+  id: CMU3DShipBayArtcd3ef8e706013862ade9
+  atlasIndex: 48808
+  texture: /Textures/CMU14/ThreeD/ShipBay/CMU3DShipBayArtcd3ef8e706013862ade9.png
+- type: cmu3DSurface
+  id: CMU3DShipBayArt6d684fa96586c7f2a005
+  atlasIndex: 48809
+  texture: /Textures/CMU14/ThreeD/ShipBay/CMU3DShipBayArt6d684fa96586c7f2a005.png
+- type: cmu3DSurface
+  id: CMU3DShipBayArte7128975a53fbfe64917
+  atlasIndex: 48810
+  texture: /Textures/CMU14/ThreeD/ShipBay/CMU3DShipBayArte7128975a53fbfe64917.png
+- type: cmu3DSurface
+  id: CMU3DShipBayArt33375d15ecab6e246ada
+  atlasIndex: 48811
+  texture: /Textures/CMU14/ThreeD/ShipBay/CMU3DShipBayArt33375d15ecab6e246ada.png
+- type: cmu3DSurface
+  id: CMU3DShipBayArt7d3c176fe05cd4faccd9
+  atlasIndex: 48812
+  texture: /Textures/CMU14/ThreeD/ShipBay/CMU3DShipBayArt7d3c176fe05cd4faccd9.png
+- type: cmu3DSurface
+  id: CMU3DShipBayArt9ade5416a7d6087c20bc
+  atlasIndex: 48813
+  texture: /Textures/CMU14/ThreeD/ShipBay/CMU3DShipBayArt9ade5416a7d6087c20bc.png
+- type: cmu3DSurface
+  id: CMU3DShipBayArta4186240a667199e6354
+  atlasIndex: 48814
+  texture: /Textures/CMU14/ThreeD/ShipBay/CMU3DShipBayArta4186240a667199e6354.png
+- type: cmu3DSurface
+  id: CMU3DShipBayArt135d838736f191927dbb
+  atlasIndex: 48815
+  texture: /Textures/CMU14/ThreeD/ShipBay/CMU3DShipBayArt135d838736f191927dbb.png
+- type: cmu3DSurface
+  id: CMU3DShipBayArt5a989bb595cce5750f1d
+  atlasIndex: 48816
+  texture: /Textures/CMU14/ThreeD/ShipBay/CMU3DShipBayArt5a989bb595cce5750f1d.png
+- type: cmu3DSurface
+  id: CMU3DShipBayArt7f3790259f7a39a188ed
+  atlasIndex: 48817
+  texture: /Textures/CMU14/ThreeD/ShipBay/CMU3DShipBayArt7f3790259f7a39a188ed.png
+- type: cmu3DSurface
+  id: CMU3DShipBayArt827ad7b0d0e98c8a9bf2
+  atlasIndex: 48818
+  texture: /Textures/CMU14/ThreeD/ShipBay/CMU3DShipBayArt827ad7b0d0e98c8a9bf2.png
+- type: cmu3DSurface
+  id: CMU3DShipBayArt075bba8f79453a59a733
+  atlasIndex: 48819
+  texture: /Textures/CMU14/ThreeD/ShipBay/CMU3DShipBayArt075bba8f79453a59a733.png
+- type: cmu3DSurface
+  id: CMU3DShipBayArt72627036de779441545d
+  atlasIndex: 48836
+  texture: /Textures/CMU14/ThreeD/ShipBay/CMU3DShipBayArt72627036de779441545d.png
+- type: cmu3DSurface
+  id: CMU3DShipBayArt9d42b978dfca563de5e1
+  atlasIndex: 48837
+  texture: /Textures/CMU14/ThreeD/ShipBay/CMU3DShipBayArt9d42b978dfca563de5e1.png

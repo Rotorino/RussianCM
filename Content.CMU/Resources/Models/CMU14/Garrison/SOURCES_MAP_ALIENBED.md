@@ -1,0 +1,5 @@
+# Alien temple bed
+
+The dropped and placed projections follow all 627 painted pixels of alien_bed. Raised threads cover the woven panels. Four inset legs support the frame and split metal apron. Hidden depths, leg position and heights are inferred. The frame starts at 0.331 tiles to clear the adjacent heavy vine at LV624 UID 19493, which rises to 0.325 tiles. All six LV624 beds and the bed on Trijent retain the original XY, floor height and noRot presentation. See alienbed-placement-review.json for both export modes and measured floor contact. No new atlas indices are used.
+
+_RMC14/Structures/Furniture/bed.rsi. CC-BY-SA-3.0. Taken from cmss13 at https://github.com/cmss13-devs/cmss13/blob/9dd2c0d0a1c21e3c9bddbad1321c63fd886f61cf/icons/obj/objects.dmi, https://github.com/cmss13-devs/cmss13/blob/6a955a3c180f3efcf3b997c230fff4d634eb0629/icons/obj/structures/machinery/yautja_machines.dmi, https://github.com/cmss13-devs/cmss13/blob/39a39f5df6c4b32708e50ed711dc5b1bebe313b6/icons/obj/structures/props/furniture/chairs.dmi, queen_bed edited by SharkSnake98 on GitHub

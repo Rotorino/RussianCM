@@ -1,0 +1,1648 @@
+- type: cmu3DModel
+  id: CMU3DHunterSinkEast
+  status: draft
+  label: Hunter basin East
+  sourcePrototypes:
+  - CMUHunterShipPlacedBaseStructureSinkEmptiedAnimationEastOffset12x6
+  referencePrototype: CMUHunterShipPlacedBaseStructureSinkEmptiedAnimationEastOffset12x6
+  referenceRsi: CMU14/HunterShip/obj/structures/props/watercloset.rsi
+  referenceState: sink_emptied_animation
+  referenceDirection: 2
+  sourceDirections: 4
+  sourcePinnedFacing: true
+  referenceTint: '#c1a384'
+  sourceSpriteOffset: 0.375,0.1875
+  parts: &id001
+  - label: apron
+    min: 0.11575, -0.0775, 1.035
+    max: 0.522, -0.0625, 1.14
+    color: '#c1a384'
+    surface: CMU3DHunterSinkArtb2be3bb171ce84d8a5b8
+    surfaceAxis: XZ
+  - label: apron
+    min: 0.147, -0.0775, 1
+    max: 0.49075, -0.0625, 1.035
+    color: '#c1a384'
+    surface: CMU3DHunterSinkArtf9377426cb929f549829
+    surfaceAxis: XZ
+  - label: tap
+    min: 0.397, 0.125, 1
+    max: 0.49075, 0.21875, 1.25
+    color: '#c1a384'
+    surface: CMU3DHunterSinkArtdd404ded0b87eefe21c6
+    surfaceAxis: XY
+  - label: lining
+    min: 0.17825, 0.21875, 1
+    max: 0.4595, 0.375, 1.065
+    color: '#c1a384'
+    surface: CMU3DHunterSinkArt906b898608423fd27f8e
+    surfaceAxis: XY
+  - label: lining
+    min: 0.17825, 0.125, 1
+    max: 0.397, 0.21875, 1.065
+    color: '#c1a384'
+    surface: CMU3DHunterSinkArtbb74ced488918c00c343
+    surfaceAxis: XY
+  - label: lining
+    min: 0.17825, -0.03125, 1
+    max: 0.4595, 0.125, 1.065
+    color: '#c1a384'
+    surface: CMU3DHunterSinkArtd509ce1e7062ea59ba51
+    surfaceAxis: XY
+  - label: rim
+    min: 0.147, 0.40625, 1
+    max: 0.49075, 0.4375, 1.14
+    color: '#c1a384'
+    surface: CMU3DHunterSinkArtf9377426cb929f549829
+    surfaceAxis: XY
+  - label: rim
+    min: 0.11575, 0.375, 1
+    max: 0.522, 0.40625, 1.14
+    color: '#c1a384'
+    surface: CMU3DHunterSinkArt00c417b8c8a41ce1929d
+    surfaceAxis: XY
+  - label: rim
+    min: 0.4595, 0.21875, 1
+    max: 0.522, 0.375, 1.14
+    color: '#c1a384'
+    surface: CMU3DHunterSinkArtcef33fce57fb8bc0ebba
+    surfaceAxis: XY
+  - label: rim
+    min: 0.49075, 0.125, 1
+    max: 0.522, 0.21875, 1.14
+    color: '#c1a384'
+    surface: CMU3DHunterSinkArt9249f7e1ea41f6fee530
+    surfaceAxis: XY
+  - label: rim
+    min: 0.11575, -0.03125, 1
+    max: 0.17825, 0.375, 1.14
+    color: '#c1a384'
+    surface: CMU3DHunterSinkArtfc62884331d8cf57c200
+    surfaceAxis: XY
+  - label: rim
+    min: 0.4595, -0.03125, 1
+    max: 0.522, 0.125, 1.14
+    color: '#c1a384'
+    surface: CMU3DHunterSinkArt4f9f3afa99607a8d723b
+    surfaceAxis: XY
+  - label: rim
+    min: 0.11575, -0.0625, 1
+    max: 0.522, -0.03125, 1.14
+    color: '#c1a384'
+    surface: CMU3DHunterSinkArt00c417b8c8a41ce1929d
+    surfaceAxis: XY
+  spriteStates:
+    sink_emptied_animation:
+      frames:
+      - parts: *id001
+      - parts:
+        - label: apron
+          min: 0.11575, -0.0775, 1.035
+          max: 0.522, -0.0625, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArtb2be3bb171ce84d8a5b8
+          surfaceAxis: XZ
+        - label: apron
+          min: 0.147, -0.0775, 1
+          max: 0.49075, -0.0625, 1.035
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArtf9377426cb929f549829
+          surfaceAxis: XZ
+        - label: tap
+          min: 0.397, 0.125, 1
+          max: 0.49075, 0.21875, 1.25
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArtb4322f9ad40ac8993cc2
+          surfaceAxis: XY
+        - label: lining
+          min: 0.17825, 0.21875, 1
+          max: 0.4595, 0.375, 1.065
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArt906b898608423fd27f8e
+          surfaceAxis: XY
+        - label: lining
+          min: 0.17825, 0.125, 1
+          max: 0.397, 0.21875, 1.065
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArtbb74ced488918c00c343
+          surfaceAxis: XY
+        - label: lining
+          min: 0.17825, -0.03125, 1
+          max: 0.4595, 0.125, 1.065
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArtd509ce1e7062ea59ba51
+          surfaceAxis: XY
+        - label: rim
+          min: 0.147, 0.40625, 1
+          max: 0.49075, 0.4375, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArtf9377426cb929f549829
+          surfaceAxis: XY
+        - label: rim
+          min: 0.11575, 0.375, 1
+          max: 0.522, 0.40625, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArt00c417b8c8a41ce1929d
+          surfaceAxis: XY
+        - label: rim
+          min: 0.4595, 0.21875, 1
+          max: 0.522, 0.375, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArtcef33fce57fb8bc0ebba
+          surfaceAxis: XY
+        - label: rim
+          min: 0.49075, 0.125, 1
+          max: 0.522, 0.21875, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArt9249f7e1ea41f6fee530
+          surfaceAxis: XY
+        - label: rim
+          min: 0.11575, -0.03125, 1
+          max: 0.17825, 0.375, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArtfc62884331d8cf57c200
+          surfaceAxis: XY
+        - label: rim
+          min: 0.4595, -0.03125, 1
+          max: 0.522, 0.125, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArt4f9f3afa99607a8d723b
+          surfaceAxis: XY
+        - label: rim
+          min: 0.11575, -0.0625, 1
+          max: 0.522, -0.03125, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArt00c417b8c8a41ce1929d
+          surfaceAxis: XY
+      - parts:
+        - label: apron
+          min: 0.11575, -0.0775, 1.035
+          max: 0.522, -0.0625, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArtb2be3bb171ce84d8a5b8
+          surfaceAxis: XZ
+        - label: apron
+          min: 0.147, -0.0775, 1
+          max: 0.49075, -0.0625, 1.035
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArtf9377426cb929f549829
+          surfaceAxis: XZ
+        - label: tap
+          min: 0.397, 0.125, 1
+          max: 0.49075, 0.21875, 1.25
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArtdd404ded0b87eefe21c6
+          surfaceAxis: XY
+        - label: lining
+          min: 0.17825, 0.21875, 1
+          max: 0.4595, 0.375, 1.065
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArt906b898608423fd27f8e
+          surfaceAxis: XY
+        - label: lining
+          min: 0.17825, 0.125, 1
+          max: 0.397, 0.21875, 1.065
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArtbb74ced488918c00c343
+          surfaceAxis: XY
+        - label: lining
+          min: 0.17825, -0.03125, 1
+          max: 0.4595, 0.125, 1.065
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArt53f9306673e2b15a01ca
+          surfaceAxis: XY
+        - label: rim
+          min: 0.147, 0.40625, 1
+          max: 0.49075, 0.4375, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArtf9377426cb929f549829
+          surfaceAxis: XY
+        - label: rim
+          min: 0.11575, 0.375, 1
+          max: 0.522, 0.40625, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArt00c417b8c8a41ce1929d
+          surfaceAxis: XY
+        - label: rim
+          min: 0.4595, 0.21875, 1
+          max: 0.522, 0.375, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArtcef33fce57fb8bc0ebba
+          surfaceAxis: XY
+        - label: rim
+          min: 0.49075, 0.125, 1
+          max: 0.522, 0.21875, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArt9249f7e1ea41f6fee530
+          surfaceAxis: XY
+        - label: rim
+          min: 0.11575, -0.03125, 1
+          max: 0.17825, 0.375, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArtfc62884331d8cf57c200
+          surfaceAxis: XY
+        - label: rim
+          min: 0.4595, -0.03125, 1
+          max: 0.522, 0.125, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArt4f9f3afa99607a8d723b
+          surfaceAxis: XY
+        - label: rim
+          min: 0.11575, -0.0625, 1
+          max: 0.522, -0.03125, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArt00c417b8c8a41ce1929d
+          surfaceAxis: XY
+      - parts:
+        - label: apron
+          min: 0.11575, -0.0775, 1.035
+          max: 0.522, -0.0625, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArtb2be3bb171ce84d8a5b8
+          surfaceAxis: XZ
+        - label: apron
+          min: 0.147, -0.0775, 1
+          max: 0.49075, -0.0625, 1.035
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArtf9377426cb929f549829
+          surfaceAxis: XZ
+        - label: tap
+          min: 0.397, 0.125, 1
+          max: 0.49075, 0.21875, 1.25
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArtdd404ded0b87eefe21c6
+          surfaceAxis: XY
+        - label: lining
+          min: 0.17825, 0.21875, 1
+          max: 0.4595, 0.375, 1.065
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArt906b898608423fd27f8e
+          surfaceAxis: XY
+        - label: lining
+          min: 0.17825, 0.125, 1
+          max: 0.397, 0.21875, 1.065
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArtbb74ced488918c00c343
+          surfaceAxis: XY
+        - label: lining
+          min: 0.17825, -0.03125, 1
+          max: 0.4595, 0.125, 1.065
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArt61275a4c08d458a05b0d
+          surfaceAxis: XY
+        - label: rim
+          min: 0.147, 0.40625, 1
+          max: 0.49075, 0.4375, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArtf9377426cb929f549829
+          surfaceAxis: XY
+        - label: rim
+          min: 0.11575, 0.375, 1
+          max: 0.522, 0.40625, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArt00c417b8c8a41ce1929d
+          surfaceAxis: XY
+        - label: rim
+          min: 0.4595, 0.21875, 1
+          max: 0.522, 0.375, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArtcef33fce57fb8bc0ebba
+          surfaceAxis: XY
+        - label: rim
+          min: 0.49075, 0.125, 1
+          max: 0.522, 0.21875, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArt9249f7e1ea41f6fee530
+          surfaceAxis: XY
+        - label: rim
+          min: 0.11575, -0.03125, 1
+          max: 0.17825, 0.375, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArtfc62884331d8cf57c200
+          surfaceAxis: XY
+        - label: rim
+          min: 0.4595, -0.03125, 1
+          max: 0.522, 0.125, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArt4f9f3afa99607a8d723b
+          surfaceAxis: XY
+        - label: rim
+          min: 0.11575, -0.0625, 1
+          max: 0.522, -0.03125, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArt00c417b8c8a41ce1929d
+          surfaceAxis: XY
+      - parts:
+        - label: apron
+          min: 0.11575, -0.0775, 1.035
+          max: 0.522, -0.0625, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArtb2be3bb171ce84d8a5b8
+          surfaceAxis: XZ
+        - label: apron
+          min: 0.147, -0.0775, 1
+          max: 0.49075, -0.0625, 1.035
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArtf9377426cb929f549829
+          surfaceAxis: XZ
+        - label: tap
+          min: 0.397, 0.125, 1
+          max: 0.49075, 0.21875, 1.25
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArtdd404ded0b87eefe21c6
+          surfaceAxis: XY
+        - label: lining
+          min: 0.17825, 0.21875, 1
+          max: 0.4595, 0.375, 1.065
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArt906b898608423fd27f8e
+          surfaceAxis: XY
+        - label: lining
+          min: 0.17825, 0.125, 1
+          max: 0.397, 0.21875, 1.065
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArtbb74ced488918c00c343
+          surfaceAxis: XY
+        - label: lining
+          min: 0.17825, -0.03125, 1
+          max: 0.4595, 0.125, 1.065
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArtdc819d3f175fd08d5693
+          surfaceAxis: XY
+        - label: rim
+          min: 0.147, 0.40625, 1
+          max: 0.49075, 0.4375, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArtf9377426cb929f549829
+          surfaceAxis: XY
+        - label: rim
+          min: 0.11575, 0.375, 1
+          max: 0.522, 0.40625, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArt00c417b8c8a41ce1929d
+          surfaceAxis: XY
+        - label: rim
+          min: 0.4595, 0.21875, 1
+          max: 0.522, 0.375, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArtcef33fce57fb8bc0ebba
+          surfaceAxis: XY
+        - label: rim
+          min: 0.49075, 0.125, 1
+          max: 0.522, 0.21875, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArt9249f7e1ea41f6fee530
+          surfaceAxis: XY
+        - label: rim
+          min: 0.11575, -0.03125, 1
+          max: 0.17825, 0.375, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArtfc62884331d8cf57c200
+          surfaceAxis: XY
+        - label: rim
+          min: 0.4595, -0.03125, 1
+          max: 0.522, 0.125, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArt4f9f3afa99607a8d723b
+          surfaceAxis: XY
+        - label: rim
+          min: 0.11575, -0.0625, 1
+          max: 0.522, -0.03125, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArt00c417b8c8a41ce1929d
+          surfaceAxis: XY
+      - parts:
+        - label: apron
+          min: 0.11575, -0.0775, 1.035
+          max: 0.522, -0.0625, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArtb2be3bb171ce84d8a5b8
+          surfaceAxis: XZ
+        - label: apron
+          min: 0.147, -0.0775, 1
+          max: 0.49075, -0.0625, 1.035
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArtf9377426cb929f549829
+          surfaceAxis: XZ
+        - label: tap
+          min: 0.397, 0.125, 1
+          max: 0.49075, 0.21875, 1.25
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArtdd404ded0b87eefe21c6
+          surfaceAxis: XY
+        - label: lining
+          min: 0.17825, 0.21875, 1
+          max: 0.4595, 0.375, 1.065
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArt906b898608423fd27f8e
+          surfaceAxis: XY
+        - label: lining
+          min: 0.17825, 0.125, 1
+          max: 0.397, 0.21875, 1.065
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArtbb74ced488918c00c343
+          surfaceAxis: XY
+        - label: lining
+          min: 0.17825, -0.03125, 1
+          max: 0.4595, 0.125, 1.065
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArt4999fee947548e16304e
+          surfaceAxis: XY
+        - label: rim
+          min: 0.147, 0.40625, 1
+          max: 0.49075, 0.4375, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArtf9377426cb929f549829
+          surfaceAxis: XY
+        - label: rim
+          min: 0.11575, 0.375, 1
+          max: 0.522, 0.40625, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArt00c417b8c8a41ce1929d
+          surfaceAxis: XY
+        - label: rim
+          min: 0.4595, 0.21875, 1
+          max: 0.522, 0.375, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArtcef33fce57fb8bc0ebba
+          surfaceAxis: XY
+        - label: rim
+          min: 0.49075, 0.125, 1
+          max: 0.522, 0.21875, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArt9249f7e1ea41f6fee530
+          surfaceAxis: XY
+        - label: rim
+          min: 0.11575, -0.03125, 1
+          max: 0.17825, 0.375, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArtfc62884331d8cf57c200
+          surfaceAxis: XY
+        - label: rim
+          min: 0.4595, -0.03125, 1
+          max: 0.522, 0.125, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArt4f9f3afa99607a8d723b
+          surfaceAxis: XY
+        - label: rim
+          min: 0.11575, -0.0625, 1
+          max: 0.522, -0.03125, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArt00c417b8c8a41ce1929d
+          surfaceAxis: XY
+      - parts:
+        - label: apron
+          min: 0.11575, -0.0775, 1.035
+          max: 0.522, -0.0625, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArtb2be3bb171ce84d8a5b8
+          surfaceAxis: XZ
+        - label: apron
+          min: 0.147, -0.0775, 1
+          max: 0.49075, -0.0625, 1.035
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArtf9377426cb929f549829
+          surfaceAxis: XZ
+        - label: tap
+          min: 0.397, 0.125, 1
+          max: 0.49075, 0.21875, 1.25
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArtdd404ded0b87eefe21c6
+          surfaceAxis: XY
+        - label: lining
+          min: 0.17825, 0.21875, 1
+          max: 0.4595, 0.375, 1.065
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArt906b898608423fd27f8e
+          surfaceAxis: XY
+        - label: lining
+          min: 0.17825, 0.125, 1
+          max: 0.397, 0.21875, 1.065
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArtbb74ced488918c00c343
+          surfaceAxis: XY
+        - label: lining
+          min: 0.17825, -0.03125, 1
+          max: 0.4595, 0.125, 1.065
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArta15887203f93373eeb98
+          surfaceAxis: XY
+        - label: rim
+          min: 0.147, 0.40625, 1
+          max: 0.49075, 0.4375, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArtf9377426cb929f549829
+          surfaceAxis: XY
+        - label: rim
+          min: 0.11575, 0.375, 1
+          max: 0.522, 0.40625, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArt00c417b8c8a41ce1929d
+          surfaceAxis: XY
+        - label: rim
+          min: 0.4595, 0.21875, 1
+          max: 0.522, 0.375, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArtcef33fce57fb8bc0ebba
+          surfaceAxis: XY
+        - label: rim
+          min: 0.49075, 0.125, 1
+          max: 0.522, 0.21875, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArt9249f7e1ea41f6fee530
+          surfaceAxis: XY
+        - label: rim
+          min: 0.11575, -0.03125, 1
+          max: 0.17825, 0.375, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArtfc62884331d8cf57c200
+          surfaceAxis: XY
+        - label: rim
+          min: 0.4595, -0.03125, 1
+          max: 0.522, 0.125, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArt4f9f3afa99607a8d723b
+          surfaceAxis: XY
+        - label: rim
+          min: 0.11575, -0.0625, 1
+          max: 0.522, -0.03125, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArt00c417b8c8a41ce1929d
+          surfaceAxis: XY
+      - parts:
+        - label: apron
+          min: 0.11575, -0.0775, 1.035
+          max: 0.522, -0.0625, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArtb2be3bb171ce84d8a5b8
+          surfaceAxis: XZ
+        - label: apron
+          min: 0.147, -0.0775, 1
+          max: 0.49075, -0.0625, 1.035
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArtf9377426cb929f549829
+          surfaceAxis: XZ
+        - label: tap
+          min: 0.397, 0.125, 1
+          max: 0.49075, 0.21875, 1.25
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArtdd404ded0b87eefe21c6
+          surfaceAxis: XY
+        - label: lining
+          min: 0.17825, 0.21875, 1
+          max: 0.4595, 0.375, 1.065
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArt906b898608423fd27f8e
+          surfaceAxis: XY
+        - label: lining
+          min: 0.17825, 0.125, 1
+          max: 0.397, 0.21875, 1.065
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArtbb74ced488918c00c343
+          surfaceAxis: XY
+        - label: lining
+          min: 0.17825, -0.03125, 1
+          max: 0.4595, 0.125, 1.065
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArtd509ce1e7062ea59ba51
+          surfaceAxis: XY
+        - label: rim
+          min: 0.147, 0.40625, 1
+          max: 0.49075, 0.4375, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArtf9377426cb929f549829
+          surfaceAxis: XY
+        - label: rim
+          min: 0.11575, 0.375, 1
+          max: 0.522, 0.40625, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArt00c417b8c8a41ce1929d
+          surfaceAxis: XY
+        - label: rim
+          min: 0.4595, 0.21875, 1
+          max: 0.522, 0.375, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArtcef33fce57fb8bc0ebba
+          surfaceAxis: XY
+        - label: rim
+          min: 0.49075, 0.125, 1
+          max: 0.522, 0.21875, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArt9249f7e1ea41f6fee530
+          surfaceAxis: XY
+        - label: rim
+          min: 0.11575, -0.03125, 1
+          max: 0.17825, 0.375, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArtfc62884331d8cf57c200
+          surfaceAxis: XY
+        - label: rim
+          min: 0.4595, -0.03125, 1
+          max: 0.522, 0.125, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArt4f9f3afa99607a8d723b
+          surfaceAxis: XY
+        - label: rim
+          min: 0.11575, -0.0625, 1
+          max: 0.522, -0.03125, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArt00c417b8c8a41ce1929d
+          surfaceAxis: XY
+      - parts:
+        - label: apron
+          min: 0.11575, -0.0775, 1.035
+          max: 0.522, -0.0625, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArtb2be3bb171ce84d8a5b8
+          surfaceAxis: XZ
+        - label: apron
+          min: 0.147, -0.0775, 1
+          max: 0.49075, -0.0625, 1.035
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArtf9377426cb929f549829
+          surfaceAxis: XZ
+        - label: tap
+          min: 0.397, 0.125, 1
+          max: 0.49075, 0.21875, 1.25
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArtdd404ded0b87eefe21c6
+          surfaceAxis: XY
+        - label: lining
+          min: 0.17825, 0.21875, 1
+          max: 0.4595, 0.375, 1.065
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArt906b898608423fd27f8e
+          surfaceAxis: XY
+        - label: lining
+          min: 0.17825, 0.125, 1
+          max: 0.397, 0.21875, 1.065
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArtbb74ced488918c00c343
+          surfaceAxis: XY
+        - label: lining
+          min: 0.17825, -0.03125, 1
+          max: 0.4595, 0.125, 1.065
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArtd509ce1e7062ea59ba51
+          surfaceAxis: XY
+        - label: rim
+          min: 0.147, 0.40625, 1
+          max: 0.49075, 0.4375, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArtf9377426cb929f549829
+          surfaceAxis: XY
+        - label: rim
+          min: 0.11575, 0.375, 1
+          max: 0.522, 0.40625, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArt00c417b8c8a41ce1929d
+          surfaceAxis: XY
+        - label: rim
+          min: 0.4595, 0.21875, 1
+          max: 0.522, 0.375, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArtcef33fce57fb8bc0ebba
+          surfaceAxis: XY
+        - label: rim
+          min: 0.49075, 0.125, 1
+          max: 0.522, 0.21875, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArt9249f7e1ea41f6fee530
+          surfaceAxis: XY
+        - label: rim
+          min: 0.11575, -0.03125, 1
+          max: 0.17825, 0.375, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArtfc62884331d8cf57c200
+          surfaceAxis: XY
+        - label: rim
+          min: 0.4595, -0.03125, 1
+          max: 0.522, 0.125, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArt4f9f3afa99607a8d723b
+          surfaceAxis: XY
+        - label: rim
+          min: 0.11575, -0.0625, 1
+          max: 0.522, -0.03125, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArt00c417b8c8a41ce1929d
+          surfaceAxis: XY
+      delays:
+      - 2
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+  description: Saved empty sink. Inferred 1.14 rim height and .14 skirt clear adjacent tables. Depth ends at recessed
+    wall. Filled appearance uses native fallback.
+- type: cmu3DModel
+  id: CMU3DHunterSinkSouth
+  status: draft
+  label: Hunter basin South
+  sourcePrototypes:
+  - CMUHunterShipPlacedBaseStructureSinkEmptiedAnimationSouthOffset0x25
+  referencePrototype: CMUHunterShipPlacedBaseStructureSinkEmptiedAnimationSouthOffset0x25
+  referenceRsi: CMU14/HunterShip/obj/structures/props/watercloset.rsi
+  referenceState: sink_emptied_animation
+  referenceDirection: 0
+  sourceDirections: 4
+  sourcePinnedFacing: true
+  referenceTint: '#c1a384'
+  sourceSpriteOffset: 0,0.7813
+  parts: &id002
+  - label: apron
+    min: -0.34375, 0.03825, 1.035
+    max: 0.3125, 0.05325, 1.14
+    color: '#c1a384'
+    surface: CMU3DHunterSinkArtf09e801efc3e0470d188
+    surfaceAxis: XZ
+  - label: apron
+    min: -0.3125, 0.03825, 1
+    max: 0.28125, 0.05325, 1.035
+    color: '#c1a384'
+    surface: CMU3DHunterSinkArt8428bed374e8bb7bafe6
+    surfaceAxis: XZ
+  - label: tap
+    min: -0.0625, 0.49075, 1
+    max: 0, 0.522, 1.25
+    color: '#c1a384'
+    surface: CMU3DHunterSinkArt7019dd838f03d209c0f3
+    surfaceAxis: XY
+  - label: tap
+    min: -0.09375, 0.397, 1
+    max: 0.03125, 0.49075, 1.25
+    color: '#c1a384'
+    surface: CMU3DHunterSinkArt5e4d3a42e88b9c69fbdd
+    surfaceAxis: XY
+  - label: lining
+    min: -0.28125, 0.11575, 1
+    max: 0.25, 0.397, 1.065
+    color: '#c1a384'
+    surface: CMU3DHunterSinkArt95d6cb82908799680bf9
+    surfaceAxis: XY
+  - label: rim
+    min: -0.3125, 0.42825, 1
+    max: -0.09375, 0.4595, 1.14
+    color: '#c1a384'
+    surface: CMU3DHunterSinkArta0f19166db9a3c6f08a1
+    surfaceAxis: XY
+  - label: rim
+    min: 0.03125, 0.42825, 1
+    max: 0.28125, 0.4595, 1.14
+    color: '#c1a384'
+    surface: CMU3DHunterSinkArtf003fd297f2fb8aa0f33
+    surfaceAxis: XY
+  - label: rim
+    min: -0.34375, 0.397, 1
+    max: -0.09375, 0.42825, 1.14
+    color: '#c1a384'
+    surface: CMU3DHunterSinkArta6143f84cb21ec3695cd
+    surfaceAxis: XY
+  - label: rim
+    min: 0.03125, 0.397, 1
+    max: 0.3125, 0.42825, 1.14
+    color: '#c1a384'
+    surface: CMU3DHunterSinkArt2153ed0aa131bbf00ce2
+    surfaceAxis: XY
+  - label: rim
+    min: -0.34375, 0.11575, 1
+    max: -0.28125, 0.397, 1.14
+    color: '#c1a384'
+    surface: CMU3DHunterSinkArtd51468b12b26db321e4e
+    surfaceAxis: XY
+  - label: rim
+    min: 0.25, 0.11575, 1
+    max: 0.3125, 0.397, 1.14
+    color: '#c1a384'
+    surface: CMU3DHunterSinkArt7000b01e6d307c2ce662
+    surfaceAxis: XY
+  - label: rim
+    min: -0.34375, 0.05325, 1
+    max: 0.3125, 0.11575, 1.14
+    color: '#c1a384'
+    surface: CMU3DHunterSinkArtda457d40c4142504fc46
+    surfaceAxis: XY
+  - label: rear bracket
+    min: -0.19, 0.4595, 1.01
+    max: -0.13, 0.522, 1.11
+    color: '#584C40'
+  - label: rear bracket
+    min: 0.13, 0.4595, 1.01
+    max: 0.19, 0.522, 1.11
+    color: '#584C40'
+  spriteStates:
+    sink_emptied_animation:
+      frames:
+      - parts: *id002
+      - parts:
+        - label: apron
+          min: -0.34375, 0.03825, 1.035
+          max: 0.3125, 0.05325, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArtf09e801efc3e0470d188
+          surfaceAxis: XZ
+        - label: apron
+          min: -0.3125, 0.03825, 1
+          max: 0.28125, 0.05325, 1.035
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArt8428bed374e8bb7bafe6
+          surfaceAxis: XZ
+        - label: tap
+          min: -0.0625, 0.49075, 1
+          max: 0, 0.522, 1.25
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArt7019dd838f03d209c0f3
+          surfaceAxis: XY
+        - label: tap
+          min: -0.09375, 0.397, 1
+          max: 0.03125, 0.49075, 1.25
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArt2e2547f17039374d1c5e
+          surfaceAxis: XY
+        - label: lining
+          min: -0.28125, 0.11575, 1
+          max: 0.25, 0.397, 1.065
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArt95d6cb82908799680bf9
+          surfaceAxis: XY
+        - label: rim
+          min: -0.3125, 0.42825, 1
+          max: -0.09375, 0.4595, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArta0f19166db9a3c6f08a1
+          surfaceAxis: XY
+        - label: rim
+          min: 0.03125, 0.42825, 1
+          max: 0.28125, 0.4595, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArtf003fd297f2fb8aa0f33
+          surfaceAxis: XY
+        - label: rim
+          min: -0.34375, 0.397, 1
+          max: -0.09375, 0.42825, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArta6143f84cb21ec3695cd
+          surfaceAxis: XY
+        - label: rim
+          min: 0.03125, 0.397, 1
+          max: 0.3125, 0.42825, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArt2153ed0aa131bbf00ce2
+          surfaceAxis: XY
+        - label: rim
+          min: -0.34375, 0.11575, 1
+          max: -0.28125, 0.397, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArtd51468b12b26db321e4e
+          surfaceAxis: XY
+        - label: rim
+          min: 0.25, 0.11575, 1
+          max: 0.3125, 0.397, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArt7000b01e6d307c2ce662
+          surfaceAxis: XY
+        - label: rim
+          min: -0.34375, 0.05325, 1
+          max: 0.3125, 0.11575, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArtda457d40c4142504fc46
+          surfaceAxis: XY
+        - label: rear bracket
+          min: -0.19, 0.4595, 1.01
+          max: -0.13, 0.522, 1.11
+          color: '#584C40'
+        - label: rear bracket
+          min: 0.13, 0.4595, 1.01
+          max: 0.19, 0.522, 1.11
+          color: '#584C40'
+      - parts:
+        - label: apron
+          min: -0.34375, 0.03825, 1.035
+          max: 0.3125, 0.05325, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArtf09e801efc3e0470d188
+          surfaceAxis: XZ
+        - label: apron
+          min: -0.3125, 0.03825, 1
+          max: 0.28125, 0.05325, 1.035
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArt8428bed374e8bb7bafe6
+          surfaceAxis: XZ
+        - label: tap
+          min: -0.0625, 0.49075, 1
+          max: 0, 0.522, 1.25
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArt7019dd838f03d209c0f3
+          surfaceAxis: XY
+        - label: tap
+          min: -0.09375, 0.397, 1
+          max: 0.03125, 0.49075, 1.25
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArta722c96d8a88c834aa45
+          surfaceAxis: XY
+        - label: lining
+          min: -0.28125, 0.11575, 1
+          max: 0.25, 0.397, 1.065
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArt95d6cb82908799680bf9
+          surfaceAxis: XY
+        - label: rim
+          min: -0.3125, 0.42825, 1
+          max: -0.09375, 0.4595, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArta0f19166db9a3c6f08a1
+          surfaceAxis: XY
+        - label: rim
+          min: 0.03125, 0.42825, 1
+          max: 0.28125, 0.4595, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArtf003fd297f2fb8aa0f33
+          surfaceAxis: XY
+        - label: rim
+          min: -0.34375, 0.397, 1
+          max: -0.09375, 0.42825, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArta6143f84cb21ec3695cd
+          surfaceAxis: XY
+        - label: rim
+          min: 0.03125, 0.397, 1
+          max: 0.3125, 0.42825, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArt2153ed0aa131bbf00ce2
+          surfaceAxis: XY
+        - label: rim
+          min: -0.34375, 0.11575, 1
+          max: -0.28125, 0.397, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArtd51468b12b26db321e4e
+          surfaceAxis: XY
+        - label: rim
+          min: 0.25, 0.11575, 1
+          max: 0.3125, 0.397, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArt7000b01e6d307c2ce662
+          surfaceAxis: XY
+        - label: rim
+          min: -0.34375, 0.05325, 1
+          max: 0.3125, 0.11575, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArtda457d40c4142504fc46
+          surfaceAxis: XY
+        - label: rear bracket
+          min: -0.19, 0.4595, 1.01
+          max: -0.13, 0.522, 1.11
+          color: '#584C40'
+        - label: rear bracket
+          min: 0.13, 0.4595, 1.01
+          max: 0.19, 0.522, 1.11
+          color: '#584C40'
+      - parts:
+        - label: apron
+          min: -0.34375, 0.03825, 1.035
+          max: 0.3125, 0.05325, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArtf09e801efc3e0470d188
+          surfaceAxis: XZ
+        - label: apron
+          min: -0.3125, 0.03825, 1
+          max: 0.28125, 0.05325, 1.035
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArt8428bed374e8bb7bafe6
+          surfaceAxis: XZ
+        - label: tap
+          min: -0.0625, 0.49075, 1
+          max: 0, 0.522, 1.25
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArt7019dd838f03d209c0f3
+          surfaceAxis: XY
+        - label: tap
+          min: -0.09375, 0.397, 1
+          max: 0.03125, 0.49075, 1.25
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArt5e4d3a42e88b9c69fbdd
+          surfaceAxis: XY
+        - label: lining
+          min: -0.28125, 0.11575, 1
+          max: 0.25, 0.397, 1.065
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArt4d9c1480205fd10e0fe7
+          surfaceAxis: XY
+        - label: rim
+          min: -0.3125, 0.42825, 1
+          max: -0.09375, 0.4595, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArta0f19166db9a3c6f08a1
+          surfaceAxis: XY
+        - label: rim
+          min: 0.03125, 0.42825, 1
+          max: 0.28125, 0.4595, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArtf003fd297f2fb8aa0f33
+          surfaceAxis: XY
+        - label: rim
+          min: -0.34375, 0.397, 1
+          max: -0.09375, 0.42825, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArta6143f84cb21ec3695cd
+          surfaceAxis: XY
+        - label: rim
+          min: 0.03125, 0.397, 1
+          max: 0.3125, 0.42825, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArt2153ed0aa131bbf00ce2
+          surfaceAxis: XY
+        - label: rim
+          min: -0.34375, 0.11575, 1
+          max: -0.28125, 0.397, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArtd51468b12b26db321e4e
+          surfaceAxis: XY
+        - label: rim
+          min: 0.25, 0.11575, 1
+          max: 0.3125, 0.397, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArt7000b01e6d307c2ce662
+          surfaceAxis: XY
+        - label: rim
+          min: -0.34375, 0.05325, 1
+          max: 0.3125, 0.11575, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArtda457d40c4142504fc46
+          surfaceAxis: XY
+        - label: rear bracket
+          min: -0.19, 0.4595, 1.01
+          max: -0.13, 0.522, 1.11
+          color: '#584C40'
+        - label: rear bracket
+          min: 0.13, 0.4595, 1.01
+          max: 0.19, 0.522, 1.11
+          color: '#584C40'
+      - parts:
+        - label: apron
+          min: -0.34375, 0.03825, 1.035
+          max: 0.3125, 0.05325, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArtf09e801efc3e0470d188
+          surfaceAxis: XZ
+        - label: apron
+          min: -0.3125, 0.03825, 1
+          max: 0.28125, 0.05325, 1.035
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArt8428bed374e8bb7bafe6
+          surfaceAxis: XZ
+        - label: tap
+          min: -0.0625, 0.49075, 1
+          max: 0, 0.522, 1.25
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArt7019dd838f03d209c0f3
+          surfaceAxis: XY
+        - label: tap
+          min: -0.09375, 0.397, 1
+          max: 0.03125, 0.49075, 1.25
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArt5e4d3a42e88b9c69fbdd
+          surfaceAxis: XY
+        - label: lining
+          min: -0.28125, 0.11575, 1
+          max: 0.25, 0.397, 1.065
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArt4453d07f8b509cbb23aa
+          surfaceAxis: XY
+        - label: rim
+          min: -0.3125, 0.42825, 1
+          max: -0.09375, 0.4595, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArta0f19166db9a3c6f08a1
+          surfaceAxis: XY
+        - label: rim
+          min: 0.03125, 0.42825, 1
+          max: 0.28125, 0.4595, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArtf003fd297f2fb8aa0f33
+          surfaceAxis: XY
+        - label: rim
+          min: -0.34375, 0.397, 1
+          max: -0.09375, 0.42825, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArta6143f84cb21ec3695cd
+          surfaceAxis: XY
+        - label: rim
+          min: 0.03125, 0.397, 1
+          max: 0.3125, 0.42825, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArt2153ed0aa131bbf00ce2
+          surfaceAxis: XY
+        - label: rim
+          min: -0.34375, 0.11575, 1
+          max: -0.28125, 0.397, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArtd51468b12b26db321e4e
+          surfaceAxis: XY
+        - label: rim
+          min: 0.25, 0.11575, 1
+          max: 0.3125, 0.397, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArt7000b01e6d307c2ce662
+          surfaceAxis: XY
+        - label: rim
+          min: -0.34375, 0.05325, 1
+          max: 0.3125, 0.11575, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArtda457d40c4142504fc46
+          surfaceAxis: XY
+        - label: rear bracket
+          min: -0.19, 0.4595, 1.01
+          max: -0.13, 0.522, 1.11
+          color: '#584C40'
+        - label: rear bracket
+          min: 0.13, 0.4595, 1.01
+          max: 0.19, 0.522, 1.11
+          color: '#584C40'
+      - parts:
+        - label: apron
+          min: -0.34375, 0.03825, 1.035
+          max: 0.3125, 0.05325, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArtf09e801efc3e0470d188
+          surfaceAxis: XZ
+        - label: apron
+          min: -0.3125, 0.03825, 1
+          max: 0.28125, 0.05325, 1.035
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArt8428bed374e8bb7bafe6
+          surfaceAxis: XZ
+        - label: tap
+          min: -0.0625, 0.49075, 1
+          max: 0, 0.522, 1.25
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArt7019dd838f03d209c0f3
+          surfaceAxis: XY
+        - label: tap
+          min: -0.09375, 0.397, 1
+          max: 0.03125, 0.49075, 1.25
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArt5e4d3a42e88b9c69fbdd
+          surfaceAxis: XY
+        - label: lining
+          min: -0.28125, 0.11575, 1
+          max: 0.25, 0.397, 1.065
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArt4aa36ae38b9f0105eb95
+          surfaceAxis: XY
+        - label: rim
+          min: -0.3125, 0.42825, 1
+          max: -0.09375, 0.4595, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArta0f19166db9a3c6f08a1
+          surfaceAxis: XY
+        - label: rim
+          min: 0.03125, 0.42825, 1
+          max: 0.28125, 0.4595, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArtf003fd297f2fb8aa0f33
+          surfaceAxis: XY
+        - label: rim
+          min: -0.34375, 0.397, 1
+          max: -0.09375, 0.42825, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArta6143f84cb21ec3695cd
+          surfaceAxis: XY
+        - label: rim
+          min: 0.03125, 0.397, 1
+          max: 0.3125, 0.42825, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArt2153ed0aa131bbf00ce2
+          surfaceAxis: XY
+        - label: rim
+          min: -0.34375, 0.11575, 1
+          max: -0.28125, 0.397, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArtd51468b12b26db321e4e
+          surfaceAxis: XY
+        - label: rim
+          min: 0.25, 0.11575, 1
+          max: 0.3125, 0.397, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArt7000b01e6d307c2ce662
+          surfaceAxis: XY
+        - label: rim
+          min: -0.34375, 0.05325, 1
+          max: 0.3125, 0.11575, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArtda457d40c4142504fc46
+          surfaceAxis: XY
+        - label: rear bracket
+          min: -0.19, 0.4595, 1.01
+          max: -0.13, 0.522, 1.11
+          color: '#584C40'
+        - label: rear bracket
+          min: 0.13, 0.4595, 1.01
+          max: 0.19, 0.522, 1.11
+          color: '#584C40'
+      - parts:
+        - label: apron
+          min: -0.34375, 0.03825, 1.035
+          max: 0.3125, 0.05325, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArtf09e801efc3e0470d188
+          surfaceAxis: XZ
+        - label: apron
+          min: -0.3125, 0.03825, 1
+          max: 0.28125, 0.05325, 1.035
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArt8428bed374e8bb7bafe6
+          surfaceAxis: XZ
+        - label: tap
+          min: -0.0625, 0.49075, 1
+          max: 0, 0.522, 1.25
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArt7019dd838f03d209c0f3
+          surfaceAxis: XY
+        - label: tap
+          min: -0.09375, 0.397, 1
+          max: 0.03125, 0.49075, 1.25
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArt5e4d3a42e88b9c69fbdd
+          surfaceAxis: XY
+        - label: lining
+          min: -0.28125, 0.11575, 1
+          max: 0.25, 0.397, 1.065
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArtd1bb580c46b5521e6fff
+          surfaceAxis: XY
+        - label: rim
+          min: -0.3125, 0.42825, 1
+          max: -0.09375, 0.4595, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArta0f19166db9a3c6f08a1
+          surfaceAxis: XY
+        - label: rim
+          min: 0.03125, 0.42825, 1
+          max: 0.28125, 0.4595, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArtf003fd297f2fb8aa0f33
+          surfaceAxis: XY
+        - label: rim
+          min: -0.34375, 0.397, 1
+          max: -0.09375, 0.42825, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArta6143f84cb21ec3695cd
+          surfaceAxis: XY
+        - label: rim
+          min: 0.03125, 0.397, 1
+          max: 0.3125, 0.42825, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArt2153ed0aa131bbf00ce2
+          surfaceAxis: XY
+        - label: rim
+          min: -0.34375, 0.11575, 1
+          max: -0.28125, 0.397, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArtd51468b12b26db321e4e
+          surfaceAxis: XY
+        - label: rim
+          min: 0.25, 0.11575, 1
+          max: 0.3125, 0.397, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArt7000b01e6d307c2ce662
+          surfaceAxis: XY
+        - label: rim
+          min: -0.34375, 0.05325, 1
+          max: 0.3125, 0.11575, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArtda457d40c4142504fc46
+          surfaceAxis: XY
+        - label: rear bracket
+          min: -0.19, 0.4595, 1.01
+          max: -0.13, 0.522, 1.11
+          color: '#584C40'
+        - label: rear bracket
+          min: 0.13, 0.4595, 1.01
+          max: 0.19, 0.522, 1.11
+          color: '#584C40'
+      - parts:
+        - label: apron
+          min: -0.34375, 0.03825, 1.035
+          max: 0.3125, 0.05325, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArtf09e801efc3e0470d188
+          surfaceAxis: XZ
+        - label: apron
+          min: -0.3125, 0.03825, 1
+          max: 0.28125, 0.05325, 1.035
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArt8428bed374e8bb7bafe6
+          surfaceAxis: XZ
+        - label: tap
+          min: -0.0625, 0.49075, 1
+          max: 0, 0.522, 1.25
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArt7019dd838f03d209c0f3
+          surfaceAxis: XY
+        - label: tap
+          min: -0.09375, 0.397, 1
+          max: 0.03125, 0.49075, 1.25
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArt5e4d3a42e88b9c69fbdd
+          surfaceAxis: XY
+        - label: lining
+          min: -0.28125, 0.11575, 1
+          max: 0.25, 0.397, 1.065
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArtb752987cc2affad30137
+          surfaceAxis: XY
+        - label: rim
+          min: -0.3125, 0.42825, 1
+          max: -0.09375, 0.4595, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArta0f19166db9a3c6f08a1
+          surfaceAxis: XY
+        - label: rim
+          min: 0.03125, 0.42825, 1
+          max: 0.28125, 0.4595, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArtf003fd297f2fb8aa0f33
+          surfaceAxis: XY
+        - label: rim
+          min: -0.34375, 0.397, 1
+          max: -0.09375, 0.42825, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArta6143f84cb21ec3695cd
+          surfaceAxis: XY
+        - label: rim
+          min: 0.03125, 0.397, 1
+          max: 0.3125, 0.42825, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArt2153ed0aa131bbf00ce2
+          surfaceAxis: XY
+        - label: rim
+          min: -0.34375, 0.11575, 1
+          max: -0.28125, 0.397, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArtd51468b12b26db321e4e
+          surfaceAxis: XY
+        - label: rim
+          min: 0.25, 0.11575, 1
+          max: 0.3125, 0.397, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArt7000b01e6d307c2ce662
+          surfaceAxis: XY
+        - label: rim
+          min: -0.34375, 0.05325, 1
+          max: 0.3125, 0.11575, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArtda457d40c4142504fc46
+          surfaceAxis: XY
+        - label: rear bracket
+          min: -0.19, 0.4595, 1.01
+          max: -0.13, 0.522, 1.11
+          color: '#584C40'
+        - label: rear bracket
+          min: 0.13, 0.4595, 1.01
+          max: 0.19, 0.522, 1.11
+          color: '#584C40'
+      - parts:
+        - label: apron
+          min: -0.34375, 0.03825, 1.035
+          max: 0.3125, 0.05325, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArtf09e801efc3e0470d188
+          surfaceAxis: XZ
+        - label: apron
+          min: -0.3125, 0.03825, 1
+          max: 0.28125, 0.05325, 1.035
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArt8428bed374e8bb7bafe6
+          surfaceAxis: XZ
+        - label: tap
+          min: -0.0625, 0.49075, 1
+          max: 0, 0.522, 1.25
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArt7019dd838f03d209c0f3
+          surfaceAxis: XY
+        - label: tap
+          min: -0.09375, 0.397, 1
+          max: 0.03125, 0.49075, 1.25
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArt5e4d3a42e88b9c69fbdd
+          surfaceAxis: XY
+        - label: lining
+          min: -0.28125, 0.11575, 1
+          max: 0.25, 0.397, 1.065
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArt14da2677df3bbddddc0c
+          surfaceAxis: XY
+        - label: rim
+          min: -0.3125, 0.42825, 1
+          max: -0.09375, 0.4595, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArta0f19166db9a3c6f08a1
+          surfaceAxis: XY
+        - label: rim
+          min: 0.03125, 0.42825, 1
+          max: 0.28125, 0.4595, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArtf003fd297f2fb8aa0f33
+          surfaceAxis: XY
+        - label: rim
+          min: -0.34375, 0.397, 1
+          max: -0.09375, 0.42825, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArta6143f84cb21ec3695cd
+          surfaceAxis: XY
+        - label: rim
+          min: 0.03125, 0.397, 1
+          max: 0.3125, 0.42825, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArt2153ed0aa131bbf00ce2
+          surfaceAxis: XY
+        - label: rim
+          min: -0.34375, 0.11575, 1
+          max: -0.28125, 0.397, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArtd51468b12b26db321e4e
+          surfaceAxis: XY
+        - label: rim
+          min: 0.25, 0.11575, 1
+          max: 0.3125, 0.397, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArt7000b01e6d307c2ce662
+          surfaceAxis: XY
+        - label: rim
+          min: -0.34375, 0.05325, 1
+          max: 0.3125, 0.11575, 1.14
+          color: '#c1a384'
+          surface: CMU3DHunterSinkArtda457d40c4142504fc46
+          surfaceAxis: XY
+        - label: rear bracket
+          min: -0.19, 0.4595, 1.01
+          max: -0.13, 0.522, 1.11
+          color: '#584C40'
+        - label: rear bracket
+          min: 0.13, 0.4595, 1.01
+          max: 0.19, 0.522, 1.11
+          color: '#584C40'
+      delays:
+      - 2
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+  description: Saved empty sink. Inferred 1.14 rim height and .14 skirt clear adjacent tables. Depth ends at recessed
+    wall. Filled appearance uses native fallback.
+- type: cmu3DSurface
+  id: CMU3DHunterSinkArtb2be3bb171ce84d8a5b8
+  atlasIndex: 22946
+  texture: /Textures/CMU14/ThreeD/HunterSinks/CMU3DHunterSinkArtb2be3bb171ce84d8a5b8.png
+- type: cmu3DSurface
+  id: CMU3DHunterSinkArtf9377426cb929f549829
+  atlasIndex: 22947
+  texture: /Textures/CMU14/ThreeD/HunterSinks/CMU3DHunterSinkArtf9377426cb929f549829.png
+- type: cmu3DSurface
+  id: CMU3DHunterSinkArtdd404ded0b87eefe21c6
+  atlasIndex: 22948
+  texture: /Textures/CMU14/ThreeD/HunterSinks/CMU3DHunterSinkArtdd404ded0b87eefe21c6.png
+- type: cmu3DSurface
+  id: CMU3DHunterSinkArt906b898608423fd27f8e
+  atlasIndex: 22949
+  texture: /Textures/CMU14/ThreeD/HunterSinks/CMU3DHunterSinkArt906b898608423fd27f8e.png
+- type: cmu3DSurface
+  id: CMU3DHunterSinkArtbb74ced488918c00c343
+  atlasIndex: 22950
+  texture: /Textures/CMU14/ThreeD/HunterSinks/CMU3DHunterSinkArtbb74ced488918c00c343.png
+- type: cmu3DSurface
+  id: CMU3DHunterSinkArtd509ce1e7062ea59ba51
+  atlasIndex: 22951
+  texture: /Textures/CMU14/ThreeD/HunterSinks/CMU3DHunterSinkArtd509ce1e7062ea59ba51.png
+- type: cmu3DSurface
+  id: CMU3DHunterSinkArt00c417b8c8a41ce1929d
+  atlasIndex: 22952
+  texture: /Textures/CMU14/ThreeD/HunterSinks/CMU3DHunterSinkArt00c417b8c8a41ce1929d.png
+- type: cmu3DSurface
+  id: CMU3DHunterSinkArtcef33fce57fb8bc0ebba
+  atlasIndex: 22953
+  texture: /Textures/CMU14/ThreeD/HunterSinks/CMU3DHunterSinkArtcef33fce57fb8bc0ebba.png
+- type: cmu3DSurface
+  id: CMU3DHunterSinkArt9249f7e1ea41f6fee530
+  atlasIndex: 22954
+  texture: /Textures/CMU14/ThreeD/HunterSinks/CMU3DHunterSinkArt9249f7e1ea41f6fee530.png
+- type: cmu3DSurface
+  id: CMU3DHunterSinkArtfc62884331d8cf57c200
+  atlasIndex: 22955
+  texture: /Textures/CMU14/ThreeD/HunterSinks/CMU3DHunterSinkArtfc62884331d8cf57c200.png
+- type: cmu3DSurface
+  id: CMU3DHunterSinkArt4f9f3afa99607a8d723b
+  atlasIndex: 22956
+  texture: /Textures/CMU14/ThreeD/HunterSinks/CMU3DHunterSinkArt4f9f3afa99607a8d723b.png
+- type: cmu3DSurface
+  id: CMU3DHunterSinkArtb4322f9ad40ac8993cc2
+  atlasIndex: 22957
+  texture: /Textures/CMU14/ThreeD/HunterSinks/CMU3DHunterSinkArtb4322f9ad40ac8993cc2.png
+- type: cmu3DSurface
+  id: CMU3DHunterSinkArt53f9306673e2b15a01ca
+  atlasIndex: 22958
+  texture: /Textures/CMU14/ThreeD/HunterSinks/CMU3DHunterSinkArt53f9306673e2b15a01ca.png
+- type: cmu3DSurface
+  id: CMU3DHunterSinkArt61275a4c08d458a05b0d
+  atlasIndex: 22959
+  texture: /Textures/CMU14/ThreeD/HunterSinks/CMU3DHunterSinkArt61275a4c08d458a05b0d.png
+- type: cmu3DSurface
+  id: CMU3DHunterSinkArtdc819d3f175fd08d5693
+  atlasIndex: 22960
+  texture: /Textures/CMU14/ThreeD/HunterSinks/CMU3DHunterSinkArtdc819d3f175fd08d5693.png
+- type: cmu3DSurface
+  id: CMU3DHunterSinkArt4999fee947548e16304e
+  atlasIndex: 22961
+  texture: /Textures/CMU14/ThreeD/HunterSinks/CMU3DHunterSinkArt4999fee947548e16304e.png
+- type: cmu3DSurface
+  id: CMU3DHunterSinkArta15887203f93373eeb98
+  atlasIndex: 22962
+  texture: /Textures/CMU14/ThreeD/HunterSinks/CMU3DHunterSinkArta15887203f93373eeb98.png
+- type: cmu3DSurface
+  id: CMU3DHunterSinkArtf09e801efc3e0470d188
+  atlasIndex: 22963
+  texture: /Textures/CMU14/ThreeD/HunterSinks/CMU3DHunterSinkArtf09e801efc3e0470d188.png
+- type: cmu3DSurface
+  id: CMU3DHunterSinkArt8428bed374e8bb7bafe6
+  atlasIndex: 22964
+  texture: /Textures/CMU14/ThreeD/HunterSinks/CMU3DHunterSinkArt8428bed374e8bb7bafe6.png
+- type: cmu3DSurface
+  id: CMU3DHunterSinkArt7019dd838f03d209c0f3
+  atlasIndex: 22965
+  texture: /Textures/CMU14/ThreeD/HunterSinks/CMU3DHunterSinkArt7019dd838f03d209c0f3.png
+- type: cmu3DSurface
+  id: CMU3DHunterSinkArt5e4d3a42e88b9c69fbdd
+  atlasIndex: 22966
+  texture: /Textures/CMU14/ThreeD/HunterSinks/CMU3DHunterSinkArt5e4d3a42e88b9c69fbdd.png
+- type: cmu3DSurface
+  id: CMU3DHunterSinkArt95d6cb82908799680bf9
+  atlasIndex: 22967
+  texture: /Textures/CMU14/ThreeD/HunterSinks/CMU3DHunterSinkArt95d6cb82908799680bf9.png
+- type: cmu3DSurface
+  id: CMU3DHunterSinkArta0f19166db9a3c6f08a1
+  atlasIndex: 22968
+  texture: /Textures/CMU14/ThreeD/HunterSinks/CMU3DHunterSinkArta0f19166db9a3c6f08a1.png
+- type: cmu3DSurface
+  id: CMU3DHunterSinkArtf003fd297f2fb8aa0f33
+  atlasIndex: 22969
+  texture: /Textures/CMU14/ThreeD/HunterSinks/CMU3DHunterSinkArtf003fd297f2fb8aa0f33.png
+- type: cmu3DSurface
+  id: CMU3DHunterSinkArta6143f84cb21ec3695cd
+  atlasIndex: 22970
+  texture: /Textures/CMU14/ThreeD/HunterSinks/CMU3DHunterSinkArta6143f84cb21ec3695cd.png
+- type: cmu3DSurface
+  id: CMU3DHunterSinkArt2153ed0aa131bbf00ce2
+  atlasIndex: 22971
+  texture: /Textures/CMU14/ThreeD/HunterSinks/CMU3DHunterSinkArt2153ed0aa131bbf00ce2.png
+- type: cmu3DSurface
+  id: CMU3DHunterSinkArtd51468b12b26db321e4e
+  atlasIndex: 22972
+  texture: /Textures/CMU14/ThreeD/HunterSinks/CMU3DHunterSinkArtd51468b12b26db321e4e.png
+- type: cmu3DSurface
+  id: CMU3DHunterSinkArt7000b01e6d307c2ce662
+  atlasIndex: 22973
+  texture: /Textures/CMU14/ThreeD/HunterSinks/CMU3DHunterSinkArt7000b01e6d307c2ce662.png
+- type: cmu3DSurface
+  id: CMU3DHunterSinkArtda457d40c4142504fc46
+  atlasIndex: 22974
+  texture: /Textures/CMU14/ThreeD/HunterSinks/CMU3DHunterSinkArtda457d40c4142504fc46.png
+- type: cmu3DSurface
+  id: CMU3DHunterSinkArt2e2547f17039374d1c5e
+  atlasIndex: 22975
+  texture: /Textures/CMU14/ThreeD/HunterSinks/CMU3DHunterSinkArt2e2547f17039374d1c5e.png
+- type: cmu3DSurface
+  id: CMU3DHunterSinkArta722c96d8a88c834aa45
+  atlasIndex: 22976
+  texture: /Textures/CMU14/ThreeD/HunterSinks/CMU3DHunterSinkArta722c96d8a88c834aa45.png
+- type: cmu3DSurface
+  id: CMU3DHunterSinkArt4d9c1480205fd10e0fe7
+  atlasIndex: 22977
+  texture: /Textures/CMU14/ThreeD/HunterSinks/CMU3DHunterSinkArt4d9c1480205fd10e0fe7.png
+- type: cmu3DSurface
+  id: CMU3DHunterSinkArt4453d07f8b509cbb23aa
+  atlasIndex: 22978
+  texture: /Textures/CMU14/ThreeD/HunterSinks/CMU3DHunterSinkArt4453d07f8b509cbb23aa.png
+- type: cmu3DSurface
+  id: CMU3DHunterSinkArt4aa36ae38b9f0105eb95
+  atlasIndex: 22979
+  texture: /Textures/CMU14/ThreeD/HunterSinks/CMU3DHunterSinkArt4aa36ae38b9f0105eb95.png
+- type: cmu3DSurface
+  id: CMU3DHunterSinkArtd1bb580c46b5521e6fff
+  atlasIndex: 22980
+  texture: /Textures/CMU14/ThreeD/HunterSinks/CMU3DHunterSinkArtd1bb580c46b5521e6fff.png
+- type: cmu3DSurface
+  id: CMU3DHunterSinkArtb752987cc2affad30137
+  atlasIndex: 22981
+  texture: /Textures/CMU14/ThreeD/HunterSinks/CMU3DHunterSinkArtb752987cc2affad30137.png
+- type: cmu3DSurface
+  id: CMU3DHunterSinkArt14da2677df3bbddddc0c
+  atlasIndex: 22982
+  texture: /Textures/CMU14/ThreeD/HunterSinks/CMU3DHunterSinkArt14da2677df3bbddddc0c.png

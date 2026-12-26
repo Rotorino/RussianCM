@@ -249,7 +249,7 @@
   components:
   - type: Action
     itemIconStyle: NoItem
-    useDelay: 12.5
+    useDelay: 14
   - type: Sprite
     layers:
     - sprite: _RMC14/Actions/xeno_actions.rsi
@@ -600,7 +600,7 @@
   description: Sprays acid along the ground in a line, covering tiles with it. [color=red]Will coat barricades in acid![/color]
   components:
   - type: Action
-    useDelay: 8
+    useDelay: 10
   - type: ActionSharedCooldown
     id: ActionXenoSprayAcidBoiler
     ids:
@@ -615,7 +615,7 @@
   description: Sprays acid along the ground in a line, covering tiles with it. [color=red]Will coat barricades in acid![/color]
   components:
   - type: Action
-    useDelay: 8
+    useDelay: 10
 
 - type: entity
   parent: ActionXenoSprayAcidPraetorian
@@ -623,7 +623,7 @@
   name: Spray Acid (130)
   components:
   - type: Action
-    useDelay: 11
+    useDelay: 13
 
 - type: entity
   id: ActionXenoAcidBall
@@ -633,7 +633,7 @@
   components:
   - type: Action
     itemIconStyle: NoItem
-    useDelay: 16
+    useDelay: 18
   - type: Sprite
     layers:
     - sprite: _RMC14/Actions/xeno_actions.rsi
@@ -1400,7 +1400,7 @@
   components:
   - type: Action
     itemIconStyle: NoItem
-    useDelay: 5.5
+    useDelay: 6
   - type: Sprite
     layers:
     - sprite: _RMC14/Actions/xeno_actions.rsi
@@ -1640,7 +1640,7 @@
   components:
   - type: Action
     itemIconStyle: NoItem
-    useDelay: 16
+    useDelay: 18
   - type: Sprite
     layers:
     - sprite: _RMC14/Actions/xeno_actions.rsi
@@ -1658,7 +1658,7 @@
   components:
   - type: Action
     itemIconStyle: NoItem
-    useDelay: 20.5
+    useDelay: 23
   - type: Sprite
     layers:
     - sprite: _RMC14/Actions/xeno_actions.rsi
@@ -1677,7 +1677,7 @@
   components:
   - type: Action
     itemIconStyle: NoItem
-    useDelay: 14.5
+    useDelay: 16
   - type: Sprite
     layers:
     - sprite: _RMC14/Actions/xeno_actions.rsi
@@ -2009,28 +2009,6 @@
     - ActionXenoVenatorCorrosiveSpit
     - ActionXenoVenatorAcidBlob
     cooldown: 11
-
-- type: entity
-  id: ActionXenoPraetorianEnzymaticBreath
-  parent: ActionXenoBase
-  name: Enzymatic Breath (55)
-  description: Spit a short spread of acid that marks an area with corrosive pools.
-  components:
-  - type: Action
-    itemIconStyle: NoItem
-    useDelay: 9
-  - type: Sprite
-    layers:
-    - sprite: _CM13/Actions/xeno_strain_actions.rsi
-      state: venator_enzymatic_breath
-      map: ["enum.ActionVisuals.Icon"]
-  - type: TargetAction
-    repeat: true
-    range: 8
-    checkCanAccess: false
-  - type: WorldTargetAction
-    event: !type:XenoScatteredSpitActionEvent
-  - type: ActionBlockIfResting
 
 - type: entity
   id: ActionXenoPlateBash

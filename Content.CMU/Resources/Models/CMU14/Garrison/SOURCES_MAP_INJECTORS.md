@@ -1,0 +1,7 @@
+# Medical applicators
+
+CMHypospray begins with an unoccupied slot. CMHyposprayWithVial receives a stock RMCVial. RMCSharedHypospraySystem publishes slot occupancy and zero fill. GenericVisualizer changes the underlying frame. SolutionContainerVisuals keeps the emptySpriteName layer visible in white above it. The mesh uses the resulting composite, including the separate glass shape on the unoccupied sprite. A visible liquid, tint, transformed overlay or unknown container remains with the live renderer.
+
+The raised grip, head, base, neck and underside are inferred from the original projected art. On shared racks the tanks keep their upper platform and two applicators fit per lower shelf. The rearward offset of 0.075 clears the shelf front beam. The prison table corner rivets are checked independently. See injectors-placement-review.json for skipped neighbors, broad-phase envelopes, actual rack intersections, support and display offsets. The connected stock-layer test awaits the combined run.
+
+_RMC14/Objects/Medical/hypospray.rsi. CC-BY-SA-3.0. Taken from cmss13 at https://github.com/cmss13-devs/cmss13/blob/b0bca8ef7dedf94a30f456544bec6ef3aaa7ec8a/icons/obj/items/syringe.dmi,https://github.com/cmss13-devs/cmss13/blob/60ca3cddb69147cb17fcaef3b0514586292a4c55/icons/mob/humans/onmob/items_lefthand_0.dmi, https://github.com/cmss13-devs/cmss13/blob/60ca3cddb69147cb17fcaef3b0514586292a4c55/icons/mob/humans/onmob/items_righthand_0.dmi, https://github.com/cmss13-devs/cmss13/blob/ca94d2e8715b73103fa9f213be53d343359b4107/icons/obj/items/reagentfillings.dmi

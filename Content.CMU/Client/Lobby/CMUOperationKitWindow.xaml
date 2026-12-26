@@ -1,0 +1,55 @@
+<DefaultWindow xmlns="https://spacestation14.io" xmlns:ui="clr-namespace:Content.Client.CMU14.Lobby" Title="{Loc cmu-kit-title}" MinSize="860 590">
+    <BoxContainer Orientation="Vertical" Margin="11" SeparationOverride="8">
+        <BoxContainer SeparationOverride="10">
+            <Label Name="RoleTitle" Access="Public" StyleClasses="LabelHeading" FontColorOverride="#8FD9CD" HorizontalExpand="True" ClipText="True" />
+            <ui:CMUActionButton Name="Undo" Access="Public" Text="{Loc cmu-kit-undo}" />
+            <ui:CMUActionButton Name="ResetKit" Access="Public" Text="{Loc cmu-kit-reset}" />
+        </BoxContainer>
+        <RichTextLabel Text="{Loc cmu-ui-kit-guide}" MaxWidth="812" />
+        <BoxContainer VerticalExpand="True" SeparationOverride="10">
+            <ui:CMUSection MinWidth="302" MaxWidth="302">
+                <BoxContainer Orientation="Vertical" SeparationOverride="6">
+                    <Label Text="{Loc cmu-kit-slots}" StyleClasses="LabelHeading" FontColorOverride="#8FD9CD" />
+                    <ItemList Access="Public" Name="Worn" VerticalExpand="True" />
+                    <Label Text="{Loc cmu-ui-kit-extra}" FontColorOverride="#8FD9CD" />
+                    <BoxContainer SeparationOverride="5">
+                        <ui:CMUActionButton Name="Hand" Access="Public" Text="{Loc cmu-kit-hand}" HorizontalExpand="True" />
+                        <ui:CMUActionButton Name="Pack" Access="Public" Text="{Loc cmu-kit-pack}" HorizontalExpand="True" />
+                    </BoxContainer>
+                    <ItemList Name="Supplies" Access="Public" MinHeight="85" MaxHeight="106" />
+                    <BoxContainer SeparationOverride="5">
+                        <ui:CMUActionButton Access="Public" Name="RemoveItem" Text="{Loc cmu-kit-remove}" HorizontalExpand="True" />
+                        <ui:CMUActionButton Access="Public" Name="Restore" Text="{Loc cmu-kit-restore}" />
+                    </BoxContainer>
+                </BoxContainer>
+            </ui:CMUSection>
+            <ui:CMUSection HorizontalExpand="True">
+                <BoxContainer Orientation="Vertical" SeparationOverride="7">
+                    <Label Name="Target" Access="Public" StyleClasses="LabelHeading" FontColorOverride="#8FD9CD" ClipText="True" />
+                    <BoxContainer SeparationOverride="6">
+                        <LineEdit Name="Query" Access="Public" PlaceHolder="{Loc cmu-kit-search}" HorizontalExpand="True" />
+                        <ui:CMUActionButton Name="Clear" Access="Public" Text="{Loc cmu-kit-clear}" />
+                    </BoxContainer>
+                    <BoxContainer SeparationOverride="6">
+                        <OptionButton Name="Category" Access="Public" HorizontalExpand="True" />
+                        <CheckBox Name="Matching" Access="Public" Text="{Loc cmu-kit-matching}" Pressed="True" />
+                    </BoxContainer>
+                    <Label Name="Current" Access="Public" ClipText="True" FontColorOverride="#B1D0DC" />
+                    <ScrollContainer Name="Results" Access="Public" VerticalExpand="True" HScrollEnabled="False">
+                        <GridContainer Name="Tiles" Access="Public" Columns="4" HorizontalExpand="True" />
+                    </ScrollContainer>
+                    <BoxContainer SeparationOverride="5">
+                        <ui:CMUActionButton Name="Previous" Access="Public" Text="{Loc cmu-kit-prev}" />
+                        <Label Name="Page" Access="Public" HorizontalExpand="True" Align="Center" ClipText="True" />
+                        <ui:CMUActionButton Name="Next" Access="Public" Text="{Loc cmu-kit-next}" />
+                    </BoxContainer>
+                </BoxContainer>
+            </ui:CMUSection>
+        </BoxContainer>
+        <BoxContainer SeparationOverride="8">
+            <Label Access="Public" Name="Count" HorizontalExpand="True" ClipText="True" />
+            <ui:CMUActionButton Name="Cancel" Access="Public" Text="{Loc cmu-kit-cancel}" />
+            <ui:CMUActionButton Access="Public" Name="ApplyKit" Primary="True" Text="{Loc cmu-kit-apply}" MinHeight="36" />
+        </BoxContainer>
+    </BoxContainer>
+</DefaultWindow>

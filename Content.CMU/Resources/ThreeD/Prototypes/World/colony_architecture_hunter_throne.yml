@@ -1,0 +1,626 @@
+- type: cmu3DModel
+  id: CMU3DHunterThroneSeat
+  label: Hunter bone throne seat
+  status: draft
+  sourcePrototypes:
+  - CMUHunterShipPlacedCMChairNonFoldBoneThroneSouthOffset16x8
+  referencePrototype: CMUHunterShipPlacedCMChairNonFoldBoneThroneSouthOffset16x8
+  referenceRsi: CMU14/Yautja/Structures/32x32_hunter_props.rsi
+  referenceState: bone_throne
+  referenceDirection: 0
+  sourceDirections: 1
+  sourcePinnedFacing: true
+  sourceSpriteOffset: 0.5,0.25
+  groundOffset: 0.5,0.25
+  parts: &id001
+  - label: back
+    min: -0.34375, 0.06, 1.01675
+    max: 0.375, 0.18, 1.048
+    color: '#FFFFFF'
+    surface: CMU3DHunterThroneSkin62abb61f139f030255d7
+    surfaceAxis: XZ
+  - label: back
+    min: -0.3125, 0.06, 0.9855
+    max: 0.34375, 0.18, 1.01675
+    color: '#FFFFFF'
+    surface: CMU3DHunterThroneSkin934247de89bf5bd1e6e3
+    surfaceAxis: XZ
+  - label: back
+    min: -0.28125, 0.06, 0.8605
+    max: 0.3125, 0.18, 0.9855
+    color: '#FFFFFF'
+    surface: CMU3DHunterThroneSkin8065c6a7db4a836e861c
+    surfaceAxis: XZ
+  - label: back
+    min: -0.3125, 0.06, 0.82925
+    max: 0.34375, 0.18, 0.8605
+    color: '#FFFFFF'
+    surface: CMU3DHunterThroneSkinbc532fe22c7da6d9d692
+    surfaceAxis: XZ
+  - label: left arm
+    min: -0.3125, -0.22, 0.64175
+    max: -0.125, 0.18, 0.82925
+    color: '#FFFFFF'
+    surface: CMU3DHunterThroneSkin85efe4919b97fce0e582
+    surfaceAxis: XZ
+  - label: left arm
+    min: -0.34375, -0.22, 0.45425
+    max: -0.125, 0.18, 0.64175
+    color: '#FFFFFF'
+    surface: CMU3DHunterThroneSkind3397645114ff556a8b9
+    surfaceAxis: XZ
+  - label: left arm
+    min: -0.3125, -0.22, 0.26675
+    max: -0.125, 0.18, 0.45425
+    color: '#FFFFFF'
+    surface: CMU3DHunterThroneSkine2e2827d39c1278e87a1
+    surfaceAxis: XZ
+  - label: carved spine
+    min: -0.125, 0.06, 0.51675
+    max: 0.15625, 0.18, 0.82925
+    color: '#FFFFFF'
+    surface: CMU3DHunterThroneSkinc3dfd3b212e0db8ca34f
+    surfaceAxis: XZ
+  - label: seat
+    min: -0.125, -0.22, 0.26675
+    max: 0.15625, 0.18, 0.51675
+    color: '#FFFFFF'
+    surface: CMU3DHunterThroneSkinf8625b46eba63b09c35b
+    surfaceAxis: XZ
+  - label: right arm
+    min: 0.15625, -0.22, 0.64175
+    max: 0.34375, 0.18, 0.82925
+    color: '#FFFFFF'
+    surface: CMU3DHunterThroneSkin6d58f07fcb3c9c3fc3cf
+    surfaceAxis: XZ
+  - label: right arm
+    min: 0.15625, -0.22, 0.45425
+    max: 0.375, 0.18, 0.64175
+    color: '#FFFFFF'
+    surface: CMU3DHunterThroneSkine60d37722a02599c8e2d
+    surfaceAxis: XZ
+  - label: right arm
+    min: 0.15625, -0.22, 0.26675
+    max: 0.34375, 0.18, 0.45425
+    color: '#FFFFFF'
+    surface: CMU3DHunterThroneSkineab1bb3016d9565c775a
+    surfaceAxis: XZ
+  - label: plinth
+    min: -0.28125, -0.2, 0.1105
+    max: 0.3125, 0.17, 0.26675
+    color: '#FFFFFF'
+    surface: CMU3DHunterThroneSkin55772f2d08a093d7267f
+    surfaceAxis: XZ
+  - label: plinth
+    min: -0.25, -0.2, 0.07925
+    max: -0.125, 0.17, 0.1105
+    color: '#FFFFFF'
+    surface: CMU3DHunterThroneSkinb992ff26d330cb1ebb33
+    surfaceAxis: XZ
+  - label: plinth
+    min: -0.0625, -0.2, 0.07925
+    max: 0.09375, 0.17, 0.1105
+    color: '#FFFFFF'
+    surface: CMU3DHunterThroneSkin926ebaa28e0473410ba3
+    surfaceAxis: XZ
+  - label: plinth
+    min: 0.15625, -0.2, 0.07925
+    max: 0.28125, 0.17, 0.1105
+    color: '#FFFFFF'
+    surface: CMU3DHunterThroneSkin8e3d5c2773d08a79971f
+    surfaceAxis: XZ
+  - label: plinth
+    min: -0.03125, -0.2, 0.048
+    max: 0.0625, 0.17, 0.07925
+    color: '#FFFFFF'
+    surface: CMU3DHunterThroneSkin2d1f88bdae3dea70b327
+    surfaceAxis: XZ
+  spriteStates:
+    bone_throne:
+      frames:
+      - parts: *id001
+      delays:
+      - 1
+  description: Two stock profiles share a pivot. The crown rises one tile above the base. Arm, seat, plinth and
+    spine depths are inferred.
+- type: cmu3DModel
+  id: CMU3DHunterThroneCrown
+  label: Hunter bone throne crown
+  status: draft
+  sourcePrototypes:
+  - CMUHunterShipPlacedCMChairNonFoldBoneThroneTopSouthOffset16x40
+  referencePrototype: CMUHunterShipPlacedCMChairNonFoldBoneThroneTopSouthOffset16x40
+  referenceRsi: CMU14/Yautja/Structures/32x32_hunter_props.rsi
+  referenceState: bone_throne_top
+  referenceDirection: 0
+  sourceDirections: 1
+  sourcePinnedFacing: true
+  sourceSpriteOffset: 0.5,1.25
+  groundOffset: 0.5,0.25
+  parts: &id002
+  - label: spined crest
+    min: 0, 0.06, 1.70425
+    max: 0.03125, 0.18, 1.7355
+    color: '#FFFFFF'
+    surface: CMU3DHunterThroneSkin9d14c3d9a635177e6cf9
+    surfaceAxis: XZ
+  - label: spined crest
+    min: -0.03125, 0.06, 1.64175
+    max: 0.0625, 0.18, 1.70425
+    color: '#FFFFFF'
+    surface: CMU3DHunterThroneSkinf1c1596157461d2564be
+    surfaceAxis: XZ
+  - label: spined crest
+    min: -0.15625, 0.06, 1.6105
+    max: -0.125, 0.18, 1.64175
+    color: '#FFFFFF'
+    surface: CMU3DHunterThroneSkin9d14c3d9a635177e6cf9
+    surfaceAxis: XZ
+  - label: spined crest
+    min: 0.15625, 0.06, 1.6105
+    max: 0.1875, 0.18, 1.64175
+    color: '#FFFFFF'
+    surface: CMU3DHunterThroneSkin9d14c3d9a635177e6cf9
+    surfaceAxis: XZ
+  - label: spined crest
+    min: -0.375, 0.06, 1.57925
+    max: -0.34375, 0.18, 1.64175
+    color: '#FFFFFF'
+    surface: CMU3DHunterThroneSkin10cf52a6756dc0714b41
+    surfaceAxis: XZ
+  - label: spined crest
+    min: -0.1875, 0.06, 1.57925
+    max: -0.09375, 0.18, 1.6105
+    color: '#FFFFFF'
+    surface: CMU3DHunterThroneSkin2071ca0a4c01444d5813
+    surfaceAxis: XZ
+  - label: spined crest
+    min: 0.125, 0.06, 1.57925
+    max: 0.21875, 0.18, 1.6105
+    color: '#FFFFFF'
+    surface: CMU3DHunterThroneSkin6db54b792a34d9e94324
+    surfaceAxis: XZ
+  - label: spined crest
+    min: 0.375, 0.06, 1.57925
+    max: 0.40625, 0.18, 1.64175
+    color: '#FFFFFF'
+    surface: CMU3DHunterThroneSkin10cf52a6756dc0714b41
+    surfaceAxis: XZ
+  - label: spined crest
+    min: -0.375, 0.06, 1.548
+    max: -0.3125, 0.18, 1.57925
+    color: '#FFFFFF'
+    surface: CMU3DHunterThroneSkinf5de9ccba123d3eed861
+    surfaceAxis: XZ
+  - label: spined crest
+    min: -0.21875, 0.06, 1.548
+    max: -0.125, 0.18, 1.57925
+    color: '#FFFFFF'
+    surface: CMU3DHunterThroneSkin72c1356f75650d878c3c
+    surfaceAxis: XZ
+  - label: spined crest
+    min: -0.0625, 0.06, 1.548
+    max: 0.09375, 0.18, 1.64175
+    color: '#FFFFFF'
+    surface: CMU3DHunterThroneSkin4a61ba593d54f510f3db
+    surfaceAxis: XZ
+  - label: spined crest
+    min: 0.15625, 0.06, 1.548
+    max: 0.25, 0.18, 1.57925
+    color: '#FFFFFF'
+    surface: CMU3DHunterThroneSkin17afc70454fba6da2dd9
+    surfaceAxis: XZ
+  - label: spined crest
+    min: 0.34375, 0.06, 1.548
+    max: 0.40625, 0.18, 1.57925
+    color: '#FFFFFF'
+    surface: CMU3DHunterThroneSkin9151a9e11593f7393411
+    surfaceAxis: XZ
+  - label: spined crest
+    min: -0.34375, 0.06, 1.51675
+    max: -0.28125, 0.18, 1.548
+    color: '#FFFFFF'
+    surface: CMU3DHunterThroneSkin21e98a785570b2f47fce
+    surfaceAxis: XZ
+  - label: spined crest
+    min: -0.25, 0.06, 1.51675
+    max: -0.125, 0.18, 1.548
+    color: '#FFFFFF'
+    surface: CMU3DHunterThroneSkin8546dfb00168b290c533
+    surfaceAxis: XZ
+  - label: spined crest
+    min: 0.15625, 0.06, 1.51675
+    max: 0.28125, 0.18, 1.548
+    color: '#FFFFFF'
+    surface: CMU3DHunterThroneSkin4fab5b2abada2581381d
+    surfaceAxis: XZ
+  - label: spined crest
+    min: 0.3125, 0.06, 1.51675
+    max: 0.375, 0.18, 1.548
+    color: '#FFFFFF'
+    surface: CMU3DHunterThroneSkinb7cc1b03409942d5294d
+    surfaceAxis: XZ
+  - label: spined crest
+    min: -0.34375, 0.06, 1.4855
+    max: -0.125, 0.18, 1.51675
+    color: '#FFFFFF'
+    surface: CMU3DHunterThroneSkinca4c74d13d4ff98cdfe4
+    surfaceAxis: XZ
+  - label: spined crest
+    min: -0.03125, 0.06, 1.4855
+    max: 0.0625, 0.18, 1.548
+    color: '#FFFFFF'
+    surface: CMU3DHunterThroneSkinc3ceb71ce4fe7f8423ec
+    surfaceAxis: XZ
+  - label: spined crest
+    min: 0.15625, 0.06, 1.4855
+    max: 0.375, 0.18, 1.51675
+    color: '#FFFFFF'
+    surface: CMU3DHunterThroneSkin7373fb8f81db04ec6b92
+    surfaceAxis: XZ
+  - label: spined crest
+    min: -0.40625, 0.06, 1.45425
+    max: -0.375, 0.18, 1.4855
+    color: '#FFFFFF'
+    surface: CMU3DHunterThroneSkin68b1feb1f05b7ff4a005
+    surfaceAxis: XZ
+  - label: spined crest
+    min: -0.3125, 0.06, 1.45425
+    max: -0.09375, 0.18, 1.4855
+    color: '#FFFFFF'
+    surface: CMU3DHunterThroneSkinec194b928a94a24c104a
+    surfaceAxis: XZ
+  - label: spined crest
+    min: -0.0625, 0.06, 1.45425
+    max: 0.09375, 0.18, 1.4855
+    color: '#FFFFFF'
+    surface: CMU3DHunterThroneSkin00dc19c12df715dde340
+    surfaceAxis: XZ
+  - label: spined crest
+    min: 0.125, 0.06, 1.45425
+    max: 0.34375, 0.18, 1.4855
+    color: '#FFFFFF'
+    surface: CMU3DHunterThroneSkinc1a7edeb33bd78129c1d
+    surfaceAxis: XZ
+  - label: spined crest
+    min: 0.40625, 0.06, 1.45425
+    max: 0.4375, 0.18, 1.4855
+    color: '#FFFFFF'
+    surface: CMU3DHunterThroneSkin68b1feb1f05b7ff4a005
+    surfaceAxis: XZ
+  - label: spined crest
+    min: -0.40625, 0.06, 1.423
+    max: -0.34375, 0.18, 1.45425
+    color: '#FFFFFF'
+    surface: CMU3DHunterThroneSkina63aaf567e3b0d5e1ca8
+    surfaceAxis: XZ
+  - label: spined crest
+    min: -0.3125, 0.06, 1.423
+    max: 0.34375, 0.18, 1.45425
+    color: '#FFFFFF'
+    surface: CMU3DHunterThroneSkinaa86951f1b174c75f884
+    surfaceAxis: XZ
+  - label: spined crest
+    min: 0.375, 0.06, 1.423
+    max: 0.4375, 0.18, 1.45425
+    color: '#FFFFFF'
+    surface: CMU3DHunterThroneSkin1c89dbec43acd0b106b2
+    surfaceAxis: XZ
+  - label: spined crest
+    min: -0.40625, 0.06, 1.39175
+    max: 0.4375, 0.18, 1.423
+    color: '#FFFFFF'
+    surface: CMU3DHunterThroneSkin49f0381171b3dfe564da
+    surfaceAxis: XZ
+  - label: spined crest
+    min: -0.375, 0.06, 1.3605
+    max: 0.40625, 0.18, 1.39175
+    color: '#FFFFFF'
+    surface: CMU3DHunterThroneSkin70ca3f57751065a2ff66
+    surfaceAxis: XZ
+  - label: spined crest
+    min: -0.4375, 0.06, 1.32925
+    max: -0.40625, 0.18, 1.3605
+    color: '#FFFFFF'
+    surface: CMU3DHunterThroneSkin68b1feb1f05b7ff4a005
+    surfaceAxis: XZ
+  - label: spined crest
+    min: -0.34375, 0.06, 1.32925
+    max: 0.375, 0.18, 1.3605
+    color: '#FFFFFF'
+    surface: CMU3DHunterThroneSkin9b9686d462f790289971
+    surfaceAxis: XZ
+  - label: spined crest
+    min: 0.4375, 0.06, 1.32925
+    max: 0.46875, 0.18, 1.3605
+    color: '#FFFFFF'
+    surface: CMU3DHunterThroneSkin68b1feb1f05b7ff4a005
+    surfaceAxis: XZ
+  - label: spined crest
+    min: -0.4375, 0.06, 1.298
+    max: -0.375, 0.18, 1.32925
+    color: '#FFFFFF'
+    surface: CMU3DHunterThroneSkina63aaf567e3b0d5e1ca8
+    surfaceAxis: XZ
+  - label: spined crest
+    min: -0.3125, 0.06, 1.298
+    max: 0.34375, 0.18, 1.32925
+    color: '#FFFFFF'
+    surface: CMU3DHunterThroneSkince6a1f0358d82cd5c0da
+    surfaceAxis: XZ
+  - label: spined crest
+    min: 0.40625, 0.06, 1.298
+    max: 0.46875, 0.18, 1.32925
+    color: '#FFFFFF'
+    surface: CMU3DHunterThroneSkin1c89dbec43acd0b106b2
+    surfaceAxis: XZ
+  - label: spined crest
+    min: -0.4375, 0.06, 1.26675
+    max: -0.34375, 0.18, 1.298
+    color: '#FFFFFF'
+    surface: CMU3DHunterThroneSkin2e29dfb0f7bb1714b278
+    surfaceAxis: XZ
+  - label: spined crest
+    min: 0.375, 0.06, 1.26675
+    max: 0.46875, 0.18, 1.298
+    color: '#FFFFFF'
+    surface: CMU3DHunterThroneSkinc7cc6342aeb66ee7d039
+    surfaceAxis: XZ
+  - label: spined crest
+    min: -0.40625, 0.06, 1.2355
+    max: -0.3125, 0.18, 1.26675
+    color: '#FFFFFF'
+    surface: CMU3DHunterThroneSkin2e29dfb0f7bb1714b278
+    surfaceAxis: XZ
+  - label: spined crest
+    min: -0.28125, 0.06, 1.2355
+    max: 0.3125, 0.18, 1.298
+    color: '#FFFFFF'
+    surface: CMU3DHunterThroneSkin3afd618509825794598d
+    surfaceAxis: XZ
+  - label: spined crest
+    min: 0.34375, 0.06, 1.2355
+    max: 0.4375, 0.18, 1.26675
+    color: '#FFFFFF'
+    surface: CMU3DHunterThroneSkinc7cc6342aeb66ee7d039
+    surfaceAxis: XZ
+  - label: spined crest
+    min: -0.375, 0.06, 1.20425
+    max: 0.40625, 0.18, 1.2355
+    color: '#FFFFFF'
+    surface: CMU3DHunterThroneSkin8113fc16a842b878755b
+    surfaceAxis: XZ
+  - label: spined crest
+    min: -0.34375, 0.06, 1.173
+    max: 0.375, 0.18, 1.20425
+    color: '#FFFFFF'
+    surface: CMU3DHunterThroneSkin09dd60331ab3ba51af1f
+    surfaceAxis: XZ
+  - label: spined crest
+    min: -0.3125, 0.06, 1.14175
+    max: 0.34375, 0.18, 1.173
+    color: '#FFFFFF'
+    surface: CMU3DHunterThroneSkind6c8b76de5712801d688
+    surfaceAxis: XZ
+  - label: spined crest
+    min: -0.34375, 0.06, 1.048
+    max: 0.375, 0.18, 1.14175
+    color: '#FFFFFF'
+    surface: CMU3DHunterThroneSkin01704d4ed69a163fee46
+    surfaceAxis: XZ
+  spriteStates:
+    bone_throne_top:
+      frames:
+      - parts: *id002
+      delays:
+      - 1
+  description: Two stock profiles share a pivot. The crown rises one tile above the base. Arm, seat, plinth and
+    spine depths are inferred.
+- type: cmu3DSurface
+  id: CMU3DHunterThroneSkin62abb61f139f030255d7
+  atlasIndex: 9966
+  texture: /Textures/CMU14/ThreeD/HunterThrone/CMU3DHunterThroneSkin62abb61f139f030255d7.png
+- type: cmu3DSurface
+  id: CMU3DHunterThroneSkin934247de89bf5bd1e6e3
+  atlasIndex: 9967
+  texture: /Textures/CMU14/ThreeD/HunterThrone/CMU3DHunterThroneSkin934247de89bf5bd1e6e3.png
+- type: cmu3DSurface
+  id: CMU3DHunterThroneSkin8065c6a7db4a836e861c
+  atlasIndex: 9968
+  texture: /Textures/CMU14/ThreeD/HunterThrone/CMU3DHunterThroneSkin8065c6a7db4a836e861c.png
+- type: cmu3DSurface
+  id: CMU3DHunterThroneSkinbc532fe22c7da6d9d692
+  atlasIndex: 9969
+  texture: /Textures/CMU14/ThreeD/HunterThrone/CMU3DHunterThroneSkinbc532fe22c7da6d9d692.png
+- type: cmu3DSurface
+  id: CMU3DHunterThroneSkin85efe4919b97fce0e582
+  atlasIndex: 9970
+  texture: /Textures/CMU14/ThreeD/HunterThrone/CMU3DHunterThroneSkin85efe4919b97fce0e582.png
+- type: cmu3DSurface
+  id: CMU3DHunterThroneSkind3397645114ff556a8b9
+  atlasIndex: 9971
+  texture: /Textures/CMU14/ThreeD/HunterThrone/CMU3DHunterThroneSkind3397645114ff556a8b9.png
+- type: cmu3DSurface
+  id: CMU3DHunterThroneSkine2e2827d39c1278e87a1
+  atlasIndex: 9972
+  texture: /Textures/CMU14/ThreeD/HunterThrone/CMU3DHunterThroneSkine2e2827d39c1278e87a1.png
+- type: cmu3DSurface
+  id: CMU3DHunterThroneSkinc3dfd3b212e0db8ca34f
+  atlasIndex: 9973
+  texture: /Textures/CMU14/ThreeD/HunterThrone/CMU3DHunterThroneSkinc3dfd3b212e0db8ca34f.png
+- type: cmu3DSurface
+  id: CMU3DHunterThroneSkinf8625b46eba63b09c35b
+  atlasIndex: 9974
+  texture: /Textures/CMU14/ThreeD/HunterThrone/CMU3DHunterThroneSkinf8625b46eba63b09c35b.png
+- type: cmu3DSurface
+  id: CMU3DHunterThroneSkin6d58f07fcb3c9c3fc3cf
+  atlasIndex: 9975
+  texture: /Textures/CMU14/ThreeD/HunterThrone/CMU3DHunterThroneSkin6d58f07fcb3c9c3fc3cf.png
+- type: cmu3DSurface
+  id: CMU3DHunterThroneSkine60d37722a02599c8e2d
+  atlasIndex: 9976
+  texture: /Textures/CMU14/ThreeD/HunterThrone/CMU3DHunterThroneSkine60d37722a02599c8e2d.png
+- type: cmu3DSurface
+  id: CMU3DHunterThroneSkineab1bb3016d9565c775a
+  atlasIndex: 9977
+  texture: /Textures/CMU14/ThreeD/HunterThrone/CMU3DHunterThroneSkineab1bb3016d9565c775a.png
+- type: cmu3DSurface
+  id: CMU3DHunterThroneSkin55772f2d08a093d7267f
+  atlasIndex: 9978
+  texture: /Textures/CMU14/ThreeD/HunterThrone/CMU3DHunterThroneSkin55772f2d08a093d7267f.png
+- type: cmu3DSurface
+  id: CMU3DHunterThroneSkinb992ff26d330cb1ebb33
+  atlasIndex: 9979
+  texture: /Textures/CMU14/ThreeD/HunterThrone/CMU3DHunterThroneSkinb992ff26d330cb1ebb33.png
+- type: cmu3DSurface
+  id: CMU3DHunterThroneSkin926ebaa28e0473410ba3
+  atlasIndex: 9980
+  texture: /Textures/CMU14/ThreeD/HunterThrone/CMU3DHunterThroneSkin926ebaa28e0473410ba3.png
+- type: cmu3DSurface
+  id: CMU3DHunterThroneSkin8e3d5c2773d08a79971f
+  atlasIndex: 9981
+  texture: /Textures/CMU14/ThreeD/HunterThrone/CMU3DHunterThroneSkin8e3d5c2773d08a79971f.png
+- type: cmu3DSurface
+  id: CMU3DHunterThroneSkin2d1f88bdae3dea70b327
+  atlasIndex: 9982
+  texture: /Textures/CMU14/ThreeD/HunterThrone/CMU3DHunterThroneSkin2d1f88bdae3dea70b327.png
+- type: cmu3DSurface
+  id: CMU3DHunterThroneSkin9d14c3d9a635177e6cf9
+  atlasIndex: 9983
+  texture: /Textures/CMU14/ThreeD/HunterThrone/CMU3DHunterThroneSkin9d14c3d9a635177e6cf9.png
+- type: cmu3DSurface
+  id: CMU3DHunterThroneSkinf1c1596157461d2564be
+  atlasIndex: 9984
+  texture: /Textures/CMU14/ThreeD/HunterThrone/CMU3DHunterThroneSkinf1c1596157461d2564be.png
+- type: cmu3DSurface
+  id: CMU3DHunterThroneSkin10cf52a6756dc0714b41
+  atlasIndex: 9985
+  texture: /Textures/CMU14/ThreeD/HunterThrone/CMU3DHunterThroneSkin10cf52a6756dc0714b41.png
+- type: cmu3DSurface
+  id: CMU3DHunterThroneSkin2071ca0a4c01444d5813
+  atlasIndex: 9986
+  texture: /Textures/CMU14/ThreeD/HunterThrone/CMU3DHunterThroneSkin2071ca0a4c01444d5813.png
+- type: cmu3DSurface
+  id: CMU3DHunterThroneSkin6db54b792a34d9e94324
+  atlasIndex: 9987
+  texture: /Textures/CMU14/ThreeD/HunterThrone/CMU3DHunterThroneSkin6db54b792a34d9e94324.png
+- type: cmu3DSurface
+  id: CMU3DHunterThroneSkinf5de9ccba123d3eed861
+  atlasIndex: 9988
+  texture: /Textures/CMU14/ThreeD/HunterThrone/CMU3DHunterThroneSkinf5de9ccba123d3eed861.png
+- type: cmu3DSurface
+  id: CMU3DHunterThroneSkin72c1356f75650d878c3c
+  atlasIndex: 9989
+  texture: /Textures/CMU14/ThreeD/HunterThrone/CMU3DHunterThroneSkin72c1356f75650d878c3c.png
+- type: cmu3DSurface
+  id: CMU3DHunterThroneSkin4a61ba593d54f510f3db
+  atlasIndex: 9990
+  texture: /Textures/CMU14/ThreeD/HunterThrone/CMU3DHunterThroneSkin4a61ba593d54f510f3db.png
+- type: cmu3DSurface
+  id: CMU3DHunterThroneSkin17afc70454fba6da2dd9
+  atlasIndex: 9991
+  texture: /Textures/CMU14/ThreeD/HunterThrone/CMU3DHunterThroneSkin17afc70454fba6da2dd9.png
+- type: cmu3DSurface
+  id: CMU3DHunterThroneSkin9151a9e11593f7393411
+  atlasIndex: 9992
+  texture: /Textures/CMU14/ThreeD/HunterThrone/CMU3DHunterThroneSkin9151a9e11593f7393411.png
+- type: cmu3DSurface
+  id: CMU3DHunterThroneSkin21e98a785570b2f47fce
+  atlasIndex: 9993
+  texture: /Textures/CMU14/ThreeD/HunterThrone/CMU3DHunterThroneSkin21e98a785570b2f47fce.png
+- type: cmu3DSurface
+  id: CMU3DHunterThroneSkin8546dfb00168b290c533
+  atlasIndex: 9994
+  texture: /Textures/CMU14/ThreeD/HunterThrone/CMU3DHunterThroneSkin8546dfb00168b290c533.png
+- type: cmu3DSurface
+  id: CMU3DHunterThroneSkin4fab5b2abada2581381d
+  atlasIndex: 9995
+  texture: /Textures/CMU14/ThreeD/HunterThrone/CMU3DHunterThroneSkin4fab5b2abada2581381d.png
+- type: cmu3DSurface
+  id: CMU3DHunterThroneSkinb7cc1b03409942d5294d
+  atlasIndex: 9996
+  texture: /Textures/CMU14/ThreeD/HunterThrone/CMU3DHunterThroneSkinb7cc1b03409942d5294d.png
+- type: cmu3DSurface
+  id: CMU3DHunterThroneSkinca4c74d13d4ff98cdfe4
+  atlasIndex: 9997
+  texture: /Textures/CMU14/ThreeD/HunterThrone/CMU3DHunterThroneSkinca4c74d13d4ff98cdfe4.png
+- type: cmu3DSurface
+  id: CMU3DHunterThroneSkinc3ceb71ce4fe7f8423ec
+  atlasIndex: 9998
+  texture: /Textures/CMU14/ThreeD/HunterThrone/CMU3DHunterThroneSkinc3ceb71ce4fe7f8423ec.png
+- type: cmu3DSurface
+  id: CMU3DHunterThroneSkin7373fb8f81db04ec6b92
+  atlasIndex: 9999
+  texture: /Textures/CMU14/ThreeD/HunterThrone/CMU3DHunterThroneSkin7373fb8f81db04ec6b92.png
+- type: cmu3DSurface
+  id: CMU3DHunterThroneSkin68b1feb1f05b7ff4a005
+  atlasIndex: 10218
+  texture: /Textures/CMU14/ThreeD/HunterThrone/CMU3DHunterThroneSkin68b1feb1f05b7ff4a005.png
+- type: cmu3DSurface
+  id: CMU3DHunterThroneSkinec194b928a94a24c104a
+  atlasIndex: 10219
+  texture: /Textures/CMU14/ThreeD/HunterThrone/CMU3DHunterThroneSkinec194b928a94a24c104a.png
+- type: cmu3DSurface
+  id: CMU3DHunterThroneSkin00dc19c12df715dde340
+  atlasIndex: 10220
+  texture: /Textures/CMU14/ThreeD/HunterThrone/CMU3DHunterThroneSkin00dc19c12df715dde340.png
+- type: cmu3DSurface
+  id: CMU3DHunterThroneSkinc1a7edeb33bd78129c1d
+  atlasIndex: 10221
+  texture: /Textures/CMU14/ThreeD/HunterThrone/CMU3DHunterThroneSkinc1a7edeb33bd78129c1d.png
+- type: cmu3DSurface
+  id: CMU3DHunterThroneSkina63aaf567e3b0d5e1ca8
+  atlasIndex: 10222
+  texture: /Textures/CMU14/ThreeD/HunterThrone/CMU3DHunterThroneSkina63aaf567e3b0d5e1ca8.png
+- type: cmu3DSurface
+  id: CMU3DHunterThroneSkinaa86951f1b174c75f884
+  atlasIndex: 10223
+  texture: /Textures/CMU14/ThreeD/HunterThrone/CMU3DHunterThroneSkinaa86951f1b174c75f884.png
+- type: cmu3DSurface
+  id: CMU3DHunterThroneSkin1c89dbec43acd0b106b2
+  atlasIndex: 10224
+  texture: /Textures/CMU14/ThreeD/HunterThrone/CMU3DHunterThroneSkin1c89dbec43acd0b106b2.png
+- type: cmu3DSurface
+  id: CMU3DHunterThroneSkin49f0381171b3dfe564da
+  atlasIndex: 10225
+  texture: /Textures/CMU14/ThreeD/HunterThrone/CMU3DHunterThroneSkin49f0381171b3dfe564da.png
+- type: cmu3DSurface
+  id: CMU3DHunterThroneSkin70ca3f57751065a2ff66
+  atlasIndex: 10226
+  texture: /Textures/CMU14/ThreeD/HunterThrone/CMU3DHunterThroneSkin70ca3f57751065a2ff66.png
+- type: cmu3DSurface
+  id: CMU3DHunterThroneSkin9b9686d462f790289971
+  atlasIndex: 10227
+  texture: /Textures/CMU14/ThreeD/HunterThrone/CMU3DHunterThroneSkin9b9686d462f790289971.png
+- type: cmu3DSurface
+  id: CMU3DHunterThroneSkince6a1f0358d82cd5c0da
+  atlasIndex: 10228
+  texture: /Textures/CMU14/ThreeD/HunterThrone/CMU3DHunterThroneSkince6a1f0358d82cd5c0da.png
+- type: cmu3DSurface
+  id: CMU3DHunterThroneSkin2e29dfb0f7bb1714b278
+  atlasIndex: 10229
+  texture: /Textures/CMU14/ThreeD/HunterThrone/CMU3DHunterThroneSkin2e29dfb0f7bb1714b278.png
+- type: cmu3DSurface
+  id: CMU3DHunterThroneSkinc7cc6342aeb66ee7d039
+  atlasIndex: 10230
+  texture: /Textures/CMU14/ThreeD/HunterThrone/CMU3DHunterThroneSkinc7cc6342aeb66ee7d039.png
+- type: cmu3DSurface
+  id: CMU3DHunterThroneSkin3afd618509825794598d
+  atlasIndex: 10231
+  texture: /Textures/CMU14/ThreeD/HunterThrone/CMU3DHunterThroneSkin3afd618509825794598d.png
+- type: cmu3DSurface
+  id: CMU3DHunterThroneSkin8113fc16a842b878755b
+  atlasIndex: 10232
+  texture: /Textures/CMU14/ThreeD/HunterThrone/CMU3DHunterThroneSkin8113fc16a842b878755b.png
+- type: cmu3DSurface
+  id: CMU3DHunterThroneSkin09dd60331ab3ba51af1f
+  atlasIndex: 10233
+  texture: /Textures/CMU14/ThreeD/HunterThrone/CMU3DHunterThroneSkin09dd60331ab3ba51af1f.png
+- type: cmu3DSurface
+  id: CMU3DHunterThroneSkind6c8b76de5712801d688
+  atlasIndex: 10234
+  texture: /Textures/CMU14/ThreeD/HunterThrone/CMU3DHunterThroneSkind6c8b76de5712801d688.png
+- type: cmu3DSurface
+  id: CMU3DHunterThroneSkin01704d4ed69a163fee46
+  atlasIndex: 10235
+  texture: /Textures/CMU14/ThreeD/HunterThrone/CMU3DHunterThroneSkin01704d4ed69a163fee46.png

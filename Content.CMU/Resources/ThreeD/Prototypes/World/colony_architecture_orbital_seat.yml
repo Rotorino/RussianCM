@@ -1,0 +1,693 @@
+- type: cmu3DModel
+  id: CMU3DOrbitalSeatSouth
+  label: Orbital-console seat
+  status: draft
+  referencePrototype: RMCOrbitalCannonChair
+  sourcePrototypes:
+  - RMCOrbitalCannonChair
+  referenceRsi: _RMC14/Structures/objects.rsi
+  referenceState: ob_chair
+  referenceDirection: 0
+  sourceDirections: 4
+  placement: surface
+  directionalModels: &id002
+  - CMU3DOrbitalSeatSouth
+  - CMU3DOrbitalSeatNorth
+  - CMU3DOrbitalSeatEast
+  - CMU3DOrbitalSeatWest
+  useEntityRotation: true
+  yawOffset: 0
+  sourceSpriteOffset: 0, 0
+  parts: &id001
+  - label: carved back
+    min: 0.3125, -0.22, 0.65625
+    max: 0.375, 0.22, 0.6875
+    color: '#FFFFFF'
+    surface: CMU3DOrbitalSeatArt9ff63c6c45b5f11a4301
+    surfaceAxis: XZ
+  - label: carved back
+    min: 0.28125, -0.22, 0.625
+    max: 0.40625, 0.22, 0.65625
+    color: '#FFFFFF'
+    surface: CMU3DOrbitalSeatArt474b0c412bfc9bb9e043
+    surfaceAxis: XZ
+  - label: carved back
+    min: 0.28125, -0.22, 0.59375
+    max: 0.4375, 0.22, 0.625
+    color: '#FFFFFF'
+    surface: CMU3DOrbitalSeatArt9ee131ed82b91025a40c
+    surfaceAxis: XZ
+  - label: carved back
+    min: -0.15625, -0.22, 0.5
+    max: -0.03125, 0.22, 0.53125
+    color: '#FFFFFF'
+    surface: CMU3DOrbitalSeatArt7f4db765330c94575876
+    surfaceAxis: XZ
+  - label: carved back
+    min: 0.25, -0.22, 0.5
+    max: 0.4375, 0.22, 0.59375
+    color: '#FFFFFF'
+    surface: CMU3DOrbitalSeatArt9adb7cb5e7f48824d26c
+    surfaceAxis: XZ
+  - label: carved back
+    min: -0.15625, -0.22, 0.46875
+    max: 0.4375, 0.22, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DOrbitalSeatArt1f390262ed4686ef3ecf
+    surfaceAxis: XZ
+  - label: arms
+    min: -0.125, -0.21, 0.40625
+    max: 0.4375, 0.24, 0.46875
+    color: '#FFFFFF'
+    surface: CMU3DOrbitalSeatArt5b4bb38a95333489f223
+    surfaceAxis: XZ
+  - label: arms
+    min: -0.125, -0.21, 0.375
+    max: -0.09375, 0.24, 0.40625
+    color: '#FFFFFF'
+    surface: CMU3DOrbitalSeatArt8692814e280c6f6a52cb
+    surfaceAxis: XZ
+  - label: arms
+    min: -0.0625, -0.21, 0.375
+    max: 0.4375, 0.24, 0.40625
+    color: '#FFFFFF'
+    surface: CMU3DOrbitalSeatArt157bade0d8078f3d780a
+    surfaceAxis: XZ
+  - label: arms
+    min: 0.09375, -0.21, 0.34375
+    max: 0.4375, 0.24, 0.375
+    color: '#FFFFFF'
+    surface: CMU3DOrbitalSeatArt6ee55c5aa94de93cb138
+    surfaceAxis: XZ
+  - label: seat
+    min: -0.0625, -0.26, 0.3125
+    max: 0.4375, 0.25, 0.34375
+    color: '#FFFFFF'
+    surface: CMU3DOrbitalSeatArtb7ad121c0da9c9d8ebb5
+    surfaceAxis: XZ
+  - label: seat
+    min: -0.09375, -0.26, 0.28125
+    max: 0.40625, 0.25, 0.3125
+    color: '#FFFFFF'
+    surface: CMU3DOrbitalSeatArtfd300ae5e9bb5326e592
+    surfaceAxis: XZ
+  - label: seat
+    min: -0.09375, -0.26, 0.25
+    max: 0.375, 0.25, 0.28125
+    color: '#FFFFFF'
+    surface: CMU3DOrbitalSeatArt48350ca6457de321570f
+    surfaceAxis: XZ
+  - label: seat
+    min: -0.15625, -0.26, 0.21875
+    max: 0.34375, 0.25, 0.25
+    color: '#FFFFFF'
+    surface: CMU3DOrbitalSeatArt8f6d6170b62627a5020a
+    surfaceAxis: XZ
+  - label: seat
+    min: -0.15625, -0.26, 0.1875
+    max: 0.3125, 0.25, 0.21875
+    color: '#FFFFFF'
+    surface: CMU3DOrbitalSeatArtbd76e396eae7a6c5a149
+    surfaceAxis: XZ
+  - label: lower frame
+    min: -0.125, -0.18, 0.15625
+    max: 0.3125, 0.18, 0.1875
+    color: '#FFFFFF'
+    surface: CMU3DOrbitalSeatArt8ea173c0b6e5b4f9ddcb
+    surfaceAxis: XZ
+  - label: lower frame
+    min: -0.09375, -0.18, 0.0625
+    max: 0.28125, 0.18, 0.15625
+    color: '#FFFFFF'
+    surface: CMU3DOrbitalSeatArtd444045ed2c97552cc53
+    surfaceAxis: XZ
+  - label: lower frame
+    min: -0.09375, -0.18, 0.03125
+    max: 0.25, 0.18, 0.0625
+    color: '#FFFFFF'
+    surface: CMU3DOrbitalSeatArt34fbb4221ea1d08cb56b
+    surfaceAxis: XZ
+  - label: lower frame
+    min: -0.09375, -0.18, 0
+    max: 0, 0.18, 0.03125
+    color: '#FFFFFF'
+    surface: CMU3DOrbitalSeatArt546ba126087051a1ab34
+    surfaceAxis: XZ
+  spriteStates:
+    ob_chair:
+      frames:
+      - parts: *id001
+      delays:
+      - 1
+  description: The stock side profile locates the console seat and back. The upholstered and frame depths are inferred.
+- type: cmu3DModel
+  id: CMU3DOrbitalSeatNorth
+  label: Orbital-console seat
+  status: draft
+  referencePrototype: RMCOrbitalCannonChair
+  sourcePrototypes: []
+  referenceRsi: _RMC14/Structures/objects.rsi
+  referenceState: ob_chair
+  referenceDirection: 1
+  sourceDirections: 4
+  placement: surface
+  directionalModels: *id002
+  useEntityRotation: true
+  yawOffset: -180
+  sourceSpriteOffset: 0, 0
+  parts: &id003
+  - label: carved back
+    min: -0.375, -0.22, 0.65625
+    max: -0.3125, 0.22, 0.6875
+    color: '#FFFFFF'
+    surface: CMU3DOrbitalSeatArt9ff63c6c45b5f11a4301
+    surfaceAxis: XZ
+  - label: carved back
+    min: -0.40625, -0.22, 0.625
+    max: -0.28125, 0.22, 0.65625
+    color: '#FFFFFF'
+    surface: CMU3DOrbitalSeatArt474b0c412bfc9bb9e043
+    surfaceAxis: XZ
+  - label: carved back
+    min: -0.4375, -0.22, 0.59375
+    max: -0.28125, 0.22, 0.625
+    color: '#FFFFFF'
+    surface: CMU3DOrbitalSeatArt87ba89ac6cddb277a3e5
+    surfaceAxis: XZ
+  - label: carved back
+    min: -0.4375, -0.22, 0.5
+    max: -0.25, 0.22, 0.59375
+    color: '#FFFFFF'
+    surface: CMU3DOrbitalSeatArt3e698d14130c75fdb99a
+    surfaceAxis: XZ
+  - label: carved back
+    min: 0.03125, -0.22, 0.5
+    max: 0.15625, 0.22, 0.53125
+    color: '#FFFFFF'
+    surface: CMU3DOrbitalSeatArt855176f01e233e38a1e0
+    surfaceAxis: XZ
+  - label: carved back
+    min: -0.4375, -0.22, 0.46875
+    max: 0.15625, 0.22, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DOrbitalSeatArt7d1db66e6cd4f87c2560
+    surfaceAxis: XZ
+  - label: arms
+    min: -0.4375, -0.21, 0.40625
+    max: 0.125, 0.24, 0.46875
+    color: '#FFFFFF'
+    surface: CMU3DOrbitalSeatArt38a1824cd858d33deeb8
+    surfaceAxis: XZ
+  - label: arms
+    min: -0.4375, -0.21, 0.375
+    max: 0.0625, 0.24, 0.40625
+    color: '#FFFFFF'
+    surface: CMU3DOrbitalSeatArt531ab0c9a7b03e8460d2
+    surfaceAxis: XZ
+  - label: arms
+    min: 0.09375, -0.21, 0.375
+    max: 0.125, 0.24, 0.40625
+    color: '#FFFFFF'
+    surface: CMU3DOrbitalSeatArt8692814e280c6f6a52cb
+    surfaceAxis: XZ
+  - label: arms
+    min: -0.4375, -0.21, 0.34375
+    max: -0.09375, 0.24, 0.375
+    color: '#FFFFFF'
+    surface: CMU3DOrbitalSeatArt630fc56d041965519752
+    surfaceAxis: XZ
+  - label: seat
+    min: -0.4375, -0.26, 0.3125
+    max: 0.0625, 0.25, 0.34375
+    color: '#FFFFFF'
+    surface: CMU3DOrbitalSeatArtf78ab9bbb05060cc2a89
+    surfaceAxis: XZ
+  - label: seat
+    min: -0.40625, -0.26, 0.28125
+    max: 0.09375, 0.25, 0.3125
+    color: '#FFFFFF'
+    surface: CMU3DOrbitalSeatArt6a948be3918379ea6fbb
+    surfaceAxis: XZ
+  - label: seat
+    min: -0.375, -0.26, 0.25
+    max: 0.09375, 0.25, 0.28125
+    color: '#FFFFFF'
+    surface: CMU3DOrbitalSeatArte740ff9e249fdc0419ab
+    surfaceAxis: XZ
+  - label: seat
+    min: -0.34375, -0.26, 0.21875
+    max: 0.15625, 0.25, 0.25
+    color: '#FFFFFF'
+    surface: CMU3DOrbitalSeatArt3d85bd9b5358f81bec47
+    surfaceAxis: XZ
+  - label: seat
+    min: -0.3125, -0.26, 0.1875
+    max: 0.15625, 0.25, 0.21875
+    color: '#FFFFFF'
+    surface: CMU3DOrbitalSeatArt76bbca5917c0add0709c
+    surfaceAxis: XZ
+  - label: lower frame
+    min: -0.3125, -0.18, 0.15625
+    max: 0.125, 0.18, 0.1875
+    color: '#FFFFFF'
+    surface: CMU3DOrbitalSeatArtde97f528a9e329e58d1e
+    surfaceAxis: XZ
+  - label: lower frame
+    min: -0.28125, -0.18, 0.0625
+    max: 0.09375, 0.18, 0.15625
+    color: '#FFFFFF'
+    surface: CMU3DOrbitalSeatArt71e0b12086e2dd5c470f
+    surfaceAxis: XZ
+  - label: lower frame
+    min: -0.25, -0.18, 0.03125
+    max: 0.09375, 0.18, 0.0625
+    color: '#FFFFFF'
+    surface: CMU3DOrbitalSeatArtc18819b127e41e81aaab
+    surfaceAxis: XZ
+  - label: lower frame
+    min: 0, -0.18, 0
+    max: 0.09375, 0.18, 0.03125
+    color: '#FFFFFF'
+    surface: CMU3DOrbitalSeatArt0090c6b9a589bee09d97
+    surfaceAxis: XZ
+  spriteStates:
+    ob_chair:
+      frames:
+      - parts: *id003
+      delays:
+      - 1
+  description: The stock side profile locates the console seat and back. The upholstered and frame depths are inferred.
+- type: cmu3DModel
+  id: CMU3DOrbitalSeatEast
+  label: Orbital-console seat
+  status: draft
+  referencePrototype: RMCOrbitalCannonChair
+  sourcePrototypes: []
+  referenceRsi: _RMC14/Structures/objects.rsi
+  referenceState: ob_chair
+  referenceDirection: 2
+  sourceDirections: 4
+  placement: surface
+  directionalModels: *id002
+  useEntityRotation: true
+  yawOffset: -90
+  sourceSpriteOffset: 0, 0
+  parts: &id004
+  - label: carved back
+    min: -0.375, -0.22, 0.65625
+    max: -0.3125, 0.22, 0.6875
+    color: '#FFFFFF'
+    surface: CMU3DOrbitalSeatArt9ff63c6c45b5f11a4301
+    surfaceAxis: XZ
+  - label: carved back
+    min: -0.40625, -0.22, 0.625
+    max: -0.28125, 0.22, 0.65625
+    color: '#FFFFFF'
+    surface: CMU3DOrbitalSeatArt474b0c412bfc9bb9e043
+    surfaceAxis: XZ
+  - label: carved back
+    min: -0.4375, -0.22, 0.59375
+    max: -0.28125, 0.22, 0.625
+    color: '#FFFFFF'
+    surface: CMU3DOrbitalSeatArt87ba89ac6cddb277a3e5
+    surfaceAxis: XZ
+  - label: carved back
+    min: -0.4375, -0.22, 0.5
+    max: -0.25, 0.22, 0.59375
+    color: '#FFFFFF'
+    surface: CMU3DOrbitalSeatArt3e698d14130c75fdb99a
+    surfaceAxis: XZ
+  - label: carved back
+    min: 0.03125, -0.22, 0.5
+    max: 0.15625, 0.22, 0.53125
+    color: '#FFFFFF'
+    surface: CMU3DOrbitalSeatArt855176f01e233e38a1e0
+    surfaceAxis: XZ
+  - label: carved back
+    min: -0.4375, -0.22, 0.46875
+    max: 0.15625, 0.22, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DOrbitalSeatArt7d1db66e6cd4f87c2560
+    surfaceAxis: XZ
+  - label: arms
+    min: -0.4375, -0.21, 0.40625
+    max: 0.125, 0.24, 0.46875
+    color: '#FFFFFF'
+    surface: CMU3DOrbitalSeatArt38a1824cd858d33deeb8
+    surfaceAxis: XZ
+  - label: arms
+    min: -0.4375, -0.21, 0.375
+    max: 0.0625, 0.24, 0.40625
+    color: '#FFFFFF'
+    surface: CMU3DOrbitalSeatArt531ab0c9a7b03e8460d2
+    surfaceAxis: XZ
+  - label: arms
+    min: 0.09375, -0.21, 0.375
+    max: 0.125, 0.24, 0.40625
+    color: '#FFFFFF'
+    surface: CMU3DOrbitalSeatArt8692814e280c6f6a52cb
+    surfaceAxis: XZ
+  - label: arms
+    min: -0.4375, -0.21, 0.34375
+    max: -0.09375, 0.24, 0.375
+    color: '#FFFFFF'
+    surface: CMU3DOrbitalSeatArt630fc56d041965519752
+    surfaceAxis: XZ
+  - label: seat
+    min: -0.4375, -0.26, 0.3125
+    max: 0.0625, 0.25, 0.34375
+    color: '#FFFFFF'
+    surface: CMU3DOrbitalSeatArtf78ab9bbb05060cc2a89
+    surfaceAxis: XZ
+  - label: seat
+    min: -0.40625, -0.26, 0.28125
+    max: 0.09375, 0.25, 0.3125
+    color: '#FFFFFF'
+    surface: CMU3DOrbitalSeatArt6a948be3918379ea6fbb
+    surfaceAxis: XZ
+  - label: seat
+    min: -0.375, -0.26, 0.25
+    max: 0.09375, 0.25, 0.28125
+    color: '#FFFFFF'
+    surface: CMU3DOrbitalSeatArte740ff9e249fdc0419ab
+    surfaceAxis: XZ
+  - label: seat
+    min: -0.34375, -0.26, 0.21875
+    max: 0.15625, 0.25, 0.25
+    color: '#FFFFFF'
+    surface: CMU3DOrbitalSeatArt3d85bd9b5358f81bec47
+    surfaceAxis: XZ
+  - label: seat
+    min: -0.3125, -0.26, 0.1875
+    max: 0.15625, 0.25, 0.21875
+    color: '#FFFFFF'
+    surface: CMU3DOrbitalSeatArt76bbca5917c0add0709c
+    surfaceAxis: XZ
+  - label: lower frame
+    min: -0.3125, -0.18, 0.15625
+    max: 0.125, 0.18, 0.1875
+    color: '#FFFFFF'
+    surface: CMU3DOrbitalSeatArtde97f528a9e329e58d1e
+    surfaceAxis: XZ
+  - label: lower frame
+    min: -0.28125, -0.18, 0.0625
+    max: 0.09375, 0.18, 0.15625
+    color: '#FFFFFF'
+    surface: CMU3DOrbitalSeatArt71e0b12086e2dd5c470f
+    surfaceAxis: XZ
+  - label: lower frame
+    min: -0.25, -0.18, 0.03125
+    max: 0.09375, 0.18, 0.0625
+    color: '#FFFFFF'
+    surface: CMU3DOrbitalSeatArtc18819b127e41e81aaab
+    surfaceAxis: XZ
+  - label: lower frame
+    min: 0, -0.18, 0
+    max: 0.09375, 0.18, 0.03125
+    color: '#FFFFFF'
+    surface: CMU3DOrbitalSeatArt0090c6b9a589bee09d97
+    surfaceAxis: XZ
+  spriteStates:
+    ob_chair:
+      frames:
+      - parts: *id004
+      delays:
+      - 1
+  description: The stock side profile locates the console seat and back. The upholstered and frame depths are inferred.
+- type: cmu3DModel
+  id: CMU3DOrbitalSeatWest
+  label: Orbital-console seat
+  status: draft
+  referencePrototype: RMCOrbitalCannonChair
+  sourcePrototypes: []
+  referenceRsi: _RMC14/Structures/objects.rsi
+  referenceState: ob_chair
+  referenceDirection: 3
+  sourceDirections: 4
+  placement: surface
+  directionalModels: *id002
+  useEntityRotation: true
+  yawOffset: 90
+  sourceSpriteOffset: 0, 0
+  parts: &id005
+  - label: carved back
+    min: 0.3125, -0.22, 0.65625
+    max: 0.375, 0.22, 0.6875
+    color: '#FFFFFF'
+    surface: CMU3DOrbitalSeatArt9ff63c6c45b5f11a4301
+    surfaceAxis: XZ
+  - label: carved back
+    min: 0.28125, -0.22, 0.625
+    max: 0.40625, 0.22, 0.65625
+    color: '#FFFFFF'
+    surface: CMU3DOrbitalSeatArt474b0c412bfc9bb9e043
+    surfaceAxis: XZ
+  - label: carved back
+    min: 0.28125, -0.22, 0.59375
+    max: 0.4375, 0.22, 0.625
+    color: '#FFFFFF'
+    surface: CMU3DOrbitalSeatArt9ee131ed82b91025a40c
+    surfaceAxis: XZ
+  - label: carved back
+    min: -0.15625, -0.22, 0.5
+    max: -0.03125, 0.22, 0.53125
+    color: '#FFFFFF'
+    surface: CMU3DOrbitalSeatArt7f4db765330c94575876
+    surfaceAxis: XZ
+  - label: carved back
+    min: 0.25, -0.22, 0.5
+    max: 0.4375, 0.22, 0.59375
+    color: '#FFFFFF'
+    surface: CMU3DOrbitalSeatArt9adb7cb5e7f48824d26c
+    surfaceAxis: XZ
+  - label: carved back
+    min: -0.15625, -0.22, 0.46875
+    max: 0.4375, 0.22, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DOrbitalSeatArt1f390262ed4686ef3ecf
+    surfaceAxis: XZ
+  - label: arms
+    min: -0.125, -0.21, 0.40625
+    max: 0.4375, 0.24, 0.46875
+    color: '#FFFFFF'
+    surface: CMU3DOrbitalSeatArt5b4bb38a95333489f223
+    surfaceAxis: XZ
+  - label: arms
+    min: -0.125, -0.21, 0.375
+    max: -0.09375, 0.24, 0.40625
+    color: '#FFFFFF'
+    surface: CMU3DOrbitalSeatArt8692814e280c6f6a52cb
+    surfaceAxis: XZ
+  - label: arms
+    min: -0.0625, -0.21, 0.375
+    max: 0.4375, 0.24, 0.40625
+    color: '#FFFFFF'
+    surface: CMU3DOrbitalSeatArt157bade0d8078f3d780a
+    surfaceAxis: XZ
+  - label: arms
+    min: 0.09375, -0.21, 0.34375
+    max: 0.4375, 0.24, 0.375
+    color: '#FFFFFF'
+    surface: CMU3DOrbitalSeatArt6ee55c5aa94de93cb138
+    surfaceAxis: XZ
+  - label: seat
+    min: -0.0625, -0.26, 0.3125
+    max: 0.4375, 0.25, 0.34375
+    color: '#FFFFFF'
+    surface: CMU3DOrbitalSeatArtb7ad121c0da9c9d8ebb5
+    surfaceAxis: XZ
+  - label: seat
+    min: -0.09375, -0.26, 0.28125
+    max: 0.40625, 0.25, 0.3125
+    color: '#FFFFFF'
+    surface: CMU3DOrbitalSeatArtfd300ae5e9bb5326e592
+    surfaceAxis: XZ
+  - label: seat
+    min: -0.09375, -0.26, 0.25
+    max: 0.375, 0.25, 0.28125
+    color: '#FFFFFF'
+    surface: CMU3DOrbitalSeatArt48350ca6457de321570f
+    surfaceAxis: XZ
+  - label: seat
+    min: -0.15625, -0.26, 0.21875
+    max: 0.34375, 0.25, 0.25
+    color: '#FFFFFF'
+    surface: CMU3DOrbitalSeatArt8f6d6170b62627a5020a
+    surfaceAxis: XZ
+  - label: seat
+    min: -0.15625, -0.26, 0.1875
+    max: 0.3125, 0.25, 0.21875
+    color: '#FFFFFF'
+    surface: CMU3DOrbitalSeatArtbd76e396eae7a6c5a149
+    surfaceAxis: XZ
+  - label: lower frame
+    min: -0.125, -0.18, 0.15625
+    max: 0.3125, 0.18, 0.1875
+    color: '#FFFFFF'
+    surface: CMU3DOrbitalSeatArt8ea173c0b6e5b4f9ddcb
+    surfaceAxis: XZ
+  - label: lower frame
+    min: -0.09375, -0.18, 0.0625
+    max: 0.28125, 0.18, 0.15625
+    color: '#FFFFFF'
+    surface: CMU3DOrbitalSeatArtd444045ed2c97552cc53
+    surfaceAxis: XZ
+  - label: lower frame
+    min: -0.09375, -0.18, 0.03125
+    max: 0.25, 0.18, 0.0625
+    color: '#FFFFFF'
+    surface: CMU3DOrbitalSeatArt34fbb4221ea1d08cb56b
+    surfaceAxis: XZ
+  - label: lower frame
+    min: -0.09375, -0.18, 0
+    max: 0, 0.18, 0.03125
+    color: '#FFFFFF'
+    surface: CMU3DOrbitalSeatArt546ba126087051a1ab34
+    surfaceAxis: XZ
+  spriteStates:
+    ob_chair:
+      frames:
+      - parts: *id005
+      delays:
+      - 1
+  description: The stock side profile locates the console seat and back. The upholstered and frame depths are inferred.
+- type: cmu3DSurface
+  id: CMU3DOrbitalSeatArt9ff63c6c45b5f11a4301
+  atlasIndex: 9931
+  texture: /Textures/CMU14/ThreeD/OrbitalSeat/CMU3DOrbitalSeatArt9ff63c6c45b5f11a4301.png
+- type: cmu3DSurface
+  id: CMU3DOrbitalSeatArt474b0c412bfc9bb9e043
+  atlasIndex: 9932
+  texture: /Textures/CMU14/ThreeD/OrbitalSeat/CMU3DOrbitalSeatArt474b0c412bfc9bb9e043.png
+- type: cmu3DSurface
+  id: CMU3DOrbitalSeatArt9ee131ed82b91025a40c
+  atlasIndex: 9933
+  texture: /Textures/CMU14/ThreeD/OrbitalSeat/CMU3DOrbitalSeatArt9ee131ed82b91025a40c.png
+- type: cmu3DSurface
+  id: CMU3DOrbitalSeatArt7f4db765330c94575876
+  atlasIndex: 9934
+  texture: /Textures/CMU14/ThreeD/OrbitalSeat/CMU3DOrbitalSeatArt7f4db765330c94575876.png
+- type: cmu3DSurface
+  id: CMU3DOrbitalSeatArt9adb7cb5e7f48824d26c
+  atlasIndex: 9935
+  texture: /Textures/CMU14/ThreeD/OrbitalSeat/CMU3DOrbitalSeatArt9adb7cb5e7f48824d26c.png
+- type: cmu3DSurface
+  id: CMU3DOrbitalSeatArt1f390262ed4686ef3ecf
+  atlasIndex: 9936
+  texture: /Textures/CMU14/ThreeD/OrbitalSeat/CMU3DOrbitalSeatArt1f390262ed4686ef3ecf.png
+- type: cmu3DSurface
+  id: CMU3DOrbitalSeatArt5b4bb38a95333489f223
+  atlasIndex: 9937
+  texture: /Textures/CMU14/ThreeD/OrbitalSeat/CMU3DOrbitalSeatArt5b4bb38a95333489f223.png
+- type: cmu3DSurface
+  id: CMU3DOrbitalSeatArt8692814e280c6f6a52cb
+  atlasIndex: 9938
+  texture: /Textures/CMU14/ThreeD/OrbitalSeat/CMU3DOrbitalSeatArt8692814e280c6f6a52cb.png
+- type: cmu3DSurface
+  id: CMU3DOrbitalSeatArt157bade0d8078f3d780a
+  atlasIndex: 9939
+  texture: /Textures/CMU14/ThreeD/OrbitalSeat/CMU3DOrbitalSeatArt157bade0d8078f3d780a.png
+- type: cmu3DSurface
+  id: CMU3DOrbitalSeatArt6ee55c5aa94de93cb138
+  atlasIndex: 9940
+  texture: /Textures/CMU14/ThreeD/OrbitalSeat/CMU3DOrbitalSeatArt6ee55c5aa94de93cb138.png
+- type: cmu3DSurface
+  id: CMU3DOrbitalSeatArtb7ad121c0da9c9d8ebb5
+  atlasIndex: 9941
+  texture: /Textures/CMU14/ThreeD/OrbitalSeat/CMU3DOrbitalSeatArtb7ad121c0da9c9d8ebb5.png
+- type: cmu3DSurface
+  id: CMU3DOrbitalSeatArtfd300ae5e9bb5326e592
+  atlasIndex: 9942
+  texture: /Textures/CMU14/ThreeD/OrbitalSeat/CMU3DOrbitalSeatArtfd300ae5e9bb5326e592.png
+- type: cmu3DSurface
+  id: CMU3DOrbitalSeatArt48350ca6457de321570f
+  atlasIndex: 9943
+  texture: /Textures/CMU14/ThreeD/OrbitalSeat/CMU3DOrbitalSeatArt48350ca6457de321570f.png
+- type: cmu3DSurface
+  id: CMU3DOrbitalSeatArt8f6d6170b62627a5020a
+  atlasIndex: 9944
+  texture: /Textures/CMU14/ThreeD/OrbitalSeat/CMU3DOrbitalSeatArt8f6d6170b62627a5020a.png
+- type: cmu3DSurface
+  id: CMU3DOrbitalSeatArtbd76e396eae7a6c5a149
+  atlasIndex: 9945
+  texture: /Textures/CMU14/ThreeD/OrbitalSeat/CMU3DOrbitalSeatArtbd76e396eae7a6c5a149.png
+- type: cmu3DSurface
+  id: CMU3DOrbitalSeatArt8ea173c0b6e5b4f9ddcb
+  atlasIndex: 9946
+  texture: /Textures/CMU14/ThreeD/OrbitalSeat/CMU3DOrbitalSeatArt8ea173c0b6e5b4f9ddcb.png
+- type: cmu3DSurface
+  id: CMU3DOrbitalSeatArtd444045ed2c97552cc53
+  atlasIndex: 9947
+  texture: /Textures/CMU14/ThreeD/OrbitalSeat/CMU3DOrbitalSeatArtd444045ed2c97552cc53.png
+- type: cmu3DSurface
+  id: CMU3DOrbitalSeatArt34fbb4221ea1d08cb56b
+  atlasIndex: 9948
+  texture: /Textures/CMU14/ThreeD/OrbitalSeat/CMU3DOrbitalSeatArt34fbb4221ea1d08cb56b.png
+- type: cmu3DSurface
+  id: CMU3DOrbitalSeatArt546ba126087051a1ab34
+  atlasIndex: 9949
+  texture: /Textures/CMU14/ThreeD/OrbitalSeat/CMU3DOrbitalSeatArt546ba126087051a1ab34.png
+- type: cmu3DSurface
+  id: CMU3DOrbitalSeatArt87ba89ac6cddb277a3e5
+  atlasIndex: 9950
+  texture: /Textures/CMU14/ThreeD/OrbitalSeat/CMU3DOrbitalSeatArt87ba89ac6cddb277a3e5.png
+- type: cmu3DSurface
+  id: CMU3DOrbitalSeatArt3e698d14130c75fdb99a
+  atlasIndex: 9951
+  texture: /Textures/CMU14/ThreeD/OrbitalSeat/CMU3DOrbitalSeatArt3e698d14130c75fdb99a.png
+- type: cmu3DSurface
+  id: CMU3DOrbitalSeatArt855176f01e233e38a1e0
+  atlasIndex: 9952
+  texture: /Textures/CMU14/ThreeD/OrbitalSeat/CMU3DOrbitalSeatArt855176f01e233e38a1e0.png
+- type: cmu3DSurface
+  id: CMU3DOrbitalSeatArt7d1db66e6cd4f87c2560
+  atlasIndex: 9953
+  texture: /Textures/CMU14/ThreeD/OrbitalSeat/CMU3DOrbitalSeatArt7d1db66e6cd4f87c2560.png
+- type: cmu3DSurface
+  id: CMU3DOrbitalSeatArt38a1824cd858d33deeb8
+  atlasIndex: 9954
+  texture: /Textures/CMU14/ThreeD/OrbitalSeat/CMU3DOrbitalSeatArt38a1824cd858d33deeb8.png
+- type: cmu3DSurface
+  id: CMU3DOrbitalSeatArt531ab0c9a7b03e8460d2
+  atlasIndex: 9955
+  texture: /Textures/CMU14/ThreeD/OrbitalSeat/CMU3DOrbitalSeatArt531ab0c9a7b03e8460d2.png
+- type: cmu3DSurface
+  id: CMU3DOrbitalSeatArt630fc56d041965519752
+  atlasIndex: 9956
+  texture: /Textures/CMU14/ThreeD/OrbitalSeat/CMU3DOrbitalSeatArt630fc56d041965519752.png
+- type: cmu3DSurface
+  id: CMU3DOrbitalSeatArtf78ab9bbb05060cc2a89
+  atlasIndex: 9957
+  texture: /Textures/CMU14/ThreeD/OrbitalSeat/CMU3DOrbitalSeatArtf78ab9bbb05060cc2a89.png
+- type: cmu3DSurface
+  id: CMU3DOrbitalSeatArt6a948be3918379ea6fbb
+  atlasIndex: 9958
+  texture: /Textures/CMU14/ThreeD/OrbitalSeat/CMU3DOrbitalSeatArt6a948be3918379ea6fbb.png
+- type: cmu3DSurface
+  id: CMU3DOrbitalSeatArte740ff9e249fdc0419ab
+  atlasIndex: 9959
+  texture: /Textures/CMU14/ThreeD/OrbitalSeat/CMU3DOrbitalSeatArte740ff9e249fdc0419ab.png
+- type: cmu3DSurface
+  id: CMU3DOrbitalSeatArt3d85bd9b5358f81bec47
+  atlasIndex: 9960
+  texture: /Textures/CMU14/ThreeD/OrbitalSeat/CMU3DOrbitalSeatArt3d85bd9b5358f81bec47.png
+- type: cmu3DSurface
+  id: CMU3DOrbitalSeatArt76bbca5917c0add0709c
+  atlasIndex: 9961
+  texture: /Textures/CMU14/ThreeD/OrbitalSeat/CMU3DOrbitalSeatArt76bbca5917c0add0709c.png
+- type: cmu3DSurface
+  id: CMU3DOrbitalSeatArtde97f528a9e329e58d1e
+  atlasIndex: 9962
+  texture: /Textures/CMU14/ThreeD/OrbitalSeat/CMU3DOrbitalSeatArtde97f528a9e329e58d1e.png
+- type: cmu3DSurface
+  id: CMU3DOrbitalSeatArt71e0b12086e2dd5c470f
+  atlasIndex: 9963
+  texture: /Textures/CMU14/ThreeD/OrbitalSeat/CMU3DOrbitalSeatArt71e0b12086e2dd5c470f.png
+- type: cmu3DSurface
+  id: CMU3DOrbitalSeatArtc18819b127e41e81aaab
+  atlasIndex: 9964
+  texture: /Textures/CMU14/ThreeD/OrbitalSeat/CMU3DOrbitalSeatArtc18819b127e41e81aaab.png
+- type: cmu3DSurface
+  id: CMU3DOrbitalSeatArt0090c6b9a589bee09d97
+  atlasIndex: 9965
+  texture: /Textures/CMU14/ThreeD/OrbitalSeat/CMU3DOrbitalSeatArt0090c6b9a589bee09d97.png

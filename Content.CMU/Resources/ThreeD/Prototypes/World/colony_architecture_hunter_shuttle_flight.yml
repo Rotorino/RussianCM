@@ -1,0 +1,614 @@
+- type: cmu3DModel
+  id: CMU3DHunterShuttleFlightConsole
+  label: Hunter shuttle flight console
+  status: draft
+  sourcePrototypes:
+  - CMUYautjaHunterShuttleConsole
+  - CMUYautjaMilitaryCasteShuttleConsole
+  referencePrototype: CMUYautjaHunterShuttleConsole
+  referenceRsi: CMU14/Yautja/Structures/yautja_machines.rsi
+  referenceState: console_shuttle
+  referenceDirection: 0
+  sourceDirections: 1
+  sourceSpriteRotates: true
+  useEntityRotation: true
+  sourceSpriteOffset: 0,0
+  groundOffset: 0,0
+  placement: surface
+  parts:
+  - label: flight console foot
+    min: -0.40625, -0.25, 0
+    max: 0.375, 0.4375, 0.0625
+    color: '#27272A'
+  - label: dial 0
+    min: -0.28125, 0.46875, 0.0625
+    max: 0.25, 0.5, 0.28125
+    color: '#FFFFFF'
+    surface: CMU3DHunterShuttleFlightArt32f9960b4c421627bca9
+    surfaceAxis: XY
+  - label: dial 1
+    min: -0.3125, 0.4375, 0.0625
+    max: 0.28125, 0.46875, 0.28125
+    color: '#FFFFFF'
+    surface: CMU3DHunterShuttleFlightArt32f95f7963e7d83a12a9
+    surfaceAxis: XY
+  - label: dial 2
+    min: -0.40625, 0.28125, 0.0625
+    max: 0.375, 0.4375, 0.28125
+    color: '#FFFFFF'
+    surface: CMU3DHunterShuttleFlightArt5460b2e43233f45942fd
+    surfaceAxis: XY
+  - label: dial 3
+    min: -0.4375, 0.03125, 0.0625
+    max: 0.40625, 0.28125, 0.28125
+    color: '#FFFFFF'
+    surface: CMU3DHunterShuttleFlightArt7b44670acc4b7a016547
+    surfaceAxis: XY
+  - label: hinge 0
+    min: -0.4375, -0.09375, 0.0625
+    max: 0.40625, 0.03125, 0.1875
+    color: '#FFFFFF'
+    surface: CMU3DHunterShuttleFlightArt8e55c0fca39d67c082ce
+    surfaceAxis: XY
+  - label: controls 0
+    min: -0.40625, -0.25, 0.0625
+    max: 0.375, -0.09375, 0.125
+    color: '#FFFFFF'
+    surface: CMU3DHunterShuttleFlightArte2c83a00adae86c7aeaf
+    surfaceAxis: XY
+  - label: controls 1
+    min: -0.34375, -0.28125, 0.0625
+    max: 0.3125, -0.25, 0.125
+    color: '#FFFFFF'
+    surface: CMU3DHunterShuttleFlightArt6608d5abd38ee4e4814e
+    surfaceAxis: XY
+  spriteStates:
+    console_shuttle:
+      frames:
+      - parts:
+        - label: flight console foot
+          min: -0.40625, -0.25, 0
+          max: 0.375, 0.4375, 0.0625
+          color: '#27272A'
+        - label: dial 0
+          min: -0.28125, 0.46875, 0.0625
+          max: 0.25, 0.5, 0.28125
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleFlightArt32f9960b4c421627bca9
+          surfaceAxis: XY
+        - label: dial 1
+          min: -0.3125, 0.4375, 0.0625
+          max: 0.28125, 0.46875, 0.28125
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleFlightArt32f95f7963e7d83a12a9
+          surfaceAxis: XY
+        - label: dial 2
+          min: -0.40625, 0.28125, 0.0625
+          max: 0.375, 0.4375, 0.28125
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleFlightArt5460b2e43233f45942fd
+          surfaceAxis: XY
+        - label: dial 3
+          min: -0.4375, 0.03125, 0.0625
+          max: 0.40625, 0.28125, 0.28125
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleFlightArt7b44670acc4b7a016547
+          surfaceAxis: XY
+        - label: hinge 0
+          min: -0.4375, -0.09375, 0.0625
+          max: 0.40625, 0.03125, 0.1875
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleFlightArt8e55c0fca39d67c082ce
+          surfaceAxis: XY
+        - label: controls 0
+          min: -0.40625, -0.25, 0.0625
+          max: 0.375, -0.09375, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleFlightArte2c83a00adae86c7aeaf
+          surfaceAxis: XY
+        - label: controls 1
+          min: -0.34375, -0.28125, 0.0625
+          max: 0.3125, -0.25, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleFlightArt6608d5abd38ee4e4814e
+          surfaceAxis: XY
+      - parts:
+        - label: flight console foot
+          min: -0.40625, -0.25, 0
+          max: 0.375, 0.4375, 0.0625
+          color: '#27272A'
+        - label: dial 0
+          min: -0.28125, 0.46875, 0.0625
+          max: 0.25, 0.5, 0.28125
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleFlightArt32f9960b4c421627bca9
+          surfaceAxis: XY
+        - label: dial 1
+          min: -0.3125, 0.4375, 0.0625
+          max: 0.28125, 0.46875, 0.28125
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleFlightArt32f95f7963e7d83a12a9
+          surfaceAxis: XY
+        - label: dial 2
+          min: -0.40625, 0.28125, 0.0625
+          max: 0.375, 0.4375, 0.28125
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleFlightArt5460b2e43233f45942fd
+          surfaceAxis: XY
+        - label: dial 3
+          min: -0.4375, 0.03125, 0.0625
+          max: 0.40625, 0.28125, 0.28125
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleFlightArt7b44670acc4b7a016547
+          surfaceAxis: XY
+        - label: hinge 0
+          min: -0.4375, -0.09375, 0.0625
+          max: 0.40625, 0.03125, 0.1875
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleFlightArt8e55c0fca39d67c082ce
+          surfaceAxis: XY
+        - label: controls 0
+          min: -0.40625, -0.25, 0.0625
+          max: 0.375, -0.09375, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleFlightArt62e31da9454e7b5c55d6
+          surfaceAxis: XY
+        - label: controls 1
+          min: -0.34375, -0.28125, 0.0625
+          max: 0.3125, -0.25, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleFlightArt6608d5abd38ee4e4814e
+          surfaceAxis: XY
+      - parts:
+        - label: flight console foot
+          min: -0.40625, -0.25, 0
+          max: 0.375, 0.4375, 0.0625
+          color: '#27272A'
+        - label: dial 0
+          min: -0.28125, 0.46875, 0.0625
+          max: 0.25, 0.5, 0.28125
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleFlightArt32f9960b4c421627bca9
+          surfaceAxis: XY
+        - label: dial 1
+          min: -0.3125, 0.4375, 0.0625
+          max: 0.28125, 0.46875, 0.28125
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleFlightArt32f95f7963e7d83a12a9
+          surfaceAxis: XY
+        - label: dial 2
+          min: -0.40625, 0.28125, 0.0625
+          max: 0.375, 0.4375, 0.28125
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleFlightArt5460b2e43233f45942fd
+          surfaceAxis: XY
+        - label: dial 3
+          min: -0.4375, 0.03125, 0.0625
+          max: 0.40625, 0.28125, 0.28125
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleFlightArt7b44670acc4b7a016547
+          surfaceAxis: XY
+        - label: hinge 0
+          min: -0.4375, -0.09375, 0.0625
+          max: 0.40625, 0.03125, 0.1875
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleFlightArt8e55c0fca39d67c082ce
+          surfaceAxis: XY
+        - label: controls 0
+          min: -0.40625, -0.25, 0.0625
+          max: 0.375, -0.09375, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleFlightArt853a123430a0da27c2f0
+          surfaceAxis: XY
+        - label: controls 1
+          min: -0.34375, -0.28125, 0.0625
+          max: 0.3125, -0.25, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleFlightArt6608d5abd38ee4e4814e
+          surfaceAxis: XY
+      - parts:
+        - label: flight console foot
+          min: -0.40625, -0.25, 0
+          max: 0.375, 0.4375, 0.0625
+          color: '#27272A'
+        - label: dial 0
+          min: -0.28125, 0.46875, 0.0625
+          max: 0.25, 0.5, 0.28125
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleFlightArt32f9960b4c421627bca9
+          surfaceAxis: XY
+        - label: dial 1
+          min: -0.3125, 0.4375, 0.0625
+          max: 0.28125, 0.46875, 0.28125
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleFlightArt32f95f7963e7d83a12a9
+          surfaceAxis: XY
+        - label: dial 2
+          min: -0.40625, 0.28125, 0.0625
+          max: 0.375, 0.4375, 0.28125
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleFlightArt5460b2e43233f45942fd
+          surfaceAxis: XY
+        - label: dial 3
+          min: -0.4375, 0.03125, 0.0625
+          max: 0.40625, 0.28125, 0.28125
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleFlightArt7b44670acc4b7a016547
+          surfaceAxis: XY
+        - label: hinge 0
+          min: -0.4375, -0.09375, 0.0625
+          max: 0.40625, 0.03125, 0.1875
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleFlightArt8e55c0fca39d67c082ce
+          surfaceAxis: XY
+        - label: controls 0
+          min: -0.40625, -0.25, 0.0625
+          max: 0.375, -0.09375, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleFlightArt9a625d76e1cc14484918
+          surfaceAxis: XY
+        - label: controls 1
+          min: -0.34375, -0.28125, 0.0625
+          max: 0.3125, -0.25, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleFlightArt6608d5abd38ee4e4814e
+          surfaceAxis: XY
+      - parts:
+        - label: flight console foot
+          min: -0.40625, -0.25, 0
+          max: 0.375, 0.4375, 0.0625
+          color: '#27272A'
+        - label: dial 0
+          min: -0.28125, 0.46875, 0.0625
+          max: 0.25, 0.5, 0.28125
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleFlightArt32f9960b4c421627bca9
+          surfaceAxis: XY
+        - label: dial 1
+          min: -0.3125, 0.4375, 0.0625
+          max: 0.28125, 0.46875, 0.28125
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleFlightArt32f95f7963e7d83a12a9
+          surfaceAxis: XY
+        - label: dial 2
+          min: -0.40625, 0.28125, 0.0625
+          max: 0.375, 0.4375, 0.28125
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleFlightArt5460b2e43233f45942fd
+          surfaceAxis: XY
+        - label: dial 3
+          min: -0.4375, 0.03125, 0.0625
+          max: 0.40625, 0.28125, 0.28125
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleFlightArt7b44670acc4b7a016547
+          surfaceAxis: XY
+        - label: hinge 0
+          min: -0.4375, -0.09375, 0.0625
+          max: 0.40625, 0.03125, 0.1875
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleFlightArt8e55c0fca39d67c082ce
+          surfaceAxis: XY
+        - label: controls 0
+          min: -0.40625, -0.25, 0.0625
+          max: 0.375, -0.09375, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleFlightArtad5f1624bcf4ec70400c
+          surfaceAxis: XY
+        - label: controls 1
+          min: -0.34375, -0.28125, 0.0625
+          max: 0.3125, -0.25, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleFlightArt6608d5abd38ee4e4814e
+          surfaceAxis: XY
+      - parts:
+        - label: flight console foot
+          min: -0.40625, -0.25, 0
+          max: 0.375, 0.4375, 0.0625
+          color: '#27272A'
+        - label: dial 0
+          min: -0.28125, 0.46875, 0.0625
+          max: 0.25, 0.5, 0.28125
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleFlightArt32f9960b4c421627bca9
+          surfaceAxis: XY
+        - label: dial 1
+          min: -0.3125, 0.4375, 0.0625
+          max: 0.28125, 0.46875, 0.28125
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleFlightArt32f95f7963e7d83a12a9
+          surfaceAxis: XY
+        - label: dial 2
+          min: -0.40625, 0.28125, 0.0625
+          max: 0.375, 0.4375, 0.28125
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleFlightArt5460b2e43233f45942fd
+          surfaceAxis: XY
+        - label: dial 3
+          min: -0.4375, 0.03125, 0.0625
+          max: 0.40625, 0.28125, 0.28125
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleFlightArt7b44670acc4b7a016547
+          surfaceAxis: XY
+        - label: hinge 0
+          min: -0.4375, -0.09375, 0.0625
+          max: 0.40625, 0.03125, 0.1875
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleFlightArt8e55c0fca39d67c082ce
+          surfaceAxis: XY
+        - label: controls 0
+          min: -0.40625, -0.25, 0.0625
+          max: 0.375, -0.09375, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleFlightArtd4dca3a6edaa9925af6a
+          surfaceAxis: XY
+        - label: controls 1
+          min: -0.34375, -0.28125, 0.0625
+          max: 0.3125, -0.25, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleFlightArt6608d5abd38ee4e4814e
+          surfaceAxis: XY
+      - parts:
+        - label: flight console foot
+          min: -0.40625, -0.25, 0
+          max: 0.375, 0.4375, 0.0625
+          color: '#27272A'
+        - label: dial 0
+          min: -0.28125, 0.46875, 0.0625
+          max: 0.25, 0.5, 0.28125
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleFlightArt32f9960b4c421627bca9
+          surfaceAxis: XY
+        - label: dial 1
+          min: -0.3125, 0.4375, 0.0625
+          max: 0.28125, 0.46875, 0.28125
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleFlightArt32f95f7963e7d83a12a9
+          surfaceAxis: XY
+        - label: dial 2
+          min: -0.40625, 0.28125, 0.0625
+          max: 0.375, 0.4375, 0.28125
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleFlightArt5460b2e43233f45942fd
+          surfaceAxis: XY
+        - label: dial 3
+          min: -0.4375, 0.03125, 0.0625
+          max: 0.40625, 0.28125, 0.28125
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleFlightArt7b44670acc4b7a016547
+          surfaceAxis: XY
+        - label: hinge 0
+          min: -0.4375, -0.09375, 0.0625
+          max: 0.40625, 0.03125, 0.1875
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleFlightArt8e55c0fca39d67c082ce
+          surfaceAxis: XY
+        - label: controls 0
+          min: -0.40625, -0.25, 0.0625
+          max: 0.375, -0.09375, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleFlightArt0bdc40381d1b324de6cf
+          surfaceAxis: XY
+        - label: controls 1
+          min: -0.34375, -0.28125, 0.0625
+          max: 0.3125, -0.25, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleFlightArt6608d5abd38ee4e4814e
+          surfaceAxis: XY
+      - parts:
+        - label: flight console foot
+          min: -0.40625, -0.25, 0
+          max: 0.375, 0.4375, 0.0625
+          color: '#27272A'
+        - label: dial 0
+          min: -0.28125, 0.46875, 0.0625
+          max: 0.25, 0.5, 0.28125
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleFlightArt32f9960b4c421627bca9
+          surfaceAxis: XY
+        - label: dial 1
+          min: -0.3125, 0.4375, 0.0625
+          max: 0.28125, 0.46875, 0.28125
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleFlightArt32f95f7963e7d83a12a9
+          surfaceAxis: XY
+        - label: dial 2
+          min: -0.40625, 0.28125, 0.0625
+          max: 0.375, 0.4375, 0.28125
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleFlightArt5460b2e43233f45942fd
+          surfaceAxis: XY
+        - label: dial 3
+          min: -0.4375, 0.03125, 0.0625
+          max: 0.40625, 0.28125, 0.28125
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleFlightArt7b44670acc4b7a016547
+          surfaceAxis: XY
+        - label: hinge 0
+          min: -0.4375, -0.09375, 0.0625
+          max: 0.40625, 0.03125, 0.1875
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleFlightArt8e55c0fca39d67c082ce
+          surfaceAxis: XY
+        - label: controls 0
+          min: -0.40625, -0.25, 0.0625
+          max: 0.375, -0.09375, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleFlightArtb4df9dbc2bc8ed4aa035
+          surfaceAxis: XY
+        - label: controls 1
+          min: -0.34375, -0.28125, 0.0625
+          max: 0.3125, -0.25, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleFlightArt6608d5abd38ee4e4814e
+          surfaceAxis: XY
+      - parts:
+        - label: flight console foot
+          min: -0.40625, -0.25, 0
+          max: 0.375, 0.4375, 0.0625
+          color: '#27272A'
+        - label: dial 0
+          min: -0.28125, 0.46875, 0.0625
+          max: 0.25, 0.5, 0.28125
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleFlightArt32f9960b4c421627bca9
+          surfaceAxis: XY
+        - label: dial 1
+          min: -0.3125, 0.4375, 0.0625
+          max: 0.28125, 0.46875, 0.28125
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleFlightArt32f95f7963e7d83a12a9
+          surfaceAxis: XY
+        - label: dial 2
+          min: -0.40625, 0.28125, 0.0625
+          max: 0.375, 0.4375, 0.28125
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleFlightArt5460b2e43233f45942fd
+          surfaceAxis: XY
+        - label: dial 3
+          min: -0.4375, 0.03125, 0.0625
+          max: 0.40625, 0.28125, 0.28125
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleFlightArt7b44670acc4b7a016547
+          surfaceAxis: XY
+        - label: hinge 0
+          min: -0.4375, -0.09375, 0.0625
+          max: 0.40625, 0.03125, 0.1875
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleFlightArt8e55c0fca39d67c082ce
+          surfaceAxis: XY
+        - label: controls 0
+          min: -0.40625, -0.25, 0.0625
+          max: 0.375, -0.09375, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleFlightArtfc54101843a76f1f40fa
+          surfaceAxis: XY
+        - label: controls 1
+          min: -0.34375, -0.28125, 0.0625
+          max: 0.3125, -0.25, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleFlightArt6608d5abd38ee4e4814e
+          surfaceAxis: XY
+      - parts:
+        - label: flight console foot
+          min: -0.40625, -0.25, 0
+          max: 0.375, 0.4375, 0.0625
+          color: '#27272A'
+        - label: dial 0
+          min: -0.28125, 0.46875, 0.0625
+          max: 0.25, 0.5, 0.28125
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleFlightArt32f9960b4c421627bca9
+          surfaceAxis: XY
+        - label: dial 1
+          min: -0.3125, 0.4375, 0.0625
+          max: 0.28125, 0.46875, 0.28125
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleFlightArt32f95f7963e7d83a12a9
+          surfaceAxis: XY
+        - label: dial 2
+          min: -0.40625, 0.28125, 0.0625
+          max: 0.375, 0.4375, 0.28125
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleFlightArt5460b2e43233f45942fd
+          surfaceAxis: XY
+        - label: dial 3
+          min: -0.4375, 0.03125, 0.0625
+          max: 0.40625, 0.28125, 0.28125
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleFlightArt7b44670acc4b7a016547
+          surfaceAxis: XY
+        - label: hinge 0
+          min: -0.4375, -0.09375, 0.0625
+          max: 0.40625, 0.03125, 0.1875
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleFlightArt8e55c0fca39d67c082ce
+          surfaceAxis: XY
+        - label: controls 0
+          min: -0.40625, -0.25, 0.0625
+          max: 0.375, -0.09375, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleFlightArtd597ee5d964092ade06d
+          surfaceAxis: XY
+        - label: controls 1
+          min: -0.34375, -0.28125, 0.0625
+          max: 0.3125, -0.25, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleFlightArt6608d5abd38ee4e4814e
+          surfaceAxis: XY
+      delays:
+      - 0.2
+      - 0.2
+      - 0.2
+      - 0.2
+      - 0.2
+      - 0.2
+      - 0.2
+      - 0.2
+      - 0.2
+      - 0.2
+  description: The foot fits the center table throughout the stock animation. Foot thickness, dial height, hinge
+    and control housing depths are inferred.
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleFlightArt32f9960b4c421627bca9
+  atlasIndex: 13915
+  texture: /Textures/CMU14/ThreeD/HunterShuttleFlight/CMU3DHunterShuttleFlightArt32f9960b4c421627bca9.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleFlightArt32f95f7963e7d83a12a9
+  atlasIndex: 13916
+  texture: /Textures/CMU14/ThreeD/HunterShuttleFlight/CMU3DHunterShuttleFlightArt32f95f7963e7d83a12a9.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleFlightArt5460b2e43233f45942fd
+  atlasIndex: 13917
+  texture: /Textures/CMU14/ThreeD/HunterShuttleFlight/CMU3DHunterShuttleFlightArt5460b2e43233f45942fd.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleFlightArt7b44670acc4b7a016547
+  atlasIndex: 13918
+  texture: /Textures/CMU14/ThreeD/HunterShuttleFlight/CMU3DHunterShuttleFlightArt7b44670acc4b7a016547.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleFlightArt8e55c0fca39d67c082ce
+  atlasIndex: 13919
+  texture: /Textures/CMU14/ThreeD/HunterShuttleFlight/CMU3DHunterShuttleFlightArt8e55c0fca39d67c082ce.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleFlightArte2c83a00adae86c7aeaf
+  atlasIndex: 13920
+  texture: /Textures/CMU14/ThreeD/HunterShuttleFlight/CMU3DHunterShuttleFlightArte2c83a00adae86c7aeaf.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleFlightArt6608d5abd38ee4e4814e
+  atlasIndex: 13921
+  texture: /Textures/CMU14/ThreeD/HunterShuttleFlight/CMU3DHunterShuttleFlightArt6608d5abd38ee4e4814e.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleFlightArt62e31da9454e7b5c55d6
+  atlasIndex: 13922
+  texture: /Textures/CMU14/ThreeD/HunterShuttleFlight/CMU3DHunterShuttleFlightArt62e31da9454e7b5c55d6.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleFlightArt853a123430a0da27c2f0
+  atlasIndex: 13923
+  texture: /Textures/CMU14/ThreeD/HunterShuttleFlight/CMU3DHunterShuttleFlightArt853a123430a0da27c2f0.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleFlightArt9a625d76e1cc14484918
+  atlasIndex: 13924
+  texture: /Textures/CMU14/ThreeD/HunterShuttleFlight/CMU3DHunterShuttleFlightArt9a625d76e1cc14484918.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleFlightArtad5f1624bcf4ec70400c
+  atlasIndex: 13925
+  texture: /Textures/CMU14/ThreeD/HunterShuttleFlight/CMU3DHunterShuttleFlightArtad5f1624bcf4ec70400c.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleFlightArtd4dca3a6edaa9925af6a
+  atlasIndex: 13926
+  texture: /Textures/CMU14/ThreeD/HunterShuttleFlight/CMU3DHunterShuttleFlightArtd4dca3a6edaa9925af6a.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleFlightArt0bdc40381d1b324de6cf
+  atlasIndex: 13927
+  texture: /Textures/CMU14/ThreeD/HunterShuttleFlight/CMU3DHunterShuttleFlightArt0bdc40381d1b324de6cf.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleFlightArtb4df9dbc2bc8ed4aa035
+  atlasIndex: 13928
+  texture: /Textures/CMU14/ThreeD/HunterShuttleFlight/CMU3DHunterShuttleFlightArtb4df9dbc2bc8ed4aa035.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleFlightArtfc54101843a76f1f40fa
+  atlasIndex: 13929
+  texture: /Textures/CMU14/ThreeD/HunterShuttleFlight/CMU3DHunterShuttleFlightArtfc54101843a76f1f40fa.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleFlightArtd597ee5d964092ade06d
+  atlasIndex: 13930
+  texture: /Textures/CMU14/ThreeD/HunterShuttleFlight/CMU3DHunterShuttleFlightArtd597ee5d964092ade06d.png

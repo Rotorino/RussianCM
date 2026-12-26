@@ -1,0 +1,210 @@
+- type: cmu3DModel
+  id: CMU3DPlanetRMCGraveCross
+  label: Wooden grave cross
+  status: draft
+  referencePrototype: RMCGraveCross
+  sourcePrototypes:
+  - RMCGraveCross
+  referenceRsi: _RMC14/Structures/Furniture/cross.rsi
+  referenceState: cross1
+  sourceDirections: 1
+  useEntityRotation: true
+  parts:
+  - label: Wooden post
+    min: -0.0625, -0.484, 0
+    max: 0.03125, -0.384, 0.59375
+    color: '#2F1300'
+  - label: Wooden post source face
+    min: -0.0625, -0.485, 0
+    max: 0.03125, -0.484, 0.59375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetMarkerSurface34370
+    surfaceAxis: XZ
+  - label: Crossbeam
+    min: -0.1875, -0.519, 0.28125
+    max: 0.15625, -0.437, 0.40625
+    color: '#313131'
+  - label: Crossbeam source face
+    min: -0.1875, -0.52, 0.28125
+    max: 0.15625, -0.519, 0.40625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetMarkerSurface34371
+    surfaceAxis: XZ
+  sourceSpriteOffset: 0,0
+  sourceSpriteRotates: true
+  spriteStates:
+    cross1:
+      frames:
+      - parts:
+        - label: Wooden post
+          min: -0.0625, -0.484, 0
+          max: 0.03125, -0.384, 0.59375
+          color: '#2F1300'
+        - label: Wooden post source face
+          min: -0.0625, -0.485, 0
+          max: 0.03125, -0.484, 0.59375
+          color: '#FFFFFF'
+          surface: CMU3DPlanetMarkerSurface34370
+          surfaceAxis: XZ
+        - label: Crossbeam
+          min: -0.1875, -0.519, 0.28125
+          max: 0.15625, -0.437, 0.40625
+          color: '#313131'
+        - label: Crossbeam source face
+          min: -0.1875, -0.52, 0.28125
+          max: 0.15625, -0.519, 0.40625
+          color: '#FFFFFF'
+          surface: CMU3DPlanetMarkerSurface34371
+          surfaceAxis: XZ
+      delays:
+      - 1.0
+- type: cmu3DModel
+  id: CMU3DPlanetRMCGravestone1
+  label: Mossy grave marker
+  status: draft
+  referencePrototype: RMCGravestone1
+  sourcePrototypes:
+  - RMCGravestone1
+  referenceRsi: _RMC14/Structures/Furniture/gravestone.rsi
+  referenceState: gravestone1
+  sourceDirections: 1
+  useEntityRotation: true
+  parts:
+  - label: Inscribed tablet
+    min: -0.125, -0.384, 0.21875
+    max: 0.125, -0.185, 0.90625
+    color: '#545454'
+  - label: Inscribed tablet
+    min: -0.15625, -0.384, 0.21875
+    max: -0.125, -0.185, 0.875
+    color: '#545454'
+  - label: Inscribed tablet
+    min: 0.125, -0.384, 0.21875
+    max: 0.15625, -0.185, 0.875
+    color: '#545454'
+  - label: Inscribed tablet
+    min: -0.1875, -0.384, 0.21875
+    max: -0.15625, -0.185, 0.84375
+    color: '#545454'
+  - label: Inscribed tablet
+    min: 0.15625, -0.384, 0.21875
+    max: 0.1875, -0.185, 0.84375
+    color: '#545454'
+  - label: Inscribed tablet source face
+    min: -0.1875, -0.385, 0.21875
+    max: 0.1875, -0.384, 0.90625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetMarkerSurface34372
+    surfaceAxis: XZ
+  - label: Inner stone course
+    min: -0.21875, -0.424, 0.15625
+    max: -0.1875, -0.155, 0.46875
+    color: '#989898'
+  - label: Inner stone course
+    min: 0.1875, -0.424, 0.15625
+    max: 0.21875, -0.155, 0.46875
+    color: '#989898'
+  - label: Inner stone course
+    min: -0.25, -0.424, 0.15625
+    max: -0.21875, -0.155, 0.4375
+    color: '#989898'
+  - label: Inner stone course
+    min: 0.21875, -0.424, 0.15625
+    max: 0.25, -0.155, 0.4375
+    color: '#989898'
+  - label: Inner stone course
+    min: -0.1875, -0.424, 0.15625
+    max: 0.1875, -0.155, 0.21875
+    color: '#989898'
+  - label: Inner stone course source face
+    min: -0.25, -0.425, 0.15625
+    max: 0.25, -0.424, 0.46875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetMarkerSurface34373
+    surfaceAxis: XZ
+  - label: Outer stone course
+    min: 0.28125, -0.454, 0.0625
+    max: 0.3125, -0.135, 0.4375
+    color: '#6C6C6C'
+  - label: Outer stone course
+    min: -0.3125, -0.454, 0.0625
+    max: -0.25, -0.135, 0.375
+    color: '#6C6C6C'
+  - label: Outer stone course
+    min: 0.25, -0.454, 0.0625
+    max: 0.28125, -0.135, 0.375
+    color: '#6C6C6C'
+  - label: Outer stone course
+    min: -0.34375, -0.454, 0.0625
+    max: -0.3125, -0.135, 0.34375
+    color: '#6C6C6C'
+  - label: Outer stone course
+    min: 0.3125, -0.454, 0.0625
+    max: 0.34375, -0.135, 0.34375
+    color: '#6C6C6C'
+  - label: Outer stone course
+    min: -0.25, -0.454, 0.0625
+    max: 0.25, -0.135, 0.15625
+    color: '#6C6C6C'
+  - label: Outer stone course source face
+    min: -0.34375, -0.455, 0.0625
+    max: 0.34375, -0.454, 0.4375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetMarkerSurface34374
+    surfaceAxis: XZ
+  - label: Stone footing
+    min: -0.34375, -0.499, 0.03125
+    max: 0.34375, -0.12, 0.0625
+    color: '#6C6C6C'
+  - label: Stone footing
+    min: -0.34375, -0.499, 0
+    max: 0.3125, -0.12, 0.03125
+    color: '#6C6C6C'
+  - label: Stone footing source face
+    min: -0.34375, -0.5, 0
+    max: 0.34375, -0.499, 0.0625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetMarkerSurface34375
+    surfaceAxis: XZ
+  - label: Leaves
+    min: 0.3125, -0.507, 0.40625
+    max: 0.34375, -0.452, 0.46875
+    color: '#515836'
+  - label: Leaves
+    min: -0.46875, -0.507, 0.34375
+    max: -0.40625, -0.452, 0.375
+    color: '#515836'
+  - label: Leaves
+    min: -0.4375, -0.507, 0.3125
+    max: -0.375, -0.452, 0.34375
+    color: '#515836'
+  - label: Leaves
+    min: -0.40625, -0.507, 0.28125
+    max: -0.34375, -0.452, 0.3125
+    color: '#515836'
+  - label: Leaves
+    min: -0.375, -0.507, 0.15625
+    max: -0.34375, -0.452, 0.28125
+    color: '#515836'
+  - label: Leaves
+    min: -0.4375, -0.507, 0.21875
+    max: -0.375, -0.452, 0.25
+    color: '#515836'
+  - label: Leaves
+    min: -0.40625, -0.507, 0.1875
+    max: -0.375, -0.452, 0.21875
+    color: '#515836'
+  - label: Leaves
+    min: 0.34375, -0.507, 0.03125
+    max: 0.40625, -0.452, 0.0625
+    color: '#515836'
+  - label: Leaves
+    min: 0.3125, -0.507, 0
+    max: 0.375, -0.452, 0.03125
+    color: '#515836'
+  - label: Leaves source face
+    min: -0.46875, -0.508, 0
+    max: 0.40625, -0.507, 0.46875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetMarkerSurface34376
+    surfaceAxis: XZ

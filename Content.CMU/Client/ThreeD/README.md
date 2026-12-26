@@ -1,20 +1,23 @@
 # Garrison 3D renderer and asset workbench
 
+![Sample 3D models including colony vehicles, Charon temple stairs and a Mohawk cabin seat](model-overview.png)
+
 ## Player controls
 
-On **Stable Garrison Redux**, run `cmu3d` in the client console (tilde by default)
+On any map, run `cmu3d` in the client console (tilde by default)
 to enter first person; run it again to restore the normal view. This works for
-characters and observers without administrator privileges. Each entry opens a
+characters and observers without administrator privileges. Running the command opens a
 controls popup showing the current mouse-capture shortcut, **Alt+F8** by default.
 The popup's **Change hotkey** button opens **Options → Controls → Camera**;
 rebind **3D: Toggle mouse capture** there. **Start mouse look** captures the mouse
 after the console closes. Escape releases it for the HUD.
 
-`CMU3DMapComponent` is applied through Redux's `zLevelsComponentOverrides` to
-all seven floors. The client closes first person when its actor leaves a supported
-map. The server independently rejects/revokes player view subscriptions outside
-those maps and only subscribes to marked floors. Administrator workbench access
-remains separate. See [first-person documentation](../../../Tools/three_d/FIRST_PERSON_WALK.md)
+First person follows the controlled character or observer across maps. Losing control
+or becoming incapacitated restores normal vision and releases the 3D resources.
+First person resumes without another popup when control and vision return. Toggling
+off while detached or disconnecting cancels automatic resume. The server
+streams a bounded area around the actor on the current map and its linked floors.
+The live scene workbench requires debug permission. See [first-person documentation](../../../Tools/three_d/FIRST_PERSON_WALK.md)
 for renderer behavior and current limitations.
 
 Mobs retain their complete normal sprites, including clothing and held-item layers.
@@ -26,7 +29,8 @@ fallbacks lie flat at their physical elevation and retain pixel-aware targeting.
 
 While connected to a server, open the client console and run `cmu_3d` to inspect the loaded `cmu3DModel`
 prototypes. `cmu_3d <model ID>` selects one directly; `cmu_3d off` closes the
-window. Models are available independently of the loaded map. Left-drag orbits
+window. Click the model name to search the full library by label or prototype ID.
+Models are available independently of the loaded map. Left-drag orbits
 through 360 degrees and above/below the object; scroll zooms. The direction
 selector returns to a south/front, east/right, north/back, or west/left view.
 Reset frames the asset at the original south-facing angle.
@@ -68,7 +72,7 @@ The model part budget remains 128. Closed organic forms are still approximations
 does not provide arbitrary meshes, leaf textures or animation.
 
 
-Printed surfaces use `CMU3DSurfacePrototype` with a unique atlas slot in 1..4095 and an original PNG up to 256 by 256 pixels. `CMU3DSceneSurfaces` supplies matching CPU and GPU nearest-pixel sampling. Atlas cells grow to the smallest power of two fitting the loaded PNGs (up to 256); pixels are not resampled. The shader derives cell width from the actual atlas width. The current 864 images occupy a 4096 by 896 RGBA atlas with 64-pixel cells and 64 columns (14 MiB). Only occupied rows are allocated. The information texture has 4096 entries. XZ, XY and YZ projections preserve image orientation; inner-wall fixtures toggle `SurfaceFlipU`, while cutaways retain the lower image portion. The sixth packed texel stores shape in R, projection in G bits 0–1, horizontal flip in G bit 2, surface-index high bits in G bits 3–6, low index bits in B, and UV scale in A. CPU indices use ushort; the 4095 maximum is checked before encoding. The shader and picker test the exit face if an entry face is transparent. Atlas/info textures are released with the control and invalidated on live prototype reload. Textured boxes and sloped prisms route through the GPU asset-preview path. Curved textured geometry, connected textured panels, animated appearance and emissive lighting remain unfinished.
+Printed surfaces use `CMU3DSurfacePrototype` with a unique atlas index from 1 to 65,535. Zero selects an untextured part. The atlas packs original PNGs up to 256 by 256 pixels at their source dimensions. A 4,096 by 64 information texture stores dimensions and packed origins. Model surfaces and terrain tiles have separate 16-bit index ranges. Floor projection selects the tile range for both floor and edge frames, except for geological shells. CPU and GPU paths sample the same source pixels. XZ, XY and YZ projections preserve image orientation, and fixtures can reverse U or select the lower portion for a cutaway. In the sixth packed texel, B stores the low eight index bits, G bits 3–6 store the next four, and R bits 4–7 store the high four. R bits 0–3 retain the shape. G bits 0–2 retain the projection and horizontal flip. The alpha channel stores tile rotation and mirroring for floors or the vertical UV scale for other projections. The shader and picker can test the exit face after a transparent entry face. The control releases the atlas and information textures and rebuilds them on prototype reload. Textured boxes and sloped prisms use the GPU asset preview. Curved textured geometry and connected textured panels still have rendering limits.
 
 `SlantedX`/`SlantedY` and their `Reverse` variants are sheared ellipsoids within their bounds (horizontal/Z correlation +/-.85). Shape codes 7–10 extend the existing packed metadata. CPU picking and GPU rendering invert the shear before the quadratic intersection; shading uses its surface gradient. Browser, comparison mesh and GLB normals use the inverse transpose. These shapes reject source textures.
 

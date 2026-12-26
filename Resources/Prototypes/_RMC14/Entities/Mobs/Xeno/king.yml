@@ -57,12 +57,11 @@
     maxPlasma: 1000
     plasmaRegenOnWeeds: 2
   - type: CMArmor
-    xenoArmor: 50
-    explosionArmor: 100
+    xenoArmor: 45
+    explosionArmor: 70
   - type: StaticCommandSpeech # CMU14: RMC-14/RMC-14#10523, no toggle for xeno rulers
   - type: XenoClaws
     clawType: VerySharp
-    armorPiercing: 100
   - type: MeleeWeapon
     damage:
       types:
@@ -98,8 +97,8 @@
         layer:
         - BulletImpassable
   - type: MovementSpeedModifier
-    baseWalkSpeed: 2.4
-    baseSprintSpeed: 4
+    baseWalkSpeed: 1.66
+    baseSprintSpeed: 3
   - type: SlowOnPull
     slowdowns:
     - multiplier: 0.68
@@ -165,10 +164,8 @@
     id: RMCXenoKing
   - type: StunHostilesOnStep
     damage:
-      types:
-        Blunt: 6.66
-        Slash: 6.67
-        Piercing: 6.67
+      groups:
+        Brute: 20
   - type: IntelRecoverCorpseObjectiveOnDeath
     value: 1.4
   - type: XenoRankNames # CMU14
@@ -183,10 +180,8 @@
       9: rmc-xeno-mature-king
   - type: XenoRend
     damage:
-      types:
-        Blunt: 8.33
-        Slash: 8.33
-        Piercing: 8.34
+      groups:
+        Brute: 25
   - type: XenoBulwarkOfTheHive
   - type: XenoDoom
     # CMU14 cmss13 pred slow timing
@@ -196,10 +191,12 @@
   - type: XenoDestroy
     structureDamage:
       types:
-        Blunt: 1000
+        Blunt: 500
+        Heat: 500
     mobDamage:
       types:
-        Blunt: 1000
+        Blunt: 500
+        Heat: 500
     structures:
       tags:
       - Structure

@@ -12,7 +12,7 @@ public sealed class CMU3DVehicleInteriorTest : GameTest
     public override PoolSettings PoolSettings => new() { Connected = false };
 
     [Test]
-    public async Task LoadedCabinFollowsVehicleAcrossMapsIncludingParentGridTransfer()
+    public async Task LoadedCabinKeepsFixturePlacementAcrossGridTransfer()
     {
         var start = await Pair.CreateTestMap();
         await Server.WaitAssertion(() =>
@@ -20,26 +20,25 @@ public sealed class CMU3DVehicleInteriorTest : GameTest
             var maps = Server.System<SharedMapSystem>();
             var transform = Server.System<SharedTransformSystem>();
             var vehicles = Server.System<VehicleSystem>();
-            var redux = maps.CreateMap(runMapInit: true);
-            SEntMan.AddComponent<CMU3DMapComponent>(redux);
-            var vehicle = SEntMan.SpawnEntity("VehicleHumvee", start.GridCoords);
+            var destination = maps.CreateMap(runMapInit: true);
+            var vehicle = SEntMan.SpawnAttachedTo("VehicleHumvee", start.GridCoords);
             try
             {
                 Assert.That(vehicles.TryGetInteriorEntryCoordinates(vehicle, 0, out _), Is.True);
                 Assert.That(vehicles.TryGetInteriorMapId(vehicle, out var id), Is.True);
                 var cabin = maps.GetMap(id);
-                Assert.That(SEntMan.HasComponent<CMU3DMapComponent>(cabin), Is.False);
+                Assert.That(SEntMan.HasComponent<CMU3DVehicleCabinComponent>(cabin), Is.True);
 
-                // Moving the parent grid must update eligibility even though the vehicle's parent is unchanged.
+                // Moving the parent grid must preserve the private cabin used by the renderer.
                 var grid = start.GridCoords.EntityId;
                 var original = SComp<TransformComponent>(grid).Coordinates;
-                transform.SetCoordinates(grid, new EntityCoordinates(redux, Vector2.Zero));
-                Assert.That(SEntMan.HasComponent<CMU3DMapComponent>(cabin), Is.True);
+                transform.SetCoordinates(grid, new EntityCoordinates(destination, Vector2.Zero));
+                Assert.That(SEntMan.HasComponent<CMU3DVehicleCabinComponent>(cabin), Is.True);
                 transform.SetCoordinates(grid, original);
-                Assert.That(SEntMan.HasComponent<CMU3DMapComponent>(cabin), Is.False);
+                Assert.That(SEntMan.HasComponent<CMU3DVehicleCabinComponent>(cabin), Is.True);
 
-                transform.SetCoordinates(vehicle, new EntityCoordinates(redux, Vector2.Zero));
-                Assert.That(SEntMan.HasComponent<CMU3DMapComponent>(cabin), Is.True);
+                transform.SetCoordinates(vehicle, new EntityCoordinates(destination, Vector2.Zero));
+                Assert.That(SEntMan.HasComponent<CMU3DVehicleCabinComponent>(cabin), Is.True);
                 Assert.That(vehicles.TryGetInteriorMapId(vehicle, out var reused), Is.True);
                 Assert.That(reused, Is.EqualTo(id));
                 SEntMan.DeleteEntity(vehicle);
@@ -48,7 +47,7 @@ public sealed class CMU3DVehicleInteriorTest : GameTest
             finally
             {
                 SEntMan.DeleteEntity(vehicle);
-                SEntMan.DeleteEntity(redux);
+                SEntMan.DeleteEntity(destination);
             }
         });
     }

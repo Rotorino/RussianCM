@@ -1,0 +1,1510 @@
+- type: cmu3DModel
+  id: CMU3DBenchEndRMCCouchEndAltSouth
+  label: RMCCouchEndAlt seat segment
+  status: draft
+  sourcePrototypes:
+  - RMCCouchEndAlt
+  referencePrototype: RMCCouchEndAlt
+  referenceRsi: _RMC14/Structures/Furniture/Couches/couch_alt.rsi
+  referenceState: couch_end
+  referenceDirection: 0
+  sourceDirections: 4
+  directionalModels: &id001
+  - CMU3DBenchEndRMCCouchEndAltSouth
+  - CMU3DBenchEndRMCCouchEndAltNorth
+  - CMU3DBenchEndRMCCouchEndAltEast
+  - CMU3DBenchEndRMCCouchEndAltWest
+  yawOffset: 0
+  useEntityRotation: true
+  description: Source panels fitted to the existing sectional cushion and rail heights.
+  parts:
+  - label: upholstered back
+    min: -0.375, 0.375, 0
+    max: 0.5, 0.40625, 0.84
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArt672c1c2a16ef4b904d3d
+    surfaceAxis: XY
+  - label: upholstered back
+    min: -0.40625, 0.21875, 0
+    max: 0.5, 0.375, 0.84
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArt4b648b3bab28381e959c
+    surfaceAxis: XY
+  - label: seat cushion
+    min: -0.40625, 0.15625, 0
+    max: 0.5, 0.21875, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArt4bff91237e60b2cfd56f
+    surfaceAxis: XY
+  - label: seat cushion
+    min: -0.46875, 0.125, 0
+    max: 0.5, 0.15625, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArtc9f36ebd50b57ea61277
+    surfaceAxis: XY
+  - label: seat cushion
+    min: -0.5, -0.25, 0
+    max: 0.5, 0.125, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArt4d17fb08aaff61d7a7a8
+    surfaceAxis: XY
+  - label: seat edge
+    min: -0.5, -0.5, 0
+    max: 0.5, -0.25, 0.43
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArtb930044870a7d34e8a2c
+    surfaceAxis: XY
+- type: cmu3DModel
+  id: CMU3DBenchEndRMCCouchEndAltNorth
+  label: RMCCouchEndAlt seat segment
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: RMCCouchEndAlt
+  referenceRsi: _RMC14/Structures/Furniture/Couches/couch_alt.rsi
+  referenceState: couch_end
+  referenceDirection: 1
+  sourceDirections: 4
+  directionalModels: *id001
+  yawOffset: -180
+  useEntityRotation: true
+  description: Source panels fitted to the existing sectional cushion and rail heights.
+  parts:
+  - label: upholstered back
+    min: -0.5, -0.5, 0
+    max: 0.5, -0.21875, 0.84
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArtc2606d8e12abb6d9da6c
+    surfaceAxis: XY
+  - label: seat cushion
+    min: -0.5, 0.15625, 0
+    max: 0.40625, 0.25, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArtf31089b04d757eef8486
+    surfaceAxis: XY
+  - label: seat cushion
+    min: -0.5, 0.125, 0
+    max: 0.46875, 0.15625, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArt82852f3cfbe72498e87a
+    surfaceAxis: XY
+  - label: seat cushion
+    min: -0.5, -0.21875, 0
+    max: 0.5, 0.125, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArtcff4ca8c85751d4c2e7c
+    surfaceAxis: XY
+  - label: seat edge
+    min: -0.5, 0.375, 0
+    max: 0.375, 0.40625, 0.43
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArt3afe7c5efc83ca30e429
+    surfaceAxis: XY
+  - label: seat edge
+    min: -0.5, 0.25, 0
+    max: 0.40625, 0.375, 0.43
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArt88ca1574e0aafe4e0797
+    surfaceAxis: XY
+- type: cmu3DModel
+  id: CMU3DBenchEndRMCCouchEndAltEast
+  label: RMCCouchEndAlt seat segment
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: RMCCouchEndAlt
+  referenceRsi: _RMC14/Structures/Furniture/Couches/couch_alt.rsi
+  referenceState: couch_end
+  referenceDirection: 2
+  sourceDirections: 4
+  directionalModels: *id001
+  yawOffset: -90
+  useEntityRotation: true
+  description: Source panels fitted to the existing sectional cushion and rail heights.
+  parts:
+  - label: upholstered back
+    min: -0.46875, -0.28125, 0
+    max: -0.3125, 0.5, 0.84
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArt5409e39d8aa8d3cf3aee
+    surfaceAxis: XY
+  - label: upholstered back
+    min: -0.40625, -0.5, 0
+    max: -0.3125, -0.28125, 0.84
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArt045a96860770d8460f39
+    surfaceAxis: XY
+  - label: seat cushion
+    min: -0.3125, -0.5, 0
+    max: 0.03125, 0.5, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArtcefb787d6996f7ae3f8d
+    surfaceAxis: XY
+  - label: seat edge
+    min: 0.03125, -0.28125, 0
+    max: 0.46875, 0.5, 0.43
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArt44a92ed232de37d5d1de
+    surfaceAxis: XY
+  - label: seat edge
+    min: 0.03125, -0.5, 0
+    max: 0.40625, -0.28125, 0.43
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArt72d44580a82e2b66601f
+    surfaceAxis: XY
+- type: cmu3DModel
+  id: CMU3DBenchEndRMCCouchEndAltWest
+  label: RMCCouchEndAlt seat segment
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: RMCCouchEndAlt
+  referenceRsi: _RMC14/Structures/Furniture/Couches/couch_alt.rsi
+  referenceState: couch_end
+  referenceDirection: 3
+  sourceDirections: 4
+  directionalModels: *id001
+  yawOffset: 90
+  useEntityRotation: true
+  description: Source panels fitted to the existing sectional cushion and rail heights.
+  parts:
+  - label: upholstered back
+    min: 0.3125, 0.15625, 0
+    max: 0.4375, 0.1875, 0.84
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArt0567ac962178dd24e0e8
+    surfaceAxis: XY
+  - label: upholstered back
+    min: 0.3125, -0.5, 0
+    max: 0.46875, 0.15625, 0.84
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArt06ef7d79611d8bcd0d12
+    surfaceAxis: XY
+  - label: seat cushion
+    min: -0.03125, 0.46875, 0
+    max: 0.0625, 0.5, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArt8b7290a24fb10daf29d8
+    surfaceAxis: XY
+  - label: seat cushion
+    min: -0.03125, 0.4375, 0
+    max: 0.09375, 0.46875, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArt43434bf8029c33edd895
+    surfaceAxis: XY
+  - label: seat cushion
+    min: -0.03125, 0.34375, 0
+    max: 0.125, 0.4375, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArt6d9c0ca87fa767a761fa
+    surfaceAxis: XY
+  - label: seat cushion
+    min: -0.03125, 0.3125, 0
+    max: 0.15625, 0.34375, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArtf2fceea5709abd9b8302
+    surfaceAxis: XY
+  - label: seat cushion
+    min: -0.03125, 0.28125, 0
+    max: 0.1875, 0.3125, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArtb8ac162c54bb633c3ea5
+    surfaceAxis: XY
+  - label: seat cushion
+    min: -0.03125, 0.25, 0
+    max: 0.21875, 0.28125, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArt8eda46466f03c868198f
+    surfaceAxis: XY
+  - label: seat cushion
+    min: -0.03125, 0.21875, 0
+    max: 0.25, 0.25, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArt566352ac1d663e723e97
+    surfaceAxis: XY
+  - label: seat cushion
+    min: -0.03125, 0.1875, 0
+    max: 0.28125, 0.21875, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArte6cca3f581392f87118e
+    surfaceAxis: XY
+  - label: seat cushion
+    min: -0.03125, -0.5, 0
+    max: 0.3125, 0.1875, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArt604095ecd1ddde2e677b
+    surfaceAxis: XY
+  - label: seat edge
+    min: -0.0625, 0.46875, 0
+    max: -0.03125, 0.5, 0.43
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArt58e535ac9457d94743a4
+    surfaceAxis: XY
+  - label: seat edge
+    min: -0.09375, 0.4375, 0
+    max: -0.03125, 0.46875, 0.43
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArt45e8ea5b075efaa9771a
+    surfaceAxis: XY
+  - label: seat edge
+    min: -0.125, 0.34375, 0
+    max: -0.03125, 0.4375, 0.43
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArtef644e80e2e945bae446
+    surfaceAxis: XY
+  - label: seat edge
+    min: -0.15625, 0.3125, 0
+    max: -0.03125, 0.34375, 0.43
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArt29b0339dd240cbe32649
+    surfaceAxis: XY
+  - label: seat edge
+    min: -0.1875, 0.28125, 0
+    max: -0.03125, 0.3125, 0.43
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArta5e40770b1f57cf627e0
+    surfaceAxis: XY
+  - label: seat edge
+    min: -0.21875, 0.25, 0
+    max: -0.03125, 0.28125, 0.43
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArtf4ebff4eebc8608b8979
+    surfaceAxis: XY
+  - label: seat edge
+    min: -0.25, 0.21875, 0
+    max: -0.03125, 0.25, 0.43
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArtf4f03490b7555e3ffe49
+    surfaceAxis: XY
+  - label: seat edge
+    min: -0.28125, 0.1875, 0
+    max: -0.03125, 0.21875, 0.43
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArt4faa4ed19d1af4000cb7
+    surfaceAxis: XY
+  - label: seat edge
+    min: -0.4375, 0.15625, 0
+    max: -0.03125, 0.1875, 0.43
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArt54ed326c85cbe047b674
+    surfaceAxis: XY
+  - label: seat edge
+    min: -0.46875, -0.5, 0
+    max: -0.03125, 0.15625, 0.43
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArt93d3bfbb3570c3419795
+    surfaceAxis: XY
+- type: cmu3DModel
+  id: CMU3DBenchEndRMCCouchEndLowerBrownAltSouth
+  label: RMCCouchEndLowerBrownAlt seat segment
+  status: draft
+  sourcePrototypes:
+  - RMCCouchEndLowerBrownAlt
+  referencePrototype: RMCCouchEndLowerBrownAlt
+  referenceRsi: _RMC14/Structures/Furniture/Couches/brown_couch_alt.rsi
+  referenceState: couch_end_lower
+  referenceDirection: 0
+  sourceDirections: 4
+  directionalModels: &id002
+  - CMU3DBenchEndRMCCouchEndLowerBrownAltSouth
+  - CMU3DBenchEndRMCCouchEndLowerBrownAltNorth
+  - CMU3DBenchEndRMCCouchEndLowerBrownAltEast
+  - CMU3DBenchEndRMCCouchEndLowerBrownAltWest
+  yawOffset: 0
+  useEntityRotation: true
+  description: Source panels fitted to the existing sectional cushion and rail heights.
+  parts:
+  - label: upholstered back
+    min: -0.5, 0.34375, 0
+    max: 0.375, 0.375, 0.84
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArt672c1c2a16ef4b904d3d
+    surfaceAxis: XY
+  - label: upholstered back
+    min: -0.5, 0.21875, 0
+    max: 0.40625, 0.34375, 0.84
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArt127803f0831d2bf87acc
+    surfaceAxis: XY
+  - label: seat cushion
+    min: -0.5, 0.15625, 0
+    max: 0.40625, 0.21875, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArtaf4e7417225d3c72f206
+    surfaceAxis: XY
+  - label: seat cushion
+    min: -0.5, 0.125, 0
+    max: 0.46875, 0.15625, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArtdad8c54c5eb7209c9892
+    surfaceAxis: XY
+  - label: seat cushion
+    min: -0.5, -0.25, 0
+    max: 0.5, 0.125, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArte4a1087648f9e42b20f9
+    surfaceAxis: XY
+  - label: seat edge
+    min: -0.5, -0.5, 0
+    max: 0.5, -0.25, 0.43
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArtc5076a8099e6f1af278e
+    surfaceAxis: XY
+- type: cmu3DModel
+  id: CMU3DBenchEndRMCCouchEndLowerBrownAltNorth
+  label: RMCCouchEndLowerBrownAlt seat segment
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: RMCCouchEndLowerBrownAlt
+  referenceRsi: _RMC14/Structures/Furniture/Couches/brown_couch_alt.rsi
+  referenceState: couch_end_lower
+  referenceDirection: 1
+  sourceDirections: 4
+  directionalModels: *id002
+  yawOffset: -180
+  useEntityRotation: true
+  description: Source panels fitted to the existing sectional cushion and rail heights.
+  parts:
+  - label: upholstered back
+    min: -0.5, -0.5, 0
+    max: 0.5, -0.21875, 0.84
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArt413b7d217d8488e5ae4b
+    surfaceAxis: XY
+  - label: seat cushion
+    min: -0.5, 0.15625, 0
+    max: 0.40625, 0.25, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArtd461138c2598e0d55ae7
+    surfaceAxis: XY
+  - label: seat cushion
+    min: -0.5, 0.125, 0
+    max: 0.46875, 0.15625, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArtfd520baec1dd3bdc839e
+    surfaceAxis: XY
+  - label: seat cushion
+    min: -0.5, -0.21875, 0
+    max: 0.5, 0.125, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArtf7068ec56afe17016494
+    surfaceAxis: XY
+  - label: seat edge
+    min: -0.5, 0.34375, 0
+    max: 0.375, 0.375, 0.43
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArt672c1c2a16ef4b904d3d
+    surfaceAxis: XY
+  - label: seat edge
+    min: -0.5, 0.25, 0
+    max: 0.40625, 0.34375, 0.43
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArt58e71195bc5b748baa12
+    surfaceAxis: XY
+- type: cmu3DModel
+  id: CMU3DBenchEndRMCCouchEndLowerBrownAltEast
+  label: RMCCouchEndLowerBrownAlt seat segment
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: RMCCouchEndLowerBrownAlt
+  referenceRsi: _RMC14/Structures/Furniture/Couches/brown_couch_alt.rsi
+  referenceState: couch_end_lower
+  referenceDirection: 2
+  sourceDirections: 4
+  directionalModels: *id002
+  yawOffset: -90
+  useEntityRotation: true
+  description: Source panels fitted to the existing sectional cushion and rail heights.
+  parts:
+  - label: upholstered back
+    min: -0.5, -0.46875, 0
+    max: -0.3125, 0.5, 0.84
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArt31851aa56d6c397a7906
+    surfaceAxis: XY
+  - label: seat cushion
+    min: -0.3125, -0.28125, 0
+    max: 0.03125, 0.5, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArt9998940b50e3ef232e10
+    surfaceAxis: XY
+  - label: seat cushion
+    min: -0.3125, -0.46875, 0
+    max: -0.03125, -0.28125, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArt17b4c8581cd36925f7e5
+    surfaceAxis: XY
+- type: cmu3DModel
+  id: CMU3DBenchEndRMCCouchEndLowerBrownAltWest
+  label: RMCCouchEndLowerBrownAlt seat segment
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: RMCCouchEndLowerBrownAlt
+  referenceRsi: _RMC14/Structures/Furniture/Couches/brown_couch_alt.rsi
+  referenceState: couch_end_lower
+  referenceDirection: 3
+  sourceDirections: 4
+  directionalModels: *id002
+  yawOffset: 90
+  useEntityRotation: true
+  description: Source panels fitted to the existing sectional cushion and rail heights.
+  parts:
+  - label: upholstered back
+    min: 0.3125, -0.46875, 0
+    max: 0.5, 0.5, 0.84
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArt1fbcdd7e6e6531bf4d7b
+    surfaceAxis: XY
+  - label: seat cushion
+    min: -0.03125, -0.28125, 0
+    max: 0.3125, 0.5, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArtb07f7775e71ef1b4c1c2
+    surfaceAxis: XY
+  - label: seat cushion
+    min: 0.03125, -0.46875, 0
+    max: 0.3125, -0.28125, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArta5e516f55b6d13ae5644
+    surfaceAxis: XY
+- type: cmu3DModel
+  id: CMU3DBenchEndRMCCouchEndUpperBrownAltSouth
+  label: RMCCouchEndUpperBrownAlt seat segment
+  status: draft
+  sourcePrototypes:
+  - RMCCouchEndUpperBrownAlt
+  referencePrototype: RMCCouchEndUpperBrownAlt
+  referenceRsi: _RMC14/Structures/Furniture/Couches/brown_couch_alt.rsi
+  referenceState: couch_end_upper
+  referenceDirection: 0
+  sourceDirections: 4
+  directionalModels: &id003
+  - CMU3DBenchEndRMCCouchEndUpperBrownAltSouth
+  - CMU3DBenchEndRMCCouchEndUpperBrownAltNorth
+  - CMU3DBenchEndRMCCouchEndUpperBrownAltEast
+  - CMU3DBenchEndRMCCouchEndUpperBrownAltWest
+  yawOffset: 0
+  useEntityRotation: true
+  description: Source panels fitted to the existing sectional cushion and rail heights.
+  parts:
+  - label: upholstered back
+    min: -0.375, 0.34375, 0
+    max: 0.5, 0.375, 0.84
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArt672c1c2a16ef4b904d3d
+    surfaceAxis: XY
+  - label: upholstered back
+    min: -0.40625, 0.21875, 0
+    max: 0.5, 0.34375, 0.84
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArtdc79b71da9d6772533e2
+    surfaceAxis: XY
+  - label: seat cushion
+    min: -0.40625, 0.15625, 0
+    max: 0.5, 0.21875, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArt6e2b0d668e23407652dc
+    surfaceAxis: XY
+  - label: seat cushion
+    min: -0.46875, 0.125, 0
+    max: 0.5, 0.15625, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArt3e87dde333486ee2171f
+    surfaceAxis: XY
+  - label: seat cushion
+    min: -0.5, -0.25, 0
+    max: 0.5, 0.125, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArt3e7dd3b55b5e9deca516
+    surfaceAxis: XY
+  - label: seat edge
+    min: -0.5, -0.5, 0
+    max: 0.5, -0.25, 0.43
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArt6eddc1dad6d7d5719593
+    surfaceAxis: XY
+- type: cmu3DModel
+  id: CMU3DBenchEndRMCCouchEndUpperBrownAltNorth
+  label: RMCCouchEndUpperBrownAlt seat segment
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: RMCCouchEndUpperBrownAlt
+  referenceRsi: _RMC14/Structures/Furniture/Couches/brown_couch_alt.rsi
+  referenceState: couch_end_upper
+  referenceDirection: 1
+  sourceDirections: 4
+  directionalModels: *id003
+  yawOffset: -180
+  useEntityRotation: true
+  description: Source panels fitted to the existing sectional cushion and rail heights.
+  parts:
+  - label: upholstered back
+    min: -0.5, -0.5, 0
+    max: 0.5, -0.21875, 0.84
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArt0b755be04616d1ba8544
+    surfaceAxis: XY
+  - label: seat cushion
+    min: -0.40625, 0.15625, 0
+    max: 0.5, 0.25, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArte9d32fbe73719ebc5195
+    surfaceAxis: XY
+  - label: seat cushion
+    min: -0.46875, 0.125, 0
+    max: 0.5, 0.15625, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArtbc97e51510c4530d80b1
+    surfaceAxis: XY
+  - label: seat cushion
+    min: -0.5, -0.21875, 0
+    max: 0.5, 0.125, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArta21fcf8b5e9fd60c6862
+    surfaceAxis: XY
+  - label: seat edge
+    min: -0.375, 0.34375, 0
+    max: 0.5, 0.375, 0.43
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArt672c1c2a16ef4b904d3d
+    surfaceAxis: XY
+  - label: seat edge
+    min: -0.40625, 0.25, 0
+    max: 0.5, 0.34375, 0.43
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArtd209623393f3b3beae71
+    surfaceAxis: XY
+- type: cmu3DModel
+  id: CMU3DBenchEndRMCCouchEndUpperBrownAltEast
+  label: RMCCouchEndUpperBrownAlt seat segment
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: RMCCouchEndUpperBrownAlt
+  referenceRsi: _RMC14/Structures/Furniture/Couches/brown_couch_alt.rsi
+  referenceState: couch_end_upper
+  referenceDirection: 2
+  sourceDirections: 4
+  directionalModels: *id003
+  yawOffset: -90
+  useEntityRotation: true
+  description: Source panels fitted to the existing sectional cushion and rail heights.
+  parts:
+  - label: upholstered back
+    min: -0.5, 0.46875, 0
+    max: -0.375, 0.5, 0.84
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArt9ef22aae74b308913ae8
+    surfaceAxis: XY
+  - label: upholstered back
+    min: -0.5, 0.4375, 0
+    max: -0.34375, 0.46875, 0.84
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArtbda3b6cef1e2dcf60171
+    surfaceAxis: XY
+  - label: upholstered back
+    min: -0.5, -0.5, 0
+    max: -0.3125, 0.4375, 0.84
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArt4dbbacb99b6d5f5254c4
+    surfaceAxis: XY
+  - label: seat cushion
+    min: -0.3125, 0.3125, 0
+    max: -0.28125, 0.34375, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArta90b0a1b69414e428898
+    surfaceAxis: XY
+  - label: seat cushion
+    min: -0.3125, 0.28125, 0
+    max: -0.25, 0.3125, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArt03367856a9756d38111d
+    surfaceAxis: XY
+  - label: seat cushion
+    min: -0.3125, 0.25, 0
+    max: -0.21875, 0.28125, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArta2206f7e5a345dc0f858
+    surfaceAxis: XY
+  - label: seat cushion
+    min: -0.3125, 0.21875, 0
+    max: -0.1875, 0.25, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArt31a5cd8442302dd95a26
+    surfaceAxis: XY
+  - label: seat cushion
+    min: -0.3125, 0.1875, 0
+    max: -0.15625, 0.21875, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArt0dd9d398f00a0d895b1c
+    surfaceAxis: XY
+  - label: seat cushion
+    min: -0.3125, 0.15625, 0
+    max: 0, 0.1875, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArt886acab4982b9cb87a20
+    surfaceAxis: XY
+  - label: seat cushion
+    min: -0.3125, -0.5, 0
+    max: 0.03125, 0.15625, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArtff2516d12acccd00c440
+    surfaceAxis: XY
+- type: cmu3DModel
+  id: CMU3DBenchEndRMCCouchEndUpperBrownAltWest
+  label: RMCCouchEndUpperBrownAlt seat segment
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: RMCCouchEndUpperBrownAlt
+  referenceRsi: _RMC14/Structures/Furniture/Couches/brown_couch_alt.rsi
+  referenceState: couch_end_upper
+  referenceDirection: 3
+  sourceDirections: 4
+  directionalModels: *id003
+  yawOffset: 90
+  useEntityRotation: true
+  description: Source panels fitted to the existing sectional cushion and rail heights.
+  parts:
+  - label: upholstered back
+    min: 0.375, 0.46875, 0
+    max: 0.5, 0.5, 0.84
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArt9ef22aae74b308913ae8
+    surfaceAxis: XY
+  - label: upholstered back
+    min: 0.34375, 0.4375, 0
+    max: 0.5, 0.46875, 0.84
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArt490aedb18cadcfe21bdd
+    surfaceAxis: XY
+  - label: upholstered back
+    min: 0.3125, -0.5, 0
+    max: 0.5, 0.4375, 0.84
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArtdd724065568b538452ba
+    surfaceAxis: XY
+  - label: seat cushion
+    min: 0.28125, 0.3125, 0
+    max: 0.3125, 0.34375, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArta90b0a1b69414e428898
+    surfaceAxis: XY
+  - label: seat cushion
+    min: 0.25, 0.28125, 0
+    max: 0.3125, 0.3125, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArtb520818db19e5d4a4d7e
+    surfaceAxis: XY
+  - label: seat cushion
+    min: 0.21875, 0.25, 0
+    max: 0.3125, 0.28125, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArt4ad3857254754588d472
+    surfaceAxis: XY
+  - label: seat cushion
+    min: 0.1875, 0.21875, 0
+    max: 0.3125, 0.25, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArte3fca5f423d50b7c0115
+    surfaceAxis: XY
+  - label: seat cushion
+    min: 0.15625, 0.1875, 0
+    max: 0.3125, 0.21875, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArt2d446d93704cf238be38
+    surfaceAxis: XY
+  - label: seat cushion
+    min: 0, 0.15625, 0
+    max: 0.3125, 0.1875, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArt4515dce5a2e750582632
+    surfaceAxis: XY
+  - label: seat cushion
+    min: -0.03125, -0.5, 0
+    max: 0.3125, 0.15625, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArt24f432fbc354b83fdb24
+    surfaceAxis: XY
+- type: cmu3DModel
+  id: CMU3DBenchEndRMCBenchMidSouth
+  label: RMCBenchMid seat segment
+  status: draft
+  sourcePrototypes:
+  - RMCBenchMid
+  referencePrototype: RMCBenchMid
+  referenceRsi: _RMC14/Structures/Furniture/bench.rsi
+  referenceState: bench_mid
+  referenceDirection: 0
+  sourceDirections: 4
+  directionalModels: &id004
+  - CMU3DBenchEndRMCBenchMidSouth
+  - CMU3DBenchEndRMCBenchMidNorth
+  - CMU3DBenchEndRMCBenchMidEast
+  - CMU3DBenchEndRMCBenchMidWest
+  yawOffset: 0
+  useEntityRotation: true
+  description: Source panels fitted to the existing sectional cushion and rail heights.
+  parts:
+  - label: upholstered back
+    min: -0.46875, 0.3125, 0
+    max: -0.03125, 0.34375, 0.84
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArt750c068fbdef001f661e
+    surfaceAxis: XY
+  - label: upholstered back
+    min: 0.03125, 0.3125, 0
+    max: 0.46875, 0.34375, 0.84
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArt750c068fbdef001f661e
+    surfaceAxis: XY
+  - label: upholstered back
+    min: -0.5, 0.21875, 0
+    max: 0.5, 0.3125, 0.84
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArt4ac9cec30c630208f1c6
+    surfaceAxis: XY
+  - label: seat cushion
+    min: -0.5, -0.25, 0
+    max: 0.5, 0.21875, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArt1caf0d01e6e5ed5b794f
+    surfaceAxis: XY
+  - label: seat edge
+    min: -0.5, -0.375, 0
+    max: 0.5, -0.25, 0.43
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArtd0bea2a5848d5a643e6f
+    surfaceAxis: XY
+  - label: seat edge
+    min: -0.5, -0.40625, 0
+    max: -0.4375, -0.375, 0.43
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArt3a712418f68bc7f3d939
+    surfaceAxis: XY
+  - label: seat edge
+    min: -0.0625, -0.40625, 0
+    max: 0.0625, -0.375, 0.43
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArtea86012fcaf202487966
+    surfaceAxis: XY
+  - label: seat edge
+    min: 0.4375, -0.40625, 0
+    max: 0.5, -0.375, 0.43
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArt555f1b0aa751d0d99528
+    surfaceAxis: XY
+  - label: seat edge
+    min: -0.5, -0.5, 0
+    max: 0.5, -0.40625, 0.43
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArt6808e875b0dac69b870c
+    surfaceAxis: XY
+- type: cmu3DModel
+  id: CMU3DBenchEndRMCBenchMidNorth
+  label: RMCBenchMid seat segment
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: RMCBenchMid
+  referenceRsi: _RMC14/Structures/Furniture/bench.rsi
+  referenceState: bench_mid
+  referenceDirection: 1
+  sourceDirections: 4
+  directionalModels: *id004
+  yawOffset: -180
+  useEntityRotation: true
+  description: Source panels fitted to the existing sectional cushion and rail heights.
+  parts:
+  - label: upholstered back
+    min: -0.5, -0.375, 0
+    max: 0.5, -0.21875, 0.84
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArt082ecb32cb870b0a2b26
+    surfaceAxis: XY
+  - label: upholstered back
+    min: -0.5, -0.40625, 0
+    max: -0.4375, -0.375, 0.84
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArtc7853beef2e366d866cf
+    surfaceAxis: XY
+  - label: upholstered back
+    min: -0.15625, -0.40625, 0
+    max: 0.15625, -0.375, 0.84
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArtc357620e096336c6b03e
+    surfaceAxis: XY
+  - label: upholstered back
+    min: 0.375, -0.40625, 0
+    max: 0.5, -0.375, 0.84
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArtb9ddb8db22ba80cdcfe9
+    surfaceAxis: XY
+  - label: upholstered back
+    min: -0.5, -0.5, 0
+    max: 0.5, -0.40625, 0.84
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArt7f4cfa2974750f1e99c4
+    surfaceAxis: XY
+  - label: seat cushion
+    min: -0.46875, 0.21875, 0
+    max: -0.03125, 0.25, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArtde1ce903cbdf7c47f144
+    surfaceAxis: XY
+  - label: seat cushion
+    min: 0.03125, 0.21875, 0
+    max: 0.46875, 0.25, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArtde1ce903cbdf7c47f144
+    surfaceAxis: XY
+  - label: seat cushion
+    min: -0.5, -0.21875, 0
+    max: 0.5, 0.21875, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArtaa1f8c7b86c0e83cc8fe
+    surfaceAxis: XY
+- type: cmu3DModel
+  id: CMU3DBenchEndRMCBenchMidEast
+  label: RMCBenchMid seat segment
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: RMCBenchMid
+  referenceRsi: _RMC14/Structures/Furniture/bench.rsi
+  referenceState: bench_mid
+  referenceDirection: 2
+  sourceDirections: 4
+  directionalModels: *id004
+  yawOffset: -90
+  useEntityRotation: true
+  description: Source panels fitted to the existing sectional cushion and rail heights.
+  parts:
+  - label: seat cushion
+    min: -0.21875, -0.5, 0
+    max: 0.03125, 0.5, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArt5d2f79ff85a2c7c22c7a
+    surfaceAxis: XY
+  - label: seat edge
+    min: 0.03125, -0.5, 0
+    max: 0.28125, 0.5, 0.43
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArt89914a7e5c377c4d2cac
+    surfaceAxis: XY
+- type: cmu3DModel
+  id: CMU3DBenchEndRMCBenchMidWest
+  label: RMCBenchMid seat segment
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: RMCBenchMid
+  referenceRsi: _RMC14/Structures/Furniture/bench.rsi
+  referenceState: bench_mid
+  referenceDirection: 3
+  sourceDirections: 4
+  directionalModels: *id004
+  yawOffset: 90
+  useEntityRotation: true
+  description: Source panels fitted to the existing sectional cushion and rail heights.
+  parts:
+  - label: seat cushion
+    min: -0.03125, -0.5, 0
+    max: 0.21875, 0.5, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArt01327a85c2e436063b6a
+    surfaceAxis: XY
+  - label: seat edge
+    min: -0.28125, -0.5, 0
+    max: -0.03125, 0.5, 0.43
+    color: '#FFFFFF'
+    surface: CMU3DBenchEndArta3333a7e21a700591651
+    surfaceAxis: XY
+- type: cmu3DSurface
+  id: CMU3DBenchEndArt672c1c2a16ef4b904d3d
+  atlasIndex: 53701
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArt672c1c2a16ef4b904d3d.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArt4b648b3bab28381e959c
+  atlasIndex: 53702
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArt4b648b3bab28381e959c.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArt4bff91237e60b2cfd56f
+  atlasIndex: 53703
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArt4bff91237e60b2cfd56f.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArtc9f36ebd50b57ea61277
+  atlasIndex: 53704
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArtc9f36ebd50b57ea61277.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArt4d17fb08aaff61d7a7a8
+  atlasIndex: 53705
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArt4d17fb08aaff61d7a7a8.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArtb930044870a7d34e8a2c
+  atlasIndex: 53706
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArtb930044870a7d34e8a2c.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArtc2606d8e12abb6d9da6c
+  atlasIndex: 53707
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArtc2606d8e12abb6d9da6c.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArtf31089b04d757eef8486
+  atlasIndex: 53708
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArtf31089b04d757eef8486.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArt82852f3cfbe72498e87a
+  atlasIndex: 53709
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArt82852f3cfbe72498e87a.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArtcff4ca8c85751d4c2e7c
+  atlasIndex: 53710
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArtcff4ca8c85751d4c2e7c.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArt3afe7c5efc83ca30e429
+  atlasIndex: 53711
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArt3afe7c5efc83ca30e429.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArt88ca1574e0aafe4e0797
+  atlasIndex: 53712
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArt88ca1574e0aafe4e0797.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArt5409e39d8aa8d3cf3aee
+  atlasIndex: 53713
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArt5409e39d8aa8d3cf3aee.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArt045a96860770d8460f39
+  atlasIndex: 53714
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArt045a96860770d8460f39.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArtcefb787d6996f7ae3f8d
+  atlasIndex: 53715
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArtcefb787d6996f7ae3f8d.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArt44a92ed232de37d5d1de
+  atlasIndex: 53716
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArt44a92ed232de37d5d1de.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArt72d44580a82e2b66601f
+  atlasIndex: 53717
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArt72d44580a82e2b66601f.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArt0567ac962178dd24e0e8
+  atlasIndex: 53718
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArt0567ac962178dd24e0e8.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArt06ef7d79611d8bcd0d12
+  atlasIndex: 53719
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArt06ef7d79611d8bcd0d12.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArt8b7290a24fb10daf29d8
+  atlasIndex: 53720
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArt8b7290a24fb10daf29d8.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArt43434bf8029c33edd895
+  atlasIndex: 53721
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArt43434bf8029c33edd895.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArt6d9c0ca87fa767a761fa
+  atlasIndex: 53722
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArt6d9c0ca87fa767a761fa.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArtf2fceea5709abd9b8302
+  atlasIndex: 53723
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArtf2fceea5709abd9b8302.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArtb8ac162c54bb633c3ea5
+  atlasIndex: 53724
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArtb8ac162c54bb633c3ea5.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArt8eda46466f03c868198f
+  atlasIndex: 53725
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArt8eda46466f03c868198f.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArt566352ac1d663e723e97
+  atlasIndex: 53726
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArt566352ac1d663e723e97.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArte6cca3f581392f87118e
+  atlasIndex: 53727
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArte6cca3f581392f87118e.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArt604095ecd1ddde2e677b
+  atlasIndex: 53728
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArt604095ecd1ddde2e677b.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArt58e535ac9457d94743a4
+  atlasIndex: 53729
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArt58e535ac9457d94743a4.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArt45e8ea5b075efaa9771a
+  atlasIndex: 53730
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArt45e8ea5b075efaa9771a.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArtef644e80e2e945bae446
+  atlasIndex: 53731
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArtef644e80e2e945bae446.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArt29b0339dd240cbe32649
+  atlasIndex: 53732
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArt29b0339dd240cbe32649.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArta5e40770b1f57cf627e0
+  atlasIndex: 53733
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArta5e40770b1f57cf627e0.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArtf4ebff4eebc8608b8979
+  atlasIndex: 53734
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArtf4ebff4eebc8608b8979.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArtf4f03490b7555e3ffe49
+  atlasIndex: 53735
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArtf4f03490b7555e3ffe49.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArt4faa4ed19d1af4000cb7
+  atlasIndex: 53736
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArt4faa4ed19d1af4000cb7.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArt54ed326c85cbe047b674
+  atlasIndex: 53737
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArt54ed326c85cbe047b674.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArt93d3bfbb3570c3419795
+  atlasIndex: 53738
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArt93d3bfbb3570c3419795.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArt127803f0831d2bf87acc
+  atlasIndex: 53739
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArt127803f0831d2bf87acc.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArtaf4e7417225d3c72f206
+  atlasIndex: 53740
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArtaf4e7417225d3c72f206.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArtdad8c54c5eb7209c9892
+  atlasIndex: 53741
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArtdad8c54c5eb7209c9892.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArte4a1087648f9e42b20f9
+  atlasIndex: 53742
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArte4a1087648f9e42b20f9.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArtc5076a8099e6f1af278e
+  atlasIndex: 53743
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArtc5076a8099e6f1af278e.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArt413b7d217d8488e5ae4b
+  atlasIndex: 53744
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArt413b7d217d8488e5ae4b.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArtd461138c2598e0d55ae7
+  atlasIndex: 53745
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArtd461138c2598e0d55ae7.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArtfd520baec1dd3bdc839e
+  atlasIndex: 53746
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArtfd520baec1dd3bdc839e.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArtf7068ec56afe17016494
+  atlasIndex: 53747
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArtf7068ec56afe17016494.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArt58e71195bc5b748baa12
+  atlasIndex: 53748
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArt58e71195bc5b748baa12.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArt31851aa56d6c397a7906
+  atlasIndex: 53749
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArt31851aa56d6c397a7906.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArt9998940b50e3ef232e10
+  atlasIndex: 53750
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArt9998940b50e3ef232e10.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArt17b4c8581cd36925f7e5
+  atlasIndex: 53751
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArt17b4c8581cd36925f7e5.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArt1fbcdd7e6e6531bf4d7b
+  atlasIndex: 53752
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArt1fbcdd7e6e6531bf4d7b.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArtb07f7775e71ef1b4c1c2
+  atlasIndex: 53753
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArtb07f7775e71ef1b4c1c2.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArta5e516f55b6d13ae5644
+  atlasIndex: 53754
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArta5e516f55b6d13ae5644.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArtdc79b71da9d6772533e2
+  atlasIndex: 53755
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArtdc79b71da9d6772533e2.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArt6e2b0d668e23407652dc
+  atlasIndex: 53756
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArt6e2b0d668e23407652dc.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArt3e87dde333486ee2171f
+  atlasIndex: 53757
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArt3e87dde333486ee2171f.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArt3e7dd3b55b5e9deca516
+  atlasIndex: 53758
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArt3e7dd3b55b5e9deca516.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArt6eddc1dad6d7d5719593
+  atlasIndex: 53759
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArt6eddc1dad6d7d5719593.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArt0b755be04616d1ba8544
+  atlasIndex: 53760
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArt0b755be04616d1ba8544.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArte9d32fbe73719ebc5195
+  atlasIndex: 53761
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArte9d32fbe73719ebc5195.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArtbc97e51510c4530d80b1
+  atlasIndex: 53762
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArtbc97e51510c4530d80b1.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArta21fcf8b5e9fd60c6862
+  atlasIndex: 53763
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArta21fcf8b5e9fd60c6862.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArtd209623393f3b3beae71
+  atlasIndex: 53764
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArtd209623393f3b3beae71.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArt9ef22aae74b308913ae8
+  atlasIndex: 53765
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArt9ef22aae74b308913ae8.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArtbda3b6cef1e2dcf60171
+  atlasIndex: 53766
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArtbda3b6cef1e2dcf60171.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArt4dbbacb99b6d5f5254c4
+  atlasIndex: 53767
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArt4dbbacb99b6d5f5254c4.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArta90b0a1b69414e428898
+  atlasIndex: 53768
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArta90b0a1b69414e428898.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArt03367856a9756d38111d
+  atlasIndex: 53769
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArt03367856a9756d38111d.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArta2206f7e5a345dc0f858
+  atlasIndex: 53770
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArta2206f7e5a345dc0f858.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArt31a5cd8442302dd95a26
+  atlasIndex: 53771
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArt31a5cd8442302dd95a26.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArt0dd9d398f00a0d895b1c
+  atlasIndex: 53772
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArt0dd9d398f00a0d895b1c.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArt886acab4982b9cb87a20
+  atlasIndex: 53773
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArt886acab4982b9cb87a20.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArtff2516d12acccd00c440
+  atlasIndex: 53774
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArtff2516d12acccd00c440.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArt490aedb18cadcfe21bdd
+  atlasIndex: 53775
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArt490aedb18cadcfe21bdd.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArtdd724065568b538452ba
+  atlasIndex: 53776
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArtdd724065568b538452ba.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArtb520818db19e5d4a4d7e
+  atlasIndex: 53777
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArtb520818db19e5d4a4d7e.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArt4ad3857254754588d472
+  atlasIndex: 53778
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArt4ad3857254754588d472.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArte3fca5f423d50b7c0115
+  atlasIndex: 53779
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArte3fca5f423d50b7c0115.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArt2d446d93704cf238be38
+  atlasIndex: 53780
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArt2d446d93704cf238be38.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArt4515dce5a2e750582632
+  atlasIndex: 53781
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArt4515dce5a2e750582632.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArt24f432fbc354b83fdb24
+  atlasIndex: 53782
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArt24f432fbc354b83fdb24.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArt750c068fbdef001f661e
+  atlasIndex: 53783
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArt750c068fbdef001f661e.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArt4ac9cec30c630208f1c6
+  atlasIndex: 53784
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArt4ac9cec30c630208f1c6.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArt1caf0d01e6e5ed5b794f
+  atlasIndex: 53785
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArt1caf0d01e6e5ed5b794f.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArtd0bea2a5848d5a643e6f
+  atlasIndex: 53786
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArtd0bea2a5848d5a643e6f.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArt3a712418f68bc7f3d939
+  atlasIndex: 53787
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArt3a712418f68bc7f3d939.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArtea86012fcaf202487966
+  atlasIndex: 53788
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArtea86012fcaf202487966.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArt555f1b0aa751d0d99528
+  atlasIndex: 53789
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArt555f1b0aa751d0d99528.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArt6808e875b0dac69b870c
+  atlasIndex: 53790
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArt6808e875b0dac69b870c.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArt082ecb32cb870b0a2b26
+  atlasIndex: 53791
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArt082ecb32cb870b0a2b26.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArtc7853beef2e366d866cf
+  atlasIndex: 53792
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArtc7853beef2e366d866cf.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArtc357620e096336c6b03e
+  atlasIndex: 53793
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArtc357620e096336c6b03e.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArtb9ddb8db22ba80cdcfe9
+  atlasIndex: 53794
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArtb9ddb8db22ba80cdcfe9.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArt7f4cfa2974750f1e99c4
+  atlasIndex: 53795
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArt7f4cfa2974750f1e99c4.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArtde1ce903cbdf7c47f144
+  atlasIndex: 53796
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArtde1ce903cbdf7c47f144.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArtaa1f8c7b86c0e83cc8fe
+  atlasIndex: 53797
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArtaa1f8c7b86c0e83cc8fe.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArt5d2f79ff85a2c7c22c7a
+  atlasIndex: 53798
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArt5d2f79ff85a2c7c22c7a.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArt89914a7e5c377c4d2cac
+  atlasIndex: 53799
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArt89914a7e5c377c4d2cac.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArt01327a85c2e436063b6a
+  atlasIndex: 53800
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArt01327a85c2e436063b6a.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArta3333a7e21a700591651
+  atlasIndex: 53801
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArta3333a7e21a700591651.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArtecbda8a20c54d573b451
+  atlasIndex: 53802
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArtecbda8a20c54d573b451.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArt6b1dcd13e899f3c662b4
+  atlasIndex: 53803
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArt6b1dcd13e899f3c662b4.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArtf31731cd04aeaeab1a49
+  atlasIndex: 53804
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArtf31731cd04aeaeab1a49.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArt124cc5503a18eb441719
+  atlasIndex: 53805
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArt124cc5503a18eb441719.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArt9f1d0306a09457fc7df8
+  atlasIndex: 53806
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArt9f1d0306a09457fc7df8.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArtd00b95abd8c75c67e19a
+  atlasIndex: 53807
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArtd00b95abd8c75c67e19a.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArt5a38b8f4e4cd5d6c4578
+  atlasIndex: 53808
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArt5a38b8f4e4cd5d6c4578.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArtcfeaaa13634b1e3b2b51
+  atlasIndex: 53809
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArtcfeaaa13634b1e3b2b51.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArt06c7fc5069ce3f4d4319
+  atlasIndex: 53810
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArt06c7fc5069ce3f4d4319.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArtdb00508ae94db063c877
+  atlasIndex: 53811
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArtdb00508ae94db063c877.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArtf2126ec69457aa076e3a
+  atlasIndex: 53812
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArtf2126ec69457aa076e3a.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArtce3abc49268b9bd9bbe3
+  atlasIndex: 53813
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArtce3abc49268b9bd9bbe3.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArtf5f28ad489dae01bf838
+  atlasIndex: 53814
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArtf5f28ad489dae01bf838.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArt935b8c03427b85257cad
+  atlasIndex: 53815
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArt935b8c03427b85257cad.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArt9f77990ca68c205c549a
+  atlasIndex: 53816
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArt9f77990ca68c205c549a.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArt92fe54c41ff7dd83433d
+  atlasIndex: 53817
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArt92fe54c41ff7dd83433d.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArt096e2487455ee4bbdeff
+  atlasIndex: 53818
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArt096e2487455ee4bbdeff.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArt7ac8cd51b921d456ebfa
+  atlasIndex: 53819
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArt7ac8cd51b921d456ebfa.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArtdf09bdc58f3b3642ec77
+  atlasIndex: 53820
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArtdf09bdc58f3b3642ec77.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArt163201621976d84372eb
+  atlasIndex: 53821
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArt163201621976d84372eb.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArt76e66b13d7b111c36e59
+  atlasIndex: 53822
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArt76e66b13d7b111c36e59.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArt70c49f73fd178e31bcd1
+  atlasIndex: 53823
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArt70c49f73fd178e31bcd1.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArt28e57755a1cc9bfb9249
+  atlasIndex: 53824
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArt28e57755a1cc9bfb9249.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArteffaa401901ac5df3165
+  atlasIndex: 53825
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArteffaa401901ac5df3165.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArt17a31d27a5bdacf9440f
+  atlasIndex: 53826
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArt17a31d27a5bdacf9440f.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArt8b616d37f1600eb2283e
+  atlasIndex: 53827
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArt8b616d37f1600eb2283e.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArt02c6d7fb4a44d649fb0b
+  atlasIndex: 53828
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArt02c6d7fb4a44d649fb0b.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArtd23f4bdc3120a43b0af9
+  atlasIndex: 53829
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArtd23f4bdc3120a43b0af9.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArtd8f05893b1bf1d1884f0
+  atlasIndex: 53830
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArtd8f05893b1bf1d1884f0.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArt72767ecbc99c990529fe
+  atlasIndex: 53831
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArt72767ecbc99c990529fe.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArt9194a84fcc4fddaa4602
+  atlasIndex: 53832
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArt9194a84fcc4fddaa4602.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArt6acb31735176e5463cd6
+  atlasIndex: 53833
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArt6acb31735176e5463cd6.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArtca636f648d6b0f4fc009
+  atlasIndex: 53834
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArtca636f648d6b0f4fc009.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArt1e0ffac75d30d29b62b0
+  atlasIndex: 53835
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArt1e0ffac75d30d29b62b0.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArt21076184fe7a6e94d237
+  atlasIndex: 53836
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArt21076184fe7a6e94d237.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArt26fe1b5a5113f1449f6b
+  atlasIndex: 53837
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArt26fe1b5a5113f1449f6b.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArt1627b29b6a0c83c3fad2
+  atlasIndex: 53838
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArt1627b29b6a0c83c3fad2.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArt29b48ed01805aeb715be
+  atlasIndex: 53839
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArt29b48ed01805aeb715be.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArt76ec0ad8162756a539fa
+  atlasIndex: 53840
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArt76ec0ad8162756a539fa.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArtb0e1b865dfa940c5f8b2
+  atlasIndex: 53841
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArtb0e1b865dfa940c5f8b2.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArt4a5c8a0310eb7ecf7fb5
+  atlasIndex: 53842
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArt4a5c8a0310eb7ecf7fb5.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArt4c78f1c9e183bd82d508
+  atlasIndex: 53843
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArt4c78f1c9e183bd82d508.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArt4502d4740c4d5cd7ff8b
+  atlasIndex: 53844
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArt4502d4740c4d5cd7ff8b.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArta92d342192fc565869b4
+  atlasIndex: 53845
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArta92d342192fc565869b4.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArt3e6907a519061e6d8579
+  atlasIndex: 53846
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArt3e6907a519061e6d8579.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArtd33ca088e92a823a3af5
+  atlasIndex: 53847
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArtd33ca088e92a823a3af5.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArt215ec3d87a3b3a7d2572
+  atlasIndex: 53848
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArt215ec3d87a3b3a7d2572.png
+- type: cmu3DSurface
+  id: CMU3DBenchEndArt683717e1ab59b5288872
+  atlasIndex: 53849
+  texture: /Textures/CMU14/ThreeD/BenchEnds/CMU3DBenchEndArt683717e1ab59b5288872.png

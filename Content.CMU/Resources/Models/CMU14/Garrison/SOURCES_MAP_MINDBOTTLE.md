@@ -1,0 +1,7 @@
+# Medical bottle
+
+RMCBottleMindbreaker has an unmapped base, five fill states and a separate lid controlled by OpenableVisuals. The sprite uses the stock reagent color from Resources/Prototypes/_RMC14/Reagents/toxins.yml. Each layer retains the original 32 pixels per tile. The flattened body and inset sides are inferred. Empty, five liquid levels and both lid positions are included. Unknown layer keys or solution owners return to the existing sprite renderer.
+
+On Shepherd's Pride the eight open, full bottles occupy the upper shelf. Two staggered columns fit the bodies between the uprights. Each display slot is derived independently from its saved position relative to the same grid's rack. Missing bottles leave gaps. The recorded XY offsets are in mindbottle-placement-review.json. The connected CMU3DMedicalBottleTest awaits the combined run.
+
+_RMC14/Objects/Chemistry/bottles.rsi. CC-BY-SA-3.0. Taken from cmss13 at https://github.com/cmss13-devs/cmss13/blob/311e8f06c0eae7c6a0ab71ba04943c93c55850eb/icons/obj/items/chemistry.dmi, https://github.com/cmss13-devs/cmss13/blob/ca94d2e8715b73103fa9f213be53d343359b4107/icons/obj/items/reagentfillings.dmi, https://github.com/cmss13-devs/cmss13/blob/8d3eabd2575fcb859ab4320a298cdbc185910f6f/icons/mob/humans/onmob/inhands/items/bottles_righthand.dmi, https://github.com/cmss13-devs/cmss13/blob/8d3eabd2575fcb859ab4320a298cdbc185910f6f/icons/mob/humans/onmob/inhands/items/bottles_lefthand.dmi, label-1 by github noctyrnal

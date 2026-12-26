@@ -1,0 +1,83 @@
+- type: cmu3DModel
+  id: CMU3DPlanetPortableTray
+  label: Portable hydroponics tray
+  status: draft
+  sourcePrototypes:
+  - CMUHydroponicsTrayPortable
+  - hydroponicsTray
+  sourceDirections: 1
+  referencePrototype: CMUHydroponicsTrayPortable
+  referenceRsi: Structures/Hydroponics/containers.rsi
+  referenceState: hydrotray3
+  parts:
+  - label: rear rail
+    min: -0.40625, -0.09375, 0
+    max: 0.40625, -0.0625, 0.385
+    color: '#FFFFFF'
+    surface: CMU3DPlanetPortableTraySurface26739
+    surfaceAxis: XY
+  - label: back lip
+    min: -0.4375, -0.15625, 0
+    max: 0.4375, -0.09375, 0.385
+    color: '#FFFFFF'
+    surface: CMU3DPlanetPortableTraySurface26740
+    surfaceAxis: XY
+  - label: west rim
+    min: -0.46875, -0.25, 0
+    max: -0.40625, -0.15625, 0.385
+    color: '#FFFFFF'
+    surface: CMU3DPlanetPortableTraySurface26741
+    surfaceAxis: XY
+  - label: water bed
+    min: -0.40625, -0.25, 0
+    max: 0.40625, -0.15625, 0.334
+    color: '#FFFFFF'
+    surface: CMU3DPlanetPortableTraySurface26742
+    surfaceAxis: XY
+  - label: east rim
+    min: 0.40625, -0.25, 0
+    max: 0.46875, -0.15625, 0.385
+    color: '#FFFFFF'
+    surface: CMU3DPlanetPortableTraySurface26743
+    surfaceAxis: XY
+  - label: front lip
+    min: -0.46875, -0.28125, 0
+    max: 0.46875, -0.25, 0.385
+    color: '#FFFFFF'
+    surface: CMU3DPlanetPortableTraySurface26744
+    surfaceAxis: XY
+  - label: monitor rail
+    min: -0.4375, -0.34375, 0
+    max: 0.4375, -0.28125, 0.385
+    color: '#FFFFFF'
+    surface: CMU3DPlanetPortableTraySurface26745
+    surfaceAxis: XY
+  - label: control strip
+    min: -0.46875, -0.375, 0
+    max: 0.46875, -0.34375, 0.385
+    color: '#FFFFFF'
+    surface: CMU3DPlanetPortableTraySurface26746
+    surfaceAxis: XY
+  - label: wide stand
+    min: -0.5, -0.4375, 0
+    max: 0.5, -0.375, 0.18
+    color: '#FFFFFF'
+    surface: CMU3DPlanetPortableTraySurface26747
+    surfaceAxis: XY
+  - label: foot
+    min: -0.4375, -0.46875, 0
+    max: 0.4375, -0.4375, 0.18
+    color: '#FFFFFF'
+    surface: CMU3DPlanetPortableTraySurface26748
+    surfaceAxis: XY
+  supportSurfaces:
+  - rear rail
+  - back lip
+  - west rim
+  - water bed
+  - east rim
+  - front lip
+  - monitor rail
+  - control strip
+  description: Portable hydrotray3 with inferred heights. Alerts and crops use runtime
+    state.

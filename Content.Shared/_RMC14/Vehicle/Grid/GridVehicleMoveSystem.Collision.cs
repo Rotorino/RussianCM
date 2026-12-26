@@ -1,3 +1,4 @@
+using Content.Shared.CMU14.Boats; // CMU14
 using System;
 using System.Numerics;
 using System.Collections.Generic;
@@ -1884,6 +1885,10 @@ public sealed partial class GridVehicleMoverSystem : EntitySystem
 
     private void HandleMobCollision(EntityUid vehicle, EntityUid target, MobStateComponent mobState, ref bool playedCollisionSound)
     {
+        // CMU14: boats bump into people without hurting them.
+        if (HasComp<BoatComponent>(vehicle))
+            return;
+
         if (_net.IsClient || _mobState.IsDead(target, mobState))
             return;
 
@@ -2021,7 +2026,8 @@ public sealed partial class GridVehicleMoverSystem : EntitySystem
 
     private void PredictRunover(EntityUid vehicle, EntityUid mob, MobStateComponent mobState)
     {
-        if (!ShouldPredictVehicleInteractions(vehicle))
+        // CMU14: boats never run anyone over.
+        if (HasComp<BoatComponent>(vehicle) || !ShouldPredictVehicleInteractions(vehicle))
             return;
 
         if (_mobState.IsDead(mob, mobState) || _standing.IsDown(mob))

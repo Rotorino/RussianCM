@@ -41,7 +41,15 @@ public sealed partial class CMUExpeditionAgentSystem
             agent.ContactSearchUntil = observed + agent.ContactSearchDuration;
             agent.SearchingSound = sound;
             if (!sound && agent.ForgetAt < agent.ContactSearchUntil)
-                agent.ForgetAt = agent.ContactSearchUntil;
+            {
+                // Searching can extend a six-second sighting to twelve seconds. A wounded
+                // guard with a dressing should reassess treatment at the original deadline.
+                // Fresh sightings still renew contact and TryTreat still checks real cover.
+                if (agent.LastDamage >= agent.HealDamage && HasMedicine(uid))
+                    agent.ContactSearchUntil = agent.ForgetAt;
+                else
+                    agent.ForgetAt = agent.ContactSearchUntil;
+            }
         }
         if (now >= agent.ContactSearchUntil)
         {

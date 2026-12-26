@@ -125,6 +125,10 @@ public sealed partial class GasTankSystem : SharedGasTankSystem
 
         Audio.PlayPvs(entity.Comp.ReleaseSound, entity);
 
+        // CMU14: vent the tank without spinning or throwing it when gas impulses are disabled.
+        if (!_atmosphereSystem.SpaceWind)
+            return;
+
         var strength = Atmos.GetOverPressure(removed) * Atmospherics.kPaToKg_m2;
 
         if (strength <= 0)

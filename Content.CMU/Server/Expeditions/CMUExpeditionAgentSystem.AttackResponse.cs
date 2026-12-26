@@ -104,10 +104,9 @@ public sealed partial class CMUExpeditionAgentSystem
     private float FriendlyCrowding(EntityUid uid, EntityCoordinates point)
     {
         var crowding = 0f;
-        var query = EntityQueryEnumerator<CMUExpeditionAgentComponent, TransformComponent>();
-        while (query.MoveNext(out var other, out var buddy, out var transform))
+        foreach (var (other, buddy, transform) in ReservationAgents(uid))
         {
-            if (other == uid || !_mobs.IsAlive(other) || !IsFriendly(uid, other))
+            if (buddy.Deleted || transform.Deleted || !_mobs.IsAlive(other) || !IsFriendly(uid, other))
                 continue;
             if (_transform.InRange(point, transform.Coordinates, 2.5f))
                 crowding++;

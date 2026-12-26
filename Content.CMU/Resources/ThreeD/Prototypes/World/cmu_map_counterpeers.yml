@@ -1,0 +1,162 @@
+- type: cmu3DModel
+  id: CMU3DMapShipGlassDropper
+  label: Counter dropper
+  status: draft
+  sourcePrototypes:
+  - Dropper
+  referencePrototype: Dropper
+  referenceRsi: Objects/Specific/Chemistry/dropper.rsi
+  referenceState: dropper
+  referenceDirection: 0
+  sourceDirections: 1
+  sourceSpriteOffset: 0,0
+  sourcePinnedFacing: false
+  sourceSpriteRotates: true
+  useEntityRotation: true
+  placement: surface
+  parts:
+  - label: Pipette 8.13
+    min: -0.25, 0.0625, 0
+    max: -0.1875, 0.09375, 0.054
+    color: '#993333FF'
+    shape: Box
+  - label: Pipette 12.13
+    min: -0.125, 0.0625, 0
+    max: -0.09375, 0.09375, 0.054
+    color: '#993333FF'
+    shape: Box
+  - label: Pipette 7.14
+    min: -0.28125, 0.03125, 0
+    max: -0.21875, 0.0625, 0.082
+    color: '#993333FF'
+    shape: Box
+  - label: Pipette 7.15
+    min: -0.28125, 0, 0
+    max: -0.25, 0.03125, 0.082
+    color: '#993333FF'
+    shape: Box
+  - label: Pipette 9.14
+    min: -0.21875, 0.03125, 0
+    max: -0.09375, 0.0625, 0.082
+    color: '#990033FF'
+    shape: Box
+  - label: Pipette 8.15
+    min: -0.25, 0, 0
+    max: -0.09375, 0.03125, 0.082
+    color: '#990033FF'
+    shape: Box
+  - label: Pipette 7.16
+    min: -0.28125, -0.03125, 0
+    max: -0.125, 0, 0.082
+    color: '#990033FF'
+    shape: Box
+  - label: Pipette 13.14
+    min: -0.09375, 0.03125, 0
+    max: 0.25, 0.0625, 0.035
+    color: '#BBBBBBB9'
+    shape: Box
+    singleSided: true
+  - label: Pipette 24.15
+    min: 0.25, 0, 0
+    max: 0.28125, 0.03125, 0.035
+    color: '#BBBBBBB9'
+    shape: Box
+    singleSided: true
+  - label: Pipette 13.16
+    min: -0.09375, -0.03125, 0
+    max: 0.25, 0, 0.035
+    color: '#BBBBBBB9'
+    shape: Box
+    singleSided: true
+  - label: Pipette 13.15
+    min: -0.09375, 0, 0
+    max: 0.25, 0.03125, 0.035
+    color: '#FFFFFFB9'
+    shape: Box
+    singleSided: true
+  - label: Pipette 8.17
+    min: -0.25, -0.0625, 0
+    max: -0.1875, -0.03125, 0.054
+    color: '#7D0028FF'
+    shape: Box
+  - label: Pipette 12.16
+    min: -0.125, -0.0625, 0
+    max: -0.09375, 0, 0.082
+    color: '#7D0028FF'
+    shape: Box
+  spriteStates:
+    dropper:
+      frames:
+      - parts:
+        - label: Pipette 8.13
+          min: -0.25, 0.0625, 0
+          max: -0.1875, 0.09375, 0.054
+          color: '#993333FF'
+          shape: Box
+        - label: Pipette 12.13
+          min: -0.125, 0.0625, 0
+          max: -0.09375, 0.09375, 0.054
+          color: '#993333FF'
+          shape: Box
+        - label: Pipette 7.14
+          min: -0.28125, 0.03125, 0
+          max: -0.21875, 0.0625, 0.082
+          color: '#993333FF'
+          shape: Box
+        - label: Pipette 7.15
+          min: -0.28125, 0, 0
+          max: -0.25, 0.03125, 0.082
+          color: '#993333FF'
+          shape: Box
+        - label: Pipette 9.14
+          min: -0.21875, 0.03125, 0
+          max: -0.09375, 0.0625, 0.082
+          color: '#990033FF'
+          shape: Box
+        - label: Pipette 8.15
+          min: -0.25, 0, 0
+          max: -0.09375, 0.03125, 0.082
+          color: '#990033FF'
+          shape: Box
+        - label: Pipette 7.16
+          min: -0.28125, -0.03125, 0
+          max: -0.125, 0, 0.082
+          color: '#990033FF'
+          shape: Box
+        - label: Pipette 13.14
+          min: -0.09375, 0.03125, 0
+          max: 0.25, 0.0625, 0.035
+          color: '#BBBBBBB9'
+          shape: Box
+          singleSided: true
+        - label: Pipette 24.15
+          min: 0.25, 0, 0
+          max: 0.28125, 0.03125, 0.035
+          color: '#BBBBBBB9'
+          shape: Box
+          singleSided: true
+        - label: Pipette 13.16
+          min: -0.09375, -0.03125, 0
+          max: 0.25, 0, 0.035
+          color: '#BBBBBBB9'
+          shape: Box
+          singleSided: true
+        - label: Pipette 13.15
+          min: -0.09375, 0, 0
+          max: 0.25, 0.03125, 0.035
+          color: '#FFFFFFB9'
+          shape: Box
+          singleSided: true
+        - label: Pipette 8.17
+          min: -0.25, -0.0625, 0
+          max: -0.1875, -0.03125, 0.054
+          color: '#7D0028FF'
+          shape: Box
+        - label: Pipette 12.16
+          min: -0.125, -0.0625, 0
+          max: -0.09375, 0, 0.082
+          color: '#7D0028FF'
+          shape: Box
+      delays:
+      - 1
+  description: See SOURCES_MAP_COUNTERPEERS.md.

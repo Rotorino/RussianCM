@@ -1,0 +1,352 @@
+- type: cmu3DModel
+  id: CMU3DMapTacticalLantern
+  label: Tactical lantern
+  status: draft
+  sourcePrototypes:
+  - CMUFlashlightLanternTactical
+  referencePrototype: CMUFlashlightLanternTactical
+  referenceRsi: CMU14/Objects/CM13/CMUFlashlightLanternTactical.rsi
+  referenceState: lantern
+  sourceDirections: 1
+  placement: surface
+  useEntityRotation: true
+  sourceSpriteRotates: true
+  sourceSpriteOffset: 0, 0
+  description: Upright housing with a recessed lens and raised grille. The original light layer controls the
+    visible state. Depth is inferred.
+  parts:
+  - label: Raised cap
+    color: '#FFFFFF'
+    surfaceAxis: XZ
+    surface: CMU3DTacticalLantern54677
+    min: -0.15625, -0.11, 0.53125
+    max: 0.1875, 0.11, 0.59375
+  - label: Left shoulder
+    color: '#FFFFFF'
+    surfaceAxis: XZ
+    surface: CMU3DTacticalLantern54678
+    min: -0.15625, -0.095, 0.40625
+    max: -0.09375, 0.095, 0.53125
+  - label: Switch plate
+    color: '#FFFFFF'
+    surfaceAxis: XZ
+    surface: CMU3DTacticalLantern54679
+    min: -0.09375, -0.122, 0.40625
+    max: 0.125, 0.122, 0.53125
+  - label: Right shoulder
+    color: '#FFFFFF'
+    surfaceAxis: XZ
+    surface: CMU3DTacticalLantern54680
+    min: 0.125, -0.095, 0.40625
+    max: 0.1875, 0.095, 0.53125
+  - label: Upper band
+    color: '#FFFFFF'
+    surfaceAxis: XZ
+    surface: CMU3DTacticalLantern54681
+    min: -0.15625, -0.13, 0.34375
+    max: 0.1875, 0.13, 0.40625
+  - label: Left guard
+    color: '#FFFFFF'
+    surfaceAxis: XZ
+    surface: CMU3DTacticalLantern54682
+    min: -0.15625, -0.111, 0.09375
+    max: -0.09375, 0.111, 0.34375
+  - label: Right guard
+    color: '#FFFFFF'
+    surfaceAxis: XZ
+    surface: CMU3DTacticalLantern54683
+    min: 0.125, -0.111, 0.09375
+    max: 0.1875, 0.111, 0.34375
+  - label: Lens
+    color: '#FFFFFF'
+    surfaceAxis: XZ
+    surface: CMU3DTacticalLantern54684
+    min: -0.09375, -0.114, 0.3125
+    max: 0.125, 0.114, 0.34375
+  - label: Grille
+    color: '#FFFFFF'
+    surfaceAxis: XZ
+    surface: CMU3DTacticalLantern54685
+    min: -0.09375, -0.129, 0.28125
+    max: 0.125, 0.129, 0.3125
+  - label: Lens
+    color: '#FFFFFF'
+    surfaceAxis: XZ
+    surface: CMU3DTacticalLantern54684
+    min: -0.09375, -0.114, 0.25
+    max: 0.125, 0.114, 0.28125
+  - label: Grille
+    color: '#FFFFFF'
+    surfaceAxis: XZ
+    surface: CMU3DTacticalLantern54685
+    min: -0.09375, -0.129, 0.21875
+    max: 0.125, 0.129, 0.25
+  - label: Lens
+    color: '#FFFFFF'
+    surfaceAxis: XZ
+    surface: CMU3DTacticalLantern54684
+    min: -0.09375, -0.114, 0.1875
+    max: 0.125, 0.114, 0.21875
+  - label: Grille
+    color: '#FFFFFF'
+    surfaceAxis: XZ
+    surface: CMU3DTacticalLantern54685
+    min: -0.09375, -0.129, 0.15625
+    max: 0.125, 0.129, 0.1875
+  - label: Lens
+    color: '#FFFFFF'
+    surfaceAxis: XZ
+    surface: CMU3DTacticalLantern54684
+    min: -0.09375, -0.114, 0.125
+    max: 0.125, 0.114, 0.15625
+  - label: Grille
+    color: '#FFFFFF'
+    surfaceAxis: XZ
+    surface: CMU3DTacticalLantern54685
+    min: -0.09375, -0.129, 0.09375
+    max: 0.125, 0.129, 0.125
+  - label: Lower band
+    color: '#FFFFFF'
+    surfaceAxis: XZ
+    surface: CMU3DTacticalLantern54686
+    min: -0.15625, -0.13, 0.03125
+    max: 0.1875, 0.13, 0.09375
+  - label: Left foot
+    color: '#FFFFFF'
+    surfaceAxis: XZ
+    surface: CMU3DTacticalLantern54687
+    min: -0.125, -0.103, 0.0
+    max: -0.03125, 0.103, 0.03125
+  - label: Right foot
+    color: '#FFFFFF'
+    surfaceAxis: XZ
+    surface: CMU3DTacticalLantern54687
+    min: 0.0625, -0.103, 0.0
+    max: 0.15625, 0.103, 0.03125
+  spriteStates:
+    lantern:
+      frames:
+      - parts:
+        - label: Raised cap
+          color: '#FFFFFF'
+          surfaceAxis: XZ
+          surface: CMU3DTacticalLantern54677
+          min: -0.15625, -0.11, 0.53125
+          max: 0.1875, 0.11, 0.59375
+        - label: Left shoulder
+          color: '#FFFFFF'
+          surfaceAxis: XZ
+          surface: CMU3DTacticalLantern54678
+          min: -0.15625, -0.095, 0.40625
+          max: -0.09375, 0.095, 0.53125
+        - label: Switch plate
+          color: '#FFFFFF'
+          surfaceAxis: XZ
+          surface: CMU3DTacticalLantern54679
+          min: -0.09375, -0.122, 0.40625
+          max: 0.125, 0.122, 0.53125
+        - label: Right shoulder
+          color: '#FFFFFF'
+          surfaceAxis: XZ
+          surface: CMU3DTacticalLantern54680
+          min: 0.125, -0.095, 0.40625
+          max: 0.1875, 0.095, 0.53125
+        - label: Upper band
+          color: '#FFFFFF'
+          surfaceAxis: XZ
+          surface: CMU3DTacticalLantern54681
+          min: -0.15625, -0.13, 0.34375
+          max: 0.1875, 0.13, 0.40625
+        - label: Left guard
+          color: '#FFFFFF'
+          surfaceAxis: XZ
+          surface: CMU3DTacticalLantern54682
+          min: -0.15625, -0.111, 0.09375
+          max: -0.09375, 0.111, 0.34375
+        - label: Right guard
+          color: '#FFFFFF'
+          surfaceAxis: XZ
+          surface: CMU3DTacticalLantern54683
+          min: 0.125, -0.111, 0.09375
+          max: 0.1875, 0.111, 0.34375
+        - label: Lens
+          color: '#FFFFFF'
+          surfaceAxis: XZ
+          surface: CMU3DTacticalLantern54684
+          min: -0.09375, -0.114, 0.3125
+          max: 0.125, 0.114, 0.34375
+        - label: Grille
+          color: '#FFFFFF'
+          surfaceAxis: XZ
+          surface: CMU3DTacticalLantern54685
+          min: -0.09375, -0.129, 0.28125
+          max: 0.125, 0.129, 0.3125
+        - label: Lens
+          color: '#FFFFFF'
+          surfaceAxis: XZ
+          surface: CMU3DTacticalLantern54684
+          min: -0.09375, -0.114, 0.25
+          max: 0.125, 0.114, 0.28125
+        - label: Grille
+          color: '#FFFFFF'
+          surfaceAxis: XZ
+          surface: CMU3DTacticalLantern54685
+          min: -0.09375, -0.129, 0.21875
+          max: 0.125, 0.129, 0.25
+        - label: Lens
+          color: '#FFFFFF'
+          surfaceAxis: XZ
+          surface: CMU3DTacticalLantern54684
+          min: -0.09375, -0.114, 0.1875
+          max: 0.125, 0.114, 0.21875
+        - label: Grille
+          color: '#FFFFFF'
+          surfaceAxis: XZ
+          surface: CMU3DTacticalLantern54685
+          min: -0.09375, -0.129, 0.15625
+          max: 0.125, 0.129, 0.1875
+        - label: Lens
+          color: '#FFFFFF'
+          surfaceAxis: XZ
+          surface: CMU3DTacticalLantern54684
+          min: -0.09375, -0.114, 0.125
+          max: 0.125, 0.114, 0.15625
+        - label: Grille
+          color: '#FFFFFF'
+          surfaceAxis: XZ
+          surface: CMU3DTacticalLantern54685
+          min: -0.09375, -0.129, 0.09375
+          max: 0.125, 0.129, 0.125
+        - label: Lower band
+          color: '#FFFFFF'
+          surfaceAxis: XZ
+          surface: CMU3DTacticalLantern54686
+          min: -0.15625, -0.13, 0.03125
+          max: 0.1875, 0.13, 0.09375
+        - label: Left foot
+          color: '#FFFFFF'
+          surfaceAxis: XZ
+          surface: CMU3DTacticalLantern54687
+          min: -0.125, -0.103, 0.0
+          max: -0.03125, 0.103, 0.03125
+        - label: Right foot
+          color: '#FFFFFF'
+          surfaceAxis: XZ
+          surface: CMU3DTacticalLantern54687
+          min: 0.0625, -0.103, 0.0
+          max: 0.15625, 0.103, 0.03125
+      delays:
+      - 1
+    lantern-on:
+      frames:
+      - parts:
+        - label: Raised cap
+          color: '#FFFFFF'
+          surfaceAxis: XZ
+          surface: CMU3DTacticalLantern54677
+          min: -0.15625, -0.11, 0.53125
+          max: 0.1875, 0.11, 0.59375
+        - label: Left shoulder
+          color: '#FFFFFF'
+          surfaceAxis: XZ
+          surface: CMU3DTacticalLantern54688
+          min: -0.15625, -0.095, 0.40625
+          max: -0.09375, 0.095, 0.53125
+        - label: Switch plate
+          color: '#FFFFFF'
+          surfaceAxis: XZ
+          surface: CMU3DTacticalLantern54689
+          min: -0.09375, -0.122, 0.40625
+          max: 0.125, 0.122, 0.53125
+        - label: Right shoulder
+          color: '#FFFFFF'
+          surfaceAxis: XZ
+          surface: CMU3DTacticalLantern54690
+          min: 0.125, -0.095, 0.40625
+          max: 0.1875, 0.095, 0.53125
+        - label: Upper band
+          color: '#FFFFFF'
+          surfaceAxis: XZ
+          surface: CMU3DTacticalLantern54691
+          min: -0.15625, -0.13, 0.34375
+          max: 0.1875, 0.13, 0.40625
+        - label: Left guard
+          color: '#FFFFFF'
+          surfaceAxis: XZ
+          surface: CMU3DTacticalLantern54692
+          min: -0.15625, -0.111, 0.09375
+          max: -0.09375, 0.111, 0.34375
+        - label: Right guard
+          color: '#FFFFFF'
+          surfaceAxis: XZ
+          surface: CMU3DTacticalLantern54693
+          min: 0.125, -0.111, 0.09375
+          max: 0.1875, 0.111, 0.34375
+        - label: Lens
+          color: '#FFFFFF'
+          surfaceAxis: XZ
+          surface: CMU3DTacticalLantern54694
+          min: -0.09375, -0.114, 0.3125
+          max: 0.125, 0.114, 0.34375
+        - label: Grille
+          color: '#FFFFFF'
+          surfaceAxis: XZ
+          surface: CMU3DTacticalLantern54695
+          min: -0.09375, -0.129, 0.28125
+          max: 0.125, 0.129, 0.3125
+        - label: Lens
+          color: '#FFFFFF'
+          surfaceAxis: XZ
+          surface: CMU3DTacticalLantern54694
+          min: -0.09375, -0.114, 0.25
+          max: 0.125, 0.114, 0.28125
+        - label: Grille
+          color: '#FFFFFF'
+          surfaceAxis: XZ
+          surface: CMU3DTacticalLantern54695
+          min: -0.09375, -0.129, 0.21875
+          max: 0.125, 0.129, 0.25
+        - label: Lens
+          color: '#FFFFFF'
+          surfaceAxis: XZ
+          surface: CMU3DTacticalLantern54694
+          min: -0.09375, -0.114, 0.1875
+          max: 0.125, 0.114, 0.21875
+        - label: Grille
+          color: '#FFFFFF'
+          surfaceAxis: XZ
+          surface: CMU3DTacticalLantern54695
+          min: -0.09375, -0.129, 0.15625
+          max: 0.125, 0.129, 0.1875
+        - label: Lens
+          color: '#FFFFFF'
+          surfaceAxis: XZ
+          surface: CMU3DTacticalLantern54694
+          min: -0.09375, -0.114, 0.125
+          max: 0.125, 0.114, 0.15625
+        - label: Grille
+          color: '#FFFFFF'
+          surfaceAxis: XZ
+          surface: CMU3DTacticalLantern54695
+          min: -0.09375, -0.129, 0.09375
+          max: 0.125, 0.129, 0.125
+        - label: Lower band
+          color: '#FFFFFF'
+          surfaceAxis: XZ
+          surface: CMU3DTacticalLantern54696
+          min: -0.15625, -0.13, 0.03125
+          max: 0.1875, 0.13, 0.09375
+        - label: Left foot
+          color: '#FFFFFF'
+          surfaceAxis: XZ
+          surface: CMU3DTacticalLantern54687
+          min: -0.125, -0.103, 0.0
+          max: -0.03125, 0.103, 0.03125
+        - label: Right foot
+          color: '#FFFFFF'
+          surfaceAxis: XZ
+          surface: CMU3DTacticalLantern54687
+          min: 0.0625, -0.103, 0.0
+          max: 0.15625, 0.103, 0.03125
+      delays:
+      - 1

@@ -35,7 +35,8 @@ def stair_parts(curve, yaw, corner=False, lower=0, upper=0):
     return result
 
 
-def stack_scenes(scenes, default_level=0):
+def stack_scenes(scenes, default_level=0, *, consume=False):
+    """Combine decks, optionally taking ownership of the source records for large CLI exports."""
     scenes = sorted(scenes, key=lambda s: s['map']['level'])
     if not scenes:
         raise ValueError('A stack needs at least one map')
@@ -46,16 +47,25 @@ def stack_scenes(scenes, default_level=0):
               'diagnostics': {'levels': {}}}
     levels = []
     for original in scenes:
-        scene = deepcopy(original)
+        scene = original if consume else deepcopy(original)
         level = scene['map']['level']
-        levels.append({'z': level, 'height': level * STORY_HEIGHT,
-                       'label': 'Ground level' if level == 0 else f'Level {level:+d}'})
+        level_info = {'z': level, 'height': level * STORY_HEIGHT,
+                      'label': 'Ground level' if level == 0 else f'Level {level:+d}'}
+        if path := scene['map'].get('path'):
+            level_info['path'] = path
+        for entry in scene['map'].get('levels', []):
+            if entry['z'] == level and 'roundStartStorage' in entry:
+                level_info['roundStartStorage'] = entry['roundStartStorage']
+        levels.append(level_info)
         prefix = f'{level}:'
         for entity in scene['instances']:
             entity['level'] = level
             entity['sceneKey'] = prefix + str(entity['id'])
             entity['position'][2] = level * STORY_HEIGHT
             if 'geometryKey' in entity:
+                if entity.get('zStair') and entity['geometryKey'] == f"z-stair:{entity['id']}":
+                    # The upper landing becomes available when its deck is stacked.
+                    scene['geometryVariants'].pop(entity['geometryKey'], None)
                 entity['geometryKey'] = prefix + entity['geometryKey']
         for tile in scene['tiles']:
             tile['level'] = level
@@ -67,6 +77,7 @@ def stack_scenes(scenes, default_level=0):
         for name in ('tilePalette', 'geometryVariants'):
             result[name].update({prefix + str(k): v for k, v in scene.get(name, {}).items()})
         result['sourceReferences'].update(scene.get('sourceReferences', {}))
+        result.setdefault('sourceDecals',{}).update(scene.get('sourceDecals',{}))
         result['instances'].extend(scene['instances'])
         result['tiles'].extend(scene['tiles'])
         result['diagnostics']['levels'][str(level)] = scene.get('diagnostics', {})
@@ -75,27 +86,40 @@ def stack_scenes(scenes, default_level=0):
               max(s['map']['bounds'][i] for s in scenes) for i in range(4)]
     result['map'] = {**primary['map'], 'levels': levels, 'bounds': bounds,
                      'defaultLevel': primary['map']['level'], 'storyHeight': STORY_HEIGHT}
-    # defaultFocus retains a logical level for navigation; geometry uses physical Z.
-    floors = {(t['level'], math.floor(t['x']+.001), math.floor(t['y']+.001)): t for t in result['tiles']}
+    project_stairs(result)
+    return result
+
+
+def project_stairs(result):
+    """Fit native stair geometry to the available landing heights on one or more decks."""
+    default_level = result['map']['level']
+    stairs = [entity for entity in result['instances'] if entity.get('zStair')]
+    landings = {(entity.get('level', default_level) + delta, math.floor(entity['position'][0]), math.floor(entity['position'][1]))
+                for entity in stairs for delta in (0, 1)}
+    floors = {}
+    if landings:
+        for tile in result['tiles']:
+            key = tile.get('level', default_level), math.floor(tile['x']+.001), math.floor(tile['y']+.001)
+            if key in landings:
+                floors[key] = tile.get('elevation', 0)
     stair_count = 0
-    for entity in result['instances']:
-        stair = entity.get('zStair')
-        if not stair:
-            continue
-        level = entity['level']
+    for entity in stairs:
+        stair = entity['zStair']
+        level = entity.get('level', default_level)
         x, y = map(math.floor, entity['position'][:2])
-        lower = floors.get((level, x, y), {}).get('elevation', 0)
-        upper = floors.get((level+1, x, y), {}).get('elevation', 0)
-        key = 'z-stair:' + entity['sceneKey']
+        lower = floors.get((level, x, y), 0)
+        upper = floors.get((level+1, x, y), 0)
+        key = f"z-stair:{entity.get('sceneKey', entity['id'])}"
         result['geometryVariants'][key] = stair_parts(stair['heightCurve'], entity.get('yaw', 0),
                                                       stair.get('corner', False), lower, upper)
         if (ramp := entity.get('elevationRamp')) and ramp.get('physicsCurve'):
             dx, dy = ramp['direction']
             result['geometryVariants'][key] = stair_parts([ramp['top']/STORY_HEIGHT, ramp['bottom']/STORY_HEIGHT],
                                                          math.atan2(-dx, dy))
+        from stair_materials import paint_stair
+        paint_stair(entity, result['geometryVariants'][key])
         entity.update(geometryKey=key, renderYaw=stair.get('gridYaw', 0), renderOffset=[0, 0, 0],
                       modelId='CMU3DTopologyStairsFlightStudyCloud', matchKind='exact')
         entity.pop('unsupportedState', None)
         stair_count += 1
     result['diagnostics']['multiZStairs'] = stair_count
-    return result

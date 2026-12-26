@@ -1,0 +1,953 @@
+- type: cmu3DModel
+  id: CMU3DShipBasinSouth
+  label: BasinSouth
+  status: draft
+  sourcePrototypes:
+  - SinkStemless
+  referencePrototype: SinkStemless
+  referenceRsi: Structures/Furniture/sink.rsi
+  referenceDirection: 0
+  directionalModels: &id002
+  - CMU3DShipBasinSouth
+  - CMU3DShipBasinNorth
+  - CMU3DShipBasinEast
+  - CMU3DShipBasinWest
+  referenceState: sink
+  sourceDirections: 4
+  sourceSpriteRotates: true
+  useEntityRotation: true
+  yawOffset: 0
+  sourceSpriteOffset: 0,0
+  parts: &id001
+  - label: Basin
+    min: -0.1875, 0.375, 0.852
+    max: -0.0625, 0.40625, 0.949
+    color: '#FFFFFF'
+    surface: CMU3DShipBasinArtbd26195e78051d5ccaa2
+    surfaceAxis: XY
+  - label: Basin
+    min: 0.03125, 0.375, 0.852
+    max: 0.15625, 0.40625, 0.949
+    color: '#FFFFFF'
+    surface: CMU3DShipBasinArtc3518ab98c85363f0973
+    surfaceAxis: XY
+  - label: Basin
+    min: -0.1875, 0.34375, 0.852
+    max: -0.03125, 0.375, 0.949
+    color: '#FFFFFF'
+    surface: CMU3DShipBasinArt8029a775f4597d44d7d8
+    surfaceAxis: XY
+  - label: Basin
+    min: 0, 0.34375, 0.852
+    max: 0.15625, 0.375, 0.949
+    color: '#FFFFFF'
+    surface: CMU3DShipBasinArt7b189b2de270016d0a33
+    surfaceAxis: XY
+  - label: Basin
+    min: -0.1875, 0.3125, 0.852
+    max: 0.15625, 0.34375, 0.949
+    color: '#FFFFFF'
+    surface: CMU3DShipBasinArtaa9bc735476b81acf799
+    surfaceAxis: XY
+  - label: Tap
+    min: -0.03125, 0.375, 0.852
+    max: 0, 0.5, 1.056
+    color: '#FFFFFF'
+    surface: CMU3DShipBasinArt9c680e1a628426703852
+    surfaceAxis: XY
+  - label: Rim
+    min: -0.15625, 0.46875, 0.852
+    max: -0.03125, 0.5, 0.985
+    color: '#FFFFFF'
+    surface: CMU3DShipBasinArt597525f717125e96acb2
+    surfaceAxis: XY
+  - label: Rim
+    min: 0, 0.46875, 0.852
+    max: 0.125, 0.5, 0.985
+    color: '#FFFFFF'
+    surface: CMU3DShipBasinArta52ea0cd3299cb857c34
+    surfaceAxis: XY
+  - label: Rim
+    min: -0.1875, 0.4375, 0.852
+    max: -0.03125, 0.46875, 0.985
+    color: '#FFFFFF'
+    surface: CMU3DShipBasinArt58cebdb353d2682b49f8
+    surfaceAxis: XY
+  - label: Rim
+    min: 0, 0.4375, 0.852
+    max: 0.15625, 0.46875, 0.985
+    color: '#FFFFFF'
+    surface: CMU3DShipBasinArt92b101b1632b0a348fea
+    surfaceAxis: XY
+  - label: Rim
+    min: -0.21875, 0.40625, 0.852
+    max: -0.03125, 0.4375, 0.985
+    color: '#FFFFFF'
+    surface: CMU3DShipBasinArt38112c439c6de77dde76
+    surfaceAxis: XY
+  - label: Rim
+    min: 0, 0.40625, 0.852
+    max: 0.1875, 0.4375, 0.985
+    color: '#FFFFFF'
+    surface: CMU3DShipBasinArtfd08929541b5ef03b990
+    surfaceAxis: XY
+  - label: Rim
+    min: -0.0625, 0.375, 0.852
+    max: -0.03125, 0.40625, 0.985
+    color: '#FFFFFF'
+    surface: CMU3DShipBasinArt2239952bbafa3d4d3078
+    surfaceAxis: XY
+  - label: Rim
+    min: 0, 0.375, 0.852
+    max: 0.03125, 0.40625, 0.985
+    color: '#FFFFFF'
+    surface: CMU3DShipBasinArt2239952bbafa3d4d3078
+    surfaceAxis: XY
+  - label: Rim
+    min: -0.03125, 0.34375, 0.852
+    max: 0, 0.375, 0.985
+    color: '#FFFFFF'
+    surface: CMU3DShipBasinArt2239952bbafa3d4d3078
+    surfaceAxis: XY
+  - label: Rim
+    min: -0.21875, 0.3125, 0.852
+    max: -0.1875, 0.40625, 0.985
+    color: '#FFFFFF'
+    surface: CMU3DShipBasinArt08e44de0e74dfa75ffbb
+    surfaceAxis: XY
+  - label: Rim
+    min: 0.15625, 0.3125, 0.852
+    max: 0.1875, 0.40625, 0.985
+    color: '#FFFFFF'
+    surface: CMU3DShipBasinArt08e44de0e74dfa75ffbb
+    surfaceAxis: XY
+  - label: Rim
+    min: -0.21875, 0.25, 0.852
+    max: 0.1875, 0.3125, 0.985
+    color: '#FFFFFF'
+    surface: CMU3DShipBasinArt73d23bde43849f9cc92a
+    surfaceAxis: XY
+  - label: Rim
+    min: -0.1875, 0.21875, 0.852
+    max: 0.15625, 0.25, 0.985
+    color: '#FFFFFF'
+    surface: CMU3DShipBasinArta924d2ce883826a2afef
+    surfaceAxis: XY
+  - label: Rim
+    min: -0.15625, 0.1875, 0.852
+    max: 0.125, 0.21875, 0.985
+    color: '#FFFFFF'
+    surface: CMU3DShipBasinArt0849583c22b3da73b7b1
+    surfaceAxis: XY
+  - label: Back plate
+    min: -0.125, 0.5, 0.867
+    max: -0.078125, 0.522, 0.956
+    color: '#53555B'
+  - label: Back plate
+    min: 0.0625, 0.5, 0.867
+    max: 0.109375, 0.522, 0.956
+    color: '#53555B'
+  spriteStates:
+    sink:
+      delays:
+      - 1
+      frames:
+      - parts: *id001
+    sink-fill-1:
+      delays:
+      - 1
+      frames:
+      - parts:
+        - label: Water
+          min: -0.1875, 0.375, 0.949
+          max: -0.0625, 0.40625, 0.952
+          color: '#FFFFFF'
+          surface: CMU3DShipBasinArt3541248cca3ff9c18021
+          surfaceAxis: XY
+        - label: Water
+          min: 0.03125, 0.375, 0.949
+          max: 0.15625, 0.40625, 0.952
+          color: '#FFFFFF'
+          surface: CMU3DShipBasinArt3541248cca3ff9c18021
+          surfaceAxis: XY
+        - label: Water
+          min: -0.1875, 0.34375, 0.949
+          max: -0.03125, 0.375, 0.952
+          color: '#FFFFFF'
+          surface: CMU3DShipBasinArtd1665f52573c75dd3946
+          surfaceAxis: XY
+        - label: Water
+          min: 0, 0.34375, 0.949
+          max: 0.15625, 0.375, 0.952
+          color: '#FFFFFF'
+          surface: CMU3DShipBasinArtd1665f52573c75dd3946
+          surfaceAxis: XY
+        - label: Water
+          min: -0.1875, 0.3125, 0.949
+          max: 0.15625, 0.34375, 0.952
+          color: '#FFFFFF'
+          surface: CMU3DShipBasinArtab23e8eb6534e84ebe4d
+          surfaceAxis: XY
+  placement: floor
+  description: Wall basin at inferred .985 rim height and .133 depth below rim. Inferred .022 rear plates bridge
+    the recess at both saved wall types. Fill follows drain buffer, not supply.
+- type: cmu3DModel
+  id: CMU3DShipBasinNorth
+  label: BasinNorth
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: SinkStemless
+  referenceRsi: Structures/Furniture/sink.rsi
+  referenceDirection: 1
+  directionalModels: *id002
+  referenceState: sink
+  sourceDirections: 4
+  sourceSpriteRotates: true
+  useEntityRotation: true
+  yawOffset: -180
+  sourceSpriteOffset: 0,0
+  parts: &id003
+  - label: Basin
+    min: -0.1875, -0.34375, 0.852
+    max: 0.15625, -0.3125, 0.949
+    color: '#FFFFFF'
+    surface: CMU3DShipBasinArt848a89c868395da2f3c6
+    surfaceAxis: XY
+  - label: Basin
+    min: -0.1875, -0.375, 0.852
+    max: -0.03125, -0.34375, 0.949
+    color: '#FFFFFF'
+    surface: CMU3DShipBasinArt8029a775f4597d44d7d8
+    surfaceAxis: XY
+  - label: Basin
+    min: 0, -0.375, 0.852
+    max: 0.15625, -0.34375, 0.949
+    color: '#FFFFFF'
+    surface: CMU3DShipBasinArt7b189b2de270016d0a33
+    surfaceAxis: XY
+  - label: Basin
+    min: -0.1875, -0.40625, 0.852
+    max: -0.0625, -0.375, 0.949
+    color: '#FFFFFF'
+    surface: CMU3DShipBasinArt783c8fda0bb496d881be
+    surfaceAxis: XY
+  - label: Basin
+    min: 0.03125, -0.40625, 0.852
+    max: 0.15625, -0.375, 0.949
+    color: '#FFFFFF'
+    surface: CMU3DShipBasinArt7d1b731448c1f4ab522e
+    surfaceAxis: XY
+  - label: Tap
+    min: -0.03125, -0.5, 0.852
+    max: 0, -0.375, 1.056
+    color: '#FFFFFF'
+    surface: CMU3DShipBasinArt9938c95b23184c715c1f
+    surfaceAxis: XY
+  - label: Rim
+    min: -0.15625, -0.25, 0.852
+    max: 0.125, -0.21875, 0.985
+    color: '#FFFFFF'
+    surface: CMU3DShipBasinArt315d68d6d20cef8be6b9
+    surfaceAxis: XY
+  - label: Rim
+    min: -0.1875, -0.28125, 0.852
+    max: 0.15625, -0.25, 0.985
+    color: '#FFFFFF'
+    surface: CMU3DShipBasinArtc496b13e16c3830e8f13
+    surfaceAxis: XY
+  - label: Rim
+    min: -0.21875, -0.3125, 0.852
+    max: 0.1875, -0.28125, 0.985
+    color: '#FFFFFF'
+    surface: CMU3DShipBasinArt04657367c9804b0fd9e3
+    surfaceAxis: XY
+  - label: Rim
+    min: -0.03125, -0.375, 0.852
+    max: 0, -0.34375, 0.985
+    color: '#FFFFFF'
+    surface: CMU3DShipBasinArte780ce01996129be8e3e
+    surfaceAxis: XY
+  - label: Rim
+    min: -0.21875, -0.40625, 0.852
+    max: -0.1875, -0.3125, 0.985
+    color: '#FFFFFF'
+    surface: CMU3DShipBasinArt08e44de0e74dfa75ffbb
+    surfaceAxis: XY
+  - label: Rim
+    min: -0.0625, -0.40625, 0.852
+    max: -0.03125, -0.375, 0.985
+    color: '#FFFFFF'
+    surface: CMU3DShipBasinArt2239952bbafa3d4d3078
+    surfaceAxis: XY
+  - label: Rim
+    min: 0, -0.40625, 0.852
+    max: 0.03125, -0.375, 0.985
+    color: '#FFFFFF'
+    surface: CMU3DShipBasinArt2239952bbafa3d4d3078
+    surfaceAxis: XY
+  - label: Rim
+    min: 0.15625, -0.40625, 0.852
+    max: 0.1875, -0.3125, 0.985
+    color: '#FFFFFF'
+    surface: CMU3DShipBasinArt08e44de0e74dfa75ffbb
+    surfaceAxis: XY
+  - label: Rim
+    min: -0.21875, -0.46875, 0.852
+    max: -0.03125, -0.40625, 0.985
+    color: '#FFFFFF'
+    surface: CMU3DShipBasinArt644ff7f4e9b82f4f24d3
+    surfaceAxis: XY
+  - label: Rim
+    min: 0, -0.46875, 0.852
+    max: 0.1875, -0.40625, 0.985
+    color: '#FFFFFF'
+    surface: CMU3DShipBasinArt34bec39e9aaeee030be9
+    surfaceAxis: XY
+  - label: Rim
+    min: -0.1875, -0.5, 0.852
+    max: -0.03125, -0.46875, 0.985
+    color: '#FFFFFF'
+    surface: CMU3DShipBasinArt0f6b11aae302195c6ad9
+    surfaceAxis: XY
+  - label: Rim
+    min: 0, -0.5, 0.852
+    max: 0.15625, -0.46875, 0.985
+    color: '#FFFFFF'
+    surface: CMU3DShipBasinArt0f6b11aae302195c6ad9
+    surfaceAxis: XY
+  - label: Back plate
+    min: -0.125, -0.522, 0.867
+    max: -0.078125, -0.5, 0.956
+    color: '#53555B'
+  - label: Back plate
+    min: 0.0625, -0.522, 0.867
+    max: 0.109375, -0.5, 0.956
+    color: '#53555B'
+  spriteStates:
+    sink:
+      delays:
+      - 1
+      frames:
+      - parts: *id003
+    sink-fill-1:
+      delays:
+      - 1
+      frames:
+      - parts:
+        - label: Water
+          min: -0.1875, -0.34375, 0.949
+          max: 0.15625, -0.3125, 0.952
+          color: '#FFFFFF'
+          surface: CMU3DShipBasinArt19554a5f0b87df429646
+          surfaceAxis: XY
+        - label: Water
+          min: -0.1875, -0.375, 0.949
+          max: -0.03125, -0.34375, 0.952
+          color: '#FFFFFF'
+          surface: CMU3DShipBasinArtd1665f52573c75dd3946
+          surfaceAxis: XY
+        - label: Water
+          min: 0, -0.375, 0.949
+          max: 0.15625, -0.34375, 0.952
+          color: '#FFFFFF'
+          surface: CMU3DShipBasinArtd1665f52573c75dd3946
+          surfaceAxis: XY
+        - label: Water
+          min: -0.1875, -0.40625, 0.949
+          max: -0.0625, -0.375, 0.952
+          color: '#FFFFFF'
+          surface: CMU3DShipBasinArtb37fccf02bc6d36870c1
+          surfaceAxis: XY
+        - label: Water
+          min: 0.03125, -0.40625, 0.949
+          max: 0.15625, -0.375, 0.952
+          color: '#FFFFFF'
+          surface: CMU3DShipBasinArtb37fccf02bc6d36870c1
+          surfaceAxis: XY
+  placement: floor
+  description: Wall basin at inferred .985 rim height and .133 depth below rim. Inferred .022 rear plates bridge
+    the recess at both saved wall types. Fill follows drain buffer, not supply.
+- type: cmu3DModel
+  id: CMU3DShipBasinEast
+  label: BasinEast
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: SinkStemless
+  referenceRsi: Structures/Furniture/sink.rsi
+  referenceDirection: 2
+  directionalModels: *id002
+  referenceState: sink
+  sourceDirections: 4
+  sourceSpriteRotates: true
+  useEntityRotation: true
+  yawOffset: -90
+  sourceSpriteOffset: 0,0
+  parts: &id004
+  - label: Basin
+    min: -0.40625, 0.21875, 0.852
+    max: -0.3125, 0.34375, 0.949
+    color: '#FFFFFF'
+    surface: CMU3DShipBasinArt86f99a04ad644f38ceb8
+    surfaceAxis: XY
+  - label: Basin
+    min: -0.375, 0.1875, 0.852
+    max: -0.3125, 0.21875, 0.949
+    color: '#FFFFFF'
+    surface: CMU3DShipBasinArt309c9579aa94b62e7ce6
+    surfaceAxis: XY
+  - label: Basin
+    min: -0.34375, 0.15625, 0.852
+    max: -0.3125, 0.1875, 0.949
+    color: '#FFFFFF'
+    surface: CMU3DShipBasinArtb8510247698dcde27981
+    surfaceAxis: XY
+  - label: Basin
+    min: -0.375, 0.125, 0.852
+    max: -0.3125, 0.15625, 0.949
+    color: '#FFFFFF'
+    surface: CMU3DShipBasinArt476afe974cfe45866e9d
+    surfaceAxis: XY
+  - label: Basin
+    min: -0.40625, 0, 0.852
+    max: -0.3125, 0.125, 0.949
+    color: '#FFFFFF'
+    surface: CMU3DShipBasinArt39d5f49b04e0baa726dc
+    surfaceAxis: XY
+  - label: Tap
+    min: -0.5, 0.25, 0.852
+    max: -0.40625, 0.28125, 1.056
+    color: '#FFFFFF'
+    surface: CMU3DShipBasinArt730edda962af41bfb601
+    surfaceAxis: XY
+  - label: Rim
+    min: -0.4375, 0.34375, 0.852
+    max: -0.28125, 0.375, 0.985
+    color: '#FFFFFF'
+    surface: CMU3DShipBasinArt5212ced13ced9cef2330
+    surfaceAxis: XY
+  - label: Rim
+    min: -0.46875, 0.3125, 0.852
+    max: -0.40625, 0.34375, 0.985
+    color: '#FFFFFF'
+    surface: CMU3DShipBasinArtccafed1baa11869c5939
+    surfaceAxis: XY
+  - label: Rim
+    min: -0.3125, 0.3125, 0.852
+    max: -0.25, 0.34375, 0.985
+    color: '#FFFFFF'
+    surface: CMU3DShipBasinArt356ff89882a09bcc7b56
+    surfaceAxis: XY
+  - label: Rim
+    min: -0.5, 0.28125, 0.852
+    max: -0.40625, 0.3125, 0.985
+    color: '#FFFFFF'
+    surface: CMU3DShipBasinArt796ceebcf51bf1f89ed1
+    surfaceAxis: XY
+  - label: Rim
+    min: -0.5, 0.21875, 0.852
+    max: -0.40625, 0.25, 0.985
+    color: '#FFFFFF'
+    surface: CMU3DShipBasinArt796ceebcf51bf1f89ed1
+    surfaceAxis: XY
+  - label: Rim
+    min: -0.5, 0.1875, 0.852
+    max: -0.375, 0.21875, 0.985
+    color: '#FFFFFF'
+    surface: CMU3DShipBasinArt9f9ee9e9b7db5da1a366
+    surfaceAxis: XY
+  - label: Rim
+    min: -0.5, 0.15625, 0.852
+    max: -0.34375, 0.1875, 0.985
+    color: '#FFFFFF'
+    surface: CMU3DShipBasinArt3cd6d53e884b5545f18f
+    surfaceAxis: XY
+  - label: Rim
+    min: -0.5, 0.125, 0.852
+    max: -0.375, 0.15625, 0.985
+    color: '#FFFFFF'
+    surface: CMU3DShipBasinArtcb8fdb9bf18a996f7f7f
+    surfaceAxis: XY
+  - label: Rim
+    min: -0.5, 0, 0.852
+    max: -0.40625, 0.125, 0.985
+    color: '#FFFFFF'
+    surface: CMU3DShipBasinArta149dc8b5126139f4d92
+    surfaceAxis: XY
+  - label: Rim
+    min: -0.3125, 0, 0.852
+    max: -0.21875, 0.3125, 0.985
+    color: '#FFFFFF'
+    surface: CMU3DShipBasinArtcacb40aaa2d5b0dcffaf
+    surfaceAxis: XY
+  - label: Rim
+    min: -0.46875, -0.03125, 0.852
+    max: -0.25, 0, 0.985
+    color: '#FFFFFF'
+    surface: CMU3DShipBasinArt8b9cfb617909935e6038
+    surfaceAxis: XY
+  - label: Rim
+    min: -0.4375, -0.0625, 0.852
+    max: -0.28125, -0.03125, 0.985
+    color: '#FFFFFF'
+    surface: CMU3DShipBasinArta5f44378926abf285f87
+    surfaceAxis: XY
+  spriteStates:
+    sink:
+      delays:
+      - 1
+      frames:
+      - parts: *id004
+    sink-fill-1:
+      delays:
+      - 1
+      frames:
+      - parts:
+        - label: Water
+          min: -0.40625, 0.21875, 0.949
+          max: -0.3125, 0.34375, 0.952
+          color: '#FFFFFF'
+          surface: CMU3DShipBasinArtca87b539bf917b7bc11b
+          surfaceAxis: XY
+        - label: Water
+          min: -0.375, 0.1875, 0.949
+          max: -0.3125, 0.21875, 0.952
+          color: '#FFFFFF'
+          surface: CMU3DShipBasinArt48c848ab9e88934dd87e
+          surfaceAxis: XY
+        - label: Water
+          min: -0.34375, 0.15625, 0.949
+          max: -0.3125, 0.1875, 0.952
+          color: '#FFFFFF'
+          surface: CMU3DShipBasinArte09e77042c8e2aeb08ee
+          surfaceAxis: XY
+        - label: Water
+          min: -0.375, 0.125, 0.949
+          max: -0.3125, 0.15625, 0.952
+          color: '#FFFFFF'
+          surface: CMU3DShipBasinArt48c848ab9e88934dd87e
+          surfaceAxis: XY
+        - label: Water
+          min: -0.40625, 0, 0.949
+          max: -0.3125, 0.125, 0.952
+          color: '#FFFFFF'
+          surface: CMU3DShipBasinArt88310487bca19504b755
+          surfaceAxis: XY
+  placement: floor
+  description: Wall basin at inferred .985 rim height and .133 depth below rim. Inferred .022 rear plates bridge
+    the recess at both saved wall types. Fill follows drain buffer, not supply.
+- type: cmu3DModel
+  id: CMU3DShipBasinWest
+  label: BasinWest
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: SinkStemless
+  referenceRsi: Structures/Furniture/sink.rsi
+  referenceDirection: 3
+  directionalModels: *id002
+  referenceState: sink
+  sourceDirections: 4
+  sourceSpriteRotates: true
+  useEntityRotation: true
+  yawOffset: 90
+  sourceSpriteOffset: 0,0
+  parts: &id005
+  - label: Basin
+    min: 0.3125, 0.21875, 0.852
+    max: 0.40625, 0.34375, 0.949
+    color: '#FFFFFF'
+    surface: CMU3DShipBasinArt779f3a250dec1e155d96
+    surfaceAxis: XY
+  - label: Basin
+    min: 0.3125, 0.1875, 0.852
+    max: 0.375, 0.21875, 0.949
+    color: '#FFFFFF'
+    surface: CMU3DShipBasinArt4de0366c5c1a0fd8c7dc
+    surfaceAxis: XY
+  - label: Basin
+    min: 0.3125, 0.15625, 0.852
+    max: 0.34375, 0.1875, 0.949
+    color: '#FFFFFF'
+    surface: CMU3DShipBasinArtb8510247698dcde27981
+    surfaceAxis: XY
+  - label: Basin
+    min: 0.3125, 0.125, 0.852
+    max: 0.375, 0.15625, 0.949
+    color: '#FFFFFF'
+    surface: CMU3DShipBasinArt476afe974cfe45866e9d
+    surfaceAxis: XY
+  - label: Basin
+    min: 0.3125, 0, 0.852
+    max: 0.40625, 0.125, 0.949
+    color: '#FFFFFF'
+    surface: CMU3DShipBasinArt39d5f49b04e0baa726dc
+    surfaceAxis: XY
+  - label: Tap
+    min: 0.40625, 0.25, 0.852
+    max: 0.5, 0.28125, 1.056
+    color: '#FFFFFF'
+    surface: CMU3DShipBasinArt730edda962af41bfb601
+    surfaceAxis: XY
+  - label: Rim
+    min: 0.28125, 0.34375, 0.852
+    max: 0.4375, 0.375, 0.985
+    color: '#FFFFFF'
+    surface: CMU3DShipBasinArt5212ced13ced9cef2330
+    surfaceAxis: XY
+  - label: Rim
+    min: 0.25, 0.3125, 0.852
+    max: 0.3125, 0.34375, 0.985
+    color: '#FFFFFF'
+    surface: CMU3DShipBasinArtccafed1baa11869c5939
+    surfaceAxis: XY
+  - label: Rim
+    min: 0.40625, 0.3125, 0.852
+    max: 0.46875, 0.34375, 0.985
+    color: '#FFFFFF'
+    surface: CMU3DShipBasinArt356ff89882a09bcc7b56
+    surfaceAxis: XY
+  - label: Rim
+    min: 0.40625, 0.28125, 0.852
+    max: 0.5, 0.3125, 0.985
+    color: '#FFFFFF'
+    surface: CMU3DShipBasinArt767f53ef7e6a2852600b
+    surfaceAxis: XY
+  - label: Rim
+    min: 0.40625, 0.21875, 0.852
+    max: 0.5, 0.25, 0.985
+    color: '#FFFFFF'
+    surface: CMU3DShipBasinArt767f53ef7e6a2852600b
+    surfaceAxis: XY
+  - label: Rim
+    min: 0.375, 0.1875, 0.852
+    max: 0.5, 0.21875, 0.985
+    color: '#FFFFFF'
+    surface: CMU3DShipBasinArt4bc9b376f9b6e5b06b77
+    surfaceAxis: XY
+  - label: Rim
+    min: 0.34375, 0.15625, 0.852
+    max: 0.5, 0.1875, 0.985
+    color: '#FFFFFF'
+    surface: CMU3DShipBasinArt68d2a02c0ccb7720b50a
+    surfaceAxis: XY
+  - label: Rim
+    min: 0.375, 0.125, 0.852
+    max: 0.5, 0.15625, 0.985
+    color: '#FFFFFF'
+    surface: CMU3DShipBasinArt9dedb4d473c4624c6f94
+    surfaceAxis: XY
+  - label: Rim
+    min: 0.21875, 0, 0.852
+    max: 0.3125, 0.3125, 0.985
+    color: '#FFFFFF'
+    surface: CMU3DShipBasinArtcc798942377287fddb9c
+    surfaceAxis: XY
+  - label: Rim
+    min: 0.40625, 0, 0.852
+    max: 0.5, 0.125, 0.985
+    color: '#FFFFFF'
+    surface: CMU3DShipBasinArta8e97bb33ead0eeba33c
+    surfaceAxis: XY
+  - label: Rim
+    min: 0.25, -0.03125, 0.852
+    max: 0.46875, 0, 0.985
+    color: '#FFFFFF'
+    surface: CMU3DShipBasinArt8b9cfb617909935e6038
+    surfaceAxis: XY
+  - label: Rim
+    min: 0.28125, -0.0625, 0.852
+    max: 0.4375, -0.03125, 0.985
+    color: '#FFFFFF'
+    surface: CMU3DShipBasinArta5f44378926abf285f87
+    surfaceAxis: XY
+  spriteStates:
+    sink:
+      delays:
+      - 1
+      frames:
+      - parts: *id005
+    sink-fill-1:
+      delays:
+      - 1
+      frames:
+      - parts:
+        - label: Water
+          min: 0.3125, 0.21875, 0.949
+          max: 0.40625, 0.34375, 0.952
+          color: '#FFFFFF'
+          surface: CMU3DShipBasinArtca87b539bf917b7bc11b
+          surfaceAxis: XY
+        - label: Water
+          min: 0.3125, 0.1875, 0.949
+          max: 0.375, 0.21875, 0.952
+          color: '#FFFFFF'
+          surface: CMU3DShipBasinArt48c848ab9e88934dd87e
+          surfaceAxis: XY
+        - label: Water
+          min: 0.3125, 0.15625, 0.949
+          max: 0.34375, 0.1875, 0.952
+          color: '#FFFFFF'
+          surface: CMU3DShipBasinArte09e77042c8e2aeb08ee
+          surfaceAxis: XY
+        - label: Water
+          min: 0.3125, 0.125, 0.949
+          max: 0.375, 0.15625, 0.952
+          color: '#FFFFFF'
+          surface: CMU3DShipBasinArt48c848ab9e88934dd87e
+          surfaceAxis: XY
+        - label: Water
+          min: 0.3125, 0, 0.949
+          max: 0.40625, 0.125, 0.952
+          color: '#FFFFFF'
+          surface: CMU3DShipBasinArt88310487bca19504b755
+          surfaceAxis: XY
+  placement: floor
+  description: Wall basin at inferred .985 rim height and .133 depth below rim. Inferred .022 rear plates bridge
+    the recess at both saved wall types. Fill follows drain buffer, not supply.
+- type: cmu3DSurface
+  id: CMU3DShipBasinArtbd26195e78051d5ccaa2
+  atlasIndex: 44838
+  texture: /Textures/CMU14/ThreeD/ShipBasins/CMU3DShipBasinArtbd26195e78051d5ccaa2.png
+- type: cmu3DSurface
+  id: CMU3DShipBasinArtc3518ab98c85363f0973
+  atlasIndex: 44839
+  texture: /Textures/CMU14/ThreeD/ShipBasins/CMU3DShipBasinArtc3518ab98c85363f0973.png
+- type: cmu3DSurface
+  id: CMU3DShipBasinArt8029a775f4597d44d7d8
+  atlasIndex: 44840
+  texture: /Textures/CMU14/ThreeD/ShipBasins/CMU3DShipBasinArt8029a775f4597d44d7d8.png
+- type: cmu3DSurface
+  id: CMU3DShipBasinArt7b189b2de270016d0a33
+  atlasIndex: 44841
+  texture: /Textures/CMU14/ThreeD/ShipBasins/CMU3DShipBasinArt7b189b2de270016d0a33.png
+- type: cmu3DSurface
+  id: CMU3DShipBasinArtaa9bc735476b81acf799
+  atlasIndex: 44842
+  texture: /Textures/CMU14/ThreeD/ShipBasins/CMU3DShipBasinArtaa9bc735476b81acf799.png
+- type: cmu3DSurface
+  id: CMU3DShipBasinArt9c680e1a628426703852
+  atlasIndex: 44843
+  texture: /Textures/CMU14/ThreeD/ShipBasins/CMU3DShipBasinArt9c680e1a628426703852.png
+- type: cmu3DSurface
+  id: CMU3DShipBasinArt597525f717125e96acb2
+  atlasIndex: 44844
+  texture: /Textures/CMU14/ThreeD/ShipBasins/CMU3DShipBasinArt597525f717125e96acb2.png
+- type: cmu3DSurface
+  id: CMU3DShipBasinArta52ea0cd3299cb857c34
+  atlasIndex: 44845
+  texture: /Textures/CMU14/ThreeD/ShipBasins/CMU3DShipBasinArta52ea0cd3299cb857c34.png
+- type: cmu3DSurface
+  id: CMU3DShipBasinArt58cebdb353d2682b49f8
+  atlasIndex: 44846
+  texture: /Textures/CMU14/ThreeD/ShipBasins/CMU3DShipBasinArt58cebdb353d2682b49f8.png
+- type: cmu3DSurface
+  id: CMU3DShipBasinArt92b101b1632b0a348fea
+  atlasIndex: 44847
+  texture: /Textures/CMU14/ThreeD/ShipBasins/CMU3DShipBasinArt92b101b1632b0a348fea.png
+- type: cmu3DSurface
+  id: CMU3DShipBasinArt38112c439c6de77dde76
+  atlasIndex: 44848
+  texture: /Textures/CMU14/ThreeD/ShipBasins/CMU3DShipBasinArt38112c439c6de77dde76.png
+- type: cmu3DSurface
+  id: CMU3DShipBasinArtfd08929541b5ef03b990
+  atlasIndex: 44849
+  texture: /Textures/CMU14/ThreeD/ShipBasins/CMU3DShipBasinArtfd08929541b5ef03b990.png
+- type: cmu3DSurface
+  id: CMU3DShipBasinArt2239952bbafa3d4d3078
+  atlasIndex: 44850
+  texture: /Textures/CMU14/ThreeD/ShipBasins/CMU3DShipBasinArt2239952bbafa3d4d3078.png
+- type: cmu3DSurface
+  id: CMU3DShipBasinArt08e44de0e74dfa75ffbb
+  atlasIndex: 44851
+  texture: /Textures/CMU14/ThreeD/ShipBasins/CMU3DShipBasinArt08e44de0e74dfa75ffbb.png
+- type: cmu3DSurface
+  id: CMU3DShipBasinArt73d23bde43849f9cc92a
+  atlasIndex: 44852
+  texture: /Textures/CMU14/ThreeD/ShipBasins/CMU3DShipBasinArt73d23bde43849f9cc92a.png
+- type: cmu3DSurface
+  id: CMU3DShipBasinArta924d2ce883826a2afef
+  atlasIndex: 44853
+  texture: /Textures/CMU14/ThreeD/ShipBasins/CMU3DShipBasinArta924d2ce883826a2afef.png
+- type: cmu3DSurface
+  id: CMU3DShipBasinArt0849583c22b3da73b7b1
+  atlasIndex: 44854
+  texture: /Textures/CMU14/ThreeD/ShipBasins/CMU3DShipBasinArt0849583c22b3da73b7b1.png
+- type: cmu3DSurface
+  id: CMU3DShipBasinArt3541248cca3ff9c18021
+  atlasIndex: 44855
+  texture: /Textures/CMU14/ThreeD/ShipBasins/CMU3DShipBasinArt3541248cca3ff9c18021.png
+- type: cmu3DSurface
+  id: CMU3DShipBasinArtd1665f52573c75dd3946
+  atlasIndex: 44856
+  texture: /Textures/CMU14/ThreeD/ShipBasins/CMU3DShipBasinArtd1665f52573c75dd3946.png
+- type: cmu3DSurface
+  id: CMU3DShipBasinArtab23e8eb6534e84ebe4d
+  atlasIndex: 44857
+  texture: /Textures/CMU14/ThreeD/ShipBasins/CMU3DShipBasinArtab23e8eb6534e84ebe4d.png
+- type: cmu3DSurface
+  id: CMU3DShipBasinArt848a89c868395da2f3c6
+  atlasIndex: 44858
+  texture: /Textures/CMU14/ThreeD/ShipBasins/CMU3DShipBasinArt848a89c868395da2f3c6.png
+- type: cmu3DSurface
+  id: CMU3DShipBasinArt783c8fda0bb496d881be
+  atlasIndex: 44859
+  texture: /Textures/CMU14/ThreeD/ShipBasins/CMU3DShipBasinArt783c8fda0bb496d881be.png
+- type: cmu3DSurface
+  id: CMU3DShipBasinArt7d1b731448c1f4ab522e
+  atlasIndex: 44860
+  texture: /Textures/CMU14/ThreeD/ShipBasins/CMU3DShipBasinArt7d1b731448c1f4ab522e.png
+- type: cmu3DSurface
+  id: CMU3DShipBasinArt9938c95b23184c715c1f
+  atlasIndex: 44861
+  texture: /Textures/CMU14/ThreeD/ShipBasins/CMU3DShipBasinArt9938c95b23184c715c1f.png
+- type: cmu3DSurface
+  id: CMU3DShipBasinArt315d68d6d20cef8be6b9
+  atlasIndex: 44862
+  texture: /Textures/CMU14/ThreeD/ShipBasins/CMU3DShipBasinArt315d68d6d20cef8be6b9.png
+- type: cmu3DSurface
+  id: CMU3DShipBasinArtc496b13e16c3830e8f13
+  atlasIndex: 44863
+  texture: /Textures/CMU14/ThreeD/ShipBasins/CMU3DShipBasinArtc496b13e16c3830e8f13.png
+- type: cmu3DSurface
+  id: CMU3DShipBasinArt04657367c9804b0fd9e3
+  atlasIndex: 44864
+  texture: /Textures/CMU14/ThreeD/ShipBasins/CMU3DShipBasinArt04657367c9804b0fd9e3.png
+- type: cmu3DSurface
+  id: CMU3DShipBasinArte780ce01996129be8e3e
+  atlasIndex: 44865
+  texture: /Textures/CMU14/ThreeD/ShipBasins/CMU3DShipBasinArte780ce01996129be8e3e.png
+- type: cmu3DSurface
+  id: CMU3DShipBasinArt644ff7f4e9b82f4f24d3
+  atlasIndex: 44866
+  texture: /Textures/CMU14/ThreeD/ShipBasins/CMU3DShipBasinArt644ff7f4e9b82f4f24d3.png
+- type: cmu3DSurface
+  id: CMU3DShipBasinArt34bec39e9aaeee030be9
+  atlasIndex: 44867
+  texture: /Textures/CMU14/ThreeD/ShipBasins/CMU3DShipBasinArt34bec39e9aaeee030be9.png
+- type: cmu3DSurface
+  id: CMU3DShipBasinArt0f6b11aae302195c6ad9
+  atlasIndex: 44868
+  texture: /Textures/CMU14/ThreeD/ShipBasins/CMU3DShipBasinArt0f6b11aae302195c6ad9.png
+- type: cmu3DSurface
+  id: CMU3DShipBasinArt19554a5f0b87df429646
+  atlasIndex: 44869
+  texture: /Textures/CMU14/ThreeD/ShipBasins/CMU3DShipBasinArt19554a5f0b87df429646.png
+- type: cmu3DSurface
+  id: CMU3DShipBasinArtb37fccf02bc6d36870c1
+  atlasIndex: 44870
+  texture: /Textures/CMU14/ThreeD/ShipBasins/CMU3DShipBasinArtb37fccf02bc6d36870c1.png
+- type: cmu3DSurface
+  id: CMU3DShipBasinArt86f99a04ad644f38ceb8
+  atlasIndex: 44871
+  texture: /Textures/CMU14/ThreeD/ShipBasins/CMU3DShipBasinArt86f99a04ad644f38ceb8.png
+- type: cmu3DSurface
+  id: CMU3DShipBasinArt309c9579aa94b62e7ce6
+  atlasIndex: 44872
+  texture: /Textures/CMU14/ThreeD/ShipBasins/CMU3DShipBasinArt309c9579aa94b62e7ce6.png
+- type: cmu3DSurface
+  id: CMU3DShipBasinArtb8510247698dcde27981
+  atlasIndex: 44873
+  texture: /Textures/CMU14/ThreeD/ShipBasins/CMU3DShipBasinArtb8510247698dcde27981.png
+- type: cmu3DSurface
+  id: CMU3DShipBasinArt476afe974cfe45866e9d
+  atlasIndex: 44874
+  texture: /Textures/CMU14/ThreeD/ShipBasins/CMU3DShipBasinArt476afe974cfe45866e9d.png
+- type: cmu3DSurface
+  id: CMU3DShipBasinArt39d5f49b04e0baa726dc
+  atlasIndex: 44875
+  texture: /Textures/CMU14/ThreeD/ShipBasins/CMU3DShipBasinArt39d5f49b04e0baa726dc.png
+- type: cmu3DSurface
+  id: CMU3DShipBasinArt730edda962af41bfb601
+  atlasIndex: 44876
+  texture: /Textures/CMU14/ThreeD/ShipBasins/CMU3DShipBasinArt730edda962af41bfb601.png
+- type: cmu3DSurface
+  id: CMU3DShipBasinArt5212ced13ced9cef2330
+  atlasIndex: 44877
+  texture: /Textures/CMU14/ThreeD/ShipBasins/CMU3DShipBasinArt5212ced13ced9cef2330.png
+- type: cmu3DSurface
+  id: CMU3DShipBasinArtccafed1baa11869c5939
+  atlasIndex: 44878
+  texture: /Textures/CMU14/ThreeD/ShipBasins/CMU3DShipBasinArtccafed1baa11869c5939.png
+- type: cmu3DSurface
+  id: CMU3DShipBasinArt356ff89882a09bcc7b56
+  atlasIndex: 44879
+  texture: /Textures/CMU14/ThreeD/ShipBasins/CMU3DShipBasinArt356ff89882a09bcc7b56.png
+- type: cmu3DSurface
+  id: CMU3DShipBasinArt796ceebcf51bf1f89ed1
+  atlasIndex: 44880
+  texture: /Textures/CMU14/ThreeD/ShipBasins/CMU3DShipBasinArt796ceebcf51bf1f89ed1.png
+- type: cmu3DSurface
+  id: CMU3DShipBasinArt9f9ee9e9b7db5da1a366
+  atlasIndex: 44881
+  texture: /Textures/CMU14/ThreeD/ShipBasins/CMU3DShipBasinArt9f9ee9e9b7db5da1a366.png
+- type: cmu3DSurface
+  id: CMU3DShipBasinArt3cd6d53e884b5545f18f
+  atlasIndex: 44882
+  texture: /Textures/CMU14/ThreeD/ShipBasins/CMU3DShipBasinArt3cd6d53e884b5545f18f.png
+- type: cmu3DSurface
+  id: CMU3DShipBasinArtcb8fdb9bf18a996f7f7f
+  atlasIndex: 44883
+  texture: /Textures/CMU14/ThreeD/ShipBasins/CMU3DShipBasinArtcb8fdb9bf18a996f7f7f.png
+- type: cmu3DSurface
+  id: CMU3DShipBasinArta149dc8b5126139f4d92
+  atlasIndex: 44884
+  texture: /Textures/CMU14/ThreeD/ShipBasins/CMU3DShipBasinArta149dc8b5126139f4d92.png
+- type: cmu3DSurface
+  id: CMU3DShipBasinArtcacb40aaa2d5b0dcffaf
+  atlasIndex: 44885
+  texture: /Textures/CMU14/ThreeD/ShipBasins/CMU3DShipBasinArtcacb40aaa2d5b0dcffaf.png
+- type: cmu3DSurface
+  id: CMU3DShipBasinArt8b9cfb617909935e6038
+  atlasIndex: 44886
+  texture: /Textures/CMU14/ThreeD/ShipBasins/CMU3DShipBasinArt8b9cfb617909935e6038.png
+- type: cmu3DSurface
+  id: CMU3DShipBasinArta5f44378926abf285f87
+  atlasIndex: 44887
+  texture: /Textures/CMU14/ThreeD/ShipBasins/CMU3DShipBasinArta5f44378926abf285f87.png
+- type: cmu3DSurface
+  id: CMU3DShipBasinArtca87b539bf917b7bc11b
+  atlasIndex: 44888
+  texture: /Textures/CMU14/ThreeD/ShipBasins/CMU3DShipBasinArtca87b539bf917b7bc11b.png
+- type: cmu3DSurface
+  id: CMU3DShipBasinArt48c848ab9e88934dd87e
+  atlasIndex: 44889
+  texture: /Textures/CMU14/ThreeD/ShipBasins/CMU3DShipBasinArt48c848ab9e88934dd87e.png
+- type: cmu3DSurface
+  id: CMU3DShipBasinArte09e77042c8e2aeb08ee
+  atlasIndex: 44890
+  texture: /Textures/CMU14/ThreeD/ShipBasins/CMU3DShipBasinArte09e77042c8e2aeb08ee.png
+- type: cmu3DSurface
+  id: CMU3DShipBasinArt88310487bca19504b755
+  atlasIndex: 44891
+  texture: /Textures/CMU14/ThreeD/ShipBasins/CMU3DShipBasinArt88310487bca19504b755.png
+- type: cmu3DSurface
+  id: CMU3DShipBasinArt779f3a250dec1e155d96
+  atlasIndex: 44892
+  texture: /Textures/CMU14/ThreeD/ShipBasins/CMU3DShipBasinArt779f3a250dec1e155d96.png
+- type: cmu3DSurface
+  id: CMU3DShipBasinArt4de0366c5c1a0fd8c7dc
+  atlasIndex: 44893
+  texture: /Textures/CMU14/ThreeD/ShipBasins/CMU3DShipBasinArt4de0366c5c1a0fd8c7dc.png
+- type: cmu3DSurface
+  id: CMU3DShipBasinArt767f53ef7e6a2852600b
+  atlasIndex: 44894
+  texture: /Textures/CMU14/ThreeD/ShipBasins/CMU3DShipBasinArt767f53ef7e6a2852600b.png
+- type: cmu3DSurface
+  id: CMU3DShipBasinArt4bc9b376f9b6e5b06b77
+  atlasIndex: 44895
+  texture: /Textures/CMU14/ThreeD/ShipBasins/CMU3DShipBasinArt4bc9b376f9b6e5b06b77.png
+- type: cmu3DSurface
+  id: CMU3DShipBasinArt68d2a02c0ccb7720b50a
+  atlasIndex: 44896
+  texture: /Textures/CMU14/ThreeD/ShipBasins/CMU3DShipBasinArt68d2a02c0ccb7720b50a.png
+- type: cmu3DSurface
+  id: CMU3DShipBasinArt9dedb4d473c4624c6f94
+  atlasIndex: 44897
+  texture: /Textures/CMU14/ThreeD/ShipBasins/CMU3DShipBasinArt9dedb4d473c4624c6f94.png
+- type: cmu3DSurface
+  id: CMU3DShipBasinArtcc798942377287fddb9c
+  atlasIndex: 44898
+  texture: /Textures/CMU14/ThreeD/ShipBasins/CMU3DShipBasinArtcc798942377287fddb9c.png
+- type: cmu3DSurface
+  id: CMU3DShipBasinArta8e97bb33ead0eeba33c
+  atlasIndex: 44899
+  texture: /Textures/CMU14/ThreeD/ShipBasins/CMU3DShipBasinArta8e97bb33ead0eeba33c.png

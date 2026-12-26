@@ -27,6 +27,10 @@ public sealed partial class CMUSquadPanelEui : BaseEui
     {
         _window = new CMUSquadPanelWindow();
         _window.OnClose += () => SendMessage(new CloseEuiMessage());
+        _window.Count.OnTextChanged += _ => UpdateDeployment();
+        _window.Custom.OnToggled += _ => UpdateDeployment();
+        _window.CommandTabs.OnTabChanged += _ => UpdateDeployment();
+        _window.Xenos.OnPressed += _ => IoCManager.Resolve<Robust.Shared.Console.IConsoleHost>().ExecuteCommand("cmu-xenos");
         _window.Refresh.OnPressed += _ => Send(CMUSquadPanelAction.Refresh);
         _window.CopyDiagnostics.OnPressed += _ => CopyDiagnostics();
         _window.Squad.OnItemSelected += args =>
@@ -58,16 +62,21 @@ public sealed partial class CMUSquadPanelEui : BaseEui
         Bind(_window.AutoPatrol, CMUSquadPanelAction.AutoPatrol);
         Bind(_window.Cooperate, CMUSquadPanelAction.Cooperation);
         Bind(_window.ApplyDoctrine, CMUSquadPanelAction.Doctrine);
+        _window.Focus.OnItemSelected += args => _window.Focus.SelectId(args.Id);
+        Bind(_window.SetFocus, CMUSquadPanelAction.Focus);
+        Bind(_window.ClearFocus, CMUSquadPanelAction.ClearFocus);
         Bind(_window.SetFriendly, CMUSquadPanelAction.Friendly);
         Bind(_window.SetTarget, CMUSquadPanelAction.Target);
         _window.AddFriendly.OnPressed += _ => Append(_window.Friendlies);
         _window.AddTarget.OnPressed += _ => Append(_window.Targets);
-        _window.Here.OnToggled += _ => UpdatePositionFields();
+        SetupChoices(_window);
+        SetupKits(_window);
+        _window.Presets.OnPressed += _ => OpenPresets();
         _window.AimSkill.OnValueChanged += value =>
             _window.AimSkillLabel.Text = Loc.GetString("cmu-squads-aim-skill", ("percent", (int) value.Value));
         _window.AimSkill.OnReleased += _ => Send(CMUSquadPanelAction.AimSkill);
         Fill(_window.Facing, _facings, "auto");
-        UpdatePositionFields();
+        DisplayPoint();
         UpdateOrderControls();
         _window.OpenCentered();
         RefreshLater();
@@ -101,7 +110,7 @@ public sealed partial class CMUSquadPanelEui : BaseEui
             return;
         if (action == CMUSquadPanelAction.Refresh)
         {
-            SendMessage(new CMUSquadPanelMessage { Action = action });
+            SendMessage(new CMUSquadPanelMessage { Action = action, Member = _state.Member });
             return;
         }
         var w = _window;
@@ -110,8 +119,16 @@ public sealed partial class CMUSquadPanelEui : BaseEui
         var x = 0f;
         var y = 0f;
         var usesPoint = action is CMUSquadPanelAction.Spawn or CMUSquadPanelAction.Move or CMUSquadPanelAction.Assault or CMUSquadPanelAction.Guard or CMUSquadPanelAction.PatrolAdd;
-        if (action == CMUSquadPanelAction.Spawn && (!int.TryParse(w.Count.Text, out count) || count is < 1 or > 12) ||
-            usesPoint && !w.Here.Pressed && (!int.TryParse(w.Map.Text, out map) ||
+        var custom = action == CMUSquadPanelAction.Spawn && w.Custom.Pressed;
+        if (custom)
+            count = _composition.Count;
+        if (usesPoint && w.Location.SelectedId == 2 && _position == null)
+        {
+            w.Status.SetMessage(Loc.GetString("cmu-squads-missing-position"));
+            return;
+        }
+        if (action == CMUSquadPanelAction.Spawn && (!custom && !int.TryParse(w.Count.Text, out count) || count is < 1 or > 12) ||
+            usesPoint && w.Location.SelectedId == 1 && (!int.TryParse(w.Map.Text, out map) ||
                 !float.TryParse(w.X.Text, NumberStyles.Float, CultureInfo.InvariantCulture, out x) ||
                 !float.TryParse(w.Y.Text, NumberStyles.Float, CultureInfo.InvariantCulture, out y) ||
                 !float.IsFinite(x) || !float.IsFinite(y)))
@@ -121,9 +138,15 @@ public sealed partial class CMUSquadPanelEui : BaseEui
         }
         SendMessage(new CMUSquadPanelMessage
         {
+            Focus = action == CMUSquadPanelAction.Focus ? _focus : null,
+            Member = action == CMUSquadPanelAction.Spawn ? null : _state.Member,
+            PositionOf = usesPoint && w.Location.SelectedId == 2 ? _position : null,
+            Composition = custom ? _composition.ToList() : new(),
+            Kits = action == CMUSquadPanelAction.Spawn ? SpawnKits(count, custom) : new(),
             Action = action, Root = _state.Selected, Count = count, Variant = _variants[w.Variant.SelectedId],
+            NameUnit = CMUSquadNames.Units[w.NameUnit.SelectedId],
             Outfit = _outfits[w.Outfit.SelectedId], Doctrine = _doctrines[w.Doctrine.SelectedId],
-            Here = w.Here.Pressed, Map = map, X = x, Y = y, Facing = _facings[w.Facing.SelectedId],
+            Here = w.Location.SelectedId == 0, Map = map, X = x, Y = y, Facing = _facings[w.Facing.SelectedId],
             Enabled = action == CMUSquadPanelAction.AutoPatrol ? w.AutoPatrol.Pressed : w.Cooperate.Pressed,
             AimSkillPercent = (int) w.AimSkill.Value,
             Value = action == CMUSquadPanelAction.Doctrine ? _doctrines[w.OrderDoctrine.SelectedId] :
@@ -137,6 +160,10 @@ public sealed partial class CMUSquadPanelEui : BaseEui
             return;
         var previous = _state;
         _state = panel;
+        UpdateChoices(previous, panel, _window);
+        _window.ActiveFocus.SetMessage(FormattedMessage.FromUnformatted(
+            panel.FocusOptions.FirstOrDefault(option => option.Body == panel.Focus)?.Label ??
+            Loc.GetString("cmu-operation-no-focus")));
         _window.CopyDiagnostics.Disabled = panel.Members.Count == 0;
         if (!_optionsLoaded)
         {
@@ -145,15 +172,20 @@ public sealed partial class CMUSquadPanelEui : BaseEui
             if (_variants.Length == 0 || _outfits.Length == 0 || _doctrines.Length == 0)
                 return;
             Fill(_window.Variant, _variants, "mixed", value => Loc.GetString($"cmu-squads-variant-{value}"));
-            Fill(_window.Outfit, _outfits, "scavenger");
-            Fill(_window.Doctrine, _doctrines, "balanced");
+            Fill(_window.Outfit, _outfits, "scavenger", OutfitLabel);
+            Fill(_window.NameUnit, CMUSquadNames.Units, "auto", CMUSquadNames.Label);
+            Fill(_window.Doctrine, _doctrines, "balanced", BehaviorLabel);
             Fill(_window.Faction, _factions, "GOVFOR", value => value == "AllHostile"
                 ? Loc.GetString("cmu-squads-all-hostile-option") : value);
-            Fill(_window.OrderDoctrine, _doctrines, panel.CurrentDoctrine);
+            Fill(_window.OrderDoctrine, _doctrines, panel.CurrentDoctrine, BehaviorLabel);
+            Fill(_window.Role, panel.Roles.ToArray(), "regular", RoleLabel);
+            RefreshComposition();
+            DescribeDoctrine();
             _optionsLoaded = true;
             if (panel.Squads.Count == 0)
                 _window.CommandTabs.CurrentTab = 1;
         }
+        UpdateDeployment();
         if (panel.Status.Length > 0)
             _window.Status.SetMessage(FormattedMessage.FromUnformatted(panel.Status));
         _window.Overview.SetMessage(FormattedMessage.FromUnformatted(panel.Overview.Length > 0 ? panel.Overview : Loc.GetString("cmu-squads-select")));
@@ -179,21 +211,17 @@ public sealed partial class CMUSquadPanelEui : BaseEui
             for (var i = 0; i < panel.Members.Count; i++)
                 _window.Member.AddItem($"{panel.Members[i].Name} ({panel.Members[i].Entity})", i);
         }
-        if (previous.Selected != panel.Selected)
+        if (previous.Selected != panel.Selected || previous.Member != panel.Member)
         {
+            if (panel.Member != null)
+                _member = panel.Member;
             _window.Friendlies.Text = panel.Friendlies;
             _window.Targets.Text = panel.Targets;
             _window.OrderDoctrine.SelectId(Math.Max(0, Array.IndexOf(_doctrines, panel.CurrentDoctrine)));
+            DescribeDoctrine();
         }
         UpdateOrderControls();
         ShowMember();
-    }
-
-    private void UpdatePositionFields()
-    {
-        if (_window == null)
-            return;
-        _window.Map.Editable = _window.X.Editable = _window.Y.Editable = !_window.Here.Pressed;
     }
 
     private void CopyDiagnostics()
@@ -218,11 +246,16 @@ public sealed partial class CMUSquadPanelEui : BaseEui
     {
         if (_window == null)
             return;
-        var disabled = _state.Selected == null || !_state.Members.Any(member => member.Active);
+        var disabled = _state.Selected == null || !_state.Members.Any(member =>
+            member.Active && (_state.Member == null || _state.Member == member.Entity));
+        _window.SetFocus.Disabled = _window.UsePoint.Disabled = disabled || _focus == null;
+        _window.ClearFocus.Disabled = disabled || _state.Focus == null && _state.Member != null;
+        _window.AutoPatrol.Disabled = _window.Cooperate.Disabled = disabled || _state.Member != null;
         _window.AimSkill.Disabled = disabled;
         foreach (var button in new BaseButton[] { _window.Move, _window.Assault, _window.Guard, _window.Hold, _window.Regroup,
                      _window.Resupply, _window.PatrolAdd, _window.PatrolStart, _window.PatrolStop, _window.PatrolClear,
-                     _window.AutoPatrol, _window.Cooperate, _window.ApplyDoctrine, _window.SetFriendly, _window.SetTarget,
+                     _window.Resume, _window.LowAim, _window.MidAim, _window.HighAim, _window.ResetTargets,
+                     _window.AllHostile, _window.ApplyDoctrine, _window.SetFriendly, _window.SetTarget,
                      _window.AddFriendly, _window.AddTarget })
             button.Disabled = disabled;
     }
@@ -271,6 +304,8 @@ public sealed partial class CMUSquadPanelEui : BaseEui
     public override void Closed()
     {
         _closed = true;
+        _presets?.Close();
+        _kit?.Close();
         _window?.Release();
         _window = null;
     }

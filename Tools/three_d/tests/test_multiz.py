@@ -20,6 +20,7 @@ class MultiZTests(unittest.TestCase):
         upper['tilePalette']['1']['prototype'] = 'Grass'
         upper['geometryVariants']['pose'][0]['max'][2] = 2
         result = stack_scenes([lower, upper], default_level=0)
+        self.assertEqual(stack_scenes(deepcopy([lower, upper]), default_level=0, consume=True), result)
         self.assertEqual([e['position'][2] for e in result['instances']], [-3, 0])
         self.assertEqual(len({e['sceneKey'] for e in result['instances']}), 2)
         for entity, expected in zip(result['instances'], [1, 2]):

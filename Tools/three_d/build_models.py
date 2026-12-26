@@ -18,6 +18,7 @@ from PIL import Image, ImageDraw, ImageFont
 import numpy as np
 import yaml
 from primitives import ellipsoid_geometry, solid_geometry, triangle_count
+from placement import vector as placement_vector
 import surfaces
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -68,7 +69,7 @@ def validate_model(model, *, part_limit=128):
             raise ValueError(f"{model['id']}: equipment-only volumes cannot bind world entities")
         part_limit = 512
     if not re.fullmatch(r"[A-Za-z][A-Za-z0-9_]*", str(model.get("id", ""))):
-        raise ValueError("Model ID must be a safe prototype identifier")
+        raise ValueError(f"Model ID must be a safe prototype identifier: {model.get('id')!r}")
     if not model.get("label") or not isinstance(model["label"], str):
         raise ValueError(f"{model['id']}: missing label")
     if model.get("status", "draft") not in ("draft", "reviewed"):
@@ -94,6 +95,14 @@ def validate_model(model, *, part_limit=128):
                       "label": part.get("label", f"part-{index:02d}")})
         if shape != 'Box':
             parts[-1]['shape'] = shape
+        if 'singleSided' in part:
+            if part['singleSided'] is not True or rgba(color)[3] >= 1:
+                raise ValueError(f"{model['id']}: single-sided optical surfaces require a translucent color")
+            parts[-1]['singleSided'] = True
+        if part.get('unshaded'):
+            if part['unshaded'] is not True or shape != 'Box' or not part.get('surface'):
+                raise ValueError(f"{model['id']}: unshaded material requires a textured box")
+            parts[-1]['unshaded'] = True
         yaw = part.get('yaw', 0)
         if type(yaw) not in (int, float) or not math.isfinite(yaw) or abs(yaw) > 360:
             raise ValueError(f"{model['id']} part {index}: invalid part yaw")
@@ -131,6 +140,13 @@ def validate_model(model, *, part_limit=128):
         elif 'surfaceAxis' in part:
             raise ValueError(f"{model['id']} part {index}: surfaceAxis requires a surface")
     corners = model.get('cornerSurfaces', [])
+    if 'liquidCornerFrames' in model or 'liquidFrameDelays' in model:
+        frames, delays = model.get('liquidCornerFrames'), model.get('liquidFrameDelays')
+        if (not corners or not isinstance(frames, list) or not frames or not isinstance(delays, list)
+                or len(delays) != len(frames) + 1 or any(not isinstance(d, (float, int)) or not math.isfinite(d) or d <= 0 for d in delays)
+                or any(not isinstance(row, list) or len(row) != 32 or
+                       any(s not in surfaces.load_surfaces() for s in row) for row in frames)):
+            raise ValueError(f"{model['id']}: invalid liquid corner animation")
     if not isinstance(corners, list) or (corners and (len(corners) != 32 or any(not isinstance(uid, str) or uid not in surfaces.load_surfaces() for uid in corners))):
         raise ValueError(f"{model['id']}: cornerSurfaces requires eight states in RSI S/N/E/W order")
     if corners:
@@ -143,6 +159,19 @@ def validate_model(model, *, part_limit=128):
         for part, (left, bottom, right, top) in zip(parts, quadrants):
             if (part['min'][:2] != (left, bottom) or part['max'][:2] != (right, top) or part.get('shape', 'Box') != 'Box' or part.get('yaw') or part.get('pitch') or part.get('surfaceFlipU') or part.get('surfaceAxis') != 'XY'):
                 raise ValueError(f"{model['id']}: corner parts must tile unrotated SE/NE/NW/SW rectangles with XY artwork")
+    footprints = model.get('cornerSupportRects', {})
+    if footprints:
+        if (not isinstance(footprints, dict) or not corners or set(footprints) != set(corners)
+                or model.get('supportSurface') or model.get('supportSurfaces')):
+            raise ValueError(f"{model['id']}: corner support requires a footprint for each smoothed surface")
+        for index, surface_id in enumerate(corners):
+            part = parts[(0, 2, 1, 3)[index % 4]]
+            if not isinstance(footprints[surface_id], list) or part['max'][2] <= 0:
+                raise ValueError(f"{model['id']}: invalid support for {surface_id}")
+            for rect in footprints[surface_id]:
+                left, bottom, right, top = placement_vector(rect)
+                if not (part['min'][0] <= left < right <= part['max'][0] and part['min'][1] <= bottom < top <= part['max'][1]):
+                    raise ValueError(f"{model['id']}: support rectangle outside {surface_id}")
     if model.get("placement", "floor") not in ("floor", "surface"):
         raise ValueError(f"{model['id']}: placement must be floor or surface")
     support_labels = model.get('supportSurfaces', [])
@@ -183,7 +212,8 @@ def validate_model(model, *, part_limit=128):
         raise ValueError(f"{model['id']}: fitInsideWall requires a wall fixture and explicit backing prototypes")
     if (not isinstance(back_targets, list) or any(not isinstance(p, str) or not p for p in back_targets)
             or len(set(back_targets)) != len(back_targets)
-            or (back_targets and (any(model.get(field) for field in ('connectToNeighbours', 'faceAwayFromWall', 'cornerSurfaces', 'windowMountTargets'))
+            or (back_targets and (any(model.get(field) for field in ('connectToNeighbours', 'cornerSurfaces', 'windowMountTargets'))
+                                 or model.get('faceAwayFromWall') and model.get('placement','floor') != 'floor'
                                  or model.get('placement', 'floor') not in ('floor', 'surface')))):
         raise ValueError(f"{model['id']}: rear wall mounting requires unique prototype targets and independent floor/surface geometry")
     window_targets = model.get('windowMountTargets', [])
@@ -312,6 +342,20 @@ def validate_model(model, *, part_limit=128):
     if 'poweredLightStates' in model:
         from light_states import validate
         result = validate(result, validate_model)
+    if model.get('airlockLayers'):
+        from layered_airlocks import validate
+        result = validate(result, validate_model)
+    if model.get('grilleLayers'):
+        from layered_airlocks import validate
+        result = validate(result, validate_model,'grilleLayers')
+    if model.get('foldingBarricadeLayers'):
+        from layered_airlocks import validate
+        result = validate(result, validate_model, 'foldingBarricadeLayers')
+    if states := model.get('hunterWindowStates'):
+        template = {k:v for k,v in model.items() if k!='hunterWindowStates'}
+        result['hunterWindowStates'] = {name:validate_model({**template, 'parts':parts})['parts'] for name,parts in states.items()}
+        if result['parts'] != result['hunterWindowStates'][model['referenceState']]:
+            raise ValueError('Hunter window must use the original pinned state before smoothing')
     if any(k in model for k in ('doorSpriteStates', 'doorAnimationDurations')):
         from door_states import validate
         result = validate(result, validate_model)
@@ -324,16 +368,28 @@ def validate_model(model, *, part_limit=128):
     return result
 
 
-def load_models(source=SOURCE):
+def model_files(source):
     paths = [source] if source.is_file() else sorted(source.rglob("*.yml"))
-    models, seen, references, random_references = [], set(), {}, set()
     for path in paths:
         entries = yaml.load(path.read_text(encoding="utf-8"), Loader=getattr(yaml, "CSafeLoader", yaml.SafeLoader))
+        yield path, entries
+
+
+def load_models(source=SOURCE, *, scene_model_ids=None, parsed_files=None):
+    """Validate the full library, or load selected poses from a saved scene's source definitions."""
+    if scene_model_ids is not None and not scene_model_ids:
+        return []
+    models, seen, references, random_references = [], set(), {}, set()
+    files = model_files(source) if parsed_files is None else parsed_files
+    for path, entries in files:
         if not isinstance(entries, list):
             raise ValueError(f"Expected prototype list: {path}")
         for entry in entries:
-            if entry.get("type") != "cmu3DModel":
+            if entry.get("type") != "cmu3DModel" or scene_model_ids is not None and entry.get("id") not in scene_model_ids:
                 continue
+            for field in ("sourceSpriteOffset", "groundOffset"):
+                if field in entry and not isinstance(entry[field], str):
+                    raise ValueError(f"{path.name}: {entry.get('id')} {field} must be a scalar x,y pair for the native loader")
             model = validate_model(entry)
             from disposal_pipe_states import validate as validate_anchor
             validate_anchor(model)
@@ -371,6 +427,10 @@ def load_models(source=SOURCE):
                     raise ValueError(f"Duplicate random sprite model mapping: {key}")
                 random_references.add(key)
             models.append(model)
+    if scene_model_ids is not None:
+        # The scene already resolved directional, fold and door states. No unselected pose is traversed
+        # by the region exporter. The full asset build below still checks every reciprocal link.
+        return sorted(models, key=lambda model: model["id"])
     if not models:
         raise ValueError(f"No cmu3DModel prototypes in {source}")
     from disposal_pipe_states import validate_links as validate_anchor_links
@@ -462,6 +522,13 @@ def glb_document(model):
                 accessor.update(min=points.min(axis=0).tolist(), max=points.max(axis=0).tolist())
             accessors.append(accessor)
             binary += chunk + b'\0' * (-len(chunk) % 4)
+    # Library GLBs carry the reference tint. Placed waves supply their resolved
+    # tint per frame because a single document can share art across water types.
+    water_tint = None
+    if model.get('referencePrototype') in (
+            'CMUOverlayWater', 'CMUEntityShepDesertWaterDeep',
+            'RMCFloorShallowWaterEntityRed', 'RMCFloorShallowWaterEntityDarkRed'):
+        water_tint = model.get('referenceTint')
     images, texture_ids, uv_accessors = [], {}, {}
     def surface_uv_accessor(axis, flip, shape):
         nonlocal binary
@@ -479,7 +546,61 @@ def glb_document(model):
     for part in model["parts"]:
         color = part["color"]
         surface_id = part.get('surface')
-        material_key = (color, surface_id)
+        tint = part.get('portableWaterTint', water_tint)
+        # CMU14 - mineral strips use byte-space sprite modulation in the
+        # viewer and native path. Bake it before glTF linearizes the texture.
+        mineral_tint = surface_id and surface_id.startswith("CMU3DPlanetMineralsSurface") and color != "#FFFFFF"
+        if mineral_tint:
+            tint, color = color, "#FFFFFF"
+        # CMU14 - placed terrain recesses retain their exact source rectangle.
+        rect = tuple(part.get('terrainRect', ()))
+        texture_key = (surface_id, tint, rect)
+        unshaded = part.get('unshaded', False)
+        single_sided = part.get('singleSided', False)
+        # Closed cards already carry the source opacity on their facing exterior.
+        label = part.get('label', '')
+        exterior = bool(surface_id) and (surface_id.startswith('CMU3DPlanetPlantersSurface') or
+            # CMU14 - saved half-alpha puddles also have a closed underside.
+            # CMU14 prior: (label in ('ground decal', 'cap and stem', 'lattice section') and
+            (label in ('ground decal', 'saved puddle sprite', 'cap and stem', 'lattice section') and
+             surface_id.startswith('CMU3DPlanetEnvironmentalSurface')) or (
+            surface_id.startswith('CMU3DPlanetOutdoorSurface') and
+            (label in ('spiderling footprint', 'smoke reference plane') or
+             label.startswith(('lava corner ', 'water corner ')))))
+        # Closed source-detail meshes must contribute their partial alpha only once.
+        if surface_id and (
+                (surface_id.startswith('CMU3DPlanetLandingSignSurface') and label == 'Translucent source details') or
+                (surface_id.startswith('CMU3DPlanetFountainSurface') and label == 'Fountain shadow') or
+                (surface_id.startswith('CMU3DPlanetColossalWarriorSurface') and label == 'Original cast shadow')):
+            exterior = True
+        if surface_id and surface_id.startswith((
+                'CMU3DPlanetTreesSurface', 'CMU3DPlanetShrubsSurface',
+                'CMU3DPlanetSpecimensSurface', 'CMU3DPlanetVasesSurface')) and label.startswith((
+                'Roots ', 'crown cluster ', 'leaf cluster ', 'woody branch ', 'succulent stem ', 'vessel ')):
+            exterior = True
+        if surface_id and (
+                (surface_id.startswith('CMU3DPlanetWallStainSurface') and label == 'blood stain') or
+                (surface_id.startswith('CMU3DPlanetHunterGlowSurface') and label == 'decorative glow')):
+            exterior = True
+        if surface_id and surface_id.startswith((
+                'CMU3DPlanetWallArtSurface', 'CMU3DPlanetMineralsSurface', 'CMU3DPlanetGroundcoverSurface')):
+            exterior = True
+        if surface_id and (
+                (surface_id.startswith('CMU3DPlanetOutdoorSurface') and label.startswith('chasm rim ')) or
+                (surface_id.startswith('CMU3DPlanetLatticeSurface') and label == 'Water shadow original face')):
+            exterior = True
+        # CMU14 - a closed web or flora tile paints its source alpha once from either side.
+        if surface_id and (
+                (surface_id.startswith('CMU3DPlanetEffectSurface') and
+                 (label.endswith(' web') or label.startswith('web span '))) or
+                (surface_id.startswith('CMU3DPlanetOutdoorSurface') and label == 'flora decal')):
+            exterior = True
+        # CMU14 - closed platform faces must not blend the same paint through the reverse face.
+        if surface_id and (
+                (surface_id.startswith('CMU3DPlatformEdgeArt') and label.startswith(('fascia ', 'edge '))) or
+                (surface_id == 'CMU3DReduxSurface3936' and label == 'source upper face')):
+            exterior = True
+        material_key = (color, texture_key, unshaded, single_sided, exterior)
         if material_key not in color_ids:
             material_id = len(materials)
             color_ids[material_key] = material_id
@@ -489,23 +610,39 @@ def glb_document(model):
                 "metallicFactor": 0, "roughnessFactor": .82}}
             if a < 1:
                 material.update(alphaMode="BLEND", doubleSided=True)
+            if unshaded:
+                material['extensions'] = {'KHR_materials_unlit': {}}
             if surface_id:
-                if surface_id not in texture_ids:
-                    image_bytes = surfaces.png_bytes(surfaces.load_surfaces()[surface_id]['image'])
+                source_image = surfaces.load_surfaces()[surface_id]['image']
+                if texture_key not in texture_ids:
+                    if rect:
+                        source_image = source_image.crop(rect)
+                    # Apply the sprite multiplier in RSI byte space before glTF
+                    # performs its sRGB conversion. Never mutate the atlas image.
+                    if tint:
+                        pixels = np.asarray(source_image.convert('RGBA')) * rgba(tint)
+                        source_image = Image.fromarray(np.rint(pixels).astype(np.uint8))
+                    image_bytes = surfaces.png_bytes(source_image)
                     views.append({'buffer': 0, 'byteOffset': len(binary), 'byteLength': len(image_bytes)})
                     binary += image_bytes + b'\0' * (-len(image_bytes) % 4)
-                    texture_ids[surface_id] = len(images)
+                    texture_ids[texture_key] = len(images)
                     images.append({'name': surface_id, 'bufferView': len(views)-1, 'mimeType': 'image/png'})
                 material['name'] += '/' + surface_id
-                material['pbrMetallicRoughness']['baseColorTexture'] = {'index': texture_ids[surface_id]}
+                material['pbrMetallicRoughness']['baseColorTexture'] = {'index': texture_ids[texture_key]}
                 source_alpha = surfaces.load_surfaces()[surface_id]['image'].getchannel('A').histogram()
-                if a < 1 or any(source_alpha[128:255]):
-                    material.update(alphaMode='BLEND', doubleSided=True)
+                if a < 1 or (tint and rgba(tint)[3] < 1) or any(source_alpha[1:255]):
+                    shore = label == 'water surface and shoreline cutout' and surface_id.startswith(
+                        ('CMU3DWaterArt', 'CMU3DPlanetShoreWave'))
+                    # CMU14 - preserve saved mineral colors.
+                    # CMU14 prior: material.update(alphaMode='BLEND', doubleSided=not (exterior or shore or tint))
+                    material.update(alphaMode='BLEND', doubleSided=not (exterior or shore or (tint and not mineral_tint)))
                 else:
                     material.update(alphaMode='MASK', alphaCutoff=.5, doubleSided=True)
+            if single_sided:
+                material['doubleSided'] = False
             materials.append(material)
         shape = part.get('shape', 'Box')
-        key = color, shape, surface_id, part.get('surfaceAxis'), part.get('surfaceFlipU',False)
+        key = color, shape, texture_key, part.get('surfaceAxis'), part.get('surfaceFlipU',False), unshaded, single_sided, exterior
         if key not in mesh_ids:
             mesh_ids[key] = len(meshes)
             offset = shape_offsets[shape]
@@ -533,11 +670,16 @@ def glb_document(model):
             "extras": {"cmuPrototype": model["id"], "status": model["status"],
                        "sourcePrototypes": model["sourcePrototypes"], "sourceCoordinateSystem": "Z-up; front -Y; one tile per unit"}}
     if images:
+        if any('extensions' in material for material in materials):
+            data['extensionsUsed'] = ['KHR_materials_unlit']
         data.update(images=images, textures=[{'source': index, 'sampler': 0} for index in range(len(images))],
                     samplers=[{'magFilter': 9728, 'minFilter': 9728, 'wrapS': 33071, 'wrapT': 33071}])
-    for key in ('equipmentOnly', 'doorState', 'alternateDoorModel', 'folded', 'alternateFoldModel', 'randomSpritePrototypes', 'randomSpriteLayer', 'referencePrototype', 'referenceRsi', 'referenceState', 'referenceDirection', 'directionalModels', 'referenceTint', 'useEntityRotation', 'bakedSpriteTint', 'swapEastWest', 'faceAwayFromWall', 'sourceCardinalFacings', 'placement', 'supportSurface', 'supportSurfaces', 'groundOffset', 'terrainCutoutTargets', 'terrainCutoutMin', 'terrainCutoutMax', 'floorOpening', 'ceilingOpening', 'preserveSlabCladding', 'anchored', 'alternateAnchorModel'):
+    for key in ('equipmentOnly', 'doorState', 'alternateDoorModel', 'folded', 'alternateFoldModel', 'randomSpritePrototypes', 'randomSpriteLayer', 'referencePrototype', 'referenceRsi', 'referenceState', 'referenceDirection', 'directionalModels', 'referenceTint', 'useEntityRotation', 'bakedSpriteTint', 'animatedCornerBase', 'hunterDeckLight', 'rotateGroundOffset', 'swapEastWest', 'faceAwayFromWall', 'sourceCardinalFacings', 'placement', 'supportSurface', 'supportSurfaces', 'groundOffset', 'terrainCutoutTargets', 'terrainCutoutMin', 'terrainCutoutMax', 'floorOpening', 'ceilingOpening', 'preserveSlabCladding', 'anchored', 'alternateAnchorModel'):
         if key in model:
             data['extras'][key] = model[key]
+    if model.get('cornerSupportRects'):
+        data['extras']['cornerSupportRects'] = model['cornerSupportRects']
+        data['extras']['cornerSurfaces'] = model['cornerSurfaces']
     return data, binary
 
 
@@ -551,6 +693,21 @@ def encode_glb(data, binary):
 
 
 def glb_bytes(model):
+    if model.get('grilleLayers'):
+        from layered_airlocks import model_document
+        return encode_glb(*model_document(model, glb_document,'grilleLayers'))
+    if model.get('foldingBarricadeLayers'):
+        from layered_airlocks import model_document
+        return encode_glb(*model_document(model, glb_document, 'foldingBarricadeLayers'))
+    if model.get('airlockLayers'):
+        from layered_airlocks import model_document
+        return encode_glb(*model_document(model, glb_document))
+    if model.get('hunterWindowStates'):
+        from hunter_safety_glass import model_document
+        return encode_glb(*model_document(model, glb_document))
+    if model.get('liquidCornerFrames'):
+        from planet_outdoor_appearance import liquid_document
+        return encode_glb(*liquid_document(model, glb_document))
     # CMU14: include inspectable hive layer states without flattening the live composition.
     if model.get('xenoStates'):
         from xeno_states import model_document
@@ -736,6 +893,35 @@ def resource_file(path):
     return None
 
 
+def reference_inventory(models, inventory, root):
+    """Include inherited sprite and icon definitions for models outside the selected maps."""
+    from inventory import Resolver, component_map, load_prototypes
+
+    needed = {source for model in models if not model.get('referenceRsi')
+              for source in (model.get('sourcePrototypes') or [model.get('referencePrototype')])
+              if source and source not in inventory}
+    if not needed:
+        return inventory
+    entities = load_prototypes(root, include_art=False)[0].get('entity', {})
+    resolver = Resolver(entities)
+    result = inventory.copy()
+    for source in needed.intersection(entities):
+        components = component_map(resolver.resolve(source))
+        result[source] = {'id': source, 'sprite': components.get('Sprite'), 'icon': components.get('Icon')}
+    return result
+
+
+def stock_sprite_modulation(frame, tint):
+    """Match the stock linear-light texture and vertex modulation path."""
+    source = np.asarray(frame, dtype=float) / 255.
+    rgb = source[:, :, :3]
+    rgb = np.where(rgb <= .04045, rgb / 12.92, ((rgb + .055) / 1.055)**2.4)
+    rgb *= [linear(v) for v in tint[:3]]
+    source[:, :, :3] = np.where(rgb <= .0031308, 12.92*rgb, 1.055*rgb**(1/2.4) - .055)
+    source[:, :, 3] *= tint[3]
+    return Image.fromarray(np.rint(source * 255).astype(np.uint8))
+
+
 def reference_frame(model, inventory, barricade_wired=False, barricade_acid_frame=None):
     if model.get('foamAppearance'):
         from foam_wall_states import viewer_references
@@ -800,7 +986,8 @@ def reference_frame(model, inventory, barricade_wired=False, barricade_acid_fram
             composed = Image.alpha_composite(composed, wire)
             evidence['wireLayer'] = wire_info
         return composed, evidence
-    sources = model['sourcePrototypes'] or ([model['referencePrototype']] if model.get('referencePrototype') else [])
+    # Directional alternates can carry an explicit RSI without an independent entity binding.
+    sources = model['sourcePrototypes'] or [model.get('referencePrototype')]
     for source in sources:
         prototype = inventory.get(source) or {}
         if not prototype and not model.get('referenceRsi'):
@@ -836,6 +1023,13 @@ def reference_frame(model, inventory, barricade_wired=False, barricade_acid_fram
             direction = model.get('referenceDirection', 0)
             state_meta = next((row for row in meta.get('states', []) if row['name'] == state), {})
             directions = state_meta.get('directions', 1)
+            # CMU14 - the incendiary grenade uses one idle icon for all four primed poses.
+            if (model['id'] in {'CMU3DTimerRMCGrenadeIncendiary' + n for n in ('South','North','East','West')}
+                    and source == model.get('referencePrototype') == 'RMCGrenadeIncendiary' and state == 'icon' and directions == 1
+                    and rsi == '_RMC14/Objects/Weapons/Grenades/m40hidp.rsi'
+                    and model.get('sourceDirections') == 4 and 0 <= direction < 4
+                    and set(model.get('spriteStates', {})) == {'icon', 'primed'}):
+                direction = 0
             if direction >= directions:
                 raise ValueError(f"{model['id']}: referenceDirection is absent from source RSI")
             # RSI packs each direction's animation frames consecutively. This review uses its first frame.
@@ -844,7 +1038,28 @@ def reference_frame(model, inventory, barricade_wired=False, barricade_acid_fram
             columns = image.width // frame_size['x']
             x, y = frame_index % columns * frame_size['x'], frame_index // columns * frame_size['y']
             frame = image.crop((x, y, x + frame_size['x'], y + frame_size['y']))
-            if model.get('referenceTint'):
+            # CMU14 - inventory artwork and the composed ground sprite can differ.
+            if model['id'].startswith('CMU3DMapSidearm'):
+                from ground_sidearms import composite as sidearm_image
+                frame = sidearm_image(file.parent, state)
+            # CMU14 - the fire door and weld are overlays over the red case.
+            if model['id'] == 'CMU3DMapWallFireLocker':
+                from sprite_states import fire_locker_image
+                frame = fire_locker_image(file.parent, state)
+            # CMU14 - this frame contains the load indicator, with the body in a separate layer.
+            # CMU14 - use the two declared magazine layers.
+            # CMU14 prior: if model['id'].startswith('CMU3DMapMagazine') and state == 'mag-1':
+            # CMU14 prior: frame = Image.alpha_composite(Image.open(file.parent / 'base.png').convert('RGBA'), frame)
+            # CMU14 - the visible speedloader overlay always sits above the base frame.
+            if model['id'].startswith('CMU3DMapMagazineSpeedloader') and state != 'base':
+                frame = Image.alpha_composite(Image.open(file.parent / 'base.png').convert('RGBA'), frame)
+            # CMU14 prior: if model['id'].startswith('CMU3DMapMagazine') and state == model['referenceState']:
+            elif model['id'].startswith('CMU3DMapMagazine') and state == model['referenceState']:
+                body, = set(model['spriteStates']) - {state}
+                frame = Image.alpha_composite(Image.open(file.parent / (body + '.png')).convert('RGBA'), frame)
+            if model['id'] in ('CMU3DMapCryoStrutRight', 'CMU3DMapCryoStrutLeft'):
+                frame = stock_sprite_modulation(frame, rgba(model['referenceTint']))
+            elif model.get('referenceTint'):
                 frame = Image.fromarray(np.rint(np.asarray(frame) * rgba(model['referenceTint'])).astype(np.uint8))
             return frame, {"prototype": source, "file": file.relative_to(ROOT).as_posix(),
                            "meta": meta_file.relative_to(ROOT).as_posix(), "state": state,
@@ -854,6 +1069,19 @@ def reference_frame(model, inventory, barricade_wired=False, barricade_acid_fram
                                     if 'referenceDirection' in model else
                                     "First reference frame; not a composed live sprite or an automatic fidelity approval.")}
     return None, None
+
+
+def review_reference(model, inventory):
+    frame, source = reference_frame(model, inventory)
+    if (frame is None or frame.getbbox() or not model.get("equipmentOnly")
+            or "referenceDirection" in model):
+        return frame, source
+    # A back-mounted item may be fully occluded in the south-facing source sprite.
+    for direction in range(1, model.get("sourceDirections", 1)):
+        alternate, evidence = reference_frame({**model, "referenceDirection": direction}, inventory)
+        if alternate is not None and alternate.getbbox():
+            return alternate, evidence
+    return frame, source
 
 
 def write_reviews(models, destination, inventory):
@@ -869,7 +1097,7 @@ def write_reviews(models, destination, inventory):
         sheet = Image.new("RGB", (1100, 290), "#101820")
         draw = ImageDraw.Draw(sheet)
         draw.text((16, 12), f"{model['label']}  |  {model['status'].upper()}", fill="#F0E3BE", font=font)
-        reference, source = reference_frame(model, inventory)
+        reference, source = review_reference(model, inventory)
         if reference:
             # Reference padding encodes sprite placement, not visible art size.
             # Trim it only on comparison sheets; exported reference frames retain it.
@@ -881,7 +1109,11 @@ def write_reviews(models, destination, inventory):
             sheet.paste(reference, ((220 - reference.width) // 2, 50 + (200 - reference.height) // 2), reference)
         else:
             draw.text((28, 130), "No reference frame", fill="#9CAEBB", font=small)
-        draw.text((16, 263), "Source art (padding cropped)", fill="#9CAEBB", font=small)
+        direction_names = ("south", "north", "east", "west", "southeast", "southwest", "northeast", "northwest")
+        label = "Source art (padding cropped)"
+        if source and "direction" in source:
+            label = f"Source art ({direction_names[source['direction']]})"
+        draw.text((16, 263), label, fill="#9CAEBB", font=small)
         for view, yaw in enumerate((-math.pi / 2, 0, math.pi / 2, math.pi)):
             sheet.paste(render_model(model, yaw=yaw), (220 * (view + 1), 36))
             draw.text((220 * (view + 1) + 16, 263), ("South / front", "East", "North / back", "West")[view], fill="#9CAEBB", font=small)
@@ -1027,11 +1259,15 @@ def viewer_outputs(models, inventory):
         entry["connectToNeighbours"] = model.get("connectToNeighbours", False)
         if model.get('cornerSurfaces'):
             entry['cornerSurfaces'] = model['cornerSurfaces']
+            if model.get('liquidCornerFrames'):
+                entry.update(liquidCornerFrames=model['liquidCornerFrames'], liquidFrameDelays=model['liquidFrameDelays'])
         entry["wallMounted"] = model.get("wallMounted", False)
         if model.get('wallPaper'):
             entry['wallPaper'] = True
         if model.get('sourceSpriteRotates'):
             entry['sourceSpriteRotates'] = True
+        if model.get('sourcePinnedFacing'):
+            entry['sourcePinnedFacing'] = True
         entry["wallFacingTargets"] = model.get("wallFacingTargets", [])
         if model.get('windowMountTargets'):
             entry['windowMountTargets'] = model['windowMountTargets']
@@ -1050,7 +1286,7 @@ def viewer_outputs(models, inventory):
             entry['fitInsideWall'] = True
         if model.get('connectionEndInset'):
             entry['connectionEndInset'] = model['connectionEndInset']
-        for key in ('equipmentOnly', 'doorState', 'alternateDoorModel', 'folded', 'alternateFoldModel', 'randomSpritePrototypes', 'randomSpriteLayer', 'referencePrototype', 'referenceRsi', 'referenceState', 'referenceDirection', 'directionalModels', 'referenceTint', 'bakedSpriteTint', 'groundOffset'):
+        for key in ('equipmentOnly', 'doorState', 'alternateDoorModel', 'folded', 'alternateFoldModel', 'randomSpritePrototypes', 'randomSpriteLayer', 'referencePrototype', 'referenceRsi', 'referenceState', 'referenceDirection', 'directionalModels', 'referenceTint', 'bakedSpriteTint', 'groundOffset', 'animatedCornerBase', 'hunterDeckLight', 'rotateGroundOffset'):
             if key in model:
                 entry[key] = model[key]
         reference, source = reference_frame(model, inventory)
@@ -1107,6 +1343,7 @@ def main():
     inventory = {}
     if args.inventory.exists():
         inventory = {entry["id"]: entry for entry in json.loads(args.inventory.read_text(encoding="utf-8"))["prototypes"]}
+    inventory = reference_inventory(models, inventory, ROOT)
     outputs, entries = {}, []
     for model in models:
         binary = glb_bytes(model)

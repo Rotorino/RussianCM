@@ -28,12 +28,10 @@ public sealed class CMUCritCrawlTest : GameTest
             cutoff = crit!.Value + (dead!.Value - crit.Value) / 2;
 
             Hit(human, crit.Value + 5);
-            Assert.That(Server.System<MobStateSystem>().IsAlive(human), Is.True);
+            Assert.That(Server.System<MobStateSystem>().IsCritical(human), Is.True);
+            Assert.That(SComp<ActiveCrawlWhileCritComponent>(human).Started, Is.False,
+                "entering crit should start the crawl delay");
         });
-
-        await Pair.RunSeconds(1.2f);
-        await Server.WaitAssertion(() =>
-            Assert.That(Server.System<MobStateSystem>().IsCritical(human), Is.True));
 
         // Past the crawl's activation delay.
         await Pair.RunSeconds(6f);

@@ -1,0 +1,1198 @@
+- type: cmu3DModel
+  id: CMU3DMaterialRMCSandstoneDoorClosed
+  label: RMCSandstoneDoor closed
+  status: draft
+  sourcePrototypes:
+  - RMCSandstoneDoor
+  referencePrototype: RMCSandstoneDoor
+  referenceRsi: _RMC14/Structures/Doors/Airlocks/doorrunedsand.rsi
+  referenceState: closed
+  sourceDirections: 1
+  referenceTint: '#b29082'
+  bakedSpriteTint: '#b29082'
+  useEntityRotation: true
+  alternateDoorModel: CMU3DMaterialRMCSandstoneDoorOpen
+  doorState: Closed
+  parts:
+  - label: face 0.0
+    min: -0.5, -0.16, 0
+    max: -0.375, 0.16, 2.6
+    color: '#b29082'
+    surface: CMU3DMaterialDoorArt801d788ec022f53b049f
+    surfaceAxis: XZ
+  - label: face 4.0
+    min: -0.375, -0.16, 0
+    max: -0.25, 0.16, 2.6
+    color: '#b29082'
+    surface: CMU3DMaterialDoorArt8d31c19a9325e18ca1b6
+    surfaceAxis: XZ
+  - label: face 8.0
+    min: -0.25, -0.16, 0
+    max: -0.125, 0.16, 2.6
+    color: '#b29082'
+    surface: CMU3DMaterialDoorArt72ecf6fa819ff98fbad2
+    surfaceAxis: XZ
+  - label: face 12.0
+    min: -0.125, -0.16, 0
+    max: 0, 0.16, 2.6
+    color: '#b29082'
+    surface: CMU3DMaterialDoorArta72afbaf2482e94208bd
+    surfaceAxis: XZ
+  - label: face 16.0
+    min: 0, -0.16, 0
+    max: 0.125, 0.16, 2.6
+    color: '#b29082'
+    surface: CMU3DMaterialDoorArtb9f684e0dc229c1535d3
+    surfaceAxis: XZ
+  - label: face 20.0
+    min: 0.125, -0.16, 0
+    max: 0.25, 0.16, 2.6
+    color: '#b29082'
+    surface: CMU3DMaterialDoorArt2dc4f1d7a1953205753c
+    surfaceAxis: XZ
+  - label: face 24.0
+    min: 0.25, -0.16, 0
+    max: 0.375, 0.16, 2.6
+    color: '#b29082'
+    surface: CMU3DMaterialDoorArtab4cc4c1f655ae503e86
+    surfaceAxis: XZ
+  - label: face 28.0
+    min: 0.375, -0.16, 0
+    max: 0.5, 0.16, 2.6
+    color: '#b29082'
+    surface: CMU3DMaterialDoorArt645ca52cc6715a999bcc
+    surfaceAxis: XZ
+  description: Original single-layer stable door pose, preserving its open passages
+    and material tint. Height and depth inferred. See SOURCES_MATERIAL_DOORS.md.
+- type: cmu3DModel
+  id: CMU3DMaterialRMCSandstoneDoorOpen
+  label: RMCSandstoneDoor open
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: RMCSandstoneDoor
+  referenceRsi: _RMC14/Structures/Doors/Airlocks/doorrunedsand.rsi
+  referenceState: open
+  sourceDirections: 1
+  referenceTint: '#b29082'
+  bakedSpriteTint: '#b29082'
+  useEntityRotation: true
+  alternateDoorModel: CMU3DMaterialRMCSandstoneDoorClosed
+  doorState: Open
+  parts:
+  - label: face 0.0
+    min: -0.5, -0.16, 2.275
+    max: -0.375, 0.16, 2.6
+    color: '#b29082'
+    surface: CMU3DMaterialDoorArt1e2a27eb4a13150abd95
+    surfaceAxis: XZ
+  - label: face 0.4
+    min: -0.5, -0.16, 2.19375
+    max: -0.40625, 0.16, 2.275
+    color: '#b29082'
+    surface: CMU3DMaterialDoorArt979c83f6151f83148f14
+    surfaceAxis: XZ
+  - label: face 4.0
+    min: -0.375, -0.16, 2.4375
+    max: -0.3125, 0.16, 2.6
+    color: '#b29082'
+    surface: CMU3DMaterialDoorArt68cac2973b2425df0117
+    surfaceAxis: XZ
+  - label: face 4.2
+    min: -0.375, -0.16, 2.35625
+    max: -0.34375, 0.16, 2.4375
+    color: '#b29082'
+    surface: CMU3DMaterialDoorArt307662287271f59f46b8
+    surfaceAxis: XZ
+  - label: face 25.0
+    min: 0.28125, -0.16, 2.4375
+    max: 0.375, 0.16, 2.6
+    color: '#b29082'
+    surface: CMU3DMaterialDoorArtb9f73957f04b3b872483
+    surfaceAxis: XZ
+  - label: face 26.2
+    min: 0.3125, -0.16, 2.35625
+    max: 0.375, 0.16, 2.4375
+    color: '#b29082'
+    surface: CMU3DMaterialDoorArt626b12380eec5006f2d1
+    surfaceAxis: XZ
+  - label: face 27.3
+    min: 0.34375, -0.16, 2.275
+    max: 0.375, 0.16, 2.35625
+    color: '#b29082'
+    surface: CMU3DMaterialDoorArt307662287271f59f46b8
+    surfaceAxis: XZ
+  - label: face 28.0
+    min: 0.375, -0.16, 2.19375
+    max: 0.5, 0.16, 2.6
+    color: '#b29082'
+    surface: CMU3DMaterialDoorArt1702794bd2d491d3a112
+    surfaceAxis: XZ
+  description: Original single-layer stable door pose, preserving its open passages
+    and material tint. Height and depth inferred. See SOURCES_MATERIAL_DOORS.md.
+- type: cmu3DModel
+  id: CMU3DMaterialCMUInflatableDoorClosed
+  label: CMUInflatableDoor closed
+  status: draft
+  sourcePrototypes:
+  - CMUInflatableDoor
+  referencePrototype: CMUInflatableDoor
+  referenceRsi: _RMC14/Objects/Misc/inflatable_door.rsi
+  referenceState: closed
+  sourceDirections: 1
+  referenceTint: '#FFFFFF'
+  bakedSpriteTint: '#FFFFFF'
+  useEntityRotation: true
+  alternateDoorModel: CMU3DMaterialCMUInflatableDoorOpen
+  doorState: Closed
+  parts:
+  - label: face 1.0
+    min: -0.46875, -0.11, 2.51875
+    max: -0.375, 0.11, 2.6
+    color: '#FFFFFF'
+    surface: CMU3DMaterialDoorArtf0061f71d96ef0301849
+    surfaceAxis: XZ
+  - label: face 0.1
+    min: -0.5, -0.11, 0
+    max: -0.375, 0.11, 2.51875
+    color: '#FFFFFF'
+    surface: CMU3DMaterialDoorArt4988cefdfd103908031e
+    surfaceAxis: XZ
+  - label: face 4.0
+    min: -0.375, -0.15, 2.51875
+    max: -0.28125, 0.15, 2.6
+    color: '#FFFFFF'
+    surface: CMU3DMaterialDoorArtab291450023f3adeb787
+    surfaceAxis: XZ
+  - label: face 4.1
+    min: -0.375, -0.15, 0
+    max: -0.25, 0.15, 2.51875
+    color: '#FFFFFF'
+    surface: CMU3DMaterialDoorArt9b08ec5bea84dfea98ba
+    surfaceAxis: XZ
+  - label: face 9.1
+    min: -0.21875, -0.15, 2.4375
+    max: -0.125, 0.15, 2.51875
+    color: '#FFFFFF'
+    surface: CMU3DMaterialDoorArtf02f8d7f60b8cca7166b
+    surfaceAxis: XZ
+  - label: face 8.2
+    min: -0.25, -0.15, 0
+    max: -0.125, 0.15, 2.4375
+    color: '#FFFFFF'
+    surface: CMU3DMaterialDoorArt2ed3fbb762a00f26b033
+    surfaceAxis: XZ
+  - label: face 12.1
+    min: -0.125, -0.11, 0
+    max: 0, 0.11, 2.51875
+    color: '#FFFFFF'
+    surface: CMU3DMaterialDoorArt2861c0250760f3a0a138
+    surfaceAxis: XZ
+  - label: face 16.1
+    min: 0, -0.11, 0
+    max: 0.125, 0.11, 2.51875
+    color: '#FFFFFF'
+    surface: CMU3DMaterialDoorArt832be32c96a8d508d59e
+    surfaceAxis: XZ
+  - label: face 20.1
+    min: 0.125, -0.15, 2.4375
+    max: 0.21875, 0.15, 2.51875
+    color: '#FFFFFF'
+    surface: CMU3DMaterialDoorArtf02f8d7f60b8cca7166b
+    surfaceAxis: XZ
+  - label: face 20.2
+    min: 0.125, -0.15, 0
+    max: 0.25, 0.15, 2.4375
+    color: '#FFFFFF'
+    surface: CMU3DMaterialDoorArt2ce16abee41e14444580
+    surfaceAxis: XZ
+  - label: face 25.0
+    min: 0.28125, -0.15, 2.51875
+    max: 0.375, 0.15, 2.6
+    color: '#FFFFFF'
+    surface: CMU3DMaterialDoorArtf02f8d7f60b8cca7166b
+    surfaceAxis: XZ
+  - label: face 24.1
+    min: 0.25, -0.15, 0
+    max: 0.375, 0.15, 2.51875
+    color: '#FFFFFF'
+    surface: CMU3DMaterialDoorArt299c6d017f2c5517d4a4
+    surfaceAxis: XZ
+  - label: face 28.0
+    min: 0.375, -0.11, 2.51875
+    max: 0.46875, 0.11, 2.6
+    color: '#FFFFFF'
+    surface: CMU3DMaterialDoorArt8101b87b2dd51f945bbe
+    surfaceAxis: XZ
+  - label: face 28.1
+    min: 0.375, -0.11, 0
+    max: 0.5, 0.11, 2.51875
+    color: '#FFFFFF'
+    surface: CMU3DMaterialDoorArt439f6f96c646d29b742c
+    surfaceAxis: XZ
+  description: Original single-layer stable door pose, preserving its open passages
+    and material tint. Height and depth inferred. See SOURCES_MATERIAL_DOORS.md.
+- type: cmu3DModel
+  id: CMU3DMaterialCMUInflatableDoorOpen
+  label: CMUInflatableDoor open
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: CMUInflatableDoor
+  referenceRsi: _RMC14/Objects/Misc/inflatable_door.rsi
+  referenceState: open
+  sourceDirections: 1
+  referenceTint: '#FFFFFF'
+  bakedSpriteTint: '#FFFFFF'
+  useEntityRotation: true
+  alternateDoorModel: CMU3DMaterialCMUInflatableDoorClosed
+  doorState: Open
+  parts:
+  - label: face 1.0
+    min: -0.46875, -0.11, 2.51875
+    max: -0.375, 0.11, 2.6
+    color: '#FFFFFF'
+    surface: CMU3DMaterialDoorArtf0061f71d96ef0301849
+    surfaceAxis: XZ
+  - label: face 0.1
+    min: -0.5, -0.11, 0
+    max: -0.375, 0.11, 2.51875
+    color: '#FFFFFF'
+    surface: CMU3DMaterialDoorArt4988cefdfd103908031e
+    surfaceAxis: XZ
+  - label: face 4.0
+    min: -0.375, -0.15, 2.4375
+    max: -0.28125, 0.15, 2.6
+    color: '#FFFFFF'
+    surface: CMU3DMaterialDoorArt6676f8b07e9479552490
+    surfaceAxis: XZ
+  - label: face 4.2
+    min: -0.375, -0.15, 0
+    max: -0.25, 0.15, 2.4375
+    color: '#FFFFFF'
+    surface: CMU3DMaterialDoorArt7ac11f0fe3955ed20bbe
+    surfaceAxis: XZ
+  - label: face 9.21
+    min: -0.21875, -0.15, 0.8125
+    max: -0.125, 0.15, 0.89375
+    color: '#FFFFFF'
+    surface: CMU3DMaterialDoorArtf02f8d7f60b8cca7166b
+    surfaceAxis: XZ
+  - label: face 8.22
+    min: -0.25, -0.15, 0
+    max: -0.125, 0.15, 0.8125
+    color: '#FFFFFF'
+    surface: CMU3DMaterialDoorArtbf178ad52881f68e10d0
+    surfaceAxis: XZ
+  - label: face 12.21
+    min: -0.125, -0.11, 0
+    max: 0, 0.11, 0.89375
+    color: '#FFFFFF'
+    surface: CMU3DMaterialDoorArtb76cc8b4d77237e92e41
+    surfaceAxis: XZ
+  - label: face 16.21
+    min: 0, -0.11, 0
+    max: 0.125, 0.11, 0.89375
+    color: '#FFFFFF'
+    surface: CMU3DMaterialDoorArt9343ff6b7b72d34b15d0
+    surfaceAxis: XZ
+  - label: face 20.21
+    min: 0.125, -0.15, 0.8125
+    max: 0.21875, 0.15, 0.89375
+    color: '#FFFFFF'
+    surface: CMU3DMaterialDoorArtf02f8d7f60b8cca7166b
+    surfaceAxis: XZ
+  - label: face 20.22
+    min: 0.125, -0.15, 0
+    max: 0.25, 0.15, 0.8125
+    color: '#FFFFFF'
+    surface: CMU3DMaterialDoorArtc40c37d3eebd97d21b3b
+    surfaceAxis: XZ
+  - label: face 25.0
+    min: 0.28125, -0.15, 2.51875
+    max: 0.375, 0.15, 2.6
+    color: '#FFFFFF'
+    surface: CMU3DMaterialDoorArtf02f8d7f60b8cca7166b
+    surfaceAxis: XZ
+  - label: face 24.1
+    min: 0.25, -0.15, 0
+    max: 0.375, 0.15, 2.51875
+    color: '#FFFFFF'
+    surface: CMU3DMaterialDoorArt299c6d017f2c5517d4a4
+    surfaceAxis: XZ
+  - label: face 28.0
+    min: 0.375, -0.11, 2.51875
+    max: 0.46875, 0.11, 2.6
+    color: '#FFFFFF'
+    surface: CMU3DMaterialDoorArt8101b87b2dd51f945bbe
+    surfaceAxis: XZ
+  - label: face 28.1
+    min: 0.375, -0.11, 0
+    max: 0.5, 0.11, 2.51875
+    color: '#FFFFFF'
+    surface: CMU3DMaterialDoorArt439f6f96c646d29b742c
+    surfaceAxis: XZ
+  description: Original single-layer stable door pose, preserving its open passages
+    and material tint. Height and depth inferred. See SOURCES_MATERIAL_DOORS.md.
+- type: cmu3DModel
+  id: CMU3DMaterialWoodDoorClosed
+  label: WoodDoor closed
+  status: draft
+  sourcePrototypes:
+  - WoodDoor
+  referencePrototype: WoodDoor
+  referenceRsi: Structures/Doors/MaterialDoors/wood-door.rsi
+  referenceState: closed
+  sourceDirections: 4
+  referenceTint: '#FFFFFF'
+  bakedSpriteTint: '#FFFFFF'
+  useEntityRotation: true
+  alternateDoorModel: CMU3DMaterialWoodDoorOpen
+  doorState: Closed
+  parts:
+  - label: face 0.0
+    min: -0.5, -0.085, 0
+    max: -0.375, 0.085, 2.6
+    color: '#FFFFFF'
+    surface: CMU3DMaterialDoorArt7afc6e765897595730f7
+    surfaceAxis: XZ
+  - label: face 4.0
+    min: -0.375, -0.085, 0
+    max: -0.25, 0.085, 2.6
+    color: '#FFFFFF'
+    surface: CMU3DMaterialDoorArt4ca68de7c1c53f35397b
+    surfaceAxis: XZ
+  - label: face 8.0
+    min: -0.25, -0.085, 0
+    max: -0.125, 0.085, 2.6
+    color: '#FFFFFF'
+    surface: CMU3DMaterialDoorArt594e4ad8760cddd068fa
+    surfaceAxis: XZ
+  - label: face 12.0
+    min: -0.125, -0.085, 0
+    max: 0, 0.085, 2.6
+    color: '#FFFFFF'
+    surface: CMU3DMaterialDoorArt7b87e0d9dddb51b98726
+    surfaceAxis: XZ
+  - label: face 16.0
+    min: 0, -0.085, 0
+    max: 0.125, 0.085, 2.6
+    color: '#FFFFFF'
+    surface: CMU3DMaterialDoorArt9cbfb77d103603ae78ce
+    surfaceAxis: XZ
+  - label: face 20.0
+    min: 0.125, -0.085, 0
+    max: 0.25, 0.085, 2.6
+    color: '#FFFFFF'
+    surface: CMU3DMaterialDoorArt594e4ad8760cddd068fa
+    surfaceAxis: XZ
+  - label: face 24.0
+    min: 0.25, -0.085, 0
+    max: 0.375, 0.085, 2.6
+    color: '#FFFFFF'
+    surface: CMU3DMaterialDoorArt05f637d0faa320310962
+    surfaceAxis: XZ
+  - label: face 28.0
+    min: 0.375, -0.085, 0
+    max: 0.5, 0.085, 2.6
+    color: '#FFFFFF'
+    surface: CMU3DMaterialDoorArt75744467098a0826902a
+    surfaceAxis: XZ
+  description: Original single-layer stable door pose, preserving its open passages
+    and material tint. Height and depth inferred. See SOURCES_MATERIAL_DOORS.md.
+- type: cmu3DModel
+  id: CMU3DMaterialWoodDoorOpen
+  label: WoodDoor open
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: WoodDoor
+  referenceRsi: Structures/Doors/MaterialDoors/wood-door.rsi
+  referenceState: open
+  sourceDirections: 4
+  referenceTint: '#FFFFFF'
+  bakedSpriteTint: '#FFFFFF'
+  useEntityRotation: true
+  alternateDoorModel: CMU3DMaterialWoodDoorClosed
+  doorState: Open
+  parts:
+  - label: face 0.0
+    min: -0.5, -0.085, 0
+    max: -0.4375, 0.085, 2.6
+    color: '#FFFFFF'
+    surface: CMU3DMaterialDoorArtf38ea37c1f27396f5319
+    surfaceAxis: XZ
+  - label: face 29.0
+    min: 0.40625, -0.085, 0
+    max: 0.5, 0.085, 2.6
+    color: '#FFFFFF'
+    surface: CMU3DMaterialDoorArt47012153694007f0426a
+    surfaceAxis: XZ
+  description: Original single-layer stable door pose, preserving its open passages
+    and material tint. Height and depth inferred. See SOURCES_MATERIAL_DOORS.md.
+- type: cmu3DModel
+  id: CMU3DMaterialFenceWoodHighGateClosed
+  label: FenceWoodHighGate closed
+  status: draft
+  sourcePrototypes:
+  - FenceWoodHighGate
+  referencePrototype: FenceWoodHighGate
+  referenceRsi: Structures/Walls/wooden_fence.rsi
+  referenceState: door_closed
+  sourceDirections: 4
+  referenceTint: '#FFFFFF'
+  bakedSpriteTint: '#FFFFFF'
+  useEntityRotation: true
+  alternateDoorModel: CMU3DMaterialFenceWoodHighGateOpen
+  doorState: Closed
+  parts:
+  - label: face 1.2
+    min: -0.46875, -0.05, 1.26875
+    max: -0.375, 0.05, 1.359375
+    color: '#FFFFFF'
+    surface: CMU3DMaterialDoorArt377c500039ca5941559d
+    surfaceAxis: XZ
+  - label: face 0.4
+    min: -0.5, -0.05, 1.0875
+    max: -0.375, 0.05, 1.26875
+    color: '#FFFFFF'
+    surface: CMU3DMaterialDoorArt3523b3d0f3bdadbbddcb
+    surfaceAxis: XZ
+  - label: face 1.8
+    min: -0.46875, -0.05, 0.815625
+    max: -0.375, 0.05, 1.0875
+    color: '#FFFFFF'
+    surface: CMU3DMaterialDoorArt7e84a83bab013cd7af3e
+    surfaceAxis: XZ
+  - label: face 0.14
+    min: -0.5, -0.05, 0.634375
+    max: -0.375, 0.05, 0.815625
+    color: '#FFFFFF'
+    surface: CMU3DMaterialDoorArt6b4c2b522d3311f9c915
+    surfaceAxis: XZ
+  - label: face 1.18
+    min: -0.46875, -0.05, 0.3625
+    max: -0.375, 0.05, 0.634375
+    color: '#FFFFFF'
+    surface: CMU3DMaterialDoorArt9d628caccfe6c8b4ad57
+    surfaceAxis: XZ
+  - label: face 0.24
+    min: -0.5, -0.05, 0.045312
+    max: -0.375, 0.05, 0.3625
+    color: '#FFFFFF'
+    surface: CMU3DMaterialDoorArt90dc76ec6f43965ccd49
+    surfaceAxis: XZ
+  - label: face 4.2
+    min: -0.375, -0.05, 1.26875
+    max: -0.3125, 0.05, 1.359375
+    color: '#FFFFFF'
+    surface: CMU3DMaterialDoorArt3f8749af115a82e2e799
+    surfaceAxis: XZ
+  - label: face 7.3
+    min: -0.28125, -0.05, 1.26875
+    max: -0.25, 0.05, 1.314062
+    color: '#FFFFFF'
+    surface: CMU3DMaterialDoorArt0b1060309688063c5ec4
+    surfaceAxis: XZ
+  - label: face 4.4
+    min: -0.375, -0.05, 1.0875
+    max: -0.25, 0.05, 1.26875
+    color: '#FFFFFF'
+    surface: CMU3DMaterialDoorArt279736b0a1bc5c51b2c1
+    surfaceAxis: XZ
+  - label: face 4.8
+    min: -0.375, -0.05, 0.815625
+    max: -0.3125, 0.05, 1.0875
+    color: '#FFFFFF'
+    surface: CMU3DMaterialDoorArt22723b4506c3ab54c9bb
+    surfaceAxis: XZ
+  - label: face 7.8
+    min: -0.28125, -0.05, 0.815625
+    max: -0.25, 0.05, 1.0875
+    color: '#FFFFFF'
+    surface: CMU3DMaterialDoorArta3ff1ff8aef0b1c8aa38
+    surfaceAxis: XZ
+  - label: face 4.14
+    min: -0.375, -0.05, 0.634375
+    max: -0.25, 0.05, 0.815625
+    color: '#FFFFFF'
+    surface: CMU3DMaterialDoorArtffbf64e8371303673e36
+    surfaceAxis: XZ
+  - label: face 4.18
+    min: -0.375, -0.05, 0.3625
+    max: -0.3125, 0.05, 0.634375
+    color: '#FFFFFF'
+    surface: CMU3DMaterialDoorArta78e5125bd96cff33600
+    surfaceAxis: XZ
+  - label: face 7.18
+    min: -0.28125, -0.05, 0.3625
+    max: -0.25, 0.05, 0.634375
+    color: '#FFFFFF'
+    surface: CMU3DMaterialDoorArta3ff1ff8aef0b1c8aa38
+    surfaceAxis: XZ
+  - label: face 4.24
+    min: -0.375, -0.05, 0.045312
+    max: -0.25, 0.05, 0.3625
+    color: '#FFFFFF'
+    surface: CMU3DMaterialDoorArt3280b8d53c44f71d4574
+    surfaceAxis: XZ
+  - label: face 8.3
+    min: -0.25, -0.05, 0.045312
+    max: -0.125, 0.05, 1.314062
+    color: '#FFFFFF'
+    surface: CMU3DMaterialDoorArt1fbb4c8053b77cd78180
+    surfaceAxis: XZ
+  - label: face 12.3
+    min: -0.125, -0.05, 1.178125
+    max: 0, 0.05, 1.314062
+    color: '#FFFFFF'
+    surface: CMU3DMaterialDoorArt86cfbb070d847eb1d747
+    surfaceAxis: XZ
+  - label: face 13.6
+    min: -0.09375, -0.05, 1.0875
+    max: 0, 0.05, 1.178125
+    color: '#FFFFFF'
+    surface: CMU3DMaterialDoorArt7f270d462a3a98f519a3
+    surfaceAxis: XZ
+  - label: face 12.8
+    min: -0.125, -0.05, 0.90625
+    max: 0, 0.05, 1.0875
+    color: '#FFFFFF'
+    surface: CMU3DMaterialDoorArtfa04cdb480177e80e284
+    surfaceAxis: XZ
+  - label: face 13.12
+    min: -0.09375, -0.05, 0.54375
+    max: 0, 0.05, 0.90625
+    color: '#FFFFFF'
+    surface: CMU3DMaterialDoorArt87aafe7b7078ca560cea
+    surfaceAxis: XZ
+  - label: face 12.20
+    min: -0.125, -0.05, 0.3625
+    max: 0, 0.05, 0.54375
+    color: '#FFFFFF'
+    surface: CMU3DMaterialDoorArt472b84215e2b1a4b4ef6
+    surfaceAxis: XZ
+  - label: face 13.24
+    min: -0.09375, -0.05, 0.271875
+    max: 0, 0.05, 0.3625
+    color: '#FFFFFF'
+    surface: CMU3DMaterialDoorArtb75e5f74d99b9ee5e387
+    surfaceAxis: XZ
+  - label: face 12.26
+    min: -0.125, -0.05, 0.045312
+    max: 0, 0.05, 0.271875
+    color: '#FFFFFF'
+    surface: CMU3DMaterialDoorArtddfc664dc19900e3e40f
+    surfaceAxis: XZ
+  - label: face 16.3
+    min: 0, -0.05, 1.178125
+    max: 0.125, 0.05, 1.314062
+    color: '#FFFFFF'
+    surface: CMU3DMaterialDoorArt1a588ee73627aecf4ce5
+    surfaceAxis: XZ
+  - label: face 16.6
+    min: 0, -0.05, 1.0875
+    max: 0.09375, 0.05, 1.178125
+    color: '#FFFFFF'
+    surface: CMU3DMaterialDoorArtd9e51d639db683b6d486
+    surfaceAxis: XZ
+  - label: face 16.8
+    min: 0, -0.05, 0.90625
+    max: 0.125, 0.05, 1.0875
+    color: '#FFFFFF'
+    surface: CMU3DMaterialDoorArteaa23a9405f0a2a473c4
+    surfaceAxis: XZ
+  - label: face 16.12
+    min: 0, -0.05, 0.54375
+    max: 0.09375, 0.05, 0.90625
+    color: '#FFFFFF'
+    surface: CMU3DMaterialDoorArta3088b076de52d6c7a98
+    surfaceAxis: XZ
+  - label: face 16.20
+    min: 0, -0.05, 0.3625
+    max: 0.125, 0.05, 0.54375
+    color: '#FFFFFF'
+    surface: CMU3DMaterialDoorArt9b1637f605b48ba36425
+    surfaceAxis: XZ
+  - label: face 16.24
+    min: 0, -0.05, 0.271875
+    max: 0.09375, 0.05, 0.3625
+    color: '#FFFFFF'
+    surface: CMU3DMaterialDoorArt3951f31eb27d6495c8d9
+    surfaceAxis: XZ
+  - label: face 16.26
+    min: 0, -0.05, 0.045312
+    max: 0.125, 0.05, 0.271875
+    color: '#FFFFFF'
+    surface: CMU3DMaterialDoorArt3e58f7b6d555b1dfd385
+    surfaceAxis: XZ
+  - label: face 20.3
+    min: 0.125, -0.05, 0.045312
+    max: 0.25, 0.05, 1.314062
+    color: '#FFFFFF'
+    surface: CMU3DMaterialDoorArt84ca1bde97c22fa31b70
+    surfaceAxis: XZ
+  - label: face 24.3
+    min: 0.25, -0.05, 1.26875
+    max: 0.28125, 0.05, 1.314062
+    color: '#FFFFFF'
+    surface: CMU3DMaterialDoorArt0b1060309688063c5ec4
+    surfaceAxis: XZ
+  - label: face 26.2
+    min: 0.3125, -0.05, 1.26875
+    max: 0.375, 0.05, 1.359375
+    color: '#FFFFFF'
+    surface: CMU3DMaterialDoorArtc5b25d63ca5fd4b381dd
+    surfaceAxis: XZ
+  - label: face 24.4
+    min: 0.25, -0.05, 1.0875
+    max: 0.375, 0.05, 1.26875
+    color: '#FFFFFF'
+    surface: CMU3DMaterialDoorArt97631377b5a4aa0472ae
+    surfaceAxis: XZ
+  - label: face 24.8
+    min: 0.25, -0.05, 0.815625
+    max: 0.28125, 0.05, 1.0875
+    color: '#FFFFFF'
+    surface: CMU3DMaterialDoorArtbd7f4ecd7f3dede0970e
+    surfaceAxis: XZ
+  - label: face 26.8
+    min: 0.3125, -0.05, 0.815625
+    max: 0.375, 0.05, 1.0875
+    color: '#FFFFFF'
+    surface: CMU3DMaterialDoorArt297ad4b62f34dbf8a90e
+    surfaceAxis: XZ
+  - label: face 24.14
+    min: 0.25, -0.05, 0.634375
+    max: 0.375, 0.05, 0.815625
+    color: '#FFFFFF'
+    surface: CMU3DMaterialDoorArt6cbbfa44de76dda25812
+    surfaceAxis: XZ
+  - label: face 24.18
+    min: 0.25, -0.05, 0.3625
+    max: 0.28125, 0.05, 0.634375
+    color: '#FFFFFF'
+    surface: CMU3DMaterialDoorArtbd7f4ecd7f3dede0970e
+    surfaceAxis: XZ
+  - label: face 26.18
+    min: 0.3125, -0.05, 0.3625
+    max: 0.375, 0.05, 0.634375
+    color: '#FFFFFF'
+    surface: CMU3DMaterialDoorArta7b2d6bc4abd086fee5f
+    surfaceAxis: XZ
+  - label: face 24.24
+    min: 0.25, -0.05, 0.045312
+    max: 0.375, 0.05, 0.3625
+    color: '#FFFFFF'
+    surface: CMU3DMaterialDoorArt843986fe5e46b87ccdc1
+    surfaceAxis: XZ
+  - label: face 28.2
+    min: 0.375, -0.05, 0.045312
+    max: 0.5, 0.05, 1.359375
+    color: '#FFFFFF'
+    surface: CMU3DMaterialDoorArta4c97ecaf74f008640d8
+    surfaceAxis: XZ
+  description: Original single-layer stable door pose, preserving its open passages
+    and material tint. Height and depth inferred. See SOURCES_MATERIAL_DOORS.md.
+- type: cmu3DModel
+  id: CMU3DMaterialFenceWoodHighGateOpen
+  label: FenceWoodHighGate open
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: FenceWoodHighGate
+  referenceRsi: Structures/Walls/wooden_fence.rsi
+  referenceState: door_opened
+  sourceDirections: 4
+  referenceTint: '#FFFFFF'
+  bakedSpriteTint: '#FFFFFF'
+  useEntityRotation: true
+  alternateDoorModel: CMU3DMaterialFenceWoodHighGateClosed
+  doorState: Open
+  parts:
+  - label: face 1.2
+    min: -0.46875, -0.05, 1.26875
+    max: -0.375, 0.05, 1.359375
+    color: '#FFFFFF'
+    surface: CMU3DMaterialDoorArt377c500039ca5941559d
+    surfaceAxis: XZ
+  - label: face 0.4
+    min: -0.5, -0.05, 1.0875
+    max: -0.375, 0.05, 1.26875
+    color: '#FFFFFF'
+    surface: CMU3DMaterialDoorArt3523b3d0f3bdadbbddcb
+    surfaceAxis: XZ
+  - label: face 1.8
+    min: -0.46875, -0.05, 0.815625
+    max: -0.375, 0.05, 1.0875
+    color: '#FFFFFF'
+    surface: CMU3DMaterialDoorArt7e84a83bab013cd7af3e
+    surfaceAxis: XZ
+  - label: face 0.14
+    min: -0.5, -0.05, 0.634375
+    max: -0.375, 0.05, 0.815625
+    color: '#FFFFFF'
+    surface: CMU3DMaterialDoorArt6b4c2b522d3311f9c915
+    surfaceAxis: XZ
+  - label: face 1.18
+    min: -0.46875, -0.05, 0.3625
+    max: -0.375, 0.05, 0.634375
+    color: '#FFFFFF'
+    surface: CMU3DMaterialDoorArt9d628caccfe6c8b4ad57
+    surfaceAxis: XZ
+  - label: face 0.24
+    min: -0.5, -0.05, 0.045312
+    max: -0.375, 0.05, 0.3625
+    color: '#FFFFFF'
+    surface: CMU3DMaterialDoorArt90dc76ec6f43965ccd49
+    surfaceAxis: XZ
+  - label: face 4.2
+    min: -0.375, -0.05, 1.26875
+    max: -0.3125, 0.05, 1.359375
+    color: '#FFFFFF'
+    surface: CMU3DMaterialDoorArt3f8749af115a82e2e799
+    surfaceAxis: XZ
+  - label: face 7.0
+    min: -0.28125, -0.05, 1.26875
+    max: -0.25, 0.05, 1.45
+    color: '#FFFFFF'
+    surface: CMU3DMaterialDoorArt9555d8713bb13aee06cb
+    surfaceAxis: XZ
+  - label: face 4.4
+    min: -0.375, -0.05, 1.0875
+    max: -0.25, 0.05, 1.26875
+    color: '#FFFFFF'
+    surface: CMU3DMaterialDoorArt279736b0a1bc5c51b2c1
+    surfaceAxis: XZ
+  - label: face 4.8
+    min: -0.375, -0.05, 0.815625
+    max: -0.3125, 0.05, 1.0875
+    color: '#FFFFFF'
+    surface: CMU3DMaterialDoorArt22723b4506c3ab54c9bb
+    surfaceAxis: XZ
+  - label: face 7.8
+    min: -0.28125, -0.05, 0.815625
+    max: -0.25, 0.05, 1.0875
+    color: '#FFFFFF'
+    surface: CMU3DMaterialDoorArta3ff1ff8aef0b1c8aa38
+    surfaceAxis: XZ
+  - label: face 4.14
+    min: -0.375, -0.05, 0.634375
+    max: -0.25, 0.05, 0.815625
+    color: '#FFFFFF'
+    surface: CMU3DMaterialDoorArtffbf64e8371303673e36
+    surfaceAxis: XZ
+  - label: face 4.18
+    min: -0.375, -0.05, 0.3625
+    max: -0.3125, 0.05, 0.634375
+    color: '#FFFFFF'
+    surface: CMU3DMaterialDoorArta78e5125bd96cff33600
+    surfaceAxis: XZ
+  - label: face 7.18
+    min: -0.28125, -0.05, 0.3625
+    max: -0.25, 0.05, 0.634375
+    color: '#FFFFFF'
+    surface: CMU3DMaterialDoorArta3ff1ff8aef0b1c8aa38
+    surfaceAxis: XZ
+  - label: face 4.24
+    min: -0.375, -0.05, 0.045312
+    max: -0.25, 0.05, 0.3625
+    color: '#FFFFFF'
+    surface: CMU3DMaterialDoorArt3280b8d53c44f71d4574
+    surfaceAxis: XZ
+  - label: face 8.0
+    min: -0.25, -0.05, 0.18125
+    max: -0.21875, 0.05, 1.45
+    color: '#FFFFFF'
+    surface: CMU3DMaterialDoorArtcca6758f557301f9496d
+    surfaceAxis: XZ
+  - label: face 8.28
+    min: -0.25, -0.05, 0.045312
+    max: -0.1875, 0.05, 0.18125
+    color: '#FFFFFF'
+    surface: CMU3DMaterialDoorArtc10260179317d8611c40
+    surfaceAxis: XZ
+  - label: face 26.2
+    min: 0.3125, -0.05, 1.26875
+    max: 0.375, 0.05, 1.359375
+    color: '#FFFFFF'
+    surface: CMU3DMaterialDoorArtc5b25d63ca5fd4b381dd
+    surfaceAxis: XZ
+  - label: face 25.4
+    min: 0.28125, -0.05, 1.0875
+    max: 0.375, 0.05, 1.26875
+    color: '#FFFFFF'
+    surface: CMU3DMaterialDoorArtc22aaaac4b1d4659e8fb
+    surfaceAxis: XZ
+  - label: face 26.8
+    min: 0.3125, -0.05, 0.815625
+    max: 0.375, 0.05, 1.0875
+    color: '#FFFFFF'
+    surface: CMU3DMaterialDoorArt297ad4b62f34dbf8a90e
+    surfaceAxis: XZ
+  - label: face 25.14
+    min: 0.28125, -0.05, 0.634375
+    max: 0.375, 0.05, 0.815625
+    color: '#FFFFFF'
+    surface: CMU3DMaterialDoorArtf4ba53495e3e0d7220f1
+    surfaceAxis: XZ
+  - label: face 26.18
+    min: 0.3125, -0.05, 0.3625
+    max: 0.375, 0.05, 0.634375
+    color: '#FFFFFF'
+    surface: CMU3DMaterialDoorArta7b2d6bc4abd086fee5f
+    surfaceAxis: XZ
+  - label: face 25.24
+    min: 0.28125, -0.05, 0.045312
+    max: 0.375, 0.05, 0.3625
+    color: '#FFFFFF'
+    surface: CMU3DMaterialDoorArta78220fac8f8cde632df
+    surfaceAxis: XZ
+  - label: face 28.2
+    min: 0.375, -0.05, 0.045312
+    max: 0.5, 0.05, 1.359375
+    color: '#FFFFFF'
+    surface: CMU3DMaterialDoorArta4c97ecaf74f008640d8
+    surfaceAxis: XZ
+  description: Original single-layer stable door pose, preserving its open passages
+    and material tint. Height and depth inferred. See SOURCES_MATERIAL_DOORS.md.
+- type: cmu3DSurface
+  id: CMU3DMaterialDoorArt801d788ec022f53b049f
+  atlasIndex: 9500
+  texture: /Textures/CMU14/ThreeD/MaterialDoors/CMU3DMaterialDoorArt801d788ec022f53b049f.png
+- type: cmu3DSurface
+  id: CMU3DMaterialDoorArt8d31c19a9325e18ca1b6
+  atlasIndex: 9501
+  texture: /Textures/CMU14/ThreeD/MaterialDoors/CMU3DMaterialDoorArt8d31c19a9325e18ca1b6.png
+- type: cmu3DSurface
+  id: CMU3DMaterialDoorArt72ecf6fa819ff98fbad2
+  atlasIndex: 9502
+  texture: /Textures/CMU14/ThreeD/MaterialDoors/CMU3DMaterialDoorArt72ecf6fa819ff98fbad2.png
+- type: cmu3DSurface
+  id: CMU3DMaterialDoorArta72afbaf2482e94208bd
+  atlasIndex: 9503
+  texture: /Textures/CMU14/ThreeD/MaterialDoors/CMU3DMaterialDoorArta72afbaf2482e94208bd.png
+- type: cmu3DSurface
+  id: CMU3DMaterialDoorArtb9f684e0dc229c1535d3
+  atlasIndex: 9504
+  texture: /Textures/CMU14/ThreeD/MaterialDoors/CMU3DMaterialDoorArtb9f684e0dc229c1535d3.png
+- type: cmu3DSurface
+  id: CMU3DMaterialDoorArt2dc4f1d7a1953205753c
+  atlasIndex: 9505
+  texture: /Textures/CMU14/ThreeD/MaterialDoors/CMU3DMaterialDoorArt2dc4f1d7a1953205753c.png
+- type: cmu3DSurface
+  id: CMU3DMaterialDoorArtab4cc4c1f655ae503e86
+  atlasIndex: 9506
+  texture: /Textures/CMU14/ThreeD/MaterialDoors/CMU3DMaterialDoorArtab4cc4c1f655ae503e86.png
+- type: cmu3DSurface
+  id: CMU3DMaterialDoorArt645ca52cc6715a999bcc
+  atlasIndex: 9507
+  texture: /Textures/CMU14/ThreeD/MaterialDoors/CMU3DMaterialDoorArt645ca52cc6715a999bcc.png
+- type: cmu3DSurface
+  id: CMU3DMaterialDoorArt1e2a27eb4a13150abd95
+  atlasIndex: 9508
+  texture: /Textures/CMU14/ThreeD/MaterialDoors/CMU3DMaterialDoorArt1e2a27eb4a13150abd95.png
+- type: cmu3DSurface
+  id: CMU3DMaterialDoorArt979c83f6151f83148f14
+  atlasIndex: 9509
+  texture: /Textures/CMU14/ThreeD/MaterialDoors/CMU3DMaterialDoorArt979c83f6151f83148f14.png
+- type: cmu3DSurface
+  id: CMU3DMaterialDoorArt68cac2973b2425df0117
+  atlasIndex: 9510
+  texture: /Textures/CMU14/ThreeD/MaterialDoors/CMU3DMaterialDoorArt68cac2973b2425df0117.png
+- type: cmu3DSurface
+  id: CMU3DMaterialDoorArt307662287271f59f46b8
+  atlasIndex: 9511
+  texture: /Textures/CMU14/ThreeD/MaterialDoors/CMU3DMaterialDoorArt307662287271f59f46b8.png
+- type: cmu3DSurface
+  id: CMU3DMaterialDoorArtb9f73957f04b3b872483
+  atlasIndex: 9512
+  texture: /Textures/CMU14/ThreeD/MaterialDoors/CMU3DMaterialDoorArtb9f73957f04b3b872483.png
+- type: cmu3DSurface
+  id: CMU3DMaterialDoorArt626b12380eec5006f2d1
+  atlasIndex: 9513
+  texture: /Textures/CMU14/ThreeD/MaterialDoors/CMU3DMaterialDoorArt626b12380eec5006f2d1.png
+- type: cmu3DSurface
+  id: CMU3DMaterialDoorArt1702794bd2d491d3a112
+  atlasIndex: 9514
+  texture: /Textures/CMU14/ThreeD/MaterialDoors/CMU3DMaterialDoorArt1702794bd2d491d3a112.png
+- type: cmu3DSurface
+  id: CMU3DMaterialDoorArtf0061f71d96ef0301849
+  atlasIndex: 9515
+  texture: /Textures/CMU14/ThreeD/MaterialDoors/CMU3DMaterialDoorArtf0061f71d96ef0301849.png
+- type: cmu3DSurface
+  id: CMU3DMaterialDoorArt4988cefdfd103908031e
+  atlasIndex: 9516
+  texture: /Textures/CMU14/ThreeD/MaterialDoors/CMU3DMaterialDoorArt4988cefdfd103908031e.png
+- type: cmu3DSurface
+  id: CMU3DMaterialDoorArtab291450023f3adeb787
+  atlasIndex: 9517
+  texture: /Textures/CMU14/ThreeD/MaterialDoors/CMU3DMaterialDoorArtab291450023f3adeb787.png
+- type: cmu3DSurface
+  id: CMU3DMaterialDoorArt9b08ec5bea84dfea98ba
+  atlasIndex: 9518
+  texture: /Textures/CMU14/ThreeD/MaterialDoors/CMU3DMaterialDoorArt9b08ec5bea84dfea98ba.png
+- type: cmu3DSurface
+  id: CMU3DMaterialDoorArtf02f8d7f60b8cca7166b
+  atlasIndex: 9519
+  texture: /Textures/CMU14/ThreeD/MaterialDoors/CMU3DMaterialDoorArtf02f8d7f60b8cca7166b.png
+- type: cmu3DSurface
+  id: CMU3DMaterialDoorArt2ed3fbb762a00f26b033
+  atlasIndex: 9520
+  texture: /Textures/CMU14/ThreeD/MaterialDoors/CMU3DMaterialDoorArt2ed3fbb762a00f26b033.png
+- type: cmu3DSurface
+  id: CMU3DMaterialDoorArt2861c0250760f3a0a138
+  atlasIndex: 9521
+  texture: /Textures/CMU14/ThreeD/MaterialDoors/CMU3DMaterialDoorArt2861c0250760f3a0a138.png
+- type: cmu3DSurface
+  id: CMU3DMaterialDoorArt832be32c96a8d508d59e
+  atlasIndex: 9522
+  texture: /Textures/CMU14/ThreeD/MaterialDoors/CMU3DMaterialDoorArt832be32c96a8d508d59e.png
+- type: cmu3DSurface
+  id: CMU3DMaterialDoorArt2ce16abee41e14444580
+  atlasIndex: 9523
+  texture: /Textures/CMU14/ThreeD/MaterialDoors/CMU3DMaterialDoorArt2ce16abee41e14444580.png
+- type: cmu3DSurface
+  id: CMU3DMaterialDoorArt299c6d017f2c5517d4a4
+  atlasIndex: 9524
+  texture: /Textures/CMU14/ThreeD/MaterialDoors/CMU3DMaterialDoorArt299c6d017f2c5517d4a4.png
+- type: cmu3DSurface
+  id: CMU3DMaterialDoorArt8101b87b2dd51f945bbe
+  atlasIndex: 9525
+  texture: /Textures/CMU14/ThreeD/MaterialDoors/CMU3DMaterialDoorArt8101b87b2dd51f945bbe.png
+- type: cmu3DSurface
+  id: CMU3DMaterialDoorArt439f6f96c646d29b742c
+  atlasIndex: 9526
+  texture: /Textures/CMU14/ThreeD/MaterialDoors/CMU3DMaterialDoorArt439f6f96c646d29b742c.png
+- type: cmu3DSurface
+  id: CMU3DMaterialDoorArt6676f8b07e9479552490
+  atlasIndex: 9527
+  texture: /Textures/CMU14/ThreeD/MaterialDoors/CMU3DMaterialDoorArt6676f8b07e9479552490.png
+- type: cmu3DSurface
+  id: CMU3DMaterialDoorArt7ac11f0fe3955ed20bbe
+  atlasIndex: 9528
+  texture: /Textures/CMU14/ThreeD/MaterialDoors/CMU3DMaterialDoorArt7ac11f0fe3955ed20bbe.png
+- type: cmu3DSurface
+  id: CMU3DMaterialDoorArtbf178ad52881f68e10d0
+  atlasIndex: 9529
+  texture: /Textures/CMU14/ThreeD/MaterialDoors/CMU3DMaterialDoorArtbf178ad52881f68e10d0.png
+- type: cmu3DSurface
+  id: CMU3DMaterialDoorArtb76cc8b4d77237e92e41
+  atlasIndex: 9530
+  texture: /Textures/CMU14/ThreeD/MaterialDoors/CMU3DMaterialDoorArtb76cc8b4d77237e92e41.png
+- type: cmu3DSurface
+  id: CMU3DMaterialDoorArt9343ff6b7b72d34b15d0
+  atlasIndex: 9531
+  texture: /Textures/CMU14/ThreeD/MaterialDoors/CMU3DMaterialDoorArt9343ff6b7b72d34b15d0.png
+- type: cmu3DSurface
+  id: CMU3DMaterialDoorArtc40c37d3eebd97d21b3b
+  atlasIndex: 9532
+  texture: /Textures/CMU14/ThreeD/MaterialDoors/CMU3DMaterialDoorArtc40c37d3eebd97d21b3b.png
+- type: cmu3DSurface
+  id: CMU3DMaterialDoorArt7afc6e765897595730f7
+  atlasIndex: 9533
+  texture: /Textures/CMU14/ThreeD/MaterialDoors/CMU3DMaterialDoorArt7afc6e765897595730f7.png
+- type: cmu3DSurface
+  id: CMU3DMaterialDoorArt4ca68de7c1c53f35397b
+  atlasIndex: 9534
+  texture: /Textures/CMU14/ThreeD/MaterialDoors/CMU3DMaterialDoorArt4ca68de7c1c53f35397b.png
+- type: cmu3DSurface
+  id: CMU3DMaterialDoorArt594e4ad8760cddd068fa
+  atlasIndex: 9535
+  texture: /Textures/CMU14/ThreeD/MaterialDoors/CMU3DMaterialDoorArt594e4ad8760cddd068fa.png
+- type: cmu3DSurface
+  id: CMU3DMaterialDoorArt7b87e0d9dddb51b98726
+  atlasIndex: 9536
+  texture: /Textures/CMU14/ThreeD/MaterialDoors/CMU3DMaterialDoorArt7b87e0d9dddb51b98726.png
+- type: cmu3DSurface
+  id: CMU3DMaterialDoorArt9cbfb77d103603ae78ce
+  atlasIndex: 9537
+  texture: /Textures/CMU14/ThreeD/MaterialDoors/CMU3DMaterialDoorArt9cbfb77d103603ae78ce.png
+- type: cmu3DSurface
+  id: CMU3DMaterialDoorArt05f637d0faa320310962
+  atlasIndex: 9538
+  texture: /Textures/CMU14/ThreeD/MaterialDoors/CMU3DMaterialDoorArt05f637d0faa320310962.png
+- type: cmu3DSurface
+  id: CMU3DMaterialDoorArt75744467098a0826902a
+  atlasIndex: 9539
+  texture: /Textures/CMU14/ThreeD/MaterialDoors/CMU3DMaterialDoorArt75744467098a0826902a.png
+- type: cmu3DSurface
+  id: CMU3DMaterialDoorArtf38ea37c1f27396f5319
+  atlasIndex: 9540
+  texture: /Textures/CMU14/ThreeD/MaterialDoors/CMU3DMaterialDoorArtf38ea37c1f27396f5319.png
+- type: cmu3DSurface
+  id: CMU3DMaterialDoorArt47012153694007f0426a
+  atlasIndex: 9541
+  texture: /Textures/CMU14/ThreeD/MaterialDoors/CMU3DMaterialDoorArt47012153694007f0426a.png
+- type: cmu3DSurface
+  id: CMU3DMaterialDoorArt377c500039ca5941559d
+  atlasIndex: 9542
+  texture: /Textures/CMU14/ThreeD/MaterialDoors/CMU3DMaterialDoorArt377c500039ca5941559d.png
+- type: cmu3DSurface
+  id: CMU3DMaterialDoorArt3523b3d0f3bdadbbddcb
+  atlasIndex: 9543
+  texture: /Textures/CMU14/ThreeD/MaterialDoors/CMU3DMaterialDoorArt3523b3d0f3bdadbbddcb.png
+- type: cmu3DSurface
+  id: CMU3DMaterialDoorArt7e84a83bab013cd7af3e
+  atlasIndex: 9544
+  texture: /Textures/CMU14/ThreeD/MaterialDoors/CMU3DMaterialDoorArt7e84a83bab013cd7af3e.png
+- type: cmu3DSurface
+  id: CMU3DMaterialDoorArt6b4c2b522d3311f9c915
+  atlasIndex: 9545
+  texture: /Textures/CMU14/ThreeD/MaterialDoors/CMU3DMaterialDoorArt6b4c2b522d3311f9c915.png
+- type: cmu3DSurface
+  id: CMU3DMaterialDoorArt9d628caccfe6c8b4ad57
+  atlasIndex: 9546
+  texture: /Textures/CMU14/ThreeD/MaterialDoors/CMU3DMaterialDoorArt9d628caccfe6c8b4ad57.png
+- type: cmu3DSurface
+  id: CMU3DMaterialDoorArt90dc76ec6f43965ccd49
+  atlasIndex: 9547
+  texture: /Textures/CMU14/ThreeD/MaterialDoors/CMU3DMaterialDoorArt90dc76ec6f43965ccd49.png
+- type: cmu3DSurface
+  id: CMU3DMaterialDoorArt3f8749af115a82e2e799
+  atlasIndex: 9548
+  texture: /Textures/CMU14/ThreeD/MaterialDoors/CMU3DMaterialDoorArt3f8749af115a82e2e799.png
+- type: cmu3DSurface
+  id: CMU3DMaterialDoorArt0b1060309688063c5ec4
+  atlasIndex: 9549
+  texture: /Textures/CMU14/ThreeD/MaterialDoors/CMU3DMaterialDoorArt0b1060309688063c5ec4.png
+- type: cmu3DSurface
+  id: CMU3DMaterialDoorArt279736b0a1bc5c51b2c1
+  atlasIndex: 9550
+  texture: /Textures/CMU14/ThreeD/MaterialDoors/CMU3DMaterialDoorArt279736b0a1bc5c51b2c1.png
+- type: cmu3DSurface
+  id: CMU3DMaterialDoorArt22723b4506c3ab54c9bb
+  atlasIndex: 9551
+  texture: /Textures/CMU14/ThreeD/MaterialDoors/CMU3DMaterialDoorArt22723b4506c3ab54c9bb.png
+- type: cmu3DSurface
+  id: CMU3DMaterialDoorArta3ff1ff8aef0b1c8aa38
+  atlasIndex: 9552
+  texture: /Textures/CMU14/ThreeD/MaterialDoors/CMU3DMaterialDoorArta3ff1ff8aef0b1c8aa38.png
+- type: cmu3DSurface
+  id: CMU3DMaterialDoorArtffbf64e8371303673e36
+  atlasIndex: 9553
+  texture: /Textures/CMU14/ThreeD/MaterialDoors/CMU3DMaterialDoorArtffbf64e8371303673e36.png
+- type: cmu3DSurface
+  id: CMU3DMaterialDoorArta78e5125bd96cff33600
+  atlasIndex: 9554
+  texture: /Textures/CMU14/ThreeD/MaterialDoors/CMU3DMaterialDoorArta78e5125bd96cff33600.png
+- type: cmu3DSurface
+  id: CMU3DMaterialDoorArt3280b8d53c44f71d4574
+  atlasIndex: 9555
+  texture: /Textures/CMU14/ThreeD/MaterialDoors/CMU3DMaterialDoorArt3280b8d53c44f71d4574.png
+- type: cmu3DSurface
+  id: CMU3DMaterialDoorArt1fbb4c8053b77cd78180
+  atlasIndex: 9556
+  texture: /Textures/CMU14/ThreeD/MaterialDoors/CMU3DMaterialDoorArt1fbb4c8053b77cd78180.png
+- type: cmu3DSurface
+  id: CMU3DMaterialDoorArt86cfbb070d847eb1d747
+  atlasIndex: 9557
+  texture: /Textures/CMU14/ThreeD/MaterialDoors/CMU3DMaterialDoorArt86cfbb070d847eb1d747.png
+- type: cmu3DSurface
+  id: CMU3DMaterialDoorArt7f270d462a3a98f519a3
+  atlasIndex: 9558
+  texture: /Textures/CMU14/ThreeD/MaterialDoors/CMU3DMaterialDoorArt7f270d462a3a98f519a3.png
+- type: cmu3DSurface
+  id: CMU3DMaterialDoorArtfa04cdb480177e80e284
+  atlasIndex: 9559
+  texture: /Textures/CMU14/ThreeD/MaterialDoors/CMU3DMaterialDoorArtfa04cdb480177e80e284.png
+- type: cmu3DSurface
+  id: CMU3DMaterialDoorArt87aafe7b7078ca560cea
+  atlasIndex: 9560
+  texture: /Textures/CMU14/ThreeD/MaterialDoors/CMU3DMaterialDoorArt87aafe7b7078ca560cea.png
+- type: cmu3DSurface
+  id: CMU3DMaterialDoorArt472b84215e2b1a4b4ef6
+  atlasIndex: 9561
+  texture: /Textures/CMU14/ThreeD/MaterialDoors/CMU3DMaterialDoorArt472b84215e2b1a4b4ef6.png
+- type: cmu3DSurface
+  id: CMU3DMaterialDoorArtb75e5f74d99b9ee5e387
+  atlasIndex: 9562
+  texture: /Textures/CMU14/ThreeD/MaterialDoors/CMU3DMaterialDoorArtb75e5f74d99b9ee5e387.png
+- type: cmu3DSurface
+  id: CMU3DMaterialDoorArtddfc664dc19900e3e40f
+  atlasIndex: 9563
+  texture: /Textures/CMU14/ThreeD/MaterialDoors/CMU3DMaterialDoorArtddfc664dc19900e3e40f.png
+- type: cmu3DSurface
+  id: CMU3DMaterialDoorArt1a588ee73627aecf4ce5
+  atlasIndex: 9564
+  texture: /Textures/CMU14/ThreeD/MaterialDoors/CMU3DMaterialDoorArt1a588ee73627aecf4ce5.png
+- type: cmu3DSurface
+  id: CMU3DMaterialDoorArtd9e51d639db683b6d486
+  atlasIndex: 9565
+  texture: /Textures/CMU14/ThreeD/MaterialDoors/CMU3DMaterialDoorArtd9e51d639db683b6d486.png
+- type: cmu3DSurface
+  id: CMU3DMaterialDoorArteaa23a9405f0a2a473c4
+  atlasIndex: 9566
+  texture: /Textures/CMU14/ThreeD/MaterialDoors/CMU3DMaterialDoorArteaa23a9405f0a2a473c4.png
+- type: cmu3DSurface
+  id: CMU3DMaterialDoorArta3088b076de52d6c7a98
+  atlasIndex: 9567
+  texture: /Textures/CMU14/ThreeD/MaterialDoors/CMU3DMaterialDoorArta3088b076de52d6c7a98.png
+- type: cmu3DSurface
+  id: CMU3DMaterialDoorArt9b1637f605b48ba36425
+  atlasIndex: 9568
+  texture: /Textures/CMU14/ThreeD/MaterialDoors/CMU3DMaterialDoorArt9b1637f605b48ba36425.png
+- type: cmu3DSurface
+  id: CMU3DMaterialDoorArt3951f31eb27d6495c8d9
+  atlasIndex: 9569
+  texture: /Textures/CMU14/ThreeD/MaterialDoors/CMU3DMaterialDoorArt3951f31eb27d6495c8d9.png
+- type: cmu3DSurface
+  id: CMU3DMaterialDoorArt3e58f7b6d555b1dfd385
+  atlasIndex: 9570
+  texture: /Textures/CMU14/ThreeD/MaterialDoors/CMU3DMaterialDoorArt3e58f7b6d555b1dfd385.png
+- type: cmu3DSurface
+  id: CMU3DMaterialDoorArt84ca1bde97c22fa31b70
+  atlasIndex: 9571
+  texture: /Textures/CMU14/ThreeD/MaterialDoors/CMU3DMaterialDoorArt84ca1bde97c22fa31b70.png
+- type: cmu3DSurface
+  id: CMU3DMaterialDoorArtc5b25d63ca5fd4b381dd
+  atlasIndex: 9572
+  texture: /Textures/CMU14/ThreeD/MaterialDoors/CMU3DMaterialDoorArtc5b25d63ca5fd4b381dd.png
+- type: cmu3DSurface
+  id: CMU3DMaterialDoorArt97631377b5a4aa0472ae
+  atlasIndex: 9573
+  texture: /Textures/CMU14/ThreeD/MaterialDoors/CMU3DMaterialDoorArt97631377b5a4aa0472ae.png
+- type: cmu3DSurface
+  id: CMU3DMaterialDoorArtbd7f4ecd7f3dede0970e
+  atlasIndex: 9574
+  texture: /Textures/CMU14/ThreeD/MaterialDoors/CMU3DMaterialDoorArtbd7f4ecd7f3dede0970e.png
+- type: cmu3DSurface
+  id: CMU3DMaterialDoorArt297ad4b62f34dbf8a90e
+  atlasIndex: 9575
+  texture: /Textures/CMU14/ThreeD/MaterialDoors/CMU3DMaterialDoorArt297ad4b62f34dbf8a90e.png
+- type: cmu3DSurface
+  id: CMU3DMaterialDoorArt6cbbfa44de76dda25812
+  atlasIndex: 9576
+  texture: /Textures/CMU14/ThreeD/MaterialDoors/CMU3DMaterialDoorArt6cbbfa44de76dda25812.png
+- type: cmu3DSurface
+  id: CMU3DMaterialDoorArta7b2d6bc4abd086fee5f
+  atlasIndex: 9577
+  texture: /Textures/CMU14/ThreeD/MaterialDoors/CMU3DMaterialDoorArta7b2d6bc4abd086fee5f.png
+- type: cmu3DSurface
+  id: CMU3DMaterialDoorArt843986fe5e46b87ccdc1
+  atlasIndex: 9578
+  texture: /Textures/CMU14/ThreeD/MaterialDoors/CMU3DMaterialDoorArt843986fe5e46b87ccdc1.png
+- type: cmu3DSurface
+  id: CMU3DMaterialDoorArta4c97ecaf74f008640d8
+  atlasIndex: 9579
+  texture: /Textures/CMU14/ThreeD/MaterialDoors/CMU3DMaterialDoorArta4c97ecaf74f008640d8.png
+- type: cmu3DSurface
+  id: CMU3DMaterialDoorArt9555d8713bb13aee06cb
+  atlasIndex: 9580
+  texture: /Textures/CMU14/ThreeD/MaterialDoors/CMU3DMaterialDoorArt9555d8713bb13aee06cb.png
+- type: cmu3DSurface
+  id: CMU3DMaterialDoorArtcca6758f557301f9496d
+  atlasIndex: 9581
+  texture: /Textures/CMU14/ThreeD/MaterialDoors/CMU3DMaterialDoorArtcca6758f557301f9496d.png
+- type: cmu3DSurface
+  id: CMU3DMaterialDoorArtc10260179317d8611c40
+  atlasIndex: 9582
+  texture: /Textures/CMU14/ThreeD/MaterialDoors/CMU3DMaterialDoorArtc10260179317d8611c40.png
+- type: cmu3DSurface
+  id: CMU3DMaterialDoorArtc22aaaac4b1d4659e8fb
+  atlasIndex: 9583
+  texture: /Textures/CMU14/ThreeD/MaterialDoors/CMU3DMaterialDoorArtc22aaaac4b1d4659e8fb.png
+- type: cmu3DSurface
+  id: CMU3DMaterialDoorArtf4ba53495e3e0d7220f1
+  atlasIndex: 9584
+  texture: /Textures/CMU14/ThreeD/MaterialDoors/CMU3DMaterialDoorArtf4ba53495e3e0d7220f1.png
+- type: cmu3DSurface
+  id: CMU3DMaterialDoorArta78220fac8f8cde632df
+  atlasIndex: 9585
+  texture: /Textures/CMU14/ThreeD/MaterialDoors/CMU3DMaterialDoorArta78220fac8f8cde632df.png

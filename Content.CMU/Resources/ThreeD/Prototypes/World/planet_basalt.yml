@@ -1,0 +1,99 @@
+- type: cmu3DModel
+  id: CMU3DPlanetTerrainCharonsBasalt
+  label: Charon's Crucible basalt
+  status: draft
+  sourcePrototypes:
+  - CMUWallCharonsCrucibleRock
+  referencePrototype: CMUWallCharonsCrucibleRock
+  referenceRsi: CMU14/Structures/CharonsCrucible/lava_walls.rsi
+  referenceState: solaris_rock
+  sourceDirections: 1
+  referenceTint: '#FFFFFF'
+  bakedSpriteTint: '#FFFFFF'
+  cornerSurfaces:
+  - CMU3DPlanetTerrainSurface26000
+  - CMU3DPlanetTerrainSurface26001
+  - CMU3DPlanetTerrainSurface26002
+  - CMU3DPlanetTerrainSurface26003
+  - CMU3DPlanetTerrainSurface26004
+  - CMU3DPlanetTerrainSurface26005
+  - CMU3DPlanetTerrainSurface26006
+  - CMU3DPlanetTerrainSurface26007
+  - CMU3DPlanetTerrainSurface26008
+  - CMU3DPlanetTerrainSurface26009
+  - CMU3DPlanetTerrainSurface26010
+  - CMU3DPlanetTerrainSurface26011
+  - CMU3DPlanetTerrainSurface26012
+  - CMU3DPlanetTerrainSurface26013
+  - CMU3DPlanetTerrainSurface26014
+  - CMU3DPlanetTerrainSurface26015
+  - CMU3DPlanetTerrainSurface26016
+  - CMU3DPlanetTerrainSurface26017
+  - CMU3DPlanetTerrainSurface26018
+  - CMU3DPlanetTerrainSurface26019
+  - CMU3DPlanetTerrainSurface26020
+  - CMU3DPlanetTerrainSurface26021
+  - CMU3DPlanetTerrainSurface26022
+  - CMU3DPlanetTerrainSurface26023
+  - CMU3DPlanetTerrainSurface26024
+  - CMU3DPlanetTerrainSurface26025
+  - CMU3DPlanetTerrainSurface26026
+  - CMU3DPlanetTerrainSurface26027
+  - CMU3DPlanetTerrainSurface26028
+  - CMU3DPlanetTerrainSurface26029
+  - CMU3DPlanetTerrainSurface26029
+  - CMU3DPlanetTerrainSurface26028
+  parts:
+  - label: SE crown
+    min: 0, -0.5, 2.332
+    max: 0.5, 0.3125, 2.35
+    color: '#FFFFFF'
+    surface: CMU3DPlanetTerrainSurface26000
+    surfaceAxis: XY
+  - label: NE crown
+    min: 0, 0.3125, 2.332
+    max: 0.5, 0.5, 2.35
+    color: '#FFFFFF'
+    surface: CMU3DPlanetTerrainSurface26002
+    surfaceAxis: XY
+  - label: NW crown
+    min: -0.5, 0.3125, 2.332
+    max: 0, 0.5, 2.35
+    color: '#FFFFFF'
+    surface: CMU3DPlanetTerrainSurface26001
+    surfaceAxis: XY
+  - label: SW crown
+    min: -0.5, -0.5, 2.332
+    max: 0, 0.3125, 2.35
+    color: '#FFFFFF'
+    surface: CMU3DPlanetTerrainSurface26003
+    surfaceAxis: XY
+  - label: solid geological backing
+    min: -0.494, -0.494, 0
+    max: 0.494, 0.494, 2.332
+    color: '#171717'
+  - label: south rock face
+    min: -0.494, -0.5, 0
+    max: 0.494, -0.494, 2.332
+    color: '#FFFFFF'
+    surface: CMU3DPlanetTerrainSurface26030
+    surfaceAxis: XZ
+  - label: north rock face
+    min: -0.494, 0.494, 0
+    max: 0.494, 0.5, 2.332
+    color: '#FFFFFF'
+    surface: CMU3DPlanetTerrainSurface26030
+    surfaceAxis: XZ
+  - label: west outcrop face
+    min: -0.5, -0.5, 0
+    max: -0.494, 0.5, 2.332
+    color: '#FFFFFF'
+    surface: CMU3DPlanetTerrainSurface26030
+    surfaceAxis: YZ
+  - label: east outcrop face
+    min: 0.494, -0.5, 0
+    max: 0.5, 0.5, 2.332
+    color: '#FFFFFF'
+    surface: CMU3DPlanetTerrainSurface26030
+    surfaceAxis: YZ
+  description: Connected basalt crown above a solid volcanic rock wall.

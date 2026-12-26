@@ -24024,5 +24024,235 @@ Entries:
   id: 1383
   time: '2026-12-24T04:16:46.0000000+00:00'
   url: https://github.com/cmss13-devs/ColonialMarines14/pull/2818
+- author: ararajdadasdasda
+  changes:
+  - message: back whitelists for weapon specs, at worse they'll be reusing weapon
+      spec gear from the dead or gibbed bodies. (was already intended for them)
+    type: Add
+  - message: boots slot, purely cosmetic because they looked like shit without boots.
+    type: Add
+  - message: buffed HP back to its approved levels, 185.
+    type: Tweak
+  - message: added end 2, melee weapons 1, in return for -1 firearm skill
+    type: Tweak
+  - message: buffed blunt damage of their fists.
+    type: Tweak
+  - message: reduced HUMANOID drone slowdown for melee combat module
+    type: Tweak
+  - message: melee combat module, high endurance/cqc and high melee weapons in return
+      for having 0 firearms skill.
+    type: Add
+  - message: add another slot for drone operator for govfor!
+    type: Tweak
+  id: 1384
+  time: '2026-12-24T21:11:22.0000000+00:00'
+  url: https://github.com/cmss13-devs/ColonialMarines14/pull/2804
+- author: humumy
+  changes:
+  - message: Fixed Queen ovipositor and Pathogen Overmind being able to expand or
+      plant weeds onto and through walls, windows, closed airlocks, and barricades.
+    type: Fix
+  id: 1385
+  time: '2026-12-25T00:38:39.0000000+00:00'
+  url: https://github.com/cmss13-devs/ColonialMarines14/pull/2881
+- author: humumy
+  changes:
+  - message: Fixed Acid Runner windup and explosion sounds not being audible across
+      Z-levels.
+    type: Fix
+  id: 1386
+  time: '2026-12-25T00:38:52.0000000+00:00'
+  url: https://github.com/cmss13-devs/ColonialMarines14/pull/2882
+- author: humumy
+  changes:
+  - message: Fixed Pathogen Poppers, spore traps, spore clouds, and spore casters
+      being able to infect hive-allied humans.
+    type: Fix
+  id: 1387
+  time: '2026-12-25T00:39:11.0000000+00:00'
+  url: https://github.com/cmss13-devs/ColonialMarines14/pull/2883
+- author: sunsetxyz
+  changes:
+  - message: The flash police tool no longer stuns in a single hit, it's slowdown
+      is also removed but the vision loss remains. To stun someone it requires two
+      hits, minimum. It's charges have been increased from 2 -> 3.
+    type: Tweak
+  id: 1388
+  time: '2026-12-25T00:39:23.0000000+00:00'
+  url: https://github.com/cmss13-devs/ColonialMarines14/pull/2886
+- author: TheHellFireo
+  changes:
+  - message: Marines and xenos now collapse immediately at crit unless another effect
+      such as Warding grants extra time.
+    type: Tweak
+  - message: While critical or dead, use `permadie confirm` in the console to immediately
+      rot your body and permanently prevent revival. Available to all characters in
+      every round.
+    type: Add
+  id: 1389
+  time: '2026-12-25T16:49:22.0000000+00:00'
+  url: https://github.com/cmss13-devs/ColonialMarines14/pull/2891
+- author: TheHellFireo
+  changes:
+  - message: Gun Game keeps you in an observer view if every spawn is full and puts
+      you into the fight as soon as a spot opens.
+    type: Fix
+  - message: Soundtrack stays below the Gun Game radar when the game view is resized.
+    type: Fix
+  - message: OOC stays available during Gun Game.
+    type: Tweak
+  - message: Gun Game adds 26 guns and picks four random xenos per ladder, including
+      a random finale. Ravagers and their strains no longer appear.
+    type: Tweak
+  id: 1390
+  time: '2026-12-25T21:10:40.0000000+00:00'
+  url: https://github.com/cmss13-devs/ColonialMarines14/pull/2892
+- author: ararajdadasdasda
+  changes:
+  - message: Reduced BLU-176 'Overpressure' travel time from 5 to 3.
+    type: Tweak
+  - message: Reduced GBU-89B 'Postman' travel time from 12 to 9.
+    type: Tweak
+  - message: Reduced GBU-89C/N 'Burning Postman' travel time from 11 to 8.
+    type: Tweak
+  - message: Reduced CBU-250 'Dinner Spread' travel time from 6 to 4.
+    type: Tweak
+  - message: Reduced AIM-224A 'Double Widow' travel time from 3 to 2.
+    type: Tweak
+  - message: Reduced AIM-207 'Cutlass' travel time from 6 to 4.
+    type: Tweak
+  - message: Reduced CBU-607 'Skeet Shooter' travel time from 4 to 2.
+    type: Tweak
+  - message: Removed z-level penetration from affected CAS munitions.
+    type: Tweak
+  - message: Reduced GBU-89B JDAM (HE) travel time from 12 to 8.
+    type: Tweak
+  - message: Reduced GBU-89C/N JDAM-I (Incendiary) travel time from 11 to 7.
+    type: Tweak
+  - message: Reduced GBU-89D/AP JDAM-AP travel time from 12 to 8.
+    type: Tweak
+  - message: Reduced GBU-89E/CL JDAM-CLUSTER travel time from 10 to 6.
+    type: Tweak
+  - message: Reduced GBU-89F/N JDAM-NAPALM travel time from 11 to 10.
+    type: Tweak
+  - message: Removed z-level penetration from affected JDAM munitions.
+    type: Tweak
+  - message: Increased the HJRA-12 rocket launcher's maximum fixed range from 6 to
+      7.
+    type: Tweak
+  - message: Increased the M5-ATL rocket launcher's maximum fixed range from 6 to
+      7.
+    type: Tweak
+  - message: Increased select M5-ATL rocket projectiles' maximum fixed range from
+      5 to 6.
+    type: Tweak
+  - message: Reduced the M5A1 SLAW folding delay from 4 to 3 seconds.
+    type: Tweak
+  - message: Increased the MK481 shotgun's base fire rate from 0.455 to 0.65.
+    type: Tweak
+  id: 1391
+  time: '2026-12-26T08:03:45.0000000+00:00'
+  url: https://github.com/cmss13-devs/ColonialMarines14/pull/2893
+- author: ararajdadasdasda
+  changes:
+  - message: back CIU AP mags to the req and reg vendor
+    type: Add
+  id: 1392
+  time: '2026-12-26T08:03:55.0000000+00:00'
+  url: https://github.com/cmss13-devs/ColonialMarines14/pull/2878
+- author: Vencallium
+  changes:
+  - message: 'Reverts all changes made in #2818.'
+    type: Tweak
+  id: 1393
+  time: '2026-12-26T08:57:40.0000000+00:00'
+  url: https://github.com/cmss13-devs/ColonialMarines14/pull/2895
+- author: Vencallium
+  changes:
+  - message: Xeno King xeno armor reduced from 50 to 45, and explosion armor from
+      100 to 70.
+    type: Tweak
+  - message: Xeno King walk speed reduced from 2.4 to 1.66, and sprint speed from
+      4 to 3.
+    type: Tweak
+  - message: Xeno King claws no longer specify 100 armor piercing.
+    type: Tweak
+  - message: Xeno King melee damage changed from 20 Blunt, 20 Slash, and 20 Piercing
+      to 50 Brute.
+    type: Tweak
+  - message: Xeno King tail stab damage changed from 25 Blunt, 25 Slash, and 25 Piercing
+      to 66 Brute.
+    type: Tweak
+  - message: Xeno King stomp damage changed from 6.66 Blunt, 6.67 Slash, and 6.67
+      Piercing to 20 Brute.
+    type: Tweak
+  - message: Xeno King Rend damage changed from 8.33 Blunt, 8.33 Slash, and 8.34 Piercing
+      to 25 Brute.
+    type: Tweak
+  - message: Xeno King Destroy damage against mobs and structures changed from 1000
+      Blunt to 500 Blunt and 500 Heat.
+    type: Tweak
+  id: 1394
+  time: '2026-12-26T10:09:54.0000000+00:00'
+  url: https://github.com/cmss13-devs/ColonialMarines14/pull/2896
+- author: HotdogMan52
+  changes:
+  - message: Added rowboats that you can make by holding 50 wood planks and a hammer
+      and right-clicking yourself with craft menu
+    type: Add
+  - message: Added dynamite fishing. Blow fish outta the Shepherd's Pride River with
+      grenades. (Throw it into the z-level deep water)
+    type: Add
+  - message: Made pipebomb casings despawn once they blow up.
+    type: Tweak
+  id: 1395
+  time: '2026-12-26T11:49:48.0000000+00:00'
+  url: https://github.com/cmss13-devs/ColonialMarines14/pull/2894
+- author: TheHellFireo
+  changes:
+  - message: Fixed a crash when joining CM14 through the stock Wizden launcher.
+    type: Fix
+  id: 1396
+  time: '2026-12-26T12:23:31.0000000+00:00'
+  url: https://github.com/cmss13-devs/ColonialMarines14/pull/2897
+- author: TheHellFireo
+  changes:
+  - message: Human Ai is smarter
+    type: Tweak
+  id: 1397
+  time: '2026-12-26T14:08:30.0000000+00:00'
+  url: https://github.com/cmss13-devs/ColonialMarines14/pull/2899
+- author: TheHellFireo
+  changes:
+  - message: Deploy mixed xeno AI packs, inspect their decisions and order them to
+      move, attack, guard or grow resin fortifications.
+    type: Admin
+  id: 1398
+  time: '2026-12-26T17:09:32.0000000+00:00'
+  url: https://github.com/cmss13-devs/ColonialMarines14/pull/2901
+- author: TheHellFireo
+  changes:
+  - message: Deploy mixed xeno AI packs, inspect their decisions and order them to
+      move, attack, guard or grow resin fortifications.
+    type: Admin
+  - message: Human infantry can move while firing and use weapon-specific engagement
+      ranges.
+    type: Tweak
+  id: 1399
+  time: '2026-12-26T17:09:33.0000000+00:00'
+  url: https://github.com/cmss13-devs/ColonialMarines14/pull/2902
+- author: TheHellFireo
+  changes:
+  - message: Expanded the 3D models for colonies, ships, vehicles and interiors.
+    type: Add
+  - message: First person now resumes after temporary loss of control and follows
+      map changes.
+    type: Fix
+  - message: Adjusted selected stair and platform elevations on Bosenmori, Charon,
+      Shepherds Pride and Varadero.
+    type: Map
+  id: 1400
+  time: '2026-12-26T17:39:56.0000000+00:00'
+  url: https://github.com/cmss13-devs/ColonialMarines14/pull/2900
 Name: CMU
 Order: -1

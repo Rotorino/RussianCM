@@ -1,0 +1,162 @@
+- type: cmu3DModel
+  id: CMU3DShipLockerCMDCabinet
+  label: Command tablet wall cabinet
+  status: draft
+  referencePrototype: CMLockerCMDCabinet
+  sourcePrototypes:
+  - CMLockerCMDCabinet
+  - CMLockerCMDCabinetFilled
+  referenceRsi: _RMC14/Structures/Wallmounts/cmdcabinet.rsi
+  referenceState: locked
+  sourceDirections: 1
+  sourceSpriteOffset: 0,0
+  parts: &id001
+  - &id002
+    label: Crown
+    min: -0.28125, -0.64, 2.0575
+    max: 0.28125, -0.478, 2.1825
+    color: '#FFFFFF'
+    surface: CMU3DShipCommandCaseArtadf820d82092d51bd10e
+    surfaceAxis: XZ
+  - &id003
+    label: Port jamb
+    min: -0.28125, -0.64, 1.6825
+    max: -0.1875, -0.478, 2.0575
+    color: '#FFFFFF'
+    surface: CMU3DShipCommandCaseArt8ba971a16bbd3ce13642
+    surfaceAxis: XZ
+  - &id004
+    label: Starboard jamb
+    min: 0.1875, -0.64, 1.6825
+    max: 0.28125, -0.478, 2.0575
+    color: '#FFFFFF'
+    surface: CMU3DShipCommandCaseArtbadab7a4aeda3cc784dd
+    surfaceAxis: XZ
+  - &id005
+    label: Sill
+    min: -0.28125, -0.64, 1.62
+    max: 0.28125, -0.478, 1.6825
+    color: '#FFFFFF'
+    surface: CMU3DShipCommandCaseArtd6e70019888010dff80a
+    surfaceAxis: XZ
+  - &id006
+    label: Shelf
+    min: -0.1875, -0.636, 1.87
+    max: 0.1875, -0.478, 1.9325
+    color: '#FFFFFF'
+    surface: CMU3DShipCommandCaseArt61f90a5bb740e17d1c89
+    surfaceAxis: XZ
+  - &id007
+    label: Lower shelf
+    min: -0.1875, -0.636, 1.6825
+    max: 0.1875, -0.478, 1.745
+    color: '#FFFFFF'
+    surface: CMU3DShipCommandCaseArt61f90a5bb740e17d1c89
+    surfaceAxis: XZ
+  - &id008
+    label: Upper recess
+    min: -0.1875, -0.516, 1.9325
+    max: 0.1875, -0.478, 2.0575
+    color: '#FFFFFF'
+    surface: CMU3DShipCommandCaseArt94d15e90c71af174e738
+    surfaceAxis: XZ
+  - &id009
+    label: Lower recess
+    min: -0.1875, -0.516, 1.745
+    max: 0.1875, -0.478, 1.87
+    color: '#FFFFFF'
+    surface: CMU3DShipCommandCaseArt8b1288383a88236b902e
+    surfaceAxis: XZ
+  - label: Door
+    min: -0.28125, -0.665, 1.62
+    max: 0.28125, -0.64, 2.08875
+    color: '#FFFFFF'
+    surface: CMU3DShipCommandCaseArt35c149c613eca22ed14f
+    surfaceAxis: XZ
+  spriteStates:
+    locked:
+      delays:
+      - 1
+      frames:
+      - parts: *id001
+    unlocked:
+      delays:
+      - 1
+      frames:
+      - parts:
+        - *id002
+        - *id003
+        - *id004
+        - *id005
+        - *id006
+        - *id007
+        - *id008
+        - *id009
+        - label: Door
+          min: -0.28125, -0.665, 1.62
+          max: 0.28125, -0.64, 2.08875
+          color: '#FFFFFF'
+          surface: CMU3DShipCommandCaseArt6abc7a06a3d372e4f328
+          surfaceAxis: XZ
+    open:
+      delays:
+      - 1
+      frames:
+      - parts:
+        - *id002
+        - *id003
+        - *id004
+        - *id005
+        - *id006
+        - *id007
+        - *id008
+        - *id009
+        - label: Open door
+          min: -0.65, -0.923193, 1.62
+          max: -0.0875, -0.899193, 2.08875
+          color: '#FFFFFF'
+          surface: CMU3DShipCommandCaseArtc66dc68129583f5b2820
+          surfaceAxis: XZ
+          yaw: 72
+  description: Wall cabinet with source lock indicator, two recessed shelves and a left hinge. Inferred .187 tile
+    depth to the .478 wall face, 1.62 sill and 72 degree leaf above the bookcase. Contents remain occluded as saved.
+- type: cmu3DSurface
+  id: CMU3DShipCommandCaseArtadf820d82092d51bd10e
+  atlasIndex: 24376
+  texture: /Textures/CMU14/ThreeD/ShipCommandCase/CMU3DShipCommandCaseArtadf820d82092d51bd10e.png
+- type: cmu3DSurface
+  id: CMU3DShipCommandCaseArt8ba971a16bbd3ce13642
+  atlasIndex: 24377
+  texture: /Textures/CMU14/ThreeD/ShipCommandCase/CMU3DShipCommandCaseArt8ba971a16bbd3ce13642.png
+- type: cmu3DSurface
+  id: CMU3DShipCommandCaseArtbadab7a4aeda3cc784dd
+  atlasIndex: 24378
+  texture: /Textures/CMU14/ThreeD/ShipCommandCase/CMU3DShipCommandCaseArtbadab7a4aeda3cc784dd.png
+- type: cmu3DSurface
+  id: CMU3DShipCommandCaseArtd6e70019888010dff80a
+  atlasIndex: 24379
+  texture: /Textures/CMU14/ThreeD/ShipCommandCase/CMU3DShipCommandCaseArtd6e70019888010dff80a.png
+- type: cmu3DSurface
+  id: CMU3DShipCommandCaseArt61f90a5bb740e17d1c89
+  atlasIndex: 24380
+  texture: /Textures/CMU14/ThreeD/ShipCommandCase/CMU3DShipCommandCaseArt61f90a5bb740e17d1c89.png
+- type: cmu3DSurface
+  id: CMU3DShipCommandCaseArt94d15e90c71af174e738
+  atlasIndex: 24381
+  texture: /Textures/CMU14/ThreeD/ShipCommandCase/CMU3DShipCommandCaseArt94d15e90c71af174e738.png
+- type: cmu3DSurface
+  id: CMU3DShipCommandCaseArt8b1288383a88236b902e
+  atlasIndex: 24382
+  texture: /Textures/CMU14/ThreeD/ShipCommandCase/CMU3DShipCommandCaseArt8b1288383a88236b902e.png
+- type: cmu3DSurface
+  id: CMU3DShipCommandCaseArt35c149c613eca22ed14f
+  atlasIndex: 24383
+  texture: /Textures/CMU14/ThreeD/ShipCommandCase/CMU3DShipCommandCaseArt35c149c613eca22ed14f.png
+- type: cmu3DSurface
+  id: CMU3DShipCommandCaseArt6abc7a06a3d372e4f328
+  atlasIndex: 24384
+  texture: /Textures/CMU14/ThreeD/ShipCommandCase/CMU3DShipCommandCaseArt6abc7a06a3d372e4f328.png
+- type: cmu3DSurface
+  id: CMU3DShipCommandCaseArtc66dc68129583f5b2820
+  atlasIndex: 24385
+  texture: /Textures/CMU14/ThreeD/ShipCommandCase/CMU3DShipCommandCaseArtc66dc68129583f5b2820.png

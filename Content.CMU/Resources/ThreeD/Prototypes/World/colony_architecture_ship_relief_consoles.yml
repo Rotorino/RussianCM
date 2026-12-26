@@ -1,0 +1,254 @@
+- type: cmu3DModel
+  id: CMU3DShipReliefCLF
+  label: CLF transport console
+  status: draft
+  referencePrototype: CMComputerDropshipNavigationERTCLFThirdParty
+  sourcePrototypes:
+  - CMComputerDropshipNavigationERTCLFThirdParty
+  referenceRsi: _RMC14/Structures/Dropships/clf.rsi
+  referenceState: '93'
+  sourceDirections: 1
+  sourceSpriteOffset: 0,0
+  useEntityRotation: true
+  sourceSpriteRotates: true
+  parts: &id001
+  - label: pedestal
+    min: -0.45, -0.25, 0
+    max: 0.45, 0.32, 0.5325
+    color: '#41362F'
+  - label: housing
+    min: -0.5, -0.33, 0.5325
+    max: 0.5, 0.33, 0.72
+    color: '#8A7E76'
+  - label: instrument
+    min: -0.5, 0.158, 0.72
+    max: 0.5, 0.34, 1.1575
+    color: '#FFFFFF'
+    surface: CMU3DShipReliefArtd10bc1e2773cf4f9c163
+    surfaceAxis: XZ
+  - label: keys
+    min: -0.5, -0.34, 0.72
+    max: 0.5, 0.158, 0.728
+    color: '#FFFFFF'
+    surface: CMU3DShipReliefArt25272f032ef700d41f6b
+    surfaceAxis: XY
+  - label: grille
+    min: -0.5, -0.352, 0.5325
+    max: 0.5, -0.33, 0.72
+    color: '#FFFFFF'
+    surface: CMU3DShipReliefArtb055327fa6941a5db1b9
+    surfaceAxis: XZ
+  spriteStates:
+    '93':
+      frames:
+      - parts: *id001
+      delays:
+      - 1
+  description: Saved navigation bay. Inferred console height .72 below the instrument face. Original screen timing.
+- type: cmu3DModel
+  id: CMU3DShipReliefTSE
+  label: TSE transport console
+  status: draft
+  referencePrototype: CMComputerDropshipNavigationERTTSEThirdParty
+  sourcePrototypes:
+  - CMComputerDropshipNavigationERTTSEThirdParty
+  referenceRsi: _RMC14/Structures/hybrisa_computer_props.rsi
+  referenceState: blacksensor_comp2
+  sourceDirections: 1
+  sourceSpriteOffset: 0,0
+  useEntityRotation: true
+  sourceSpriteRotates: true
+  parts: &id002
+  - label: pedestal
+    min: -0.45, -0.25, 0
+    max: 0.45, 0.32, 0.5325
+    color: '#41362F'
+  - label: housing
+    min: -0.5, -0.33, 0.5325
+    max: 0.5, 0.33, 0.72
+    color: '#8A7E76'
+  - label: instrument
+    min: -0.5, 0.158, 0.72
+    max: 0.5, 0.34, 1.1575
+    color: '#FFFFFF'
+    surface: CMU3DShipReliefArta2349244a0e17359066f
+    surfaceAxis: XZ
+  - label: keys
+    min: -0.5, -0.34, 0.72
+    max: 0.5, 0.158, 0.728
+    color: '#FFFFFF'
+    surface: CMU3DShipReliefArt9c6774dca5a97846bee5
+    surfaceAxis: XY
+  - label: grille
+    min: -0.5, -0.352, 0.5325
+    max: 0.5, -0.33, 0.72
+    color: '#FFFFFF'
+    surface: CMU3DShipReliefArt6c9ea2f4a7dcded86f87
+    surfaceAxis: XZ
+  spriteStates:
+    blacksensor_comp2:
+      frames:
+      - parts: *id002
+      - parts:
+        - label: pedestal
+          min: -0.45, -0.25, 0
+          max: 0.45, 0.32, 0.5325
+          color: '#41362F'
+        - label: housing
+          min: -0.5, -0.33, 0.5325
+          max: 0.5, 0.33, 0.72
+          color: '#8A7E76'
+        - label: instrument
+          min: -0.5, 0.158, 0.72
+          max: 0.5, 0.34, 1.1575
+          color: '#FFFFFF'
+          surface: CMU3DShipReliefArtb0459cbada5af08af0c7
+          surfaceAxis: XZ
+        - label: keys
+          min: -0.5, -0.34, 0.72
+          max: 0.5, 0.158, 0.728
+          color: '#FFFFFF'
+          surface: CMU3DShipReliefArtb98b8c5c141bb9008b8f
+          surfaceAxis: XY
+        - label: grille
+          min: -0.5, -0.352, 0.5325
+          max: 0.5, -0.33, 0.72
+          color: '#FFFFFF'
+          surface: CMU3DShipReliefArt6c9ea2f4a7dcded86f87
+          surfaceAxis: XZ
+      - parts:
+        - label: pedestal
+          min: -0.45, -0.25, 0
+          max: 0.45, 0.32, 0.5325
+          color: '#41362F'
+        - label: housing
+          min: -0.5, -0.33, 0.5325
+          max: 0.5, 0.33, 0.72
+          color: '#8A7E76'
+        - label: instrument
+          min: -0.5, 0.158, 0.72
+          max: 0.5, 0.34, 1.1575
+          color: '#FFFFFF'
+          surface: CMU3DShipReliefArt024204b9c2bb8e6a8681
+          surfaceAxis: XZ
+        - label: keys
+          min: -0.5, -0.34, 0.72
+          max: 0.5, 0.158, 0.728
+          color: '#FFFFFF'
+          surface: CMU3DShipReliefArtf2633534588eecf5977b
+          surfaceAxis: XY
+        - label: grille
+          min: -0.5, -0.352, 0.5325
+          max: 0.5, -0.33, 0.72
+          color: '#FFFFFF'
+          surface: CMU3DShipReliefArt6c9ea2f4a7dcded86f87
+          surfaceAxis: XZ
+      - parts:
+        - label: pedestal
+          min: -0.45, -0.25, 0
+          max: 0.45, 0.32, 0.5325
+          color: '#41362F'
+        - label: housing
+          min: -0.5, -0.33, 0.5325
+          max: 0.5, 0.33, 0.72
+          color: '#8A7E76'
+        - label: instrument
+          min: -0.5, 0.158, 0.72
+          max: 0.5, 0.34, 1.1575
+          color: '#FFFFFF'
+          surface: CMU3DShipReliefArte16e280850bb29cb6d34
+          surfaceAxis: XZ
+        - label: keys
+          min: -0.5, -0.34, 0.72
+          max: 0.5, 0.158, 0.728
+          color: '#FFFFFF'
+          surface: CMU3DShipReliefArtf2633534588eecf5977b
+          surfaceAxis: XY
+        - label: grille
+          min: -0.5, -0.352, 0.5325
+          max: 0.5, -0.33, 0.72
+          color: '#FFFFFF'
+          surface: CMU3DShipReliefArt6c9ea2f4a7dcded86f87
+          surfaceAxis: XZ
+      - parts:
+        - label: pedestal
+          min: -0.45, -0.25, 0
+          max: 0.45, 0.32, 0.5325
+          color: '#41362F'
+        - label: housing
+          min: -0.5, -0.33, 0.5325
+          max: 0.5, 0.33, 0.72
+          color: '#8A7E76'
+        - label: instrument
+          min: -0.5, 0.158, 0.72
+          max: 0.5, 0.34, 1.1575
+          color: '#FFFFFF'
+          surface: CMU3DShipReliefArtfbb1c92ca3142f8d4945
+          surfaceAxis: XZ
+        - label: keys
+          min: -0.5, -0.34, 0.72
+          max: 0.5, 0.158, 0.728
+          color: '#FFFFFF'
+          surface: CMU3DShipReliefArtf2633534588eecf5977b
+          surfaceAxis: XY
+        - label: grille
+          min: -0.5, -0.352, 0.5325
+          max: 0.5, -0.33, 0.72
+          color: '#FFFFFF'
+          surface: CMU3DShipReliefArt6c9ea2f4a7dcded86f87
+          surfaceAxis: XZ
+      delays:
+      - 1
+      - 0.4
+      - 0.3
+      - 0.3
+      - 0.3
+  description: Saved navigation bay. Inferred console height .72 below the instrument face. Original screen timing.
+- type: cmu3DSurface
+  id: CMU3DShipReliefArtd10bc1e2773cf4f9c163
+  atlasIndex: 24264
+  texture: /Textures/CMU14/ThreeD/ReliefConsoleBays/CMU3DShipReliefArtd10bc1e2773cf4f9c163.png
+- type: cmu3DSurface
+  id: CMU3DShipReliefArt25272f032ef700d41f6b
+  atlasIndex: 24265
+  texture: /Textures/CMU14/ThreeD/ReliefConsoleBays/CMU3DShipReliefArt25272f032ef700d41f6b.png
+- type: cmu3DSurface
+  id: CMU3DShipReliefArtb055327fa6941a5db1b9
+  atlasIndex: 24266
+  texture: /Textures/CMU14/ThreeD/ReliefConsoleBays/CMU3DShipReliefArtb055327fa6941a5db1b9.png
+- type: cmu3DSurface
+  id: CMU3DShipReliefArta2349244a0e17359066f
+  atlasIndex: 24267
+  texture: /Textures/CMU14/ThreeD/ReliefConsoleBays/CMU3DShipReliefArta2349244a0e17359066f.png
+- type: cmu3DSurface
+  id: CMU3DShipReliefArt9c6774dca5a97846bee5
+  atlasIndex: 24268
+  texture: /Textures/CMU14/ThreeD/ReliefConsoleBays/CMU3DShipReliefArt9c6774dca5a97846bee5.png
+- type: cmu3DSurface
+  id: CMU3DShipReliefArt6c9ea2f4a7dcded86f87
+  atlasIndex: 24269
+  texture: /Textures/CMU14/ThreeD/ReliefConsoleBays/CMU3DShipReliefArt6c9ea2f4a7dcded86f87.png
+- type: cmu3DSurface
+  id: CMU3DShipReliefArtb0459cbada5af08af0c7
+  atlasIndex: 24270
+  texture: /Textures/CMU14/ThreeD/ReliefConsoleBays/CMU3DShipReliefArtb0459cbada5af08af0c7.png
+- type: cmu3DSurface
+  id: CMU3DShipReliefArtb98b8c5c141bb9008b8f
+  atlasIndex: 24271
+  texture: /Textures/CMU14/ThreeD/ReliefConsoleBays/CMU3DShipReliefArtb98b8c5c141bb9008b8f.png
+- type: cmu3DSurface
+  id: CMU3DShipReliefArt024204b9c2bb8e6a8681
+  atlasIndex: 24272
+  texture: /Textures/CMU14/ThreeD/ReliefConsoleBays/CMU3DShipReliefArt024204b9c2bb8e6a8681.png
+- type: cmu3DSurface
+  id: CMU3DShipReliefArtf2633534588eecf5977b
+  atlasIndex: 24273
+  texture: /Textures/CMU14/ThreeD/ReliefConsoleBays/CMU3DShipReliefArtf2633534588eecf5977b.png
+- type: cmu3DSurface
+  id: CMU3DShipReliefArte16e280850bb29cb6d34
+  atlasIndex: 24274
+  texture: /Textures/CMU14/ThreeD/ReliefConsoleBays/CMU3DShipReliefArte16e280850bb29cb6d34.png
+- type: cmu3DSurface
+  id: CMU3DShipReliefArtfbb1c92ca3142f8d4945
+  atlasIndex: 24275
+  texture: /Textures/CMU14/ThreeD/ReliefConsoleBays/CMU3DShipReliefArtfbb1c92ca3142f8d4945.png

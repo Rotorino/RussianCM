@@ -1,0 +1,851 @@
+- type: cmu3DModel
+  id: CMU3DPlanetRMCStreamerOrangeSouth
+  label: orange streamer
+  status: draft
+  sourcePrototypes:
+  - RMCStreamerOrange
+  referencePrototype: RMCStreamerOrange
+  referenceRsi: _RMC14/Structures/Furniture/bobda_streamers.rsi
+  referenceState: streamer
+  sourceDirections: 4
+  sourceSpriteRotates: true
+  sourceSpriteOffset: 0,0
+  groundOffset: 0,0
+  parts:
+  - label: Tie cord
+    min: -0.5, -0.5, 0.9365
+    max: 0.5, -0.46875, 0.9375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetStreamerSurface35900
+    surfaceAxis: XY
+  - label: Hanging pennants
+    min: -0.5, -0.5, 0.78125
+    max: 0.5, -0.499, 0.9375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetStreamerSurface35901
+    surfaceAxis: XZ
+  spriteStates:
+    streamer:
+      frames:
+      - parts:
+        - label: Tie cord
+          min: -0.5, -0.5, 0.9365
+          max: 0.5, -0.46875, 0.9375
+          color: '#FFFFFF'
+          surface: CMU3DPlanetStreamerSurface35900
+          surfaceAxis: XY
+        - label: Hanging pennants
+          min: -0.5, -0.5, 0.78125
+          max: 0.5, -0.499, 0.9375
+          color: '#FFFFFF'
+          surface: CMU3DPlanetStreamerSurface35901
+          surfaceAxis: XZ
+      delays:
+      - 1.0
+  referenceDirection: 0
+  directionalModels:
+  - CMU3DPlanetRMCStreamerOrangeSouth
+  - CMU3DPlanetRMCStreamerOrangeNorth
+  - CMU3DPlanetRMCStreamerOrangeEast
+  - CMU3DPlanetRMCStreamerOrangeWest
+  yawOffset: 0
+- type: cmu3DModel
+  id: CMU3DPlanetRMCStreamerOrangeNorth
+  label: orange streamer
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: RMCStreamerOrange
+  referenceRsi: _RMC14/Structures/Furniture/bobda_streamers.rsi
+  referenceState: streamer
+  sourceDirections: 4
+  sourceSpriteRotates: true
+  sourceSpriteOffset: 0,0
+  groundOffset: 0,0
+  parts:
+  - label: Tie cord
+    min: -0.5, -0.5, 0.9365
+    max: 0.5, -0.46875, 0.9375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetStreamerSurface35902
+    surfaceAxis: XY
+  - label: Hanging pennants
+    min: -0.5, -0.5, 0.78125
+    max: 0.5, -0.499, 0.9375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetStreamerSurface35903
+    surfaceAxis: XZ
+  spriteStates:
+    streamer:
+      frames:
+      - parts:
+        - label: Tie cord
+          min: -0.5, -0.5, 0.9365
+          max: 0.5, -0.46875, 0.9375
+          color: '#FFFFFF'
+          surface: CMU3DPlanetStreamerSurface35902
+          surfaceAxis: XY
+        - label: Hanging pennants
+          min: -0.5, -0.5, 0.78125
+          max: 0.5, -0.499, 0.9375
+          color: '#FFFFFF'
+          surface: CMU3DPlanetStreamerSurface35903
+          surfaceAxis: XZ
+      delays:
+      - 1.0
+  referenceDirection: 1
+  directionalModels:
+  - CMU3DPlanetRMCStreamerOrangeSouth
+  - CMU3DPlanetRMCStreamerOrangeNorth
+  - CMU3DPlanetRMCStreamerOrangeEast
+  - CMU3DPlanetRMCStreamerOrangeWest
+  yawOffset: -180
+- type: cmu3DModel
+  id: CMU3DPlanetRMCStreamerOrangeEast
+  label: orange streamer
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: RMCStreamerOrange
+  referenceRsi: _RMC14/Structures/Furniture/bobda_streamers.rsi
+  referenceState: streamer
+  sourceDirections: 4
+  sourceSpriteRotates: true
+  sourceSpriteOffset: 0,0
+  groundOffset: 0,0
+  parts:
+  - label: Tie cord
+    min: 0.4375, -1.5, 0.999
+    max: 0.46875, -0.5, 1
+    color: '#FFFFFF'
+    surface: CMU3DPlanetStreamerSurface35904
+    surfaceAxis: XY
+  - label: Pennants along cord
+    min: 0.4425, -1.40625, 0.90625
+    max: 0.4435, -0.5, 1
+    color: '#FFFFFF'
+    surface: CMU3DPlanetStreamerSurface35905
+    surfaceAxis: YZ
+  spriteStates:
+    streamer:
+      frames:
+      - parts:
+        - label: Tie cord
+          min: 0.4375, -1.5, 0.999
+          max: 0.46875, -0.5, 1
+          color: '#FFFFFF'
+          surface: CMU3DPlanetStreamerSurface35904
+          surfaceAxis: XY
+        - label: Pennants along cord
+          min: 0.4425, -1.40625, 0.90625
+          max: 0.4435, -0.5, 1
+          color: '#FFFFFF'
+          surface: CMU3DPlanetStreamerSurface35905
+          surfaceAxis: YZ
+      delays:
+      - 1.0
+  referenceDirection: 2
+  directionalModels:
+  - CMU3DPlanetRMCStreamerOrangeSouth
+  - CMU3DPlanetRMCStreamerOrangeNorth
+  - CMU3DPlanetRMCStreamerOrangeEast
+  - CMU3DPlanetRMCStreamerOrangeWest
+  yawOffset: -90
+- type: cmu3DModel
+  id: CMU3DPlanetRMCStreamerOrangeWest
+  label: orange streamer
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: RMCStreamerOrange
+  referenceRsi: _RMC14/Structures/Furniture/bobda_streamers.rsi
+  referenceState: streamer
+  sourceDirections: 4
+  sourceSpriteRotates: true
+  sourceSpriteOffset: 0,0
+  groundOffset: 0,0
+  parts:
+  - label: Tie cord
+    min: -0.46875, -1.5, 0.999
+    max: -0.4375, -0.5, 1
+    color: '#FFFFFF'
+    surface: CMU3DPlanetStreamerSurface35904
+    surfaceAxis: XY
+  - label: Pennants along cord
+    min: -0.46375, -1.40625, 0.90625
+    max: -0.46275, -0.5, 1
+    color: '#FFFFFF'
+    surface: CMU3DPlanetStreamerSurface35905
+    surfaceAxis: YZ
+  spriteStates:
+    streamer:
+      frames:
+      - parts:
+        - label: Tie cord
+          min: -0.46875, -1.5, 0.999
+          max: -0.4375, -0.5, 1
+          color: '#FFFFFF'
+          surface: CMU3DPlanetStreamerSurface35904
+          surfaceAxis: XY
+        - label: Pennants along cord
+          min: -0.46375, -1.40625, 0.90625
+          max: -0.46275, -0.5, 1
+          color: '#FFFFFF'
+          surface: CMU3DPlanetStreamerSurface35905
+          surfaceAxis: YZ
+      delays:
+      - 1.0
+  referenceDirection: 3
+  directionalModels:
+  - CMU3DPlanetRMCStreamerOrangeSouth
+  - CMU3DPlanetRMCStreamerOrangeNorth
+  - CMU3DPlanetRMCStreamerOrangeEast
+  - CMU3DPlanetRMCStreamerOrangeWest
+  yawOffset: 90
+- type: cmu3DModel
+  id: CMU3DPlanetRMCStreamerOrangeOffsetSouth
+  label: orange streamer
+  status: draft
+  sourcePrototypes:
+  - RMCStreamerOrangeOffset
+  referencePrototype: RMCStreamerOrangeOffset
+  referenceRsi: _RMC14/Structures/Furniture/bobda_streamers.rsi
+  referenceState: streamer
+  sourceDirections: 4
+  sourceSpriteRotates: true
+  sourceSpriteOffset: 0, 0.5
+  groundOffset: 0, 0.5
+  parts:
+  - label: Tie cord
+    min: -0.5, -0.96875, 1.40525
+    max: 0.5, -0.9375, 1.40625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetStreamerSurface35900
+    surfaceAxis: XY
+  - label: Hanging pennants
+    min: -0.5, -0.96875, 1.25
+    max: 0.5, -0.96775, 1.40625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetStreamerSurface35901
+    surfaceAxis: XZ
+  spriteStates:
+    streamer:
+      frames:
+      - parts:
+        - label: Tie cord
+          min: -0.5, -0.96875, 1.40525
+          max: 0.5, -0.9375, 1.40625
+          color: '#FFFFFF'
+          surface: CMU3DPlanetStreamerSurface35900
+          surfaceAxis: XY
+        - label: Hanging pennants
+          min: -0.5, -0.96875, 1.25
+          max: 0.5, -0.96775, 1.40625
+          color: '#FFFFFF'
+          surface: CMU3DPlanetStreamerSurface35901
+          surfaceAxis: XZ
+      delays:
+      - 1.0
+  referenceDirection: 0
+  directionalModels:
+  - CMU3DPlanetRMCStreamerOrangeOffsetSouth
+  - CMU3DPlanetRMCStreamerOrangeOffsetNorth
+  - CMU3DPlanetRMCStreamerOrangeOffsetEast
+  - CMU3DPlanetRMCStreamerOrangeOffsetWest
+  yawOffset: 0
+- type: cmu3DModel
+  id: CMU3DPlanetRMCStreamerOrangeOffsetNorth
+  label: orange streamer
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: RMCStreamerOrangeOffset
+  referenceRsi: _RMC14/Structures/Furniture/bobda_streamers.rsi
+  referenceState: streamer
+  sourceDirections: 4
+  sourceSpriteRotates: true
+  sourceSpriteOffset: 0, 0.5
+  groundOffset: 0, 0.5
+  parts:
+  - label: Tie cord
+    min: -0.5, -0.5, 0.9365
+    max: 0.5, -0.46875, 0.9375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetStreamerSurface35902
+    surfaceAxis: XY
+  - label: Hanging pennants
+    min: -0.5, -0.5, 0.78125
+    max: 0.5, -0.499, 0.9375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetStreamerSurface35903
+    surfaceAxis: XZ
+  spriteStates:
+    streamer:
+      frames:
+      - parts:
+        - label: Tie cord
+          min: -0.5, -0.5, 0.9365
+          max: 0.5, -0.46875, 0.9375
+          color: '#FFFFFF'
+          surface: CMU3DPlanetStreamerSurface35902
+          surfaceAxis: XY
+        - label: Hanging pennants
+          min: -0.5, -0.5, 0.78125
+          max: 0.5, -0.499, 0.9375
+          color: '#FFFFFF'
+          surface: CMU3DPlanetStreamerSurface35903
+          surfaceAxis: XZ
+      delays:
+      - 1.0
+  referenceDirection: 1
+  directionalModels:
+  - CMU3DPlanetRMCStreamerOrangeOffsetSouth
+  - CMU3DPlanetRMCStreamerOrangeOffsetNorth
+  - CMU3DPlanetRMCStreamerOrangeOffsetEast
+  - CMU3DPlanetRMCStreamerOrangeOffsetWest
+  yawOffset: -180
+- type: cmu3DModel
+  id: CMU3DPlanetRMCStreamerOrangeOffsetEast
+  label: orange streamer
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: RMCStreamerOrangeOffset
+  referenceRsi: _RMC14/Structures/Furniture/bobda_streamers.rsi
+  referenceState: streamer
+  sourceDirections: 4
+  sourceSpriteRotates: true
+  sourceSpriteOffset: 0, 0.5
+  groundOffset: 0, 0.5
+  parts:
+  - label: Tie cord
+    min: 0.4375, -1.5, 0.999
+    max: 0.46875, -0.5, 1
+    color: '#FFFFFF'
+    surface: CMU3DPlanetStreamerSurface35904
+    surfaceAxis: XY
+  - label: Pennants along cord
+    min: 0.4425, -1.40625, 0.90625
+    max: 0.4435, -0.5, 1
+    color: '#FFFFFF'
+    surface: CMU3DPlanetStreamerSurface35905
+    surfaceAxis: YZ
+  spriteStates:
+    streamer:
+      frames:
+      - parts:
+        - label: Tie cord
+          min: 0.4375, -1.5, 0.999
+          max: 0.46875, -0.5, 1
+          color: '#FFFFFF'
+          surface: CMU3DPlanetStreamerSurface35904
+          surfaceAxis: XY
+        - label: Pennants along cord
+          min: 0.4425, -1.40625, 0.90625
+          max: 0.4435, -0.5, 1
+          color: '#FFFFFF'
+          surface: CMU3DPlanetStreamerSurface35905
+          surfaceAxis: YZ
+      delays:
+      - 1.0
+  referenceDirection: 2
+  directionalModels:
+  - CMU3DPlanetRMCStreamerOrangeOffsetSouth
+  - CMU3DPlanetRMCStreamerOrangeOffsetNorth
+  - CMU3DPlanetRMCStreamerOrangeOffsetEast
+  - CMU3DPlanetRMCStreamerOrangeOffsetWest
+  yawOffset: -90
+- type: cmu3DModel
+  id: CMU3DPlanetRMCStreamerOrangeOffsetWest
+  label: orange streamer
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: RMCStreamerOrangeOffset
+  referenceRsi: _RMC14/Structures/Furniture/bobda_streamers.rsi
+  referenceState: streamer
+  sourceDirections: 4
+  sourceSpriteRotates: true
+  sourceSpriteOffset: 0, 0.5
+  groundOffset: 0, 0.5
+  parts:
+  - label: Tie cord
+    min: -0.46875, -1.5, 0.999
+    max: -0.4375, -0.5, 1
+    color: '#FFFFFF'
+    surface: CMU3DPlanetStreamerSurface35904
+    surfaceAxis: XY
+  - label: Pennants along cord
+    min: -0.46375, -1.40625, 0.90625
+    max: -0.46275, -0.5, 1
+    color: '#FFFFFF'
+    surface: CMU3DPlanetStreamerSurface35905
+    surfaceAxis: YZ
+  spriteStates:
+    streamer:
+      frames:
+      - parts:
+        - label: Tie cord
+          min: -0.46875, -1.5, 0.999
+          max: -0.4375, -0.5, 1
+          color: '#FFFFFF'
+          surface: CMU3DPlanetStreamerSurface35904
+          surfaceAxis: XY
+        - label: Pennants along cord
+          min: -0.46375, -1.40625, 0.90625
+          max: -0.46275, -0.5, 1
+          color: '#FFFFFF'
+          surface: CMU3DPlanetStreamerSurface35905
+          surfaceAxis: YZ
+      delays:
+      - 1.0
+  referenceDirection: 3
+  directionalModels:
+  - CMU3DPlanetRMCStreamerOrangeOffsetSouth
+  - CMU3DPlanetRMCStreamerOrangeOffsetNorth
+  - CMU3DPlanetRMCStreamerOrangeOffsetEast
+  - CMU3DPlanetRMCStreamerOrangeOffsetWest
+  yawOffset: 90
+- type: cmu3DModel
+  id: CMU3DPlanetRMCStreamerPoleSouth
+  label: pole
+  status: draft
+  sourcePrototypes:
+  - RMCStreamerPole
+  referencePrototype: RMCStreamerPole
+  referenceRsi: _RMC14/Structures/Furniture/bobda_streamers.rsi
+  referenceState: post
+  sourceDirections: 4
+  sourceSpriteRotates: true
+  sourceSpriteOffset: 0,0
+  groundOffset: 0,0
+  parts:
+  - label: Post cap
+    min: -0.5, -0.5, 0.96775
+    max: -0.40625, -0.46875, 0.96875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetStreamerSurface35906
+    surfaceAxis: XY
+  - label: Metal post
+    min: -0.5, -0.5, 0
+    max: -0.40625, -0.499, 0.96875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetStreamerSurface35907
+    surfaceAxis: XZ
+  - label: Post return
+    min: -0.5, -0.499, 0
+    max: -0.40625, -0.46875, 0.96775
+    color: '#55585A'
+  spriteStates:
+    post:
+      frames:
+      - parts:
+        - label: Post cap
+          min: -0.5, -0.5, 0.96775
+          max: -0.40625, -0.46875, 0.96875
+          color: '#FFFFFF'
+          surface: CMU3DPlanetStreamerSurface35906
+          surfaceAxis: XY
+        - label: Metal post
+          min: -0.5, -0.5, 0
+          max: -0.40625, -0.499, 0.96875
+          color: '#FFFFFF'
+          surface: CMU3DPlanetStreamerSurface35907
+          surfaceAxis: XZ
+        - label: Post return
+          min: -0.5, -0.499, 0
+          max: -0.40625, -0.46875, 0.96775
+          color: '#55585A'
+      delays:
+      - 1.0
+  referenceDirection: 0
+  directionalModels:
+  - CMU3DPlanetRMCStreamerPoleSouth
+  - CMU3DPlanetRMCStreamerPoleNorth
+  - CMU3DPlanetRMCStreamerPoleEast
+  - CMU3DPlanetRMCStreamerPoleWest
+  yawOffset: 0
+- type: cmu3DModel
+  id: CMU3DPlanetRMCStreamerPoleNorth
+  label: pole
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: RMCStreamerPole
+  referenceRsi: _RMC14/Structures/Furniture/bobda_streamers.rsi
+  referenceState: post
+  sourceDirections: 4
+  sourceSpriteRotates: true
+  sourceSpriteOffset: 0,0
+  groundOffset: 0,0
+  parts:
+  - label: Post cap
+    min: 0.40625, -0.5, 0.96775
+    max: 0.5, -0.46875, 0.96875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetStreamerSurface35906
+    surfaceAxis: XY
+  - label: Metal post
+    min: 0.40625, -0.5, 0
+    max: 0.5, -0.499, 0.96875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetStreamerSurface35907
+    surfaceAxis: XZ
+  - label: Post return
+    min: 0.40625, -0.499, 0
+    max: 0.5, -0.46875, 0.96775
+    color: '#55585A'
+  spriteStates:
+    post:
+      frames:
+      - parts:
+        - label: Post cap
+          min: 0.40625, -0.5, 0.96775
+          max: 0.5, -0.46875, 0.96875
+          color: '#FFFFFF'
+          surface: CMU3DPlanetStreamerSurface35906
+          surfaceAxis: XY
+        - label: Metal post
+          min: 0.40625, -0.5, 0
+          max: 0.5, -0.499, 0.96875
+          color: '#FFFFFF'
+          surface: CMU3DPlanetStreamerSurface35907
+          surfaceAxis: XZ
+        - label: Post return
+          min: 0.40625, -0.499, 0
+          max: 0.5, -0.46875, 0.96775
+          color: '#55585A'
+      delays:
+      - 1.0
+  referenceDirection: 1
+  directionalModels:
+  - CMU3DPlanetRMCStreamerPoleSouth
+  - CMU3DPlanetRMCStreamerPoleNorth
+  - CMU3DPlanetRMCStreamerPoleEast
+  - CMU3DPlanetRMCStreamerPoleWest
+  yawOffset: -180
+- type: cmu3DModel
+  id: CMU3DPlanetRMCStreamerPoleEast
+  label: pole
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: RMCStreamerPole
+  referenceRsi: _RMC14/Structures/Furniture/bobda_streamers.rsi
+  referenceState: post
+  sourceDirections: 4
+  sourceSpriteRotates: true
+  sourceSpriteOffset: 0,0
+  groundOffset: 0,0
+  parts:
+  - label: Post cap
+    min: -0.5, -0.5, 0.96775
+    max: -0.40625, -0.46875, 0.96875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetStreamerSurface35906
+    surfaceAxis: XY
+  - label: Metal post
+    min: -0.5, -0.5, 0
+    max: -0.40625, -0.499, 0.96875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetStreamerSurface35907
+    surfaceAxis: XZ
+  - label: Post return
+    min: -0.5, -0.499, 0
+    max: -0.40625, -0.46875, 0.96775
+    color: '#55585A'
+  - label: Tie cord
+    min: -0.40625, -0.5, 0.9365
+    max: 0.5, -0.46875, 0.9375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetStreamerSurface35908
+    surfaceAxis: XY
+  - label: Hanging pennants
+    min: -0.40625, -0.5, 0.84375
+    max: 0.5, -0.499, 0.9375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetStreamerSurface35905
+    surfaceAxis: XZ
+  spriteStates:
+    post:
+      frames:
+      - parts:
+        - label: Post cap
+          min: -0.5, -0.5, 0.96775
+          max: -0.40625, -0.46875, 0.96875
+          color: '#FFFFFF'
+          surface: CMU3DPlanetStreamerSurface35906
+          surfaceAxis: XY
+        - label: Metal post
+          min: -0.5, -0.5, 0
+          max: -0.40625, -0.499, 0.96875
+          color: '#FFFFFF'
+          surface: CMU3DPlanetStreamerSurface35907
+          surfaceAxis: XZ
+        - label: Post return
+          min: -0.5, -0.499, 0
+          max: -0.40625, -0.46875, 0.96775
+          color: '#55585A'
+        - label: Tie cord
+          min: -0.40625, -0.5, 0.9365
+          max: 0.5, -0.46875, 0.9375
+          color: '#FFFFFF'
+          surface: CMU3DPlanetStreamerSurface35908
+          surfaceAxis: XY
+        - label: Hanging pennants
+          min: -0.40625, -0.5, 0.84375
+          max: 0.5, -0.499, 0.9375
+          color: '#FFFFFF'
+          surface: CMU3DPlanetStreamerSurface35905
+          surfaceAxis: XZ
+      delays:
+      - 1.0
+  referenceDirection: 2
+  directionalModels:
+  - CMU3DPlanetRMCStreamerPoleSouth
+  - CMU3DPlanetRMCStreamerPoleNorth
+  - CMU3DPlanetRMCStreamerPoleEast
+  - CMU3DPlanetRMCStreamerPoleWest
+  yawOffset: -90
+- type: cmu3DModel
+  id: CMU3DPlanetRMCStreamerPoleWest
+  label: pole
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: RMCStreamerPole
+  referenceRsi: _RMC14/Structures/Furniture/bobda_streamers.rsi
+  referenceState: post
+  sourceDirections: 4
+  sourceSpriteRotates: true
+  sourceSpriteOffset: 0,0
+  groundOffset: 0,0
+  parts:
+  - label: Post cap
+    min: 0.40625, -0.5, 0.96775
+    max: 0.5, -0.46875, 0.96875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetStreamerSurface35906
+    surfaceAxis: XY
+  - label: Metal post
+    min: 0.40625, -0.5, 0
+    max: 0.5, -0.499, 0.96875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetStreamerSurface35907
+    surfaceAxis: XZ
+  - label: Post return
+    min: 0.40625, -0.499, 0
+    max: 0.5, -0.46875, 0.96775
+    color: '#55585A'
+  - label: Tie cord
+    min: -0.5, -0.5, 0.9365
+    max: 0.40625, -0.46875, 0.9375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetStreamerSurface35908
+    surfaceAxis: XY
+  - label: Hanging pennants
+    min: -0.5, -0.5, 0.84375
+    max: 0.40625, -0.499, 0.9375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetStreamerSurface35905
+    surfaceAxis: XZ
+  spriteStates:
+    post:
+      frames:
+      - parts:
+        - label: Post cap
+          min: 0.40625, -0.5, 0.96775
+          max: 0.5, -0.46875, 0.96875
+          color: '#FFFFFF'
+          surface: CMU3DPlanetStreamerSurface35906
+          surfaceAxis: XY
+        - label: Metal post
+          min: 0.40625, -0.5, 0
+          max: 0.5, -0.499, 0.96875
+          color: '#FFFFFF'
+          surface: CMU3DPlanetStreamerSurface35907
+          surfaceAxis: XZ
+        - label: Post return
+          min: 0.40625, -0.499, 0
+          max: 0.5, -0.46875, 0.96775
+          color: '#55585A'
+        - label: Tie cord
+          min: -0.5, -0.5, 0.9365
+          max: 0.40625, -0.46875, 0.9375
+          color: '#FFFFFF'
+          surface: CMU3DPlanetStreamerSurface35908
+          surfaceAxis: XY
+        - label: Hanging pennants
+          min: -0.5, -0.5, 0.84375
+          max: 0.40625, -0.499, 0.9375
+          color: '#FFFFFF'
+          surface: CMU3DPlanetStreamerSurface35905
+          surfaceAxis: XZ
+      delays:
+      - 1.0
+  referenceDirection: 3
+  directionalModels:
+  - CMU3DPlanetRMCStreamerPoleSouth
+  - CMU3DPlanetRMCStreamerPoleNorth
+  - CMU3DPlanetRMCStreamerPoleEast
+  - CMU3DPlanetRMCStreamerPoleWest
+  yawOffset: 90
+- type: cmu3DModel
+  id: CMU3DPlanetRMCStreamerPoleOffset1
+  label: pole
+  status: draft
+  sourcePrototypes:
+  - RMCStreamerPoleOffset1
+  referencePrototype: RMCStreamerPoleOffset1
+  referenceRsi: _RMC14/Structures/Furniture/bobda_streamers.rsi
+  referenceState: post_off1
+  sourceDirections: 1
+  sourceSpriteRotates: true
+  sourceSpriteOffset: 0, 0.5
+  groundOffset: 0, 0.5
+  parts:
+  - label: Post cap
+    min: -0.5, -0.96875, 1.4365
+    max: -0.40625, -0.9375, 1.4375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetStreamerSurface35906
+    surfaceAxis: XY
+  - label: Metal post
+    min: -0.5, -0.96875, 0.46875
+    max: -0.40625, -0.96775, 1.4375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetStreamerSurface35907
+    surfaceAxis: XZ
+  - label: Post return
+    min: -0.5, -0.96775, 0.46875
+    max: -0.40625, -0.9375, 1.4365
+    color: '#55585A'
+  - label: Tie cord
+    min: -0.40625, -0.96875, 1.40525
+    max: 0.5, -0.9375, 1.40625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetStreamerSurface35908
+    surfaceAxis: XY
+  - label: Hanging pennants
+    min: -0.40625, -0.96875, 1.3125
+    max: 0.5, -0.96775, 1.40625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetStreamerSurface35905
+    surfaceAxis: XZ
+  spriteStates:
+    post_off1:
+      frames:
+      - parts:
+        - label: Post cap
+          min: -0.5, -0.96875, 1.4365
+          max: -0.40625, -0.9375, 1.4375
+          color: '#FFFFFF'
+          surface: CMU3DPlanetStreamerSurface35906
+          surfaceAxis: XY
+        - label: Metal post
+          min: -0.5, -0.96875, 0.46875
+          max: -0.40625, -0.96775, 1.4375
+          color: '#FFFFFF'
+          surface: CMU3DPlanetStreamerSurface35907
+          surfaceAxis: XZ
+        - label: Post return
+          min: -0.5, -0.96775, 0.46875
+          max: -0.40625, -0.9375, 1.4365
+          color: '#55585A'
+        - label: Tie cord
+          min: -0.40625, -0.96875, 1.40525
+          max: 0.5, -0.9375, 1.40625
+          color: '#FFFFFF'
+          surface: CMU3DPlanetStreamerSurface35908
+          surfaceAxis: XY
+        - label: Hanging pennants
+          min: -0.40625, -0.96875, 1.3125
+          max: 0.5, -0.96775, 1.40625
+          color: '#FFFFFF'
+          surface: CMU3DPlanetStreamerSurface35905
+          surfaceAxis: XZ
+      delays:
+      - 1.0
+  useEntityRotation: true
+  rotateGroundOffset: true
+- type: cmu3DModel
+  id: CMU3DPlanetRMCStreamerPoleOffset3
+  label: pole
+  status: draft
+  sourcePrototypes:
+  - RMCStreamerPoleOffset3
+  referencePrototype: RMCStreamerPoleOffset3
+  referenceRsi: _RMC14/Structures/Furniture/bobda_streamers.rsi
+  referenceState: post_off3
+  sourceDirections: 1
+  sourceSpriteRotates: true
+  sourceSpriteOffset: 0, 0.5
+  groundOffset: 0, 0.5
+  parts:
+  - label: Post cap
+    min: 0.40625, -0.96875, 1.4365
+    max: 0.5, -0.9375, 1.4375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetStreamerSurface35906
+    surfaceAxis: XY
+  - label: Metal post
+    min: 0.40625, -0.96875, 0.46875
+    max: 0.5, -0.96775, 1.4375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetStreamerSurface35907
+    surfaceAxis: XZ
+  - label: Post return
+    min: 0.40625, -0.96775, 0.46875
+    max: 0.5, -0.9375, 1.4365
+    color: '#55585A'
+  - label: Tie cord
+    min: -0.5, -0.96875, 1.40525
+    max: 0.40625, -0.9375, 1.40625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetStreamerSurface35908
+    surfaceAxis: XY
+  - label: Hanging pennants
+    min: -0.5, -0.96875, 1.3125
+    max: 0.40625, -0.96775, 1.40625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetStreamerSurface35905
+    surfaceAxis: XZ
+  - label: Cord clamp
+    min: 0.40625, -1, 1
+    max: 0.5, -0.96775, 1.03125
+    color: '#FFFFFF'
+    surface: CMU3DPlanetStreamerSurface35909
+    surfaceAxis: XZ
+  spriteStates:
+    post_off3:
+      frames:
+      - parts:
+        - label: Post cap
+          min: 0.40625, -0.96875, 1.4365
+          max: 0.5, -0.9375, 1.4375
+          color: '#FFFFFF'
+          surface: CMU3DPlanetStreamerSurface35906
+          surfaceAxis: XY
+        - label: Metal post
+          min: 0.40625, -0.96875, 0.46875
+          max: 0.5, -0.96775, 1.4375
+          color: '#FFFFFF'
+          surface: CMU3DPlanetStreamerSurface35907
+          surfaceAxis: XZ
+        - label: Post return
+          min: 0.40625, -0.96775, 0.46875
+          max: 0.5, -0.9375, 1.4365
+          color: '#55585A'
+        - label: Tie cord
+          min: -0.5, -0.96875, 1.40525
+          max: 0.40625, -0.9375, 1.40625
+          color: '#FFFFFF'
+          surface: CMU3DPlanetStreamerSurface35908
+          surfaceAxis: XY
+        - label: Hanging pennants
+          min: -0.5, -0.96875, 1.3125
+          max: 0.40625, -0.96775, 1.40625
+          color: '#FFFFFF'
+          surface: CMU3DPlanetStreamerSurface35905
+          surfaceAxis: XZ
+        - label: Cord clamp
+          min: 0.40625, -1, 1
+          max: 0.5, -0.96775, 1.03125
+          color: '#FFFFFF'
+          surface: CMU3DPlanetStreamerSurface35909
+          surfaceAxis: XZ
+      delays:
+      - 1.0
+  useEntityRotation: true
+  rotateGroundOffset: true

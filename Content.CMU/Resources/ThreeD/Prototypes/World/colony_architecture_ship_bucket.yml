@@ -1,0 +1,356 @@
+- type: cmu3DModel
+  id: CMU3DShipMopCart
+  label: Wheeled mop bucket
+  status: draft
+  sourcePrototypes:
+  - MopBucketFull
+  referencePrototype: MopBucketFull
+  referenceRsi: Objects/Specific/Janitorial/janitorial.rsi
+  referenceState: mopbucket_water-3
+  sourceDirections: 1
+  sourceSpriteOffset: 0,0
+  placement: floor
+  parts: &id001
+  - label: Wringing press
+    min: -0.28125, 0.075, 0.3125
+    max: -0.0625, 0.168, 0.3425
+    color: '#FFFFFF'
+    surface: CMU3DShipMopCartArt411ecab5c47427ff01ae
+    surfaceAxis: XY
+  - label: Rear lip
+    min: -0.0625, 0.075, 0.3125
+    max: 0.25, 0.114857, 0.3425
+    color: '#FFFFFF'
+    surface: CMU3DShipMopCartArt26aaa1181d834f431b8f
+    surfaceAxis: XY
+  - label: Press bracket
+    min: -0.28125, -0.0475, 0.3125
+    max: -0.1875, 0.075, 0.3425
+    color: '#FFFFFF'
+    surface: CMU3DShipMopCartArt8719700244b642c3dbee
+    surfaceAxis: XY
+  - label: Press bracket
+    min: -0.25, -0.17, 0.3125
+    max: -0.1875, -0.0475, 0.3425
+    color: '#FFFFFF'
+    surface: CMU3DShipMopCartArte1b0f631667088976d18
+    surfaceAxis: XY
+  - label: Well
+    min: -0.1875, -0.17, 0.3125
+    max: 0.1875, 0.075, 0.3405
+    color: '#FFFFFF'
+    surface: CMU3DShipMopCartArt955a68c48fe5b660809d
+    surfaceAxis: XY
+  - label: Side rim
+    min: 0.1875, -0.17, 0.3125
+    max: 0.25, 0.075, 0.3425
+    color: '#FFFFFF'
+    surface: CMU3DShipMopCartArt9c80dee465d13885a764
+    surfaceAxis: XY
+  - label: Rim
+    min: -0.25, -0.19, 0.25
+    max: 0.25, 0.168, 0.3125
+    color: '#FFFFFF'
+    surface: CMU3DShipMopCartArted447fb47c08d7cb60a4
+    surfaceAxis: XZ
+  - label: Tub
+    min: -0.21875, -0.17, 0.15625
+    max: 0.21875, 0.168, 0.25
+    color: '#FFFFFF'
+    surface: CMU3DShipMopCartArt63912ba651189c98ce99
+    surfaceAxis: XZ
+  - label: Taper
+    min: -0.1875, -0.15, 0.0625
+    max: 0.1875, 0.15, 0.15625
+    color: '#FFFFFF'
+    surface: CMU3DShipMopCartArtb75a86a66996a2dee2bd
+    surfaceAxis: XZ
+  - label: Casters
+    min: -0.1875, -0.112, 0.03125
+    max: 0.1875, 0.112, 0.0625
+    color: '#FFFFFF'
+    surface: CMU3DShipMopCartArt2b4e92103b996730dff3
+    surfaceAxis: XZ
+  - label: Casters
+    min: -0.15625, -0.112, 0
+    max: 0.15625, 0.112, 0.03125
+    color: '#FFFFFF'
+    surface: CMU3DShipMopCartArt302cce64b26bd4261807
+    surfaceAxis: XZ
+  spriteStates:
+    mopbucket:
+      delays:
+      - 1
+      frames:
+      - parts:
+        - label: Wringing press
+          min: -0.28125, 0.075, 0.3125
+          max: -0.0625, 0.168, 0.3425
+          color: '#FFFFFF'
+          surface: CMU3DShipMopCartArt411ecab5c47427ff01ae
+          surfaceAxis: XY
+        - label: Rear lip
+          min: -0.0625, 0.075, 0.3125
+          max: 0.25, 0.114857, 0.3425
+          color: '#FFFFFF'
+          surface: CMU3DShipMopCartArt26aaa1181d834f431b8f
+          surfaceAxis: XY
+        - label: Press bracket
+          min: -0.28125, -0.0475, 0.3125
+          max: -0.1875, 0.075, 0.3425
+          color: '#FFFFFF'
+          surface: CMU3DShipMopCartArt8719700244b642c3dbee
+          surfaceAxis: XY
+        - label: Press bracket
+          min: -0.25, -0.17, 0.3125
+          max: -0.1875, -0.0475, 0.3425
+          color: '#FFFFFF'
+          surface: CMU3DShipMopCartArte1b0f631667088976d18
+          surfaceAxis: XY
+        - label: Well
+          min: -0.1875, -0.17, 0.3125
+          max: 0.1875, 0.075, 0.3165
+          color: '#FFFFFF'
+          surface: CMU3DShipMopCartArt44300b42c664fc24e8be
+          surfaceAxis: XY
+        - label: Side rim
+          min: 0.1875, -0.17, 0.3125
+          max: 0.25, 0.075, 0.3425
+          color: '#FFFFFF'
+          surface: CMU3DShipMopCartArt9c80dee465d13885a764
+          surfaceAxis: XY
+        - label: Rim
+          min: -0.25, -0.19, 0.25
+          max: 0.25, 0.168, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DShipMopCartArted447fb47c08d7cb60a4
+          surfaceAxis: XZ
+        - label: Tub
+          min: -0.21875, -0.17, 0.15625
+          max: 0.21875, 0.168, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipMopCartArt63912ba651189c98ce99
+          surfaceAxis: XZ
+        - label: Taper
+          min: -0.1875, -0.15, 0.0625
+          max: 0.1875, 0.15, 0.15625
+          color: '#FFFFFF'
+          surface: CMU3DShipMopCartArtb75a86a66996a2dee2bd
+          surfaceAxis: XZ
+        - label: Casters
+          min: -0.1875, -0.112, 0.03125
+          max: 0.1875, 0.112, 0.0625
+          color: '#FFFFFF'
+          surface: CMU3DShipMopCartArt2b4e92103b996730dff3
+          surfaceAxis: XZ
+        - label: Casters
+          min: -0.15625, -0.112, 0
+          max: 0.15625, 0.112, 0.03125
+          color: '#FFFFFF'
+          surface: CMU3DShipMopCartArt302cce64b26bd4261807
+          surfaceAxis: XZ
+    mopbucket_water-1:
+      delays:
+      - 1
+      frames:
+      - parts:
+        - label: Wringing press
+          min: -0.28125, 0.075, 0.3125
+          max: -0.0625, 0.168, 0.3425
+          color: '#FFFFFF'
+          surface: CMU3DShipMopCartArt411ecab5c47427ff01ae
+          surfaceAxis: XY
+        - label: Rear lip
+          min: -0.0625, 0.075, 0.3125
+          max: 0.25, 0.114857, 0.3425
+          color: '#FFFFFF'
+          surface: CMU3DShipMopCartArt26aaa1181d834f431b8f
+          surfaceAxis: XY
+        - label: Press bracket
+          min: -0.28125, -0.0475, 0.3125
+          max: -0.1875, 0.075, 0.3425
+          color: '#FFFFFF'
+          surface: CMU3DShipMopCartArt8719700244b642c3dbee
+          surfaceAxis: XY
+        - label: Press bracket
+          min: -0.25, -0.17, 0.3125
+          max: -0.1875, -0.0475, 0.3425
+          color: '#FFFFFF'
+          surface: CMU3DShipMopCartArte1b0f631667088976d18
+          surfaceAxis: XY
+        - label: Well
+          min: -0.1875, -0.17, 0.3125
+          max: 0.1875, 0.075, 0.3245
+          color: '#FFFFFF'
+          surface: CMU3DShipMopCartArt45962aad1ae49a6df36b
+          surfaceAxis: XY
+        - label: Side rim
+          min: 0.1875, -0.17, 0.3125
+          max: 0.25, 0.075, 0.3425
+          color: '#FFFFFF'
+          surface: CMU3DShipMopCartArt9c80dee465d13885a764
+          surfaceAxis: XY
+        - label: Rim
+          min: -0.25, -0.19, 0.25
+          max: 0.25, 0.168, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DShipMopCartArted447fb47c08d7cb60a4
+          surfaceAxis: XZ
+        - label: Tub
+          min: -0.21875, -0.17, 0.15625
+          max: 0.21875, 0.168, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipMopCartArt63912ba651189c98ce99
+          surfaceAxis: XZ
+        - label: Taper
+          min: -0.1875, -0.15, 0.0625
+          max: 0.1875, 0.15, 0.15625
+          color: '#FFFFFF'
+          surface: CMU3DShipMopCartArtb75a86a66996a2dee2bd
+          surfaceAxis: XZ
+        - label: Casters
+          min: -0.1875, -0.112, 0.03125
+          max: 0.1875, 0.112, 0.0625
+          color: '#FFFFFF'
+          surface: CMU3DShipMopCartArt2b4e92103b996730dff3
+          surfaceAxis: XZ
+        - label: Casters
+          min: -0.15625, -0.112, 0
+          max: 0.15625, 0.112, 0.03125
+          color: '#FFFFFF'
+          surface: CMU3DShipMopCartArt302cce64b26bd4261807
+          surfaceAxis: XZ
+    mopbucket_water-2:
+      delays:
+      - 1
+      frames:
+      - parts:
+        - label: Wringing press
+          min: -0.28125, 0.075, 0.3125
+          max: -0.0625, 0.168, 0.3425
+          color: '#FFFFFF'
+          surface: CMU3DShipMopCartArt411ecab5c47427ff01ae
+          surfaceAxis: XY
+        - label: Rear lip
+          min: -0.0625, 0.075, 0.3125
+          max: 0.25, 0.114857, 0.3425
+          color: '#FFFFFF'
+          surface: CMU3DShipMopCartArt26aaa1181d834f431b8f
+          surfaceAxis: XY
+        - label: Press bracket
+          min: -0.28125, -0.0475, 0.3125
+          max: -0.1875, 0.075, 0.3425
+          color: '#FFFFFF'
+          surface: CMU3DShipMopCartArt8719700244b642c3dbee
+          surfaceAxis: XY
+        - label: Press bracket
+          min: -0.25, -0.17, 0.3125
+          max: -0.1875, -0.0475, 0.3425
+          color: '#FFFFFF'
+          surface: CMU3DShipMopCartArte1b0f631667088976d18
+          surfaceAxis: XY
+        - label: Well
+          min: -0.1875, -0.17, 0.3125
+          max: 0.1875, 0.075, 0.3325
+          color: '#FFFFFF'
+          surface: CMU3DShipMopCartArtf482f723b026c18872ce
+          surfaceAxis: XY
+        - label: Side rim
+          min: 0.1875, -0.17, 0.3125
+          max: 0.25, 0.075, 0.3425
+          color: '#FFFFFF'
+          surface: CMU3DShipMopCartArt9c80dee465d13885a764
+          surfaceAxis: XY
+        - label: Rim
+          min: -0.25, -0.19, 0.25
+          max: 0.25, 0.168, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DShipMopCartArted447fb47c08d7cb60a4
+          surfaceAxis: XZ
+        - label: Tub
+          min: -0.21875, -0.17, 0.15625
+          max: 0.21875, 0.168, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipMopCartArt63912ba651189c98ce99
+          surfaceAxis: XZ
+        - label: Taper
+          min: -0.1875, -0.15, 0.0625
+          max: 0.1875, 0.15, 0.15625
+          color: '#FFFFFF'
+          surface: CMU3DShipMopCartArtb75a86a66996a2dee2bd
+          surfaceAxis: XZ
+        - label: Casters
+          min: -0.1875, -0.112, 0.03125
+          max: 0.1875, 0.112, 0.0625
+          color: '#FFFFFF'
+          surface: CMU3DShipMopCartArt2b4e92103b996730dff3
+          surfaceAxis: XZ
+        - label: Casters
+          min: -0.15625, -0.112, 0
+          max: 0.15625, 0.112, 0.03125
+          color: '#FFFFFF'
+          surface: CMU3DShipMopCartArt302cce64b26bd4261807
+          surfaceAxis: XZ
+    mopbucket_water-3:
+      delays:
+      - 1
+      frames:
+      - parts: *id001
+  description: Inferred .358 depth to fit the wall at the stock pivot. Rim .3425 above deck, liquid rises .008 per
+    level. Stock translucent masks composited for water only.
+- type: cmu3DSurface
+  id: CMU3DShipMopCartArt411ecab5c47427ff01ae
+  atlasIndex: 45078
+  texture: /Textures/CMU14/ThreeD/ShipMopCart/CMU3DShipMopCartArt411ecab5c47427ff01ae.png
+- type: cmu3DSurface
+  id: CMU3DShipMopCartArt26aaa1181d834f431b8f
+  atlasIndex: 45079
+  texture: /Textures/CMU14/ThreeD/ShipMopCart/CMU3DShipMopCartArt26aaa1181d834f431b8f.png
+- type: cmu3DSurface
+  id: CMU3DShipMopCartArt8719700244b642c3dbee
+  atlasIndex: 45080
+  texture: /Textures/CMU14/ThreeD/ShipMopCart/CMU3DShipMopCartArt8719700244b642c3dbee.png
+- type: cmu3DSurface
+  id: CMU3DShipMopCartArte1b0f631667088976d18
+  atlasIndex: 45081
+  texture: /Textures/CMU14/ThreeD/ShipMopCart/CMU3DShipMopCartArte1b0f631667088976d18.png
+- type: cmu3DSurface
+  id: CMU3DShipMopCartArt44300b42c664fc24e8be
+  atlasIndex: 45082
+  texture: /Textures/CMU14/ThreeD/ShipMopCart/CMU3DShipMopCartArt44300b42c664fc24e8be.png
+- type: cmu3DSurface
+  id: CMU3DShipMopCartArt9c80dee465d13885a764
+  atlasIndex: 45083
+  texture: /Textures/CMU14/ThreeD/ShipMopCart/CMU3DShipMopCartArt9c80dee465d13885a764.png
+- type: cmu3DSurface
+  id: CMU3DShipMopCartArted447fb47c08d7cb60a4
+  atlasIndex: 45084
+  texture: /Textures/CMU14/ThreeD/ShipMopCart/CMU3DShipMopCartArted447fb47c08d7cb60a4.png
+- type: cmu3DSurface
+  id: CMU3DShipMopCartArt63912ba651189c98ce99
+  atlasIndex: 45085
+  texture: /Textures/CMU14/ThreeD/ShipMopCart/CMU3DShipMopCartArt63912ba651189c98ce99.png
+- type: cmu3DSurface
+  id: CMU3DShipMopCartArtb75a86a66996a2dee2bd
+  atlasIndex: 45086
+  texture: /Textures/CMU14/ThreeD/ShipMopCart/CMU3DShipMopCartArtb75a86a66996a2dee2bd.png
+- type: cmu3DSurface
+  id: CMU3DShipMopCartArt2b4e92103b996730dff3
+  atlasIndex: 45087
+  texture: /Textures/CMU14/ThreeD/ShipMopCart/CMU3DShipMopCartArt2b4e92103b996730dff3.png
+- type: cmu3DSurface
+  id: CMU3DShipMopCartArt302cce64b26bd4261807
+  atlasIndex: 45088
+  texture: /Textures/CMU14/ThreeD/ShipMopCart/CMU3DShipMopCartArt302cce64b26bd4261807.png
+- type: cmu3DSurface
+  id: CMU3DShipMopCartArt45962aad1ae49a6df36b
+  atlasIndex: 45089
+  texture: /Textures/CMU14/ThreeD/ShipMopCart/CMU3DShipMopCartArt45962aad1ae49a6df36b.png
+- type: cmu3DSurface
+  id: CMU3DShipMopCartArtf482f723b026c18872ce
+  atlasIndex: 45090
+  texture: /Textures/CMU14/ThreeD/ShipMopCart/CMU3DShipMopCartArtf482f723b026c18872ce.png
+- type: cmu3DSurface
+  id: CMU3DShipMopCartArt955a68c48fe5b660809d
+  atlasIndex: 45091
+  texture: /Textures/CMU14/ThreeD/ShipMopCart/CMU3DShipMopCartArt955a68c48fe5b660809d.png

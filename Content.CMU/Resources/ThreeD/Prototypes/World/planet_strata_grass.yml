@@ -1,0 +1,316 @@
+- type: cmu3DModel
+  id: CMU3DPlanetSavedStrataGrassSouth
+  label: Strata grass South
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: RMCGrassa1
+  referenceRsi: CMU14/Bosenmori/Exact/30b427e768d578cdff0f.rsi
+  referenceState: source
+  referenceDirection: 0
+  sourceDirections: 8
+  yawOffset: 0
+  parts:
+  - label: Grass edge
+    min: -0.5, -0.5, 0.011
+    max: 0.5, 0.5, 0.012
+    color: '#FFFFFFFF'
+    surface: CMU3DPlanetStrataGrassSurface36700
+    surfaceAxis: XY
+  - label: Translucent grass edge
+    min: -0.5, -0.5, 0.011
+    max: 0.5, 0.5, 0.012
+    color: '#FFFFFF96'
+    surface: CMU3DPlanetStrataGrassSurface36701
+    surfaceAxis: XY
+    singleSided: true
+  directionalModels: &id001
+  - CMU3DPlanetSavedStrataGrassSouth
+  - CMU3DPlanetSavedStrataGrassNorth
+  - CMU3DPlanetSavedStrataGrassEast
+  - CMU3DPlanetSavedStrataGrassWest
+  - CMU3DPlanetSavedStrataGrassSouthEast
+  - CMU3DPlanetSavedStrataGrassSouthWest
+  - CMU3DPlanetSavedStrataGrassNorthEast
+  - CMU3DPlanetSavedStrataGrassNorthWest
+- type: cmu3DModel
+  id: CMU3DPlanetSavedStrataGrassNorth
+  label: Strata grass North
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: RMCGrassa1
+  referenceRsi: CMU14/Bosenmori/Exact/30b427e768d578cdff0f.rsi
+  referenceState: source
+  referenceDirection: 1
+  sourceDirections: 8
+  yawOffset: -180
+  parts:
+  - label: Grass edge
+    min: -0.5, -0.5, 0.011
+    max: 0.5, 0.5, 0.012
+    color: '#FFFFFFFF'
+    surface: CMU3DPlanetStrataGrassSurface36702
+    surfaceAxis: XY
+  directionalModels: *id001
+- type: cmu3DModel
+  id: CMU3DPlanetSavedStrataGrassEast
+  label: Strata grass East
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: RMCGrassa1
+  referenceRsi: CMU14/Bosenmori/Exact/30b427e768d578cdff0f.rsi
+  referenceState: source
+  referenceDirection: 2
+  sourceDirections: 8
+  yawOffset: -90
+  parts:
+  - label: Grass edge
+    min: -0.5, -0.5, 0.011
+    max: 0.5, 0.5, 0.012
+    color: '#FFFFFFFF'
+    surface: CMU3DPlanetStrataGrassSurface36704
+    surfaceAxis: XY
+  - label: Translucent grass edge
+    min: -0.5, -0.5, 0.011
+    max: 0.5, 0.5, 0.012
+    color: '#FFFFFF96'
+    surface: CMU3DPlanetStrataGrassSurface36705
+    surfaceAxis: XY
+    singleSided: true
+  directionalModels: *id001
+- type: cmu3DModel
+  id: CMU3DPlanetSavedStrataGrassWest
+  label: Strata grass West
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: RMCGrassa1
+  referenceRsi: CMU14/Bosenmori/Exact/30b427e768d578cdff0f.rsi
+  referenceState: source
+  referenceDirection: 3
+  sourceDirections: 8
+  yawOffset: 90
+  parts:
+  - label: Grass edge
+    min: -0.5, -0.5, 0.011
+    max: 0.5, 0.5, 0.012
+    color: '#FFFFFFFF'
+    surface: CMU3DPlanetStrataGrassSurface36706
+    surfaceAxis: XY
+  - label: Translucent grass edge
+    min: -0.5, -0.5, 0.011
+    max: 0.5, 0.5, 0.012
+    color: '#FFFFFF96'
+    surface: CMU3DPlanetStrataGrassSurface36707
+    surfaceAxis: XY
+    singleSided: true
+  directionalModels: *id001
+- type: cmu3DModel
+  id: CMU3DPlanetSavedStrataGrassSouthEast
+  label: Strata grass SouthEast
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: RMCGrassa1
+  referenceRsi: CMU14/Bosenmori/Exact/30b427e768d578cdff0f.rsi
+  referenceState: source
+  referenceDirection: 4
+  sourceDirections: 8
+  yawOffset: -45
+  parts:
+  - label: Grass edge
+    min: -0.5, -0.5, 0.011
+    max: 0.5, 0.5, 0.012
+    color: '#FFFFFFFF'
+    surface: CMU3DPlanetStrataGrassSurface36708
+    surfaceAxis: XY
+  - label: Translucent grass edge
+    min: -0.5, -0.5, 0.011
+    max: 0.5, 0.5, 0.012
+    color: '#FFFFFF96'
+    surface: CMU3DPlanetStrataGrassSurface36709
+    surfaceAxis: XY
+    singleSided: true
+  directionalModels: *id001
+- type: cmu3DModel
+  id: CMU3DPlanetSavedStrataGrassSouthWest
+  label: Strata grass SouthWest
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: RMCGrassa1
+  referenceRsi: CMU14/Bosenmori/Exact/30b427e768d578cdff0f.rsi
+  referenceState: source
+  referenceDirection: 5
+  sourceDirections: 8
+  yawOffset: 45
+  parts:
+  - label: Grass edge
+    min: -0.5, -0.5, 0.011
+    max: 0.5, 0.5, 0.012
+    color: '#FFFFFFFF'
+    surface: CMU3DPlanetStrataGrassSurface36710
+    surfaceAxis: XY
+  - label: Translucent grass edge
+    min: -0.5, -0.5, 0.011
+    max: 0.5, 0.5, 0.012
+    color: '#FFFFFF96'
+    surface: CMU3DPlanetStrataGrassSurface36711
+    surfaceAxis: XY
+    singleSided: true
+  directionalModels: *id001
+- type: cmu3DModel
+  id: CMU3DPlanetSavedStrataGrassNorthEast
+  label: Strata grass NorthEast
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: RMCGrassa1
+  referenceRsi: CMU14/Bosenmori/Exact/30b427e768d578cdff0f.rsi
+  referenceState: source
+  referenceDirection: 6
+  sourceDirections: 8
+  yawOffset: -135
+  parts:
+  - label: Grass edge
+    min: -0.5, -0.5, 0.011
+    max: 0.5, 0.5, 0.012
+    color: '#FFFFFFFF'
+    surface: CMU3DPlanetStrataGrassSurface36712
+    surfaceAxis: XY
+  - label: Translucent grass edge
+    min: -0.5, -0.5, 0.011
+    max: 0.5, 0.5, 0.012
+    color: '#FFFFFF96'
+    surface: CMU3DPlanetStrataGrassSurface36713
+    surfaceAxis: XY
+    singleSided: true
+  directionalModels: *id001
+- type: cmu3DModel
+  id: CMU3DPlanetSavedStrataGrassNorthWest
+  label: Strata grass NorthWest
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: RMCGrassa1
+  referenceRsi: CMU14/Bosenmori/Exact/30b427e768d578cdff0f.rsi
+  referenceState: source
+  referenceDirection: 7
+  sourceDirections: 8
+  yawOffset: 135
+  parts:
+  - label: Grass edge
+    min: -0.5, -0.5, 0.011
+    max: 0.5, 0.5, 0.012
+    color: '#FFFFFFFF'
+    surface: CMU3DPlanetStrataGrassSurface36714
+    surfaceAxis: XY
+  - label: Translucent grass edge
+    min: -0.5, -0.5, 0.011
+    max: 0.5, 0.5, 0.012
+    color: '#FFFFFF96'
+    surface: CMU3DPlanetStrataGrassSurface36715
+    surfaceAxis: XY
+    singleSided: true
+  directionalModels: *id001
+- type: cmu3DModel
+  id: CMU3DPlanetSavedStrataGrassSouthWestUnderSouthEast
+  label: Strata grass SouthWest
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: RMCGrassa1
+  referenceRsi: CMU14/Bosenmori/Exact/30b427e768d578cdff0f.rsi
+  referenceState: source
+  referenceDirection: 5
+  sourceDirections: 8
+  yawOffset: 45
+  parts:
+  - label: Grass edge
+    min: -0.5, -0.5, 0.011
+    max: 0.5, 0.5, 0.012
+    color: '#FFFFFFFF'
+    surface: CMU3DPlanetStrataGrassSurface36716
+    surfaceAxis: XY
+  - label: Translucent grass edge
+    min: -0.5, -0.5, 0.011
+    max: 0.5, 0.5, 0.012
+    color: '#FFFFFF96'
+    surface: CMU3DPlanetStrataGrassSurface36717
+    surfaceAxis: XY
+    singleSided: true
+- type: cmu3DModel
+  id: CMU3DPlanetSavedStrataGrassSouthEastOverSouthWest
+  label: Strata grass SouthEast
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: RMCGrassa1
+  referenceRsi: CMU14/Bosenmori/Exact/30b427e768d578cdff0f.rsi
+  referenceState: source
+  referenceDirection: 4
+  sourceDirections: 8
+  yawOffset: -45
+  parts:
+  - label: Grass edge
+    min: -0.5, -0.5, 0.011
+    max: 0.5, 0.5, 0.012
+    color: '#FFFFFFFF'
+    surface: CMU3DPlanetStrataGrassSurface36719
+    surfaceAxis: XY
+  - label: Translucent grass edge
+    min: -0.5, -0.5, 0.011
+    max: 0.5, 0.5, 0.012
+    color: '#FFFFFF96'
+    surface: CMU3DPlanetStrataGrassSurface36720
+    surfaceAxis: XY
+    singleSided: true
+  - label: Translucent grass edge
+    min: -0.5, -0.5, 0.011
+    max: 0.5, 0.5, 0.012
+    color: '#FFFFFFD4'
+    surface: CMU3DPlanetStrataGrassSurface36721
+    surfaceAxis: XY
+    singleSided: true
+- type: cmu3DModel
+  id: CMU3DPlanetSavedStrataGrassNorthEastUnderNorthWest
+  label: Strata grass NorthEast
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: RMCGrassa1
+  referenceRsi: CMU14/Bosenmori/Exact/30b427e768d578cdff0f.rsi
+  referenceState: source
+  referenceDirection: 6
+  sourceDirections: 8
+  yawOffset: -135
+  parts:
+  - label: Grass edge
+    min: -0.5, -0.5, 0.011
+    max: 0.5, 0.5, 0.012
+    color: '#FFFFFFFF'
+    surface: CMU3DPlanetStrataGrassSurface36722
+    surfaceAxis: XY
+  - label: Translucent grass edge
+    min: -0.5, -0.5, 0.011
+    max: 0.5, 0.5, 0.012
+    color: '#FFFFFF96'
+    surface: CMU3DPlanetStrataGrassSurface36723
+    surfaceAxis: XY
+    singleSided: true
+- type: cmu3DModel
+  id: CMU3DPlanetSavedStrataGrassNorthWestOverNorthEast
+  label: Strata grass NorthWest
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: RMCGrassa1
+  referenceRsi: CMU14/Bosenmori/Exact/30b427e768d578cdff0f.rsi
+  referenceState: source
+  referenceDirection: 7
+  sourceDirections: 8
+  yawOffset: 135
+  parts:
+  - label: Grass edge
+    min: -0.5, -0.5, 0.011
+    max: 0.5, 0.5, 0.012
+    color: '#FFFFFFFF'
+    surface: CMU3DPlanetStrataGrassSurface36725
+    surfaceAxis: XY
+  - label: Translucent grass edge
+    min: -0.5, -0.5, 0.011
+    max: 0.5, 0.5, 0.012
+    color: '#FFFFFF96'
+    surface: CMU3DPlanetStrataGrassSurface36726
+    surfaceAxis: XY
+    singleSided: true

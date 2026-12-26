@@ -68,7 +68,7 @@ public sealed partial class CMUExpeditionAgentSystem
         var delta = localContact.Position - start.Position;
         var distance = delta.Length();
         var melee = !sound && agent.LastContactWasMelee;
-        var stopRange = visible ? Math.Max(1, WeaponFireRange(uid, agent) - 1.5f) :
+        var stopRange = visible ? ApproachRange(uid, agent) :
             melee ? agent.MeleeStandoffRange : 2.5f;
         // Proximity on the opposite side of a wall does not mean an area was checked.
         // Melee contacts retain their safety standoff rather than closing blindly.
@@ -168,6 +168,10 @@ public sealed partial class CMUExpeditionAgentSystem
         var started = Stopwatch.GetTimestamp();
         var danger = new Dictionary<int, float>();
         var passages = new Dictionary<(int, int), bool>();
+        var assault = ordered && agent.AssaultDestination != null && agent.VisibleThreats.Count > 0;
+        var paths = !ordered || assault ? SquadPaths(uid, agent, start.EntityId) : null;
+        var checkShortcuts = paths != null || agent.KnownDanger.Count > 0 || agent.KnownFireLanes.Count > 0
+            || assault || !ordered && (agent.LastSeen != null || agent.VisibleThreats.Count > 0 || agent.MeleeThreats.Count > 0);
         // Walking and usable doors take priority over spending a climb do-after. Only
         // admit vaults when the bounded walking search cannot reach the destination.
         var allowVault = false;
@@ -204,7 +208,6 @@ public sealed partial class CMUExpeditionAgentSystem
         // Keep both endpoint cell centres available: a body offset near a wall may need to
         // centre itself before turning, even if A* can connect the tile centres directly.
         var points = route.Select(Coordinates).ToList();
-        points.Add(destination);
         var paddedStart = BodyFits(uid, start, RouteClearance);
         var paddedEnd = BodyFits(uid, destination, RouteClearance);
         // Skip unnecessary cell-centre stops, retaining clearance around obstacle corners.
@@ -219,6 +222,7 @@ public sealed partial class CMUExpeditionAgentSystem
                 var radius = index == 0 && !paddedStart || furthest == points.Count - 1 && !paddedEnd
                     ? AgentBodyRadius : RouteClearance;
                 if (KnownDangerPassage(uid, agent, previous, points[furthest]) &&
+                    (!checkShortcuts || furthest == index || PreservesCost(index, furthest)) &&
                     (RoutePassage(uid, previous, points[furthest], radius, allowVault: false) ||
                     // A physically passable narrow corridor keeps its individual cell stops.
                     // A required vault also keeps its original edge instead of creating shortcuts.
@@ -266,36 +270,48 @@ public sealed partial class CMUExpeditionAgentSystem
         }
         float Danger(int cell)
         {
-            var doorCost = BodyFits(uid, Coordinates(cell)) ? 0 : 2;
-            if (ordered)
-                return doorCost + KnownDangerCost(agent, Coordinates(cell));
             if (danger.TryGetValue(cell, out var cost))
                 return cost;
             var point = Coordinates(cell);
-            cost = 0;
-            if (agent.LastSeen is { } threat && _timing.CurTime < agent.ForgetAt &&
-                RayClear(uid, _transform.ToMapCoordinates(point), _transform.ToMapCoordinates(threat)))
-            {
-                cost += (2 + agent.Stress * 3 + (1 - agent.Aggression)) * agent.LearnedDangerCost;
-            }
-            foreach (var other in agent.VisibleThreats)
-            {
-                // Exposure remains costly, but a large group must not turn every route into
-                // an unbounded detour around the same overlapping firing lanes.
-                if (cost >= 6)
-                    break;
-                if (agent.LastSeen is { } current && _transform.InRange(current, other, 1))
-                    continue;
-                if (RayClear(uid, _transform.ToMapCoordinates(point), _transform.ToMapCoordinates(other)))
-                    cost += 2;
-            }
-            cost = Math.Min(6, cost);
-            // Closing to rifle range accepts some exposure; a radio snapshot carries less certainty.
-            if (agent.State == CMUExpeditionAgentState.Investigate)
-                cost *= agent.ContactFromRadio ? 0.15f : 0.3f;
-            cost += doorCost + KnownDangerCost(agent, point);
+            cost = (BodyFits(uid, point) ? 0 : 2) + KnownDangerCost(agent, point);
+            // Long orders retain the cheaper strategic search. During a bound only the
+            // local approach needs incoming sight lines and current squad intentions.
+            if (!ordered || assault && Vector2.DistanceSquared(start.Position, point.Position) <= 64)
+                cost += CombatTravelCost(uid, agent, point, paths, agent.State == CMUExpeditionAgentState.Investigate);
             danger[cell] = cost;
             return cost;
+        }
+
+        // A physically clear shortcut can erase an entire detour around a firing lane.
+        // Compare intermediate cells only. Both paths already share their endpoints.
+        bool PreservesCost(int index, int end)
+        {
+            var peak = 0f;
+            var total = 0f;
+            for (var i = Math.Max(1, index); i < end; i++)
+            {
+                var cost = Danger(route[i]);
+                peak = Math.Max(peak, cost);
+                total += cost;
+            }
+
+            var from = previous.Position;
+            var to = points[end].Position;
+            var steps = (int) MathF.Ceiling(Vector2.Distance(from, to) * 3);
+            var lastCell = route[Math.Max(0, index - 1)];
+            for (var i = 1; i < steps; i++)
+            {
+                var sample = Vector2.Lerp(from, to, i / (float) steps);
+                var cell = ((int) MathF.Floor(sample.Y) - origin.Y) * size + (int) MathF.Floor(sample.X) - origin.X;
+                if (cell == lastCell || cell == route[end])
+                    continue;
+                lastCell = cell;
+                var cost = Danger(cell);
+                total -= cost;
+                if (cost > peak + 0.01f || total < -0.01f)
+                    return false;
+            }
+            return true;
         }
         bool Passage(int a, int b)
         {
@@ -324,7 +340,7 @@ public sealed partial class CMUExpeditionAgentSystem
             if (!_transform.InRange(home, point, agent.LeashRange) || Reserved(uid, point) || !ValidOrderPoint(uid, point))
                 continue;
             var angle = Vector2.Dot(Vector2.Normalize(original), Vector2.Normalize(point.Position - localThreat.Position));
-            if (angle > 0.8f || !_transform.InRange(point, threat, agent.FireRange) ||
+            if (angle > 0.8f || !_transform.InRange(point, threat, WeaponFireRange(uid, agent)) ||
                 !FiringLaneClear(uid, point, threat))
                 continue;
             return point;

@@ -22,10 +22,12 @@ public sealed partial class CMUExpeditionAgentSystem
 
     private EntityCoordinates? BlastPoint(EntityUid uid, CMUExpeditionAgentComponent agent, EntityUid grenade)
     {
-        var opening = _timing.CurTime - agent.FirstContact < TimeSpan.FromSeconds(12);
+        var now = _timing.CurTime;
+        var opening = now - agent.FirstContact < TimeSpan.FromSeconds(12);
+        var returningFire = now < agent.IncomingFireUntil || agent.RecentShooters.Count > 0;
         var desperate = agent.RepeatedPeekHits >= 2 || agent.Stress >= 0.8f ||
             !_guns.TryGetGun(uid, out var gun) || WeaponAmmo(gun) == 0;
-        if ((!opening && !desperate) || agent.RushTarget != null)
+        if ((!opening && !returningFire && !desperate) || agent.RushTarget != null)
             return null;
         EntityCoordinates? best = null;
         var bestScore = float.MinValue;
@@ -59,8 +61,9 @@ public sealed partial class CMUExpeditionAgentSystem
     {
         // A screen conceals charging aliens as effectively as it conceals us. Do not
         // blind the squad while a visible/recent melee threat can close through it.
-        if (agent.MeleeThreats.Count > 0 || agent.LastContactWasMelee ||
-            agent.LastSeen is not { } contact || _timing.CurTime - agent.LastContact > TimeSpan.FromSeconds(2))
+        if (agent.RushTarget != null || agent.MeleeThreats.Count > 0 || agent.LastContactWasMelee ||
+            agent.LastSeen is not { } contact || _timing.CurTime - agent.LastContact > TimeSpan.FromSeconds(2) ||
+            SmokeOccludes(protectedPoint, contact))
             return null;
         var origin = _transform.ToMapCoordinates(protectedPoint);
         var delta = _transform.ToMapCoordinates(contact).Position - origin.Position;
@@ -102,11 +105,13 @@ public sealed partial class CMUExpeditionAgentSystem
     private bool SmokeScreenStillUseful(EntityUid uid, CMUExpeditionAgentComponent agent, EntityCoordinates landing)
     {
         if (agent.GrenadeObservedContact is not { } contact || !Exists(contact.EntityId) ||
-            _timing.CurTime >= agent.GrenadeContactUntil || agent.RushTarget != null || agent.MeleeThreats.Count > 0)
+            _timing.CurTime >= agent.GrenadeContactUntil || agent.RushTarget != null ||
+            agent.MeleeThreats.Count > 0 || agent.LastContactWasMelee)
             return false;
         var protectedPoint = agent.Casualty is { } casualty && Exists(casualty)
             ? Transform(casualty).Coordinates : Transform(uid).Coordinates;
-        return SmokeScreensApproach(uid, protectedPoint, agent.CornerDangerPoint ?? contact, landing);
+        var threat = agent.CornerDangerPoint ?? contact;
+        return !SmokeOccludes(protectedPoint, threat) && SmokeScreensApproach(uid, protectedPoint, threat, landing);
     }
 
     private bool SmokeReserved(EntityUid uid, CMUExpeditionAgentComponent agent, EntityCoordinates point)

@@ -1,0 +1,135 @@
+- type: entity
+  id: CMURowboat
+  name: rowboat
+  description: A small boat with one seat.
+  components:
+  - type: Sprite
+    sprite: CMU14/Structures/vehicles/rowboat.rsi
+    drawdepth: BelowMobs
+    layers:
+    - state: boat
+      map: [ "hull" ]
+  - type: Appearance
+  - type: GenericVisualizer
+    visuals:
+      enum.BoatVisuals.Rowing:
+        hull:
+          True: { state: rowing }
+          False: { state: boat }
+  - type: Clickable
+  - type: InteractionOutline
+  - type: Physics
+    bodyType: Dynamic
+  - type: Fixtures
+    fixtures:
+      world:
+        shape:
+          !type:PhysShapeAabb
+          bounds: -0.45,-1.2,0.45,1.2
+        density: 500
+        mask:
+        - Impassable
+        - HighImpassable
+        - LowImpassable
+        - LargeMobLayer
+        layer:
+        - LargeMobLayer
+  - type: Vehicle
+    movementKind: Grid
+    transferDamage: false
+  - type: CMUVehicleSeats
+    seatPrototype: CMURowboatSeat
+    seats:
+    - id: driver
+      name: cmu-vehicle-seat-driver
+      offset: 0,0
+      exit: 0.95,0
+      driver: true
+  - type: InputMover
+  - type: GridVehicleMover
+    maxSpeed: 2
+    maxReverseSpeed: 2
+    acceleration: 1
+    deceleration: 2
+    turnInPlace: true
+  - type: Boat
+  - type: RequireProjectileTarget
+  - type: Damageable
+    damageModifierSet: Wood
+  - type: Injurable
+    damageContainer: Inorganic
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 300
+      behaviors:
+      - !type:SpawnWreckBehavior
+        wreck: CMURowboatWreck
+      - !type:PlaySoundBehavior
+        sound:
+          collection: WoodDestroy
+      - !type:DoActsBehavior
+        acts: [ "Destruction" ]
+  - type: Pullable
+  - type: Rotatable
+
+- type: entity
+  id: CMURowboatWreck
+  name: rowboat wreckage
+  description: What is left of a small boat.
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Sprite
+    sprite: CMU14/Structures/vehicles/rowboat.rsi
+    drawdepth: FloorObjects
+    state: wrecked
+  - type: Clickable
+  - type: InteractionOutline
+  - type: Physics
+    bodyType: Dynamic
+    canCollide: false
+  - type: CMUZPhysics
+  - type: Damageable
+    damageModifierSet: Wood
+  - type: Injurable
+    damageContainer: Inorganic
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 100
+      behaviors:
+      - !type:SpawnEntitiesBehavior
+        spawn:
+          RMCPlankWood1:
+            min: 5
+            max: 10
+      - !type:PlaySoundBehavior
+        sound:
+          collection: WoodDestroy
+      - !type:DoActsBehavior
+        acts: [ "Destruction" ]
+
+- type: entity
+  id: CMURowboatSeat
+  name: seat
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: BoatSeat
+  - type: Physics
+    bodyType: Static
+    canCollide: false
+  - type: Strap
+    position: Stand
+
+- type: craftRecipe
+  id: CMUCraftRowboat
+  name: cmu-craft-recipe-rowboat
+  output: CMURowboat
+  time: 30
+  tools:
+  - Hammering
+  consumables:
+  - stack: RMCWood
+    amount: 50

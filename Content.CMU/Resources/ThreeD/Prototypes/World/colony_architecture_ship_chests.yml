@@ -1,0 +1,135 @@
+- type: cmu3DModel
+  id: CMU3DShipWhiteMedicalCase
+  label: White medical supply case
+  status: draft
+  sourcePrototypes:
+  - AU14CrateMedicalVendor
+  - RMCCrateMedicalVendor
+  - RMCSecureCaseMedicalBigFirstAid
+  referencePrototype: AU14CrateMedicalVendor
+  referenceRsi: _RMC14/Structures/Storage/Crates/chestwhite.rsi
+  referenceState: base
+  sourceDirections: 1
+  sourceSpriteOffset: 0,0
+  placement: floor
+  parts: &id001
+  - label: Lid
+    min: -0.34375, 0.285714, 0
+    max: -0.28125, 0.321429, 0.4
+    color: '#FFFFFF'
+    surface: CMU3DShipWhiteCaseArt0038d476ab2f3322636a
+    surfaceAxis: XY
+  - label: Lid
+    min: -0.375, -0.321429, 0
+    max: -0.28125, 0.285714, 0.4
+    color: '#FFFFFF'
+    surface: CMU3DShipWhiteCaseArtb4b531cd57f28162aee2
+    surfaceAxis: XY
+  - label: Front
+    min: -0.375, -0.34, 0
+    max: -0.28125, -0.321429, 0.4
+    color: '#FFFFFF'
+    surface: CMU3DShipWhiteCaseArt8ef958367250ab82639c
+    surfaceAxis: XZ
+  - label: Binding
+    min: -0.28125, -0.321429, 0
+    max: -0.21875, 0.321429, 0.412
+    color: '#FFFFFF'
+    surface: CMU3DShipWhiteCaseArt9d85d95e72f8d20ee386
+    surfaceAxis: XY
+  - label: Strap
+    min: -0.28125, -0.35, 0
+    max: -0.21875, -0.321429, 0.4
+    color: '#FFFFFF'
+    surface: CMU3DShipWhiteCaseArt9c5cf49143eb66a22de5
+    surfaceAxis: XZ
+  - label: Lid
+    min: -0.21875, -0.321429, 0
+    max: 0.21875, 0.321429, 0.4
+    color: '#FFFFFF'
+    surface: CMU3DShipWhiteCaseArt1e3760abd5fe226f2d0c
+    surfaceAxis: XY
+  - label: Front
+    min: -0.21875, -0.34, 0
+    max: 0.21875, -0.321429, 0.4
+    color: '#FFFFFF'
+    surface: CMU3DShipWhiteCaseArt57bb56da384f5a8dde24
+    surfaceAxis: XZ
+  - label: Binding
+    min: 0.21875, -0.321429, 0
+    max: 0.28125, 0.321429, 0.412
+    color: '#FFFFFF'
+    surface: CMU3DShipWhiteCaseArt9d85d95e72f8d20ee386
+    surfaceAxis: XY
+  - label: Strap
+    min: 0.21875, -0.35, 0
+    max: 0.28125, -0.321429, 0.4
+    color: '#FFFFFF'
+    surface: CMU3DShipWhiteCaseArt9c5cf49143eb66a22de5
+    surfaceAxis: XZ
+  - label: Lid
+    min: 0.28125, 0.285714, 0
+    max: 0.34375, 0.321429, 0.4
+    color: '#FFFFFF'
+    surface: CMU3DShipWhiteCaseArt675840ec8e0248830929
+    surfaceAxis: XY
+  - label: Lid
+    min: 0.28125, -0.321429, 0
+    max: 0.375, 0.285714, 0.4
+    color: '#FFFFFF'
+    surface: CMU3DShipWhiteCaseArt343481b6c703dc1a2c99
+    surfaceAxis: XY
+  - label: Front
+    min: 0.28125, -0.34, 0
+    max: 0.375, -0.321429, 0.4
+    color: '#FFFFFF'
+    surface: CMU3DShipWhiteCaseArt0d26a7e6e7a073495176
+    surfaceAxis: XZ
+  spriteStates:
+    base:
+      delays:
+      - 1
+      frames:
+      - parts: *id001
+  description: Sealed delivery case. Inferred .671 depth and .4 height with raised bands. The stock openable has
+    only the intact shell state.
+- type: cmu3DSurface
+  id: CMU3DShipWhiteCaseArt0038d476ab2f3322636a
+  atlasIndex: 31591
+  texture: /Textures/CMU14/ThreeD/ShipWhiteCases/CMU3DShipWhiteCaseArt0038d476ab2f3322636a.png
+- type: cmu3DSurface
+  id: CMU3DShipWhiteCaseArtb4b531cd57f28162aee2
+  atlasIndex: 31592
+  texture: /Textures/CMU14/ThreeD/ShipWhiteCases/CMU3DShipWhiteCaseArtb4b531cd57f28162aee2.png
+- type: cmu3DSurface
+  id: CMU3DShipWhiteCaseArt8ef958367250ab82639c
+  atlasIndex: 31593
+  texture: /Textures/CMU14/ThreeD/ShipWhiteCases/CMU3DShipWhiteCaseArt8ef958367250ab82639c.png
+- type: cmu3DSurface
+  id: CMU3DShipWhiteCaseArt9d85d95e72f8d20ee386
+  atlasIndex: 31594
+  texture: /Textures/CMU14/ThreeD/ShipWhiteCases/CMU3DShipWhiteCaseArt9d85d95e72f8d20ee386.png
+- type: cmu3DSurface
+  id: CMU3DShipWhiteCaseArt9c5cf49143eb66a22de5
+  atlasIndex: 31595
+  texture: /Textures/CMU14/ThreeD/ShipWhiteCases/CMU3DShipWhiteCaseArt9c5cf49143eb66a22de5.png
+- type: cmu3DSurface
+  id: CMU3DShipWhiteCaseArt1e3760abd5fe226f2d0c
+  atlasIndex: 31596
+  texture: /Textures/CMU14/ThreeD/ShipWhiteCases/CMU3DShipWhiteCaseArt1e3760abd5fe226f2d0c.png
+- type: cmu3DSurface
+  id: CMU3DShipWhiteCaseArt57bb56da384f5a8dde24
+  atlasIndex: 31597
+  texture: /Textures/CMU14/ThreeD/ShipWhiteCases/CMU3DShipWhiteCaseArt57bb56da384f5a8dde24.png
+- type: cmu3DSurface
+  id: CMU3DShipWhiteCaseArt675840ec8e0248830929
+  atlasIndex: 31598
+  texture: /Textures/CMU14/ThreeD/ShipWhiteCases/CMU3DShipWhiteCaseArt675840ec8e0248830929.png
+- type: cmu3DSurface
+  id: CMU3DShipWhiteCaseArt343481b6c703dc1a2c99
+  atlasIndex: 31599
+  texture: /Textures/CMU14/ThreeD/ShipWhiteCases/CMU3DShipWhiteCaseArt343481b6c703dc1a2c99.png
+- type: cmu3DSurface
+  id: CMU3DShipWhiteCaseArt0d26a7e6e7a073495176
+  atlasIndex: 31600
+  texture: /Textures/CMU14/ThreeD/ShipWhiteCases/CMU3DShipWhiteCaseArt0d26a7e6e7a073495176.png

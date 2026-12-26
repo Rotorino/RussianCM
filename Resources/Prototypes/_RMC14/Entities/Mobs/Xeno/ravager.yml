@@ -100,15 +100,15 @@
     attackRate: 1.05
     damage:
       types:
-        Blunt: 15.5 # CMU14
-        Slash: 15.5 # CMU14
-        Piercing: 15.5 # CMU14
+        Blunt: 15
+        Slash: 15
+        Piercing: 15
   - type: XenoTailStab
     tailDamage:
       types:
-        Blunt: 18.5 # CMU14
-        Slash: 18.5 # CMU14
-        Piercing: 18.5 # CMU14
+        Blunt: 18
+        Slash: 18
+        Piercing: 18
   - type: Tackle
     max: 5
     chance: 0.35
@@ -185,22 +185,21 @@
     leapSound: /Audio/_RMC14/Xeno/alien_pounce.ogg
     destroyObjects: true
   - type: XenoEmpower
-    cooldownDuration: 16
     damageIncreasePer:
       types:
-        Blunt: 0.72 # CMU14
-        Slash: 0.72 # CMU14
-        Piercing: 0.72 # CMU14
+        Blunt: 0.66
+        Slash: 0.67
+        Piercing: 0.67
     damageTailIncreasePer:
       types:
-        Blunt: 0.87 # CMU14
-        Slash: 0.87 # CMU14
-        Piercing: 0.87 # CMU14
+        Blunt: 0.8
+        Slash: 0.8
+        Piercing: 0.8
     leapDamage:
       types:
-        Blunt: 17 # CMU14
-        Slash: 17 # CMU14
-        Piercing: 17 # CMU14
+        Blunt: 15
+        Slash: 15
+        Piercing: 15
   - type: VehicleDamageMultiplier
     multiplier: 4
   - type: XenoScissorCut
@@ -211,7 +210,7 @@
     damage:
       types:
         # Slash: 75 # CMU14 previous damage
-        Slash: 65 # CMU14
+        Slash: 60 # CMU14
   - type: PlasmaFrenzy
   - type: XenoEvolution
     strains:
@@ -271,32 +270,32 @@
   - type: XenoEviscerate
     damageAtRageLevels:
     - types:
-        Blunt: 2
-        Slash: 2
-        Piercing: 2
+        Blunt: 1.66
+        Slash: 1.67
+        Piercing: 1.67
     - types:
-        Blunt: 4
-        Slash: 4
-        Piercing: 4
+        Blunt: 3.33
+        Slash: 3.33
+        Piercing: 3.34
     - types:
-        Blunt: 9
-        Slash: 9
-        Piercing: 9
+        Blunt: 8.33
+        Slash: 8.33
+        Piercing: 8.34
     - types:
         Blunt: 15
         Slash: 15
         Piercing: 15
     - types: # CMU14 modified
-        Blunt: 29
-        Slash: 29
-        Piercing: 29
+        Blunt: 28.33
+        Slash: 28.33
+        Piercing: 28.34
     rangeAtRageLevels: [1.5, 1.5, 1.5, 2.5, 2.5]
     windupReductionAtRageLevels: [0, 0.2, 0.4, 0.6, 1]
   - type: XenoFling # TODO RMC14 target head
     range: 2
     enragedRange: 1
-    healAmount: 100 # CMU14 modified
-    enragedHealAmount: 130 # CMU14 modified
+    healAmount: 95 # CMU14 modified
+    enragedHealAmount: 125 # CMU14 modified
     enragedHealThreshold: 3 # CMU14
     paralyzeTime: 0
     slowTime: 0
@@ -304,9 +303,9 @@
     throwSpeed: 12
     damage:
       types:
-        Blunt: 6.7 # CMU14
-        Slash: 6.7 # CMU14
-        Piercing: 6.7 # CMU14
+        Blunt: 6.66
+        Slash: 6.67
+        Piercing: 6.67
   - type: XenoHidden
   - type: RMCActionOrder
     id: RMCXenoRavagerBerserker
@@ -337,7 +336,7 @@
       650: Critical
       750: Dead
   - type: CMArmor
-    xenoArmor: 30
+    xenoArmor: 25
     explosionArmor: 100
   - type: XenoStrain
     name: rmc-xeno-hedgehog-name
@@ -374,30 +373,29 @@
     attackRate: 0.9
     damage:
       types:
-        Blunt: 13
-        Slash: 13
-        Piercing: 13
+        Blunt: 11.66
+        Slash: 11.67
+        Piercing: 11.67
   - type: XenoTailStab
     tailDamage:
       types:
-        Blunt: 17
-        Slash: 17
-        Piercing: 17
+        Blunt: 16
+        Slash: 16
+        Piercing: 16
   - type: XenoClaws
     clawType: VerySharp
   - type: XenoSpikeShield
-    shieldDuration: 3
     spikeDamage:
       types:
-        Blunt: 7
-        Slash: 7
-        Piercing: 7
+        Blunt: 5
+        Slash: 5
+        Piercing: 5
   - type: XenoSpikeShed
     shardDamage:
       types:
-        Blunt: 7
-        Slash: 7
-        Piercing: 7
+        Blunt: 6.66
+        Slash: 6.67
+        Piercing: 6.67
   - type: XenoHidden
   - type: RMCActionOrder
     id: RMCXenoRavagerHedgehog

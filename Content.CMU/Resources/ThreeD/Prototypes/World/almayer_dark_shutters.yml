@@ -1,0 +1,1490 @@
+- type: cmu3DModel
+  id: CMU3DAlmayerDarkShutterClosed
+  label: Dark Almayer shutter closed
+  status: draft
+  sourcePrototypes:
+  - CMUPodDoorAlmayerDark
+  referencePrototype: CMUPodDoorAlmayerDark
+  referenceRsi: CMU14/Structures/Almayer/blastdoors_shutters.rsi
+  referenceState: closed
+  sourceDirections: 4
+  doorState: Closed
+  alternateDoorModel: CMU3DAlmayerDarkShutterOpen
+  doorAnimationDurations:
+    opening: 1.0
+    closing: 1.0
+  doorSpriteStates:
+    closed:
+      frames:
+      - parts:
+        - label: Shutter rows 0-1
+          min: -0.5, -0.09, 2.48437500
+          max: 0.5, 0.09, 2.65000000
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutterb99598f6ad8482b3f969
+          surfaceAxis: XZ
+        - label: Shutter rows 2-7
+          min: -0.5, -0.069, 1.98750000
+          max: 0.5, 0.069, 2.48437500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutterf481b7adcd49a40463f2
+          surfaceAxis: XZ
+        - label: Shutter rows 8-9
+          min: -0.5, -0.09, 1.82187500
+          max: 0.5, 0.09, 1.98750000
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter3d155748a937e895762d
+          surfaceAxis: XZ
+        - label: Shutter rows 10-13
+          min: -0.5, -0.069, 1.49062500
+          max: 0.5, 0.069, 1.82187500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShuttercb4c731ab481185e7cc5
+          surfaceAxis: XZ
+        - label: Shutter rows 14-17
+          min: -0.5, -0.078, 1.15937500
+          max: 0.5, 0.078, 1.49062500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter2b72944efaba060d3004
+          surfaceAxis: XZ
+        - label: Shutter rows 18-21
+          min: -0.5, -0.09, 0.82812500
+          max: 0.5, 0.09, 1.15937500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter2671b2928b347872fced
+          surfaceAxis: XZ
+        - label: Shutter rows 22-25
+          min: -0.5, -0.078, 0.49687500
+          max: 0.5, 0.078, 0.82812500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter2b72944efaba060d3004
+          surfaceAxis: XZ
+        - label: Shutter rows 26-30
+          min: -0.5, -0.069, 0.08281250
+          max: 0.5, 0.069, 0.49687500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter9af2c53ec7319b9564fc
+          surfaceAxis: XZ
+        - label: Shutter rows 31-31
+          min: -0.5, -0.09, 0.00000000
+          max: 0.5, 0.09, 0.08281250
+          color: '#FFFFFF'
+          surface: CMU3DDarkShuttera15eb5389c9e0e78dc13
+          surfaceAxis: XZ
+      delays:
+      - 1
+    open:
+      frames:
+      - parts:
+        - label: Shutter rows 22-23
+          min: -0.5, 0.09375, -0.035
+          max: 0.5, 0.15625, 0.004
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter3e2735bb549aeae17b9d
+          surfaceAxis: XY
+        - label: Shutter rows 24-29
+          min: -0.5, -0.09375, -0.035
+          max: 0.5, 0.09375, 0.002
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter4cf776e4a9531553ffd9
+          surfaceAxis: XY
+        - label: Shutter rows 30-31
+          min: -0.5, -0.15625, -0.035
+          max: 0.5, -0.09375, 0.004
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter3e2735bb549aeae17b9d
+          surfaceAxis: XY
+      delays:
+      - 1
+    closing:
+      frames:
+      - parts:
+        - label: Shutter rows 22-23
+          min: -0.5, 0.09375, -0.035
+          max: 0.5, 0.15625, 0.004
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter3e2735bb549aeae17b9d
+          surfaceAxis: XY
+        - label: Shutter rows 24-29
+          min: -0.5, -0.09375, -0.035
+          max: 0.5, 0.09375, 0.002
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter4cf776e4a9531553ffd9
+          surfaceAxis: XY
+        - label: Shutter rows 30-31
+          min: -0.5, -0.15625, -0.035
+          max: 0.5, -0.09375, 0.004
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter3e2735bb549aeae17b9d
+          surfaceAxis: XY
+      - parts:
+        - label: Shutter rows 0-1
+          min: -0.5, -0.09, 2.48437500
+          max: 0.5, 0.09, 2.65000000
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutterb99598f6ad8482b3f969
+          surfaceAxis: XZ
+        - label: Shutter rows 2-7
+          min: -0.5, -0.069, 1.98750000
+          max: 0.5, 0.069, 2.48437500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutterf481b7adcd49a40463f2
+          surfaceAxis: XZ
+        - label: Shutter rows 8-9
+          min: -0.5, -0.09, 1.82187500
+          max: 0.5, 0.09, 1.98750000
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter5de9d3b2dd806d4a0587
+          surfaceAxis: XZ
+        - label: Shutter rows 22-25
+          min: -0.5, -0.078, 0.49687500
+          max: 0.5, 0.078, 0.82812500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter5d1cc2cd1cf88312b637
+          surfaceAxis: XZ
+        - label: Shutter rows 26-30
+          min: -0.5, -0.069, 0.08281250
+          max: 0.5, 0.069, 0.49687500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutterfed947e961af32f17a0a
+          surfaceAxis: XZ
+        - label: Shutter rows 31-31
+          min: -0.5, -0.09, 0.00000000
+          max: 0.5, 0.09, 0.08281250
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter339f6d2f27ea91285317
+          surfaceAxis: XZ
+      - parts:
+        - label: Shutter rows 0-1
+          min: -0.5, -0.09, 2.48437500
+          max: 0.5, 0.09, 2.65000000
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutterb99598f6ad8482b3f969
+          surfaceAxis: XZ
+        - label: Shutter rows 2-7
+          min: -0.5, -0.069, 1.98750000
+          max: 0.5, 0.069, 2.48437500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutterf481b7adcd49a40463f2
+          surfaceAxis: XZ
+        - label: Shutter rows 8-9
+          min: -0.5, -0.09, 1.82187500
+          max: 0.5, 0.09, 1.98750000
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter3d155748a937e895762d
+          surfaceAxis: XZ
+        - label: Shutter rows 10-13
+          min: -0.5, -0.069, 1.49062500
+          max: 0.5, 0.069, 1.82187500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter53bc9fa295317af08551
+          surfaceAxis: XZ
+        - label: Shutter rows 18-21
+          min: -0.5, -0.09, 0.82812500
+          max: 0.5, 0.09, 1.15937500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter5d1cc2cd1cf88312b637
+          surfaceAxis: XZ
+        - label: Shutter rows 22-25
+          min: -0.5, -0.078, 0.49687500
+          max: 0.5, 0.078, 0.82812500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShuttera42b6709df6678b180b5
+          surfaceAxis: XZ
+        - label: Shutter rows 26-30
+          min: -0.5, -0.069, 0.08281250
+          max: 0.5, 0.069, 0.49687500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter6faac840f6fbae132917
+          surfaceAxis: XZ
+        - label: Shutter rows 31-31
+          min: -0.5, -0.09, 0.00000000
+          max: 0.5, 0.09, 0.08281250
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter80246be8b3399326e1d4
+          surfaceAxis: XZ
+      - parts:
+        - label: Shutter rows 0-1
+          min: -0.5, -0.09, 2.48437500
+          max: 0.5, 0.09, 2.65000000
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutterb99598f6ad8482b3f969
+          surfaceAxis: XZ
+        - label: Shutter rows 2-7
+          min: -0.5, -0.069, 1.98750000
+          max: 0.5, 0.069, 2.48437500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutterf481b7adcd49a40463f2
+          surfaceAxis: XZ
+        - label: Shutter rows 8-9
+          min: -0.5, -0.09, 1.82187500
+          max: 0.5, 0.09, 1.98750000
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter3d155748a937e895762d
+          surfaceAxis: XZ
+        - label: Shutter rows 10-13
+          min: -0.5, -0.069, 1.49062500
+          max: 0.5, 0.069, 1.82187500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter2b72944efaba060d3004
+          surfaceAxis: XZ
+        - label: Shutter rows 14-17
+          min: -0.5, -0.078, 1.15937500
+          max: 0.5, 0.078, 1.49062500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter69cd3ce12dea5314b590
+          surfaceAxis: XZ
+        - label: Shutter rows 18-21
+          min: -0.5, -0.09, 0.82812500
+          max: 0.5, 0.09, 1.15937500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShuttera42b6709df6678b180b5
+          surfaceAxis: XZ
+        - label: Shutter rows 22-25
+          min: -0.5, -0.078, 0.49687500
+          max: 0.5, 0.078, 0.82812500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter3d3d2dd2b8fc7466ddde
+          surfaceAxis: XZ
+        - label: Shutter rows 26-30
+          min: -0.5, -0.069, 0.08281250
+          max: 0.5, 0.069, 0.49687500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShuttered390360676bea5ab17f
+          surfaceAxis: XZ
+        - label: Shutter rows 31-31
+          min: -0.5, -0.09, 0.00000000
+          max: 0.5, 0.09, 0.08281250
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter51764963a1a4118b6879
+          surfaceAxis: XZ
+      - parts:
+        - label: Shutter rows 0-1
+          min: -0.5, -0.09, 2.48437500
+          max: 0.5, 0.09, 2.65000000
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutterb99598f6ad8482b3f969
+          surfaceAxis: XZ
+        - label: Shutter rows 2-7
+          min: -0.5, -0.069, 1.98750000
+          max: 0.5, 0.069, 2.48437500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutterf481b7adcd49a40463f2
+          surfaceAxis: XZ
+        - label: Shutter rows 8-9
+          min: -0.5, -0.09, 1.82187500
+          max: 0.5, 0.09, 1.98750000
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter3d155748a937e895762d
+          surfaceAxis: XZ
+        - label: Shutter rows 10-13
+          min: -0.5, -0.069, 1.49062500
+          max: 0.5, 0.069, 1.82187500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter644ec06b1658061fdc88
+          surfaceAxis: XZ
+        - label: Shutter rows 14-17
+          min: -0.5, -0.078, 1.15937500
+          max: 0.5, 0.078, 1.49062500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter53bc9fa295317af08551
+          surfaceAxis: XZ
+        - label: Shutter rows 18-21
+          min: -0.5, -0.09, 0.82812500
+          max: 0.5, 0.09, 1.15937500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShuttera42b6709df6678b180b5
+          surfaceAxis: XZ
+        - label: Shutter rows 22-25
+          min: -0.5, -0.078, 0.49687500
+          max: 0.5, 0.078, 0.82812500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter539f5a1bbfb14725dbce
+          surfaceAxis: XZ
+        - label: Shutter rows 26-30
+          min: -0.5, -0.069, 0.08281250
+          max: 0.5, 0.069, 0.49687500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter31d9e5bbbfad0f1336fb
+          surfaceAxis: XZ
+        - label: Shutter rows 31-31
+          min: -0.5, -0.09, 0.00000000
+          max: 0.5, 0.09, 0.08281250
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter51764963a1a4118b6879
+          surfaceAxis: XZ
+      - parts:
+        - label: Shutter rows 0-1
+          min: -0.5, -0.09, 2.48437500
+          max: 0.5, 0.09, 2.65000000
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutterb99598f6ad8482b3f969
+          surfaceAxis: XZ
+        - label: Shutter rows 2-7
+          min: -0.5, -0.069, 1.98750000
+          max: 0.5, 0.069, 2.48437500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutterf481b7adcd49a40463f2
+          surfaceAxis: XZ
+        - label: Shutter rows 8-9
+          min: -0.5, -0.09, 1.82187500
+          max: 0.5, 0.09, 1.98750000
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter3d155748a937e895762d
+          surfaceAxis: XZ
+        - label: Shutter rows 10-13
+          min: -0.5, -0.069, 1.49062500
+          max: 0.5, 0.069, 1.82187500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShuttercb4c731ab481185e7cc5
+          surfaceAxis: XZ
+        - label: Shutter rows 14-17
+          min: -0.5, -0.078, 1.15937500
+          max: 0.5, 0.078, 1.49062500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter2b72944efaba060d3004
+          surfaceAxis: XZ
+        - label: Shutter rows 18-21
+          min: -0.5, -0.09, 0.82812500
+          max: 0.5, 0.09, 1.15937500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter2671b2928b347872fced
+          surfaceAxis: XZ
+        - label: Shutter rows 22-25
+          min: -0.5, -0.078, 0.49687500
+          max: 0.5, 0.078, 0.82812500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter2b72944efaba060d3004
+          surfaceAxis: XZ
+        - label: Shutter rows 26-30
+          min: -0.5, -0.069, 0.08281250
+          max: 0.5, 0.069, 0.49687500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter9af2c53ec7319b9564fc
+          surfaceAxis: XZ
+        - label: Shutter rows 31-31
+          min: -0.5, -0.09, 0.00000000
+          max: 0.5, 0.09, 0.08281250
+          color: '#FFFFFF'
+          surface: CMU3DDarkShuttera15eb5389c9e0e78dc13
+          surfaceAxis: XZ
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+    opening:
+      frames:
+      - parts:
+        - label: Shutter rows 0-1
+          min: -0.5, -0.09, 2.48437500
+          max: 0.5, 0.09, 2.65000000
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutterb99598f6ad8482b3f969
+          surfaceAxis: XZ
+        - label: Shutter rows 2-7
+          min: -0.5, -0.069, 1.98750000
+          max: 0.5, 0.069, 2.48437500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutterf481b7adcd49a40463f2
+          surfaceAxis: XZ
+        - label: Shutter rows 8-9
+          min: -0.5, -0.09, 1.82187500
+          max: 0.5, 0.09, 1.98750000
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter3d155748a937e895762d
+          surfaceAxis: XZ
+        - label: Shutter rows 10-13
+          min: -0.5, -0.069, 1.49062500
+          max: 0.5, 0.069, 1.82187500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShuttercb4c731ab481185e7cc5
+          surfaceAxis: XZ
+        - label: Shutter rows 14-17
+          min: -0.5, -0.078, 1.15937500
+          max: 0.5, 0.078, 1.49062500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter2b72944efaba060d3004
+          surfaceAxis: XZ
+        - label: Shutter rows 18-21
+          min: -0.5, -0.09, 0.82812500
+          max: 0.5, 0.09, 1.15937500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter2671b2928b347872fced
+          surfaceAxis: XZ
+        - label: Shutter rows 22-25
+          min: -0.5, -0.078, 0.49687500
+          max: 0.5, 0.078, 0.82812500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter2b72944efaba060d3004
+          surfaceAxis: XZ
+        - label: Shutter rows 26-30
+          min: -0.5, -0.069, 0.08281250
+          max: 0.5, 0.069, 0.49687500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter9af2c53ec7319b9564fc
+          surfaceAxis: XZ
+        - label: Shutter rows 31-31
+          min: -0.5, -0.09, 0.00000000
+          max: 0.5, 0.09, 0.08281250
+          color: '#FFFFFF'
+          surface: CMU3DDarkShuttera15eb5389c9e0e78dc13
+          surfaceAxis: XZ
+      - parts:
+        - label: Shutter rows 0-1
+          min: -0.5, -0.09, 2.48437500
+          max: 0.5, 0.09, 2.65000000
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutterb99598f6ad8482b3f969
+          surfaceAxis: XZ
+        - label: Shutter rows 2-7
+          min: -0.5, -0.069, 1.98750000
+          max: 0.5, 0.069, 2.48437500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutterf481b7adcd49a40463f2
+          surfaceAxis: XZ
+        - label: Shutter rows 8-9
+          min: -0.5, -0.09, 1.82187500
+          max: 0.5, 0.09, 1.98750000
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter3d155748a937e895762d
+          surfaceAxis: XZ
+        - label: Shutter rows 10-13
+          min: -0.5, -0.069, 1.49062500
+          max: 0.5, 0.069, 1.82187500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter644ec06b1658061fdc88
+          surfaceAxis: XZ
+        - label: Shutter rows 14-17
+          min: -0.5, -0.078, 1.15937500
+          max: 0.5, 0.078, 1.49062500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter53bc9fa295317af08551
+          surfaceAxis: XZ
+        - label: Shutter rows 18-21
+          min: -0.5, -0.09, 0.82812500
+          max: 0.5, 0.09, 1.15937500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShuttera42b6709df6678b180b5
+          surfaceAxis: XZ
+        - label: Shutter rows 22-25
+          min: -0.5, -0.078, 0.49687500
+          max: 0.5, 0.078, 0.82812500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter539f5a1bbfb14725dbce
+          surfaceAxis: XZ
+        - label: Shutter rows 26-30
+          min: -0.5, -0.069, 0.08281250
+          max: 0.5, 0.069, 0.49687500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter31d9e5bbbfad0f1336fb
+          surfaceAxis: XZ
+        - label: Shutter rows 31-31
+          min: -0.5, -0.09, 0.00000000
+          max: 0.5, 0.09, 0.08281250
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter51764963a1a4118b6879
+          surfaceAxis: XZ
+      - parts:
+        - label: Shutter rows 0-1
+          min: -0.5, -0.09, 2.48437500
+          max: 0.5, 0.09, 2.65000000
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutterb99598f6ad8482b3f969
+          surfaceAxis: XZ
+        - label: Shutter rows 2-7
+          min: -0.5, -0.069, 1.98750000
+          max: 0.5, 0.069, 2.48437500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutterf481b7adcd49a40463f2
+          surfaceAxis: XZ
+        - label: Shutter rows 8-9
+          min: -0.5, -0.09, 1.82187500
+          max: 0.5, 0.09, 1.98750000
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter3d155748a937e895762d
+          surfaceAxis: XZ
+        - label: Shutter rows 10-13
+          min: -0.5, -0.069, 1.49062500
+          max: 0.5, 0.069, 1.82187500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter2b72944efaba060d3004
+          surfaceAxis: XZ
+        - label: Shutter rows 14-17
+          min: -0.5, -0.078, 1.15937500
+          max: 0.5, 0.078, 1.49062500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter69cd3ce12dea5314b590
+          surfaceAxis: XZ
+        - label: Shutter rows 18-21
+          min: -0.5, -0.09, 0.82812500
+          max: 0.5, 0.09, 1.15937500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShuttera42b6709df6678b180b5
+          surfaceAxis: XZ
+        - label: Shutter rows 22-25
+          min: -0.5, -0.078, 0.49687500
+          max: 0.5, 0.078, 0.82812500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter3d3d2dd2b8fc7466ddde
+          surfaceAxis: XZ
+        - label: Shutter rows 26-30
+          min: -0.5, -0.069, 0.08281250
+          max: 0.5, 0.069, 0.49687500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShuttered390360676bea5ab17f
+          surfaceAxis: XZ
+        - label: Shutter rows 31-31
+          min: -0.5, -0.09, 0.00000000
+          max: 0.5, 0.09, 0.08281250
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter51764963a1a4118b6879
+          surfaceAxis: XZ
+      - parts:
+        - label: Shutter rows 0-1
+          min: -0.5, -0.09, 2.48437500
+          max: 0.5, 0.09, 2.65000000
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutterb99598f6ad8482b3f969
+          surfaceAxis: XZ
+        - label: Shutter rows 2-7
+          min: -0.5, -0.069, 1.98750000
+          max: 0.5, 0.069, 2.48437500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutterf481b7adcd49a40463f2
+          surfaceAxis: XZ
+        - label: Shutter rows 8-9
+          min: -0.5, -0.09, 1.82187500
+          max: 0.5, 0.09, 1.98750000
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter3d155748a937e895762d
+          surfaceAxis: XZ
+        - label: Shutter rows 10-13
+          min: -0.5, -0.069, 1.49062500
+          max: 0.5, 0.069, 1.82187500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter53bc9fa295317af08551
+          surfaceAxis: XZ
+        - label: Shutter rows 18-21
+          min: -0.5, -0.09, 0.82812500
+          max: 0.5, 0.09, 1.15937500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter5d1cc2cd1cf88312b637
+          surfaceAxis: XZ
+        - label: Shutter rows 22-25
+          min: -0.5, -0.078, 0.49687500
+          max: 0.5, 0.078, 0.82812500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShuttera42b6709df6678b180b5
+          surfaceAxis: XZ
+        - label: Shutter rows 26-30
+          min: -0.5, -0.069, 0.08281250
+          max: 0.5, 0.069, 0.49687500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter6faac840f6fbae132917
+          surfaceAxis: XZ
+        - label: Shutter rows 31-31
+          min: -0.5, -0.09, 0.00000000
+          max: 0.5, 0.09, 0.08281250
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter80246be8b3399326e1d4
+          surfaceAxis: XZ
+      - parts:
+        - label: Shutter rows 0-1
+          min: -0.5, -0.09, 2.48437500
+          max: 0.5, 0.09, 2.65000000
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutterb99598f6ad8482b3f969
+          surfaceAxis: XZ
+        - label: Shutter rows 2-7
+          min: -0.5, -0.069, 1.98750000
+          max: 0.5, 0.069, 2.48437500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutterf481b7adcd49a40463f2
+          surfaceAxis: XZ
+        - label: Shutter rows 8-9
+          min: -0.5, -0.09, 1.82187500
+          max: 0.5, 0.09, 1.98750000
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter5de9d3b2dd806d4a0587
+          surfaceAxis: XZ
+        - label: Shutter rows 22-25
+          min: -0.5, -0.078, 0.49687500
+          max: 0.5, 0.078, 0.82812500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter5d1cc2cd1cf88312b637
+          surfaceAxis: XZ
+        - label: Shutter rows 26-30
+          min: -0.5, -0.069, 0.08281250
+          max: 0.5, 0.069, 0.49687500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutterfed947e961af32f17a0a
+          surfaceAxis: XZ
+        - label: Shutter rows 31-31
+          min: -0.5, -0.09, 0.00000000
+          max: 0.5, 0.09, 0.08281250
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter339f6d2f27ea91285317
+          surfaceAxis: XZ
+      - parts:
+        - label: Shutter rows 22-23
+          min: -0.5, 0.09375, -0.035
+          max: 0.5, 0.15625, 0.004
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter3e2735bb549aeae17b9d
+          surfaceAxis: XY
+        - label: Shutter rows 24-29
+          min: -0.5, -0.09375, -0.035
+          max: 0.5, 0.09375, 0.002
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter4cf776e4a9531553ffd9
+          surfaceAxis: XY
+        - label: Shutter rows 30-31
+          min: -0.5, -0.15625, -0.035
+          max: 0.5, -0.09375, 0.004
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter3e2735bb549aeae17b9d
+          surfaceAxis: XY
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+  parts:
+  - label: Shutter rows 0-1
+    min: -0.5, -0.09, 2.48437500
+    max: 0.5, 0.09, 2.65000000
+    color: '#FFFFFF'
+    surface: CMU3DDarkShutterb99598f6ad8482b3f969
+    surfaceAxis: XZ
+  - label: Shutter rows 2-7
+    min: -0.5, -0.069, 1.98750000
+    max: 0.5, 0.069, 2.48437500
+    color: '#FFFFFF'
+    surface: CMU3DDarkShutterf481b7adcd49a40463f2
+    surfaceAxis: XZ
+  - label: Shutter rows 8-9
+    min: -0.5, -0.09, 1.82187500
+    max: 0.5, 0.09, 1.98750000
+    color: '#FFFFFF'
+    surface: CMU3DDarkShutter3d155748a937e895762d
+    surfaceAxis: XZ
+  - label: Shutter rows 10-13
+    min: -0.5, -0.069, 1.49062500
+    max: 0.5, 0.069, 1.82187500
+    color: '#FFFFFF'
+    surface: CMU3DDarkShuttercb4c731ab481185e7cc5
+    surfaceAxis: XZ
+  - label: Shutter rows 14-17
+    min: -0.5, -0.078, 1.15937500
+    max: 0.5, 0.078, 1.49062500
+    color: '#FFFFFF'
+    surface: CMU3DDarkShutter2b72944efaba060d3004
+    surfaceAxis: XZ
+  - label: Shutter rows 18-21
+    min: -0.5, -0.09, 0.82812500
+    max: 0.5, 0.09, 1.15937500
+    color: '#FFFFFF'
+    surface: CMU3DDarkShutter2671b2928b347872fced
+    surfaceAxis: XZ
+  - label: Shutter rows 22-25
+    min: -0.5, -0.078, 0.49687500
+    max: 0.5, 0.078, 0.82812500
+    color: '#FFFFFF'
+    surface: CMU3DDarkShutter2b72944efaba060d3004
+    surfaceAxis: XZ
+  - label: Shutter rows 26-30
+    min: -0.5, -0.069, 0.08281250
+    max: 0.5, 0.069, 0.49687500
+    color: '#FFFFFF'
+    surface: CMU3DDarkShutter9af2c53ec7319b9564fc
+    surfaceAxis: XZ
+  - label: Shutter rows 31-31
+    min: -0.5, -0.09, 0.00000000
+    max: 0.5, 0.09, 0.08281250
+    color: '#FFFFFF'
+    surface: CMU3DDarkShuttera15eb5389c9e0e78dc13
+    surfaceAxis: XZ
+  description: South sprite bands follow the source door clock. The open sill lies flat. Height, reverse faces and
+    depth follow the existing Almayer assembly.
+- type: cmu3DModel
+  id: CMU3DAlmayerDarkShutterOpen
+  label: Dark Almayer shutter open
+  status: draft
+  sourcePrototypes:
+  - CMUPodDoorAlmayerDarkOpen
+  referencePrototype: CMUPodDoorAlmayerDarkOpen
+  referenceRsi: CMU14/Structures/Almayer/blastdoors_shutters.rsi
+  referenceState: open
+  sourceDirections: 4
+  doorState: Open
+  alternateDoorModel: CMU3DAlmayerDarkShutterClosed
+  doorAnimationDurations:
+    opening: 1.0
+    closing: 1.0
+  doorSpriteStates:
+    closed:
+      frames:
+      - parts:
+        - label: Shutter rows 0-1
+          min: -0.5, -0.09, 2.48437500
+          max: 0.5, 0.09, 2.65000000
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutterb99598f6ad8482b3f969
+          surfaceAxis: XZ
+        - label: Shutter rows 2-7
+          min: -0.5, -0.069, 1.98750000
+          max: 0.5, 0.069, 2.48437500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutterf481b7adcd49a40463f2
+          surfaceAxis: XZ
+        - label: Shutter rows 8-9
+          min: -0.5, -0.09, 1.82187500
+          max: 0.5, 0.09, 1.98750000
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter3d155748a937e895762d
+          surfaceAxis: XZ
+        - label: Shutter rows 10-13
+          min: -0.5, -0.069, 1.49062500
+          max: 0.5, 0.069, 1.82187500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShuttercb4c731ab481185e7cc5
+          surfaceAxis: XZ
+        - label: Shutter rows 14-17
+          min: -0.5, -0.078, 1.15937500
+          max: 0.5, 0.078, 1.49062500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter2b72944efaba060d3004
+          surfaceAxis: XZ
+        - label: Shutter rows 18-21
+          min: -0.5, -0.09, 0.82812500
+          max: 0.5, 0.09, 1.15937500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter2671b2928b347872fced
+          surfaceAxis: XZ
+        - label: Shutter rows 22-25
+          min: -0.5, -0.078, 0.49687500
+          max: 0.5, 0.078, 0.82812500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter2b72944efaba060d3004
+          surfaceAxis: XZ
+        - label: Shutter rows 26-30
+          min: -0.5, -0.069, 0.08281250
+          max: 0.5, 0.069, 0.49687500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter9af2c53ec7319b9564fc
+          surfaceAxis: XZ
+        - label: Shutter rows 31-31
+          min: -0.5, -0.09, 0.00000000
+          max: 0.5, 0.09, 0.08281250
+          color: '#FFFFFF'
+          surface: CMU3DDarkShuttera15eb5389c9e0e78dc13
+          surfaceAxis: XZ
+      delays:
+      - 1
+    open:
+      frames:
+      - parts:
+        - label: Shutter rows 22-23
+          min: -0.5, 0.09375, -0.035
+          max: 0.5, 0.15625, 0.004
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter3e2735bb549aeae17b9d
+          surfaceAxis: XY
+        - label: Shutter rows 24-29
+          min: -0.5, -0.09375, -0.035
+          max: 0.5, 0.09375, 0.002
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter4cf776e4a9531553ffd9
+          surfaceAxis: XY
+        - label: Shutter rows 30-31
+          min: -0.5, -0.15625, -0.035
+          max: 0.5, -0.09375, 0.004
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter3e2735bb549aeae17b9d
+          surfaceAxis: XY
+      delays:
+      - 1
+    closing:
+      frames:
+      - parts:
+        - label: Shutter rows 22-23
+          min: -0.5, 0.09375, -0.035
+          max: 0.5, 0.15625, 0.004
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter3e2735bb549aeae17b9d
+          surfaceAxis: XY
+        - label: Shutter rows 24-29
+          min: -0.5, -0.09375, -0.035
+          max: 0.5, 0.09375, 0.002
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter4cf776e4a9531553ffd9
+          surfaceAxis: XY
+        - label: Shutter rows 30-31
+          min: -0.5, -0.15625, -0.035
+          max: 0.5, -0.09375, 0.004
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter3e2735bb549aeae17b9d
+          surfaceAxis: XY
+      - parts:
+        - label: Shutter rows 0-1
+          min: -0.5, -0.09, 2.48437500
+          max: 0.5, 0.09, 2.65000000
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutterb99598f6ad8482b3f969
+          surfaceAxis: XZ
+        - label: Shutter rows 2-7
+          min: -0.5, -0.069, 1.98750000
+          max: 0.5, 0.069, 2.48437500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutterf481b7adcd49a40463f2
+          surfaceAxis: XZ
+        - label: Shutter rows 8-9
+          min: -0.5, -0.09, 1.82187500
+          max: 0.5, 0.09, 1.98750000
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter5de9d3b2dd806d4a0587
+          surfaceAxis: XZ
+        - label: Shutter rows 22-25
+          min: -0.5, -0.078, 0.49687500
+          max: 0.5, 0.078, 0.82812500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter5d1cc2cd1cf88312b637
+          surfaceAxis: XZ
+        - label: Shutter rows 26-30
+          min: -0.5, -0.069, 0.08281250
+          max: 0.5, 0.069, 0.49687500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutterfed947e961af32f17a0a
+          surfaceAxis: XZ
+        - label: Shutter rows 31-31
+          min: -0.5, -0.09, 0.00000000
+          max: 0.5, 0.09, 0.08281250
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter339f6d2f27ea91285317
+          surfaceAxis: XZ
+      - parts:
+        - label: Shutter rows 0-1
+          min: -0.5, -0.09, 2.48437500
+          max: 0.5, 0.09, 2.65000000
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutterb99598f6ad8482b3f969
+          surfaceAxis: XZ
+        - label: Shutter rows 2-7
+          min: -0.5, -0.069, 1.98750000
+          max: 0.5, 0.069, 2.48437500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutterf481b7adcd49a40463f2
+          surfaceAxis: XZ
+        - label: Shutter rows 8-9
+          min: -0.5, -0.09, 1.82187500
+          max: 0.5, 0.09, 1.98750000
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter3d155748a937e895762d
+          surfaceAxis: XZ
+        - label: Shutter rows 10-13
+          min: -0.5, -0.069, 1.49062500
+          max: 0.5, 0.069, 1.82187500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter53bc9fa295317af08551
+          surfaceAxis: XZ
+        - label: Shutter rows 18-21
+          min: -0.5, -0.09, 0.82812500
+          max: 0.5, 0.09, 1.15937500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter5d1cc2cd1cf88312b637
+          surfaceAxis: XZ
+        - label: Shutter rows 22-25
+          min: -0.5, -0.078, 0.49687500
+          max: 0.5, 0.078, 0.82812500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShuttera42b6709df6678b180b5
+          surfaceAxis: XZ
+        - label: Shutter rows 26-30
+          min: -0.5, -0.069, 0.08281250
+          max: 0.5, 0.069, 0.49687500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter6faac840f6fbae132917
+          surfaceAxis: XZ
+        - label: Shutter rows 31-31
+          min: -0.5, -0.09, 0.00000000
+          max: 0.5, 0.09, 0.08281250
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter80246be8b3399326e1d4
+          surfaceAxis: XZ
+      - parts:
+        - label: Shutter rows 0-1
+          min: -0.5, -0.09, 2.48437500
+          max: 0.5, 0.09, 2.65000000
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutterb99598f6ad8482b3f969
+          surfaceAxis: XZ
+        - label: Shutter rows 2-7
+          min: -0.5, -0.069, 1.98750000
+          max: 0.5, 0.069, 2.48437500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutterf481b7adcd49a40463f2
+          surfaceAxis: XZ
+        - label: Shutter rows 8-9
+          min: -0.5, -0.09, 1.82187500
+          max: 0.5, 0.09, 1.98750000
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter3d155748a937e895762d
+          surfaceAxis: XZ
+        - label: Shutter rows 10-13
+          min: -0.5, -0.069, 1.49062500
+          max: 0.5, 0.069, 1.82187500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter2b72944efaba060d3004
+          surfaceAxis: XZ
+        - label: Shutter rows 14-17
+          min: -0.5, -0.078, 1.15937500
+          max: 0.5, 0.078, 1.49062500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter69cd3ce12dea5314b590
+          surfaceAxis: XZ
+        - label: Shutter rows 18-21
+          min: -0.5, -0.09, 0.82812500
+          max: 0.5, 0.09, 1.15937500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShuttera42b6709df6678b180b5
+          surfaceAxis: XZ
+        - label: Shutter rows 22-25
+          min: -0.5, -0.078, 0.49687500
+          max: 0.5, 0.078, 0.82812500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter3d3d2dd2b8fc7466ddde
+          surfaceAxis: XZ
+        - label: Shutter rows 26-30
+          min: -0.5, -0.069, 0.08281250
+          max: 0.5, 0.069, 0.49687500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShuttered390360676bea5ab17f
+          surfaceAxis: XZ
+        - label: Shutter rows 31-31
+          min: -0.5, -0.09, 0.00000000
+          max: 0.5, 0.09, 0.08281250
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter51764963a1a4118b6879
+          surfaceAxis: XZ
+      - parts:
+        - label: Shutter rows 0-1
+          min: -0.5, -0.09, 2.48437500
+          max: 0.5, 0.09, 2.65000000
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutterb99598f6ad8482b3f969
+          surfaceAxis: XZ
+        - label: Shutter rows 2-7
+          min: -0.5, -0.069, 1.98750000
+          max: 0.5, 0.069, 2.48437500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutterf481b7adcd49a40463f2
+          surfaceAxis: XZ
+        - label: Shutter rows 8-9
+          min: -0.5, -0.09, 1.82187500
+          max: 0.5, 0.09, 1.98750000
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter3d155748a937e895762d
+          surfaceAxis: XZ
+        - label: Shutter rows 10-13
+          min: -0.5, -0.069, 1.49062500
+          max: 0.5, 0.069, 1.82187500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter644ec06b1658061fdc88
+          surfaceAxis: XZ
+        - label: Shutter rows 14-17
+          min: -0.5, -0.078, 1.15937500
+          max: 0.5, 0.078, 1.49062500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter53bc9fa295317af08551
+          surfaceAxis: XZ
+        - label: Shutter rows 18-21
+          min: -0.5, -0.09, 0.82812500
+          max: 0.5, 0.09, 1.15937500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShuttera42b6709df6678b180b5
+          surfaceAxis: XZ
+        - label: Shutter rows 22-25
+          min: -0.5, -0.078, 0.49687500
+          max: 0.5, 0.078, 0.82812500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter539f5a1bbfb14725dbce
+          surfaceAxis: XZ
+        - label: Shutter rows 26-30
+          min: -0.5, -0.069, 0.08281250
+          max: 0.5, 0.069, 0.49687500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter31d9e5bbbfad0f1336fb
+          surfaceAxis: XZ
+        - label: Shutter rows 31-31
+          min: -0.5, -0.09, 0.00000000
+          max: 0.5, 0.09, 0.08281250
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter51764963a1a4118b6879
+          surfaceAxis: XZ
+      - parts:
+        - label: Shutter rows 0-1
+          min: -0.5, -0.09, 2.48437500
+          max: 0.5, 0.09, 2.65000000
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutterb99598f6ad8482b3f969
+          surfaceAxis: XZ
+        - label: Shutter rows 2-7
+          min: -0.5, -0.069, 1.98750000
+          max: 0.5, 0.069, 2.48437500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutterf481b7adcd49a40463f2
+          surfaceAxis: XZ
+        - label: Shutter rows 8-9
+          min: -0.5, -0.09, 1.82187500
+          max: 0.5, 0.09, 1.98750000
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter3d155748a937e895762d
+          surfaceAxis: XZ
+        - label: Shutter rows 10-13
+          min: -0.5, -0.069, 1.49062500
+          max: 0.5, 0.069, 1.82187500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShuttercb4c731ab481185e7cc5
+          surfaceAxis: XZ
+        - label: Shutter rows 14-17
+          min: -0.5, -0.078, 1.15937500
+          max: 0.5, 0.078, 1.49062500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter2b72944efaba060d3004
+          surfaceAxis: XZ
+        - label: Shutter rows 18-21
+          min: -0.5, -0.09, 0.82812500
+          max: 0.5, 0.09, 1.15937500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter2671b2928b347872fced
+          surfaceAxis: XZ
+        - label: Shutter rows 22-25
+          min: -0.5, -0.078, 0.49687500
+          max: 0.5, 0.078, 0.82812500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter2b72944efaba060d3004
+          surfaceAxis: XZ
+        - label: Shutter rows 26-30
+          min: -0.5, -0.069, 0.08281250
+          max: 0.5, 0.069, 0.49687500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter9af2c53ec7319b9564fc
+          surfaceAxis: XZ
+        - label: Shutter rows 31-31
+          min: -0.5, -0.09, 0.00000000
+          max: 0.5, 0.09, 0.08281250
+          color: '#FFFFFF'
+          surface: CMU3DDarkShuttera15eb5389c9e0e78dc13
+          surfaceAxis: XZ
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+    opening:
+      frames:
+      - parts:
+        - label: Shutter rows 0-1
+          min: -0.5, -0.09, 2.48437500
+          max: 0.5, 0.09, 2.65000000
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutterb99598f6ad8482b3f969
+          surfaceAxis: XZ
+        - label: Shutter rows 2-7
+          min: -0.5, -0.069, 1.98750000
+          max: 0.5, 0.069, 2.48437500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutterf481b7adcd49a40463f2
+          surfaceAxis: XZ
+        - label: Shutter rows 8-9
+          min: -0.5, -0.09, 1.82187500
+          max: 0.5, 0.09, 1.98750000
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter3d155748a937e895762d
+          surfaceAxis: XZ
+        - label: Shutter rows 10-13
+          min: -0.5, -0.069, 1.49062500
+          max: 0.5, 0.069, 1.82187500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShuttercb4c731ab481185e7cc5
+          surfaceAxis: XZ
+        - label: Shutter rows 14-17
+          min: -0.5, -0.078, 1.15937500
+          max: 0.5, 0.078, 1.49062500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter2b72944efaba060d3004
+          surfaceAxis: XZ
+        - label: Shutter rows 18-21
+          min: -0.5, -0.09, 0.82812500
+          max: 0.5, 0.09, 1.15937500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter2671b2928b347872fced
+          surfaceAxis: XZ
+        - label: Shutter rows 22-25
+          min: -0.5, -0.078, 0.49687500
+          max: 0.5, 0.078, 0.82812500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter2b72944efaba060d3004
+          surfaceAxis: XZ
+        - label: Shutter rows 26-30
+          min: -0.5, -0.069, 0.08281250
+          max: 0.5, 0.069, 0.49687500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter9af2c53ec7319b9564fc
+          surfaceAxis: XZ
+        - label: Shutter rows 31-31
+          min: -0.5, -0.09, 0.00000000
+          max: 0.5, 0.09, 0.08281250
+          color: '#FFFFFF'
+          surface: CMU3DDarkShuttera15eb5389c9e0e78dc13
+          surfaceAxis: XZ
+      - parts:
+        - label: Shutter rows 0-1
+          min: -0.5, -0.09, 2.48437500
+          max: 0.5, 0.09, 2.65000000
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutterb99598f6ad8482b3f969
+          surfaceAxis: XZ
+        - label: Shutter rows 2-7
+          min: -0.5, -0.069, 1.98750000
+          max: 0.5, 0.069, 2.48437500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutterf481b7adcd49a40463f2
+          surfaceAxis: XZ
+        - label: Shutter rows 8-9
+          min: -0.5, -0.09, 1.82187500
+          max: 0.5, 0.09, 1.98750000
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter3d155748a937e895762d
+          surfaceAxis: XZ
+        - label: Shutter rows 10-13
+          min: -0.5, -0.069, 1.49062500
+          max: 0.5, 0.069, 1.82187500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter644ec06b1658061fdc88
+          surfaceAxis: XZ
+        - label: Shutter rows 14-17
+          min: -0.5, -0.078, 1.15937500
+          max: 0.5, 0.078, 1.49062500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter53bc9fa295317af08551
+          surfaceAxis: XZ
+        - label: Shutter rows 18-21
+          min: -0.5, -0.09, 0.82812500
+          max: 0.5, 0.09, 1.15937500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShuttera42b6709df6678b180b5
+          surfaceAxis: XZ
+        - label: Shutter rows 22-25
+          min: -0.5, -0.078, 0.49687500
+          max: 0.5, 0.078, 0.82812500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter539f5a1bbfb14725dbce
+          surfaceAxis: XZ
+        - label: Shutter rows 26-30
+          min: -0.5, -0.069, 0.08281250
+          max: 0.5, 0.069, 0.49687500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter31d9e5bbbfad0f1336fb
+          surfaceAxis: XZ
+        - label: Shutter rows 31-31
+          min: -0.5, -0.09, 0.00000000
+          max: 0.5, 0.09, 0.08281250
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter51764963a1a4118b6879
+          surfaceAxis: XZ
+      - parts:
+        - label: Shutter rows 0-1
+          min: -0.5, -0.09, 2.48437500
+          max: 0.5, 0.09, 2.65000000
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutterb99598f6ad8482b3f969
+          surfaceAxis: XZ
+        - label: Shutter rows 2-7
+          min: -0.5, -0.069, 1.98750000
+          max: 0.5, 0.069, 2.48437500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutterf481b7adcd49a40463f2
+          surfaceAxis: XZ
+        - label: Shutter rows 8-9
+          min: -0.5, -0.09, 1.82187500
+          max: 0.5, 0.09, 1.98750000
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter3d155748a937e895762d
+          surfaceAxis: XZ
+        - label: Shutter rows 10-13
+          min: -0.5, -0.069, 1.49062500
+          max: 0.5, 0.069, 1.82187500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter2b72944efaba060d3004
+          surfaceAxis: XZ
+        - label: Shutter rows 14-17
+          min: -0.5, -0.078, 1.15937500
+          max: 0.5, 0.078, 1.49062500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter69cd3ce12dea5314b590
+          surfaceAxis: XZ
+        - label: Shutter rows 18-21
+          min: -0.5, -0.09, 0.82812500
+          max: 0.5, 0.09, 1.15937500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShuttera42b6709df6678b180b5
+          surfaceAxis: XZ
+        - label: Shutter rows 22-25
+          min: -0.5, -0.078, 0.49687500
+          max: 0.5, 0.078, 0.82812500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter3d3d2dd2b8fc7466ddde
+          surfaceAxis: XZ
+        - label: Shutter rows 26-30
+          min: -0.5, -0.069, 0.08281250
+          max: 0.5, 0.069, 0.49687500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShuttered390360676bea5ab17f
+          surfaceAxis: XZ
+        - label: Shutter rows 31-31
+          min: -0.5, -0.09, 0.00000000
+          max: 0.5, 0.09, 0.08281250
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter51764963a1a4118b6879
+          surfaceAxis: XZ
+      - parts:
+        - label: Shutter rows 0-1
+          min: -0.5, -0.09, 2.48437500
+          max: 0.5, 0.09, 2.65000000
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutterb99598f6ad8482b3f969
+          surfaceAxis: XZ
+        - label: Shutter rows 2-7
+          min: -0.5, -0.069, 1.98750000
+          max: 0.5, 0.069, 2.48437500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutterf481b7adcd49a40463f2
+          surfaceAxis: XZ
+        - label: Shutter rows 8-9
+          min: -0.5, -0.09, 1.82187500
+          max: 0.5, 0.09, 1.98750000
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter3d155748a937e895762d
+          surfaceAxis: XZ
+        - label: Shutter rows 10-13
+          min: -0.5, -0.069, 1.49062500
+          max: 0.5, 0.069, 1.82187500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter53bc9fa295317af08551
+          surfaceAxis: XZ
+        - label: Shutter rows 18-21
+          min: -0.5, -0.09, 0.82812500
+          max: 0.5, 0.09, 1.15937500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter5d1cc2cd1cf88312b637
+          surfaceAxis: XZ
+        - label: Shutter rows 22-25
+          min: -0.5, -0.078, 0.49687500
+          max: 0.5, 0.078, 0.82812500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShuttera42b6709df6678b180b5
+          surfaceAxis: XZ
+        - label: Shutter rows 26-30
+          min: -0.5, -0.069, 0.08281250
+          max: 0.5, 0.069, 0.49687500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter6faac840f6fbae132917
+          surfaceAxis: XZ
+        - label: Shutter rows 31-31
+          min: -0.5, -0.09, 0.00000000
+          max: 0.5, 0.09, 0.08281250
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter80246be8b3399326e1d4
+          surfaceAxis: XZ
+      - parts:
+        - label: Shutter rows 0-1
+          min: -0.5, -0.09, 2.48437500
+          max: 0.5, 0.09, 2.65000000
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutterb99598f6ad8482b3f969
+          surfaceAxis: XZ
+        - label: Shutter rows 2-7
+          min: -0.5, -0.069, 1.98750000
+          max: 0.5, 0.069, 2.48437500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutterf481b7adcd49a40463f2
+          surfaceAxis: XZ
+        - label: Shutter rows 8-9
+          min: -0.5, -0.09, 1.82187500
+          max: 0.5, 0.09, 1.98750000
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter5de9d3b2dd806d4a0587
+          surfaceAxis: XZ
+        - label: Shutter rows 22-25
+          min: -0.5, -0.078, 0.49687500
+          max: 0.5, 0.078, 0.82812500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter5d1cc2cd1cf88312b637
+          surfaceAxis: XZ
+        - label: Shutter rows 26-30
+          min: -0.5, -0.069, 0.08281250
+          max: 0.5, 0.069, 0.49687500
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutterfed947e961af32f17a0a
+          surfaceAxis: XZ
+        - label: Shutter rows 31-31
+          min: -0.5, -0.09, 0.00000000
+          max: 0.5, 0.09, 0.08281250
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter339f6d2f27ea91285317
+          surfaceAxis: XZ
+      - parts:
+        - label: Shutter rows 22-23
+          min: -0.5, 0.09375, -0.035
+          max: 0.5, 0.15625, 0.004
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter3e2735bb549aeae17b9d
+          surfaceAxis: XY
+        - label: Shutter rows 24-29
+          min: -0.5, -0.09375, -0.035
+          max: 0.5, 0.09375, 0.002
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter4cf776e4a9531553ffd9
+          surfaceAxis: XY
+        - label: Shutter rows 30-31
+          min: -0.5, -0.15625, -0.035
+          max: 0.5, -0.09375, 0.004
+          color: '#FFFFFF'
+          surface: CMU3DDarkShutter3e2735bb549aeae17b9d
+          surfaceAxis: XY
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+  parts:
+  - label: Shutter rows 22-23
+    min: -0.5, 0.09375, -0.035
+    max: 0.5, 0.15625, 0.004
+    color: '#FFFFFF'
+    surface: CMU3DDarkShutter3e2735bb549aeae17b9d
+    surfaceAxis: XY
+  - label: Shutter rows 24-29
+    min: -0.5, -0.09375, -0.035
+    max: 0.5, 0.09375, 0.002
+    color: '#FFFFFF'
+    surface: CMU3DDarkShutter4cf776e4a9531553ffd9
+    surfaceAxis: XY
+  - label: Shutter rows 30-31
+    min: -0.5, -0.15625, -0.035
+    max: 0.5, -0.09375, 0.004
+    color: '#FFFFFF'
+    surface: CMU3DDarkShutter3e2735bb549aeae17b9d
+    surfaceAxis: XY
+  description: South sprite bands follow the source door clock. The open sill lies flat. Height, reverse faces and
+    depth follow the existing Almayer assembly.
+- type: cmu3DSurface
+  id: CMU3DDarkShutterb99598f6ad8482b3f969
+  texture: /Textures/CMU14/ThreeD/AlmayerDarkShutters/CMU3DDarkShutterb99598f6ad8482b3f969.png
+  atlasIndex: 31756
+- type: cmu3DSurface
+  id: CMU3DDarkShutterf481b7adcd49a40463f2
+  texture: /Textures/CMU14/ThreeD/AlmayerDarkShutters/CMU3DDarkShutterf481b7adcd49a40463f2.png
+  atlasIndex: 31757
+- type: cmu3DSurface
+  id: CMU3DDarkShutter3d155748a937e895762d
+  texture: /Textures/CMU14/ThreeD/AlmayerDarkShutters/CMU3DDarkShutter3d155748a937e895762d.png
+  atlasIndex: 31758
+- type: cmu3DSurface
+  id: CMU3DDarkShuttercb4c731ab481185e7cc5
+  texture: /Textures/CMU14/ThreeD/AlmayerDarkShutters/CMU3DDarkShuttercb4c731ab481185e7cc5.png
+  atlasIndex: 31759
+- type: cmu3DSurface
+  id: CMU3DDarkShutter2b72944efaba060d3004
+  texture: /Textures/CMU14/ThreeD/AlmayerDarkShutters/CMU3DDarkShutter2b72944efaba060d3004.png
+  atlasIndex: 31760
+- type: cmu3DSurface
+  id: CMU3DDarkShutter2671b2928b347872fced
+  texture: /Textures/CMU14/ThreeD/AlmayerDarkShutters/CMU3DDarkShutter2671b2928b347872fced.png
+  atlasIndex: 31761
+- type: cmu3DSurface
+  id: CMU3DDarkShutter9af2c53ec7319b9564fc
+  texture: /Textures/CMU14/ThreeD/AlmayerDarkShutters/CMU3DDarkShutter9af2c53ec7319b9564fc.png
+  atlasIndex: 31762
+- type: cmu3DSurface
+  id: CMU3DDarkShuttera15eb5389c9e0e78dc13
+  texture: /Textures/CMU14/ThreeD/AlmayerDarkShutters/CMU3DDarkShuttera15eb5389c9e0e78dc13.png
+  atlasIndex: 31763
+- type: cmu3DSurface
+  id: CMU3DDarkShutter3e2735bb549aeae17b9d
+  texture: /Textures/CMU14/ThreeD/AlmayerDarkShutters/CMU3DDarkShutter3e2735bb549aeae17b9d.png
+  atlasIndex: 31764
+- type: cmu3DSurface
+  id: CMU3DDarkShutter4cf776e4a9531553ffd9
+  texture: /Textures/CMU14/ThreeD/AlmayerDarkShutters/CMU3DDarkShutter4cf776e4a9531553ffd9.png
+  atlasIndex: 31765
+- type: cmu3DSurface
+  id: CMU3DDarkShutter5de9d3b2dd806d4a0587
+  texture: /Textures/CMU14/ThreeD/AlmayerDarkShutters/CMU3DDarkShutter5de9d3b2dd806d4a0587.png
+  atlasIndex: 31766
+- type: cmu3DSurface
+  id: CMU3DDarkShutter5d1cc2cd1cf88312b637
+  texture: /Textures/CMU14/ThreeD/AlmayerDarkShutters/CMU3DDarkShutter5d1cc2cd1cf88312b637.png
+  atlasIndex: 31767
+- type: cmu3DSurface
+  id: CMU3DDarkShutterfed947e961af32f17a0a
+  texture: /Textures/CMU14/ThreeD/AlmayerDarkShutters/CMU3DDarkShutterfed947e961af32f17a0a.png
+  atlasIndex: 31768
+- type: cmu3DSurface
+  id: CMU3DDarkShutter339f6d2f27ea91285317
+  texture: /Textures/CMU14/ThreeD/AlmayerDarkShutters/CMU3DDarkShutter339f6d2f27ea91285317.png
+  atlasIndex: 31769
+- type: cmu3DSurface
+  id: CMU3DDarkShutter53bc9fa295317af08551
+  texture: /Textures/CMU14/ThreeD/AlmayerDarkShutters/CMU3DDarkShutter53bc9fa295317af08551.png
+  atlasIndex: 31770
+- type: cmu3DSurface
+  id: CMU3DDarkShuttera42b6709df6678b180b5
+  texture: /Textures/CMU14/ThreeD/AlmayerDarkShutters/CMU3DDarkShuttera42b6709df6678b180b5.png
+  atlasIndex: 31771
+- type: cmu3DSurface
+  id: CMU3DDarkShutter6faac840f6fbae132917
+  texture: /Textures/CMU14/ThreeD/AlmayerDarkShutters/CMU3DDarkShutter6faac840f6fbae132917.png
+  atlasIndex: 31772
+- type: cmu3DSurface
+  id: CMU3DDarkShutter80246be8b3399326e1d4
+  texture: /Textures/CMU14/ThreeD/AlmayerDarkShutters/CMU3DDarkShutter80246be8b3399326e1d4.png
+  atlasIndex: 31773
+- type: cmu3DSurface
+  id: CMU3DDarkShutter69cd3ce12dea5314b590
+  texture: /Textures/CMU14/ThreeD/AlmayerDarkShutters/CMU3DDarkShutter69cd3ce12dea5314b590.png
+  atlasIndex: 31774
+- type: cmu3DSurface
+  id: CMU3DDarkShutter3d3d2dd2b8fc7466ddde
+  texture: /Textures/CMU14/ThreeD/AlmayerDarkShutters/CMU3DDarkShutter3d3d2dd2b8fc7466ddde.png
+  atlasIndex: 31775
+- type: cmu3DSurface
+  id: CMU3DDarkShuttered390360676bea5ab17f
+  texture: /Textures/CMU14/ThreeD/AlmayerDarkShutters/CMU3DDarkShuttered390360676bea5ab17f.png
+  atlasIndex: 31776
+- type: cmu3DSurface
+  id: CMU3DDarkShutter51764963a1a4118b6879
+  texture: /Textures/CMU14/ThreeD/AlmayerDarkShutters/CMU3DDarkShutter51764963a1a4118b6879.png
+  atlasIndex: 31777
+- type: cmu3DSurface
+  id: CMU3DDarkShutter644ec06b1658061fdc88
+  texture: /Textures/CMU14/ThreeD/AlmayerDarkShutters/CMU3DDarkShutter644ec06b1658061fdc88.png
+  atlasIndex: 31778
+- type: cmu3DSurface
+  id: CMU3DDarkShutter539f5a1bbfb14725dbce
+  texture: /Textures/CMU14/ThreeD/AlmayerDarkShutters/CMU3DDarkShutter539f5a1bbfb14725dbce.png
+  atlasIndex: 31779
+- type: cmu3DSurface
+  id: CMU3DDarkShutter31d9e5bbbfad0f1336fb
+  texture: /Textures/CMU14/ThreeD/AlmayerDarkShutters/CMU3DDarkShutter31d9e5bbbfad0f1336fb.png
+  atlasIndex: 31780

@@ -81,9 +81,13 @@ def subtract(slab, openings):
     return fragments
 
 
-def apply_scene(instances, tiles, library, records, defaults, transforms, geometry_variants=None):
+def cargo_lift(model):
+    return model.get('id')=='CMU3DShipCargoElevator' and model.get('referencePrototype')=='CMCargoElevator'
+
+
+def apply_scene(instances, tiles, library, records, defaults, transforms, geometry_variants=None, *, tilemap=None):
     """Preserve original tiles/transforms; attach clipped fragments only to matched sources."""
-    if not any(has_opening(library.get(e.get('modelId'), {})) for e in instances):
+    if not any(has_opening(m) or cargo_lift(m) for e in instances if (m:=library.get(e.get('modelId')))):
         return {'applied': [], 'rejected': [], 'limitations': []}
     lookup = {}
     for tile in tiles:
@@ -99,22 +103,59 @@ def apply_scene(instances, tiles, library, records, defaults, transforms, geomet
         if uid not in records or 'MapGrid' not in records[uid]['components']:
             raise ValueError('Opening source has no grid')
         gx,gy,grid_yaw,_ = transforms.resolve(uid)
+        local = transforms.local(entity['id'])
+        if int(local.get('parent',0)) == uid:
+            from scene import finite_vector
+            x,y = finite_vector(local.get('pos',(0,0)))
+            return uid,grid_yaw,x,y,math.floor(x),math.floor(y)
         wx,wy,_,_ = transforms.resolve(entity['id'])
         c,s = math.cos(grid_yaw),math.sin(grid_yaw)
         x,y = c*(wx-gx)+s*(wy-gy),-s*(wx-gx)+c*(wy-gy)
         return uid,grid_yaw,x,y,math.floor(round(x,6)),math.floor(round(y,6))
+    empty_ladders = []
+    def empty_source_tile(grid, x, y):
+        from scene import decode_chunk, finite_vector
+        component = records[grid]['components']['MapGrid']
+        if tilemap is None or component.get('tileSize',1) != 1:
+            return False
+        for chunk in (component.get('chunks') or {}).values():
+            size = int(chunk.get('size',16))
+            if finite_vector(chunk['ind']) == (x//size,y//size):
+                tile = decode_chunk(chunk)[y%size*size+x%size]
+                return tilemap.get(tile['palette'],tilemap.get(str(tile['palette']))) == 'Space'
+        return True  # An absent chunk on a saved unit grid contains only empty tiles.
+
     plans, rejected = [], []
     for entity in instances:
         model = library.get(entity.get('modelId'))
-        if not model or not has_opening(model):
+        if not model or not (has_opening(model) or cargo_lift(model)):
             continue
         try:
             if entity.get('matchKind') != 'exact' or 'spriteState' not in entity:
                 raise ValueError('Opening needs a proven exact source appearance')
             local = transforms.local(entity['id'])
-            if not local.get('anchored', False):
-                raise ValueError('Opening source must be anchored')
             uid,grid_yaw,x,y,ix,iy = grid_context(entity)
+            traversal = 'CMUZLevelLadder' in defaults.get(entity['prototype'],{})
+            if traversal and empty_source_tile(uid,ix,iy):
+                empty_ladders.append(entity['id'])
+                continue
+            centered = abs(x-ix-.5)<1e-4 and abs(y-iy-.5)<1e-4
+            if cargo_lift(model):
+                # The saved component inherits anchored from CMCargoElevator.
+                owner=defaults.get('CMCargoElevator',{})
+                if (entity['prototype']!='CMCargoElevator' or 'RequisitionsElevator' not in owner or
+                        not local.get('anchored',owner.get('Transform',{}).get('anchored')) or not centered or
+                        int(local['parent'])!=uid or records[uid]['components']['MapGrid'].get('tileSize',1)!=1 or
+                        abs(math.remainder(entity['yaw']-grid_yaw,math.pi/2))>1e-4 or
+                        any(entity.get('renderOffset',[]))):
+                    raise ValueError('Cargo elevator needs its anchored stock five-tile footprint')
+                footprint=[lookup.get((uid,ix+i,iy+j)) for i in range(-2,3) for j in range(-2,3)]
+                if any(tile is None for tile in footprint):
+                    raise ValueError('Cargo elevator requires the complete five-tile slab')
+                plans.extend((entity,tile,{'floorOpening':(-.5,-.5,.5,.5)}) for tile in footprint)
+                continue
+            if not local.get('anchored', False) and not (traversal and centered):
+                raise ValueError('Opening source must be anchored')
             tile = lookup.get((uid,ix,iy))
             if tile is None:
                 raise ValueError('Opening source tile was not exported')
@@ -122,7 +163,10 @@ def apply_scene(instances, tiles, library, records, defaults, transforms, geomet
             ground = tuple(float(v) for v in (ground.split(',') if isinstance(ground,str) else ground))
             if ground != (0,0) or model.get('placement','floor') != 'floor':
                 raise ValueError('Opening source has an unsupported placement offset')
-            cuts = {field: transform(model[field], (x-ix-.5,y-iy-.5),
+            dx,dy = entity.get('materialOffset',(0,0))
+            c,s = math.cos(grid_yaw),math.sin(grid_yaw)
+            local_offset = (x-ix-.5+c*dx+s*dy, y-iy-.5-s*dx+c*dy)
+            cuts = {field: transform(model[field], local_offset,
                                     entity.get('renderYaw',entity['yaw']),grid_yaw)
                     for field in FIELDS if field in model}
             plans.append((entity,tile,cuts))
@@ -186,7 +230,7 @@ def apply_scene(instances, tiles, library, records, defaults, transforms, geomet
         key = entity.get('geometryKey',entity['modelId'])+':floor-opening:'+','.join(map(str,sorted(sources)))+':target:'+str(entity['id'])
         geometry_variants[key] = parts
         entity.update(geometryKey=key,slabCladdingSources=sources)
-    return {'applied':applied,'rejected':rejected,
+    return {'applied':applied,'rejected':rejected,'alreadyOpenLadders':empty_ladders,
             'cladding':[{'id':e['id'],'sources':sources,'parts':len(parts)} for e,parts,sources in cladding_operations],
             'limitations':['Inferred presentation apertures only; no collision or destination changes.',
                             'Only three exact thin grating prototypes are clipped; platforms and other entities are retained.',

@@ -8,7 +8,10 @@ namespace Content.Server.Atmos.EntitySystems
     {
         [Dependency] private IConfigurationManager _cfg = default!;
 
-        public bool SpaceWind { get; private set; }
+        // CMU14: gas still flows and makes sound, but never imparts momentum.
+        // Keep the old CVars registered so existing server configs still load.
+        // public bool SpaceWind { get; private set; }
+        public bool SpaceWind => false;
         public float SpaceWindPressureForceDivisorThrow { get; private set; }
         public float SpaceWindPressureForceDivisorPush { get; private set; }
         public float SpaceWindMaxVelocity { get; private set; }
@@ -16,7 +19,8 @@ namespace Content.Server.Atmos.EntitySystems
         public bool MonstermosEqualization { get; private set; }
         public bool MonstermosDepressurization { get; private set; }
         public bool MonstermosRipTiles { get; private set; }
-        public bool GridImpulse { get; private set; }
+        // CMU14: public bool GridImpulse { get; private set; }
+        public bool GridImpulse => false;
         public float SpacingEscapeRatio { get; private set; }
         public float SpacingMinGas { get; private set; }
         public float SpacingMaxWind { get; private set; }
@@ -40,7 +44,7 @@ namespace Content.Server.Atmos.EntitySystems
 
         private void InitializeCVars()
         {
-            Subs.CVar(_cfg, CCVars.SpaceWind, value => SpaceWind = value, true);
+            // CMU14: Subs.CVar(_cfg, CCVars.SpaceWind, value => SpaceWind = value, true);
             Subs.CVar(_cfg, CCVars.SpaceWindPressureForceDivisorThrow, value => SpaceWindPressureForceDivisorThrow = value, true);
             Subs.CVar(_cfg, CCVars.SpaceWindPressureForceDivisorPush, value => SpaceWindPressureForceDivisorPush = value, true);
             Subs.CVar(_cfg, CCVars.SpaceWindMaxVelocity, value => SpaceWindMaxVelocity = value, true);
@@ -48,7 +52,7 @@ namespace Content.Server.Atmos.EntitySystems
             Subs.CVar(_cfg, CCVars.MonstermosEqualization, value => MonstermosEqualization = value, true);
             Subs.CVar(_cfg, CCVars.MonstermosDepressurization, value => MonstermosDepressurization = value, true);
             Subs.CVar(_cfg, CCVars.MonstermosRipTiles, value => MonstermosRipTiles = value, true);
-            Subs.CVar(_cfg, CCVars.AtmosGridImpulse, value => GridImpulse = value, true);
+            // CMU14: Subs.CVar(_cfg, CCVars.AtmosGridImpulse, value => GridImpulse = value, true);
             Subs.CVar(_cfg, CCVars.AtmosSpacingEscapeRatio, value => SpacingEscapeRatio = value, true);
             Subs.CVar(_cfg, CCVars.AtmosSpacingMinGas, value => SpacingMinGas = value, true);
             Subs.CVar(_cfg, CCVars.AtmosSpacingMaxWind, value => SpacingMaxWind = value, true);

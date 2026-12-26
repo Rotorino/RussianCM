@@ -1,0 +1,821 @@
+- type: cmu3DModel
+  id: CMU3DShipMugRack
+  label: Bush mess mug rack
+  status: draft
+  sourcePrototypes:
+  - CMUMugRack
+  referencePrototype: CMUMugRack
+  referenceRsi: CMU14/Structures/Furniture/mug_rack.rsi
+  referenceState: mugs-1
+  sourceDirections: 1
+  sourceSpriteOffset: 0,0
+  sourceSpriteRotates: true
+  useEntityRotation: true
+  parts: &id001
+  - label: Countertop
+    min: -0.3125, 0.090909, 0.95
+    max: 0.3125, 0.181818, 1
+    color: '#FFFFFF'
+    surface: CMU3DShipMugArt3a0321ae65cf5d398064
+    surfaceAxis: XY
+  - label: Countertop
+    min: -0.34375, 0.045455, 0.95
+    max: 0.34375, 0.090909, 1
+    color: '#FFFFFF'
+    surface: CMU3DShipMugArtef2b09d765c525331301
+    surfaceAxis: XY
+  - label: Countertop
+    min: -0.3125, -0.181818, 0.95
+    max: 0.3125, 0.045455, 1
+    color: '#FFFFFF'
+    surface: CMU3DShipMugArt2cd3f064d6e1dcdfc9ba
+    surfaceAxis: XY
+  - label: Countertop
+    min: -0.34375, -0.227273, 0.95
+    max: 0.34375, -0.181818, 1
+    color: '#FFFFFF'
+    surface: CMU3DShipMugArt87434c9139b81fe95738
+    surfaceAxis: XY
+  - label: Upright
+    min: -0.3125, -0.218, 0.6
+    max: -0.21875, 0.18, 0.95
+    color: '#FFFFFF'
+    surface: CMU3DShipMugArt8c41c046fe55667a83c9
+    surfaceAxis: XZ
+  - label: Upright
+    min: -0.34375, -0.218, 0.55
+    max: -0.21875, 0.18, 0.6
+    color: '#FFFFFF'
+    surface: CMU3DShipMugArt7ca83077d285cedbf3c9
+    surfaceAxis: XZ
+  - label: Upright
+    min: -0.3125, -0.218, 0
+    max: -0.21875, 0.18, 0.55
+    color: '#FFFFFF'
+    surface: CMU3DShipMugArt9281e29e66ffe112880a
+    surfaceAxis: XZ
+  - label: Upright
+    min: 0.21875, -0.218, 0.6
+    max: 0.3125, 0.18, 0.95
+    color: '#FFFFFF'
+    surface: CMU3DShipMugArt5cbc9fe9fb114a0db122
+    surfaceAxis: XZ
+  - label: Upright
+    min: 0.21875, -0.218, 0.55
+    max: 0.34375, 0.18, 0.6
+    color: '#FFFFFF'
+    surface: CMU3DShipMugArtb050fffc2fcd6f9acb2f
+    surfaceAxis: XZ
+  - label: Upright
+    min: 0.21875, -0.218, 0
+    max: 0.3125, 0.18, 0.55
+    color: '#FFFFFF'
+    surface: CMU3DShipMugArt14d65bcc660774bea175
+    surfaceAxis: XZ
+  - label: Shelf lip
+    min: -0.21875, -0.218, 0.9
+    max: 0.21875, 0.18, 0.95
+    color: '#FFFFFF'
+    surface: CMU3DShipMugArtdeb9204e09e948245b6c
+    surfaceAxis: XZ
+  - label: Recess
+    min: -0.21875, 0.153, 0.55
+    max: 0.21875, 0.18, 0.9
+    color: '#FFFFFF'
+    surface: CMU3DShipMugArtb3aec9c1950e74ee73fa
+    surfaceAxis: XZ
+  - label: Shelf lip
+    min: -0.21875, -0.218, 0.5
+    max: 0.21875, 0.18, 0.55
+    color: '#FFFFFF'
+    surface: CMU3DShipMugArtdeb9204e09e948245b6c
+    surfaceAxis: XZ
+  - label: Recess
+    min: -0.21875, 0.153, 0.15
+    max: 0.21875, 0.18, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DShipMugArt1e286be4d3d66f0b4c30
+    surfaceAxis: XZ
+  - label: Toe rail
+    min: -0.21875, -0.218, 0.05
+    max: 0.21875, 0.18, 0.15
+    color: '#FFFFFF'
+    surface: CMU3DShipMugArt4e1332df063970d96089
+    surfaceAxis: XZ
+  - label: Counter mugs
+    min: -0.21875, 0.272727, 1
+    max: -0.0625, 0.318182, 1.16
+    color: '#FFFFFF'
+    surface: CMU3DShipMugArt70ad05b5c24a24f80b81
+    surfaceAxis: XY
+  - label: Counter mugs
+    min: 0.09375, 0.227273, 1
+    max: 0.25, 0.272727, 1.16
+    color: '#FFFFFF'
+    surface: CMU3DShipMugArt70ad05b5c24a24f80b81
+    surfaceAxis: XY
+  - label: Counter mugs
+    min: -0.25, 0.136364, 1
+    max: -0.03125, 0.272727, 1.16
+    color: '#FFFFFF'
+    surface: CMU3DShipMugArtf991d3cb66ae49af0532
+    surfaceAxis: XY
+  - label: Counter mugs
+    min: 0.0625, 0.136364, 1
+    max: 0.28125, 0.227273, 1.16
+    color: '#FFFFFF'
+    surface: CMU3DShipMugArtdc37ef1e93c1329e65f2
+    surfaceAxis: XY
+  - label: Counter mugs
+    min: -0.25, 0.090909, 1
+    max: 0.28125, 0.136364, 1.16
+    color: '#FFFFFF'
+    surface: CMU3DShipMugArt248c1b927f2c9599074b
+    surfaceAxis: XY
+  - label: Counter mugs
+    min: -0.21875, 0.045455, 1
+    max: -0.125, 0.090909, 1.16
+    color: '#FFFFFF'
+    surface: CMU3DShipMugArtae17fb4b9ea9e44d855f
+    surfaceAxis: XY
+  - label: Counter mugs
+    min: -0.09375, 0.045455, 1
+    max: 0.25, 0.090909, 1.16
+    color: '#FFFFFF'
+    surface: CMU3DShipMugArtcefa0097933c40c4b31e
+    surfaceAxis: XY
+  - label: Counter mugs
+    min: -0.09375, 0, 1
+    max: 0.21875, 0.045455, 1.16
+    color: '#FFFFFF'
+    surface: CMU3DShipMugArtf6d2f9e5dcf5687dd9f1
+    surfaceAxis: XY
+  - label: Counter mugs
+    min: -0.25, -0.090909, 1
+    max: 0.21875, 0, 1.16
+    color: '#FFFFFF'
+    surface: CMU3DShipMugArt775ffe554227a765b816
+    surfaceAxis: XY
+  - label: Counter mugs
+    min: -0.25, -0.136364, 1
+    max: -0.03125, -0.090909, 1.16
+    color: '#FFFFFF'
+    surface: CMU3DShipMugArt37c8c76764a8352b7235
+    surfaceAxis: XY
+  - label: Counter mugs
+    min: 0.03125, -0.136364, 1
+    max: 0.21875, -0.090909, 1.16
+    color: '#FFFFFF'
+    surface: CMU3DShipMugArtd4e6ac9c20dd89d5782b
+    surfaceAxis: XY
+  - label: Counter mugs
+    min: -0.25, -0.181818, 1
+    max: -0.0625, -0.136364, 1.16
+    color: '#FFFFFF'
+    surface: CMU3DShipMugArt7c0bf8fa59e33ec58fd1
+    surfaceAxis: XY
+  - label: Counter mugs
+    min: 0.09375, -0.181818, 1
+    max: 0.1875, -0.136364, 1.16
+    color: '#FFFFFF'
+    surface: CMU3DShipMugArtae17fb4b9ea9e44d855f
+    surfaceAxis: XY
+  - label: Counter mugs
+    min: -0.21875, -0.227273, 1
+    max: -0.125, -0.181818, 1.16
+    color: '#FFFFFF'
+    surface: CMU3DShipMugArtae17fb4b9ea9e44d855f
+    surfaceAxis: XY
+  - label: Cup rear row
+    min: -0.15625, -0.178, 0.75
+    max: 0.15625, 0.012, 0.8
+    color: '#FFFFFF'
+    surface: CMU3DShipMugArt558efcdba3f839c41f41
+    surfaceAxis: XZ
+  - label: Cup rear row
+    min: -0.1875, -0.178, 0.7
+    max: 0.1875, 0.012, 0.75
+    color: '#FFFFFF'
+    surface: CMU3DShipMugArtd799d9ac110ef678519a
+    surfaceAxis: XZ
+  - label: Cup rear row
+    min: -0.21875, -0.178, 0.65
+    max: 0.21875, 0.012, 0.7
+    color: '#FFFFFF'
+    surface: CMU3DShipMugArtfa710d9702e538e45e10
+    surfaceAxis: XZ
+  - label: Cup rear row
+    min: -0.21875, -0.178, 0.6
+    max: 0.09375, 0.012, 0.65
+    color: '#FFFFFF'
+    surface: CMU3DShipMugArt969215e943bffa9fbb34
+    surfaceAxis: XZ
+  - label: Cup rear row
+    min: 0.125, -0.178, 0.6
+    max: 0.21875, 0.012, 0.65
+    color: '#FFFFFF'
+    surface: CMU3DShipMugArt56adfb35ce9bbb1f7fa2
+    surfaceAxis: XZ
+  - label: Cup rear row
+    min: -0.21875, -0.178, 0.55
+    max: -0.15625, 0.012, 0.6
+    color: '#FFFFFF'
+    surface: CMU3DShipMugArt2c4a9bcbaee82a16fbbf
+    surfaceAxis: XZ
+  - label: Cup rear row
+    min: -0.0625, -0.178, 0.55
+    max: 0.03125, 0.012, 0.6
+    color: '#FFFFFF'
+    surface: CMU3DShipMugArtae17fb4b9ea9e44d855f
+    surfaceAxis: XZ
+  - label: Cup rear row
+    min: 0.15625, -0.178, 0.55
+    max: 0.21875, 0.012, 0.6
+    color: '#FFFFFF'
+    surface: CMU3DShipMugArt2c4a9bcbaee82a16fbbf
+    surfaceAxis: XZ
+  - label: Cup rear row
+    min: -0.15625, -0.178, 0.35
+    max: 0.15625, 0.012, 0.4
+    color: '#FFFFFF'
+    surface: CMU3DShipMugArt76efd41c36fe76ad22c2
+    surfaceAxis: XZ
+  - label: Cup rear row
+    min: -0.1875, -0.178, 0.3
+    max: 0.1875, 0.012, 0.35
+    color: '#FFFFFF'
+    surface: CMU3DShipMugArt95a970067d8e79b29d69
+    surfaceAxis: XZ
+  - label: Cup rear row
+    min: -0.21875, -0.178, 0.25
+    max: 0.1875, 0.012, 0.3
+    color: '#FFFFFF'
+    surface: CMU3DShipMugArt4854a57fc1285d581162
+    surfaceAxis: XZ
+  - label: Cup rear row
+    min: -0.21875, -0.178, 0.2
+    max: -0.125, 0.012, 0.25
+    color: '#FFFFFF'
+    surface: CMU3DShipMugArtae17fb4b9ea9e44d855f
+    surfaceAxis: XZ
+  - label: Cup rear row
+    min: -0.09375, -0.178, 0.2
+    max: 0.09375, 0.012, 0.25
+    color: '#FFFFFF'
+    surface: CMU3DShipMugArtd4e6ac9c20dd89d5782b
+    surfaceAxis: XZ
+  - label: Cup rear row
+    min: -0.03125, -0.178, 0.15
+    max: 0.0625, 0.012, 0.2
+    color: '#FFFFFF'
+    surface: CMU3DShipMugArtae17fb4b9ea9e44d855f
+    surfaceAxis: XZ
+  spriteStates:
+    mug-rack:
+      delays:
+      - 1
+      frames:
+      - parts:
+        - label: Countertop
+          min: -0.3125, 0.090909, 0.95
+          max: 0.3125, 0.181818, 1
+          color: '#FFFFFF'
+          surface: CMU3DShipMugArt3a0321ae65cf5d398064
+          surfaceAxis: XY
+        - label: Countertop
+          min: -0.34375, 0.045455, 0.95
+          max: 0.34375, 0.090909, 1
+          color: '#FFFFFF'
+          surface: CMU3DShipMugArtef2b09d765c525331301
+          surfaceAxis: XY
+        - label: Countertop
+          min: -0.3125, -0.181818, 0.95
+          max: 0.3125, 0.045455, 1
+          color: '#FFFFFF'
+          surface: CMU3DShipMugArt2cd3f064d6e1dcdfc9ba
+          surfaceAxis: XY
+        - label: Countertop
+          min: -0.34375, -0.227273, 0.95
+          max: 0.34375, -0.181818, 1
+          color: '#FFFFFF'
+          surface: CMU3DShipMugArt87434c9139b81fe95738
+          surfaceAxis: XY
+        - label: Upright
+          min: -0.3125, -0.218, 0.6
+          max: -0.21875, 0.18, 0.95
+          color: '#FFFFFF'
+          surface: CMU3DShipMugArt8c41c046fe55667a83c9
+          surfaceAxis: XZ
+        - label: Upright
+          min: -0.34375, -0.218, 0.55
+          max: -0.21875, 0.18, 0.6
+          color: '#FFFFFF'
+          surface: CMU3DShipMugArt7ca83077d285cedbf3c9
+          surfaceAxis: XZ
+        - label: Upright
+          min: -0.3125, -0.218, 0
+          max: -0.21875, 0.18, 0.55
+          color: '#FFFFFF'
+          surface: CMU3DShipMugArt9281e29e66ffe112880a
+          surfaceAxis: XZ
+        - label: Upright
+          min: 0.21875, -0.218, 0.6
+          max: 0.3125, 0.18, 0.95
+          color: '#FFFFFF'
+          surface: CMU3DShipMugArt5cbc9fe9fb114a0db122
+          surfaceAxis: XZ
+        - label: Upright
+          min: 0.21875, -0.218, 0.55
+          max: 0.34375, 0.18, 0.6
+          color: '#FFFFFF'
+          surface: CMU3DShipMugArtb050fffc2fcd6f9acb2f
+          surfaceAxis: XZ
+        - label: Upright
+          min: 0.21875, -0.218, 0
+          max: 0.3125, 0.18, 0.55
+          color: '#FFFFFF'
+          surface: CMU3DShipMugArt14d65bcc660774bea175
+          surfaceAxis: XZ
+        - label: Shelf lip
+          min: -0.21875, -0.218, 0.9
+          max: 0.21875, 0.18, 0.95
+          color: '#FFFFFF'
+          surface: CMU3DShipMugArtdeb9204e09e948245b6c
+          surfaceAxis: XZ
+        - label: Recess
+          min: -0.21875, 0.153, 0.55
+          max: 0.21875, 0.18, 0.9
+          color: '#FFFFFF'
+          surface: CMU3DShipMugArtb3aec9c1950e74ee73fa
+          surfaceAxis: XZ
+        - label: Shelf lip
+          min: -0.21875, -0.218, 0.5
+          max: 0.21875, 0.18, 0.55
+          color: '#FFFFFF'
+          surface: CMU3DShipMugArtdeb9204e09e948245b6c
+          surfaceAxis: XZ
+        - label: Recess
+          min: -0.21875, 0.153, 0.15
+          max: 0.21875, 0.18, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipMugArt1e286be4d3d66f0b4c30
+          surfaceAxis: XZ
+        - label: Toe rail
+          min: -0.21875, -0.218, 0.05
+          max: 0.21875, 0.18, 0.15
+          color: '#FFFFFF'
+          surface: CMU3DShipMugArt4e1332df063970d96089
+          surfaceAxis: XZ
+    mugs-3:
+      delays:
+      - 1
+      frames:
+      - parts:
+        - label: Countertop
+          min: -0.3125, 0.090909, 0.95
+          max: 0.3125, 0.181818, 1
+          color: '#FFFFFF'
+          surface: CMU3DShipMugArt3a0321ae65cf5d398064
+          surfaceAxis: XY
+        - label: Countertop
+          min: -0.34375, 0.045455, 0.95
+          max: 0.34375, 0.090909, 1
+          color: '#FFFFFF'
+          surface: CMU3DShipMugArtef2b09d765c525331301
+          surfaceAxis: XY
+        - label: Countertop
+          min: -0.3125, -0.181818, 0.95
+          max: 0.3125, 0.045455, 1
+          color: '#FFFFFF'
+          surface: CMU3DShipMugArt2cd3f064d6e1dcdfc9ba
+          surfaceAxis: XY
+        - label: Countertop
+          min: -0.34375, -0.227273, 0.95
+          max: 0.34375, -0.181818, 1
+          color: '#FFFFFF'
+          surface: CMU3DShipMugArt87434c9139b81fe95738
+          surfaceAxis: XY
+        - label: Upright
+          min: -0.3125, -0.218, 0.6
+          max: -0.21875, 0.18, 0.95
+          color: '#FFFFFF'
+          surface: CMU3DShipMugArt8c41c046fe55667a83c9
+          surfaceAxis: XZ
+        - label: Upright
+          min: -0.34375, -0.218, 0.55
+          max: -0.21875, 0.18, 0.6
+          color: '#FFFFFF'
+          surface: CMU3DShipMugArt7ca83077d285cedbf3c9
+          surfaceAxis: XZ
+        - label: Upright
+          min: -0.3125, -0.218, 0
+          max: -0.21875, 0.18, 0.55
+          color: '#FFFFFF'
+          surface: CMU3DShipMugArt9281e29e66ffe112880a
+          surfaceAxis: XZ
+        - label: Upright
+          min: 0.21875, -0.218, 0.6
+          max: 0.3125, 0.18, 0.95
+          color: '#FFFFFF'
+          surface: CMU3DShipMugArt5cbc9fe9fb114a0db122
+          surfaceAxis: XZ
+        - label: Upright
+          min: 0.21875, -0.218, 0.55
+          max: 0.34375, 0.18, 0.6
+          color: '#FFFFFF'
+          surface: CMU3DShipMugArtb050fffc2fcd6f9acb2f
+          surfaceAxis: XZ
+        - label: Upright
+          min: 0.21875, -0.218, 0
+          max: 0.3125, 0.18, 0.55
+          color: '#FFFFFF'
+          surface: CMU3DShipMugArt14d65bcc660774bea175
+          surfaceAxis: XZ
+        - label: Shelf lip
+          min: -0.21875, -0.218, 0.9
+          max: 0.21875, 0.18, 0.95
+          color: '#FFFFFF'
+          surface: CMU3DShipMugArtdeb9204e09e948245b6c
+          surfaceAxis: XZ
+        - label: Recess
+          min: -0.21875, 0.153, 0.55
+          max: 0.21875, 0.18, 0.9
+          color: '#FFFFFF'
+          surface: CMU3DShipMugArtb3aec9c1950e74ee73fa
+          surfaceAxis: XZ
+        - label: Shelf lip
+          min: -0.21875, -0.218, 0.5
+          max: 0.21875, 0.18, 0.55
+          color: '#FFFFFF'
+          surface: CMU3DShipMugArtdeb9204e09e948245b6c
+          surfaceAxis: XZ
+        - label: Recess
+          min: -0.21875, 0.153, 0.15
+          max: 0.21875, 0.18, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipMugArt1e286be4d3d66f0b4c30
+          surfaceAxis: XZ
+        - label: Toe rail
+          min: -0.21875, -0.218, 0.05
+          max: 0.21875, 0.18, 0.15
+          color: '#FFFFFF'
+          surface: CMU3DShipMugArt4e1332df063970d96089
+          surfaceAxis: XZ
+        - label: Cup rear row
+          min: -0.15625, -0.178, 0.35
+          max: 0.15625, 0.012, 0.4
+          color: '#FFFFFF'
+          surface: CMU3DShipMugArt76efd41c36fe76ad22c2
+          surfaceAxis: XZ
+        - label: Cup rear row
+          min: -0.1875, -0.178, 0.3
+          max: 0.1875, 0.012, 0.35
+          color: '#FFFFFF'
+          surface: CMU3DShipMugArt95a970067d8e79b29d69
+          surfaceAxis: XZ
+        - label: Cup rear row
+          min: -0.21875, -0.178, 0.25
+          max: 0.1875, 0.012, 0.3
+          color: '#FFFFFF'
+          surface: CMU3DShipMugArt4854a57fc1285d581162
+          surfaceAxis: XZ
+        - label: Cup rear row
+          min: -0.21875, -0.178, 0.2
+          max: -0.125, 0.012, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipMugArtae17fb4b9ea9e44d855f
+          surfaceAxis: XZ
+        - label: Cup rear row
+          min: -0.09375, -0.178, 0.2
+          max: 0.09375, 0.012, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipMugArtd4e6ac9c20dd89d5782b
+          surfaceAxis: XZ
+        - label: Cup rear row
+          min: -0.03125, -0.178, 0.15
+          max: 0.0625, 0.012, 0.2
+          color: '#FFFFFF'
+          surface: CMU3DShipMugArtae17fb4b9ea9e44d855f
+          surfaceAxis: XZ
+    mugs-2:
+      delays:
+      - 1
+      frames:
+      - parts:
+        - label: Countertop
+          min: -0.3125, 0.090909, 0.95
+          max: 0.3125, 0.181818, 1
+          color: '#FFFFFF'
+          surface: CMU3DShipMugArt3a0321ae65cf5d398064
+          surfaceAxis: XY
+        - label: Countertop
+          min: -0.34375, 0.045455, 0.95
+          max: 0.34375, 0.090909, 1
+          color: '#FFFFFF'
+          surface: CMU3DShipMugArtef2b09d765c525331301
+          surfaceAxis: XY
+        - label: Countertop
+          min: -0.3125, -0.181818, 0.95
+          max: 0.3125, 0.045455, 1
+          color: '#FFFFFF'
+          surface: CMU3DShipMugArt2cd3f064d6e1dcdfc9ba
+          surfaceAxis: XY
+        - label: Countertop
+          min: -0.34375, -0.227273, 0.95
+          max: 0.34375, -0.181818, 1
+          color: '#FFFFFF'
+          surface: CMU3DShipMugArt87434c9139b81fe95738
+          surfaceAxis: XY
+        - label: Upright
+          min: -0.3125, -0.218, 0.6
+          max: -0.21875, 0.18, 0.95
+          color: '#FFFFFF'
+          surface: CMU3DShipMugArt8c41c046fe55667a83c9
+          surfaceAxis: XZ
+        - label: Upright
+          min: -0.34375, -0.218, 0.55
+          max: -0.21875, 0.18, 0.6
+          color: '#FFFFFF'
+          surface: CMU3DShipMugArt7ca83077d285cedbf3c9
+          surfaceAxis: XZ
+        - label: Upright
+          min: -0.3125, -0.218, 0
+          max: -0.21875, 0.18, 0.55
+          color: '#FFFFFF'
+          surface: CMU3DShipMugArt9281e29e66ffe112880a
+          surfaceAxis: XZ
+        - label: Upright
+          min: 0.21875, -0.218, 0.6
+          max: 0.3125, 0.18, 0.95
+          color: '#FFFFFF'
+          surface: CMU3DShipMugArt5cbc9fe9fb114a0db122
+          surfaceAxis: XZ
+        - label: Upright
+          min: 0.21875, -0.218, 0.55
+          max: 0.34375, 0.18, 0.6
+          color: '#FFFFFF'
+          surface: CMU3DShipMugArtb050fffc2fcd6f9acb2f
+          surfaceAxis: XZ
+        - label: Upright
+          min: 0.21875, -0.218, 0
+          max: 0.3125, 0.18, 0.55
+          color: '#FFFFFF'
+          surface: CMU3DShipMugArt14d65bcc660774bea175
+          surfaceAxis: XZ
+        - label: Shelf lip
+          min: -0.21875, -0.218, 0.9
+          max: 0.21875, 0.18, 0.95
+          color: '#FFFFFF'
+          surface: CMU3DShipMugArtdeb9204e09e948245b6c
+          surfaceAxis: XZ
+        - label: Recess
+          min: -0.21875, 0.153, 0.55
+          max: 0.21875, 0.18, 0.9
+          color: '#FFFFFF'
+          surface: CMU3DShipMugArtb3aec9c1950e74ee73fa
+          surfaceAxis: XZ
+        - label: Shelf lip
+          min: -0.21875, -0.218, 0.5
+          max: 0.21875, 0.18, 0.55
+          color: '#FFFFFF'
+          surface: CMU3DShipMugArtdeb9204e09e948245b6c
+          surfaceAxis: XZ
+        - label: Recess
+          min: -0.21875, 0.153, 0.15
+          max: 0.21875, 0.18, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipMugArt1e286be4d3d66f0b4c30
+          surfaceAxis: XZ
+        - label: Toe rail
+          min: -0.21875, -0.218, 0.05
+          max: 0.21875, 0.18, 0.15
+          color: '#FFFFFF'
+          surface: CMU3DShipMugArt4e1332df063970d96089
+          surfaceAxis: XZ
+        - label: Cup rear row
+          min: -0.15625, -0.178, 0.75
+          max: 0.15625, 0.012, 0.8
+          color: '#FFFFFF'
+          surface: CMU3DShipMugArt558efcdba3f839c41f41
+          surfaceAxis: XZ
+        - label: Cup rear row
+          min: -0.1875, -0.178, 0.7
+          max: 0.1875, 0.012, 0.75
+          color: '#FFFFFF'
+          surface: CMU3DShipMugArtd799d9ac110ef678519a
+          surfaceAxis: XZ
+        - label: Cup rear row
+          min: -0.21875, -0.178, 0.65
+          max: 0.21875, 0.012, 0.7
+          color: '#FFFFFF'
+          surface: CMU3DShipMugArtfa710d9702e538e45e10
+          surfaceAxis: XZ
+        - label: Cup rear row
+          min: -0.21875, -0.178, 0.6
+          max: 0.09375, 0.012, 0.65
+          color: '#FFFFFF'
+          surface: CMU3DShipMugArt969215e943bffa9fbb34
+          surfaceAxis: XZ
+        - label: Cup rear row
+          min: 0.125, -0.178, 0.6
+          max: 0.21875, 0.012, 0.65
+          color: '#FFFFFF'
+          surface: CMU3DShipMugArt56adfb35ce9bbb1f7fa2
+          surfaceAxis: XZ
+        - label: Cup rear row
+          min: -0.21875, -0.178, 0.55
+          max: -0.15625, 0.012, 0.6
+          color: '#FFFFFF'
+          surface: CMU3DShipMugArt2c4a9bcbaee82a16fbbf
+          surfaceAxis: XZ
+        - label: Cup rear row
+          min: -0.0625, -0.178, 0.55
+          max: 0.03125, 0.012, 0.6
+          color: '#FFFFFF'
+          surface: CMU3DShipMugArtae17fb4b9ea9e44d855f
+          surfaceAxis: XZ
+        - label: Cup rear row
+          min: 0.15625, -0.178, 0.55
+          max: 0.21875, 0.012, 0.6
+          color: '#FFFFFF'
+          surface: CMU3DShipMugArt2c4a9bcbaee82a16fbbf
+          surfaceAxis: XZ
+        - label: Cup rear row
+          min: -0.15625, -0.178, 0.35
+          max: 0.15625, 0.012, 0.4
+          color: '#FFFFFF'
+          surface: CMU3DShipMugArt76efd41c36fe76ad22c2
+          surfaceAxis: XZ
+        - label: Cup rear row
+          min: -0.1875, -0.178, 0.3
+          max: 0.1875, 0.012, 0.35
+          color: '#FFFFFF'
+          surface: CMU3DShipMugArt95a970067d8e79b29d69
+          surfaceAxis: XZ
+        - label: Cup rear row
+          min: -0.21875, -0.178, 0.25
+          max: 0.1875, 0.012, 0.3
+          color: '#FFFFFF'
+          surface: CMU3DShipMugArt4854a57fc1285d581162
+          surfaceAxis: XZ
+        - label: Cup rear row
+          min: -0.21875, -0.178, 0.2
+          max: -0.125, 0.012, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipMugArtae17fb4b9ea9e44d855f
+          surfaceAxis: XZ
+        - label: Cup rear row
+          min: -0.09375, -0.178, 0.2
+          max: 0.09375, 0.012, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipMugArtd4e6ac9c20dd89d5782b
+          surfaceAxis: XZ
+        - label: Cup rear row
+          min: -0.03125, -0.178, 0.15
+          max: 0.0625, 0.012, 0.2
+          color: '#FFFFFF'
+          surface: CMU3DShipMugArtae17fb4b9ea9e44d855f
+          surfaceAxis: XZ
+    mugs-1:
+      delays:
+      - 1
+      frames:
+      - parts: *id001
+  description: Stock rack and mug fill states. Inferred 1 tile countertop with two recessed shelves and .16 high
+    top cups. The counter is a single saved entity.
+- type: cmu3DSurface
+  id: CMU3DShipMugArt3a0321ae65cf5d398064
+  atlasIndex: 24284
+  texture: /Textures/CMU14/ThreeD/BushMugRack/CMU3DShipMugArt3a0321ae65cf5d398064.png
+- type: cmu3DSurface
+  id: CMU3DShipMugArtef2b09d765c525331301
+  atlasIndex: 24285
+  texture: /Textures/CMU14/ThreeD/BushMugRack/CMU3DShipMugArtef2b09d765c525331301.png
+- type: cmu3DSurface
+  id: CMU3DShipMugArt2cd3f064d6e1dcdfc9ba
+  atlasIndex: 24286
+  texture: /Textures/CMU14/ThreeD/BushMugRack/CMU3DShipMugArt2cd3f064d6e1dcdfc9ba.png
+- type: cmu3DSurface
+  id: CMU3DShipMugArt87434c9139b81fe95738
+  atlasIndex: 24287
+  texture: /Textures/CMU14/ThreeD/BushMugRack/CMU3DShipMugArt87434c9139b81fe95738.png
+- type: cmu3DSurface
+  id: CMU3DShipMugArt8c41c046fe55667a83c9
+  atlasIndex: 24288
+  texture: /Textures/CMU14/ThreeD/BushMugRack/CMU3DShipMugArt8c41c046fe55667a83c9.png
+- type: cmu3DSurface
+  id: CMU3DShipMugArt7ca83077d285cedbf3c9
+  atlasIndex: 24289
+  texture: /Textures/CMU14/ThreeD/BushMugRack/CMU3DShipMugArt7ca83077d285cedbf3c9.png
+- type: cmu3DSurface
+  id: CMU3DShipMugArt9281e29e66ffe112880a
+  atlasIndex: 24290
+  texture: /Textures/CMU14/ThreeD/BushMugRack/CMU3DShipMugArt9281e29e66ffe112880a.png
+- type: cmu3DSurface
+  id: CMU3DShipMugArt5cbc9fe9fb114a0db122
+  atlasIndex: 24291
+  texture: /Textures/CMU14/ThreeD/BushMugRack/CMU3DShipMugArt5cbc9fe9fb114a0db122.png
+- type: cmu3DSurface
+  id: CMU3DShipMugArtb050fffc2fcd6f9acb2f
+  atlasIndex: 24292
+  texture: /Textures/CMU14/ThreeD/BushMugRack/CMU3DShipMugArtb050fffc2fcd6f9acb2f.png
+- type: cmu3DSurface
+  id: CMU3DShipMugArt14d65bcc660774bea175
+  atlasIndex: 24293
+  texture: /Textures/CMU14/ThreeD/BushMugRack/CMU3DShipMugArt14d65bcc660774bea175.png
+- type: cmu3DSurface
+  id: CMU3DShipMugArtdeb9204e09e948245b6c
+  atlasIndex: 24294
+  texture: /Textures/CMU14/ThreeD/BushMugRack/CMU3DShipMugArtdeb9204e09e948245b6c.png
+- type: cmu3DSurface
+  id: CMU3DShipMugArtb3aec9c1950e74ee73fa
+  atlasIndex: 24295
+  texture: /Textures/CMU14/ThreeD/BushMugRack/CMU3DShipMugArtb3aec9c1950e74ee73fa.png
+- type: cmu3DSurface
+  id: CMU3DShipMugArt1e286be4d3d66f0b4c30
+  atlasIndex: 24296
+  texture: /Textures/CMU14/ThreeD/BushMugRack/CMU3DShipMugArt1e286be4d3d66f0b4c30.png
+- type: cmu3DSurface
+  id: CMU3DShipMugArt4e1332df063970d96089
+  atlasIndex: 24297
+  texture: /Textures/CMU14/ThreeD/BushMugRack/CMU3DShipMugArt4e1332df063970d96089.png
+- type: cmu3DSurface
+  id: CMU3DShipMugArt76efd41c36fe76ad22c2
+  atlasIndex: 24298
+  texture: /Textures/CMU14/ThreeD/BushMugRack/CMU3DShipMugArt76efd41c36fe76ad22c2.png
+- type: cmu3DSurface
+  id: CMU3DShipMugArt95a970067d8e79b29d69
+  atlasIndex: 24299
+  texture: /Textures/CMU14/ThreeD/BushMugRack/CMU3DShipMugArt95a970067d8e79b29d69.png
+- type: cmu3DSurface
+  id: CMU3DShipMugArt4854a57fc1285d581162
+  atlasIndex: 24300
+  texture: /Textures/CMU14/ThreeD/BushMugRack/CMU3DShipMugArt4854a57fc1285d581162.png
+- type: cmu3DSurface
+  id: CMU3DShipMugArtae17fb4b9ea9e44d855f
+  atlasIndex: 24301
+  texture: /Textures/CMU14/ThreeD/BushMugRack/CMU3DShipMugArtae17fb4b9ea9e44d855f.png
+- type: cmu3DSurface
+  id: CMU3DShipMugArtd4e6ac9c20dd89d5782b
+  atlasIndex: 24302
+  texture: /Textures/CMU14/ThreeD/BushMugRack/CMU3DShipMugArtd4e6ac9c20dd89d5782b.png
+- type: cmu3DSurface
+  id: CMU3DShipMugArt558efcdba3f839c41f41
+  atlasIndex: 24303
+  texture: /Textures/CMU14/ThreeD/BushMugRack/CMU3DShipMugArt558efcdba3f839c41f41.png
+- type: cmu3DSurface
+  id: CMU3DShipMugArtd799d9ac110ef678519a
+  atlasIndex: 24304
+  texture: /Textures/CMU14/ThreeD/BushMugRack/CMU3DShipMugArtd799d9ac110ef678519a.png
+- type: cmu3DSurface
+  id: CMU3DShipMugArtfa710d9702e538e45e10
+  atlasIndex: 24305
+  texture: /Textures/CMU14/ThreeD/BushMugRack/CMU3DShipMugArtfa710d9702e538e45e10.png
+- type: cmu3DSurface
+  id: CMU3DShipMugArt969215e943bffa9fbb34
+  atlasIndex: 24306
+  texture: /Textures/CMU14/ThreeD/BushMugRack/CMU3DShipMugArt969215e943bffa9fbb34.png
+- type: cmu3DSurface
+  id: CMU3DShipMugArt56adfb35ce9bbb1f7fa2
+  atlasIndex: 24307
+  texture: /Textures/CMU14/ThreeD/BushMugRack/CMU3DShipMugArt56adfb35ce9bbb1f7fa2.png
+- type: cmu3DSurface
+  id: CMU3DShipMugArt2c4a9bcbaee82a16fbbf
+  atlasIndex: 24308
+  texture: /Textures/CMU14/ThreeD/BushMugRack/CMU3DShipMugArt2c4a9bcbaee82a16fbbf.png
+- type: cmu3DSurface
+  id: CMU3DShipMugArt70ad05b5c24a24f80b81
+  atlasIndex: 24309
+  texture: /Textures/CMU14/ThreeD/BushMugRack/CMU3DShipMugArt70ad05b5c24a24f80b81.png
+- type: cmu3DSurface
+  id: CMU3DShipMugArtf991d3cb66ae49af0532
+  atlasIndex: 24310
+  texture: /Textures/CMU14/ThreeD/BushMugRack/CMU3DShipMugArtf991d3cb66ae49af0532.png
+- type: cmu3DSurface
+  id: CMU3DShipMugArtdc37ef1e93c1329e65f2
+  atlasIndex: 24311
+  texture: /Textures/CMU14/ThreeD/BushMugRack/CMU3DShipMugArtdc37ef1e93c1329e65f2.png
+- type: cmu3DSurface
+  id: CMU3DShipMugArt248c1b927f2c9599074b
+  atlasIndex: 24312
+  texture: /Textures/CMU14/ThreeD/BushMugRack/CMU3DShipMugArt248c1b927f2c9599074b.png
+- type: cmu3DSurface
+  id: CMU3DShipMugArtcefa0097933c40c4b31e
+  atlasIndex: 24313
+  texture: /Textures/CMU14/ThreeD/BushMugRack/CMU3DShipMugArtcefa0097933c40c4b31e.png
+- type: cmu3DSurface
+  id: CMU3DShipMugArtf6d2f9e5dcf5687dd9f1
+  atlasIndex: 24314
+  texture: /Textures/CMU14/ThreeD/BushMugRack/CMU3DShipMugArtf6d2f9e5dcf5687dd9f1.png
+- type: cmu3DSurface
+  id: CMU3DShipMugArt775ffe554227a765b816
+  atlasIndex: 24315
+  texture: /Textures/CMU14/ThreeD/BushMugRack/CMU3DShipMugArt775ffe554227a765b816.png
+- type: cmu3DSurface
+  id: CMU3DShipMugArt37c8c76764a8352b7235
+  atlasIndex: 24316
+  texture: /Textures/CMU14/ThreeD/BushMugRack/CMU3DShipMugArt37c8c76764a8352b7235.png
+- type: cmu3DSurface
+  id: CMU3DShipMugArt7c0bf8fa59e33ec58fd1
+  atlasIndex: 24317
+  texture: /Textures/CMU14/ThreeD/BushMugRack/CMU3DShipMugArt7c0bf8fa59e33ec58fd1.png

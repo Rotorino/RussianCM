@@ -26,7 +26,9 @@ Music starts off. Your playlist, volume, shuffle and playback preferences are sa
 
 ## Playing
 
-Everyone follows the same 32-stage ladder, including late joiners. Each round starts with a random pistol and ends as a Ravager. The server picks 22 weapons, four creature threats and six xenos including those two stages. No stage repeats. At least one weapon separates every pair of nonhuman stages.
+OOC stays available during Gun Game. Admins can still toggle it for the round.
+
+Everyone follows the same 32-stage ladder, including late joiners. The server picks 24 guns, four creature threats and four xenos. Each round starts with a random pistol and ends as one of the four randomly selected xenos. Ravagers and their strains are excluded. No stage repeats. At least one gun separates every pair of nonhuman stages.
 
 The six possible threats are the ape, invasive carp, spider biomorph, grunt biomorph, Wendigo and Lesser Wendigo. Arena biomorphs cannot spread infection, and creatures can attack others of their own kind.
 
@@ -44,9 +46,9 @@ Gun Game players see warm daylight outdoors, indoors and in caves. Walls still b
 
 Edit the four lists in [gun_game.yml](../../Resources/Prototypes/CMU14/RoundSetup/GameModes/gun_game.yml). Keep each weapon or creature unique across the lists.
 
-- `pistols` supplies the opener. Unused pistols join `weapons` for the remaining 21 gun stages. Keep at least one pistol and at least 22 guns in total.
+- `pistols` supplies the opener. Unused pistols join `weapons` for the remaining 23 gun stages. Keep at least one pistol and at least 24 guns in total.
 - `threats` needs at least four playable creatures.
-- `xenos` needs at least six castes or strains. Its last entry is the guaranteed finale. The server draws five from the rest.
+- `xenos` needs at least four castes or strains. Any of them can be the finale.
 
 Use a playable entity prototype for `body`, including a direct strain prototype for a specialized xeno. The optional `label` is a Fluent key for the stage name. Gun stages use a loaded `weapon` prototype and a matching `magazine`. The pouch holds two spare magazines, speedloaders or handfuls of shells.
 
@@ -54,7 +56,9 @@ The default `radius` is 32 tiles. Each `moveInterval` of 90 seconds starts a new
 
 Joins, respawns and forced teleports use the same connected, walkable ground. The search starts `spawnOffset` tiles beyond the border and spans three times `spawnSpacing`. Both settings default to 6, so players land at least 38 and less than 56 tiles from the center.
 
-The server searches outward for a spot at least six tiles from other fighters and out of sight within the game's 16-tile examine range. If all available spots are exposed, it picks the one visible to the fewest opponents. It rechecks the floor before placing each player, excluding blocked tiles, space, empty or void floors, lava, chasms and tile fires. If no safe spot meets the spacing requirement, it retries after half a second.
+The server searches outward for a spot at least six tiles from other fighters and out of sight within the game's 16-tile examine range. If all available spots are exposed, it picks the one visible to the fewest opponents. It rechecks the floor before placing each player, excluding blocked tiles, space, empty or void floors, lava, chasms and tile fires.
+
+When no spot has six tiles of clearance, the server picks the spot farthest from its nearest fighter, keeping at least one tile of clearance. If the entire rim is full, incoming players and fighters waiting to respawn get an observer view. The server retries every half second and puts them into the fight automatically when a spot opens.
 
 ## Playtest
 

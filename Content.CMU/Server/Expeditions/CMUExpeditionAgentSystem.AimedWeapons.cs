@@ -22,7 +22,7 @@ public sealed partial class CMUExpeditionAgentSystem
             return false;
         if (!_guns.TryGetGun(uid, out var gun) || gun.Owner != weapon ||
             !TryComp<AimedShotComponent>(weapon, out var aimed) || aimed.Targets.Count == 0 ||
-            agent.Target is not { } target || target != agent.AimedTarget || !Visible(uid, target, agent.FireRange) ||
+            agent.Target is not { } target || target != agent.AimedTarget || !Visible(uid, target, WeaponFireRange(uid, agent)) ||
             !AcceptOrderedContact(uid, agent, target) || !_mobs.IsAlive(target) ||
             !HasSteadyAim(uid, agent, gun) ||
             !SafeShot(uid, agent, gun, Transform(target).Coordinates) || agent.RushTarget != null ||
@@ -43,7 +43,7 @@ public sealed partial class CMUExpeditionAgentSystem
         if (now < agent.NextAimedShot || agent.FiringAtFlash || agent.FiringAtSuppression || agent.RushTarget != null ||
             agent.SpacingDestination != null || now - agent.LastHit < TimeSpan.FromSeconds(3) ||
             agent.VisibleThreats.Count > 1 || agent.Target is not { } target ||
-            _transform.InRange(uid, target, 5) || !TryComp<AimedShotComponent>(gun, out var aimed) || !HasSteadyAim(uid, agent, gun))
+            _transform.InRange(uid, target, OrdinaryFireRange) || !TryComp<AimedShotComponent>(gun, out var aimed) || !HasSteadyAim(uid, agent, gun))
             return false;
         agent.NextAimedShot = now + TimeSpan.FromSeconds(8);
         if (TryComp<CombatModeComponent>(uid, out var combat))

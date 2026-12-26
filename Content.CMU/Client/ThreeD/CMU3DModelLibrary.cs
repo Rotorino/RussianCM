@@ -1,3 +1,7 @@
+using System.Linq;
+using Content.Client.CMU14.ThreeD.Scene;
+using Robust.Client.ResourceManagement;
+using Robust.Shared.Profiling;
 using Robust.Shared.Prototypes;
 using Robust.Shared.Serialization.Markdown.Mapping;
 using Robust.Shared.Serialization.Markdown.Sequence;
@@ -13,6 +17,57 @@ namespace Content.Client.CMU14.ThreeD;
 public sealed partial class CMU3DModelLibrary : IPostInjectInit
 {
     [Dependency] private IPrototypeManager _prototypes = default!;
+    [Dependency] private IResourceCache _resources = default!;
+
+    // Source pixels belong to the active catalog. Views still own their GPU
+    // textures and picking state independently.
+    private CMU3DSceneSurfaces? _surfaces;
+    private IEnumerator<int>? _surfaceSteps;
+
+    internal CMU3DSceneSurfaces GetSurfaces()
+    {
+        if (!_world.Loaded)
+            return CMU3DSceneSurfaces.Load(_prototypes, _resources);
+
+        LoadSurfaces(sliced: false);
+        return _surfaces!;
+    }
+
+    private bool LoadSurfaces(bool sliced)
+    {
+        if (_surfaces == null)
+        {
+            _surfaces = new CMU3DSceneSurfaces();
+            _surfaceSteps = CMU3DSceneSurfaces.LoadSteps(_prototypes, _resources, _surfaces).GetEnumerator();
+        }
+        if (_surfaceSteps == null)
+            return true;
+
+        var timer = ProfSampler.StartNew();
+        try
+        {
+            while (_surfaceSteps.MoveNext())
+            {
+                if (sliced && timer.Elapsed.TotalMilliseconds >= 12)
+                    return false;
+            }
+        }
+        catch
+        {
+            ClearSurfaces();
+            throw;
+        }
+        _surfaceSteps.Dispose();
+        _surfaceSteps = null;
+        return true;
+    }
+
+    private void ClearSurfaces()
+    {
+        _surfaceSteps?.Dispose();
+        _surfaceSteps = null;
+        _surfaces = null;
+    }
 
     private readonly Library _world = new(new ResPath("/ThreeD/Prototypes/World"));
     private readonly Library _equipment = new(new ResPath("/ThreeD/Prototypes/Equipment"));
@@ -26,7 +81,9 @@ public sealed partial class CMU3DModelLibrary : IPostInjectInit
 
     public Lease AcquireWorkbench() => Acquire(true);
 
-    private Lease Acquire(bool equipment)
+    internal Lease BeginWorld() => Acquire(false, deferred: true);
+
+    private Lease Acquire(bool equipment, bool deferred = false)
     {
         _world.Users++;
         if (equipment)
@@ -34,7 +91,8 @@ public sealed partial class CMU3DModelLibrary : IPostInjectInit
         var lease = new Lease(this, equipment);
         try
         {
-            lease.EnsureLoaded();
+            if (!deferred)
+                lease.EnsureLoaded();
             return lease;
         }
         catch
@@ -44,28 +102,41 @@ public sealed partial class CMU3DModelLibrary : IPostInjectInit
         }
     }
 
-    private void Load(Library library)
+    // Only the game thread may change the prototype manager. Yield between files for
+    // first-person startup. Other consumers can finish the same queue synchronously.
+    private bool Load(Library library, bool sliced = false)
     {
         if (library.Loaded)
-            return;
+            return true;
 
-        var changed = new Dictionary<Type, HashSet<string>>();
-        try
+        var timer = ProfSampler.StartNew();
+        if (library.Pending == null)
         {
-            _prototypes.LoadDirectory(library.Directory, overwrite: true, changed: changed);
+            // The parallel directory loader contends on the engine's shared string table for
+            // every new model ID, coordinate and texture path. Only keep one input document live.
+            library.Pending = new Queue<ResPath>(_resources.ContentFindFiles(library.Directory)
+                .Where(p => p.Extension == "yml" && !p.Filename.StartsWith('.'))
+                .OrderBy(p => p.ToString(), StringComparer.Ordinal));
+            library.Total = library.Pending.Count;
         }
-        finally
+
+        while (library.Pending.TryPeek(out var path))
         {
-            // Track even a partial load so a failed open can release what it allocated.
-            foreach (var (kind, ids) in changed)
-                library.Definitions.GetOrNew(kind).UnionWith(ids);
+            using var reader = _resources.ContentFileReadText(path);
+            // Keep partial definitions so cancellation or a failed open can also unload them.
+            _prototypes.LoadFromStream(reader, overwrite: true, changed: library.Definitions);
+            library.Pending.Dequeue();
+            if (sliced && timer.Elapsed.TotalMilliseconds >= 12)
+                return false;
         }
-        if (changed.Count == 0)
+        if (library.Definitions.Count == 0)
             throw new InvalidOperationException($"No 3D definitions found at {library.Directory}.");
 
         // Resolve only this library; rebuilding all entity prototypes would stall gameplay.
-        _prototypes.ReloadPrototypes(changed);
+        library.Pending = null;
+        _prototypes.ReloadPrototypes(library.Definitions);
         library.Loaded = true;
+        return true;
     }
 
     private void Release(bool equipment)
@@ -73,11 +144,15 @@ public sealed partial class CMU3DModelLibrary : IPostInjectInit
         if (equipment && --_equipment.Users == 0)
             Unload(_equipment);
         if (--_world.Users == 0)
+        {
+            ClearSurfaces();
             Unload(_world);
+        }
     }
 
     private void Unload(Library library)
     {
+        library.Pending = null;
         if (library.Definitions.Count == 0)
             return;
 
@@ -105,6 +180,7 @@ public sealed partial class CMU3DModelLibrary : IPostInjectInit
 
     private void OnPrototypesReloaded(PrototypesReloadedEventArgs args)
     {
+        ClearSurfaces();
         if (args.Removed == null)
             return;
 
@@ -114,6 +190,8 @@ public sealed partial class CMU3DModelLibrary : IPostInjectInit
 
         void Invalidate(Library library)
         {
+            // A reset clears unresolved mappings too, but only resolved IDs appear in Removed.
+            library.Pending = null;
             foreach (var (kind, ids) in library.Definitions)
             {
                 if (args.Removed.TryGetValue(kind, out var removed) && ids.Overlaps(removed))
@@ -126,6 +204,8 @@ public sealed partial class CMU3DModelLibrary : IPostInjectInit
     {
         public readonly ResPath Directory = directory;
         public Dictionary<Type, HashSet<string>> Definitions = [];
+        public Queue<ResPath>? Pending;
+        public int Total;
         public bool Loaded;
         public int Users;
     }
@@ -142,10 +222,27 @@ public sealed partial class CMU3DModelLibrary : IPostInjectInit
             _equipment = equipment;
         }
 
+        private CMU3DModelLibrary Owner => _owner ??
+            throw new InvalidOperationException("The 3D view has already released its model library.");
+
+        internal bool AdvanceWorld(out bool textures, out int percent)
+        {
+            var owner = Owner;
+            textures = owner.Load(owner._world, sliced: true);
+            if (!textures)
+            {
+                percent = (owner._world.Total - owner._world.Pending!.Count) * 100 / owner._world.Total;
+                return false;
+            }
+
+            var ready = owner.LoadSurfaces(sliced: true);
+            percent = owner._surfaceSteps?.Current ?? 100;
+            return ready;
+        }
+
         public void EnsureLoaded()
         {
-            if (_owner is not { } owner)
-                throw new InvalidOperationException("The 3D view has already released its model library.");
+            var owner = Owner;
             owner.Load(owner._world);
             if (_equipment)
                 owner.Load(owner._equipment);

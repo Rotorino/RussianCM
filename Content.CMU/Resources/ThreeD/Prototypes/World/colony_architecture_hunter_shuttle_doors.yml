@@ -1,0 +1,1566 @@
+- type: cmu3DModel
+  id: CMU3DStationDoorCMUYautjaHunterShuttleAirlockClosedEast
+  label: CMUYautjaHunterShuttleAirlock Closed
+  status: draft
+  referencePrototype: CMUYautjaHunterShuttleAirlock
+  sourcePrototypes:
+  - CMUYautjaHunterShuttleAirlock
+  - CMUYautjaHunterShuttleInteriorAirlock
+  referenceRsi: CMU14/HunterShip/obj/structures/doors/hunter/hunter_door.rsi
+  referenceState: door_closed
+  referenceDirection: 2
+  sourceDirections: 4
+  useEntityRotation: true
+  directionalModels: []
+  doorState: Closed
+  alternateDoorModel: CMU3DStationDoorCMUYautjaHunterShuttleAirlockOpenEast
+  airlockLayers:
+    door_closed:
+      frames:
+      - parts:
+        - label: door_closed
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkin39f6f479e8ab226fe8f8
+          surfaceAxis: XZ
+      delays:
+      - 1
+    door_open:
+      frames:
+      - parts:
+        - label: door_open
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkinabd7ef62f29f820b4ae6
+          surfaceAxis: XZ
+      delays:
+      - 1
+    door_opening:
+      frames:
+      - parts:
+        - label: door_opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkind32bb06c0c623a73cbd3
+          surfaceAxis: XZ
+      - parts:
+        - label: door_opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkin7393f0202d3e545a2ec4
+          surfaceAxis: XZ
+      - parts:
+        - label: door_opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkin4c09156c9bb95ca233d4
+          surfaceAxis: XZ
+      - parts:
+        - label: door_opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkine6e45f1e4c061987f0bd
+          surfaceAxis: XZ
+      - parts:
+        - label: door_opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkinabd7ef62f29f820b4ae6
+          surfaceAxis: XZ
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.2
+    door_deny:
+      frames:
+      - parts:
+        - label: door_deny
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkin215ec4f24cf8ed347e33
+          surfaceAxis: XZ
+      - parts:
+        - label: door_deny
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkin82ea7ef0ae4f3999b664
+          surfaceAxis: XZ
+      - parts:
+        - label: door_deny
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkin215ec4f24cf8ed347e33
+          surfaceAxis: XZ
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+    door_closing:
+      frames:
+      - parts:
+        - label: door_closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkinabd7ef62f29f820b4ae6
+          surfaceAxis: XZ
+      - parts:
+        - label: door_closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkine6e45f1e4c061987f0bd
+          surfaceAxis: XZ
+      - parts:
+        - label: door_closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkin4c09156c9bb95ca233d4
+          surfaceAxis: XZ
+      - parts:
+        - label: door_closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkin7393f0202d3e545a2ec4
+          surfaceAxis: XZ
+      - parts:
+        - label: door_closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkind32bb06c0c623a73cbd3
+          surfaceAxis: XZ
+      delays:
+      - 0.2
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+    welded:
+      frames:
+      - parts:
+        - label: welded
+          min: -0.0625, -0.065, 0.085
+          max: 0.0625, 0.065, 2.635
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkin12f084efecca2b6f376f
+          surfaceAxis: XZ
+      delays:
+      - 1
+    door_locked:
+      frames:
+      - parts:
+        - label: door_locked
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkin82ea7ef0ae4f3999b664
+          surfaceAxis: XZ
+          unshaded: true
+      delays:
+      - 1
+    door_spark:
+      frames:
+      - parts:
+        - label: door_spark
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkin215ec4f24cf8ed347e33
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: door_spark
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkin82ea7ef0ae4f3999b664
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: door_spark
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkin5f4a9c3574d8d22865cb
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: door_spark
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkin5798fa1e3cb186ab5434
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: door_spark
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkin215ec4f24cf8ed347e33
+          surfaceAxis: XZ
+          unshaded: true
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+    panel_open:
+      frames:
+      - parts:
+        - label: panel_open
+          min: -0.46875, -0.065, 0.34
+          max: 0.46875, 0.065, 2.38
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkinc0c5a0da6e91cb7585ad
+          surfaceAxis: XZ
+      delays:
+      - 1
+    Interface/Misc/ai_hud.rsi/0/electrified_ai:
+      frames:
+      - parts:
+        - label: Interface/Misc/ai_hud.rsi/0/electrified_ai
+          min: -0.46875, -0.065, 0.085
+          max: 0.46875, 0.065, 2.635
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkindead31164ca09a5d649c
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: Interface/Misc/ai_hud.rsi/0/electrified_ai
+          min: -0.46875, -0.065, 0.085
+          max: 0.46875, 0.065, 2.635
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkin94bc7233853fd4ebdbc8
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: Interface/Misc/ai_hud.rsi/0/electrified_ai
+          min: -0.46875, -0.065, 0.085
+          max: 0.46875, 0.065, 2.635
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkin81e64318f3e050b3d8eb
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: Interface/Misc/ai_hud.rsi/0/electrified_ai
+          min: -0.46875, -0.065, 0.085
+          max: 0.46875, 0.065, 2.635
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkinc1132aae895d8ae5db16
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: Interface/Misc/ai_hud.rsi/0/electrified_ai
+          min: -0.46875, -0.065, 0.085
+          max: 0.46875, 0.065, 2.635
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkin80ec9ccb1e959bf303ce
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: Interface/Misc/ai_hud.rsi/0/electrified_ai
+          min: -0.46875, -0.065, 0.085
+          max: 0.46875, 0.065, 2.635
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkinfc2895170c9ae0751fb0
+          surfaceAxis: XZ
+          unshaded: true
+      delays: &id001
+      - 0.2
+      - 0.2
+      - 0.2
+      - 0.2
+      - 0.2
+      - 0.2
+    Interface/Misc/ai_hud.rsi/1/electrified_ai:
+      frames:
+      - parts:
+        - label: Interface/Misc/ai_hud.rsi/1/electrified_ai
+          min: -0.46875, -0.065, 0.085
+          max: 0.46875, 0.065, 2.635
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkinc16dbed067949f645c4c
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: Interface/Misc/ai_hud.rsi/1/electrified_ai
+          min: -0.46875, -0.065, 0.085
+          max: 0.46875, 0.065, 2.635
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkinfdf762443711151fecb3
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: Interface/Misc/ai_hud.rsi/1/electrified_ai
+          min: -0.46875, -0.065, 0.085
+          max: 0.46875, 0.065, 2.635
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkin73f6bc19479b96562890
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: Interface/Misc/ai_hud.rsi/1/electrified_ai
+          min: -0.46875, -0.065, 0.085
+          max: 0.46875, 0.065, 2.635
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkin63103a08b23a83789c37
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: Interface/Misc/ai_hud.rsi/1/electrified_ai
+          min: -0.46875, -0.065, 0.085
+          max: 0.46875, 0.065, 2.635
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkin024af362d3b11436f1b7
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: Interface/Misc/ai_hud.rsi/1/electrified_ai
+          min: -0.46875, -0.065, 0.085
+          max: 0.46875, 0.065, 2.635
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkin1d110dcfb48bea48ecdf
+          surfaceAxis: XZ
+          unshaded: true
+      delays: *id001
+    Interface/Misc/ai_hud.rsi/2/electrified_ai:
+      frames:
+      - parts:
+        - label: Interface/Misc/ai_hud.rsi/2/electrified_ai
+          min: -0.46875, -0.065, 0.085
+          max: 0.46875, 0.065, 2.635
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkin146f51a8a9cfb5e0e5b8
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: Interface/Misc/ai_hud.rsi/2/electrified_ai
+          min: -0.46875, -0.065, 0.085
+          max: 0.46875, 0.065, 2.635
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkina236459df4ec8c77976e
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: Interface/Misc/ai_hud.rsi/2/electrified_ai
+          min: -0.46875, -0.065, 0.085
+          max: 0.46875, 0.065, 2.635
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkind48195ff0aa2637fce81
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: Interface/Misc/ai_hud.rsi/2/electrified_ai
+          min: -0.46875, -0.065, 0.085
+          max: 0.46875, 0.065, 2.635
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkin19e055c1601a63e68aa9
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: Interface/Misc/ai_hud.rsi/2/electrified_ai
+          min: -0.46875, -0.065, 0.085
+          max: 0.46875, 0.065, 2.635
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkin81971babd0e92200c59a
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: Interface/Misc/ai_hud.rsi/2/electrified_ai
+          min: -0.46875, -0.065, 0.085
+          max: 0.46875, 0.065, 2.635
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkinebc522af82f6a6f63776
+          surfaceAxis: XZ
+          unshaded: true
+      delays: *id001
+    Interface/Misc/ai_hud.rsi/3/electrified_ai:
+      frames:
+      - parts:
+        - label: Interface/Misc/ai_hud.rsi/3/electrified_ai
+          min: -0.46875, -0.065, 0.085
+          max: 0.46875, 0.065, 2.635
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkinc2c797c57d92eb03cb6e
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: Interface/Misc/ai_hud.rsi/3/electrified_ai
+          min: -0.46875, -0.065, 0.085
+          max: 0.46875, 0.065, 2.635
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkin61b4beaeb95907fdde0c
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: Interface/Misc/ai_hud.rsi/3/electrified_ai
+          min: -0.46875, -0.065, 0.085
+          max: 0.46875, 0.065, 2.635
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkinbfec9d85c9ce66cb017f
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: Interface/Misc/ai_hud.rsi/3/electrified_ai
+          min: -0.46875, -0.065, 0.085
+          max: 0.46875, 0.065, 2.635
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkin9ebfccf6ec223639330c
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: Interface/Misc/ai_hud.rsi/3/electrified_ai
+          min: -0.46875, -0.065, 0.085
+          max: 0.46875, 0.065, 2.635
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkinbfc1901dfea0278fad19
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: Interface/Misc/ai_hud.rsi/3/electrified_ai
+          min: -0.46875, -0.065, 0.085
+          max: 0.46875, 0.065, 2.635
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkinc07d216330d7570b335e
+          surfaceAxis: XZ
+          unshaded: true
+      delays: *id001
+    Effects/electricity.rsi/0/electrified:
+      frames:
+      - parts:
+        - label: Effects/electricity.rsi/0/electrified
+          min: -0.5, -0.065, 0
+          max: 0.34375, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkinde9a376d156293ddbf6e
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: Effects/electricity.rsi/0/electrified
+          min: -0.4375, -0.065, 0
+          max: 0.4375, 0.065, 2.465
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkincbd8051fa613cdd4643d
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: Effects/electricity.rsi/0/electrified
+          min: -0.40625, -0.065, 0
+          max: 0.4375, 0.065, 2.465
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkin4a5217ce713bdccefd7e
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: Effects/electricity.rsi/0/electrified
+          min: -0.5, -0.065, 1.105
+          max: 0.5, 0.065, 2.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkinb40590f3f46c3f456e99
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: Effects/electricity.rsi/0/electrified
+          min: -0.5, -0.065, 0.255
+          max: 0.5, 0.065, 1.87
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkin0e7d3e3b6095306d0035
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: Effects/electricity.rsi/0/electrified
+          min: -0.5, -0.065, 0.255
+          max: 0.25, 0.065, 1.275
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkin816877f63f65d244c802
+          surfaceAxis: XZ
+          unshaded: true
+      delays: &id002
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+    Effects/electricity.rsi/1/electrified:
+      frames:
+      - parts:
+        - label: Effects/electricity.rsi/1/electrified
+          min: -0.34375, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkinfc31041fee6324d2532c
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: Effects/electricity.rsi/1/electrified
+          min: -0.4375, -0.065, 0.255
+          max: 0.4375, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkin3784418cfab992950ee7
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: Effects/electricity.rsi/1/electrified
+          min: -0.4375, -0.065, 0.255
+          max: 0.40625, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkinc68034c358d61c29ce69
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: Effects/electricity.rsi/1/electrified
+          min: -0.5, -0.065, 0.595
+          max: 0.5, 0.065, 1.615
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkin900e2777587e55c8d4df
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: Effects/electricity.rsi/1/electrified
+          min: -0.5, -0.065, 0.85
+          max: 0.5, 0.065, 2.465
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkin76b48d0cc368136fb0aa
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: Effects/electricity.rsi/1/electrified
+          min: -0.25, -0.065, 1.445
+          max: 0.5, 0.065, 2.465
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkin994aef2449b5ae540c37
+          surfaceAxis: XZ
+          unshaded: true
+      delays: *id002
+    Effects/electricity.rsi/2/electrified:
+      frames:
+      - parts:
+        - label: Effects/electricity.rsi/2/electrified
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.295
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkin4a087ce073a1d862dac1
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: Effects/electricity.rsi/2/electrified
+          min: -0.40625, -0.065, 0.17
+          max: 0.5, 0.065, 2.55
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkin818c47af6b4d2bb98bfb
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: Effects/electricity.rsi/2/electrified
+          min: -0.40625, -0.065, 0.255
+          max: 0.5, 0.065, 2.55
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkin352422f0da24278567e6
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: Effects/electricity.rsi/2/electrified
+          min: -0.28125, -0.065, 0
+          max: 0.09375, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkin4d089d7c5c87ced5bc20
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: Effects/electricity.rsi/2/electrified
+          min: -0.1875, -0.065, 0
+          max: 0.40625, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkin60058ba4c4f33c0815a7
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: Effects/electricity.rsi/2/electrified
+          min: 0.03125, -0.065, 0
+          max: 0.40625, 0.065, 2.04
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkinb15d368b64360331e968
+          surfaceAxis: XZ
+          unshaded: true
+      delays: *id002
+    Effects/electricity.rsi/3/electrified:
+      frames:
+      - parts:
+        - label: Effects/electricity.rsi/3/electrified
+          min: -0.5, -0.065, 0.425
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkin7684c66720a8c031dc37
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: Effects/electricity.rsi/3/electrified
+          min: -0.5, -0.065, 0.17
+          max: 0.40625, 0.065, 2.55
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkinc399b8e4c921ec1fa58b
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: Effects/electricity.rsi/3/electrified
+          min: -0.5, -0.065, 0.17
+          max: 0.40625, 0.065, 2.465
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkin3561befa57923b32f5ae
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: Effects/electricity.rsi/3/electrified
+          min: -0.09375, -0.065, 0
+          max: 0.28125, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkinf56c033c852e45186b92
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: Effects/electricity.rsi/3/electrified
+          min: -0.40625, -0.065, 0
+          max: 0.1875, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkine41576c41077b4e1b06c
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: Effects/electricity.rsi/3/electrified
+          min: -0.40625, -0.065, 0.68
+          max: -0.03125, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkin655da33140ce5fff7be9
+          surfaceAxis: XZ
+          unshaded: true
+      delays: *id002
+  parts:
+  - label: door_closed
+    min: -0.5, -0.065, 0
+    max: 0.5, 0.065, 2.72
+    color: '#FFFFFF'
+    surface: CMU3DHunterShuttleDoorSkin39f6f479e8ab226fe8f8
+    surfaceAxis: XZ
+  description: Door, access lights, maintenance and electrical layers use their source artwork and clocks. Leaf
+    thickness and height are inferred.
+  fixedAirlockFacing: true
+- type: cmu3DModel
+  id: CMU3DStationDoorCMUYautjaHunterShuttleAirlockOpenEast
+  label: CMUYautjaHunterShuttleAirlock Open
+  status: draft
+  referencePrototype: CMUYautjaHunterShuttleAirlock
+  sourcePrototypes: []
+  referenceRsi: CMU14/HunterShip/obj/structures/doors/hunter/hunter_door.rsi
+  referenceState: door_open
+  referenceDirection: 2
+  sourceDirections: 4
+  useEntityRotation: true
+  directionalModels: []
+  doorState: Open
+  alternateDoorModel: CMU3DStationDoorCMUYautjaHunterShuttleAirlockClosedEast
+  airlockLayers:
+    door_closed:
+      frames:
+      - parts:
+        - label: door_closed
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkin39f6f479e8ab226fe8f8
+          surfaceAxis: XZ
+      delays:
+      - 1
+    door_open:
+      frames:
+      - parts:
+        - label: door_open
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkinabd7ef62f29f820b4ae6
+          surfaceAxis: XZ
+      delays:
+      - 1
+    door_opening:
+      frames:
+      - parts:
+        - label: door_opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkind32bb06c0c623a73cbd3
+          surfaceAxis: XZ
+      - parts:
+        - label: door_opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkin7393f0202d3e545a2ec4
+          surfaceAxis: XZ
+      - parts:
+        - label: door_opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkin4c09156c9bb95ca233d4
+          surfaceAxis: XZ
+      - parts:
+        - label: door_opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkine6e45f1e4c061987f0bd
+          surfaceAxis: XZ
+      - parts:
+        - label: door_opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkinabd7ef62f29f820b4ae6
+          surfaceAxis: XZ
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.2
+    door_deny:
+      frames:
+      - parts:
+        - label: door_deny
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkin215ec4f24cf8ed347e33
+          surfaceAxis: XZ
+      - parts:
+        - label: door_deny
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkin82ea7ef0ae4f3999b664
+          surfaceAxis: XZ
+      - parts:
+        - label: door_deny
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkin215ec4f24cf8ed347e33
+          surfaceAxis: XZ
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+    door_closing:
+      frames:
+      - parts:
+        - label: door_closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkinabd7ef62f29f820b4ae6
+          surfaceAxis: XZ
+      - parts:
+        - label: door_closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkine6e45f1e4c061987f0bd
+          surfaceAxis: XZ
+      - parts:
+        - label: door_closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkin4c09156c9bb95ca233d4
+          surfaceAxis: XZ
+      - parts:
+        - label: door_closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkin7393f0202d3e545a2ec4
+          surfaceAxis: XZ
+      - parts:
+        - label: door_closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkind32bb06c0c623a73cbd3
+          surfaceAxis: XZ
+      delays:
+      - 0.2
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+    welded:
+      frames:
+      - parts:
+        - label: welded
+          min: -0.0625, -0.065, 0.085
+          max: 0.0625, 0.065, 2.635
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkin12f084efecca2b6f376f
+          surfaceAxis: XZ
+      delays:
+      - 1
+    door_locked:
+      frames:
+      - parts:
+        - label: door_locked
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkin82ea7ef0ae4f3999b664
+          surfaceAxis: XZ
+          unshaded: true
+      delays:
+      - 1
+    door_spark:
+      frames:
+      - parts:
+        - label: door_spark
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkin215ec4f24cf8ed347e33
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: door_spark
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkin82ea7ef0ae4f3999b664
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: door_spark
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkin5f4a9c3574d8d22865cb
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: door_spark
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkin5798fa1e3cb186ab5434
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: door_spark
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkin215ec4f24cf8ed347e33
+          surfaceAxis: XZ
+          unshaded: true
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+    panel_open:
+      frames:
+      - parts:
+        - label: panel_open
+          min: -0.46875, -0.065, 0.34
+          max: 0.46875, 0.065, 2.38
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkinc0c5a0da6e91cb7585ad
+          surfaceAxis: XZ
+      delays:
+      - 1
+    Interface/Misc/ai_hud.rsi/0/electrified_ai:
+      frames:
+      - parts:
+        - label: Interface/Misc/ai_hud.rsi/0/electrified_ai
+          min: -0.46875, -0.065, 0.085
+          max: 0.46875, 0.065, 2.635
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkindead31164ca09a5d649c
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: Interface/Misc/ai_hud.rsi/0/electrified_ai
+          min: -0.46875, -0.065, 0.085
+          max: 0.46875, 0.065, 2.635
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkin94bc7233853fd4ebdbc8
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: Interface/Misc/ai_hud.rsi/0/electrified_ai
+          min: -0.46875, -0.065, 0.085
+          max: 0.46875, 0.065, 2.635
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkin81e64318f3e050b3d8eb
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: Interface/Misc/ai_hud.rsi/0/electrified_ai
+          min: -0.46875, -0.065, 0.085
+          max: 0.46875, 0.065, 2.635
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkinc1132aae895d8ae5db16
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: Interface/Misc/ai_hud.rsi/0/electrified_ai
+          min: -0.46875, -0.065, 0.085
+          max: 0.46875, 0.065, 2.635
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkin80ec9ccb1e959bf303ce
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: Interface/Misc/ai_hud.rsi/0/electrified_ai
+          min: -0.46875, -0.065, 0.085
+          max: 0.46875, 0.065, 2.635
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkinfc2895170c9ae0751fb0
+          surfaceAxis: XZ
+          unshaded: true
+      delays: &id003
+      - 0.2
+      - 0.2
+      - 0.2
+      - 0.2
+      - 0.2
+      - 0.2
+    Interface/Misc/ai_hud.rsi/1/electrified_ai:
+      frames:
+      - parts:
+        - label: Interface/Misc/ai_hud.rsi/1/electrified_ai
+          min: -0.46875, -0.065, 0.085
+          max: 0.46875, 0.065, 2.635
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkinc16dbed067949f645c4c
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: Interface/Misc/ai_hud.rsi/1/electrified_ai
+          min: -0.46875, -0.065, 0.085
+          max: 0.46875, 0.065, 2.635
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkinfdf762443711151fecb3
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: Interface/Misc/ai_hud.rsi/1/electrified_ai
+          min: -0.46875, -0.065, 0.085
+          max: 0.46875, 0.065, 2.635
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkin73f6bc19479b96562890
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: Interface/Misc/ai_hud.rsi/1/electrified_ai
+          min: -0.46875, -0.065, 0.085
+          max: 0.46875, 0.065, 2.635
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkin63103a08b23a83789c37
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: Interface/Misc/ai_hud.rsi/1/electrified_ai
+          min: -0.46875, -0.065, 0.085
+          max: 0.46875, 0.065, 2.635
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkin024af362d3b11436f1b7
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: Interface/Misc/ai_hud.rsi/1/electrified_ai
+          min: -0.46875, -0.065, 0.085
+          max: 0.46875, 0.065, 2.635
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkin1d110dcfb48bea48ecdf
+          surfaceAxis: XZ
+          unshaded: true
+      delays: *id003
+    Interface/Misc/ai_hud.rsi/2/electrified_ai:
+      frames:
+      - parts:
+        - label: Interface/Misc/ai_hud.rsi/2/electrified_ai
+          min: -0.46875, -0.065, 0.085
+          max: 0.46875, 0.065, 2.635
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkin146f51a8a9cfb5e0e5b8
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: Interface/Misc/ai_hud.rsi/2/electrified_ai
+          min: -0.46875, -0.065, 0.085
+          max: 0.46875, 0.065, 2.635
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkina236459df4ec8c77976e
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: Interface/Misc/ai_hud.rsi/2/electrified_ai
+          min: -0.46875, -0.065, 0.085
+          max: 0.46875, 0.065, 2.635
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkind48195ff0aa2637fce81
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: Interface/Misc/ai_hud.rsi/2/electrified_ai
+          min: -0.46875, -0.065, 0.085
+          max: 0.46875, 0.065, 2.635
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkin19e055c1601a63e68aa9
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: Interface/Misc/ai_hud.rsi/2/electrified_ai
+          min: -0.46875, -0.065, 0.085
+          max: 0.46875, 0.065, 2.635
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkin81971babd0e92200c59a
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: Interface/Misc/ai_hud.rsi/2/electrified_ai
+          min: -0.46875, -0.065, 0.085
+          max: 0.46875, 0.065, 2.635
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkinebc522af82f6a6f63776
+          surfaceAxis: XZ
+          unshaded: true
+      delays: *id003
+    Interface/Misc/ai_hud.rsi/3/electrified_ai:
+      frames:
+      - parts:
+        - label: Interface/Misc/ai_hud.rsi/3/electrified_ai
+          min: -0.46875, -0.065, 0.085
+          max: 0.46875, 0.065, 2.635
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkinc2c797c57d92eb03cb6e
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: Interface/Misc/ai_hud.rsi/3/electrified_ai
+          min: -0.46875, -0.065, 0.085
+          max: 0.46875, 0.065, 2.635
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkin61b4beaeb95907fdde0c
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: Interface/Misc/ai_hud.rsi/3/electrified_ai
+          min: -0.46875, -0.065, 0.085
+          max: 0.46875, 0.065, 2.635
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkinbfec9d85c9ce66cb017f
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: Interface/Misc/ai_hud.rsi/3/electrified_ai
+          min: -0.46875, -0.065, 0.085
+          max: 0.46875, 0.065, 2.635
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkin9ebfccf6ec223639330c
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: Interface/Misc/ai_hud.rsi/3/electrified_ai
+          min: -0.46875, -0.065, 0.085
+          max: 0.46875, 0.065, 2.635
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkinbfc1901dfea0278fad19
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: Interface/Misc/ai_hud.rsi/3/electrified_ai
+          min: -0.46875, -0.065, 0.085
+          max: 0.46875, 0.065, 2.635
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkinc07d216330d7570b335e
+          surfaceAxis: XZ
+          unshaded: true
+      delays: *id003
+    Effects/electricity.rsi/0/electrified:
+      frames:
+      - parts:
+        - label: Effects/electricity.rsi/0/electrified
+          min: -0.5, -0.065, 0
+          max: 0.34375, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkinde9a376d156293ddbf6e
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: Effects/electricity.rsi/0/electrified
+          min: -0.4375, -0.065, 0
+          max: 0.4375, 0.065, 2.465
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkincbd8051fa613cdd4643d
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: Effects/electricity.rsi/0/electrified
+          min: -0.40625, -0.065, 0
+          max: 0.4375, 0.065, 2.465
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkin4a5217ce713bdccefd7e
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: Effects/electricity.rsi/0/electrified
+          min: -0.5, -0.065, 1.105
+          max: 0.5, 0.065, 2.125
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkinb40590f3f46c3f456e99
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: Effects/electricity.rsi/0/electrified
+          min: -0.5, -0.065, 0.255
+          max: 0.5, 0.065, 1.87
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkin0e7d3e3b6095306d0035
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: Effects/electricity.rsi/0/electrified
+          min: -0.5, -0.065, 0.255
+          max: 0.25, 0.065, 1.275
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkin816877f63f65d244c802
+          surfaceAxis: XZ
+          unshaded: true
+      delays: &id004
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+    Effects/electricity.rsi/1/electrified:
+      frames:
+      - parts:
+        - label: Effects/electricity.rsi/1/electrified
+          min: -0.34375, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkinfc31041fee6324d2532c
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: Effects/electricity.rsi/1/electrified
+          min: -0.4375, -0.065, 0.255
+          max: 0.4375, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkin3784418cfab992950ee7
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: Effects/electricity.rsi/1/electrified
+          min: -0.4375, -0.065, 0.255
+          max: 0.40625, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkinc68034c358d61c29ce69
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: Effects/electricity.rsi/1/electrified
+          min: -0.5, -0.065, 0.595
+          max: 0.5, 0.065, 1.615
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkin900e2777587e55c8d4df
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: Effects/electricity.rsi/1/electrified
+          min: -0.5, -0.065, 0.85
+          max: 0.5, 0.065, 2.465
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkin76b48d0cc368136fb0aa
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: Effects/electricity.rsi/1/electrified
+          min: -0.25, -0.065, 1.445
+          max: 0.5, 0.065, 2.465
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkin994aef2449b5ae540c37
+          surfaceAxis: XZ
+          unshaded: true
+      delays: *id004
+    Effects/electricity.rsi/2/electrified:
+      frames:
+      - parts:
+        - label: Effects/electricity.rsi/2/electrified
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.295
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkin4a087ce073a1d862dac1
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: Effects/electricity.rsi/2/electrified
+          min: -0.40625, -0.065, 0.17
+          max: 0.5, 0.065, 2.55
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkin818c47af6b4d2bb98bfb
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: Effects/electricity.rsi/2/electrified
+          min: -0.40625, -0.065, 0.255
+          max: 0.5, 0.065, 2.55
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkin352422f0da24278567e6
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: Effects/electricity.rsi/2/electrified
+          min: -0.28125, -0.065, 0
+          max: 0.09375, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkin4d089d7c5c87ced5bc20
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: Effects/electricity.rsi/2/electrified
+          min: -0.1875, -0.065, 0
+          max: 0.40625, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkin60058ba4c4f33c0815a7
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: Effects/electricity.rsi/2/electrified
+          min: 0.03125, -0.065, 0
+          max: 0.40625, 0.065, 2.04
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkinb15d368b64360331e968
+          surfaceAxis: XZ
+          unshaded: true
+      delays: *id004
+    Effects/electricity.rsi/3/electrified:
+      frames:
+      - parts:
+        - label: Effects/electricity.rsi/3/electrified
+          min: -0.5, -0.065, 0.425
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkin7684c66720a8c031dc37
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: Effects/electricity.rsi/3/electrified
+          min: -0.5, -0.065, 0.17
+          max: 0.40625, 0.065, 2.55
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkinc399b8e4c921ec1fa58b
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: Effects/electricity.rsi/3/electrified
+          min: -0.5, -0.065, 0.17
+          max: 0.40625, 0.065, 2.465
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkin3561befa57923b32f5ae
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: Effects/electricity.rsi/3/electrified
+          min: -0.09375, -0.065, 0
+          max: 0.28125, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkinf56c033c852e45186b92
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: Effects/electricity.rsi/3/electrified
+          min: -0.40625, -0.065, 0
+          max: 0.1875, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkine41576c41077b4e1b06c
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: Effects/electricity.rsi/3/electrified
+          min: -0.40625, -0.065, 0.68
+          max: -0.03125, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DHunterShuttleDoorSkin655da33140ce5fff7be9
+          surfaceAxis: XZ
+          unshaded: true
+      delays: *id004
+  parts:
+  - label: door_open
+    min: -0.5, -0.065, 0
+    max: 0.5, 0.065, 2.72
+    color: '#FFFFFF'
+    surface: CMU3DHunterShuttleDoorSkinabd7ef62f29f820b4ae6
+    surfaceAxis: XZ
+  description: Door, access lights, maintenance and electrical layers use their source artwork and clocks. Leaf
+    thickness and height are inferred.
+  fixedAirlockFacing: true
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleDoorSkin39f6f479e8ab226fe8f8
+  atlasIndex: 20306
+  texture: /Textures/CMU14/ThreeD/HunterShuttleDoorArt/CMU3DHunterShuttleDoorSkin39f6f479e8ab226fe8f8.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleDoorSkinabd7ef62f29f820b4ae6
+  atlasIndex: 20307
+  texture: /Textures/CMU14/ThreeD/HunterShuttleDoorArt/CMU3DHunterShuttleDoorSkinabd7ef62f29f820b4ae6.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleDoorSkind32bb06c0c623a73cbd3
+  atlasIndex: 20308
+  texture: /Textures/CMU14/ThreeD/HunterShuttleDoorArt/CMU3DHunterShuttleDoorSkind32bb06c0c623a73cbd3.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleDoorSkin7393f0202d3e545a2ec4
+  atlasIndex: 20309
+  texture: /Textures/CMU14/ThreeD/HunterShuttleDoorArt/CMU3DHunterShuttleDoorSkin7393f0202d3e545a2ec4.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleDoorSkin4c09156c9bb95ca233d4
+  atlasIndex: 20310
+  texture: /Textures/CMU14/ThreeD/HunterShuttleDoorArt/CMU3DHunterShuttleDoorSkin4c09156c9bb95ca233d4.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleDoorSkine6e45f1e4c061987f0bd
+  atlasIndex: 20311
+  texture: /Textures/CMU14/ThreeD/HunterShuttleDoorArt/CMU3DHunterShuttleDoorSkine6e45f1e4c061987f0bd.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleDoorSkin215ec4f24cf8ed347e33
+  atlasIndex: 20312
+  texture: /Textures/CMU14/ThreeD/HunterShuttleDoorArt/CMU3DHunterShuttleDoorSkin215ec4f24cf8ed347e33.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleDoorSkin82ea7ef0ae4f3999b664
+  atlasIndex: 20313
+  texture: /Textures/CMU14/ThreeD/HunterShuttleDoorArt/CMU3DHunterShuttleDoorSkin82ea7ef0ae4f3999b664.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleDoorSkin12f084efecca2b6f376f
+  atlasIndex: 20314
+  texture: /Textures/CMU14/ThreeD/HunterShuttleDoorArt/CMU3DHunterShuttleDoorSkin12f084efecca2b6f376f.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleDoorSkin5f4a9c3574d8d22865cb
+  atlasIndex: 20315
+  texture: /Textures/CMU14/ThreeD/HunterShuttleDoorArt/CMU3DHunterShuttleDoorSkin5f4a9c3574d8d22865cb.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleDoorSkin5798fa1e3cb186ab5434
+  atlasIndex: 20316
+  texture: /Textures/CMU14/ThreeD/HunterShuttleDoorArt/CMU3DHunterShuttleDoorSkin5798fa1e3cb186ab5434.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleDoorSkinc0c5a0da6e91cb7585ad
+  atlasIndex: 20317
+  texture: /Textures/CMU14/ThreeD/HunterShuttleDoorArt/CMU3DHunterShuttleDoorSkinc0c5a0da6e91cb7585ad.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleDoorSkindead31164ca09a5d649c
+  atlasIndex: 20318
+  texture: /Textures/CMU14/ThreeD/HunterShuttleDoorArt/CMU3DHunterShuttleDoorSkindead31164ca09a5d649c.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleDoorSkin94bc7233853fd4ebdbc8
+  atlasIndex: 20319
+  texture: /Textures/CMU14/ThreeD/HunterShuttleDoorArt/CMU3DHunterShuttleDoorSkin94bc7233853fd4ebdbc8.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleDoorSkin81e64318f3e050b3d8eb
+  atlasIndex: 20320
+  texture: /Textures/CMU14/ThreeD/HunterShuttleDoorArt/CMU3DHunterShuttleDoorSkin81e64318f3e050b3d8eb.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleDoorSkinc1132aae895d8ae5db16
+  atlasIndex: 20321
+  texture: /Textures/CMU14/ThreeD/HunterShuttleDoorArt/CMU3DHunterShuttleDoorSkinc1132aae895d8ae5db16.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleDoorSkin80ec9ccb1e959bf303ce
+  atlasIndex: 20322
+  texture: /Textures/CMU14/ThreeD/HunterShuttleDoorArt/CMU3DHunterShuttleDoorSkin80ec9ccb1e959bf303ce.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleDoorSkinfc2895170c9ae0751fb0
+  atlasIndex: 20323
+  texture: /Textures/CMU14/ThreeD/HunterShuttleDoorArt/CMU3DHunterShuttleDoorSkinfc2895170c9ae0751fb0.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleDoorSkinc16dbed067949f645c4c
+  atlasIndex: 20324
+  texture: /Textures/CMU14/ThreeD/HunterShuttleDoorArt/CMU3DHunterShuttleDoorSkinc16dbed067949f645c4c.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleDoorSkinfdf762443711151fecb3
+  atlasIndex: 20325
+  texture: /Textures/CMU14/ThreeD/HunterShuttleDoorArt/CMU3DHunterShuttleDoorSkinfdf762443711151fecb3.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleDoorSkin73f6bc19479b96562890
+  atlasIndex: 20326
+  texture: /Textures/CMU14/ThreeD/HunterShuttleDoorArt/CMU3DHunterShuttleDoorSkin73f6bc19479b96562890.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleDoorSkin63103a08b23a83789c37
+  atlasIndex: 20327
+  texture: /Textures/CMU14/ThreeD/HunterShuttleDoorArt/CMU3DHunterShuttleDoorSkin63103a08b23a83789c37.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleDoorSkin024af362d3b11436f1b7
+  atlasIndex: 20328
+  texture: /Textures/CMU14/ThreeD/HunterShuttleDoorArt/CMU3DHunterShuttleDoorSkin024af362d3b11436f1b7.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleDoorSkin1d110dcfb48bea48ecdf
+  atlasIndex: 20329
+  texture: /Textures/CMU14/ThreeD/HunterShuttleDoorArt/CMU3DHunterShuttleDoorSkin1d110dcfb48bea48ecdf.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleDoorSkin146f51a8a9cfb5e0e5b8
+  atlasIndex: 20330
+  texture: /Textures/CMU14/ThreeD/HunterShuttleDoorArt/CMU3DHunterShuttleDoorSkin146f51a8a9cfb5e0e5b8.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleDoorSkina236459df4ec8c77976e
+  atlasIndex: 20331
+  texture: /Textures/CMU14/ThreeD/HunterShuttleDoorArt/CMU3DHunterShuttleDoorSkina236459df4ec8c77976e.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleDoorSkind48195ff0aa2637fce81
+  atlasIndex: 20332
+  texture: /Textures/CMU14/ThreeD/HunterShuttleDoorArt/CMU3DHunterShuttleDoorSkind48195ff0aa2637fce81.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleDoorSkin19e055c1601a63e68aa9
+  atlasIndex: 20333
+  texture: /Textures/CMU14/ThreeD/HunterShuttleDoorArt/CMU3DHunterShuttleDoorSkin19e055c1601a63e68aa9.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleDoorSkin81971babd0e92200c59a
+  atlasIndex: 20334
+  texture: /Textures/CMU14/ThreeD/HunterShuttleDoorArt/CMU3DHunterShuttleDoorSkin81971babd0e92200c59a.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleDoorSkinebc522af82f6a6f63776
+  atlasIndex: 20335
+  texture: /Textures/CMU14/ThreeD/HunterShuttleDoorArt/CMU3DHunterShuttleDoorSkinebc522af82f6a6f63776.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleDoorSkinc2c797c57d92eb03cb6e
+  atlasIndex: 20336
+  texture: /Textures/CMU14/ThreeD/HunterShuttleDoorArt/CMU3DHunterShuttleDoorSkinc2c797c57d92eb03cb6e.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleDoorSkin61b4beaeb95907fdde0c
+  atlasIndex: 20337
+  texture: /Textures/CMU14/ThreeD/HunterShuttleDoorArt/CMU3DHunterShuttleDoorSkin61b4beaeb95907fdde0c.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleDoorSkinbfec9d85c9ce66cb017f
+  atlasIndex: 20338
+  texture: /Textures/CMU14/ThreeD/HunterShuttleDoorArt/CMU3DHunterShuttleDoorSkinbfec9d85c9ce66cb017f.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleDoorSkin9ebfccf6ec223639330c
+  atlasIndex: 20339
+  texture: /Textures/CMU14/ThreeD/HunterShuttleDoorArt/CMU3DHunterShuttleDoorSkin9ebfccf6ec223639330c.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleDoorSkinbfc1901dfea0278fad19
+  atlasIndex: 20340
+  texture: /Textures/CMU14/ThreeD/HunterShuttleDoorArt/CMU3DHunterShuttleDoorSkinbfc1901dfea0278fad19.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleDoorSkinc07d216330d7570b335e
+  atlasIndex: 20341
+  texture: /Textures/CMU14/ThreeD/HunterShuttleDoorArt/CMU3DHunterShuttleDoorSkinc07d216330d7570b335e.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleDoorSkinde9a376d156293ddbf6e
+  atlasIndex: 20342
+  texture: /Textures/CMU14/ThreeD/HunterShuttleDoorArt/CMU3DHunterShuttleDoorSkinde9a376d156293ddbf6e.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleDoorSkincbd8051fa613cdd4643d
+  atlasIndex: 20343
+  texture: /Textures/CMU14/ThreeD/HunterShuttleDoorArt/CMU3DHunterShuttleDoorSkincbd8051fa613cdd4643d.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleDoorSkin4a5217ce713bdccefd7e
+  atlasIndex: 20344
+  texture: /Textures/CMU14/ThreeD/HunterShuttleDoorArt/CMU3DHunterShuttleDoorSkin4a5217ce713bdccefd7e.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleDoorSkinb40590f3f46c3f456e99
+  atlasIndex: 20345
+  texture: /Textures/CMU14/ThreeD/HunterShuttleDoorArt/CMU3DHunterShuttleDoorSkinb40590f3f46c3f456e99.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleDoorSkin0e7d3e3b6095306d0035
+  atlasIndex: 20346
+  texture: /Textures/CMU14/ThreeD/HunterShuttleDoorArt/CMU3DHunterShuttleDoorSkin0e7d3e3b6095306d0035.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleDoorSkin816877f63f65d244c802
+  atlasIndex: 20347
+  texture: /Textures/CMU14/ThreeD/HunterShuttleDoorArt/CMU3DHunterShuttleDoorSkin816877f63f65d244c802.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleDoorSkinfc31041fee6324d2532c
+  atlasIndex: 20348
+  texture: /Textures/CMU14/ThreeD/HunterShuttleDoorArt/CMU3DHunterShuttleDoorSkinfc31041fee6324d2532c.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleDoorSkin3784418cfab992950ee7
+  atlasIndex: 20349
+  texture: /Textures/CMU14/ThreeD/HunterShuttleDoorArt/CMU3DHunterShuttleDoorSkin3784418cfab992950ee7.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleDoorSkinc68034c358d61c29ce69
+  atlasIndex: 20350
+  texture: /Textures/CMU14/ThreeD/HunterShuttleDoorArt/CMU3DHunterShuttleDoorSkinc68034c358d61c29ce69.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleDoorSkin900e2777587e55c8d4df
+  atlasIndex: 20351
+  texture: /Textures/CMU14/ThreeD/HunterShuttleDoorArt/CMU3DHunterShuttleDoorSkin900e2777587e55c8d4df.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleDoorSkin76b48d0cc368136fb0aa
+  atlasIndex: 20352
+  texture: /Textures/CMU14/ThreeD/HunterShuttleDoorArt/CMU3DHunterShuttleDoorSkin76b48d0cc368136fb0aa.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleDoorSkin994aef2449b5ae540c37
+  atlasIndex: 20353
+  texture: /Textures/CMU14/ThreeD/HunterShuttleDoorArt/CMU3DHunterShuttleDoorSkin994aef2449b5ae540c37.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleDoorSkin4a087ce073a1d862dac1
+  atlasIndex: 20354
+  texture: /Textures/CMU14/ThreeD/HunterShuttleDoorArt/CMU3DHunterShuttleDoorSkin4a087ce073a1d862dac1.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleDoorSkin818c47af6b4d2bb98bfb
+  atlasIndex: 20355
+  texture: /Textures/CMU14/ThreeD/HunterShuttleDoorArt/CMU3DHunterShuttleDoorSkin818c47af6b4d2bb98bfb.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleDoorSkin352422f0da24278567e6
+  atlasIndex: 20356
+  texture: /Textures/CMU14/ThreeD/HunterShuttleDoorArt/CMU3DHunterShuttleDoorSkin352422f0da24278567e6.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleDoorSkin4d089d7c5c87ced5bc20
+  atlasIndex: 20357
+  texture: /Textures/CMU14/ThreeD/HunterShuttleDoorArt/CMU3DHunterShuttleDoorSkin4d089d7c5c87ced5bc20.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleDoorSkin60058ba4c4f33c0815a7
+  atlasIndex: 20358
+  texture: /Textures/CMU14/ThreeD/HunterShuttleDoorArt/CMU3DHunterShuttleDoorSkin60058ba4c4f33c0815a7.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleDoorSkinb15d368b64360331e968
+  atlasIndex: 20359
+  texture: /Textures/CMU14/ThreeD/HunterShuttleDoorArt/CMU3DHunterShuttleDoorSkinb15d368b64360331e968.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleDoorSkin7684c66720a8c031dc37
+  atlasIndex: 20360
+  texture: /Textures/CMU14/ThreeD/HunterShuttleDoorArt/CMU3DHunterShuttleDoorSkin7684c66720a8c031dc37.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleDoorSkinc399b8e4c921ec1fa58b
+  atlasIndex: 20361
+  texture: /Textures/CMU14/ThreeD/HunterShuttleDoorArt/CMU3DHunterShuttleDoorSkinc399b8e4c921ec1fa58b.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleDoorSkin3561befa57923b32f5ae
+  atlasIndex: 20362
+  texture: /Textures/CMU14/ThreeD/HunterShuttleDoorArt/CMU3DHunterShuttleDoorSkin3561befa57923b32f5ae.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleDoorSkinf56c033c852e45186b92
+  atlasIndex: 20363
+  texture: /Textures/CMU14/ThreeD/HunterShuttleDoorArt/CMU3DHunterShuttleDoorSkinf56c033c852e45186b92.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleDoorSkine41576c41077b4e1b06c
+  atlasIndex: 20364
+  texture: /Textures/CMU14/ThreeD/HunterShuttleDoorArt/CMU3DHunterShuttleDoorSkine41576c41077b4e1b06c.png
+- type: cmu3DSurface
+  id: CMU3DHunterShuttleDoorSkin655da33140ce5fff7be9
+  atlasIndex: 20365
+  texture: /Textures/CMU14/ThreeD/HunterShuttleDoorArt/CMU3DHunterShuttleDoorSkin655da33140ce5fff7be9.png

@@ -1,0 +1,4324 @@
+- type: cmu3DModel
+  id: CMU3DStationCatwalk
+  label: Joined steel catwalk
+  status: draft
+  sourcePrototypes:
+  - Catwalk
+  referencePrototype: Catwalk
+  referenceRsi: Structures/catwalk.rsi
+  referenceState: catwalk_preview
+  parts:
+  - label: SE cutout deck
+    min: 0, -0.5, 0
+    max: 0.5, 0, 0.035
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinb269db19bd4876e2bc41
+    surfaceAxis: XY
+  - label: NE cutout deck
+    min: 0, 0, 0
+    max: 0.5, 0.5, 0.035
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinfd82767df886fc0a2f51
+    surfaceAxis: XY
+  - label: NW cutout deck
+    min: -0.5, 0, 0
+    max: 0, 0.5, 0.035
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinc15715fb5c332f88d50d
+    surfaceAxis: XY
+  - label: SW cutout deck
+    min: -0.5, -0.5, 0
+    max: 0, 0, 0.035
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin0803bc8ecdb25445e992
+    surfaceAxis: XY
+  cornerSurfaces:
+  - CMU3DStructuralSkinb269db19bd4876e2bc41
+  - CMU3DStructuralSkinc15715fb5c332f88d50d
+  - CMU3DStructuralSkinfd82767df886fc0a2f51
+  - CMU3DStructuralSkin0803bc8ecdb25445e992
+  - CMU3DStructuralSkin12a27d8faf11a9a0a58f
+  - CMU3DStructuralSkind54de93cce6416f61f55
+  - CMU3DStructuralSkin139118217cd8aa1ef283
+  - CMU3DStructuralSkin3f5a2d5946c916d3480e
+  - CMU3DStructuralSkinb269db19bd4876e2bc41
+  - CMU3DStructuralSkinc15715fb5c332f88d50d
+  - CMU3DStructuralSkinfd82767df886fc0a2f51
+  - CMU3DStructuralSkin0803bc8ecdb25445e992
+  - CMU3DStructuralSkin12a27d8faf11a9a0a58f
+  - CMU3DStructuralSkind54de93cce6416f61f55
+  - CMU3DStructuralSkin139118217cd8aa1ef283
+  - CMU3DStructuralSkin3f5a2d5946c916d3480e
+  - CMU3DStructuralSkin139118217cd8aa1ef283
+  - CMU3DStructuralSkin3f5a2d5946c916d3480e
+  - CMU3DStructuralSkind54de93cce6416f61f55
+  - CMU3DStructuralSkin12a27d8faf11a9a0a58f
+  - CMU3DStructuralSkincd1df054875fac36e821
+  - CMU3DStructuralSkin989dc1205109043c1225
+  - CMU3DStructuralSkin029b4e2673a0aa98f948
+  - CMU3DStructuralSkindaf30de205c3d13dab72
+  - CMU3DStructuralSkin139118217cd8aa1ef283
+  - CMU3DStructuralSkin3f5a2d5946c916d3480e
+  - CMU3DStructuralSkind54de93cce6416f61f55
+  - CMU3DStructuralSkin12a27d8faf11a9a0a58f
+  - CMU3DStructuralSkin8b5b08160c5bf366cb9c
+  - CMU3DStructuralSkin8b5b08160c5bf366cb9c
+  - CMU3DStructuralSkin8b5b08160c5bf366cb9c
+  - CMU3DStructuralSkin8b5b08160c5bf366cb9c
+  description: Four alpha-cut deck panels select the exact eight corner states at each edge.
+- type: cmu3DModel
+  id: CMU3DFieldRMCStructureLattice
+  label: RMCStructureLattice
+  status: draft
+  sourcePrototypes:
+  - RMCStructureLattice
+  referencePrototype: RMCStructureLattice
+  referenceRsi: _RMC14/Structures/structure_lattice.rsi
+  referenceState: structure_lattice_a
+  parts:
+  - label: top 1.0
+    min: -0.40625, 0.39375, 0.500826
+    max: 0.40625, 0.4375, 0.535826
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin523413323af4f567ac39
+    surfaceAxis: XY
+  - label: top 0.1
+    min: -0.4375, 0.13125, 0.500826
+    max: 0.4375, 0.39375, 0.535826
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin157fc4b56d0f1556c366
+    surfaceAxis: XY
+  - label: top 0.7
+    min: -0.4375, 0, 0.500826
+    max: -0.25, 0.13125, 0.535826
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkina7212274c1e57c4a875d
+    surfaceAxis: XY
+  - label: top 11.7
+    min: -0.09375, 0, 0.500826
+    max: 0.09375, 0.13125, 0.535826
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinf3442447afe6e9fb9c8e
+    surfaceAxis: XY
+  - label: top 22.7
+    min: 0.25, 0, 0.500826
+    max: 0.4375, 0.13125, 0.535826
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinff1a6f46573f54eb7c08
+    surfaceAxis: XY
+  - label: top 0.10
+    min: -0.4375, -0.4375, 0.500826
+    max: 0.4375, 0, 0.535826
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin31b53733448198081d0b
+    surfaceAxis: XY
+  - label: XZ -0.4375 0.0
+    min: -0.4375, -0.4375, 0.357217
+    max: 0.4375, -0.375, 0.535826
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin1f11da76cb82a545add1
+    surfaceAxis: XZ
+  - label: XZ 0.375 0.0
+    min: -0.4375, 0.375, 0.357217
+    max: 0.4375, 0.4375, 0.535826
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin1f11da76cb82a545add1
+    surfaceAxis: XZ
+  - label: YZ -0.4375 0.0
+    min: -0.4375, -0.4375, 0.357217
+    max: -0.375, 0.4375, 0.535826
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin1f11da76cb82a545add1
+    surfaceAxis: YZ
+  - label: YZ 0.375 0.0
+    min: 0.375, -0.4375, 0.357217
+    max: 0.4375, 0.4375, 0.535826
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin1f11da76cb82a545add1
+    surfaceAxis: YZ
+  - label: XZ -0.4375 0.4
+    min: -0.4375, -0.4375, 0.178609
+    max: -0.28125, -0.375, 0.357217
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin9f7f03de862dda0b4342
+    surfaceAxis: XZ
+  - label: XZ 0.375 0.4
+    min: -0.4375, 0.375, 0.178609
+    max: -0.28125, 0.4375, 0.357217
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin9f7f03de862dda0b4342
+    surfaceAxis: XZ
+  - label: YZ -0.4375 0.4
+    min: -0.4375, -0.4375, 0.178609
+    max: -0.375, -0.28125, 0.357217
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin9f7f03de862dda0b4342
+    surfaceAxis: YZ
+  - label: YZ 0.375 0.4
+    min: 0.375, -0.4375, 0.178609
+    max: 0.4375, -0.28125, 0.357217
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin9f7f03de862dda0b4342
+    surfaceAxis: YZ
+  - label: XZ -0.4375 8.4
+    min: -0.1875, -0.4375, 0.178609
+    max: -0.09375, -0.375, 0.357217
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin1cff6e757891fdfb07a1
+    surfaceAxis: XZ
+  - label: XZ 0.375 8.4
+    min: -0.1875, 0.375, 0.178609
+    max: -0.09375, 0.4375, 0.357217
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin1cff6e757891fdfb07a1
+    surfaceAxis: XZ
+  - label: YZ -0.4375 8.4
+    min: -0.4375, -0.1875, 0.178609
+    max: -0.375, -0.09375, 0.357217
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin1cff6e757891fdfb07a1
+    surfaceAxis: YZ
+  - label: YZ 0.375 8.4
+    min: 0.375, -0.1875, 0.178609
+    max: 0.4375, -0.09375, 0.357217
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin1cff6e757891fdfb07a1
+    surfaceAxis: YZ
+  - label: XZ -0.4375 17.4
+    min: 0.09375, -0.4375, 0.178609
+    max: 0.1875, -0.375, 0.357217
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin1cff6e757891fdfb07a1
+    surfaceAxis: XZ
+  - label: XZ 0.375 17.4
+    min: 0.09375, 0.375, 0.178609
+    max: 0.1875, 0.4375, 0.357217
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin1cff6e757891fdfb07a1
+    surfaceAxis: XZ
+  - label: YZ -0.4375 17.4
+    min: -0.4375, 0.09375, 0.178609
+    max: -0.375, 0.1875, 0.357217
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin1cff6e757891fdfb07a1
+    surfaceAxis: YZ
+  - label: YZ 0.375 17.4
+    min: 0.375, 0.09375, 0.178609
+    max: 0.4375, 0.1875, 0.357217
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin1cff6e757891fdfb07a1
+    surfaceAxis: YZ
+  - label: XZ -0.4375 23.4
+    min: 0.28125, -0.4375, 0.178609
+    max: 0.4375, -0.375, 0.357217
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin9f7f03de862dda0b4342
+    surfaceAxis: XZ
+  - label: XZ 0.375 23.4
+    min: 0.28125, 0.375, 0.178609
+    max: 0.4375, 0.4375, 0.357217
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin9f7f03de862dda0b4342
+    surfaceAxis: XZ
+  - label: YZ -0.4375 23.4
+    min: -0.4375, 0.28125, 0.178609
+    max: -0.375, 0.4375, 0.357217
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin9f7f03de862dda0b4342
+    surfaceAxis: YZ
+  - label: YZ 0.375 23.4
+    min: 0.375, 0.28125, 0.178609
+    max: 0.4375, 0.4375, 0.357217
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin9f7f03de862dda0b4342
+    surfaceAxis: YZ
+  - label: XZ -0.4375 0.8
+    min: -0.4375, -0.4375, 0
+    max: 0.4375, -0.375, 0.178609
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkind5e6cbe13b7d9b943a07
+    surfaceAxis: XZ
+  - label: XZ 0.375 0.8
+    min: -0.4375, 0.375, 0
+    max: 0.4375, 0.4375, 0.178609
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkind5e6cbe13b7d9b943a07
+    surfaceAxis: XZ
+  - label: YZ -0.4375 0.8
+    min: -0.4375, -0.4375, 0
+    max: -0.375, 0.4375, 0.178609
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkind5e6cbe13b7d9b943a07
+    surfaceAxis: YZ
+  - label: YZ 0.375 0.8
+    min: 0.375, -0.4375, 0
+    max: 0.4375, 0.4375, 0.178609
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkind5e6cbe13b7d9b943a07
+    surfaceAxis: YZ
+  useEntityRotation: true
+  description: Original source panels preserve the painted openings. Unseen framing and depth are inferred.
+- type: cmu3DModel
+  id: CMU3DFieldRMCStructureLatticeB
+  label: RMCStructureLatticeB
+  status: draft
+  sourcePrototypes:
+  - RMCStructureLatticeB
+  referencePrototype: RMCStructureLatticeB
+  referenceRsi: _RMC14/Structures/structure_lattice.rsi
+  referenceState: structure_lattice_b
+  parts:
+  - label: top 1.0
+    min: -0.40625, 0.39375, 0.500826
+    max: 0.40625, 0.4375, 0.535826
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkind7641f5a98790c20746c
+    surfaceAxis: XY
+  - label: top 0.1
+    min: -0.4375, 0.13125, 0.500826
+    max: 0.4375, 0.39375, 0.535826
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin54a86ae18b04f0af3046
+    surfaceAxis: XY
+  - label: top 0.7
+    min: -0.4375, 0, 0.500826
+    max: -0.25, 0.13125, 0.535826
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkined3a44a8bf607d057920
+    surfaceAxis: XY
+  - label: top 11.7
+    min: -0.09375, 0, 0.500826
+    max: 0.09375, 0.13125, 0.535826
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin0158aa0c71ffc6c3a24a
+    surfaceAxis: XY
+  - label: top 22.7
+    min: 0.25, 0, 0.500826
+    max: 0.4375, 0.13125, 0.535826
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinb4dbfe513090634bfd45
+    surfaceAxis: XY
+  - label: top 0.10
+    min: -0.4375, -0.4375, 0.500826
+    max: 0.4375, 0, 0.535826
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinbe1b42255f4e1a996dd6
+    surfaceAxis: XY
+  - label: XZ -0.4375 0.0
+    min: -0.4375, -0.4375, 0.357217
+    max: 0.4375, -0.375, 0.535826
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin993f317d844d77ea2da5
+    surfaceAxis: XZ
+  - label: XZ 0.375 0.0
+    min: -0.4375, 0.375, 0.357217
+    max: 0.4375, 0.4375, 0.535826
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin993f317d844d77ea2da5
+    surfaceAxis: XZ
+  - label: YZ -0.4375 0.0
+    min: -0.4375, -0.4375, 0.357217
+    max: -0.375, 0.4375, 0.535826
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin993f317d844d77ea2da5
+    surfaceAxis: YZ
+  - label: YZ 0.375 0.0
+    min: 0.375, -0.4375, 0.357217
+    max: 0.4375, 0.4375, 0.535826
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin993f317d844d77ea2da5
+    surfaceAxis: YZ
+  - label: XZ -0.4375 0.4
+    min: -0.4375, -0.4375, 0.178609
+    max: -0.28125, -0.375, 0.357217
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinb1fb2165d51a07f0c4cc
+    surfaceAxis: XZ
+  - label: XZ 0.375 0.4
+    min: -0.4375, 0.375, 0.178609
+    max: -0.28125, 0.4375, 0.357217
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinb1fb2165d51a07f0c4cc
+    surfaceAxis: XZ
+  - label: YZ -0.4375 0.4
+    min: -0.4375, -0.4375, 0.178609
+    max: -0.375, -0.28125, 0.357217
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinb1fb2165d51a07f0c4cc
+    surfaceAxis: YZ
+  - label: YZ 0.375 0.4
+    min: 0.375, -0.4375, 0.178609
+    max: 0.4375, -0.28125, 0.357217
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinb1fb2165d51a07f0c4cc
+    surfaceAxis: YZ
+  - label: XZ -0.4375 8.4
+    min: -0.1875, -0.4375, 0.178609
+    max: -0.09375, -0.375, 0.357217
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin765d3a5fa5a19df44068
+    surfaceAxis: XZ
+  - label: XZ 0.375 8.4
+    min: -0.1875, 0.375, 0.178609
+    max: -0.09375, 0.4375, 0.357217
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin765d3a5fa5a19df44068
+    surfaceAxis: XZ
+  - label: YZ -0.4375 8.4
+    min: -0.4375, -0.1875, 0.178609
+    max: -0.375, -0.09375, 0.357217
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin765d3a5fa5a19df44068
+    surfaceAxis: YZ
+  - label: YZ 0.375 8.4
+    min: 0.375, -0.1875, 0.178609
+    max: 0.4375, -0.09375, 0.357217
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin765d3a5fa5a19df44068
+    surfaceAxis: YZ
+  - label: XZ -0.4375 17.4
+    min: 0.09375, -0.4375, 0.178609
+    max: 0.1875, -0.375, 0.357217
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin765d3a5fa5a19df44068
+    surfaceAxis: XZ
+  - label: XZ 0.375 17.4
+    min: 0.09375, 0.375, 0.178609
+    max: 0.1875, 0.4375, 0.357217
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin765d3a5fa5a19df44068
+    surfaceAxis: XZ
+  - label: YZ -0.4375 17.4
+    min: -0.4375, 0.09375, 0.178609
+    max: -0.375, 0.1875, 0.357217
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin765d3a5fa5a19df44068
+    surfaceAxis: YZ
+  - label: YZ 0.375 17.4
+    min: 0.375, 0.09375, 0.178609
+    max: 0.4375, 0.1875, 0.357217
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin765d3a5fa5a19df44068
+    surfaceAxis: YZ
+  - label: XZ -0.4375 23.4
+    min: 0.28125, -0.4375, 0.178609
+    max: 0.4375, -0.375, 0.357217
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinb1fb2165d51a07f0c4cc
+    surfaceAxis: XZ
+  - label: XZ 0.375 23.4
+    min: 0.28125, 0.375, 0.178609
+    max: 0.4375, 0.4375, 0.357217
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinb1fb2165d51a07f0c4cc
+    surfaceAxis: XZ
+  - label: YZ -0.4375 23.4
+    min: -0.4375, 0.28125, 0.178609
+    max: -0.375, 0.4375, 0.357217
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinb1fb2165d51a07f0c4cc
+    surfaceAxis: YZ
+  - label: YZ 0.375 23.4
+    min: 0.375, 0.28125, 0.178609
+    max: 0.4375, 0.4375, 0.357217
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinb1fb2165d51a07f0c4cc
+    surfaceAxis: YZ
+  - label: XZ -0.4375 0.8
+    min: -0.4375, -0.4375, 0
+    max: 0.4375, -0.375, 0.178609
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinefd7fa4a62b014a74f24
+    surfaceAxis: XZ
+  - label: XZ 0.375 0.8
+    min: -0.4375, 0.375, 0
+    max: 0.4375, 0.4375, 0.178609
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinefd7fa4a62b014a74f24
+    surfaceAxis: XZ
+  - label: YZ -0.4375 0.8
+    min: -0.4375, -0.4375, 0
+    max: -0.375, 0.4375, 0.178609
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinefd7fa4a62b014a74f24
+    surfaceAxis: YZ
+  - label: YZ 0.375 0.8
+    min: 0.375, -0.4375, 0
+    max: 0.4375, 0.4375, 0.178609
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinefd7fa4a62b014a74f24
+    surfaceAxis: YZ
+  useEntityRotation: true
+  description: Original source panels preserve the painted openings. Unseen framing and depth are inferred.
+- type: cmu3DModel
+  id: CMU3DFieldRMCStructureLatticeDouble
+  label: RMCStructureLatticeDouble
+  status: draft
+  sourcePrototypes:
+  - RMCStructureLatticeDouble
+  referencePrototype: RMCStructureLatticeDouble
+  referenceRsi: _RMC14/Structures/double_structure_lattice.rsi
+  referenceState: structure_lattice_a
+  parts:
+  - label: top 1.0
+    min: -0.40625, 0.39375, 0.947347
+    max: 0.40625, 0.4375, 0.982347
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin523413323af4f567ac39
+    surfaceAxis: XY
+  - label: top 0.1
+    min: -0.4375, 0.13125, 0.947347
+    max: 0.4375, 0.39375, 0.982347
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin157fc4b56d0f1556c366
+    surfaceAxis: XY
+  - label: top 0.7
+    min: -0.4375, 0, 0.947347
+    max: -0.25, 0.13125, 0.982347
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkina7212274c1e57c4a875d
+    surfaceAxis: XY
+  - label: top 11.7
+    min: -0.09375, 0, 0.947347
+    max: 0.09375, 0.13125, 0.982347
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinf3442447afe6e9fb9c8e
+    surfaceAxis: XY
+  - label: top 22.7
+    min: 0.25, 0, 0.947347
+    max: 0.4375, 0.13125, 0.982347
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinff1a6f46573f54eb7c08
+    surfaceAxis: XY
+  - label: top 0.10
+    min: -0.4375, -0.4375, 0.947347
+    max: 0.4375, 0, 0.982347
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin31b53733448198081d0b
+    surfaceAxis: XY
+  - label: XZ -0.4375 0.0
+    min: -0.4375, -0.4375, 0.357217
+    max: 0.4375, -0.375, 0.982347
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin391acff1a09982684de7
+    surfaceAxis: XZ
+  - label: XZ 0.375 0.0
+    min: -0.4375, 0.375, 0.357217
+    max: 0.4375, 0.4375, 0.982347
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin391acff1a09982684de7
+    surfaceAxis: XZ
+  - label: YZ -0.4375 0.0
+    min: -0.4375, -0.4375, 0.357217
+    max: -0.375, 0.4375, 0.982347
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin391acff1a09982684de7
+    surfaceAxis: YZ
+  - label: YZ 0.375 0.0
+    min: 0.375, -0.4375, 0.357217
+    max: 0.4375, 0.4375, 0.982347
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin391acff1a09982684de7
+    surfaceAxis: YZ
+  - label: XZ -0.4375 0.14
+    min: -0.4375, -0.4375, 0.178609
+    max: -0.28125, -0.375, 0.357217
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin9f7f03de862dda0b4342
+    surfaceAxis: XZ
+  - label: XZ 0.375 0.14
+    min: -0.4375, 0.375, 0.178609
+    max: -0.28125, 0.4375, 0.357217
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin9f7f03de862dda0b4342
+    surfaceAxis: XZ
+  - label: YZ -0.4375 0.14
+    min: -0.4375, -0.4375, 0.178609
+    max: -0.375, -0.28125, 0.357217
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin9f7f03de862dda0b4342
+    surfaceAxis: YZ
+  - label: YZ 0.375 0.14
+    min: 0.375, -0.4375, 0.178609
+    max: 0.4375, -0.28125, 0.357217
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin9f7f03de862dda0b4342
+    surfaceAxis: YZ
+  - label: XZ -0.4375 8.14
+    min: -0.1875, -0.4375, 0.178609
+    max: -0.09375, -0.375, 0.357217
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin1cff6e757891fdfb07a1
+    surfaceAxis: XZ
+  - label: XZ 0.375 8.14
+    min: -0.1875, 0.375, 0.178609
+    max: -0.09375, 0.4375, 0.357217
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin1cff6e757891fdfb07a1
+    surfaceAxis: XZ
+  - label: YZ -0.4375 8.14
+    min: -0.4375, -0.1875, 0.178609
+    max: -0.375, -0.09375, 0.357217
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin1cff6e757891fdfb07a1
+    surfaceAxis: YZ
+  - label: YZ 0.375 8.14
+    min: 0.375, -0.1875, 0.178609
+    max: 0.4375, -0.09375, 0.357217
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin1cff6e757891fdfb07a1
+    surfaceAxis: YZ
+  - label: XZ -0.4375 17.14
+    min: 0.09375, -0.4375, 0.178609
+    max: 0.1875, -0.375, 0.357217
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin1cff6e757891fdfb07a1
+    surfaceAxis: XZ
+  - label: XZ 0.375 17.14
+    min: 0.09375, 0.375, 0.178609
+    max: 0.1875, 0.4375, 0.357217
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin1cff6e757891fdfb07a1
+    surfaceAxis: XZ
+  - label: YZ -0.4375 17.14
+    min: -0.4375, 0.09375, 0.178609
+    max: -0.375, 0.1875, 0.357217
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin1cff6e757891fdfb07a1
+    surfaceAxis: YZ
+  - label: YZ 0.375 17.14
+    min: 0.375, 0.09375, 0.178609
+    max: 0.4375, 0.1875, 0.357217
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin1cff6e757891fdfb07a1
+    surfaceAxis: YZ
+  - label: XZ -0.4375 23.14
+    min: 0.28125, -0.4375, 0.178609
+    max: 0.4375, -0.375, 0.357217
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin9f7f03de862dda0b4342
+    surfaceAxis: XZ
+  - label: XZ 0.375 23.14
+    min: 0.28125, 0.375, 0.178609
+    max: 0.4375, 0.4375, 0.357217
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin9f7f03de862dda0b4342
+    surfaceAxis: XZ
+  - label: YZ -0.4375 23.14
+    min: -0.4375, 0.28125, 0.178609
+    max: -0.375, 0.4375, 0.357217
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin9f7f03de862dda0b4342
+    surfaceAxis: YZ
+  - label: YZ 0.375 23.14
+    min: 0.375, 0.28125, 0.178609
+    max: 0.4375, 0.4375, 0.357217
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin9f7f03de862dda0b4342
+    surfaceAxis: YZ
+  - label: XZ -0.4375 0.18
+    min: -0.4375, -0.4375, 0
+    max: 0.4375, -0.375, 0.178609
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkind5e6cbe13b7d9b943a07
+    surfaceAxis: XZ
+  - label: XZ 0.375 0.18
+    min: -0.4375, 0.375, 0
+    max: 0.4375, 0.4375, 0.178609
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkind5e6cbe13b7d9b943a07
+    surfaceAxis: XZ
+  - label: YZ -0.4375 0.18
+    min: -0.4375, -0.4375, 0
+    max: -0.375, 0.4375, 0.178609
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkind5e6cbe13b7d9b943a07
+    surfaceAxis: YZ
+  - label: YZ 0.375 0.18
+    min: 0.375, -0.4375, 0
+    max: 0.4375, 0.4375, 0.178609
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkind5e6cbe13b7d9b943a07
+    surfaceAxis: YZ
+  useEntityRotation: true
+  description: Original source panels preserve the painted openings. Unseen framing and depth are inferred.
+- type: cmu3DModel
+  id: CMU3DFieldRMCStructureLatticeDoubleB
+  label: RMCStructureLatticeDoubleB
+  status: draft
+  sourcePrototypes:
+  - RMCStructureLatticeDoubleB
+  referencePrototype: RMCStructureLatticeDoubleB
+  referenceRsi: _RMC14/Structures/double_structure_lattice.rsi
+  referenceState: structure_lattice_b
+  parts:
+  - label: top 1.0
+    min: -0.40625, 0.39375, 0.947347
+    max: 0.40625, 0.4375, 0.982347
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkind7641f5a98790c20746c
+    surfaceAxis: XY
+  - label: top 0.1
+    min: -0.4375, 0.13125, 0.947347
+    max: 0.4375, 0.39375, 0.982347
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin54a86ae18b04f0af3046
+    surfaceAxis: XY
+  - label: top 0.7
+    min: -0.4375, 0, 0.947347
+    max: -0.25, 0.13125, 0.982347
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkined3a44a8bf607d057920
+    surfaceAxis: XY
+  - label: top 11.7
+    min: -0.09375, 0, 0.947347
+    max: 0.09375, 0.13125, 0.982347
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin0158aa0c71ffc6c3a24a
+    surfaceAxis: XY
+  - label: top 22.7
+    min: 0.25, 0, 0.947347
+    max: 0.4375, 0.13125, 0.982347
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinb4dbfe513090634bfd45
+    surfaceAxis: XY
+  - label: top 0.10
+    min: -0.4375, -0.4375, 0.947347
+    max: 0.4375, 0, 0.982347
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinbe1b42255f4e1a996dd6
+    surfaceAxis: XY
+  - label: XZ -0.4375 0.0
+    min: -0.4375, -0.4375, 0.357217
+    max: 0.4375, -0.375, 0.982347
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin58257b28730bed43cdbe
+    surfaceAxis: XZ
+  - label: XZ 0.375 0.0
+    min: -0.4375, 0.375, 0.357217
+    max: 0.4375, 0.4375, 0.982347
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin58257b28730bed43cdbe
+    surfaceAxis: XZ
+  - label: YZ -0.4375 0.0
+    min: -0.4375, -0.4375, 0.357217
+    max: -0.375, 0.4375, 0.982347
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin58257b28730bed43cdbe
+    surfaceAxis: YZ
+  - label: YZ 0.375 0.0
+    min: 0.375, -0.4375, 0.357217
+    max: 0.4375, 0.4375, 0.982347
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin58257b28730bed43cdbe
+    surfaceAxis: YZ
+  - label: XZ -0.4375 0.14
+    min: -0.4375, -0.4375, 0.178609
+    max: -0.28125, -0.375, 0.357217
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinb1fb2165d51a07f0c4cc
+    surfaceAxis: XZ
+  - label: XZ 0.375 0.14
+    min: -0.4375, 0.375, 0.178609
+    max: -0.28125, 0.4375, 0.357217
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinb1fb2165d51a07f0c4cc
+    surfaceAxis: XZ
+  - label: YZ -0.4375 0.14
+    min: -0.4375, -0.4375, 0.178609
+    max: -0.375, -0.28125, 0.357217
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinb1fb2165d51a07f0c4cc
+    surfaceAxis: YZ
+  - label: YZ 0.375 0.14
+    min: 0.375, -0.4375, 0.178609
+    max: 0.4375, -0.28125, 0.357217
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinb1fb2165d51a07f0c4cc
+    surfaceAxis: YZ
+  - label: XZ -0.4375 8.14
+    min: -0.1875, -0.4375, 0.178609
+    max: -0.09375, -0.375, 0.357217
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin765d3a5fa5a19df44068
+    surfaceAxis: XZ
+  - label: XZ 0.375 8.14
+    min: -0.1875, 0.375, 0.178609
+    max: -0.09375, 0.4375, 0.357217
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin765d3a5fa5a19df44068
+    surfaceAxis: XZ
+  - label: YZ -0.4375 8.14
+    min: -0.4375, -0.1875, 0.178609
+    max: -0.375, -0.09375, 0.357217
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin765d3a5fa5a19df44068
+    surfaceAxis: YZ
+  - label: YZ 0.375 8.14
+    min: 0.375, -0.1875, 0.178609
+    max: 0.4375, -0.09375, 0.357217
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin765d3a5fa5a19df44068
+    surfaceAxis: YZ
+  - label: XZ -0.4375 17.14
+    min: 0.09375, -0.4375, 0.178609
+    max: 0.1875, -0.375, 0.357217
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin765d3a5fa5a19df44068
+    surfaceAxis: XZ
+  - label: XZ 0.375 17.14
+    min: 0.09375, 0.375, 0.178609
+    max: 0.1875, 0.4375, 0.357217
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin765d3a5fa5a19df44068
+    surfaceAxis: XZ
+  - label: YZ -0.4375 17.14
+    min: -0.4375, 0.09375, 0.178609
+    max: -0.375, 0.1875, 0.357217
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin765d3a5fa5a19df44068
+    surfaceAxis: YZ
+  - label: YZ 0.375 17.14
+    min: 0.375, 0.09375, 0.178609
+    max: 0.4375, 0.1875, 0.357217
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin765d3a5fa5a19df44068
+    surfaceAxis: YZ
+  - label: XZ -0.4375 23.14
+    min: 0.28125, -0.4375, 0.178609
+    max: 0.4375, -0.375, 0.357217
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinb1fb2165d51a07f0c4cc
+    surfaceAxis: XZ
+  - label: XZ 0.375 23.14
+    min: 0.28125, 0.375, 0.178609
+    max: 0.4375, 0.4375, 0.357217
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinb1fb2165d51a07f0c4cc
+    surfaceAxis: XZ
+  - label: YZ -0.4375 23.14
+    min: -0.4375, 0.28125, 0.178609
+    max: -0.375, 0.4375, 0.357217
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinb1fb2165d51a07f0c4cc
+    surfaceAxis: YZ
+  - label: YZ 0.375 23.14
+    min: 0.375, 0.28125, 0.178609
+    max: 0.4375, 0.4375, 0.357217
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinb1fb2165d51a07f0c4cc
+    surfaceAxis: YZ
+  - label: XZ -0.4375 0.18
+    min: -0.4375, -0.4375, 0
+    max: 0.4375, -0.375, 0.178609
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinefd7fa4a62b014a74f24
+    surfaceAxis: XZ
+  - label: XZ 0.375 0.18
+    min: -0.4375, 0.375, 0
+    max: 0.4375, 0.4375, 0.178609
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinefd7fa4a62b014a74f24
+    surfaceAxis: XZ
+  - label: YZ -0.4375 0.18
+    min: -0.4375, -0.4375, 0
+    max: -0.375, 0.4375, 0.178609
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinefd7fa4a62b014a74f24
+    surfaceAxis: YZ
+  - label: YZ 0.375 0.18
+    min: 0.375, -0.4375, 0
+    max: 0.4375, 0.4375, 0.178609
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinefd7fa4a62b014a74f24
+    surfaceAxis: YZ
+  useEntityRotation: true
+  description: Original source panels preserve the painted openings. Unseen framing and depth are inferred.
+- type: cmu3DModel
+  id: CMU3DFieldAU14NavalisSupportBeamAqua1Tile
+  label: AU14NavalisSupportBeamAqua1Tile
+  status: draft
+  sourcePrototypes:
+  - AU14NavalisSupportBeamAqua1Tile
+  referencePrototype: AU14NavalisSupportBeamAqua1Tile
+  referenceRsi: CMU14/Structures/navalis_support_beam.rsi
+  referenceState: support_beam_aqua
+  parts:
+  - label: XZ braced face -0.5
+    min: -0.5, -0.5, 0
+    max: 0.5, -0.475, 2.8
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin49a182ec64d08dfc88eb
+    surfaceAxis: XZ
+  - label: XZ braced face 0.475
+    min: -0.5, 0.475, 0
+    max: 0.5, 0.5, 2.8
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin49a182ec64d08dfc88eb
+    surfaceAxis: XZ
+  - label: YZ braced face -0.5
+    min: -0.5, -0.475, 0
+    max: -0.475, 0.475, 2.8
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin49a182ec64d08dfc88eb
+    surfaceAxis: YZ
+  - label: YZ braced face 0.475
+    min: 0.475, -0.475, 0
+    max: 0.5, 0.475, 2.8
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin49a182ec64d08dfc88eb
+    surfaceAxis: YZ
+  useEntityRotation: false
+  description: Original source panels preserve the painted openings. Unseen framing and depth are inferred.
+- type: cmu3DModel
+  id: CMU3DFieldWoodenSupportBeam
+  label: WoodenSupportBeam
+  status: draft
+  sourcePrototypes:
+  - WoodenSupportBeam
+  referencePrototype: WoodenSupportBeam
+  referenceRsi: Objects/Decoration/mines.rsi
+  referenceState: support_beams
+  parts:
+  - label: frame 1.0
+    min: -0.46875, -0.1, 0
+    max: -0.28125, 0.1, 2.4
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin874edc29047a31545bae
+    surfaceAxis: XZ
+  - label: frame 25.0
+    min: 0.28125, -0.1, 0
+    max: 0.46875, 0.1, 2.4
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinfa8bc1c98e9a8503f9ca
+    surfaceAxis: XZ
+  useEntityRotation: false
+  description: Original source panels preserve the painted openings. Unseen framing and depth are inferred.
+- type: cmu3DModel
+  id: CMU3DFieldCMUInflatableWall
+  label: CMUInflatableWall
+  status: draft
+  sourcePrototypes:
+  - CMUInflatableWall
+  referencePrototype: CMUInflatableWall
+  referenceRsi: _RMC14/Objects/Misc/inflatable_wall.rsi
+  referenceState: wall
+  parts:
+  - label: inflated crown
+    min: -0.49, -0.49, 2.72
+    max: 0.49, 0.49, 2.8
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin85a20a3b000d85c6f7a4
+    surfaceAxis: XY
+  - label: XZ pressure membrane -0.49
+    min: -0.49, -0.49, 0
+    max: 0.49, -0.47, 2.72
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin8e0b3660eb084e5301a4
+    surfaceAxis: XZ
+  - label: XZ pressure membrane 0.47
+    min: -0.49, 0.47, 0
+    max: 0.49, 0.49, 2.72
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin8e0b3660eb084e5301a4
+    surfaceAxis: XZ
+  - label: YZ pressure membrane -0.49
+    min: -0.49, -0.47, 0
+    max: -0.47, 0.47, 2.72
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin8e0b3660eb084e5301a4
+    surfaceAxis: YZ
+  - label: YZ pressure membrane 0.47
+    min: 0.47, -0.47, 0
+    max: 0.49, 0.47, 2.72
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin8e0b3660eb084e5301a4
+    surfaceAxis: YZ
+  useEntityRotation: true
+  description: Original source panels preserve the painted openings. Unseen framing and depth are inferred.
+- type: cmu3DModel
+  id: CMU3DFieldCMUInflatableWallBroken
+  label: CMUInflatableWallBroken
+  status: draft
+  sourcePrototypes:
+  - CMUInflatableWallBroken
+  referencePrototype: CMUInflatableWallBroken
+  referenceRsi: _RMC14/Objects/Misc/inflatable_wall.rsi
+  referenceState: wall_popped
+  parts:
+  - label: collapsed membrane 12.18
+    min: -0.125, -0.09375, 0
+    max: 0, -0.0625, 0.065
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin28028d0b80fd3da2167f
+    surfaceAxis: XY
+  - label: collapsed membrane 21.18
+    min: 0.15625, -0.09375, 0
+    max: 0.28125, -0.0625, 0.065
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin28028d0b80fd3da2167f
+    surfaceAxis: XY
+  - label: collapsed membrane 28.18
+    min: 0.375, -0.09375, 0
+    max: 0.46875, -0.0625, 0.065
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinf0061f71d96ef0301849
+    surfaceAxis: XY
+  - label: collapsed membrane 11.19
+    min: -0.15625, -0.125, 0
+    max: 0.0625, -0.09375, 0.065
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin2c0b368bed815d620ab0
+    surfaceAxis: XY
+  - label: collapsed membrane 20.19
+    min: 0.125, -0.125, 0
+    max: 0.3125, -0.09375, 0.065
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin0154452c3f4ed3fbe0fa
+    surfaceAxis: XY
+  - label: collapsed membrane 27.19
+    min: 0.34375, -0.125, 0
+    max: 0.5, -0.09375, 0.065
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin3dfb09952dee644d81d4
+    surfaceAxis: XY
+  - label: collapsed membrane 8.20
+    min: -0.25, -0.15625, 0
+    max: 0.5, -0.125, 0.065
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinde1d096cc9df5ec85a50
+    surfaceAxis: XY
+  - label: collapsed membrane 0.21
+    min: -0.5, -0.5, 0
+    max: 0.5, -0.15625, 0.065
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin00e461e59cb2644fba24
+    surfaceAxis: XY
+  useEntityRotation: true
+  description: Original source panels preserve the painted openings. Unseen framing and depth are inferred.
+- type: cmu3DModel
+  id: CMU3DFieldCMUInflatableDoorBroken
+  label: CMUInflatableDoorBroken
+  status: draft
+  sourcePrototypes:
+  - CMUInflatableDoorBroken
+  referencePrototype: CMUInflatableDoorBroken
+  referenceRsi: _RMC14/Objects/Misc/inflatable_door.rsi
+  referenceState: door_popped
+  parts:
+  - label: collapsed membrane 4.19
+    min: -0.375, -0.125, 0
+    max: -0.28125, -0.09375, 0.065
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinab291450023f3adeb787
+    surfaceAxis: XY
+  - label: collapsed membrane 4.20
+    min: -0.375, -0.15625, 0
+    max: -0.25, -0.125, 0.065
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin099a398196a10a4cdc70
+    surfaceAxis: XY
+  - label: collapsed membrane 2.21
+    min: -0.4375, -0.1875, 0
+    max: -0.25, -0.15625, 0.065
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin8fa3d170ff68415e61bc
+    surfaceAxis: XY
+  - label: collapsed membrane 9.21
+    min: -0.21875, -0.1875, 0
+    max: -0.125, -0.15625, 0.065
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinf02f8d7f60b8cca7166b
+    surfaceAxis: XY
+  - label: collapsed membrane 0.22
+    min: -0.5, -0.21875, 0
+    max: -0.09375, -0.1875, 0.065
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkine117208262a6a129dc17
+    surfaceAxis: XY
+  - label: collapsed membrane 24.22
+    min: 0.25, -0.21875, 0
+    max: 0.3125, -0.1875, 0.065
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinc36d130f5ee10889acbc
+    surfaceAxis: XY
+  - label: collapsed membrane 0.23
+    min: -0.5, -0.25, 0
+    max: 0.125, -0.21875, 0.065
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkindfc803b720c28496ef12
+    surfaceAxis: XY
+  - label: collapsed membrane 23.23
+    min: 0.21875, -0.25, 0
+    max: 0.4375, -0.21875, 0.065
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinf03a3d928ce9bbd29a27
+    surfaceAxis: XY
+  - label: collapsed membrane 0.24
+    min: -0.5, -0.28125, 0
+    max: 0.1875, -0.25, 0.065
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin3403f2e338a8e93962eb
+    surfaceAxis: XY
+  - label: collapsed membrane 23.24
+    min: 0.21875, -0.28125, 0
+    max: 0.5, -0.25, 0.065
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinf1e8385f70448928576b
+    surfaceAxis: XY
+  - label: collapsed membrane 0.25
+    min: -0.5, -0.5, 0
+    max: 0.5, -0.28125, 0.065
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin9dad983fa49a1869eb8f
+    surfaceAxis: XY
+  useEntityRotation: true
+  description: Original source panels preserve the painted openings. Unseen framing and depth are inferred.
+- type: cmu3DModel
+  id: CMU3DFieldGrilleBroken
+  label: GrilleBroken
+  status: draft
+  sourcePrototypes:
+  - GrilleBroken
+  referencePrototype: GrilleBroken
+  referenceRsi: Structures/Walls/grille.rsi
+  referenceState: broken
+  parts:
+  - label: frame 0.0
+    min: -0.5, -0.045, 0.3875
+    max: 0.5, 0.045, 0.4
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin8ebdee584442387de44a
+    surfaceAxis: XZ
+  - label: frame 0.1
+    min: -0.5, -0.045, 0.375
+    max: -0.40625, 0.045, 0.3875
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin80284a1bbcfb75566c17
+    surfaceAxis: XZ
+  - label: frame 4.1
+    min: -0.375, -0.045, 0.375
+    max: -0.3125, 0.045, 0.3875
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinc6c91f2e3c754fa25709
+    surfaceAxis: XZ
+  - label: frame 7.1
+    min: -0.28125, -0.045, 0.375
+    max: -0.21875, 0.045, 0.3875
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinc6c91f2e3c754fa25709
+    surfaceAxis: XZ
+  - label: frame 10.1
+    min: -0.1875, -0.045, 0.375
+    max: -0.125, 0.045, 0.3875
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinc6c91f2e3c754fa25709
+    surfaceAxis: XZ
+  - label: frame 13.1
+    min: -0.09375, -0.045, 0.375
+    max: -0.03125, 0.045, 0.3875
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinc6c91f2e3c754fa25709
+    surfaceAxis: XZ
+  - label: frame 16.1
+    min: 0, -0.045, 0.375
+    max: 0.0625, 0.045, 0.3875
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinc6c91f2e3c754fa25709
+    surfaceAxis: XZ
+  - label: frame 19.1
+    min: 0.09375, -0.045, 0.375
+    max: 0.15625, 0.045, 0.3875
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinc6c91f2e3c754fa25709
+    surfaceAxis: XZ
+  - label: frame 23.1
+    min: 0.21875, -0.045, 0.375
+    max: 0.25, 0.045, 0.3875
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin1a605d75d94624bdf86e
+    surfaceAxis: XZ
+  - label: frame 25.1
+    min: 0.28125, -0.045, 0.375
+    max: 0.34375, 0.045, 0.3875
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinc6c91f2e3c754fa25709
+    surfaceAxis: XZ
+  - label: frame 28.1
+    min: 0.375, -0.045, 0.375
+    max: 0.5, 0.045, 0.3875
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin7a330377575aa26a0f26
+    surfaceAxis: XZ
+  - label: frame 0.2
+    min: -0.5, -0.045, 0.3625
+    max: -0.1875, 0.045, 0.375
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin6cdfe52c8638dbac2e28
+    surfaceAxis: XZ
+  - label: frame 12.2
+    min: -0.125, -0.045, 0.3625
+    max: -0.0625, 0.045, 0.375
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin59e2ab613fba98851fd6
+    surfaceAxis: XZ
+  - label: frame 17.2
+    min: 0.03125, -0.045, 0.3625
+    max: 0.125, 0.045, 0.375
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinb83f2dc6becc659dd405
+    surfaceAxis: XZ
+  - label: frame 25.2
+    min: 0.28125, -0.045, 0.3625
+    max: 0.5, 0.045, 0.375
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinb191ace985f76ef4ec82
+    surfaceAxis: XZ
+  - label: frame 0.3
+    min: -0.5, -0.045, 0.35
+    max: -0.3125, 0.045, 0.3625
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkincfbb6149a06cfea8396d
+    surfaceAxis: XZ
+  - label: frame 26.3
+    min: 0.3125, -0.045, 0.35
+    max: 0.34375, 0.045, 0.3625
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin1a605d75d94624bdf86e
+    surfaceAxis: XZ
+  - label: frame 28.3
+    min: 0.375, -0.045, 0.35
+    max: 0.5, 0.045, 0.3625
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin380752c5cca6fcb4f272
+    surfaceAxis: XZ
+  - label: frame 0.4
+    min: -0.5, -0.045, 0.3375
+    max: -0.4375, 0.045, 0.35
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinf72269a8ddd0cf72e16e
+    surfaceAxis: XZ
+  - label: frame 3.4
+    min: -0.40625, -0.045, 0.3375
+    max: -0.375, 0.045, 0.35
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin2def140d077be194c425
+    surfaceAxis: XZ
+  - label: frame 5.4
+    min: -0.34375, -0.045, 0.3375
+    max: -0.3125, 0.045, 0.35
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin2def140d077be194c425
+    surfaceAxis: XZ
+  - label: frame 7.3
+    min: -0.28125, -0.045, 0.3375
+    max: -0.21875, 0.045, 0.3625
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinf97dcc0e652a93f40a3d
+    surfaceAxis: XZ
+  - label: frame 25.4
+    min: 0.28125, -0.045, 0.3375
+    max: 0.5, 0.045, 0.35
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin44cf9e64377736f6b6ee
+    surfaceAxis: XZ
+  - label: frame 0.5
+    min: -0.5, -0.045, 0.325
+    max: -0.34375, 0.045, 0.3375
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin91b5553051c7c8537880
+    surfaceAxis: XZ
+  - label: frame 8.5
+    min: -0.25, -0.045, 0.325
+    max: -0.21875, 0.045, 0.3375
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin1a605d75d94624bdf86e
+    surfaceAxis: XZ
+  - label: frame 24.5
+    min: 0.25, -0.045, 0.325
+    max: 0.28125, 0.045, 0.3375
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin2def140d077be194c425
+    surfaceAxis: XZ
+  - label: frame 26.5
+    min: 0.3125, -0.045, 0.325
+    max: 0.34375, 0.045, 0.3375
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin2def140d077be194c425
+    surfaceAxis: XZ
+  - label: frame 28.5
+    min: 0.375, -0.045, 0.325
+    max: 0.40625, 0.045, 0.3375
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin2def140d077be194c425
+    surfaceAxis: XZ
+  - label: frame 30.5
+    min: 0.4375, -0.045, 0.325
+    max: 0.5, 0.045, 0.3375
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinc4b625c0e2a47f3c10f5
+    surfaceAxis: XZ
+  - label: frame 0.6
+    min: -0.5, -0.045, 0.3125
+    max: -0.375, 0.045, 0.325
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkina1dfdd5c59cda2a89f22
+    surfaceAxis: XZ
+  - label: frame 7.6
+    min: -0.28125, -0.045, 0.3125
+    max: -0.25, 0.045, 0.325
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin2def140d077be194c425
+    surfaceAxis: XZ
+  - label: frame 27.6
+    min: 0.34375, -0.045, 0.3125
+    max: 0.5, 0.045, 0.325
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin7050d69932a4033b1bc1
+    surfaceAxis: XZ
+  - label: frame 0.7
+    min: -0.5, -0.045, 0.3
+    max: -0.4375, 0.045, 0.3125
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinf72269a8ddd0cf72e16e
+    surfaceAxis: XZ
+  - label: frame 28.7
+    min: 0.375, -0.045, 0.3
+    max: 0.5, 0.045, 0.3125
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkina8d9eef3e7fd77b14f08
+    surfaceAxis: XZ
+  - label: frame 28.8
+    min: 0.375, -0.045, 0.2875
+    max: 0.40625, 0.045, 0.3
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin2def140d077be194c425
+    surfaceAxis: XZ
+  - label: frame 30.8
+    min: 0.4375, -0.045, 0.2875
+    max: 0.5, 0.045, 0.3
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinc4b625c0e2a47f3c10f5
+    surfaceAxis: XZ
+  - label: frame 0.8
+    min: -0.5, -0.045, 0.275
+    max: -0.40625, 0.045, 0.3
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin732b19496d25fcba01c4
+    surfaceAxis: XZ
+  - label: frame 0.10
+    min: -0.5, -0.045, 0.2625
+    max: -0.4375, 0.045, 0.275
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinf72269a8ddd0cf72e16e
+    surfaceAxis: XZ
+  - label: frame 3.10
+    min: -0.40625, -0.045, 0.2625
+    max: -0.375, 0.045, 0.275
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin2def140d077be194c425
+    surfaceAxis: XZ
+  - label: frame 28.9
+    min: 0.375, -0.045, 0.2625
+    max: 0.5, 0.045, 0.2875
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin5ffde123c82cb20244c3
+    surfaceAxis: XZ
+  - label: frame 0.11
+    min: -0.5, -0.045, 0.25
+    max: -0.375, 0.045, 0.2625
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkind9c05f6b8f73ffcd74cd
+    surfaceAxis: XZ
+  - label: frame 30.11
+    min: 0.4375, -0.045, 0.25
+    max: 0.5, 0.045, 0.2625
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinc4b625c0e2a47f3c10f5
+    surfaceAxis: XZ
+  - label: frame 0.12
+    min: -0.5, -0.045, 0.2375
+    max: -0.40625, 0.045, 0.25
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin88bc938c5083cf4c2bd8
+    surfaceAxis: XZ
+  - label: frame 26.12
+    min: 0.3125, -0.045, 0.2375
+    max: 0.34375, 0.045, 0.25
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin2def140d077be194c425
+    surfaceAxis: XZ
+  - label: frame 28.12
+    min: 0.375, -0.045, 0.2375
+    max: 0.5, 0.045, 0.25
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin380752c5cca6fcb4f272
+    surfaceAxis: XZ
+  - label: frame 0.13
+    min: -0.5, -0.045, 0.225
+    max: -0.4375, 0.045, 0.2375
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinf72269a8ddd0cf72e16e
+    surfaceAxis: XZ
+  - label: frame 26.13
+    min: 0.3125, -0.045, 0.225
+    max: 0.5, 0.045, 0.2375
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin37aa95d8e6e613c0e732
+    surfaceAxis: XZ
+  - label: frame 0.14
+    min: -0.5, -0.045, 0.2125
+    max: -0.375, 0.045, 0.225
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkind9c05f6b8f73ffcd74cd
+    surfaceAxis: XZ
+  - label: frame 5.14
+    min: -0.34375, -0.045, 0.2125
+    max: -0.3125, 0.045, 0.225
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin2def140d077be194c425
+    surfaceAxis: XZ
+  - label: frame 26.14
+    min: 0.3125, -0.045, 0.2125
+    max: 0.34375, 0.045, 0.225
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin2def140d077be194c425
+    surfaceAxis: XZ
+  - label: frame 28.14
+    min: 0.375, -0.045, 0.2125
+    max: 0.40625, 0.045, 0.225
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin2def140d077be194c425
+    surfaceAxis: XZ
+  - label: frame 30.14
+    min: 0.4375, -0.045, 0.2125
+    max: 0.5, 0.045, 0.225
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinc4b625c0e2a47f3c10f5
+    surfaceAxis: XZ
+  - label: frame 0.15
+    min: -0.5, -0.045, 0.2
+    max: -0.34375, 0.045, 0.2125
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinc7208cdee95290a2ef1e
+    surfaceAxis: XZ
+  - label: frame 25.15
+    min: 0.28125, -0.045, 0.2
+    max: 0.3125, 0.045, 0.2125
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin2def140d077be194c425
+    surfaceAxis: XZ
+  - label: frame 28.15
+    min: 0.375, -0.045, 0.2
+    max: 0.5, 0.045, 0.2125
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin380752c5cca6fcb4f272
+    surfaceAxis: XZ
+  - label: frame 0.16
+    min: -0.5, -0.045, 0.1875
+    max: -0.4375, 0.045, 0.2
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinf72269a8ddd0cf72e16e
+    surfaceAxis: XZ
+  - label: frame 3.16
+    min: -0.40625, -0.045, 0.1875
+    max: -0.375, 0.045, 0.2
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin2def140d077be194c425
+    surfaceAxis: XZ
+  - label: frame 29.16
+    min: 0.40625, -0.045, 0.1875
+    max: 0.5, 0.045, 0.2
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinc7646ab583889de0d46c
+    surfaceAxis: XZ
+  - label: frame 30.17
+    min: 0.4375, -0.045, 0.175
+    max: 0.5, 0.045, 0.1875
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinc4b625c0e2a47f3c10f5
+    surfaceAxis: XZ
+  - label: frame 0.17
+    min: -0.5, -0.045, 0.1625
+    max: -0.40625, 0.045, 0.1875
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin732b19496d25fcba01c4
+    surfaceAxis: XZ
+  - label: frame 28.18
+    min: 0.375, -0.045, 0.1625
+    max: 0.5, 0.045, 0.175
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin380752c5cca6fcb4f272
+    surfaceAxis: XZ
+  - label: frame 0.19
+    min: -0.5, -0.045, 0.15
+    max: -0.4375, 0.045, 0.1625
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinf72269a8ddd0cf72e16e
+    surfaceAxis: XZ
+  - label: frame 3.19
+    min: -0.40625, -0.045, 0.15
+    max: -0.375, 0.045, 0.1625
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin2def140d077be194c425
+    surfaceAxis: XZ
+  - label: frame 29.19
+    min: 0.40625, -0.045, 0.15
+    max: 0.5, 0.045, 0.1625
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinc7646ab583889de0d46c
+    surfaceAxis: XZ
+  - label: frame 0.20
+    min: -0.5, -0.045, 0.1375
+    max: -0.34375, 0.045, 0.15
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin91b5553051c7c8537880
+    surfaceAxis: XZ
+  - label: frame 0.21
+    min: -0.5, -0.045, 0.125
+    max: -0.375, 0.045, 0.1375
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkina1dfdd5c59cda2a89f22
+    surfaceAxis: XZ
+  - label: frame 0.22
+    min: -0.5, -0.045, 0.1125
+    max: -0.4375, 0.045, 0.125
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinf72269a8ddd0cf72e16e
+    surfaceAxis: XZ
+  - label: frame 24.22
+    min: 0.25, -0.045, 0.1125
+    max: 0.28125, 0.045, 0.125
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin1a605d75d94624bdf86e
+    surfaceAxis: XZ
+  - label: frame 25.23
+    min: 0.28125, -0.045, 0.1
+    max: 0.3125, 0.045, 0.1125
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin2def140d077be194c425
+    surfaceAxis: XZ
+  - label: frame 30.20
+    min: 0.4375, -0.045, 0.1
+    max: 0.5, 0.045, 0.15
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin8ef74352ddcc61e86f31
+    surfaceAxis: XZ
+  - label: frame 0.23
+    min: -0.5, -0.045, 0.0875
+    max: -0.40625, 0.045, 0.1125
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin732b19496d25fcba01c4
+    surfaceAxis: XZ
+  - label: frame 8.24
+    min: -0.25, -0.045, 0.0875
+    max: -0.21875, 0.045, 0.1
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin2def140d077be194c425
+    surfaceAxis: XZ
+  - label: frame 18.24
+    min: 0.0625, -0.045, 0.0875
+    max: 0.09375, 0.045, 0.1
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin2def140d077be194c425
+    surfaceAxis: XZ
+  - label: frame 25.24
+    min: 0.28125, -0.045, 0.0875
+    max: 0.34375, 0.045, 0.1
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkincfbd10d4c71ecf2c5c73
+    surfaceAxis: XZ
+  - label: frame 28.24
+    min: 0.375, -0.045, 0.0875
+    max: 0.5, 0.045, 0.1
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin380752c5cca6fcb4f272
+    surfaceAxis: XZ
+  - label: frame 0.25
+    min: -0.5, -0.045, 0.075
+    max: -0.4375, 0.045, 0.0875
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinf72269a8ddd0cf72e16e
+    surfaceAxis: XZ
+  - label: frame 3.25
+    min: -0.40625, -0.045, 0.075
+    max: -0.375, 0.045, 0.0875
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin2def140d077be194c425
+    surfaceAxis: XZ
+  - label: frame 7.25
+    min: -0.28125, -0.045, 0.075
+    max: -0.25, 0.045, 0.0875
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkindee6947f505ae04caf08
+    surfaceAxis: XZ
+  - label: frame 18.25
+    min: 0.0625, -0.045, 0.075
+    max: 0.125, 0.045, 0.0875
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin3d7b461e52bcf88e872b
+    surfaceAxis: XZ
+  - label: frame 25.25
+    min: 0.28125, -0.045, 0.075
+    max: 0.3125, 0.045, 0.0875
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkindee6947f505ae04caf08
+    surfaceAxis: XZ
+  - label: frame 29.25
+    min: 0.40625, -0.045, 0.075
+    max: 0.5, 0.045, 0.0875
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinc7646ab583889de0d46c
+    surfaceAxis: XZ
+  - label: frame 0.26
+    min: -0.5, -0.045, 0.0625
+    max: -0.3125, 0.045, 0.075
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinec2299cc513c0481f4ef
+    surfaceAxis: XZ
+  - label: frame 7.26
+    min: -0.28125, -0.045, 0.0625
+    max: -0.21875, 0.045, 0.075
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinc6c91f2e3c754fa25709
+    surfaceAxis: XZ
+  - label: frame 19.26
+    min: 0.09375, -0.045, 0.0625
+    max: 0.15625, 0.045, 0.075
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinc6c91f2e3c754fa25709
+    surfaceAxis: XZ
+  - label: frame 24.26
+    min: 0.25, -0.045, 0.0625
+    max: 0.34375, 0.045, 0.075
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin42412cce28e2e45a59a5
+    surfaceAxis: XZ
+  - label: frame 28.26
+    min: 0.375, -0.045, 0.0625
+    max: 0.40625, 0.045, 0.075
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin2def140d077be194c425
+    surfaceAxis: XZ
+  - label: frame 30.26
+    min: 0.4375, -0.045, 0.0625
+    max: 0.5, 0.045, 0.075
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinc4b625c0e2a47f3c10f5
+    surfaceAxis: XZ
+  - label: frame 0.27
+    min: -0.5, -0.045, 0.05
+    max: -0.34375, 0.045, 0.0625
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinc7208cdee95290a2ef1e
+    surfaceAxis: XZ
+  - label: frame 8.27
+    min: -0.25, -0.045, 0.05
+    max: -0.21875, 0.045, 0.0625
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin2def140d077be194c425
+    surfaceAxis: XZ
+  - label: frame 18.27
+    min: 0.0625, -0.045, 0.05
+    max: 0.125, 0.045, 0.0625
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin356d08e9bcef4cf9f5f9
+    surfaceAxis: XZ
+  - label: frame 23.27
+    min: 0.21875, -0.045, 0.05
+    max: 0.5, 0.045, 0.0625
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinc8caa6758a0a5be22406
+    surfaceAxis: XZ
+  - label: frame 0.28
+    min: -0.5, -0.045, 0.0375
+    max: -0.4375, 0.045, 0.05
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinf72269a8ddd0cf72e16e
+    surfaceAxis: XZ
+  - label: frame 3.28
+    min: -0.40625, -0.045, 0.0375
+    max: -0.34375, 0.045, 0.05
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin6efcb8965df82e38f238
+    surfaceAxis: XZ
+  - label: frame 7.28
+    min: -0.28125, -0.045, 0.0375
+    max: -0.25, 0.045, 0.05
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin2def140d077be194c425
+    surfaceAxis: XZ
+  - label: frame 18.28
+    min: 0.0625, -0.045, 0.0375
+    max: 0.09375, 0.045, 0.05
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin1a605d75d94624bdf86e
+    surfaceAxis: XZ
+  - label: frame 22.28
+    min: 0.1875, -0.045, 0.0375
+    max: 0.21875, 0.045, 0.05
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkindee6947f505ae04caf08
+    surfaceAxis: XZ
+  - label: frame 24.28
+    min: 0.25, -0.045, 0.0375
+    max: 0.3125, 0.045, 0.05
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinf72269a8ddd0cf72e16e
+    surfaceAxis: XZ
+  - label: frame 27.28
+    min: 0.34375, -0.045, 0.0375
+    max: 0.5, 0.045, 0.05
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin7e992fb735ac7f04cc60
+    surfaceAxis: XZ
+  - label: frame 0.29
+    min: -0.5, -0.045, 0.025
+    max: -0.21875, 0.045, 0.0375
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin25093537cceab8991cf9
+    surfaceAxis: XZ
+  - label: frame 13.29
+    min: -0.09375, -0.045, 0.025
+    max: -0.03125, 0.045, 0.0375
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinc6c91f2e3c754fa25709
+    surfaceAxis: XZ
+  - label: frame 16.29
+    min: 0, -0.045, 0.025
+    max: 0.125, 0.045, 0.0375
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin0df360a5d7a5c8428b4f
+    surfaceAxis: XZ
+  - label: frame 21.29
+    min: 0.15625, -0.045, 0.025
+    max: 0.5, 0.045, 0.0375
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinaaf6428b5fa6a5faef1c
+    surfaceAxis: XZ
+  - label: frame 0.30
+    min: -0.5, -0.045, 0.0125
+    max: -0.1875, 0.045, 0.025
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkindcb5ba3517fe36bd06c8
+    surfaceAxis: XZ
+  - label: frame 11.30
+    min: -0.15625, -0.045, 0.0125
+    max: 0.5, 0.045, 0.025
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin24f4070f08816bf94a4a
+    surfaceAxis: XZ
+  - label: frame 0.31
+    min: -0.5, -0.045, 0
+    max: 0.5, 0.045, 0.0125
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin8ebdee584442387de44a
+    surfaceAxis: XZ
+  useEntityRotation: true
+  description: Original source panels preserve the painted openings. Unseen framing and depth are inferred.
+- type: cmu3DModel
+  id: CMU3DFieldRMCGrille
+  label: RMCGrille
+  status: draft
+  sourcePrototypes:
+  - RMCGrille
+  referencePrototype: RMCGrille
+  referenceRsi: _RMC14/Structures/Walls/grille.rsi
+  referenceState: grille
+  parts:
+  - label: frame 0.0
+    min: -0.5, -0.045, 0
+    max: 0.5, 0.045, 2.4
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin02dd21147329778b0eef
+    surfaceAxis: XZ
+  useEntityRotation: true
+  description: Original source panels preserve the painted openings. Unseen framing and depth are inferred.
+  sourceSpriteRotates: true
+  sourceSpriteOffset: 0, 0
+  groundOffset: 0, 0
+  spriteStates:
+    grille:
+      frames:
+      - parts:
+        - label: frame 0.0
+          min: -0.5, -0.045, 0
+          max: 0.5, 0.045, 2.4
+          color: '#FFFFFF'
+          surface: CMU3DStructuralSkin02dd21147329778b0eef
+          surfaceAxis: XZ
+      delays:
+      - 1
+- type: cmu3DModel
+  id: CMU3DFieldRMCGrilleBroken
+  label: RMCGrilleBroken
+  status: draft
+  sourcePrototypes:
+  - RMCGrilleBroken
+  referencePrototype: RMCGrilleBroken
+  referenceRsi: _RMC14/Structures/Walls/grille.rsi
+  referenceState: brokengrille
+  parts:
+  - label: frame 29.14
+    min: 0.40625, -0.045, 0.377778
+    max: 0.5, 0.045, 0.4
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkindb03b363497388587c08
+    surfaceAxis: XZ
+  - label: frame 0.15
+    min: -0.5, -0.045, 0.355556
+    max: -0.25, 0.045, 0.377778
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin50445e8f4ae91287afe7
+    surfaceAxis: XZ
+  - label: frame 26.15
+    min: 0.3125, -0.045, 0.355556
+    max: 0.40625, 0.045, 0.377778
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin48fb25af88f2cfe41bf3
+    surfaceAxis: XZ
+  - label: frame 0.16
+    min: -0.5, -0.045, 0.333333
+    max: -0.4375, 0.045, 0.355556
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin86a4212de2e6749af020
+    surfaceAxis: XZ
+  - label: frame 3.16
+    min: -0.40625, -0.045, 0.333333
+    max: -0.375, 0.045, 0.355556
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin4e04f4d9d753e3db98d9
+    surfaceAxis: XZ
+  - label: frame 8.16
+    min: -0.25, -0.045, 0.333333
+    max: -0.1875, 0.045, 0.355556
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin53f1fd2383fdacb17b7f
+    surfaceAxis: XZ
+  - label: frame 11.16
+    min: -0.15625, -0.045, 0.333333
+    max: -0.125, 0.045, 0.355556
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin4e04f4d9d753e3db98d9
+    surfaceAxis: XZ
+  - label: frame 13.16
+    min: -0.09375, -0.045, 0.333333
+    max: -0.0625, 0.045, 0.355556
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin4e04f4d9d753e3db98d9
+    surfaceAxis: XZ
+  - label: frame 15.16
+    min: -0.03125, -0.045, 0.333333
+    max: 0.03125, 0.045, 0.355556
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin2c7bee8ef2036e9e61c0
+    surfaceAxis: XZ
+  - label: frame 18.16
+    min: 0.0625, -0.045, 0.333333
+    max: 0.09375, 0.045, 0.355556
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin4e04f4d9d753e3db98d9
+    surfaceAxis: XZ
+  - label: frame 20.16
+    min: 0.125, -0.045, 0.333333
+    max: 0.15625, 0.045, 0.355556
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin4e04f4d9d753e3db98d9
+    surfaceAxis: XZ
+  - label: frame 22.16
+    min: 0.1875, -0.045, 0.333333
+    max: 0.21875, 0.045, 0.355556
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin4e04f4d9d753e3db98d9
+    surfaceAxis: XZ
+  - label: frame 24.16
+    min: 0.25, -0.045, 0.333333
+    max: 0.34375, 0.045, 0.355556
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkindb03b363497388587c08
+    surfaceAxis: XZ
+  - label: frame 28.16
+    min: 0.375, -0.045, 0.333333
+    max: 0.40625, 0.045, 0.355556
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin4e04f4d9d753e3db98d9
+    surfaceAxis: XZ
+  - label: frame 30.15
+    min: 0.4375, -0.045, 0.333333
+    max: 0.5, 0.045, 0.377778
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinb6c5da802ab328599d0a
+    surfaceAxis: XZ
+  - label: frame 0.17
+    min: -0.5, -0.045, 0.311111
+    max: 0.5, 0.045, 0.333333
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin3ad86baf2f4db30f874d
+    surfaceAxis: XZ
+  - label: frame 0.18
+    min: -0.5, -0.045, 0.288889
+    max: -0.4375, 0.045, 0.311111
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin86a4212de2e6749af020
+    surfaceAxis: XZ
+  - label: frame 3.18
+    min: -0.40625, -0.045, 0.288889
+    max: -0.375, 0.045, 0.311111
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin4e04f4d9d753e3db98d9
+    surfaceAxis: XZ
+  - label: frame 5.18
+    min: -0.34375, -0.045, 0.288889
+    max: -0.3125, 0.045, 0.311111
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin4e04f4d9d753e3db98d9
+    surfaceAxis: XZ
+  - label: frame 7.18
+    min: -0.28125, -0.045, 0.288889
+    max: -0.25, 0.045, 0.311111
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin4e04f4d9d753e3db98d9
+    surfaceAxis: XZ
+  - label: frame 9.18
+    min: -0.21875, -0.045, 0.288889
+    max: -0.1875, 0.045, 0.311111
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin4e04f4d9d753e3db98d9
+    surfaceAxis: XZ
+  - label: frame 11.18
+    min: -0.15625, -0.045, 0.288889
+    max: -0.125, 0.045, 0.311111
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin4b5e7192dfaaff63b603
+    surfaceAxis: XZ
+  - label: frame 13.18
+    min: -0.09375, -0.045, 0.288889
+    max: -0.0625, 0.045, 0.311111
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin4e04f4d9d753e3db98d9
+    surfaceAxis: XZ
+  - label: frame 15.18
+    min: -0.03125, -0.045, 0.288889
+    max: 0.03125, 0.045, 0.311111
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin2c7bee8ef2036e9e61c0
+    surfaceAxis: XZ
+  - label: frame 18.18
+    min: 0.0625, -0.045, 0.288889
+    max: 0.09375, 0.045, 0.311111
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin4e04f4d9d753e3db98d9
+    surfaceAxis: XZ
+  - label: frame 20.18
+    min: 0.125, -0.045, 0.288889
+    max: 0.15625, 0.045, 0.311111
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin4e04f4d9d753e3db98d9
+    surfaceAxis: XZ
+  - label: frame 22.18
+    min: 0.1875, -0.045, 0.288889
+    max: 0.21875, 0.045, 0.311111
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin4e04f4d9d753e3db98d9
+    surfaceAxis: XZ
+  - label: frame 24.18
+    min: 0.25, -0.045, 0.288889
+    max: 0.28125, 0.045, 0.311111
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin4e04f4d9d753e3db98d9
+    surfaceAxis: XZ
+  - label: frame 26.18
+    min: 0.3125, -0.045, 0.288889
+    max: 0.34375, 0.045, 0.311111
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin4e04f4d9d753e3db98d9
+    surfaceAxis: XZ
+  - label: frame 28.18
+    min: 0.375, -0.045, 0.288889
+    max: 0.40625, 0.045, 0.311111
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin4e04f4d9d753e3db98d9
+    surfaceAxis: XZ
+  - label: frame 30.18
+    min: 0.4375, -0.045, 0.288889
+    max: 0.5, 0.045, 0.311111
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin4db56fe8be67f10f5b3b
+    surfaceAxis: XZ
+  - label: frame 0.19
+    min: -0.5, -0.045, 0.266667
+    max: 0.5, 0.045, 0.288889
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin9401dbf2847997384a05
+    surfaceAxis: XZ
+  - label: frame 0.20
+    min: -0.5, -0.045, 0.244444
+    max: -0.4375, 0.045, 0.266667
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin86a4212de2e6749af020
+    surfaceAxis: XZ
+  - label: frame 3.20
+    min: -0.40625, -0.045, 0.244444
+    max: -0.375, 0.045, 0.266667
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin4e04f4d9d753e3db98d9
+    surfaceAxis: XZ
+  - label: frame 5.20
+    min: -0.34375, -0.045, 0.244444
+    max: -0.3125, 0.045, 0.266667
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin4e04f4d9d753e3db98d9
+    surfaceAxis: XZ
+  - label: frame 7.20
+    min: -0.28125, -0.045, 0.244444
+    max: -0.25, 0.045, 0.266667
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin4e04f4d9d753e3db98d9
+    surfaceAxis: XZ
+  - label: frame 9.20
+    min: -0.21875, -0.045, 0.244444
+    max: -0.1875, 0.045, 0.266667
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin4e04f4d9d753e3db98d9
+    surfaceAxis: XZ
+  - label: frame 11.20
+    min: -0.15625, -0.045, 0.244444
+    max: -0.125, 0.045, 0.266667
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin4e04f4d9d753e3db98d9
+    surfaceAxis: XZ
+  - label: frame 13.20
+    min: -0.09375, -0.045, 0.244444
+    max: -0.0625, 0.045, 0.266667
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin4e04f4d9d753e3db98d9
+    surfaceAxis: XZ
+  - label: frame 15.20
+    min: -0.03125, -0.045, 0.244444
+    max: 0.03125, 0.045, 0.266667
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin2c7bee8ef2036e9e61c0
+    surfaceAxis: XZ
+  - label: frame 18.20
+    min: 0.0625, -0.045, 0.244444
+    max: 0.09375, 0.045, 0.266667
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin4e04f4d9d753e3db98d9
+    surfaceAxis: XZ
+  - label: frame 20.20
+    min: 0.125, -0.045, 0.244444
+    max: 0.15625, 0.045, 0.266667
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin4e04f4d9d753e3db98d9
+    surfaceAxis: XZ
+  - label: frame 22.20
+    min: 0.1875, -0.045, 0.244444
+    max: 0.21875, 0.045, 0.266667
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin4e04f4d9d753e3db98d9
+    surfaceAxis: XZ
+  - label: frame 24.20
+    min: 0.25, -0.045, 0.244444
+    max: 0.28125, 0.045, 0.266667
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin4e04f4d9d753e3db98d9
+    surfaceAxis: XZ
+  - label: frame 26.20
+    min: 0.3125, -0.045, 0.244444
+    max: 0.34375, 0.045, 0.266667
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin4e04f4d9d753e3db98d9
+    surfaceAxis: XZ
+  - label: frame 28.20
+    min: 0.375, -0.045, 0.244444
+    max: 0.40625, 0.045, 0.266667
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin4e04f4d9d753e3db98d9
+    surfaceAxis: XZ
+  - label: frame 30.20
+    min: 0.4375, -0.045, 0.244444
+    max: 0.5, 0.045, 0.266667
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin4db56fe8be67f10f5b3b
+    surfaceAxis: XZ
+  - label: frame 0.21
+    min: -0.5, -0.045, 0.222222
+    max: 0.5, 0.045, 0.244444
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin9401dbf2847997384a05
+    surfaceAxis: XZ
+  - label: frame 0.22
+    min: -0.5, -0.045, 0.2
+    max: -0.4375, 0.045, 0.222222
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin86a4212de2e6749af020
+    surfaceAxis: XZ
+  - label: frame 3.22
+    min: -0.40625, -0.045, 0.2
+    max: -0.375, 0.045, 0.222222
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin4e04f4d9d753e3db98d9
+    surfaceAxis: XZ
+  - label: frame 5.22
+    min: -0.34375, -0.045, 0.2
+    max: -0.3125, 0.045, 0.222222
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin4e04f4d9d753e3db98d9
+    surfaceAxis: XZ
+  - label: frame 7.22
+    min: -0.28125, -0.045, 0.2
+    max: -0.25, 0.045, 0.222222
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin4e04f4d9d753e3db98d9
+    surfaceAxis: XZ
+  - label: frame 9.22
+    min: -0.21875, -0.045, 0.2
+    max: -0.1875, 0.045, 0.222222
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin4e04f4d9d753e3db98d9
+    surfaceAxis: XZ
+  - label: frame 11.22
+    min: -0.15625, -0.045, 0.2
+    max: -0.125, 0.045, 0.222222
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin4e04f4d9d753e3db98d9
+    surfaceAxis: XZ
+  - label: frame 13.22
+    min: -0.09375, -0.045, 0.2
+    max: -0.0625, 0.045, 0.222222
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin4e04f4d9d753e3db98d9
+    surfaceAxis: XZ
+  - label: frame 15.22
+    min: -0.03125, -0.045, 0.2
+    max: 0.03125, 0.045, 0.222222
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin2c7bee8ef2036e9e61c0
+    surfaceAxis: XZ
+  - label: frame 18.22
+    min: 0.0625, -0.045, 0.2
+    max: 0.09375, 0.045, 0.222222
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin4e04f4d9d753e3db98d9
+    surfaceAxis: XZ
+  - label: frame 20.22
+    min: 0.125, -0.045, 0.2
+    max: 0.15625, 0.045, 0.222222
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin4e04f4d9d753e3db98d9
+    surfaceAxis: XZ
+  - label: frame 22.22
+    min: 0.1875, -0.045, 0.2
+    max: 0.21875, 0.045, 0.222222
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin4e04f4d9d753e3db98d9
+    surfaceAxis: XZ
+  - label: frame 24.22
+    min: 0.25, -0.045, 0.2
+    max: 0.28125, 0.045, 0.222222
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin4e04f4d9d753e3db98d9
+    surfaceAxis: XZ
+  - label: frame 26.22
+    min: 0.3125, -0.045, 0.2
+    max: 0.34375, 0.045, 0.222222
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin4e04f4d9d753e3db98d9
+    surfaceAxis: XZ
+  - label: frame 28.22
+    min: 0.375, -0.045, 0.2
+    max: 0.40625, 0.045, 0.222222
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin4e04f4d9d753e3db98d9
+    surfaceAxis: XZ
+  - label: frame 30.22
+    min: 0.4375, -0.045, 0.2
+    max: 0.5, 0.045, 0.222222
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin02769ff91261894a2a01
+    surfaceAxis: XZ
+  - label: frame 0.23
+    min: -0.5, -0.045, 0.177778
+    max: 0.5, 0.045, 0.2
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinf9f7648f6f78b1c83cf3
+    surfaceAxis: XZ
+  - label: frame 0.24
+    min: -0.5, -0.045, 0.155556
+    max: -0.25, 0.045, 0.177778
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin381bcc2302c92d9c17d1
+    surfaceAxis: XZ
+  - label: frame 9.24
+    min: -0.21875, -0.045, 0.155556
+    max: -0.1875, 0.045, 0.177778
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin4e04f4d9d753e3db98d9
+    surfaceAxis: XZ
+  - label: frame 11.24
+    min: -0.15625, -0.045, 0.155556
+    max: -0.125, 0.045, 0.177778
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin4e04f4d9d753e3db98d9
+    surfaceAxis: XZ
+  - label: frame 13.24
+    min: -0.09375, -0.045, 0.155556
+    max: -0.0625, 0.045, 0.177778
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin4e04f4d9d753e3db98d9
+    surfaceAxis: XZ
+  - label: frame 15.24
+    min: -0.03125, -0.045, 0.155556
+    max: 0.5, 0.045, 0.177778
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin418e9f5cafb764431bd0
+    surfaceAxis: XZ
+  - label: frame 0.25
+    min: -0.5, -0.045, 0.111111
+    max: 0.5, 0.045, 0.155556
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin06e8e82c83dab4856dc2
+    surfaceAxis: XZ
+  - label: frame 0.27
+    min: -0.5, -0.045, 0.088889
+    max: -0.4375, 0.045, 0.111111
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin86a4212de2e6749af020
+    surfaceAxis: XZ
+  - label: frame 3.27
+    min: -0.40625, -0.045, 0.088889
+    max: -0.375, 0.045, 0.111111
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin4e04f4d9d753e3db98d9
+    surfaceAxis: XZ
+  - label: frame 5.27
+    min: -0.34375, -0.045, 0.088889
+    max: -0.3125, 0.045, 0.111111
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin4e04f4d9d753e3db98d9
+    surfaceAxis: XZ
+  - label: frame 7.27
+    min: -0.28125, -0.045, 0.088889
+    max: -0.25, 0.045, 0.111111
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkind3cf6a411c6b8d8f4085
+    surfaceAxis: XZ
+  - label: frame 9.27
+    min: -0.21875, -0.045, 0.088889
+    max: -0.1875, 0.045, 0.111111
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkind3cf6a411c6b8d8f4085
+    surfaceAxis: XZ
+  - label: frame 11.27
+    min: -0.15625, -0.045, 0.088889
+    max: -0.125, 0.045, 0.111111
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkind3cf6a411c6b8d8f4085
+    surfaceAxis: XZ
+  - label: frame 13.27
+    min: -0.09375, -0.045, 0.088889
+    max: -0.0625, 0.045, 0.111111
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkind3cf6a411c6b8d8f4085
+    surfaceAxis: XZ
+  - label: frame 15.27
+    min: -0.03125, -0.045, 0.088889
+    max: 0.09375, 0.045, 0.111111
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin8ca6dd2a15cfdd790ba2
+    surfaceAxis: XZ
+  - label: frame 20.27
+    min: 0.125, -0.045, 0.088889
+    max: 0.15625, 0.045, 0.111111
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkind3cf6a411c6b8d8f4085
+    surfaceAxis: XZ
+  - label: frame 22.27
+    min: 0.1875, -0.045, 0.088889
+    max: 0.28125, 0.045, 0.111111
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinf00d48adba8929bbf6bf
+    surfaceAxis: XZ
+  - label: frame 26.27
+    min: 0.3125, -0.045, 0.088889
+    max: 0.34375, 0.045, 0.111111
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin4e04f4d9d753e3db98d9
+    surfaceAxis: XZ
+  - label: frame 28.27
+    min: 0.375, -0.045, 0.088889
+    max: 0.40625, 0.045, 0.111111
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin4e04f4d9d753e3db98d9
+    surfaceAxis: XZ
+  - label: frame 30.27
+    min: 0.4375, -0.045, 0.088889
+    max: 0.5, 0.045, 0.111111
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin4db56fe8be67f10f5b3b
+    surfaceAxis: XZ
+  - label: frame 0.28
+    min: -0.5, -0.045, 0.066667
+    max: 0.5, 0.045, 0.088889
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin0b38a8e2f2432578bf67
+    surfaceAxis: XZ
+  - label: frame 0.29
+    min: -0.5, -0.045, 0.044444
+    max: -0.4375, 0.045, 0.066667
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin86a4212de2e6749af020
+    surfaceAxis: XZ
+  - label: frame 3.29
+    min: -0.40625, -0.045, 0.044444
+    max: -0.375, 0.045, 0.066667
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin4e04f4d9d753e3db98d9
+    surfaceAxis: XZ
+  - label: frame 5.29
+    min: -0.34375, -0.045, 0.044444
+    max: -0.3125, 0.045, 0.066667
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin4e04f4d9d753e3db98d9
+    surfaceAxis: XZ
+  - label: frame 7.29
+    min: -0.28125, -0.045, 0.044444
+    max: -0.25, 0.045, 0.066667
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin4e04f4d9d753e3db98d9
+    surfaceAxis: XZ
+  - label: frame 9.29
+    min: -0.21875, -0.045, 0.044444
+    max: -0.1875, 0.045, 0.066667
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin4e04f4d9d753e3db98d9
+    surfaceAxis: XZ
+  - label: frame 11.29
+    min: -0.15625, -0.045, 0.044444
+    max: -0.125, 0.045, 0.066667
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin4e04f4d9d753e3db98d9
+    surfaceAxis: XZ
+  - label: frame 13.29
+    min: -0.09375, -0.045, 0.044444
+    max: -0.0625, 0.045, 0.066667
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin4e04f4d9d753e3db98d9
+    surfaceAxis: XZ
+  - label: frame 15.29
+    min: -0.03125, -0.045, 0.044444
+    max: 0.03125, 0.045, 0.066667
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin2c7bee8ef2036e9e61c0
+    surfaceAxis: XZ
+  - label: frame 18.29
+    min: 0.0625, -0.045, 0.044444
+    max: 0.09375, 0.045, 0.066667
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin4e04f4d9d753e3db98d9
+    surfaceAxis: XZ
+  - label: frame 20.29
+    min: 0.125, -0.045, 0.044444
+    max: 0.15625, 0.045, 0.066667
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin4e04f4d9d753e3db98d9
+    surfaceAxis: XZ
+  - label: frame 22.29
+    min: 0.1875, -0.045, 0.044444
+    max: 0.21875, 0.045, 0.066667
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin4e04f4d9d753e3db98d9
+    surfaceAxis: XZ
+  - label: frame 24.29
+    min: 0.25, -0.045, 0.044444
+    max: 0.28125, 0.045, 0.066667
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin4e04f4d9d753e3db98d9
+    surfaceAxis: XZ
+  - label: frame 26.29
+    min: 0.3125, -0.045, 0.044444
+    max: 0.34375, 0.045, 0.066667
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin4e04f4d9d753e3db98d9
+    surfaceAxis: XZ
+  - label: frame 28.29
+    min: 0.375, -0.045, 0.044444
+    max: 0.40625, 0.045, 0.066667
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin4e04f4d9d753e3db98d9
+    surfaceAxis: XZ
+  - label: frame 30.29
+    min: 0.4375, -0.045, 0.044444
+    max: 0.5, 0.045, 0.066667
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin4db56fe8be67f10f5b3b
+    surfaceAxis: XZ
+  - label: frame 0.30
+    min: -0.5, -0.045, 0
+    max: 0.5, 0.045, 0.044444
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin9de0803907503916f686
+    surfaceAxis: XZ
+  useEntityRotation: true
+  description: Original source panels preserve the painted openings. Unseen framing and depth are inferred.
+- type: cmu3DModel
+  id: CMU3DFieldBarricade
+  label: Barricade
+  status: draft
+  sourcePrototypes:
+  - Barricade
+  referencePrototype: Barricade
+  referenceRsi: Structures/barricades.rsi
+  referenceState: barricade_full
+  parts:
+  - label: frame 0.0
+    min: -0.5, -0.045, 1.05
+    max: 0.5, 0.045, 1.2
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkindb61daa1da8c83cca6e9
+    surfaceAxis: XZ
+  - label: frame 0.4
+    min: -0.5, -0.045, 1.0125
+    max: -0.1875, 0.045, 1.05
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinb0a998983b36117f08a8
+    surfaceAxis: XZ
+  - label: frame 23.4
+    min: 0.21875, -0.045, 1.0125
+    max: 0.5, 0.045, 1.05
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin09630acd710333964174
+    surfaceAxis: XZ
+  - label: frame 0.5
+    min: -0.5, -0.045, 0.975
+    max: -0.15625, 0.045, 1.0125
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkind32f3e09710abcd1d2c7
+    surfaceAxis: XZ
+  - label: frame 22.5
+    min: 0.1875, -0.045, 0.975
+    max: 0.5, 0.045, 1.0125
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinfb734e3c8cbee59578db
+    surfaceAxis: XZ
+  - label: frame 0.6
+    min: -0.5, -0.045, 0.9375
+    max: -0.125, 0.045, 0.975
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinde514f15aa5e182c74b2
+    surfaceAxis: XZ
+  - label: frame 21.6
+    min: 0.15625, -0.045, 0.9375
+    max: 0.5, 0.045, 0.975
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinf25da22c01043a222ede
+    surfaceAxis: XZ
+  - label: frame 0.7
+    min: -0.5, -0.045, 0.9
+    max: -0.09375, 0.045, 0.9375
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin11307f01d14f709538a6
+    surfaceAxis: XZ
+  - label: frame 20.7
+    min: 0.125, -0.045, 0.9
+    max: 0.5, 0.045, 0.9375
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin1d25f57f67930680c02d
+    surfaceAxis: XZ
+  - label: frame 0.8
+    min: -0.5, -0.045, 0.8625
+    max: -0.0625, 0.045, 0.9
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkina7e153aa18b920d647bd
+    surfaceAxis: XZ
+  - label: frame 19.8
+    min: 0.09375, -0.045, 0.8625
+    max: 0.5, 0.045, 0.9
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin19d955c82cd05795668b
+    surfaceAxis: XZ
+  - label: frame 0.9
+    min: -0.5, -0.045, 0.825
+    max: -0.03125, 0.045, 0.8625
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin6ae09005c085e8df5006
+    surfaceAxis: XZ
+  - label: frame 18.9
+    min: 0.0625, -0.045, 0.825
+    max: 0.5, 0.045, 0.8625
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin7663a13809e36d7c185b
+    surfaceAxis: XZ
+  - label: frame 5.10
+    min: -0.34375, -0.045, 0.7875
+    max: 0, 0.045, 0.825
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin48573ffbb904cba52ca6
+    surfaceAxis: XZ
+  - label: frame 17.10
+    min: 0.03125, -0.045, 0.7875
+    max: 0.5, 0.045, 0.825
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkind442302279cf1e44d840
+    surfaceAxis: XZ
+  - label: frame 6.11
+    min: -0.3125, -0.045, 0.75
+    max: 0.34375, 0.045, 0.7875
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin4bd3098c0d7da1139003
+    surfaceAxis: XZ
+  - label: frame 7.12
+    min: -0.28125, -0.045, 0.7125
+    max: 0.3125, 0.045, 0.75
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin72ca236cce8615344df5
+    surfaceAxis: XZ
+  - label: frame 8.13
+    min: -0.25, -0.045, 0.675
+    max: 0.28125, 0.045, 0.7125
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin2a8eb71be00c24702cfe
+    surfaceAxis: XZ
+  - label: frame 9.14
+    min: -0.21875, -0.045, 0.6375
+    max: 0.25, 0.045, 0.675
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinc7474dbc697ea8efa3cd
+    surfaceAxis: XZ
+  - label: frame 10.15
+    min: -0.1875, -0.045, 0.6
+    max: 0.21875, 0.045, 0.6375
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinb289e37d5210b83ff66f
+    surfaceAxis: XZ
+  - label: frame 11.16
+    min: -0.15625, -0.045, 0.5625
+    max: 0.1875, 0.045, 0.6
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinaf2c92479e33997d2681
+    surfaceAxis: XZ
+  - label: frame 10.17
+    min: -0.1875, -0.045, 0.525
+    max: 0.21875, 0.045, 0.5625
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin71585bac9ce31db6232c
+    surfaceAxis: XZ
+  - label: frame 9.18
+    min: -0.21875, -0.045, 0.4875
+    max: 0.25, 0.045, 0.525
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkine5907ae958262a9547e4
+    surfaceAxis: XZ
+  - label: frame 8.19
+    min: -0.25, -0.045, 0.45
+    max: 0.28125, 0.045, 0.4875
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin8998589100462d633105
+    surfaceAxis: XZ
+  - label: frame 7.20
+    min: -0.28125, -0.045, 0.4125
+    max: 0.3125, 0.045, 0.45
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin5991c23398342016d120
+    surfaceAxis: XZ
+  - label: frame 6.21
+    min: -0.3125, -0.045, 0.375
+    max: 0.34375, 0.045, 0.4125
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinccb9f67f8590aff74bfd
+    surfaceAxis: XZ
+  - label: frame 28.11
+    min: 0.375, -0.045, 0.375
+    max: 0.5, 0.045, 0.7875
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin84bc59b40da567fe0d33
+    surfaceAxis: XZ
+  - label: frame 0.10
+    min: -0.5, -0.045, 0.3375
+    max: -0.375, 0.045, 0.825
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin8c84df02cab12946bb7c
+    surfaceAxis: XZ
+  - label: frame 5.22
+    min: -0.34375, -0.045, 0.3375
+    max: 0, 0.045, 0.375
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinfe37d7128ff5a5e7f710
+    surfaceAxis: XZ
+  - label: frame 17.22
+    min: 0.03125, -0.045, 0.3375
+    max: 0.5, 0.045, 0.375
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinef51c9a15b8d2d395b2a
+    surfaceAxis: XZ
+  - label: frame 0.23
+    min: -0.5, -0.045, 0.3
+    max: -0.03125, 0.045, 0.3375
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin510b8c4db014b181027b
+    surfaceAxis: XZ
+  - label: frame 18.23
+    min: 0.0625, -0.045, 0.3
+    max: 0.5, 0.045, 0.3375
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin19dcafe198009fe6bcdf
+    surfaceAxis: XZ
+  - label: frame 0.24
+    min: -0.5, -0.045, 0.2625
+    max: -0.0625, 0.045, 0.3
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinfaa3129289c8cd373391
+    surfaceAxis: XZ
+  - label: frame 19.24
+    min: 0.09375, -0.045, 0.2625
+    max: 0.5, 0.045, 0.3
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkine4233fb159866463c7e9
+    surfaceAxis: XZ
+  - label: frame 0.25
+    min: -0.5, -0.045, 0.225
+    max: -0.09375, 0.045, 0.2625
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinc84f357ed64f0c5f7b80
+    surfaceAxis: XZ
+  - label: frame 20.25
+    min: 0.125, -0.045, 0.225
+    max: 0.5, 0.045, 0.2625
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinf7b3442a4c1d5d9d4833
+    surfaceAxis: XZ
+  - label: frame 0.26
+    min: -0.5, -0.045, 0.1875
+    max: -0.125, 0.045, 0.225
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin56d936aab5865f56059a
+    surfaceAxis: XZ
+  - label: frame 21.26
+    min: 0.15625, -0.045, 0.1875
+    max: 0.5, 0.045, 0.225
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin0e7259d9f58c43ba5c18
+    surfaceAxis: XZ
+  - label: frame 0.27
+    min: -0.5, -0.045, 0.15
+    max: -0.15625, 0.045, 0.1875
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin97b53c30e60218e78e3a
+    surfaceAxis: XZ
+  - label: frame 22.27
+    min: 0.1875, -0.045, 0.15
+    max: 0.5, 0.045, 0.1875
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin48bd7d1390a5e615ec58
+    surfaceAxis: XZ
+  - label: frame 0.28
+    min: -0.5, -0.045, 0
+    max: 0.5, 0.045, 0.15
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinf0cb425fe11b8a05e00d
+    surfaceAxis: XZ
+  useEntityRotation: false
+  description: Original source panels preserve the painted openings. Unseen framing and depth are inferred.
+  sourceSpriteOffset: 0, 0
+  spriteStates:
+    barricade_full:
+      frames:
+      - parts:
+        - label: frame 0.0
+          min: -0.5, -0.045, 1.05
+          max: 0.5, 0.045, 1.2
+          color: '#FFFFFF'
+          surface: CMU3DStructuralSkindb61daa1da8c83cca6e9
+          surfaceAxis: XZ
+        - label: frame 0.4
+          min: -0.5, -0.045, 1.0125
+          max: -0.1875, 0.045, 1.05
+          color: '#FFFFFF'
+          surface: CMU3DStructuralSkinb0a998983b36117f08a8
+          surfaceAxis: XZ
+        - label: frame 23.4
+          min: 0.21875, -0.045, 1.0125
+          max: 0.5, 0.045, 1.05
+          color: '#FFFFFF'
+          surface: CMU3DStructuralSkin09630acd710333964174
+          surfaceAxis: XZ
+        - label: frame 0.5
+          min: -0.5, -0.045, 0.975
+          max: -0.15625, 0.045, 1.0125
+          color: '#FFFFFF'
+          surface: CMU3DStructuralSkind32f3e09710abcd1d2c7
+          surfaceAxis: XZ
+        - label: frame 22.5
+          min: 0.1875, -0.045, 0.975
+          max: 0.5, 0.045, 1.0125
+          color: '#FFFFFF'
+          surface: CMU3DStructuralSkinfb734e3c8cbee59578db
+          surfaceAxis: XZ
+        - label: frame 0.6
+          min: -0.5, -0.045, 0.9375
+          max: -0.125, 0.045, 0.975
+          color: '#FFFFFF'
+          surface: CMU3DStructuralSkinde514f15aa5e182c74b2
+          surfaceAxis: XZ
+        - label: frame 21.6
+          min: 0.15625, -0.045, 0.9375
+          max: 0.5, 0.045, 0.975
+          color: '#FFFFFF'
+          surface: CMU3DStructuralSkinf25da22c01043a222ede
+          surfaceAxis: XZ
+        - label: frame 0.7
+          min: -0.5, -0.045, 0.9
+          max: -0.09375, 0.045, 0.9375
+          color: '#FFFFFF'
+          surface: CMU3DStructuralSkin11307f01d14f709538a6
+          surfaceAxis: XZ
+        - label: frame 20.7
+          min: 0.125, -0.045, 0.9
+          max: 0.5, 0.045, 0.9375
+          color: '#FFFFFF'
+          surface: CMU3DStructuralSkin1d25f57f67930680c02d
+          surfaceAxis: XZ
+        - label: frame 0.8
+          min: -0.5, -0.045, 0.8625
+          max: -0.0625, 0.045, 0.9
+          color: '#FFFFFF'
+          surface: CMU3DStructuralSkina7e153aa18b920d647bd
+          surfaceAxis: XZ
+        - label: frame 19.8
+          min: 0.09375, -0.045, 0.8625
+          max: 0.5, 0.045, 0.9
+          color: '#FFFFFF'
+          surface: CMU3DStructuralSkin19d955c82cd05795668b
+          surfaceAxis: XZ
+        - label: frame 0.9
+          min: -0.5, -0.045, 0.825
+          max: -0.03125, 0.045, 0.8625
+          color: '#FFFFFF'
+          surface: CMU3DStructuralSkin6ae09005c085e8df5006
+          surfaceAxis: XZ
+        - label: frame 18.9
+          min: 0.0625, -0.045, 0.825
+          max: 0.5, 0.045, 0.8625
+          color: '#FFFFFF'
+          surface: CMU3DStructuralSkin7663a13809e36d7c185b
+          surfaceAxis: XZ
+        - label: frame 5.10
+          min: -0.34375, -0.045, 0.7875
+          max: 0, 0.045, 0.825
+          color: '#FFFFFF'
+          surface: CMU3DStructuralSkin48573ffbb904cba52ca6
+          surfaceAxis: XZ
+        - label: frame 17.10
+          min: 0.03125, -0.045, 0.7875
+          max: 0.5, 0.045, 0.825
+          color: '#FFFFFF'
+          surface: CMU3DStructuralSkind442302279cf1e44d840
+          surfaceAxis: XZ
+        - label: frame 6.11
+          min: -0.3125, -0.045, 0.75
+          max: 0.34375, 0.045, 0.7875
+          color: '#FFFFFF'
+          surface: CMU3DStructuralSkin4bd3098c0d7da1139003
+          surfaceAxis: XZ
+        - label: frame 7.12
+          min: -0.28125, -0.045, 0.7125
+          max: 0.3125, 0.045, 0.75
+          color: '#FFFFFF'
+          surface: CMU3DStructuralSkin72ca236cce8615344df5
+          surfaceAxis: XZ
+        - label: frame 8.13
+          min: -0.25, -0.045, 0.675
+          max: 0.28125, 0.045, 0.7125
+          color: '#FFFFFF'
+          surface: CMU3DStructuralSkin2a8eb71be00c24702cfe
+          surfaceAxis: XZ
+        - label: frame 9.14
+          min: -0.21875, -0.045, 0.6375
+          max: 0.25, 0.045, 0.675
+          color: '#FFFFFF'
+          surface: CMU3DStructuralSkinc7474dbc697ea8efa3cd
+          surfaceAxis: XZ
+        - label: frame 10.15
+          min: -0.1875, -0.045, 0.6
+          max: 0.21875, 0.045, 0.6375
+          color: '#FFFFFF'
+          surface: CMU3DStructuralSkinb289e37d5210b83ff66f
+          surfaceAxis: XZ
+        - label: frame 11.16
+          min: -0.15625, -0.045, 0.5625
+          max: 0.1875, 0.045, 0.6
+          color: '#FFFFFF'
+          surface: CMU3DStructuralSkinaf2c92479e33997d2681
+          surfaceAxis: XZ
+        - label: frame 10.17
+          min: -0.1875, -0.045, 0.525
+          max: 0.21875, 0.045, 0.5625
+          color: '#FFFFFF'
+          surface: CMU3DStructuralSkin71585bac9ce31db6232c
+          surfaceAxis: XZ
+        - label: frame 9.18
+          min: -0.21875, -0.045, 0.4875
+          max: 0.25, 0.045, 0.525
+          color: '#FFFFFF'
+          surface: CMU3DStructuralSkine5907ae958262a9547e4
+          surfaceAxis: XZ
+        - label: frame 8.19
+          min: -0.25, -0.045, 0.45
+          max: 0.28125, 0.045, 0.4875
+          color: '#FFFFFF'
+          surface: CMU3DStructuralSkin8998589100462d633105
+          surfaceAxis: XZ
+        - label: frame 7.20
+          min: -0.28125, -0.045, 0.4125
+          max: 0.3125, 0.045, 0.45
+          color: '#FFFFFF'
+          surface: CMU3DStructuralSkin5991c23398342016d120
+          surfaceAxis: XZ
+        - label: frame 6.21
+          min: -0.3125, -0.045, 0.375
+          max: 0.34375, 0.045, 0.4125
+          color: '#FFFFFF'
+          surface: CMU3DStructuralSkinccb9f67f8590aff74bfd
+          surfaceAxis: XZ
+        - label: frame 28.11
+          min: 0.375, -0.045, 0.375
+          max: 0.5, 0.045, 0.7875
+          color: '#FFFFFF'
+          surface: CMU3DStructuralSkin84bc59b40da567fe0d33
+          surfaceAxis: XZ
+        - label: frame 0.10
+          min: -0.5, -0.045, 0.3375
+          max: -0.375, 0.045, 0.825
+          color: '#FFFFFF'
+          surface: CMU3DStructuralSkin8c84df02cab12946bb7c
+          surfaceAxis: XZ
+        - label: frame 5.22
+          min: -0.34375, -0.045, 0.3375
+          max: 0, 0.045, 0.375
+          color: '#FFFFFF'
+          surface: CMU3DStructuralSkinfe37d7128ff5a5e7f710
+          surfaceAxis: XZ
+        - label: frame 17.22
+          min: 0.03125, -0.045, 0.3375
+          max: 0.5, 0.045, 0.375
+          color: '#FFFFFF'
+          surface: CMU3DStructuralSkinef51c9a15b8d2d395b2a
+          surfaceAxis: XZ
+        - label: frame 0.23
+          min: -0.5, -0.045, 0.3
+          max: -0.03125, 0.045, 0.3375
+          color: '#FFFFFF'
+          surface: CMU3DStructuralSkin510b8c4db014b181027b
+          surfaceAxis: XZ
+        - label: frame 18.23
+          min: 0.0625, -0.045, 0.3
+          max: 0.5, 0.045, 0.3375
+          color: '#FFFFFF'
+          surface: CMU3DStructuralSkin19dcafe198009fe6bcdf
+          surfaceAxis: XZ
+        - label: frame 0.24
+          min: -0.5, -0.045, 0.2625
+          max: -0.0625, 0.045, 0.3
+          color: '#FFFFFF'
+          surface: CMU3DStructuralSkinfaa3129289c8cd373391
+          surfaceAxis: XZ
+        - label: frame 19.24
+          min: 0.09375, -0.045, 0.2625
+          max: 0.5, 0.045, 0.3
+          color: '#FFFFFF'
+          surface: CMU3DStructuralSkine4233fb159866463c7e9
+          surfaceAxis: XZ
+        - label: frame 0.25
+          min: -0.5, -0.045, 0.225
+          max: -0.09375, 0.045, 0.2625
+          color: '#FFFFFF'
+          surface: CMU3DStructuralSkinc84f357ed64f0c5f7b80
+          surfaceAxis: XZ
+        - label: frame 20.25
+          min: 0.125, -0.045, 0.225
+          max: 0.5, 0.045, 0.2625
+          color: '#FFFFFF'
+          surface: CMU3DStructuralSkinf7b3442a4c1d5d9d4833
+          surfaceAxis: XZ
+        - label: frame 0.26
+          min: -0.5, -0.045, 0.1875
+          max: -0.125, 0.045, 0.225
+          color: '#FFFFFF'
+          surface: CMU3DStructuralSkin56d936aab5865f56059a
+          surfaceAxis: XZ
+        - label: frame 21.26
+          min: 0.15625, -0.045, 0.1875
+          max: 0.5, 0.045, 0.225
+          color: '#FFFFFF'
+          surface: CMU3DStructuralSkin0e7259d9f58c43ba5c18
+          surfaceAxis: XZ
+        - label: frame 0.27
+          min: -0.5, -0.045, 0.15
+          max: -0.15625, 0.045, 0.1875
+          color: '#FFFFFF'
+          surface: CMU3DStructuralSkin97b53c30e60218e78e3a
+          surfaceAxis: XZ
+        - label: frame 22.27
+          min: 0.1875, -0.045, 0.15
+          max: 0.5, 0.045, 0.1875
+          color: '#FFFFFF'
+          surface: CMU3DStructuralSkin48bd7d1390a5e615ec58
+          surfaceAxis: XZ
+        - label: frame 0.28
+          min: -0.5, -0.045, 0
+          max: 0.5, 0.045, 0.15
+          color: '#FFFFFF'
+          surface: CMU3DStructuralSkinf0cb425fe11b8a05e00d
+          surfaceAxis: XZ
+      delays:
+      - 1
+- type: cmu3DModel
+  id: CMU3DFieldWoodenSupportWall
+  label: WoodenSupportWall
+  status: draft
+  sourcePrototypes:
+  - WoodenSupportWall
+  referencePrototype: WoodenSupportWall
+  referenceRsi: Objects/Decoration/mines.rsi
+  referenceState: support_wall
+  parts:
+  - label: frame 1.0
+    min: -0.46875, -0.045, 2.25
+    max: -0.28125, 0.045, 2.4
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinefd9186756c503072a30
+    surfaceAxis: XZ
+  - label: frame 25.0
+    min: 0.28125, -0.045, 2.25
+    max: 0.46875, 0.045, 2.4
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinefd9186756c503072a30
+    surfaceAxis: XZ
+  - label: frame 1.2
+    min: -0.46875, -0.045, 1.875
+    max: 0.46875, 0.045, 2.25
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinec700d309ead3dfa3ae5
+    surfaceAxis: XZ
+  - label: frame 1.7
+    min: -0.46875, -0.045, 1.8
+    max: -0.28125, 0.045, 1.875
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin9e3720665692035cfc2a
+    surfaceAxis: XZ
+  - label: frame 25.7
+    min: 0.28125, -0.045, 1.8
+    max: 0.46875, 0.045, 1.875
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin9e3720665692035cfc2a
+    surfaceAxis: XZ
+  - label: frame 1.8
+    min: -0.46875, -0.045, 1.425
+    max: 0.46875, 0.045, 1.8
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkindd3798dbabbe51141ac7
+    surfaceAxis: XZ
+  - label: frame 1.13
+    min: -0.46875, -0.045, 1.35
+    max: -0.28125, 0.045, 1.425
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin9e3720665692035cfc2a
+    surfaceAxis: XZ
+  - label: frame 25.13
+    min: 0.28125, -0.045, 1.35
+    max: 0.46875, 0.045, 1.425
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin9e3720665692035cfc2a
+    surfaceAxis: XZ
+  - label: frame 1.14
+    min: -0.46875, -0.045, 0.975
+    max: 0.46875, 0.045, 1.35
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin4961799eecb5124cb7ac
+    surfaceAxis: XZ
+  - label: frame 1.19
+    min: -0.46875, -0.045, 0.9
+    max: -0.28125, 0.045, 0.975
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin763e1d2b0cd8d50c5d6b
+    surfaceAxis: XZ
+  - label: frame 25.19
+    min: 0.28125, -0.045, 0.9
+    max: 0.46875, 0.045, 0.975
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin6d66f48623377c2f1560
+    surfaceAxis: XZ
+  - label: frame 1.20
+    min: -0.46875, -0.045, 0.525
+    max: 0.46875, 0.045, 0.9
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin3f67a4fc6f818d4d0219
+    surfaceAxis: XZ
+  - label: frame 1.25
+    min: -0.46875, -0.045, 0.45
+    max: -0.28125, 0.045, 0.525
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin745ac81eb91402d6d803
+    surfaceAxis: XZ
+  - label: frame 25.25
+    min: 0.28125, -0.045, 0.45
+    max: 0.46875, 0.045, 0.525
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin745ac81eb91402d6d803
+    surfaceAxis: XZ
+  - label: frame 1.26
+    min: -0.46875, -0.045, 0.075
+    max: 0.46875, 0.045, 0.45
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinf2f368f33052f5e09029
+    surfaceAxis: XZ
+  - label: frame 1.31
+    min: -0.46875, -0.045, 0
+    max: -0.28125, 0.045, 0.075
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin96c045608c3ff9455fd8
+    surfaceAxis: XZ
+  - label: frame 25.31
+    min: 0.28125, -0.045, 0
+    max: 0.46875, 0.045, 0.075
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin96c045608c3ff9455fd8
+    surfaceAxis: XZ
+  useEntityRotation: false
+  description: Original source panels preserve the painted openings. Unseen framing and depth are inferred.
+- type: cmu3DModel
+  id: CMU3DFieldWoodenSupportWallBroken
+  label: WoodenSupportWallBroken
+  status: draft
+  sourcePrototypes:
+  - WoodenSupportWallBroken
+  referencePrototype: WoodenSupportWallBroken
+  referenceRsi: Objects/Decoration/mines.rsi
+  referenceState: support_wall_broken
+  parts:
+  - label: frame 5.0
+    min: -0.34375, -0.045, 2.325
+    max: -0.15625, 0.045, 2.4
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinffd169485dd459cf4269
+    surfaceAxis: XZ
+  - label: frame 4.1
+    min: -0.375, -0.045, 2.25
+    max: -0.15625, 0.045, 2.325
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin5a362d35f097fed692f4
+    surfaceAxis: XZ
+  - label: frame 25.0
+    min: 0.28125, -0.045, 2.25
+    max: 0.46875, 0.045, 2.4
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinefd9186756c503072a30
+    surfaceAxis: XZ
+  - label: frame 22.2
+    min: 0.1875, -0.045, 2.175
+    max: 0.46875, 0.045, 2.25
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinc34be11e4052d9e4c68e
+    surfaceAxis: XZ
+  - label: frame 4.2
+    min: -0.375, -0.045, 2.1
+    max: -0.125, 0.045, 2.25
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinfe21acb01a85cfa9dc71
+    surfaceAxis: XZ
+  - label: frame 19.3
+    min: 0.09375, -0.045, 2.1
+    max: 0.46875, 0.045, 2.175
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin3dfec6845f583ad00476
+    surfaceAxis: XZ
+  - label: frame 4.4
+    min: -0.375, -0.045, 2.025
+    max: -0.09375, 0.045, 2.1
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkineddb1cd4159f464000cf
+    surfaceAxis: XZ
+  - label: frame 16.4
+    min: 0, -0.045, 2.025
+    max: 0.46875, 0.045, 2.1
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinbb2e60e408e7a5046a45
+    surfaceAxis: XZ
+  - label: frame 4.5
+    min: -0.375, -0.045, 1.875
+    max: 0.46875, 0.045, 2.025
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin74c1fa0f87fdc62db290
+    surfaceAxis: XZ
+  - label: frame 4.7
+    min: -0.375, -0.045, 1.8
+    max: 0.15625, 0.045, 1.875
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin04c90dc7af358e80a716
+    surfaceAxis: XZ
+  - label: frame 25.7
+    min: 0.28125, -0.045, 1.8
+    max: 0.46875, 0.045, 1.875
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin9e3720665692035cfc2a
+    surfaceAxis: XZ
+  - label: frame 4.8
+    min: -0.375, -0.045, 1.725
+    max: 0.03125, 0.045, 1.8
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinb15df53f20428228db7b
+    surfaceAxis: XZ
+  - label: frame 23.8
+    min: 0.21875, -0.045, 1.725
+    max: 0.46875, 0.045, 1.8
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin0f2ff0d1c530fe826ae6
+    surfaceAxis: XZ
+  - label: frame 20.9
+    min: 0.125, -0.045, 1.65
+    max: 0.46875, 0.045, 1.725
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin429a49de3c9232f3c246
+    surfaceAxis: XZ
+  - label: frame 17.10
+    min: 0.03125, -0.045, 1.575
+    max: 0.46875, 0.045, 1.65
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkineca2a246904e761eed93
+    surfaceAxis: XZ
+  - label: frame 3.9
+    min: -0.40625, -0.045, 1.5
+    max: -0.0625, 0.045, 1.725
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkind2581f0f4f2275269ee6
+    surfaceAxis: XZ
+  - label: frame 19.11
+    min: 0.09375, -0.045, 1.425
+    max: 0.46875, 0.045, 1.575
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin3ecb9961704de51ec362
+    surfaceAxis: XZ
+  - label: frame 25.13
+    min: 0.28125, -0.045, 1.35
+    max: 0.46875, 0.045, 1.425
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin9e3720665692035cfc2a
+    surfaceAxis: XZ
+  - label: frame 3.12
+    min: -0.40625, -0.045, 1.275
+    max: -0.09375, 0.045, 1.5
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin400c0fe40b74e19cec4a
+    surfaceAxis: XZ
+  - label: frame 15.14
+    min: -0.03125, -0.045, 1.275
+    max: 0.46875, 0.045, 1.35
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinc6ac2af84a6ad0a0f5c9
+    surfaceAxis: XZ
+  - label: frame 3.15
+    min: -0.40625, -0.045, 1.2
+    max: -0.125, 0.045, 1.275
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinc3d9da592f66d588e049
+    surfaceAxis: XZ
+  - label: frame 16.15
+    min: 0, -0.045, 1.125
+    max: 0.46875, 0.045, 1.275
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin49267a5a091ababb9030
+    surfaceAxis: XZ
+  - label: frame 2.16
+    min: -0.4375, -0.045, 1.05
+    max: -0.09375, 0.045, 1.2
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin9af21111b532d946b003
+    surfaceAxis: XZ
+  - label: frame 18.17
+    min: 0.0625, -0.045, 0.975
+    max: 0.46875, 0.045, 1.125
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinf51750cbc28158934c31
+    surfaceAxis: XZ
+  - label: frame 2.18
+    min: -0.4375, -0.045, 0.9
+    max: -0.125, 0.045, 1.05
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin50f681429ba18e24b31d
+    surfaceAxis: XZ
+  - label: frame 25.19
+    min: 0.28125, -0.045, 0.9
+    max: 0.46875, 0.045, 0.975
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin6d66f48623377c2f1560
+    surfaceAxis: XZ
+  - label: frame 2.20
+    min: -0.4375, -0.045, 0.825
+    max: -0.21875, 0.045, 0.9
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinf244dd75410f7966fb26
+    surfaceAxis: XZ
+  - label: frame 18.20
+    min: 0.0625, -0.045, 0.825
+    max: 0.46875, 0.045, 0.9
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin4da044cd58549f2147e4
+    surfaceAxis: XZ
+  - label: frame 1.21
+    min: -0.46875, -0.045, 0.675
+    max: -0.15625, 0.045, 0.825
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin9851a11ee0e1d6e83e84
+    surfaceAxis: XZ
+  - label: frame 16.21
+    min: 0, -0.045, 0.675
+    max: 0.46875, 0.045, 0.825
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin148ba7f44911da5b8a5c
+    surfaceAxis: XZ
+  - label: frame 1.23
+    min: -0.46875, -0.045, 0.6
+    max: -0.1875, 0.045, 0.675
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin9ee469c93baf4796ba0b
+    surfaceAxis: XZ
+  - label: frame 14.23
+    min: -0.0625, -0.045, 0.6
+    max: 0.46875, 0.045, 0.675
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkine6ab4176e3738a85ed89
+    surfaceAxis: XZ
+  - label: frame 1.24
+    min: -0.46875, -0.045, 0.525
+    max: -0.21875, 0.045, 0.6
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin667e485535b63aa58bd4
+    surfaceAxis: XZ
+  - label: frame 16.24
+    min: 0, -0.045, 0.525
+    max: 0.46875, 0.045, 0.6
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkina8ca384ef6190736dcb7
+    surfaceAxis: XZ
+  - label: frame 1.25
+    min: -0.46875, -0.045, 0.45
+    max: -0.25, 0.045, 0.525
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin7d60ef2620fc6f2335b1
+    surfaceAxis: XZ
+  - label: frame 25.25
+    min: 0.28125, -0.045, 0.45
+    max: 0.46875, 0.045, 0.525
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin745ac81eb91402d6d803
+    surfaceAxis: XZ
+  - label: frame 1.26
+    min: -0.46875, -0.045, 0.375
+    max: -0.21875, 0.045, 0.45
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin85afcb8068faed537298
+    surfaceAxis: XZ
+  - label: frame 15.26
+    min: -0.03125, -0.045, 0.375
+    max: 0.46875, 0.045, 0.45
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin6b34a20d348b9f439886
+    surfaceAxis: XZ
+  - label: frame 0.27
+    min: -0.5, -0.045, 0.3
+    max: -0.21875, 0.045, 0.375
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinee531677a6595b4bb9f1
+    surfaceAxis: XZ
+  - label: frame 12.27
+    min: -0.125, -0.045, 0.3
+    max: 0.46875, 0.045, 0.375
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkind67a4ddc42bdb94fd033
+    surfaceAxis: XZ
+  - label: frame 0.28
+    min: -0.5, -0.045, 0.225
+    max: -0.1875, 0.045, 0.3
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin728d00963c7172de7eb3
+    surfaceAxis: XZ
+  - label: frame 15.28
+    min: -0.03125, -0.045, 0.15
+    max: 0.46875, 0.045, 0.3
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinfc398215e6e0639abfbb
+    surfaceAxis: XZ
+  - label: frame 0.29
+    min: -0.5, -0.045, 0.075
+    max: -0.21875, 0.045, 0.225
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinab65a2f31d057654f50c
+    surfaceAxis: XZ
+  - label: frame 17.30
+    min: 0.03125, -0.045, 0.075
+    max: 0.46875, 0.045, 0.15
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin15fea49f6f3f819a1efa
+    surfaceAxis: XZ
+  - label: frame 1.31
+    min: -0.46875, -0.045, 0
+    max: -0.28125, 0.045, 0.075
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin60d3e65b8a31f94c6920
+    surfaceAxis: XZ
+  - label: frame 25.31
+    min: 0.28125, -0.045, 0
+    max: 0.46875, 0.045, 0.075
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin96c045608c3ff9455fd8
+    surfaceAxis: XZ
+  useEntityRotation: false
+  description: Original source panels preserve the painted openings. Unseen framing and depth are inferred.
+- type: cmu3DModel
+  id: CMU3DFieldRMCOverheadLatticeHorizontal4B
+  label: RMCOverheadLatticeHorizontal4B
+  status: draft
+  sourcePrototypes:
+  - RMCOverheadLatticeHorizontal4B
+  referencePrototype: RMCOverheadLatticeHorizontal4B
+  referenceRsi: _RMC14/Structures/overhead_lattice_hybrisa.rsi
+  referenceState: lattice4_b
+  parts:
+  - label: overhead tray 7.5
+    min: -0.28125, 0.3125, 2.82
+    max: 0.5, 0.34375, 2.94
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin5722e2263e3885d412fc
+    surfaceAxis: XY
+  - label: overhead tray 6.6
+    min: -0.3125, -0.3125, 2.82
+    max: 0.5, 0.3125, 2.94
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin07f79f8789b62b96d530
+    surfaceAxis: XY
+  - label: overhead tray 7.26
+    min: -0.28125, -0.34375, 2.82
+    max: 0.5, -0.3125, 2.94
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkina91557b0b09d12f09dc0
+    surfaceAxis: XY
+  useEntityRotation: true
+  description: Original source panels preserve the painted openings. Unseen framing and depth are inferred.
+- type: cmu3DModel
+  id: CMU3DFieldRMCOverheadLatticeHorizontal5B
+  label: RMCOverheadLatticeHorizontal5B
+  status: draft
+  sourcePrototypes:
+  - RMCOverheadLatticeHorizontal5B
+  referencePrototype: RMCOverheadLatticeHorizontal5B
+  referenceRsi: _RMC14/Structures/overhead_lattice_hybrisa.rsi
+  referenceState: lattice5_b
+  parts:
+  - label: overhead tray 0.5
+    min: -0.5, 0.3125, 2.82
+    max: 0.28125, 0.34375, 2.94
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin5722e2263e3885d412fc
+    surfaceAxis: XY
+  - label: overhead tray 0.6
+    min: -0.5, -0.3125, 2.82
+    max: 0.3125, 0.3125, 2.94
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinccc675ad739b5afe295a
+    surfaceAxis: XY
+  - label: overhead tray 0.26
+    min: -0.5, -0.34375, 2.82
+    max: 0.28125, -0.3125, 2.94
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinf3f09c9dc1510b7ff938
+    surfaceAxis: XY
+  useEntityRotation: true
+  description: Original source panels preserve the painted openings. Unseen framing and depth are inferred.
+- type: cmu3DModel
+  id: CMU3DFieldRMCOverheadLatticeHorizontal6B
+  label: RMCOverheadLatticeHorizontal6B
+  status: draft
+  sourcePrototypes:
+  - RMCOverheadLatticeHorizontal6B
+  referencePrototype: RMCOverheadLatticeHorizontal6B
+  referenceRsi: _RMC14/Structures/overhead_lattice_hybrisa.rsi
+  referenceState: lattice6_b
+  parts:
+  - label: overhead tray 0.5
+    min: -0.5, -0.34375, 2.82
+    max: 0.5, 0.34375, 2.94
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkine7f2bd6fc09c15531d74
+    surfaceAxis: XY
+  useEntityRotation: true
+  description: Original source panels preserve the painted openings. Unseen framing and depth are inferred.
+- type: cmu3DModel
+  id: CMU3DFieldRMCOverheadLatticeVertical1D
+  label: RMCOverheadLatticeVertical1D
+  status: draft
+  sourcePrototypes:
+  - RMCOverheadLatticeVertical1D
+  referencePrototype: RMCOverheadLatticeVertical1D
+  referenceRsi: _RMC14/Structures/overhead_lattice_hybrisa.rsi
+  referenceState: lattice1_d
+  parts:
+  - label: overhead tray 6.0
+    min: -0.3125, -0.34375, 2.82
+    max: 0.3125, 0.5, 2.94
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkinceb7ab28ee867c6f6c19
+    surfaceAxis: XY
+  - label: overhead tray 7.27
+    min: -0.28125, -0.375, 2.82
+    max: 0.28125, -0.34375, 2.94
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin8a4532b8c0a6a8212b7d
+    surfaceAxis: XY
+  useEntityRotation: true
+  description: Original source panels preserve the painted openings. Unseen framing and depth are inferred.
+- type: cmu3DModel
+  id: CMU3DFieldRMCOverheadLatticeVertical2D
+  label: RMCOverheadLatticeVertical2D
+  status: draft
+  sourcePrototypes:
+  - RMCOverheadLatticeVertical2D
+  referencePrototype: RMCOverheadLatticeVertical2D
+  referenceRsi: _RMC14/Structures/overhead_lattice_hybrisa.rsi
+  referenceState: lattice2_d
+  parts:
+  - label: overhead tray 7.6
+    min: -0.28125, 0.28125, 2.82
+    max: 0.28125, 0.3125, 2.94
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin2de960340ce2b680c9fb
+    surfaceAxis: XY
+  - label: overhead tray 6.7
+    min: -0.3125, -0.5, 2.82
+    max: 0.3125, 0.28125, 2.94
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkin42c0ef5dac9b010655a7
+    surfaceAxis: XY
+  useEntityRotation: true
+  description: Original source panels preserve the painted openings. Unseen framing and depth are inferred.
+- type: cmu3DModel
+  id: CMU3DFieldRMCOverheadLatticeVertical3D
+  label: RMCOverheadLatticeVertical3D
+  status: draft
+  sourcePrototypes:
+  - RMCOverheadLatticeVertical3D
+  referencePrototype: RMCOverheadLatticeVertical3D
+  referenceRsi: _RMC14/Structures/overhead_lattice_hybrisa.rsi
+  referenceState: lattice3_d
+  parts:
+  - label: overhead tray 6.0
+    min: -0.3125, -0.5, 2.82
+    max: 0.3125, 0.5, 2.94
+    color: '#FFFFFF'
+    surface: CMU3DStructuralSkind867b30bda4420cd9465
+    surfaceAxis: XY
+  useEntityRotation: true
+  description: Original source panels preserve the painted openings. Unseen framing and depth are inferred.
+- type: cmu3DSurface
+  id: CMU3DStructuralSkinb269db19bd4876e2bc41
+  atlasIndex: 14088
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkinb269db19bd4876e2bc41.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkinc15715fb5c332f88d50d
+  atlasIndex: 14089
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkinc15715fb5c332f88d50d.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkinfd82767df886fc0a2f51
+  atlasIndex: 14090
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkinfd82767df886fc0a2f51.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin0803bc8ecdb25445e992
+  atlasIndex: 14091
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin0803bc8ecdb25445e992.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin12a27d8faf11a9a0a58f
+  atlasIndex: 14092
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin12a27d8faf11a9a0a58f.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkind54de93cce6416f61f55
+  atlasIndex: 14093
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkind54de93cce6416f61f55.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin139118217cd8aa1ef283
+  atlasIndex: 14094
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin139118217cd8aa1ef283.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin3f5a2d5946c916d3480e
+  atlasIndex: 14095
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin3f5a2d5946c916d3480e.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkincd1df054875fac36e821
+  atlasIndex: 14096
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkincd1df054875fac36e821.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin989dc1205109043c1225
+  atlasIndex: 14097
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin989dc1205109043c1225.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin029b4e2673a0aa98f948
+  atlasIndex: 14098
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin029b4e2673a0aa98f948.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkindaf30de205c3d13dab72
+  atlasIndex: 14099
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkindaf30de205c3d13dab72.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin8b5b08160c5bf366cb9c
+  atlasIndex: 14100
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin8b5b08160c5bf366cb9c.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin523413323af4f567ac39
+  atlasIndex: 14101
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin523413323af4f567ac39.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin157fc4b56d0f1556c366
+  atlasIndex: 14102
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin157fc4b56d0f1556c366.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkina7212274c1e57c4a875d
+  atlasIndex: 14103
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkina7212274c1e57c4a875d.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkinf3442447afe6e9fb9c8e
+  atlasIndex: 14104
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkinf3442447afe6e9fb9c8e.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkinff1a6f46573f54eb7c08
+  atlasIndex: 14105
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkinff1a6f46573f54eb7c08.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin31b53733448198081d0b
+  atlasIndex: 14106
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin31b53733448198081d0b.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin1f11da76cb82a545add1
+  atlasIndex: 14107
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin1f11da76cb82a545add1.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin9f7f03de862dda0b4342
+  atlasIndex: 14108
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin9f7f03de862dda0b4342.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin1cff6e757891fdfb07a1
+  atlasIndex: 14109
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin1cff6e757891fdfb07a1.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkind5e6cbe13b7d9b943a07
+  atlasIndex: 14110
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkind5e6cbe13b7d9b943a07.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkind7641f5a98790c20746c
+  atlasIndex: 14111
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkind7641f5a98790c20746c.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin54a86ae18b04f0af3046
+  atlasIndex: 14112
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin54a86ae18b04f0af3046.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkined3a44a8bf607d057920
+  atlasIndex: 14113
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkined3a44a8bf607d057920.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin0158aa0c71ffc6c3a24a
+  atlasIndex: 14114
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin0158aa0c71ffc6c3a24a.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkinb4dbfe513090634bfd45
+  atlasIndex: 14115
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkinb4dbfe513090634bfd45.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkinbe1b42255f4e1a996dd6
+  atlasIndex: 14116
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkinbe1b42255f4e1a996dd6.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin993f317d844d77ea2da5
+  atlasIndex: 14117
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin993f317d844d77ea2da5.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkinb1fb2165d51a07f0c4cc
+  atlasIndex: 14118
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkinb1fb2165d51a07f0c4cc.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin765d3a5fa5a19df44068
+  atlasIndex: 14119
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin765d3a5fa5a19df44068.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkinefd7fa4a62b014a74f24
+  atlasIndex: 14120
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkinefd7fa4a62b014a74f24.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin391acff1a09982684de7
+  atlasIndex: 14121
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin391acff1a09982684de7.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin58257b28730bed43cdbe
+  atlasIndex: 14122
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin58257b28730bed43cdbe.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin49a182ec64d08dfc88eb
+  atlasIndex: 14123
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin49a182ec64d08dfc88eb.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin874edc29047a31545bae
+  atlasIndex: 14124
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin874edc29047a31545bae.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkinfa8bc1c98e9a8503f9ca
+  atlasIndex: 14125
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkinfa8bc1c98e9a8503f9ca.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin85a20a3b000d85c6f7a4
+  atlasIndex: 14126
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin85a20a3b000d85c6f7a4.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin8e0b3660eb084e5301a4
+  atlasIndex: 14127
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin8e0b3660eb084e5301a4.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin28028d0b80fd3da2167f
+  atlasIndex: 14128
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin28028d0b80fd3da2167f.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkinf0061f71d96ef0301849
+  atlasIndex: 14129
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkinf0061f71d96ef0301849.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin2c0b368bed815d620ab0
+  atlasIndex: 14130
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin2c0b368bed815d620ab0.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin0154452c3f4ed3fbe0fa
+  atlasIndex: 14131
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin0154452c3f4ed3fbe0fa.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin3dfb09952dee644d81d4
+  atlasIndex: 14132
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin3dfb09952dee644d81d4.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkinde1d096cc9df5ec85a50
+  atlasIndex: 14133
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkinde1d096cc9df5ec85a50.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin00e461e59cb2644fba24
+  atlasIndex: 14134
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin00e461e59cb2644fba24.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkinab291450023f3adeb787
+  atlasIndex: 14343
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkinab291450023f3adeb787.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin099a398196a10a4cdc70
+  atlasIndex: 14344
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin099a398196a10a4cdc70.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin8fa3d170ff68415e61bc
+  atlasIndex: 14345
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin8fa3d170ff68415e61bc.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkinf02f8d7f60b8cca7166b
+  atlasIndex: 14346
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkinf02f8d7f60b8cca7166b.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkine117208262a6a129dc17
+  atlasIndex: 14347
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkine117208262a6a129dc17.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkinc36d130f5ee10889acbc
+  atlasIndex: 14348
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkinc36d130f5ee10889acbc.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkindfc803b720c28496ef12
+  atlasIndex: 14349
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkindfc803b720c28496ef12.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkinf03a3d928ce9bbd29a27
+  atlasIndex: 14350
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkinf03a3d928ce9bbd29a27.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin3403f2e338a8e93962eb
+  atlasIndex: 14351
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin3403f2e338a8e93962eb.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkinf1e8385f70448928576b
+  atlasIndex: 14352
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkinf1e8385f70448928576b.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin9dad983fa49a1869eb8f
+  atlasIndex: 14353
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin9dad983fa49a1869eb8f.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin8ebdee584442387de44a
+  atlasIndex: 14354
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin8ebdee584442387de44a.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin80284a1bbcfb75566c17
+  atlasIndex: 14355
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin80284a1bbcfb75566c17.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkinc6c91f2e3c754fa25709
+  atlasIndex: 14356
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkinc6c91f2e3c754fa25709.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin1a605d75d94624bdf86e
+  atlasIndex: 14357
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin1a605d75d94624bdf86e.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin7a330377575aa26a0f26
+  atlasIndex: 14358
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin7a330377575aa26a0f26.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin6cdfe52c8638dbac2e28
+  atlasIndex: 14359
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin6cdfe52c8638dbac2e28.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin59e2ab613fba98851fd6
+  atlasIndex: 14360
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin59e2ab613fba98851fd6.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkinb83f2dc6becc659dd405
+  atlasIndex: 14361
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkinb83f2dc6becc659dd405.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkinb191ace985f76ef4ec82
+  atlasIndex: 14362
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkinb191ace985f76ef4ec82.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkincfbb6149a06cfea8396d
+  atlasIndex: 14363
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkincfbb6149a06cfea8396d.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin380752c5cca6fcb4f272
+  atlasIndex: 14364
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin380752c5cca6fcb4f272.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkinf72269a8ddd0cf72e16e
+  atlasIndex: 14365
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkinf72269a8ddd0cf72e16e.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin2def140d077be194c425
+  atlasIndex: 14366
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin2def140d077be194c425.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkinf97dcc0e652a93f40a3d
+  atlasIndex: 14367
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkinf97dcc0e652a93f40a3d.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin44cf9e64377736f6b6ee
+  atlasIndex: 14368
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin44cf9e64377736f6b6ee.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin91b5553051c7c8537880
+  atlasIndex: 14369
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin91b5553051c7c8537880.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkinc4b625c0e2a47f3c10f5
+  atlasIndex: 14370
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkinc4b625c0e2a47f3c10f5.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkina1dfdd5c59cda2a89f22
+  atlasIndex: 14371
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkina1dfdd5c59cda2a89f22.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin7050d69932a4033b1bc1
+  atlasIndex: 14372
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin7050d69932a4033b1bc1.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkina8d9eef3e7fd77b14f08
+  atlasIndex: 14373
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkina8d9eef3e7fd77b14f08.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin732b19496d25fcba01c4
+  atlasIndex: 14374
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin732b19496d25fcba01c4.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin5ffde123c82cb20244c3
+  atlasIndex: 14375
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin5ffde123c82cb20244c3.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkind9c05f6b8f73ffcd74cd
+  atlasIndex: 14376
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkind9c05f6b8f73ffcd74cd.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin88bc938c5083cf4c2bd8
+  atlasIndex: 14377
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin88bc938c5083cf4c2bd8.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin37aa95d8e6e613c0e732
+  atlasIndex: 14378
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin37aa95d8e6e613c0e732.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkinc7208cdee95290a2ef1e
+  atlasIndex: 14379
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkinc7208cdee95290a2ef1e.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkinc7646ab583889de0d46c
+  atlasIndex: 14380
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkinc7646ab583889de0d46c.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin8ef74352ddcc61e86f31
+  atlasIndex: 14381
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin8ef74352ddcc61e86f31.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkincfbd10d4c71ecf2c5c73
+  atlasIndex: 14382
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkincfbd10d4c71ecf2c5c73.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkindee6947f505ae04caf08
+  atlasIndex: 14383
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkindee6947f505ae04caf08.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin3d7b461e52bcf88e872b
+  atlasIndex: 14384
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin3d7b461e52bcf88e872b.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkinec2299cc513c0481f4ef
+  atlasIndex: 14385
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkinec2299cc513c0481f4ef.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin42412cce28e2e45a59a5
+  atlasIndex: 14386
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin42412cce28e2e45a59a5.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin356d08e9bcef4cf9f5f9
+  atlasIndex: 14387
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin356d08e9bcef4cf9f5f9.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkinc8caa6758a0a5be22406
+  atlasIndex: 14388
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkinc8caa6758a0a5be22406.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin6efcb8965df82e38f238
+  atlasIndex: 14389
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin6efcb8965df82e38f238.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin7e992fb735ac7f04cc60
+  atlasIndex: 14390
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin7e992fb735ac7f04cc60.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin25093537cceab8991cf9
+  atlasIndex: 14391
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin25093537cceab8991cf9.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin0df360a5d7a5c8428b4f
+  atlasIndex: 14392
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin0df360a5d7a5c8428b4f.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkinaaf6428b5fa6a5faef1c
+  atlasIndex: 14393
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkinaaf6428b5fa6a5faef1c.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkindcb5ba3517fe36bd06c8
+  atlasIndex: 14394
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkindcb5ba3517fe36bd06c8.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin24f4070f08816bf94a4a
+  atlasIndex: 14395
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin24f4070f08816bf94a4a.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin02dd21147329778b0eef
+  atlasIndex: 14135
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin02dd21147329778b0eef.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkindb03b363497388587c08
+  atlasIndex: 14136
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkindb03b363497388587c08.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin50445e8f4ae91287afe7
+  atlasIndex: 14137
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin50445e8f4ae91287afe7.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin48fb25af88f2cfe41bf3
+  atlasIndex: 14138
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin48fb25af88f2cfe41bf3.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin86a4212de2e6749af020
+  atlasIndex: 14139
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin86a4212de2e6749af020.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin4e04f4d9d753e3db98d9
+  atlasIndex: 14140
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin4e04f4d9d753e3db98d9.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin53f1fd2383fdacb17b7f
+  atlasIndex: 14141
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin53f1fd2383fdacb17b7f.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin2c7bee8ef2036e9e61c0
+  atlasIndex: 14142
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin2c7bee8ef2036e9e61c0.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkinb6c5da802ab328599d0a
+  atlasIndex: 14143
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkinb6c5da802ab328599d0a.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin3ad86baf2f4db30f874d
+  atlasIndex: 14144
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin3ad86baf2f4db30f874d.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin4b5e7192dfaaff63b603
+  atlasIndex: 14145
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin4b5e7192dfaaff63b603.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin4db56fe8be67f10f5b3b
+  atlasIndex: 14146
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin4db56fe8be67f10f5b3b.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin9401dbf2847997384a05
+  atlasIndex: 14147
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin9401dbf2847997384a05.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin02769ff91261894a2a01
+  atlasIndex: 14148
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin02769ff91261894a2a01.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkinf9f7648f6f78b1c83cf3
+  atlasIndex: 14149
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkinf9f7648f6f78b1c83cf3.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin381bcc2302c92d9c17d1
+  atlasIndex: 14150
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin381bcc2302c92d9c17d1.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin418e9f5cafb764431bd0
+  atlasIndex: 14151
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin418e9f5cafb764431bd0.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin06e8e82c83dab4856dc2
+  atlasIndex: 14152
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin06e8e82c83dab4856dc2.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkind3cf6a411c6b8d8f4085
+  atlasIndex: 14153
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkind3cf6a411c6b8d8f4085.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin8ca6dd2a15cfdd790ba2
+  atlasIndex: 14154
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin8ca6dd2a15cfdd790ba2.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkinf00d48adba8929bbf6bf
+  atlasIndex: 14155
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkinf00d48adba8929bbf6bf.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin0b38a8e2f2432578bf67
+  atlasIndex: 14156
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin0b38a8e2f2432578bf67.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin9de0803907503916f686
+  atlasIndex: 14157
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin9de0803907503916f686.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkindb61daa1da8c83cca6e9
+  atlasIndex: 14746
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkindb61daa1da8c83cca6e9.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkinb0a998983b36117f08a8
+  atlasIndex: 14747
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkinb0a998983b36117f08a8.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin09630acd710333964174
+  atlasIndex: 14748
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin09630acd710333964174.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkind32f3e09710abcd1d2c7
+  atlasIndex: 14749
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkind32f3e09710abcd1d2c7.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkinfb734e3c8cbee59578db
+  atlasIndex: 14750
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkinfb734e3c8cbee59578db.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkinde514f15aa5e182c74b2
+  atlasIndex: 14751
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkinde514f15aa5e182c74b2.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkinf25da22c01043a222ede
+  atlasIndex: 14752
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkinf25da22c01043a222ede.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin11307f01d14f709538a6
+  atlasIndex: 14753
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin11307f01d14f709538a6.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin1d25f57f67930680c02d
+  atlasIndex: 14754
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin1d25f57f67930680c02d.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkina7e153aa18b920d647bd
+  atlasIndex: 14755
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkina7e153aa18b920d647bd.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin19d955c82cd05795668b
+  atlasIndex: 14756
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin19d955c82cd05795668b.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin6ae09005c085e8df5006
+  atlasIndex: 14757
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin6ae09005c085e8df5006.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin7663a13809e36d7c185b
+  atlasIndex: 14758
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin7663a13809e36d7c185b.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin48573ffbb904cba52ca6
+  atlasIndex: 14759
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin48573ffbb904cba52ca6.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkind442302279cf1e44d840
+  atlasIndex: 14760
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkind442302279cf1e44d840.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin4bd3098c0d7da1139003
+  atlasIndex: 14761
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin4bd3098c0d7da1139003.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin72ca236cce8615344df5
+  atlasIndex: 14762
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin72ca236cce8615344df5.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin2a8eb71be00c24702cfe
+  atlasIndex: 14763
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin2a8eb71be00c24702cfe.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkinc7474dbc697ea8efa3cd
+  atlasIndex: 14764
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkinc7474dbc697ea8efa3cd.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkinb289e37d5210b83ff66f
+  atlasIndex: 14765
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkinb289e37d5210b83ff66f.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkinaf2c92479e33997d2681
+  atlasIndex: 14766
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkinaf2c92479e33997d2681.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin71585bac9ce31db6232c
+  atlasIndex: 14767
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin71585bac9ce31db6232c.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkine5907ae958262a9547e4
+  atlasIndex: 14768
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkine5907ae958262a9547e4.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin8998589100462d633105
+  atlasIndex: 14769
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin8998589100462d633105.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin5991c23398342016d120
+  atlasIndex: 14770
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin5991c23398342016d120.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkinccb9f67f8590aff74bfd
+  atlasIndex: 14771
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkinccb9f67f8590aff74bfd.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin84bc59b40da567fe0d33
+  atlasIndex: 14772
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin84bc59b40da567fe0d33.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin8c84df02cab12946bb7c
+  atlasIndex: 14773
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin8c84df02cab12946bb7c.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkinfe37d7128ff5a5e7f710
+  atlasIndex: 14774
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkinfe37d7128ff5a5e7f710.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkinef51c9a15b8d2d395b2a
+  atlasIndex: 14775
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkinef51c9a15b8d2d395b2a.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin510b8c4db014b181027b
+  atlasIndex: 14776
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin510b8c4db014b181027b.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin19dcafe198009fe6bcdf
+  atlasIndex: 14777
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin19dcafe198009fe6bcdf.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkinfaa3129289c8cd373391
+  atlasIndex: 14778
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkinfaa3129289c8cd373391.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkine4233fb159866463c7e9
+  atlasIndex: 14779
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkine4233fb159866463c7e9.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkinc84f357ed64f0c5f7b80
+  atlasIndex: 14780
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkinc84f357ed64f0c5f7b80.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkinf7b3442a4c1d5d9d4833
+  atlasIndex: 14781
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkinf7b3442a4c1d5d9d4833.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin56d936aab5865f56059a
+  atlasIndex: 14782
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin56d936aab5865f56059a.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin0e7259d9f58c43ba5c18
+  atlasIndex: 14783
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin0e7259d9f58c43ba5c18.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin97b53c30e60218e78e3a
+  atlasIndex: 14784
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin97b53c30e60218e78e3a.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin48bd7d1390a5e615ec58
+  atlasIndex: 14785
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin48bd7d1390a5e615ec58.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkinf0cb425fe11b8a05e00d
+  atlasIndex: 14786
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkinf0cb425fe11b8a05e00d.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkinefd9186756c503072a30
+  atlasIndex: 14787
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkinefd9186756c503072a30.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkinec700d309ead3dfa3ae5
+  atlasIndex: 14788
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkinec700d309ead3dfa3ae5.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin9e3720665692035cfc2a
+  atlasIndex: 14789
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin9e3720665692035cfc2a.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkindd3798dbabbe51141ac7
+  atlasIndex: 14790
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkindd3798dbabbe51141ac7.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin4961799eecb5124cb7ac
+  atlasIndex: 14791
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin4961799eecb5124cb7ac.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin763e1d2b0cd8d50c5d6b
+  atlasIndex: 14792
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin763e1d2b0cd8d50c5d6b.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin6d66f48623377c2f1560
+  atlasIndex: 14793
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin6d66f48623377c2f1560.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin3f67a4fc6f818d4d0219
+  atlasIndex: 14794
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin3f67a4fc6f818d4d0219.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin745ac81eb91402d6d803
+  atlasIndex: 14795
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin745ac81eb91402d6d803.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkinf2f368f33052f5e09029
+  atlasIndex: 14796
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkinf2f368f33052f5e09029.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin96c045608c3ff9455fd8
+  atlasIndex: 14797
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin96c045608c3ff9455fd8.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkinffd169485dd459cf4269
+  atlasIndex: 14798
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkinffd169485dd459cf4269.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin5a362d35f097fed692f4
+  atlasIndex: 14799
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin5a362d35f097fed692f4.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkinc34be11e4052d9e4c68e
+  atlasIndex: 14800
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkinc34be11e4052d9e4c68e.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkinfe21acb01a85cfa9dc71
+  atlasIndex: 14801
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkinfe21acb01a85cfa9dc71.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin3dfec6845f583ad00476
+  atlasIndex: 14802
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin3dfec6845f583ad00476.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkineddb1cd4159f464000cf
+  atlasIndex: 14803
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkineddb1cd4159f464000cf.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkinbb2e60e408e7a5046a45
+  atlasIndex: 14804
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkinbb2e60e408e7a5046a45.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin74c1fa0f87fdc62db290
+  atlasIndex: 14805
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin74c1fa0f87fdc62db290.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin04c90dc7af358e80a716
+  atlasIndex: 14806
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin04c90dc7af358e80a716.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkinb15df53f20428228db7b
+  atlasIndex: 14807
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkinb15df53f20428228db7b.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin0f2ff0d1c530fe826ae6
+  atlasIndex: 14808
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin0f2ff0d1c530fe826ae6.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin429a49de3c9232f3c246
+  atlasIndex: 14809
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin429a49de3c9232f3c246.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkineca2a246904e761eed93
+  atlasIndex: 14810
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkineca2a246904e761eed93.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkind2581f0f4f2275269ee6
+  atlasIndex: 14811
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkind2581f0f4f2275269ee6.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin3ecb9961704de51ec362
+  atlasIndex: 14812
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin3ecb9961704de51ec362.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin400c0fe40b74e19cec4a
+  atlasIndex: 14813
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin400c0fe40b74e19cec4a.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkinc6ac2af84a6ad0a0f5c9
+  atlasIndex: 14814
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkinc6ac2af84a6ad0a0f5c9.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkinc3d9da592f66d588e049
+  atlasIndex: 14815
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkinc3d9da592f66d588e049.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin49267a5a091ababb9030
+  atlasIndex: 14816
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin49267a5a091ababb9030.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin9af21111b532d946b003
+  atlasIndex: 14817
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin9af21111b532d946b003.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkinf51750cbc28158934c31
+  atlasIndex: 14818
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkinf51750cbc28158934c31.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin50f681429ba18e24b31d
+  atlasIndex: 14819
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin50f681429ba18e24b31d.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkinf244dd75410f7966fb26
+  atlasIndex: 14820
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkinf244dd75410f7966fb26.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin4da044cd58549f2147e4
+  atlasIndex: 14821
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin4da044cd58549f2147e4.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin9851a11ee0e1d6e83e84
+  atlasIndex: 14822
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin9851a11ee0e1d6e83e84.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin148ba7f44911da5b8a5c
+  atlasIndex: 14823
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin148ba7f44911da5b8a5c.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin9ee469c93baf4796ba0b
+  atlasIndex: 14824
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin9ee469c93baf4796ba0b.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkine6ab4176e3738a85ed89
+  atlasIndex: 14825
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkine6ab4176e3738a85ed89.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin667e485535b63aa58bd4
+  atlasIndex: 14826
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin667e485535b63aa58bd4.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkina8ca384ef6190736dcb7
+  atlasIndex: 14827
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkina8ca384ef6190736dcb7.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin7d60ef2620fc6f2335b1
+  atlasIndex: 14828
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin7d60ef2620fc6f2335b1.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin85afcb8068faed537298
+  atlasIndex: 14829
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin85afcb8068faed537298.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin6b34a20d348b9f439886
+  atlasIndex: 14830
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin6b34a20d348b9f439886.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkinee531677a6595b4bb9f1
+  atlasIndex: 14831
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkinee531677a6595b4bb9f1.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkind67a4ddc42bdb94fd033
+  atlasIndex: 14832
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkind67a4ddc42bdb94fd033.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin728d00963c7172de7eb3
+  atlasIndex: 14833
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin728d00963c7172de7eb3.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkinfc398215e6e0639abfbb
+  atlasIndex: 14834
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkinfc398215e6e0639abfbb.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkinab65a2f31d057654f50c
+  atlasIndex: 14835
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkinab65a2f31d057654f50c.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin15fea49f6f3f819a1efa
+  atlasIndex: 14836
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin15fea49f6f3f819a1efa.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin60d3e65b8a31f94c6920
+  atlasIndex: 14837
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin60d3e65b8a31f94c6920.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin5722e2263e3885d412fc
+  atlasIndex: 14158
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin5722e2263e3885d412fc.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin07f79f8789b62b96d530
+  atlasIndex: 14159
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin07f79f8789b62b96d530.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkina91557b0b09d12f09dc0
+  atlasIndex: 14160
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkina91557b0b09d12f09dc0.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkinccc675ad739b5afe295a
+  atlasIndex: 14161
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkinccc675ad739b5afe295a.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkinf3f09c9dc1510b7ff938
+  atlasIndex: 14162
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkinf3f09c9dc1510b7ff938.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkine7f2bd6fc09c15531d74
+  atlasIndex: 14163
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkine7f2bd6fc09c15531d74.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkinceb7ab28ee867c6f6c19
+  atlasIndex: 14164
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkinceb7ab28ee867c6f6c19.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin8a4532b8c0a6a8212b7d
+  atlasIndex: 14165
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin8a4532b8c0a6a8212b7d.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin2de960340ce2b680c9fb
+  atlasIndex: 14166
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin2de960340ce2b680c9fb.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkin42c0ef5dac9b010655a7
+  atlasIndex: 14167
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkin42c0ef5dac9b010655a7.png
+- type: cmu3DSurface
+  id: CMU3DStructuralSkind867b30bda4420cd9465
+  atlasIndex: 14168
+  texture: /Textures/CMU14/ThreeD/ColonyStructuralFrames/CMU3DStructuralSkind867b30bda4420cd9465.png

@@ -266,14 +266,6 @@ public sealed partial class CMUExpeditionAgentSystem
             return false;
         }
         // Finish only a short, still-safe leg. The original order route is retained for resumption.
-        // Support weapons settle first so the remaining members can acquire covering shooters.
-        if (agent.CombatRole is CMUExpeditionCombatRole.Support or CMUExpeditionCombatRole.Marksman &&
-            _guns.TryGetGun(uid, out var gun) && TryAimPoint(uid, agent, gun, out var point) && SafeShot(uid, agent, gun, point))
-        {
-            agent.ContactDestination = null;
-            _steering.Unregister(uid);
-            return false;
-        }
         agent.SquadDecision = "contact-during-movement";
         Move(uid, destination, validated: true);
         return true;

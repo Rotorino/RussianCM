@@ -1,0 +1,90 @@
+- type: cmu3DModel
+  id: CMU3DShipArvExitWest
+  label: ARV exit threshold
+  status: draft
+  sourcePrototypes:
+  - VehicleTankExitHatch
+  referencePrototype: VehicleTankExitHatch
+  referenceRsi: _RMC14/Structures/Vehicles/Interiors/tank.rsi
+  referenceState: hatch
+  sourceDirections: 4
+  referenceDirection: 3
+  directionalModels:
+  - ''
+  - ''
+  - ''
+  - CMU3DShipArvExitWest
+  useEntityRotation: true
+  yawOffset: 90
+  placement: floor
+  parts:
+  - label: Sill
+    min: -0.5, -0.4375, 0
+    max: -0.46875, 0.4375, 0.046
+    color: '#FFFFFF'
+    surface: CMU3DShipArvExitArt6682343e6540b3ac7faf
+    surfaceAxis: XY
+  - label: Strip
+    min: -0.46875, 0.40625, 0
+    max: -0.4375, 0.4375, 0.038
+    color: '#FFFFFF'
+    surface: CMU3DShipArvExitArt16ecb78644877634b108
+    surfaceAxis: XY
+  - label: Strip
+    min: -0.46875, -0.40625, 0
+    max: -0.40625, 0.40625, 0.038
+    color: '#FFFFFF'
+    surface: CMU3DShipArvExitArt18c99d3a8ac0a79f5e03
+    surfaceAxis: XY
+  - label: Strip
+    min: -0.46875, -0.4375, 0
+    max: -0.4375, -0.40625, 0.038
+    color: '#FFFFFF'
+    surface: CMU3DShipArvExitArt16ecb78644877634b108
+    surfaceAxis: XY
+  - label: Seam
+    min: -0.40625, -0.375, 0
+    max: -0.375, 0.375, 0.046
+    color: '#FFFFFF'
+    surface: CMU3DShipArvExitArt935186e2307b65cc4394
+    surfaceAxis: XY
+  - label: Step
+    min: -0.375, 0.15625, 0
+    max: -0.34375, 0.1875, 0.022
+    color: '#FFFFFF'
+    surface: CMU3DShipArvExitArt16ecb78644877634b108
+    surfaceAxis: XY
+  - label: Step
+    min: -0.375, -0.15625, 0
+    max: -0.3125, 0.15625, 0.022
+    color: '#FFFFFF'
+    surface: CMU3DShipArvExitArtf741bd5b9f5a01b1970a
+    surfaceAxis: XY
+  - label: Step
+    min: -0.375, -0.1875, 0
+    max: -0.34375, -0.15625, 0.022
+    color: '#FFFFFF'
+    surface: CMU3DShipArvExitArt16ecb78644877634b108
+    surfaceAxis: XY
+  description: ARV UID 33 has 128 visible pixels on the west edge. Inferred .046 threshold height preserves the
+    open exit. Other facings remain stock.
+- type: cmu3DSurface
+  id: CMU3DShipArvExitArt6682343e6540b3ac7faf
+  atlasIndex: 45058
+  texture: /Textures/CMU14/ThreeD/ShipArvExit/CMU3DShipArvExitArt6682343e6540b3ac7faf.png
+- type: cmu3DSurface
+  id: CMU3DShipArvExitArt16ecb78644877634b108
+  atlasIndex: 45059
+  texture: /Textures/CMU14/ThreeD/ShipArvExit/CMU3DShipArvExitArt16ecb78644877634b108.png
+- type: cmu3DSurface
+  id: CMU3DShipArvExitArt18c99d3a8ac0a79f5e03
+  atlasIndex: 45060
+  texture: /Textures/CMU14/ThreeD/ShipArvExit/CMU3DShipArvExitArt18c99d3a8ac0a79f5e03.png
+- type: cmu3DSurface
+  id: CMU3DShipArvExitArt935186e2307b65cc4394
+  atlasIndex: 45061
+  texture: /Textures/CMU14/ThreeD/ShipArvExit/CMU3DShipArvExitArt935186e2307b65cc4394.png
+- type: cmu3DSurface
+  id: CMU3DShipArvExitArtf741bd5b9f5a01b1970a
+  atlasIndex: 45062
+  texture: /Textures/CMU14/ThreeD/ShipArvExit/CMU3DShipArvExitArtf741bd5b9f5a01b1970a.png

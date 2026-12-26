@@ -1,0 +1,109 @@
+- type: cmu3DModel
+  id: CMU3DMohawkDropshipRadio
+  label: Mohawk cabin radio
+  status: draft
+  referencePrototype: AU14DropshipRadioSet
+  sourcePrototypes:
+  - AU14DropshipRadioSet
+  referenceRsi: Structures/Wallmounts/intercom.rsi
+  referenceState: base
+  sourceDirections: 4
+  referenceDirection: 0
+  directionalModels:
+  - CMU3DMohawkDropshipRadio
+  - ''
+  - ''
+  - ''
+  useEntityRotation: true
+  yawOffset: 90
+  sourceSpriteRotates: true
+  sourceSpriteOffset: 0,0
+  parts: &id001
+  - label: Hull case
+    min: -0.25, -0.578, 1.64375
+    max: 0.25, -0.5, 1.675
+    color: '#34373F'
+  - label: Radio face
+    min: -0.25, -0.582, 1.64375
+    max: 0.25, -0.578, 1.675
+    color: '#FFFFFF'
+    surface: CMU3DMohawkRadioArt55b7c25e15ffc22c64eb
+    surfaceAxis: XZ
+  - label: Hull case
+    min: -0.28125, -0.578, 1.45625
+    max: 0.25, -0.5, 1.64375
+    color: '#34373F'
+  - label: Radio face
+    min: -0.28125, -0.582, 1.45625
+    max: 0.25, -0.578, 1.64375
+    color: '#FFFFFF'
+    surface: CMU3DMohawkRadioArt93e565620bb77e2f5f7a
+    surfaceAxis: XZ
+  - label: Hull case
+    min: -0.25, -0.578, 1.425
+    max: 0.25, -0.5, 1.45625
+    color: '#34373F'
+  - label: Radio face
+    min: -0.25, -0.582, 1.425
+    max: 0.25, -0.578, 1.45625
+    color: '#FFFFFF'
+    surface: CMU3DMohawkRadioArt80b14857e00933147e67
+    surfaceAxis: XZ
+  - label: Hull case
+    min: -0.1875, -0.578, 1.39375
+    max: 0.21875, -0.5, 1.425
+    color: '#34373F'
+  - label: Radio face
+    min: -0.1875, -0.582, 1.39375
+    max: 0.21875, -0.578, 1.425
+    color: '#FFFFFF'
+    surface: CMU3DMohawkRadioArtc094ad027c15e4aeec46
+    surfaceAxis: XZ
+  - label: Hull case
+    min: -0.15625, -0.578, 1.3625
+    max: -0.03125, -0.5, 1.39375
+    color: '#34373F'
+  - label: Radio face
+    min: -0.15625, -0.582, 1.3625
+    max: -0.03125, -0.578, 1.39375
+    color: '#FFFFFF'
+    surface: CMU3DMohawkRadioArt79f4e7a0670fc1d4cb15
+    surfaceAxis: XZ
+  - label: Hull case
+    min: 0.0625, -0.578, 1.3625
+    max: 0.1875, -0.5, 1.39375
+    color: '#34373F'
+  - label: Radio face
+    min: 0.0625, -0.582, 1.3625
+    max: 0.1875, -0.578, 1.39375
+    color: '#FFFFFF'
+    surface: CMU3DMohawkRadioArt79f4e7a0670fc1d4cb15
+    surfaceAxis: XZ
+  spriteStates:
+    base:
+      delays:
+      - 1
+      frames:
+      - parts: *id001
+  description: Saved south frame turned into the cabin at the shared port wall pivot. Inferred .082 case depth and
+    1.55 tile mounting datum. Only the saved facing is bound.
+- type: cmu3DSurface
+  id: CMU3DMohawkRadioArt55b7c25e15ffc22c64eb
+  atlasIndex: 24340
+  texture: /Textures/CMU14/ThreeD/MohawkRadio/CMU3DMohawkRadioArt55b7c25e15ffc22c64eb.png
+- type: cmu3DSurface
+  id: CMU3DMohawkRadioArt93e565620bb77e2f5f7a
+  atlasIndex: 24341
+  texture: /Textures/CMU14/ThreeD/MohawkRadio/CMU3DMohawkRadioArt93e565620bb77e2f5f7a.png
+- type: cmu3DSurface
+  id: CMU3DMohawkRadioArt80b14857e00933147e67
+  atlasIndex: 24342
+  texture: /Textures/CMU14/ThreeD/MohawkRadio/CMU3DMohawkRadioArt80b14857e00933147e67.png
+- type: cmu3DSurface
+  id: CMU3DMohawkRadioArtc094ad027c15e4aeec46
+  atlasIndex: 24343
+  texture: /Textures/CMU14/ThreeD/MohawkRadio/CMU3DMohawkRadioArtc094ad027c15e4aeec46.png
+- type: cmu3DSurface
+  id: CMU3DMohawkRadioArt79f4e7a0670fc1d4cb15
+  atlasIndex: 24344
+  texture: /Textures/CMU14/ThreeD/MohawkRadio/CMU3DMohawkRadioArt79f4e7a0670fc1d4cb15.png

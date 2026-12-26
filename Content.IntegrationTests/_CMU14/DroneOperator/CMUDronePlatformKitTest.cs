@@ -64,6 +64,8 @@ public sealed class CMUDronePlatformKitTest
                 .ToArray();
             Assert.That(actual, Has.Exactly(1).EqualTo(hullId));
             Assert.That(actual, Is.EquivalentTo(expected));
+            if (platform == CMUDronePlatform.Humanoid)
+                Assert.That(actual, Has.Exactly(1).EqualTo("CMUDroneModuleMelee"));
 
             var system = entities.System<CMUDronePlatformKitSystem>();
             Assert.That(system.TrySelectPlatform((kit, kitComponent), user, platform), Is.False);

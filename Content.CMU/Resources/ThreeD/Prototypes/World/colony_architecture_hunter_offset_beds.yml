@@ -1,0 +1,562 @@
+- type: cmu3DModel
+  id: CMU3DHunterOffsetBedEast
+  label: Hunter offset bed
+  status: draft
+  sourcePrototypes:
+  - CMUHunterShipPlacedCMBedAbedSouthOffset6x7
+  referencePrototype: CMUHunterShipPlacedCMBedAbedSouthOffset6x7
+  referenceRsi: CMU14/HunterShip/obj/structures/machinery/yautja_machines.rsi
+  referenceState: abed
+  referenceDirection: 0
+  sourceDirections: 1
+  sourcePinnedFacing: true
+  sourceSpriteOffset: 0.1875,0.2188
+  groundOffset: 0.1875,0.21875
+  parts: &id001
+  - label: inset foot
+    min: -0.375, 0.03125, 0.054
+    max: 0.375, 0.0625, 0.06
+    color: '#211F20'
+  - label: inset foot
+    min: -0.40625, 0, 0.054
+    max: 0.40625, 0.03125, 0.06
+    color: '#211F20'
+  - label: inset foot
+    min: -0.4375, -0.40625, 0.054
+    max: 0.4375, 0, 0.06
+    color: '#211F20'
+  - label: inset foot
+    min: -0.40625, -0.4375, 0.054
+    max: -0.09375, -0.40625, 0.06
+    color: '#211F20'
+  - label: inset foot
+    min: 0.1875, -0.4375, 0.054
+    max: 0.40625, -0.40625, 0.06
+    color: '#211F20'
+  - label: lower casing
+    min: -0.40625, 0.0625, 0.06
+    max: 0.40625, 0.09375, 0.28
+    color: '#353133'
+  - label: lower casing
+    min: -0.4375, 0.03125, 0.06
+    max: 0.4375, 0.0625, 0.28
+    color: '#353133'
+  - label: lower casing
+    min: -0.46875, -0.4375, 0.06
+    max: 0.46875, 0.03125, 0.28
+    color: '#353133'
+  - label: lower casing
+    min: -0.4375, -0.46875, 0.06
+    max: -0.0625, -0.4375, 0.28
+    color: '#353133'
+  - label: lower casing
+    min: 0.15625, -0.46875, 0.06
+    max: 0.4375, -0.4375, 0.28
+    color: '#353133'
+  - label: rear bearing
+    min: -0.40625, -0.0625, 0
+    max: 0.3125, 0, 0.054
+    color: '#211F20'
+  - label: front bearing
+    min: -0.40625, -0.375, 0
+    max: 0.3125, -0.3125, 0.054
+    color: '#211F20'
+  - label: mattress rim 0
+    min: -0.4375, 0.09375, 0.28
+    max: 0.4375, 0.125, 0.418
+    color: '#4A4640'
+  - label: mattress 0
+    min: -0.4375, 0.09375, 0.418
+    max: 0.4375, 0.125, 0.43
+    color: '#FFFFFF'
+    surface: CMU3DHunterOffsetBedArtba5779128e8c13951604
+    surfaceAxis: XY
+  - label: mattress rim 1
+    min: -0.46875, 0.0625, 0.28
+    max: 0.46875, 0.09375, 0.418
+    color: '#4A4640'
+  - label: mattress 1
+    min: -0.46875, 0.0625, 0.418
+    max: 0.46875, 0.09375, 0.43
+    color: '#FFFFFF'
+    surface: CMU3DHunterOffsetBedArt0a88535e014160fe98b3
+    surfaceAxis: XY
+  - label: mattress rim 2
+    min: -0.5, -0.40625, 0.28
+    max: 0.5, 0.0625, 0.418
+    color: '#4A4640'
+  - label: mattress 2
+    min: -0.5, -0.40625, 0.418
+    max: 0.5, 0.0625, 0.43
+    color: '#FFFFFF'
+    surface: CMU3DHunterOffsetBedArt21cbd2e5ea2aa9617622
+    surfaceAxis: XY
+  - label: front rail rim 0
+    min: -0.5, -0.46875, 0.28
+    max: 0.5, -0.40625, 0.348
+    color: '#2A2926'
+  - label: front rail 0
+    min: -0.5, -0.46875, 0.348
+    max: 0.5, -0.40625, 0.36
+    color: '#FFFFFF'
+    surface: CMU3DHunterOffsetBedArt6abf4daf6682bfa15e32
+    surfaceAxis: XY
+  - label: front rail rim 1
+    min: -0.46875, -0.5, 0.28
+    max: -0.03125, -0.46875, 0.348
+    color: '#2A2926'
+  - label: front rail 1
+    min: -0.46875, -0.5, 0.348
+    max: -0.03125, -0.46875, 0.36
+    color: '#FFFFFF'
+    surface: CMU3DHunterOffsetBedArtdc4f4611ec86e181f038
+    surfaceAxis: XY
+  - label: front rail rim 2
+    min: 0.125, -0.5, 0.28
+    max: 0.46875, -0.46875, 0.348
+    color: '#2A2926'
+  - label: front rail 2
+    min: 0.125, -0.5, 0.348
+    max: 0.46875, -0.46875, 0.36
+    color: '#FFFFFF'
+    surface: CMU3DHunterOffsetBedArt6014a7ef5ef7f40daff1
+    surfaceAxis: XY
+  spriteStates:
+    abed:
+      delays:
+      - 1
+      frames:
+      - parts: *id001
+  supportSurfaces:
+  - mattress 0
+  - mattress 1
+  - mattress 2
+  description: Saved south-facing bunk straddling a 0.054-tile platform. The inferred bearing rails rest on the
+    broad side of the platform edge.
+- type: cmu3DModel
+  id: CMU3DHunterOffsetBedEastRaisedDeck
+  label: Hunter offset bed
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: CMUHunterShipPlacedCMBedAbedSouthOffset6x7
+  referenceRsi: CMU14/HunterShip/obj/structures/machinery/yautja_machines.rsi
+  referenceState: abed
+  referenceDirection: 0
+  sourceDirections: 1
+  sourcePinnedFacing: true
+  sourceSpriteOffset: 0.1875,0.2188
+  groundOffset: 0.1875,0.21875
+  parts: &id002
+  - label: inset foot
+    min: -0.375, 0.03125, 0.057
+    max: 0.375, 0.0625, 0.06
+    color: '#211F20'
+  - label: inset foot
+    min: -0.40625, 0, 0.057
+    max: 0.40625, 0.03125, 0.06
+    color: '#211F20'
+  - label: inset foot
+    min: -0.4375, -0.40625, 0.057
+    max: 0.4375, 0, 0.06
+    color: '#211F20'
+  - label: inset foot
+    min: -0.40625, -0.4375, 0.057
+    max: -0.09375, -0.40625, 0.06
+    color: '#211F20'
+  - label: inset foot
+    min: 0.1875, -0.4375, 0.057
+    max: 0.40625, -0.40625, 0.06
+    color: '#211F20'
+  - label: lower casing
+    min: -0.40625, 0.0625, 0.06
+    max: 0.40625, 0.09375, 0.28
+    color: '#353133'
+  - label: lower casing
+    min: -0.4375, 0.03125, 0.06
+    max: 0.4375, 0.0625, 0.28
+    color: '#353133'
+  - label: lower casing
+    min: -0.46875, -0.4375, 0.06
+    max: 0.46875, 0.03125, 0.28
+    color: '#353133'
+  - label: lower casing
+    min: -0.4375, -0.46875, 0.06
+    max: -0.0625, -0.4375, 0.28
+    color: '#353133'
+  - label: lower casing
+    min: 0.15625, -0.46875, 0.06
+    max: 0.4375, -0.4375, 0.28
+    color: '#353133'
+  - label: rear bearing
+    min: -0.40625, -0.0625, 0.054
+    max: 0.3125, 0, 0.057
+    color: '#211F20'
+  - label: front bearing
+    min: -0.40625, -0.375, 0.054
+    max: 0.3125, -0.3125, 0.057
+    color: '#211F20'
+  - label: mattress rim 0
+    min: -0.4375, 0.09375, 0.28
+    max: 0.4375, 0.125, 0.418
+    color: '#4A4640'
+  - label: mattress 0
+    min: -0.4375, 0.09375, 0.418
+    max: 0.4375, 0.125, 0.43
+    color: '#FFFFFF'
+    surface: CMU3DHunterOffsetBedArtba5779128e8c13951604
+    surfaceAxis: XY
+  - label: mattress rim 1
+    min: -0.46875, 0.0625, 0.28
+    max: 0.46875, 0.09375, 0.418
+    color: '#4A4640'
+  - label: mattress 1
+    min: -0.46875, 0.0625, 0.418
+    max: 0.46875, 0.09375, 0.43
+    color: '#FFFFFF'
+    surface: CMU3DHunterOffsetBedArt0a88535e014160fe98b3
+    surfaceAxis: XY
+  - label: mattress rim 2
+    min: -0.5, -0.40625, 0.28
+    max: 0.5, 0.0625, 0.418
+    color: '#4A4640'
+  - label: mattress 2
+    min: -0.5, -0.40625, 0.418
+    max: 0.5, 0.0625, 0.43
+    color: '#FFFFFF'
+    surface: CMU3DHunterOffsetBedArt21cbd2e5ea2aa9617622
+    surfaceAxis: XY
+  - label: front rail rim 0
+    min: -0.5, -0.46875, 0.28
+    max: 0.5, -0.40625, 0.348
+    color: '#2A2926'
+  - label: front rail 0
+    min: -0.5, -0.46875, 0.348
+    max: 0.5, -0.40625, 0.36
+    color: '#FFFFFF'
+    surface: CMU3DHunterOffsetBedArt6abf4daf6682bfa15e32
+    surfaceAxis: XY
+  - label: front rail rim 1
+    min: -0.46875, -0.5, 0.28
+    max: -0.03125, -0.46875, 0.348
+    color: '#2A2926'
+  - label: front rail 1
+    min: -0.46875, -0.5, 0.348
+    max: -0.03125, -0.46875, 0.36
+    color: '#FFFFFF'
+    surface: CMU3DHunterOffsetBedArtdc4f4611ec86e181f038
+    surfaceAxis: XY
+  - label: front rail rim 2
+    min: 0.125, -0.5, 0.28
+    max: 0.46875, -0.46875, 0.348
+    color: '#2A2926'
+  - label: front rail 2
+    min: 0.125, -0.5, 0.348
+    max: 0.46875, -0.46875, 0.36
+    color: '#FFFFFF'
+    surface: CMU3DHunterOffsetBedArt6014a7ef5ef7f40daff1
+    surfaceAxis: XY
+  spriteStates:
+    abed:
+      delays:
+      - 1
+      frames:
+      - parts: *id002
+  supportSurfaces:
+  - mattress 0
+  - mattress 1
+  - mattress 2
+  description: Saved south-facing bunk straddling a 0.054-tile platform. The inferred bearing rails rest on the
+    broad side of the platform edge.
+- type: cmu3DModel
+  id: CMU3DHunterOffsetBedWest
+  label: Hunter offset bed
+  status: draft
+  sourcePrototypes:
+  - CMUHunterShipPlacedCMBedAbedSouthOffsetNeg6x7
+  referencePrototype: CMUHunterShipPlacedCMBedAbedSouthOffsetNeg6x7
+  referenceRsi: CMU14/HunterShip/obj/structures/machinery/yautja_machines.rsi
+  referenceState: abed
+  referenceDirection: 0
+  sourceDirections: 1
+  sourcePinnedFacing: true
+  sourceSpriteOffset: -0.1875,0.2188
+  groundOffset: -0.1875,0.21875
+  parts: &id003
+  - label: inset foot
+    min: -0.375, 0.03125, 0.054
+    max: 0.375, 0.0625, 0.06
+    color: '#211F20'
+  - label: inset foot
+    min: -0.40625, 0, 0.054
+    max: 0.40625, 0.03125, 0.06
+    color: '#211F20'
+  - label: inset foot
+    min: -0.4375, -0.40625, 0.054
+    max: 0.4375, 0, 0.06
+    color: '#211F20'
+  - label: inset foot
+    min: -0.40625, -0.4375, 0.054
+    max: -0.09375, -0.40625, 0.06
+    color: '#211F20'
+  - label: inset foot
+    min: 0.1875, -0.4375, 0.054
+    max: 0.40625, -0.40625, 0.06
+    color: '#211F20'
+  - label: lower casing
+    min: -0.40625, 0.0625, 0.06
+    max: 0.40625, 0.09375, 0.28
+    color: '#353133'
+  - label: lower casing
+    min: -0.4375, 0.03125, 0.06
+    max: 0.4375, 0.0625, 0.28
+    color: '#353133'
+  - label: lower casing
+    min: -0.46875, -0.4375, 0.06
+    max: 0.46875, 0.03125, 0.28
+    color: '#353133'
+  - label: lower casing
+    min: -0.4375, -0.46875, 0.06
+    max: -0.0625, -0.4375, 0.28
+    color: '#353133'
+  - label: lower casing
+    min: 0.15625, -0.46875, 0.06
+    max: 0.4375, -0.4375, 0.28
+    color: '#353133'
+  - label: rear bearing
+    min: -0.3125, -0.0625, 0
+    max: 0.40625, 0, 0.054
+    color: '#211F20'
+  - label: front bearing
+    min: -0.3125, -0.375, 0
+    max: 0.40625, -0.3125, 0.054
+    color: '#211F20'
+  - label: mattress rim 0
+    min: -0.4375, 0.09375, 0.28
+    max: 0.4375, 0.125, 0.418
+    color: '#4A4640'
+  - label: mattress 0
+    min: -0.4375, 0.09375, 0.418
+    max: 0.4375, 0.125, 0.43
+    color: '#FFFFFF'
+    surface: CMU3DHunterOffsetBedArtba5779128e8c13951604
+    surfaceAxis: XY
+  - label: mattress rim 1
+    min: -0.46875, 0.0625, 0.28
+    max: 0.46875, 0.09375, 0.418
+    color: '#4A4640'
+  - label: mattress 1
+    min: -0.46875, 0.0625, 0.418
+    max: 0.46875, 0.09375, 0.43
+    color: '#FFFFFF'
+    surface: CMU3DHunterOffsetBedArt0a88535e014160fe98b3
+    surfaceAxis: XY
+  - label: mattress rim 2
+    min: -0.5, -0.40625, 0.28
+    max: 0.5, 0.0625, 0.418
+    color: '#4A4640'
+  - label: mattress 2
+    min: -0.5, -0.40625, 0.418
+    max: 0.5, 0.0625, 0.43
+    color: '#FFFFFF'
+    surface: CMU3DHunterOffsetBedArt21cbd2e5ea2aa9617622
+    surfaceAxis: XY
+  - label: front rail rim 0
+    min: -0.5, -0.46875, 0.28
+    max: 0.5, -0.40625, 0.348
+    color: '#2A2926'
+  - label: front rail 0
+    min: -0.5, -0.46875, 0.348
+    max: 0.5, -0.40625, 0.36
+    color: '#FFFFFF'
+    surface: CMU3DHunterOffsetBedArt6abf4daf6682bfa15e32
+    surfaceAxis: XY
+  - label: front rail rim 1
+    min: -0.46875, -0.5, 0.28
+    max: -0.03125, -0.46875, 0.348
+    color: '#2A2926'
+  - label: front rail 1
+    min: -0.46875, -0.5, 0.348
+    max: -0.03125, -0.46875, 0.36
+    color: '#FFFFFF'
+    surface: CMU3DHunterOffsetBedArtdc4f4611ec86e181f038
+    surfaceAxis: XY
+  - label: front rail rim 2
+    min: 0.125, -0.5, 0.28
+    max: 0.46875, -0.46875, 0.348
+    color: '#2A2926'
+  - label: front rail 2
+    min: 0.125, -0.5, 0.348
+    max: 0.46875, -0.46875, 0.36
+    color: '#FFFFFF'
+    surface: CMU3DHunterOffsetBedArt6014a7ef5ef7f40daff1
+    surfaceAxis: XY
+  spriteStates:
+    abed:
+      delays:
+      - 1
+      frames:
+      - parts: *id003
+  supportSurfaces:
+  - mattress 0
+  - mattress 1
+  - mattress 2
+  description: Saved south-facing bunk straddling a 0.054-tile platform. The inferred bearing rails rest on the
+    broad side of the platform edge.
+- type: cmu3DModel
+  id: CMU3DHunterOffsetBedWestRaisedDeck
+  label: Hunter offset bed
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: CMUHunterShipPlacedCMBedAbedSouthOffsetNeg6x7
+  referenceRsi: CMU14/HunterShip/obj/structures/machinery/yautja_machines.rsi
+  referenceState: abed
+  referenceDirection: 0
+  sourceDirections: 1
+  sourcePinnedFacing: true
+  sourceSpriteOffset: -0.1875,0.2188
+  groundOffset: -0.1875,0.21875
+  parts: &id004
+  - label: inset foot
+    min: -0.375, 0.03125, 0.057
+    max: 0.375, 0.0625, 0.06
+    color: '#211F20'
+  - label: inset foot
+    min: -0.40625, 0, 0.057
+    max: 0.40625, 0.03125, 0.06
+    color: '#211F20'
+  - label: inset foot
+    min: -0.4375, -0.40625, 0.057
+    max: 0.4375, 0, 0.06
+    color: '#211F20'
+  - label: inset foot
+    min: -0.40625, -0.4375, 0.057
+    max: -0.09375, -0.40625, 0.06
+    color: '#211F20'
+  - label: inset foot
+    min: 0.1875, -0.4375, 0.057
+    max: 0.40625, -0.40625, 0.06
+    color: '#211F20'
+  - label: lower casing
+    min: -0.40625, 0.0625, 0.06
+    max: 0.40625, 0.09375, 0.28
+    color: '#353133'
+  - label: lower casing
+    min: -0.4375, 0.03125, 0.06
+    max: 0.4375, 0.0625, 0.28
+    color: '#353133'
+  - label: lower casing
+    min: -0.46875, -0.4375, 0.06
+    max: 0.46875, 0.03125, 0.28
+    color: '#353133'
+  - label: lower casing
+    min: -0.4375, -0.46875, 0.06
+    max: -0.0625, -0.4375, 0.28
+    color: '#353133'
+  - label: lower casing
+    min: 0.15625, -0.46875, 0.06
+    max: 0.4375, -0.4375, 0.28
+    color: '#353133'
+  - label: rear bearing
+    min: -0.3125, -0.0625, 0.054
+    max: 0.40625, 0, 0.057
+    color: '#211F20'
+  - label: front bearing
+    min: -0.3125, -0.375, 0.054
+    max: 0.40625, -0.3125, 0.057
+    color: '#211F20'
+  - label: mattress rim 0
+    min: -0.4375, 0.09375, 0.28
+    max: 0.4375, 0.125, 0.418
+    color: '#4A4640'
+  - label: mattress 0
+    min: -0.4375, 0.09375, 0.418
+    max: 0.4375, 0.125, 0.43
+    color: '#FFFFFF'
+    surface: CMU3DHunterOffsetBedArtba5779128e8c13951604
+    surfaceAxis: XY
+  - label: mattress rim 1
+    min: -0.46875, 0.0625, 0.28
+    max: 0.46875, 0.09375, 0.418
+    color: '#4A4640'
+  - label: mattress 1
+    min: -0.46875, 0.0625, 0.418
+    max: 0.46875, 0.09375, 0.43
+    color: '#FFFFFF'
+    surface: CMU3DHunterOffsetBedArt0a88535e014160fe98b3
+    surfaceAxis: XY
+  - label: mattress rim 2
+    min: -0.5, -0.40625, 0.28
+    max: 0.5, 0.0625, 0.418
+    color: '#4A4640'
+  - label: mattress 2
+    min: -0.5, -0.40625, 0.418
+    max: 0.5, 0.0625, 0.43
+    color: '#FFFFFF'
+    surface: CMU3DHunterOffsetBedArt21cbd2e5ea2aa9617622
+    surfaceAxis: XY
+  - label: front rail rim 0
+    min: -0.5, -0.46875, 0.28
+    max: 0.5, -0.40625, 0.348
+    color: '#2A2926'
+  - label: front rail 0
+    min: -0.5, -0.46875, 0.348
+    max: 0.5, -0.40625, 0.36
+    color: '#FFFFFF'
+    surface: CMU3DHunterOffsetBedArt6abf4daf6682bfa15e32
+    surfaceAxis: XY
+  - label: front rail rim 1
+    min: -0.46875, -0.5, 0.28
+    max: -0.03125, -0.46875, 0.348
+    color: '#2A2926'
+  - label: front rail 1
+    min: -0.46875, -0.5, 0.348
+    max: -0.03125, -0.46875, 0.36
+    color: '#FFFFFF'
+    surface: CMU3DHunterOffsetBedArtdc4f4611ec86e181f038
+    surfaceAxis: XY
+  - label: front rail rim 2
+    min: 0.125, -0.5, 0.28
+    max: 0.46875, -0.46875, 0.348
+    color: '#2A2926'
+  - label: front rail 2
+    min: 0.125, -0.5, 0.348
+    max: 0.46875, -0.46875, 0.36
+    color: '#FFFFFF'
+    surface: CMU3DHunterOffsetBedArt6014a7ef5ef7f40daff1
+    surfaceAxis: XY
+  spriteStates:
+    abed:
+      delays:
+      - 1
+      frames:
+      - parts: *id004
+  supportSurfaces:
+  - mattress 0
+  - mattress 1
+  - mattress 2
+  description: Saved south-facing bunk straddling a 0.054-tile platform. The inferred bearing rails rest on the
+    broad side of the platform edge.
+- type: cmu3DSurface
+  id: CMU3DHunterOffsetBedArtba5779128e8c13951604
+  atlasIndex: 20790
+  texture: /Textures/CMU14/ThreeD/HunterOffsetBeds/CMU3DHunterOffsetBedArtba5779128e8c13951604.png
+- type: cmu3DSurface
+  id: CMU3DHunterOffsetBedArt0a88535e014160fe98b3
+  atlasIndex: 20806
+  texture: /Textures/CMU14/ThreeD/HunterOffsetBeds/CMU3DHunterOffsetBedArt0a88535e014160fe98b3.png
+- type: cmu3DSurface
+  id: CMU3DHunterOffsetBedArt21cbd2e5ea2aa9617622
+  atlasIndex: 20809
+  texture: /Textures/CMU14/ThreeD/HunterOffsetBeds/CMU3DHunterOffsetBedArt21cbd2e5ea2aa9617622.png
+- type: cmu3DSurface
+  id: CMU3DHunterOffsetBedArt6abf4daf6682bfa15e32
+  atlasIndex: 20812
+  texture: /Textures/CMU14/ThreeD/HunterOffsetBeds/CMU3DHunterOffsetBedArt6abf4daf6682bfa15e32.png
+- type: cmu3DSurface
+  id: CMU3DHunterOffsetBedArtdc4f4611ec86e181f038
+  atlasIndex: 20815
+  texture: /Textures/CMU14/ThreeD/HunterOffsetBeds/CMU3DHunterOffsetBedArtdc4f4611ec86e181f038.png
+- type: cmu3DSurface
+  id: CMU3DHunterOffsetBedArt6014a7ef5ef7f40daff1
+  atlasIndex: 20829
+  texture: /Textures/CMU14/ThreeD/HunterOffsetBeds/CMU3DHunterOffsetBedArt6014a7ef5ef7f40daff1.png

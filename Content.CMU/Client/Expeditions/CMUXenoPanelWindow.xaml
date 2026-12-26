@@ -1,0 +1,70 @@
+<controls:CMUXenoPanelWindow xmlns="https://spacestation14.io" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:controls="clr-namespace:Content.Client.CMU14.Expeditions" Title="{Loc cmu-xeno-title}" MinSize="960 710">
+    <BoxContainer Orientation="Vertical" Margin="12" SeparationOverride="8">
+        <BoxContainer Orientation="Horizontal" SeparationOverride="6">
+            <OptionButton Access="Public" Name="Pack" HorizontalExpand="True" MinHeight="30" />
+            <Button Access="Public" Name="Refresh" Text="{Loc cmu-squads-refresh}" />
+            <CheckBox Access="Public" Name="Live" Text="{Loc cmu-squads-live}" Pressed="True" />
+        </BoxContainer>
+        <RichTextLabel Access="Public" Name="Overview" HorizontalExpand="True" />
+        <BoxContainer Orientation="Horizontal" VerticalExpand="True" SeparationOverride="14">
+            <ScrollContainer HScrollEnabled="False" MinWidth="360" MaxWidth="400" VerticalExpand="True">
+                <BoxContainer Orientation="Vertical" HorizontalExpand="True" Margin="6" SeparationOverride="7">
+                    <Label Text="{Loc cmu-squads-destination}" StyleClasses="LabelHeading" />
+                    <CheckBox Access="Public" Name="Here" Text="{Loc cmu-squads-here}" Pressed="True" />
+                    <BoxContainer Orientation="Horizontal" SeparationOverride="5">
+                        <Label Text="{Loc cmu-squads-map}" /><LineEdit Access="Public" Name="Map" Text="1" MinWidth="45" HorizontalExpand="True" />
+                        <Label Text="X" /><LineEdit Access="Public" Name="X" Text="0" MinWidth="65" HorizontalExpand="True" />
+                        <Label Text="Y" /><LineEdit Access="Public" Name="Y" Text="0" MinWidth="65" HorizontalExpand="True" />
+                    </BoxContainer>
+                    <Label Text="{Loc cmu-xeno-deploy-heading}" StyleClasses="LabelHeading" Margin="0 8 0 0" />
+                    <RichTextLabel Access="Public" Name="Hive" HorizontalExpand="True" />
+                    <OptionButton Access="Public" Name="Caste" MinHeight="30" />
+                    <BoxContainer Orientation="Horizontal" SeparationOverride="6">
+                        <Label Text="{Loc cmu-xeno-count}" /><LineEdit Access="Public" Name="Count" Text="6" HorizontalExpand="True" />
+                    </BoxContainer>
+                    <BoxContainer Orientation="Horizontal" SeparationOverride="5">
+                        <Button Access="Public" Name="Deploy" Text="{Loc cmu-xeno-deploy}" HorizontalExpand="True" />
+                        <Button Access="Public" Name="Reinforce" Text="{Loc cmu-xeno-reinforce}" HorizontalExpand="True" />
+                    </BoxContainer>
+                    <Label Text="{Loc cmu-xeno-orders}" StyleClasses="LabelHeading" Margin="0 10 0 0" />
+                    <BoxContainer Orientation="Horizontal" SeparationOverride="5">
+                        <Button Access="Public" Name="Rally" Text="{Loc cmu-xeno-rally}" HorizontalExpand="True" />
+                        <Button Access="Public" Name="Assault" Text="{Loc cmu-squads-assault}" HorizontalExpand="True" />
+                        <Button Access="Public" Name="Guard" Text="{Loc cmu-squads-guard}" HorizontalExpand="True" />
+                    </BoxContainer>
+                    <BoxContainer Orientation="Horizontal" SeparationOverride="5">
+                        <OptionButton Access="Public" Name="LayoutChoice" HorizontalExpand="True" MinHeight="30" />
+                        <Button Access="Public" Name="Fortify" Text="{Loc cmu-xeno-fortify}" />
+                    </BoxContainer>
+                    <RichTextLabel Text="{Loc cmu-xeno-order-help}" HorizontalExpand="True" />
+                    <Button Access="Public" Name="ReleaseOrder" Text="{Loc cmu-xeno-release}" />
+                    <Label Text="{Loc cmu-xeno-zone-heading}" StyleClasses="LabelHeading" Margin="0 10 0 0" />
+                    <RichTextLabel Access="Public" Name="ZoneStatus" HorizontalExpand="True" />
+                    <BoxContainer Orientation="Horizontal" SeparationOverride="6">
+                        <OptionButton Access="Public" Name="Radius" MinHeight="30" HorizontalExpand="True" />
+                        <CheckBox Access="Public" Name="BuildZone" Text="{Loc cmu-xeno-zone-build}" Pressed="True" />
+                    </BoxContainer>
+                    <CheckBox Access="Public" Name="Patrol" Text="{Loc cmu-xeno-zone-patrol}" Pressed="True" />
+                    <Button Access="Public" Name="SetZone" Text="{Loc cmu-xeno-zone-set}" />
+                    <BoxContainer Orientation="Horizontal" SeparationOverride="5">
+                        <Button Access="Public" Name="FallBack" Text="{Loc cmu-xeno-zone-recall}" HorizontalExpand="True" />
+                        <Button Access="Public" Name="ClearZone" Text="{Loc cmu-xeno-zone-clear}" HorizontalExpand="True" />
+                    </BoxContainer>
+                    <RichTextLabel Text="{Loc cmu-xeno-zone-help}" HorizontalExpand="True" />
+                    <Button Access="Public" Name="Dismiss" Text="{Loc cmu-xeno-dismiss}" Margin="0 12 0 0" />
+                </BoxContainer>
+            </ScrollContainer>
+            <BoxContainer Orientation="Vertical" HorizontalExpand="True" VerticalExpand="True" SeparationOverride="7">
+                <OptionButton Access="Public" Name="Member" MinHeight="30" HorizontalExpand="True" />
+                <RichTextLabel Access="Public" Name="Activity" HorizontalExpand="True" />
+                <controls:CMUSquadDiagram Access="Public" Name="Diagram" MinHeight="220" HorizontalExpand="True" VerticalExpand="True" />
+                <RichTextLabel Text="{Loc cmu-xeno-zone-pick}" HorizontalExpand="True" />
+                <Label Text="{Loc cmu-squads-legend}" />
+                <RichTextLabel Access="Public" Name="ZoneLegend" Text="{Loc cmu-xeno-zone-legend}" HorizontalExpand="True" Visible="False" />
+                <RichTextLabel Access="Public" Name="Detail" HorizontalExpand="True" />
+            </BoxContainer>
+        </BoxContainer>
+        <RichTextLabel Access="Public" Name="Status" HorizontalExpand="True" />
+    </BoxContainer>
+</controls:CMUXenoPanelWindow>

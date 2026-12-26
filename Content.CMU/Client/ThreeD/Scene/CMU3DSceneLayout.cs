@@ -36,7 +36,11 @@ public static class CMU3DSceneLayout
     {
         if (model.CornerSurfaces.Length != 32 || model.Parts.Count < 4)
             return model.Parts.ToArray();
-        var states = CornerStates(mask);
+        return CornerParts(model, CornerStates(mask), [0, 0, 0, 0]);
+    }
+
+    public static CMU3DModelPart[] CornerParts(CMU3DModelPrototype model, ReadOnlySpan<int> states, ReadOnlySpan<int> frames)
+    {
         int[] directions = [0, 2, 1, 3]; // SE/NE/NW/SW use RSI S/E/N/W.
         var parts = model.Parts.ToArray();
         for (var i = 0; i < 4; i++)
@@ -46,15 +50,24 @@ public static class CMU3DSceneLayout
             {
                 Min = part.Min, Max = part.Max, Color = part.Color, Label = part.Label,
                 Shape = CMU3DPartShape.Box, SurfaceAxis = CMU3DSurfaceAxis.XY,
-                Surface = model.CornerSurfaces[states[i] * 4 + directions[i]],
+                Surface = (frames[i] == 0 ? model.CornerSurfaces : model.LiquidCornerFrames[frames[i] - 1])[states[i] * 4 + directions[i]],
             };
         }
         return parts;
     }
 
+    internal static Vector2 GroundPivot(CMU3DModelPrototype model, float worldYaw, bool noRotation)
+    {
+        return model.RotateGroundOffset && !noRotation
+            ? new Angle(worldYaw).RotateVec(model.GroundOffset)
+            : model.GroundOffset;
+    }
+
     public static float RenderYaw(CMU3DModelPrototype model, float yaw, bool noRotation, bool snapCardinals)
     {
         var directions = model.SourceDirections is 4 or 8 ? model.SourceDirections : 1;
+        if (model.SourcePinnedFacing)
+            return 0;
         if (model.UseEntityRotation)
             return yaw + model.YawOffset * MathF.PI / 180;
         if (noRotation)
@@ -506,11 +519,12 @@ public static class CMU3DSceneLayout
     /// <summary>Clear a rear wall toward the saved front, using only solid parts at the fixture's height and frontage.</summary>
     public static bool TryBackWallMountOffset(IReadOnlyList<CMU3DModelPart> parts, float yaw,
         IReadOnlyList<CMU3DModelPart> wallParts, float wallYaw, Vector2 delta, out Vector2 offset, bool roomSide = false,
-        float heightOffset = 0)
+        float heightOffset = 0, bool flushSign = false, float clearance = .01f, int partTurn = 0)
     {
         offset = Vector2.Zero;
         if (roomSide)
             yaw += MathF.PI;
+        yaw -= partTurn * MathF.PI / 2;
         var c = MathF.Cos(yaw);
         var s = MathF.Sin(yaw);
         var localDelta = new Vector2(c * delta.X + s * delta.Y, -s * delta.X + c * delta.Y);
@@ -519,10 +533,10 @@ public static class CMU3DSceneLayout
             MathF.Abs(turns - MathF.Round(turns)) > .00001f)
             return false;
         var turn = ((int) MathF.Round(turns) % 4 + 4) % 4;
-        var distance = 0f;
+        var distance = flushSign ? float.NegativeInfinity : 0f;
         foreach (var wall in wallParts)
         {
-            if (wall.Shape != CMU3DPartShape.Box || wall.Surface != null)
+            if (wall.Shape != CMU3DPartShape.Box || !flushSign && wall.Surface != null)
                 continue;
             wall.Bounds(out var min, out var max);
             for (var i = 0; i < turn; i++)
@@ -531,7 +545,11 @@ public static class CMU3DSceneLayout
             max += new Vector3(localDelta, 0);
             foreach (var part in parts)
             {
+                if (flushSign && part.Surface != null)
+                    continue;
                 part.Bounds(out var a, out var b);
+                for (var i = 0; i < (partTurn % 4 + 4) % 4; i++)
+                    (a, b) = (new Vector3(-b.Y, a.X, a.Z), new Vector3(-a.Y, b.X, b.Z));
                 a.Z += heightOffset;
                 b.Z += heightOffset;
                 if (roomSide)
@@ -539,10 +557,10 @@ public static class CMU3DSceneLayout
                 if (MathF.Min(b.X, max.X) - MathF.Max(a.X, min.X) <= .00001f ||
                     MathF.Min(b.Z, max.Z) - MathF.Max(a.Z, min.Z) <= .00001f)
                     continue;
-                distance = MathF.Max(distance, b.Y - min.Y + .01f);
+                distance = MathF.Max(distance, b.Y - min.Y + (flushSign ? 0f : clearance));
             }
         }
-        if (distance <= .00001f || distance > .75f)
+        if (distance <= (flushSign ? -.25f : .00001f) || distance > .75f)
             return false;
         offset = distance * new Vector2(s, -c);
         return true;
@@ -554,16 +572,46 @@ public static class CMU3DSceneLayout
         return MathF.Floor(yaw / step + .5f) * step;
     }
 
-    public static CMU3DModelPart[] InsideWallParts(IReadOnlyList<CMU3DModelPart> parts)
+    // Clear the ribs at 0.58 tiles, extending only the bracket back to the recessed panel.
+    public static CMU3DModelPart[] RibbedWallTvParts(IReadOnlyList<CMU3DModelPart> parts)
     {
+        var shift = new Vector3(0, -.07f, .35f);
         return parts.Select(part => new CMU3DModelPart
         {
-            Min = new Vector3(part.Min.X, -1 - part.Max.Y, part.Min.Z),
-            Max = new Vector3(part.Max.X, -1 - part.Min.Y, part.Max.Z),
+            Min = part.Min + shift,
+            Max = part.Max + shift + (part.Label == "wall support" ? Vector3.UnitY * .028f : Vector3.Zero),
+            Label = part.Label,
+            Color = part.Color,
+            Shape = part.Shape,
+            Yaw = part.Yaw,
+            Pitch = part.Pitch,
+            Surface = part.Surface,
+            SurfaceAxis = part.SurfaceAxis,
+            SurfaceFlipU = part.SurfaceFlipU,
+            Unshaded = part.Unshaded,
+            SingleSided = part.SingleSided,
+            OmitWhenConnected = part.OmitWhenConnected,
+        }).ToArray();
+    }
+
+    public static CMU3DModelPart[] InsideWallParts(IReadOnlyList<CMU3DModelPart> parts, bool recessedTube = false)
+    {
+        // Preserve face relief within 1/16 source pixel, clear of adjacent floor multisamples.
+        var depth = recessedTube && parts.Count > 0 ? parts.Max(part => -.5f - part.Min.Y) : 0;
+        var relief = depth > 0 ? MathF.Min(1, 1 / (512 * depth)) : 1;
+        float WallDepth(float y) => -.5f - (y + .5f) * relief;
+        // Expand a sub-quantum back face toward the wall. The native encoder
+        // rejects an entire fixture if any half extent rounds to zero.
+        return parts.Select(part => new CMU3DModelPart
+        {
+            Min = new Vector3(part.Min.X, recessedTube ? MathF.Min(WallDepth(part.Max.Y),
+                WallDepth(part.Min.Y) - 2 / CMU3DSceneEncoding.HalfSizeScale) : WallDepth(part.Max.Y), part.Min.Z),
+            Max = new Vector3(part.Max.X, WallDepth(part.Min.Y), part.Max.Z),
             Color = part.Color,
             Shape = part.Shape,
             Surface = part.Surface,
             SurfaceAxis = part.SurfaceAxis,
+            Unshaded = part.Unshaded,
             SurfaceFlipU = part.Surface != null && part.SurfaceAxis == CMU3DSurfaceAxis.XZ ? !part.SurfaceFlipU : part.SurfaceFlipU,
             OmitWhenConnected = part.OmitWhenConnected,
             Label = part.Label,

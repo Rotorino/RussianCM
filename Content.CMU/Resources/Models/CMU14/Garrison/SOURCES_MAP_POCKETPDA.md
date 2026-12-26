@@ -1,0 +1,7 @@
+# Passenger PDA
+
+SharedPdaSystem assigns PassengerIDCard to the starting ID slot. PdaVisualizerSystem displays the base and unshaded green id_overlay at startup. The native selector removes just this pixel of geometry when the card is removed, exposing the original red pixel beneath. The green indicator reuses the library's opaque white surface CMU3DMapBottledfill4X15Y17. The illuminated flashlight overlay and unknown saved inventory remain with the stock visualizer.
+
+The antenna, inset screen and case depth follow the base artwork. Three Bosenmori Sprite offsets do not replicate. Three coincident props require physical contact adjustments. On the jack handle and fax lid the PDA center lies within the measured contact area. The screwdriver shares its table with the PDA, which sits to its left. See pocketpda-placement-review.json for the measured offsets, omitted neighbors and both mesh comparisons. The native integration fixture awaits the combined run.
+
+Objects/Devices/pda.rsi. CC-BY-SA-3.0. Taken from tgstation at https://github.com/tgstation/tgstation/commit/59f2a4e10e5ba36033c9734ddebfbbdc6157472d, pda-cluwne made by brainfood1183 (github) ss14 | pda-brigmedic and pda-centcom made by PuroSlavKing (Github) | pda-brigemdic resprited by Hülle#2562 (Discord), pda-pirate made by brainfood1183 (Github), pda-syndi-agent drawn by Ubaser, pda-wizard recolour by Velken, pda-syndi-commander/operative by Archee1 (Github), pda-ninja by ThatGuyUSA (github)

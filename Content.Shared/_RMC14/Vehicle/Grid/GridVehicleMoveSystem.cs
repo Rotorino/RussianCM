@@ -2,6 +2,8 @@ using System;
 using System.Numerics;
 using System.Collections.Generic;
 using Content.Shared.ActionBlocker;
+using Content.Shared.CMU14.Boats; // CMU14
+using Content.Shared.Movement.Pulling.Components; // CMU14
 using Content.Shared.CMU14.ZLevels.Core.Components;
 using Content.Shared.CMU14.ZLevels.Core.EntitySystems;
 using Content.Shared.CMU14.ZLevels.Vehicles;
@@ -443,6 +445,16 @@ public sealed partial class GridVehicleMoverSystem : EntitySystem
                 continue;
 
             SyncMoverFacingToTransform(uid, mover, grid);
+
+            // CMU14: let a dragged boat follow its puller instead of snapping back.
+            if (HasComp<BoatComponent>(uid) && TryComp(uid, out PullableComponent? pullable) && pullable.Puller != null)
+            {
+                mover.Position = xform.LocalPosition;
+                mover.CurrentSpeed = 0f;
+                mover.AngularVelocityDegrees = 0f;
+                mover.IsMoving = false;
+                continue;
+            }
 
             UpdateVehicleToxicWater(uid, mover, xform);
 

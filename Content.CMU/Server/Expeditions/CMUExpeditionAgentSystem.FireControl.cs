@@ -79,6 +79,19 @@ public sealed partial class CMUExpeditionAgentSystem
             HasCoverCommitment(uid, agent, now) || agent.CombatRole == CMUExpeditionCombatRole.Support &&
                 agent.SquadPhase is "assault" or "fire-and-move");
         var plan = CMUInfantryFirePolicy.Decide(context);
+        // Don't spend a magazine on the way into useful range. A supported gun can
+        // still suppress, but distant rifle shots through an optic stay deliberate.
+        var extended = context.Distance > OrdinaryFireRange;
+        var beyondGrouping = context.Distance > PreferredGunRange(uid, agent, gun) + 1.5f;
+        if (extended || beyondGrouping && !context.Suppressing && agent.ActiveBipod == null)
+        {
+            plan = plan with
+            {
+                Volley = Math.Min(plan.Volley, extended ? 2 : 3),
+                Recovery = Math.Max(plan.Recovery, extended ? 0.65f : 0.3f),
+                Sustained = false,
+            };
+        }
         agent.FireControlVolley = plan.Volley;
         agent.FireControlDuration = TimeSpan.FromSeconds(plan.Duration);
         agent.FireControlRecovery = TimeSpan.FromSeconds(plan.Recovery);

@@ -1007,21 +1007,20 @@
     surfaceAxis: XY
 - type: cmu3DModel
   id: CMU3DEmptyLightReplacerCloud
-  label: Empty light replacer under legacy spray-bottle ID
+  label: Light replacer
   status: draft
   sourcePrototypes:
   - RMCSprayBottleSpaceCleaner
+  - RMCLightReplacer
+  - RMCLightReplacerEmpty
   referencePrototype: RMCSprayBottleSpaceCleaner
   referenceRsi: /Textures/_RMC14/Objects/Misc/Janitorial/light_replacer.rsi
   referenceState: lightreplacer0
   sourceDirections: 1
   placement: surface
-  description: The exact source prototype RMCSprayBottleSpaceCleaner inherits RMCLightReplacer
-    and resolves lightreplacer0; no spray bottle geometry is invented. Separate orange
-    cartridge, tall guide, silver service plate, actuator and open handle. Default
-    empty world icon only. The unused lightreplacer1 art and held variants are not
-    claimed. Depth, reverse, tabletop pose, native admission and map contacts remain
-    draft inferences.
+  description: The stocked tool and both empty variants share the lightreplacer0 dropped sprite.
+    The orange cartridge, tall guide, silver service plate, actuator and open handle form
+    the standing assembly. Physical depth and the reverse face are inferred.
   parts:
   - label: main lower housing
     min: -0.125, -0.075, 0.02
