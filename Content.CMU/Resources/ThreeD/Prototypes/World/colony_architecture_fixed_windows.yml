@@ -1,0 +1,25 @@
+# Original CM-SS13 ice art, CC-BY-SA-3.0.
+# https://github.com/cmss13-devs/cmss13/blob/8d0e113dfafcc590812ff4d55bc002b9b93ece67/icons/turf/ice.dmi
+- type: cmu3DSurface
+  id: CMU3DShivaIceSheet
+  atlasIndex: 19501
+  texture: /Textures/_RMC14/Structures/Windows/ice.rsi/ice_wall.png
+
+- type: cmu3DModel
+  id: CMU3DShivaThinIceWall
+  label: Thin Shiva ice wall
+  status: draft
+  sourcePrototypes:
+  - CMWindowShivaIce
+  referencePrototype: CMWindowShivaIce
+  referenceRsi: _RMC14/Structures/Windows/ice.rsi
+  referenceState: ice_wall
+  description: A free-standing sheet of ice. Its original blue grain and uniform half opacity are retained.
+    Thickness and elevation are inferred.
+  parts:
+  - label: translucent ice
+    min: -0.5, -0.08, 0
+    max: 0.5, 0.08, 2.60
+    color: '#FFFFFF'
+    surface: CMU3DShivaIceSheet
+    surfaceAxis: XZ

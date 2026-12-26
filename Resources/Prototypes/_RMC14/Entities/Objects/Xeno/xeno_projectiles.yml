@@ -65,18 +65,6 @@
 
 - type: entity
   parent: XenoSpitProjectile
-  id: XenoSpitProjectileSpitter
-  categories: [ HideSpawnMenu ]
-  components:
-  - type: Projectile
-    damage:
-      types:
-        Heat: 25
-  - type: ProjectileMaxRange
-    max: 9
-
-- type: entity
-  parent: XenoSpitProjectile
   id: XenoChargedSpitProjectile
   categories: [ HideSpawnMenu ]
   components:
@@ -89,7 +77,7 @@
     impactEffect: null
     damage:
       types:
-        Heat: 37.5 # TODO RMC14 damage fall-off and higher at close range
+        Heat: 30 # TODO RMC14 damage fall-off and higher at close range
   - type: ModifyTargetOnHit
     add:
     - type: UserAcided
@@ -102,7 +90,7 @@
       components:
       - Marine
   - type: ProjectileMaxRange
-    max: 7
+    max: 5
 
 - type: entity
   parent: XenoChargedSpitProjectile

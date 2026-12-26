@@ -120,7 +120,7 @@ public sealed partial class CMUExpeditionAgentSystem
         var armed = ReadyRifle(uid, agent);
         if (!armed)
             TryLastResortStrike(uid, agent);
-        if (armed && agent.Target is { } target && Visible(uid, target, agent.FireRange) &&
+        if (armed && agent.Target is { } target && Visible(uid, target, WeaponFireRange(uid, agent)) &&
             agent.State is not (CMUExpeditionAgentState.Aim or CMUExpeditionAgentState.Engage) && now >= agent.FireAt)
             Aim(agent, now, true);
         return true;

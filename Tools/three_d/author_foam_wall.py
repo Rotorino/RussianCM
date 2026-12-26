@@ -98,16 +98,16 @@ def solid(label, rect, offset, low, high, surface, shape='Box'):
                 color=fs.TINT, surface=surface, surfaceAxis='XY')
 
 
-def geometry(images, pool):
+def geometry(images, pool, base_state=fs.BASE):
     """Closed cellular pillars with paired ridge slopes; source pixels cover XY exactly.
 
     The small edge silhouette rectangles are deep solids with progressively lower
     crowns. No alpha-masked square billboard or single cuboid represents the wall.
     Height, ridge structure and unseen sides are explicitly inferred.
     """
-    base = images[fs.BASE]
+    base = images[base_state]
     # The repeated whole-source pattern on unseen pillar sides is an inference.
-    side = pool.crop(base, (0, 0, 32, 32), fs.BASE)
+    side = pool.crop(base, (0, 0, 32, 32), base_state)
     base_parts = []
     for row in range(4):
         for col in range(4):
@@ -121,10 +121,10 @@ def geometry(images, pool):
             for half, shape in ((0, 'WedgeYReverse'), (1, 'WedgeY')):
                 rect = (x, y+half*4, x+8, y+half*4+4)
                 base_parts.append(solid(f'cell {row}-{col} crown {half}', rect, (0,0), shoulder,
-                                        crown, pool.crop(base, rect, fs.BASE), shape))
+                                        crown, pool.crop(base, rect, base_state), shape))
     edges = {}
     for edge, offset in zip(fs.EDGES, fs.OFFSETS):
-        state = fs.BASE+'-'+edge
+        state = base_state+'-'+edge
         image = images[state]
         parts = []
         for index, (rect, _) in enumerate(rectangles((np.asarray(image)[:,:,3] > 0).astype(int))):
@@ -165,9 +165,9 @@ def projection(parts, pool):
     return result
 
 
-def source_image(images, mask):
+def source_image(images, mask, states=fs.STATES):
     result = Image.new('RGBA',(96,96))
-    for i,state in enumerate(fs.STATES):
+    for i,state in enumerate(states):
         if i and not mask & (1 << (i-1)):
             continue
         im = images[state].copy()

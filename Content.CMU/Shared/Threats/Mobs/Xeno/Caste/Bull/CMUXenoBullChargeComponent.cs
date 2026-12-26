@@ -18,7 +18,7 @@ public sealed partial class CMUXenoBullChargeComponent : Component
     [DataField, AutoNetworkedField]
     public DamageSpecifier GoreDamage = new()
     {
-        DamageDict = { ["Piercing"] = FixedPoint2.New(26) }
+        DamageDict = { ["Piercing"] = FixedPoint2.New(24) }
     };
 
     [DataField, AutoNetworkedField]
@@ -45,7 +45,7 @@ public sealed partial class CMUXenoBullChargeComponent : Component
     [DataField, AutoNetworkedField]
     public DamageSpecifier HeadbuttDamage = new()
     {
-        DamageDict = { ["Blunt"] = FixedPoint2.New(16) }
+        DamageDict = { ["Blunt"] = FixedPoint2.New(14) }
     };
 
     [DataField, AutoNetworkedField]
@@ -66,7 +66,7 @@ public sealed partial class CMUXenoBullChargeComponent : Component
     [DataField, AutoNetworkedField]
     public DamageSpecifier PlowDamage = new()
     {
-        DamageDict = { ["Blunt"] = FixedPoint2.New(10) }
+        DamageDict = { ["Blunt"] = FixedPoint2.New(8) }
     };
 
     [DataField, AutoNetworkedField]

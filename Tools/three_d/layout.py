@@ -43,6 +43,14 @@ def round_direction(yaw, directions):
     return math.floor(yaw / step + .5) * step
 
 
+def source_cardinal_turn(yaw):
+    """Stock SpriteComponent.Layer.GetDirection for four directions at the default bias."""
+    angle = yaw % math.tau
+    quarter = math.pi / 2
+    bias = (math.floor(angle / quarter) % 2 - .5) * -.05
+    return round((angle + bias) / quarter) % 4
+
+
 def face_away_from_wall_yaw(yaw, grid_yaw, walls):
     local = yaw-grid_yaw
     for flag, dx, dy, _ in CARDINALS:
@@ -99,12 +107,34 @@ def wall_mount_offset(position, tile_center, yaw):
     return [-distance * normal[0], -distance * normal[1], 0]
 
 
-def inside_wall_parts(parts):
+def ribbed_wall_tv_parts(parts):
+    """Clear the 0.58-tile ribs and keep the bracket against the recessed panel."""
+    result = []
+    for part in parts:
+        bounds = {}
+        for key in ('min', 'max'):
+            x, y, z = vector(part[key])
+            extension = .028 if key == 'max' and part.get('label') == 'wall support' else 0
+            bounds[key] = [x, round(y - .07 + extension, 6), round(z + .35, 6)]
+        result.append({**part, **bounds})
+    return result
+
+
+def inside_wall_parts(parts, recessed_tube=False):
     """Mount on the room side when the saved pivot is beside, not inside, a wall."""
+    # The offset tube artwork lies on the wall. Preserve its relief on the room
+    # face within 1/16 source pixel, clear of the neighboring tile's multisamples.
+    relief = 1.0
+    if recessed_tube:
+        depth = max(-.5-vector(part['min'])[1] for part in parts)
+        if depth > 0:
+            relief = min(1.0, 1 / (512*depth))
     result = []
     for part in parts:
         low, high = list(vector(part['min'])), list(vector(part['max']))
-        low[1], high[1] = -1-high[1], -1-low[1]
+        low[1], high[1] = -.5-(high[1]+.5)*relief, -.5-(low[1]+.5)*relief
+        if recessed_tube:
+            low[1] = min(low[1], high[1]-1/1024)
         mounted = {**part, 'min': low, 'max': high}
         if part.get('surface') and part.get('surfaceAxis', 'XZ') == 'XZ':
             mounted['surfaceFlipU'] = not part.get('surfaceFlipU', False)
@@ -323,34 +353,40 @@ def fit_panel_ends(parts, left, right):
     return result
 
 
-def back_wall_mount_offset(parts, yaw, wall_parts, wall_yaw, delta, room_side=False, height_offset=0):
+def back_wall_mount_offset(parts, yaw, wall_parts, wall_yaw, delta, room_side=False, height_offset=0, flush_sign=False,
+                           clearance=.01, part_turn=0):
     """Clear a rear wall along the saved front, using only solid parts at the fixture's height and frontage."""
     from build_models import part_bounds
     if room_side:
         yaw += math.pi
+    yaw -= part_turn * math.pi / 2
     c, s = math.cos(yaw), math.sin(yaw)
     dx, dy = c*delta[0]+s*delta[1], -s*delta[0]+c*delta[1]
     turn = (wall_yaw-yaw)/(math.pi/2)
     if not parts or not wall_parts or not -1e-5 <= dy <= 1.01 or abs(turn-round(turn)) > 1e-5:
         return None
     turn = round(turn) % 4
-    distance = 0
+    distance = -math.inf if flush_sign else 0
     for wall in wall_parts:
-        if wall.get('shape', 'Box') != 'Box' or wall.get('surface'):
+        if wall.get('shape', 'Box') != 'Box' or (not flush_sign and wall.get('surface')):
             continue
         low, high = part_bounds(wall)
         for _ in range(turn):
             low, high = (-high[1],low[0],low[2]), (-low[1],high[0],high[2])
         low, high = (low[0]+dx,low[1]+dy,low[2]), (high[0]+dx,high[1]+dy,high[2])
         for part in parts:
+            if flush_sign and part.get('surface'):
+                continue
             a, b = part_bounds(part)
+            for _ in range(part_turn % 4):
+                a, b = (-b[1], a[0], a[2]), (-a[1], b[0], b[2])
             a, b = (*a[:2], a[2] + height_offset), (*b[:2], b[2] + height_offset)
             if room_side:
                 a, b = (-b[0], 1+a[1], a[2]), (-a[0], 1+b[1], b[2])
             if min(b[0],high[0])-max(a[0],low[0]) <= 1e-5 or min(b[2],high[2])-max(a[2],low[2]) <= 1e-5:
                 continue
-            distance = max(distance,b[1]-low[1]+.01)
-    if not 1e-5 < distance <= .75:
+            distance = max(distance,b[1]-low[1]+(0 if flush_sign else clearance))
+    if not (-.25 if flush_sign else 1e-5) < distance <= .75:
         return None
     return [distance*s,-distance*c,0]
 
@@ -415,11 +451,16 @@ def resolve_layout(instances, models, records, defaults, transforms, *, excluded
 
 
 def _resolve_layout(instances, models, records, defaults, transforms, *, excluded_terrain_sources=()):
+    from cash_vendor_contact import FLOOR_PROPS
+    from fire_cabinet_states import AXE_POSES
     library = {m['id']: m for m in models}
     contexts = {}
     cells = defaultdict(list)
     target_positions = defaultdict(list)
     target_prototypes = {p for m in models for p in m.get('wallFacingTargets', [])}
+    cabinet_obstructions = {'CMAirlockEngineerLockedColony','RMCWindowStrataReinforced'}
+    if any(mid in AXE_POSES for mid in library):
+        target_prototypes.update(cabinet_obstructions)
     window_targets = {p for m in models for p in m.get('windowMountTargets', [])}
     window_models = {p: m for m in models for p in m.get('sourcePrototypes', []) if p in window_targets}
     window_cells = defaultdict(list)
@@ -462,10 +503,31 @@ def _resolve_layout(instances, models, records, defaults, transforms, *, exclude
         contexts[original] = None
         return None
 
+    from ship_camera_states import HULLS as camera_hulls, MOUNT_BACKINGS
+    camera_support_models = {p:m for m in models for p in m.get('sourcePrototypes',[]) if p in MOUNT_BACKINGS}
+    clock_faces = {}
+    # CMU14 - projection at the locker rim, including the high diagonal ribs.
+    locker_faces = {}
+    locker_relief = {'RMCWallHybrisa':.053, 'RMCWallHybrisaReinforced':.102,
+                     'RMCWallHybrisaEngiReinforced':.037, 'RMCWallHybrisaEngi':.064}
+    camera_support_cells = defaultdict(list)
+    camera_hull_cells = set()
+    ribbed_walls = set()
     # Smoothing uses every anchored neighbour, even outside a cropped export and
     # even when that neighbour has no 3D model.
     for uid in records:
         prototype = records[uid]['prototype']
+        if (prototype in camera_support_models and uid not in excluded_terrain_sources and
+                component(uid,'Transform').get('anchored',False) and component(uid,'Sprite').get('visible',True)):
+            try: support_context=grid_context(uid)
+            except ValueError: support_context=None
+            if support_context:
+                camera_support_cells[support_context[:3]].append(uid)
+        if prototype in camera_hulls and component(uid,'Transform').get('anchored',False):
+            try: hull_context = grid_context(uid)
+            except ValueError: hull_context = None
+            if hull_context:
+                camera_hull_cells.add(hull_context[:3])
         if prototype in prison_shutter_models and component(uid, 'Transform').get('anchored', False):
             try: shutter_context = grid_context(uid)
             except ValueError: shutter_context = None
@@ -502,6 +564,12 @@ def _resolve_layout(instances, models, records, defaults, transforms, *, exclude
         except ValueError: continue
         if context:
             cells[context[:3]].append(smooth.get('key'))
+            if prototype == 'RMCWallHybrisaReinforced' and smooth.get('key') == 'walls':
+                ribbed_walls.add(context[:3])
+            if smooth.get('key') == 'walls' and prototype in locker_relief:
+                locker_faces[context[:3]] = locker_relief[prototype]
+            if smooth.get('key')=='walls' and prototype in ('RMCWallPrisonHull','RMCWallHybrisa','RMCWallHybrisaReinforced'):
+                clock_faces[context[:3]]={'RMCWallPrisonHull':.022,'RMCWallHybrisa':.053,'RMCWallHybrisaReinforced':.064}[prototype]
 
     stats = Counter()
     variants = {}
@@ -573,15 +641,48 @@ def _resolve_layout(instances, models, records, defaults, transforms, *, exclude
                 faces |= prison_wall_join_face((wx+ground[0]-sx-own[0], wy+ground[1]-sy-own[1]), yaw, grid_yaw, mask)
         return faces
 
-    for entity in instances:
+    # A region or instance limit can omit the wall while retaining the camera.
+    # Run that support through the ordinary connected-panel layout locally.
+    layout_instances=instances
+    if camera_support_cells:
+        known={e['id'] for e in instances}
+        extra=[]
+        for e in instances:
+            if not (e.get('modelId') or '').startswith('CMU3DMapColonyCamera') or not (ctx:=grid_context(e['id'])):
+                continue
+            g,x,y,gyaw=ctx
+            angle=e['yaw']-gyaw
+            for u in camera_support_cells.get((g,x+round(math.sin(angle)),y-round(math.cos(angle))),[]):
+                if u in known:
+                    continue
+                known.add(u)
+                p=records[u]['prototype']
+                wx,wy,wyaw,_=transforms.resolve(u)
+                extra.append(dict(id=u,prototype=p,modelId=camera_support_models[p]['id'],matchKind='exact',
+                                  position=[wx,wy,e['position'][2]],yaw=wyaw))
+        if extra:
+            layout_instances=[*instances,*extra]
+    dispense_pivots = {(records[e['id']]['components']['Transform']['parent'],*e['position'][:2])
+                       for e in layout_instances if e.get('modelId')=='CMU3DBushDispenseDesk' and
+                       e.get('matchKind')=='exact' and e['prototype'] in
+                       ('CMUTableReinforcedRequisitionDispenseNorth','CMUTableReinforcedRequisitionDispenseSouth')}
+    visible_stats = stats
+    for index,entity in enumerate(layout_instances):
+        if index == len(instances):
+            stats = Counter()
         model = library.get(entity.get('modelId'))
         if model is None:
             continue
         uid = entity['id']
         entity.pop('_surfaceMountWalls', None)
-        for field in ('geometryKey', 'connectionMask', 'layoutMask', 'layoutAlignment', 'connectionState', 'layoutOffset', 'cornerStates', 'cornerStateBase', 'windowMount', 'backWallMount', 'panelEndFit', 'openingFacingSource', 'prisonShutterSides', 'prisonJoinFaces', '_wallPaperAttached'):
+        # CMU14 - discard previous control placement before recalculating.
+        entity.pop('consoleMount', None)
+        entity.pop('looseSignalControl', None)
+        for field in ('geometryKey', 'connectionMask', 'layoutMask', 'layoutAlignment', 'connectionState', 'layoutOffset', 'cornerStates', 'cornerStateBase', 'grilleSourceLayers', 'windowMount', 'backWallMount', 'panelEndFit', 'openingFacingSource', 'prisonShutterSides', 'prisonJoinFaces', '_wallPaperAttached'):
             entity.pop(field, None)
         sprite = component(uid, 'Sprite')
+        if model.get('rotateGroundOffset'):
+            entity['groundOffsetYaw'] = 0 if sprite.get('noRot', False) else entity['yaw']
         yaw = (entity['yaw'] + math.radians(model.get('yawOffset', 0)) if model.get('useEntityRotation') else
                render_yaw(entity['yaw'], model.get('sourceDirections', 1), sprite.get('noRot', False),
                           sprite.get('snapCardinals', False), model.get('yawOffset', 0), model.get('swapEastWest', False), model.get('sourceCardinalFacings')))
@@ -589,6 +690,17 @@ def _resolve_layout(instances, models, records, defaults, transforms, *, exclude
         yaw += float(rotation[:-3]) if rotation.endswith('rad') else math.radians(float(rotation))
         smooth = component(uid, 'IconSmooth')
         context = grid_context(uid)
+        wall_case = model['id']=='CMU3DMapFirstAidWallCase'
+        if context and (model['id']=='CMU3DMapCashSnackVendor' or model['id'] in FLOOR_PROPS):
+            entity['cashVendorContactGrid'] = context[0]
+        if model.get('sourcePinnedFacing'):
+            yaw = 0
+        elif model.get('fixedAirlockFacing'):
+            yaw = math.pi/2 + entity['yaw'] - source_cardinal_turn(entity['yaw']) * math.pi/2
+        elif model.get('pinnedAirlock'):
+            yaw=(context[3] if context else 0)+(0,math.pi,math.pi/2,-math.pi/2)[model['referenceDirection']]
+        if model.get('hunterWindowStates'):
+            yaw = context[3] if context else 0
         if model.get('openingFacingTargets') and context and component(uid,'Transform').get('anchored',False):
             grid,x,y,grid_yaw=context
             walls=sum(flag for flag,dx,dy,_ in CARDINALS if 'walls' in cells[(grid,x+dx,y+dy)])
@@ -603,7 +715,44 @@ def _resolve_layout(instances, models, records, defaults, transforms, *, exclude
                 other,yaw=min(choices)
                 entity.update(openingFacingSource=other,layoutAlignment='opening faces away from its backing wall')
                 stats['openingFacingCorrections'] += 1
-        if model.get('cornerSurfaces') and context and smooth.get('enabled') is not False and smooth.get('mode', 'Corners') == 'Corners' and component(uid, 'Transform').get('anchored', False):
+        if (dispense_pivots and model['id'] in ('CMU3DHybrisaHeavyShutter','CMU3DHybrisaHeavyShutterOpen')
+                and entity['prototype']=='RMCShutterHybrisa' and entity['matchKind']=='exact'
+                and (records[uid]['components']['Transform']['parent'],*entity['position'][:2]) in dispense_pivots
+                and model['id']+'Dispense' in library):
+            key=model['id']+':dispense'
+            variants.setdefault(key,library[model['id']+'Dispense']['parts'])
+            entity.update(geometryKey=key,layoutAlignment='shutter above dispense counter')
+        if model['id'].startswith('CMU3DMapCargoPad'):
+            from cargo_pads import assemble_pad
+            if not assemble_pad(entity, records[uid], component(uid,'Sprite'), smooth, context, cells,
+                                component(uid,'Transform'), library, variants):
+                entity.update(modelId=None,modelStatus=None,matchKind='unmapped',baseModelId=model['id'],
+                              unsupportedState='Expected stock pallet underlay and anchored smooth corners')
+                continue
+            yaw = entity['yaw'] - source_cardinal_turn(entity['yaw'])*math.pi/2
+        elif model.get('grilleLayers') and smooth.get('enabled') is not False:
+            anchored = context and component(uid,'Transform').get('anchored', False)
+            grid, x, y, grid_yaw = context or (None,0,0,0)
+            quarter = math.pi / 2
+            local = round((entity['yaw'] - grid_yaw) / quarter)
+            world = source_cardinal_turn(entity['yaw'])
+            directions = (0, 2, 1, 3)
+            keys = {smooth.get('key'), *smooth.get('additionalKeys', [])} - {None}
+            if smooth.get('mode', 'Corners') == 'Corners':
+                mask = sum(bit for bit, dx, dy in CORNER_NEIGHBOURS if keys.intersection(cells[grid, x+dx, y+dy])) if anchored else 0
+                corners = corner_states(mask)
+                layers = [f"grille{corners[(i+local)%4]}/{directions[(i+world)%4]}" for i in reversed(range(4))]
+            else:
+                c, s = round(math.cos(local*quarter)), round(math.sin(local*quarter))
+                joined = bool(anchored) and all(keys.intersection(cells[grid, x+c*dx-s*dy, y+s*dx+c*dy])
+                                                for dx, dy in ((1, 0), (1, -1), (0, -1)))
+                layers = [f"state{int(joined)}/{directions[world%4]}"]
+            if not entity.get('spriteOverride') and not component(uid, 'Appearance').get('data'):
+                key = model['id'] + ':' + ','.join(layers)
+                variants.setdefault(key, [part for layer in layers for part in model['grilleLayers'][layer]['frames'][0]['parts']])
+                entity.update(geometryKey=key, grilleSourceLayers=layers)
+                yaw = entity['yaw'] - world*quarter
+        elif model.get('cornerSurfaces') and context and smooth.get('enabled') is not False and smooth.get('mode', 'Corners') == 'Corners' and component(uid, 'Transform').get('anchored', False):
             grid, x, y, grid_yaw = context
             keys = {smooth.get('key'), *smooth.get('additionalKeys', [])} - {None}
             mask = sum(flag for flag, dx, dy in CORNER_NEIGHBOURS if keys.intersection(cells[(grid, x+dx, y+dy)]))
@@ -644,9 +793,121 @@ def _resolve_layout(instances, models, records, defaults, transforms, *, exclude
             yaw = grid_yaw
             stats['connectedSurfaceInstances' if model.get('supportSurface') else 'connectedInstances'] += 1
             stats[f'connectionMask{mask}'] += 1
+        elif model['id'].startswith(('CMU3DMapStationTube','CMU3DMapSmallWallLight')) and context:
+            grid,x,y,grid_yaw = context
+            facing = entity['yaw']
+            if 'walls' in cells[grid,x,y] and abs(math.sin(2*(facing-grid_yaw))) < 1e-5:
+                gx,gy,_,_ = transforms.resolve(grid)
+                c,s = math.cos(grid_yaw),math.sin(grid_yaw)
+                center = gx+c*(x+.5)-s*(y+.5),gy+s*(x+.5)+c*(y+.5)
+                offset = wall_mount_offset(entity['position'],center,facing)
+                entity.update(layoutOffset=[offset[0]+math.sin(facing),offset[1]-math.cos(facing),0],
+                              layoutAlignment='tube on same-cell wall face')
+        elif (model['id'].startswith(('CMU3DMapShipCamera','CMU3DMapColonyCamera')) and context
+              and not model.get('rotateGroundOffset')):
+            grid,x,y,grid_yaw = context
+            facing = entity['yaw']
+            dx,dy = math.sin(facing-grid_yaw),-math.cos(facing-grid_yaw)
+            if abs(dx-round(dx)) < 1e-5 and abs(dy-round(dy)) < 1e-5:
+                on_wall = 'walls' in cells[(grid,x,y)] or (grid,x,y) in camera_hull_cells
+                backing = grid,x-round(dx),y-round(dy)
+                behind = 'walls' in cells[backing] or backing in camera_hull_cells
+                colony = model['id'].startswith('CMU3DMapColonyCamera')
+                forward = grid,x+round(dx),y+round(dy)
+                front = colony and not on_wall and not behind and 'walls' in cells[forward]
+                if on_wall or behind or front:
+                    gx,gy,_,_ = transforms.resolve(grid)
+                    c,s = math.cos(grid_yaw),math.sin(grid_yaw)
+                    center = gx+c*(x+.5)-s*(y+.5),gy+s*(x+.5)+c*(y+.5)
+                    offset = wall_mount_offset(entity['position'],center,facing)
+                    # The colony camera's rear sits at the recessed panel.
+                    if colony:
+                        distance = 1 if on_wall else 0
+                    else:
+                        distance = .9 if on_wall else -.1
+                        if entity.get('prototype')=='CMUSurveillanceCameraBush':
+                            distance-=.022  # Recess to the Almayer panel skin at .478.
+                    entity['layoutOffset'] = [offset[0]+distance*math.sin(facing),offset[1]-distance*math.cos(facing),0]
+                    entity['layoutAlignment'] = 'camera on wall face' if on_wall else 'camera against wall behind'
+                    if front:
+                        entity['layoutAlignment'] = 'camera against wall ahead'
+        # CMU14 prior: elif model['id']=='CMU3DShipCatClock' and context:
+        # CMU14 prior: elif model['id'] in ('CMU3DShipCatClock', 'CMU3DMapRMCWoodClock', 'CMU3DMapRMCGoldClock') and context:
+        elif model['id'] in ('CMU3DShipCatClock', 'CMU3DMapRMCWoodClock', 'CMU3DMapRMCGoldClock', 'CMU3DMapWallFireLocker') and context:
+            from station_sign_mounts import open_face
+            grid,x,y,angle=context
+            dx,dy=entity.get('clockLocalOffset',(0,0))
+            tx,ty=x+round(dx),y+round(dy)
+            if 'walls' in cells[grid,tx,ty]:
+                if dx or dy:
+                    yaw=angle+math.atan2(x-tx,ty-y)
+                yaw=open_face(yaw,angle,lambda i,j:'walls' in cells[grid,tx+i,ty+j])
+                gx,gy,_,_=transforms.resolve(grid)
+                c,s=math.cos(angle),math.sin(angle)
+                center=gx+c*(tx+.5)-s*(ty+.5),gy+s*(tx+.5)+c*(ty+.5)
+                ox,oy=c*dx-s*dy,s*dx+c*dy
+                px,py=entity['position'][:2]
+                sx,sy,_=wall_mount_offset((px+ox,py+oy),center,yaw)
+                # CMU14 prior: skin=clock_faces.get((grid,tx,ty),0)
+                locker = model['id'] == 'CMU3DMapWallFireLocker'
+                skin=(locker_faces if locker else clock_faces).get((grid,tx,ty),0)
+                if locker:
+                    # Keep the open leaf clear of a return wall at the hinge corner.
+                    fx, fy = round(math.sin(yaw-angle)), -round(math.cos(yaw-angle))
+                    if 'walls' in cells[grid, tx+fx+fy, ty+fy-fx]:
+                        ux, uy = math.cos(yaw), math.sin(yaw)
+                        slide = max(0, .045 - (px-center[0])*ux - (py-center[1])*uy)
+                        sx, sy = sx+slide*ux, sy+slide*uy
+                entity.update(layoutOffset=[ox+sx+skin*math.sin(yaw),oy+sy-skin*math.cos(yaw),0],
+                              # CMU14 prior: layoutAlignment='clock on clear wall face')
+                              layoutAlignment='locker on clear wall face' if locker else 'clock on clear wall face')
+        elif model['id']=='CMU3DWallIntercom' and entity.get('intercomLocalOffset'):
+            from intercom_states import offset_mount
+            yaw,offset,alignment = offset_mount(entity['position'],entity['intercomLocalOffset'],yaw,context,transforms,cells)
+            entity.update(layoutOffset=offset,layoutAlignment=alignment)
         elif model.get('wallMounted') and context:
             grid, x, y, grid_yaw = context
-            on_wall = 'walls' in cells[(grid, x, y)]
+            # CMU14 - preserve saved fixture clearances.
+            # CMU14 prior: plaque = model['id'] == 'CMU3DMapNoSmoking'
+            # CMU14 prior: plaque = model['id'] in ('CMU3DMapNoSmoking','CMU3DMapDartBoard')
+            plaque = model['id'] in ('CMU3DMapNoSmoking','CMU3DMapDartBoard','CMU3DMapCorkBoard')
+            tube_housing = model['id'].startswith('CMU3DMapTubeHousing')
+            signal_control = model['id'].startswith('CMU3DMapSignalControl')
+            def fixture_wall(cell):
+                # CMU14 - preserve saved fixture clearances.
+                # CMU14 prior: return 'walls' in cells[cell] or (tube_housing or signal_control) and any(
+                return 'walls' in cells[cell] or (tube_housing or signal_control or plaque) and any(
+                    records[v]['prototype'] in model['backWallMountTargets'] for v in back_cells[cell])
+            on_wall = fixture_wall((grid, x, y))
+            from station_sign_mounts import open_face,wall_sign
+            axe_cabinet = model['id'] in AXE_POSES
+            if model['id'] == 'CMU3DWallTelevision' and (grid, x, y) in ribbed_walls:
+                key = model['id'] + ':ribbed-wall'
+                if key not in variants:
+                    variants[key] = ribbed_wall_tv_parts(model['parts'])
+                entity.update(geometryKey=key, layoutAlignment='raised television on ribbed wall')
+            # CMU14 - preserve saved fixture clearances.
+            # CMU14 prior: if on_wall and (wall_sign(model) or axe_cabinet):
+            if plaque and not on_wall:
+                # A wall immediately beside the sign's cell can carry the original
+                # outward face without reflecting its printed slash.
+                faces = [(dx,dy) for _,dx,dy,_ in CARDINALS if any(
+                    records[v]['prototype'] in model['backWallMountTargets'] for v in back_cells[(grid,x+dx,y+dy)])]
+                # CMU14 - stock board wall selection.
+                if model['id']=='CMU3DMapCorkBoard' and (0,1) in faces:
+                    # The upward 30-pixel map offset identifies the north wall at a corner.
+                    faces = [(0,1)]
+                if len(faces)==1:
+                    ux,uy = faces[0]
+                    yaw = grid_yaw + math.atan2(-ux,uy)
+                    entity.update(layoutOffset=[-math.sin(yaw), math.cos(yaw), 0],
+                                  layoutAlignment='plaque on neighboring wall')
+            if on_wall and (wall_sign(model) or axe_cabinet or plaque):
+                def obstructed(dx,dy):
+                    cell = grid,x+dx,y+dy
+                    return ('walls' in cells[cell] or axe_cabinet and
+                            any(proto in cabinet_obstructions for proto,_,_ in target_positions[cell]))
+                yaw=open_face(yaw,grid_yaw,obstructed)
             targets = set(model.get('wallFacingTargets', []))
             if targets:
                 target_mask = 0
@@ -662,13 +923,84 @@ def _resolve_layout(instances, models, records, defaults, transforms, *, exclude
                 yaw = adjusted
             dx, dy = math.sin(yaw-grid_yaw), -math.cos(yaw-grid_yaw)
             cardinal = abs(dx-round(dx)) < 1e-5 and abs(dy-round(dy)) < 1e-5
-            facing_wall = cardinal and 'walls' in cells[(grid, x+round(dx), y+round(dy))]
+            facing_wall = cardinal and fixture_wall((grid, x+round(dx), y+round(dy)))
+            if ((model['id']=='CMU3DShopWallShelfMetal' or axe_cabinet) and cardinal and not on_wall and not facing_wall and
+                    'walls' in cells[(grid,x-round(dx),y-round(dy))]):
+                entity.update(layoutOffset=[-math.sin(yaw),math.cos(yaw),0],
+                                layoutAlignment='cabinet on adjacent backing wall' if axe_cabinet else 'shelf on adjacent backing wall')
             if cardinal and not on_wall and facing_wall:
                 key = f"{model['id']}:inside-wall"
-                variants.setdefault(key, inside_wall_parts(model['parts']))
+                recessed_tube = not tube_housing and bool(model.get('poweredLightStates')) and model.get('referenceRsi', '').endswith(
+                    '/LightingOffset/light_tube.rsi') and dy > -.5
+                # The lit clear double tube's east frame also reaches into its floor tile.
+                recessed_tube = recessed_tube and not (dx > .5 and model.get('referenceState') == 'ptube1')
+                if recessed_tube:
+                    key += ':recessed-tube'
+                variants.setdefault(key, inside_wall_parts(model['parts'], recessed_tube))
                 entity['geometryKey'] = key
                 entity['layoutAlignment'] = 'room side of adjacent wall'
                 stats['adjacentWallFixtures'] += 1
+            from station_sign_mounts import MODELS as frame_signs, frame_offset
+            if cardinal and not on_wall and not facing_wall and model['id'] in frame_signs:
+                for other in back_cells[(grid,x,y)]:
+                    target = records[other]['prototype']
+                    if target not in model['backWallMountTargets']:
+                        continue
+                    wx,wy,wyaw,_ = transforms.resolve(other)
+                    sprite = component(other,'Sprite')
+                    if (math.dist(entity['position'][:2], (wx,wy)) > 1e-5 or not sprite.get('visible',True) or
+                            sprite.get('rotation',0) != 0):
+                        continue
+                    support = back_models[target]
+                    if support.get('connectToNeighbours'):
+                        smooth = component(other,'IconSmooth')
+                        if not smooth or not smooth.get('enabled',True):
+                            continue
+                        keys = {smooth.get('key'), *smooth.get('additionalKeys',[])} - {None}
+                        mask = sum(flag for flag,dx,dy,_ in CARDINALS if keys.intersection(cells[(grid,x+dx,y+dy)]))
+                        if not mask:
+                            wall_mask = sum(flag for flag,dx,dy,_ in CARDINALS if 'walls' in cells[(grid,x+dx,y+dy)])
+                            if not (wall_mask & 3 and wall_mask & 12):
+                                mask = wall_mask
+                        if mask & 3:
+                            continue
+                        wyaw = grid_yaw
+                    else:
+                        wyaw = render_yaw(wyaw,support.get('sourceDirections',1),sprite.get('noRot',False),
+                                          sprite.get('snapCardinals',False),support.get('yawOffset',0))
+                    fitted = frame_offset(model,yaw,support['parts'],wyaw)
+                    if fitted is not None:
+                        entity.update(layoutOffset=fitted,layoutAlignment='sign attached to frame',
+                                      _wallPaperAttached=True)
+                        break
+            # CMU14 - preserve saved fixture clearances.
+            # CMU14 prior: if signal_control and not on_wall and not facing_wall:
+            if (signal_control or model['id'].startswith('CMU3DMapStockApc')) and not on_wall and not facing_wall:
+                # CMU14 - the navigation grille occupies the saved switch's rear plane.
+                # CMU14 prior: entity['looseSignalControl'] = True
+                console = None
+                if (model['id'] == 'CMU3DMapSignalControlBaseSouth' and entity['prototype'] == 'SignalButton'
+                        and entity.get('matchKind') == 'exact'):
+                    from placement import vector as console_vector
+                    button = records[uid]['components']['Transform']
+                    matches = []
+                    for peer in layout_instances:
+                        if (peer.get('modelId') != 'CMU3DShipShuttleConsole' or peer.get('matchKind') != 'exact'
+                                or peer['prototype'] != 'CMComputerDropshipNavigationThirdParty'):
+                            continue
+                        host = records[peer['id']]['components']['Transform']
+                        if (host.get('parent') != button.get('parent') or host.get('rot') or button.get('rot')):
+                            continue
+                        bx, by = console_vector(button.get('pos', '0,0'))
+                        hx, hy = console_vector(host.get('pos', '0,0'))
+                        if abs(hx - bx - .4) <= 1e-5 and abs(hy - by - .35) <= 1e-5:
+                            matches.append(peer['id'])
+                    if len(matches) == 1:
+                        console = matches[0]
+                if console is None:
+                    entity['looseSignalControl'] = True
+                else:
+                    entity['consoleMount'] = console
             if cardinal and (on_wall or facing_wall):
                 if model.get('wallPaper'):
                     entity['_wallPaperAttached'] = True
@@ -685,22 +1017,44 @@ def _resolve_layout(instances, models, records, defaults, transforms, *, exclude
             backing = {'walls', 'windows'} if model.get('faceAwayFromWindows') else {'walls'}
             walls = sum(flag for flag, dx, dy, _ in CARDINALS if backing.intersection(cells[(grid, x+dx, y+dy)]))
             adjusted = face_away_from_wall_yaw(yaw, grid_yaw, walls)
+            if any(records[v]['prototype'] in model.get('backWallMountTargets',()) for v in back_cells[(grid,x,y)]):
+                facing = yaw-grid_yaw
+                if not any(walls & flag and math.sin(facing)*dx-math.cos(facing)*dy>.99999
+                           for flag,dx,dy,_ in CARDINALS):
+                    adjusted = yaw
             if not math.isclose(math.remainder(adjusted-yaw, math.tau), 0, abs_tol=1e-6):
                 entity['layoutAlignment'] = 'appliance facing away from adjacent wall'
                 stats['applianceWallFacings'] += 1
             yaw = adjusted
         # Co-located wall fixtures first normalize their mount pivot, then clear actual trim.
         # Adjacent-room mirrored geometry fits its opposite face only with explicit opt-in.
-        room_side = entity.get('geometryKey') == f"{model['id']}:inside-wall"
-        if model.get('backWallMountTargets') and context and (not room_side or model.get('fitInsideWall')):
+        room_side = entity.get('geometryKey') in (f"{model['id']}:inside-wall", f"{model['id']}:inside-wall:recessed-tube")
+        # CMU14 - the console is the mount.
+        # CMU14 prior: if (model.get('backWallMountTargets') and context and not entity.get('looseSignalControl') and
+        if (model.get('backWallMountTargets') and context and not entity.get('looseSignalControl') and
+                'consoleMount' not in entity and
+                (not room_side or model.get('fitInsideWall'))):
+            from station_sign_mounts import wall_sign
+            # CMU14 - preserve saved fixture clearances.
+            # CMU14 prior: flush_sign = not room_side and (model['id'].startswith('CMU3DMapSignalControl') or
+            flush_sign = not room_side and (model['id'] in ('CMU3DMapCourtHoopEast','CMU3DMapCourtHoopWest') or
+                                              model['id'].startswith('CMU3DMapSignalControl') or
+                                              model['id'].startswith('CMU3DMapHybrisaDisplay') or
+                                              wall_sign(model) and 'walls' in cells[context[:3]])
             grid, x, y, _ = context
             base_offset = entity.get('layoutOffset', [0, 0, 0])
+            if wall_case:
+                base_offset = [-.875*math.sin(yaw),.875*math.cos(yaw),0]
             mounted = []
             surface_walls = []
             for ox in range(-1, 2):
                 for oy in range(-1, 2):
+                    if (flush_sign or model.get('faceAwayFromWall')) and (ox or oy):
+                        continue
                     for other in back_cells[(grid,x+ox,y+oy)]:
                         if other == uid or records[other]['prototype'] not in model['backWallMountTargets']:
+                            continue
+                        if (wall_case or model['id'] in AXE_POSES or model.get('faceAwayFromWall')) and (other in excluded_terrain_sources or not component(other,'Sprite').get('visible',True)):
                             continue
                         wall = back_models[records[other]['prototype']]
                         if any(wall.get(k) for k in ('connectToNeighbours','wallMounted','windowMountTargets','backWallMountTargets','faceAwayFromWall')):
@@ -717,11 +1071,32 @@ def _resolve_layout(instances, models, records, defaults, transforms, *, exclude
                             wall_yaw = transforms.resolve(grid)[2]
                         ground, own = vector(wall.get('groundOffset',[0,0])), vector(model.get('groundOffset',[0,0]))
                         delta = [v+ground[i]-entity['position'][i]-own[i]-base_offset[i] for i,v in enumerate((wx,wy))]
+                        # CMU14 - preserve saved fixture clearances.
+                        # CMU14 prior: if (wall_case or model['id'] in AXE_POSES) and math.hypot(*delta)>.25:
+                        # CMU14 prior: if (wall_case or model['id'] in AXE_POSES or model['id']=='CMU3DMapNoSmoking') and math.hypot(*delta)>.25:
+                        # CMU14 prior: if (wall_case or model['id'] in AXE_POSES or model['id'] in ('CMU3DMapNoSmoking','CMU3DMapDartBoard')) and math.hypot(*delta)>.25:
+                        if (wall_case or model['id'] in AXE_POSES or model['id'] in ('CMU3DMapNoSmoking','CMU3DMapDartBoard','CMU3DMapCorkBoard')) and math.hypot(*delta)>.25:
+                            continue
                         if model.get('placement') == 'surface':
                             surface_walls.append(dict(id=other, modelId=wall['id'], yaw=wall_yaw, delta=delta))
                             continue
-                        offset = back_wall_mount_offset(model['parts'],yaw,wall['parts'],wall_yaw,delta,room_side)
-                        if offset is not None: mounted.append((math.hypot(*offset[:2]),other,offset))
+                        mount_parts = model['spriteStates'][entity['spriteState']]['frames'][0]['parts'] if wall_case else model['parts']
+                        offset = back_wall_mount_offset(mount_parts,yaw,wall['parts'],wall_yaw,delta,room_side,
+                                                        flush_sign=flush_sign or wall_case or model['id'] in AXE_POSES or
+                                                        # CMU14 - preserve saved fixture clearances.
+                                                        # CMU14 prior: model['id']=='CMU3DMapNoSmoking' or
+                                                        # CMU14 prior: model['id'] in ('CMU3DMapNoSmoking','CMU3DMapDartBoard') or
+                                                        model['id'] in ('CMU3DMapNoSmoking','CMU3DMapDartBoard','CMU3DMapCorkBoard') or
+                                                        model['id'].startswith('CMU3DMapSignalControl') or
+                                                        model['id'].startswith('CMU3DMapTubeHousing') or
+                                                        model['id'] in ('CMU3DMapWashbasinWall','CMU3DMapWashbasinStem'))
+                        if offset is not None:
+                            # The grille can sit ahead of the glazing. Select the
+                            # outermost face even if both offsets are inward.
+                            distance = math.hypot(*offset[:2])
+                            if model['id'].startswith('CMU3DMapSignalControl'):
+                                distance = (offset[0]*math.sin(yaw)-offset[1]*math.cos(yaw))*(-1 if room_side else 1)
+                            mounted.append((distance,other,offset))
             if mounted:
                 _, other, offset = max(mounted)
                 entity.update(layoutOffset=[round(v+base_offset[i],6) for i,v in enumerate(offset)],backWallMount=other,layoutAlignment='rear clearance against modeled wall')
@@ -821,9 +1196,29 @@ def _resolve_layout(instances, models, records, defaults, transforms, *, exclude
                 variants.setdefault(key,parts)
                 entity.update(geometryKey=key,panelEndFit=dict(left=round(left,6),right=round(right,6),obstacles=sorted(obstacles)),layoutAlignment='panel fitted between modeled end trim')
                 stats['fittedPanelEnds'] += 1
+        if wall_case and 'backWallMount' not in entity:
+            entity.update(modelId=None, modelStatus=None, matchKind='unmapped',
+                          unsupportedState='Offset first-aid kit requires its visible same-grid backing')
+            continue
         if not math.isclose(math.remainder(yaw-entity['yaw'], math.tau), 0, abs_tol=1e-6):
             stats['reorientedInstances'] += 1
+        if model['id'].startswith('CMU3DMapColonyCamera') and not entity.get('layoutAlignment'):
+            # Keep the mounting foot on its original source pixel edge if the
+            # saved transform gives us no wall along the mounting axis.
+            foot = (5,13,9,9)[model['referenceDirection']]/32
+            from sprite_states import vector2
+            sprite_offset = vector2(model['sourceSpriteOffset'])[1]
+            distance = foot-sprite_offset-.522
+            facing = entity['yaw']
+            entity.update(layoutOffset=[distance*math.sin(facing),-distance*math.cos(facing),0],
+                          layoutAlignment='camera at source mounting foot')
         entity['renderYaw'] = round(yaw, 9)
+    stats = visible_stats
+    from ship_camera_states import fit_colony_mounts
+    if camera_support_cells:
+        fit_colony_mounts(layout_instances,library,variants,grid_context,camera_support_cells)
+    from station_tube_states import fit_small_wall_lights
+    fit_small_wall_lights(layout_instances,library,variants,grid_context)
     from terrain_cutouts import apply_cutouts
     stats.update(apply_cutouts(instances, library, variants, records, component, transforms, render_yaw, excluded_terrain_sources))
     return variants, dict(stats)

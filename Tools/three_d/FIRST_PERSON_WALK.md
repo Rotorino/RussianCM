@@ -1,20 +1,25 @@
-# Stable Garrison Redux: first-person walk-around
+# First-person controls
 
 The world region supports first-person rendering through the controlled actor. Existing HUD,
 inventory, chat, windows, movement, collision and server gameplay owners remain in use. This is
-an opt-in renderer for **Stable Garrison Redux**; the original renderer remains the game default.
-Administrator privileges are not required for first person on Redux.
+an opt-in renderer on all maps. Model coverage varies by map.
 
 ## Enable and configure
 
-While controlling a character or observer on Redux, open the client console (tilde by default)
+While controlling a conscious character or observer, open the client console (tilde by default)
 and run `cmu3d`. Run `cmu3d` again to restore the normal world viewport. The introductory popup
 shows your current capture key. **Change hotkey** opens the Controls settings; **Start mouse look**
 captures the mouse once the console has closed. Closing the popup leaves the cursor released.
 
-The map prototype applies `CMU3DMap` to every Redux floor. Both client and server enforce this
-restriction, including after map changes. The old `cmu_3d_firstperson [off]` alias follows the
-same rule. `cmu_3d_live` remains a separate debug-administrator workbench.
+First person stays enabled across maps and linked floors. If you lose control, become
+incapacitated or lose the gameplay screen, the normal view returns and the server stops
+streaming extra floors. First person resumes when you regain control and can see again.
+Run `cmu3d` during the interruption to cancel that automatic return. Disconnecting clears
+your choice.
+
+The server limits
+streaming to the actor's current map network and visibility layers. The alias
+`cmu_3d_firstperson [off]` uses the same checks. `cmu_3d_live` remains a separate debug-administrator workbench.
 
 ## Controls and clarity
 

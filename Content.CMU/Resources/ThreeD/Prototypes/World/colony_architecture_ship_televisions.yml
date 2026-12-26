@@ -1,0 +1,1413 @@
+- type: cmu3DModel
+  id: CMU3DShipWoodTelevision
+  label: WoodTelevision
+  status: draft
+  referenceRsi: Structures/Machines/computers.rsi
+  referenceState: television
+  sourcePrototypes:
+  - ComputerTelevision
+  referencePrototype: ComputerTelevision
+  sourceDirections: 1
+  sourceSpriteRotates: false
+  useEntityRotation: false
+  placement: surface
+  sourceSpriteOffset: 0,0
+  parts: &id001
+  - label: Aerial
+    min: 0.0625, 0.066, 0.875
+    max: 0.28125, 0.099, 0.90625
+    color: '#FFFFFF'
+    surface: CMU3DShipVideoArt3d2704fc56bf6dd736c3
+    surfaceAxis: XZ
+  - label: Aerial
+    min: 0.0625, 0.066, 0.84375
+    max: 0.09375, 0.099, 0.875
+    color: '#FFFFFF'
+    surface: CMU3DShipVideoArt1e5f984190659b399bbf
+    surfaceAxis: XZ
+  - label: Aerial
+    min: 0.25, 0.066, 0.84375
+    max: 0.28125, 0.099, 0.875
+    color: '#FFFFFF'
+    surface: CMU3DShipVideoArt1e5f984190659b399bbf
+    surfaceAxis: XZ
+  - label: Top cover
+    min: -0.15625, -0.189, 0.8125
+    max: 0.15625, 0.22, 0.84375
+    color: '#FFFFFF'
+    surface: CMU3DShipVideoArtc4b83216d65dc1f7c6f4
+    surfaceAxis: XZ
+  - label: Top cover
+    min: 0.25, -0.189, 0.8125
+    max: 0.28125, 0.22, 0.84375
+    color: '#FFFFFF'
+    surface: CMU3DShipVideoArt1e5f984190659b399bbf
+    surfaceAxis: XZ
+  - label: Top cover
+    min: -0.1875, -0.189, 0.78125
+    max: 0.1875, 0.22, 0.8125
+    color: '#FFFFFF'
+    surface: CMU3DShipVideoArt9457dedc191185bafc69
+    surfaceAxis: XZ
+  - label: Top cover
+    min: 0.21875, -0.189, 0.78125
+    max: 0.25, 0.22, 0.8125
+    color: '#FFFFFF'
+    surface: CMU3DShipVideoArt1e5f984190659b399bbf
+    surfaceAxis: XZ
+  - label: Top cover
+    min: -0.34375, -0.189, 0.75
+    max: 0.34375, 0.22, 0.78125
+    color: '#FFFFFF'
+    surface: CMU3DShipVideoArtbb61252eca98c5d46d62
+    surfaceAxis: XZ
+  - label: Top cover
+    min: -0.375, -0.189, 0.625
+    max: 0.375, 0.22, 0.75
+    color: '#FFFFFF'
+    surface: CMU3DShipVideoArt82c66d314429b52cb2e6
+    surfaceAxis: XZ
+  - label: Top rail
+    min: -0.375, -0.227, 0.53125
+    max: 0.375, 0.22, 0.625
+    color: '#FFFFFF'
+    surface: CMU3DShipVideoArt9631663e1e143f72ebe5
+    surfaceAxis: XZ
+  - label: Left rail
+    min: -0.375, -0.227, 0.21875
+    max: -0.25, 0.22, 0.53125
+    color: '#FFFFFF'
+    surface: CMU3DShipVideoArtb87bdaaf60291519c417
+    surfaceAxis: XZ
+  - label: CRT
+    min: -0.25, -0.202, 0.21875
+    max: 0.09375, 0.22, 0.53125
+    color: '#FFFFFF'
+    surface: CMU3DShipVideoArtba4eec9ef8cd77932580
+    surfaceAxis: XZ
+  - label: Right rail
+    min: 0.09375, -0.227, 0.21875
+    max: 0.15625, 0.22, 0.53125
+    color: '#FFFFFF'
+    surface: CMU3DShipVideoArt8da2209c2dd1a8c2f0ac
+    surfaceAxis: XZ
+  - label: Selector
+    min: 0.15625, -0.25, 0.21875
+    max: 0.28125, 0.22, 0.53125
+    color: '#FFFFFF'
+    surface: CMU3DShipVideoArt22c3c40fdb23d006b1e3
+    surfaceAxis: XZ
+  - label: End
+    min: 0.28125, -0.227, 0.21875
+    max: 0.375, 0.22, 0.53125
+    color: '#FFFFFF'
+    surface: CMU3DShipVideoArt60eedfe1aff3c2deb505
+    surfaceAxis: XZ
+  - label: Sill
+    min: -0.375, -0.227, 0.09375
+    max: 0.375, 0.22, 0.21875
+    color: '#FFFFFF'
+    surface: CMU3DShipVideoArt2641974b5ab2e82dff85
+    surfaceAxis: XZ
+  - label: Feet
+    min: -0.3125, -0.19, 0
+    max: -0.21875, 0.19, 0.09375
+    color: '#FFFFFF'
+    surface: CMU3DShipVideoArtc56da316bcd76be44bdb
+    surfaceAxis: XZ
+  - label: Feet
+    min: 0.21875, -0.19, 0
+    max: 0.3125, 0.19, 0.09375
+    color: '#FFFFFF'
+    surface: CMU3DShipVideoArtc56da316bcd76be44bdb
+    surfaceAxis: XZ
+  spriteStates:
+    television:
+      delays:
+      - 1
+      frames:
+      - parts: *id001
+    detective_television:
+      delays:
+      - 1
+      frames:
+      - parts:
+        - label: Aerial
+          min: 0.0625, 0.066, 0.875
+          max: 0.28125, 0.099, 0.90625
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArt3d2704fc56bf6dd736c3
+          surfaceAxis: XZ
+        - label: Aerial
+          min: 0.0625, 0.066, 0.84375
+          max: 0.09375, 0.099, 0.875
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArt1e5f984190659b399bbf
+          surfaceAxis: XZ
+        - label: Aerial
+          min: 0.25, 0.066, 0.84375
+          max: 0.28125, 0.099, 0.875
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArt1e5f984190659b399bbf
+          surfaceAxis: XZ
+        - label: Top cover
+          min: -0.15625, -0.189, 0.8125
+          max: 0.15625, 0.22, 0.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArtc4b83216d65dc1f7c6f4
+          surfaceAxis: XZ
+        - label: Top cover
+          min: 0.25, -0.189, 0.8125
+          max: 0.28125, 0.22, 0.84375
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArt1e5f984190659b399bbf
+          surfaceAxis: XZ
+        - label: Top cover
+          min: -0.1875, -0.189, 0.78125
+          max: 0.1875, 0.22, 0.8125
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArt9457dedc191185bafc69
+          surfaceAxis: XZ
+        - label: Top cover
+          min: 0.21875, -0.189, 0.78125
+          max: 0.25, 0.22, 0.8125
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArt1e5f984190659b399bbf
+          surfaceAxis: XZ
+        - label: Top cover
+          min: -0.34375, -0.189, 0.75
+          max: 0.34375, 0.22, 0.78125
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArtbb61252eca98c5d46d62
+          surfaceAxis: XZ
+        - label: Top cover
+          min: -0.375, -0.189, 0.625
+          max: 0.375, 0.22, 0.75
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArt82c66d314429b52cb2e6
+          surfaceAxis: XZ
+        - label: Top rail
+          min: -0.375, -0.227, 0.53125
+          max: 0.375, 0.22, 0.625
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArt9631663e1e143f72ebe5
+          surfaceAxis: XZ
+        - label: Left rail
+          min: -0.375, -0.227, 0.21875
+          max: -0.25, 0.22, 0.53125
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArtb87bdaaf60291519c417
+          surfaceAxis: XZ
+        - label: CRT
+          min: -0.25, -0.202, 0.21875
+          max: 0.09375, 0.22, 0.53125
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArt3230286e76c57811ed4a
+          surfaceAxis: XZ
+        - label: Right rail
+          min: 0.09375, -0.227, 0.21875
+          max: 0.15625, 0.22, 0.53125
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArt8da2209c2dd1a8c2f0ac
+          surfaceAxis: XZ
+        - label: Selector
+          min: 0.15625, -0.25, 0.21875
+          max: 0.28125, 0.22, 0.53125
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArt22c3c40fdb23d006b1e3
+          surfaceAxis: XZ
+        - label: End
+          min: 0.28125, -0.227, 0.21875
+          max: 0.375, 0.22, 0.53125
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArt60eedfe1aff3c2deb505
+          surfaceAxis: XZ
+        - label: Sill
+          min: -0.375, -0.227, 0.09375
+          max: 0.375, 0.22, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArt2641974b5ab2e82dff85
+          surfaceAxis: XZ
+        - label: Feet
+          min: -0.3125, -0.19, 0
+          max: -0.21875, 0.19, 0.09375
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArtc56da316bcd76be44bdb
+          surfaceAxis: XZ
+        - label: Feet
+          min: 0.21875, -0.19, 0
+          max: 0.3125, 0.19, 0.09375
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArtc56da316bcd76be44bdb
+          surfaceAxis: XZ
+  description: Wooden case with inferred .47 tile depth, recessed CRT and selector.
+- type: cmu3DModel
+  id: CMU3DShipWallTelevision
+  label: WallTelevision
+  status: draft
+  referenceRsi: Structures/Wallmounts/flatscreentv.rsi
+  referenceState: television_wall
+  sourcePrototypes:
+  - WallmountTelevisionFrame
+  referencePrototype: WallmountTelevisionFrame
+  sourceDirections: 1
+  sourceSpriteRotates: true
+  useEntityRotation: true
+  placement: floor
+  sourceSpriteOffset: 0,0
+  parts: &id002
+  - label: Upper frame
+    min: -0.75, -0.61, 1.9325
+    max: 0.75, -0.478, 1.96375
+    color: '#FFFFFF'
+    surface: CMU3DShipVideoArt886c85c8cae6d9da8907
+    surfaceAxis: XZ
+  - label: Upper frame
+    min: -0.78125, -0.61, 1.87
+    max: 0.78125, -0.478, 1.9325
+    color: '#FFFFFF'
+    surface: CMU3DShipVideoArt33bdef9e83a58e51d1a2
+    surfaceAxis: XZ
+  - label: Left
+    min: -0.78125, -0.61, 1.37
+    max: -0.65625, -0.478, 1.87
+    color: '#FFFFFF'
+    surface: CMU3DShipVideoArt229f39783004042f8fe5
+    surfaceAxis: XZ
+  - label: Glass
+    min: -0.65625, -0.59, 1.37
+    max: 0.65625, -0.478, 1.87
+    color: '#FFFFFF'
+    surface: CMU3DShipVideoArt9d7104eb7dcd78fab0e9
+    surfaceAxis: XZ
+  - label: Right
+    min: 0.65625, -0.61, 1.37
+    max: 0.78125, -0.478, 1.87
+    color: '#FFFFFF'
+    surface: CMU3DShipVideoArt229f39783004042f8fe5
+    surfaceAxis: XZ
+  - label: Sill
+    min: -0.78125, -0.61, 1.33875
+    max: 0.78125, -0.478, 1.37
+    color: '#FFFFFF'
+    surface: CMU3DShipVideoArt6e7b09b84399b223215a
+    surfaceAxis: XZ
+  - label: Sill
+    min: -0.75, -0.61, 1.3075
+    max: 0.75, -0.478, 1.33875
+    color: '#FFFFFF'
+    surface: CMU3DShipVideoArt886c85c8cae6d9da8907
+    surfaceAxis: XZ
+  spriteStates:
+    television_wall:
+      delays:
+      - 1
+      frames:
+      - parts: *id002
+    television_wallscreen:
+      delays:
+      - 0.7
+      - 0.7
+      - 0.7
+      - 0.7
+      - 0.7
+      - 0.7
+      frames:
+      - parts:
+        - label: Upper frame
+          min: -0.75, -0.61, 1.9325
+          max: 0.75, -0.478, 1.96375
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArt886c85c8cae6d9da8907
+          surfaceAxis: XZ
+        - label: Upper frame
+          min: -0.78125, -0.61, 1.87
+          max: 0.78125, -0.478, 1.9325
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArt33bdef9e83a58e51d1a2
+          surfaceAxis: XZ
+        - label: Left
+          min: -0.78125, -0.61, 1.37
+          max: -0.65625, -0.478, 1.87
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArt229f39783004042f8fe5
+          surfaceAxis: XZ
+        - label: Glass
+          min: -0.65625, -0.59, 1.37
+          max: 0.65625, -0.478, 1.87
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArt25b8f083143c39e80b6d
+          surfaceAxis: XZ
+        - label: Right
+          min: 0.65625, -0.61, 1.37
+          max: 0.78125, -0.478, 1.87
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArt229f39783004042f8fe5
+          surfaceAxis: XZ
+        - label: Sill
+          min: -0.78125, -0.61, 1.33875
+          max: 0.78125, -0.478, 1.37
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArt6e7b09b84399b223215a
+          surfaceAxis: XZ
+        - label: Sill
+          min: -0.75, -0.61, 1.3075
+          max: 0.75, -0.478, 1.33875
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArt886c85c8cae6d9da8907
+          surfaceAxis: XZ
+      - parts:
+        - label: Upper frame
+          min: -0.75, -0.61, 1.9325
+          max: 0.75, -0.478, 1.96375
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArt886c85c8cae6d9da8907
+          surfaceAxis: XZ
+        - label: Upper frame
+          min: -0.78125, -0.61, 1.87
+          max: 0.78125, -0.478, 1.9325
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArt33bdef9e83a58e51d1a2
+          surfaceAxis: XZ
+        - label: Left
+          min: -0.78125, -0.61, 1.37
+          max: -0.65625, -0.478, 1.87
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArt229f39783004042f8fe5
+          surfaceAxis: XZ
+        - label: Glass
+          min: -0.65625, -0.59, 1.37
+          max: 0.65625, -0.478, 1.87
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArt8d4d07266b0593ccd0de
+          surfaceAxis: XZ
+        - label: Right
+          min: 0.65625, -0.61, 1.37
+          max: 0.78125, -0.478, 1.87
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArt229f39783004042f8fe5
+          surfaceAxis: XZ
+        - label: Sill
+          min: -0.78125, -0.61, 1.33875
+          max: 0.78125, -0.478, 1.37
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArt6e7b09b84399b223215a
+          surfaceAxis: XZ
+        - label: Sill
+          min: -0.75, -0.61, 1.3075
+          max: 0.75, -0.478, 1.33875
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArt886c85c8cae6d9da8907
+          surfaceAxis: XZ
+      - parts:
+        - label: Upper frame
+          min: -0.75, -0.61, 1.9325
+          max: 0.75, -0.478, 1.96375
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArt886c85c8cae6d9da8907
+          surfaceAxis: XZ
+        - label: Upper frame
+          min: -0.78125, -0.61, 1.87
+          max: 0.78125, -0.478, 1.9325
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArt33bdef9e83a58e51d1a2
+          surfaceAxis: XZ
+        - label: Left
+          min: -0.78125, -0.61, 1.37
+          max: -0.65625, -0.478, 1.87
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArt229f39783004042f8fe5
+          surfaceAxis: XZ
+        - label: Glass
+          min: -0.65625, -0.59, 1.37
+          max: 0.65625, -0.478, 1.87
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArtf7b15d2efb2f4c4055d0
+          surfaceAxis: XZ
+        - label: Right
+          min: 0.65625, -0.61, 1.37
+          max: 0.78125, -0.478, 1.87
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArt229f39783004042f8fe5
+          surfaceAxis: XZ
+        - label: Sill
+          min: -0.78125, -0.61, 1.33875
+          max: 0.78125, -0.478, 1.37
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArt6e7b09b84399b223215a
+          surfaceAxis: XZ
+        - label: Sill
+          min: -0.75, -0.61, 1.3075
+          max: 0.75, -0.478, 1.33875
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArt886c85c8cae6d9da8907
+          surfaceAxis: XZ
+      - parts:
+        - label: Upper frame
+          min: -0.75, -0.61, 1.9325
+          max: 0.75, -0.478, 1.96375
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArt886c85c8cae6d9da8907
+          surfaceAxis: XZ
+        - label: Upper frame
+          min: -0.78125, -0.61, 1.87
+          max: 0.78125, -0.478, 1.9325
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArt33bdef9e83a58e51d1a2
+          surfaceAxis: XZ
+        - label: Left
+          min: -0.78125, -0.61, 1.37
+          max: -0.65625, -0.478, 1.87
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArt229f39783004042f8fe5
+          surfaceAxis: XZ
+        - label: Glass
+          min: -0.65625, -0.59, 1.37
+          max: 0.65625, -0.478, 1.87
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArtecefee4928bed7201c63
+          surfaceAxis: XZ
+        - label: Right
+          min: 0.65625, -0.61, 1.37
+          max: 0.78125, -0.478, 1.87
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArt229f39783004042f8fe5
+          surfaceAxis: XZ
+        - label: Sill
+          min: -0.78125, -0.61, 1.33875
+          max: 0.78125, -0.478, 1.37
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArt6e7b09b84399b223215a
+          surfaceAxis: XZ
+        - label: Sill
+          min: -0.75, -0.61, 1.3075
+          max: 0.75, -0.478, 1.33875
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArt886c85c8cae6d9da8907
+          surfaceAxis: XZ
+      - parts:
+        - label: Upper frame
+          min: -0.75, -0.61, 1.9325
+          max: 0.75, -0.478, 1.96375
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArt886c85c8cae6d9da8907
+          surfaceAxis: XZ
+        - label: Upper frame
+          min: -0.78125, -0.61, 1.87
+          max: 0.78125, -0.478, 1.9325
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArt33bdef9e83a58e51d1a2
+          surfaceAxis: XZ
+        - label: Left
+          min: -0.78125, -0.61, 1.37
+          max: -0.65625, -0.478, 1.87
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArt229f39783004042f8fe5
+          surfaceAxis: XZ
+        - label: Glass
+          min: -0.65625, -0.59, 1.37
+          max: 0.65625, -0.478, 1.87
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArt8ac86265efceef4de557
+          surfaceAxis: XZ
+        - label: Right
+          min: 0.65625, -0.61, 1.37
+          max: 0.78125, -0.478, 1.87
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArt229f39783004042f8fe5
+          surfaceAxis: XZ
+        - label: Sill
+          min: -0.78125, -0.61, 1.33875
+          max: 0.78125, -0.478, 1.37
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArt6e7b09b84399b223215a
+          surfaceAxis: XZ
+        - label: Sill
+          min: -0.75, -0.61, 1.3075
+          max: 0.75, -0.478, 1.33875
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArt886c85c8cae6d9da8907
+          surfaceAxis: XZ
+      - parts:
+        - label: Upper frame
+          min: -0.75, -0.61, 1.9325
+          max: 0.75, -0.478, 1.96375
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArt886c85c8cae6d9da8907
+          surfaceAxis: XZ
+        - label: Upper frame
+          min: -0.78125, -0.61, 1.87
+          max: 0.78125, -0.478, 1.9325
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArt33bdef9e83a58e51d1a2
+          surfaceAxis: XZ
+        - label: Left
+          min: -0.78125, -0.61, 1.37
+          max: -0.65625, -0.478, 1.87
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArt229f39783004042f8fe5
+          surfaceAxis: XZ
+        - label: Glass
+          min: -0.65625, -0.59, 1.37
+          max: 0.65625, -0.478, 1.87
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArtc67945bd56fe3fb69b41
+          surfaceAxis: XZ
+        - label: Right
+          min: 0.65625, -0.61, 1.37
+          max: 0.78125, -0.478, 1.87
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArt229f39783004042f8fe5
+          surfaceAxis: XZ
+        - label: Sill
+          min: -0.78125, -0.61, 1.33875
+          max: 0.78125, -0.478, 1.37
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArt6e7b09b84399b223215a
+          surfaceAxis: XZ
+        - label: Sill
+          min: -0.75, -0.61, 1.3075
+          max: 0.75, -0.478, 1.33875
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArt886c85c8cae6d9da8907
+          surfaceAxis: XZ
+  description: Stock display at inferred 1.62 tile center, .132 tile frame to the .478 wall face and .020 inset
+    glass.
+- type: cmu3DModel
+  id: CMU3DShipVideoBankSouth
+  label: VideoBankSouth
+  status: draft
+  referenceRsi: _RMC14/Structures/hybrisa_computer_props.rsi
+  referenceState: multimonitormedium_off
+  sourcePrototypes:
+  - RMCMultiMonitorMedium
+  referencePrototype: RMCMultiMonitorMedium
+  sourceDirections: 4
+  sourceSpriteRotates: true
+  useEntityRotation: true
+  placement: floor
+  sourceSpriteOffset: 0,0
+  parts: &id003
+  - label: Upper frame
+    min: -0.5, -0.61, 1.87
+    max: 0.40625, -0.478, 2.02625
+    color: '#FFFFFF'
+    surface: CMU3DShipVideoArt89e5f9d86bf71c0090f7
+    surfaceAxis: XZ
+  - label: Left
+    min: -0.5, -0.61, 1.33875
+    max: -0.40625, -0.478, 1.87
+    color: '#FFFFFF'
+    surface: CMU3DShipVideoArt2289582788941801e32d
+    surfaceAxis: XZ
+  - label: Glass
+    min: -0.40625, -0.59, 1.33875
+    max: 0.3125, -0.478, 1.87
+    color: '#FFFFFF'
+    surface: CMU3DShipVideoArted8a11bd2ddabaa9caed
+    surfaceAxis: XZ
+  - label: Right
+    min: 0.3125, -0.61, 1.33875
+    max: 0.40625, -0.478, 1.87
+    color: '#FFFFFF'
+    surface: CMU3DShipVideoArt2289582788941801e32d
+    surfaceAxis: XZ
+  - label: Sill
+    min: -0.5, -0.61, 1.245
+    max: 0.40625, -0.478, 1.33875
+    color: '#FFFFFF'
+    surface: CMU3DShipVideoArt70c57fdcfbabae28052e
+    surfaceAxis: XZ
+  - label: Console keys
+    min: -0.40625, -0.64, 1.1825
+    max: 0.3125, -0.478, 1.245
+    color: '#FFFFFF'
+    surface: CMU3DShipVideoArtc98eb18f5cc338e6250b
+    surfaceAxis: XZ
+  - label: Console keys
+    min: -0.375, -0.64, 1.15125
+    max: 0.28125, -0.478, 1.1825
+    color: '#FFFFFF'
+    surface: CMU3DShipVideoArt1f699c9bf406380706d8
+    surfaceAxis: XZ
+  spriteStates:
+    multimonitormedium_off:
+      delays:
+      - 1
+      frames:
+      - parts: *id003
+    multimonitormedium_on:
+      delays:
+      - 0.1
+      - 0.1
+      frames:
+      - parts:
+        - label: Upper frame
+          min: -0.5, -0.61, 1.87
+          max: 0.40625, -0.478, 2.02625
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArt89e5f9d86bf71c0090f7
+          surfaceAxis: XZ
+        - label: Left
+          min: -0.5, -0.61, 1.33875
+          max: -0.40625, -0.478, 1.87
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArt2289582788941801e32d
+          surfaceAxis: XZ
+        - label: Glass
+          min: -0.40625, -0.59, 1.33875
+          max: 0.3125, -0.478, 1.87
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArtf655f63459dcea1d17ba
+          surfaceAxis: XZ
+        - label: Right
+          min: 0.3125, -0.61, 1.33875
+          max: 0.40625, -0.478, 1.87
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArt2289582788941801e32d
+          surfaceAxis: XZ
+        - label: Sill
+          min: -0.5, -0.61, 1.245
+          max: 0.40625, -0.478, 1.33875
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArt70c57fdcfbabae28052e
+          surfaceAxis: XZ
+        - label: Console keys
+          min: -0.40625, -0.64, 1.1825
+          max: 0.3125, -0.478, 1.245
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArtc98eb18f5cc338e6250b
+          surfaceAxis: XZ
+        - label: Console keys
+          min: -0.375, -0.64, 1.15125
+          max: 0.28125, -0.478, 1.1825
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArt1f699c9bf406380706d8
+          surfaceAxis: XZ
+      - parts:
+        - label: Upper frame
+          min: -0.5, -0.61, 1.87
+          max: 0.40625, -0.478, 2.02625
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArt89e5f9d86bf71c0090f7
+          surfaceAxis: XZ
+        - label: Left
+          min: -0.5, -0.61, 1.33875
+          max: -0.40625, -0.478, 1.87
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArt2289582788941801e32d
+          surfaceAxis: XZ
+        - label: Glass
+          min: -0.40625, -0.59, 1.33875
+          max: 0.3125, -0.478, 1.87
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArteb887e633b33231424fe
+          surfaceAxis: XZ
+        - label: Right
+          min: 0.3125, -0.61, 1.33875
+          max: 0.40625, -0.478, 1.87
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArt2289582788941801e32d
+          surfaceAxis: XZ
+        - label: Sill
+          min: -0.5, -0.61, 1.245
+          max: 0.40625, -0.478, 1.33875
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArt70c57fdcfbabae28052e
+          surfaceAxis: XZ
+        - label: Console keys
+          min: -0.40625, -0.64, 1.1825
+          max: 0.3125, -0.478, 1.245
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArtc98eb18f5cc338e6250b
+          surfaceAxis: XZ
+        - label: Console keys
+          min: -0.375, -0.64, 1.15125
+          max: 0.28125, -0.478, 1.1825
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArt1f699c9bf406380706d8
+          surfaceAxis: XZ
+  description: Stock display at inferred 1.62 tile center, .132 tile frame to the .478 wall face and .020 inset
+    glass.
+  referenceDirection: 0
+  directionalModels: &id005
+  - CMU3DShipVideoBankSouth
+  - CMU3DShipVideoBankNorth
+  - CMU3DShipVideoBankEast
+  - CMU3DShipVideoBankWest
+  yawOffset: 0
+- type: cmu3DModel
+  id: CMU3DShipVideoBankNorth
+  label: VideoBankNorth
+  status: draft
+  referenceRsi: _RMC14/Structures/hybrisa_computer_props.rsi
+  referenceState: multimonitormedium_off
+  sourcePrototypes: []
+  referencePrototype: RMCMultiMonitorMedium
+  sourceDirections: 4
+  sourceSpriteRotates: true
+  useEntityRotation: true
+  placement: floor
+  sourceSpriteOffset: 0,0
+  parts: &id004
+  - label: Upper frame
+    min: -0.5, -0.61, 1.87
+    max: 0.40625, -0.478, 2.02625
+    color: '#FFFFFF'
+    surface: CMU3DShipVideoArtffccc4b945f92cdcc4d7
+    surfaceAxis: XZ
+  - label: Left
+    min: -0.5, -0.61, 1.33875
+    max: -0.40625, -0.478, 1.87
+    color: '#FFFFFF'
+    surface: CMU3DShipVideoArt2dcdd9ff430bc46932db
+    surfaceAxis: XZ
+  - label: Glass
+    min: -0.40625, -0.59, 1.33875
+    max: 0.3125, -0.478, 1.87
+    color: '#FFFFFF'
+    surface: CMU3DShipVideoArted8a11bd2ddabaa9caed
+    surfaceAxis: XZ
+  - label: Right
+    min: 0.3125, -0.61, 1.33875
+    max: 0.40625, -0.478, 1.87
+    color: '#FFFFFF'
+    surface: CMU3DShipVideoArt2dcdd9ff430bc46932db
+    surfaceAxis: XZ
+  - label: Sill
+    min: -0.5, -0.61, 1.245
+    max: 0.40625, -0.478, 1.33875
+    color: '#FFFFFF'
+    surface: CMU3DShipVideoArt562586f7e996938c7174
+    surfaceAxis: XZ
+  - label: Console keys
+    min: -0.40625, -0.64, 1.1825
+    max: 0.3125, -0.478, 1.245
+    color: '#FFFFFF'
+    surface: CMU3DShipVideoArt08d1ac68f2bcf429ac4b
+    surfaceAxis: XZ
+  - label: Console keys
+    min: -0.375, -0.64, 1.15125
+    max: 0.28125, -0.478, 1.1825
+    color: '#FFFFFF'
+    surface: CMU3DShipVideoArtb71a602ef37c2716cfa5
+    surfaceAxis: XZ
+  spriteStates:
+    multimonitormedium_off:
+      delays:
+      - 1
+      frames:
+      - parts: *id004
+    multimonitormedium_on:
+      delays:
+      - 0.1
+      - 0.1
+      frames:
+      - parts:
+        - label: Upper frame
+          min: -0.5, -0.61, 1.87
+          max: 0.40625, -0.478, 2.02625
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArtffccc4b945f92cdcc4d7
+          surfaceAxis: XZ
+        - label: Left
+          min: -0.5, -0.61, 1.33875
+          max: -0.40625, -0.478, 1.87
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArt2dcdd9ff430bc46932db
+          surfaceAxis: XZ
+        - label: Glass
+          min: -0.40625, -0.59, 1.33875
+          max: 0.3125, -0.478, 1.87
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArtf655f63459dcea1d17ba
+          surfaceAxis: XZ
+        - label: Right
+          min: 0.3125, -0.61, 1.33875
+          max: 0.40625, -0.478, 1.87
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArt2dcdd9ff430bc46932db
+          surfaceAxis: XZ
+        - label: Sill
+          min: -0.5, -0.61, 1.245
+          max: 0.40625, -0.478, 1.33875
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArt562586f7e996938c7174
+          surfaceAxis: XZ
+        - label: Console keys
+          min: -0.40625, -0.64, 1.1825
+          max: 0.3125, -0.478, 1.245
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArt08d1ac68f2bcf429ac4b
+          surfaceAxis: XZ
+        - label: Console keys
+          min: -0.375, -0.64, 1.15125
+          max: 0.28125, -0.478, 1.1825
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArtb71a602ef37c2716cfa5
+          surfaceAxis: XZ
+      - parts:
+        - label: Upper frame
+          min: -0.5, -0.61, 1.87
+          max: 0.40625, -0.478, 2.02625
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArtffccc4b945f92cdcc4d7
+          surfaceAxis: XZ
+        - label: Left
+          min: -0.5, -0.61, 1.33875
+          max: -0.40625, -0.478, 1.87
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArt2dcdd9ff430bc46932db
+          surfaceAxis: XZ
+        - label: Glass
+          min: -0.40625, -0.59, 1.33875
+          max: 0.3125, -0.478, 1.87
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArteb887e633b33231424fe
+          surfaceAxis: XZ
+        - label: Right
+          min: 0.3125, -0.61, 1.33875
+          max: 0.40625, -0.478, 1.87
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArt2dcdd9ff430bc46932db
+          surfaceAxis: XZ
+        - label: Sill
+          min: -0.5, -0.61, 1.245
+          max: 0.40625, -0.478, 1.33875
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArt562586f7e996938c7174
+          surfaceAxis: XZ
+        - label: Console keys
+          min: -0.40625, -0.64, 1.1825
+          max: 0.3125, -0.478, 1.245
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArt08d1ac68f2bcf429ac4b
+          surfaceAxis: XZ
+        - label: Console keys
+          min: -0.375, -0.64, 1.15125
+          max: 0.28125, -0.478, 1.1825
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArtb71a602ef37c2716cfa5
+          surfaceAxis: XZ
+  description: Stock display at inferred 1.62 tile center, .132 tile frame to the .478 wall face and .020 inset
+    glass.
+  referenceDirection: 1
+  directionalModels: *id005
+  yawOffset: 0
+- type: cmu3DModel
+  id: CMU3DShipVideoBankEast
+  label: VideoBankEast
+  status: draft
+  referenceRsi: _RMC14/Structures/hybrisa_computer_props.rsi
+  referenceState: multimonitormedium_off
+  sourcePrototypes: []
+  referencePrototype: RMCMultiMonitorMedium
+  sourceDirections: 4
+  sourceSpriteRotates: true
+  useEntityRotation: true
+  placement: floor
+  sourceSpriteOffset: 0,0
+  parts: &id006
+  - label: Upper frame
+    min: -0.3625, -0.61, 1.87
+    max: 0.3625, -0.478, 2.02625
+    color: '#FFFFFF'
+    surface: CMU3DShipVideoArt6342cfd6cd9188f6fda2
+    surfaceAxis: XZ
+  - label: Left
+    min: -0.3625, -0.61, 1.33875
+    max: -0.2875, -0.478, 1.87
+    color: '#FFFFFF'
+    surface: CMU3DShipVideoArt3c36653d5eb6d23f17ad
+    surfaceAxis: XZ
+  - label: Glass
+    min: -0.2875, -0.59, 1.33875
+    max: 0.2875, -0.478, 1.87
+    color: '#FFFFFF'
+    surface: CMU3DShipVideoArted8a11bd2ddabaa9caed
+    surfaceAxis: XZ
+  - label: Right
+    min: 0.2875, -0.61, 1.33875
+    max: 0.3625, -0.478, 1.87
+    color: '#FFFFFF'
+    surface: CMU3DShipVideoArte7e456365ea44fa6c04f
+    surfaceAxis: XZ
+  - label: Sill
+    min: -0.3625, -0.61, 1.245
+    max: 0.3625, -0.478, 1.33875
+    color: '#FFFFFF'
+    surface: CMU3DShipVideoArt74c36c17338519343a86
+    surfaceAxis: XZ
+  - label: Console keys
+    min: -0.2875, -0.64, 1.1825
+    max: 0.2875, -0.478, 1.245
+    color: '#FFFFFF'
+    surface: CMU3DShipVideoArt2eb8e18900e7691aeb67
+    surfaceAxis: XZ
+  - label: Console keys
+    min: -0.2625, -0.64, 1.15125
+    max: 0.2625, -0.478, 1.1825
+    color: '#FFFFFF'
+    surface: CMU3DShipVideoArt43a1f1ff485ae3559476
+    surfaceAxis: XZ
+  spriteStates:
+    multimonitormedium_off:
+      delays:
+      - 1
+      frames:
+      - parts: *id006
+    multimonitormedium_on:
+      delays:
+      - 0.1
+      - 0.1
+      frames:
+      - parts:
+        - label: Upper frame
+          min: -0.3625, -0.61, 1.87
+          max: 0.3625, -0.478, 2.02625
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArt6342cfd6cd9188f6fda2
+          surfaceAxis: XZ
+        - label: Left
+          min: -0.3625, -0.61, 1.33875
+          max: -0.2875, -0.478, 1.87
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArt3c36653d5eb6d23f17ad
+          surfaceAxis: XZ
+        - label: Glass
+          min: -0.2875, -0.59, 1.33875
+          max: 0.2875, -0.478, 1.87
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArtf655f63459dcea1d17ba
+          surfaceAxis: XZ
+        - label: Right
+          min: 0.2875, -0.61, 1.33875
+          max: 0.3625, -0.478, 1.87
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArte7e456365ea44fa6c04f
+          surfaceAxis: XZ
+        - label: Sill
+          min: -0.3625, -0.61, 1.245
+          max: 0.3625, -0.478, 1.33875
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArt74c36c17338519343a86
+          surfaceAxis: XZ
+        - label: Console keys
+          min: -0.2875, -0.64, 1.1825
+          max: 0.2875, -0.478, 1.245
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArt2eb8e18900e7691aeb67
+          surfaceAxis: XZ
+        - label: Console keys
+          min: -0.2625, -0.64, 1.15125
+          max: 0.2625, -0.478, 1.1825
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArt43a1f1ff485ae3559476
+          surfaceAxis: XZ
+      - parts:
+        - label: Upper frame
+          min: -0.3625, -0.61, 1.87
+          max: 0.3625, -0.478, 2.02625
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArt6342cfd6cd9188f6fda2
+          surfaceAxis: XZ
+        - label: Left
+          min: -0.3625, -0.61, 1.33875
+          max: -0.2875, -0.478, 1.87
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArt3c36653d5eb6d23f17ad
+          surfaceAxis: XZ
+        - label: Glass
+          min: -0.2875, -0.59, 1.33875
+          max: 0.2875, -0.478, 1.87
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArteb887e633b33231424fe
+          surfaceAxis: XZ
+        - label: Right
+          min: 0.2875, -0.61, 1.33875
+          max: 0.3625, -0.478, 1.87
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArte7e456365ea44fa6c04f
+          surfaceAxis: XZ
+        - label: Sill
+          min: -0.3625, -0.61, 1.245
+          max: 0.3625, -0.478, 1.33875
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArt74c36c17338519343a86
+          surfaceAxis: XZ
+        - label: Console keys
+          min: -0.2875, -0.64, 1.1825
+          max: 0.2875, -0.478, 1.245
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArt2eb8e18900e7691aeb67
+          surfaceAxis: XZ
+        - label: Console keys
+          min: -0.2625, -0.64, 1.15125
+          max: 0.2625, -0.478, 1.1825
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArt43a1f1ff485ae3559476
+          surfaceAxis: XZ
+  description: Stock display at inferred 1.62 tile center, .132 tile frame to the .478 wall face and .020 inset
+    glass. East palette faces the south workstation row with inferred .725 tile width between panes. Ribbed trim
+    advances the back from .478 to .580.
+  referenceDirection: 2
+  directionalModels: *id005
+  yawOffset: -90
+- type: cmu3DModel
+  id: CMU3DShipVideoBankWest
+  label: VideoBankWest
+  status: draft
+  referenceRsi: _RMC14/Structures/hybrisa_computer_props.rsi
+  referenceState: multimonitormedium_off
+  sourcePrototypes: []
+  referencePrototype: RMCMultiMonitorMedium
+  sourceDirections: 4
+  sourceSpriteRotates: true
+  useEntityRotation: true
+  placement: floor
+  sourceSpriteOffset: 0,0
+  parts: &id007
+  - label: Upper frame
+    min: -0.5, -0.61, 1.87
+    max: 0.40625, -0.478, 2.02625
+    color: '#FFFFFF'
+    surface: CMU3DShipVideoArta10d40b3963100c90a81
+    surfaceAxis: XZ
+  - label: Left
+    min: -0.5, -0.61, 1.33875
+    max: -0.40625, -0.478, 1.87
+    color: '#FFFFFF'
+    surface: CMU3DShipVideoArt7cba8561322d73b595ce
+    surfaceAxis: XZ
+  - label: Glass
+    min: -0.40625, -0.59, 1.33875
+    max: 0.3125, -0.478, 1.87
+    color: '#FFFFFF'
+    surface: CMU3DShipVideoArted8a11bd2ddabaa9caed
+    surfaceAxis: XZ
+  - label: Right
+    min: 0.3125, -0.61, 1.33875
+    max: 0.40625, -0.478, 1.87
+    color: '#FFFFFF'
+    surface: CMU3DShipVideoArt7cba8561322d73b595ce
+    surfaceAxis: XZ
+  - label: Sill
+    min: -0.5, -0.61, 1.245
+    max: 0.40625, -0.478, 1.33875
+    color: '#FFFFFF'
+    surface: CMU3DShipVideoArta8def1fd76033e7d82ef
+    surfaceAxis: XZ
+  - label: Console keys
+    min: -0.40625, -0.64, 1.1825
+    max: 0.3125, -0.478, 1.245
+    color: '#FFFFFF'
+    surface: CMU3DShipVideoArtcc10aadf1e4456605ad9
+    surfaceAxis: XZ
+  - label: Console keys
+    min: -0.375, -0.64, 1.15125
+    max: 0.28125, -0.478, 1.1825
+    color: '#FFFFFF'
+    surface: CMU3DShipVideoArt2bf6a4ecc335552ac323
+    surfaceAxis: XZ
+  spriteStates:
+    multimonitormedium_off:
+      delays:
+      - 1
+      frames:
+      - parts: *id007
+    multimonitormedium_on:
+      delays:
+      - 0.1
+      - 0.1
+      frames:
+      - parts:
+        - label: Upper frame
+          min: -0.5, -0.61, 1.87
+          max: 0.40625, -0.478, 2.02625
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArta10d40b3963100c90a81
+          surfaceAxis: XZ
+        - label: Left
+          min: -0.5, -0.61, 1.33875
+          max: -0.40625, -0.478, 1.87
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArt7cba8561322d73b595ce
+          surfaceAxis: XZ
+        - label: Glass
+          min: -0.40625, -0.59, 1.33875
+          max: 0.3125, -0.478, 1.87
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArtf655f63459dcea1d17ba
+          surfaceAxis: XZ
+        - label: Right
+          min: 0.3125, -0.61, 1.33875
+          max: 0.40625, -0.478, 1.87
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArt7cba8561322d73b595ce
+          surfaceAxis: XZ
+        - label: Sill
+          min: -0.5, -0.61, 1.245
+          max: 0.40625, -0.478, 1.33875
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArta8def1fd76033e7d82ef
+          surfaceAxis: XZ
+        - label: Console keys
+          min: -0.40625, -0.64, 1.1825
+          max: 0.3125, -0.478, 1.245
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArtcc10aadf1e4456605ad9
+          surfaceAxis: XZ
+        - label: Console keys
+          min: -0.375, -0.64, 1.15125
+          max: 0.28125, -0.478, 1.1825
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArt2bf6a4ecc335552ac323
+          surfaceAxis: XZ
+      - parts:
+        - label: Upper frame
+          min: -0.5, -0.61, 1.87
+          max: 0.40625, -0.478, 2.02625
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArta10d40b3963100c90a81
+          surfaceAxis: XZ
+        - label: Left
+          min: -0.5, -0.61, 1.33875
+          max: -0.40625, -0.478, 1.87
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArt7cba8561322d73b595ce
+          surfaceAxis: XZ
+        - label: Glass
+          min: -0.40625, -0.59, 1.33875
+          max: 0.3125, -0.478, 1.87
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArteb887e633b33231424fe
+          surfaceAxis: XZ
+        - label: Right
+          min: 0.3125, -0.61, 1.33875
+          max: 0.40625, -0.478, 1.87
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArt7cba8561322d73b595ce
+          surfaceAxis: XZ
+        - label: Sill
+          min: -0.5, -0.61, 1.245
+          max: 0.40625, -0.478, 1.33875
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArta8def1fd76033e7d82ef
+          surfaceAxis: XZ
+        - label: Console keys
+          min: -0.40625, -0.64, 1.1825
+          max: 0.3125, -0.478, 1.245
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArtcc10aadf1e4456605ad9
+          surfaceAxis: XZ
+        - label: Console keys
+          min: -0.375, -0.64, 1.15125
+          max: 0.28125, -0.478, 1.1825
+          color: '#FFFFFF'
+          surface: CMU3DShipVideoArt2bf6a4ecc335552ac323
+          surfaceAxis: XZ
+  description: Stock display at inferred 1.62 tile center, .132 tile frame to the .478 wall face and .020 inset
+    glass.
+  referenceDirection: 3
+  directionalModels: *id005
+  yawOffset: 0
+- type: cmu3DSurface
+  id: CMU3DShipVideoArt3d2704fc56bf6dd736c3
+  atlasIndex: 24932
+  texture: /Textures/CMU14/ThreeD/ShipTelevisions/CMU3DShipVideoArt3d2704fc56bf6dd736c3.png
+- type: cmu3DSurface
+  id: CMU3DShipVideoArt1e5f984190659b399bbf
+  atlasIndex: 24933
+  texture: /Textures/CMU14/ThreeD/ShipTelevisions/CMU3DShipVideoArt1e5f984190659b399bbf.png
+- type: cmu3DSurface
+  id: CMU3DShipVideoArtc4b83216d65dc1f7c6f4
+  atlasIndex: 24934
+  texture: /Textures/CMU14/ThreeD/ShipTelevisions/CMU3DShipVideoArtc4b83216d65dc1f7c6f4.png
+- type: cmu3DSurface
+  id: CMU3DShipVideoArt9457dedc191185bafc69
+  atlasIndex: 24935
+  texture: /Textures/CMU14/ThreeD/ShipTelevisions/CMU3DShipVideoArt9457dedc191185bafc69.png
+- type: cmu3DSurface
+  id: CMU3DShipVideoArtbb61252eca98c5d46d62
+  atlasIndex: 24936
+  texture: /Textures/CMU14/ThreeD/ShipTelevisions/CMU3DShipVideoArtbb61252eca98c5d46d62.png
+- type: cmu3DSurface
+  id: CMU3DShipVideoArt82c66d314429b52cb2e6
+  atlasIndex: 24937
+  texture: /Textures/CMU14/ThreeD/ShipTelevisions/CMU3DShipVideoArt82c66d314429b52cb2e6.png
+- type: cmu3DSurface
+  id: CMU3DShipVideoArt9631663e1e143f72ebe5
+  atlasIndex: 24938
+  texture: /Textures/CMU14/ThreeD/ShipTelevisions/CMU3DShipVideoArt9631663e1e143f72ebe5.png
+- type: cmu3DSurface
+  id: CMU3DShipVideoArtb87bdaaf60291519c417
+  atlasIndex: 24939
+  texture: /Textures/CMU14/ThreeD/ShipTelevisions/CMU3DShipVideoArtb87bdaaf60291519c417.png
+- type: cmu3DSurface
+  id: CMU3DShipVideoArtba4eec9ef8cd77932580
+  atlasIndex: 24940
+  texture: /Textures/CMU14/ThreeD/ShipTelevisions/CMU3DShipVideoArtba4eec9ef8cd77932580.png
+- type: cmu3DSurface
+  id: CMU3DShipVideoArt8da2209c2dd1a8c2f0ac
+  atlasIndex: 24941
+  texture: /Textures/CMU14/ThreeD/ShipTelevisions/CMU3DShipVideoArt8da2209c2dd1a8c2f0ac.png
+- type: cmu3DSurface
+  id: CMU3DShipVideoArt22c3c40fdb23d006b1e3
+  atlasIndex: 24942
+  texture: /Textures/CMU14/ThreeD/ShipTelevisions/CMU3DShipVideoArt22c3c40fdb23d006b1e3.png
+- type: cmu3DSurface
+  id: CMU3DShipVideoArt60eedfe1aff3c2deb505
+  atlasIndex: 24943
+  texture: /Textures/CMU14/ThreeD/ShipTelevisions/CMU3DShipVideoArt60eedfe1aff3c2deb505.png
+- type: cmu3DSurface
+  id: CMU3DShipVideoArt2641974b5ab2e82dff85
+  atlasIndex: 24944
+  texture: /Textures/CMU14/ThreeD/ShipTelevisions/CMU3DShipVideoArt2641974b5ab2e82dff85.png
+- type: cmu3DSurface
+  id: CMU3DShipVideoArtc56da316bcd76be44bdb
+  atlasIndex: 24945
+  texture: /Textures/CMU14/ThreeD/ShipTelevisions/CMU3DShipVideoArtc56da316bcd76be44bdb.png
+- type: cmu3DSurface
+  id: CMU3DShipVideoArt3230286e76c57811ed4a
+  atlasIndex: 24946
+  texture: /Textures/CMU14/ThreeD/ShipTelevisions/CMU3DShipVideoArt3230286e76c57811ed4a.png
+- type: cmu3DSurface
+  id: CMU3DShipVideoArt886c85c8cae6d9da8907
+  atlasIndex: 24947
+  texture: /Textures/CMU14/ThreeD/ShipTelevisions/CMU3DShipVideoArt886c85c8cae6d9da8907.png
+- type: cmu3DSurface
+  id: CMU3DShipVideoArt33bdef9e83a58e51d1a2
+  atlasIndex: 24948
+  texture: /Textures/CMU14/ThreeD/ShipTelevisions/CMU3DShipVideoArt33bdef9e83a58e51d1a2.png
+- type: cmu3DSurface
+  id: CMU3DShipVideoArt229f39783004042f8fe5
+  atlasIndex: 24949
+  texture: /Textures/CMU14/ThreeD/ShipTelevisions/CMU3DShipVideoArt229f39783004042f8fe5.png
+- type: cmu3DSurface
+  id: CMU3DShipVideoArt9d7104eb7dcd78fab0e9
+  atlasIndex: 24950
+  texture: /Textures/CMU14/ThreeD/ShipTelevisions/CMU3DShipVideoArt9d7104eb7dcd78fab0e9.png
+- type: cmu3DSurface
+  id: CMU3DShipVideoArt6e7b09b84399b223215a
+  atlasIndex: 24951
+  texture: /Textures/CMU14/ThreeD/ShipTelevisions/CMU3DShipVideoArt6e7b09b84399b223215a.png
+- type: cmu3DSurface
+  id: CMU3DShipVideoArt25b8f083143c39e80b6d
+  atlasIndex: 24952
+  texture: /Textures/CMU14/ThreeD/ShipTelevisions/CMU3DShipVideoArt25b8f083143c39e80b6d.png
+- type: cmu3DSurface
+  id: CMU3DShipVideoArt8d4d07266b0593ccd0de
+  atlasIndex: 24953
+  texture: /Textures/CMU14/ThreeD/ShipTelevisions/CMU3DShipVideoArt8d4d07266b0593ccd0de.png
+- type: cmu3DSurface
+  id: CMU3DShipVideoArtf7b15d2efb2f4c4055d0
+  atlasIndex: 24954
+  texture: /Textures/CMU14/ThreeD/ShipTelevisions/CMU3DShipVideoArtf7b15d2efb2f4c4055d0.png
+- type: cmu3DSurface
+  id: CMU3DShipVideoArtecefee4928bed7201c63
+  atlasIndex: 24955
+  texture: /Textures/CMU14/ThreeD/ShipTelevisions/CMU3DShipVideoArtecefee4928bed7201c63.png
+- type: cmu3DSurface
+  id: CMU3DShipVideoArt8ac86265efceef4de557
+  atlasIndex: 24956
+  texture: /Textures/CMU14/ThreeD/ShipTelevisions/CMU3DShipVideoArt8ac86265efceef4de557.png
+- type: cmu3DSurface
+  id: CMU3DShipVideoArtc67945bd56fe3fb69b41
+  atlasIndex: 24957
+  texture: /Textures/CMU14/ThreeD/ShipTelevisions/CMU3DShipVideoArtc67945bd56fe3fb69b41.png
+- type: cmu3DSurface
+  id: CMU3DShipVideoArt89e5f9d86bf71c0090f7
+  atlasIndex: 24958
+  texture: /Textures/CMU14/ThreeD/ShipTelevisions/CMU3DShipVideoArt89e5f9d86bf71c0090f7.png
+- type: cmu3DSurface
+  id: CMU3DShipVideoArt2289582788941801e32d
+  atlasIndex: 24959
+  texture: /Textures/CMU14/ThreeD/ShipTelevisions/CMU3DShipVideoArt2289582788941801e32d.png
+- type: cmu3DSurface
+  id: CMU3DShipVideoArted8a11bd2ddabaa9caed
+  atlasIndex: 24960
+  texture: /Textures/CMU14/ThreeD/ShipTelevisions/CMU3DShipVideoArted8a11bd2ddabaa9caed.png
+- type: cmu3DSurface
+  id: CMU3DShipVideoArt70c57fdcfbabae28052e
+  atlasIndex: 24961
+  texture: /Textures/CMU14/ThreeD/ShipTelevisions/CMU3DShipVideoArt70c57fdcfbabae28052e.png
+- type: cmu3DSurface
+  id: CMU3DShipVideoArtc98eb18f5cc338e6250b
+  atlasIndex: 24962
+  texture: /Textures/CMU14/ThreeD/ShipTelevisions/CMU3DShipVideoArtc98eb18f5cc338e6250b.png
+- type: cmu3DSurface
+  id: CMU3DShipVideoArt1f699c9bf406380706d8
+  atlasIndex: 24963
+  texture: /Textures/CMU14/ThreeD/ShipTelevisions/CMU3DShipVideoArt1f699c9bf406380706d8.png
+- type: cmu3DSurface
+  id: CMU3DShipVideoArtf655f63459dcea1d17ba
+  atlasIndex: 24964
+  texture: /Textures/CMU14/ThreeD/ShipTelevisions/CMU3DShipVideoArtf655f63459dcea1d17ba.png
+- type: cmu3DSurface
+  id: CMU3DShipVideoArteb887e633b33231424fe
+  atlasIndex: 24965
+  texture: /Textures/CMU14/ThreeD/ShipTelevisions/CMU3DShipVideoArteb887e633b33231424fe.png
+- type: cmu3DSurface
+  id: CMU3DShipVideoArtffccc4b945f92cdcc4d7
+  atlasIndex: 24966
+  texture: /Textures/CMU14/ThreeD/ShipTelevisions/CMU3DShipVideoArtffccc4b945f92cdcc4d7.png
+- type: cmu3DSurface
+  id: CMU3DShipVideoArt2dcdd9ff430bc46932db
+  atlasIndex: 24967
+  texture: /Textures/CMU14/ThreeD/ShipTelevisions/CMU3DShipVideoArt2dcdd9ff430bc46932db.png
+- type: cmu3DSurface
+  id: CMU3DShipVideoArt562586f7e996938c7174
+  atlasIndex: 24968
+  texture: /Textures/CMU14/ThreeD/ShipTelevisions/CMU3DShipVideoArt562586f7e996938c7174.png
+- type: cmu3DSurface
+  id: CMU3DShipVideoArt08d1ac68f2bcf429ac4b
+  atlasIndex: 24969
+  texture: /Textures/CMU14/ThreeD/ShipTelevisions/CMU3DShipVideoArt08d1ac68f2bcf429ac4b.png
+- type: cmu3DSurface
+  id: CMU3DShipVideoArtb71a602ef37c2716cfa5
+  atlasIndex: 24970
+  texture: /Textures/CMU14/ThreeD/ShipTelevisions/CMU3DShipVideoArtb71a602ef37c2716cfa5.png
+- type: cmu3DSurface
+  id: CMU3DShipVideoArt6342cfd6cd9188f6fda2
+  atlasIndex: 24971
+  texture: /Textures/CMU14/ThreeD/ShipTelevisions/CMU3DShipVideoArt6342cfd6cd9188f6fda2.png
+- type: cmu3DSurface
+  id: CMU3DShipVideoArt3c36653d5eb6d23f17ad
+  atlasIndex: 24972
+  texture: /Textures/CMU14/ThreeD/ShipTelevisions/CMU3DShipVideoArt3c36653d5eb6d23f17ad.png
+- type: cmu3DSurface
+  id: CMU3DShipVideoArte7e456365ea44fa6c04f
+  atlasIndex: 24973
+  texture: /Textures/CMU14/ThreeD/ShipTelevisions/CMU3DShipVideoArte7e456365ea44fa6c04f.png
+- type: cmu3DSurface
+  id: CMU3DShipVideoArt74c36c17338519343a86
+  atlasIndex: 24974
+  texture: /Textures/CMU14/ThreeD/ShipTelevisions/CMU3DShipVideoArt74c36c17338519343a86.png
+- type: cmu3DSurface
+  id: CMU3DShipVideoArt2eb8e18900e7691aeb67
+  atlasIndex: 24975
+  texture: /Textures/CMU14/ThreeD/ShipTelevisions/CMU3DShipVideoArt2eb8e18900e7691aeb67.png
+- type: cmu3DSurface
+  id: CMU3DShipVideoArt43a1f1ff485ae3559476
+  atlasIndex: 24976
+  texture: /Textures/CMU14/ThreeD/ShipTelevisions/CMU3DShipVideoArt43a1f1ff485ae3559476.png
+- type: cmu3DSurface
+  id: CMU3DShipVideoArta10d40b3963100c90a81
+  atlasIndex: 24977
+  texture: /Textures/CMU14/ThreeD/ShipTelevisions/CMU3DShipVideoArta10d40b3963100c90a81.png
+- type: cmu3DSurface
+  id: CMU3DShipVideoArt7cba8561322d73b595ce
+  atlasIndex: 24978
+  texture: /Textures/CMU14/ThreeD/ShipTelevisions/CMU3DShipVideoArt7cba8561322d73b595ce.png
+- type: cmu3DSurface
+  id: CMU3DShipVideoArta8def1fd76033e7d82ef
+  atlasIndex: 24979
+  texture: /Textures/CMU14/ThreeD/ShipTelevisions/CMU3DShipVideoArta8def1fd76033e7d82ef.png
+- type: cmu3DSurface
+  id: CMU3DShipVideoArtcc10aadf1e4456605ad9
+  atlasIndex: 24980
+  texture: /Textures/CMU14/ThreeD/ShipTelevisions/CMU3DShipVideoArtcc10aadf1e4456605ad9.png
+- type: cmu3DSurface
+  id: CMU3DShipVideoArt2bf6a4ecc335552ac323
+  atlasIndex: 24981
+  texture: /Textures/CMU14/ThreeD/ShipTelevisions/CMU3DShipVideoArt2bf6a4ecc335552ac323.png

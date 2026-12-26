@@ -1,0 +1,242 @@
+- type: cmu3DModel
+  id: CMU3DShipSuitStorage
+  label: Compression suit locker
+  status: draft
+  referencePrototype: CMUSuitStorageUnitCompressionUSCM
+  sourcePrototypes:
+  - CMUSuitStorageUnitCompressionUSCM
+  referenceRsi: CMU14/Structures/Storage/suit_storage_cm13.rsi
+  referenceState: closed
+  sourceDirections: 1
+  sourceSpriteOffset: 0,0
+  parts: &id001
+  - label: door
+    min: -0.125, -0.39, 0.125
+    max: 0.28125, 0.375, 1.5
+    color: '#FFFFFF'
+    surface: CMU3DShipSuitStorageArtfe33a11040d276fcefd4
+    surfaceAxis: XZ
+  - label: header
+    min: -0.4375, -0.37, 1.9375
+    max: 0.3125, 0.375, 2
+    color: '#FFFFFF'
+    surface: CMU3DShipSuitStorageArt9663a595291a84cc0f20
+    surfaceAxis: XZ
+  - label: header
+    min: -0.46875, -0.37, 1.5
+    max: 0.34375, 0.375, 1.9375
+    color: '#FFFFFF'
+    surface: CMU3DShipSuitStorageArtc18c8a7e094f8130101e
+    surfaceAxis: XZ
+  - label: controls
+    min: -0.46875, -0.375, 0
+    max: -0.125, 0.375, 1.5
+    color: '#FFFFFF'
+    surface: CMU3DShipSuitStorageArtc8e784ad5ae96f742525
+    surfaceAxis: XZ
+  - label: frame
+    min: 0.28125, -0.35, 0.125
+    max: 0.34375, 0.375, 1.5
+    color: '#FFFFFF'
+    surface: CMU3DShipSuitStorageArt6a5144f446b9dbc873e6
+    surfaceAxis: XZ
+  - label: frame
+    min: -0.125, -0.35, 0
+    max: 0.34375, 0.375, 0.125
+    color: '#FFFFFF'
+    surface: CMU3DShipSuitStorageArtc21db05934f322e65c47
+    surfaceAxis: XZ
+  spriteStates:
+    closed:
+      frames:
+      - parts: *id001
+      delays:
+      - 1
+    open:
+      frames:
+      - parts:
+        - label: open door
+          min: 0.3125, -0.48, 1.375
+          max: 0.34375, -0.35, 1.9375
+          color: '#FFFFFF'
+          surface: CMU3DShipSuitStorageArt24ecef894e3cfad18d76
+          surfaceAxis: XZ
+        - label: open door
+          min: 0.3125, -0.48, 1.3125
+          max: 0.40625, -0.35, 1.375
+          color: '#FFFFFF'
+          surface: CMU3DShipSuitStorageArt24f6418a215d3f6ed685
+          surfaceAxis: XZ
+        - label: open door
+          min: 0.3125, -0.48, 1.25
+          max: 0.46875, -0.35, 1.3125
+          color: '#FFFFFF'
+          surface: CMU3DShipSuitStorageArt99194ea9f5e32f8f7115
+          surfaceAxis: XZ
+        - label: open door
+          min: 0.3125, -0.48, 0.0625
+          max: 0.5, -0.35, 1.25
+          color: '#FFFFFF'
+          surface: CMU3DShipSuitStorageArta72c5a6c7769574e0200
+          surfaceAxis: XZ
+        - label: open door
+          min: 0.3125, -0.48, 0
+          max: 0.34375, -0.35, 0.0625
+          color: '#FFFFFF'
+          surface: CMU3DShipSuitStorageArt4b00ec9dc8c0d035bcd3
+          surfaceAxis: XZ
+        - label: open door
+          min: 0.40625, -0.48, 0
+          max: 0.5, -0.35, 0.0625
+          color: '#FFFFFF'
+          surface: CMU3DShipSuitStorageArtdd083c358fee0de638ac
+          surfaceAxis: XZ
+        - label: recess
+          min: -0.125, 0.18, 0.125
+          max: 0.28125, 0.375, 1.5
+          color: '#FFFFFF'
+          surface: CMU3DShipSuitStorageArtba26a7e04ea3dcaa86ee
+          surfaceAxis: XZ
+        - label: header
+          min: -0.4375, -0.37, 1.9375
+          max: 0.3125, 0.375, 2
+          color: '#FFFFFF'
+          surface: CMU3DShipSuitStorageArt9663a595291a84cc0f20
+          surfaceAxis: XZ
+        - label: header
+          min: -0.46875, -0.37, 1.5
+          max: 0.3125, 0.375, 1.9375
+          color: '#FFFFFF'
+          surface: CMU3DShipSuitStorageArtfaf066c10b912121930d
+          surfaceAxis: XZ
+        - label: controls
+          min: -0.46875, -0.375, 0
+          max: -0.125, 0.375, 1.5
+          color: '#FFFFFF'
+          surface: CMU3DShipSuitStorageArtc8e784ad5ae96f742525
+          surfaceAxis: XZ
+        - label: frame
+          min: 0.28125, -0.35, 0.125
+          max: 0.3125, 0.375, 1.5
+          color: '#FFFFFF'
+          surface: CMU3DShipSuitStorageArt7e8bb0d7528ddaef556c
+          surfaceAxis: XZ
+        - label: frame
+          min: -0.125, -0.35, 0
+          max: 0.3125, 0.375, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DShipSuitStorageArt1b07022fb9af3768e832
+          surfaceAxis: XZ
+      delays:
+      - 1
+    welded:
+      frames:
+      - parts:
+        - label: door
+          min: -0.125, -0.39, 0.125
+          max: 0.28125, 0.375, 1.5
+          color: '#FFFFFF'
+          surface: CMU3DShipSuitStorageArt89d87a81fa6fd75212e7
+          surfaceAxis: XZ
+        - label: header
+          min: -0.4375, -0.37, 1.9375
+          max: 0.3125, 0.375, 2
+          color: '#FFFFFF'
+          surface: CMU3DShipSuitStorageArt9663a595291a84cc0f20
+          surfaceAxis: XZ
+        - label: header
+          min: -0.46875, -0.37, 1.5
+          max: 0.34375, 0.375, 1.9375
+          color: '#FFFFFF'
+          surface: CMU3DShipSuitStorageArtc18c8a7e094f8130101e
+          surfaceAxis: XZ
+        - label: controls
+          min: -0.46875, -0.375, 0
+          max: -0.125, 0.375, 1.5
+          color: '#FFFFFF'
+          surface: CMU3DShipSuitStorageArtc8e784ad5ae96f742525
+          surfaceAxis: XZ
+        - label: frame
+          min: 0.28125, -0.35, 0.125
+          max: 0.34375, 0.375, 1.5
+          color: '#FFFFFF'
+          surface: CMU3DShipSuitStorageArt6a5144f446b9dbc873e6
+          surfaceAxis: XZ
+        - label: frame
+          min: -0.125, -0.35, 0
+          max: 0.34375, 0.375, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DShipSuitStorageArtc21db05934f322e65c47
+          surfaceAxis: XZ
+      delays:
+      - 1
+  description: Stock open and shut prints. Both lock states are transparent. Two-tile height, door projection, recess
+    and .75 case depth inferred. Contents remain in storage.
+- type: cmu3DSurface
+  id: CMU3DShipSuitStorageArtfe33a11040d276fcefd4
+  atlasIndex: 23968
+  texture: /Textures/CMU14/ThreeD/ShipSuitStorage/CMU3DShipSuitStorageArtfe33a11040d276fcefd4.png
+- type: cmu3DSurface
+  id: CMU3DShipSuitStorageArt9663a595291a84cc0f20
+  atlasIndex: 23969
+  texture: /Textures/CMU14/ThreeD/ShipSuitStorage/CMU3DShipSuitStorageArt9663a595291a84cc0f20.png
+- type: cmu3DSurface
+  id: CMU3DShipSuitStorageArtc18c8a7e094f8130101e
+  atlasIndex: 23970
+  texture: /Textures/CMU14/ThreeD/ShipSuitStorage/CMU3DShipSuitStorageArtc18c8a7e094f8130101e.png
+- type: cmu3DSurface
+  id: CMU3DShipSuitStorageArtc8e784ad5ae96f742525
+  atlasIndex: 23971
+  texture: /Textures/CMU14/ThreeD/ShipSuitStorage/CMU3DShipSuitStorageArtc8e784ad5ae96f742525.png
+- type: cmu3DSurface
+  id: CMU3DShipSuitStorageArt6a5144f446b9dbc873e6
+  atlasIndex: 23972
+  texture: /Textures/CMU14/ThreeD/ShipSuitStorage/CMU3DShipSuitStorageArt6a5144f446b9dbc873e6.png
+- type: cmu3DSurface
+  id: CMU3DShipSuitStorageArtc21db05934f322e65c47
+  atlasIndex: 23973
+  texture: /Textures/CMU14/ThreeD/ShipSuitStorage/CMU3DShipSuitStorageArtc21db05934f322e65c47.png
+- type: cmu3DSurface
+  id: CMU3DShipSuitStorageArt24ecef894e3cfad18d76
+  atlasIndex: 23974
+  texture: /Textures/CMU14/ThreeD/ShipSuitStorage/CMU3DShipSuitStorageArt24ecef894e3cfad18d76.png
+- type: cmu3DSurface
+  id: CMU3DShipSuitStorageArt24f6418a215d3f6ed685
+  atlasIndex: 23975
+  texture: /Textures/CMU14/ThreeD/ShipSuitStorage/CMU3DShipSuitStorageArt24f6418a215d3f6ed685.png
+- type: cmu3DSurface
+  id: CMU3DShipSuitStorageArt99194ea9f5e32f8f7115
+  atlasIndex: 23976
+  texture: /Textures/CMU14/ThreeD/ShipSuitStorage/CMU3DShipSuitStorageArt99194ea9f5e32f8f7115.png
+- type: cmu3DSurface
+  id: CMU3DShipSuitStorageArta72c5a6c7769574e0200
+  atlasIndex: 23977
+  texture: /Textures/CMU14/ThreeD/ShipSuitStorage/CMU3DShipSuitStorageArta72c5a6c7769574e0200.png
+- type: cmu3DSurface
+  id: CMU3DShipSuitStorageArt4b00ec9dc8c0d035bcd3
+  atlasIndex: 23978
+  texture: /Textures/CMU14/ThreeD/ShipSuitStorage/CMU3DShipSuitStorageArt4b00ec9dc8c0d035bcd3.png
+- type: cmu3DSurface
+  id: CMU3DShipSuitStorageArtdd083c358fee0de638ac
+  atlasIndex: 23979
+  texture: /Textures/CMU14/ThreeD/ShipSuitStorage/CMU3DShipSuitStorageArtdd083c358fee0de638ac.png
+- type: cmu3DSurface
+  id: CMU3DShipSuitStorageArtba26a7e04ea3dcaa86ee
+  atlasIndex: 23980
+  texture: /Textures/CMU14/ThreeD/ShipSuitStorage/CMU3DShipSuitStorageArtba26a7e04ea3dcaa86ee.png
+- type: cmu3DSurface
+  id: CMU3DShipSuitStorageArtfaf066c10b912121930d
+  atlasIndex: 23981
+  texture: /Textures/CMU14/ThreeD/ShipSuitStorage/CMU3DShipSuitStorageArtfaf066c10b912121930d.png
+- type: cmu3DSurface
+  id: CMU3DShipSuitStorageArt7e8bb0d7528ddaef556c
+  atlasIndex: 23982
+  texture: /Textures/CMU14/ThreeD/ShipSuitStorage/CMU3DShipSuitStorageArt7e8bb0d7528ddaef556c.png
+- type: cmu3DSurface
+  id: CMU3DShipSuitStorageArt1b07022fb9af3768e832
+  atlasIndex: 23983
+  texture: /Textures/CMU14/ThreeD/ShipSuitStorage/CMU3DShipSuitStorageArt1b07022fb9af3768e832.png
+- type: cmu3DSurface
+  id: CMU3DShipSuitStorageArt89d87a81fa6fd75212e7
+  atlasIndex: 23984
+  texture: /Textures/CMU14/ThreeD/ShipSuitStorage/CMU3DShipSuitStorageArt89d87a81fa6fd75212e7.png

@@ -57,15 +57,30 @@ public sealed partial class CMUExpeditionAgentSystem
         agent.SmokeGrenade = false;
         agent.SmokeWithdrawalDestination = null;
         ClearGrenadeStaging(agent);
-        if (goal == CMUTacticalGoal.Fight)
+        // Screen an exposed reload or a pinned withdrawal before considering an
+        // offensive throw. Do not interrupt a covered position or an assigned gunner.
+        if (!safe && (goal is CMUTacticalGoal.Rearm or CMUTacticalGoal.Recover || !armed ||
+                NeedsWithdrawalScreen(agent, damage, now) && !HasCoverCommitment(uid, agent, now)) &&
+            GrenadeDecisionAvailable(uid, agent, now, smoke: true) &&
+            Grenade(uid, true) is { } screen && SmokePoint(uid, agent, screen, Transform(uid).Coordinates) is { } screening &&
+            FindSmokeWithdrawal(uid, agent, screening, agent.LastSeen, out var withdrawal))
+        {
+            agent.SmokeWithdrawalDestination = withdrawal;
+            agent.GrenadeTarget = screening;
+            agent.SmokeGrenade = true;
+            agent.GrenadeDecision = "screen-withdrawal";
+            goal = CMUTacticalGoal.Flush;
+        }
+        else if (goal == CMUTacticalGoal.Fight)
         {
             if (!agent.HoldPosition && !agent.CornerHolding && (armed || safe) && damage < agent.RetreatDamage && available && now >= agent.NextRescue && agent.Stress < 0.65f &&
                 (agent.HasCoveringAlly || agent.VisibleThreats.Count == 0))
                 agent.Casualty = FindCasualty(uid, agent);
             if (agent.Casualty != null)
                 goal = CMUTacticalGoal.Rescue;
-            else if ((available || agent.State is CMUExpeditionAgentState.Aim or CMUExpeditionAgentState.Engage) &&
-                now >= agent.NextGrenade && GrenadeDecisionAvailable(uid, agent, now) &&
+            else if ((available || agent.State is CMUExpeditionAgentState.Aim or CMUExpeditionAgentState.Engage ||
+                agent.State == CMUExpeditionAgentState.HoldAngle && agent.VisibleThreats.Count >= 2) &&
+                GrenadeDecisionAvailable(uid, agent, now, smoke: false) &&
                 TryPlanGrenade(uid, agent, now))
             {
                 goal = CMUTacticalGoal.Flush;
@@ -81,25 +96,9 @@ public sealed partial class CMUExpeditionAgentSystem
             }
         }
 
-        // Spend smoke on a threatened withdrawal/reload, crossfire, or an exposed rescue.
-        // Throwing it never fabricates shelter: live sight and cover checks still decide the next action.
-        if (!safe && agent.GrenadeTarget == null && agent.RushTarget == null &&
-            (goal is CMUTacticalGoal.Rearm or CMUTacticalGoal.Recover ||
-             goal == CMUTacticalGoal.Fight && (!armed || agent.Crossfire && agent.Stress >= 0.6f && agent.HasCoveringAlly)) &&
-            now >= agent.NextGrenade && GrenadeDecisionAvailable(uid, agent, now) &&
-            Grenade(uid, true) is { } screen && SmokePoint(uid, agent, screen, Transform(uid).Coordinates) is { } screening &&
-            FindSmokeWithdrawal(uid, agent, screening, agent.LastSeen, out var withdrawal))
-        {
-            agent.SmokeWithdrawalDestination = withdrawal;
-            agent.GrenadeTarget = screening;
-            agent.SmokeGrenade = true;
-            agent.GrenadeDecision = "screen-withdrawal";
-            goal = CMUTacticalGoal.Flush;
-        }
-
         if (goal == CMUTacticalGoal.Rescue && agent.Casualty is { } casualty &&
-            !ShelteredFromKnownThreats(uid, agent, Transform(casualty).Coordinates) && now >= agent.NextGrenade &&
-            GrenadeDecisionAvailable(uid, agent, now) && Grenade(uid, true) is { } smoke &&
+            !ShelteredFromKnownThreats(uid, agent, Transform(casualty).Coordinates) &&
+            GrenadeDecisionAvailable(uid, agent, now, smoke: true) && Grenade(uid, true) is { } smoke &&
             SmokePoint(uid, agent, smoke, Transform(casualty).Coordinates) is { } rescueScreen)
         {
             agent.GrenadeTarget = rescueScreen;

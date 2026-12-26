@@ -1,0 +1,1189 @@
+- type: cmu3DModel
+  id: CMU3DColonyWeatherSirenSouth
+  label: Weather siren South
+  status: draft
+  sourcePrototypes:
+  - CMUMachineryWeatherSiren
+  referencePrototype: CMUMachineryWeatherSiren
+  referenceRsi: CMU14/Structures/CM13/loudspeaker.rsi
+  referenceState: loudspeaker
+  referenceDirection: 0
+  sourceDirections: 4
+  directionalModels:
+  - CMU3DColonyWeatherSirenSouth
+  - CMU3DColonyWeatherSirenNorth
+  - CMU3DColonyWeatherSirenEast
+  - CMU3DColonyWeatherSirenWest
+  backWallMountTargets:
+  - CMUWallCharonsCrucible
+  - CMUWallCharonsCrucibleReinforced
+  - CMUWallCharonsCrucibleHull
+  description: Directional loudspeaker.rsi, CMSS13 PR 12741, CC-BY-SA-3.0. Inferred horn and mounting height.
+  parts:
+  - label: Mounting lug
+    min: -0.108000, 0.483000, 2.277000
+    max: -0.054000, 0.510000, 2.453000
+    color: '#120F0C'
+  - label: Mounting lug
+    min: 0.054000, 0.483000, 2.277000
+    max: 0.108000, 0.510000, 2.453000
+    color: '#120F0C'
+  - label: Mounting lug
+    min: -0.108000, 0.456000, 2.277000
+    max: -0.081000, 0.483000, 2.453000
+    color: '#120F0C'
+  - label: Mounting lug
+    min: -0.081000, 0.456000, 2.277000
+    max: -0.054000, 0.483000, 2.453000
+    color: '#47392E'
+  - label: Mounting lug
+    min: -0.054000, 0.456000, 2.277000
+    max: 0.054000, 0.483000, 2.453000
+    color: '#120F0C'
+  - label: Mounting lug
+    min: 0.054000, 0.456000, 2.277000
+    max: 0.081000, 0.483000, 2.453000
+    color: '#47392E'
+  - label: Mounting lug
+    min: 0.081000, 0.456000, 2.277000
+    max: 0.108000, 0.483000, 2.453000
+    color: '#120F0C'
+  - label: Driver
+    min: -0.081000, 0.429000, 2.315000
+    max: -0.054000, 0.456000, 2.415000
+    color: '#120F0C'
+  - label: Driver
+    min: -0.054000, 0.429000, 2.315000
+    max: -0.027000, 0.456000, 2.415000
+    color: '#47392E'
+  - label: Driver
+    min: -0.027000, 0.429000, 2.315000
+    max: 0.027000, 0.456000, 2.415000
+    color: '#30271F'
+  - label: Driver
+    min: 0.027000, 0.429000, 2.315000
+    max: 0.054000, 0.456000, 2.415000
+    color: '#47392E'
+  - label: Driver
+    min: 0.054000, 0.429000, 2.315000
+    max: 0.081000, 0.456000, 2.415000
+    color: '#120F0C'
+  - label: Driver
+    min: -0.081000, 0.402000, 2.315000
+    max: -0.054000, 0.429000, 2.415000
+    color: '#120F0C'
+  - label: Driver
+    min: -0.054000, 0.402000, 2.315000
+    max: -0.027000, 0.429000, 2.415000
+    color: '#30271F'
+  - label: Driver
+    min: -0.027000, 0.402000, 2.315000
+    max: 0.027000, 0.429000, 2.415000
+    color: '#120F0C'
+  - label: Driver
+    min: 0.027000, 0.402000, 2.315000
+    max: 0.054000, 0.429000, 2.415000
+    color: '#30271F'
+  - label: Driver
+    min: 0.054000, 0.402000, 2.315000
+    max: 0.081000, 0.429000, 2.415000
+    color: '#120F0C'
+  - label: Driver
+    min: -0.108000, 0.375000, 2.315000
+    max: -0.081000, 0.402000, 2.415000
+    color: '#120F0C'
+  - label: Driver
+    min: -0.081000, 0.375000, 2.315000
+    max: -0.054000, 0.402000, 2.415000
+    color: '#47392E'
+  - label: Driver
+    min: -0.054000, 0.375000, 2.315000
+    max: 0.054000, 0.402000, 2.415000
+    color: '#725B49'
+  - label: Driver
+    min: 0.054000, 0.375000, 2.315000
+    max: 0.081000, 0.402000, 2.415000
+    color: '#47392E'
+  - label: Driver
+    min: 0.081000, 0.375000, 2.315000
+    max: 0.108000, 0.402000, 2.415000
+    color: '#120F0C'
+  - label: Driver
+    min: -0.135000, 0.348000, 2.290432
+    max: -0.108000, 0.375000, 2.439568
+    color: '#120F0C'
+  - label: Driver
+    min: -0.108000, 0.348000, 2.290432
+    max: -0.081000, 0.375000, 2.439568
+    color: '#47392E'
+  - label: Driver
+    min: -0.081000, 0.348000, 2.290432
+    max: -0.054000, 0.375000, 2.439568
+    color: '#725B49'
+  - label: Driver
+    min: -0.054000, 0.348000, 2.290432
+    max: 0.054000, 0.375000, 2.439568
+    color: '#47392E'
+  - label: Driver
+    min: 0.054000, 0.348000, 2.290432
+    max: 0.081000, 0.375000, 2.439568
+    color: '#725B49'
+  - label: Driver
+    min: 0.081000, 0.348000, 2.290432
+    max: 0.108000, 0.375000, 2.439568
+    color: '#47392E'
+  - label: Driver
+    min: 0.108000, 0.348000, 2.290432
+    max: 0.135000, 0.375000, 2.439568
+    color: '#120F0C'
+  - label: Horn shell
+    min: -0.135000, 0.321000, 2.279068
+    max: -0.108000, 0.348000, 2.450932
+    color: '#120F0C'
+  - label: Horn shell
+    min: -0.108000, 0.321000, 2.279068
+    max: -0.081000, 0.348000, 2.450932
+    color: '#30271F'
+  - label: Horn shell
+    min: -0.081000, 0.321000, 2.279068
+    max: -0.054000, 0.348000, 2.450932
+    color: '#47392E'
+  - label: Horn shell
+    min: -0.054000, 0.321000, 2.279068
+    max: 0.054000, 0.348000, 2.450932
+    color: '#30271F'
+  - label: Horn shell
+    min: 0.054000, 0.321000, 2.279068
+    max: 0.081000, 0.348000, 2.450932
+    color: '#47392E'
+  - label: Horn shell
+    min: 0.081000, 0.321000, 2.279068
+    max: 0.108000, 0.348000, 2.450932
+    color: '#30271F'
+  - label: Horn shell
+    min: 0.108000, 0.321000, 2.279068
+    max: 0.135000, 0.348000, 2.450932
+    color: '#120F0C'
+  - label: Horn shell
+    min: -0.135000, 0.294000, 2.267705
+    max: 0.135000, 0.321000, 2.462295
+    color: '#120F0C'
+  - label: Horn shell
+    min: -0.135000, 0.267000, 2.256341
+    max: -0.108000, 0.294000, 2.473659
+    color: '#120F0C'
+  - label: Upper rim
+    min: -0.108000, 0.267000, 2.451659
+    max: -0.054000, 0.294000, 2.473659
+    color: '#30271F'
+  - label: Lower rim
+    min: -0.108000, 0.267000, 2.256341
+    max: -0.054000, 0.294000, 2.278341
+    color: '#30271F'
+  - label: Upper rim
+    min: -0.054000, 0.267000, 2.451659
+    max: -0.027000, 0.294000, 2.473659
+    color: '#120F0C'
+  - label: Lower rim
+    min: -0.054000, 0.267000, 2.256341
+    max: -0.027000, 0.294000, 2.278341
+    color: '#120F0C'
+  - label: Upper rim
+    min: -0.027000, 0.267000, 2.451659
+    max: 0.027000, 0.294000, 2.473659
+    color: '#725B49'
+  - label: Lower rim
+    min: -0.027000, 0.267000, 2.256341
+    max: 0.027000, 0.294000, 2.278341
+    color: '#725B49'
+  - label: Upper rim
+    min: 0.027000, 0.267000, 2.451659
+    max: 0.054000, 0.294000, 2.473659
+    color: '#120F0C'
+  - label: Lower rim
+    min: 0.027000, 0.267000, 2.256341
+    max: 0.054000, 0.294000, 2.278341
+    color: '#120F0C'
+  - label: Upper rim
+    min: 0.054000, 0.267000, 2.451659
+    max: 0.108000, 0.294000, 2.473659
+    color: '#30271F'
+  - label: Lower rim
+    min: 0.054000, 0.267000, 2.256341
+    max: 0.108000, 0.294000, 2.278341
+    color: '#30271F'
+  - label: Horn shell
+    min: 0.108000, 0.267000, 2.256341
+    max: 0.135000, 0.294000, 2.473659
+    color: '#120F0C'
+  - label: Horn shell
+    min: -0.135000, 0.240000, 2.244977
+    max: -0.108000, 0.267000, 2.485023
+    color: '#120F0C'
+  - label: Upper rim
+    min: -0.108000, 0.240000, 2.463023
+    max: -0.081000, 0.267000, 2.485023
+    color: '#47392E'
+  - label: Lower rim
+    min: -0.108000, 0.240000, 2.244977
+    max: -0.081000, 0.267000, 2.266977
+    color: '#47392E'
+  - label: Upper rim
+    min: -0.081000, 0.240000, 2.463023
+    max: -0.054000, 0.267000, 2.485023
+    color: '#30271F'
+  - label: Lower rim
+    min: -0.081000, 0.240000, 2.244977
+    max: -0.054000, 0.267000, 2.266977
+    color: '#30271F'
+  - label: Upper rim
+    min: -0.054000, 0.240000, 2.463023
+    max: -0.027000, 0.267000, 2.485023
+    color: '#120F0C'
+  - label: Lower rim
+    min: -0.054000, 0.240000, 2.244977
+    max: -0.027000, 0.267000, 2.266977
+    color: '#120F0C'
+  - label: Upper rim
+    min: -0.027000, 0.240000, 2.463023
+    max: 0.027000, 0.267000, 2.485023
+    color: '#47392E'
+  - label: Lower rim
+    min: -0.027000, 0.240000, 2.244977
+    max: 0.027000, 0.267000, 2.266977
+    color: '#47392E'
+  - label: Upper rim
+    min: 0.027000, 0.240000, 2.463023
+    max: 0.054000, 0.267000, 2.485023
+    color: '#120F0C'
+  - label: Lower rim
+    min: 0.027000, 0.240000, 2.244977
+    max: 0.054000, 0.267000, 2.266977
+    color: '#120F0C'
+  - label: Upper rim
+    min: 0.054000, 0.240000, 2.463023
+    max: 0.081000, 0.267000, 2.485023
+    color: '#30271F'
+  - label: Lower rim
+    min: 0.054000, 0.240000, 2.244977
+    max: 0.081000, 0.267000, 2.266977
+    color: '#30271F'
+  - label: Upper rim
+    min: 0.081000, 0.240000, 2.463023
+    max: 0.108000, 0.267000, 2.485023
+    color: '#47392E'
+  - label: Lower rim
+    min: 0.081000, 0.240000, 2.244977
+    max: 0.108000, 0.267000, 2.266977
+    color: '#47392E'
+  - label: Horn shell
+    min: 0.108000, 0.240000, 2.244977
+    max: 0.135000, 0.267000, 2.485023
+    color: '#120F0C'
+  - label: Upper rim
+    min: -0.108000, 0.213000, 2.474386
+    max: -0.027000, 0.240000, 2.496386
+    color: '#120F0C'
+  - label: Lower rim
+    min: -0.108000, 0.213000, 2.233614
+    max: -0.027000, 0.240000, 2.255614
+    color: '#120F0C'
+  - label: Upper rim
+    min: -0.027000, 0.213000, 2.474386
+    max: 0.027000, 0.240000, 2.496386
+    color: '#47392E'
+  - label: Lower rim
+    min: -0.027000, 0.213000, 2.233614
+    max: 0.027000, 0.240000, 2.255614
+    color: '#47392E'
+  - label: Upper rim
+    min: 0.027000, 0.213000, 2.474386
+    max: 0.108000, 0.240000, 2.496386
+    color: '#120F0C'
+  - label: Lower rim
+    min: 0.027000, 0.213000, 2.233614
+    max: 0.108000, 0.240000, 2.255614
+    color: '#120F0C'
+  - label: Upper rim
+    min: -0.027000, 0.186000, 2.485750
+    max: 0.027000, 0.213000, 2.507750
+    color: '#120F0C'
+  - label: Lower rim
+    min: -0.027000, 0.186000, 2.222250
+    max: 0.027000, 0.213000, 2.244250
+    color: '#120F0C'
+- type: cmu3DModel
+  id: CMU3DColonyWeatherSirenNorth
+  label: Weather siren North
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: CMUMachineryWeatherSiren
+  referenceRsi: CMU14/Structures/CM13/loudspeaker.rsi
+  referenceState: loudspeaker
+  referenceDirection: 1
+  sourceDirections: 4
+  directionalModels:
+  - CMU3DColonyWeatherSirenSouth
+  - CMU3DColonyWeatherSirenNorth
+  - CMU3DColonyWeatherSirenEast
+  - CMU3DColonyWeatherSirenWest
+  backWallMountTargets:
+  - CMUWallCharonsCrucible
+  - CMUWallCharonsCrucibleReinforced
+  - CMUWallCharonsCrucibleHull
+  description: Directional loudspeaker.rsi, CMSS13 PR 12741, CC-BY-SA-3.0. Inferred horn and mounting height.
+  parts:
+  - label: Mounting lug
+    min: -0.108000, 0.483000, 2.277000
+    max: -0.081000, 0.510000, 2.453000
+    color: '#120F0C'
+  - label: Mounting lug
+    min: -0.081000, 0.483000, 2.277000
+    max: -0.054000, 0.510000, 2.453000
+    color: '#47392E'
+  - label: Mounting lug
+    min: -0.054000, 0.483000, 2.277000
+    max: 0.054000, 0.510000, 2.453000
+    color: '#120F0C'
+  - label: Mounting lug
+    min: 0.054000, 0.483000, 2.277000
+    max: 0.081000, 0.510000, 2.453000
+    color: '#47392E'
+  - label: Mounting lug
+    min: 0.081000, 0.483000, 2.277000
+    max: 0.108000, 0.510000, 2.453000
+    color: '#120F0C'
+  - label: Mounting lug
+    min: -0.108000, 0.456000, 2.277000
+    max: -0.054000, 0.483000, 2.453000
+    color: '#120F0C'
+  - label: Mounting lug
+    min: -0.054000, 0.456000, 2.277000
+    max: -0.027000, 0.483000, 2.453000
+    color: '#47392E'
+  - label: Mounting lug
+    min: -0.027000, 0.456000, 2.277000
+    max: 0.027000, 0.483000, 2.453000
+    color: '#30271F'
+  - label: Mounting lug
+    min: 0.027000, 0.456000, 2.277000
+    max: 0.054000, 0.483000, 2.453000
+    color: '#47392E'
+  - label: Mounting lug
+    min: 0.054000, 0.456000, 2.277000
+    max: 0.108000, 0.483000, 2.453000
+    color: '#120F0C'
+  - label: Driver
+    min: -0.108000, 0.429000, 2.315000
+    max: -0.081000, 0.456000, 2.415000
+    color: '#120F0C'
+  - label: Driver
+    min: -0.081000, 0.429000, 2.315000
+    max: -0.054000, 0.456000, 2.415000
+    color: '#47392E'
+  - label: Driver
+    min: -0.054000, 0.429000, 2.315000
+    max: 0.054000, 0.456000, 2.415000
+    color: '#120F0C'
+  - label: Driver
+    min: 0.054000, 0.429000, 2.315000
+    max: 0.081000, 0.456000, 2.415000
+    color: '#47392E'
+  - label: Driver
+    min: 0.081000, 0.429000, 2.315000
+    max: 0.108000, 0.456000, 2.415000
+    color: '#120F0C'
+  - label: Driver
+    min: -0.081000, 0.402000, 2.315000
+    max: -0.054000, 0.429000, 2.415000
+    color: '#120F0C'
+  - label: Driver
+    min: -0.054000, 0.402000, 2.315000
+    max: -0.027000, 0.429000, 2.415000
+    color: '#47392E'
+  - label: Driver
+    min: -0.027000, 0.402000, 2.315000
+    max: 0.027000, 0.429000, 2.415000
+    color: '#30271F'
+  - label: Driver
+    min: 0.027000, 0.402000, 2.315000
+    max: 0.054000, 0.429000, 2.415000
+    color: '#47392E'
+  - label: Driver
+    min: 0.054000, 0.402000, 2.315000
+    max: 0.081000, 0.429000, 2.415000
+    color: '#120F0C'
+  - label: Driver
+    min: -0.108000, 0.375000, 2.297250
+    max: -0.081000, 0.402000, 2.432750
+    color: '#120F0C'
+  - label: Driver
+    min: -0.081000, 0.375000, 2.297250
+    max: -0.054000, 0.402000, 2.432750
+    color: '#30271F'
+  - label: Driver
+    min: -0.054000, 0.375000, 2.297250
+    max: -0.027000, 0.402000, 2.432750
+    color: '#120F0C'
+  - label: Driver
+    min: -0.027000, 0.375000, 2.297250
+    max: 0.027000, 0.402000, 2.432750
+    color: '#30271F'
+  - label: Driver
+    min: 0.027000, 0.375000, 2.297250
+    max: 0.054000, 0.402000, 2.432750
+    color: '#120F0C'
+  - label: Driver
+    min: 0.054000, 0.375000, 2.297250
+    max: 0.081000, 0.402000, 2.432750
+    color: '#30271F'
+  - label: Driver
+    min: 0.081000, 0.375000, 2.297250
+    max: 0.108000, 0.402000, 2.432750
+    color: '#120F0C'
+  - label: Horn shell
+    min: -0.135000, 0.348000, 2.284750
+    max: -0.081000, 0.375000, 2.445250
+    color: '#120F0C'
+  - label: Horn shell
+    min: -0.081000, 0.348000, 2.284750
+    max: -0.054000, 0.375000, 2.445250
+    color: '#47392E'
+  - label: Horn shell
+    min: -0.054000, 0.348000, 2.284750
+    max: -0.027000, 0.375000, 2.445250
+    color: '#30271F'
+  - label: Horn shell
+    min: -0.027000, 0.348000, 2.284750
+    max: 0.027000, 0.375000, 2.445250
+    color: '#120F0C'
+  - label: Horn shell
+    min: 0.027000, 0.348000, 2.284750
+    max: 0.054000, 0.375000, 2.445250
+    color: '#30271F'
+  - label: Horn shell
+    min: 0.054000, 0.348000, 2.284750
+    max: 0.081000, 0.375000, 2.445250
+    color: '#47392E'
+  - label: Horn shell
+    min: 0.081000, 0.348000, 2.284750
+    max: 0.135000, 0.375000, 2.445250
+    color: '#120F0C'
+  - label: Horn shell
+    min: -0.135000, 0.321000, 2.272250
+    max: -0.108000, 0.348000, 2.457750
+    color: '#120F0C'
+  - label: Horn shell
+    min: -0.108000, 0.321000, 2.272250
+    max: -0.081000, 0.348000, 2.457750
+    color: '#47392E'
+  - label: Horn shell
+    min: -0.081000, 0.321000, 2.272250
+    max: 0.081000, 0.348000, 2.457750
+    color: '#120F0C'
+  - label: Horn shell
+    min: 0.081000, 0.321000, 2.272250
+    max: 0.108000, 0.348000, 2.457750
+    color: '#47392E'
+  - label: Horn shell
+    min: 0.108000, 0.321000, 2.272250
+    max: 0.135000, 0.348000, 2.457750
+    color: '#120F0C'
+  - label: Horn shell
+    min: -0.135000, 0.294000, 2.259750
+    max: -0.108000, 0.321000, 2.470250
+    color: '#120F0C'
+  - label: Upper rim
+    min: -0.108000, 0.294000, 2.448250
+    max: 0.108000, 0.321000, 2.470250
+    color: '#47392E'
+  - label: Lower rim
+    min: -0.108000, 0.294000, 2.259750
+    max: 0.108000, 0.321000, 2.281750
+    color: '#47392E'
+  - label: Horn shell
+    min: 0.108000, 0.294000, 2.259750
+    max: 0.135000, 0.321000, 2.470250
+    color: '#120F0C'
+  - label: Horn shell
+    min: -0.135000, 0.267000, 2.247250
+    max: -0.108000, 0.294000, 2.482750
+    color: '#120F0C'
+  - label: Upper rim
+    min: -0.108000, 0.267000, 2.460750
+    max: -0.081000, 0.294000, 2.482750
+    color: '#30271F'
+  - label: Lower rim
+    min: -0.108000, 0.267000, 2.247250
+    max: -0.081000, 0.294000, 2.269250
+    color: '#30271F'
+  - label: Upper rim
+    min: -0.081000, 0.267000, 2.460750
+    max: -0.054000, 0.294000, 2.482750
+    color: '#47392E'
+  - label: Lower rim
+    min: -0.081000, 0.267000, 2.247250
+    max: -0.054000, 0.294000, 2.269250
+    color: '#47392E'
+  - label: Upper rim
+    min: -0.054000, 0.267000, 2.460750
+    max: 0.054000, 0.294000, 2.482750
+    color: '#725B49'
+  - label: Lower rim
+    min: -0.054000, 0.267000, 2.247250
+    max: 0.054000, 0.294000, 2.269250
+    color: '#725B49'
+  - label: Upper rim
+    min: 0.054000, 0.267000, 2.460750
+    max: 0.081000, 0.294000, 2.482750
+    color: '#47392E'
+  - label: Lower rim
+    min: 0.054000, 0.267000, 2.247250
+    max: 0.081000, 0.294000, 2.269250
+    color: '#47392E'
+  - label: Upper rim
+    min: 0.081000, 0.267000, 2.460750
+    max: 0.108000, 0.294000, 2.482750
+    color: '#30271F'
+  - label: Lower rim
+    min: 0.081000, 0.267000, 2.247250
+    max: 0.108000, 0.294000, 2.269250
+    color: '#30271F'
+  - label: Horn shell
+    min: 0.108000, 0.267000, 2.247250
+    max: 0.135000, 0.294000, 2.482750
+    color: '#120F0C'
+  - label: Upper rim
+    min: -0.108000, 0.240000, 2.473250
+    max: 0.108000, 0.267000, 2.495250
+    color: '#120F0C'
+  - label: Lower rim
+    min: -0.108000, 0.240000, 2.234750
+    max: 0.108000, 0.267000, 2.256750
+    color: '#120F0C'
+  - label: Upper rim
+    min: -0.054000, 0.213000, 2.485750
+    max: 0.054000, 0.240000, 2.507750
+    color: '#120F0C'
+  - label: Lower rim
+    min: -0.054000, 0.213000, 2.222250
+    max: 0.054000, 0.240000, 2.244250
+    color: '#120F0C'
+- type: cmu3DModel
+  id: CMU3DColonyWeatherSirenEast
+  label: Weather siren East
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: CMUMachineryWeatherSiren
+  referenceRsi: CMU14/Structures/CM13/loudspeaker.rsi
+  referenceState: loudspeaker
+  referenceDirection: 2
+  sourceDirections: 4
+  directionalModels:
+  - CMU3DColonyWeatherSirenSouth
+  - CMU3DColonyWeatherSirenNorth
+  - CMU3DColonyWeatherSirenEast
+  - CMU3DColonyWeatherSirenWest
+  backWallMountTargets:
+  - CMUWallCharonsCrucible
+  - CMUWallCharonsCrucibleReinforced
+  - CMUWallCharonsCrucibleHull
+  description: Directional loudspeaker.rsi, CMSS13 PR 12741, CC-BY-SA-3.0. Inferred horn and mounting height.
+  parts:
+  - label: Mounting lug
+    min: -0.040500, 0.483000, 2.277000
+    max: 0.040500, 0.510000, 2.453000
+    color: '#120F0C'
+  - label: Mounting lug
+    min: 0.094500, 0.483000, 2.277000
+    max: 0.148500, 0.510000, 2.453000
+    color: '#120F0C'
+  - label: Mounting lug
+    min: -0.121500, 0.456000, 2.277000
+    max: -0.040500, 0.483000, 2.453000
+    color: '#120F0C'
+  - label: Mounting lug
+    min: -0.040500, 0.456000, 2.277000
+    max: -0.013500, 0.483000, 2.453000
+    color: '#30271F'
+  - label: Mounting lug
+    min: -0.013500, 0.456000, 2.277000
+    max: 0.013500, 0.483000, 2.453000
+    color: '#120F0C'
+  - label: Mounting lug
+    min: 0.013500, 0.456000, 2.277000
+    max: 0.040500, 0.483000, 2.453000
+    color: '#47392E'
+  - label: Mounting lug
+    min: 0.040500, 0.456000, 2.277000
+    max: 0.094500, 0.483000, 2.453000
+    color: '#30271F'
+  - label: Mounting lug
+    min: 0.094500, 0.456000, 2.277000
+    max: 0.121500, 0.483000, 2.453000
+    color: '#120F0C'
+  - label: Mounting lug
+    min: 0.121500, 0.456000, 2.277000
+    max: 0.148500, 0.483000, 2.453000
+    color: '#47392E'
+  - label: Driver
+    min: -0.148500, 0.429000, 2.315000
+    max: -0.121500, 0.456000, 2.415000
+    color: '#120F0C'
+  - label: Driver
+    min: -0.121500, 0.429000, 2.315000
+    max: -0.094500, 0.456000, 2.415000
+    color: '#30271F'
+  - label: Driver
+    min: -0.094500, 0.429000, 2.315000
+    max: -0.067500, 0.456000, 2.415000
+    color: '#47392E'
+  - label: Driver
+    min: -0.067500, 0.429000, 2.315000
+    max: -0.040500, 0.456000, 2.415000
+    color: '#30271F'
+  - label: Driver
+    min: -0.040500, 0.429000, 2.315000
+    max: 0.121500, 0.456000, 2.415000
+    color: '#120F0C'
+  - label: Driver
+    min: -0.121500, 0.402000, 2.315000
+    max: -0.040500, 0.429000, 2.415000
+    color: '#120F0C'
+  - label: Driver
+    min: -0.040500, 0.402000, 2.315000
+    max: 0.013500, 0.429000, 2.415000
+    color: '#30271F'
+  - label: Driver
+    min: 0.013500, 0.402000, 2.315000
+    max: 0.040500, 0.429000, 2.415000
+    color: '#120F0C'
+  - label: Driver
+    min: 0.040500, 0.402000, 2.315000
+    max: 0.067500, 0.429000, 2.415000
+    color: '#30271F'
+  - label: Driver
+    min: 0.067500, 0.402000, 2.315000
+    max: 0.094500, 0.429000, 2.415000
+    color: '#47392E'
+  - label: Driver
+    min: 0.094500, 0.402000, 2.315000
+    max: 0.121500, 0.429000, 2.415000
+    color: '#120F0C'
+  - label: Driver
+    min: -0.094500, 0.375000, 2.297250
+    max: -0.067500, 0.402000, 2.432750
+    color: '#120F0C'
+  - label: Driver
+    min: -0.067500, 0.375000, 2.297250
+    max: -0.040500, 0.402000, 2.432750
+    color: '#30271F'
+  - label: Driver
+    min: -0.040500, 0.375000, 2.297250
+    max: -0.013500, 0.402000, 2.432750
+    color: '#47392E'
+  - label: Driver
+    min: -0.013500, 0.375000, 2.297250
+    max: 0.013500, 0.402000, 2.432750
+    color: '#120F0C'
+  - label: Driver
+    min: 0.013500, 0.375000, 2.297250
+    max: 0.040500, 0.402000, 2.432750
+    color: '#47392E'
+  - label: Driver
+    min: 0.040500, 0.375000, 2.297250
+    max: 0.067500, 0.402000, 2.432750
+    color: '#30271F'
+  - label: Driver
+    min: 0.067500, 0.375000, 2.297250
+    max: 0.094500, 0.402000, 2.432750
+    color: '#47392E'
+  - label: Driver
+    min: 0.094500, 0.375000, 2.297250
+    max: 0.121500, 0.402000, 2.432750
+    color: '#725B49'
+  - label: Driver
+    min: 0.121500, 0.375000, 2.297250
+    max: 0.148500, 0.402000, 2.432750
+    color: '#120F0C'
+  - label: Horn shell
+    min: -0.094500, 0.348000, 2.284750
+    max: -0.067500, 0.375000, 2.445250
+    color: '#120F0C'
+  - label: Horn shell
+    min: -0.067500, 0.348000, 2.284750
+    max: -0.040500, 0.375000, 2.445250
+    color: '#30271F'
+  - label: Horn shell
+    min: -0.040500, 0.348000, 2.284750
+    max: -0.013500, 0.375000, 2.445250
+    color: '#47392E'
+  - label: Horn shell
+    min: -0.013500, 0.348000, 2.284750
+    max: 0.013500, 0.375000, 2.445250
+    color: '#120F0C'
+  - label: Horn shell
+    min: 0.013500, 0.348000, 2.284750
+    max: 0.040500, 0.375000, 2.445250
+    color: '#30271F'
+  - label: Horn shell
+    min: 0.040500, 0.348000, 2.284750
+    max: 0.067500, 0.375000, 2.445250
+    color: '#47392E'
+  - label: Horn shell
+    min: 0.067500, 0.348000, 2.284750
+    max: 0.094500, 0.375000, 2.445250
+    color: '#725B49'
+  - label: Horn shell
+    min: 0.094500, 0.348000, 2.284750
+    max: 0.121500, 0.375000, 2.445250
+    color: '#47392E'
+  - label: Horn shell
+    min: 0.121500, 0.348000, 2.284750
+    max: 0.148500, 0.375000, 2.445250
+    color: '#120F0C'
+  - label: Horn shell
+    min: -0.121500, 0.321000, 2.272250
+    max: -0.094500, 0.348000, 2.457750
+    color: '#120F0C'
+  - label: Horn shell
+    min: -0.094500, 0.321000, 2.272250
+    max: -0.067500, 0.348000, 2.457750
+    color: '#30271F'
+  - label: Horn shell
+    min: -0.067500, 0.321000, 2.272250
+    max: -0.040500, 0.348000, 2.457750
+    color: '#47392E'
+  - label: Horn shell
+    min: -0.040500, 0.321000, 2.272250
+    max: -0.013500, 0.348000, 2.457750
+    color: '#30271F'
+  - label: Horn shell
+    min: -0.013500, 0.321000, 2.272250
+    max: 0.013500, 0.348000, 2.457750
+    color: '#120F0C'
+  - label: Horn shell
+    min: 0.013500, 0.321000, 2.272250
+    max: 0.067500, 0.348000, 2.457750
+    color: '#30271F'
+  - label: Horn shell
+    min: 0.067500, 0.321000, 2.272250
+    max: 0.121500, 0.348000, 2.457750
+    color: '#47392E'
+  - label: Horn shell
+    min: 0.121500, 0.321000, 2.272250
+    max: 0.148500, 0.348000, 2.457750
+    color: '#120F0C'
+  - label: Upper rim
+    min: -0.121500, 0.294000, 2.448250
+    max: -0.094500, 0.321000, 2.470250
+    color: '#120F0C'
+  - label: Lower rim
+    min: -0.121500, 0.294000, 2.259750
+    max: -0.094500, 0.321000, 2.281750
+    color: '#120F0C'
+  - label: Upper rim
+    min: -0.094500, 0.294000, 2.448250
+    max: -0.067500, 0.321000, 2.470250
+    color: '#30271F'
+  - label: Lower rim
+    min: -0.094500, 0.294000, 2.259750
+    max: -0.067500, 0.321000, 2.281750
+    color: '#30271F'
+  - label: Upper rim
+    min: -0.067500, 0.294000, 2.448250
+    max: -0.040500, 0.321000, 2.470250
+    color: '#47392E'
+  - label: Lower rim
+    min: -0.067500, 0.294000, 2.259750
+    max: -0.040500, 0.321000, 2.281750
+    color: '#47392E'
+  - label: Upper rim
+    min: -0.040500, 0.294000, 2.448250
+    max: -0.013500, 0.321000, 2.470250
+    color: '#30271F'
+  - label: Lower rim
+    min: -0.040500, 0.294000, 2.259750
+    max: -0.013500, 0.321000, 2.281750
+    color: '#30271F'
+  - label: Upper rim
+    min: -0.013500, 0.294000, 2.448250
+    max: 0.013500, 0.321000, 2.470250
+    color: '#120F0C'
+  - label: Lower rim
+    min: -0.013500, 0.294000, 2.259750
+    max: 0.013500, 0.321000, 2.281750
+    color: '#120F0C'
+  - label: Upper rim
+    min: 0.013500, 0.294000, 2.448250
+    max: 0.067500, 0.321000, 2.470250
+    color: '#30271F'
+  - label: Lower rim
+    min: 0.013500, 0.294000, 2.259750
+    max: 0.067500, 0.321000, 2.281750
+    color: '#30271F'
+  - label: Upper rim
+    min: 0.067500, 0.294000, 2.448250
+    max: 0.121500, 0.321000, 2.470250
+    color: '#47392E'
+  - label: Lower rim
+    min: 0.067500, 0.294000, 2.259750
+    max: 0.121500, 0.321000, 2.281750
+    color: '#47392E'
+  - label: Horn shell
+    min: 0.121500, 0.294000, 2.259750
+    max: 0.148500, 0.321000, 2.470250
+    color: '#120F0C'
+  - label: Horn shell
+    min: -0.121500, 0.267000, 2.247250
+    max: 0.148500, 0.294000, 2.482750
+    color: '#120F0C'
+  - label: Upper rim
+    min: -0.040500, 0.240000, 2.473250
+    max: -0.013500, 0.267000, 2.495250
+    color: '#120F0C'
+  - label: Lower rim
+    min: -0.040500, 0.240000, 2.234750
+    max: -0.013500, 0.267000, 2.256750
+    color: '#120F0C'
+  - label: Upper rim
+    min: -0.013500, 0.240000, 2.473250
+    max: 0.013500, 0.267000, 2.495250
+    color: '#47392E'
+  - label: Lower rim
+    min: -0.013500, 0.240000, 2.234750
+    max: 0.013500, 0.267000, 2.256750
+    color: '#47392E'
+  - label: Upper rim
+    min: 0.013500, 0.240000, 2.473250
+    max: 0.040500, 0.267000, 2.495250
+    color: '#725B49'
+  - label: Lower rim
+    min: 0.013500, 0.240000, 2.234750
+    max: 0.040500, 0.267000, 2.256750
+    color: '#725B49'
+  - label: Upper rim
+    min: 0.040500, 0.240000, 2.473250
+    max: 0.067500, 0.267000, 2.495250
+    color: '#120F0C'
+  - label: Lower rim
+    min: 0.040500, 0.240000, 2.234750
+    max: 0.067500, 0.267000, 2.256750
+    color: '#120F0C'
+  - label: Upper rim
+    min: -0.013500, 0.213000, 2.485750
+    max: 0.040500, 0.240000, 2.507750
+    color: '#120F0C'
+  - label: Lower rim
+    min: -0.013500, 0.213000, 2.222250
+    max: 0.040500, 0.240000, 2.244250
+    color: '#120F0C'
+- type: cmu3DModel
+  id: CMU3DColonyWeatherSirenWest
+  label: Weather siren West
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: CMUMachineryWeatherSiren
+  referenceRsi: CMU14/Structures/CM13/loudspeaker.rsi
+  referenceState: loudspeaker
+  referenceDirection: 3
+  sourceDirections: 4
+  directionalModels:
+  - CMU3DColonyWeatherSirenSouth
+  - CMU3DColonyWeatherSirenNorth
+  - CMU3DColonyWeatherSirenEast
+  - CMU3DColonyWeatherSirenWest
+  backWallMountTargets:
+  - CMUWallCharonsCrucible
+  - CMUWallCharonsCrucibleReinforced
+  - CMUWallCharonsCrucibleHull
+  description: Directional loudspeaker.rsi, CMSS13 PR 12741, CC-BY-SA-3.0. Inferred horn and mounting height.
+  parts:
+  - label: Mounting lug
+    min: -0.148500, 0.483000, 2.277000
+    max: -0.094500, 0.510000, 2.453000
+    color: '#120F0C'
+  - label: Mounting lug
+    min: -0.040500, 0.483000, 2.277000
+    max: 0.040500, 0.510000, 2.453000
+    color: '#120F0C'
+  - label: Mounting lug
+    min: -0.148500, 0.456000, 2.277000
+    max: -0.121500, 0.483000, 2.453000
+    color: '#47392E'
+  - label: Mounting lug
+    min: -0.121500, 0.456000, 2.277000
+    max: -0.094500, 0.483000, 2.453000
+    color: '#120F0C'
+  - label: Mounting lug
+    min: -0.094500, 0.456000, 2.277000
+    max: -0.040500, 0.483000, 2.453000
+    color: '#30271F'
+  - label: Mounting lug
+    min: -0.040500, 0.456000, 2.277000
+    max: -0.013500, 0.483000, 2.453000
+    color: '#47392E'
+  - label: Mounting lug
+    min: -0.013500, 0.456000, 2.277000
+    max: 0.013500, 0.483000, 2.453000
+    color: '#120F0C'
+  - label: Mounting lug
+    min: 0.013500, 0.456000, 2.277000
+    max: 0.040500, 0.483000, 2.453000
+    color: '#30271F'
+  - label: Mounting lug
+    min: 0.040500, 0.456000, 2.277000
+    max: 0.121500, 0.483000, 2.453000
+    color: '#120F0C'
+  - label: Driver
+    min: -0.121500, 0.429000, 2.315000
+    max: 0.040500, 0.456000, 2.415000
+    color: '#120F0C'
+  - label: Driver
+    min: 0.040500, 0.429000, 2.315000
+    max: 0.067500, 0.456000, 2.415000
+    color: '#30271F'
+  - label: Driver
+    min: 0.067500, 0.429000, 2.315000
+    max: 0.094500, 0.456000, 2.415000
+    color: '#47392E'
+  - label: Driver
+    min: 0.094500, 0.429000, 2.315000
+    max: 0.121500, 0.456000, 2.415000
+    color: '#30271F'
+  - label: Driver
+    min: 0.121500, 0.429000, 2.315000
+    max: 0.148500, 0.456000, 2.415000
+    color: '#120F0C'
+  - label: Driver
+    min: -0.121500, 0.402000, 2.315000
+    max: -0.094500, 0.429000, 2.415000
+    color: '#120F0C'
+  - label: Driver
+    min: -0.094500, 0.402000, 2.315000
+    max: -0.067500, 0.429000, 2.415000
+    color: '#47392E'
+  - label: Driver
+    min: -0.067500, 0.402000, 2.315000
+    max: -0.040500, 0.429000, 2.415000
+    color: '#30271F'
+  - label: Driver
+    min: -0.040500, 0.402000, 2.315000
+    max: -0.013500, 0.429000, 2.415000
+    color: '#120F0C'
+  - label: Driver
+    min: -0.013500, 0.402000, 2.315000
+    max: 0.040500, 0.429000, 2.415000
+    color: '#30271F'
+  - label: Driver
+    min: 0.040500, 0.402000, 2.315000
+    max: 0.121500, 0.429000, 2.415000
+    color: '#120F0C'
+  - label: Driver
+    min: -0.148500, 0.375000, 2.297250
+    max: -0.121500, 0.402000, 2.432750
+    color: '#120F0C'
+  - label: Driver
+    min: -0.121500, 0.375000, 2.297250
+    max: -0.094500, 0.402000, 2.432750
+    color: '#725B49'
+  - label: Driver
+    min: -0.094500, 0.375000, 2.297250
+    max: -0.067500, 0.402000, 2.432750
+    color: '#47392E'
+  - label: Driver
+    min: -0.067500, 0.375000, 2.297250
+    max: -0.040500, 0.402000, 2.432750
+    color: '#30271F'
+  - label: Driver
+    min: -0.040500, 0.375000, 2.297250
+    max: -0.013500, 0.402000, 2.432750
+    color: '#47392E'
+  - label: Driver
+    min: -0.013500, 0.375000, 2.297250
+    max: 0.013500, 0.402000, 2.432750
+    color: '#120F0C'
+  - label: Driver
+    min: 0.013500, 0.375000, 2.297250
+    max: 0.040500, 0.402000, 2.432750
+    color: '#47392E'
+  - label: Driver
+    min: 0.040500, 0.375000, 2.297250
+    max: 0.067500, 0.402000, 2.432750
+    color: '#30271F'
+  - label: Driver
+    min: 0.067500, 0.375000, 2.297250
+    max: 0.094500, 0.402000, 2.432750
+    color: '#120F0C'
+  - label: Horn shell
+    min: -0.148500, 0.348000, 2.284750
+    max: -0.121500, 0.375000, 2.445250
+    color: '#120F0C'
+  - label: Horn shell
+    min: -0.121500, 0.348000, 2.284750
+    max: -0.094500, 0.375000, 2.445250
+    color: '#47392E'
+  - label: Horn shell
+    min: -0.094500, 0.348000, 2.284750
+    max: -0.067500, 0.375000, 2.445250
+    color: '#725B49'
+  - label: Horn shell
+    min: -0.067500, 0.348000, 2.284750
+    max: -0.040500, 0.375000, 2.445250
+    color: '#47392E'
+  - label: Horn shell
+    min: -0.040500, 0.348000, 2.284750
+    max: -0.013500, 0.375000, 2.445250
+    color: '#30271F'
+  - label: Horn shell
+    min: -0.013500, 0.348000, 2.284750
+    max: 0.013500, 0.375000, 2.445250
+    color: '#120F0C'
+  - label: Horn shell
+    min: 0.013500, 0.348000, 2.284750
+    max: 0.040500, 0.375000, 2.445250
+    color: '#47392E'
+  - label: Horn shell
+    min: 0.040500, 0.348000, 2.284750
+    max: 0.067500, 0.375000, 2.445250
+    color: '#30271F'
+  - label: Horn shell
+    min: 0.067500, 0.348000, 2.284750
+    max: 0.094500, 0.375000, 2.445250
+    color: '#120F0C'
+  - label: Horn shell
+    min: -0.148500, 0.321000, 2.272250
+    max: -0.121500, 0.348000, 2.457750
+    color: '#120F0C'
+  - label: Horn shell
+    min: -0.121500, 0.321000, 2.272250
+    max: -0.067500, 0.348000, 2.457750
+    color: '#47392E'
+  - label: Horn shell
+    min: -0.067500, 0.321000, 2.272250
+    max: -0.013500, 0.348000, 2.457750
+    color: '#30271F'
+  - label: Horn shell
+    min: -0.013500, 0.321000, 2.272250
+    max: 0.013500, 0.348000, 2.457750
+    color: '#120F0C'
+  - label: Horn shell
+    min: 0.013500, 0.321000, 2.272250
+    max: 0.040500, 0.348000, 2.457750
+    color: '#30271F'
+  - label: Horn shell
+    min: 0.040500, 0.321000, 2.272250
+    max: 0.067500, 0.348000, 2.457750
+    color: '#47392E'
+  - label: Horn shell
+    min: 0.067500, 0.321000, 2.272250
+    max: 0.094500, 0.348000, 2.457750
+    color: '#30271F'
+  - label: Horn shell
+    min: 0.094500, 0.321000, 2.272250
+    max: 0.121500, 0.348000, 2.457750
+    color: '#120F0C'
+  - label: Horn shell
+    min: -0.148500, 0.294000, 2.259750
+    max: -0.121500, 0.321000, 2.470250
+    color: '#120F0C'
+  - label: Upper rim
+    min: -0.121500, 0.294000, 2.448250
+    max: -0.067500, 0.321000, 2.470250
+    color: '#47392E'
+  - label: Lower rim
+    min: -0.121500, 0.294000, 2.259750
+    max: -0.067500, 0.321000, 2.281750
+    color: '#47392E'
+  - label: Upper rim
+    min: -0.067500, 0.294000, 2.448250
+    max: -0.013500, 0.321000, 2.470250
+    color: '#30271F'
+  - label: Lower rim
+    min: -0.067500, 0.294000, 2.259750
+    max: -0.013500, 0.321000, 2.281750
+    color: '#30271F'
+  - label: Upper rim
+    min: -0.013500, 0.294000, 2.448250
+    max: 0.013500, 0.321000, 2.470250
+    color: '#120F0C'
+  - label: Lower rim
+    min: -0.013500, 0.294000, 2.259750
+    max: 0.013500, 0.321000, 2.281750
+    color: '#120F0C'
+  - label: Upper rim
+    min: 0.013500, 0.294000, 2.448250
+    max: 0.040500, 0.321000, 2.470250
+    color: '#30271F'
+  - label: Lower rim
+    min: 0.013500, 0.294000, 2.259750
+    max: 0.040500, 0.321000, 2.281750
+    color: '#30271F'
+  - label: Upper rim
+    min: 0.040500, 0.294000, 2.448250
+    max: 0.067500, 0.321000, 2.470250
+    color: '#47392E'
+  - label: Lower rim
+    min: 0.040500, 0.294000, 2.259750
+    max: 0.067500, 0.321000, 2.281750
+    color: '#47392E'
+  - label: Upper rim
+    min: 0.067500, 0.294000, 2.448250
+    max: 0.094500, 0.321000, 2.470250
+    color: '#30271F'
+  - label: Lower rim
+    min: 0.067500, 0.294000, 2.259750
+    max: 0.094500, 0.321000, 2.281750
+    color: '#30271F'
+  - label: Upper rim
+    min: 0.094500, 0.294000, 2.448250
+    max: 0.121500, 0.321000, 2.470250
+    color: '#120F0C'
+  - label: Lower rim
+    min: 0.094500, 0.294000, 2.259750
+    max: 0.121500, 0.321000, 2.281750
+    color: '#120F0C'
+  - label: Horn shell
+    min: -0.148500, 0.267000, 2.247250
+    max: 0.121500, 0.294000, 2.482750
+    color: '#120F0C'
+  - label: Upper rim
+    min: -0.067500, 0.240000, 2.473250
+    max: -0.040500, 0.267000, 2.495250
+    color: '#120F0C'
+  - label: Lower rim
+    min: -0.067500, 0.240000, 2.234750
+    max: -0.040500, 0.267000, 2.256750
+    color: '#120F0C'
+  - label: Upper rim
+    min: -0.040500, 0.240000, 2.473250
+    max: -0.013500, 0.267000, 2.495250
+    color: '#725B49'
+  - label: Lower rim
+    min: -0.040500, 0.240000, 2.234750
+    max: -0.013500, 0.267000, 2.256750
+    color: '#725B49'
+  - label: Upper rim
+    min: -0.013500, 0.240000, 2.473250
+    max: 0.013500, 0.267000, 2.495250
+    color: '#47392E'
+  - label: Lower rim
+    min: -0.013500, 0.240000, 2.234750
+    max: 0.013500, 0.267000, 2.256750
+    color: '#47392E'
+  - label: Upper rim
+    min: 0.013500, 0.240000, 2.473250
+    max: 0.040500, 0.267000, 2.495250
+    color: '#120F0C'
+  - label: Lower rim
+    min: 0.013500, 0.240000, 2.234750
+    max: 0.040500, 0.267000, 2.256750
+    color: '#120F0C'
+  - label: Upper rim
+    min: -0.040500, 0.213000, 2.485750
+    max: 0.013500, 0.240000, 2.507750
+    color: '#120F0C'
+  - label: Lower rim
+    min: -0.040500, 0.213000, 2.222250
+    max: 0.013500, 0.240000, 2.244250
+    color: '#120F0C'

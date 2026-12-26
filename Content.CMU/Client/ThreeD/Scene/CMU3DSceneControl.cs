@@ -1,6 +1,5 @@
 using System.Numerics;
 using Robust.Client.Graphics;
-using Robust.Client.ResourceManagement;
 using Robust.Client.UserInterface;
 using Robust.Shared.Graphics;
 using Robust.Shared.Prototypes;
@@ -16,7 +15,7 @@ namespace Content.Client.CMU14.ThreeD.Scene;
 public sealed partial class CMU3DSceneControl : Control
 {
     private static readonly ProtoId<ShaderPrototype> ShaderId = "CMU3DLocalScene";
-    [Dependency] private IResourceCache _resources = default!;
+    [Dependency] private CMU3DModelLibrary _modelLibrary = default!;
     [Dependency] private IClyde _clyde = default!;
     [Dependency] private IPrototypeManager _prototypes = default!;
     [Dependency] private IGameTiming _gameTiming = default!;
@@ -29,6 +28,7 @@ public sealed partial class CMU3DSceneControl : Control
     private OwnedTexture? _surfaceTexture;
     private OwnedTexture? _surfaceInfoTexture;
     private CMU3DSceneSurfaces? _surfaces;
+    internal CMU3DSceneSurfaces SurfaceLibrary => _surfaces ??= _modelLibrary.GetSurfaces();
     private IRenderTexture? _target;
     private ShaderInstance? _shader;
     private bool _released;
@@ -119,6 +119,7 @@ public sealed partial class CMU3DSceneControl : Control
 
     public void ClearScene()
     {
+        _changedBoxRows.Clear();
         _hasScene = false;
         _upload = false;
         _snapshot.Clear();
@@ -207,7 +208,7 @@ public sealed partial class CMU3DSceneControl : Control
             _shader.SetParameter("spriteAtlas", _spriteAtlas?.Texture ?? Texture.White);
             _shader.SetParameter("billboardData", (Texture?) _billboardTexture ?? Texture.White);
             _shader.SetParameter("billboardCount", (float) _billboards.Count);
-            _shader.SetParameter("billboardLayout", new Vector2(BillboardColumns, BillboardLimit * BillboardTexels));
+            _shader.SetParameter("billboardLayout", new Vector2(BillboardColumns, _atlasCapacity * BillboardTexels));
             var previous = handle.GetTransform();
             try
             {
@@ -251,26 +252,39 @@ public sealed partial class CMU3DSceneControl : Control
         }
         _gridTexture ??= _clyde.CreateBlankTexture<Rgba32>(new Vector2i(CMU3DSceneEncoding.GridTextureWidth, _encoding.GridRows),
             "cmu-local-3d-grid", parameters);
-        if (_surfaces == null)
+        if (_surfaceTexture == null)
         {
-            _surfaces = CMU3DSceneSurfaces.Load(_prototypes, _resources);
-            var size = new Vector2i(_surfaces.Width, _surfaces.Height);
+            var surfaces = SurfaceLibrary;
+            var size = surfaces.Size;
             _surfaceTexture = _clyde.CreateBlankTexture<Rgba32>(size, "cmu-3d-surfaces", parameters);
-            _surfaceTexture.SetSubImage(Vector2i.Zero, size, _surfaces.AtlasPixels());
-            var informationSize = new Vector2i(CMU3DSceneSurfaces.Maximum + 1, 1);
+            _surfaceTexture.SetSubImage(Vector2i.Zero, size, surfaces.AtlasPixels());
+            var informationSize = new Vector2i(CMU3DSceneSurfaces.InfoWidth, CMU3DSceneSurfaces.InfoHeight);
             _surfaceInfoTexture = _clyde.CreateBlankTexture<Rgba32>(informationSize, "cmu-3d-surface-info", parameters);
-            _surfaceInfoTexture.SetSubImage(Vector2i.Zero, informationSize, _surfaces.Information);
+            _surfaceInfoTexture.SetSubImage(Vector2i.Zero, informationSize, surfaces.Information);
         }
         if (!_upload)
+        {
+            foreach (var row in _changedBoxRows)
+            {
+                const int width = CMU3DSceneEncoding.TextureWidth;
+                _boxTexture.SetSubImage(new Vector2i(0, row), new Vector2i(width, 1),
+                    _encoding.BoxPixels.AsSpan(row * width, width));
+            }
+            _changedBoxRows.Clear();
             return;
+        }
         _boxTexture.SetSubImage(Vector2i.Zero, _boxTexture.Size, _encoding.BoxPixels.AsSpan());
         _gridTexture.SetSubImage(Vector2i.Zero, _gridTexture.Size, _encoding.GridPixels.AsSpan());
+        _changedBoxRows.Clear();
         _upload = false;
     }
 
     /// <summary>Refresh source artwork after prototype/resource edits without retaining old atlas slots.</summary>
     public void InvalidateSurfaces()
     {
+        foreach (var texture in _planeTextures.Values)
+            texture.Dispose();
+        _planeTextures.Clear();
         _surfaceTexture?.Dispose();
         _surfaceInfoTexture?.Dispose();
         _surfaceTexture = _surfaceInfoTexture = null;

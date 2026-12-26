@@ -25,73 +25,6 @@
     color: '#A49A87'
     label: bottom paper edge
 - type: cmu3DModel
-  id: CMU3DPen
-  label: Black pen
-  sourcePrototypes:
-  - CMPen
-  status: draft
-  description: Slender diagonal pen with a separate silver clip; flat tabletop pose. Static draft; hidden surfaces
-    and dimensions remain inferred.
-  sourceDirections: 1
-  placement: surface
-  parts:
-  - min: -0.1208, -0.1208, 0.0075
-    max: -0.0925, -0.0925, 0.0345
-    color: '#292B2B'
-    label: black barrel
-  - min: -0.0941, -0.0941, 0.0075
-    max: -0.0659, -0.0659, 0.0345
-    color: '#292B2B'
-    label: black barrel
-  - min: -0.0675, -0.0675, 0.0075
-    max: -0.0392, -0.0392, 0.0345
-    color: '#292B2B'
-    label: black barrel
-  - min: -0.0408, -0.0408, 0.0075
-    max: -0.0125, -0.0125, 0.0345
-    color: '#292B2B'
-    label: black barrel
-  - min: -0.0141, -0.0141, 0.0075
-    max: 0.0141, 0.0141, 0.0345
-    color: '#292B2B'
-    label: black barrel
-  - min: 0.0125, 0.0125, 0.0075
-    max: 0.0408, 0.0408, 0.0345
-    color: '#292B2B'
-    label: black barrel
-  - min: 0.0392, 0.0392, 0.0075
-    max: 0.0675, 0.0675, 0.0345
-    color: '#292B2B'
-    label: black barrel
-  - min: 0.0659, 0.0659, 0.0075
-    max: 0.0941, 0.0941, 0.0345
-    color: '#292B2B'
-    label: black barrel
-  - min: 0.0925, 0.0925, 0.0075
-    max: 0.1208, 0.1208, 0.0345
-    color: '#292B2B'
-    label: black barrel
-  - min: 0.0396, 0.0596, 0.0275
-    max: 0.0554, 0.0755, 0.0385
-    color: '#9B9B94'
-    label: silver clip
-  - min: 0.0546, 0.0745, 0.0275
-    max: 0.0704, 0.0904, 0.0385
-    color: '#9B9B94'
-    label: silver clip
-  - min: 0.0696, 0.0896, 0.0275
-    max: 0.0855, 0.1055, 0.0385
-    color: '#9B9B94'
-    label: silver clip
-  - min: 0.0846, 0.1045, 0.0275
-    max: 0.1004, 0.1204, 0.0385
-    color: '#9B9B94'
-    label: silver clip
-  - min: 0.106, 0.106, 0.01
-    max: 0.139, 0.139, 0.041
-    color: '#111516'
-    label: dark pen cap
-- type: cmu3DModel
   id: CMU3DFolderManila
   label: Manila file folder
   sourcePrototypes:
@@ -306,40 +239,6 @@
     max: 0.083, 0.164, 0.044
     color: '#C2C3BF'
     label: paper label
-- type: cmu3DModel
-  id: CMU3DPaperBin
-  label: Desktop paper tray
-  sourcePrototypes:
-  - CMPaperBin10
-  - CMPaperBin20
-  - CMPaperBin30
-  - CMPaperBin5
-  status: draft
-  description: Open dark desktop paper tray with bright side rails and lowered front lip. Paper fill state remains
-    dynamic. Static draft; hidden surfaces and dimensions remain inferred.
-  sourceDirections: 1
-  placement: surface
-  parts:
-  - min: -0.2, -0.27, 0.01
-    max: 0.2, 0.27, 0.044
-    color: '#4B4D4D'
-    label: tray bottom
-  - min: -0.2, -0.27, 0.04
-    max: -0.17, 0.27, 0.11
-    color: '#929591'
-    label: raised side rail
-  - min: 0.17, -0.27, 0.04
-    max: 0.2, 0.27, 0.11
-    color: '#929591'
-    label: raised side rail
-  - min: -0.17, 0.24, 0.04
-    max: 0.17, 0.27, 0.11
-    color: '#A7ABA5'
-    label: back rail
-  - min: -0.17, -0.27, 0.04
-    max: 0.17, -0.24, 0.065
-    color: '#777B77'
-    label: front lip
 - type: cmu3DModel
   id: CMU3DGuidebook
   label: Dark guidebook
@@ -1853,99 +1752,6 @@
     color: '#7D5035'
     label: brown lid latch
 - type: cmu3DModel
-  id: CMU3DStrappedCargoCase
-  label: Strapped supply cases
-  sourcePrototypes:
-  - RMCCrateFlares200
-  - RMCCrateFloodlightX4
-  - RMCCratePowerLoaderBlue
-  - RMCCratePowerLoaderGreen
-  - RMCCrateTablesAndRacks
-  - RMCSecureCaseStrapped
-  - RMCSecureCaseStrappedFlare
-  - RMCSecureCaseStrappedMRE
-  - RMCSecureCaseStrappedMetal
-  - RMCSecureCaseStrappedSandbag
-  - RMCSecureCaseStrappedTripod
-  - RMCSecureCaseStrappedWater
-  status: draft
-  description: Stacked pale and gray supply cases restrained by gold vertical and horizontal straps. Contents and
-    unstrapped states remain separate. Static draft; hidden surfaces and dimensions remain inferred.
-  sourceDirections: 1
-  parts:
-  - min: -0.37, -0.33, 0
-    max: 0.37, 0.33, 0.26
-    color: '#B1B4AD'
-    label: stacked packed cargo
-  - min: -0.38, -0.34, 0.105
-    max: 0.38, -0.326, 0.137
-    color: '#BCA849'
-    label: horizontal gold strap
-  - min: -0.38, 0.33, 0.105
-    max: 0.38, 0.344, 0.137
-    color: '#BCA849'
-    label: horizontal gold strap
-  - min: -0.37, -0.33, 0.28
-    max: 0.37, 0.33, 0.54
-    color: '#6F766E'
-    label: stacked packed cargo
-  - min: -0.38, -0.34, 0.385
-    max: 0.38, -0.326, 0.417
-    color: '#BCA849'
-    label: horizontal gold strap
-  - min: -0.38, 0.33, 0.385
-    max: 0.38, 0.344, 0.417
-    color: '#BCA849'
-    label: horizontal gold strap
-  - min: -0.37, -0.33, 0.56
-    max: 0.37, 0.33, 0.82
-    color: '#D6D6C9'
-    label: stacked packed cargo
-  - min: -0.38, -0.34, 0.665
-    max: 0.38, -0.326, 0.697
-    color: '#BCA849'
-    label: horizontal gold strap
-  - min: -0.38, 0.33, 0.665
-    max: 0.38, 0.344, 0.697
-    color: '#BCA849'
-    label: horizontal gold strap
-  - min: -0.22, -0.348, 0.015
-    max: -0.184, -0.336, 0.81
-    color: '#C0AE54'
-    label: vertical gold strap
-  - min: 0.18, -0.348, 0.015
-    max: 0.216, -0.336, 0.81
-    color: '#C0AE54'
-    label: vertical gold strap
-  - min: -0.22, -0.34, 0.82
-    max: -0.184, 0.34, 0.834
-    color: '#C0AE54'
-    label: lid gold strap
-  - min: 0.18, -0.34, 0.82
-    max: 0.216, 0.34, 0.834
-    color: '#C0AE54'
-    label: lid gold strap
-  - min: -0.38, -0.018, 0.82
-    max: 0.38, 0.018, 0.837
-    color: '#BCA849'
-    label: crossing lid strap
-  - min: -0.23, -0.356, 0.39
-    max: -0.17, -0.338, 0.44
-    color: '#343C36'
-    label: black strap clasp
-  - min: 0.17, -0.356, 0.12
-    max: 0.23, -0.338, 0.17
-    color: '#343C36'
-    label: black strap clasp
-  - min: 0.17, -0.356, 0.67
-    max: 0.23, -0.338, 0.72
-    color: '#343C36'
-    label: black strap clasp
-  - min: 0.27, -0.35, 0.59
-    max: 0.31, -0.335, 0.65
-    color: '#A32A34'
-    label: cargo red marking
-- type: cmu3DModel
   id: CMU3DMedicalStorageChest
   label: White medical chest
   sourcePrototypes:
@@ -2657,42 +2463,2465 @@
   sourcePrototypes:
   - CMWindoor
   status: draft
-  description: Low asymmetric two-pane sliding glass door on the source south-edge fixture strip, Y -0.49 to -0.36.
-    Glass remains an opaque proxy. Static draft; hidden surfaces and dimensions remain inferred.
+  referencePrototype: CMWindoor
+  referenceRsi: _RMC14/Structures/Doors/Windoors/windoor.rsi
+  referenceState: closed
   sourceDirections: 4
+  useEntityRotation: true
+  perLayerAirlockFacing: true
+  airlockLayers:
+    closed:
+      frames:
+      - parts:
+        - label: CMU3DSlidingGlass54586
+          min: -0.5, -0.49, 0.04
+          max: -0.46875, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54586
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54587
+          min: -0.46875, -0.448, 0.04
+          max: 0.15625, -0.402, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54587
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54586
+          min: 0.15625, -0.49, 0.04
+          max: 0.1875, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54586
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54588
+          min: 0.1875, -0.472, 0.04
+          max: 0.46875, -0.378, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54588
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54586
+          min: 0.46875, -0.49, 0.04
+          max: 0.5, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54586
+          surfaceAxis: XZ
+      delays: &id001
+      - 1
+    _RMC14/Structures/Doors/Windoors/windoor.rsi/1/closed:
+      frames:
+      - parts:
+        - label: CMU3DSlidingGlass54589
+          min: -0.5, -0.49, 0.04
+          max: -0.46875, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54589
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54590
+          min: -0.46875, -0.448, 0.04
+          max: 0.15625, -0.402, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54590
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54589
+          min: 0.15625, -0.49, 0.04
+          max: 0.1875, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54589
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54591
+          min: 0.1875, -0.472, 0.04
+          max: 0.46875, -0.378, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54591
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54589
+          min: 0.46875, -0.49, 0.04
+          max: 0.5, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54589
+          surfaceAxis: XZ
+      delays: *id001
+    _RMC14/Structures/Doors/Windoors/windoor.rsi/2/closed:
+      frames:
+      - parts:
+        - label: CMU3DSlidingGlass54592
+          min: -0.5, -0.49, 0.04
+          max: -0.46875, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54592
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54593
+          min: -0.46875, -0.448, 0.04
+          max: -0.0625, -0.402, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54593
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54594
+          min: -0.0625, -0.49, 0.04
+          max: -0.03125, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54594
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54595
+          min: -0.03125, -0.472, 0.04
+          max: 0.46875, -0.378, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54595
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54596
+          min: 0.46875, -0.49, 0.04
+          max: 0.5, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54596
+          surfaceAxis: XZ
+      delays: *id001
+    _RMC14/Structures/Doors/Windoors/windoor.rsi/3/closed:
+      frames:
+      - parts:
+        - label: CMU3DSlidingGlass54596
+          min: -0.5, -0.49, 0.04
+          max: -0.46875, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54596
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54597
+          min: -0.46875, -0.472, 0.04
+          max: 0.0625, -0.378, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54597
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54594
+          min: 0.0625, -0.49, 0.04
+          max: 0.09375, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54594
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54598
+          min: 0.09375, -0.448, 0.04
+          max: 0.46875, -0.402, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54598
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54599
+          min: 0.46875, -0.49, 0.04
+          max: 0.5, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54599
+          surfaceAxis: XZ
+      delays: *id001
+    opening:
+      frames:
+      - parts:
+        - label: CMU3DSlidingGlass54586
+          min: -0.5, -0.49, 0.04
+          max: -0.46875, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54586
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54587
+          min: -0.46875, -0.448, 0.04
+          max: 0.15625, -0.402, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54587
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54586
+          min: 0.15625, -0.49, 0.04
+          max: 0.1875, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54586
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54588
+          min: 0.1875, -0.472, 0.04
+          max: 0.46875, -0.378, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54588
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54586
+          min: 0.46875, -0.49, 0.04
+          max: 0.5, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54586
+          surfaceAxis: XZ
+      - parts:
+        - label: CMU3DSlidingGlass54586
+          min: -0.4375, -0.49, 0.04
+          max: -0.40625, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54586
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54600
+          min: -0.40625, -0.448, 0.04
+          max: 0.15625, -0.402, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54600
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54601
+          min: 0.15625, -0.49, 0.04
+          max: 0.1875, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54601
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54602
+          min: 0.1875, -0.472, 0.04
+          max: 0.46875, -0.378, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54602
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54586
+          min: 0.46875, -0.49, 0.04
+          max: 0.5, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54586
+          surfaceAxis: XZ
+      - parts:
+        - label: CMU3DSlidingGlass54586
+          min: -0.34375, -0.49, 0.04
+          max: -0.3125, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54586
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54603
+          min: -0.3125, -0.448, 0.04
+          max: 0.15625, -0.402, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54603
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54601
+          min: 0.15625, -0.49, 0.04
+          max: 0.1875, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54601
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54604
+          min: 0.1875, -0.472, 0.04
+          max: 0.46875, -0.378, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54604
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54586
+          min: 0.46875, -0.49, 0.04
+          max: 0.5, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54586
+          surfaceAxis: XZ
+      - parts:
+        - label: CMU3DSlidingGlass54586
+          min: -0.28125, -0.49, 0.04
+          max: -0.25, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54586
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54605
+          min: -0.25, -0.448, 0.04
+          max: 0.15625, -0.402, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54605
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54601
+          min: 0.15625, -0.49, 0.04
+          max: 0.1875, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54601
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54606
+          min: 0.1875, -0.472, 0.04
+          max: 0.46875, -0.378, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54606
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54586
+          min: 0.46875, -0.49, 0.04
+          max: 0.5, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54586
+          surfaceAxis: XZ
+      - parts:
+        - label: CMU3DSlidingGlass54586
+          min: -0.15625, -0.49, 0.04
+          max: -0.125, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54586
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54607
+          min: -0.125, -0.448, 0.04
+          max: 0.15625, -0.402, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54607
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54601
+          min: 0.15625, -0.49, 0.04
+          max: 0.1875, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54601
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54608
+          min: 0.1875, -0.472, 0.04
+          max: 0.46875, -0.378, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54608
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54601
+          min: 0.46875, -0.49, 0.04
+          max: 0.5, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54601
+          surfaceAxis: XZ
+      - parts:
+        - label: CMU3DSlidingGlass54586
+          min: -0.03125, -0.49, 0.04
+          max: 0.0, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54586
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54609
+          min: 0.0, -0.448, 0.04
+          max: 0.15625, -0.402, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54609
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54601
+          min: 0.15625, -0.49, 0.04
+          max: 0.1875, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54601
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54610
+          min: 0.1875, -0.472, 0.04
+          max: 0.46875, -0.378, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54610
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54601
+          min: 0.46875, -0.49, 0.04
+          max: 0.5, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54601
+          surfaceAxis: XZ
+      - parts:
+        - label: CMU3DSlidingGlass54586
+          min: 0.09375, -0.49, 0.04
+          max: 0.125, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54586
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54611
+          min: 0.125, -0.49, 0.04
+          max: 0.15625, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54611
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54601
+          min: 0.15625, -0.49, 0.04
+          max: 0.1875, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54601
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54612
+          min: 0.1875, -0.472, 0.04
+          max: 0.46875, -0.378, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54612
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54601
+          min: 0.46875, -0.49, 0.04
+          max: 0.5, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54601
+          surfaceAxis: XZ
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+    _RMC14/Structures/Doors/Windoors/windoor.rsi/1/opening:
+      frames:
+      - parts:
+        - label: CMU3DSlidingGlass54589
+          min: -0.5, -0.49, 0.04
+          max: -0.46875, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54589
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54590
+          min: -0.46875, -0.448, 0.04
+          max: 0.15625, -0.402, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54590
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54589
+          min: 0.15625, -0.49, 0.04
+          max: 0.1875, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54589
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54591
+          min: 0.1875, -0.472, 0.04
+          max: 0.46875, -0.378, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54591
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54589
+          min: 0.46875, -0.49, 0.04
+          max: 0.5, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54589
+          surfaceAxis: XZ
+      - parts:
+        - label: CMU3DSlidingGlass54589
+          min: -0.4375, -0.49, 0.04
+          max: -0.40625, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54589
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54613
+          min: -0.40625, -0.448, 0.04
+          max: 0.15625, -0.402, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54613
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54614
+          min: 0.15625, -0.49, 0.04
+          max: 0.1875, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54614
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54615
+          min: 0.1875, -0.472, 0.04
+          max: 0.46875, -0.378, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54615
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54589
+          min: 0.46875, -0.49, 0.04
+          max: 0.5, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54589
+          surfaceAxis: XZ
+      - parts:
+        - label: CMU3DSlidingGlass54589
+          min: -0.34375, -0.49, 0.04
+          max: -0.3125, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54589
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54616
+          min: -0.3125, -0.448, 0.04
+          max: 0.15625, -0.402, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54616
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54614
+          min: 0.15625, -0.49, 0.04
+          max: 0.1875, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54614
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54617
+          min: 0.1875, -0.472, 0.04
+          max: 0.46875, -0.378, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54617
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54589
+          min: 0.46875, -0.49, 0.04
+          max: 0.5, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54589
+          surfaceAxis: XZ
+      - parts:
+        - label: CMU3DSlidingGlass54589
+          min: -0.28125, -0.49, 0.04
+          max: -0.25, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54589
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54618
+          min: -0.25, -0.448, 0.04
+          max: 0.15625, -0.402, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54618
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54614
+          min: 0.15625, -0.49, 0.04
+          max: 0.1875, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54614
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54619
+          min: 0.1875, -0.472, 0.04
+          max: 0.46875, -0.378, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54619
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54589
+          min: 0.46875, -0.49, 0.04
+          max: 0.5, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54589
+          surfaceAxis: XZ
+      - parts:
+        - label: CMU3DSlidingGlass54589
+          min: -0.15625, -0.49, 0.04
+          max: -0.125, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54589
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54620
+          min: -0.125, -0.448, 0.04
+          max: 0.15625, -0.402, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54620
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54614
+          min: 0.15625, -0.49, 0.04
+          max: 0.1875, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54614
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54621
+          min: 0.1875, -0.472, 0.04
+          max: 0.46875, -0.378, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54621
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54614
+          min: 0.46875, -0.49, 0.04
+          max: 0.5, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54614
+          surfaceAxis: XZ
+      - parts:
+        - label: CMU3DSlidingGlass54589
+          min: -0.03125, -0.49, 0.04
+          max: 0.0, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54589
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54622
+          min: 0.0, -0.448, 0.04
+          max: 0.15625, -0.402, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54622
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54614
+          min: 0.15625, -0.49, 0.04
+          max: 0.1875, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54614
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54623
+          min: 0.1875, -0.472, 0.04
+          max: 0.46875, -0.378, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54623
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54614
+          min: 0.46875, -0.49, 0.04
+          max: 0.5, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54614
+          surfaceAxis: XZ
+      - parts:
+        - label: CMU3DSlidingGlass54589
+          min: 0.09375, -0.49, 0.04
+          max: 0.125, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54589
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54624
+          min: 0.125, -0.49, 0.04
+          max: 0.15625, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54624
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54614
+          min: 0.15625, -0.49, 0.04
+          max: 0.1875, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54614
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54625
+          min: 0.1875, -0.472, 0.04
+          max: 0.46875, -0.378, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54625
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54614
+          min: 0.46875, -0.49, 0.04
+          max: 0.5, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54614
+          surfaceAxis: XZ
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+    _RMC14/Structures/Doors/Windoors/windoor.rsi/2/opening:
+      frames:
+      - parts:
+        - label: CMU3DSlidingGlass54592
+          min: -0.5, -0.49, 0.04
+          max: -0.46875, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54592
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54593
+          min: -0.46875, -0.448, 0.04
+          max: -0.0625, -0.402, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54593
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54594
+          min: -0.0625, -0.49, 0.04
+          max: -0.03125, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54594
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54595
+          min: -0.03125, -0.472, 0.04
+          max: 0.46875, -0.378, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54595
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54596
+          min: 0.46875, -0.49, 0.04
+          max: 0.5, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54596
+          surfaceAxis: XZ
+      - parts:
+        - label: CMU3DSlidingGlass54592
+          min: -0.4375, -0.49, 0.04
+          max: -0.40625, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54592
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54626
+          min: -0.40625, -0.448, 0.04
+          max: -0.0625, -0.402, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54626
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54627
+          min: -0.0625, -0.49, 0.04
+          max: -0.03125, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54627
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54628
+          min: -0.03125, -0.472, 0.04
+          max: 0.46875, -0.378, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54628
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54596
+          min: 0.46875, -0.49, 0.04
+          max: 0.5, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54596
+          surfaceAxis: XZ
+      - parts:
+        - label: CMU3DSlidingGlass54592
+          min: -0.375, -0.49, 0.04
+          max: -0.34375, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54592
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54629
+          min: -0.34375, -0.448, 0.04
+          max: -0.0625, -0.402, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54629
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54627
+          min: -0.0625, -0.49, 0.04
+          max: -0.03125, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54627
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54630
+          min: -0.03125, -0.472, 0.04
+          max: 0.46875, -0.378, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54630
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54596
+          min: 0.46875, -0.49, 0.04
+          max: 0.5, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54596
+          surfaceAxis: XZ
+      - parts:
+        - label: CMU3DSlidingGlass54592
+          min: -0.3125, -0.49, 0.04
+          max: -0.28125, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54592
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54631
+          min: -0.28125, -0.448, 0.04
+          max: -0.0625, -0.402, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54631
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54632
+          min: -0.0625, -0.49, 0.04
+          max: -0.03125, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54632
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54633
+          min: -0.03125, -0.472, 0.04
+          max: 0.46875, -0.378, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54633
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54632
+          min: 0.46875, -0.49, 0.04
+          max: 0.5, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54632
+          surfaceAxis: XZ
+      - parts:
+        - label: CMU3DSlidingGlass54592
+          min: -0.25, -0.49, 0.04
+          max: -0.21875, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54592
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54634
+          min: -0.21875, -0.448, 0.04
+          max: -0.0625, -0.402, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54634
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54635
+          min: -0.0625, -0.49, 0.04
+          max: -0.03125, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54635
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54636
+          min: -0.03125, -0.472, 0.04
+          max: 0.46875, -0.378, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54636
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54632
+          min: 0.46875, -0.49, 0.04
+          max: 0.5, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54632
+          surfaceAxis: XZ
+      - parts:
+        - label: CMU3DSlidingGlass54592
+          min: -0.15625, -0.49, 0.04
+          max: -0.125, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54592
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54637
+          min: -0.125, -0.448, 0.04
+          max: -0.0625, -0.402, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54637
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54638
+          min: -0.0625, -0.49, 0.04
+          max: -0.03125, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54638
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54639
+          min: -0.03125, -0.472, 0.04
+          max: 0.46875, -0.378, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54639
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54632
+          min: 0.46875, -0.49, 0.04
+          max: 0.5, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54632
+          surfaceAxis: XZ
+      - parts:
+        - label: CMU3DSlidingGlass54592
+          min: -0.0625, -0.49, 0.04
+          max: -0.03125, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54592
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54640
+          min: -0.03125, -0.472, 0.04
+          max: 0.46875, -0.378, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54640
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54632
+          min: 0.46875, -0.49, 0.04
+          max: 0.5, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54632
+          surfaceAxis: XZ
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+    _RMC14/Structures/Doors/Windoors/windoor.rsi/3/opening:
+      frames:
+      - parts:
+        - label: CMU3DSlidingGlass54596
+          min: -0.5, -0.49, 0.04
+          max: -0.46875, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54596
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54597
+          min: -0.46875, -0.472, 0.04
+          max: 0.0625, -0.378, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54597
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54594
+          min: 0.0625, -0.49, 0.04
+          max: 0.09375, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54594
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54641
+          min: 0.09375, -0.448, 0.04
+          max: 0.46875, -0.402, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54641
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54592
+          min: 0.46875, -0.49, 0.04
+          max: 0.5, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54592
+          surfaceAxis: XZ
+      - parts:
+        - label: CMU3DSlidingGlass54596
+          min: -0.5, -0.49, 0.04
+          max: -0.46875, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54596
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54642
+          min: -0.46875, -0.472, 0.04
+          max: 0.0625, -0.378, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54642
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54627
+          min: 0.0625, -0.49, 0.04
+          max: 0.09375, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54627
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54643
+          min: 0.09375, -0.448, 0.04
+          max: 0.40625, -0.402, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54643
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54592
+          min: 0.40625, -0.49, 0.04
+          max: 0.4375, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54592
+          surfaceAxis: XZ
+      - parts:
+        - label: CMU3DSlidingGlass54596
+          min: -0.5, -0.49, 0.04
+          max: -0.46875, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54596
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54644
+          min: -0.46875, -0.472, 0.04
+          max: 0.0625, -0.378, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54644
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54645
+          min: 0.0625, -0.49, 0.04
+          max: 0.09375, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54645
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54646
+          min: 0.09375, -0.448, 0.04
+          max: 0.34375, -0.402, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54646
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54592
+          min: 0.34375, -0.49, 0.04
+          max: 0.375, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54592
+          surfaceAxis: XZ
+      - parts:
+        - label: CMU3DSlidingGlass54632
+          min: -0.5, -0.49, 0.04
+          max: -0.46875, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54632
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54647
+          min: -0.46875, -0.472, 0.04
+          max: 0.0625, -0.378, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54647
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54635
+          min: 0.0625, -0.49, 0.04
+          max: 0.09375, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54635
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54648
+          min: 0.09375, -0.448, 0.04
+          max: 0.28125, -0.402, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54648
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54592
+          min: 0.28125, -0.49, 0.04
+          max: 0.3125, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54592
+          surfaceAxis: XZ
+      - parts:
+        - label: CMU3DSlidingGlass54632
+          min: -0.5, -0.49, 0.04
+          max: -0.46875, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54632
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54649
+          min: -0.46875, -0.472, 0.04
+          max: 0.0625, -0.378, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54649
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54635
+          min: 0.0625, -0.49, 0.04
+          max: 0.09375, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54635
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54650
+          min: 0.09375, -0.448, 0.04
+          max: 0.21875, -0.402, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54650
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54592
+          min: 0.21875, -0.49, 0.04
+          max: 0.25, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54592
+          surfaceAxis: XZ
+      - parts:
+        - label: CMU3DSlidingGlass54632
+          min: -0.5, -0.49, 0.04
+          max: -0.46875, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54632
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54651
+          min: -0.46875, -0.472, 0.04
+          max: 0.0625, -0.378, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54651
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54638
+          min: 0.0625, -0.49, 0.04
+          max: 0.09375, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54638
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54652
+          min: 0.09375, -0.49, 0.04
+          max: 0.125, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54652
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54592
+          min: 0.125, -0.49, 0.04
+          max: 0.15625, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54592
+          surfaceAxis: XZ
+      - parts:
+        - label: CMU3DSlidingGlass54632
+          min: -0.5, -0.49, 0.04
+          max: -0.46875, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54632
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54653
+          min: -0.46875, -0.472, 0.04
+          max: 0.03125, -0.378, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54653
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54592
+          min: 0.03125, -0.49, 0.04
+          max: 0.0625, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54592
+          surfaceAxis: XZ
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+    open:
+      frames:
+      - parts:
+        - label: CMU3DSlidingGlass54586
+          min: 0.09375, -0.49, 0.04
+          max: 0.125, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54586
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54611
+          min: 0.125, -0.49, 0.04
+          max: 0.15625, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54611
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54601
+          min: 0.15625, -0.49, 0.04
+          max: 0.1875, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54601
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54612
+          min: 0.1875, -0.472, 0.04
+          max: 0.46875, -0.378, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54612
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54601
+          min: 0.46875, -0.49, 0.04
+          max: 0.5, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54601
+          surfaceAxis: XZ
+      delays: &id002
+      - 1
+    _RMC14/Structures/Doors/Windoors/windoor.rsi/1/open:
+      frames:
+      - parts:
+        - label: CMU3DSlidingGlass54589
+          min: 0.09375, -0.49, 0.04
+          max: 0.125, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54589
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54624
+          min: 0.125, -0.49, 0.04
+          max: 0.15625, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54624
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54614
+          min: 0.15625, -0.49, 0.04
+          max: 0.1875, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54614
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54625
+          min: 0.1875, -0.472, 0.04
+          max: 0.46875, -0.378, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54625
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54614
+          min: 0.46875, -0.49, 0.04
+          max: 0.5, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54614
+          surfaceAxis: XZ
+      delays: *id002
+    _RMC14/Structures/Doors/Windoors/windoor.rsi/2/open:
+      frames:
+      - parts:
+        - label: CMU3DSlidingGlass54592
+          min: -0.0625, -0.49, 0.04
+          max: -0.03125, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54592
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54640
+          min: -0.03125, -0.472, 0.04
+          max: 0.46875, -0.378, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54640
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54632
+          min: 0.46875, -0.49, 0.04
+          max: 0.5, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54632
+          surfaceAxis: XZ
+      delays: *id002
+    _RMC14/Structures/Doors/Windoors/windoor.rsi/3/open:
+      frames:
+      - parts:
+        - label: CMU3DSlidingGlass54632
+          min: -0.5, -0.49, 0.04
+          max: -0.46875, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54632
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54653
+          min: -0.46875, -0.472, 0.04
+          max: 0.03125, -0.378, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54653
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54592
+          min: 0.03125, -0.49, 0.04
+          max: 0.0625, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54592
+          surfaceAxis: XZ
+      delays: *id002
+    closing:
+      frames:
+      - parts:
+        - label: CMU3DSlidingGlass54586
+          min: 0.09375, -0.49, 0.04
+          max: 0.125, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54586
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54611
+          min: 0.125, -0.49, 0.04
+          max: 0.15625, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54611
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54601
+          min: 0.15625, -0.49, 0.04
+          max: 0.1875, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54601
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54612
+          min: 0.1875, -0.472, 0.04
+          max: 0.46875, -0.378, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54612
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54601
+          min: 0.46875, -0.49, 0.04
+          max: 0.5, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54601
+          surfaceAxis: XZ
+      - parts:
+        - label: CMU3DSlidingGlass54586
+          min: -0.03125, -0.49, 0.04
+          max: 0.0, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54586
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54609
+          min: 0.0, -0.448, 0.04
+          max: 0.15625, -0.402, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54609
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54601
+          min: 0.15625, -0.49, 0.04
+          max: 0.1875, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54601
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54610
+          min: 0.1875, -0.472, 0.04
+          max: 0.46875, -0.378, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54610
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54601
+          min: 0.46875, -0.49, 0.04
+          max: 0.5, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54601
+          surfaceAxis: XZ
+      - parts:
+        - label: CMU3DSlidingGlass54586
+          min: -0.15625, -0.49, 0.04
+          max: -0.125, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54586
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54607
+          min: -0.125, -0.448, 0.04
+          max: 0.15625, -0.402, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54607
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54601
+          min: 0.15625, -0.49, 0.04
+          max: 0.1875, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54601
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54608
+          min: 0.1875, -0.472, 0.04
+          max: 0.46875, -0.378, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54608
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54601
+          min: 0.46875, -0.49, 0.04
+          max: 0.5, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54601
+          surfaceAxis: XZ
+      - parts:
+        - label: CMU3DSlidingGlass54586
+          min: -0.28125, -0.49, 0.04
+          max: -0.25, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54586
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54605
+          min: -0.25, -0.448, 0.04
+          max: 0.15625, -0.402, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54605
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54601
+          min: 0.15625, -0.49, 0.04
+          max: 0.1875, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54601
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54606
+          min: 0.1875, -0.472, 0.04
+          max: 0.46875, -0.378, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54606
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54586
+          min: 0.46875, -0.49, 0.04
+          max: 0.5, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54586
+          surfaceAxis: XZ
+      - parts:
+        - label: CMU3DSlidingGlass54586
+          min: -0.34375, -0.49, 0.04
+          max: -0.3125, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54586
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54603
+          min: -0.3125, -0.448, 0.04
+          max: 0.15625, -0.402, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54603
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54601
+          min: 0.15625, -0.49, 0.04
+          max: 0.1875, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54601
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54604
+          min: 0.1875, -0.472, 0.04
+          max: 0.46875, -0.378, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54604
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54586
+          min: 0.46875, -0.49, 0.04
+          max: 0.5, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54586
+          surfaceAxis: XZ
+      - parts:
+        - label: CMU3DSlidingGlass54586
+          min: -0.4375, -0.49, 0.04
+          max: -0.40625, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54586
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54600
+          min: -0.40625, -0.448, 0.04
+          max: 0.15625, -0.402, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54600
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54601
+          min: 0.15625, -0.49, 0.04
+          max: 0.1875, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54601
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54602
+          min: 0.1875, -0.472, 0.04
+          max: 0.46875, -0.378, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54602
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54586
+          min: 0.46875, -0.49, 0.04
+          max: 0.5, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54586
+          surfaceAxis: XZ
+      - parts:
+        - label: CMU3DSlidingGlass54586
+          min: -0.5, -0.49, 0.04
+          max: -0.46875, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54586
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54587
+          min: -0.46875, -0.448, 0.04
+          max: 0.15625, -0.402, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54587
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54586
+          min: 0.15625, -0.49, 0.04
+          max: 0.1875, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54586
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54588
+          min: 0.1875, -0.472, 0.04
+          max: 0.46875, -0.378, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54588
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54586
+          min: 0.46875, -0.49, 0.04
+          max: 0.5, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54586
+          surfaceAxis: XZ
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+    _RMC14/Structures/Doors/Windoors/windoor.rsi/1/closing:
+      frames:
+      - parts:
+        - label: CMU3DSlidingGlass54589
+          min: 0.09375, -0.49, 0.04
+          max: 0.125, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54589
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54624
+          min: 0.125, -0.49, 0.04
+          max: 0.15625, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54624
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54614
+          min: 0.15625, -0.49, 0.04
+          max: 0.1875, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54614
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54625
+          min: 0.1875, -0.472, 0.04
+          max: 0.46875, -0.378, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54625
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54614
+          min: 0.46875, -0.49, 0.04
+          max: 0.5, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54614
+          surfaceAxis: XZ
+      - parts:
+        - label: CMU3DSlidingGlass54589
+          min: -0.03125, -0.49, 0.04
+          max: 0.0, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54589
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54622
+          min: 0.0, -0.448, 0.04
+          max: 0.15625, -0.402, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54622
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54614
+          min: 0.15625, -0.49, 0.04
+          max: 0.1875, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54614
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54623
+          min: 0.1875, -0.472, 0.04
+          max: 0.46875, -0.378, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54623
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54614
+          min: 0.46875, -0.49, 0.04
+          max: 0.5, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54614
+          surfaceAxis: XZ
+      - parts:
+        - label: CMU3DSlidingGlass54589
+          min: -0.15625, -0.49, 0.04
+          max: -0.125, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54589
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54620
+          min: -0.125, -0.448, 0.04
+          max: 0.15625, -0.402, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54620
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54614
+          min: 0.15625, -0.49, 0.04
+          max: 0.1875, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54614
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54621
+          min: 0.1875, -0.472, 0.04
+          max: 0.46875, -0.378, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54621
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54614
+          min: 0.46875, -0.49, 0.04
+          max: 0.5, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54614
+          surfaceAxis: XZ
+      - parts:
+        - label: CMU3DSlidingGlass54589
+          min: -0.28125, -0.49, 0.04
+          max: -0.25, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54589
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54618
+          min: -0.25, -0.448, 0.04
+          max: 0.15625, -0.402, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54618
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54614
+          min: 0.15625, -0.49, 0.04
+          max: 0.1875, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54614
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54619
+          min: 0.1875, -0.472, 0.04
+          max: 0.46875, -0.378, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54619
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54589
+          min: 0.46875, -0.49, 0.04
+          max: 0.5, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54589
+          surfaceAxis: XZ
+      - parts:
+        - label: CMU3DSlidingGlass54589
+          min: -0.34375, -0.49, 0.04
+          max: -0.3125, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54589
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54616
+          min: -0.3125, -0.448, 0.04
+          max: 0.15625, -0.402, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54616
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54614
+          min: 0.15625, -0.49, 0.04
+          max: 0.1875, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54614
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54617
+          min: 0.1875, -0.472, 0.04
+          max: 0.46875, -0.378, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54617
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54589
+          min: 0.46875, -0.49, 0.04
+          max: 0.5, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54589
+          surfaceAxis: XZ
+      - parts:
+        - label: CMU3DSlidingGlass54589
+          min: -0.4375, -0.49, 0.04
+          max: -0.40625, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54589
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54613
+          min: -0.40625, -0.448, 0.04
+          max: 0.15625, -0.402, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54613
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54614
+          min: 0.15625, -0.49, 0.04
+          max: 0.1875, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54614
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54615
+          min: 0.1875, -0.472, 0.04
+          max: 0.46875, -0.378, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54615
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54589
+          min: 0.46875, -0.49, 0.04
+          max: 0.5, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54589
+          surfaceAxis: XZ
+      - parts:
+        - label: CMU3DSlidingGlass54589
+          min: -0.5, -0.49, 0.04
+          max: -0.46875, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54589
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54590
+          min: -0.46875, -0.448, 0.04
+          max: 0.15625, -0.402, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54590
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54589
+          min: 0.15625, -0.49, 0.04
+          max: 0.1875, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54589
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54591
+          min: 0.1875, -0.472, 0.04
+          max: 0.46875, -0.378, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54591
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54589
+          min: 0.46875, -0.49, 0.04
+          max: 0.5, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54589
+          surfaceAxis: XZ
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+    _RMC14/Structures/Doors/Windoors/windoor.rsi/2/closing:
+      frames:
+      - parts:
+        - label: CMU3DSlidingGlass54592
+          min: -0.0625, -0.49, 0.04
+          max: -0.03125, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54592
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54640
+          min: -0.03125, -0.472, 0.04
+          max: 0.46875, -0.378, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54640
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54632
+          min: 0.46875, -0.49, 0.04
+          max: 0.5, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54632
+          surfaceAxis: XZ
+      - parts:
+        - label: CMU3DSlidingGlass54592
+          min: -0.15625, -0.49, 0.04
+          max: -0.125, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54592
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54637
+          min: -0.125, -0.448, 0.04
+          max: -0.0625, -0.402, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54637
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54638
+          min: -0.0625, -0.49, 0.04
+          max: -0.03125, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54638
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54639
+          min: -0.03125, -0.472, 0.04
+          max: 0.46875, -0.378, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54639
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54632
+          min: 0.46875, -0.49, 0.04
+          max: 0.5, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54632
+          surfaceAxis: XZ
+      - parts:
+        - label: CMU3DSlidingGlass54592
+          min: -0.25, -0.49, 0.04
+          max: -0.21875, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54592
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54634
+          min: -0.21875, -0.448, 0.04
+          max: -0.0625, -0.402, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54634
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54635
+          min: -0.0625, -0.49, 0.04
+          max: -0.03125, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54635
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54636
+          min: -0.03125, -0.472, 0.04
+          max: 0.46875, -0.378, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54636
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54632
+          min: 0.46875, -0.49, 0.04
+          max: 0.5, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54632
+          surfaceAxis: XZ
+      - parts:
+        - label: CMU3DSlidingGlass54592
+          min: -0.3125, -0.49, 0.04
+          max: -0.28125, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54592
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54631
+          min: -0.28125, -0.448, 0.04
+          max: -0.0625, -0.402, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54631
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54632
+          min: -0.0625, -0.49, 0.04
+          max: -0.03125, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54632
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54633
+          min: -0.03125, -0.472, 0.04
+          max: 0.46875, -0.378, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54633
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54632
+          min: 0.46875, -0.49, 0.04
+          max: 0.5, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54632
+          surfaceAxis: XZ
+      - parts:
+        - label: CMU3DSlidingGlass54592
+          min: -0.375, -0.49, 0.04
+          max: -0.34375, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54592
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54629
+          min: -0.34375, -0.448, 0.04
+          max: -0.0625, -0.402, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54629
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54627
+          min: -0.0625, -0.49, 0.04
+          max: -0.03125, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54627
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54630
+          min: -0.03125, -0.472, 0.04
+          max: 0.46875, -0.378, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54630
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54596
+          min: 0.46875, -0.49, 0.04
+          max: 0.5, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54596
+          surfaceAxis: XZ
+      - parts:
+        - label: CMU3DSlidingGlass54592
+          min: -0.4375, -0.49, 0.04
+          max: -0.40625, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54592
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54626
+          min: -0.40625, -0.448, 0.04
+          max: -0.0625, -0.402, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54626
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54627
+          min: -0.0625, -0.49, 0.04
+          max: -0.03125, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54627
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54628
+          min: -0.03125, -0.472, 0.04
+          max: 0.46875, -0.378, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54628
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54596
+          min: 0.46875, -0.49, 0.04
+          max: 0.5, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54596
+          surfaceAxis: XZ
+      - parts:
+        - label: CMU3DSlidingGlass54592
+          min: -0.5, -0.49, 0.04
+          max: -0.46875, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54592
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54593
+          min: -0.46875, -0.448, 0.04
+          max: -0.0625, -0.402, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54593
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54594
+          min: -0.0625, -0.49, 0.04
+          max: -0.03125, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54594
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54595
+          min: -0.03125, -0.472, 0.04
+          max: 0.46875, -0.378, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54595
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54596
+          min: 0.46875, -0.49, 0.04
+          max: 0.5, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54596
+          surfaceAxis: XZ
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+    _RMC14/Structures/Doors/Windoors/windoor.rsi/3/closing:
+      frames:
+      - parts:
+        - label: CMU3DSlidingGlass54632
+          min: -0.5, -0.49, 0.04
+          max: -0.46875, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54632
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54653
+          min: -0.46875, -0.472, 0.04
+          max: 0.03125, -0.378, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54653
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54592
+          min: 0.03125, -0.49, 0.04
+          max: 0.0625, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54592
+          surfaceAxis: XZ
+      - parts:
+        - label: CMU3DSlidingGlass54632
+          min: -0.5, -0.49, 0.04
+          max: -0.46875, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54632
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54651
+          min: -0.46875, -0.472, 0.04
+          max: 0.0625, -0.378, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54651
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54638
+          min: 0.0625, -0.49, 0.04
+          max: 0.09375, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54638
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54652
+          min: 0.09375, -0.49, 0.04
+          max: 0.125, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54652
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54592
+          min: 0.125, -0.49, 0.04
+          max: 0.15625, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54592
+          surfaceAxis: XZ
+      - parts:
+        - label: CMU3DSlidingGlass54632
+          min: -0.5, -0.49, 0.04
+          max: -0.46875, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54632
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54649
+          min: -0.46875, -0.472, 0.04
+          max: 0.0625, -0.378, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54649
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54635
+          min: 0.0625, -0.49, 0.04
+          max: 0.09375, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54635
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54650
+          min: 0.09375, -0.448, 0.04
+          max: 0.21875, -0.402, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54650
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54592
+          min: 0.21875, -0.49, 0.04
+          max: 0.25, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54592
+          surfaceAxis: XZ
+      - parts:
+        - label: CMU3DSlidingGlass54632
+          min: -0.5, -0.49, 0.04
+          max: -0.46875, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54632
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54647
+          min: -0.46875, -0.472, 0.04
+          max: 0.0625, -0.378, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54647
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54635
+          min: 0.0625, -0.49, 0.04
+          max: 0.09375, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54635
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54648
+          min: 0.09375, -0.448, 0.04
+          max: 0.28125, -0.402, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54648
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54592
+          min: 0.28125, -0.49, 0.04
+          max: 0.3125, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54592
+          surfaceAxis: XZ
+      - parts:
+        - label: CMU3DSlidingGlass54596
+          min: -0.5, -0.49, 0.04
+          max: -0.46875, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54596
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54644
+          min: -0.46875, -0.472, 0.04
+          max: 0.0625, -0.378, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54644
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54645
+          min: 0.0625, -0.49, 0.04
+          max: 0.09375, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54645
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54646
+          min: 0.09375, -0.448, 0.04
+          max: 0.34375, -0.402, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54646
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54592
+          min: 0.34375, -0.49, 0.04
+          max: 0.375, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54592
+          surfaceAxis: XZ
+      - parts:
+        - label: CMU3DSlidingGlass54596
+          min: -0.5, -0.49, 0.04
+          max: -0.46875, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54596
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54642
+          min: -0.46875, -0.472, 0.04
+          max: 0.0625, -0.378, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54642
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54627
+          min: 0.0625, -0.49, 0.04
+          max: 0.09375, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54627
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54643
+          min: 0.09375, -0.448, 0.04
+          max: 0.40625, -0.402, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54643
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54592
+          min: 0.40625, -0.49, 0.04
+          max: 0.4375, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54592
+          surfaceAxis: XZ
+      - parts:
+        - label: CMU3DSlidingGlass54596
+          min: -0.5, -0.49, 0.04
+          max: -0.46875, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54596
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54597
+          min: -0.46875, -0.472, 0.04
+          max: 0.0625, -0.378, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54597
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54594
+          min: 0.0625, -0.49, 0.04
+          max: 0.09375, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54594
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54641
+          min: 0.09375, -0.448, 0.04
+          max: 0.46875, -0.402, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54641
+          surfaceAxis: XZ
+        - label: CMU3DSlidingGlass54592
+          min: 0.46875, -0.49, 0.04
+          max: 0.5, -0.36, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54592
+          surfaceAxis: XZ
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+    deny:
+      frames:
+      - parts: []
+      - parts:
+        - label: CMU3DSlidingGlass54654
+          min: -0.4375, -0.4475, 0.5115789
+          max: -0.40625, -0.4025, 0.6463158
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54654
+          surfaceAxis: XZ
+      - parts:
+        - label: CMU3DSlidingGlass54655
+          min: -0.4375, -0.4475, 0.5115789
+          max: -0.40625, -0.4025, 0.6463158
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54655
+          surfaceAxis: XZ
+      delays:
+      - 0.1
+      - 0.2
+      - 0.1
+    _RMC14/Structures/Doors/Windoors/windoor.rsi/1/deny:
+      frames:
+      - parts: []
+      - parts:
+        - label: CMU3DSlidingGlass54656
+          min: -0.4375, -0.4475, 0.7136842
+          max: -0.40625, -0.4025, 0.8484211
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54656
+          surfaceAxis: XZ
+      - parts:
+        - label: CMU3DSlidingGlass54655
+          min: -0.4375, -0.4475, 0.7136842
+          max: -0.40625, -0.4025, 0.8484211
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54655
+          surfaceAxis: XZ
+      delays:
+      - 0.1
+      - 0.2
+      - 0.1
+    _RMC14/Structures/Doors/Windoors/windoor.rsi/2/deny:
+      frames:
+      - parts: []
+      - parts:
+        - label: CMU3DSlidingGlass54657
+          min: -0.4375, -0.4475, 0.296
+          max: -0.375, -0.4025, 0.552
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54657
+          surfaceAxis: XZ
+      - parts:
+        - label: CMU3DSlidingGlass54658
+          min: -0.4375, -0.4475, 0.296
+          max: -0.375, -0.4025, 0.552
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54658
+          surfaceAxis: XZ
+      delays:
+      - 0.1
+      - 0.2
+      - 0.1
+    _RMC14/Structures/Doors/Windoors/windoor.rsi/3/deny:
+      frames:
+      - parts: []
+      - parts:
+        - label: CMU3DSlidingGlass54659
+          min: 0.375, -0.4475, 0.296
+          max: 0.4375, -0.4025, 0.552
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54659
+          surfaceAxis: XZ
+      - parts:
+        - label: CMU3DSlidingGlass54658
+          min: 0.375, -0.4475, 0.296
+          max: 0.4375, -0.4025, 0.552
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54658
+          surfaceAxis: XZ
+      delays:
+      - 0.1
+      - 0.2
+      - 0.1
+    spark:
+      frames:
+      - parts:
+        - label: CMU3DSlidingGlass54660
+          min: -0.4375, -0.4475, 0.5115789
+          max: -0.40625, -0.4025, 0.5789474
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54660
+          surfaceAxis: XZ
+      - parts:
+        - label: CMU3DSlidingGlass54661
+          min: -0.46875, -0.4475, 0.3768421
+          max: -0.375, -0.4025, 0.6463158
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54661
+          surfaceAxis: XZ
+      - parts:
+        - label: CMU3DSlidingGlass54662
+          min: -0.46875, -0.4475, 0.3768421
+          max: -0.375, -0.4025, 0.7136842
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54662
+          surfaceAxis: XZ
+      - parts:
+        - label: CMU3DSlidingGlass54660
+          min: -0.5, -0.4475, 0.5789474
+          max: -0.46875, -0.4025, 0.6463158
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54660
+          surfaceAxis: XZ
+      - parts:
+        - label: CMU3DSlidingGlass54663
+          min: -0.5, -0.4475, 0.1747368
+          max: -0.34375, -0.4025, 0.3768421
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54663
+          surfaceAxis: XZ
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+    _RMC14/Structures/Doors/Windoors/windoor.rsi/1/spark:
+      frames:
+      - parts:
+        - label: CMU3DSlidingGlass54660
+          min: -0.4375, -0.4475, 0.7810526
+          max: -0.40625, -0.4025, 0.8484211
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54660
+          surfaceAxis: XZ
+      - parts:
+        - label: CMU3DSlidingGlass54664
+          min: -0.46875, -0.4475, 0.7136842
+          max: -0.375, -0.4025, 0.9831579
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54664
+          surfaceAxis: XZ
+      - parts:
+        - label: CMU3DSlidingGlass54665
+          min: -0.46875, -0.4475, 0.6463158
+          max: -0.375, -0.4025, 0.9831579
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54665
+          surfaceAxis: XZ
+      - parts:
+        - label: CMU3DSlidingGlass54666
+          min: -0.5, -0.4475, 0.7136842
+          max: -0.34375, -0.4025, 1.0505263
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54666
+          surfaceAxis: XZ
+      - parts:
+        - label: CMU3DSlidingGlass54667
+          min: -0.5, -0.4475, 0.9831579
+          max: -0.34375, -0.4025, 1.1852632
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54667
+          surfaceAxis: XZ
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+    _RMC14/Structures/Doors/Windoors/windoor.rsi/2/spark:
+      frames:
+      - parts:
+        - label: CMU3DSlidingGlass54660
+          min: -0.4375, -0.4475, 0.552
+          max: -0.40625, -0.4025, 0.808
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54660
+          surfaceAxis: XZ
+      - parts:
+        - label: CMU3DSlidingGlass54668
+          min: -0.4375, -0.4475, 0.552
+          max: -0.34375, -0.4025, 1.064
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54668
+          surfaceAxis: XZ
+      - parts:
+        - label: CMU3DSlidingGlass54669
+          min: -0.4375, -0.4475, 0.4666667
+          max: -0.3125, -0.4025, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54669
+          surfaceAxis: XZ
+      - parts:
+        - label: CMU3DSlidingGlass54670
+          min: -0.46875, -0.4475, 0.7714286
+          max: -0.3125, -0.4025, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54670
+          surfaceAxis: XZ
+      - parts:
+        - label: CMU3DSlidingGlass54671
+          min: -0.5, -0.4475, 1.0
+          max: -0.375, -0.4025, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54671
+          surfaceAxis: XZ
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+    _RMC14/Structures/Doors/Windoors/windoor.rsi/3/spark:
+      frames:
+      - parts:
+        - label: CMU3DSlidingGlass54660
+          min: 0.40625, -0.4475, 0.552
+          max: 0.4375, -0.4025, 0.808
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54660
+          surfaceAxis: XZ
+      - parts:
+        - label: CMU3DSlidingGlass54668
+          min: 0.34375, -0.4475, 0.552
+          max: 0.4375, -0.4025, 1.064
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54668
+          surfaceAxis: XZ
+      - parts:
+        - label: CMU3DSlidingGlass54672
+          min: 0.3125, -0.4475, 0.4666667
+          max: 0.4375, -0.4025, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54672
+          surfaceAxis: XZ
+      - parts:
+        - label: CMU3DSlidingGlass54673
+          min: 0.3125, -0.4475, 0.7714286
+          max: 0.46875, -0.4025, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54673
+          surfaceAxis: XZ
+      - parts:
+        - label: CMU3DSlidingGlass54674
+          min: 0.375, -0.4475, 1.0
+          max: 0.5, -0.4025, 1.32
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54674
+          surfaceAxis: XZ
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+    emergency:
+      frames:
+      - parts:
+        - label: CMU3DSlidingGlass54675
+          min: -0.4375, -0.4475, 0.5115789
+          max: -0.40625, -0.4025, 0.6463158
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54675
+          surfaceAxis: XZ
+      - parts: []
+      - parts:
+        - label: CMU3DSlidingGlass54675
+          min: -0.4375, -0.4475, 0.5115789
+          max: -0.40625, -0.4025, 0.6463158
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54675
+          surfaceAxis: XZ
+      delays:
+      - 0.5
+      - 1.0
+      - 0.5
+    _RMC14/Structures/Doors/Windoors/windoor.rsi/1/emergency:
+      frames:
+      - parts:
+        - label: CMU3DSlidingGlass54675
+          min: -0.4375, -0.4475, 0.7136842
+          max: -0.40625, -0.4025, 0.8484211
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54675
+          surfaceAxis: XZ
+      - parts: []
+      - parts:
+        - label: CMU3DSlidingGlass54675
+          min: -0.4375, -0.4475, 0.7136842
+          max: -0.40625, -0.4025, 0.8484211
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54675
+          surfaceAxis: XZ
+      delays:
+      - 0.5
+      - 1.0
+      - 0.5
+    _RMC14/Structures/Doors/Windoors/windoor.rsi/2/emergency:
+      frames:
+      - parts:
+        - label: CMU3DSlidingGlass54676
+          min: -0.4375, -0.4475, 0.296
+          max: -0.375, -0.4025, 0.552
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54676
+          surfaceAxis: XZ
+      - parts: []
+      - parts:
+        - label: CMU3DSlidingGlass54676
+          min: -0.4375, -0.4475, 0.296
+          max: -0.375, -0.4025, 0.552
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54676
+          surfaceAxis: XZ
+      delays:
+      - 0.5
+      - 1.0
+      - 0.5
+    _RMC14/Structures/Doors/Windoors/windoor.rsi/3/emergency:
+      frames:
+      - parts:
+        - label: CMU3DSlidingGlass54676
+          min: 0.375, -0.4475, 0.296
+          max: 0.4375, -0.4025, 0.552
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54676
+          surfaceAxis: XZ
+      - parts: []
+      - parts:
+        - label: CMU3DSlidingGlass54676
+          min: 0.375, -0.4475, 0.296
+          max: 0.4375, -0.4025, 0.552
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54676
+          surfaceAxis: XZ
+      delays:
+      - 0.5
+      - 1.0
+      - 0.5
+    bolted:
+      frames:
+      - parts:
+        - label: CMU3DSlidingGlass54655
+          min: -0.4375, -0.4475, 0.5115789
+          max: -0.40625, -0.4025, 0.6463158
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54655
+          surfaceAxis: XZ
+      delays: &id003
+      - 1
+    _RMC14/Structures/Doors/Windoors/windoor.rsi/1/bolted:
+      frames:
+      - parts:
+        - label: CMU3DSlidingGlass54655
+          min: -0.4375, -0.4475, 0.7136842
+          max: -0.40625, -0.4025, 0.8484211
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54655
+          surfaceAxis: XZ
+      delays: *id003
+    _RMC14/Structures/Doors/Windoors/windoor.rsi/2/bolted:
+      frames:
+      - parts:
+        - label: CMU3DSlidingGlass54658
+          min: -0.4375, -0.4475, 0.296
+          max: -0.375, -0.4025, 0.552
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54658
+          surfaceAxis: XZ
+      delays: *id003
+    _RMC14/Structures/Doors/Windoors/windoor.rsi/3/bolted:
+      frames:
+      - parts:
+        - label: CMU3DSlidingGlass54658
+          min: 0.375, -0.4475, 0.296
+          max: 0.4375, -0.4025, 0.552
+          color: '#FFFFFF'
+          surface: CMU3DSlidingGlass54658
+          surfaceAxis: XZ
+      delays: *id003
+    welded:
+      frames:
+      - parts: []
+      delays:
+      - 1
+    closed_unlit:
+      frames:
+      - parts: []
+      delays:
+      - 1
+    open_unlit:
+      frames:
+      - parts: []
+      delays:
+      - 1
+    panel_open:
+      frames:
+      - parts: []
+      delays:
+      - 1
+  description: The door sprite owns its four directions and animation clock. Geometry stays on the fixture strip.
+    Depth and glass height are inferred.
   parts:
-  - min: -0.48, -0.49, 0.05
-    max: -0.455, -0.36, 1.32
-    color: '#ADBFC1'
-    label: windoor outer stile
-  - min: 0.455, -0.49, 0.05
-    max: 0.48, -0.36, 1.32
-    color: '#ADBFC1'
-    label: windoor outer stile
-  - min: -0.48, -0.49, 0.04
-    max: 0.48, -0.36, 0.08
-    color: '#A8B9BA'
-    label: windoor track
-  - min: -0.48, -0.49, 1.28
-    max: 0.48, -0.36, 1.32
-    color: '#A8B9BA'
-    label: windoor track
-  - min: -0.45, -0.447, 0.08
-    max: 0.135, -0.401, 1.275
-    color: '#6695A5'
-    label: left glass pane
-  - min: 0.17, -0.447, 0.08
-    max: 0.455, -0.401, 1.275
-    color: '#5A8694'
-    label: right glass pane
-  - min: 0.135, -0.46, 0.06
-    max: 0.17, -0.39, 1.32
-    color: '#9CB2B4'
-    label: sliding pane stile
-  - min: -0.43, -0.477, 0.52
-    max: -0.4, -0.449, 0.72
-    color: '#D0E5DF'
-    label: windoor handle
+  - label: CMU3DSlidingGlass54586
+    min: -0.5, -0.49, 0.04
+    max: -0.46875, -0.36, 1.32
+    color: '#FFFFFF'
+    surface: CMU3DSlidingGlass54586
+    surfaceAxis: XZ
+  - label: CMU3DSlidingGlass54587
+    min: -0.46875, -0.448, 0.04
+    max: 0.15625, -0.402, 1.32
+    color: '#FFFFFF'
+    surface: CMU3DSlidingGlass54587
+    surfaceAxis: XZ
+  - label: CMU3DSlidingGlass54586
+    min: 0.15625, -0.49, 0.04
+    max: 0.1875, -0.36, 1.32
+    color: '#FFFFFF'
+    surface: CMU3DSlidingGlass54586
+    surfaceAxis: XZ
+  - label: CMU3DSlidingGlass54588
+    min: 0.1875, -0.472, 0.04
+    max: 0.46875, -0.378, 1.32
+    color: '#FFFFFF'
+    surface: CMU3DSlidingGlass54588
+    surfaceAxis: XZ
+  - label: CMU3DSlidingGlass54586
+    min: 0.46875, -0.49, 0.04
+    max: 0.5, -0.36, 1.32
+    color: '#FFFFFF'
+    surface: CMU3DSlidingGlass54586
+    surfaceAxis: XZ
 - type: cmu3DModel
   id: CMU3DHospitalPrivacyScreen
   label: Hospital privacy screen
@@ -2934,222 +5163,208 @@
   sourcePrototypes:
   - CMHydroponicsTray
   status: draft
-  description: Shallow silver-rimmed blue-gray basin on a ribbed stand, using hydrotray3 rather than the inherited
-    soil reference. Fixture footprint is south-offset; crops and warning lights remain dynamic. Static draft; hidden
-    surfaces and dimensions remain inferred.
+  description: Stationary hydrotray3 base with recessed water bed. Heights are inferred.
+    Alerts and crops use runtime state.
   sourceDirections: 1
   parts:
-  - min: -0.45, -0.45, 0.03
-    max: 0.45, 0.1, 0.31
-    color: '#384A4E'
-    label: hydroponics basin body
-  - min: -0.4, -0.4, 0.31
-    max: 0.4, 0.055, 0.323
-    color: '#263438'
-    label: dark basin inset
-  - min: -0.45, -0.45, 0.31
-    max: -0.4, 0.1, 0.385
-    color: '#A7BBB9'
-    label: silver basin side
-  - min: 0.4, -0.45, 0.31
-    max: 0.45, 0.1, 0.385
-    color: '#A7BBB9'
-    label: silver basin side
-  - min: -0.4, -0.45, 0.31
-    max: 0.4, -0.4, 0.385
-    color: '#A7BBB9'
-    label: silver basin rim
-  - min: -0.4, 0.05, 0.31
-    max: 0.4, 0.1, 0.385
-    color: '#A7BBB9'
-    label: silver basin rim
-  - min: -0.385, -0.385, 0.321
-    max: 0.385, 0.037, 0.334
-    color: '#6F9DA2'
-    label: water bed
-  - min: -0.405, -0.46, 0.02
-    max: -0.385, -0.444, 0.18
-    color: '#707E7A'
-    label: front stand ribs
-  - min: -0.255, -0.46, 0.02
-    max: -0.235, -0.444, 0.18
-    color: '#707E7A'
-    label: front stand ribs
-  - min: -0.105, -0.46, 0.02
-    max: -0.085, -0.444, 0.18
-    color: '#707E7A'
-    label: front stand ribs
-  - min: 0.045, -0.46, 0.02
-    max: 0.065, -0.444, 0.18
-    color: '#707E7A'
-    label: front stand ribs
-  - min: 0.195, -0.46, 0.02
-    max: 0.215, -0.444, 0.18
-    color: '#707E7A'
-    label: front stand ribs
-  - min: 0.345, -0.46, 0.02
-    max: 0.365, -0.444, 0.18
-    color: '#707E7A'
-    label: front stand ribs
+  - label: rear rail
+    min: -0.4375, -0.09375, 0
+    max: 0.4375, -0.0625, 0.385
+    color: '#FFFFFF'
+    surface: CMU3DPlanetHydroTraySurface36825
+    surfaceAxis: XY
+  - label: silver back lip
+    min: -0.46875, -0.125, 0
+    max: 0.46875, -0.09375, 0.385
+    color: '#FFFFFF'
+    surface: CMU3DPlanetHydroTraySurface36826
+    surfaceAxis: XY
+  - label: west rim
+    min: -0.46875, -0.25, 0
+    max: -0.40625, -0.125, 0.385
+    color: '#FFFFFF'
+    surface: CMU3DPlanetHydroTraySurface36827
+    surfaceAxis: XY
+  - label: water bed
+    min: -0.40625, -0.25, 0
+    max: 0.40625, -0.125, 0.334
+    color: '#FFFFFF'
+    surface: CMU3DPlanetHydroTraySurface36828
+    surfaceAxis: XY
+  - label: east rim
+    min: 0.40625, -0.25, 0
+    max: 0.46875, -0.125, 0.385
+    color: '#FFFFFF'
+    surface: CMU3DPlanetHydroTraySurface36829
+    surfaceAxis: XY
+  - label: silver front lip
+    min: -0.46875, -0.3125, 0
+    max: 0.46875, -0.25, 0.385
+    color: '#FFFFFF'
+    surface: CMU3DPlanetHydroTraySurface36830
+    surfaceAxis: XY
+  - label: monitor rail
+    min: -0.4375, -0.375, 0
+    max: 0.4375, -0.3125, 0.385
+    color: '#FFFFFF'
+    surface: CMU3DPlanetHydroTraySurface36831
+    surfaceAxis: XY
+  - label: lower stand
+    min: -0.46875, -0.46875, 0
+    max: 0.46875, -0.375, 0.18
+    color: '#FFFFFF'
+    surface: CMU3DPlanetHydroTraySurface36832
+    surfaceAxis: XY
+  referencePrototype: CMHydroponicsTray
+  referenceRsi: _RMC14/Structures/hydroponics.rsi
+  referenceState: hydrotray3
+  supportSurfaces:
+  - rear rail
+  - silver back lip
+  - west rim
+  - water bed
+  - east rim
+  - silver front lip
+  - monitor rail
 - type: cmu3DModel
   id: CMU3DConcretePlanter
   label: Long concrete planter
   sourcePrototypes:
   - RMCPlanter
   status: draft
-  description: Long north-south concrete planter with pale sculpted end rims, four feet and low foliage. Its footprint
-    follows the source collider Y -0.48 to 0.8; source padding is not extra height. Static draft; hidden surfaces
-    and dimensions remain inferred.
+  description: Stationary concrete planter with sculpted cap, two rails and raised
+    leaf clusters. Heights and hidden surfaces are inferred.
   sourceDirections: 1
   parts:
-  - min: -0.26, -0.47, 0.1
-    max: 0.26, 0.8, 0.48
-    color: '#A0A18D'
-    label: planter trough
-  - min: -0.2, -0.41, 0.48
-    max: 0.2, 0.74, 0.5
-    color: '#404638'
-    label: dark planted soil
-  - min: -0.28, -0.48, 0.46
-    max: -0.21, 0.81, 0.6
-    color: '#BBBEA6'
-    label: sculpted long side rim
-  - min: 0.21, -0.48, 0.46
-    max: 0.28, 0.81, 0.6
-    color: '#BBBEA6'
-    label: sculpted long side rim
-  - min: -0.25, -0.49, 0.46
-    max: 0.25, -0.42, 0.62
-    color: '#BFC0AA'
-    label: sculpted end rim
-  - min: -0.25, 0.74, 0.46
-    max: 0.25, 0.81, 0.62
-    color: '#BFC0AA'
-    label: sculpted end rim
-  - min: -0.24, -0.43, 0.01
-    max: -0.14, -0.33, 0.18
-    color: '#A0A48F'
-    label: planter foot
-  - min: -0.24, 0.65, 0.01
-    max: -0.14, 0.75, 0.18
-    color: '#A0A48F'
-    label: planter foot
-  - min: 0.14, -0.43, 0.01
-    max: 0.24, -0.33, 0.18
-    color: '#A0A48F'
-    label: planter foot
-  - min: 0.14, 0.65, 0.01
-    max: 0.24, 0.75, 0.18
-    color: '#A0A48F'
-    label: planter foot
-  - min: 0.0062, -0.45, 0.5
-    max: 0.1338, -0.23, 0.65
-    color: '#3F5835'
-    label: clustered low foliage
-  - min: -0.04, -0.4038, 0.5
-    max: 0.0062, -0.2762, 0.65
-    color: '#3F5835'
-    label: clustered low foliage
-  - min: 0.1338, -0.4038, 0.5
-    max: 0.18, -0.2762, 0.65
-    color: '#3F5835'
-    label: clustered low foliage
-  - min: -0.1388, -0.33, 0.5
-    max: -0.0112, -0.11, 0.695
-    color: '#597444'
-    label: clustered low foliage
-  - min: -0.185, -0.2838, 0.5
-    max: -0.1388, -0.1562, 0.695
-    color: '#597444'
-    label: clustered low foliage
-  - min: -0.0112, -0.2838, 0.5
-    max: 0.035, -0.1562, 0.695
-    color: '#597444'
-    label: clustered low foliage
-  - min: 0.0062, -0.21, 0.5
-    max: 0.1338, 0.01, 0.74
-    color: '#6E824A'
-    label: clustered low foliage
-  - min: -0.04, -0.1638, 0.5
-    max: 0.0062, -0.0362, 0.74
-    color: '#6E824A'
-    label: clustered low foliage
-  - min: 0.1338, -0.1638, 0.5
-    max: 0.18, -0.0362, 0.74
-    color: '#6E824A'
-    label: clustered low foliage
-  - min: -0.1388, -0.09, 0.5
-    max: -0.0112, 0.13, 0.65
-    color: '#3F5835'
-    label: clustered low foliage
-  - min: -0.185, -0.0438, 0.5
-    max: -0.1388, 0.0838, 0.65
-    color: '#3F5835'
-    label: clustered low foliage
-  - min: -0.0112, -0.0438, 0.5
-    max: 0.035, 0.0838, 0.65
-    color: '#3F5835'
-    label: clustered low foliage
-  - min: 0.0062, 0.03, 0.5
-    max: 0.1338, 0.25, 0.695
-    color: '#597444'
-    label: clustered low foliage
-  - min: -0.04, 0.0762, 0.5
-    max: 0.0062, 0.2038, 0.695
-    color: '#597444'
-    label: clustered low foliage
-  - min: 0.1338, 0.0762, 0.5
-    max: 0.18, 0.2038, 0.695
-    color: '#597444'
-    label: clustered low foliage
-  - min: -0.1388, 0.15, 0.5
-    max: -0.0112, 0.37, 0.74
-    color: '#6E824A'
-    label: clustered low foliage
-  - min: -0.185, 0.1962, 0.5
-    max: -0.1388, 0.3238, 0.74
-    color: '#6E824A'
-    label: clustered low foliage
-  - min: -0.0112, 0.1962, 0.5
-    max: 0.035, 0.3238, 0.74
-    color: '#6E824A'
-    label: clustered low foliage
-  - min: 0.0062, 0.27, 0.5
-    max: 0.1338, 0.49, 0.65
-    color: '#3F5835'
-    label: clustered low foliage
-  - min: -0.04, 0.3162, 0.5
-    max: 0.0062, 0.4438, 0.65
-    color: '#3F5835'
-    label: clustered low foliage
-  - min: 0.1338, 0.3162, 0.5
-    max: 0.18, 0.4438, 0.65
-    color: '#3F5835'
-    label: clustered low foliage
-  - min: -0.1388, 0.39, 0.5
-    max: -0.0112, 0.61, 0.695
-    color: '#597444'
-    label: clustered low foliage
-  - min: -0.185, 0.4362, 0.5
-    max: -0.1388, 0.5638, 0.695
-    color: '#597444'
-    label: clustered low foliage
-  - min: -0.0112, 0.4362, 0.5
-    max: 0.035, 0.5638, 0.695
-    color: '#597444'
-    label: clustered low foliage
-  - min: 0.0062, 0.51, 0.5
-    max: 0.1338, 0.73, 0.74
-    color: '#6E824A'
-    label: clustered low foliage
-  - min: -0.04, 0.5562, 0.5
-    max: 0.0062, 0.6838, 0.74
-    color: '#6E824A'
-    label: clustered low foliage
-  - min: 0.1338, 0.5562, 0.5
-    max: 0.18, 0.6838, 0.74
-    color: '#6E824A'
-    label: clustered low foliage
+  - label: west rear finial
+    min: -0.46875, 1.09375, 0.46
+    max: -0.1875, 1.34375, 0.65
+    color: '#FFFFFF'
+    surface: CMU3DPlanetConcretePlanterSurface36660
+    surfaceAxis: XY
+  - label: east rear finial
+    min: 0.15625, 1.09375, 0.46
+    max: 0.4375, 1.34375, 0.65
+    color: '#FFFFFF'
+    surface: CMU3DPlanetConcretePlanterSurface36661
+    surfaceAxis: XY
+  - label: back rail
+    min: -0.1875, 1.09375, 0.46
+    max: 0.15625, 1.25, 0.6
+    color: '#FFFFFF'
+    surface: CMU3DPlanetConcretePlanterSurface36662
+    surfaceAxis: XY
+  - label: west raised shoulder
+    min: -0.46875, 0.78125, 0.14
+    max: -0.28125, 1.09375, 0.6
+    color: '#FFFFFF'
+    surface: CMU3DPlanetConcretePlanterSurface36663
+    surfaceAxis: XY
+  - label: west recessed side
+    min: -0.46875, 0.1875, 0.14
+    max: -0.28125, 0.78125, 0.565
+    color: '#FFFFFF'
+    surface: CMU3DPlanetConcretePlanterSurface36664
+    surfaceAxis: XY
+  - label: east raised shoulder
+    min: 0.25, 0.78125, 0.14
+    max: 0.4375, 1.09375, 0.6
+    color: '#FFFFFF'
+    surface: CMU3DPlanetConcretePlanterSurface36665
+    surfaceAxis: XY
+  - label: east recessed side
+    min: 0.25, 0.1875, 0.14
+    max: 0.4375, 0.78125, 0.565
+    color: '#FFFFFF'
+    surface: CMU3DPlanetConcretePlanterSurface36666
+    surfaceAxis: XY
+  - label: recessed bed
+    min: -0.28125, 0.78125, 0.14
+    max: 0.25, 1.09375, 0.51
+    color: '#FFFFFF'
+    surface: CMU3DPlanetConcretePlanterSurface36667
+    surfaceAxis: XY
+  - label: trough
+    min: -0.28125, 0.1875, 0.14
+    max: 0.25, 0.78125, 0.51
+    color: '#FFFFFF'
+    surface: CMU3DPlanetConcretePlanterSurface36668
+    surfaceAxis: XY
+  - label: west carved rim
+    min: -0.46875, -0.0625, 0.14
+    max: -0.21875, 0.1875, 0.625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetConcretePlanterSurface36669
+    surfaceAxis: XY
+  - label: west front foot
+    min: -0.46875, -0.5, 0
+    max: -0.21875, -0.0625, 0.48
+    color: '#FFFFFF'
+    surface: CMU3DPlanetConcretePlanterSurface36670
+    surfaceAxis: XY
+  - label: east carved rim
+    min: 0.1875, -0.0625, 0.14
+    max: 0.4375, 0.1875, 0.625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetConcretePlanterSurface36671
+    surfaceAxis: XY
+  - label: east front foot
+    min: 0.1875, -0.5, 0
+    max: 0.4375, -0.0625, 0.48
+    color: '#FFFFFF'
+    surface: CMU3DPlanetConcretePlanterSurface36672
+    surfaceAxis: XY
+  - label: front rail
+    min: -0.21875, -0.0625, 0.14
+    max: 0.1875, 0.1875, 0.575
+    color: '#FFFFFF'
+    surface: CMU3DPlanetConcretePlanterSurface36673
+    surfaceAxis: XY
+  - label: front apron
+    min: -0.21875, -0.40625, 0.14
+    max: 0.1875, -0.0625, 0.43
+    color: '#FFFFFF'
+    surface: CMU3DPlanetConcretePlanterSurface36674
+    surfaceAxis: XY
+  - label: west rear foot
+    min: -0.21875, 0.75, 0
+    max: -0.125, 0.875, 0.14
+    color: '#FFFFFF'
+    surface: CMU3DPlanetConcretePlanterSurface36675
+    surfaceAxis: XY
+  - label: east rear foot
+    min: 0.09375, 0.75, 0
+    max: 0.1875, 0.875, 0.14
+    color: '#FFFFFF'
+    surface: CMU3DPlanetConcretePlanterSurface36676
+    surfaceAxis: XY
+  - label: leaf cluster 1
+    min: -0.28125, 0.875, 0.51
+    max: 0.25, 1.09375, 0.72
+    color: '#FFFFFF'
+    surface: CMU3DPlanetConcretePlanterSurface36677
+    surfaceAxis: XY
+  - label: leaf cluster 2
+    min: -0.28125, 0.65625, 0.51
+    max: 0.25, 0.875, 0.67
+    color: '#FFFFFF'
+    surface: CMU3DPlanetConcretePlanterSurface36678
+    surfaceAxis: XY
+  - label: leaf cluster 3
+    min: -0.28125, 0.4375, 0.51
+    max: 0.25, 0.65625, 0.75
+    color: '#FFFFFF'
+    surface: CMU3DPlanetConcretePlanterSurface36679
+    surfaceAxis: XY
+  - label: leaf cluster 4
+    min: -0.28125, 0.1875, 0.51
+    max: 0.25, 0.4375, 0.69
+    color: '#FFFFFF'
+    surface: CMU3DPlanetConcretePlanterSurface36680
+    surfaceAxis: XY
+  referencePrototype: RMCPlanter
+  referenceRsi: _RMC14/Structures/Furniture/hybrisa_planter.rsi
+  referenceState: planter
 - type: cmu3DModel
   id: CMU3DEngineeringReinforcedWall
   label: Engineering reinforced wall
@@ -3240,224 +5455,100 @@
 - type: cmu3DModel
   id: CMU3DSolarisMineableRock
   label: Solaris gray mineable rock
+  status: draft
   sourcePrototypes:
   - mineablesolarisrock
   - mineablesolarisrocksteel
-  status: draft
-  description: Gray rough rock wall derived from stone full reference, with staggered fracture faces and uneven crown.
-    Ore contents are not claimed as a visible static overlay; mining damage remains unmodeled. Static draft; hidden
-    surfaces and dimensions remain inferred.
+  referencePrototype: mineablesolarisrock
+  referenceRsi: Structures/Walls/stone.rsi
+  referenceState: full
   sourceDirections: 1
+  referenceTint: '#FFFFFF'
+  bakedSpriteTint: '#FFFFFF'
+  cornerSurfaces:
+  - CMU3DPlanetRockSurface28162
+  - CMU3DPlanetRockSurface28163
+  - CMU3DPlanetRockSurface28164
+  - CMU3DPlanetRockSurface28165
+  - CMU3DPlanetRockSurface28166
+  - CMU3DPlanetRockSurface28167
+  - CMU3DPlanetRockSurface28168
+  - CMU3DPlanetRockSurface28169
+  - CMU3DPlanetRockSurface28162
+  - CMU3DPlanetRockSurface28163
+  - CMU3DPlanetRockSurface28164
+  - CMU3DPlanetRockSurface28165
+  - CMU3DPlanetRockSurface28170
+  - CMU3DPlanetRockSurface28171
+  - CMU3DPlanetRockSurface28168
+  - CMU3DPlanetRockSurface28169
+  - CMU3DPlanetRockSurface28172
+  - CMU3DPlanetRockSurface28173
+  - CMU3DPlanetRockSurface28174
+  - CMU3DPlanetRockSurface28175
+  - CMU3DPlanetRockSurface28176
+  - CMU3DPlanetRockSurface28177
+  - CMU3DPlanetRockSurface28178
+  - CMU3DPlanetRockSurface28179
+  - CMU3DPlanetRockSurface28172
+  - CMU3DPlanetRockSurface28173
+  - CMU3DPlanetRockSurface28174
+  - CMU3DPlanetRockSurface28180
+  - CMU3DPlanetTerrainSurface2494
+  - CMU3DPlanetTerrainSurface2494
+  - CMU3DPlanetTerrainSurface2494
+  - CMU3DPlanetTerrainSurface2494
   parts:
-  - min: -0.49, -0.49, 0
-    max: 0.49, 0.49, 2.73
-    color: '#4E504E'
-    label: rough stone core
-  - min: -0.48, -0.515, 0.04
-    max: -0.26, -0.49, 0.53
-    color: '#62635D'
-    label: irregular stone face
-  - min: -0.48, 0.49, 0.04
-    max: -0.26, 0.515, 0.53
-    color: '#62635D'
-    label: irregular stone face
-  - min: -0.24, -0.527, 0.04
-    max: -0.02, -0.49, 0.53
-    color: '#555A56'
-    label: irregular stone face
-  - min: -0.24, 0.49, 0.04
-    max: -0.02, 0.527, 0.53
-    color: '#555A56'
-    label: irregular stone face
-  - min: 0, -0.539, 0.04
-    max: 0.22, -0.49, 0.53
-    color: '#797971'
-    label: irregular stone face
-  - min: 0, 0.49, 0.04
-    max: 0.22, 0.539, 0.53
-    color: '#797971'
-    label: irregular stone face
-  - min: 0.24, -0.515, 0.04
-    max: 0.46, -0.49, 0.53
-    color: '#464D49'
-    label: irregular stone face
-  - min: 0.24, 0.49, 0.04
-    max: 0.46, 0.515, 0.53
-    color: '#464D49'
-    label: irregular stone face
-  - min: -0.48, -0.515, 0.58
-    max: -0.26, -0.49, 1.07
-    color: '#555A56'
-    label: irregular stone face
-  - min: -0.48, 0.49, 0.58
-    max: -0.26, 0.515, 1.07
-    color: '#555A56'
-    label: irregular stone face
-  - min: -0.24, -0.527, 0.58
-    max: -0.02, -0.49, 1.07
-    color: '#797971'
-    label: irregular stone face
-  - min: -0.24, 0.49, 0.58
-    max: -0.02, 0.527, 1.07
-    color: '#797971'
-    label: irregular stone face
-  - min: 0, -0.539, 0.58
-    max: 0.22, -0.49, 1.07
-    color: '#464D49'
-    label: irregular stone face
-  - min: 0, 0.49, 0.58
-    max: 0.22, 0.539, 1.07
-    color: '#464D49'
-    label: irregular stone face
-  - min: 0.24, -0.515, 0.58
-    max: 0.46, -0.49, 1.07
-    color: '#62635D'
-    label: irregular stone face
-  - min: 0.24, 0.49, 0.58
-    max: 0.46, 0.515, 1.07
-    color: '#62635D'
-    label: irregular stone face
-  - min: -0.48, -0.515, 1.12
-    max: -0.26, -0.49, 1.61
-    color: '#797971'
-    label: irregular stone face
-  - min: -0.48, 0.49, 1.12
-    max: -0.26, 0.515, 1.61
-    color: '#797971'
-    label: irregular stone face
-  - min: -0.24, -0.527, 1.12
-    max: -0.02, -0.49, 1.61
-    color: '#464D49'
-    label: irregular stone face
-  - min: -0.24, 0.49, 1.12
-    max: -0.02, 0.527, 1.61
-    color: '#464D49'
-    label: irregular stone face
-  - min: 0, -0.539, 1.12
-    max: 0.22, -0.49, 1.61
-    color: '#62635D'
-    label: irregular stone face
-  - min: 0, 0.49, 1.12
-    max: 0.22, 0.539, 1.61
-    color: '#62635D'
-    label: irregular stone face
-  - min: 0.24, -0.515, 1.12
-    max: 0.46, -0.49, 1.61
-    color: '#555A56'
-    label: irregular stone face
-  - min: 0.24, 0.49, 1.12
-    max: 0.46, 0.515, 1.61
-    color: '#555A56'
-    label: irregular stone face
-  - min: -0.48, -0.515, 1.66
-    max: -0.26, -0.49, 2.15
-    color: '#464D49'
-    label: irregular stone face
-  - min: -0.48, 0.49, 1.66
-    max: -0.26, 0.515, 2.15
-    color: '#464D49'
-    label: irregular stone face
-  - min: -0.24, -0.527, 1.66
-    max: -0.02, -0.49, 2.15
-    color: '#62635D'
-    label: irregular stone face
-  - min: -0.24, 0.49, 1.66
-    max: -0.02, 0.527, 2.15
-    color: '#62635D'
-    label: irregular stone face
-  - min: 0, -0.539, 1.66
-    max: 0.22, -0.49, 2.15
-    color: '#555A56'
-    label: irregular stone face
-  - min: 0, 0.49, 1.66
-    max: 0.22, 0.539, 2.15
-    color: '#555A56'
-    label: irregular stone face
-  - min: 0.24, -0.515, 1.66
-    max: 0.46, -0.49, 2.15
-    color: '#797971'
-    label: irregular stone face
-  - min: 0.24, 0.49, 1.66
-    max: 0.46, 0.515, 2.15
-    color: '#797971'
-    label: irregular stone face
-  - min: -0.48, -0.515, 2.2
-    max: -0.26, -0.49, 2.69
-    color: '#62635D'
-    label: irregular stone face
-  - min: -0.48, 0.49, 2.2
-    max: -0.26, 0.515, 2.69
-    color: '#62635D'
-    label: irregular stone face
-  - min: -0.24, -0.527, 2.2
-    max: -0.02, -0.49, 2.69
-    color: '#555A56'
-    label: irregular stone face
-  - min: -0.24, 0.49, 2.2
-    max: -0.02, 0.527, 2.69
-    color: '#555A56'
-    label: irregular stone face
-  - min: 0, -0.539, 2.2
-    max: 0.22, -0.49, 2.69
-    color: '#797971'
-    label: irregular stone face
-  - min: 0, 0.49, 2.2
-    max: 0.22, 0.539, 2.69
-    color: '#797971'
-    label: irregular stone face
-  - min: 0.24, -0.515, 2.2
-    max: 0.46, -0.49, 2.69
-    color: '#464D49'
-    label: irregular stone face
-  - min: 0.24, 0.49, 2.2
-    max: 0.46, 0.515, 2.69
-    color: '#464D49'
-    label: irregular stone face
-  - min: -0.48, -0.46, 2.73
-    max: -0.25, -0.18, 2.77
-    color: '#676B65'
-    label: uneven rock crown
-  - min: -0.48, -0.16, 2.73
-    max: -0.25, 0.12, 2.805
-    color: '#555A53'
-    label: uneven rock crown
-  - min: -0.48, 0.14, 2.73
-    max: -0.25, 0.42, 2.84
-    color: '#72756C'
-    label: uneven rock crown
-  - min: -0.24, -0.46, 2.73
-    max: -0.01, -0.18, 2.805
-    color: '#555A53'
-    label: uneven rock crown
-  - min: -0.24, -0.16, 2.73
-    max: -0.01, 0.12, 2.84
-    color: '#72756C'
-    label: uneven rock crown
-  - min: -0.24, 0.14, 2.73
-    max: -0.01, 0.42, 2.77
-    color: '#676B65'
-    label: uneven rock crown
-  - min: 0, -0.46, 2.73
-    max: 0.23, -0.18, 2.84
-    color: '#72756C'
-    label: uneven rock crown
-  - min: 0, -0.16, 2.73
-    max: 0.23, 0.12, 2.77
-    color: '#676B65'
-    label: uneven rock crown
-  - min: 0, 0.14, 2.73
-    max: 0.23, 0.42, 2.805
-    color: '#555A53'
-    label: uneven rock crown
-  - min: 0.24, -0.46, 2.73
-    max: 0.47, -0.18, 2.77
-    color: '#676B65'
-    label: uneven rock crown
-  - min: 0.24, -0.16, 2.73
-    max: 0.47, 0.12, 2.805
-    color: '#555A53'
-    label: uneven rock crown
-  - min: 0.24, 0.14, 2.73
-    max: 0.47, 0.42, 2.84
-    color: '#72756C'
-    label: uneven rock crown
+  - label: SE crown
+    min: 0, -0.5, 2.822
+    max: 0.5, 0, 2.84
+    color: '#FFFFFF'
+    surface: CMU3DPlanetRockSurface28162
+    surfaceAxis: XY
+  - label: NE crown
+    min: 0, 0, 2.822
+    max: 0.5, 0.5, 2.84
+    color: '#FFFFFF'
+    surface: CMU3DPlanetRockSurface28164
+    surfaceAxis: XY
+  - label: NW crown
+    min: -0.5, 0, 2.822
+    max: 0, 0.5, 2.84
+    color: '#FFFFFF'
+    surface: CMU3DPlanetRockSurface28163
+    surfaceAxis: XY
+  - label: SW crown
+    min: -0.5, -0.5, 2.822
+    max: 0, 0, 2.84
+    color: '#FFFFFF'
+    surface: CMU3DPlanetRockSurface28165
+    surfaceAxis: XY
+  - label: solid geological backing
+    min: -0.494, -0.494, 0
+    max: 0.494, 0.494, 2.822
+    color: '#2D2C2C'
+  - label: south rock face
+    min: -0.494, -0.5, 0
+    max: 0.494, -0.494, 2.822
+    color: '#FFFFFF'
+    surface: CMU3DPlanetRockSurface28181
+    surfaceAxis: XZ
+  - label: north rock face
+    min: -0.494, 0.494, 0
+    max: 0.494, 0.5, 2.822
+    color: '#FFFFFF'
+    surface: CMU3DPlanetRockSurface28181
+    surfaceAxis: XZ
+  - label: west outcrop face
+    min: -0.5, -0.5, 0
+    max: -0.494, 0.5, 2.822
+    color: '#FFFFFF'
+    surface: CMU3DPlanetRockSurface28181
+    surfaceAxis: YZ
+  - label: east outcrop face
+    min: 0.494, -0.5, 0
+    max: 0.5, 0.5, 2.822
+    color: '#FFFFFF'
+    surface: CMU3DPlanetRockSurface28181
+    surfaceAxis: YZ
+  description: Original IconSmooth crown. Side strata inferred from the exposed stone band. No mining damage overlay.

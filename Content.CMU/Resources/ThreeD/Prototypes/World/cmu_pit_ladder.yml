@@ -1,0 +1,317 @@
+- type: cmu3DModel
+  id: CMU3DMapPitLadderDown
+  label: Pit ladder down
+  status: draft
+  sourcePrototypes:
+  - RUMCPitLadderDown
+  referencePrototype: RUMCPitLadderDown
+  referenceRsi: _RMC14/Structures/ladder.rsi
+  referenceState: ladderdown
+  referenceDirection: 0
+  sourceDirections: 1
+  useEntityRotation: true
+  yawOffset: 0
+  placement: floor
+  groundOffset: 0.0000000, 0.0000000
+  sourceSpriteOffset: 0.0000000, 0.0000000
+  description: Source-specific static ladder with separate rails, rungs and open gaps. Saved yaw and source
+    offset are retained. Height, depth, aperture footprint and bounded local continuation are inferred;
+    no remote map or destination is invented. Draft; see SOURCES_LADDERS.md.
+  parts:
+  - label: left rail segment 1
+    min: -0.2812500, -0.0937500, -0.8000000
+    max: -0.1875000, -0.0312500, -0.5625000
+    color: '#FFFFFF'
+    surface: CMU3DLadderSurface1485
+    surfaceAxis: XZ
+  - label: left rail segment 2
+    min: -0.2812500, -0.0937500, -0.5625000
+    max: -0.1875000, -0.0312500, -0.3250000
+    color: '#FFFFFF'
+    surface: CMU3DLadderSurface1485
+    surfaceAxis: XZ
+  - label: left rail segment 3
+    min: -0.2812500, -0.0937500, -0.3250000
+    max: -0.1875000, -0.0312500, -0.0875000
+    color: '#FFFFFF'
+    surface: CMU3DLadderSurface1485
+    surfaceAxis: XZ
+  - label: left rail segment 4
+    min: -0.2812500, -0.0937500, -0.0875000
+    max: -0.1875000, -0.0312500, 0.1500000
+    color: '#FFFFFF'
+    surface: CMU3DLadderSurface1485
+    surfaceAxis: XZ
+  - label: left rail segment 5
+    min: -0.2812500, -0.0937500, 0.1500000
+    max: -0.1875000, -0.0312500, 0.3875000
+    color: '#FFFFFF'
+    surface: CMU3DLadderSurface1485
+    surfaceAxis: XZ
+  - label: left rail segment 6
+    min: -0.2812500, -0.0937500, 0.3875000
+    max: -0.1875000, -0.0312500, 0.6250000
+    color: '#FFFFFF'
+    surface: CMU3DLadderSurface1485
+    surfaceAxis: XZ
+  - label: right rail segment 1
+    min: 0.1875000, -0.0937500, -0.8000000
+    max: 0.2812500, -0.0312500, -0.5625000
+    color: '#FFFFFF'
+    surface: CMU3DLadderSurface1486
+    surfaceAxis: XZ
+  - label: right rail segment 2
+    min: 0.1875000, -0.0937500, -0.5625000
+    max: 0.2812500, -0.0312500, -0.3250000
+    color: '#FFFFFF'
+    surface: CMU3DLadderSurface1486
+    surfaceAxis: XZ
+  - label: right rail segment 3
+    min: 0.1875000, -0.0937500, -0.3250000
+    max: 0.2812500, -0.0312500, -0.0875000
+    color: '#FFFFFF'
+    surface: CMU3DLadderSurface1486
+    surfaceAxis: XZ
+  - label: right rail segment 4
+    min: 0.1875000, -0.0937500, -0.0875000
+    max: 0.2812500, -0.0312500, 0.1500000
+    color: '#FFFFFF'
+    surface: CMU3DLadderSurface1486
+    surfaceAxis: XZ
+  - label: right rail segment 5
+    min: 0.1875000, -0.0937500, 0.1500000
+    max: 0.2812500, -0.0312500, 0.3875000
+    color: '#FFFFFF'
+    surface: CMU3DLadderSurface1486
+    surfaceAxis: XZ
+  - label: right rail segment 6
+    min: 0.1875000, -0.0937500, 0.3875000
+    max: 0.2812500, -0.0312500, 0.6250000
+    color: '#FFFFFF'
+    surface: CMU3DLadderSurface1486
+    surfaceAxis: XZ
+  - label: physical rung 1
+    min: -0.1875000, -0.1093750, -0.6600000
+    max: 0.1875000, -0.0312500, -0.5700000
+    color: '#FFFFFF'
+    surface: CMU3DLadderSurface1482
+    surfaceAxis: XZ
+  - label: physical rung 2
+    min: -0.1875000, -0.1093750, -0.3900000
+    max: 0.1875000, -0.0312500, -0.3000000
+    color: '#FFFFFF'
+    surface: CMU3DLadderSurface1482
+    surfaceAxis: XZ
+  - label: physical rung 3
+    min: -0.1875000, -0.1093750, -0.1200000
+    max: 0.1875000, -0.0312500, -0.0300000
+    color: '#FFFFFF'
+    surface: CMU3DLadderSurface1482
+    surfaceAxis: XZ
+  - label: physical rung 4
+    min: -0.1875000, -0.1093750, 0.1500000
+    max: 0.1875000, -0.0312500, 0.2400000
+    color: '#FFFFFF'
+    surface: CMU3DLadderSurface1482
+    surfaceAxis: XZ
+  - label: physical rung 5
+    min: -0.1875000, -0.1093750, 0.4200000
+    max: 0.1875000, -0.0312500, 0.5100000
+    color: '#FFFFFF'
+    surface: CMU3DLadderSurface1482
+    surfaceAxis: XZ
+  - label: recess west wall
+    min: -0.3062500, -0.4375000, -0.8200000
+    max: -0.2812500, -0.0312500, 0.0000000
+    color: '#404046'
+  - label: recess east wall
+    min: 0.2812500, -0.4375000, -0.8200000
+    max: 0.3062500, -0.0312500, 0.0000000
+    color: '#404046'
+  - label: recess north wall
+    min: -0.2812500, -0.0312500, -0.8200000
+    max: 0.2812500, -0.0125000, 0.0000000
+    color: '#1D1D23'
+  - label: recess south wall
+    min: -0.2812500, -0.4562500, -0.8200000
+    max: 0.2812500, -0.4375000, 0.0000000
+    color: '#1D1D23'
+  - label: source left hazard rim
+    min: -0.4375000, -0.4687500, 0.0050000
+    max: -0.2812500, 0.0312500, 0.0550000
+    color: '#FFFFFF'
+    surface: CMU3DLadderSurface1483
+    surfaceAxis: XY
+  - label: source right hazard rim
+    min: 0.2812500, -0.4687500, 0.0050000
+    max: 0.4375000, 0.0312500, 0.0550000
+    color: '#FFFFFF'
+    surface: CMU3DLadderSurface1484
+    surfaceAxis: XY
+  - label: metal near rim
+    min: -0.2812500, -0.4687500, 0.0050000
+    max: 0.2812500, -0.4375000, 0.0550000
+    color: '#1D1D23'
+  - label: metal rear rim
+    min: -0.2812500, -0.0312500, 0.0050000
+    max: 0.2812500, 0.0312500, 0.0550000
+    color: '#404046'
+  - label: original direction marker
+    min: -0.0937500, 0.2187500, 0.0570000
+    max: 0.0937500, 0.3125000, 0.0600000
+    color: '#FFFFFF'
+    surface: CMU3DLadderSurface1487
+    surfaceAxis: XY
+  spriteStates:
+    ladderdown:
+      frames:
+      - parts:
+        - label: left rail segment 1
+          min: -0.2812500, -0.0937500, -0.8000000
+          max: -0.1875000, -0.0312500, -0.5625000
+          color: '#FFFFFF'
+          surface: CMU3DLadderSurface1485
+          surfaceAxis: XZ
+        - label: left rail segment 2
+          min: -0.2812500, -0.0937500, -0.5625000
+          max: -0.1875000, -0.0312500, -0.3250000
+          color: '#FFFFFF'
+          surface: CMU3DLadderSurface1485
+          surfaceAxis: XZ
+        - label: left rail segment 3
+          min: -0.2812500, -0.0937500, -0.3250000
+          max: -0.1875000, -0.0312500, -0.0875000
+          color: '#FFFFFF'
+          surface: CMU3DLadderSurface1485
+          surfaceAxis: XZ
+        - label: left rail segment 4
+          min: -0.2812500, -0.0937500, -0.0875000
+          max: -0.1875000, -0.0312500, 0.1500000
+          color: '#FFFFFF'
+          surface: CMU3DLadderSurface1485
+          surfaceAxis: XZ
+        - label: left rail segment 5
+          min: -0.2812500, -0.0937500, 0.1500000
+          max: -0.1875000, -0.0312500, 0.3875000
+          color: '#FFFFFF'
+          surface: CMU3DLadderSurface1485
+          surfaceAxis: XZ
+        - label: left rail segment 6
+          min: -0.2812500, -0.0937500, 0.3875000
+          max: -0.1875000, -0.0312500, 0.6250000
+          color: '#FFFFFF'
+          surface: CMU3DLadderSurface1485
+          surfaceAxis: XZ
+        - label: right rail segment 1
+          min: 0.1875000, -0.0937500, -0.8000000
+          max: 0.2812500, -0.0312500, -0.5625000
+          color: '#FFFFFF'
+          surface: CMU3DLadderSurface1486
+          surfaceAxis: XZ
+        - label: right rail segment 2
+          min: 0.1875000, -0.0937500, -0.5625000
+          max: 0.2812500, -0.0312500, -0.3250000
+          color: '#FFFFFF'
+          surface: CMU3DLadderSurface1486
+          surfaceAxis: XZ
+        - label: right rail segment 3
+          min: 0.1875000, -0.0937500, -0.3250000
+          max: 0.2812500, -0.0312500, -0.0875000
+          color: '#FFFFFF'
+          surface: CMU3DLadderSurface1486
+          surfaceAxis: XZ
+        - label: right rail segment 4
+          min: 0.1875000, -0.0937500, -0.0875000
+          max: 0.2812500, -0.0312500, 0.1500000
+          color: '#FFFFFF'
+          surface: CMU3DLadderSurface1486
+          surfaceAxis: XZ
+        - label: right rail segment 5
+          min: 0.1875000, -0.0937500, 0.1500000
+          max: 0.2812500, -0.0312500, 0.3875000
+          color: '#FFFFFF'
+          surface: CMU3DLadderSurface1486
+          surfaceAxis: XZ
+        - label: right rail segment 6
+          min: 0.1875000, -0.0937500, 0.3875000
+          max: 0.2812500, -0.0312500, 0.6250000
+          color: '#FFFFFF'
+          surface: CMU3DLadderSurface1486
+          surfaceAxis: XZ
+        - label: physical rung 1
+          min: -0.1875000, -0.1093750, -0.6600000
+          max: 0.1875000, -0.0312500, -0.5700000
+          color: '#FFFFFF'
+          surface: CMU3DLadderSurface1482
+          surfaceAxis: XZ
+        - label: physical rung 2
+          min: -0.1875000, -0.1093750, -0.3900000
+          max: 0.1875000, -0.0312500, -0.3000000
+          color: '#FFFFFF'
+          surface: CMU3DLadderSurface1482
+          surfaceAxis: XZ
+        - label: physical rung 3
+          min: -0.1875000, -0.1093750, -0.1200000
+          max: 0.1875000, -0.0312500, -0.0300000
+          color: '#FFFFFF'
+          surface: CMU3DLadderSurface1482
+          surfaceAxis: XZ
+        - label: physical rung 4
+          min: -0.1875000, -0.1093750, 0.1500000
+          max: 0.1875000, -0.0312500, 0.2400000
+          color: '#FFFFFF'
+          surface: CMU3DLadderSurface1482
+          surfaceAxis: XZ
+        - label: physical rung 5
+          min: -0.1875000, -0.1093750, 0.4200000
+          max: 0.1875000, -0.0312500, 0.5100000
+          color: '#FFFFFF'
+          surface: CMU3DLadderSurface1482
+          surfaceAxis: XZ
+        - label: recess west wall
+          min: -0.3062500, -0.4375000, -0.8200000
+          max: -0.2812500, -0.0312500, 0.0000000
+          color: '#404046'
+        - label: recess east wall
+          min: 0.2812500, -0.4375000, -0.8200000
+          max: 0.3062500, -0.0312500, 0.0000000
+          color: '#404046'
+        - label: recess north wall
+          min: -0.2812500, -0.0312500, -0.8200000
+          max: 0.2812500, -0.0125000, 0.0000000
+          color: '#1D1D23'
+        - label: recess south wall
+          min: -0.2812500, -0.4562500, -0.8200000
+          max: 0.2812500, -0.4375000, 0.0000000
+          color: '#1D1D23'
+        - label: source left hazard rim
+          min: -0.4375000, -0.4687500, 0.0050000
+          max: -0.2812500, 0.0312500, 0.0550000
+          color: '#FFFFFF'
+          surface: CMU3DLadderSurface1483
+          surfaceAxis: XY
+        - label: source right hazard rim
+          min: 0.2812500, -0.4687500, 0.0050000
+          max: 0.4375000, 0.0312500, 0.0550000
+          color: '#FFFFFF'
+          surface: CMU3DLadderSurface1484
+          surfaceAxis: XY
+        - label: metal near rim
+          min: -0.2812500, -0.4687500, 0.0050000
+          max: 0.2812500, -0.4375000, 0.0550000
+          color: '#1D1D23'
+        - label: metal rear rim
+          min: -0.2812500, -0.0312500, 0.0050000
+          max: 0.2812500, 0.0312500, 0.0550000
+          color: '#404046'
+        - label: original direction marker
+          min: -0.0937500, 0.2187500, 0.0570000
+          max: 0.0937500, 0.3125000, 0.0600000
+          color: '#FFFFFF'
+          surface: CMU3DLadderSurface1487
+          surfaceAxis: XY
+      delays:
+      - 1
+  floorOpening:
+    min: -0.2812500, -0.4375000
+    max: 0.2812500, -0.0312500

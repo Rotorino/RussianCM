@@ -37,12 +37,17 @@ public sealed partial class CMUExpeditionAgentSystem
             "CMUExpeditionScavengerBreacher", "CMUExpeditionScavengerRocketeer", "CMUExpeditionScavengerVeteran"],
     };
 
-    // The panel groups equipment variants into six roles. Historical console names
-    // remain valid above, as do every existing mob and starting-gear prototype.
+    // The GM can mix individual roles without entering prototype IDs.
+    private static readonly string[] PanelRoles =
+    [
+        "regular", "scout", "medic", "breacher", "machinegunner", "sniper", "rocketeer",
+        "veteran", "skirmisher", "assault", "marksman", "support", "poor", "rich",
+    ];
+
     private static readonly string[] PanelSquadVariants =
     [
         "mixed", "fireteam", "patrol", "defense", "raiders", "medical",
-        "rifleman", "assault", "support", "marksman", "rocketeer", "medic",
+        "specialists", "rifleman", .. PanelRoles,
     ];
 
     public static IEnumerable<string> SquadVariants => SquadPresets.Keys;

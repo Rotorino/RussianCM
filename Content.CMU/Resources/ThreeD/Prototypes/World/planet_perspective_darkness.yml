@@ -1,0 +1,54 @@
+- type: cmu3DModel
+  id: CMU3DPlanetPerspectiveDarkness
+  label: Perspective darkness
+  status: draft
+  sourcePrototypes:
+  - RMCPerspectiveDarkness
+  referencePrototype: RMCPerspectiveDarkness
+  referenceRsi: _RMC14/Structures/darkness.rsi
+  referenceState: darkness
+  sourceDirections: 1
+  placement: floor
+  useEntityRotation: true
+  description: Sprites by github noctyrnal (CC-BY-SA-4.0). Uniform source alpha. Thin
+    overlay follows the supporting surface.
+  parts:
+  - label: Floor shade
+    min: -0.5, -0.5, 0.002
+    max: 0.5, 0.5, 0.004
+    color: '#000000BF'
+    singleSided: true
+- type: cmu3DModel
+  id: CMU3DPlanetPerspectiveDarknessStairs
+  label: Perspective darkness on Almayer stairs
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: RMCPerspectiveDarkness
+  referenceRsi: _RMC14/Structures/darkness.rsi
+  referenceState: darkness
+  sourceDirections: 1
+  placement: floor
+  useEntityRotation: true
+  description: Sprites by github noctyrnal (CC-BY-SA-4.0). Uniform source alpha. Thin
+    overlay follows the supporting surface.
+  parts:
+  - label: Shade on load bearing tread 0
+    min: -0.5, -0.5, 0.142
+    max: 0.5, -0.25, 0.144
+    color: '#000000BF'
+    singleSided: true
+  - label: Shade on load bearing tread 1
+    min: -0.5, -0.25, 0.222
+    max: 0.5, 0, 0.224
+    color: '#000000BF'
+    singleSided: true
+  - label: Shade on load bearing tread 2
+    min: -0.5, 0, 0.302
+    max: 0.5, 0.25, 0.304
+    color: '#000000BF'
+    singleSided: true
+  - label: Shade on load bearing tread 3
+    min: -0.5, 0.25, 0.382
+    max: 0.5, 0.5, 0.384
+    color: '#000000BF'
+    singleSided: true

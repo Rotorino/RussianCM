@@ -18,6 +18,7 @@ using Content.Shared.Chemistry.Components.SolutionManager;
 using Content.Shared.CMU14.Medical;
 using Content.Shared.CMU14.Threats.Mobs.Biomorph;
 using Content.Shared.Database;
+using Content.Shared.Verbs;
 using Content.Shared.Hands.EntitySystems;
 using Content.Shared.Mobs;
 using Content.Shared.Mobs.Systems;
@@ -458,6 +459,26 @@ public sealed class CMUAdminSafeguardTest : GameTest
             follow = null;
             review.FollowLive();
             Assert.That(follow, Is.Null);
+        });
+    }
+
+    [Test]
+    public async Task RoutineActionsSkipAdminChatOnly()
+    {
+        await Server.WaitAssertion(() =>
+        {
+            var logger = (AdminLogManager) Server.ResolveDependency<IAdminLogManager>();
+            Assert.That(AdminLogManager.CMUSendChatAlert(LogType.Stripping, new()), Is.False);
+            Assert.That(logger.CMUImpact(LogType.Stripping, LogImpact.High, new()), Is.EqualTo(LogImpact.High));
+            foreach (var category in new[] { VerbCategory.Admin, VerbCategory.Smite })
+            {
+                var values = new Dictionary<string, object?> { ["verb"] = $"{category.Text} Example" };
+                Assert.That(AdminLogManager.CMUSendChatAlert(LogType.Verb, values), Is.False);
+                Assert.That(logger.CMUImpact(LogType.Verb, LogImpact.Extreme, values), Is.EqualTo(LogImpact.Extreme));
+            }
+
+            Assert.That(AdminLogManager.CMUSendChatAlert(LogType.Verb, new() { ["verb"] = "Other" }), Is.True);
+            Assert.That(AdminLogManager.CMUSendChatAlert(LogType.ForceFeed, new()), Is.True);
         });
     }
 

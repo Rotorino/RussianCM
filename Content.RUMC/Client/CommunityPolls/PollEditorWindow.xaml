@@ -1,0 +1,20 @@
+<DefaultWindow xmlns="https://spacestation14.io" Title="{Loc 'cmu-polls-create'}" MinSize="540 370">
+    <BoxContainer Orientation="Vertical" SeparationOverride="10" Margin="12">
+        <LineEdit Name="PollTitle" PlaceHolder="{Loc 'cmu-polls-name'}" />
+        <BoxContainer Orientation="Horizontal" SeparationOverride="8">
+            <Label Text="{Loc 'cmu-polls-duration'}" />
+            <LineEdit Name="Duration" Text="7" SetWidth="82" />
+            <OptionButton Name="Unit" MinWidth="110" />
+            <Label Name="Deadline" HorizontalExpand="True" Align="Right" ClipText="True" />
+        </BoxContainer>
+        <ScrollContainer Name="QuestionScroll" HScrollEnabled="False" VerticalExpand="True">
+            <BoxContainer Name="Questions" Orientation="Vertical" HorizontalExpand="True"
+                          SeparationOverride="12" Margin="0 0 6 0" />
+        </ScrollContainer>
+        <RichTextLabel Name="Feedback" />
+        <BoxContainer Orientation="Horizontal" SeparationOverride="12">
+            <Button Name="AddQuestion" Text="{Loc 'cmu-polls-add-question'}" />
+            <Button Name="Publish" Text="{Loc 'cmu-polls-publish'}" HorizontalExpand="True" />
+        </BoxContainer>
+    </BoxContainer>
+</DefaultWindow>

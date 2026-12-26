@@ -1,0 +1,2438 @@
+- type: cmu3DModel
+  id: CMU3DSectionalRMCCouchMidRedSouth
+  label: Red sectional couch, Mid
+  status: draft
+  sourcePrototypes:
+  - RMCCouchMidRed
+  referencePrototype: RMCCouchMidRed
+  referenceRsi: _RMC14/Structures/Furniture/Couches/red_couch.rsi
+  referenceState: couch_mid
+  referenceDirection: 0
+  sourceDirections: 4
+  directionalModels:
+  - CMU3DSectionalRMCCouchMidRedSouth
+  - CMU3DSectionalRMCCouchMidRedNorth
+  - CMU3DSectionalRMCCouchMidRedEast
+  - CMU3DSectionalRMCCouchMidRedWest
+  yawOffset: 0
+  useEntityRotation: true
+  sourceSpriteOffset: 0, 0
+  parts:
+  - label: upholstered back
+    min: -0.5, 0.21875, 0
+    max: 0.5, 0.375, 0.84
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArt9719b163f2ad00f73284
+    surfaceAxis: XY
+  - label: seat cushion
+    min: -0.5, -0.25, 0
+    max: 0.5, 0.21875, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArt0cf3df866641658dbe41
+    surfaceAxis: XY
+  - label: seat edge
+    min: -0.5, -0.5, 0
+    max: 0.5, -0.25, 0.43
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArtae27b888cee20dde841f
+    surfaceAxis: XY
+  spriteStates:
+    couch_mid:
+      frames:
+      - parts:
+        - label: upholstered back
+          min: -0.5, 0.21875, 0
+          max: 0.5, 0.375, 0.84
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArt9719b163f2ad00f73284
+          surfaceAxis: XY
+        - label: seat cushion
+          min: -0.5, -0.25, 0
+          max: 0.5, 0.21875, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArt0cf3df866641658dbe41
+          surfaceAxis: XY
+        - label: seat edge
+          min: -0.5, -0.5, 0
+          max: 0.5, -0.25, 0.43
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArtae27b888cee20dde841f
+          surfaceAxis: XY
+      delays:
+      - 1
+  description: Original directional sectional upholstery. Back and cushion heights and concealed sides are inferred.
+- type: cmu3DModel
+  id: CMU3DSectionalRMCCouchMidRedNorth
+  label: Red sectional couch, Mid
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: RMCCouchMidRed
+  referenceRsi: _RMC14/Structures/Furniture/Couches/red_couch.rsi
+  referenceState: couch_mid
+  referenceDirection: 1
+  sourceDirections: 4
+  directionalModels:
+  - CMU3DSectionalRMCCouchMidRedSouth
+  - CMU3DSectionalRMCCouchMidRedNorth
+  - CMU3DSectionalRMCCouchMidRedEast
+  - CMU3DSectionalRMCCouchMidRedWest
+  yawOffset: -180
+  useEntityRotation: true
+  sourceSpriteOffset: 0, 0
+  parts:
+  - label: upholstered back
+    min: -0.5, -0.5, 0
+    max: 0.5, -0.21875, 0.84
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArt7720a6b9fcccc62f28dc
+    surfaceAxis: XY
+  - label: seat cushion
+    min: -0.5, -0.21875, 0
+    max: 0.5, 0.25, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArt7f2d92967acf100e3c18
+    surfaceAxis: XY
+  - label: seat edge
+    min: -0.5, 0.25, 0
+    max: 0.5, 0.375, 0.43
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArtd5eb1282183a7d4844cb
+    surfaceAxis: XY
+  spriteStates:
+    couch_mid:
+      frames:
+      - parts:
+        - label: upholstered back
+          min: -0.5, -0.5, 0
+          max: 0.5, -0.21875, 0.84
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArt7720a6b9fcccc62f28dc
+          surfaceAxis: XY
+        - label: seat cushion
+          min: -0.5, -0.21875, 0
+          max: 0.5, 0.25, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArt7f2d92967acf100e3c18
+          surfaceAxis: XY
+        - label: seat edge
+          min: -0.5, 0.25, 0
+          max: 0.5, 0.375, 0.43
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArtd5eb1282183a7d4844cb
+          surfaceAxis: XY
+      delays:
+      - 1
+  description: Original directional sectional upholstery. Back and cushion heights and concealed sides are inferred.
+- type: cmu3DModel
+  id: CMU3DSectionalRMCCouchMidRedEast
+  label: Red sectional couch, Mid
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: RMCCouchMidRed
+  referenceRsi: _RMC14/Structures/Furniture/Couches/red_couch.rsi
+  referenceState: couch_mid
+  referenceDirection: 2
+  sourceDirections: 4
+  directionalModels:
+  - CMU3DSectionalRMCCouchMidRedSouth
+  - CMU3DSectionalRMCCouchMidRedNorth
+  - CMU3DSectionalRMCCouchMidRedEast
+  - CMU3DSectionalRMCCouchMidRedWest
+  yawOffset: -90
+  useEntityRotation: true
+  sourceSpriteOffset: 0, 0
+  parts:
+  - label: upholstered back
+    min: -0.5, -0.5, 0
+    max: -0.3125, 0.5, 0.84
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArte0bbf053dd49192afb03
+    surfaceAxis: XY
+  - label: seat cushion
+    min: -0.3125, -0.5, 0
+    max: 0.03125, 0.5, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArt2af13800f9d48f598183
+    surfaceAxis: XY
+  spriteStates:
+    couch_mid:
+      frames:
+      - parts:
+        - label: upholstered back
+          min: -0.5, -0.5, 0
+          max: -0.3125, 0.5, 0.84
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArte0bbf053dd49192afb03
+          surfaceAxis: XY
+        - label: seat cushion
+          min: -0.3125, -0.5, 0
+          max: 0.03125, 0.5, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArt2af13800f9d48f598183
+          surfaceAxis: XY
+      delays:
+      - 1
+  description: Original directional sectional upholstery. Back and cushion heights and concealed sides are inferred.
+- type: cmu3DModel
+  id: CMU3DSectionalRMCCouchMidRedWest
+  label: Red sectional couch, Mid
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: RMCCouchMidRed
+  referenceRsi: _RMC14/Structures/Furniture/Couches/red_couch.rsi
+  referenceState: couch_mid
+  referenceDirection: 3
+  sourceDirections: 4
+  directionalModels:
+  - CMU3DSectionalRMCCouchMidRedSouth
+  - CMU3DSectionalRMCCouchMidRedNorth
+  - CMU3DSectionalRMCCouchMidRedEast
+  - CMU3DSectionalRMCCouchMidRedWest
+  yawOffset: 90
+  useEntityRotation: true
+  sourceSpriteOffset: 0, 0
+  parts:
+  - label: upholstered back
+    min: 0.3125, -0.5, 0
+    max: 0.5, 0.5, 0.84
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArt6de4ec3ee10f3d909fb5
+    surfaceAxis: XY
+  - label: seat cushion
+    min: -0.03125, -0.5, 0
+    max: 0.3125, 0.5, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArt79e7acfd52cc65f52d9d
+    surfaceAxis: XY
+  spriteStates:
+    couch_mid:
+      frames:
+      - parts:
+        - label: upholstered back
+          min: 0.3125, -0.5, 0
+          max: 0.5, 0.5, 0.84
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArt6de4ec3ee10f3d909fb5
+          surfaceAxis: XY
+        - label: seat cushion
+          min: -0.03125, -0.5, 0
+          max: 0.3125, 0.5, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArt79e7acfd52cc65f52d9d
+          surfaceAxis: XY
+      delays:
+      - 1
+  description: Original directional sectional upholstery. Back and cushion heights and concealed sides are inferred.
+- type: cmu3DModel
+  id: CMU3DSectionalRMCCouchEndLowerRedSouth
+  label: Red sectional couch, EndLower
+  status: draft
+  sourcePrototypes:
+  - RMCCouchEndLowerRed
+  referencePrototype: RMCCouchEndLowerRed
+  referenceRsi: _RMC14/Structures/Furniture/Couches/red_couch.rsi
+  referenceState: couch_end_lower
+  referenceDirection: 0
+  sourceDirections: 4
+  directionalModels:
+  - CMU3DSectionalRMCCouchEndLowerRedSouth
+  - CMU3DSectionalRMCCouchEndLowerRedNorth
+  - CMU3DSectionalRMCCouchEndLowerRedEast
+  - CMU3DSectionalRMCCouchEndLowerRedWest
+  yawOffset: 0
+  useEntityRotation: true
+  sourceSpriteOffset: 0, 0
+  parts:
+  - label: upholstered back
+    min: -0.5, 0.34375, 0
+    max: 0.375, 0.375, 0.84
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArt2eda44b93fc802922352
+    surfaceAxis: XY
+  - label: upholstered back
+    min: -0.5, 0.21875, 0
+    max: 0.40625, 0.34375, 0.84
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArt83223a175526d3724a5c
+    surfaceAxis: XY
+  - label: seat cushion
+    min: -0.5, 0.15625, 0
+    max: 0.40625, 0.21875, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArt2bc6cbb8da7b60cf31a2
+    surfaceAxis: XY
+  - label: seat cushion
+    min: -0.5, 0.125, 0
+    max: 0.46875, 0.15625, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArt479a637250ac1ee52a07
+    surfaceAxis: XY
+  - label: seat cushion
+    min: -0.5, -0.25, 0
+    max: 0.5, 0.125, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArt4493055e8008f2d343ad
+    surfaceAxis: XY
+  - label: seat edge
+    min: -0.5, -0.5, 0
+    max: 0.5, -0.25, 0.43
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArta4812762a92ba92d378f
+    surfaceAxis: XY
+  spriteStates:
+    couch_end_lower:
+      frames:
+      - parts:
+        - label: upholstered back
+          min: -0.5, 0.34375, 0
+          max: 0.375, 0.375, 0.84
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArt2eda44b93fc802922352
+          surfaceAxis: XY
+        - label: upholstered back
+          min: -0.5, 0.21875, 0
+          max: 0.40625, 0.34375, 0.84
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArt83223a175526d3724a5c
+          surfaceAxis: XY
+        - label: seat cushion
+          min: -0.5, 0.15625, 0
+          max: 0.40625, 0.21875, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArt2bc6cbb8da7b60cf31a2
+          surfaceAxis: XY
+        - label: seat cushion
+          min: -0.5, 0.125, 0
+          max: 0.46875, 0.15625, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArt479a637250ac1ee52a07
+          surfaceAxis: XY
+        - label: seat cushion
+          min: -0.5, -0.25, 0
+          max: 0.5, 0.125, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArt4493055e8008f2d343ad
+          surfaceAxis: XY
+        - label: seat edge
+          min: -0.5, -0.5, 0
+          max: 0.5, -0.25, 0.43
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArta4812762a92ba92d378f
+          surfaceAxis: XY
+      delays:
+      - 1
+  description: Original directional sectional upholstery. Back and cushion heights and concealed sides are inferred.
+- type: cmu3DModel
+  id: CMU3DSectionalRMCCouchEndLowerRedNorth
+  label: Red sectional couch, EndLower
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: RMCCouchEndLowerRed
+  referenceRsi: _RMC14/Structures/Furniture/Couches/red_couch.rsi
+  referenceState: couch_end_lower
+  referenceDirection: 1
+  sourceDirections: 4
+  directionalModels:
+  - CMU3DSectionalRMCCouchEndLowerRedSouth
+  - CMU3DSectionalRMCCouchEndLowerRedNorth
+  - CMU3DSectionalRMCCouchEndLowerRedEast
+  - CMU3DSectionalRMCCouchEndLowerRedWest
+  yawOffset: -180
+  useEntityRotation: true
+  sourceSpriteOffset: 0, 0
+  parts:
+  - label: upholstered back
+    min: -0.5, -0.5, 0
+    max: 0.5, -0.21875, 0.84
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArt06985ee4843a292a8107
+    surfaceAxis: XY
+  - label: seat cushion
+    min: -0.5, 0.15625, 0
+    max: 0.40625, 0.25, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArtf09f498f98f95a5ff6d9
+    surfaceAxis: XY
+  - label: seat cushion
+    min: -0.5, 0.125, 0
+    max: 0.46875, 0.15625, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArtfe395e82b98b4363288d
+    surfaceAxis: XY
+  - label: seat cushion
+    min: -0.5, -0.21875, 0
+    max: 0.5, 0.125, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArte1bc5f3ebf4231d93c07
+    surfaceAxis: XY
+  - label: seat edge
+    min: -0.5, 0.34375, 0
+    max: 0.375, 0.375, 0.43
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArt2eda44b93fc802922352
+    surfaceAxis: XY
+  - label: seat edge
+    min: -0.5, 0.25, 0
+    max: 0.40625, 0.34375, 0.43
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArt11a8af0220b3e34fce93
+    surfaceAxis: XY
+  spriteStates:
+    couch_end_lower:
+      frames:
+      - parts:
+        - label: upholstered back
+          min: -0.5, -0.5, 0
+          max: 0.5, -0.21875, 0.84
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArt06985ee4843a292a8107
+          surfaceAxis: XY
+        - label: seat cushion
+          min: -0.5, 0.15625, 0
+          max: 0.40625, 0.25, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArtf09f498f98f95a5ff6d9
+          surfaceAxis: XY
+        - label: seat cushion
+          min: -0.5, 0.125, 0
+          max: 0.46875, 0.15625, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArtfe395e82b98b4363288d
+          surfaceAxis: XY
+        - label: seat cushion
+          min: -0.5, -0.21875, 0
+          max: 0.5, 0.125, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArte1bc5f3ebf4231d93c07
+          surfaceAxis: XY
+        - label: seat edge
+          min: -0.5, 0.34375, 0
+          max: 0.375, 0.375, 0.43
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArt2eda44b93fc802922352
+          surfaceAxis: XY
+        - label: seat edge
+          min: -0.5, 0.25, 0
+          max: 0.40625, 0.34375, 0.43
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArt11a8af0220b3e34fce93
+          surfaceAxis: XY
+      delays:
+      - 1
+  description: Original directional sectional upholstery. Back and cushion heights and concealed sides are inferred.
+- type: cmu3DModel
+  id: CMU3DSectionalRMCCouchEndLowerRedEast
+  label: Red sectional couch, EndLower
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: RMCCouchEndLowerRed
+  referenceRsi: _RMC14/Structures/Furniture/Couches/red_couch.rsi
+  referenceState: couch_end_lower
+  referenceDirection: 2
+  sourceDirections: 4
+  directionalModels:
+  - CMU3DSectionalRMCCouchEndLowerRedSouth
+  - CMU3DSectionalRMCCouchEndLowerRedNorth
+  - CMU3DSectionalRMCCouchEndLowerRedEast
+  - CMU3DSectionalRMCCouchEndLowerRedWest
+  yawOffset: -90
+  useEntityRotation: true
+  sourceSpriteOffset: 0, 0
+  parts:
+  - label: upholstered back
+    min: -0.5, -0.46875, 0
+    max: -0.3125, 0.5, 0.84
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArt5e87931ab24b0a8df926
+    surfaceAxis: XY
+  - label: seat cushion
+    min: -0.3125, -0.28125, 0
+    max: 0.03125, 0.5, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArt42934f74652020616c44
+    surfaceAxis: XY
+  - label: seat cushion
+    min: -0.3125, -0.46875, 0
+    max: -0.03125, -0.28125, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArt2a5ebbbae2759713ba79
+    surfaceAxis: XY
+  spriteStates:
+    couch_end_lower:
+      frames:
+      - parts:
+        - label: upholstered back
+          min: -0.5, -0.46875, 0
+          max: -0.3125, 0.5, 0.84
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArt5e87931ab24b0a8df926
+          surfaceAxis: XY
+        - label: seat cushion
+          min: -0.3125, -0.28125, 0
+          max: 0.03125, 0.5, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArt42934f74652020616c44
+          surfaceAxis: XY
+        - label: seat cushion
+          min: -0.3125, -0.46875, 0
+          max: -0.03125, -0.28125, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArt2a5ebbbae2759713ba79
+          surfaceAxis: XY
+      delays:
+      - 1
+  description: Original directional sectional upholstery. Back and cushion heights and concealed sides are inferred.
+- type: cmu3DModel
+  id: CMU3DSectionalRMCCouchEndLowerRedWest
+  label: Red sectional couch, EndLower
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: RMCCouchEndLowerRed
+  referenceRsi: _RMC14/Structures/Furniture/Couches/red_couch.rsi
+  referenceState: couch_end_lower
+  referenceDirection: 3
+  sourceDirections: 4
+  directionalModels:
+  - CMU3DSectionalRMCCouchEndLowerRedSouth
+  - CMU3DSectionalRMCCouchEndLowerRedNorth
+  - CMU3DSectionalRMCCouchEndLowerRedEast
+  - CMU3DSectionalRMCCouchEndLowerRedWest
+  yawOffset: 90
+  useEntityRotation: true
+  sourceSpriteOffset: 0, 0
+  parts:
+  - label: upholstered back
+    min: 0.3125, -0.46875, 0
+    max: 0.5, 0.5, 0.84
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArt1d904c1c610e1c597a1b
+    surfaceAxis: XY
+  - label: seat cushion
+    min: -0.03125, -0.28125, 0
+    max: 0.3125, 0.5, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArt02489eee6496e06b8d7a
+    surfaceAxis: XY
+  - label: seat cushion
+    min: 0.03125, -0.46875, 0
+    max: 0.3125, -0.28125, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArt18d6c473bdb02f4770fe
+    surfaceAxis: XY
+  spriteStates:
+    couch_end_lower:
+      frames:
+      - parts:
+        - label: upholstered back
+          min: 0.3125, -0.46875, 0
+          max: 0.5, 0.5, 0.84
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArt1d904c1c610e1c597a1b
+          surfaceAxis: XY
+        - label: seat cushion
+          min: -0.03125, -0.28125, 0
+          max: 0.3125, 0.5, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArt02489eee6496e06b8d7a
+          surfaceAxis: XY
+        - label: seat cushion
+          min: 0.03125, -0.46875, 0
+          max: 0.3125, -0.28125, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArt18d6c473bdb02f4770fe
+          surfaceAxis: XY
+      delays:
+      - 1
+  description: Original directional sectional upholstery. Back and cushion heights and concealed sides are inferred.
+- type: cmu3DModel
+  id: CMU3DSectionalRMCCouchEndUpperRedSouth
+  label: Red sectional couch, EndUpper
+  status: draft
+  sourcePrototypes:
+  - RMCCouchEndUpperRed
+  referencePrototype: RMCCouchEndUpperRed
+  referenceRsi: _RMC14/Structures/Furniture/Couches/red_couch.rsi
+  referenceState: couch_end_upper
+  referenceDirection: 0
+  sourceDirections: 4
+  directionalModels:
+  - CMU3DSectionalRMCCouchEndUpperRedSouth
+  - CMU3DSectionalRMCCouchEndUpperRedNorth
+  - CMU3DSectionalRMCCouchEndUpperRedEast
+  - CMU3DSectionalRMCCouchEndUpperRedWest
+  yawOffset: 0
+  useEntityRotation: true
+  sourceSpriteOffset: 0, 0
+  parts:
+  - label: upholstered back
+    min: -0.375, 0.34375, 0
+    max: 0.5, 0.375, 0.84
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArt2eda44b93fc802922352
+    surfaceAxis: XY
+  - label: upholstered back
+    min: -0.40625, 0.21875, 0
+    max: 0.5, 0.34375, 0.84
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArt3becdce5e6f1bd266bfd
+    surfaceAxis: XY
+  - label: seat cushion
+    min: -0.40625, 0.15625, 0
+    max: 0.5, 0.21875, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArt7815d60b1ab67159d42d
+    surfaceAxis: XY
+  - label: seat cushion
+    min: -0.46875, 0.125, 0
+    max: 0.5, 0.15625, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArtf7b35fe1477bc67cd6e0
+    surfaceAxis: XY
+  - label: seat cushion
+    min: -0.5, -0.25, 0
+    max: 0.5, 0.125, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArt46e62d4408cea2cd6251
+    surfaceAxis: XY
+  - label: seat edge
+    min: -0.5, -0.5, 0
+    max: 0.5, -0.25, 0.43
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArta5f3f5f19f00f75e91bc
+    surfaceAxis: XY
+  spriteStates:
+    couch_end_upper:
+      frames:
+      - parts:
+        - label: upholstered back
+          min: -0.375, 0.34375, 0
+          max: 0.5, 0.375, 0.84
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArt2eda44b93fc802922352
+          surfaceAxis: XY
+        - label: upholstered back
+          min: -0.40625, 0.21875, 0
+          max: 0.5, 0.34375, 0.84
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArt3becdce5e6f1bd266bfd
+          surfaceAxis: XY
+        - label: seat cushion
+          min: -0.40625, 0.15625, 0
+          max: 0.5, 0.21875, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArt7815d60b1ab67159d42d
+          surfaceAxis: XY
+        - label: seat cushion
+          min: -0.46875, 0.125, 0
+          max: 0.5, 0.15625, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArtf7b35fe1477bc67cd6e0
+          surfaceAxis: XY
+        - label: seat cushion
+          min: -0.5, -0.25, 0
+          max: 0.5, 0.125, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArt46e62d4408cea2cd6251
+          surfaceAxis: XY
+        - label: seat edge
+          min: -0.5, -0.5, 0
+          max: 0.5, -0.25, 0.43
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArta5f3f5f19f00f75e91bc
+          surfaceAxis: XY
+      delays:
+      - 1
+  description: Original directional sectional upholstery. Back and cushion heights and concealed sides are inferred.
+- type: cmu3DModel
+  id: CMU3DSectionalRMCCouchEndUpperRedNorth
+  label: Red sectional couch, EndUpper
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: RMCCouchEndUpperRed
+  referenceRsi: _RMC14/Structures/Furniture/Couches/red_couch.rsi
+  referenceState: couch_end_upper
+  referenceDirection: 1
+  sourceDirections: 4
+  directionalModels:
+  - CMU3DSectionalRMCCouchEndUpperRedSouth
+  - CMU3DSectionalRMCCouchEndUpperRedNorth
+  - CMU3DSectionalRMCCouchEndUpperRedEast
+  - CMU3DSectionalRMCCouchEndUpperRedWest
+  yawOffset: -180
+  useEntityRotation: true
+  sourceSpriteOffset: 0, 0
+  parts:
+  - label: upholstered back
+    min: -0.5, -0.5, 0
+    max: 0.5, -0.21875, 0.84
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArtdced0ddb78995a6a3a47
+    surfaceAxis: XY
+  - label: seat cushion
+    min: -0.40625, 0.15625, 0
+    max: 0.5, 0.25, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArtda76f89561f94f8cd061
+    surfaceAxis: XY
+  - label: seat cushion
+    min: -0.46875, 0.125, 0
+    max: 0.5, 0.15625, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArte0fc9a9db37d51857df2
+    surfaceAxis: XY
+  - label: seat cushion
+    min: -0.5, -0.21875, 0
+    max: 0.5, 0.125, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArt6566f3424d29cd683fc4
+    surfaceAxis: XY
+  - label: seat edge
+    min: -0.375, 0.34375, 0
+    max: 0.5, 0.375, 0.43
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArt2eda44b93fc802922352
+    surfaceAxis: XY
+  - label: seat edge
+    min: -0.40625, 0.25, 0
+    max: 0.5, 0.34375, 0.43
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArt15e3641c0d9a54b4a094
+    surfaceAxis: XY
+  spriteStates:
+    couch_end_upper:
+      frames:
+      - parts:
+        - label: upholstered back
+          min: -0.5, -0.5, 0
+          max: 0.5, -0.21875, 0.84
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArtdced0ddb78995a6a3a47
+          surfaceAxis: XY
+        - label: seat cushion
+          min: -0.40625, 0.15625, 0
+          max: 0.5, 0.25, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArtda76f89561f94f8cd061
+          surfaceAxis: XY
+        - label: seat cushion
+          min: -0.46875, 0.125, 0
+          max: 0.5, 0.15625, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArte0fc9a9db37d51857df2
+          surfaceAxis: XY
+        - label: seat cushion
+          min: -0.5, -0.21875, 0
+          max: 0.5, 0.125, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArt6566f3424d29cd683fc4
+          surfaceAxis: XY
+        - label: seat edge
+          min: -0.375, 0.34375, 0
+          max: 0.5, 0.375, 0.43
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArt2eda44b93fc802922352
+          surfaceAxis: XY
+        - label: seat edge
+          min: -0.40625, 0.25, 0
+          max: 0.5, 0.34375, 0.43
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArt15e3641c0d9a54b4a094
+          surfaceAxis: XY
+      delays:
+      - 1
+  description: Original directional sectional upholstery. Back and cushion heights and concealed sides are inferred.
+- type: cmu3DModel
+  id: CMU3DSectionalRMCCouchEndUpperRedEast
+  label: Red sectional couch, EndUpper
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: RMCCouchEndUpperRed
+  referenceRsi: _RMC14/Structures/Furniture/Couches/red_couch.rsi
+  referenceState: couch_end_upper
+  referenceDirection: 2
+  sourceDirections: 4
+  directionalModels:
+  - CMU3DSectionalRMCCouchEndUpperRedSouth
+  - CMU3DSectionalRMCCouchEndUpperRedNorth
+  - CMU3DSectionalRMCCouchEndUpperRedEast
+  - CMU3DSectionalRMCCouchEndUpperRedWest
+  yawOffset: -90
+  useEntityRotation: true
+  sourceSpriteOffset: 0, 0
+  parts:
+  - label: upholstered back
+    min: -0.5, 0.46875, 0
+    max: -0.375, 0.5, 0.84
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArt440782a8f9cb18c85de7
+    surfaceAxis: XY
+  - label: upholstered back
+    min: -0.5, 0.4375, 0
+    max: -0.34375, 0.46875, 0.84
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArtf8b138f99adf387173a8
+    surfaceAxis: XY
+  - label: upholstered back
+    min: -0.5, -0.5, 0
+    max: -0.3125, 0.4375, 0.84
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArt1a0f1364e2396875f965
+    surfaceAxis: XY
+  - label: seat cushion
+    min: -0.3125, 0.3125, 0
+    max: -0.28125, 0.34375, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArt72b3487d712ca74c3084
+    surfaceAxis: XY
+  - label: seat cushion
+    min: -0.3125, 0.28125, 0
+    max: -0.25, 0.3125, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArt14c2568d72dd57117794
+    surfaceAxis: XY
+  - label: seat cushion
+    min: -0.3125, 0.25, 0
+    max: -0.21875, 0.28125, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArt42b5ee62704fba323ae7
+    surfaceAxis: XY
+  - label: seat cushion
+    min: -0.3125, 0.21875, 0
+    max: -0.1875, 0.25, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArtdb5901ae895e2e5f1884
+    surfaceAxis: XY
+  - label: seat cushion
+    min: -0.3125, 0.1875, 0
+    max: -0.15625, 0.21875, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArt0440bc0d1a81ae12c0b6
+    surfaceAxis: XY
+  - label: seat cushion
+    min: -0.3125, 0.15625, 0
+    max: 0, 0.1875, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArt3fe4af52abdc795440b4
+    surfaceAxis: XY
+  - label: seat cushion
+    min: -0.3125, -0.5, 0
+    max: 0.03125, 0.15625, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArt3c6fdd32247d7aa0e59e
+    surfaceAxis: XY
+  spriteStates:
+    couch_end_upper:
+      frames:
+      - parts:
+        - label: upholstered back
+          min: -0.5, 0.46875, 0
+          max: -0.375, 0.5, 0.84
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArt440782a8f9cb18c85de7
+          surfaceAxis: XY
+        - label: upholstered back
+          min: -0.5, 0.4375, 0
+          max: -0.34375, 0.46875, 0.84
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArtf8b138f99adf387173a8
+          surfaceAxis: XY
+        - label: upholstered back
+          min: -0.5, -0.5, 0
+          max: -0.3125, 0.4375, 0.84
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArt1a0f1364e2396875f965
+          surfaceAxis: XY
+        - label: seat cushion
+          min: -0.3125, 0.3125, 0
+          max: -0.28125, 0.34375, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArt72b3487d712ca74c3084
+          surfaceAxis: XY
+        - label: seat cushion
+          min: -0.3125, 0.28125, 0
+          max: -0.25, 0.3125, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArt14c2568d72dd57117794
+          surfaceAxis: XY
+        - label: seat cushion
+          min: -0.3125, 0.25, 0
+          max: -0.21875, 0.28125, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArt42b5ee62704fba323ae7
+          surfaceAxis: XY
+        - label: seat cushion
+          min: -0.3125, 0.21875, 0
+          max: -0.1875, 0.25, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArtdb5901ae895e2e5f1884
+          surfaceAxis: XY
+        - label: seat cushion
+          min: -0.3125, 0.1875, 0
+          max: -0.15625, 0.21875, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArt0440bc0d1a81ae12c0b6
+          surfaceAxis: XY
+        - label: seat cushion
+          min: -0.3125, 0.15625, 0
+          max: 0, 0.1875, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArt3fe4af52abdc795440b4
+          surfaceAxis: XY
+        - label: seat cushion
+          min: -0.3125, -0.5, 0
+          max: 0.03125, 0.15625, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArt3c6fdd32247d7aa0e59e
+          surfaceAxis: XY
+      delays:
+      - 1
+  description: Original directional sectional upholstery. Back and cushion heights and concealed sides are inferred.
+- type: cmu3DModel
+  id: CMU3DSectionalRMCCouchEndUpperRedWest
+  label: Red sectional couch, EndUpper
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: RMCCouchEndUpperRed
+  referenceRsi: _RMC14/Structures/Furniture/Couches/red_couch.rsi
+  referenceState: couch_end_upper
+  referenceDirection: 3
+  sourceDirections: 4
+  directionalModels:
+  - CMU3DSectionalRMCCouchEndUpperRedSouth
+  - CMU3DSectionalRMCCouchEndUpperRedNorth
+  - CMU3DSectionalRMCCouchEndUpperRedEast
+  - CMU3DSectionalRMCCouchEndUpperRedWest
+  yawOffset: 90
+  useEntityRotation: true
+  sourceSpriteOffset: 0, 0
+  parts:
+  - label: upholstered back
+    min: 0.375, 0.46875, 0
+    max: 0.5, 0.5, 0.84
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArt440782a8f9cb18c85de7
+    surfaceAxis: XY
+  - label: upholstered back
+    min: 0.34375, 0.4375, 0
+    max: 0.5, 0.46875, 0.84
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArtb434995c16935c32012f
+    surfaceAxis: XY
+  - label: upholstered back
+    min: 0.3125, -0.5, 0
+    max: 0.5, 0.4375, 0.84
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArt3c78f13e0a12769a0a19
+    surfaceAxis: XY
+  - label: seat cushion
+    min: 0.28125, 0.3125, 0
+    max: 0.3125, 0.34375, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArt72b3487d712ca74c3084
+    surfaceAxis: XY
+  - label: seat cushion
+    min: 0.25, 0.28125, 0
+    max: 0.3125, 0.3125, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArt172cb79373c1485edf51
+    surfaceAxis: XY
+  - label: seat cushion
+    min: 0.21875, 0.25, 0
+    max: 0.3125, 0.28125, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArt6df5a0ae5e1e0dabb28e
+    surfaceAxis: XY
+  - label: seat cushion
+    min: 0.1875, 0.21875, 0
+    max: 0.3125, 0.25, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArtb1bbca3f3df5ed726563
+    surfaceAxis: XY
+  - label: seat cushion
+    min: 0.15625, 0.1875, 0
+    max: 0.3125, 0.21875, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArt8c9527936384cc271c46
+    surfaceAxis: XY
+  - label: seat cushion
+    min: 0, 0.15625, 0
+    max: 0.3125, 0.1875, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArtda0172aec78d91096acd
+    surfaceAxis: XY
+  - label: seat cushion
+    min: -0.03125, -0.5, 0
+    max: 0.3125, 0.15625, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArt0e2d190fc8497e2c3654
+    surfaceAxis: XY
+  spriteStates:
+    couch_end_upper:
+      frames:
+      - parts:
+        - label: upholstered back
+          min: 0.375, 0.46875, 0
+          max: 0.5, 0.5, 0.84
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArt440782a8f9cb18c85de7
+          surfaceAxis: XY
+        - label: upholstered back
+          min: 0.34375, 0.4375, 0
+          max: 0.5, 0.46875, 0.84
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArtb434995c16935c32012f
+          surfaceAxis: XY
+        - label: upholstered back
+          min: 0.3125, -0.5, 0
+          max: 0.5, 0.4375, 0.84
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArt3c78f13e0a12769a0a19
+          surfaceAxis: XY
+        - label: seat cushion
+          min: 0.28125, 0.3125, 0
+          max: 0.3125, 0.34375, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArt72b3487d712ca74c3084
+          surfaceAxis: XY
+        - label: seat cushion
+          min: 0.25, 0.28125, 0
+          max: 0.3125, 0.3125, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArt172cb79373c1485edf51
+          surfaceAxis: XY
+        - label: seat cushion
+          min: 0.21875, 0.25, 0
+          max: 0.3125, 0.28125, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArt6df5a0ae5e1e0dabb28e
+          surfaceAxis: XY
+        - label: seat cushion
+          min: 0.1875, 0.21875, 0
+          max: 0.3125, 0.25, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArtb1bbca3f3df5ed726563
+          surfaceAxis: XY
+        - label: seat cushion
+          min: 0.15625, 0.1875, 0
+          max: 0.3125, 0.21875, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArt8c9527936384cc271c46
+          surfaceAxis: XY
+        - label: seat cushion
+          min: 0, 0.15625, 0
+          max: 0.3125, 0.1875, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArtda0172aec78d91096acd
+          surfaceAxis: XY
+        - label: seat cushion
+          min: -0.03125, -0.5, 0
+          max: 0.3125, 0.15625, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArt0e2d190fc8497e2c3654
+          surfaceAxis: XY
+      delays:
+      - 1
+  description: Original directional sectional upholstery. Back and cushion heights and concealed sides are inferred.
+- type: cmu3DModel
+  id: CMU3DSectionalRMCCouchMidBlackSouth
+  label: Black sectional couch, Mid
+  status: draft
+  sourcePrototypes:
+  - RMCCouchMidBlack
+  referencePrototype: RMCCouchMidBlack
+  referenceRsi: _RMC14/Structures/Furniture/Couches/black_couch.rsi
+  referenceState: couch_mid
+  referenceDirection: 0
+  sourceDirections: 4
+  directionalModels:
+  - CMU3DSectionalRMCCouchMidBlackSouth
+  - CMU3DSectionalRMCCouchMidBlackNorth
+  - CMU3DSectionalRMCCouchMidBlackEast
+  - CMU3DSectionalRMCCouchMidBlackWest
+  yawOffset: 0
+  useEntityRotation: true
+  sourceSpriteOffset: 0, 0
+  parts:
+  - label: upholstered back
+    min: -0.5, 0.21875, 0
+    max: 0.5, 0.375, 0.84
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArt9719b163f2ad00f73284
+    surfaceAxis: XY
+  - label: seat cushion
+    min: -0.5, -0.25, 0
+    max: 0.5, 0.21875, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArtd5d896a3b6cd7e0c198e
+    surfaceAxis: XY
+  - label: seat edge
+    min: -0.5, -0.5, 0
+    max: 0.5, -0.25, 0.43
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArt96202cdb2bee7c8c1aee
+    surfaceAxis: XY
+  spriteStates:
+    couch_mid:
+      frames:
+      - parts:
+        - label: upholstered back
+          min: -0.5, 0.21875, 0
+          max: 0.5, 0.375, 0.84
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArt9719b163f2ad00f73284
+          surfaceAxis: XY
+        - label: seat cushion
+          min: -0.5, -0.25, 0
+          max: 0.5, 0.21875, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArtd5d896a3b6cd7e0c198e
+          surfaceAxis: XY
+        - label: seat edge
+          min: -0.5, -0.5, 0
+          max: 0.5, -0.25, 0.43
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArt96202cdb2bee7c8c1aee
+          surfaceAxis: XY
+      delays:
+      - 1
+  description: Original directional sectional upholstery. Back and cushion heights and concealed sides are inferred.
+- type: cmu3DModel
+  id: CMU3DSectionalRMCCouchMidBlackNorth
+  label: Black sectional couch, Mid
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: RMCCouchMidBlack
+  referenceRsi: _RMC14/Structures/Furniture/Couches/black_couch.rsi
+  referenceState: couch_mid
+  referenceDirection: 1
+  sourceDirections: 4
+  directionalModels:
+  - CMU3DSectionalRMCCouchMidBlackSouth
+  - CMU3DSectionalRMCCouchMidBlackNorth
+  - CMU3DSectionalRMCCouchMidBlackEast
+  - CMU3DSectionalRMCCouchMidBlackWest
+  yawOffset: -180
+  useEntityRotation: true
+  sourceSpriteOffset: 0, 0
+  parts:
+  - label: upholstered back
+    min: -0.5, -0.5, 0
+    max: 0.5, -0.21875, 0.84
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArtaebf456d125e31e230e9
+    surfaceAxis: XY
+  - label: seat cushion
+    min: -0.5, -0.21875, 0
+    max: 0.5, 0.25, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArtb519e32b55ba51b4fd6d
+    surfaceAxis: XY
+  - label: seat edge
+    min: -0.5, 0.25, 0
+    max: 0.5, 0.375, 0.43
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArtd5eb1282183a7d4844cb
+    surfaceAxis: XY
+  spriteStates:
+    couch_mid:
+      frames:
+      - parts:
+        - label: upholstered back
+          min: -0.5, -0.5, 0
+          max: 0.5, -0.21875, 0.84
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArtaebf456d125e31e230e9
+          surfaceAxis: XY
+        - label: seat cushion
+          min: -0.5, -0.21875, 0
+          max: 0.5, 0.25, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArtb519e32b55ba51b4fd6d
+          surfaceAxis: XY
+        - label: seat edge
+          min: -0.5, 0.25, 0
+          max: 0.5, 0.375, 0.43
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArtd5eb1282183a7d4844cb
+          surfaceAxis: XY
+      delays:
+      - 1
+  description: Original directional sectional upholstery. Back and cushion heights and concealed sides are inferred.
+- type: cmu3DModel
+  id: CMU3DSectionalRMCCouchMidBlackEast
+  label: Black sectional couch, Mid
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: RMCCouchMidBlack
+  referenceRsi: _RMC14/Structures/Furniture/Couches/black_couch.rsi
+  referenceState: couch_mid
+  referenceDirection: 2
+  sourceDirections: 4
+  directionalModels:
+  - CMU3DSectionalRMCCouchMidBlackSouth
+  - CMU3DSectionalRMCCouchMidBlackNorth
+  - CMU3DSectionalRMCCouchMidBlackEast
+  - CMU3DSectionalRMCCouchMidBlackWest
+  yawOffset: -90
+  useEntityRotation: true
+  sourceSpriteOffset: 0, 0
+  parts:
+  - label: upholstered back
+    min: -0.5, -0.5, 0
+    max: -0.3125, 0.5, 0.84
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArt2ed358d9afe63d50c086
+    surfaceAxis: XY
+  - label: seat cushion
+    min: -0.3125, -0.5, 0
+    max: 0.03125, 0.5, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArt36f2ff1a6b00cd77150d
+    surfaceAxis: XY
+  spriteStates:
+    couch_mid:
+      frames:
+      - parts:
+        - label: upholstered back
+          min: -0.5, -0.5, 0
+          max: -0.3125, 0.5, 0.84
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArt2ed358d9afe63d50c086
+          surfaceAxis: XY
+        - label: seat cushion
+          min: -0.3125, -0.5, 0
+          max: 0.03125, 0.5, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArt36f2ff1a6b00cd77150d
+          surfaceAxis: XY
+      delays:
+      - 1
+  description: Original directional sectional upholstery. Back and cushion heights and concealed sides are inferred.
+- type: cmu3DModel
+  id: CMU3DSectionalRMCCouchMidBlackWest
+  label: Black sectional couch, Mid
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: RMCCouchMidBlack
+  referenceRsi: _RMC14/Structures/Furniture/Couches/black_couch.rsi
+  referenceState: couch_mid
+  referenceDirection: 3
+  sourceDirections: 4
+  directionalModels:
+  - CMU3DSectionalRMCCouchMidBlackSouth
+  - CMU3DSectionalRMCCouchMidBlackNorth
+  - CMU3DSectionalRMCCouchMidBlackEast
+  - CMU3DSectionalRMCCouchMidBlackWest
+  yawOffset: 90
+  useEntityRotation: true
+  sourceSpriteOffset: 0, 0
+  parts:
+  - label: upholstered back
+    min: 0.3125, -0.5, 0
+    max: 0.5, 0.5, 0.84
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArt302d99171f63ecca67ff
+    surfaceAxis: XY
+  - label: seat cushion
+    min: -0.03125, -0.5, 0
+    max: 0.3125, 0.5, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArtce7a365a859e87e3c199
+    surfaceAxis: XY
+  spriteStates:
+    couch_mid:
+      frames:
+      - parts:
+        - label: upholstered back
+          min: 0.3125, -0.5, 0
+          max: 0.5, 0.5, 0.84
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArt302d99171f63ecca67ff
+          surfaceAxis: XY
+        - label: seat cushion
+          min: -0.03125, -0.5, 0
+          max: 0.3125, 0.5, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArtce7a365a859e87e3c199
+          surfaceAxis: XY
+      delays:
+      - 1
+  description: Original directional sectional upholstery. Back and cushion heights and concealed sides are inferred.
+- type: cmu3DModel
+  id: CMU3DSectionalRMCCouchEndLowerBlackSouth
+  label: Black sectional couch, EndLower
+  status: draft
+  sourcePrototypes:
+  - RMCCouchEndLowerBlack
+  referencePrototype: RMCCouchEndLowerBlack
+  referenceRsi: _RMC14/Structures/Furniture/Couches/black_couch.rsi
+  referenceState: couch_end_lower
+  referenceDirection: 0
+  sourceDirections: 4
+  directionalModels:
+  - CMU3DSectionalRMCCouchEndLowerBlackSouth
+  - CMU3DSectionalRMCCouchEndLowerBlackNorth
+  - CMU3DSectionalRMCCouchEndLowerBlackEast
+  - CMU3DSectionalRMCCouchEndLowerBlackWest
+  yawOffset: 0
+  useEntityRotation: true
+  sourceSpriteOffset: 0, 0
+  parts:
+  - label: upholstered back
+    min: -0.5, 0.34375, 0
+    max: 0.375, 0.375, 0.84
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArt2eda44b93fc802922352
+    surfaceAxis: XY
+  - label: upholstered back
+    min: -0.5, 0.21875, 0
+    max: 0.40625, 0.34375, 0.84
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArt83223a175526d3724a5c
+    surfaceAxis: XY
+  - label: seat cushion
+    min: -0.5, 0.15625, 0
+    max: 0.40625, 0.21875, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArt5eaa9c0c942c847640ad
+    surfaceAxis: XY
+  - label: seat cushion
+    min: -0.5, 0.125, 0
+    max: 0.46875, 0.15625, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArt4626ba8268cd4b72a37a
+    surfaceAxis: XY
+  - label: seat cushion
+    min: -0.5, -0.25, 0
+    max: 0.5, 0.125, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArt428bdf6ec675e0116220
+    surfaceAxis: XY
+  - label: seat edge
+    min: -0.5, -0.5, 0
+    max: 0.5, -0.25, 0.43
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArt49db9c2a51070787f11c
+    surfaceAxis: XY
+  spriteStates:
+    couch_end_lower:
+      frames:
+      - parts:
+        - label: upholstered back
+          min: -0.5, 0.34375, 0
+          max: 0.375, 0.375, 0.84
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArt2eda44b93fc802922352
+          surfaceAxis: XY
+        - label: upholstered back
+          min: -0.5, 0.21875, 0
+          max: 0.40625, 0.34375, 0.84
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArt83223a175526d3724a5c
+          surfaceAxis: XY
+        - label: seat cushion
+          min: -0.5, 0.15625, 0
+          max: 0.40625, 0.21875, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArt5eaa9c0c942c847640ad
+          surfaceAxis: XY
+        - label: seat cushion
+          min: -0.5, 0.125, 0
+          max: 0.46875, 0.15625, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArt4626ba8268cd4b72a37a
+          surfaceAxis: XY
+        - label: seat cushion
+          min: -0.5, -0.25, 0
+          max: 0.5, 0.125, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArt428bdf6ec675e0116220
+          surfaceAxis: XY
+        - label: seat edge
+          min: -0.5, -0.5, 0
+          max: 0.5, -0.25, 0.43
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArt49db9c2a51070787f11c
+          surfaceAxis: XY
+      delays:
+      - 1
+  description: Original directional sectional upholstery. Back and cushion heights and concealed sides are inferred.
+- type: cmu3DModel
+  id: CMU3DSectionalRMCCouchEndLowerBlackNorth
+  label: Black sectional couch, EndLower
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: RMCCouchEndLowerBlack
+  referenceRsi: _RMC14/Structures/Furniture/Couches/black_couch.rsi
+  referenceState: couch_end_lower
+  referenceDirection: 1
+  sourceDirections: 4
+  directionalModels:
+  - CMU3DSectionalRMCCouchEndLowerBlackSouth
+  - CMU3DSectionalRMCCouchEndLowerBlackNorth
+  - CMU3DSectionalRMCCouchEndLowerBlackEast
+  - CMU3DSectionalRMCCouchEndLowerBlackWest
+  yawOffset: -180
+  useEntityRotation: true
+  sourceSpriteOffset: 0, 0
+  parts:
+  - label: upholstered back
+    min: -0.5, -0.5, 0
+    max: 0.5, -0.21875, 0.84
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArt06985ee4843a292a8107
+    surfaceAxis: XY
+  - label: seat cushion
+    min: -0.5, 0.15625, 0
+    max: 0.40625, 0.25, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArtf09f498f98f95a5ff6d9
+    surfaceAxis: XY
+  - label: seat cushion
+    min: -0.5, 0.125, 0
+    max: 0.46875, 0.15625, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArtfe395e82b98b4363288d
+    surfaceAxis: XY
+  - label: seat cushion
+    min: -0.5, -0.21875, 0
+    max: 0.5, 0.125, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArte1bc5f3ebf4231d93c07
+    surfaceAxis: XY
+  - label: seat edge
+    min: -0.5, 0.34375, 0
+    max: 0.375, 0.375, 0.43
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArt2eda44b93fc802922352
+    surfaceAxis: XY
+  - label: seat edge
+    min: -0.5, 0.25, 0
+    max: 0.40625, 0.34375, 0.43
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArt11a8af0220b3e34fce93
+    surfaceAxis: XY
+  spriteStates:
+    couch_end_lower:
+      frames:
+      - parts:
+        - label: upholstered back
+          min: -0.5, -0.5, 0
+          max: 0.5, -0.21875, 0.84
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArt06985ee4843a292a8107
+          surfaceAxis: XY
+        - label: seat cushion
+          min: -0.5, 0.15625, 0
+          max: 0.40625, 0.25, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArtf09f498f98f95a5ff6d9
+          surfaceAxis: XY
+        - label: seat cushion
+          min: -0.5, 0.125, 0
+          max: 0.46875, 0.15625, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArtfe395e82b98b4363288d
+          surfaceAxis: XY
+        - label: seat cushion
+          min: -0.5, -0.21875, 0
+          max: 0.5, 0.125, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArte1bc5f3ebf4231d93c07
+          surfaceAxis: XY
+        - label: seat edge
+          min: -0.5, 0.34375, 0
+          max: 0.375, 0.375, 0.43
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArt2eda44b93fc802922352
+          surfaceAxis: XY
+        - label: seat edge
+          min: -0.5, 0.25, 0
+          max: 0.40625, 0.34375, 0.43
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArt11a8af0220b3e34fce93
+          surfaceAxis: XY
+      delays:
+      - 1
+  description: Original directional sectional upholstery. Back and cushion heights and concealed sides are inferred.
+- type: cmu3DModel
+  id: CMU3DSectionalRMCCouchEndLowerBlackEast
+  label: Black sectional couch, EndLower
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: RMCCouchEndLowerBlack
+  referenceRsi: _RMC14/Structures/Furniture/Couches/black_couch.rsi
+  referenceState: couch_end_lower
+  referenceDirection: 2
+  sourceDirections: 4
+  directionalModels:
+  - CMU3DSectionalRMCCouchEndLowerBlackSouth
+  - CMU3DSectionalRMCCouchEndLowerBlackNorth
+  - CMU3DSectionalRMCCouchEndLowerBlackEast
+  - CMU3DSectionalRMCCouchEndLowerBlackWest
+  yawOffset: -90
+  useEntityRotation: true
+  sourceSpriteOffset: 0, 0
+  parts:
+  - label: upholstered back
+    min: -0.5, -0.46875, 0
+    max: -0.3125, 0.5, 0.84
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArtab4fe0cf428f6d904f45
+    surfaceAxis: XY
+  - label: seat cushion
+    min: -0.3125, -0.28125, 0
+    max: 0.03125, 0.5, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArtbe166c926ab0b53cc7e6
+    surfaceAxis: XY
+  - label: seat cushion
+    min: -0.3125, -0.46875, 0
+    max: -0.03125, -0.28125, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArt2a5ebbbae2759713ba79
+    surfaceAxis: XY
+  spriteStates:
+    couch_end_lower:
+      frames:
+      - parts:
+        - label: upholstered back
+          min: -0.5, -0.46875, 0
+          max: -0.3125, 0.5, 0.84
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArtab4fe0cf428f6d904f45
+          surfaceAxis: XY
+        - label: seat cushion
+          min: -0.3125, -0.28125, 0
+          max: 0.03125, 0.5, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArtbe166c926ab0b53cc7e6
+          surfaceAxis: XY
+        - label: seat cushion
+          min: -0.3125, -0.46875, 0
+          max: -0.03125, -0.28125, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArt2a5ebbbae2759713ba79
+          surfaceAxis: XY
+      delays:
+      - 1
+  description: Original directional sectional upholstery. Back and cushion heights and concealed sides are inferred.
+- type: cmu3DModel
+  id: CMU3DSectionalRMCCouchEndLowerBlackWest
+  label: Black sectional couch, EndLower
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: RMCCouchEndLowerBlack
+  referenceRsi: _RMC14/Structures/Furniture/Couches/black_couch.rsi
+  referenceState: couch_end_lower
+  referenceDirection: 3
+  sourceDirections: 4
+  directionalModels:
+  - CMU3DSectionalRMCCouchEndLowerBlackSouth
+  - CMU3DSectionalRMCCouchEndLowerBlackNorth
+  - CMU3DSectionalRMCCouchEndLowerBlackEast
+  - CMU3DSectionalRMCCouchEndLowerBlackWest
+  yawOffset: 90
+  useEntityRotation: true
+  sourceSpriteOffset: 0, 0
+  parts:
+  - label: upholstered back
+    min: 0.3125, -0.46875, 0
+    max: 0.5, 0.5, 0.84
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArt0dd854014287a2f19f0f
+    surfaceAxis: XY
+  - label: seat cushion
+    min: -0.03125, -0.28125, 0
+    max: 0.3125, 0.5, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArt5b6dd480a6077d23f640
+    surfaceAxis: XY
+  - label: seat cushion
+    min: 0.03125, -0.46875, 0
+    max: 0.3125, -0.28125, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArt18d6c473bdb02f4770fe
+    surfaceAxis: XY
+  spriteStates:
+    couch_end_lower:
+      frames:
+      - parts:
+        - label: upholstered back
+          min: 0.3125, -0.46875, 0
+          max: 0.5, 0.5, 0.84
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArt0dd854014287a2f19f0f
+          surfaceAxis: XY
+        - label: seat cushion
+          min: -0.03125, -0.28125, 0
+          max: 0.3125, 0.5, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArt5b6dd480a6077d23f640
+          surfaceAxis: XY
+        - label: seat cushion
+          min: 0.03125, -0.46875, 0
+          max: 0.3125, -0.28125, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArt18d6c473bdb02f4770fe
+          surfaceAxis: XY
+      delays:
+      - 1
+  description: Original directional sectional upholstery. Back and cushion heights and concealed sides are inferred.
+- type: cmu3DModel
+  id: CMU3DSectionalRMCCouchEndUpperBlackSouth
+  label: Black sectional couch, EndUpper
+  status: draft
+  sourcePrototypes:
+  - RMCCouchEndUpperBlack
+  referencePrototype: RMCCouchEndUpperBlack
+  referenceRsi: _RMC14/Structures/Furniture/Couches/black_couch.rsi
+  referenceState: couch_end_upper
+  referenceDirection: 0
+  sourceDirections: 4
+  directionalModels:
+  - CMU3DSectionalRMCCouchEndUpperBlackSouth
+  - CMU3DSectionalRMCCouchEndUpperBlackNorth
+  - CMU3DSectionalRMCCouchEndUpperBlackEast
+  - CMU3DSectionalRMCCouchEndUpperBlackWest
+  yawOffset: 0
+  useEntityRotation: true
+  sourceSpriteOffset: 0, 0
+  parts:
+  - label: upholstered back
+    min: -0.375, 0.34375, 0
+    max: 0.5, 0.375, 0.84
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArt2eda44b93fc802922352
+    surfaceAxis: XY
+  - label: upholstered back
+    min: -0.40625, 0.21875, 0
+    max: 0.5, 0.34375, 0.84
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArt3becdce5e6f1bd266bfd
+    surfaceAxis: XY
+  - label: seat cushion
+    min: -0.40625, 0.15625, 0
+    max: 0.5, 0.21875, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArt1e269ff77693b5b7fd9c
+    surfaceAxis: XY
+  - label: seat cushion
+    min: -0.46875, 0.125, 0
+    max: 0.5, 0.15625, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArtefcfd021e59e7888846c
+    surfaceAxis: XY
+  - label: seat cushion
+    min: -0.5, -0.25, 0
+    max: 0.5, 0.125, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArt1265364bc40a497e5c42
+    surfaceAxis: XY
+  - label: seat edge
+    min: -0.5, -0.5, 0
+    max: 0.5, -0.25, 0.43
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArt7002a76631ffcfcab838
+    surfaceAxis: XY
+  spriteStates:
+    couch_end_upper:
+      frames:
+      - parts:
+        - label: upholstered back
+          min: -0.375, 0.34375, 0
+          max: 0.5, 0.375, 0.84
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArt2eda44b93fc802922352
+          surfaceAxis: XY
+        - label: upholstered back
+          min: -0.40625, 0.21875, 0
+          max: 0.5, 0.34375, 0.84
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArt3becdce5e6f1bd266bfd
+          surfaceAxis: XY
+        - label: seat cushion
+          min: -0.40625, 0.15625, 0
+          max: 0.5, 0.21875, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArt1e269ff77693b5b7fd9c
+          surfaceAxis: XY
+        - label: seat cushion
+          min: -0.46875, 0.125, 0
+          max: 0.5, 0.15625, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArtefcfd021e59e7888846c
+          surfaceAxis: XY
+        - label: seat cushion
+          min: -0.5, -0.25, 0
+          max: 0.5, 0.125, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArt1265364bc40a497e5c42
+          surfaceAxis: XY
+        - label: seat edge
+          min: -0.5, -0.5, 0
+          max: 0.5, -0.25, 0.43
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArt7002a76631ffcfcab838
+          surfaceAxis: XY
+      delays:
+      - 1
+  description: Original directional sectional upholstery. Back and cushion heights and concealed sides are inferred.
+- type: cmu3DModel
+  id: CMU3DSectionalRMCCouchEndUpperBlackNorth
+  label: Black sectional couch, EndUpper
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: RMCCouchEndUpperBlack
+  referenceRsi: _RMC14/Structures/Furniture/Couches/black_couch.rsi
+  referenceState: couch_end_upper
+  referenceDirection: 1
+  sourceDirections: 4
+  directionalModels:
+  - CMU3DSectionalRMCCouchEndUpperBlackSouth
+  - CMU3DSectionalRMCCouchEndUpperBlackNorth
+  - CMU3DSectionalRMCCouchEndUpperBlackEast
+  - CMU3DSectionalRMCCouchEndUpperBlackWest
+  yawOffset: -180
+  useEntityRotation: true
+  sourceSpriteOffset: 0, 0
+  parts:
+  - label: upholstered back
+    min: -0.5, -0.5, 0
+    max: 0.5, -0.21875, 0.84
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArtdced0ddb78995a6a3a47
+    surfaceAxis: XY
+  - label: seat cushion
+    min: -0.40625, 0.15625, 0
+    max: 0.5, 0.25, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArtda76f89561f94f8cd061
+    surfaceAxis: XY
+  - label: seat cushion
+    min: -0.46875, 0.125, 0
+    max: 0.5, 0.15625, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArte0fc9a9db37d51857df2
+    surfaceAxis: XY
+  - label: seat cushion
+    min: -0.5, -0.21875, 0
+    max: 0.5, 0.125, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArt6566f3424d29cd683fc4
+    surfaceAxis: XY
+  - label: seat edge
+    min: -0.375, 0.34375, 0
+    max: 0.5, 0.375, 0.43
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArt2eda44b93fc802922352
+    surfaceAxis: XY
+  - label: seat edge
+    min: -0.40625, 0.25, 0
+    max: 0.5, 0.34375, 0.43
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArt15e3641c0d9a54b4a094
+    surfaceAxis: XY
+  spriteStates:
+    couch_end_upper:
+      frames:
+      - parts:
+        - label: upholstered back
+          min: -0.5, -0.5, 0
+          max: 0.5, -0.21875, 0.84
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArtdced0ddb78995a6a3a47
+          surfaceAxis: XY
+        - label: seat cushion
+          min: -0.40625, 0.15625, 0
+          max: 0.5, 0.25, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArtda76f89561f94f8cd061
+          surfaceAxis: XY
+        - label: seat cushion
+          min: -0.46875, 0.125, 0
+          max: 0.5, 0.15625, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArte0fc9a9db37d51857df2
+          surfaceAxis: XY
+        - label: seat cushion
+          min: -0.5, -0.21875, 0
+          max: 0.5, 0.125, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArt6566f3424d29cd683fc4
+          surfaceAxis: XY
+        - label: seat edge
+          min: -0.375, 0.34375, 0
+          max: 0.5, 0.375, 0.43
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArt2eda44b93fc802922352
+          surfaceAxis: XY
+        - label: seat edge
+          min: -0.40625, 0.25, 0
+          max: 0.5, 0.34375, 0.43
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArt15e3641c0d9a54b4a094
+          surfaceAxis: XY
+      delays:
+      - 1
+  description: Original directional sectional upholstery. Back and cushion heights and concealed sides are inferred.
+- type: cmu3DModel
+  id: CMU3DSectionalRMCCouchEndUpperBlackEast
+  label: Black sectional couch, EndUpper
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: RMCCouchEndUpperBlack
+  referenceRsi: _RMC14/Structures/Furniture/Couches/black_couch.rsi
+  referenceState: couch_end_upper
+  referenceDirection: 2
+  sourceDirections: 4
+  directionalModels:
+  - CMU3DSectionalRMCCouchEndUpperBlackSouth
+  - CMU3DSectionalRMCCouchEndUpperBlackNorth
+  - CMU3DSectionalRMCCouchEndUpperBlackEast
+  - CMU3DSectionalRMCCouchEndUpperBlackWest
+  yawOffset: -90
+  useEntityRotation: true
+  sourceSpriteOffset: 0, 0
+  parts:
+  - label: upholstered back
+    min: -0.5, 0.46875, 0
+    max: -0.375, 0.5, 0.84
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArt440782a8f9cb18c85de7
+    surfaceAxis: XY
+  - label: upholstered back
+    min: -0.5, 0.4375, 0
+    max: -0.34375, 0.46875, 0.84
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArtcc137d2c451f81b3b523
+    surfaceAxis: XY
+  - label: upholstered back
+    min: -0.5, -0.5, 0
+    max: -0.3125, 0.4375, 0.84
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArtb8cb57b90dccbb9d11e1
+    surfaceAxis: XY
+  - label: seat cushion
+    min: -0.3125, 0.3125, 0
+    max: -0.28125, 0.34375, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArta90b0a1b69414e428898
+    surfaceAxis: XY
+  - label: seat cushion
+    min: -0.3125, 0.28125, 0
+    max: -0.25, 0.3125, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArta8ae111c988161768262
+    surfaceAxis: XY
+  - label: seat cushion
+    min: -0.3125, 0.25, 0
+    max: -0.21875, 0.28125, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArt0536c6aee3ba0659a3a4
+    surfaceAxis: XY
+  - label: seat cushion
+    min: -0.3125, 0.21875, 0
+    max: -0.1875, 0.25, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArtacb94726b13a3458eda4
+    surfaceAxis: XY
+  - label: seat cushion
+    min: -0.3125, 0.1875, 0
+    max: -0.15625, 0.21875, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArt6aa72d288991d0e6cc76
+    surfaceAxis: XY
+  - label: seat cushion
+    min: -0.3125, 0.15625, 0
+    max: 0, 0.1875, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArtc5c704fe906fcf9ca50e
+    surfaceAxis: XY
+  - label: seat cushion
+    min: -0.3125, -0.5, 0
+    max: 0.03125, 0.15625, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArtce43fa1af77dbe06da39
+    surfaceAxis: XY
+  spriteStates:
+    couch_end_upper:
+      frames:
+      - parts:
+        - label: upholstered back
+          min: -0.5, 0.46875, 0
+          max: -0.375, 0.5, 0.84
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArt440782a8f9cb18c85de7
+          surfaceAxis: XY
+        - label: upholstered back
+          min: -0.5, 0.4375, 0
+          max: -0.34375, 0.46875, 0.84
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArtcc137d2c451f81b3b523
+          surfaceAxis: XY
+        - label: upholstered back
+          min: -0.5, -0.5, 0
+          max: -0.3125, 0.4375, 0.84
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArtb8cb57b90dccbb9d11e1
+          surfaceAxis: XY
+        - label: seat cushion
+          min: -0.3125, 0.3125, 0
+          max: -0.28125, 0.34375, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArta90b0a1b69414e428898
+          surfaceAxis: XY
+        - label: seat cushion
+          min: -0.3125, 0.28125, 0
+          max: -0.25, 0.3125, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArta8ae111c988161768262
+          surfaceAxis: XY
+        - label: seat cushion
+          min: -0.3125, 0.25, 0
+          max: -0.21875, 0.28125, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArt0536c6aee3ba0659a3a4
+          surfaceAxis: XY
+        - label: seat cushion
+          min: -0.3125, 0.21875, 0
+          max: -0.1875, 0.25, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArtacb94726b13a3458eda4
+          surfaceAxis: XY
+        - label: seat cushion
+          min: -0.3125, 0.1875, 0
+          max: -0.15625, 0.21875, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArt6aa72d288991d0e6cc76
+          surfaceAxis: XY
+        - label: seat cushion
+          min: -0.3125, 0.15625, 0
+          max: 0, 0.1875, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArtc5c704fe906fcf9ca50e
+          surfaceAxis: XY
+        - label: seat cushion
+          min: -0.3125, -0.5, 0
+          max: 0.03125, 0.15625, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArtce43fa1af77dbe06da39
+          surfaceAxis: XY
+      delays:
+      - 1
+  description: Original directional sectional upholstery. Back and cushion heights and concealed sides are inferred.
+- type: cmu3DModel
+  id: CMU3DSectionalRMCCouchEndUpperBlackWest
+  label: Black sectional couch, EndUpper
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: RMCCouchEndUpperBlack
+  referenceRsi: _RMC14/Structures/Furniture/Couches/black_couch.rsi
+  referenceState: couch_end_upper
+  referenceDirection: 3
+  sourceDirections: 4
+  directionalModels:
+  - CMU3DSectionalRMCCouchEndUpperBlackSouth
+  - CMU3DSectionalRMCCouchEndUpperBlackNorth
+  - CMU3DSectionalRMCCouchEndUpperBlackEast
+  - CMU3DSectionalRMCCouchEndUpperBlackWest
+  yawOffset: 90
+  useEntityRotation: true
+  sourceSpriteOffset: 0, 0
+  parts:
+  - label: upholstered back
+    min: 0.375, 0.46875, 0
+    max: 0.5, 0.5, 0.84
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArt440782a8f9cb18c85de7
+    surfaceAxis: XY
+  - label: upholstered back
+    min: 0.34375, 0.4375, 0
+    max: 0.5, 0.46875, 0.84
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArta7d0b75dc94e236dd755
+    surfaceAxis: XY
+  - label: upholstered back
+    min: 0.3125, -0.5, 0
+    max: 0.5, 0.4375, 0.84
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArt30e36d0f98b9e114a65a
+    surfaceAxis: XY
+  - label: seat cushion
+    min: 0.28125, 0.3125, 0
+    max: 0.3125, 0.34375, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArta90b0a1b69414e428898
+    surfaceAxis: XY
+  - label: seat cushion
+    min: 0.25, 0.28125, 0
+    max: 0.3125, 0.3125, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArt670732fac8fe1049c200
+    surfaceAxis: XY
+  - label: seat cushion
+    min: 0.21875, 0.25, 0
+    max: 0.3125, 0.28125, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArte99b6624618bc49bca6b
+    surfaceAxis: XY
+  - label: seat cushion
+    min: 0.1875, 0.21875, 0
+    max: 0.3125, 0.25, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArtaa2f2cb10a3b371a6ff8
+    surfaceAxis: XY
+  - label: seat cushion
+    min: 0.15625, 0.1875, 0
+    max: 0.3125, 0.21875, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArtd5200c344e29e507ad91
+    surfaceAxis: XY
+  - label: seat cushion
+    min: 0, 0.15625, 0
+    max: 0.3125, 0.1875, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArt590e85eec5f5ea72e5be
+    surfaceAxis: XY
+  - label: seat cushion
+    min: -0.03125, -0.5, 0
+    max: 0.3125, 0.15625, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DSectionalArt2d875220f8ccd965c098
+    surfaceAxis: XY
+  spriteStates:
+    couch_end_upper:
+      frames:
+      - parts:
+        - label: upholstered back
+          min: 0.375, 0.46875, 0
+          max: 0.5, 0.5, 0.84
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArt440782a8f9cb18c85de7
+          surfaceAxis: XY
+        - label: upholstered back
+          min: 0.34375, 0.4375, 0
+          max: 0.5, 0.46875, 0.84
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArta7d0b75dc94e236dd755
+          surfaceAxis: XY
+        - label: upholstered back
+          min: 0.3125, -0.5, 0
+          max: 0.5, 0.4375, 0.84
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArt30e36d0f98b9e114a65a
+          surfaceAxis: XY
+        - label: seat cushion
+          min: 0.28125, 0.3125, 0
+          max: 0.3125, 0.34375, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArta90b0a1b69414e428898
+          surfaceAxis: XY
+        - label: seat cushion
+          min: 0.25, 0.28125, 0
+          max: 0.3125, 0.3125, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArt670732fac8fe1049c200
+          surfaceAxis: XY
+        - label: seat cushion
+          min: 0.21875, 0.25, 0
+          max: 0.3125, 0.28125, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArte99b6624618bc49bca6b
+          surfaceAxis: XY
+        - label: seat cushion
+          min: 0.1875, 0.21875, 0
+          max: 0.3125, 0.25, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArtaa2f2cb10a3b371a6ff8
+          surfaceAxis: XY
+        - label: seat cushion
+          min: 0.15625, 0.1875, 0
+          max: 0.3125, 0.21875, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArtd5200c344e29e507ad91
+          surfaceAxis: XY
+        - label: seat cushion
+          min: 0, 0.15625, 0
+          max: 0.3125, 0.1875, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArt590e85eec5f5ea72e5be
+          surfaceAxis: XY
+        - label: seat cushion
+          min: -0.03125, -0.5, 0
+          max: 0.3125, 0.15625, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DSectionalArt2d875220f8ccd965c098
+          surfaceAxis: XY
+      delays:
+      - 1
+  description: Original directional sectional upholstery. Back and cushion heights and concealed sides are inferred.
+- type: cmu3DSurface
+  id: CMU3DSectionalArt9719b163f2ad00f73284
+  atlasIndex: 8761
+  texture: /Textures/CMU14/ThreeD/SectionalCouches/CMU3DSectionalArt9719b163f2ad00f73284.png
+- type: cmu3DSurface
+  id: CMU3DSectionalArt0cf3df866641658dbe41
+  atlasIndex: 8762
+  texture: /Textures/CMU14/ThreeD/SectionalCouches/CMU3DSectionalArt0cf3df866641658dbe41.png
+- type: cmu3DSurface
+  id: CMU3DSectionalArtae27b888cee20dde841f
+  atlasIndex: 8763
+  texture: /Textures/CMU14/ThreeD/SectionalCouches/CMU3DSectionalArtae27b888cee20dde841f.png
+- type: cmu3DSurface
+  id: CMU3DSectionalArt7720a6b9fcccc62f28dc
+  atlasIndex: 8851
+  texture: /Textures/CMU14/ThreeD/SectionalCouches/CMU3DSectionalArt7720a6b9fcccc62f28dc.png
+- type: cmu3DSurface
+  id: CMU3DSectionalArt7f2d92967acf100e3c18
+  atlasIndex: 8852
+  texture: /Textures/CMU14/ThreeD/SectionalCouches/CMU3DSectionalArt7f2d92967acf100e3c18.png
+- type: cmu3DSurface
+  id: CMU3DSectionalArtd5eb1282183a7d4844cb
+  atlasIndex: 8853
+  texture: /Textures/CMU14/ThreeD/SectionalCouches/CMU3DSectionalArtd5eb1282183a7d4844cb.png
+- type: cmu3DSurface
+  id: CMU3DSectionalArte0bbf053dd49192afb03
+  atlasIndex: 8767
+  texture: /Textures/CMU14/ThreeD/SectionalCouches/CMU3DSectionalArte0bbf053dd49192afb03.png
+- type: cmu3DSurface
+  id: CMU3DSectionalArt2af13800f9d48f598183
+  atlasIndex: 8768
+  texture: /Textures/CMU14/ThreeD/SectionalCouches/CMU3DSectionalArt2af13800f9d48f598183.png
+- type: cmu3DSurface
+  id: CMU3DSectionalArt6de4ec3ee10f3d909fb5
+  atlasIndex: 8769
+  texture: /Textures/CMU14/ThreeD/SectionalCouches/CMU3DSectionalArt6de4ec3ee10f3d909fb5.png
+- type: cmu3DSurface
+  id: CMU3DSectionalArt79e7acfd52cc65f52d9d
+  atlasIndex: 8770
+  texture: /Textures/CMU14/ThreeD/SectionalCouches/CMU3DSectionalArt79e7acfd52cc65f52d9d.png
+- type: cmu3DSurface
+  id: CMU3DSectionalArt2eda44b93fc802922352
+  atlasIndex: 8771
+  texture: /Textures/CMU14/ThreeD/SectionalCouches/CMU3DSectionalArt2eda44b93fc802922352.png
+- type: cmu3DSurface
+  id: CMU3DSectionalArt83223a175526d3724a5c
+  atlasIndex: 8772
+  texture: /Textures/CMU14/ThreeD/SectionalCouches/CMU3DSectionalArt83223a175526d3724a5c.png
+- type: cmu3DSurface
+  id: CMU3DSectionalArt2bc6cbb8da7b60cf31a2
+  atlasIndex: 8773
+  texture: /Textures/CMU14/ThreeD/SectionalCouches/CMU3DSectionalArt2bc6cbb8da7b60cf31a2.png
+- type: cmu3DSurface
+  id: CMU3DSectionalArt479a637250ac1ee52a07
+  atlasIndex: 8774
+  texture: /Textures/CMU14/ThreeD/SectionalCouches/CMU3DSectionalArt479a637250ac1ee52a07.png
+- type: cmu3DSurface
+  id: CMU3DSectionalArt4493055e8008f2d343ad
+  atlasIndex: 8775
+  texture: /Textures/CMU14/ThreeD/SectionalCouches/CMU3DSectionalArt4493055e8008f2d343ad.png
+- type: cmu3DSurface
+  id: CMU3DSectionalArta4812762a92ba92d378f
+  atlasIndex: 8776
+  texture: /Textures/CMU14/ThreeD/SectionalCouches/CMU3DSectionalArta4812762a92ba92d378f.png
+- type: cmu3DSurface
+  id: CMU3DSectionalArt06985ee4843a292a8107
+  atlasIndex: 8854
+  texture: /Textures/CMU14/ThreeD/SectionalCouches/CMU3DSectionalArt06985ee4843a292a8107.png
+- type: cmu3DSurface
+  id: CMU3DSectionalArtf09f498f98f95a5ff6d9
+  atlasIndex: 8855
+  texture: /Textures/CMU14/ThreeD/SectionalCouches/CMU3DSectionalArtf09f498f98f95a5ff6d9.png
+- type: cmu3DSurface
+  id: CMU3DSectionalArtfe395e82b98b4363288d
+  atlasIndex: 8778
+  texture: /Textures/CMU14/ThreeD/SectionalCouches/CMU3DSectionalArtfe395e82b98b4363288d.png
+- type: cmu3DSurface
+  id: CMU3DSectionalArte1bc5f3ebf4231d93c07
+  atlasIndex: 8856
+  texture: /Textures/CMU14/ThreeD/SectionalCouches/CMU3DSectionalArte1bc5f3ebf4231d93c07.png
+- type: cmu3DSurface
+  id: CMU3DSectionalArt11a8af0220b3e34fce93
+  atlasIndex: 8857
+  texture: /Textures/CMU14/ThreeD/SectionalCouches/CMU3DSectionalArt11a8af0220b3e34fce93.png
+- type: cmu3DSurface
+  id: CMU3DSectionalArt5e87931ab24b0a8df926
+  atlasIndex: 8781
+  texture: /Textures/CMU14/ThreeD/SectionalCouches/CMU3DSectionalArt5e87931ab24b0a8df926.png
+- type: cmu3DSurface
+  id: CMU3DSectionalArt42934f74652020616c44
+  atlasIndex: 8782
+  texture: /Textures/CMU14/ThreeD/SectionalCouches/CMU3DSectionalArt42934f74652020616c44.png
+- type: cmu3DSurface
+  id: CMU3DSectionalArt2a5ebbbae2759713ba79
+  atlasIndex: 8783
+  texture: /Textures/CMU14/ThreeD/SectionalCouches/CMU3DSectionalArt2a5ebbbae2759713ba79.png
+- type: cmu3DSurface
+  id: CMU3DSectionalArt1d904c1c610e1c597a1b
+  atlasIndex: 8784
+  texture: /Textures/CMU14/ThreeD/SectionalCouches/CMU3DSectionalArt1d904c1c610e1c597a1b.png
+- type: cmu3DSurface
+  id: CMU3DSectionalArt02489eee6496e06b8d7a
+  atlasIndex: 8785
+  texture: /Textures/CMU14/ThreeD/SectionalCouches/CMU3DSectionalArt02489eee6496e06b8d7a.png
+- type: cmu3DSurface
+  id: CMU3DSectionalArt18d6c473bdb02f4770fe
+  atlasIndex: 8786
+  texture: /Textures/CMU14/ThreeD/SectionalCouches/CMU3DSectionalArt18d6c473bdb02f4770fe.png
+- type: cmu3DSurface
+  id: CMU3DSectionalArt3becdce5e6f1bd266bfd
+  atlasIndex: 8787
+  texture: /Textures/CMU14/ThreeD/SectionalCouches/CMU3DSectionalArt3becdce5e6f1bd266bfd.png
+- type: cmu3DSurface
+  id: CMU3DSectionalArt7815d60b1ab67159d42d
+  atlasIndex: 8788
+  texture: /Textures/CMU14/ThreeD/SectionalCouches/CMU3DSectionalArt7815d60b1ab67159d42d.png
+- type: cmu3DSurface
+  id: CMU3DSectionalArtf7b35fe1477bc67cd6e0
+  atlasIndex: 8789
+  texture: /Textures/CMU14/ThreeD/SectionalCouches/CMU3DSectionalArtf7b35fe1477bc67cd6e0.png
+- type: cmu3DSurface
+  id: CMU3DSectionalArt46e62d4408cea2cd6251
+  atlasIndex: 8790
+  texture: /Textures/CMU14/ThreeD/SectionalCouches/CMU3DSectionalArt46e62d4408cea2cd6251.png
+- type: cmu3DSurface
+  id: CMU3DSectionalArta5f3f5f19f00f75e91bc
+  atlasIndex: 8791
+  texture: /Textures/CMU14/ThreeD/SectionalCouches/CMU3DSectionalArta5f3f5f19f00f75e91bc.png
+- type: cmu3DSurface
+  id: CMU3DSectionalArtdced0ddb78995a6a3a47
+  atlasIndex: 8858
+  texture: /Textures/CMU14/ThreeD/SectionalCouches/CMU3DSectionalArtdced0ddb78995a6a3a47.png
+- type: cmu3DSurface
+  id: CMU3DSectionalArtda76f89561f94f8cd061
+  atlasIndex: 8859
+  texture: /Textures/CMU14/ThreeD/SectionalCouches/CMU3DSectionalArtda76f89561f94f8cd061.png
+- type: cmu3DSurface
+  id: CMU3DSectionalArte0fc9a9db37d51857df2
+  atlasIndex: 8793
+  texture: /Textures/CMU14/ThreeD/SectionalCouches/CMU3DSectionalArte0fc9a9db37d51857df2.png
+- type: cmu3DSurface
+  id: CMU3DSectionalArt6566f3424d29cd683fc4
+  atlasIndex: 8860
+  texture: /Textures/CMU14/ThreeD/SectionalCouches/CMU3DSectionalArt6566f3424d29cd683fc4.png
+- type: cmu3DSurface
+  id: CMU3DSectionalArt15e3641c0d9a54b4a094
+  atlasIndex: 8861
+  texture: /Textures/CMU14/ThreeD/SectionalCouches/CMU3DSectionalArt15e3641c0d9a54b4a094.png
+- type: cmu3DSurface
+  id: CMU3DSectionalArt440782a8f9cb18c85de7
+  atlasIndex: 8796
+  texture: /Textures/CMU14/ThreeD/SectionalCouches/CMU3DSectionalArt440782a8f9cb18c85de7.png
+- type: cmu3DSurface
+  id: CMU3DSectionalArtf8b138f99adf387173a8
+  atlasIndex: 8797
+  texture: /Textures/CMU14/ThreeD/SectionalCouches/CMU3DSectionalArtf8b138f99adf387173a8.png
+- type: cmu3DSurface
+  id: CMU3DSectionalArt1a0f1364e2396875f965
+  atlasIndex: 8798
+  texture: /Textures/CMU14/ThreeD/SectionalCouches/CMU3DSectionalArt1a0f1364e2396875f965.png
+- type: cmu3DSurface
+  id: CMU3DSectionalArt72b3487d712ca74c3084
+  atlasIndex: 8799
+  texture: /Textures/CMU14/ThreeD/SectionalCouches/CMU3DSectionalArt72b3487d712ca74c3084.png
+- type: cmu3DSurface
+  id: CMU3DSectionalArt14c2568d72dd57117794
+  atlasIndex: 8800
+  texture: /Textures/CMU14/ThreeD/SectionalCouches/CMU3DSectionalArt14c2568d72dd57117794.png
+- type: cmu3DSurface
+  id: CMU3DSectionalArt42b5ee62704fba323ae7
+  atlasIndex: 8801
+  texture: /Textures/CMU14/ThreeD/SectionalCouches/CMU3DSectionalArt42b5ee62704fba323ae7.png
+- type: cmu3DSurface
+  id: CMU3DSectionalArtdb5901ae895e2e5f1884
+  atlasIndex: 8802
+  texture: /Textures/CMU14/ThreeD/SectionalCouches/CMU3DSectionalArtdb5901ae895e2e5f1884.png
+- type: cmu3DSurface
+  id: CMU3DSectionalArt0440bc0d1a81ae12c0b6
+  atlasIndex: 8803
+  texture: /Textures/CMU14/ThreeD/SectionalCouches/CMU3DSectionalArt0440bc0d1a81ae12c0b6.png
+- type: cmu3DSurface
+  id: CMU3DSectionalArt3fe4af52abdc795440b4
+  atlasIndex: 8804
+  texture: /Textures/CMU14/ThreeD/SectionalCouches/CMU3DSectionalArt3fe4af52abdc795440b4.png
+- type: cmu3DSurface
+  id: CMU3DSectionalArt3c6fdd32247d7aa0e59e
+  atlasIndex: 8805
+  texture: /Textures/CMU14/ThreeD/SectionalCouches/CMU3DSectionalArt3c6fdd32247d7aa0e59e.png
+- type: cmu3DSurface
+  id: CMU3DSectionalArtb434995c16935c32012f
+  atlasIndex: 8806
+  texture: /Textures/CMU14/ThreeD/SectionalCouches/CMU3DSectionalArtb434995c16935c32012f.png
+- type: cmu3DSurface
+  id: CMU3DSectionalArt3c78f13e0a12769a0a19
+  atlasIndex: 8807
+  texture: /Textures/CMU14/ThreeD/SectionalCouches/CMU3DSectionalArt3c78f13e0a12769a0a19.png
+- type: cmu3DSurface
+  id: CMU3DSectionalArt172cb79373c1485edf51
+  atlasIndex: 8808
+  texture: /Textures/CMU14/ThreeD/SectionalCouches/CMU3DSectionalArt172cb79373c1485edf51.png
+- type: cmu3DSurface
+  id: CMU3DSectionalArt6df5a0ae5e1e0dabb28e
+  atlasIndex: 8809
+  texture: /Textures/CMU14/ThreeD/SectionalCouches/CMU3DSectionalArt6df5a0ae5e1e0dabb28e.png
+- type: cmu3DSurface
+  id: CMU3DSectionalArtb1bbca3f3df5ed726563
+  atlasIndex: 8810
+  texture: /Textures/CMU14/ThreeD/SectionalCouches/CMU3DSectionalArtb1bbca3f3df5ed726563.png
+- type: cmu3DSurface
+  id: CMU3DSectionalArt8c9527936384cc271c46
+  atlasIndex: 8811
+  texture: /Textures/CMU14/ThreeD/SectionalCouches/CMU3DSectionalArt8c9527936384cc271c46.png
+- type: cmu3DSurface
+  id: CMU3DSectionalArtda0172aec78d91096acd
+  atlasIndex: 8812
+  texture: /Textures/CMU14/ThreeD/SectionalCouches/CMU3DSectionalArtda0172aec78d91096acd.png
+- type: cmu3DSurface
+  id: CMU3DSectionalArt0e2d190fc8497e2c3654
+  atlasIndex: 8813
+  texture: /Textures/CMU14/ThreeD/SectionalCouches/CMU3DSectionalArt0e2d190fc8497e2c3654.png
+- type: cmu3DSurface
+  id: CMU3DSectionalArtd5d896a3b6cd7e0c198e
+  atlasIndex: 8814
+  texture: /Textures/CMU14/ThreeD/SectionalCouches/CMU3DSectionalArtd5d896a3b6cd7e0c198e.png
+- type: cmu3DSurface
+  id: CMU3DSectionalArt96202cdb2bee7c8c1aee
+  atlasIndex: 8815
+  texture: /Textures/CMU14/ThreeD/SectionalCouches/CMU3DSectionalArt96202cdb2bee7c8c1aee.png
+- type: cmu3DSurface
+  id: CMU3DSectionalArtaebf456d125e31e230e9
+  atlasIndex: 8862
+  texture: /Textures/CMU14/ThreeD/SectionalCouches/CMU3DSectionalArtaebf456d125e31e230e9.png
+- type: cmu3DSurface
+  id: CMU3DSectionalArtb519e32b55ba51b4fd6d
+  atlasIndex: 8863
+  texture: /Textures/CMU14/ThreeD/SectionalCouches/CMU3DSectionalArtb519e32b55ba51b4fd6d.png
+- type: cmu3DSurface
+  id: CMU3DSectionalArt2ed358d9afe63d50c086
+  atlasIndex: 8818
+  texture: /Textures/CMU14/ThreeD/SectionalCouches/CMU3DSectionalArt2ed358d9afe63d50c086.png
+- type: cmu3DSurface
+  id: CMU3DSectionalArt36f2ff1a6b00cd77150d
+  atlasIndex: 8819
+  texture: /Textures/CMU14/ThreeD/SectionalCouches/CMU3DSectionalArt36f2ff1a6b00cd77150d.png
+- type: cmu3DSurface
+  id: CMU3DSectionalArt302d99171f63ecca67ff
+  atlasIndex: 8820
+  texture: /Textures/CMU14/ThreeD/SectionalCouches/CMU3DSectionalArt302d99171f63ecca67ff.png
+- type: cmu3DSurface
+  id: CMU3DSectionalArtce7a365a859e87e3c199
+  atlasIndex: 8821
+  texture: /Textures/CMU14/ThreeD/SectionalCouches/CMU3DSectionalArtce7a365a859e87e3c199.png
+- type: cmu3DSurface
+  id: CMU3DSectionalArt5eaa9c0c942c847640ad
+  atlasIndex: 8822
+  texture: /Textures/CMU14/ThreeD/SectionalCouches/CMU3DSectionalArt5eaa9c0c942c847640ad.png
+- type: cmu3DSurface
+  id: CMU3DSectionalArt4626ba8268cd4b72a37a
+  atlasIndex: 8823
+  texture: /Textures/CMU14/ThreeD/SectionalCouches/CMU3DSectionalArt4626ba8268cd4b72a37a.png
+- type: cmu3DSurface
+  id: CMU3DSectionalArt428bdf6ec675e0116220
+  atlasIndex: 8824
+  texture: /Textures/CMU14/ThreeD/SectionalCouches/CMU3DSectionalArt428bdf6ec675e0116220.png
+- type: cmu3DSurface
+  id: CMU3DSectionalArt49db9c2a51070787f11c
+  atlasIndex: 8825
+  texture: /Textures/CMU14/ThreeD/SectionalCouches/CMU3DSectionalArt49db9c2a51070787f11c.png
+- type: cmu3DSurface
+  id: CMU3DSectionalArtab4fe0cf428f6d904f45
+  atlasIndex: 8826
+  texture: /Textures/CMU14/ThreeD/SectionalCouches/CMU3DSectionalArtab4fe0cf428f6d904f45.png
+- type: cmu3DSurface
+  id: CMU3DSectionalArtbe166c926ab0b53cc7e6
+  atlasIndex: 8827
+  texture: /Textures/CMU14/ThreeD/SectionalCouches/CMU3DSectionalArtbe166c926ab0b53cc7e6.png
+- type: cmu3DSurface
+  id: CMU3DSectionalArt0dd854014287a2f19f0f
+  atlasIndex: 8828
+  texture: /Textures/CMU14/ThreeD/SectionalCouches/CMU3DSectionalArt0dd854014287a2f19f0f.png
+- type: cmu3DSurface
+  id: CMU3DSectionalArt5b6dd480a6077d23f640
+  atlasIndex: 8829
+  texture: /Textures/CMU14/ThreeD/SectionalCouches/CMU3DSectionalArt5b6dd480a6077d23f640.png
+- type: cmu3DSurface
+  id: CMU3DSectionalArt1e269ff77693b5b7fd9c
+  atlasIndex: 8830
+  texture: /Textures/CMU14/ThreeD/SectionalCouches/CMU3DSectionalArt1e269ff77693b5b7fd9c.png
+- type: cmu3DSurface
+  id: CMU3DSectionalArtefcfd021e59e7888846c
+  atlasIndex: 8831
+  texture: /Textures/CMU14/ThreeD/SectionalCouches/CMU3DSectionalArtefcfd021e59e7888846c.png
+- type: cmu3DSurface
+  id: CMU3DSectionalArt1265364bc40a497e5c42
+  atlasIndex: 8832
+  texture: /Textures/CMU14/ThreeD/SectionalCouches/CMU3DSectionalArt1265364bc40a497e5c42.png
+- type: cmu3DSurface
+  id: CMU3DSectionalArt7002a76631ffcfcab838
+  atlasIndex: 8833
+  texture: /Textures/CMU14/ThreeD/SectionalCouches/CMU3DSectionalArt7002a76631ffcfcab838.png
+- type: cmu3DSurface
+  id: CMU3DSectionalArtcc137d2c451f81b3b523
+  atlasIndex: 8834
+  texture: /Textures/CMU14/ThreeD/SectionalCouches/CMU3DSectionalArtcc137d2c451f81b3b523.png
+- type: cmu3DSurface
+  id: CMU3DSectionalArtb8cb57b90dccbb9d11e1
+  atlasIndex: 8835
+  texture: /Textures/CMU14/ThreeD/SectionalCouches/CMU3DSectionalArtb8cb57b90dccbb9d11e1.png
+- type: cmu3DSurface
+  id: CMU3DSectionalArta90b0a1b69414e428898
+  atlasIndex: 8836
+  texture: /Textures/CMU14/ThreeD/SectionalCouches/CMU3DSectionalArta90b0a1b69414e428898.png
+- type: cmu3DSurface
+  id: CMU3DSectionalArta8ae111c988161768262
+  atlasIndex: 8837
+  texture: /Textures/CMU14/ThreeD/SectionalCouches/CMU3DSectionalArta8ae111c988161768262.png
+- type: cmu3DSurface
+  id: CMU3DSectionalArt0536c6aee3ba0659a3a4
+  atlasIndex: 8838
+  texture: /Textures/CMU14/ThreeD/SectionalCouches/CMU3DSectionalArt0536c6aee3ba0659a3a4.png
+- type: cmu3DSurface
+  id: CMU3DSectionalArtacb94726b13a3458eda4
+  atlasIndex: 8839
+  texture: /Textures/CMU14/ThreeD/SectionalCouches/CMU3DSectionalArtacb94726b13a3458eda4.png
+- type: cmu3DSurface
+  id: CMU3DSectionalArt6aa72d288991d0e6cc76
+  atlasIndex: 8840
+  texture: /Textures/CMU14/ThreeD/SectionalCouches/CMU3DSectionalArt6aa72d288991d0e6cc76.png
+- type: cmu3DSurface
+  id: CMU3DSectionalArtc5c704fe906fcf9ca50e
+  atlasIndex: 8841
+  texture: /Textures/CMU14/ThreeD/SectionalCouches/CMU3DSectionalArtc5c704fe906fcf9ca50e.png
+- type: cmu3DSurface
+  id: CMU3DSectionalArtce43fa1af77dbe06da39
+  atlasIndex: 8842
+  texture: /Textures/CMU14/ThreeD/SectionalCouches/CMU3DSectionalArtce43fa1af77dbe06da39.png
+- type: cmu3DSurface
+  id: CMU3DSectionalArta7d0b75dc94e236dd755
+  atlasIndex: 8843
+  texture: /Textures/CMU14/ThreeD/SectionalCouches/CMU3DSectionalArta7d0b75dc94e236dd755.png
+- type: cmu3DSurface
+  id: CMU3DSectionalArt30e36d0f98b9e114a65a
+  atlasIndex: 8844
+  texture: /Textures/CMU14/ThreeD/SectionalCouches/CMU3DSectionalArt30e36d0f98b9e114a65a.png
+- type: cmu3DSurface
+  id: CMU3DSectionalArt670732fac8fe1049c200
+  atlasIndex: 8845
+  texture: /Textures/CMU14/ThreeD/SectionalCouches/CMU3DSectionalArt670732fac8fe1049c200.png
+- type: cmu3DSurface
+  id: CMU3DSectionalArte99b6624618bc49bca6b
+  atlasIndex: 8846
+  texture: /Textures/CMU14/ThreeD/SectionalCouches/CMU3DSectionalArte99b6624618bc49bca6b.png
+- type: cmu3DSurface
+  id: CMU3DSectionalArtaa2f2cb10a3b371a6ff8
+  atlasIndex: 8847
+  texture: /Textures/CMU14/ThreeD/SectionalCouches/CMU3DSectionalArtaa2f2cb10a3b371a6ff8.png
+- type: cmu3DSurface
+  id: CMU3DSectionalArtd5200c344e29e507ad91
+  atlasIndex: 8848
+  texture: /Textures/CMU14/ThreeD/SectionalCouches/CMU3DSectionalArtd5200c344e29e507ad91.png
+- type: cmu3DSurface
+  id: CMU3DSectionalArt590e85eec5f5ea72e5be
+  atlasIndex: 8849
+  texture: /Textures/CMU14/ThreeD/SectionalCouches/CMU3DSectionalArt590e85eec5f5ea72e5be.png
+- type: cmu3DSurface
+  id: CMU3DSectionalArt2d875220f8ccd965c098
+  atlasIndex: 8850
+  texture: /Textures/CMU14/ThreeD/SectionalCouches/CMU3DSectionalArt2d875220f8ccd965c098.png

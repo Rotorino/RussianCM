@@ -1,0 +1,39 @@
+- type: cmu3DModel
+  id: CMU3DPlanetCMUHunterShipObjEffectDecalStrataDecalsGrimeGrime3Grime3East
+  label: Charon grime3
+  status: draft
+  sourcePrototypes:
+  - CMUHunterShipObjEffectDecalStrataDecalsGrimeGrime3Grime3East
+  referencePrototype: CMUHunterShipObjEffectDecalStrataDecalsGrimeGrime3Grime3East
+  referenceRsi: CMU14/HunterShip/effects/strata_decals.rsi
+  referenceState: grime3
+  referenceDirection: 2
+  sourceDirections: 4
+  referenceTint: '#FFFFFF'
+  parts:
+  - label: ground decal
+    min: -0.5, -0.5, 0.013
+    max: 0.5, 0.5, 0.014
+    color: '#FFFFFF'
+    surface: CMU3DPlanetEnvironmentalSurface33601
+    surfaceAxis: XY
+  sourcePinnedFacing: true
+- type: cmu3DModel
+  id: CMU3DPlanetRMCHefaDecalBee
+  label: Charon bee
+  status: draft
+  sourcePrototypes:
+  - RMCHefaDecalBee
+  referencePrototype: RMCHefaDecalBee
+  referenceRsi: _RMC14/Structures/hefa_decals.rsi
+  referenceState: bee
+  referenceDirection: 0
+  sourceDirections: 1
+  referenceTint: '#FFFFFF'
+  parts:
+  - label: ground decal
+    min: -0.5, -0.5, 0.011
+    max: 0.5, 0.5, 0.012
+    color: '#FFFFFF'
+    surface: CMU3DPlanetCharonDecalSurface26724
+    surfaceAxis: XY

@@ -1,0 +1,834 @@
+- type: cmu3DModel
+  id: CMU3DPlanetGoldOre1
+  label: Gold ore
+  status: draft
+  sourcePrototypes:
+  - GoldOre1
+  referencePrototype: GoldOre1
+  referenceRsi: Objects/Materials/ore.rsi
+  referenceState: gold
+  sourceSpriteOffset: 0,0
+  sourceDirections: 1
+  sourceSpriteRotates: true
+  useEntityRotation: true
+  placement: surface
+  parts: &id001
+  - label: Ore face
+    min: 0, 0.1875, 0
+    max: 0.0625, 0.21875, 0.04317
+    color: '#837D72'
+  - label: Ore face
+    min: -0.0625, 0.15625, 0
+    max: -0.03125, 0.1875, 0.04716
+    color: '#BC6F05'
+  - label: Ore face
+    min: -0.03125, 0.15625, 0
+    max: 0, 0.1875, 0.04317
+    color: '#837D72'
+  - label: Ore face
+    min: 0, 0.15625, 0
+    max: 0.03125, 0.1875, 0.06769
+    color: '#A7A194'
+  - label: Ore face
+    min: 0.03125, 0.15625, 0
+    max: 0.0625, 0.1875, 0.06951
+    color: '#C1B8A5'
+  - label: Ore face
+    min: 0.0625, 0.15625, 0
+    max: 0.09375, 0.1875, 0.04072
+    color: '#605A4F'
+  - label: Ore face
+    min: -0.15625, 0.125, 0
+    max: -0.125, 0.15625, 0.04716
+    color: '#BC6F05'
+  - label: Ore face
+    min: -0.125, 0.125, 0
+    max: -0.0625, 0.15625, 0.04317
+    color: '#837D72'
+  - label: Ore face
+    min: -0.0625, 0.125, 0
+    max: -0.03125, 0.15625, 0.07343
+    color: '#F9B515'
+  - label: Ore face
+    min: -0.03125, 0.125, 0
+    max: 0, 0.15625, 0.06769
+    color: '#A7A194'
+  - label: Ore face
+    min: 0, 0.125, 0
+    max: 0.03125, 0.15625, 0.08836
+    color: '#948E83'
+  - label: Ore face
+    min: 0.03125, 0.125, 0
+    max: 0.0625, 0.15625, 0.06916
+    color: '#BC6F05'
+  - label: Ore face
+    min: 0.0625, 0.125, 0
+    max: 0.09375, 0.15625, 0.04072
+    color: '#605A4F'
+  - label: Ore face
+    min: 0.15625, 0.125, 0
+    max: 0.1875, 0.15625, 0.04317
+    color: '#837D72'
+  - label: Ore face
+    min: -0.21875, 0.09375, 0
+    max: -0.15625, 0.125, 0.04317
+    color: '#837D72'
+  - label: Ore face
+    min: -0.15625, 0.09375, 0
+    max: -0.125, 0.125, 0.07287
+    color: '#F19E4B'
+  - label: Ore face
+    min: -0.125, 0.09375, 0
+    max: -0.0625, 0.125, 0.06636
+    color: '#948E83'
+  - label: Ore face
+    min: -0.0625, 0.09375, 0
+    max: -0.03125, 0.125, 0.09487
+    color: '#F19E4B'
+  - label: Ore face
+    min: -0.03125, 0.09375, 0
+    max: 0.03125, 0.125, 0.09151
+    color: '#C1B8A5'
+  - label: Ore face
+    min: 0.03125, 0.09375, 0
+    max: 0.0625, 0.125, 0.07287
+    color: '#F19E4B'
+  - label: Ore face
+    min: 0.0625, 0.09375, 0
+    max: 0.09375, 0.125, 0.04303
+    color: '#814B03'
+  - label: Ore face
+    min: 0.125, 0.09375, 0
+    max: 0.15625, 0.125, 0.04317
+    color: '#837D72'
+  - label: Ore face
+    min: 0.15625, 0.09375, 0
+    max: 0.1875, 0.125, 0.06636
+    color: '#948E83'
+  - label: Ore face
+    min: 0.1875, 0.09375, 0
+    max: 0.21875, 0.125, 0.04072
+    color: '#605A4F'
+  - label: Ore face
+    min: -0.25, 0.0625, 0
+    max: -0.21875, 0.09375, 0.04317
+    color: '#837D72'
+  - label: Ore face
+    min: -0.21875, 0.0625, 0
+    max: -0.1875, 0.09375, 0.06769
+    color: '#A7A194'
+  - label: Ore face
+    min: -0.1875, 0.0625, 0
+    max: -0.15625, 0.09375, 0.06636
+    color: '#948E83'
+  - label: Ore face
+    min: -0.15625, 0.0625, 0
+    max: -0.125, 0.09375, 0.08836
+    color: '#948E83'
+  - label: Ore face
+    min: -0.125, 0.0625, 0
+    max: -0.09375, 0.09375, 0.09543
+    color: '#F9B515'
+  - label: Ore face
+    min: -0.09375, 0.0625, 0
+    max: -0.0625, 0.09375, 0.09487
+    color: '#F19E4B'
+  - label: Ore face
+    min: -0.0625, 0.0625, 0
+    max: -0.03125, 0.09375, 0.11351
+    color: '#C1B8A5'
+  - label: Ore face
+    min: -0.03125, 0.0625, 0
+    max: 0, 0.09375, 0.08717
+    color: '#837D72'
+  - label: Ore face
+    min: 0, 0.0625, 0
+    max: 0.03125, 0.09375, 0.06272
+    color: '#605A4F'
+  - label: Ore face
+    min: 0.03125, 0.0625, 0
+    max: 0.0625, 0.09375, 0.04716
+    color: '#BC6F05'
+  - label: Ore face
+    min: 0.125, 0.0625, 0
+    max: 0.15625, 0.09375, 0.04317
+    color: '#837D72'
+  - label: Ore face
+    min: 0.15625, 0.0625, 0
+    max: 0.1875, 0.09375, 0.06916
+    color: '#BC6F05'
+  - label: Ore face
+    min: 0.1875, 0.0625, 0
+    max: 0.21875, 0.09375, 0.06636
+    color: '#948E83'
+  - label: Ore face
+    min: 0.21875, 0.0625, 0
+    max: 0.25, 0.09375, 0.04072
+    color: '#605A4F'
+  - label: Ore face
+    min: -0.25, 0.03125, 0
+    max: -0.21875, 0.0625, 0.04072
+    color: '#605A4F'
+  - label: Ore face
+    min: -0.21875, 0.03125, 0
+    max: -0.1875, 0.0625, 0.06517
+    color: '#837D72'
+  - label: Ore face
+    min: -0.1875, 0.03125, 0
+    max: -0.15625, 0.0625, 0.09151
+    color: '#C1B8A5'
+  - label: Ore face
+    min: -0.15625, 0.03125, 0
+    max: -0.09375, 0.0625, 0.11351
+    color: '#C1B8A5'
+  - label: Ore face
+    min: -0.09375, 0.03125, 0
+    max: -0.0625, 0.0625, 0.11743
+    color: '#F9B515'
+  - label: Ore face
+    min: -0.0625, 0.03125, 0
+    max: -0.03125, 0.0625, 0.08717
+    color: '#837D72'
+  - label: Ore face
+    min: -0.03125, 0.03125, 0
+    max: 0, 0.0625, 0.06272
+    color: '#605A4F'
+  - label: Ore face
+    min: 0, 0.03125, 0
+    max: 0.03125, 0.0625, 0.04072
+    color: '#605A4F'
+  - label: Ore face
+    min: 0.125, 0.03125, 0
+    max: 0.15625, 0.0625, 0.04303
+    color: '#814B03'
+  - label: Ore face
+    min: 0.15625, 0.03125, 0
+    max: 0.1875, 0.0625, 0.07343
+    color: '#F9B515'
+  - label: Ore face
+    min: 0.1875, 0.03125, 0
+    max: 0.21875, 0.0625, 0.06517
+    color: '#837D72'
+  - label: Ore face
+    min: 0.21875, 0.03125, 0
+    max: 0.25, 0.0625, 0.04072
+    color: '#605A4F'
+  - label: Ore face
+    min: -0.25, 0, 0
+    max: -0.21875, 0.03125, 0.04072
+    color: '#605A4F'
+  - label: Ore face
+    min: -0.21875, 0, 0
+    max: -0.1875, 0.03125, 0.06517
+    color: '#837D72'
+  - label: Ore face
+    min: -0.1875, 0, 0
+    max: -0.15625, 0.03125, 0.08969
+    color: '#A7A194'
+  - label: Ore face
+    min: -0.15625, 0, 0
+    max: -0.125, 0.03125, 0.11351
+    color: '#C1B8A5'
+  - label: Ore face
+    min: -0.125, 0, 0
+    max: -0.09375, 0.03125, 0.13236
+    color: '#948E83'
+  - label: Ore face
+    min: -0.09375, 0, 0
+    max: -0.0625, 0.03125, 0.11687
+    color: '#F19E4B'
+  - label: Ore face
+    min: -0.0625, 0, 0
+    max: -0.03125, 0.03125, 0.09116
+    color: '#BC6F05'
+  - label: Ore face
+    min: -0.03125, 0, 0
+    max: 0, 0.03125, 0.06517
+    color: '#837D72'
+  - label: Ore face
+    min: 0, 0, 0
+    max: 0.03125, 0.03125, 0.04072
+    color: '#605A4F'
+  - label: Ore face
+    min: 0.15625, 0, 0
+    max: 0.1875, 0.03125, 0.04303
+    color: '#814B03'
+  - label: Ore face
+    min: 0.1875, 0, 0
+    max: 0.21875, 0.03125, 0.04072
+    color: '#605A4F'
+  - label: Ore face
+    min: -0.25, -0.03125, 0
+    max: -0.21875, 0, 0.04072
+    color: '#605A4F'
+  - label: Ore face
+    min: -0.21875, -0.03125, 0
+    max: -0.1875, 0, 0.06916
+    color: '#BC6F05'
+  - label: Ore face
+    min: -0.1875, -0.03125, 0
+    max: -0.15625, 0, 0.08717
+    color: '#837D72'
+  - label: Ore face
+    min: -0.15625, -0.03125, 0
+    max: -0.125, 0, 0.11036
+    color: '#948E83'
+  - label: Ore face
+    min: -0.125, -0.03125, 0
+    max: -0.09375, 0, 0.11316
+    color: '#BC6F05'
+  - label: Ore face
+    min: -0.09375, -0.03125, 0
+    max: -0.0625, 0, 0.09487
+    color: '#F19E4B'
+  - label: Ore face
+    min: -0.0625, -0.03125, 0
+    max: -0.03125, 0, 0.06916
+    color: '#BC6F05'
+  - label: Ore face
+    min: -0.03125, -0.03125, 0
+    max: 0, 0, 0.04072
+    color: '#605A4F'
+  - label: Ore face
+    min: -0.21875, -0.0625, 0
+    max: -0.1875, -0.03125, 0.04072
+    color: '#605A4F'
+  - label: Ore face
+    min: -0.1875, -0.0625, 0
+    max: -0.15625, -0.03125, 0.07343
+    color: '#F9B515'
+  - label: Ore face
+    min: -0.15625, -0.0625, 0
+    max: -0.125, -0.03125, 0.09585
+    color: '#FFC336'
+  - label: Ore face
+    min: -0.125, -0.0625, 0
+    max: -0.09375, -0.03125, 0.09487
+    color: '#F19E4B'
+  - label: Ore face
+    min: -0.09375, -0.0625, 0
+    max: -0.0625, -0.03125, 0.09116
+    color: '#BC6F05'
+  - label: Ore face
+    min: -0.0625, -0.0625, 0
+    max: -0.03125, -0.03125, 0.06517
+    color: '#837D72'
+  - label: Ore face
+    min: -0.03125, -0.0625, 0
+    max: 0, -0.03125, 0.04072
+    color: '#605A4F'
+  - label: Ore face
+    min: 0.0625, -0.0625, 0
+    max: 0.09375, -0.03125, 0.04317
+    color: '#837D72'
+  - label: Ore face
+    min: 0.09375, -0.0625, 0
+    max: 0.125, -0.03125, 0.04303
+    color: '#814B03'
+  - label: Ore face
+    min: -0.21875, -0.09375, 0
+    max: -0.1875, -0.0625, 0.04303
+    color: '#814B03'
+  - label: Ore face
+    min: -0.1875, -0.09375, 0
+    max: -0.15625, -0.0625, 0.06916
+    color: '#BC6F05'
+  - label: Ore face
+    min: -0.15625, -0.09375, 0
+    max: -0.125, -0.0625, 0.07287
+    color: '#F19E4B'
+  - label: Ore face
+    min: -0.125, -0.09375, 0
+    max: -0.09375, -0.0625, 0.06916
+    color: '#BC6F05'
+  - label: Ore face
+    min: -0.09375, -0.09375, 0
+    max: -0.0625, -0.0625, 0.06517
+    color: '#837D72'
+  - label: Ore face
+    min: -0.0625, -0.09375, 0
+    max: -0.03125, -0.0625, 0.04072
+    color: '#605A4F'
+  - label: Ore face
+    min: 0.03125, -0.09375, 0
+    max: 0.0625, -0.0625, 0.04317
+    color: '#837D72'
+  - label: Ore face
+    min: 0.0625, -0.09375, 0
+    max: 0.09375, -0.0625, 0.06769
+    color: '#A7A194'
+  - label: Ore face
+    min: 0.09375, -0.09375, 0
+    max: 0.125, -0.0625, 0.07287
+    color: '#F19E4B'
+  - label: Ore face
+    min: 0.125, -0.09375, 0
+    max: 0.15625, -0.0625, 0.04303
+    color: '#814B03'
+  - label: Ore face
+    min: -0.1875, -0.125, 0
+    max: -0.125, -0.09375, 0.04303
+    color: '#814B03'
+  - label: Ore face
+    min: -0.125, -0.125, 0
+    max: -0.0625, -0.09375, 0.04072
+    color: '#605A4F'
+  - label: Ore face
+    min: 0.03125, -0.125, 0
+    max: 0.0625, -0.09375, 0.04317
+    color: '#837D72'
+  - label: Ore face
+    min: 0.0625, -0.125, 0
+    max: 0.09375, -0.09375, 0.07385
+    color: '#FFC336'
+  - label: Ore face
+    min: 0.09375, -0.125, 0
+    max: 0.125, -0.09375, 0.06916
+    color: '#BC6F05'
+  - label: Ore face
+    min: 0.125, -0.125, 0
+    max: 0.15625, -0.09375, 0.04072
+    color: '#605A4F'
+  - label: Ore face
+    min: 0, -0.15625, 0
+    max: 0.03125, -0.125, 0.04317
+    color: '#837D72'
+  - label: Ore face
+    min: 0.03125, -0.15625, 0
+    max: 0.0625, -0.125, 0.06636
+    color: '#948E83'
+  - label: Ore face
+    min: 0.0625, -0.15625, 0
+    max: 0.09375, -0.125, 0.09487
+    color: '#F19E4B'
+  - label: Ore face
+    min: 0.09375, -0.15625, 0
+    max: 0.125, -0.125, 0.06272
+    color: '#605A4F'
+  - label: Ore face
+    min: 0.125, -0.15625, 0
+    max: 0.15625, -0.125, 0.04072
+    color: '#605A4F'
+  - label: Ore face
+    min: 0, -0.1875, 0
+    max: 0.03125, -0.15625, 0.04072
+    color: '#605A4F'
+  - label: Ore face
+    min: 0.03125, -0.1875, 0
+    max: 0.0625, -0.15625, 0.06636
+    color: '#948E83'
+  - label: Ore face
+    min: 0.0625, -0.1875, 0
+    max: 0.125, -0.15625, 0.06517
+    color: '#837D72'
+  - label: Ore face
+    min: 0.125, -0.1875, 0
+    max: 0.15625, -0.15625, 0.04072
+    color: '#605A4F'
+  - label: Ore face
+    min: 0.03125, -0.21875, 0
+    max: 0.125, -0.1875, 0.04072
+    color: '#605A4F'
+  spriteStates:
+    gold:
+      frames:
+      - parts: *id001
+      delays:
+      - 1.0
+- type: cmu3DModel
+  id: CMU3DPlanetSilverOre1
+  label: Silver ore
+  status: draft
+  sourcePrototypes:
+  - SilverOre1
+  referencePrototype: SilverOre1
+  referenceRsi: Objects/Materials/ore.rsi
+  referenceState: silver
+  sourceSpriteOffset: 0,0
+  sourceDirections: 1
+  sourceSpriteRotates: true
+  useEntityRotation: true
+  placement: surface
+  parts: &id002
+  - label: Ore face
+    min: -0.03125, 0.125, 0
+    max: 0, 0.15625, 0.03953
+    color: '#4F483E'
+  - label: Ore face
+    min: 0, 0.125, 0
+    max: 0.03125, 0.15625, 0.03785
+    color: '#37322B'
+  - label: Ore face
+    min: 0.03125, 0.125, 0
+    max: 0.0625, 0.15625, 0.03953
+    color: '#4F483E'
+  - label: Ore face
+    min: 0.0625, 0.125, 0
+    max: 0.09375, 0.15625, 0.03785
+    color: '#37322B'
+  - label: Ore face
+    min: 0.09375, 0.125, 0
+    max: 0.125, 0.15625, 0.03953
+    color: '#4F483E'
+  - label: Ore face
+    min: -0.0625, 0.09375, 0
+    max: -0.03125, 0.125, 0.03953
+    color: '#4F483E'
+  - label: Ore face
+    min: -0.03125, 0.09375, 0
+    max: 0, 0.125, 0.06426
+    color: '#766B5C'
+  - label: Ore face
+    min: 0, 0.09375, 0
+    max: 0.03125, 0.125, 0.06244
+    color: '#5C5447'
+  - label: Ore face
+    min: 0.03125, 0.09375, 0
+    max: 0.0625, 0.125, 0.0644
+    color: '#787878'
+  - label: Ore face
+    min: 0.0625, 0.09375, 0
+    max: 0.09375, 0.125, 0.06244
+    color: '#5C5447'
+  - label: Ore face
+    min: 0.09375, 0.09375, 0
+    max: 0.125, 0.125, 0.06426
+    color: '#766B5C'
+  - label: Ore face
+    min: 0.125, 0.09375, 0
+    max: 0.25, 0.125, 0.03953
+    color: '#4F483E'
+  - label: Ore face
+    min: -0.09375, 0.0625, 0
+    max: -0.0625, 0.09375, 0.03953
+    color: '#4F483E'
+  - label: Ore face
+    min: -0.0625, 0.0625, 0
+    max: -0.03125, 0.09375, 0.06426
+    color: '#766B5C'
+  - label: Ore face
+    min: -0.03125, 0.0625, 0
+    max: 0, 0.09375, 0.08444
+    color: '#5C5447'
+  - label: Ore face
+    min: 0, 0.0625, 0
+    max: 0.0625, 0.09375, 0.08353
+    color: '#4F483E'
+  - label: Ore face
+    min: 0.0625, 0.0625, 0
+    max: 0.125, 0.09375, 0.08626
+    color: '#766B5C'
+  - label: Ore face
+    min: 0.125, 0.0625, 0
+    max: 0.25, 0.09375, 0.06426
+    color: '#766B5C'
+  - label: Ore face
+    min: 0.25, 0.0625, 0
+    max: 0.28125, 0.09375, 0.0361
+    color: '#1E1B17'
+  - label: Ore face
+    min: -0.15625, 0.03125, 0
+    max: -0.09375, 0.0625, 0.03953
+    color: '#4F483E'
+  - label: Ore face
+    min: -0.09375, 0.03125, 0
+    max: -0.0625, 0.0625, 0.06426
+    color: '#766B5C'
+  - label: Ore face
+    min: -0.0625, 0.03125, 0
+    max: -0.03125, 0.0625, 0.08444
+    color: '#5C5447'
+  - label: Ore face
+    min: -0.03125, 0.03125, 0
+    max: 0, 0.0625, 0.1084
+    color: '#787878'
+  - label: Ore face
+    min: 0, 0.03125, 0
+    max: 0.03125, 0.0625, 0.1154
+    color: '#DCDCDC'
+  - label: Ore face
+    min: 0.03125, 0.03125, 0
+    max: 0.0625, 0.0625, 0.1084
+    color: '#787878'
+  - label: Ore face
+    min: 0.0625, 0.03125, 0
+    max: 0.125, 0.0625, 0.10826
+    color: '#766B5C'
+  - label: Ore face
+    min: 0.125, 0.03125, 0
+    max: 0.21875, 0.0625, 0.08626
+    color: '#766B5C'
+  - label: Ore face
+    min: 0.21875, 0.03125, 0
+    max: 0.25, 0.0625, 0.08185
+    color: '#37322B'
+  - label: Ore face
+    min: 0.25, 0.03125, 0
+    max: 0.28125, 0.0625, 0.05985
+    color: '#37322B'
+  - label: Ore face
+    min: 0.28125, 0.03125, 0
+    max: 0.3125, 0.0625, 0.0361
+    color: '#1E1B17'
+  - label: Ore face
+    min: -0.21875, 0, 0
+    max: -0.15625, 0.03125, 0.03953
+    color: '#4F483E'
+  - label: Ore face
+    min: -0.15625, 0, 0
+    max: -0.125, 0.03125, 0.06426
+    color: '#766B5C'
+  - label: Ore face
+    min: -0.125, 0, 0
+    max: -0.09375, 0.03125, 0.07294
+    color: '#F2F2F2'
+  - label: Ore face
+    min: -0.09375, 0, 0
+    max: -0.0625, 0.03125, 0.0864
+    color: '#787878'
+  - label: Ore face
+    min: -0.0625, 0, 0
+    max: -0.03125, 0.03125, 0.1154
+    color: '#DCDCDC'
+  - label: Ore face
+    min: -0.03125, 0, 0
+    max: 0, 0.03125, 0.1374
+    color: '#DCDCDC'
+  - label: Ore face
+    min: 0, 0, 0
+    max: 0.0625, 0.03125, 0.1304
+    color: '#787878'
+  - label: Ore face
+    min: 0.0625, 0, 0
+    max: 0.09375, 0.03125, 0.12844
+    color: '#5C5447'
+  - label: Ore face
+    min: 0.09375, 0, 0
+    max: 0.125, 0.03125, 0.13026
+    color: '#766B5C'
+  - label: Ore face
+    min: 0.125, 0, 0
+    max: 0.15625, 0.03125, 0.10826
+    color: '#766B5C'
+  - label: Ore face
+    min: 0.15625, 0, 0
+    max: 0.21875, 0.03125, 0.10644
+    color: '#5C5447'
+  - label: Ore face
+    min: 0.21875, 0, 0
+    max: 0.25, 0.03125, 0.08185
+    color: '#37322B'
+  - label: Ore face
+    min: 0.25, 0, 0
+    max: 0.28125, 0.03125, 0.05985
+    color: '#37322B'
+  - label: Ore face
+    min: 0.28125, 0, 0
+    max: 0.3125, 0.03125, 0.0361
+    color: '#1E1B17'
+  - label: Ore face
+    min: -0.28125, -0.03125, 0
+    max: -0.21875, 0, 0.03953
+    color: '#4F483E'
+  - label: Ore face
+    min: -0.21875, -0.03125, 0
+    max: -0.15625, 0, 0.06426
+    color: '#766B5C'
+  - label: Ore face
+    min: -0.15625, -0.03125, 0
+    max: -0.125, 0, 0.08626
+    color: '#766B5C'
+  - label: Ore face
+    min: -0.125, -0.03125, 0
+    max: -0.09375, 0, 0.08444
+    color: '#5C5447'
+  - label: Ore face
+    min: -0.09375, -0.03125, 0
+    max: -0.0625, 0, 0.10553
+    color: '#4F483E'
+  - label: Ore face
+    min: -0.0625, -0.03125, 0
+    max: 0.0625, 0, 0.12753
+    color: '#4F483E'
+  - label: Ore face
+    min: 0.0625, -0.03125, 0
+    max: 0.09375, 0, 0.1304
+    color: '#787878'
+  - label: Ore face
+    min: 0.09375, -0.03125, 0
+    max: 0.125, 0, 0.12753
+    color: '#4F483E'
+  - label: Ore face
+    min: 0.125, -0.03125, 0
+    max: 0.15625, 0, 0.1304
+    color: '#787878'
+  - label: Ore face
+    min: 0.15625, -0.03125, 0
+    max: 0.1875, 0, 0.10644
+    color: '#5C5447'
+  - label: Ore face
+    min: 0.1875, -0.03125, 0
+    max: 0.21875, 0, 0.08185
+    color: '#37322B'
+  - label: Ore face
+    min: 0.21875, -0.03125, 0
+    max: 0.25, 0, 0.05985
+    color: '#37322B'
+  - label: Ore face
+    min: 0.25, -0.03125, 0
+    max: 0.28125, 0, 0.05922
+    color: '#2E2923'
+  - label: Ore face
+    min: 0.28125, -0.03125, 0
+    max: 0.3125, 0, 0.0361
+    color: '#1E1B17'
+  - label: Ore face
+    min: -0.3125, -0.0625, 0
+    max: -0.28125, -0.03125, 0.03953
+    color: '#4F483E'
+  - label: Ore face
+    min: -0.28125, -0.0625, 0
+    max: -0.25, -0.03125, 0.06426
+    color: '#766B5C'
+  - label: Ore face
+    min: -0.25, -0.0625, 0
+    max: -0.21875, -0.03125, 0.07014
+    color: '#CACACA'
+  - label: Ore face
+    min: -0.21875, -0.0625, 0
+    max: -0.15625, -0.03125, 0.0934
+    color: '#DCDCDC'
+  - label: Ore face
+    min: -0.15625, -0.0625, 0
+    max: -0.125, -0.03125, 0.0864
+    color: '#787878'
+  - label: Ore face
+    min: -0.125, -0.0625, 0
+    max: -0.09375, -0.03125, 0.08444
+    color: '#5C5447'
+  - label: Ore face
+    min: -0.09375, -0.0625, 0
+    max: -0.0625, -0.03125, 0.10553
+    color: '#4F483E'
+  - label: Ore face
+    min: -0.0625, -0.0625, 0
+    max: -0.03125, -0.03125, 0.1084
+    color: '#787878'
+  - label: Ore face
+    min: -0.03125, -0.0625, 0
+    max: 0.03125, -0.03125, 0.1154
+    color: '#DCDCDC'
+  - label: Ore face
+    min: 0.03125, -0.0625, 0
+    max: 0.09375, -0.03125, 0.1084
+    color: '#787878'
+  - label: Ore face
+    min: 0.09375, -0.0625, 0
+    max: 0.125, -0.03125, 0.10553
+    color: '#4F483E'
+  - label: Ore face
+    min: 0.125, -0.0625, 0
+    max: 0.15625, -0.03125, 0.10385
+    color: '#37322B'
+  - label: Ore face
+    min: 0.15625, -0.0625, 0
+    max: 0.1875, -0.03125, 0.08185
+    color: '#37322B'
+  - label: Ore face
+    min: 0.1875, -0.0625, 0
+    max: 0.21875, -0.03125, 0.05922
+    color: '#2E2923'
+  - label: Ore face
+    min: 0.21875, -0.0625, 0
+    max: 0.28125, -0.03125, 0.0361
+    color: '#1E1B17'
+  - label: Ore face
+    min: -0.3125, -0.09375, 0
+    max: -0.28125, -0.0625, 0.03953
+    color: '#4F483E'
+  - label: Ore face
+    min: -0.28125, -0.09375, 0
+    max: -0.25, -0.0625, 0.06426
+    color: '#766B5C'
+  - label: Ore face
+    min: -0.25, -0.09375, 0
+    max: -0.21875, -0.0625, 0.07294
+    color: '#F2F2F2'
+  - label: Ore face
+    min: -0.21875, -0.09375, 0
+    max: -0.1875, -0.0625, 0.07014
+    color: '#CACACA'
+  - label: Ore face
+    min: -0.1875, -0.09375, 0
+    max: -0.125, -0.0625, 0.06244
+    color: '#5C5447'
+  - label: Ore face
+    min: -0.125, -0.09375, 0
+    max: -0.09375, -0.0625, 0.0644
+    color: '#787878'
+  - label: Ore face
+    min: -0.09375, -0.09375, 0
+    max: -0.0625, -0.0625, 0.08444
+    color: '#5C5447'
+  - label: Ore face
+    min: -0.0625, -0.09375, 0
+    max: 0, -0.0625, 0.08353
+    color: '#4F483E'
+  - label: Ore face
+    min: 0, -0.09375, 0
+    max: 0.0625, -0.0625, 0.0864
+    color: '#787878'
+  - label: Ore face
+    min: 0.0625, -0.09375, 0
+    max: 0.09375, -0.0625, 0.08353
+    color: '#4F483E'
+  - label: Ore face
+    min: 0.09375, -0.09375, 0
+    max: 0.15625, -0.0625, 0.08185
+    color: '#37322B'
+  - label: Ore face
+    min: 0.15625, -0.09375, 0
+    max: 0.1875, -0.0625, 0.05922
+    color: '#2E2923'
+  - label: Ore face
+    min: 0.1875, -0.09375, 0
+    max: 0.21875, -0.0625, 0.0361
+    color: '#1E1B17'
+  - label: Ore face
+    min: -0.28125, -0.125, 0
+    max: -0.1875, -0.09375, 0.03953
+    color: '#4F483E'
+  - label: Ore face
+    min: -0.1875, -0.125, 0
+    max: -0.09375, -0.09375, 0.03785
+    color: '#37322B'
+  - label: Ore face
+    min: -0.09375, -0.125, 0
+    max: -0.0625, -0.09375, 0.06244
+    color: '#5C5447'
+  - label: Ore face
+    min: -0.0625, -0.125, 0
+    max: -0.03125, -0.09375, 0.06153
+    color: '#4F483E'
+  - label: Ore face
+    min: -0.03125, -0.125, 0
+    max: 0.09375, -0.09375, 0.05985
+    color: '#37322B'
+  - label: Ore face
+    min: 0.09375, -0.125, 0
+    max: 0.15625, -0.09375, 0.05922
+    color: '#2E2923'
+  - label: Ore face
+    min: 0.15625, -0.125, 0
+    max: 0.1875, -0.09375, 0.0361
+    color: '#1E1B17'
+  - label: Ore face
+    min: -0.09375, -0.15625, 0
+    max: 0.15625, -0.125, 0.0361
+    color: '#1E1B17'
+  spriteStates:
+    silver:
+      frames:
+      - parts: *id002
+      delays:
+      - 1.0

@@ -1,0 +1,284 @@
+- type: cmu3DModel
+  id: CMU3DHunterMortuaryCaseNorth
+  label: Hunter sarcophagus
+  status: draft
+  sourcePrototypes:
+  - CMUHunterShipPlacedCMUYautjaStructureSarcophagusSarcophagus1NorthOffset0x3
+  referencePrototype: CMUHunterShipPlacedCMUYautjaStructureSarcophagusSarcophagus1NorthOffset0x3
+  referenceRsi: CMU14/Yautja/Structures/sarcophagus.rsi
+  referenceState: sarcophagus1
+  referenceDirection: 1
+  sourceDirections: 4
+  sourcePinnedFacing: true
+  sourceSpriteOffset: 0,0.0938
+  groundOffset: 0,0.09375
+  parts: &id001
+  - &id002
+    label: case underside
+    min: -0.375, -0.625, -0.01
+    max: 0.40625, 0.40625, 0.255
+    color: '#494544'
+  - &id003
+    label: case underside
+    min: -0.3125, 0.71875, 0.054
+    max: 0.34375, 0.75, 0.255
+    color: '#494544'
+  - &id004
+    label: case underside
+    min: -0.34375, 0.6875, 0.054
+    max: 0.375, 0.71875, 0.255
+    color: '#494544'
+  - &id005
+    label: case underside
+    min: -0.375, 0.59375, 0.054
+    max: 0.40625, 0.6875, 0.255
+    color: '#494544'
+  - &id006
+    label: case underside
+    min: -0.375, 0.40625, 0.22375
+    max: 0.40625, 0.59375, 0.255
+    color: '#494544'
+  - label: case side
+    min: -0.3125, 0.71875, 0.255
+    max: -0.28125, 0.75, 0.7
+    color: '#333333'
+  - label: case side
+    min: 0.3125, 0.71875, 0.255
+    max: 0.34375, 0.75, 0.7
+    color: '#333333'
+  - label: case side
+    min: -0.34375, 0.6875, 0.255
+    max: -0.28125, 0.71875, 0.7
+    color: '#333333'
+  - label: case side
+    min: 0.3125, 0.6875, 0.255
+    max: 0.375, 0.71875, 0.7
+    color: '#333333'
+  - label: case side
+    min: -0.375, -0.625, 0.255
+    max: -0.28125, 0.6875, 0.7
+    color: '#333333'
+  - label: case side
+    min: 0.3125, -0.625, 0.255
+    max: 0.40625, 0.6875, 0.7
+    color: '#333333'
+  - label: case cover
+    min: -0.28125, -0.625, 0.38
+    max: 0.3125, 0.75, 0.7
+    color: '#383838'
+  spriteStates:
+    sarcophagus1:
+      frames:
+      - parts: *id001
+      delays:
+      - 1
+    sarcophagus0:
+      frames:
+      - parts:
+        - *id002
+        - *id003
+        - *id004
+        - *id005
+        - *id006
+        - label: case side
+          min: -0.3125, 0.71875, 0.255
+          max: -0.28125, 0.75, 0.7
+          color: '#333333'
+        - label: case side
+          min: 0.3125, 0.71875, 0.255
+          max: 0.34375, 0.75, 0.7
+          color: '#333333'
+        - label: case side
+          min: -0.34375, 0.6875, 0.255
+          max: -0.28125, 0.71875, 0.7
+          color: '#333333'
+        - label: case side
+          min: 0.3125, 0.6875, 0.255
+          max: 0.375, 0.71875, 0.7
+          color: '#333333'
+        - label: case side
+          min: -0.375, -0.625, 0.255
+          max: -0.28125, 0.6875, 0.7
+          color: '#333333'
+        - label: case side
+          min: 0.3125, -0.625, 0.255
+          max: 0.40625, 0.6875, 0.7
+          color: '#333333'
+        - label: case cover
+          min: -0.28125, -0.625, 0.38
+          max: 0.3125, 0.78125, 0.7
+          color: '#383838'
+        - label: tray bed
+          min: -0.1875, 1.4375, 0.255
+          max: 0.21875, 1.46875, 0.3175
+          color: '#4A4A4A'
+        - label: tray bed
+          min: -0.21875, 1.40625, 0.255
+          max: 0.25, 1.4375, 0.3175
+          color: '#4A4A4A'
+        - label: tray bed
+          min: -0.25, 1.375, 0.255
+          max: 0.28125, 1.40625, 0.3175
+          color: '#4A4A4A'
+        - label: tray bed
+          min: -0.15625, 0.84375, 0.255
+          max: 0.1875, 1.375, 0.3175
+          color: '#4A4A4A'
+        - label: tray bed
+          min: -0.28125, 0.75, 0.255
+          max: 0.3125, 0.84375, 0.3175
+          color: '#4A4A4A'
+        - label: tray side rail
+          min: -0.28125, 0.84375, 0.255
+          max: -0.15625, 1.375, 0.34875
+          color: '#393939'
+        - label: tray side rail
+          min: 0.1875, 0.84375, 0.255
+          max: 0.3125, 1.375, 0.34875
+          color: '#393939'
+        - label: concealed slide tongue
+          min: -0.078125, 0.6875, 0.255
+          max: 0.109375, 0.75, 0.28625
+          color: '#393939'
+      delays:
+      - 1
+  description: Private case assembly. Source states define the footprint and tray offset. Cover height, slide channel
+    and structural material colors are inferred.
+- type: cmu3DModel
+  id: CMU3DHunterMortuaryCaseSouth
+  label: Hunter sarcophagus
+  status: draft
+  sourcePrototypes:
+  - CMUHunterShipPlacedCMUYautjaStructureSarcophagusSarcophagus1SouthOffset0x4
+  referencePrototype: CMUHunterShipPlacedCMUYautjaStructureSarcophagusSarcophagus1SouthOffset0x4
+  referenceRsi: CMU14/Yautja/Structures/sarcophagus.rsi
+  referenceState: sarcophagus1
+  referenceDirection: 0
+  sourceDirections: 4
+  sourcePinnedFacing: true
+  sourceSpriteOffset: 0,0.125
+  groundOffset: 0,0.125
+  parts: &id007
+  - &id008
+    label: case underside
+    min: -0.3125, 0.71875, -0.01
+    max: 0.34375, 0.75, 0.255
+    color: '#494544'
+  - &id009
+    label: case underside
+    min: -0.34375, 0.6875, -0.01
+    max: 0.375, 0.71875, 0.255
+    color: '#494544'
+  - &id010
+    label: case underside
+    min: -0.375, -0.625, -0.01
+    max: 0.40625, 0.6875, 0.255
+    color: '#494544'
+  - label: case side
+    min: -0.3125, 0.71875, 0.255
+    max: -0.28125, 0.75, 0.7
+    color: '#333333'
+  - label: case side
+    min: 0.3125, 0.71875, 0.255
+    max: 0.34375, 0.75, 0.7
+    color: '#333333'
+  - label: case side
+    min: -0.34375, 0.6875, 0.255
+    max: -0.28125, 0.71875, 0.7
+    color: '#333333'
+  - label: case side
+    min: 0.3125, 0.6875, 0.255
+    max: 0.375, 0.71875, 0.7
+    color: '#333333'
+  - label: case side
+    min: -0.375, -0.625, 0.255
+    max: -0.28125, 0.6875, 0.7
+    color: '#333333'
+  - label: case side
+    min: 0.3125, -0.625, 0.255
+    max: 0.40625, 0.6875, 0.7
+    color: '#333333'
+  - label: case cover
+    min: -0.28125, -0.625, 0.38
+    max: 0.3125, 0.75, 0.7
+    color: '#383838'
+  spriteStates:
+    sarcophagus1:
+      frames:
+      - parts: *id007
+      delays:
+      - 1
+    sarcophagus0:
+      frames:
+      - parts:
+        - *id008
+        - *id009
+        - *id010
+        - label: case side
+          min: -0.3125, 0.71875, 0.255
+          max: -0.28125, 0.75, 0.7
+          color: '#333333'
+        - label: case side
+          min: 0.3125, 0.71875, 0.255
+          max: 0.34375, 0.75, 0.7
+          color: '#333333'
+        - label: case side
+          min: -0.34375, 0.6875, 0.255
+          max: -0.28125, 0.71875, 0.7
+          color: '#333333'
+        - label: case side
+          min: 0.3125, 0.6875, 0.255
+          max: 0.375, 0.71875, 0.7
+          color: '#333333'
+        - label: case side
+          min: -0.375, -0.625, 0.255
+          max: -0.28125, 0.6875, 0.7
+          color: '#333333'
+        - label: case side
+          min: 0.3125, -0.625, 0.255
+          max: 0.40625, 0.6875, 0.7
+          color: '#333333'
+        - label: case cover
+          min: -0.28125, -0.625, 0.38
+          max: 0.3125, 0.75, 0.7
+          color: '#333333'
+        - label: tray bed
+          min: -0.21875, -0.5, 0.255
+          max: 0.25, -0.46875, 0.3175
+          color: '#4A4A4A'
+        - label: tray bed
+          min: -0.25, -0.53125, 0.255
+          max: 0.28125, -0.5, 0.3175
+          color: '#4A4A4A'
+        - label: tray bed
+          min: -0.28125, -0.5625, 0.255
+          max: 0.3125, -0.53125, 0.3175
+          color: '#4A4A4A'
+        - label: tray bed
+          min: -0.15625, -1.375, 0.255
+          max: 0.1875, -0.5625, 0.3175
+          color: '#4A4A4A'
+        - label: tray bed
+          min: -0.28125, -1.40625, 0.255
+          max: 0.3125, -1.375, 0.3175
+          color: '#4A4A4A'
+        - label: tray bed
+          min: -0.25, -1.4375, 0.255
+          max: 0.28125, -1.40625, 0.3175
+          color: '#4A4A4A'
+        - label: tray bed
+          min: -0.21875, -1.46875, 0.255
+          max: 0.25, -1.4375, 0.3175
+          color: '#4A4A4A'
+        - label: tray side rail
+          min: -0.28125, -1.375, 0.255
+          max: -0.15625, -0.5625, 0.34875
+          color: '#393939'
+        - label: tray side rail
+          min: 0.1875, -1.375, 0.255
+          max: 0.3125, -0.5625, 0.34875
+          color: '#393939'
+      delays:
+      - 1
+  description: Private case assembly. Source states define the footprint and tray offset. Cover height, slide channel
+    and structural material colors are inferred.

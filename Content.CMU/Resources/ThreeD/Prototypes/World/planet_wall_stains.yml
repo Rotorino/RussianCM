@@ -1,0 +1,270 @@
+- type: cmu3DModel
+  id: CMU3DPlanetRMCWallPropBloodWallSouth
+  label: RMCWallPropBloodWall
+  status: draft
+  sourcePrototypes:
+  - RMCWallPropBloodWall
+  referencePrototype: RMCWallPropBloodWall
+  referenceRsi: _RMC14/Structures/hybrisa_props_decals.rsi
+  referenceState: wall_blood_1
+  referenceDirection: 0
+  sourceDirections: 4
+  parts:
+  - label: blood stain
+    min: -1, -0.5, 0.011
+    max: 0, 0.5, 0.012
+    color: '#FFFFFF'
+    surface: CMU3DPlanetWallStainSurface33720
+    surfaceAxis: XY
+  - label: blood stain
+    min: 0, -0.5, 0.011
+    max: 1, 0.5, 0.012
+    color: '#FFFFFF'
+    surface: CMU3DPlanetWallStainSurface33721
+    surfaceAxis: XY
+  directionalModels: &id001
+  - CMU3DPlanetRMCWallPropBloodWallSouth
+  - CMU3DPlanetRMCWallPropBloodWallNorth
+  - CMU3DPlanetRMCWallPropBloodWallEast
+  - CMU3DPlanetRMCWallPropBloodWallWest
+  yawOffset: 0
+- type: cmu3DModel
+  id: CMU3DPlanetRMCWallPropBloodWallNorth
+  label: RMCWallPropBloodWall
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: RMCWallPropBloodWall
+  referenceRsi: _RMC14/Structures/hybrisa_props_decals.rsi
+  referenceState: wall_blood_1
+  referenceDirection: 1
+  sourceDirections: 4
+  parts:
+  - label: blood stain
+    min: -1, -0.5, 0.011
+    max: 0, 0.5, 0.012
+    color: '#FFFFFF'
+    surface: CMU3DPlanetWallStainSurface33722
+    surfaceAxis: XY
+  - label: blood stain
+    min: 0, -0.5, 0.011
+    max: 1, 0.5, 0.012
+    color: '#FFFFFF'
+    surface: CMU3DPlanetWallStainSurface33723
+    surfaceAxis: XY
+  directionalModels: *id001
+  yawOffset: -180
+- type: cmu3DModel
+  id: CMU3DPlanetRMCWallPropBloodWallEast
+  label: RMCWallPropBloodWall
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: RMCWallPropBloodWall
+  referenceRsi: _RMC14/Structures/hybrisa_props_decals.rsi
+  referenceState: wall_blood_1
+  referenceDirection: 2
+  sourceDirections: 4
+  parts:
+  - label: blood stain
+    min: -1, -0.5, 0.011
+    max: 0, 0.5, 0.012
+    color: '#FFFFFF'
+    surface: CMU3DPlanetWallStainSurface33724
+    surfaceAxis: XY
+  - label: blood stain
+    min: 0, -0.5, 0.011
+    max: 1, 0.5, 0.012
+    color: '#FFFFFF'
+    surface: CMU3DPlanetWallStainSurface33725
+    surfaceAxis: XY
+  directionalModels: *id001
+  yawOffset: -90
+- type: cmu3DModel
+  id: CMU3DPlanetRMCWallPropBloodWallWest
+  label: RMCWallPropBloodWall
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: RMCWallPropBloodWall
+  referenceRsi: _RMC14/Structures/hybrisa_props_decals.rsi
+  referenceState: wall_blood_1
+  referenceDirection: 3
+  sourceDirections: 4
+  parts:
+  - label: blood stain
+    min: -1, -0.5, 0.011
+    max: 0, 0.5, 0.012
+    color: '#FFFFFF'
+    surface: CMU3DPlanetWallStainSurface33726
+    surfaceAxis: XY
+  - label: blood stain
+    min: 0, -0.5, 0.011
+    max: 1, 0.5, 0.012
+    color: '#FFFFFF'
+    surface: CMU3DPlanetWallStainSurface33727
+    surfaceAxis: XY
+  directionalModels: *id001
+  yawOffset: 90
+- type: cmu3DModel
+  id: CMU3DPlanetRMCWallPropBloodWallAltSouth
+  label: RMCWallPropBloodWallAlt
+  status: draft
+  sourcePrototypes:
+  - RMCWallPropBloodWallAlt
+  referencePrototype: RMCWallPropBloodWallAlt
+  referenceRsi: _RMC14/Structures/hybrisa_props_decals.rsi
+  referenceState: wall_blood_2
+  referenceDirection: 0
+  sourceDirections: 4
+  parts:
+  - label: blood stain
+    min: -1, -0.5, 0.011
+    max: 0, 0.5, 0.012
+    color: '#FFFFFF'
+    surface: CMU3DPlanetWallStainSurface33728
+    surfaceAxis: XY
+  - label: blood stain
+    min: 0, -0.5, 0.011
+    max: 1, 0.5, 0.012
+    color: '#FFFFFF'
+    surface: CMU3DPlanetWallStainSurface33729
+    surfaceAxis: XY
+  - label: blood stain
+    min: -1, -1.5, 0.011
+    max: 0, -0.5, 0.012
+    color: '#FFFFFF'
+    surface: CMU3DPlanetWallStainSurface33730
+    surfaceAxis: XY
+  directionalModels: &id002
+  - CMU3DPlanetRMCWallPropBloodWallAltSouth
+  - CMU3DPlanetRMCWallPropBloodWallAltNorth
+  - CMU3DPlanetRMCWallPropBloodWallAltEast
+  - CMU3DPlanetRMCWallPropBloodWallAltWest
+  yawOffset: 0
+- type: cmu3DModel
+  id: CMU3DPlanetRMCWallPropBloodWallAltNorth
+  label: RMCWallPropBloodWallAlt
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: RMCWallPropBloodWallAlt
+  referenceRsi: _RMC14/Structures/hybrisa_props_decals.rsi
+  referenceState: wall_blood_2
+  referenceDirection: 1
+  sourceDirections: 4
+  parts:
+  - label: blood stain
+    min: -1, -0.5, 0.011
+    max: 0, 0.5, 0.012
+    color: '#FFFFFF'
+    surface: CMU3DPlanetWallStainSurface33731
+    surfaceAxis: XY
+  - label: blood stain
+    min: 0, -0.5, 0.011
+    max: 1, 0.5, 0.012
+    color: '#FFFFFF'
+    surface: CMU3DPlanetWallStainSurface33732
+    surfaceAxis: XY
+  - label: blood stain
+    min: 0, -1.5, 0.011
+    max: 1, -0.5, 0.012
+    color: '#FFFFFF'
+    surface: CMU3DPlanetWallStainSurface33733
+    surfaceAxis: XY
+  directionalModels: *id002
+  yawOffset: -180
+- type: cmu3DModel
+  id: CMU3DPlanetRMCWallPropBloodWallAltEast
+  label: RMCWallPropBloodWallAlt
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: RMCWallPropBloodWallAlt
+  referenceRsi: _RMC14/Structures/hybrisa_props_decals.rsi
+  referenceState: wall_blood_2
+  referenceDirection: 2
+  sourceDirections: 4
+  parts:
+  - label: blood stain
+    min: -1, -0.5, 0.011
+    max: 0, 0.5, 0.012
+    color: '#FFFFFF'
+    surface: CMU3DPlanetWallStainSurface33728
+    surfaceAxis: XY
+  - label: blood stain
+    min: 0, -0.5, 0.011
+    max: 1, 0.5, 0.012
+    color: '#FFFFFF'
+    surface: CMU3DPlanetWallStainSurface33729
+    surfaceAxis: XY
+  - label: blood stain
+    min: -1, -1.5, 0.011
+    max: 0, -0.5, 0.012
+    color: '#FFFFFF'
+    surface: CMU3DPlanetWallStainSurface33730
+    surfaceAxis: XY
+  directionalModels: *id002
+  yawOffset: -90
+- type: cmu3DModel
+  id: CMU3DPlanetRMCWallPropBloodWallAltWest
+  label: RMCWallPropBloodWallAlt
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: RMCWallPropBloodWallAlt
+  referenceRsi: _RMC14/Structures/hybrisa_props_decals.rsi
+  referenceState: wall_blood_2
+  referenceDirection: 3
+  sourceDirections: 4
+  parts:
+  - label: blood stain
+    min: -1, -0.5, 0.011
+    max: 0, 0.5, 0.012
+    color: '#FFFFFF'
+    surface: CMU3DPlanetWallStainSurface33728
+    surfaceAxis: XY
+  - label: blood stain
+    min: 0, -0.5, 0.011
+    max: 1, 0.5, 0.012
+    color: '#FFFFFF'
+    surface: CMU3DPlanetWallStainSurface33729
+    surfaceAxis: XY
+  - label: blood stain
+    min: -1, -1.5, 0.011
+    max: 0, -0.5, 0.012
+    color: '#FFFFFF'
+    surface: CMU3DPlanetWallStainSurface33730
+    surfaceAxis: XY
+  directionalModels: *id002
+  yawOffset: 90
+- type: cmu3DModel
+  id: CMU3DPlanetRMCWallPropBloodWallFloor
+  label: RMCWallPropBloodWallFloor
+  status: draft
+  sourcePrototypes:
+  - RMCWallPropBloodWallFloor
+  referencePrototype: RMCWallPropBloodWallFloor
+  referenceRsi: _RMC14/Structures/hybrisa_props_decals.rsi
+  referenceState: wallblood_floorblood
+  referenceDirection: 0
+  sourceDirections: 1
+  parts:
+  - label: blood stain
+    min: -1, -0.5, 0.011
+    max: 0, 0.5, 0.012
+    color: '#FFFFFF'
+    surface: CMU3DPlanetWallStainSurface33734
+    surfaceAxis: XY
+  - label: blood stain
+    min: 0, -0.5, 0.011
+    max: 1, 0.5, 0.012
+    color: '#FFFFFF'
+    surface: CMU3DPlanetWallStainSurface33735
+    surfaceAxis: XY
+  - label: blood stain
+    min: -1, -1.5, 0.011
+    max: 0, -0.5, 0.012
+    color: '#FFFFFF'
+    surface: CMU3DPlanetWallStainSurface33736
+    surfaceAxis: XY
+  - label: blood stain
+    min: 0, -1.5, 0.011
+    max: 1, -0.5, 0.012
+    color: '#FFFFFF'
+    surface: CMU3DPlanetWallStainSurface33737
+    surfaceAxis: XY

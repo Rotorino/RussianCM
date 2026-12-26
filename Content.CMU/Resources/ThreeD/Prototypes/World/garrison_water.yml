@@ -1,4 +1,4 @@
-# Static source-derived water surfaces. See SOURCES_WATER.md.
+# Source-derived water surfaces. See SOURCES_WATER.md.
 - type: cmu3DModel
   id: CMU3DRMCEntityDesertWaterShallow
   label: Desert water shallow
@@ -8,9 +8,7 @@
   referenceRsi: _RMC14/Tiles/planet/desert_water.rsi
   referenceState: shallow
   sourceDirections: 1
-  description: Thin ground-level water volume with original first South frame projected in XY. Cutouts reveal terrain
-    and half-alpha shore shadows retain fractional coverage. Water top .012 tiles is below catwalk grates. Saved
-    transform is preserved. Static draft; waves, refraction, reflection and depth are unfinished. See SOURCES_WATER.md.
+  description: The original three wave frames play on the mapped water surface.
   parts:
   - label: water surface
     min: -0.5, -0.5, 0.008
@@ -18,6 +16,39 @@
     color: '#FFFFFF'
     surface: CMU3DWaterArtRMCEntityDesertWaterShallow
     surfaceAxis: XY
+  referencePrototype: RMCEntityDesertWaterShallow
+  sourceSpriteOffset: 0,0
+  sourceSpriteRotates: true
+  useEntityRotation: true
+  spriteStates:
+    shallow:
+      frames:
+      - parts:
+        - label: water surface
+          min: -0.5, -0.5, 0.008
+          max: 0.5, 0.5, 0.012
+          color: '#FFFFFF'
+          surface: CMU3DWaterArtRMCEntityDesertWaterShallow
+          surfaceAxis: XY
+      - parts:
+        - label: water surface
+          min: -0.5, -0.5, 0.008
+          max: 0.5, 0.5, 0.012
+          color: '#FFFFFF'
+          surface: CMU3DPlanetWaterWave36050
+          surfaceAxis: XY
+      - parts:
+        - label: water surface
+          min: -0.5, -0.5, 0.008
+          max: 0.5, 0.5, 0.012
+          color: '#FFFFFF'
+          surface: CMU3DPlanetWaterWave36051
+          surfaceAxis: XY
+      delays:
+      - 0.3
+      - 0.3
+      - 0.3
+
 - type: cmu3DModel
   id: CMU3DRMCEntityDesertWaterDeep
   label: Desert water deep
@@ -27,9 +58,7 @@
   referenceRsi: _RMC14/Tiles/planet/desert_water.rsi
   referenceState: deep
   sourceDirections: 1
-  description: Thin ground-level water volume with original first South frame projected in XY. Cutouts reveal terrain
-    and half-alpha shore shadows retain fractional coverage. Water top .012 tiles is below catwalk grates. Saved
-    transform is preserved. Static draft; waves, refraction, reflection and depth are unfinished. See SOURCES_WATER.md.
+  description: The original three wave frames play on the mapped water surface.
   parts:
   - label: water surface
     min: -0.5, -0.5, 0.008
@@ -37,6 +66,39 @@
     color: '#FFFFFF'
     surface: CMU3DWaterArtRMCEntityDesertWaterDeep
     surfaceAxis: XY
+  referencePrototype: RMCEntityDesertWaterDeep
+  sourceSpriteOffset: 0,0
+  sourceSpriteRotates: true
+  useEntityRotation: true
+  spriteStates:
+    deep:
+      frames:
+      - parts:
+        - label: water surface
+          min: -0.5, -0.5, 0.008
+          max: 0.5, 0.5, 0.012
+          color: '#FFFFFF'
+          surface: CMU3DWaterArtRMCEntityDesertWaterDeep
+          surfaceAxis: XY
+      - parts:
+        - label: water surface
+          min: -0.5, -0.5, 0.008
+          max: 0.5, 0.5, 0.012
+          color: '#FFFFFF'
+          surface: CMU3DPlanetDeepWaterFrame2
+          surfaceAxis: XY
+      - parts:
+        - label: water surface
+          min: -0.5, -0.5, 0.008
+          max: 0.5, 0.5, 0.012
+          color: '#FFFFFF'
+          surface: CMU3DPlanetDeepWaterFrame3
+          surfaceAxis: XY
+      delays:
+      - 0.3
+      - 0.3
+      - 0.3
+
 - type: cmu3DModel
   id: CMU3DRMCEntityDesertWaterShallowEdge
   label: Desert water shallow edge
@@ -46,10 +108,7 @@
   referenceRsi: _RMC14/Tiles/planet/desert_water.rsi
   referenceState: shallow_edge
   sourceDirections: 4
-  description: Thin ground-level water volume with original first South frame projected in XY. Cutouts reveal terrain
-    and half-alpha shore shadows retain fractional coverage. Water top .012 tiles is below catwalk grates. Saved
-    transform is preserved. Static draft; waves, refraction, reflection and depth are unfinished. Non-South caustic
-    details rotate with this frame; only their shoreline footprint is exact. See SOURCES_WATER.md.
+  description: The mapped shore follows the original directional wave frames.
   parts:
   - label: water surface and shoreline cutout
     min: -0.5, -0.5, 0.008
@@ -57,6 +116,46 @@
     color: '#FFFFFF'
     surface: CMU3DWaterArtRMCEntityDesertWaterShallowEdge
     surfaceAxis: XY
+  referencePrototype: RMCEntityDesertWaterShallowEdge
+  referenceDirection: 0
+  directionalModels:
+  - CMU3DRMCEntityDesertWaterShallowEdge
+  - CMU3DRMCEntityDesertWaterShallowEdgeNorth
+  - CMU3DRMCEntityDesertWaterShallowEdgeEast
+  - CMU3DRMCEntityDesertWaterShallowEdgeWest
+  sourceSpriteOffset: 0,0
+  sourceSpriteRotates: true
+  useEntityRotation: true
+  yawOffset: 0
+  spriteStates:
+    shallow_edge:
+      frames:
+      - parts:
+        - label: water surface and shoreline cutout
+          min: -0.5, -0.5, 0.008
+          max: 0.5, 0.5, 0.012
+          color: '#FFFFFF'
+          surface: CMU3DWaterArtRMCEntityDesertWaterShallowEdge
+          surfaceAxis: XY
+      - parts:
+        - label: water surface and shoreline cutout
+          min: -0.5, -0.5, 0.008
+          max: 0.5, 0.5, 0.012
+          color: '#FFFFFF'
+          surface: CMU3DPlanetShoreWave36501
+          surfaceAxis: XY
+      - parts:
+        - label: water surface and shoreline cutout
+          min: -0.5, -0.5, 0.008
+          max: 0.5, 0.5, 0.012
+          color: '#FFFFFF'
+          surface: CMU3DPlanetShoreWave36502
+          surfaceAxis: XY
+      delays:
+      - 0.3
+      - 0.3
+      - 0.3
+
 - type: cmu3DModel
   id: CMU3DRMCEntityDesertWaterShallowCorner
   label: Desert water shallow convex corner
@@ -66,10 +165,7 @@
   referenceRsi: _RMC14/Tiles/planet/desert_water.rsi
   referenceState: shallow_corner
   sourceDirections: 4
-  description: Thin ground-level water volume with original first South frame projected in XY. Cutouts reveal terrain
-    and half-alpha shore shadows retain fractional coverage. Water top .012 tiles is below catwalk grates. Saved
-    transform is preserved. Static draft; waves, refraction, reflection and depth are unfinished. Non-South caustic
-    details rotate with this frame; only their shoreline footprint is exact. See SOURCES_WATER.md.
+  description: The mapped shore follows the original directional wave frames.
   parts:
   - label: water surface and shoreline cutout
     min: -0.5, -0.5, 0.008
@@ -77,6 +173,46 @@
     color: '#FFFFFF'
     surface: CMU3DWaterArtRMCEntityDesertWaterShallowCorner
     surfaceAxis: XY
+  referencePrototype: RMCEntityDesertWaterShallowCorner
+  referenceDirection: 0
+  directionalModels:
+  - CMU3DRMCEntityDesertWaterShallowCorner
+  - CMU3DRMCEntityDesertWaterShallowCornerNorth
+  - CMU3DRMCEntityDesertWaterShallowCornerEast
+  - CMU3DRMCEntityDesertWaterShallowCornerWest
+  sourceSpriteOffset: 0,0
+  sourceSpriteRotates: true
+  useEntityRotation: true
+  yawOffset: 0
+  spriteStates:
+    shallow_corner:
+      frames:
+      - parts:
+        - label: water surface and shoreline cutout
+          min: -0.5, -0.5, 0.008
+          max: 0.5, 0.5, 0.012
+          color: '#FFFFFF'
+          surface: CMU3DWaterArtRMCEntityDesertWaterShallowCorner
+          surfaceAxis: XY
+      - parts:
+        - label: water surface and shoreline cutout
+          min: -0.5, -0.5, 0.008
+          max: 0.5, 0.5, 0.012
+          color: '#FFFFFF'
+          surface: CMU3DPlanetShoreWave36513
+          surfaceAxis: XY
+      - parts:
+        - label: water surface and shoreline cutout
+          min: -0.5, -0.5, 0.008
+          max: 0.5, 0.5, 0.012
+          color: '#FFFFFF'
+          surface: CMU3DPlanetShoreWave36514
+          surfaceAxis: XY
+      delays:
+      - 0.3
+      - 0.3
+      - 0.3
+
 - type: cmu3DModel
   id: CMU3DRMCEntityDesertWaterShallowCornerEdge
   label: Desert water shallow concave corner
@@ -86,10 +222,7 @@
   referenceRsi: _RMC14/Tiles/planet/desert_water.rsi
   referenceState: shallow_corner_edge
   sourceDirections: 4
-  description: Thin ground-level water volume with original first South frame projected in XY. Cutouts reveal terrain
-    and half-alpha shore shadows retain fractional coverage. Water top .012 tiles is below catwalk grates. Saved
-    transform is preserved. Static draft; waves, refraction, reflection and depth are unfinished. Non-South caustic
-    details rotate with this frame; only their shoreline footprint is exact. See SOURCES_WATER.md.
+  description: The mapped shore follows the original directional wave frames.
   parts:
   - label: water surface and shoreline cutout
     min: -0.5, -0.5, 0.008
@@ -97,6 +230,46 @@
     color: '#FFFFFF'
     surface: CMU3DWaterArtRMCEntityDesertWaterShallowCornerEdge
     surfaceAxis: XY
+  referencePrototype: RMCEntityDesertWaterShallowCornerEdge
+  referenceDirection: 0
+  directionalModels:
+  - CMU3DRMCEntityDesertWaterShallowCornerEdge
+  - CMU3DRMCEntityDesertWaterShallowCornerEdgeNorth
+  - CMU3DRMCEntityDesertWaterShallowCornerEdgeEast
+  - CMU3DRMCEntityDesertWaterShallowCornerEdgeWest
+  sourceSpriteOffset: 0,0
+  sourceSpriteRotates: true
+  useEntityRotation: true
+  yawOffset: 0
+  spriteStates:
+    shallow_corner_edge:
+      frames:
+      - parts:
+        - label: water surface and shoreline cutout
+          min: -0.5, -0.5, 0.008
+          max: 0.5, 0.5, 0.012
+          color: '#FFFFFF'
+          surface: CMU3DWaterArtRMCEntityDesertWaterShallowCornerEdge
+          surfaceAxis: XY
+      - parts:
+        - label: water surface and shoreline cutout
+          min: -0.5, -0.5, 0.008
+          max: 0.5, 0.5, 0.012
+          color: '#FFFFFF'
+          surface: CMU3DPlanetShoreWave36525
+          surfaceAxis: XY
+      - parts:
+        - label: water surface and shoreline cutout
+          min: -0.5, -0.5, 0.008
+          max: 0.5, 0.5, 0.012
+          color: '#FFFFFF'
+          surface: CMU3DPlanetShoreWave36526
+          surfaceAxis: XY
+      delays:
+      - 0.3
+      - 0.3
+      - 0.3
+
 - type: cmu3DModel
   id: CMU3DAUEntityShepBeachEdge
   label: Beach  edge
@@ -106,10 +279,7 @@
   referenceRsi: _RMC14/Tiles/sheperd/shep_beach.rsi
   referenceState: shallow_edge
   sourceDirections: 4
-  description: Thin ground-level water volume with original first South frame projected in XY. Cutouts reveal terrain
-    and half-alpha shore shadows retain fractional coverage. Water top .012 tiles is below catwalk grates. Saved
-    transform is preserved. Static draft; waves, refraction, reflection and depth are unfinished. Non-South caustic
-    details rotate with this frame; only their shoreline footprint is exact. See SOURCES_WATER.md.
+  description: The mapped shore follows the original directional wave frames.
   parts:
   - label: water surface and shoreline cutout
     min: -0.5, -0.5, 0.008
@@ -117,6 +287,94 @@
     color: '#FFFFFF'
     surface: CMU3DWaterArtAUEntityShepBeachEdge
     surfaceAxis: XY
+  referencePrototype: AUEntityShepBeachEdge
+  referenceDirection: 0
+  directionalModels:
+  - CMU3DAUEntityShepBeachEdge
+  - CMU3DAUEntityShepBeachEdgeNorth
+  - CMU3DAUEntityShepBeachEdgeEast
+  - CMU3DAUEntityShepBeachEdgeWest
+  sourceSpriteOffset: 0,0
+  sourceSpriteRotates: true
+  useEntityRotation: true
+  yawOffset: 0
+  spriteStates:
+    shallow_edge:
+      frames:
+      - parts:
+        - label: water surface and shoreline cutout
+          min: -0.5, -0.5, 0.008
+          max: 0.5, 0.5, 0.012
+          color: '#FFFFFF'
+          surface: CMU3DWaterArtAUEntityShepBeachEdge
+          surfaceAxis: XY
+      - parts:
+        - label: water surface and shoreline cutout
+          min: -0.5, -0.5, 0.008
+          max: 0.5, 0.5, 0.012
+          color: '#FFFFFF'
+          surface: CMU3DPlanetShoreWave36537
+          surfaceAxis: XY
+      - parts:
+        - label: water surface and shoreline cutout
+          min: -0.5, -0.5, 0.008
+          max: 0.5, 0.5, 0.012
+          color: '#FFFFFF'
+          surface: CMU3DPlanetShoreWave36538
+          surfaceAxis: XY
+      - parts:
+        - label: water surface and shoreline cutout
+          min: -0.5, -0.5, 0.008
+          max: 0.5, 0.5, 0.012
+          color: '#FFFFFF'
+          surface: CMU3DPlanetShoreWave36539
+          surfaceAxis: XY
+      - parts:
+        - label: water surface and shoreline cutout
+          min: -0.5, -0.5, 0.008
+          max: 0.5, 0.5, 0.012
+          color: '#FFFFFF'
+          surface: CMU3DPlanetShoreWave36540
+          surfaceAxis: XY
+      - parts:
+        - label: water surface and shoreline cutout
+          min: -0.5, -0.5, 0.008
+          max: 0.5, 0.5, 0.012
+          color: '#FFFFFF'
+          surface: CMU3DPlanetShoreWave36541
+          surfaceAxis: XY
+      - parts:
+        - label: water surface and shoreline cutout
+          min: -0.5, -0.5, 0.008
+          max: 0.5, 0.5, 0.012
+          color: '#FFFFFF'
+          surface: CMU3DPlanetShoreWave36542
+          surfaceAxis: XY
+      - parts:
+        - label: water surface and shoreline cutout
+          min: -0.5, -0.5, 0.008
+          max: 0.5, 0.5, 0.012
+          color: '#FFFFFF'
+          surface: CMU3DPlanetShoreWave36543
+          surfaceAxis: XY
+      - parts:
+        - label: water surface and shoreline cutout
+          min: -0.5, -0.5, 0.008
+          max: 0.5, 0.5, 0.012
+          color: '#FFFFFF'
+          surface: CMU3DPlanetShoreWave36544
+          surfaceAxis: XY
+      delays:
+      - 0.3
+      - 0.3
+      - 0.3
+      - 0.3
+      - 0.3
+      - 0.3
+      - 0.3
+      - 0.3
+      - 0.3
+
 - type: cmu3DModel
   id: CMU3DAUEntityShepBeachCorner
   label: Beach  convex corner
@@ -126,10 +384,7 @@
   referenceRsi: _RMC14/Tiles/sheperd/shep_beach.rsi
   referenceState: shallow_corner
   sourceDirections: 4
-  description: Thin ground-level water volume with original first South frame projected in XY. Cutouts reveal terrain
-    and half-alpha shore shadows retain fractional coverage. Water top .012 tiles is below catwalk grates. Saved
-    transform is preserved. Static draft; waves, refraction, reflection and depth are unfinished. Non-South caustic
-    details rotate with this frame; only their shoreline footprint is exact. See SOURCES_WATER.md.
+  description: The mapped shore follows the original directional wave frames.
   parts:
   - label: water surface and shoreline cutout
     min: -0.5, -0.5, 0.008
@@ -137,6 +392,94 @@
     color: '#FFFFFF'
     surface: CMU3DWaterArtAUEntityShepBeachCorner
     surfaceAxis: XY
+  referencePrototype: AUEntityShepBeachCorner
+  referenceDirection: 0
+  directionalModels:
+  - CMU3DAUEntityShepBeachCorner
+  - CMU3DAUEntityShepBeachCornerNorth
+  - CMU3DAUEntityShepBeachCornerEast
+  - CMU3DAUEntityShepBeachCornerWest
+  sourceSpriteOffset: 0,0
+  sourceSpriteRotates: true
+  useEntityRotation: true
+  yawOffset: 0
+  spriteStates:
+    shallow_corner:
+      frames:
+      - parts:
+        - label: water surface and shoreline cutout
+          min: -0.5, -0.5, 0.008
+          max: 0.5, 0.5, 0.012
+          color: '#FFFFFF'
+          surface: CMU3DWaterArtAUEntityShepBeachCorner
+          surfaceAxis: XY
+      - parts:
+        - label: water surface and shoreline cutout
+          min: -0.5, -0.5, 0.008
+          max: 0.5, 0.5, 0.012
+          color: '#FFFFFF'
+          surface: CMU3DPlanetShoreWave36573
+          surfaceAxis: XY
+      - parts:
+        - label: water surface and shoreline cutout
+          min: -0.5, -0.5, 0.008
+          max: 0.5, 0.5, 0.012
+          color: '#FFFFFF'
+          surface: CMU3DPlanetShoreWave36574
+          surfaceAxis: XY
+      - parts:
+        - label: water surface and shoreline cutout
+          min: -0.5, -0.5, 0.008
+          max: 0.5, 0.5, 0.012
+          color: '#FFFFFF'
+          surface: CMU3DPlanetShoreWave36575
+          surfaceAxis: XY
+      - parts:
+        - label: water surface and shoreline cutout
+          min: -0.5, -0.5, 0.008
+          max: 0.5, 0.5, 0.012
+          color: '#FFFFFF'
+          surface: CMU3DPlanetShoreWave36576
+          surfaceAxis: XY
+      - parts:
+        - label: water surface and shoreline cutout
+          min: -0.5, -0.5, 0.008
+          max: 0.5, 0.5, 0.012
+          color: '#FFFFFF'
+          surface: CMU3DPlanetShoreWave36577
+          surfaceAxis: XY
+      - parts:
+        - label: water surface and shoreline cutout
+          min: -0.5, -0.5, 0.008
+          max: 0.5, 0.5, 0.012
+          color: '#FFFFFF'
+          surface: CMU3DPlanetShoreWave36578
+          surfaceAxis: XY
+      - parts:
+        - label: water surface and shoreline cutout
+          min: -0.5, -0.5, 0.008
+          max: 0.5, 0.5, 0.012
+          color: '#FFFFFF'
+          surface: CMU3DPlanetShoreWave36579
+          surfaceAxis: XY
+      - parts:
+        - label: water surface and shoreline cutout
+          min: -0.5, -0.5, 0.008
+          max: 0.5, 0.5, 0.012
+          color: '#FFFFFF'
+          surface: CMU3DPlanetShoreWave36580
+          surfaceAxis: XY
+      delays:
+      - 0.3
+      - 0.3
+      - 0.3
+      - 0.3
+      - 0.3
+      - 0.3
+      - 0.3
+      - 0.3
+      - 0.3
+
 - type: cmu3DModel
   id: CMU3DAUEntityShepBeachCornerEdge
   label: Beach  concave corner
@@ -146,10 +489,7 @@
   referenceRsi: _RMC14/Tiles/sheperd/shep_beach.rsi
   referenceState: shallow_corner_edge
   sourceDirections: 4
-  description: Thin ground-level water volume with original first South frame projected in XY. Cutouts reveal terrain
-    and half-alpha shore shadows retain fractional coverage. Water top .012 tiles is below catwalk grates. Saved
-    transform is preserved. Static draft; waves, refraction, reflection and depth are unfinished. Non-South caustic
-    details rotate with this frame; only their shoreline footprint is exact. See SOURCES_WATER.md.
+  description: The mapped shore follows the original directional wave frames.
   parts:
   - label: water surface and shoreline cutout
     min: -0.5, -0.5, 0.008
@@ -157,6 +497,94 @@
     color: '#FFFFFF'
     surface: CMU3DWaterArtAUEntityShepBeachCornerEdge
     surfaceAxis: XY
+  referencePrototype: AUEntityShepBeachCornerEdge
+  referenceDirection: 0
+  directionalModels:
+  - CMU3DAUEntityShepBeachCornerEdge
+  - CMU3DAUEntityShepBeachCornerEdgeNorth
+  - CMU3DAUEntityShepBeachCornerEdgeEast
+  - CMU3DAUEntityShepBeachCornerEdgeWest
+  sourceSpriteOffset: 0,0
+  sourceSpriteRotates: true
+  useEntityRotation: true
+  yawOffset: 0
+  spriteStates:
+    shallow_corner_edge:
+      frames:
+      - parts:
+        - label: water surface and shoreline cutout
+          min: -0.5, -0.5, 0.008
+          max: 0.5, 0.5, 0.012
+          color: '#FFFFFF'
+          surface: CMU3DWaterArtAUEntityShepBeachCornerEdge
+          surfaceAxis: XY
+      - parts:
+        - label: water surface and shoreline cutout
+          min: -0.5, -0.5, 0.008
+          max: 0.5, 0.5, 0.012
+          color: '#FFFFFF'
+          surface: CMU3DPlanetShoreWave36609
+          surfaceAxis: XY
+      - parts:
+        - label: water surface and shoreline cutout
+          min: -0.5, -0.5, 0.008
+          max: 0.5, 0.5, 0.012
+          color: '#FFFFFF'
+          surface: CMU3DPlanetShoreWave36610
+          surfaceAxis: XY
+      - parts:
+        - label: water surface and shoreline cutout
+          min: -0.5, -0.5, 0.008
+          max: 0.5, 0.5, 0.012
+          color: '#FFFFFF'
+          surface: CMU3DPlanetShoreWave36611
+          surfaceAxis: XY
+      - parts:
+        - label: water surface and shoreline cutout
+          min: -0.5, -0.5, 0.008
+          max: 0.5, 0.5, 0.012
+          color: '#FFFFFF'
+          surface: CMU3DPlanetShoreWave36612
+          surfaceAxis: XY
+      - parts:
+        - label: water surface and shoreline cutout
+          min: -0.5, -0.5, 0.008
+          max: 0.5, 0.5, 0.012
+          color: '#FFFFFF'
+          surface: CMU3DPlanetShoreWave36613
+          surfaceAxis: XY
+      - parts:
+        - label: water surface and shoreline cutout
+          min: -0.5, -0.5, 0.008
+          max: 0.5, 0.5, 0.012
+          color: '#FFFFFF'
+          surface: CMU3DPlanetShoreWave36614
+          surfaceAxis: XY
+      - parts:
+        - label: water surface and shoreline cutout
+          min: -0.5, -0.5, 0.008
+          max: 0.5, 0.5, 0.012
+          color: '#FFFFFF'
+          surface: CMU3DPlanetShoreWave36615
+          surfaceAxis: XY
+      - parts:
+        - label: water surface and shoreline cutout
+          min: -0.5, -0.5, 0.008
+          max: 0.5, 0.5, 0.012
+          color: '#FFFFFF'
+          surface: CMU3DPlanetShoreWave36616
+          surfaceAxis: XY
+      delays:
+      - 0.3
+      - 0.3
+      - 0.3
+      - 0.3
+      - 0.3
+      - 0.3
+      - 0.3
+      - 0.3
+      - 0.3
+
 - type: cmu3DModel
   id: CMU3DCMFloorShallowWaterEntity
   label: shallow water
@@ -166,9 +594,7 @@
   referenceRsi: _RMC14/Tiles/planet/water.rsi
   referenceState: seashallow
   sourceDirections: 1
-  description: Thin ground-level water volume with original first South frame projected in XY. Cutouts reveal terrain
-    and half-alpha shore shadows retain fractional coverage. Water top .012 tiles is below catwalk grates. Saved
-    transform is preserved. Static draft; waves, refraction, reflection and depth are unfinished. See SOURCES_WATER.md.
+  description: The original three wave frames play on the mapped water surface.
   parts:
   - label: water surface
     min: -0.5, -0.5, 0.008
@@ -176,6 +602,39 @@
     color: '#FFFFFF'
     surface: CMU3DWaterArtCMFloorShallowWaterEntity
     surfaceAxis: XY
+  referencePrototype: CMFloorShallowWaterEntity
+  sourceSpriteOffset: 0,0
+  sourceSpriteRotates: true
+  useEntityRotation: true
+  spriteStates:
+    seashallow:
+      frames:
+      - parts:
+        - label: water surface
+          min: -0.5, -0.5, 0.008
+          max: 0.5, 0.5, 0.012
+          color: '#FFFFFF'
+          surface: CMU3DWaterArtCMFloorShallowWaterEntity
+          surfaceAxis: XY
+      - parts:
+        - label: water surface
+          min: -0.5, -0.5, 0.008
+          max: 0.5, 0.5, 0.012
+          color: '#FFFFFF'
+          surface: CMU3DPlanetRiverFrame4089
+          surfaceAxis: XY
+      - parts:
+        - label: water surface
+          min: -0.5, -0.5, 0.008
+          max: 0.5, 0.5, 0.012
+          color: '#FFFFFF'
+          surface: CMU3DPlanetRiverFrame4090
+          surfaceAxis: XY
+      delays:
+      - 0.3
+      - 0.3
+      - 0.3
+
 - type: cmu3DModel
   id: CMU3DCMFloorDeepWaterEntity
   label: deep water
@@ -185,9 +644,7 @@
   referenceRsi: _RMC14/Tiles/planet/water.rsi
   referenceState: seadeep
   sourceDirections: 1
-  description: Thin ground-level water volume with original first South frame projected in XY. Cutouts reveal terrain
-    and half-alpha shore shadows retain fractional coverage. Water top .012 tiles is below catwalk grates. Saved
-    transform is preserved. Static draft; waves, refraction, reflection and depth are unfinished. See SOURCES_WATER.md.
+  description: The original three wave frames play on the mapped water surface.
   parts:
   - label: water surface
     min: -0.5, -0.5, 0.008
@@ -195,3 +652,35 @@
     color: '#FFFFFF'
     surface: CMU3DWaterArtCMFloorDeepWaterEntity
     surfaceAxis: XY
+  referencePrototype: CMFloorDeepWaterEntity
+  sourceSpriteOffset: 0,0
+  sourceSpriteRotates: true
+  useEntityRotation: true
+  spriteStates:
+    seadeep:
+      frames:
+      - parts:
+        - label: water surface
+          min: -0.5, -0.5, 0.008
+          max: 0.5, 0.5, 0.012
+          color: '#FFFFFF'
+          surface: CMU3DWaterArtCMFloorDeepWaterEntity
+          surfaceAxis: XY
+      - parts:
+        - label: water surface
+          min: -0.5, -0.5, 0.008
+          max: 0.5, 0.5, 0.012
+          color: '#FFFFFF'
+          surface: CMU3DPlanetWaterWave36052
+          surfaceAxis: XY
+      - parts:
+        - label: water surface
+          min: -0.5, -0.5, 0.008
+          max: 0.5, 0.5, 0.012
+          color: '#FFFFFF'
+          surface: CMU3DPlanetWaterWave36053
+          surfaceAxis: XY
+      delays:
+      - 0.3
+      - 0.3
+      - 0.3

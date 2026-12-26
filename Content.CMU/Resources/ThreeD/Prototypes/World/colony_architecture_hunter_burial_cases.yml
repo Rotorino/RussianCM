@@ -1,0 +1,225 @@
+- type: cmu3DModel
+  id: CMU3DHunterBurialCase
+  status: draft
+  label: Hunter burial case
+  sourcePrototypes:
+  - CMUHunterShipPlacedObjStructureClosetCoffinPredatorPredCoffinSouthOffset0x5
+  referencePrototype: CMUHunterShipPlacedObjStructureClosetCoffinPredatorPredCoffinSouthOffset0x5
+  referenceRsi: CMU14/HunterShip/obj/structures/closet.rsi
+  referenceState: pred_coffin
+  referenceDirection: 0
+  sourceDirections: 1
+  sourcePinnedFacing: true
+  groundOffset: 0,0.15625
+  sourceSpriteOffset: 0,0.1563
+  spriteStates:
+    pred_coffin:
+      frames:
+      - parts: &id001
+        - label: front inscription
+          min: -0.46875, -0.275, 0
+          max: 0.46875, -0.225, 0.36
+          color: '#FFFFFF'
+          surface: CMU3DHunterBurialArtc0032bb29b23e086f0a9
+          surfaceAxis: XZ
+        - label: front rim
+          min: -0.46875, -0.275, 0.36
+          max: 0.46875, -0.225, 0.38
+          color: '#FFFFFF'
+          surface: CMU3DHunterBurialArtac2e144c059c74383b0c
+          surfaceAxis: XY
+        - label: rear rim
+          min: -0.46875, 0.225, 0
+          max: 0.46875, 0.275, 0.38
+          color: '#FFFFFF'
+          surface: CMU3DHunterBurialArtac2e144c059c74383b0c
+          surfaceAxis: XY
+        - label: left return
+          min: -0.46875, -0.225, 0
+          max: -0.4375, 0.225, 0.38
+          color: '#FFFFFF'
+          surface: CMU3DHunterBurialArt93b8de68afe51c90da6c
+          surfaceAxis: XY
+        - label: right return
+          min: 0.4375, -0.225, 0
+          max: 0.46875, 0.225, 0.38
+          color: '#FFFFFF'
+          surface: CMU3DHunterBurialArt93b8de68afe51c90da6c
+          surfaceAxis: XY
+        - label: recessed lid
+          min: -0.4375, -0.225, 0.33
+          max: 0.4375, 0.225, 0.37
+          color: '#FFFFFF'
+          surface: CMU3DHunterBurialArtc868015164d178e8f369
+          surfaceAxis: XY
+        - label: case bottom
+          min: -0.4375, -0.225, 0
+          max: 0.4375, 0.225, 0.05
+          color: '#635447'
+      delays:
+      - 1
+    pred_coffin_open:
+      frames:
+      - parts:
+        - label: front inscription
+          min: -0.46875, -0.275, 0
+          max: 0.46875, -0.225, 0.36
+          color: '#FFFFFF'
+          surface: CMU3DHunterBurialArtc0032bb29b23e086f0a9
+          surfaceAxis: XZ
+        - label: front rim
+          min: -0.46875, -0.275, 0.36
+          max: 0.46875, -0.225, 0.38
+          color: '#FFFFFF'
+          surface: CMU3DHunterBurialArtac2e144c059c74383b0c
+          surfaceAxis: XY
+        - label: rear rim
+          min: -0.46875, 0.225, 0
+          max: 0.46875, 0.275, 0.38
+          color: '#FFFFFF'
+          surface: CMU3DHunterBurialArtac2e144c059c74383b0c
+          surfaceAxis: XY
+        - label: left return
+          min: -0.46875, -0.225, 0
+          max: -0.4375, 0.225, 0.38
+          color: '#FFFFFF'
+          surface: CMU3DHunterBurialArt93b8de68afe51c90da6c
+          surfaceAxis: XY
+        - label: right return
+          min: 0.4375, -0.225, 0
+          max: 0.46875, 0.225, 0.38
+          color: '#FFFFFF'
+          surface: CMU3DHunterBurialArt93b8de68afe51c90da6c
+          surfaceAxis: XY
+        - label: lining
+          min: -0.4375, -0.225, 0
+          max: 0.4375, 0.225, 0.05
+          color: '#FFFFFF'
+          surface: CMU3DHunterBurialArt21deddb381fba875149a
+          surfaceAxis: XY
+      delays:
+      - 1
+  parts: *id001
+  description: Single storage door. Stock rim and inscription with inferred .55 depth, .38 height and .05 lining.
+- type: cmu3DModel
+  id: CMU3DHunterBurialCaseRaisedDeck
+  status: draft
+  label: Hunter burial case
+  sourcePrototypes: []
+  referencePrototype: CMUHunterShipPlacedObjStructureClosetCoffinPredatorPredCoffinSouthOffset0x5
+  referenceRsi: CMU14/HunterShip/obj/structures/closet.rsi
+  referenceState: pred_coffin
+  referenceDirection: 0
+  sourceDirections: 1
+  sourcePinnedFacing: true
+  groundOffset: 0,0.15625
+  sourceSpriteOffset: 0,0.1563
+  spriteStates:
+    pred_coffin:
+      frames:
+      - parts: &id002
+        - label: front inscription
+          min: -0.46875, -0.275, 0.054000
+          max: 0.46875, -0.225, 0.414000
+          color: '#FFFFFF'
+          surface: CMU3DHunterBurialArtc0032bb29b23e086f0a9
+          surfaceAxis: XZ
+        - label: front rim
+          min: -0.46875, -0.275, 0.414000
+          max: 0.46875, -0.225, 0.434000
+          color: '#FFFFFF'
+          surface: CMU3DHunterBurialArtac2e144c059c74383b0c
+          surfaceAxis: XY
+        - label: rear rim
+          min: -0.46875, 0.225, 0.054000
+          max: 0.46875, 0.275, 0.434000
+          color: '#FFFFFF'
+          surface: CMU3DHunterBurialArtac2e144c059c74383b0c
+          surfaceAxis: XY
+        - label: left return
+          min: -0.46875, -0.225, 0.054000
+          max: -0.4375, 0.225, 0.434000
+          color: '#FFFFFF'
+          surface: CMU3DHunterBurialArt93b8de68afe51c90da6c
+          surfaceAxis: XY
+        - label: right return
+          min: 0.4375, -0.225, 0.054000
+          max: 0.46875, 0.225, 0.434000
+          color: '#FFFFFF'
+          surface: CMU3DHunterBurialArt93b8de68afe51c90da6c
+          surfaceAxis: XY
+        - label: recessed lid
+          min: -0.4375, -0.225, 0.384000
+          max: 0.4375, 0.225, 0.424000
+          color: '#FFFFFF'
+          surface: CMU3DHunterBurialArtc868015164d178e8f369
+          surfaceAxis: XY
+        - label: case bottom
+          min: -0.4375, -0.225, 0.054000
+          max: 0.4375, 0.225, 0.104000
+          color: '#635447'
+      delays:
+      - 1
+    pred_coffin_open:
+      frames:
+      - parts:
+        - label: front inscription
+          min: -0.46875, -0.275, 0.054000
+          max: 0.46875, -0.225, 0.414000
+          color: '#FFFFFF'
+          surface: CMU3DHunterBurialArtc0032bb29b23e086f0a9
+          surfaceAxis: XZ
+        - label: front rim
+          min: -0.46875, -0.275, 0.414000
+          max: 0.46875, -0.225, 0.434000
+          color: '#FFFFFF'
+          surface: CMU3DHunterBurialArtac2e144c059c74383b0c
+          surfaceAxis: XY
+        - label: rear rim
+          min: -0.46875, 0.225, 0.054000
+          max: 0.46875, 0.275, 0.434000
+          color: '#FFFFFF'
+          surface: CMU3DHunterBurialArtac2e144c059c74383b0c
+          surfaceAxis: XY
+        - label: left return
+          min: -0.46875, -0.225, 0.054000
+          max: -0.4375, 0.225, 0.434000
+          color: '#FFFFFF'
+          surface: CMU3DHunterBurialArt93b8de68afe51c90da6c
+          surfaceAxis: XY
+        - label: right return
+          min: 0.4375, -0.225, 0.054000
+          max: 0.46875, 0.225, 0.434000
+          color: '#FFFFFF'
+          surface: CMU3DHunterBurialArt93b8de68afe51c90da6c
+          surfaceAxis: XY
+        - label: lining
+          min: -0.4375, -0.225, 0.054000
+          max: 0.4375, 0.225, 0.104000
+          color: '#FFFFFF'
+          surface: CMU3DHunterBurialArt21deddb381fba875149a
+          surfaceAxis: XY
+      delays:
+      - 1
+  parts: *id002
+  description: Single storage door. Stock rim and inscription with inferred .55 depth, .38 height and .05 lining.
+- type: cmu3DSurface
+  id: CMU3DHunterBurialArtc0032bb29b23e086f0a9
+  atlasIndex: 22921
+  texture: /Textures/CMU14/ThreeD/HunterBurialCases/CMU3DHunterBurialArtc0032bb29b23e086f0a9.png
+- type: cmu3DSurface
+  id: CMU3DHunterBurialArtac2e144c059c74383b0c
+  atlasIndex: 22922
+  texture: /Textures/CMU14/ThreeD/HunterBurialCases/CMU3DHunterBurialArtac2e144c059c74383b0c.png
+- type: cmu3DSurface
+  id: CMU3DHunterBurialArt93b8de68afe51c90da6c
+  atlasIndex: 22923
+  texture: /Textures/CMU14/ThreeD/HunterBurialCases/CMU3DHunterBurialArt93b8de68afe51c90da6c.png
+- type: cmu3DSurface
+  id: CMU3DHunterBurialArtc868015164d178e8f369
+  atlasIndex: 22924
+  texture: /Textures/CMU14/ThreeD/HunterBurialCases/CMU3DHunterBurialArtc868015164d178e8f369.png
+- type: cmu3DSurface
+  id: CMU3DHunterBurialArt21deddb381fba875149a
+  atlasIndex: 22925
+  texture: /Textures/CMU14/ThreeD/HunterBurialCases/CMU3DHunterBurialArt21deddb381fba875149a.png

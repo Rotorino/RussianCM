@@ -1,0 +1,460 @@
+- type: cmu3DModel
+  id: CMU3DShipTechweb
+  label: Telecom mapping console / South
+  status: draft
+  sourcePrototypes:
+  - RMCTechTreeConsole
+  referencePrototype: RMCTechTreeConsole
+  referenceRsi: _RMC14/Structures/Machines/computer.rsi
+  referenceState: techweb
+  referenceDirection: 0
+  sourceDirections: 1
+  sourceSpriteOffset: 0,0
+  sourceSpriteRotates: true
+  useEntityRotation: true
+  yawOffset: 0
+  groundOffset: 0,0
+  placement: floor
+  description: Source-clock console draft. Recessed display, stepped solid casting and keyboard retain original
+    front/rear/side artwork. Hidden depth and projection reconciliation are inferred. Original table support, source
+    pivot and saved yaw are retained. See SOURCES_CONSOLE_VARIANTS.md. Recessed wall bay depth is inferred. The
+    freestanding version on a grate rests on the .035 frame.
+  parts: &id001
+  - label: tower rear casting
+    min: -0.4687500, -0.0900000, 0.0000000
+    max: 0.5000000, 0.2500000, 0.7812500
+    color: '#867872'
+  - label: lower controller cabinet
+    min: -0.4687500, -0.2550000, 0.0000000
+    max: 0.5000000, 0.2500000, 0.2500000
+    color: '#867872'
+  - label: left map upper lintel
+    min: -0.4687500, -0.2400000, 0.7812500
+    max: -0.0312500, 0.2500000, 0.9062500
+    color: '#867872'
+  - label: left map jamb
+    min: -0.4687500, -0.2400000, 0.2500000
+    max: -0.3750000, 0.2500000, 0.7812500
+    color: '#867872'
+  - label: central equipment column
+    min: -0.0312500, -0.2400000, 0.2500000
+    max: 0.2187500, 0.2500000, 1.0000000
+    color: '#867872'
+  - label: right display top
+    min: 0.2187500, -0.2400000, 0.7187500
+    max: 0.5000000, 0.2500000, 1.0000000
+    color: '#867872'
+  - label: right display jamb
+    min: 0.4375000, -0.2400000, 0.2500000
+    max: 0.5000000, 0.2500000, 0.7187500
+    color: '#867872'
+  - label: right keyboard plinth
+    min: 0.2187500, -0.2400000, 0.2500000
+    max: 0.4375000, 0.2500000, 0.4687500
+    color: '#867872'
+  - label: left map housing
+    min: -0.4687500, -0.2630000, 0.2500000
+    max: -0.0312500, -0.2600000, 0.9062500
+    color: '#FFFFFF'
+    surface: CMU3DConsoleSurface1895
+    surfaceAxis: XZ
+  - label: recessed mapping glass
+    min: -0.3750000, -0.2150000, 0.2500000
+    max: -0.0312500, -0.2120000, 0.7812500
+    color: '#FFFFFF'
+    surface: CMU3DConsoleSurface1896
+    surfaceAxis: XZ
+  - label: right controller housing
+    min: -0.0312500, -0.2630000, 0.2500000
+    max: 0.5000000, -0.2600000, 1.0000000
+    color: '#FFFFFF'
+    surface: CMU3DConsoleSurface1897
+    surfaceAxis: XZ
+  - label: recessed status display
+    min: 0.2187500, -0.2150000, 0.4687500
+    max: 0.4375000, -0.2120000, 0.7187500
+    color: '#FFFFFF'
+    surface: CMU3DConsoleSurface1898
+    surfaceAxis: XZ
+  - label: lower original service cabinet
+    min: -0.4687500, -0.2660000, 0.0000000
+    max: 0.5000000, -0.2630000, 0.2500000
+    color: '#FFFFFF'
+    surface: CMU3DConsoleSurface1899
+    surfaceAxis: XZ
+  spriteStates:
+    techweb:
+      frames:
+      - parts: *id001
+      - parts:
+        - label: tower rear casting
+          min: -0.4687500, -0.0900000, 0.0000000
+          max: 0.5000000, 0.2500000, 0.7812500
+          color: '#867872'
+        - label: lower controller cabinet
+          min: -0.4687500, -0.2550000, 0.0000000
+          max: 0.5000000, 0.2500000, 0.2500000
+          color: '#867872'
+        - label: left map upper lintel
+          min: -0.4687500, -0.2400000, 0.7812500
+          max: -0.0312500, 0.2500000, 0.9062500
+          color: '#867872'
+        - label: left map jamb
+          min: -0.4687500, -0.2400000, 0.2500000
+          max: -0.3750000, 0.2500000, 0.7812500
+          color: '#867872'
+        - label: central equipment column
+          min: -0.0312500, -0.2400000, 0.2500000
+          max: 0.2187500, 0.2500000, 1.0000000
+          color: '#867872'
+        - label: right display top
+          min: 0.2187500, -0.2400000, 0.7187500
+          max: 0.5000000, 0.2500000, 1.0000000
+          color: '#867872'
+        - label: right display jamb
+          min: 0.4375000, -0.2400000, 0.2500000
+          max: 0.5000000, 0.2500000, 0.7187500
+          color: '#867872'
+        - label: right keyboard plinth
+          min: 0.2187500, -0.2400000, 0.2500000
+          max: 0.4375000, 0.2500000, 0.4687500
+          color: '#867872'
+        - label: left map housing
+          min: -0.4687500, -0.2630000, 0.2500000
+          max: -0.0312500, -0.2600000, 0.9062500
+          color: '#FFFFFF'
+          surface: CMU3DConsoleSurface1895
+          surfaceAxis: XZ
+        - label: recessed mapping glass
+          min: -0.3750000, -0.2150000, 0.2500000
+          max: -0.0312500, -0.2120000, 0.7812500
+          color: '#FFFFFF'
+          surface: CMU3DConsoleSurface1896
+          surfaceAxis: XZ
+        - label: right controller housing
+          min: -0.0312500, -0.2630000, 0.2500000
+          max: 0.5000000, -0.2600000, 1.0000000
+          color: '#FFFFFF'
+          surface: CMU3DConsoleSurface1897
+          surfaceAxis: XZ
+        - label: recessed status display
+          min: 0.2187500, -0.2150000, 0.4687500
+          max: 0.4375000, -0.2120000, 0.7187500
+          color: '#FFFFFF'
+          surface: CMU3DConsoleSurface1898
+          surfaceAxis: XZ
+        - label: lower original service cabinet
+          min: -0.4687500, -0.2660000, 0.0000000
+          max: 0.5000000, -0.2630000, 0.2500000
+          color: '#FFFFFF'
+          surface: CMU3DConsoleSurface1900
+          surfaceAxis: XZ
+      delays:
+      - 0.1
+      - 0.1
+- type: cmu3DModel
+  id: CMU3DShipTechwebGrate
+  label: Telecom mapping console / South
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: RMCTechTreeConsole
+  referenceRsi: _RMC14/Structures/Machines/computer.rsi
+  referenceState: techweb
+  referenceDirection: 0
+  sourceDirections: 1
+  sourceSpriteOffset: 0,0
+  sourceSpriteRotates: true
+  useEntityRotation: true
+  yawOffset: 0
+  groundOffset: 0,0
+  placement: floor
+  description: Source-clock console draft. Recessed display, stepped solid casting and keyboard retain original
+    front/rear/side artwork. Hidden depth and projection reconciliation are inferred. Original table support, source
+    pivot and saved yaw are retained. See SOURCES_CONSOLE_VARIANTS.md. Recessed wall bay depth is inferred. The
+    freestanding version on a grate rests on the .035 frame.
+  parts: &id002
+  - label: tower rear casting
+    min: -0.4687500, -0.0900000, 0.0350000
+    max: 0.5000000, 0.2500000, 0.8162500
+    color: '#867872'
+  - label: lower controller cabinet
+    min: -0.4687500, -0.2550000, 0.0350000
+    max: 0.5000000, 0.2500000, 0.2850000
+    color: '#867872'
+  - label: left map upper lintel
+    min: -0.4687500, -0.2400000, 0.8162500
+    max: -0.0312500, 0.2500000, 0.9412500
+    color: '#867872'
+  - label: left map jamb
+    min: -0.4687500, -0.2400000, 0.2850000
+    max: -0.3750000, 0.2500000, 0.8162500
+    color: '#867872'
+  - label: central equipment column
+    min: -0.0312500, -0.2400000, 0.2850000
+    max: 0.2187500, 0.2500000, 1.0350000
+    color: '#867872'
+  - label: right display top
+    min: 0.2187500, -0.2400000, 0.7537500
+    max: 0.5000000, 0.2500000, 1.0350000
+    color: '#867872'
+  - label: right display jamb
+    min: 0.4375000, -0.2400000, 0.2850000
+    max: 0.5000000, 0.2500000, 0.7537500
+    color: '#867872'
+  - label: right keyboard plinth
+    min: 0.2187500, -0.2400000, 0.2850000
+    max: 0.4375000, 0.2500000, 0.5037500
+    color: '#867872'
+  - label: left map housing
+    min: -0.4687500, -0.2630000, 0.2850000
+    max: -0.0312500, -0.2600000, 0.9412500
+    color: '#FFFFFF'
+    surface: CMU3DConsoleSurface1895
+    surfaceAxis: XZ
+  - label: recessed mapping glass
+    min: -0.3750000, -0.2150000, 0.2850000
+    max: -0.0312500, -0.2120000, 0.8162500
+    color: '#FFFFFF'
+    surface: CMU3DConsoleSurface1896
+    surfaceAxis: XZ
+  - label: right controller housing
+    min: -0.0312500, -0.2630000, 0.2850000
+    max: 0.5000000, -0.2600000, 1.0350000
+    color: '#FFFFFF'
+    surface: CMU3DConsoleSurface1897
+    surfaceAxis: XZ
+  - label: recessed status display
+    min: 0.2187500, -0.2150000, 0.5037500
+    max: 0.4375000, -0.2120000, 0.7537500
+    color: '#FFFFFF'
+    surface: CMU3DConsoleSurface1898
+    surfaceAxis: XZ
+  - label: lower original service cabinet
+    min: -0.4687500, -0.2660000, 0.0350000
+    max: 0.5000000, -0.2630000, 0.2850000
+    color: '#FFFFFF'
+    surface: CMU3DConsoleSurface1899
+    surfaceAxis: XZ
+  spriteStates:
+    techweb:
+      frames:
+      - parts: *id002
+      - parts:
+        - label: tower rear casting
+          min: -0.4687500, -0.0900000, 0.0350000
+          max: 0.5000000, 0.2500000, 0.8162500
+          color: '#867872'
+        - label: lower controller cabinet
+          min: -0.4687500, -0.2550000, 0.0350000
+          max: 0.5000000, 0.2500000, 0.2850000
+          color: '#867872'
+        - label: left map upper lintel
+          min: -0.4687500, -0.2400000, 0.8162500
+          max: -0.0312500, 0.2500000, 0.9412500
+          color: '#867872'
+        - label: left map jamb
+          min: -0.4687500, -0.2400000, 0.2850000
+          max: -0.3750000, 0.2500000, 0.8162500
+          color: '#867872'
+        - label: central equipment column
+          min: -0.0312500, -0.2400000, 0.2850000
+          max: 0.2187500, 0.2500000, 1.0350000
+          color: '#867872'
+        - label: right display top
+          min: 0.2187500, -0.2400000, 0.7537500
+          max: 0.5000000, 0.2500000, 1.0350000
+          color: '#867872'
+        - label: right display jamb
+          min: 0.4375000, -0.2400000, 0.2850000
+          max: 0.5000000, 0.2500000, 0.7537500
+          color: '#867872'
+        - label: right keyboard plinth
+          min: 0.2187500, -0.2400000, 0.2850000
+          max: 0.4375000, 0.2500000, 0.5037500
+          color: '#867872'
+        - label: left map housing
+          min: -0.4687500, -0.2630000, 0.2850000
+          max: -0.0312500, -0.2600000, 0.9412500
+          color: '#FFFFFF'
+          surface: CMU3DConsoleSurface1895
+          surfaceAxis: XZ
+        - label: recessed mapping glass
+          min: -0.3750000, -0.2150000, 0.2850000
+          max: -0.0312500, -0.2120000, 0.8162500
+          color: '#FFFFFF'
+          surface: CMU3DConsoleSurface1896
+          surfaceAxis: XZ
+        - label: right controller housing
+          min: -0.0312500, -0.2630000, 0.2850000
+          max: 0.5000000, -0.2600000, 1.0350000
+          color: '#FFFFFF'
+          surface: CMU3DConsoleSurface1897
+          surfaceAxis: XZ
+        - label: recessed status display
+          min: 0.2187500, -0.2150000, 0.5037500
+          max: 0.4375000, -0.2120000, 0.7537500
+          color: '#FFFFFF'
+          surface: CMU3DConsoleSurface1898
+          surfaceAxis: XZ
+        - label: lower original service cabinet
+          min: -0.4687500, -0.2660000, 0.0350000
+          max: 0.5000000, -0.2630000, 0.2850000
+          color: '#FFFFFF'
+          surface: CMU3DConsoleSurface1900
+          surfaceAxis: XZ
+      delays:
+      - 0.1
+      - 0.1
+- type: cmu3DModel
+  id: CMU3DShipTechwebAIWall
+  label: Telecom mapping console / South
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: RMCTechTreeConsole
+  referenceRsi: _RMC14/Structures/Machines/computer.rsi
+  referenceState: techweb
+  referenceDirection: 0
+  sourceDirections: 1
+  sourceSpriteOffset: 0,0
+  sourceSpriteRotates: true
+  useEntityRotation: true
+  yawOffset: 0
+  groundOffset: 0,0
+  placement: floor
+  description: Source-clock console draft. Recessed display, stepped solid casting and keyboard retain original
+    front/rear/side artwork. Hidden depth and projection reconciliation are inferred. Original table support, source
+    pivot and saved yaw are retained. See SOURCES_CONSOLE_VARIANTS.md. Recessed wall bay depth is inferred. The
+    freestanding version on a grate rests on the .035 frame.
+  parts: &id003
+  - label: tower rear casting
+    min: -0.4687500, -0.0900000, 0.0000000
+    max: 0.5000000, 0.0000000, 0.7812500
+    color: '#867872'
+  - label: lower controller cabinet
+    min: -0.4687500, -0.2550000, 0.0000000
+    max: 0.5000000, 0.0000000, 0.2500000
+    color: '#867872'
+  - label: left map upper lintel
+    min: -0.4687500, -0.2400000, 0.7812500
+    max: -0.0312500, 0.0000000, 0.9062500
+    color: '#867872'
+  - label: left map jamb
+    min: -0.4687500, -0.2400000, 0.2500000
+    max: -0.3750000, 0.0000000, 0.7812500
+    color: '#867872'
+  - label: central equipment column
+    min: -0.0312500, -0.2400000, 0.2500000
+    max: 0.2187500, 0.0000000, 1.0000000
+    color: '#867872'
+  - label: right display top
+    min: 0.2187500, -0.2400000, 0.7187500
+    max: 0.5000000, 0.0000000, 1.0000000
+    color: '#867872'
+  - label: right display jamb
+    min: 0.4375000, -0.2400000, 0.2500000
+    max: 0.5000000, 0.0000000, 0.7187500
+    color: '#867872'
+  - label: right keyboard plinth
+    min: 0.2187500, -0.2400000, 0.2500000
+    max: 0.4375000, 0.0000000, 0.4687500
+    color: '#867872'
+  - label: left map housing
+    min: -0.4687500, -0.2630000, 0.2500000
+    max: -0.0312500, -0.2600000, 0.9062500
+    color: '#FFFFFF'
+    surface: CMU3DConsoleSurface1895
+    surfaceAxis: XZ
+  - label: recessed mapping glass
+    min: -0.3750000, -0.2150000, 0.2500000
+    max: -0.0312500, -0.2120000, 0.7812500
+    color: '#FFFFFF'
+    surface: CMU3DConsoleSurface1896
+    surfaceAxis: XZ
+  - label: right controller housing
+    min: -0.0312500, -0.2630000, 0.2500000
+    max: 0.5000000, -0.2600000, 1.0000000
+    color: '#FFFFFF'
+    surface: CMU3DConsoleSurface1897
+    surfaceAxis: XZ
+  - label: recessed status display
+    min: 0.2187500, -0.2150000, 0.4687500
+    max: 0.4375000, -0.2120000, 0.7187500
+    color: '#FFFFFF'
+    surface: CMU3DConsoleSurface1898
+    surfaceAxis: XZ
+  - label: lower original service cabinet
+    min: -0.4687500, -0.2660000, 0.0000000
+    max: 0.5000000, -0.2630000, 0.2500000
+    color: '#FFFFFF'
+    surface: CMU3DConsoleSurface1899
+    surfaceAxis: XZ
+  spriteStates:
+    techweb:
+      frames:
+      - parts: *id003
+      - parts:
+        - label: tower rear casting
+          min: -0.4687500, -0.0900000, 0.0000000
+          max: 0.5000000, 0.0000000, 0.7812500
+          color: '#867872'
+        - label: lower controller cabinet
+          min: -0.4687500, -0.2550000, 0.0000000
+          max: 0.5000000, 0.0000000, 0.2500000
+          color: '#867872'
+        - label: left map upper lintel
+          min: -0.4687500, -0.2400000, 0.7812500
+          max: -0.0312500, 0.0000000, 0.9062500
+          color: '#867872'
+        - label: left map jamb
+          min: -0.4687500, -0.2400000, 0.2500000
+          max: -0.3750000, 0.0000000, 0.7812500
+          color: '#867872'
+        - label: central equipment column
+          min: -0.0312500, -0.2400000, 0.2500000
+          max: 0.2187500, 0.0000000, 1.0000000
+          color: '#867872'
+        - label: right display top
+          min: 0.2187500, -0.2400000, 0.7187500
+          max: 0.5000000, 0.0000000, 1.0000000
+          color: '#867872'
+        - label: right display jamb
+          min: 0.4375000, -0.2400000, 0.2500000
+          max: 0.5000000, 0.0000000, 0.7187500
+          color: '#867872'
+        - label: right keyboard plinth
+          min: 0.2187500, -0.2400000, 0.2500000
+          max: 0.4375000, 0.0000000, 0.4687500
+          color: '#867872'
+        - label: left map housing
+          min: -0.4687500, -0.2630000, 0.2500000
+          max: -0.0312500, -0.2600000, 0.9062500
+          color: '#FFFFFF'
+          surface: CMU3DConsoleSurface1895
+          surfaceAxis: XZ
+        - label: recessed mapping glass
+          min: -0.3750000, -0.2150000, 0.2500000
+          max: -0.0312500, -0.2120000, 0.7812500
+          color: '#FFFFFF'
+          surface: CMU3DConsoleSurface1896
+          surfaceAxis: XZ
+        - label: right controller housing
+          min: -0.0312500, -0.2630000, 0.2500000
+          max: 0.5000000, -0.2600000, 1.0000000
+          color: '#FFFFFF'
+          surface: CMU3DConsoleSurface1897
+          surfaceAxis: XZ
+        - label: recessed status display
+          min: 0.2187500, -0.2150000, 0.4687500
+          max: 0.4375000, -0.2120000, 0.7187500
+          color: '#FFFFFF'
+          surface: CMU3DConsoleSurface1898
+          surfaceAxis: XZ
+        - label: lower original service cabinet
+          min: -0.4687500, -0.2660000, 0.0000000
+          max: 0.5000000, -0.2630000, 0.2500000
+          color: '#FFFFFF'
+          surface: CMU3DConsoleSurface1900
+          surfaceAxis: XZ
+      delays:
+      - 0.1
+      - 0.1

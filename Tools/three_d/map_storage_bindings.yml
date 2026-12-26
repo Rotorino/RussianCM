@@ -1,0 +1,91 @@
+- file: garrison_inherited_storage_cloud.yml
+  model: CMU3DInheritedClosetsBioCloud
+  entitySources:
+    Resources/Prototypes/_RMC14/Catalog/Fills/Lockers/biohazard.yml:
+      CMClosetBioFilled: CMClosetBio
+- file: garrison_inherited_storage_cloud.yml
+  model: CMU3DInheritedClosetsBioJanitorCloud
+  entitySources:
+    Resources/Prototypes/_RMC14/Catalog/Fills/Lockers/biohazard.yml:
+      CMClosetBioJanitorFilled: CMClosetBioJanitor
+- file: garrison_inherited_storage_cloud.yml
+  model: CMU3DInheritedCratesSecureMedicalCloud
+  entitySources:
+    Resources/Prototypes/_RMC14/Catalog/Fills/Crates/medical.yml:
+      RMCCrateMedicalSurgery: CMCrateSecureSurgery
+- file: garrison_inherited_storage_cloud.yml
+  model: CMU3DInheritedCratesSupplyCloud
+  entitySources:
+    Resources/Prototypes/_RMC14/Catalog/Fills/Crates/supplies.yml:
+      RMCCrateSupplyInternals: RMCCrateSupply
+      RMCCrateSuppliesCrayons: RMCCrateSupply
+      RMCCrateSupplyEvacuation: RMCCrateSupply
+- file: garrison_inherited_storage_cloud.yml
+  model: CMU3DInheritedCratesWeaponsCloud
+  entitySources:
+    Content.CMU/Resources/Prototypes/CMU14/Economy/Catalog/Fills/Crates/weapons.yml:
+      CMUCrateWYSentry: RMCCrateWeapons
+- file: garrison_inherited_storage_cloud.yml
+  model: CMU3DInheritedLockersGunCabinetCloud
+  entitySources:
+    Content.CMU/Resources/Prototypes/CMU14/Entities/Structures/Storage/lockers.yml:
+      CMULockerGunStorageMP: RMCLockerGunBase
+    Resources/Prototypes/_RMC14/Entities/Structures/Storage/lockers.yml:
+      RMCLockerGun: RMCLockerGunBase
+- file: garrison_inherited_storage_cloud.yml
+  model: CMU3DInheritedLockersPoliceCloud
+  entitySources:
+    Resources/Prototypes/_RMC14/Entities/Structures/Storage/lockers.yml:
+      RMCLockerPoliceSoro: CMLockerPolice
+- file: garrison_models.yml
+  model: CMU3DAmmoCrate
+  entitySources:
+    Content.CMU/Resources/Prototypes/CMU14/Economy/Catalog/Fills/Crates/gear.yml:
+      CMUCrateGasMaskFilterWY: RMCCrateAmmo
+    Resources/Prototypes/_RMC14/Catalog/Fills/Crates/ammo_boxes.yml:
+      RMCCrateBoxShellsShotgunFlechette: RMCCrateAmmo
+      RMCCrateBoxAmmo458: RMCCrateAmmo
+    Resources/Prototypes/_RMC14/Catalog/Fills/Crates/gear.yml:
+      RMCCrateGearPackFlare: RMCCrateAmmo
+    Resources/Prototypes/_RMC14/Catalog/Fills/Crates/magazine_boxes.yml:
+      RMCCrateBoxMagazineRifleM4SPR: RMCCrateAmmo
+      RMCCrateBoxMagazineM44Revolver: RMCCrateAmmo
+- file: garrison_models.yml
+  model: CMU3DArmoryLocker
+  entitySources:
+    Content.CMU/Resources/Prototypes/CMU14/Entities/Structures/Ship/red_alert_cabinets.yml:
+      CMUArmoryLockerRedM890FilledSingleCommand: RMCArmoryLockerRedM890FilledSingle
+    Resources/Prototypes/_RMC14/Catalog/Fills/Lockers/security.yml:
+      RMCArmoryLockerRedM890Filled: RMCLockerGunRed
+      RMCArmoryLockerRedM54CMK1AP: RMCLockerGunRed
+      RMCArmoryLockerRedM63Filled: RMCLockerGunRed
+      RMCArmoryLockerRedM4SPRFilled: RMCLockerGunRed
+      RMCArmoryLockerRedM1984: RMCLockerGunRed
+- file: garrison_models.yml
+  model: CMU3DFridge
+  entitySources:
+    Resources/Prototypes/_RMC14/Entities/Structures/Storage/fridge.yml:
+      RMCLockerFridgeMeat: CMLockerFridge
+      RMCLockerFridgeFish: CMLockerFridge
+- file: garrison_models.yml
+  model: CMU3DSteelCrate
+  entitySources:
+    Content.CMU/Resources/Prototypes/CMU14/Economy/Catalog/Fills/Crates/colony.yml:
+      AU14CrateBoxShotgunShells: RMCCrateBase
+      AU14CrateBoxHuntingRifleABRCrate: RMCCrateBase
+      AU14CrateBoxFusionCells: RMCCrateBase
+      AU14CrateBoxSkeetShootingCrate: RMCCrateBase
+      AU14CrateBoxTPR23B: RMCCrateBase
+      AU14CrateBoxHandhelds: RMCCrateBase
+      AU14CrateBoxFirefighting: RMCCrateBase
+      AU14CrateBoxtanTableParts: RMCCrateBase
+      AU14CrateBoxGrayTableParts: RMCCrateBase
+      AU14CrateBoxFieldSupplyEngin: RMCCrateBase
+      AU14CrateBoxRevolverM2019: RMCCrateBase
+      AU14CrateBoxFloorTilesWood: RMCCrateBase
+      AU14CrateBoxCivBinocs: RMCCrateBase
+    Resources/Prototypes/_RMC14/Catalog/Fills/Crates/clothing.yml:
+      RMCCrateClothingWebbingVest: RMCCrateBase
+      RMCCrateClothingWebbingHolsterBlack: RMCCrateBase
+      RMCCrateClothingOfficerOutfit: RMCCrateBase
+      RMCCrateClothingMedicalPouches: RMCCrateBase

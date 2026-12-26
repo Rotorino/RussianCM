@@ -8,11 +8,12 @@ namespace Content.Server._RMC14.Vehicle;
 public sealed partial class VehicleSupplySystem
 {
     [Dependency] private GameTicker _vehicleTicker = default!;
-    private bool Insurgency => (_round.SelectedPreset ?? _vehicleTicker.CurrentPreset ?? _vehicleTicker.Preset)?.ID == "Insurgency";
+    // RuMC edit: setgamepreset can change SelectedPreset during an ongoing round.
+    private bool Insurgency => (_vehicleTicker.CurrentPreset ?? _round.SelectedPreset ?? _vehicleTicker.Preset)?.ID == "Insurgency";
 
     private void OnIntelTreeCreated(ref CMUIntelTreeCreatedEvent ev)
     {
-        if (!string.Equals(ev.Team, Team.GovFor, StringComparison.OrdinalIgnoreCase) || ev.Tree.Options.Count <= 2)
+        if (!string.Equals(ev.Team, Team.GovFor, StringComparison.OrdinalIgnoreCase)) // RuMC edit: include short trees.
             return;
 
         ConfigureGovforCallIns(ev.Tree);

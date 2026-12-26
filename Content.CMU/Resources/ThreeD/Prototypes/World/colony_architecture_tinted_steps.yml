@@ -1,0 +1,1365 @@
+- type: cmu3DModel
+  id: CMU3DFlightStairs
+  label: AU14FlightStairs
+  status: draft
+  sourcePrototypes:
+  - AU14FlightStairs
+  referencePrototype: AU14FlightStairs
+  referenceRsi: _RMC14/Structures/stairs.rsi
+  referenceState: rampbottom
+  sourceDirections: 4
+  referenceDirection: 0
+  directionalModels: &id001
+  - CMU3DFlightStairs
+  - CMU3DFlightStairsNorth
+  - CMU3DFlightStairsEast
+  - CMU3DFlightStairsWest
+  useEntityRotation: true
+  referenceTint: '#A6AEAB'
+  bakedSpriteTint: '#A6AEAB'
+  parts:
+  - label: top 0.0
+    min: -0.5, 0.25, 0.508
+    max: 0.5, 0.5, 0.52
+    color: '#A6AEAB'
+    surface: CMU3DTintedStepSkin39fae8ce10c00d84beb1
+    surfaceAxis: XY
+  - label: riser 0.0
+    min: -0.5, 0.25, 0
+    max: 0.5, 0.5, 0.508
+    color: '#A6AEAB'
+    surface: CMU3DTintedStepSkin70dde297e854d254e50d
+    surfaceAxis: XZ
+  - label: top 0.8
+    min: -0.5, 0, 0.378
+    max: 0.5, 0.25, 0.39
+    color: '#A6AEAB'
+    surface: CMU3DTintedStepSkin39fae8ce10c00d84beb1
+    surfaceAxis: XY
+  - label: riser 0.8
+    min: -0.5, 0, 0
+    max: 0.5, 0.25, 0.378
+    color: '#A6AEAB'
+    surface: CMU3DTintedStepSkin70dde297e854d254e50d
+    surfaceAxis: XZ
+  - label: top 0.16
+    min: -0.5, -0.25, 0.248
+    max: 0.5, 0, 0.26
+    color: '#A6AEAB'
+    surface: CMU3DTintedStepSkin39fae8ce10c00d84beb1
+    surfaceAxis: XY
+  - label: riser 0.16
+    min: -0.5, -0.25, 0
+    max: 0.5, 0, 0.248
+    color: '#A6AEAB'
+    surface: CMU3DTintedStepSkin70dde297e854d254e50d
+    surfaceAxis: XZ
+  - label: top 0.24
+    min: -0.5, -0.5, 0.118
+    max: 0.5, -0.25, 0.13
+    color: '#A6AEAB'
+    surface: CMU3DTintedStepSkin66b98ccff50f436096e1
+    surfaceAxis: XY
+  - label: riser 0.24
+    min: -0.5, -0.5, 0
+    max: 0.5, -0.25, 0.118
+    color: '#A6AEAB'
+    surface: CMU3DTintedStepSkin70dde297e854d254e50d
+    surfaceAxis: XZ
+  description: Directional artwork uses the original Sprite.Color. Stair rise and hidden side faces are inferred.
+- type: cmu3DModel
+  id: CMU3DFlightStairsNorth
+  label: AU14FlightStairs
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: AU14FlightStairs
+  referenceRsi: _RMC14/Structures/stairs.rsi
+  referenceState: rampbottom
+  sourceDirections: 4
+  referenceDirection: 1
+  directionalModels: *id001
+  useEntityRotation: true
+  referenceTint: '#A6AEAB'
+  bakedSpriteTint: '#A6AEAB'
+  parts:
+  - label: top 0.0
+    min: -0.5, 0.25, 0.508
+    max: 0.5, 0.5, 0.52
+    color: '#A6AEAB'
+    surface: CMU3DTintedStepSkinea2ec4bf938ee1b9847b
+    surfaceAxis: XY
+  - label: riser 0.0
+    min: -0.5, 0.25, 0
+    max: 0.5, 0.5, 0.508
+    color: '#A6AEAB'
+    surface: CMU3DTintedStepSkindaf03562396b3290cc1d
+    surfaceAxis: XZ
+  - label: top 0.8
+    min: -0.5, 0, 0.378
+    max: 0.5, 0.25, 0.39
+    color: '#A6AEAB'
+    surface: CMU3DTintedStepSkin083c00769daea0ce651e
+    surfaceAxis: XY
+  - label: riser 0.8
+    min: -0.5, 0, 0
+    max: 0.5, 0.25, 0.378
+    color: '#A6AEAB'
+    surface: CMU3DTintedStepSkindaf03562396b3290cc1d
+    surfaceAxis: XZ
+  - label: top 0.16
+    min: -0.5, -0.25, 0.248
+    max: 0.5, 0, 0.26
+    color: '#A6AEAB'
+    surface: CMU3DTintedStepSkin083c00769daea0ce651e
+    surfaceAxis: XY
+  - label: riser 0.16
+    min: -0.5, -0.25, 0
+    max: 0.5, 0, 0.248
+    color: '#A6AEAB'
+    surface: CMU3DTintedStepSkindaf03562396b3290cc1d
+    surfaceAxis: XZ
+  - label: top 0.24
+    min: -0.5, -0.5, 0.118
+    max: 0.5, -0.25, 0.13
+    color: '#A6AEAB'
+    surface: CMU3DTintedStepSkin24e15c4fb151ed18b5c9
+    surfaceAxis: XY
+  - label: riser 0.24
+    min: -0.5, -0.5, 0
+    max: 0.5, -0.25, 0.118
+    color: '#A6AEAB'
+    surface: CMU3DTintedStepSkin0600c5846b8a480b49d5
+    surfaceAxis: XZ
+  description: Directional artwork uses the original Sprite.Color. Stair rise and hidden side faces are inferred.
+- type: cmu3DModel
+  id: CMU3DFlightStairsEast
+  label: AU14FlightStairs
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: AU14FlightStairs
+  referenceRsi: _RMC14/Structures/stairs.rsi
+  referenceState: rampbottom
+  sourceDirections: 4
+  referenceDirection: 2
+  directionalModels: *id001
+  useEntityRotation: true
+  referenceTint: '#A6AEAB'
+  bakedSpriteTint: '#A6AEAB'
+  parts:
+  - label: top 0.0
+    min: -0.5, 0.25, 0.508
+    max: 0.5, 0.5, 0.52
+    color: '#A6AEAB'
+    surface: CMU3DTintedStepSkin45887ecb0945f86ce93a
+    surfaceAxis: XY
+  - label: riser 0.0
+    min: -0.5, 0.25, 0
+    max: 0.5, 0.5, 0.508
+    color: '#A6AEAB'
+    surface: CMU3DTintedStepSkin70dde297e854d254e50d
+    surfaceAxis: XZ
+  - label: top 0.8
+    min: -0.5, 0, 0.378
+    max: 0.5, 0.25, 0.39
+    color: '#A6AEAB'
+    surface: CMU3DTintedStepSkin45887ecb0945f86ce93a
+    surfaceAxis: XY
+  - label: riser 0.8
+    min: -0.5, 0, 0
+    max: 0.5, 0.25, 0.378
+    color: '#A6AEAB'
+    surface: CMU3DTintedStepSkin70dde297e854d254e50d
+    surfaceAxis: XZ
+  - label: top 0.16
+    min: -0.5, -0.25, 0.248
+    max: 0.5, 0, 0.26
+    color: '#A6AEAB'
+    surface: CMU3DTintedStepSkin45887ecb0945f86ce93a
+    surfaceAxis: XY
+  - label: riser 0.16
+    min: -0.5, -0.25, 0
+    max: 0.5, 0, 0.248
+    color: '#A6AEAB'
+    surface: CMU3DTintedStepSkin70dde297e854d254e50d
+    surfaceAxis: XZ
+  - label: top 0.24
+    min: -0.5, -0.5, 0.118
+    max: 0.5, -0.25, 0.13
+    color: '#A6AEAB'
+    surface: CMU3DTintedStepSkin9353156283bf6183f55d
+    surfaceAxis: XY
+  - label: riser 0.24
+    min: -0.5, -0.5, 0
+    max: 0.5, -0.25, 0.118
+    color: '#A6AEAB'
+    surface: CMU3DTintedStepSkin70dde297e854d254e50d
+    surfaceAxis: XZ
+  description: Directional artwork uses the original Sprite.Color. Stair rise and hidden side faces are inferred.
+- type: cmu3DModel
+  id: CMU3DFlightStairsWest
+  label: AU14FlightStairs
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: AU14FlightStairs
+  referenceRsi: _RMC14/Structures/stairs.rsi
+  referenceState: rampbottom
+  sourceDirections: 4
+  referenceDirection: 3
+  directionalModels: *id001
+  useEntityRotation: true
+  referenceTint: '#A6AEAB'
+  bakedSpriteTint: '#A6AEAB'
+  parts:
+  - label: top 0.0
+    min: -0.5, 0.25, 0.508
+    max: 0.5, 0.5, 0.52
+    color: '#A6AEAB'
+    surface: CMU3DTintedStepSkin39fae8ce10c00d84beb1
+    surfaceAxis: XY
+  - label: riser 0.0
+    min: -0.5, 0.25, 0
+    max: 0.5, 0.5, 0.508
+    color: '#A6AEAB'
+    surface: CMU3DTintedStepSkin70dde297e854d254e50d
+    surfaceAxis: XZ
+  - label: top 0.8
+    min: -0.5, 0, 0.378
+    max: 0.5, 0.25, 0.39
+    color: '#A6AEAB'
+    surface: CMU3DTintedStepSkin39fae8ce10c00d84beb1
+    surfaceAxis: XY
+  - label: riser 0.8
+    min: -0.5, 0, 0
+    max: 0.5, 0.25, 0.378
+    color: '#A6AEAB'
+    surface: CMU3DTintedStepSkin70dde297e854d254e50d
+    surfaceAxis: XZ
+  - label: top 0.16
+    min: -0.5, -0.25, 0.248
+    max: 0.5, 0, 0.26
+    color: '#A6AEAB'
+    surface: CMU3DTintedStepSkin39fae8ce10c00d84beb1
+    surfaceAxis: XY
+  - label: riser 0.16
+    min: -0.5, -0.25, 0
+    max: 0.5, 0, 0.248
+    color: '#A6AEAB'
+    surface: CMU3DTintedStepSkin70dde297e854d254e50d
+    surfaceAxis: XZ
+  - label: top 0.24
+    min: -0.5, -0.5, 0.118
+    max: 0.5, -0.25, 0.13
+    color: '#A6AEAB'
+    surface: CMU3DTintedStepSkin66b98ccff50f436096e1
+    surfaceAxis: XY
+  - label: riser 0.24
+    min: -0.5, -0.5, 0
+    max: 0.5, -0.25, 0.118
+    color: '#A6AEAB'
+    surface: CMU3DTintedStepSkin70dde297e854d254e50d
+    surfaceAxis: XZ
+  description: Directional artwork uses the original Sprite.Color. Stair rise and hidden side faces are inferred.
+- type: cmu3DModel
+  id: CMU3DHybrisaStairFlight
+  label: RMCHybrisaStairs
+  status: draft
+  sourcePrototypes:
+  - RMCHybrisaStairs
+  referencePrototype: RMCHybrisaStairs
+  referenceRsi: _RMC14/Structures/stairs.rsi
+  referenceState: rampbottom
+  sourceDirections: 4
+  referenceDirection: 0
+  directionalModels: &id002
+  - CMU3DHybrisaStairFlight
+  - CMU3DHybrisaStairFlightNorth
+  - CMU3DHybrisaStairFlightEast
+  - CMU3DHybrisaStairFlightWest
+  useEntityRotation: true
+  referenceTint: '#A6AEAB'
+  bakedSpriteTint: '#A6AEAB'
+  parts:
+  - label: top 0.0
+    min: -0.5, 0.34375, 0.858
+    max: 0.5, 0.5, 0.87
+    color: '#A6AEAB'
+    surface: CMU3DTintedStepSkineb61fed1fcd57d272d47
+    surfaceAxis: XY
+  - label: riser 0.0
+    min: -0.5, 0.34375, 0
+    max: 0.5, 0.5, 0.858
+    color: '#A6AEAB'
+    surface: CMU3DTintedStepSkineba8a5809605a8e95c9d
+    surfaceAxis: XZ
+  - label: top 0.5
+    min: -0.5, 0.15625, 0.713
+    max: 0.5, 0.34375, 0.725
+    color: '#A6AEAB'
+    surface: CMU3DTintedStepSkinc794cd7b75804490b1bd
+    surfaceAxis: XY
+  - label: riser 0.5
+    min: -0.5, 0.15625, 0
+    max: 0.5, 0.34375, 0.713
+    color: '#A6AEAB'
+    surface: CMU3DTintedStepSkinae1fa4a082e80ba2af28
+    surfaceAxis: XZ
+  - label: top 0.11
+    min: -0.5, 0, 0.568
+    max: 0.5, 0.15625, 0.58
+    color: '#A6AEAB'
+    surface: CMU3DTintedStepSkinc7b7124c831dbe53e1c9
+    surfaceAxis: XY
+  - label: riser 0.11
+    min: -0.5, 0, 0
+    max: 0.5, 0.15625, 0.568
+    color: '#A6AEAB'
+    surface: CMU3DTintedStepSkin70dde297e854d254e50d
+    surfaceAxis: XZ
+  - label: top 0.16
+    min: -0.5, -0.15625, 0.423
+    max: 0.5, 0, 0.435
+    color: '#A6AEAB'
+    surface: CMU3DTintedStepSkineb61fed1fcd57d272d47
+    surfaceAxis: XY
+  - label: riser 0.16
+    min: -0.5, -0.15625, 0
+    max: 0.5, 0, 0.423
+    color: '#A6AEAB'
+    surface: CMU3DTintedStepSkineba8a5809605a8e95c9d
+    surfaceAxis: XZ
+  - label: top 0.21
+    min: -0.5, -0.34375, 0.278
+    max: 0.5, -0.15625, 0.29
+    color: '#A6AEAB'
+    surface: CMU3DTintedStepSkin6ad42bcb4ae796adc1b7
+    surfaceAxis: XY
+  - label: riser 0.21
+    min: -0.5, -0.34375, 0
+    max: 0.5, -0.15625, 0.278
+    color: '#A6AEAB'
+    surface: CMU3DTintedStepSkinae1fa4a082e80ba2af28
+    surfaceAxis: XZ
+  - label: top 0.27
+    min: -0.5, -0.5, 0.133
+    max: 0.5, -0.34375, 0.145
+    color: '#A6AEAB'
+    surface: CMU3DTintedStepSkinc7b7124c831dbe53e1c9
+    surfaceAxis: XY
+  - label: riser 0.27
+    min: -0.5, -0.5, 0
+    max: 0.5, -0.34375, 0.133
+    color: '#A6AEAB'
+    surface: CMU3DTintedStepSkin70dde297e854d254e50d
+    surfaceAxis: XZ
+  description: Directional artwork uses the original Sprite.Color. Stair rise and hidden side faces are inferred.
+- type: cmu3DModel
+  id: CMU3DHybrisaStairFlightNorth
+  label: RMCHybrisaStairs
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: RMCHybrisaStairs
+  referenceRsi: _RMC14/Structures/stairs.rsi
+  referenceState: rampbottom
+  sourceDirections: 4
+  referenceDirection: 1
+  directionalModels: *id002
+  useEntityRotation: true
+  referenceTint: '#A6AEAB'
+  bakedSpriteTint: '#A6AEAB'
+  parts:
+  - label: top 0.0
+    min: -0.5, 0.34375, 0.858
+    max: 0.5, 0.5, 0.87
+    color: '#A6AEAB'
+    surface: CMU3DTintedStepSkin23dc7b05efa324e6c25c
+    surfaceAxis: XY
+  - label: riser 0.0
+    min: -0.5, 0.34375, 0
+    max: 0.5, 0.5, 0.858
+    color: '#A6AEAB'
+    surface: CMU3DTintedStepSkinae1fa4a082e80ba2af28
+    surfaceAxis: XZ
+  - label: top 0.5
+    min: -0.5, 0.15625, 0.713
+    max: 0.5, 0.34375, 0.725
+    color: '#A6AEAB'
+    surface: CMU3DTintedStepSkin81c712eb0b2552a68460
+    surfaceAxis: XY
+  - label: riser 0.5
+    min: -0.5, 0.15625, 0
+    max: 0.5, 0.34375, 0.713
+    color: '#A6AEAB'
+    surface: CMU3DTintedStepSkinae1fa4a082e80ba2af28
+    surfaceAxis: XZ
+  - label: top 0.11
+    min: -0.5, 0, 0.568
+    max: 0.5, 0.15625, 0.58
+    color: '#A6AEAB'
+    surface: CMU3DTintedStepSkin7bdd544ae7cd024c4d4b
+    surfaceAxis: XY
+  - label: riser 0.11
+    min: -0.5, 0, 0
+    max: 0.5, 0.15625, 0.568
+    color: '#A6AEAB'
+    surface: CMU3DTintedStepSkindaf03562396b3290cc1d
+    surfaceAxis: XZ
+  - label: top 0.16
+    min: -0.5, -0.15625, 0.423
+    max: 0.5, 0, 0.435
+    color: '#A6AEAB'
+    surface: CMU3DTintedStepSkinb3fed470da1d2daa9d7a
+    surfaceAxis: XY
+  - label: riser 0.16
+    min: -0.5, -0.15625, 0
+    max: 0.5, 0, 0.423
+    color: '#A6AEAB'
+    surface: CMU3DTintedStepSkinae1fa4a082e80ba2af28
+    surfaceAxis: XZ
+  - label: top 0.21
+    min: -0.5, -0.34375, 0.278
+    max: 0.5, -0.15625, 0.29
+    color: '#A6AEAB'
+    surface: CMU3DTintedStepSkin81c712eb0b2552a68460
+    surfaceAxis: XY
+  - label: riser 0.21
+    min: -0.5, -0.34375, 0
+    max: 0.5, -0.15625, 0.278
+    color: '#A6AEAB'
+    surface: CMU3DTintedStepSkinae1fa4a082e80ba2af28
+    surfaceAxis: XZ
+  - label: top 0.27
+    min: -0.5, -0.5, 0.133
+    max: 0.5, -0.34375, 0.145
+    color: '#A6AEAB'
+    surface: CMU3DTintedStepSkinb2d801446ce08aa5427e
+    surfaceAxis: XY
+  - label: riser 0.27
+    min: -0.5, -0.5, 0
+    max: 0.5, -0.34375, 0.133
+    color: '#A6AEAB'
+    surface: CMU3DTintedStepSkin0600c5846b8a480b49d5
+    surfaceAxis: XZ
+  description: Directional artwork uses the original Sprite.Color. Stair rise and hidden side faces are inferred.
+- type: cmu3DModel
+  id: CMU3DHybrisaStairFlightEast
+  label: RMCHybrisaStairs
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: RMCHybrisaStairs
+  referenceRsi: _RMC14/Structures/stairs.rsi
+  referenceState: rampbottom
+  sourceDirections: 4
+  referenceDirection: 2
+  directionalModels: *id002
+  useEntityRotation: true
+  referenceTint: '#A6AEAB'
+  bakedSpriteTint: '#A6AEAB'
+  parts:
+  - label: top 0.0
+    min: -0.5, 0.34375, 0.858
+    max: 0.5, 0.5, 0.87
+    color: '#A6AEAB'
+    surface: CMU3DTintedStepSkineb61fed1fcd57d272d47
+    surfaceAxis: XY
+  - label: riser 0.0
+    min: -0.5, 0.34375, 0
+    max: 0.5, 0.5, 0.858
+    color: '#A6AEAB'
+    surface: CMU3DTintedStepSkineba8a5809605a8e95c9d
+    surfaceAxis: XZ
+  - label: top 0.5
+    min: -0.5, 0.15625, 0.713
+    max: 0.5, 0.34375, 0.725
+    color: '#A6AEAB'
+    surface: CMU3DTintedStepSkin461d27ecec0755dc58f3
+    surfaceAxis: XY
+  - label: riser 0.5
+    min: -0.5, 0.15625, 0
+    max: 0.5, 0.34375, 0.713
+    color: '#A6AEAB'
+    surface: CMU3DTintedStepSkinae1fa4a082e80ba2af28
+    surfaceAxis: XZ
+  - label: top 0.11
+    min: -0.5, 0, 0.568
+    max: 0.5, 0.15625, 0.58
+    color: '#A6AEAB'
+    surface: CMU3DTintedStepSkineadf028f4c5e8461edf8
+    surfaceAxis: XY
+  - label: riser 0.11
+    min: -0.5, 0, 0
+    max: 0.5, 0.15625, 0.568
+    color: '#A6AEAB'
+    surface: CMU3DTintedStepSkin70dde297e854d254e50d
+    surfaceAxis: XZ
+  - label: top 0.16
+    min: -0.5, -0.15625, 0.423
+    max: 0.5, 0, 0.435
+    color: '#A6AEAB'
+    surface: CMU3DTintedStepSkineb61fed1fcd57d272d47
+    surfaceAxis: XY
+  - label: riser 0.16
+    min: -0.5, -0.15625, 0
+    max: 0.5, 0, 0.423
+    color: '#A6AEAB'
+    surface: CMU3DTintedStepSkineba8a5809605a8e95c9d
+    surfaceAxis: XZ
+  - label: top 0.21
+    min: -0.5, -0.34375, 0.278
+    max: 0.5, -0.15625, 0.29
+    color: '#A6AEAB'
+    surface: CMU3DTintedStepSkinab2f95ad5d4810d18419
+    surfaceAxis: XY
+  - label: riser 0.21
+    min: -0.5, -0.34375, 0
+    max: 0.5, -0.15625, 0.278
+    color: '#A6AEAB'
+    surface: CMU3DTintedStepSkinae1fa4a082e80ba2af28
+    surfaceAxis: XZ
+  - label: top 0.27
+    min: -0.5, -0.5, 0.133
+    max: 0.5, -0.34375, 0.145
+    color: '#A6AEAB'
+    surface: CMU3DTintedStepSkineadf028f4c5e8461edf8
+    surfaceAxis: XY
+  - label: riser 0.27
+    min: -0.5, -0.5, 0
+    max: 0.5, -0.34375, 0.133
+    color: '#A6AEAB'
+    surface: CMU3DTintedStepSkin70dde297e854d254e50d
+    surfaceAxis: XZ
+  description: Directional artwork uses the original Sprite.Color. Stair rise and hidden side faces are inferred.
+- type: cmu3DModel
+  id: CMU3DHybrisaStairFlightWest
+  label: RMCHybrisaStairs
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: RMCHybrisaStairs
+  referenceRsi: _RMC14/Structures/stairs.rsi
+  referenceState: rampbottom
+  sourceDirections: 4
+  referenceDirection: 3
+  directionalModels: *id002
+  useEntityRotation: true
+  referenceTint: '#A6AEAB'
+  bakedSpriteTint: '#A6AEAB'
+  parts:
+  - label: top 0.0
+    min: -0.5, 0.34375, 0.858
+    max: 0.5, 0.5, 0.87
+    color: '#A6AEAB'
+    surface: CMU3DTintedStepSkineb61fed1fcd57d272d47
+    surfaceAxis: XY
+  - label: riser 0.0
+    min: -0.5, 0.34375, 0
+    max: 0.5, 0.5, 0.858
+    color: '#A6AEAB'
+    surface: CMU3DTintedStepSkineba8a5809605a8e95c9d
+    surfaceAxis: XZ
+  - label: top 0.5
+    min: -0.5, 0.15625, 0.713
+    max: 0.5, 0.34375, 0.725
+    color: '#A6AEAB'
+    surface: CMU3DTintedStepSkinc794cd7b75804490b1bd
+    surfaceAxis: XY
+  - label: riser 0.5
+    min: -0.5, 0.15625, 0
+    max: 0.5, 0.34375, 0.713
+    color: '#A6AEAB'
+    surface: CMU3DTintedStepSkinae1fa4a082e80ba2af28
+    surfaceAxis: XZ
+  - label: top 0.11
+    min: -0.5, 0, 0.568
+    max: 0.5, 0.15625, 0.58
+    color: '#A6AEAB'
+    surface: CMU3DTintedStepSkinc7b7124c831dbe53e1c9
+    surfaceAxis: XY
+  - label: riser 0.11
+    min: -0.5, 0, 0
+    max: 0.5, 0.15625, 0.568
+    color: '#A6AEAB'
+    surface: CMU3DTintedStepSkin70dde297e854d254e50d
+    surfaceAxis: XZ
+  - label: top 0.16
+    min: -0.5, -0.15625, 0.423
+    max: 0.5, 0, 0.435
+    color: '#A6AEAB'
+    surface: CMU3DTintedStepSkineb61fed1fcd57d272d47
+    surfaceAxis: XY
+  - label: riser 0.16
+    min: -0.5, -0.15625, 0
+    max: 0.5, 0, 0.423
+    color: '#A6AEAB'
+    surface: CMU3DTintedStepSkineba8a5809605a8e95c9d
+    surfaceAxis: XZ
+  - label: top 0.21
+    min: -0.5, -0.34375, 0.278
+    max: 0.5, -0.15625, 0.29
+    color: '#A6AEAB'
+    surface: CMU3DTintedStepSkin6ad42bcb4ae796adc1b7
+    surfaceAxis: XY
+  - label: riser 0.21
+    min: -0.5, -0.34375, 0
+    max: 0.5, -0.15625, 0.278
+    color: '#A6AEAB'
+    surface: CMU3DTintedStepSkinae1fa4a082e80ba2af28
+    surfaceAxis: XZ
+  - label: top 0.27
+    min: -0.5, -0.5, 0.133
+    max: 0.5, -0.34375, 0.145
+    color: '#A6AEAB'
+    surface: CMU3DTintedStepSkinc7b7124c831dbe53e1c9
+    surfaceAxis: XY
+  - label: riser 0.27
+    min: -0.5, -0.5, 0
+    max: 0.5, -0.34375, 0.133
+    color: '#A6AEAB'
+    surface: CMU3DTintedStepSkin70dde297e854d254e50d
+    surfaceAxis: XZ
+  description: Directional artwork uses the original Sprite.Color. Stair rise and hidden side faces are inferred.
+- type: cmu3DModel
+  id: CMU3DHybrisaPerspectiveStairs
+  label: RMCHybrisaStairsPerspective
+  status: draft
+  sourcePrototypes:
+  - RMCHybrisaStairsPerspective
+  referencePrototype: RMCHybrisaStairsPerspective
+  referenceRsi: _RMC14/Structures/stairs.rsi
+  referenceState: p_stair_full
+  sourceDirections: 4
+  referenceDirection: 0
+  directionalModels: &id003
+  - CMU3DHybrisaPerspectiveStairs
+  - CMU3DHybrisaPerspectiveStairsNorth
+  - CMU3DHybrisaPerspectiveStairsEast
+  - CMU3DHybrisaPerspectiveStairsWest
+  useEntityRotation: true
+  referenceTint: '#6E6E6E'
+  bakedSpriteTint: '#6E6E6E'
+  parts:
+  - label: top 0.0
+    min: -0.5, 0.25, 0.508
+    max: 0.5, 0.5, 0.52
+    color: '#6E6E6E'
+    surface: CMU3DTintedStepSkin16327c32d333e05aa2f2
+    surfaceAxis: XY
+  - label: riser 0.0
+    min: -0.5, 0.25, 0
+    max: 0.5, 0.5, 0.508
+    color: '#6E6E6E'
+    surface: CMU3DTintedStepSkinba21a25949ee2d1bdb68
+    surfaceAxis: XZ
+  - label: top 0.8
+    min: -0.5, 0, 0.378
+    max: 0.5, 0.25, 0.39
+    color: '#6E6E6E'
+    surface: CMU3DTintedStepSkin16327c32d333e05aa2f2
+    surfaceAxis: XY
+  - label: riser 0.8
+    min: -0.5, 0, 0
+    max: 0.5, 0.25, 0.378
+    color: '#6E6E6E'
+    surface: CMU3DTintedStepSkinba21a25949ee2d1bdb68
+    surfaceAxis: XZ
+  - label: top 0.16
+    min: -0.5, -0.25, 0.248
+    max: 0.5, 0, 0.26
+    color: '#6E6E6E'
+    surface: CMU3DTintedStepSkin16327c32d333e05aa2f2
+    surfaceAxis: XY
+  - label: riser 0.16
+    min: -0.5, -0.25, 0
+    max: 0.5, 0, 0.248
+    color: '#6E6E6E'
+    surface: CMU3DTintedStepSkinba21a25949ee2d1bdb68
+    surfaceAxis: XZ
+  - label: top 0.24
+    min: -0.5, -0.5, 0.118
+    max: 0.5, -0.25, 0.13
+    color: '#6E6E6E'
+    surface: CMU3DTintedStepSkin16327c32d333e05aa2f2
+    surfaceAxis: XY
+  - label: riser 0.24
+    min: -0.5, -0.5, 0
+    max: 0.5, -0.25, 0.118
+    color: '#6E6E6E'
+    surface: CMU3DTintedStepSkinba21a25949ee2d1bdb68
+    surfaceAxis: XZ
+  description: Directional artwork uses the original Sprite.Color. Stair rise and hidden side faces are inferred.
+- type: cmu3DModel
+  id: CMU3DHybrisaPerspectiveStairsNorth
+  label: RMCHybrisaStairsPerspective
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: RMCHybrisaStairsPerspective
+  referenceRsi: _RMC14/Structures/stairs.rsi
+  referenceState: p_stair_full
+  sourceDirections: 4
+  referenceDirection: 1
+  directionalModels: *id003
+  useEntityRotation: true
+  referenceTint: '#6E6E6E'
+  bakedSpriteTint: '#6E6E6E'
+  parts:
+  - label: top 0.0
+    min: -0.5, 0.25, 0.508
+    max: 0.5, 0.5, 0.52
+    color: '#6E6E6E'
+    surface: CMU3DTintedStepSkind5a9c70e6758caf9dbfe
+    surfaceAxis: XY
+  - label: riser 0.0
+    min: -0.5, 0.25, 0
+    max: 0.5, 0.5, 0.508
+    color: '#6E6E6E'
+    surface: CMU3DTintedStepSkin1b692a1bc5ba956125c7
+    surfaceAxis: XZ
+  - label: top 0.8
+    min: -0.5, 0, 0.378
+    max: 0.5, 0.25, 0.39
+    color: '#6E6E6E'
+    surface: CMU3DTintedStepSkind5a9c70e6758caf9dbfe
+    surfaceAxis: XY
+  - label: riser 0.8
+    min: -0.5, 0, 0
+    max: 0.5, 0.25, 0.378
+    color: '#6E6E6E'
+    surface: CMU3DTintedStepSkin1b692a1bc5ba956125c7
+    surfaceAxis: XZ
+  - label: top 0.16
+    min: -0.5, -0.0625, 0.248
+    max: 0.5, 0, 0.26
+    color: '#6E6E6E'
+    surface: CMU3DTintedStepSkin95903f28fdc4fb1b0def
+    surfaceAxis: XY
+  - label: riser 0.16
+    min: -0.5, -0.0625, 0
+    max: 0.5, 0, 0.248
+    color: '#6E6E6E'
+    surface: CMU3DTintedStepSkinb736951e4896894e5393
+    surfaceAxis: XZ
+  description: Directional artwork uses the original Sprite.Color. Stair rise and hidden side faces are inferred.
+- type: cmu3DModel
+  id: CMU3DHybrisaPerspectiveStairsEast
+  label: RMCHybrisaStairsPerspective
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: RMCHybrisaStairsPerspective
+  referenceRsi: _RMC14/Structures/stairs.rsi
+  referenceState: p_stair_full
+  sourceDirections: 4
+  referenceDirection: 2
+  directionalModels: *id003
+  useEntityRotation: true
+  referenceTint: '#6E6E6E'
+  bakedSpriteTint: '#6E6E6E'
+  parts:
+  - label: top 0.0
+    min: -0.5, 0.25, 0.508
+    max: 0.5, 0.5, 0.52
+    color: '#6E6E6E'
+    surface: CMU3DTintedStepSkin6a9bc02c952db1debfcd
+    surfaceAxis: XY
+  - label: riser 0.0
+    min: -0.5, 0.25, 0
+    max: 0.5, 0.5, 0.508
+    color: '#6E6E6E'
+    surface: CMU3DTintedStepSkinba21a25949ee2d1bdb68
+    surfaceAxis: XZ
+  - label: top 0.8
+    min: -0.5, 0, 0.378
+    max: 0.5, 0.25, 0.39
+    color: '#6E6E6E'
+    surface: CMU3DTintedStepSkin6a9bc02c952db1debfcd
+    surfaceAxis: XY
+  - label: riser 0.8
+    min: -0.5, 0, 0
+    max: 0.5, 0.25, 0.378
+    color: '#6E6E6E'
+    surface: CMU3DTintedStepSkinba21a25949ee2d1bdb68
+    surfaceAxis: XZ
+  - label: top 0.16
+    min: -0.5, -0.25, 0.248
+    max: 0.5, 0, 0.26
+    color: '#6E6E6E'
+    surface: CMU3DTintedStepSkin6a9bc02c952db1debfcd
+    surfaceAxis: XY
+  - label: riser 0.16
+    min: -0.5, -0.25, 0
+    max: 0.5, 0, 0.248
+    color: '#6E6E6E'
+    surface: CMU3DTintedStepSkinba21a25949ee2d1bdb68
+    surfaceAxis: XZ
+  - label: top 0.24
+    min: -0.5, -0.5, 0.118
+    max: 0.5, -0.25, 0.13
+    color: '#6E6E6E'
+    surface: CMU3DTintedStepSkin6a9bc02c952db1debfcd
+    surfaceAxis: XY
+  - label: riser 0.24
+    min: -0.5, -0.5, 0
+    max: 0.5, -0.25, 0.118
+    color: '#6E6E6E'
+    surface: CMU3DTintedStepSkinba21a25949ee2d1bdb68
+    surfaceAxis: XZ
+  description: Directional artwork uses the original Sprite.Color. Stair rise and hidden side faces are inferred.
+- type: cmu3DModel
+  id: CMU3DHybrisaPerspectiveStairsWest
+  label: RMCHybrisaStairsPerspective
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: RMCHybrisaStairsPerspective
+  referenceRsi: _RMC14/Structures/stairs.rsi
+  referenceState: p_stair_full
+  sourceDirections: 4
+  referenceDirection: 3
+  directionalModels: *id003
+  useEntityRotation: true
+  referenceTint: '#6E6E6E'
+  bakedSpriteTint: '#6E6E6E'
+  parts:
+  - label: top 0.0
+    min: -0.5, 0.25, 0.508
+    max: 0.5, 0.5, 0.52
+    color: '#6E6E6E'
+    surface: CMU3DTintedStepSkin6a9bc02c952db1debfcd
+    surfaceAxis: XY
+  - label: riser 0.0
+    min: -0.5, 0.25, 0
+    max: 0.5, 0.5, 0.508
+    color: '#6E6E6E'
+    surface: CMU3DTintedStepSkinba21a25949ee2d1bdb68
+    surfaceAxis: XZ
+  - label: top 0.8
+    min: -0.5, 0, 0.378
+    max: 0.5, 0.25, 0.39
+    color: '#6E6E6E'
+    surface: CMU3DTintedStepSkin6a9bc02c952db1debfcd
+    surfaceAxis: XY
+  - label: riser 0.8
+    min: -0.5, 0, 0
+    max: 0.5, 0.25, 0.378
+    color: '#6E6E6E'
+    surface: CMU3DTintedStepSkinba21a25949ee2d1bdb68
+    surfaceAxis: XZ
+  - label: top 0.16
+    min: -0.5, -0.25, 0.248
+    max: 0.5, 0, 0.26
+    color: '#6E6E6E'
+    surface: CMU3DTintedStepSkin6a9bc02c952db1debfcd
+    surfaceAxis: XY
+  - label: riser 0.16
+    min: -0.5, -0.25, 0
+    max: 0.5, 0, 0.248
+    color: '#6E6E6E'
+    surface: CMU3DTintedStepSkinba21a25949ee2d1bdb68
+    surfaceAxis: XZ
+  - label: top 0.24
+    min: -0.5, -0.5, 0.118
+    max: 0.5, -0.25, 0.13
+    color: '#6E6E6E'
+    surface: CMU3DTintedStepSkin6a9bc02c952db1debfcd
+    surfaceAxis: XY
+  - label: riser 0.24
+    min: -0.5, -0.5, 0
+    max: 0.5, -0.25, 0.118
+    color: '#6E6E6E'
+    surface: CMU3DTintedStepSkinba21a25949ee2d1bdb68
+    surfaceAxis: XZ
+  description: Directional artwork uses the original Sprite.Color. Stair rise and hidden side faces are inferred.
+- type: cmu3DModel
+  id: CMU3DSoroStairs
+  label: RMCSoroStairs
+  status: draft
+  sourcePrototypes:
+  - RMCSoroStairs
+  referencePrototype: RMCSoroStairs
+  referenceRsi: _RMC14/Structures/stairs.rsi
+  referenceState: p_stair_full
+  sourceDirections: 4
+  referenceDirection: 0
+  directionalModels: &id004
+  - CMU3DSoroStairs
+  - CMU3DSoroStairsNorth
+  - CMU3DSoroStairsEast
+  - CMU3DSoroStairsWest
+  useEntityRotation: true
+  referenceTint: '#6E6E6E'
+  bakedSpriteTint: '#6E6E6E'
+  parts:
+  - label: top 0.0
+    min: -0.5, 0.25, 0.508
+    max: 0.5, 0.5, 0.52
+    color: '#6E6E6E'
+    surface: CMU3DTintedStepSkin16327c32d333e05aa2f2
+    surfaceAxis: XY
+  - label: riser 0.0
+    min: -0.5, 0.25, 0
+    max: 0.5, 0.5, 0.508
+    color: '#6E6E6E'
+    surface: CMU3DTintedStepSkinba21a25949ee2d1bdb68
+    surfaceAxis: XZ
+  - label: top 0.8
+    min: -0.5, 0, 0.378
+    max: 0.5, 0.25, 0.39
+    color: '#6E6E6E'
+    surface: CMU3DTintedStepSkin16327c32d333e05aa2f2
+    surfaceAxis: XY
+  - label: riser 0.8
+    min: -0.5, 0, 0
+    max: 0.5, 0.25, 0.378
+    color: '#6E6E6E'
+    surface: CMU3DTintedStepSkinba21a25949ee2d1bdb68
+    surfaceAxis: XZ
+  - label: top 0.16
+    min: -0.5, -0.25, 0.248
+    max: 0.5, 0, 0.26
+    color: '#6E6E6E'
+    surface: CMU3DTintedStepSkin16327c32d333e05aa2f2
+    surfaceAxis: XY
+  - label: riser 0.16
+    min: -0.5, -0.25, 0
+    max: 0.5, 0, 0.248
+    color: '#6E6E6E'
+    surface: CMU3DTintedStepSkinba21a25949ee2d1bdb68
+    surfaceAxis: XZ
+  - label: top 0.24
+    min: -0.5, -0.5, 0.118
+    max: 0.5, -0.25, 0.13
+    color: '#6E6E6E'
+    surface: CMU3DTintedStepSkin16327c32d333e05aa2f2
+    surfaceAxis: XY
+  - label: riser 0.24
+    min: -0.5, -0.5, 0
+    max: 0.5, -0.25, 0.118
+    color: '#6E6E6E'
+    surface: CMU3DTintedStepSkinba21a25949ee2d1bdb68
+    surfaceAxis: XZ
+  description: Directional artwork uses the original Sprite.Color. Stair rise and hidden side faces are inferred.
+- type: cmu3DModel
+  id: CMU3DSoroStairsNorth
+  label: RMCSoroStairs
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: RMCSoroStairs
+  referenceRsi: _RMC14/Structures/stairs.rsi
+  referenceState: p_stair_full
+  sourceDirections: 4
+  referenceDirection: 1
+  directionalModels: *id004
+  useEntityRotation: true
+  referenceTint: '#6E6E6E'
+  bakedSpriteTint: '#6E6E6E'
+  parts:
+  - label: top 0.0
+    min: -0.5, 0.25, 0.508
+    max: 0.5, 0.5, 0.52
+    color: '#6E6E6E'
+    surface: CMU3DTintedStepSkind5a9c70e6758caf9dbfe
+    surfaceAxis: XY
+  - label: riser 0.0
+    min: -0.5, 0.25, 0
+    max: 0.5, 0.5, 0.508
+    color: '#6E6E6E'
+    surface: CMU3DTintedStepSkin1b692a1bc5ba956125c7
+    surfaceAxis: XZ
+  - label: top 0.8
+    min: -0.5, 0, 0.378
+    max: 0.5, 0.25, 0.39
+    color: '#6E6E6E'
+    surface: CMU3DTintedStepSkind5a9c70e6758caf9dbfe
+    surfaceAxis: XY
+  - label: riser 0.8
+    min: -0.5, 0, 0
+    max: 0.5, 0.25, 0.378
+    color: '#6E6E6E'
+    surface: CMU3DTintedStepSkin1b692a1bc5ba956125c7
+    surfaceAxis: XZ
+  - label: top 0.16
+    min: -0.5, -0.0625, 0.248
+    max: 0.5, 0, 0.26
+    color: '#6E6E6E'
+    surface: CMU3DTintedStepSkin95903f28fdc4fb1b0def
+    surfaceAxis: XY
+  - label: riser 0.16
+    min: -0.5, -0.0625, 0
+    max: 0.5, 0, 0.248
+    color: '#6E6E6E'
+    surface: CMU3DTintedStepSkinb736951e4896894e5393
+    surfaceAxis: XZ
+  description: Directional artwork uses the original Sprite.Color. Stair rise and hidden side faces are inferred.
+- type: cmu3DModel
+  id: CMU3DSoroStairsEast
+  label: RMCSoroStairs
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: RMCSoroStairs
+  referenceRsi: _RMC14/Structures/stairs.rsi
+  referenceState: p_stair_full
+  sourceDirections: 4
+  referenceDirection: 2
+  directionalModels: *id004
+  useEntityRotation: true
+  referenceTint: '#6E6E6E'
+  bakedSpriteTint: '#6E6E6E'
+  parts:
+  - label: top 0.0
+    min: -0.5, 0.25, 0.508
+    max: 0.5, 0.5, 0.52
+    color: '#6E6E6E'
+    surface: CMU3DTintedStepSkin6a9bc02c952db1debfcd
+    surfaceAxis: XY
+  - label: riser 0.0
+    min: -0.5, 0.25, 0
+    max: 0.5, 0.5, 0.508
+    color: '#6E6E6E'
+    surface: CMU3DTintedStepSkinba21a25949ee2d1bdb68
+    surfaceAxis: XZ
+  - label: top 0.8
+    min: -0.5, 0, 0.378
+    max: 0.5, 0.25, 0.39
+    color: '#6E6E6E'
+    surface: CMU3DTintedStepSkin6a9bc02c952db1debfcd
+    surfaceAxis: XY
+  - label: riser 0.8
+    min: -0.5, 0, 0
+    max: 0.5, 0.25, 0.378
+    color: '#6E6E6E'
+    surface: CMU3DTintedStepSkinba21a25949ee2d1bdb68
+    surfaceAxis: XZ
+  - label: top 0.16
+    min: -0.5, -0.25, 0.248
+    max: 0.5, 0, 0.26
+    color: '#6E6E6E'
+    surface: CMU3DTintedStepSkin6a9bc02c952db1debfcd
+    surfaceAxis: XY
+  - label: riser 0.16
+    min: -0.5, -0.25, 0
+    max: 0.5, 0, 0.248
+    color: '#6E6E6E'
+    surface: CMU3DTintedStepSkinba21a25949ee2d1bdb68
+    surfaceAxis: XZ
+  - label: top 0.24
+    min: -0.5, -0.5, 0.118
+    max: 0.5, -0.25, 0.13
+    color: '#6E6E6E'
+    surface: CMU3DTintedStepSkin6a9bc02c952db1debfcd
+    surfaceAxis: XY
+  - label: riser 0.24
+    min: -0.5, -0.5, 0
+    max: 0.5, -0.25, 0.118
+    color: '#6E6E6E'
+    surface: CMU3DTintedStepSkinba21a25949ee2d1bdb68
+    surfaceAxis: XZ
+  description: Directional artwork uses the original Sprite.Color. Stair rise and hidden side faces are inferred.
+- type: cmu3DModel
+  id: CMU3DSoroStairsWest
+  label: RMCSoroStairs
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: RMCSoroStairs
+  referenceRsi: _RMC14/Structures/stairs.rsi
+  referenceState: p_stair_full
+  sourceDirections: 4
+  referenceDirection: 3
+  directionalModels: *id004
+  useEntityRotation: true
+  referenceTint: '#6E6E6E'
+  bakedSpriteTint: '#6E6E6E'
+  parts:
+  - label: top 0.0
+    min: -0.5, 0.25, 0.508
+    max: 0.5, 0.5, 0.52
+    color: '#6E6E6E'
+    surface: CMU3DTintedStepSkin6a9bc02c952db1debfcd
+    surfaceAxis: XY
+  - label: riser 0.0
+    min: -0.5, 0.25, 0
+    max: 0.5, 0.5, 0.508
+    color: '#6E6E6E'
+    surface: CMU3DTintedStepSkinba21a25949ee2d1bdb68
+    surfaceAxis: XZ
+  - label: top 0.8
+    min: -0.5, 0, 0.378
+    max: 0.5, 0.25, 0.39
+    color: '#6E6E6E'
+    surface: CMU3DTintedStepSkin6a9bc02c952db1debfcd
+    surfaceAxis: XY
+  - label: riser 0.8
+    min: -0.5, 0, 0
+    max: 0.5, 0.25, 0.378
+    color: '#6E6E6E'
+    surface: CMU3DTintedStepSkinba21a25949ee2d1bdb68
+    surfaceAxis: XZ
+  - label: top 0.16
+    min: -0.5, -0.25, 0.248
+    max: 0.5, 0, 0.26
+    color: '#6E6E6E'
+    surface: CMU3DTintedStepSkin6a9bc02c952db1debfcd
+    surfaceAxis: XY
+  - label: riser 0.16
+    min: -0.5, -0.25, 0
+    max: 0.5, 0, 0.248
+    color: '#6E6E6E'
+    surface: CMU3DTintedStepSkinba21a25949ee2d1bdb68
+    surfaceAxis: XZ
+  - label: top 0.24
+    min: -0.5, -0.5, 0.118
+    max: 0.5, -0.25, 0.13
+    color: '#6E6E6E'
+    surface: CMU3DTintedStepSkin6a9bc02c952db1debfcd
+    surfaceAxis: XY
+  - label: riser 0.24
+    min: -0.5, -0.5, 0
+    max: 0.5, -0.25, 0.118
+    color: '#6E6E6E'
+    surface: CMU3DTintedStepSkinba21a25949ee2d1bdb68
+    surfaceAxis: XZ
+  description: Directional artwork uses the original Sprite.Color. Stair rise and hidden side faces are inferred.
+- type: cmu3DModel
+  id: CMU3DPlatformSandstone
+  label: RMCPlatformSandstone
+  status: draft
+  sourcePrototypes:
+  - RMCPlatformSandstone
+  referencePrototype: RMCPlatformSandstone
+  referenceRsi: _RMC14/Structures/platforms.rsi
+  referenceState: stone
+  sourceDirections: 4
+  referenceDirection: 0
+  directionalModels: &id005
+  - CMU3DPlatformSandstone
+  - CMU3DPlatformSandstoneNorth
+  - CMU3DPlatformSandstoneEast
+  - CMU3DPlatformSandstoneWest
+  useEntityRotation: true
+  referenceTint: '#B29082'
+  bakedSpriteTint: '#B29082'
+  parts:
+  - label: top 0.25
+    min: -0.5, -0.5, 0.25
+    max: 0.5, -0.28125, 0.285
+    color: '#B29082'
+    surface: CMU3DTintedStepSkin5de7ebef00858b91a829
+    surfaceAxis: XY
+  - label: fascia 0.0
+    min: -0.5, -0.5, 0
+    max: 0.5, -0.28125, 0.25
+    color: '#B29082'
+    surface: CMU3DTintedStepSkin297751d42495709a3f43
+    surfaceAxis: XZ
+  description: Directional artwork uses the original Sprite.Color. Stair rise and hidden side faces are inferred.
+- type: cmu3DModel
+  id: CMU3DPlatformSandstoneNorth
+  label: RMCPlatformSandstone
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: RMCPlatformSandstone
+  referenceRsi: _RMC14/Structures/platforms.rsi
+  referenceState: stone
+  sourceDirections: 4
+  referenceDirection: 1
+  directionalModels: *id005
+  useEntityRotation: true
+  referenceTint: '#B29082'
+  bakedSpriteTint: '#B29082'
+  parts:
+  - label: top 0.25
+    min: -0.5, -0.5, 0.25
+    max: 0.5, -0.28125, 0.285
+    color: '#B29082'
+    surface: CMU3DTintedStepSkin5de7ebef00858b91a829
+    surfaceAxis: XY
+  - label: fascia 0.0
+    min: -0.5, -0.5, 0
+    max: 0.5, -0.28125, 0.25
+    color: '#B29082'
+    surface: CMU3DTintedStepSkin297751d42495709a3f43
+    surfaceAxis: XZ
+  description: Directional artwork uses the original Sprite.Color. Stair rise and hidden side faces are inferred.
+- type: cmu3DModel
+  id: CMU3DPlatformSandstoneEast
+  label: RMCPlatformSandstone
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: RMCPlatformSandstone
+  referenceRsi: _RMC14/Structures/platforms.rsi
+  referenceState: stone
+  sourceDirections: 4
+  referenceDirection: 2
+  directionalModels: *id005
+  useEntityRotation: true
+  referenceTint: '#B29082'
+  bakedSpriteTint: '#B29082'
+  parts:
+  - label: top 0.25
+    min: -0.5, -0.5, 0.25
+    max: 0.5, -0.28125, 0.285
+    color: '#B29082'
+    surface: CMU3DTintedStepSkin5de7ebef00858b91a829
+    surfaceAxis: XY
+  - label: fascia 0.0
+    min: -0.5, -0.5, 0
+    max: 0.5, -0.28125, 0.25
+    color: '#B29082'
+    surface: CMU3DTintedStepSkin297751d42495709a3f43
+    surfaceAxis: XZ
+  description: Directional artwork uses the original Sprite.Color. Stair rise and hidden side faces are inferred.
+- type: cmu3DModel
+  id: CMU3DPlatformSandstoneWest
+  label: RMCPlatformSandstone
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: RMCPlatformSandstone
+  referenceRsi: _RMC14/Structures/platforms.rsi
+  referenceState: stone
+  sourceDirections: 4
+  referenceDirection: 3
+  directionalModels: *id005
+  useEntityRotation: true
+  referenceTint: '#B29082'
+  bakedSpriteTint: '#B29082'
+  parts:
+  - label: top 0.25
+    min: -0.5, -0.5, 0.25
+    max: 0.5, -0.28125, 0.285
+    color: '#B29082'
+    surface: CMU3DTintedStepSkin5de7ebef00858b91a829
+    surfaceAxis: XY
+  - label: fascia 0.0
+    min: -0.5, -0.5, 0
+    max: 0.5, -0.28125, 0.25
+    color: '#B29082'
+    surface: CMU3DTintedStepSkin297751d42495709a3f43
+    surfaceAxis: XZ
+  description: Directional artwork uses the original Sprite.Color. Stair rise and hidden side faces are inferred.
+- type: cmu3DSurface
+  id: CMU3DTintedStepSkin39fae8ce10c00d84beb1
+  atlasIndex: 15278
+  texture: /Textures/CMU14/ThreeD/TintedArchitectureSteps/CMU3DTintedStepSkin39fae8ce10c00d84beb1.png
+- type: cmu3DSurface
+  id: CMU3DTintedStepSkin70dde297e854d254e50d
+  atlasIndex: 15279
+  texture: /Textures/CMU14/ThreeD/TintedArchitectureSteps/CMU3DTintedStepSkin70dde297e854d254e50d.png
+- type: cmu3DSurface
+  id: CMU3DTintedStepSkin66b98ccff50f436096e1
+  atlasIndex: 15280
+  texture: /Textures/CMU14/ThreeD/TintedArchitectureSteps/CMU3DTintedStepSkin66b98ccff50f436096e1.png
+- type: cmu3DSurface
+  id: CMU3DTintedStepSkinea2ec4bf938ee1b9847b
+  atlasIndex: 15281
+  texture: /Textures/CMU14/ThreeD/TintedArchitectureSteps/CMU3DTintedStepSkinea2ec4bf938ee1b9847b.png
+- type: cmu3DSurface
+  id: CMU3DTintedStepSkindaf03562396b3290cc1d
+  atlasIndex: 15282
+  texture: /Textures/CMU14/ThreeD/TintedArchitectureSteps/CMU3DTintedStepSkindaf03562396b3290cc1d.png
+- type: cmu3DSurface
+  id: CMU3DTintedStepSkin083c00769daea0ce651e
+  atlasIndex: 15283
+  texture: /Textures/CMU14/ThreeD/TintedArchitectureSteps/CMU3DTintedStepSkin083c00769daea0ce651e.png
+- type: cmu3DSurface
+  id: CMU3DTintedStepSkin24e15c4fb151ed18b5c9
+  atlasIndex: 15284
+  texture: /Textures/CMU14/ThreeD/TintedArchitectureSteps/CMU3DTintedStepSkin24e15c4fb151ed18b5c9.png
+- type: cmu3DSurface
+  id: CMU3DTintedStepSkin0600c5846b8a480b49d5
+  atlasIndex: 15285
+  texture: /Textures/CMU14/ThreeD/TintedArchitectureSteps/CMU3DTintedStepSkin0600c5846b8a480b49d5.png
+- type: cmu3DSurface
+  id: CMU3DTintedStepSkin45887ecb0945f86ce93a
+  atlasIndex: 15286
+  texture: /Textures/CMU14/ThreeD/TintedArchitectureSteps/CMU3DTintedStepSkin45887ecb0945f86ce93a.png
+- type: cmu3DSurface
+  id: CMU3DTintedStepSkin9353156283bf6183f55d
+  atlasIndex: 15287
+  texture: /Textures/CMU14/ThreeD/TintedArchitectureSteps/CMU3DTintedStepSkin9353156283bf6183f55d.png
+- type: cmu3DSurface
+  id: CMU3DTintedStepSkineb61fed1fcd57d272d47
+  atlasIndex: 15288
+  texture: /Textures/CMU14/ThreeD/TintedArchitectureSteps/CMU3DTintedStepSkineb61fed1fcd57d272d47.png
+- type: cmu3DSurface
+  id: CMU3DTintedStepSkineba8a5809605a8e95c9d
+  atlasIndex: 15289
+  texture: /Textures/CMU14/ThreeD/TintedArchitectureSteps/CMU3DTintedStepSkineba8a5809605a8e95c9d.png
+- type: cmu3DSurface
+  id: CMU3DTintedStepSkinc794cd7b75804490b1bd
+  atlasIndex: 15290
+  texture: /Textures/CMU14/ThreeD/TintedArchitectureSteps/CMU3DTintedStepSkinc794cd7b75804490b1bd.png
+- type: cmu3DSurface
+  id: CMU3DTintedStepSkinae1fa4a082e80ba2af28
+  atlasIndex: 15291
+  texture: /Textures/CMU14/ThreeD/TintedArchitectureSteps/CMU3DTintedStepSkinae1fa4a082e80ba2af28.png
+- type: cmu3DSurface
+  id: CMU3DTintedStepSkinc7b7124c831dbe53e1c9
+  atlasIndex: 15292
+  texture: /Textures/CMU14/ThreeD/TintedArchitectureSteps/CMU3DTintedStepSkinc7b7124c831dbe53e1c9.png
+- type: cmu3DSurface
+  id: CMU3DTintedStepSkin6ad42bcb4ae796adc1b7
+  atlasIndex: 15293
+  texture: /Textures/CMU14/ThreeD/TintedArchitectureSteps/CMU3DTintedStepSkin6ad42bcb4ae796adc1b7.png
+- type: cmu3DSurface
+  id: CMU3DTintedStepSkin23dc7b05efa324e6c25c
+  atlasIndex: 15294
+  texture: /Textures/CMU14/ThreeD/TintedArchitectureSteps/CMU3DTintedStepSkin23dc7b05efa324e6c25c.png
+- type: cmu3DSurface
+  id: CMU3DTintedStepSkin81c712eb0b2552a68460
+  atlasIndex: 15295
+  texture: /Textures/CMU14/ThreeD/TintedArchitectureSteps/CMU3DTintedStepSkin81c712eb0b2552a68460.png
+- type: cmu3DSurface
+  id: CMU3DTintedStepSkin7bdd544ae7cd024c4d4b
+  atlasIndex: 15296
+  texture: /Textures/CMU14/ThreeD/TintedArchitectureSteps/CMU3DTintedStepSkin7bdd544ae7cd024c4d4b.png
+- type: cmu3DSurface
+  id: CMU3DTintedStepSkinb3fed470da1d2daa9d7a
+  atlasIndex: 15297
+  texture: /Textures/CMU14/ThreeD/TintedArchitectureSteps/CMU3DTintedStepSkinb3fed470da1d2daa9d7a.png
+- type: cmu3DSurface
+  id: CMU3DTintedStepSkinb2d801446ce08aa5427e
+  atlasIndex: 15298
+  texture: /Textures/CMU14/ThreeD/TintedArchitectureSteps/CMU3DTintedStepSkinb2d801446ce08aa5427e.png
+- type: cmu3DSurface
+  id: CMU3DTintedStepSkin461d27ecec0755dc58f3
+  atlasIndex: 15299
+  texture: /Textures/CMU14/ThreeD/TintedArchitectureSteps/CMU3DTintedStepSkin461d27ecec0755dc58f3.png
+- type: cmu3DSurface
+  id: CMU3DTintedStepSkineadf028f4c5e8461edf8
+  atlasIndex: 15300
+  texture: /Textures/CMU14/ThreeD/TintedArchitectureSteps/CMU3DTintedStepSkineadf028f4c5e8461edf8.png
+- type: cmu3DSurface
+  id: CMU3DTintedStepSkinab2f95ad5d4810d18419
+  atlasIndex: 15301
+  texture: /Textures/CMU14/ThreeD/TintedArchitectureSteps/CMU3DTintedStepSkinab2f95ad5d4810d18419.png
+- type: cmu3DSurface
+  id: CMU3DTintedStepSkin16327c32d333e05aa2f2
+  atlasIndex: 15302
+  texture: /Textures/CMU14/ThreeD/TintedArchitectureSteps/CMU3DTintedStepSkin16327c32d333e05aa2f2.png
+- type: cmu3DSurface
+  id: CMU3DTintedStepSkinba21a25949ee2d1bdb68
+  atlasIndex: 15303
+  texture: /Textures/CMU14/ThreeD/TintedArchitectureSteps/CMU3DTintedStepSkinba21a25949ee2d1bdb68.png
+- type: cmu3DSurface
+  id: CMU3DTintedStepSkind5a9c70e6758caf9dbfe
+  atlasIndex: 15304
+  texture: /Textures/CMU14/ThreeD/TintedArchitectureSteps/CMU3DTintedStepSkind5a9c70e6758caf9dbfe.png
+- type: cmu3DSurface
+  id: CMU3DTintedStepSkin1b692a1bc5ba956125c7
+  atlasIndex: 15305
+  texture: /Textures/CMU14/ThreeD/TintedArchitectureSteps/CMU3DTintedStepSkin1b692a1bc5ba956125c7.png
+- type: cmu3DSurface
+  id: CMU3DTintedStepSkin95903f28fdc4fb1b0def
+  atlasIndex: 15306
+  texture: /Textures/CMU14/ThreeD/TintedArchitectureSteps/CMU3DTintedStepSkin95903f28fdc4fb1b0def.png
+- type: cmu3DSurface
+  id: CMU3DTintedStepSkinb736951e4896894e5393
+  atlasIndex: 15307
+  texture: /Textures/CMU14/ThreeD/TintedArchitectureSteps/CMU3DTintedStepSkinb736951e4896894e5393.png
+- type: cmu3DSurface
+  id: CMU3DTintedStepSkin6a9bc02c952db1debfcd
+  atlasIndex: 15308
+  texture: /Textures/CMU14/ThreeD/TintedArchitectureSteps/CMU3DTintedStepSkin6a9bc02c952db1debfcd.png
+- type: cmu3DSurface
+  id: CMU3DTintedStepSkin5de7ebef00858b91a829
+  atlasIndex: 15309
+  texture: /Textures/CMU14/ThreeD/TintedArchitectureSteps/CMU3DTintedStepSkin5de7ebef00858b91a829.png
+- type: cmu3DSurface
+  id: CMU3DTintedStepSkin297751d42495709a3f43
+  atlasIndex: 15310
+  texture: /Textures/CMU14/ThreeD/TintedArchitectureSteps/CMU3DTintedStepSkin297751d42495709a3f43.png

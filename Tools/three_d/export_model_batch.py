@@ -82,7 +82,7 @@ def main():
         variant, level = spec['variant'], spec['level']
         name = f'{variant}-' + ('surface' if level == 0 else f'{"plus" if level > 0 else "minus"}{abs(level)}')
         path, definition = scene.configured_map(ROOT, variant, level)
-        header, records = scene.read_map(path)
+        header, records = scene.read_map(path, inventory.get("mapPrototypeMigrations"))
         for uid in sorted({r['prototype'] for r in records.values()} - {''}):
             if uid in defaults or uid in errors:
                 continue
@@ -98,9 +98,14 @@ def main():
             for p in sorted({r['prototype'] for r in records.values()}) if p in errors]
         scene.enrich_materials(current, ROOT)
         before = json.loads((baseline / spec['file']).read_text())
-        old = {e['id']: e for e in before['instances']}
-        current_ids = {entity['id'] for entity in current['instances']}
-        assert current_ids <= set(old), (name, 'Unexpected added source instances')
+        old = {e['id']: e for e in before['instances'] if 'decalGrid' not in e}
+        # Grid decals have review-local IDs; source entity UID checks apply to serialized entities.
+        source_entities = [e for e in current['instances'] if 'decalGrid' not in e]
+        current_ids = {entity['id'] for entity in source_entities}
+        added = current_ids - set(old)
+        exposed = {e['id']: e for e in current['diagnostics'].get('sourceDisposalExposed', [])}
+        assert all(uid in exposed and records[uid]['prototype'] == exposed[uid]['prototype'] for uid in added), (
+            name, 'Unexpected added source instances', added - set(exposed))
         removed = set(old) - current_ids
         hidden = {entry['id']: entry for entry in current['diagnostics'].get('sourceSubfloorHidden', [])}
         assert removed <= set(hidden), (name, 'Unexplained removed source instances', removed - set(hidden))
@@ -113,7 +118,9 @@ def main():
         target_ids = {e['id'] for e in target}
         candidate_ids = {e['id'] for e in candidates}
         changed_neighbors, rejected_candidates = [], []
-        for entity in current['instances']:
+        for entity in source_entities:
+            if entity['id'] in added:
+                continue
             original = old[entity['id']]
             assert entity['position'] == original['position'] and entity['yaw'] == original['yaw'], (name, entity['id'])
             if entity != original and rejected_inherited_candidate(original, entity, library, new_ids):
@@ -142,7 +149,7 @@ def main():
                                 scene=file.name, targetIds=sorted(covered_ids), sha256=digest(filename)))
             pending = [e for e in pending if e['id'] not in covered_ids]
         checks.append(dict(variant=variant, level=level, mapSha256=digest(path), sceneSha256=digest(file),
-                           sourceTransformsPreserved=len(current['instances']),
+                           sourceTransformsPreserved=len(source_entities),
                            checkedPlacements=[dict(id=e['id'], prototype=e['prototype'], modelId=e['modelId'],
                                                position=e['position'], yaw=e['yaw'], renderYaw=e.get('renderYaw'),
                                                renderOffset=e.get('renderOffset'), support=e.get('support'),

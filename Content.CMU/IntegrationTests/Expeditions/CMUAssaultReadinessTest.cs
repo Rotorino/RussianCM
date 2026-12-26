@@ -91,7 +91,8 @@ public sealed class CMUAssaultReadinessTest : GameTest
                 SEntMan.TryGetComponent<AttachableToggleableComponent>(attachment, out var toggle) && toggle.Active &&
                 toggle.InstantToggle == AttachableInstantToggleConditions.Brace), Is.True,
                 "A stationary gunner should complete native bipod deployment before contact.");
-            var enemy = SEntMan.SpawnEntity("CMMobHuman", new EntityCoordinates(map.Grid, 12.5f, 4.5f));
+            // A deployed bipod stabilizes the gun without extending its nine-tile range.
+            var enemy = SEntMan.SpawnAtPosition("CMMobHuman", new EntityCoordinates(map.Grid, 11.5f, 4.5f));
             SEntMan.AddComponent<GodmodeComponent>(enemy);
             Server.System<NpcFactionSystem>().AddFaction(enemy, EnemyFaction);
         });
@@ -201,10 +202,13 @@ public sealed class CMUAssaultReadinessTest : GameTest
             {
                 Assert.That(SEntMan.GetComponent<TransformComponent>(guard).Coordinates.X, Is.InRange(5, 6));
                 // Exclude optional cover relocation: this exercises the assault's own bounds.
-                SEntMan.GetComponent<CMUExpeditionAgentComponent>(guard).NextReposition = TimeSpan.MaxValue;
+                var agent = SEntMan.GetComponent<CMUExpeditionAgentComponent>(guard);
+                agent.NextReposition = TimeSpan.MaxValue;
+                // Leave room for an assault bound while the partner can fire from the objective.
+                agent.PreferredFireRange = 5;
             }
             ammunition.AddRange(guns.Select(Ammo));
-            var enemy = SEntMan.SpawnEntity("CMMobHuman", new EntityCoordinates(map.Grid, 16.5f, 4));
+            var enemy = SEntMan.SpawnAtPosition("CMMobHuman", new EntityCoordinates(map.Grid, 13.5f, 4));
             SEntMan.AddComponent<GodmodeComponent>(enemy);
             Server.System<NpcFactionSystem>().AddFaction(enemy, EnemyFaction);
         });

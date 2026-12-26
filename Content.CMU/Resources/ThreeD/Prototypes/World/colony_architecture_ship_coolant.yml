@@ -1,0 +1,1217 @@
+- type: cmu3DModel
+  id: CMU3DShipCoolantSouth
+  label: Hypersleep coolant feed
+  status: draft
+  sourcePrototypes:
+  - RMCCoolantFeed
+  referencePrototype: RMCCoolantFeed
+  referenceRsi: _RMC14/Structures/coolant_feed.rsi
+  referenceState: coolant
+  sourceDirections: 4
+  referenceDirection: 0
+  directionalModels: &id001
+  - CMU3DShipCoolantSouth
+  - CMU3DShipCoolantNorth
+  - CMU3DShipCoolantEast
+  - CMU3DShipCoolantWest
+  useEntityRotation: true
+  parts:
+  - label: Forward rim
+    min: -0.5, 0.46875, 0.392
+    max: -0.1875, 0.5, 0.433
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArteb92da9c8b972b735746
+    surfaceAxis: XY
+  - label: Forward rim
+    min: -0.1875, 0.46875, 0.392
+    max: -0.09375, 0.5, 0.457
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArtf5f5329e4e71febff48d
+    surfaceAxis: XY
+  - label: Forward rim
+    min: -0.09375, 0.46875, 0.392
+    max: 0.09375, 0.5, 0.457
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArt2fb90335c538fc46dc91
+    surfaceAxis: XY
+  - label: Forward rim
+    min: 0.09375, 0.46875, 0.392
+    max: 0.1875, 0.5, 0.457
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArt8822ed9c72a32f110402
+    surfaceAxis: XY
+  - label: Forward rim
+    min: 0.1875, 0.46875, 0.392
+    max: 0.5, 0.5, 0.433
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArt09cde2a05ef1e7f5f321
+    surfaceAxis: XY
+  - label: Wide conduit
+    min: -0.5, 0.375, 0.392
+    max: -0.1875, 0.46875, 0.489
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArteed2299dba8adfb340e3
+    surfaceAxis: XY
+  - label: Wide conduit
+    min: -0.1875, 0.375, 0.392
+    max: -0.09375, 0.46875, 0.513
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArt97bd05323c2dd8fa1dbe
+    surfaceAxis: XY
+  - label: Wide conduit
+    min: -0.09375, 0.375, 0.392
+    max: 0.09375, 0.46875, 0.513
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArt16c4e6153ba32c42d148
+    surfaceAxis: XY
+  - label: Wide conduit
+    min: 0.09375, 0.375, 0.392
+    max: 0.1875, 0.46875, 0.513
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArtf87096316d064af9fb73
+    surfaceAxis: XY
+  - label: Wide conduit
+    min: 0.1875, 0.375, 0.392
+    max: 0.5, 0.46875, 0.489
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArt1971f831430c268355e8
+    surfaceAxis: XY
+  - label: Inset
+    min: -0.5, 0.34375, 0.392
+    max: -0.1875, 0.375, 0.457
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArteb92da9c8b972b735746
+    surfaceAxis: XY
+  - label: Inset
+    min: -0.1875, 0.34375, 0.392
+    max: -0.09375, 0.375, 0.481
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArt0759fc39c3aecd06de05
+    surfaceAxis: XY
+  - label: Inset
+    min: -0.09375, 0.34375, 0.392
+    max: 0.09375, 0.375, 0.481
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArte5d14a9ca829de57d929
+    surfaceAxis: XY
+  - label: Inset
+    min: 0.09375, 0.34375, 0.392
+    max: 0.1875, 0.375, 0.481
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArt21d1210337c3d0e7803a
+    surfaceAxis: XY
+  - label: Inset
+    min: 0.1875, 0.34375, 0.392
+    max: 0.5, 0.375, 0.457
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArt09cde2a05ef1e7f5f321
+    surfaceAxis: XY
+  - label: Return conduit
+    min: -0.5, 0.28125, 0.392
+    max: -0.1875, 0.34375, 0.478
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArtf2e2d5f638423df3f7bd
+    surfaceAxis: XY
+  - label: Return conduit
+    min: -0.1875, 0.28125, 0.392
+    max: -0.09375, 0.34375, 0.502
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArt6bca627050702340001b
+    surfaceAxis: XY
+  - label: Return conduit
+    min: -0.09375, 0.28125, 0.392
+    max: 0.09375, 0.34375, 0.502
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArtbbbc4685c1c33c14e662
+    surfaceAxis: XY
+  - label: Return conduit
+    min: 0.09375, 0.28125, 0.392
+    max: 0.1875, 0.34375, 0.502
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArtfcec76556cb2418f935c
+    surfaceAxis: XY
+  - label: Return conduit
+    min: 0.1875, 0.28125, 0.392
+    max: 0.5, 0.34375, 0.478
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArtf2e2d5f638423df3f7bd
+    surfaceAxis: XY
+  - label: Rear rim
+    min: -0.5, 0.25, 0.392
+    max: -0.1875, 0.28125, 0.433
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArt9a98db35f5225158d087
+    surfaceAxis: XY
+  - label: Rear rim
+    min: -0.1875, 0.25, 0.392
+    max: -0.09375, 0.28125, 0.457
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArtca6a267cd9bfd1b09743
+    surfaceAxis: XY
+  - label: Rear rim
+    min: -0.09375, 0.25, 0.392
+    max: 0.09375, 0.28125, 0.457
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArt94e1e4ab289dd7781cdb
+    surfaceAxis: XY
+  - label: Rear rim
+    min: 0.09375, 0.25, 0.392
+    max: 0.1875, 0.28125, 0.457
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArtca6a267cd9bfd1b09743
+    surfaceAxis: XY
+  - label: Rear rim
+    min: 0.1875, 0.25, 0.392
+    max: 0.5, 0.28125, 0.433
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArt9a98db35f5225158d087
+    surfaceAxis: XY
+  - label: Housing
+    min: -0.1875, 0.03125, 0
+    max: -0.09375, 0.25, 0.465
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArt60ea19b002645986f673
+    surfaceAxis: XY
+  - label: Housing
+    min: -0.09375, 0.03125, 0
+    max: 0.09375, 0.25, 0.489
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArtc47ee2222dab09d06d25
+    surfaceAxis: XY
+  - label: Housing
+    min: 0.09375, 0.03125, 0
+    max: 0.1875, 0.25, 0.465
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArtd72f4349b711860df1e7
+    surfaceAxis: XY
+  - label: Collar
+    min: -0.1875, -0.09375, 0
+    max: -0.09375, 0.03125, 0.49
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArt59d1922641484425ec2c
+    surfaceAxis: XY
+  - label: Collar
+    min: -0.09375, -0.09375, 0
+    max: 0.09375, 0.03125, 0.514
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArt87502b19da2ae86ccab1
+    surfaceAxis: XY
+  - label: Collar
+    min: 0.09375, -0.09375, 0
+    max: 0.1875, 0.03125, 0.49
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArt5e964fc6192ec18f1b93
+    surfaceAxis: XY
+  - label: Manifold
+    min: -0.1875, -0.5, 0
+    max: -0.09375, -0.09375, 0.437
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArt709c0d0e213788764a83
+    surfaceAxis: XY
+  - label: Manifold
+    min: -0.09375, -0.5, 0
+    max: 0.09375, -0.09375, 0.461
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArt66efd1e91808c54b5f2a
+    surfaceAxis: XY
+  - label: Manifold
+    min: 0.09375, -0.5, 0
+    max: 0.1875, -0.09375, 0.437
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArt0d0ca88e4ad906f10987
+    surfaceAxis: XY
+  description: Original floor layer with inferred .437 to .514 tile housing. The crosspiece runs over the existing
+    .39 platform caps with .002 clearance. The stem reaches the floor.
+- type: cmu3DModel
+  id: CMU3DShipCoolantNorth
+  label: Hypersleep coolant feed
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: RMCCoolantFeed
+  referenceRsi: _RMC14/Structures/coolant_feed.rsi
+  referenceState: coolant
+  sourceDirections: 4
+  referenceDirection: 1
+  directionalModels: *id001
+  useEntityRotation: true
+  parts:
+  - label: Forward rim
+    min: -0.5, 0.46875, 0.392
+    max: -0.1875, 0.5, 0.433
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArteb92da9c8b972b735746
+    surfaceAxis: XY
+  - label: Forward rim
+    min: -0.1875, 0.46875, 0.392
+    max: -0.09375, 0.5, 0.457
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArtf5f5329e4e71febff48d
+    surfaceAxis: XY
+  - label: Forward rim
+    min: -0.09375, 0.46875, 0.392
+    max: 0.09375, 0.5, 0.457
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArt2fb90335c538fc46dc91
+    surfaceAxis: XY
+  - label: Forward rim
+    min: 0.09375, 0.46875, 0.392
+    max: 0.1875, 0.5, 0.457
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArt8822ed9c72a32f110402
+    surfaceAxis: XY
+  - label: Forward rim
+    min: 0.1875, 0.46875, 0.392
+    max: 0.5, 0.5, 0.433
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArt09cde2a05ef1e7f5f321
+    surfaceAxis: XY
+  - label: Wide conduit
+    min: -0.5, 0.375, 0.392
+    max: -0.1875, 0.46875, 0.489
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArteed2299dba8adfb340e3
+    surfaceAxis: XY
+  - label: Wide conduit
+    min: -0.1875, 0.375, 0.392
+    max: -0.09375, 0.46875, 0.513
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArt97bd05323c2dd8fa1dbe
+    surfaceAxis: XY
+  - label: Wide conduit
+    min: -0.09375, 0.375, 0.392
+    max: 0.09375, 0.46875, 0.513
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArt16c4e6153ba32c42d148
+    surfaceAxis: XY
+  - label: Wide conduit
+    min: 0.09375, 0.375, 0.392
+    max: 0.1875, 0.46875, 0.513
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArtf87096316d064af9fb73
+    surfaceAxis: XY
+  - label: Wide conduit
+    min: 0.1875, 0.375, 0.392
+    max: 0.5, 0.46875, 0.489
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArt1971f831430c268355e8
+    surfaceAxis: XY
+  - label: Inset
+    min: -0.5, 0.34375, 0.392
+    max: -0.1875, 0.375, 0.457
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArteb92da9c8b972b735746
+    surfaceAxis: XY
+  - label: Inset
+    min: -0.1875, 0.34375, 0.392
+    max: -0.09375, 0.375, 0.481
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArt0759fc39c3aecd06de05
+    surfaceAxis: XY
+  - label: Inset
+    min: -0.09375, 0.34375, 0.392
+    max: 0.09375, 0.375, 0.481
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArte5d14a9ca829de57d929
+    surfaceAxis: XY
+  - label: Inset
+    min: 0.09375, 0.34375, 0.392
+    max: 0.1875, 0.375, 0.481
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArt21d1210337c3d0e7803a
+    surfaceAxis: XY
+  - label: Inset
+    min: 0.1875, 0.34375, 0.392
+    max: 0.5, 0.375, 0.457
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArt09cde2a05ef1e7f5f321
+    surfaceAxis: XY
+  - label: Return conduit
+    min: -0.5, 0.28125, 0.392
+    max: -0.1875, 0.34375, 0.478
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArtf2e2d5f638423df3f7bd
+    surfaceAxis: XY
+  - label: Return conduit
+    min: -0.1875, 0.28125, 0.392
+    max: -0.09375, 0.34375, 0.502
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArt6bca627050702340001b
+    surfaceAxis: XY
+  - label: Return conduit
+    min: -0.09375, 0.28125, 0.392
+    max: 0.09375, 0.34375, 0.502
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArtbbbc4685c1c33c14e662
+    surfaceAxis: XY
+  - label: Return conduit
+    min: 0.09375, 0.28125, 0.392
+    max: 0.1875, 0.34375, 0.502
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArtfcec76556cb2418f935c
+    surfaceAxis: XY
+  - label: Return conduit
+    min: 0.1875, 0.28125, 0.392
+    max: 0.5, 0.34375, 0.478
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArtf2e2d5f638423df3f7bd
+    surfaceAxis: XY
+  - label: Rear rim
+    min: -0.5, 0.25, 0.392
+    max: -0.1875, 0.28125, 0.433
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArt9a98db35f5225158d087
+    surfaceAxis: XY
+  - label: Rear rim
+    min: -0.1875, 0.25, 0.392
+    max: -0.09375, 0.28125, 0.457
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArtca6a267cd9bfd1b09743
+    surfaceAxis: XY
+  - label: Rear rim
+    min: -0.09375, 0.25, 0.392
+    max: 0.09375, 0.28125, 0.457
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArt94e1e4ab289dd7781cdb
+    surfaceAxis: XY
+  - label: Rear rim
+    min: 0.09375, 0.25, 0.392
+    max: 0.1875, 0.28125, 0.457
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArtca6a267cd9bfd1b09743
+    surfaceAxis: XY
+  - label: Rear rim
+    min: 0.1875, 0.25, 0.392
+    max: 0.5, 0.28125, 0.433
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArt9a98db35f5225158d087
+    surfaceAxis: XY
+  - label: Housing
+    min: -0.1875, 0.03125, 0
+    max: -0.09375, 0.25, 0.465
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArt60ea19b002645986f673
+    surfaceAxis: XY
+  - label: Housing
+    min: -0.09375, 0.03125, 0
+    max: 0.09375, 0.25, 0.489
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArtc47ee2222dab09d06d25
+    surfaceAxis: XY
+  - label: Housing
+    min: 0.09375, 0.03125, 0
+    max: 0.1875, 0.25, 0.465
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArtd72f4349b711860df1e7
+    surfaceAxis: XY
+  - label: Collar
+    min: -0.1875, -0.09375, 0
+    max: -0.09375, 0.03125, 0.49
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArt59d1922641484425ec2c
+    surfaceAxis: XY
+  - label: Collar
+    min: -0.09375, -0.09375, 0
+    max: 0.09375, 0.03125, 0.514
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArt87502b19da2ae86ccab1
+    surfaceAxis: XY
+  - label: Collar
+    min: 0.09375, -0.09375, 0
+    max: 0.1875, 0.03125, 0.49
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArt5e964fc6192ec18f1b93
+    surfaceAxis: XY
+  - label: Manifold
+    min: -0.1875, -0.5, 0
+    max: -0.09375, -0.09375, 0.437
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArt709c0d0e213788764a83
+    surfaceAxis: XY
+  - label: Manifold
+    min: -0.09375, -0.5, 0
+    max: 0.09375, -0.09375, 0.461
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArt66efd1e91808c54b5f2a
+    surfaceAxis: XY
+  - label: Manifold
+    min: 0.09375, -0.5, 0
+    max: 0.1875, -0.09375, 0.437
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArt0d0ca88e4ad906f10987
+    surfaceAxis: XY
+  description: Original floor layer with inferred .437 to .514 tile housing. The crosspiece runs over the existing
+    .39 platform caps with .002 clearance. The stem reaches the floor.
+- type: cmu3DModel
+  id: CMU3DShipCoolantEast
+  label: Hypersleep coolant feed
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: RMCCoolantFeed
+  referenceRsi: _RMC14/Structures/coolant_feed.rsi
+  referenceState: coolant
+  sourceDirections: 4
+  referenceDirection: 2
+  directionalModels: *id001
+  useEntityRotation: true
+  parts:
+  - label: Forward rim
+    min: -0.5, 0.46875, 0.392
+    max: -0.1875, 0.5, 0.433
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArt859da4cca88fdfc0c329
+    surfaceAxis: XY
+  - label: Forward rim
+    min: -0.1875, 0.46875, 0.392
+    max: -0.09375, 0.5, 0.457
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArt50e3ccbb40bc34644652
+    surfaceAxis: XY
+  - label: Forward rim
+    min: -0.09375, 0.46875, 0.392
+    max: 0.09375, 0.5, 0.457
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArt2fb90335c538fc46dc91
+    surfaceAxis: XY
+  - label: Forward rim
+    min: 0.09375, 0.46875, 0.392
+    max: 0.1875, 0.5, 0.457
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArt5ccfe5128663e51692dd
+    surfaceAxis: XY
+  - label: Forward rim
+    min: 0.1875, 0.46875, 0.392
+    max: 0.5, 0.5, 0.433
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArt1e2db38a908c7788c1b0
+    surfaceAxis: XY
+  - label: Wide conduit
+    min: -0.5, 0.375, 0.392
+    max: -0.1875, 0.46875, 0.489
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArt8fe1692ed63004933b38
+    surfaceAxis: XY
+  - label: Wide conduit
+    min: -0.1875, 0.375, 0.392
+    max: -0.09375, 0.46875, 0.513
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArte0084d1668d53628a3fc
+    surfaceAxis: XY
+  - label: Wide conduit
+    min: -0.09375, 0.375, 0.392
+    max: 0.09375, 0.46875, 0.513
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArtbf4eeff530a260399ac1
+    surfaceAxis: XY
+  - label: Wide conduit
+    min: 0.09375, 0.375, 0.392
+    max: 0.1875, 0.46875, 0.513
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArt041ed8d7f821e3ae8dad
+    surfaceAxis: XY
+  - label: Wide conduit
+    min: 0.1875, 0.375, 0.392
+    max: 0.5, 0.46875, 0.489
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArt1dbdbd7b8c513140c497
+    surfaceAxis: XY
+  - label: Inset
+    min: -0.5, 0.34375, 0.392
+    max: -0.1875, 0.375, 0.457
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArtbd76b62ba05dd25e2fe4
+    surfaceAxis: XY
+  - label: Inset
+    min: -0.1875, 0.34375, 0.392
+    max: -0.09375, 0.375, 0.481
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArt50e3ccbb40bc34644652
+    surfaceAxis: XY
+  - label: Inset
+    min: -0.09375, 0.34375, 0.392
+    max: 0.09375, 0.375, 0.481
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArt2fb90335c538fc46dc91
+    surfaceAxis: XY
+  - label: Inset
+    min: 0.09375, 0.34375, 0.392
+    max: 0.1875, 0.375, 0.481
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArt5ccfe5128663e51692dd
+    surfaceAxis: XY
+  - label: Inset
+    min: 0.1875, 0.34375, 0.392
+    max: 0.5, 0.375, 0.457
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArt1e2db38a908c7788c1b0
+    surfaceAxis: XY
+  - label: Return conduit
+    min: -0.5, 0.28125, 0.392
+    max: -0.1875, 0.34375, 0.478
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArt8ef01e58a57144015a2c
+    surfaceAxis: XY
+  - label: Return conduit
+    min: -0.1875, 0.28125, 0.392
+    max: -0.09375, 0.34375, 0.502
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArt656be9116db2bcddd4ff
+    surfaceAxis: XY
+  - label: Return conduit
+    min: -0.09375, 0.28125, 0.392
+    max: 0.09375, 0.34375, 0.502
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArte20090b9318815e24867
+    surfaceAxis: XY
+  - label: Return conduit
+    min: 0.09375, 0.28125, 0.392
+    max: 0.1875, 0.34375, 0.502
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArt2c34cdce13d85beaaa00
+    surfaceAxis: XY
+  - label: Return conduit
+    min: 0.1875, 0.28125, 0.392
+    max: 0.5, 0.34375, 0.478
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArtf2e2d5f638423df3f7bd
+    surfaceAxis: XY
+  - label: Rear rim
+    min: -0.5, 0.25, 0.392
+    max: -0.1875, 0.28125, 0.433
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArt429fb37abfcfb3c2ee12
+    surfaceAxis: XY
+  - label: Rear rim
+    min: -0.1875, 0.25, 0.392
+    max: -0.09375, 0.28125, 0.457
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArt99c4e6d05249f57dbc6a
+    surfaceAxis: XY
+  - label: Rear rim
+    min: -0.09375, 0.25, 0.392
+    max: 0.09375, 0.28125, 0.457
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArt1bf491d43dc5a6b294ba
+    surfaceAxis: XY
+  - label: Rear rim
+    min: 0.09375, 0.25, 0.392
+    max: 0.1875, 0.28125, 0.457
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArt5ed556f02a74ac5bc3fc
+    surfaceAxis: XY
+  - label: Rear rim
+    min: 0.1875, 0.25, 0.392
+    max: 0.5, 0.28125, 0.433
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArt9a98db35f5225158d087
+    surfaceAxis: XY
+  - label: Housing
+    min: -0.5, 0.03125, 0
+    max: -0.1875, 0.25, 0.465
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArtf83bcf2e3b5cca0345c6
+    surfaceAxis: XY
+  - label: Housing
+    min: -0.1875, 0.03125, 0
+    max: -0.09375, 0.25, 0.465
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArt75792e29f661ae2e6fc3
+    surfaceAxis: XY
+  - label: Housing
+    min: -0.09375, 0.21875, 0
+    max: 0.0625, 0.25, 0.489
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArtde87ccba55c52988b709
+    surfaceAxis: XY
+  - label: Housing
+    min: -0.09375, 0.03125, 0
+    max: -0.03125, 0.21875, 0.489
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArtb2046f90bfb1ab453304
+    surfaceAxis: XY
+  - label: Collar
+    min: -0.5, -0.09375, 0
+    max: -0.1875, 0.03125, 0.49
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArtd5f84ed32268c414132d
+    surfaceAxis: XY
+  - label: Collar
+    min: -0.1875, -0.09375, 0
+    max: -0.09375, 0.03125, 0.49
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArt0ae08fff667af4ce38b5
+    surfaceAxis: XY
+  - label: Collar
+    min: -0.09375, -0.03125, 0
+    max: -0.03125, 0.03125, 0.514
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArtaa837c5f47890ed3d2c8
+    surfaceAxis: XY
+  - label: Collar
+    min: -0.09375, -0.0625, 0
+    max: -0.0625, -0.03125, 0.514
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArt780b6b5f818ce831d45d
+    surfaceAxis: XY
+  - label: Manifold
+    min: -0.5, -0.5, 0
+    max: -0.1875, -0.09375, 0.437
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArtfdcb9ae94ff17e519bb4
+    surfaceAxis: XY
+  - label: Manifold
+    min: -0.1875, -0.125, 0
+    max: -0.125, -0.09375, 0.437
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArt28fbd13e118ba54fea2d
+    surfaceAxis: XY
+  - label: Manifold
+    min: -0.1875, -0.5, 0
+    max: -0.15625, -0.125, 0.437
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArtd768068846e2ed2f326e
+    surfaceAxis: XY
+  description: Original floor layer with inferred .437 to .514 tile housing. The crosspiece runs over the existing
+    .39 platform caps with .002 clearance. The stem reaches the floor.
+- type: cmu3DModel
+  id: CMU3DShipCoolantWest
+  label: Hypersleep coolant feed
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: RMCCoolantFeed
+  referenceRsi: _RMC14/Structures/coolant_feed.rsi
+  referenceState: coolant
+  sourceDirections: 4
+  referenceDirection: 3
+  directionalModels: *id001
+  useEntityRotation: true
+  parts:
+  - label: Forward rim
+    min: -0.5, 0.46875, 0.392
+    max: -0.1875, 0.5, 0.433
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArt1e2db38a908c7788c1b0
+    surfaceAxis: XY
+  - label: Forward rim
+    min: -0.1875, 0.46875, 0.392
+    max: -0.09375, 0.5, 0.457
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArt99a5f1adc2509abd4518
+    surfaceAxis: XY
+  - label: Forward rim
+    min: -0.09375, 0.46875, 0.392
+    max: 0.09375, 0.5, 0.457
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArt2fb90335c538fc46dc91
+    surfaceAxis: XY
+  - label: Forward rim
+    min: 0.09375, 0.46875, 0.392
+    max: 0.1875, 0.5, 0.457
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArte990797dc5125d557201
+    surfaceAxis: XY
+  - label: Forward rim
+    min: 0.1875, 0.46875, 0.392
+    max: 0.5, 0.5, 0.433
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArt37270f1d459a71d1ddcb
+    surfaceAxis: XY
+  - label: Wide conduit
+    min: -0.5, 0.375, 0.392
+    max: -0.1875, 0.46875, 0.489
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArt1dbdbd7b8c513140c497
+    surfaceAxis: XY
+  - label: Wide conduit
+    min: -0.1875, 0.375, 0.392
+    max: -0.09375, 0.46875, 0.513
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArt18fcc2792981bf4e411e
+    surfaceAxis: XY
+  - label: Wide conduit
+    min: -0.09375, 0.375, 0.392
+    max: 0.09375, 0.46875, 0.513
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArtbf4eeff530a260399ac1
+    surfaceAxis: XY
+  - label: Wide conduit
+    min: 0.09375, 0.375, 0.392
+    max: 0.1875, 0.46875, 0.513
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArt67df0bf39ce0de7cbd81
+    surfaceAxis: XY
+  - label: Wide conduit
+    min: 0.1875, 0.375, 0.392
+    max: 0.5, 0.46875, 0.489
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArtc805ce6e6a0d6faa02dd
+    surfaceAxis: XY
+  - label: Inset
+    min: -0.5, 0.34375, 0.392
+    max: -0.1875, 0.375, 0.457
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArt1e2db38a908c7788c1b0
+    surfaceAxis: XY
+  - label: Inset
+    min: -0.1875, 0.34375, 0.392
+    max: -0.09375, 0.375, 0.481
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArt99a5f1adc2509abd4518
+    surfaceAxis: XY
+  - label: Inset
+    min: -0.09375, 0.34375, 0.392
+    max: 0.09375, 0.375, 0.481
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArt2fb90335c538fc46dc91
+    surfaceAxis: XY
+  - label: Inset
+    min: 0.09375, 0.34375, 0.392
+    max: 0.1875, 0.375, 0.481
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArte990797dc5125d557201
+    surfaceAxis: XY
+  - label: Inset
+    min: 0.1875, 0.34375, 0.392
+    max: 0.5, 0.375, 0.457
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArtfb9f63451a6a87e5c019
+    surfaceAxis: XY
+  - label: Return conduit
+    min: -0.5, 0.28125, 0.392
+    max: -0.1875, 0.34375, 0.478
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArtf2e2d5f638423df3f7bd
+    surfaceAxis: XY
+  - label: Return conduit
+    min: -0.1875, 0.28125, 0.392
+    max: -0.09375, 0.34375, 0.502
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArtd27453adc5994d495bda
+    surfaceAxis: XY
+  - label: Return conduit
+    min: -0.09375, 0.28125, 0.392
+    max: 0.09375, 0.34375, 0.502
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArte20090b9318815e24867
+    surfaceAxis: XY
+  - label: Return conduit
+    min: 0.09375, 0.28125, 0.392
+    max: 0.1875, 0.34375, 0.502
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArtdeabf0e7194459f13b25
+    surfaceAxis: XY
+  - label: Return conduit
+    min: 0.1875, 0.28125, 0.392
+    max: 0.5, 0.34375, 0.478
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArtc4bf2dc274bc2ed24abb
+    surfaceAxis: XY
+  - label: Rear rim
+    min: -0.5, 0.25, 0.392
+    max: -0.1875, 0.28125, 0.433
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArt9a98db35f5225158d087
+    surfaceAxis: XY
+  - label: Rear rim
+    min: -0.1875, 0.25, 0.392
+    max: -0.09375, 0.28125, 0.457
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArt5ed556f02a74ac5bc3fc
+    surfaceAxis: XY
+  - label: Rear rim
+    min: -0.09375, 0.25, 0.392
+    max: 0.09375, 0.28125, 0.457
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArt14b3a55c6c4ee350e199
+    surfaceAxis: XY
+  - label: Rear rim
+    min: 0.09375, 0.25, 0.392
+    max: 0.1875, 0.28125, 0.457
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArt99c4e6d05249f57dbc6a
+    surfaceAxis: XY
+  - label: Rear rim
+    min: 0.1875, 0.25, 0.392
+    max: 0.5, 0.28125, 0.433
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArtb044b6385c1dfbdfe127
+    surfaceAxis: XY
+  - label: Housing
+    min: -0.0625, 0.21875, 0
+    max: 0.09375, 0.25, 0.489
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArt9f7bbe9d38506abf7678
+    surfaceAxis: XY
+  - label: Housing
+    min: 0.03125, 0.03125, 0
+    max: 0.09375, 0.21875, 0.489
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArtd3f0b03f0c555dbddc6a
+    surfaceAxis: XY
+  - label: Housing
+    min: 0.09375, 0.03125, 0
+    max: 0.1875, 0.25, 0.465
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArt75792e29f661ae2e6fc3
+    surfaceAxis: XY
+  - label: Housing
+    min: 0.1875, 0.03125, 0
+    max: 0.5, 0.25, 0.465
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArt7cdb14d8d6e3d27dbaef
+    surfaceAxis: XY
+  - label: Collar
+    min: 0.03125, -0.03125, 0
+    max: 0.09375, 0.03125, 0.514
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArta1e776387da11431c72d
+    surfaceAxis: XY
+  - label: Collar
+    min: 0.0625, -0.0625, 0
+    max: 0.09375, -0.03125, 0.514
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArt780b6b5f818ce831d45d
+    surfaceAxis: XY
+  - label: Collar
+    min: 0.09375, -0.09375, 0
+    max: 0.1875, 0.03125, 0.49
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArtd3e377465b5a4a4e31a0
+    surfaceAxis: XY
+  - label: Collar
+    min: 0.1875, -0.09375, 0
+    max: 0.5, 0.03125, 0.49
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArt9a0d437bac304a9af133
+    surfaceAxis: XY
+  - label: Manifold
+    min: 0.125, -0.125, 0
+    max: 0.1875, -0.09375, 0.437
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArt720b2a3646a3586cba14
+    surfaceAxis: XY
+  - label: Manifold
+    min: 0.15625, -0.5, 0
+    max: 0.1875, -0.125, 0.437
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArtd768068846e2ed2f326e
+    surfaceAxis: XY
+  - label: Manifold
+    min: 0.1875, -0.5, 0
+    max: 0.5, -0.09375, 0.437
+    color: '#FFFFFF'
+    surface: CMU3DShipCoolantArt98b65a642bef9f2670f1
+    surfaceAxis: XY
+  description: Original floor layer with inferred .437 to .514 tile housing. The crosspiece runs over the existing
+    .39 platform caps with .002 clearance. The stem reaches the floor.
+- type: cmu3DSurface
+  id: CMU3DShipCoolantArteb92da9c8b972b735746
+  atlasIndex: 31657
+  texture: /Textures/CMU14/ThreeD/ShipCoolant/CMU3DShipCoolantArteb92da9c8b972b735746.png
+- type: cmu3DSurface
+  id: CMU3DShipCoolantArtf5f5329e4e71febff48d
+  atlasIndex: 31658
+  texture: /Textures/CMU14/ThreeD/ShipCoolant/CMU3DShipCoolantArtf5f5329e4e71febff48d.png
+- type: cmu3DSurface
+  id: CMU3DShipCoolantArt2fb90335c538fc46dc91
+  atlasIndex: 31659
+  texture: /Textures/CMU14/ThreeD/ShipCoolant/CMU3DShipCoolantArt2fb90335c538fc46dc91.png
+- type: cmu3DSurface
+  id: CMU3DShipCoolantArt8822ed9c72a32f110402
+  atlasIndex: 31660
+  texture: /Textures/CMU14/ThreeD/ShipCoolant/CMU3DShipCoolantArt8822ed9c72a32f110402.png
+- type: cmu3DSurface
+  id: CMU3DShipCoolantArt09cde2a05ef1e7f5f321
+  atlasIndex: 31661
+  texture: /Textures/CMU14/ThreeD/ShipCoolant/CMU3DShipCoolantArt09cde2a05ef1e7f5f321.png
+- type: cmu3DSurface
+  id: CMU3DShipCoolantArteed2299dba8adfb340e3
+  atlasIndex: 31662
+  texture: /Textures/CMU14/ThreeD/ShipCoolant/CMU3DShipCoolantArteed2299dba8adfb340e3.png
+- type: cmu3DSurface
+  id: CMU3DShipCoolantArt97bd05323c2dd8fa1dbe
+  atlasIndex: 31663
+  texture: /Textures/CMU14/ThreeD/ShipCoolant/CMU3DShipCoolantArt97bd05323c2dd8fa1dbe.png
+- type: cmu3DSurface
+  id: CMU3DShipCoolantArt16c4e6153ba32c42d148
+  atlasIndex: 31664
+  texture: /Textures/CMU14/ThreeD/ShipCoolant/CMU3DShipCoolantArt16c4e6153ba32c42d148.png
+- type: cmu3DSurface
+  id: CMU3DShipCoolantArtf87096316d064af9fb73
+  atlasIndex: 31665
+  texture: /Textures/CMU14/ThreeD/ShipCoolant/CMU3DShipCoolantArtf87096316d064af9fb73.png
+- type: cmu3DSurface
+  id: CMU3DShipCoolantArt1971f831430c268355e8
+  atlasIndex: 31666
+  texture: /Textures/CMU14/ThreeD/ShipCoolant/CMU3DShipCoolantArt1971f831430c268355e8.png
+- type: cmu3DSurface
+  id: CMU3DShipCoolantArt0759fc39c3aecd06de05
+  atlasIndex: 31667
+  texture: /Textures/CMU14/ThreeD/ShipCoolant/CMU3DShipCoolantArt0759fc39c3aecd06de05.png
+- type: cmu3DSurface
+  id: CMU3DShipCoolantArte5d14a9ca829de57d929
+  atlasIndex: 31668
+  texture: /Textures/CMU14/ThreeD/ShipCoolant/CMU3DShipCoolantArte5d14a9ca829de57d929.png
+- type: cmu3DSurface
+  id: CMU3DShipCoolantArt21d1210337c3d0e7803a
+  atlasIndex: 31669
+  texture: /Textures/CMU14/ThreeD/ShipCoolant/CMU3DShipCoolantArt21d1210337c3d0e7803a.png
+- type: cmu3DSurface
+  id: CMU3DShipCoolantArtf2e2d5f638423df3f7bd
+  atlasIndex: 31670
+  texture: /Textures/CMU14/ThreeD/ShipCoolant/CMU3DShipCoolantArtf2e2d5f638423df3f7bd.png
+- type: cmu3DSurface
+  id: CMU3DShipCoolantArt6bca627050702340001b
+  atlasIndex: 31671
+  texture: /Textures/CMU14/ThreeD/ShipCoolant/CMU3DShipCoolantArt6bca627050702340001b.png
+- type: cmu3DSurface
+  id: CMU3DShipCoolantArtbbbc4685c1c33c14e662
+  atlasIndex: 31672
+  texture: /Textures/CMU14/ThreeD/ShipCoolant/CMU3DShipCoolantArtbbbc4685c1c33c14e662.png
+- type: cmu3DSurface
+  id: CMU3DShipCoolantArtfcec76556cb2418f935c
+  atlasIndex: 31673
+  texture: /Textures/CMU14/ThreeD/ShipCoolant/CMU3DShipCoolantArtfcec76556cb2418f935c.png
+- type: cmu3DSurface
+  id: CMU3DShipCoolantArt9a98db35f5225158d087
+  atlasIndex: 31674
+  texture: /Textures/CMU14/ThreeD/ShipCoolant/CMU3DShipCoolantArt9a98db35f5225158d087.png
+- type: cmu3DSurface
+  id: CMU3DShipCoolantArtca6a267cd9bfd1b09743
+  atlasIndex: 31675
+  texture: /Textures/CMU14/ThreeD/ShipCoolant/CMU3DShipCoolantArtca6a267cd9bfd1b09743.png
+- type: cmu3DSurface
+  id: CMU3DShipCoolantArt94e1e4ab289dd7781cdb
+  atlasIndex: 31676
+  texture: /Textures/CMU14/ThreeD/ShipCoolant/CMU3DShipCoolantArt94e1e4ab289dd7781cdb.png
+- type: cmu3DSurface
+  id: CMU3DShipCoolantArt60ea19b002645986f673
+  atlasIndex: 31677
+  texture: /Textures/CMU14/ThreeD/ShipCoolant/CMU3DShipCoolantArt60ea19b002645986f673.png
+- type: cmu3DSurface
+  id: CMU3DShipCoolantArtc47ee2222dab09d06d25
+  atlasIndex: 31678
+  texture: /Textures/CMU14/ThreeD/ShipCoolant/CMU3DShipCoolantArtc47ee2222dab09d06d25.png
+- type: cmu3DSurface
+  id: CMU3DShipCoolantArtd72f4349b711860df1e7
+  atlasIndex: 31679
+  texture: /Textures/CMU14/ThreeD/ShipCoolant/CMU3DShipCoolantArtd72f4349b711860df1e7.png
+- type: cmu3DSurface
+  id: CMU3DShipCoolantArt59d1922641484425ec2c
+  atlasIndex: 31680
+  texture: /Textures/CMU14/ThreeD/ShipCoolant/CMU3DShipCoolantArt59d1922641484425ec2c.png
+- type: cmu3DSurface
+  id: CMU3DShipCoolantArt87502b19da2ae86ccab1
+  atlasIndex: 31681
+  texture: /Textures/CMU14/ThreeD/ShipCoolant/CMU3DShipCoolantArt87502b19da2ae86ccab1.png
+- type: cmu3DSurface
+  id: CMU3DShipCoolantArt5e964fc6192ec18f1b93
+  atlasIndex: 31682
+  texture: /Textures/CMU14/ThreeD/ShipCoolant/CMU3DShipCoolantArt5e964fc6192ec18f1b93.png
+- type: cmu3DSurface
+  id: CMU3DShipCoolantArt709c0d0e213788764a83
+  atlasIndex: 31683
+  texture: /Textures/CMU14/ThreeD/ShipCoolant/CMU3DShipCoolantArt709c0d0e213788764a83.png
+- type: cmu3DSurface
+  id: CMU3DShipCoolantArt66efd1e91808c54b5f2a
+  atlasIndex: 31684
+  texture: /Textures/CMU14/ThreeD/ShipCoolant/CMU3DShipCoolantArt66efd1e91808c54b5f2a.png
+- type: cmu3DSurface
+  id: CMU3DShipCoolantArt0d0ca88e4ad906f10987
+  atlasIndex: 31685
+  texture: /Textures/CMU14/ThreeD/ShipCoolant/CMU3DShipCoolantArt0d0ca88e4ad906f10987.png
+- type: cmu3DSurface
+  id: CMU3DShipCoolantArt859da4cca88fdfc0c329
+  atlasIndex: 31686
+  texture: /Textures/CMU14/ThreeD/ShipCoolant/CMU3DShipCoolantArt859da4cca88fdfc0c329.png
+- type: cmu3DSurface
+  id: CMU3DShipCoolantArt50e3ccbb40bc34644652
+  atlasIndex: 31687
+  texture: /Textures/CMU14/ThreeD/ShipCoolant/CMU3DShipCoolantArt50e3ccbb40bc34644652.png
+- type: cmu3DSurface
+  id: CMU3DShipCoolantArt5ccfe5128663e51692dd
+  atlasIndex: 31688
+  texture: /Textures/CMU14/ThreeD/ShipCoolant/CMU3DShipCoolantArt5ccfe5128663e51692dd.png
+- type: cmu3DSurface
+  id: CMU3DShipCoolantArt1e2db38a908c7788c1b0
+  atlasIndex: 31689
+  texture: /Textures/CMU14/ThreeD/ShipCoolant/CMU3DShipCoolantArt1e2db38a908c7788c1b0.png
+- type: cmu3DSurface
+  id: CMU3DShipCoolantArt8fe1692ed63004933b38
+  atlasIndex: 31690
+  texture: /Textures/CMU14/ThreeD/ShipCoolant/CMU3DShipCoolantArt8fe1692ed63004933b38.png
+- type: cmu3DSurface
+  id: CMU3DShipCoolantArte0084d1668d53628a3fc
+  atlasIndex: 31691
+  texture: /Textures/CMU14/ThreeD/ShipCoolant/CMU3DShipCoolantArte0084d1668d53628a3fc.png
+- type: cmu3DSurface
+  id: CMU3DShipCoolantArtbf4eeff530a260399ac1
+  atlasIndex: 31692
+  texture: /Textures/CMU14/ThreeD/ShipCoolant/CMU3DShipCoolantArtbf4eeff530a260399ac1.png
+- type: cmu3DSurface
+  id: CMU3DShipCoolantArt041ed8d7f821e3ae8dad
+  atlasIndex: 31693
+  texture: /Textures/CMU14/ThreeD/ShipCoolant/CMU3DShipCoolantArt041ed8d7f821e3ae8dad.png
+- type: cmu3DSurface
+  id: CMU3DShipCoolantArt1dbdbd7b8c513140c497
+  atlasIndex: 31694
+  texture: /Textures/CMU14/ThreeD/ShipCoolant/CMU3DShipCoolantArt1dbdbd7b8c513140c497.png
+- type: cmu3DSurface
+  id: CMU3DShipCoolantArtbd76b62ba05dd25e2fe4
+  atlasIndex: 31695
+  texture: /Textures/CMU14/ThreeD/ShipCoolant/CMU3DShipCoolantArtbd76b62ba05dd25e2fe4.png
+- type: cmu3DSurface
+  id: CMU3DShipCoolantArt8ef01e58a57144015a2c
+  atlasIndex: 31696
+  texture: /Textures/CMU14/ThreeD/ShipCoolant/CMU3DShipCoolantArt8ef01e58a57144015a2c.png
+- type: cmu3DSurface
+  id: CMU3DShipCoolantArt656be9116db2bcddd4ff
+  atlasIndex: 31697
+  texture: /Textures/CMU14/ThreeD/ShipCoolant/CMU3DShipCoolantArt656be9116db2bcddd4ff.png
+- type: cmu3DSurface
+  id: CMU3DShipCoolantArte20090b9318815e24867
+  atlasIndex: 31698
+  texture: /Textures/CMU14/ThreeD/ShipCoolant/CMU3DShipCoolantArte20090b9318815e24867.png
+- type: cmu3DSurface
+  id: CMU3DShipCoolantArt2c34cdce13d85beaaa00
+  atlasIndex: 31699
+  texture: /Textures/CMU14/ThreeD/ShipCoolant/CMU3DShipCoolantArt2c34cdce13d85beaaa00.png
+- type: cmu3DSurface
+  id: CMU3DShipCoolantArt429fb37abfcfb3c2ee12
+  atlasIndex: 31700
+  texture: /Textures/CMU14/ThreeD/ShipCoolant/CMU3DShipCoolantArt429fb37abfcfb3c2ee12.png
+- type: cmu3DSurface
+  id: CMU3DShipCoolantArt99c4e6d05249f57dbc6a
+  atlasIndex: 31701
+  texture: /Textures/CMU14/ThreeD/ShipCoolant/CMU3DShipCoolantArt99c4e6d05249f57dbc6a.png
+- type: cmu3DSurface
+  id: CMU3DShipCoolantArt1bf491d43dc5a6b294ba
+  atlasIndex: 31702
+  texture: /Textures/CMU14/ThreeD/ShipCoolant/CMU3DShipCoolantArt1bf491d43dc5a6b294ba.png
+- type: cmu3DSurface
+  id: CMU3DShipCoolantArt5ed556f02a74ac5bc3fc
+  atlasIndex: 31703
+  texture: /Textures/CMU14/ThreeD/ShipCoolant/CMU3DShipCoolantArt5ed556f02a74ac5bc3fc.png
+- type: cmu3DSurface
+  id: CMU3DShipCoolantArtf83bcf2e3b5cca0345c6
+  atlasIndex: 31704
+  texture: /Textures/CMU14/ThreeD/ShipCoolant/CMU3DShipCoolantArtf83bcf2e3b5cca0345c6.png
+- type: cmu3DSurface
+  id: CMU3DShipCoolantArt75792e29f661ae2e6fc3
+  atlasIndex: 31705
+  texture: /Textures/CMU14/ThreeD/ShipCoolant/CMU3DShipCoolantArt75792e29f661ae2e6fc3.png
+- type: cmu3DSurface
+  id: CMU3DShipCoolantArtde87ccba55c52988b709
+  atlasIndex: 31706
+  texture: /Textures/CMU14/ThreeD/ShipCoolant/CMU3DShipCoolantArtde87ccba55c52988b709.png
+- type: cmu3DSurface
+  id: CMU3DShipCoolantArtb2046f90bfb1ab453304
+  atlasIndex: 31707
+  texture: /Textures/CMU14/ThreeD/ShipCoolant/CMU3DShipCoolantArtb2046f90bfb1ab453304.png
+- type: cmu3DSurface
+  id: CMU3DShipCoolantArtd5f84ed32268c414132d
+  atlasIndex: 31708
+  texture: /Textures/CMU14/ThreeD/ShipCoolant/CMU3DShipCoolantArtd5f84ed32268c414132d.png
+- type: cmu3DSurface
+  id: CMU3DShipCoolantArt0ae08fff667af4ce38b5
+  atlasIndex: 31709
+  texture: /Textures/CMU14/ThreeD/ShipCoolant/CMU3DShipCoolantArt0ae08fff667af4ce38b5.png
+- type: cmu3DSurface
+  id: CMU3DShipCoolantArtaa837c5f47890ed3d2c8
+  atlasIndex: 31710
+  texture: /Textures/CMU14/ThreeD/ShipCoolant/CMU3DShipCoolantArtaa837c5f47890ed3d2c8.png
+- type: cmu3DSurface
+  id: CMU3DShipCoolantArt780b6b5f818ce831d45d
+  atlasIndex: 31711
+  texture: /Textures/CMU14/ThreeD/ShipCoolant/CMU3DShipCoolantArt780b6b5f818ce831d45d.png
+- type: cmu3DSurface
+  id: CMU3DShipCoolantArtfdcb9ae94ff17e519bb4
+  atlasIndex: 31712
+  texture: /Textures/CMU14/ThreeD/ShipCoolant/CMU3DShipCoolantArtfdcb9ae94ff17e519bb4.png
+- type: cmu3DSurface
+  id: CMU3DShipCoolantArt28fbd13e118ba54fea2d
+  atlasIndex: 31713
+  texture: /Textures/CMU14/ThreeD/ShipCoolant/CMU3DShipCoolantArt28fbd13e118ba54fea2d.png
+- type: cmu3DSurface
+  id: CMU3DShipCoolantArtd768068846e2ed2f326e
+  atlasIndex: 31714
+  texture: /Textures/CMU14/ThreeD/ShipCoolant/CMU3DShipCoolantArtd768068846e2ed2f326e.png
+- type: cmu3DSurface
+  id: CMU3DShipCoolantArt99a5f1adc2509abd4518
+  atlasIndex: 31715
+  texture: /Textures/CMU14/ThreeD/ShipCoolant/CMU3DShipCoolantArt99a5f1adc2509abd4518.png
+- type: cmu3DSurface
+  id: CMU3DShipCoolantArte990797dc5125d557201
+  atlasIndex: 31716
+  texture: /Textures/CMU14/ThreeD/ShipCoolant/CMU3DShipCoolantArte990797dc5125d557201.png
+- type: cmu3DSurface
+  id: CMU3DShipCoolantArt37270f1d459a71d1ddcb
+  atlasIndex: 31717
+  texture: /Textures/CMU14/ThreeD/ShipCoolant/CMU3DShipCoolantArt37270f1d459a71d1ddcb.png
+- type: cmu3DSurface
+  id: CMU3DShipCoolantArt18fcc2792981bf4e411e
+  atlasIndex: 31718
+  texture: /Textures/CMU14/ThreeD/ShipCoolant/CMU3DShipCoolantArt18fcc2792981bf4e411e.png
+- type: cmu3DSurface
+  id: CMU3DShipCoolantArt67df0bf39ce0de7cbd81
+  atlasIndex: 31719
+  texture: /Textures/CMU14/ThreeD/ShipCoolant/CMU3DShipCoolantArt67df0bf39ce0de7cbd81.png
+- type: cmu3DSurface
+  id: CMU3DShipCoolantArtc805ce6e6a0d6faa02dd
+  atlasIndex: 31720
+  texture: /Textures/CMU14/ThreeD/ShipCoolant/CMU3DShipCoolantArtc805ce6e6a0d6faa02dd.png
+- type: cmu3DSurface
+  id: CMU3DShipCoolantArtfb9f63451a6a87e5c019
+  atlasIndex: 31721
+  texture: /Textures/CMU14/ThreeD/ShipCoolant/CMU3DShipCoolantArtfb9f63451a6a87e5c019.png
+- type: cmu3DSurface
+  id: CMU3DShipCoolantArtd27453adc5994d495bda
+  atlasIndex: 31722
+  texture: /Textures/CMU14/ThreeD/ShipCoolant/CMU3DShipCoolantArtd27453adc5994d495bda.png
+- type: cmu3DSurface
+  id: CMU3DShipCoolantArtdeabf0e7194459f13b25
+  atlasIndex: 31723
+  texture: /Textures/CMU14/ThreeD/ShipCoolant/CMU3DShipCoolantArtdeabf0e7194459f13b25.png
+- type: cmu3DSurface
+  id: CMU3DShipCoolantArtc4bf2dc274bc2ed24abb
+  atlasIndex: 31724
+  texture: /Textures/CMU14/ThreeD/ShipCoolant/CMU3DShipCoolantArtc4bf2dc274bc2ed24abb.png
+- type: cmu3DSurface
+  id: CMU3DShipCoolantArt14b3a55c6c4ee350e199
+  atlasIndex: 31725
+  texture: /Textures/CMU14/ThreeD/ShipCoolant/CMU3DShipCoolantArt14b3a55c6c4ee350e199.png
+- type: cmu3DSurface
+  id: CMU3DShipCoolantArtb044b6385c1dfbdfe127
+  atlasIndex: 31726
+  texture: /Textures/CMU14/ThreeD/ShipCoolant/CMU3DShipCoolantArtb044b6385c1dfbdfe127.png
+- type: cmu3DSurface
+  id: CMU3DShipCoolantArt9f7bbe9d38506abf7678
+  atlasIndex: 31727
+  texture: /Textures/CMU14/ThreeD/ShipCoolant/CMU3DShipCoolantArt9f7bbe9d38506abf7678.png
+- type: cmu3DSurface
+  id: CMU3DShipCoolantArtd3f0b03f0c555dbddc6a
+  atlasIndex: 31728
+  texture: /Textures/CMU14/ThreeD/ShipCoolant/CMU3DShipCoolantArtd3f0b03f0c555dbddc6a.png
+- type: cmu3DSurface
+  id: CMU3DShipCoolantArt7cdb14d8d6e3d27dbaef
+  atlasIndex: 31729
+  texture: /Textures/CMU14/ThreeD/ShipCoolant/CMU3DShipCoolantArt7cdb14d8d6e3d27dbaef.png
+- type: cmu3DSurface
+  id: CMU3DShipCoolantArta1e776387da11431c72d
+  atlasIndex: 31730
+  texture: /Textures/CMU14/ThreeD/ShipCoolant/CMU3DShipCoolantArta1e776387da11431c72d.png
+- type: cmu3DSurface
+  id: CMU3DShipCoolantArtd3e377465b5a4a4e31a0
+  atlasIndex: 31731
+  texture: /Textures/CMU14/ThreeD/ShipCoolant/CMU3DShipCoolantArtd3e377465b5a4a4e31a0.png
+- type: cmu3DSurface
+  id: CMU3DShipCoolantArt9a0d437bac304a9af133
+  atlasIndex: 31732
+  texture: /Textures/CMU14/ThreeD/ShipCoolant/CMU3DShipCoolantArt9a0d437bac304a9af133.png
+- type: cmu3DSurface
+  id: CMU3DShipCoolantArt720b2a3646a3586cba14
+  atlasIndex: 31733
+  texture: /Textures/CMU14/ThreeD/ShipCoolant/CMU3DShipCoolantArt720b2a3646a3586cba14.png
+- type: cmu3DSurface
+  id: CMU3DShipCoolantArt98b65a642bef9f2670f1
+  atlasIndex: 31734
+  texture: /Textures/CMU14/ThreeD/ShipCoolant/CMU3DShipCoolantArt98b65a642bef9f2670f1.png

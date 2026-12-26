@@ -478,12 +478,14 @@ public sealed partial class LobbyGui
             {
                 Move(ObserveSlot, FooterActions);
                 Move(ReadySlot, FooterActions);
+                Move(PollShortcut, Dock, 1); // RuCM changes: community polls.
                 Move(SignalMode, TopSwitches, 0);
                 Move(TerminalMode, TopSwitches, 1);
             }
             else
             {
                 Move(ReadySlot, ActionButtons, 1);
+                Move(PollShortcut, ActionButtons, 2); // RuCM changes: community polls.
                 Move(ObserveSlot, ActionButtons);
                 Move(SignalMode, ServerLine);
                 Move(TerminalMode, ServerLine);
@@ -565,7 +567,7 @@ public sealed partial class LobbyGui
             return;
         }
         OsHome.Visible = DesktopWindows.Active != null || _artwork;
-        var space = Dock.Width - Launcher.Width - OsDispatch.Width - OsLinks.Width - 60;
+        var space = Dock.Width - Launcher.Width - OsDispatch.Width - OsLinks.Width - PollShortcut.Width - 69; // RuCM changes: shortcut and gap.
         if (OsHome.Visible)
             space -= OsHome.Width;
         if (TerminalHint.Visible)

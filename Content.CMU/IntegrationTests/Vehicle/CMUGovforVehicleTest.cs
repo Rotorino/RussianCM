@@ -23,6 +23,8 @@ namespace Content.IntegrationTests.CMU14.Vehicle;
 public sealed class CMUGovforVehicleTest : GameTest
 {
     private static readonly ProtoId<PlatoonPrototype> USCM = "USCM";
+    private static readonly ProtoId<GamePresetPrototype> DistressSignal = "DistressSignal"; // RuMC edit
+    private static readonly ProtoId<GamePresetPrototype> Insurgency = "Insurgency"; // RuMC edit
 
     // Recycling a map retains the selected preset, platoons and tech tree overrides.
     public override PoolSettings PoolSettings => new() { Destructive = true };
@@ -125,6 +127,81 @@ public sealed class CMUGovforVehicleTest : GameTest
             }
         });
     }
+
+    // RuMC edit start: a queued preset must never change purchases in the current round.
+    [Test]
+    public async Task InsurgencyRemovesOnlyGovforReinforcementsAcrossAllTiers()
+    {
+        var map = await Pair.CreateTestMap();
+        await Server.WaitAssertion(() =>
+        {
+            var intel = Server.System<IntelSystem>();
+            var round = Server.System<AuRoundSystem>();
+            round.SetPreset(SProtoMan.Index(DistressSignal));
+            var console = SSpawnAtPosition("RMCTechTreeConsoleGovfor", map.GridCoords);
+            var display = SComp<TechControlConsoleComponent>(console);
+            var early = intel.EnsureTechTree(Team.GovFor);
+            intel.UpdateTree(early);
+            const string relief = "cmu-tech-govfor-icrc-relief";
+            Assert.That(Names(display.Tree), Does.Contain(relief));
+
+            var current = typeof(GameTicker).GetProperty(nameof(GameTicker.CurrentPreset))!;
+            var ticker = Server.System<GameTicker>();
+            current.SetValue(ticker, SProtoMan.Index(DistressSignal));
+            round.SetPreset(SProtoMan.Index(Insurgency));
+            Server.System<VehicleSupplySystem>().ReapplySupplyCatalogs();
+            Assert.That(Names(early.Comp.Tree), Does.Contain(relief), "Insurgency is only queued for next round.");
+            Assert.That(Names(display.Tree), Does.Contain("cmu-tech-govfor-forecon"));
+
+            current.SetValue(ticker, null);
+            Server.System<VehicleSupplySystem>().ReapplySupplyCatalogs();
+            Assert.That(Names(early.Comp.Tree), Does.Not.Contain(relief));
+            Assert.That(Names(display.Tree), Does.Not.Contain("cmu-tech-govfor-forecon"));
+            SEntMan.DeleteEntity(early.Owner);
+
+            current.SetValue(ticker, SProtoMan.Index(Insurgency));
+            round.SetPreset(SProtoMan.Index(DistressSignal));
+            Assert.That(Names(intel.EnsureTechTree(Team.CLF).Comp.Tree), Does.Contain("cmu-tech-clf-reinforcements"));
+            round.LockVehiclePopulation(200);
+            foreach (var (id, call) in new[]
+            {
+                ("USCM", "cmu-tech-govfor-forecon"),
+                ("UPP", "cmu-tech-upp-k9-mp"),
+                ("RMC", "cmu-tech-twe-iasf-mortar"),
+                ("ProdigySF", "cmu-tech-prodigy-part-yankee"),
+            })
+            {
+                var platoon = SProtoMan.Index<PlatoonPrototype>(id);
+                intel.SetTeamTechTreeOverride(Team.GovFor, platoon.TechTree);
+                intel.SetTeamTechTreeOverride(Team.OpFor, platoon.TechTree);
+                var gov = intel.EnsureTechTree(Team.GovFor);
+                var op = intel.EnsureTechTree(Team.OpFor);
+                Assert.That(Names(op.Comp.Tree), Does.Contain(call).And.Contain(relief), id);
+                Assert.That(Names(gov.Comp.Tree), Does.Not.Contain(call).And.Not.Contain(relief), id);
+                Assert.That(Names(gov.Comp.Tree), Does.Contain("cmu-tech-tier-four")
+                    .And.Contain("cmu-tech-govfor-req-budget").And.Contain("cmu-tech-govfor-disk-smoke"), id);
+                Assert.That(gov.Comp.Tree.Options.SelectMany(t => t).SelectMany(o => o.Events)
+                    .OfType<TechPartySpawnEvent>(), Is.Empty, id);
+
+                SEntMan.DeleteEntity(gov.Owner);
+                SEntMan.DeleteEntity(op.Owner);
+            }
+
+            intel.SetTeamTechTreeOverride(Team.GovFor, "RMCIntelTechTree");
+            intel.SetTeamTechTreeOverride(Team.OpFor, "RMCIntelTechTree");
+            var govCryo = Names(intel.EnsureTechTree(Team.GovFor).Comp.Tree);
+            var opCryo = Names(intel.EnsureTechTree(Team.OpFor).Comp.Tree);
+            foreach (var option in new[] { "Wake Up Additional Troops", "Wake Up Additional Specialist" })
+            {
+                Assert.That(opCryo, Does.Contain(option));
+                Assert.That(govCryo, Does.Not.Contain(option));
+            }
+            Assert.That(govCryo, Does.Contain("Unlock Tier 4"));
+        });
+
+        static string[] Names(IntelTechTree tree) => tree.Options.SelectMany(t => t).Select(o => o.Name).ToArray();
+    }
+    // RuMC edit end
 
     [Test]
     public async Task EachFactionLosesOnlyOnePartyInEachEarlyTier()

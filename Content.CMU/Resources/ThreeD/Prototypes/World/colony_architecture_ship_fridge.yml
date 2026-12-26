@@ -1,0 +1,241 @@
+- type: cmu3DModel
+  id: CMU3DShipSmartFridge
+  label: Chemistry smart fridge
+  status: draft
+  sourcePrototypes:
+  - SmartFridge
+  referencePrototype: SmartFridge
+  referenceRsi: Structures/Machines/smartfridge.rsi
+  referenceState: 'off'
+  sourceDirections: 1
+  sourceSpriteRotates: true
+  useEntityRotation: false
+  sourceSpriteOffset: 0,0
+  parts: &id001
+  - label: Hood
+    min: -0.448, 0.165, 1.043478
+    max: 0.448, 0.47, 1.391304
+    color: '#FFFFFF'
+    surface: CMU3DShipSmartArtffd2bd0e76bbac438517
+    surfaceAxis: XZ
+  - label: Fascia
+    min: -0.448, 0.158, 0.956522
+    max: 0.448, 0.47, 1.043478
+    color: '#FFFFFF'
+    surface: CMU3DShipSmartArt46d4c952f31f71cfc205
+    surfaceAxis: XZ
+  - label: Left rail
+    min: -0.448, 0.166, 0.217391
+    max: -0.336, 0.47, 0.956522
+    color: '#FFFFFF'
+    surface: CMU3DShipSmartArt17f6518a8371d386b3be
+    surfaceAxis: XZ
+  - label: Upper rail
+    min: -0.336, 0.166, 0.913043
+    max: 0.028, 0.47, 0.956522
+    color: '#FFFFFF'
+    surface: CMU3DShipSmartArte4ae566af3278c93537d
+    surfaceAxis: XZ
+  - label: Cooler door
+    min: -0.336, 0.185, 0.217391
+    max: 0.028, 0.47, 0.913043
+    color: '#FFFFFF'
+    surface: CMU3DShipSmartArt26284da42f680d337028
+    surfaceAxis: XZ
+  - label: Divider
+    min: 0.028, 0.166, 0.217391
+    max: 0.084, 0.47, 0.956522
+    color: '#FFFFFF'
+    surface: CMU3DShipSmartArt9929c3d14dccbc5ad8dc
+    surfaceAxis: XZ
+  - label: Screen
+    min: 0.084, 0.177, 0.521739
+    max: 0.42, 0.47, 0.956522
+    color: '#FFFFFF'
+    surface: CMU3DShipSmartArta376e0dda6e859ab7213
+    surfaceAxis: XZ
+  - label: Output
+    min: 0.084, 0.162, 0.217391
+    max: 0.42, 0.47, 0.521739
+    color: '#FFFFFF'
+    surface: CMU3DShipSmartArtdf027db5584bcf0c4d99
+    surfaceAxis: XZ
+  - label: End rail
+    min: 0.42, 0.166, 0.217391
+    max: 0.448, 0.47, 0.956522
+    color: '#FFFFFF'
+    surface: CMU3DShipSmartArtf3cb61b478a1e04d1eb0
+    surfaceAxis: XZ
+  - label: Plinth
+    min: -0.448, 0.155, 0
+    max: 0.448, 0.47, 0.217391
+    color: '#FFFFFF'
+    surface: CMU3DShipSmartArt8287e6dcc16eef6c3084
+    surfaceAxis: XZ
+  spriteStates:
+    'off':
+      delays:
+      - 1
+      frames:
+      - parts: *id001
+    smartfridge:
+      delays:
+      - 1
+      frames:
+      - parts:
+        - label: Hood
+          min: -0.448, 0.165, 1.043478
+          max: 0.448, 0.47, 1.391304
+          color: '#FFFFFF'
+          surface: CMU3DShipSmartArtffd2bd0e76bbac438517
+          surfaceAxis: XZ
+        - label: Fascia
+          min: -0.448, 0.158, 0.956522
+          max: 0.448, 0.47, 1.043478
+          color: '#FFFFFF'
+          surface: CMU3DShipSmartArt46d4c952f31f71cfc205
+          surfaceAxis: XZ
+        - label: Left rail
+          min: -0.448, 0.166, 0.217391
+          max: -0.336, 0.47, 0.956522
+          color: '#FFFFFF'
+          surface: CMU3DShipSmartArt17f6518a8371d386b3be
+          surfaceAxis: XZ
+        - label: Upper rail
+          min: -0.336, 0.166, 0.913043
+          max: 0.028, 0.47, 0.956522
+          color: '#FFFFFF'
+          surface: CMU3DShipSmartArte4ae566af3278c93537d
+          surfaceAxis: XZ
+        - label: Cooler door
+          min: -0.336, 0.185, 0.217391
+          max: 0.028, 0.47, 0.913043
+          color: '#FFFFFF'
+          surface: CMU3DShipSmartArtaea0cfc06ade26155663
+          surfaceAxis: XZ
+        - label: Divider
+          min: 0.028, 0.166, 0.217391
+          max: 0.084, 0.47, 0.956522
+          color: '#FFFFFF'
+          surface: CMU3DShipSmartArt9929c3d14dccbc5ad8dc
+          surfaceAxis: XZ
+        - label: Screen
+          min: 0.084, 0.177, 0.521739
+          max: 0.42, 0.47, 0.956522
+          color: '#FFFFFF'
+          surface: CMU3DShipSmartArtefe2c0e96edcc050fc48
+          surfaceAxis: XZ
+        - label: Output
+          min: 0.084, 0.162, 0.217391
+          max: 0.42, 0.47, 0.521739
+          color: '#FFFFFF'
+          surface: CMU3DShipSmartArtdf027db5584bcf0c4d99
+          surfaceAxis: XZ
+        - label: End rail
+          min: 0.42, 0.166, 0.217391
+          max: 0.448, 0.47, 0.956522
+          color: '#FFFFFF'
+          surface: CMU3DShipSmartArtf3cb61b478a1e04d1eb0
+          surfaceAxis: XZ
+        - label: Plinth
+          min: -0.448, 0.155, 0
+          max: 0.448, 0.47, 0.217391
+          color: '#FFFFFF'
+          surface: CMU3DShipSmartArt8287e6dcc16eef6c3084
+          surfaceAxis: XZ
+    panel:
+      delays:
+      - 1
+      frames:
+      - parts:
+        - label: Cover
+          min: 0.084, 0.151, 0.73913
+          max: 0.364, 0.153, 0.956522
+          color: '#FFFFFF'
+          surface: CMU3DShipSmartArt0529010d8ef9286e226d
+          surfaceAxis: XZ
+        - label: Cover
+          min: 0.084, 0.151, 0.695652
+          max: 0.42, 0.153, 0.73913
+          color: '#FFFFFF'
+          surface: CMU3DShipSmartArt63bda69db7d11ad0d3ca
+          surfaceAxis: XZ
+        - label: Cover
+          min: 0.084, 0.151, 0.565217
+          max: 0.364, 0.153, 0.695652
+          color: '#FFFFFF'
+          surface: CMU3DShipSmartArt60099f647f2e82aeaca7
+          surfaceAxis: XZ
+        - label: Cover
+          min: 0.112, 0.151, 0.521739
+          max: 0.168, 0.153, 0.565217
+          color: '#FFFFFF'
+          surface: CMU3DShipSmartArt8f3d807d2eb5ae005c45
+          surfaceAxis: XZ
+  placement: floor
+  description: Inferred .319 deep counter cabinet from .151 to .47 inside the chemistry counter, behind the moving
+    shutter. Power drives all three stock display layers together.
+- type: cmu3DSurface
+  id: CMU3DShipSmartArtffd2bd0e76bbac438517
+  atlasIndex: 44900
+  texture: /Textures/CMU14/ThreeD/ShipSmartFridge/CMU3DShipSmartArtffd2bd0e76bbac438517.png
+- type: cmu3DSurface
+  id: CMU3DShipSmartArt46d4c952f31f71cfc205
+  atlasIndex: 44901
+  texture: /Textures/CMU14/ThreeD/ShipSmartFridge/CMU3DShipSmartArt46d4c952f31f71cfc205.png
+- type: cmu3DSurface
+  id: CMU3DShipSmartArt17f6518a8371d386b3be
+  atlasIndex: 44902
+  texture: /Textures/CMU14/ThreeD/ShipSmartFridge/CMU3DShipSmartArt17f6518a8371d386b3be.png
+- type: cmu3DSurface
+  id: CMU3DShipSmartArte4ae566af3278c93537d
+  atlasIndex: 44903
+  texture: /Textures/CMU14/ThreeD/ShipSmartFridge/CMU3DShipSmartArte4ae566af3278c93537d.png
+- type: cmu3DSurface
+  id: CMU3DShipSmartArt26284da42f680d337028
+  atlasIndex: 44904
+  texture: /Textures/CMU14/ThreeD/ShipSmartFridge/CMU3DShipSmartArt26284da42f680d337028.png
+- type: cmu3DSurface
+  id: CMU3DShipSmartArt9929c3d14dccbc5ad8dc
+  atlasIndex: 44905
+  texture: /Textures/CMU14/ThreeD/ShipSmartFridge/CMU3DShipSmartArt9929c3d14dccbc5ad8dc.png
+- type: cmu3DSurface
+  id: CMU3DShipSmartArta376e0dda6e859ab7213
+  atlasIndex: 44906
+  texture: /Textures/CMU14/ThreeD/ShipSmartFridge/CMU3DShipSmartArta376e0dda6e859ab7213.png
+- type: cmu3DSurface
+  id: CMU3DShipSmartArtdf027db5584bcf0c4d99
+  atlasIndex: 44907
+  texture: /Textures/CMU14/ThreeD/ShipSmartFridge/CMU3DShipSmartArtdf027db5584bcf0c4d99.png
+- type: cmu3DSurface
+  id: CMU3DShipSmartArtf3cb61b478a1e04d1eb0
+  atlasIndex: 44908
+  texture: /Textures/CMU14/ThreeD/ShipSmartFridge/CMU3DShipSmartArtf3cb61b478a1e04d1eb0.png
+- type: cmu3DSurface
+  id: CMU3DShipSmartArt8287e6dcc16eef6c3084
+  atlasIndex: 44909
+  texture: /Textures/CMU14/ThreeD/ShipSmartFridge/CMU3DShipSmartArt8287e6dcc16eef6c3084.png
+- type: cmu3DSurface
+  id: CMU3DShipSmartArtaea0cfc06ade26155663
+  atlasIndex: 44910
+  texture: /Textures/CMU14/ThreeD/ShipSmartFridge/CMU3DShipSmartArtaea0cfc06ade26155663.png
+- type: cmu3DSurface
+  id: CMU3DShipSmartArtefe2c0e96edcc050fc48
+  atlasIndex: 44911
+  texture: /Textures/CMU14/ThreeD/ShipSmartFridge/CMU3DShipSmartArtefe2c0e96edcc050fc48.png
+- type: cmu3DSurface
+  id: CMU3DShipSmartArt0529010d8ef9286e226d
+  atlasIndex: 44912
+  texture: /Textures/CMU14/ThreeD/ShipSmartFridge/CMU3DShipSmartArt0529010d8ef9286e226d.png
+- type: cmu3DSurface
+  id: CMU3DShipSmartArt63bda69db7d11ad0d3ca
+  atlasIndex: 44913
+  texture: /Textures/CMU14/ThreeD/ShipSmartFridge/CMU3DShipSmartArt63bda69db7d11ad0d3ca.png
+- type: cmu3DSurface
+  id: CMU3DShipSmartArt60099f647f2e82aeaca7
+  atlasIndex: 44914
+  texture: /Textures/CMU14/ThreeD/ShipSmartFridge/CMU3DShipSmartArt60099f647f2e82aeaca7.png
+- type: cmu3DSurface
+  id: CMU3DShipSmartArt8f3d807d2eb5ae005c45
+  atlasIndex: 44915
+  texture: /Textures/CMU14/ThreeD/ShipSmartFridge/CMU3DShipSmartArt8f3d807d2eb5ae005c45.png

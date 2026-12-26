@@ -1,0 +1,3963 @@
+- type: cmu3DModel
+  id: CMU3DShipOperationsSouth
+  label: Operations console South
+  status: draft
+  sourcePrototypes:
+  - RMCGroundsideOperationsConsole
+  - RMCWarshipControlConsole
+  - ComputerObjectivesWeYu
+  referencePrototype: RMCGroundsideOperationsConsole
+  referenceRsi: _RMC14/Structures/Machines/rmc_groundside_communications_console.rsi
+  referenceState: 'on'
+  sourceDirections: 4
+  referenceDirection: 0
+  directionalModels: &id002
+  - CMU3DShipOperationsSouth
+  - CMU3DShipOperationsNorth
+  - CMU3DShipOperationsEast
+  - CMU3DShipOperationsWest
+  useEntityRotation: true
+  sourceSpriteRotates: true
+  sourceSpriteOffset: 0,0
+  placement: surface
+  parts: &id001
+  - label: Crown
+    min: -0.25, -0.055, 0.6875
+    max: 0.25, 0.238, 0.71875
+    color: '#FFFFFF'
+    surface: CMU3DShipOperationsArtd834cb21ea3000606a04
+    surfaceAxis: XZ
+  - label: Crown
+    min: -0.28125, -0.055, 0.5
+    max: 0.28125, 0.238, 0.6875
+    color: '#FFFFFF'
+    surface: CMU3DShipOperationsArt7cef0fad1681c2cea8ae
+    surfaceAxis: XZ
+  - label: Left bezel
+    min: -0.28125, -0.055, 0.3125
+    max: -0.15625, 0.238, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DShipOperationsArt20f76e3dfe7852c8bf81
+    surfaceAxis: XZ
+  - label: Right bezel
+    min: 0.15625, -0.055, 0.3125
+    max: 0.28125, 0.238, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DShipOperationsArt9be840430e5b56e9e786
+    surfaceAxis: XZ
+  - label: Display glass
+    min: -0.15625, -0.036, 0.3125
+    max: 0.15625, 0.238, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DShipOperationsArtd22b8de1b3e4c8a8a7fc
+    surfaceAxis: XZ
+  - label: Sill
+    min: -0.28125, -0.055, 0.21875
+    max: 0.28125, 0.238, 0.3125
+    color: '#FFFFFF'
+    surface: CMU3DShipOperationsArte822e21382a61aec20f3
+    surfaceAxis: XZ
+  - label: Plinth
+    min: -0.28125, -0.055, 0
+    max: 0.28125, 0.238, 0.21875
+    color: '#44444B'
+  - label: Key bed
+    min: -0.28125, -0.21125, 0
+    max: 0.28125, -0.055, 0.21875
+    color: '#FFFFFF'
+    surface: CMU3DShipOperationsArt3cf6e5c004122cc083fb
+    surfaceAxis: XY
+  - label: Key bed
+    min: -0.25, -0.2425, 0
+    max: 0.25, -0.21125, 0.21875
+    color: '#FFFFFF'
+    surface: CMU3DShipOperationsArt9766110be3a30f1fd82f
+    surfaceAxis: XY
+  - label: Key bed
+    min: -0.21875, -0.27375, 0
+    max: 0.21875, -0.2425, 0.21875
+    color: '#FFFFFF'
+    surface: CMU3DShipOperationsArt3b351510314f76296847
+    surfaceAxis: XY
+  - label: Rear vents
+    min: -0.28125, 0.238, 0
+    max: 0.28125, 0.242, 0.71875
+    color: '#FFFFFF'
+    surface: CMU3DShipOperationsArta5b3fb11536e9b457191
+    surfaceAxis: XZ
+  - label: Port profile
+    min: -0.28425, -0.055, 0
+    max: -0.28125, 0.238, 0.71875
+    color: '#FFFFFF'
+    surface: CMU3DShipOperationsArt38c683a40152ac6550a8
+    surfaceAxis: YZ
+  - label: Starboard profile
+    min: 0.28125, -0.055, 0
+    max: 0.28425, 0.238, 0.71875
+    color: '#FFFFFF'
+    surface: CMU3DShipOperationsArt38c683a40152ac6550a8
+    surfaceAxis: YZ
+  spriteStates:
+    'on':
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 1
+      - 0.1
+      - 0.1
+      - 1
+      frames:
+      - parts: *id001
+      - parts:
+        - label: Crown
+          min: -0.25, -0.055, 0.6875
+          max: 0.25, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArtd834cb21ea3000606a04
+          surfaceAxis: XZ
+        - label: Crown
+          min: -0.28125, -0.055, 0.5
+          max: 0.28125, 0.238, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt7cef0fad1681c2cea8ae
+          surfaceAxis: XZ
+        - label: Left bezel
+          min: -0.28125, -0.055, 0.3125
+          max: -0.15625, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt20f76e3dfe7852c8bf81
+          surfaceAxis: XZ
+        - label: Right bezel
+          min: 0.15625, -0.055, 0.3125
+          max: 0.28125, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt9be840430e5b56e9e786
+          surfaceAxis: XZ
+        - label: Display glass
+          min: -0.15625, -0.036, 0.3125
+          max: 0.15625, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArtf4f8fdb2c8c9a68f4db1
+          surfaceAxis: XZ
+        - label: Sill
+          min: -0.28125, -0.055, 0.21875
+          max: 0.28125, 0.238, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArte822e21382a61aec20f3
+          surfaceAxis: XZ
+        - label: Plinth
+          min: -0.28125, -0.055, 0
+          max: 0.28125, 0.238, 0.21875
+          color: '#44444B'
+        - label: Key bed
+          min: -0.28125, -0.21125, 0
+          max: 0.28125, -0.055, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt3cf6e5c004122cc083fb
+          surfaceAxis: XY
+        - label: Key bed
+          min: -0.25, -0.2425, 0
+          max: 0.25, -0.21125, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt9766110be3a30f1fd82f
+          surfaceAxis: XY
+        - label: Key bed
+          min: -0.21875, -0.27375, 0
+          max: 0.21875, -0.2425, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt3b351510314f76296847
+          surfaceAxis: XY
+        - label: Rear vents
+          min: -0.28125, 0.238, 0
+          max: 0.28125, 0.242, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArta5b3fb11536e9b457191
+          surfaceAxis: XZ
+        - label: Port profile
+          min: -0.28425, -0.055, 0
+          max: -0.28125, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt3fba6008774c2a3e5981
+          surfaceAxis: YZ
+        - label: Starboard profile
+          min: 0.28125, -0.055, 0
+          max: 0.28425, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt3fba6008774c2a3e5981
+          surfaceAxis: YZ
+      - parts:
+        - label: Crown
+          min: -0.25, -0.055, 0.6875
+          max: 0.25, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArtd834cb21ea3000606a04
+          surfaceAxis: XZ
+        - label: Crown
+          min: -0.28125, -0.055, 0.5
+          max: 0.28125, 0.238, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt7cef0fad1681c2cea8ae
+          surfaceAxis: XZ
+        - label: Left bezel
+          min: -0.28125, -0.055, 0.3125
+          max: -0.15625, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt20f76e3dfe7852c8bf81
+          surfaceAxis: XZ
+        - label: Right bezel
+          min: 0.15625, -0.055, 0.3125
+          max: 0.28125, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt9be840430e5b56e9e786
+          surfaceAxis: XZ
+        - label: Display glass
+          min: -0.15625, -0.036, 0.3125
+          max: 0.15625, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt9c1e2e83150b4321a8f6
+          surfaceAxis: XZ
+        - label: Sill
+          min: -0.28125, -0.055, 0.21875
+          max: 0.28125, 0.238, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArte822e21382a61aec20f3
+          surfaceAxis: XZ
+        - label: Plinth
+          min: -0.28125, -0.055, 0
+          max: 0.28125, 0.238, 0.21875
+          color: '#44444B'
+        - label: Key bed
+          min: -0.28125, -0.21125, 0
+          max: 0.28125, -0.055, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt3cf6e5c004122cc083fb
+          surfaceAxis: XY
+        - label: Key bed
+          min: -0.25, -0.2425, 0
+          max: 0.25, -0.21125, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt9766110be3a30f1fd82f
+          surfaceAxis: XY
+        - label: Key bed
+          min: -0.21875, -0.27375, 0
+          max: 0.21875, -0.2425, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt3b351510314f76296847
+          surfaceAxis: XY
+        - label: Rear vents
+          min: -0.28125, 0.238, 0
+          max: 0.28125, 0.242, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArta5b3fb11536e9b457191
+          surfaceAxis: XZ
+        - label: Port profile
+          min: -0.28425, -0.055, 0
+          max: -0.28125, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt2c8ab8a8af7e1af0ef8b
+          surfaceAxis: YZ
+        - label: Starboard profile
+          min: 0.28125, -0.055, 0
+          max: 0.28425, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt2c8ab8a8af7e1af0ef8b
+          surfaceAxis: YZ
+      - parts:
+        - label: Crown
+          min: -0.25, -0.055, 0.6875
+          max: 0.25, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArtd834cb21ea3000606a04
+          surfaceAxis: XZ
+        - label: Crown
+          min: -0.28125, -0.055, 0.5
+          max: 0.28125, 0.238, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt7cef0fad1681c2cea8ae
+          surfaceAxis: XZ
+        - label: Left bezel
+          min: -0.28125, -0.055, 0.3125
+          max: -0.15625, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt20f76e3dfe7852c8bf81
+          surfaceAxis: XZ
+        - label: Right bezel
+          min: 0.15625, -0.055, 0.3125
+          max: 0.28125, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt9be840430e5b56e9e786
+          surfaceAxis: XZ
+        - label: Display glass
+          min: -0.15625, -0.036, 0.3125
+          max: 0.15625, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt3390724e3070d8f567a6
+          surfaceAxis: XZ
+        - label: Sill
+          min: -0.28125, -0.055, 0.21875
+          max: 0.28125, 0.238, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArte822e21382a61aec20f3
+          surfaceAxis: XZ
+        - label: Plinth
+          min: -0.28125, -0.055, 0
+          max: 0.28125, 0.238, 0.21875
+          color: '#44444B'
+        - label: Key bed
+          min: -0.28125, -0.21125, 0
+          max: 0.28125, -0.055, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt3cf6e5c004122cc083fb
+          surfaceAxis: XY
+        - label: Key bed
+          min: -0.25, -0.2425, 0
+          max: 0.25, -0.21125, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt9766110be3a30f1fd82f
+          surfaceAxis: XY
+        - label: Key bed
+          min: -0.21875, -0.27375, 0
+          max: 0.21875, -0.2425, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt3b351510314f76296847
+          surfaceAxis: XY
+        - label: Rear vents
+          min: -0.28125, 0.238, 0
+          max: 0.28125, 0.242, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArta5b3fb11536e9b457191
+          surfaceAxis: XZ
+        - label: Port profile
+          min: -0.28425, -0.055, 0
+          max: -0.28125, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArtcc27fd5307c489f935f5
+          surfaceAxis: YZ
+        - label: Starboard profile
+          min: 0.28125, -0.055, 0
+          max: 0.28425, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArtcc27fd5307c489f935f5
+          surfaceAxis: YZ
+      - parts:
+        - label: Crown
+          min: -0.25, -0.055, 0.6875
+          max: 0.25, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArtd834cb21ea3000606a04
+          surfaceAxis: XZ
+        - label: Crown
+          min: -0.28125, -0.055, 0.5
+          max: 0.28125, 0.238, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt7cef0fad1681c2cea8ae
+          surfaceAxis: XZ
+        - label: Left bezel
+          min: -0.28125, -0.055, 0.3125
+          max: -0.15625, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt20f76e3dfe7852c8bf81
+          surfaceAxis: XZ
+        - label: Right bezel
+          min: 0.15625, -0.055, 0.3125
+          max: 0.28125, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt9be840430e5b56e9e786
+          surfaceAxis: XZ
+        - label: Display glass
+          min: -0.15625, -0.036, 0.3125
+          max: 0.15625, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt906170e9776cd5a0902a
+          surfaceAxis: XZ
+        - label: Sill
+          min: -0.28125, -0.055, 0.21875
+          max: 0.28125, 0.238, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArte822e21382a61aec20f3
+          surfaceAxis: XZ
+        - label: Plinth
+          min: -0.28125, -0.055, 0
+          max: 0.28125, 0.238, 0.21875
+          color: '#44444B'
+        - label: Key bed
+          min: -0.28125, -0.21125, 0
+          max: 0.28125, -0.055, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt3cf6e5c004122cc083fb
+          surfaceAxis: XY
+        - label: Key bed
+          min: -0.25, -0.2425, 0
+          max: 0.25, -0.21125, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt9766110be3a30f1fd82f
+          surfaceAxis: XY
+        - label: Key bed
+          min: -0.21875, -0.27375, 0
+          max: 0.21875, -0.2425, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt3b351510314f76296847
+          surfaceAxis: XY
+        - label: Rear vents
+          min: -0.28125, 0.238, 0
+          max: 0.28125, 0.242, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArta5b3fb11536e9b457191
+          surfaceAxis: XZ
+        - label: Port profile
+          min: -0.28425, -0.055, 0
+          max: -0.28125, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt9daf00678df7540e3350
+          surfaceAxis: YZ
+        - label: Starboard profile
+          min: 0.28125, -0.055, 0
+          max: 0.28425, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt9daf00678df7540e3350
+          surfaceAxis: YZ
+      - parts:
+        - label: Crown
+          min: -0.25, -0.055, 0.6875
+          max: 0.25, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArtd834cb21ea3000606a04
+          surfaceAxis: XZ
+        - label: Crown
+          min: -0.28125, -0.055, 0.5
+          max: 0.28125, 0.238, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt7cef0fad1681c2cea8ae
+          surfaceAxis: XZ
+        - label: Left bezel
+          min: -0.28125, -0.055, 0.3125
+          max: -0.15625, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt20f76e3dfe7852c8bf81
+          surfaceAxis: XZ
+        - label: Right bezel
+          min: 0.15625, -0.055, 0.3125
+          max: 0.28125, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt9be840430e5b56e9e786
+          surfaceAxis: XZ
+        - label: Display glass
+          min: -0.15625, -0.036, 0.3125
+          max: 0.15625, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArtbab8881f434a891da37e
+          surfaceAxis: XZ
+        - label: Sill
+          min: -0.28125, -0.055, 0.21875
+          max: 0.28125, 0.238, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArte822e21382a61aec20f3
+          surfaceAxis: XZ
+        - label: Plinth
+          min: -0.28125, -0.055, 0
+          max: 0.28125, 0.238, 0.21875
+          color: '#44444B'
+        - label: Key bed
+          min: -0.28125, -0.21125, 0
+          max: 0.28125, -0.055, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt3cf6e5c004122cc083fb
+          surfaceAxis: XY
+        - label: Key bed
+          min: -0.25, -0.2425, 0
+          max: 0.25, -0.21125, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt9766110be3a30f1fd82f
+          surfaceAxis: XY
+        - label: Key bed
+          min: -0.21875, -0.27375, 0
+          max: 0.21875, -0.2425, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt3b351510314f76296847
+          surfaceAxis: XY
+        - label: Rear vents
+          min: -0.28125, 0.238, 0
+          max: 0.28125, 0.242, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArta5b3fb11536e9b457191
+          surfaceAxis: XZ
+        - label: Port profile
+          min: -0.28425, -0.055, 0
+          max: -0.28125, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArta14f3e7e98cb4758c972
+          surfaceAxis: YZ
+        - label: Starboard profile
+          min: 0.28125, -0.055, 0
+          max: 0.28425, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArta14f3e7e98cb4758c972
+          surfaceAxis: YZ
+      - parts:
+        - label: Crown
+          min: -0.25, -0.055, 0.6875
+          max: 0.25, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArtd834cb21ea3000606a04
+          surfaceAxis: XZ
+        - label: Crown
+          min: -0.28125, -0.055, 0.5
+          max: 0.28125, 0.238, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt7cef0fad1681c2cea8ae
+          surfaceAxis: XZ
+        - label: Left bezel
+          min: -0.28125, -0.055, 0.3125
+          max: -0.15625, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt20f76e3dfe7852c8bf81
+          surfaceAxis: XZ
+        - label: Right bezel
+          min: 0.15625, -0.055, 0.3125
+          max: 0.28125, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt9be840430e5b56e9e786
+          surfaceAxis: XZ
+        - label: Display glass
+          min: -0.15625, -0.036, 0.3125
+          max: 0.15625, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArta6db896c073ecbe29913
+          surfaceAxis: XZ
+        - label: Sill
+          min: -0.28125, -0.055, 0.21875
+          max: 0.28125, 0.238, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArte822e21382a61aec20f3
+          surfaceAxis: XZ
+        - label: Plinth
+          min: -0.28125, -0.055, 0
+          max: 0.28125, 0.238, 0.21875
+          color: '#44444B'
+        - label: Key bed
+          min: -0.28125, -0.21125, 0
+          max: 0.28125, -0.055, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt3cf6e5c004122cc083fb
+          surfaceAxis: XY
+        - label: Key bed
+          min: -0.25, -0.2425, 0
+          max: 0.25, -0.21125, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt9766110be3a30f1fd82f
+          surfaceAxis: XY
+        - label: Key bed
+          min: -0.21875, -0.27375, 0
+          max: 0.21875, -0.2425, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt3b351510314f76296847
+          surfaceAxis: XY
+        - label: Rear vents
+          min: -0.28125, 0.238, 0
+          max: 0.28125, 0.242, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArta5b3fb11536e9b457191
+          surfaceAxis: XZ
+        - label: Port profile
+          min: -0.28425, -0.055, 0
+          max: -0.28125, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt82185ad784f1f9c9984f
+          surfaceAxis: YZ
+        - label: Starboard profile
+          min: 0.28125, -0.055, 0
+          max: 0.28425, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt82185ad784f1f9c9984f
+          surfaceAxis: YZ
+      - parts:
+        - label: Crown
+          min: -0.25, -0.055, 0.6875
+          max: 0.25, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArtd834cb21ea3000606a04
+          surfaceAxis: XZ
+        - label: Crown
+          min: -0.28125, -0.055, 0.5
+          max: 0.28125, 0.238, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt7cef0fad1681c2cea8ae
+          surfaceAxis: XZ
+        - label: Left bezel
+          min: -0.28125, -0.055, 0.3125
+          max: -0.15625, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt20f76e3dfe7852c8bf81
+          surfaceAxis: XZ
+        - label: Right bezel
+          min: 0.15625, -0.055, 0.3125
+          max: 0.28125, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt9be840430e5b56e9e786
+          surfaceAxis: XZ
+        - label: Display glass
+          min: -0.15625, -0.036, 0.3125
+          max: 0.15625, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArtc3b8f48a35e9e2f390dd
+          surfaceAxis: XZ
+        - label: Sill
+          min: -0.28125, -0.055, 0.21875
+          max: 0.28125, 0.238, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArte822e21382a61aec20f3
+          surfaceAxis: XZ
+        - label: Plinth
+          min: -0.28125, -0.055, 0
+          max: 0.28125, 0.238, 0.21875
+          color: '#44444B'
+        - label: Key bed
+          min: -0.28125, -0.21125, 0
+          max: 0.28125, -0.055, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt3cf6e5c004122cc083fb
+          surfaceAxis: XY
+        - label: Key bed
+          min: -0.25, -0.2425, 0
+          max: 0.25, -0.21125, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt9766110be3a30f1fd82f
+          surfaceAxis: XY
+        - label: Key bed
+          min: -0.21875, -0.27375, 0
+          max: 0.21875, -0.2425, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt3b351510314f76296847
+          surfaceAxis: XY
+        - label: Rear vents
+          min: -0.28125, 0.238, 0
+          max: 0.28125, 0.242, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArta5b3fb11536e9b457191
+          surfaceAxis: XZ
+        - label: Port profile
+          min: -0.28425, -0.055, 0
+          max: -0.28125, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArta83b31fc512e7a5f69a8
+          surfaceAxis: YZ
+        - label: Starboard profile
+          min: 0.28125, -0.055, 0
+          max: 0.28425, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArta83b31fc512e7a5f69a8
+          surfaceAxis: YZ
+      - parts:
+        - label: Crown
+          min: -0.25, -0.055, 0.6875
+          max: 0.25, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArtd834cb21ea3000606a04
+          surfaceAxis: XZ
+        - label: Crown
+          min: -0.28125, -0.055, 0.5
+          max: 0.28125, 0.238, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt7cef0fad1681c2cea8ae
+          surfaceAxis: XZ
+        - label: Left bezel
+          min: -0.28125, -0.055, 0.3125
+          max: -0.15625, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt20f76e3dfe7852c8bf81
+          surfaceAxis: XZ
+        - label: Right bezel
+          min: 0.15625, -0.055, 0.3125
+          max: 0.28125, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt9be840430e5b56e9e786
+          surfaceAxis: XZ
+        - label: Display glass
+          min: -0.15625, -0.036, 0.3125
+          max: 0.15625, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt7e43054202bc129274cb
+          surfaceAxis: XZ
+        - label: Sill
+          min: -0.28125, -0.055, 0.21875
+          max: 0.28125, 0.238, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArte822e21382a61aec20f3
+          surfaceAxis: XZ
+        - label: Plinth
+          min: -0.28125, -0.055, 0
+          max: 0.28125, 0.238, 0.21875
+          color: '#44444B'
+        - label: Key bed
+          min: -0.28125, -0.21125, 0
+          max: 0.28125, -0.055, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt3cf6e5c004122cc083fb
+          surfaceAxis: XY
+        - label: Key bed
+          min: -0.25, -0.2425, 0
+          max: 0.25, -0.21125, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt9766110be3a30f1fd82f
+          surfaceAxis: XY
+        - label: Key bed
+          min: -0.21875, -0.27375, 0
+          max: 0.21875, -0.2425, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt3b351510314f76296847
+          surfaceAxis: XY
+        - label: Rear vents
+          min: -0.28125, 0.238, 0
+          max: 0.28125, 0.242, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArta5b3fb11536e9b457191
+          surfaceAxis: XZ
+        - label: Port profile
+          min: -0.28425, -0.055, 0
+          max: -0.28125, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArtc9565631b06b36ca6b8f
+          surfaceAxis: YZ
+        - label: Starboard profile
+          min: 0.28125, -0.055, 0
+          max: 0.28425, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArtc9565631b06b36ca6b8f
+          surfaceAxis: YZ
+      - parts:
+        - label: Crown
+          min: -0.25, -0.055, 0.6875
+          max: 0.25, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArtd834cb21ea3000606a04
+          surfaceAxis: XZ
+        - label: Crown
+          min: -0.28125, -0.055, 0.5
+          max: 0.28125, 0.238, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt7cef0fad1681c2cea8ae
+          surfaceAxis: XZ
+        - label: Left bezel
+          min: -0.28125, -0.055, 0.3125
+          max: -0.15625, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt20f76e3dfe7852c8bf81
+          surfaceAxis: XZ
+        - label: Right bezel
+          min: 0.15625, -0.055, 0.3125
+          max: 0.28125, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt9be840430e5b56e9e786
+          surfaceAxis: XZ
+        - label: Display glass
+          min: -0.15625, -0.036, 0.3125
+          max: 0.15625, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt6de2fcca34f1367e902c
+          surfaceAxis: XZ
+        - label: Sill
+          min: -0.28125, -0.055, 0.21875
+          max: 0.28125, 0.238, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArte822e21382a61aec20f3
+          surfaceAxis: XZ
+        - label: Plinth
+          min: -0.28125, -0.055, 0
+          max: 0.28125, 0.238, 0.21875
+          color: '#44444B'
+        - label: Key bed
+          min: -0.28125, -0.21125, 0
+          max: 0.28125, -0.055, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt3cf6e5c004122cc083fb
+          surfaceAxis: XY
+        - label: Key bed
+          min: -0.25, -0.2425, 0
+          max: 0.25, -0.21125, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt9766110be3a30f1fd82f
+          surfaceAxis: XY
+        - label: Key bed
+          min: -0.21875, -0.27375, 0
+          max: 0.21875, -0.2425, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt3b351510314f76296847
+          surfaceAxis: XY
+        - label: Rear vents
+          min: -0.28125, 0.238, 0
+          max: 0.28125, 0.242, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArta5b3fb11536e9b457191
+          surfaceAxis: XZ
+        - label: Port profile
+          min: -0.28425, -0.055, 0
+          max: -0.28125, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt38c683a40152ac6550a8
+          surfaceAxis: YZ
+        - label: Starboard profile
+          min: 0.28125, -0.055, 0
+          max: 0.28425, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt38c683a40152ac6550a8
+          surfaceAxis: YZ
+      - parts:
+        - label: Crown
+          min: -0.25, -0.055, 0.6875
+          max: 0.25, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArtd834cb21ea3000606a04
+          surfaceAxis: XZ
+        - label: Crown
+          min: -0.28125, -0.055, 0.5
+          max: 0.28125, 0.238, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt7cef0fad1681c2cea8ae
+          surfaceAxis: XZ
+        - label: Left bezel
+          min: -0.28125, -0.055, 0.3125
+          max: -0.15625, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt20f76e3dfe7852c8bf81
+          surfaceAxis: XZ
+        - label: Right bezel
+          min: 0.15625, -0.055, 0.3125
+          max: 0.28125, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt9be840430e5b56e9e786
+          surfaceAxis: XZ
+        - label: Display glass
+          min: -0.15625, -0.036, 0.3125
+          max: 0.15625, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArta20212d3865f4260cc69
+          surfaceAxis: XZ
+        - label: Sill
+          min: -0.28125, -0.055, 0.21875
+          max: 0.28125, 0.238, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArte822e21382a61aec20f3
+          surfaceAxis: XZ
+        - label: Plinth
+          min: -0.28125, -0.055, 0
+          max: 0.28125, 0.238, 0.21875
+          color: '#44444B'
+        - label: Key bed
+          min: -0.28125, -0.21125, 0
+          max: 0.28125, -0.055, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt3cf6e5c004122cc083fb
+          surfaceAxis: XY
+        - label: Key bed
+          min: -0.25, -0.2425, 0
+          max: 0.25, -0.21125, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt9766110be3a30f1fd82f
+          surfaceAxis: XY
+        - label: Key bed
+          min: -0.21875, -0.27375, 0
+          max: 0.21875, -0.2425, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt3b351510314f76296847
+          surfaceAxis: XY
+        - label: Rear vents
+          min: -0.28125, 0.238, 0
+          max: 0.28125, 0.242, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArta5b3fb11536e9b457191
+          surfaceAxis: XZ
+        - label: Port profile
+          min: -0.28425, -0.055, 0
+          max: -0.28125, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArtb9d6e1a99f105be4165b
+          surfaceAxis: YZ
+        - label: Starboard profile
+          min: 0.28125, -0.055, 0
+          max: 0.28425, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArtb9d6e1a99f105be4165b
+          surfaceAxis: YZ
+      - parts:
+        - label: Crown
+          min: -0.25, -0.055, 0.6875
+          max: 0.25, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArtd834cb21ea3000606a04
+          surfaceAxis: XZ
+        - label: Crown
+          min: -0.28125, -0.055, 0.5
+          max: 0.28125, 0.238, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt7cef0fad1681c2cea8ae
+          surfaceAxis: XZ
+        - label: Left bezel
+          min: -0.28125, -0.055, 0.3125
+          max: -0.15625, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt20f76e3dfe7852c8bf81
+          surfaceAxis: XZ
+        - label: Right bezel
+          min: 0.15625, -0.055, 0.3125
+          max: 0.28125, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt9be840430e5b56e9e786
+          surfaceAxis: XZ
+        - label: Display glass
+          min: -0.15625, -0.036, 0.3125
+          max: 0.15625, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt04b35318a23202e58674
+          surfaceAxis: XZ
+        - label: Sill
+          min: -0.28125, -0.055, 0.21875
+          max: 0.28125, 0.238, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArte822e21382a61aec20f3
+          surfaceAxis: XZ
+        - label: Plinth
+          min: -0.28125, -0.055, 0
+          max: 0.28125, 0.238, 0.21875
+          color: '#44444B'
+        - label: Key bed
+          min: -0.28125, -0.21125, 0
+          max: 0.28125, -0.055, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt3cf6e5c004122cc083fb
+          surfaceAxis: XY
+        - label: Key bed
+          min: -0.25, -0.2425, 0
+          max: 0.25, -0.21125, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt9766110be3a30f1fd82f
+          surfaceAxis: XY
+        - label: Key bed
+          min: -0.21875, -0.27375, 0
+          max: 0.21875, -0.2425, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt3b351510314f76296847
+          surfaceAxis: XY
+        - label: Rear vents
+          min: -0.28125, 0.238, 0
+          max: 0.28125, 0.242, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArta5b3fb11536e9b457191
+          surfaceAxis: XZ
+        - label: Port profile
+          min: -0.28425, -0.055, 0
+          max: -0.28125, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArtb9d6e1a99f105be4165b
+          surfaceAxis: YZ
+        - label: Starboard profile
+          min: 0.28125, -0.055, 0
+          max: 0.28425, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArtb9d6e1a99f105be4165b
+          surfaceAxis: YZ
+  description: Four source projections share the original clock. Face inset .019 tile. Inferred .516 tile depth
+    and narrower east casing for the .4 tile paired stations.
+- type: cmu3DModel
+  id: CMU3DShipOperationsNorth
+  label: Operations console North
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: RMCGroundsideOperationsConsole
+  referenceRsi: _RMC14/Structures/Machines/rmc_groundside_communications_console.rsi
+  referenceState: 'on'
+  sourceDirections: 4
+  referenceDirection: 1
+  directionalModels: *id002
+  useEntityRotation: true
+  sourceSpriteRotates: true
+  sourceSpriteOffset: 0,0
+  placement: surface
+  parts: &id003
+  - label: Crown
+    min: -0.222222, -0.055, 0.6875
+    max: 0.222222, 0.238, 0.71875
+    color: '#FFFFFF'
+    surface: CMU3DShipOperationsArtd834cb21ea3000606a04
+    surfaceAxis: XZ
+  - label: Crown
+    min: -0.25, -0.055, 0.5
+    max: 0.25, 0.238, 0.6875
+    color: '#FFFFFF'
+    surface: CMU3DShipOperationsArt7cef0fad1681c2cea8ae
+    surfaceAxis: XZ
+  - label: Left bezel
+    min: -0.25, -0.055, 0.3125
+    max: -0.138889, 0.238, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DShipOperationsArt20f76e3dfe7852c8bf81
+    surfaceAxis: XZ
+  - label: Right bezel
+    min: 0.138889, -0.055, 0.3125
+    max: 0.25, 0.238, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DShipOperationsArt9be840430e5b56e9e786
+    surfaceAxis: XZ
+  - label: Display glass
+    min: -0.138889, -0.036, 0.3125
+    max: 0.138889, 0.238, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DShipOperationsArtd22b8de1b3e4c8a8a7fc
+    surfaceAxis: XZ
+  - label: Sill
+    min: -0.25, -0.055, 0.21875
+    max: 0.25, 0.238, 0.3125
+    color: '#FFFFFF'
+    surface: CMU3DShipOperationsArte822e21382a61aec20f3
+    surfaceAxis: XZ
+  - label: Plinth
+    min: -0.25, -0.055, 0
+    max: 0.25, 0.238, 0.21875
+    color: '#44444B'
+  - label: Key bed
+    min: -0.25, -0.21125, 0
+    max: 0.25, -0.055, 0.21875
+    color: '#FFFFFF'
+    surface: CMU3DShipOperationsArt3cf6e5c004122cc083fb
+    surfaceAxis: XY
+  - label: Key bed
+    min: -0.222222, -0.2425, 0
+    max: 0.222222, -0.21125, 0.21875
+    color: '#FFFFFF'
+    surface: CMU3DShipOperationsArt9766110be3a30f1fd82f
+    surfaceAxis: XY
+  - label: Key bed
+    min: -0.194444, -0.27375, 0
+    max: 0.194444, -0.2425, 0.21875
+    color: '#FFFFFF'
+    surface: CMU3DShipOperationsArt3b351510314f76296847
+    surfaceAxis: XY
+  - label: Rear vents
+    min: -0.25, 0.238, 0
+    max: 0.25, 0.242, 0.71875
+    color: '#FFFFFF'
+    surface: CMU3DShipOperationsArta5b3fb11536e9b457191
+    surfaceAxis: XZ
+  - label: Port profile
+    min: -0.253, -0.055, 0
+    max: -0.25, 0.238, 0.71875
+    color: '#FFFFFF'
+    surface: CMU3DShipOperationsArt38c683a40152ac6550a8
+    surfaceAxis: YZ
+  - label: Starboard profile
+    min: 0.25, -0.055, 0
+    max: 0.253, 0.238, 0.71875
+    color: '#FFFFFF'
+    surface: CMU3DShipOperationsArt38c683a40152ac6550a8
+    surfaceAxis: YZ
+  spriteStates:
+    'on':
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 1
+      - 0.1
+      - 0.1
+      - 1
+      frames:
+      - parts: *id003
+      - parts:
+        - label: Crown
+          min: -0.222222, -0.055, 0.6875
+          max: 0.222222, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArtd834cb21ea3000606a04
+          surfaceAxis: XZ
+        - label: Crown
+          min: -0.25, -0.055, 0.5
+          max: 0.25, 0.238, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt7cef0fad1681c2cea8ae
+          surfaceAxis: XZ
+        - label: Left bezel
+          min: -0.25, -0.055, 0.3125
+          max: -0.138889, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt20f76e3dfe7852c8bf81
+          surfaceAxis: XZ
+        - label: Right bezel
+          min: 0.138889, -0.055, 0.3125
+          max: 0.25, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt9be840430e5b56e9e786
+          surfaceAxis: XZ
+        - label: Display glass
+          min: -0.138889, -0.036, 0.3125
+          max: 0.138889, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArtf4f8fdb2c8c9a68f4db1
+          surfaceAxis: XZ
+        - label: Sill
+          min: -0.25, -0.055, 0.21875
+          max: 0.25, 0.238, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArte822e21382a61aec20f3
+          surfaceAxis: XZ
+        - label: Plinth
+          min: -0.25, -0.055, 0
+          max: 0.25, 0.238, 0.21875
+          color: '#44444B'
+        - label: Key bed
+          min: -0.25, -0.21125, 0
+          max: 0.25, -0.055, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt3cf6e5c004122cc083fb
+          surfaceAxis: XY
+        - label: Key bed
+          min: -0.222222, -0.2425, 0
+          max: 0.222222, -0.21125, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt9766110be3a30f1fd82f
+          surfaceAxis: XY
+        - label: Key bed
+          min: -0.194444, -0.27375, 0
+          max: 0.194444, -0.2425, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt3b351510314f76296847
+          surfaceAxis: XY
+        - label: Rear vents
+          min: -0.25, 0.238, 0
+          max: 0.25, 0.242, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArta5b3fb11536e9b457191
+          surfaceAxis: XZ
+        - label: Port profile
+          min: -0.253, -0.055, 0
+          max: -0.25, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt3fba6008774c2a3e5981
+          surfaceAxis: YZ
+        - label: Starboard profile
+          min: 0.25, -0.055, 0
+          max: 0.253, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt3fba6008774c2a3e5981
+          surfaceAxis: YZ
+      - parts:
+        - label: Crown
+          min: -0.222222, -0.055, 0.6875
+          max: 0.222222, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArtd834cb21ea3000606a04
+          surfaceAxis: XZ
+        - label: Crown
+          min: -0.25, -0.055, 0.5
+          max: 0.25, 0.238, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt7cef0fad1681c2cea8ae
+          surfaceAxis: XZ
+        - label: Left bezel
+          min: -0.25, -0.055, 0.3125
+          max: -0.138889, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt20f76e3dfe7852c8bf81
+          surfaceAxis: XZ
+        - label: Right bezel
+          min: 0.138889, -0.055, 0.3125
+          max: 0.25, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt9be840430e5b56e9e786
+          surfaceAxis: XZ
+        - label: Display glass
+          min: -0.138889, -0.036, 0.3125
+          max: 0.138889, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt9c1e2e83150b4321a8f6
+          surfaceAxis: XZ
+        - label: Sill
+          min: -0.25, -0.055, 0.21875
+          max: 0.25, 0.238, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArte822e21382a61aec20f3
+          surfaceAxis: XZ
+        - label: Plinth
+          min: -0.25, -0.055, 0
+          max: 0.25, 0.238, 0.21875
+          color: '#44444B'
+        - label: Key bed
+          min: -0.25, -0.21125, 0
+          max: 0.25, -0.055, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt3cf6e5c004122cc083fb
+          surfaceAxis: XY
+        - label: Key bed
+          min: -0.222222, -0.2425, 0
+          max: 0.222222, -0.21125, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt9766110be3a30f1fd82f
+          surfaceAxis: XY
+        - label: Key bed
+          min: -0.194444, -0.27375, 0
+          max: 0.194444, -0.2425, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt3b351510314f76296847
+          surfaceAxis: XY
+        - label: Rear vents
+          min: -0.25, 0.238, 0
+          max: 0.25, 0.242, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArta5b3fb11536e9b457191
+          surfaceAxis: XZ
+        - label: Port profile
+          min: -0.253, -0.055, 0
+          max: -0.25, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt2c8ab8a8af7e1af0ef8b
+          surfaceAxis: YZ
+        - label: Starboard profile
+          min: 0.25, -0.055, 0
+          max: 0.253, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt2c8ab8a8af7e1af0ef8b
+          surfaceAxis: YZ
+      - parts:
+        - label: Crown
+          min: -0.222222, -0.055, 0.6875
+          max: 0.222222, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArtd834cb21ea3000606a04
+          surfaceAxis: XZ
+        - label: Crown
+          min: -0.25, -0.055, 0.5
+          max: 0.25, 0.238, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt7cef0fad1681c2cea8ae
+          surfaceAxis: XZ
+        - label: Left bezel
+          min: -0.25, -0.055, 0.3125
+          max: -0.138889, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt20f76e3dfe7852c8bf81
+          surfaceAxis: XZ
+        - label: Right bezel
+          min: 0.138889, -0.055, 0.3125
+          max: 0.25, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt9be840430e5b56e9e786
+          surfaceAxis: XZ
+        - label: Display glass
+          min: -0.138889, -0.036, 0.3125
+          max: 0.138889, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt3390724e3070d8f567a6
+          surfaceAxis: XZ
+        - label: Sill
+          min: -0.25, -0.055, 0.21875
+          max: 0.25, 0.238, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArte822e21382a61aec20f3
+          surfaceAxis: XZ
+        - label: Plinth
+          min: -0.25, -0.055, 0
+          max: 0.25, 0.238, 0.21875
+          color: '#44444B'
+        - label: Key bed
+          min: -0.25, -0.21125, 0
+          max: 0.25, -0.055, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt3cf6e5c004122cc083fb
+          surfaceAxis: XY
+        - label: Key bed
+          min: -0.222222, -0.2425, 0
+          max: 0.222222, -0.21125, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt9766110be3a30f1fd82f
+          surfaceAxis: XY
+        - label: Key bed
+          min: -0.194444, -0.27375, 0
+          max: 0.194444, -0.2425, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt3b351510314f76296847
+          surfaceAxis: XY
+        - label: Rear vents
+          min: -0.25, 0.238, 0
+          max: 0.25, 0.242, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArta5b3fb11536e9b457191
+          surfaceAxis: XZ
+        - label: Port profile
+          min: -0.253, -0.055, 0
+          max: -0.25, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArtcc27fd5307c489f935f5
+          surfaceAxis: YZ
+        - label: Starboard profile
+          min: 0.25, -0.055, 0
+          max: 0.253, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArtcc27fd5307c489f935f5
+          surfaceAxis: YZ
+      - parts:
+        - label: Crown
+          min: -0.222222, -0.055, 0.6875
+          max: 0.222222, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArtd834cb21ea3000606a04
+          surfaceAxis: XZ
+        - label: Crown
+          min: -0.25, -0.055, 0.5
+          max: 0.25, 0.238, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt7cef0fad1681c2cea8ae
+          surfaceAxis: XZ
+        - label: Left bezel
+          min: -0.25, -0.055, 0.3125
+          max: -0.138889, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt20f76e3dfe7852c8bf81
+          surfaceAxis: XZ
+        - label: Right bezel
+          min: 0.138889, -0.055, 0.3125
+          max: 0.25, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt9be840430e5b56e9e786
+          surfaceAxis: XZ
+        - label: Display glass
+          min: -0.138889, -0.036, 0.3125
+          max: 0.138889, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt906170e9776cd5a0902a
+          surfaceAxis: XZ
+        - label: Sill
+          min: -0.25, -0.055, 0.21875
+          max: 0.25, 0.238, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArte822e21382a61aec20f3
+          surfaceAxis: XZ
+        - label: Plinth
+          min: -0.25, -0.055, 0
+          max: 0.25, 0.238, 0.21875
+          color: '#44444B'
+        - label: Key bed
+          min: -0.25, -0.21125, 0
+          max: 0.25, -0.055, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt3cf6e5c004122cc083fb
+          surfaceAxis: XY
+        - label: Key bed
+          min: -0.222222, -0.2425, 0
+          max: 0.222222, -0.21125, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt9766110be3a30f1fd82f
+          surfaceAxis: XY
+        - label: Key bed
+          min: -0.194444, -0.27375, 0
+          max: 0.194444, -0.2425, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt3b351510314f76296847
+          surfaceAxis: XY
+        - label: Rear vents
+          min: -0.25, 0.238, 0
+          max: 0.25, 0.242, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArta5b3fb11536e9b457191
+          surfaceAxis: XZ
+        - label: Port profile
+          min: -0.253, -0.055, 0
+          max: -0.25, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt9daf00678df7540e3350
+          surfaceAxis: YZ
+        - label: Starboard profile
+          min: 0.25, -0.055, 0
+          max: 0.253, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt9daf00678df7540e3350
+          surfaceAxis: YZ
+      - parts:
+        - label: Crown
+          min: -0.222222, -0.055, 0.6875
+          max: 0.222222, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArtd834cb21ea3000606a04
+          surfaceAxis: XZ
+        - label: Crown
+          min: -0.25, -0.055, 0.5
+          max: 0.25, 0.238, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt7cef0fad1681c2cea8ae
+          surfaceAxis: XZ
+        - label: Left bezel
+          min: -0.25, -0.055, 0.3125
+          max: -0.138889, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt20f76e3dfe7852c8bf81
+          surfaceAxis: XZ
+        - label: Right bezel
+          min: 0.138889, -0.055, 0.3125
+          max: 0.25, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt9be840430e5b56e9e786
+          surfaceAxis: XZ
+        - label: Display glass
+          min: -0.138889, -0.036, 0.3125
+          max: 0.138889, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArtbab8881f434a891da37e
+          surfaceAxis: XZ
+        - label: Sill
+          min: -0.25, -0.055, 0.21875
+          max: 0.25, 0.238, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArte822e21382a61aec20f3
+          surfaceAxis: XZ
+        - label: Plinth
+          min: -0.25, -0.055, 0
+          max: 0.25, 0.238, 0.21875
+          color: '#44444B'
+        - label: Key bed
+          min: -0.25, -0.21125, 0
+          max: 0.25, -0.055, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt3cf6e5c004122cc083fb
+          surfaceAxis: XY
+        - label: Key bed
+          min: -0.222222, -0.2425, 0
+          max: 0.222222, -0.21125, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt9766110be3a30f1fd82f
+          surfaceAxis: XY
+        - label: Key bed
+          min: -0.194444, -0.27375, 0
+          max: 0.194444, -0.2425, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt3b351510314f76296847
+          surfaceAxis: XY
+        - label: Rear vents
+          min: -0.25, 0.238, 0
+          max: 0.25, 0.242, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArta5b3fb11536e9b457191
+          surfaceAxis: XZ
+        - label: Port profile
+          min: -0.253, -0.055, 0
+          max: -0.25, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArta14f3e7e98cb4758c972
+          surfaceAxis: YZ
+        - label: Starboard profile
+          min: 0.25, -0.055, 0
+          max: 0.253, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArta14f3e7e98cb4758c972
+          surfaceAxis: YZ
+      - parts:
+        - label: Crown
+          min: -0.222222, -0.055, 0.6875
+          max: 0.222222, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArtd834cb21ea3000606a04
+          surfaceAxis: XZ
+        - label: Crown
+          min: -0.25, -0.055, 0.5
+          max: 0.25, 0.238, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt7cef0fad1681c2cea8ae
+          surfaceAxis: XZ
+        - label: Left bezel
+          min: -0.25, -0.055, 0.3125
+          max: -0.138889, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt20f76e3dfe7852c8bf81
+          surfaceAxis: XZ
+        - label: Right bezel
+          min: 0.138889, -0.055, 0.3125
+          max: 0.25, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt9be840430e5b56e9e786
+          surfaceAxis: XZ
+        - label: Display glass
+          min: -0.138889, -0.036, 0.3125
+          max: 0.138889, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArta6db896c073ecbe29913
+          surfaceAxis: XZ
+        - label: Sill
+          min: -0.25, -0.055, 0.21875
+          max: 0.25, 0.238, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArte822e21382a61aec20f3
+          surfaceAxis: XZ
+        - label: Plinth
+          min: -0.25, -0.055, 0
+          max: 0.25, 0.238, 0.21875
+          color: '#44444B'
+        - label: Key bed
+          min: -0.25, -0.21125, 0
+          max: 0.25, -0.055, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt3cf6e5c004122cc083fb
+          surfaceAxis: XY
+        - label: Key bed
+          min: -0.222222, -0.2425, 0
+          max: 0.222222, -0.21125, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt9766110be3a30f1fd82f
+          surfaceAxis: XY
+        - label: Key bed
+          min: -0.194444, -0.27375, 0
+          max: 0.194444, -0.2425, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt3b351510314f76296847
+          surfaceAxis: XY
+        - label: Rear vents
+          min: -0.25, 0.238, 0
+          max: 0.25, 0.242, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArta5b3fb11536e9b457191
+          surfaceAxis: XZ
+        - label: Port profile
+          min: -0.253, -0.055, 0
+          max: -0.25, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt82185ad784f1f9c9984f
+          surfaceAxis: YZ
+        - label: Starboard profile
+          min: 0.25, -0.055, 0
+          max: 0.253, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt82185ad784f1f9c9984f
+          surfaceAxis: YZ
+      - parts:
+        - label: Crown
+          min: -0.222222, -0.055, 0.6875
+          max: 0.222222, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArtd834cb21ea3000606a04
+          surfaceAxis: XZ
+        - label: Crown
+          min: -0.25, -0.055, 0.5
+          max: 0.25, 0.238, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt7cef0fad1681c2cea8ae
+          surfaceAxis: XZ
+        - label: Left bezel
+          min: -0.25, -0.055, 0.3125
+          max: -0.138889, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt20f76e3dfe7852c8bf81
+          surfaceAxis: XZ
+        - label: Right bezel
+          min: 0.138889, -0.055, 0.3125
+          max: 0.25, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt9be840430e5b56e9e786
+          surfaceAxis: XZ
+        - label: Display glass
+          min: -0.138889, -0.036, 0.3125
+          max: 0.138889, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArtc3b8f48a35e9e2f390dd
+          surfaceAxis: XZ
+        - label: Sill
+          min: -0.25, -0.055, 0.21875
+          max: 0.25, 0.238, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArte822e21382a61aec20f3
+          surfaceAxis: XZ
+        - label: Plinth
+          min: -0.25, -0.055, 0
+          max: 0.25, 0.238, 0.21875
+          color: '#44444B'
+        - label: Key bed
+          min: -0.25, -0.21125, 0
+          max: 0.25, -0.055, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt3cf6e5c004122cc083fb
+          surfaceAxis: XY
+        - label: Key bed
+          min: -0.222222, -0.2425, 0
+          max: 0.222222, -0.21125, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt9766110be3a30f1fd82f
+          surfaceAxis: XY
+        - label: Key bed
+          min: -0.194444, -0.27375, 0
+          max: 0.194444, -0.2425, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt3b351510314f76296847
+          surfaceAxis: XY
+        - label: Rear vents
+          min: -0.25, 0.238, 0
+          max: 0.25, 0.242, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArta5b3fb11536e9b457191
+          surfaceAxis: XZ
+        - label: Port profile
+          min: -0.253, -0.055, 0
+          max: -0.25, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArta83b31fc512e7a5f69a8
+          surfaceAxis: YZ
+        - label: Starboard profile
+          min: 0.25, -0.055, 0
+          max: 0.253, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArta83b31fc512e7a5f69a8
+          surfaceAxis: YZ
+      - parts:
+        - label: Crown
+          min: -0.222222, -0.055, 0.6875
+          max: 0.222222, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArtd834cb21ea3000606a04
+          surfaceAxis: XZ
+        - label: Crown
+          min: -0.25, -0.055, 0.5
+          max: 0.25, 0.238, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt7cef0fad1681c2cea8ae
+          surfaceAxis: XZ
+        - label: Left bezel
+          min: -0.25, -0.055, 0.3125
+          max: -0.138889, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt20f76e3dfe7852c8bf81
+          surfaceAxis: XZ
+        - label: Right bezel
+          min: 0.138889, -0.055, 0.3125
+          max: 0.25, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt9be840430e5b56e9e786
+          surfaceAxis: XZ
+        - label: Display glass
+          min: -0.138889, -0.036, 0.3125
+          max: 0.138889, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt7e43054202bc129274cb
+          surfaceAxis: XZ
+        - label: Sill
+          min: -0.25, -0.055, 0.21875
+          max: 0.25, 0.238, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArte822e21382a61aec20f3
+          surfaceAxis: XZ
+        - label: Plinth
+          min: -0.25, -0.055, 0
+          max: 0.25, 0.238, 0.21875
+          color: '#44444B'
+        - label: Key bed
+          min: -0.25, -0.21125, 0
+          max: 0.25, -0.055, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt3cf6e5c004122cc083fb
+          surfaceAxis: XY
+        - label: Key bed
+          min: -0.222222, -0.2425, 0
+          max: 0.222222, -0.21125, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt9766110be3a30f1fd82f
+          surfaceAxis: XY
+        - label: Key bed
+          min: -0.194444, -0.27375, 0
+          max: 0.194444, -0.2425, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt3b351510314f76296847
+          surfaceAxis: XY
+        - label: Rear vents
+          min: -0.25, 0.238, 0
+          max: 0.25, 0.242, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArta5b3fb11536e9b457191
+          surfaceAxis: XZ
+        - label: Port profile
+          min: -0.253, -0.055, 0
+          max: -0.25, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArtc9565631b06b36ca6b8f
+          surfaceAxis: YZ
+        - label: Starboard profile
+          min: 0.25, -0.055, 0
+          max: 0.253, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArtc9565631b06b36ca6b8f
+          surfaceAxis: YZ
+      - parts:
+        - label: Crown
+          min: -0.222222, -0.055, 0.6875
+          max: 0.222222, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArtd834cb21ea3000606a04
+          surfaceAxis: XZ
+        - label: Crown
+          min: -0.25, -0.055, 0.5
+          max: 0.25, 0.238, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt7cef0fad1681c2cea8ae
+          surfaceAxis: XZ
+        - label: Left bezel
+          min: -0.25, -0.055, 0.3125
+          max: -0.138889, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt20f76e3dfe7852c8bf81
+          surfaceAxis: XZ
+        - label: Right bezel
+          min: 0.138889, -0.055, 0.3125
+          max: 0.25, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt9be840430e5b56e9e786
+          surfaceAxis: XZ
+        - label: Display glass
+          min: -0.138889, -0.036, 0.3125
+          max: 0.138889, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt6de2fcca34f1367e902c
+          surfaceAxis: XZ
+        - label: Sill
+          min: -0.25, -0.055, 0.21875
+          max: 0.25, 0.238, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArte822e21382a61aec20f3
+          surfaceAxis: XZ
+        - label: Plinth
+          min: -0.25, -0.055, 0
+          max: 0.25, 0.238, 0.21875
+          color: '#44444B'
+        - label: Key bed
+          min: -0.25, -0.21125, 0
+          max: 0.25, -0.055, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt3cf6e5c004122cc083fb
+          surfaceAxis: XY
+        - label: Key bed
+          min: -0.222222, -0.2425, 0
+          max: 0.222222, -0.21125, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt9766110be3a30f1fd82f
+          surfaceAxis: XY
+        - label: Key bed
+          min: -0.194444, -0.27375, 0
+          max: 0.194444, -0.2425, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt3b351510314f76296847
+          surfaceAxis: XY
+        - label: Rear vents
+          min: -0.25, 0.238, 0
+          max: 0.25, 0.242, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArta5b3fb11536e9b457191
+          surfaceAxis: XZ
+        - label: Port profile
+          min: -0.253, -0.055, 0
+          max: -0.25, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt38c683a40152ac6550a8
+          surfaceAxis: YZ
+        - label: Starboard profile
+          min: 0.25, -0.055, 0
+          max: 0.253, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt38c683a40152ac6550a8
+          surfaceAxis: YZ
+      - parts:
+        - label: Crown
+          min: -0.222222, -0.055, 0.6875
+          max: 0.222222, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArtd834cb21ea3000606a04
+          surfaceAxis: XZ
+        - label: Crown
+          min: -0.25, -0.055, 0.5
+          max: 0.25, 0.238, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt7cef0fad1681c2cea8ae
+          surfaceAxis: XZ
+        - label: Left bezel
+          min: -0.25, -0.055, 0.3125
+          max: -0.138889, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt20f76e3dfe7852c8bf81
+          surfaceAxis: XZ
+        - label: Right bezel
+          min: 0.138889, -0.055, 0.3125
+          max: 0.25, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt9be840430e5b56e9e786
+          surfaceAxis: XZ
+        - label: Display glass
+          min: -0.138889, -0.036, 0.3125
+          max: 0.138889, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArta20212d3865f4260cc69
+          surfaceAxis: XZ
+        - label: Sill
+          min: -0.25, -0.055, 0.21875
+          max: 0.25, 0.238, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArte822e21382a61aec20f3
+          surfaceAxis: XZ
+        - label: Plinth
+          min: -0.25, -0.055, 0
+          max: 0.25, 0.238, 0.21875
+          color: '#44444B'
+        - label: Key bed
+          min: -0.25, -0.21125, 0
+          max: 0.25, -0.055, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt3cf6e5c004122cc083fb
+          surfaceAxis: XY
+        - label: Key bed
+          min: -0.222222, -0.2425, 0
+          max: 0.222222, -0.21125, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt9766110be3a30f1fd82f
+          surfaceAxis: XY
+        - label: Key bed
+          min: -0.194444, -0.27375, 0
+          max: 0.194444, -0.2425, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt3b351510314f76296847
+          surfaceAxis: XY
+        - label: Rear vents
+          min: -0.25, 0.238, 0
+          max: 0.25, 0.242, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArta5b3fb11536e9b457191
+          surfaceAxis: XZ
+        - label: Port profile
+          min: -0.253, -0.055, 0
+          max: -0.25, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArtb9d6e1a99f105be4165b
+          surfaceAxis: YZ
+        - label: Starboard profile
+          min: 0.25, -0.055, 0
+          max: 0.253, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArtb9d6e1a99f105be4165b
+          surfaceAxis: YZ
+      - parts:
+        - label: Crown
+          min: -0.222222, -0.055, 0.6875
+          max: 0.222222, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArtd834cb21ea3000606a04
+          surfaceAxis: XZ
+        - label: Crown
+          min: -0.25, -0.055, 0.5
+          max: 0.25, 0.238, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt7cef0fad1681c2cea8ae
+          surfaceAxis: XZ
+        - label: Left bezel
+          min: -0.25, -0.055, 0.3125
+          max: -0.138889, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt20f76e3dfe7852c8bf81
+          surfaceAxis: XZ
+        - label: Right bezel
+          min: 0.138889, -0.055, 0.3125
+          max: 0.25, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt9be840430e5b56e9e786
+          surfaceAxis: XZ
+        - label: Display glass
+          min: -0.138889, -0.036, 0.3125
+          max: 0.138889, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt04b35318a23202e58674
+          surfaceAxis: XZ
+        - label: Sill
+          min: -0.25, -0.055, 0.21875
+          max: 0.25, 0.238, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArte822e21382a61aec20f3
+          surfaceAxis: XZ
+        - label: Plinth
+          min: -0.25, -0.055, 0
+          max: 0.25, 0.238, 0.21875
+          color: '#44444B'
+        - label: Key bed
+          min: -0.25, -0.21125, 0
+          max: 0.25, -0.055, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt3cf6e5c004122cc083fb
+          surfaceAxis: XY
+        - label: Key bed
+          min: -0.222222, -0.2425, 0
+          max: 0.222222, -0.21125, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt9766110be3a30f1fd82f
+          surfaceAxis: XY
+        - label: Key bed
+          min: -0.194444, -0.27375, 0
+          max: 0.194444, -0.2425, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt3b351510314f76296847
+          surfaceAxis: XY
+        - label: Rear vents
+          min: -0.25, 0.238, 0
+          max: 0.25, 0.242, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArta5b3fb11536e9b457191
+          surfaceAxis: XZ
+        - label: Port profile
+          min: -0.253, -0.055, 0
+          max: -0.25, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArtb9d6e1a99f105be4165b
+          surfaceAxis: YZ
+        - label: Starboard profile
+          min: 0.25, -0.055, 0
+          max: 0.253, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArtb9d6e1a99f105be4165b
+          surfaceAxis: YZ
+  description: Four source projections share the original clock. Face inset .019 tile. Inferred .516 tile depth
+    and narrower east casing for the .4 tile paired stations.
+- type: cmu3DModel
+  id: CMU3DShipOperationsEast
+  label: Operations console East
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: RMCGroundsideOperationsConsole
+  referenceRsi: _RMC14/Structures/Machines/rmc_groundside_communications_console.rsi
+  referenceState: 'on'
+  sourceDirections: 4
+  referenceDirection: 2
+  directionalModels: *id002
+  useEntityRotation: true
+  sourceSpriteRotates: true
+  sourceSpriteOffset: 0,0
+  placement: surface
+  parts: &id004
+  - label: Crown
+    min: -0.166667, -0.055, 0.6875
+    max: 0.166667, 0.238, 0.71875
+    color: '#FFFFFF'
+    surface: CMU3DShipOperationsArtd834cb21ea3000606a04
+    surfaceAxis: XZ
+  - label: Crown
+    min: -0.1875, -0.055, 0.5
+    max: 0.1875, 0.238, 0.6875
+    color: '#FFFFFF'
+    surface: CMU3DShipOperationsArt7cef0fad1681c2cea8ae
+    surfaceAxis: XZ
+  - label: Left bezel
+    min: -0.1875, -0.055, 0.3125
+    max: -0.104167, 0.238, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DShipOperationsArt20f76e3dfe7852c8bf81
+    surfaceAxis: XZ
+  - label: Right bezel
+    min: 0.104167, -0.055, 0.3125
+    max: 0.1875, 0.238, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DShipOperationsArt9be840430e5b56e9e786
+    surfaceAxis: XZ
+  - label: Display glass
+    min: -0.104167, -0.036, 0.3125
+    max: 0.104167, 0.238, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DShipOperationsArtd22b8de1b3e4c8a8a7fc
+    surfaceAxis: XZ
+  - label: Sill
+    min: -0.1875, -0.055, 0.21875
+    max: 0.1875, 0.238, 0.3125
+    color: '#FFFFFF'
+    surface: CMU3DShipOperationsArte822e21382a61aec20f3
+    surfaceAxis: XZ
+  - label: Plinth
+    min: -0.1875, -0.055, 0
+    max: 0.1875, 0.238, 0.21875
+    color: '#44444B'
+  - label: Key bed
+    min: -0.1875, -0.21125, 0
+    max: 0.1875, -0.055, 0.21875
+    color: '#FFFFFF'
+    surface: CMU3DShipOperationsArt3cf6e5c004122cc083fb
+    surfaceAxis: XY
+  - label: Key bed
+    min: -0.166667, -0.2425, 0
+    max: 0.166667, -0.21125, 0.21875
+    color: '#FFFFFF'
+    surface: CMU3DShipOperationsArt9766110be3a30f1fd82f
+    surfaceAxis: XY
+  - label: Key bed
+    min: -0.145833, -0.27375, 0
+    max: 0.145833, -0.2425, 0.21875
+    color: '#FFFFFF'
+    surface: CMU3DShipOperationsArt3b351510314f76296847
+    surfaceAxis: XY
+  - label: Rear vents
+    min: -0.1875, 0.238, 0
+    max: 0.1875, 0.242, 0.71875
+    color: '#FFFFFF'
+    surface: CMU3DShipOperationsArta5b3fb11536e9b457191
+    surfaceAxis: XZ
+  - label: Port profile
+    min: -0.1905, -0.055, 0
+    max: -0.1875, 0.238, 0.71875
+    color: '#FFFFFF'
+    surface: CMU3DShipOperationsArt38c683a40152ac6550a8
+    surfaceAxis: YZ
+  - label: Starboard profile
+    min: 0.1875, -0.055, 0
+    max: 0.1905, 0.238, 0.71875
+    color: '#FFFFFF'
+    surface: CMU3DShipOperationsArt38c683a40152ac6550a8
+    surfaceAxis: YZ
+  spriteStates:
+    'on':
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 1
+      - 0.1
+      - 0.1
+      - 1
+      frames:
+      - parts: *id004
+      - parts:
+        - label: Crown
+          min: -0.166667, -0.055, 0.6875
+          max: 0.166667, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArtd834cb21ea3000606a04
+          surfaceAxis: XZ
+        - label: Crown
+          min: -0.1875, -0.055, 0.5
+          max: 0.1875, 0.238, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt7cef0fad1681c2cea8ae
+          surfaceAxis: XZ
+        - label: Left bezel
+          min: -0.1875, -0.055, 0.3125
+          max: -0.104167, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt20f76e3dfe7852c8bf81
+          surfaceAxis: XZ
+        - label: Right bezel
+          min: 0.104167, -0.055, 0.3125
+          max: 0.1875, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt9be840430e5b56e9e786
+          surfaceAxis: XZ
+        - label: Display glass
+          min: -0.104167, -0.036, 0.3125
+          max: 0.104167, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArtf4f8fdb2c8c9a68f4db1
+          surfaceAxis: XZ
+        - label: Sill
+          min: -0.1875, -0.055, 0.21875
+          max: 0.1875, 0.238, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArte822e21382a61aec20f3
+          surfaceAxis: XZ
+        - label: Plinth
+          min: -0.1875, -0.055, 0
+          max: 0.1875, 0.238, 0.21875
+          color: '#44444B'
+        - label: Key bed
+          min: -0.1875, -0.21125, 0
+          max: 0.1875, -0.055, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt3cf6e5c004122cc083fb
+          surfaceAxis: XY
+        - label: Key bed
+          min: -0.166667, -0.2425, 0
+          max: 0.166667, -0.21125, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt9766110be3a30f1fd82f
+          surfaceAxis: XY
+        - label: Key bed
+          min: -0.145833, -0.27375, 0
+          max: 0.145833, -0.2425, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt3b351510314f76296847
+          surfaceAxis: XY
+        - label: Rear vents
+          min: -0.1875, 0.238, 0
+          max: 0.1875, 0.242, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArta5b3fb11536e9b457191
+          surfaceAxis: XZ
+        - label: Port profile
+          min: -0.1905, -0.055, 0
+          max: -0.1875, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt3fba6008774c2a3e5981
+          surfaceAxis: YZ
+        - label: Starboard profile
+          min: 0.1875, -0.055, 0
+          max: 0.1905, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt3fba6008774c2a3e5981
+          surfaceAxis: YZ
+      - parts:
+        - label: Crown
+          min: -0.166667, -0.055, 0.6875
+          max: 0.166667, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArtd834cb21ea3000606a04
+          surfaceAxis: XZ
+        - label: Crown
+          min: -0.1875, -0.055, 0.5
+          max: 0.1875, 0.238, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt7cef0fad1681c2cea8ae
+          surfaceAxis: XZ
+        - label: Left bezel
+          min: -0.1875, -0.055, 0.3125
+          max: -0.104167, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt20f76e3dfe7852c8bf81
+          surfaceAxis: XZ
+        - label: Right bezel
+          min: 0.104167, -0.055, 0.3125
+          max: 0.1875, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt9be840430e5b56e9e786
+          surfaceAxis: XZ
+        - label: Display glass
+          min: -0.104167, -0.036, 0.3125
+          max: 0.104167, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt9c1e2e83150b4321a8f6
+          surfaceAxis: XZ
+        - label: Sill
+          min: -0.1875, -0.055, 0.21875
+          max: 0.1875, 0.238, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArte822e21382a61aec20f3
+          surfaceAxis: XZ
+        - label: Plinth
+          min: -0.1875, -0.055, 0
+          max: 0.1875, 0.238, 0.21875
+          color: '#44444B'
+        - label: Key bed
+          min: -0.1875, -0.21125, 0
+          max: 0.1875, -0.055, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt3cf6e5c004122cc083fb
+          surfaceAxis: XY
+        - label: Key bed
+          min: -0.166667, -0.2425, 0
+          max: 0.166667, -0.21125, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt9766110be3a30f1fd82f
+          surfaceAxis: XY
+        - label: Key bed
+          min: -0.145833, -0.27375, 0
+          max: 0.145833, -0.2425, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt3b351510314f76296847
+          surfaceAxis: XY
+        - label: Rear vents
+          min: -0.1875, 0.238, 0
+          max: 0.1875, 0.242, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArta5b3fb11536e9b457191
+          surfaceAxis: XZ
+        - label: Port profile
+          min: -0.1905, -0.055, 0
+          max: -0.1875, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt2c8ab8a8af7e1af0ef8b
+          surfaceAxis: YZ
+        - label: Starboard profile
+          min: 0.1875, -0.055, 0
+          max: 0.1905, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt2c8ab8a8af7e1af0ef8b
+          surfaceAxis: YZ
+      - parts:
+        - label: Crown
+          min: -0.166667, -0.055, 0.6875
+          max: 0.166667, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArtd834cb21ea3000606a04
+          surfaceAxis: XZ
+        - label: Crown
+          min: -0.1875, -0.055, 0.5
+          max: 0.1875, 0.238, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt7cef0fad1681c2cea8ae
+          surfaceAxis: XZ
+        - label: Left bezel
+          min: -0.1875, -0.055, 0.3125
+          max: -0.104167, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt20f76e3dfe7852c8bf81
+          surfaceAxis: XZ
+        - label: Right bezel
+          min: 0.104167, -0.055, 0.3125
+          max: 0.1875, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt9be840430e5b56e9e786
+          surfaceAxis: XZ
+        - label: Display glass
+          min: -0.104167, -0.036, 0.3125
+          max: 0.104167, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt3390724e3070d8f567a6
+          surfaceAxis: XZ
+        - label: Sill
+          min: -0.1875, -0.055, 0.21875
+          max: 0.1875, 0.238, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArte822e21382a61aec20f3
+          surfaceAxis: XZ
+        - label: Plinth
+          min: -0.1875, -0.055, 0
+          max: 0.1875, 0.238, 0.21875
+          color: '#44444B'
+        - label: Key bed
+          min: -0.1875, -0.21125, 0
+          max: 0.1875, -0.055, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt3cf6e5c004122cc083fb
+          surfaceAxis: XY
+        - label: Key bed
+          min: -0.166667, -0.2425, 0
+          max: 0.166667, -0.21125, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt9766110be3a30f1fd82f
+          surfaceAxis: XY
+        - label: Key bed
+          min: -0.145833, -0.27375, 0
+          max: 0.145833, -0.2425, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt3b351510314f76296847
+          surfaceAxis: XY
+        - label: Rear vents
+          min: -0.1875, 0.238, 0
+          max: 0.1875, 0.242, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArta5b3fb11536e9b457191
+          surfaceAxis: XZ
+        - label: Port profile
+          min: -0.1905, -0.055, 0
+          max: -0.1875, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArtcc27fd5307c489f935f5
+          surfaceAxis: YZ
+        - label: Starboard profile
+          min: 0.1875, -0.055, 0
+          max: 0.1905, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArtcc27fd5307c489f935f5
+          surfaceAxis: YZ
+      - parts:
+        - label: Crown
+          min: -0.166667, -0.055, 0.6875
+          max: 0.166667, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArtd834cb21ea3000606a04
+          surfaceAxis: XZ
+        - label: Crown
+          min: -0.1875, -0.055, 0.5
+          max: 0.1875, 0.238, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt7cef0fad1681c2cea8ae
+          surfaceAxis: XZ
+        - label: Left bezel
+          min: -0.1875, -0.055, 0.3125
+          max: -0.104167, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt20f76e3dfe7852c8bf81
+          surfaceAxis: XZ
+        - label: Right bezel
+          min: 0.104167, -0.055, 0.3125
+          max: 0.1875, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt9be840430e5b56e9e786
+          surfaceAxis: XZ
+        - label: Display glass
+          min: -0.104167, -0.036, 0.3125
+          max: 0.104167, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt906170e9776cd5a0902a
+          surfaceAxis: XZ
+        - label: Sill
+          min: -0.1875, -0.055, 0.21875
+          max: 0.1875, 0.238, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArte822e21382a61aec20f3
+          surfaceAxis: XZ
+        - label: Plinth
+          min: -0.1875, -0.055, 0
+          max: 0.1875, 0.238, 0.21875
+          color: '#44444B'
+        - label: Key bed
+          min: -0.1875, -0.21125, 0
+          max: 0.1875, -0.055, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt3cf6e5c004122cc083fb
+          surfaceAxis: XY
+        - label: Key bed
+          min: -0.166667, -0.2425, 0
+          max: 0.166667, -0.21125, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt9766110be3a30f1fd82f
+          surfaceAxis: XY
+        - label: Key bed
+          min: -0.145833, -0.27375, 0
+          max: 0.145833, -0.2425, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt3b351510314f76296847
+          surfaceAxis: XY
+        - label: Rear vents
+          min: -0.1875, 0.238, 0
+          max: 0.1875, 0.242, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArta5b3fb11536e9b457191
+          surfaceAxis: XZ
+        - label: Port profile
+          min: -0.1905, -0.055, 0
+          max: -0.1875, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt9daf00678df7540e3350
+          surfaceAxis: YZ
+        - label: Starboard profile
+          min: 0.1875, -0.055, 0
+          max: 0.1905, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt9daf00678df7540e3350
+          surfaceAxis: YZ
+      - parts:
+        - label: Crown
+          min: -0.166667, -0.055, 0.6875
+          max: 0.166667, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArtd834cb21ea3000606a04
+          surfaceAxis: XZ
+        - label: Crown
+          min: -0.1875, -0.055, 0.5
+          max: 0.1875, 0.238, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt7cef0fad1681c2cea8ae
+          surfaceAxis: XZ
+        - label: Left bezel
+          min: -0.1875, -0.055, 0.3125
+          max: -0.104167, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt20f76e3dfe7852c8bf81
+          surfaceAxis: XZ
+        - label: Right bezel
+          min: 0.104167, -0.055, 0.3125
+          max: 0.1875, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt9be840430e5b56e9e786
+          surfaceAxis: XZ
+        - label: Display glass
+          min: -0.104167, -0.036, 0.3125
+          max: 0.104167, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArtbab8881f434a891da37e
+          surfaceAxis: XZ
+        - label: Sill
+          min: -0.1875, -0.055, 0.21875
+          max: 0.1875, 0.238, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArte822e21382a61aec20f3
+          surfaceAxis: XZ
+        - label: Plinth
+          min: -0.1875, -0.055, 0
+          max: 0.1875, 0.238, 0.21875
+          color: '#44444B'
+        - label: Key bed
+          min: -0.1875, -0.21125, 0
+          max: 0.1875, -0.055, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt3cf6e5c004122cc083fb
+          surfaceAxis: XY
+        - label: Key bed
+          min: -0.166667, -0.2425, 0
+          max: 0.166667, -0.21125, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt9766110be3a30f1fd82f
+          surfaceAxis: XY
+        - label: Key bed
+          min: -0.145833, -0.27375, 0
+          max: 0.145833, -0.2425, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt3b351510314f76296847
+          surfaceAxis: XY
+        - label: Rear vents
+          min: -0.1875, 0.238, 0
+          max: 0.1875, 0.242, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArta5b3fb11536e9b457191
+          surfaceAxis: XZ
+        - label: Port profile
+          min: -0.1905, -0.055, 0
+          max: -0.1875, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArta14f3e7e98cb4758c972
+          surfaceAxis: YZ
+        - label: Starboard profile
+          min: 0.1875, -0.055, 0
+          max: 0.1905, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArta14f3e7e98cb4758c972
+          surfaceAxis: YZ
+      - parts:
+        - label: Crown
+          min: -0.166667, -0.055, 0.6875
+          max: 0.166667, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArtd834cb21ea3000606a04
+          surfaceAxis: XZ
+        - label: Crown
+          min: -0.1875, -0.055, 0.5
+          max: 0.1875, 0.238, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt7cef0fad1681c2cea8ae
+          surfaceAxis: XZ
+        - label: Left bezel
+          min: -0.1875, -0.055, 0.3125
+          max: -0.104167, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt20f76e3dfe7852c8bf81
+          surfaceAxis: XZ
+        - label: Right bezel
+          min: 0.104167, -0.055, 0.3125
+          max: 0.1875, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt9be840430e5b56e9e786
+          surfaceAxis: XZ
+        - label: Display glass
+          min: -0.104167, -0.036, 0.3125
+          max: 0.104167, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArta6db896c073ecbe29913
+          surfaceAxis: XZ
+        - label: Sill
+          min: -0.1875, -0.055, 0.21875
+          max: 0.1875, 0.238, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArte822e21382a61aec20f3
+          surfaceAxis: XZ
+        - label: Plinth
+          min: -0.1875, -0.055, 0
+          max: 0.1875, 0.238, 0.21875
+          color: '#44444B'
+        - label: Key bed
+          min: -0.1875, -0.21125, 0
+          max: 0.1875, -0.055, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt3cf6e5c004122cc083fb
+          surfaceAxis: XY
+        - label: Key bed
+          min: -0.166667, -0.2425, 0
+          max: 0.166667, -0.21125, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt9766110be3a30f1fd82f
+          surfaceAxis: XY
+        - label: Key bed
+          min: -0.145833, -0.27375, 0
+          max: 0.145833, -0.2425, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt3b351510314f76296847
+          surfaceAxis: XY
+        - label: Rear vents
+          min: -0.1875, 0.238, 0
+          max: 0.1875, 0.242, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArta5b3fb11536e9b457191
+          surfaceAxis: XZ
+        - label: Port profile
+          min: -0.1905, -0.055, 0
+          max: -0.1875, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt82185ad784f1f9c9984f
+          surfaceAxis: YZ
+        - label: Starboard profile
+          min: 0.1875, -0.055, 0
+          max: 0.1905, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt82185ad784f1f9c9984f
+          surfaceAxis: YZ
+      - parts:
+        - label: Crown
+          min: -0.166667, -0.055, 0.6875
+          max: 0.166667, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArtd834cb21ea3000606a04
+          surfaceAxis: XZ
+        - label: Crown
+          min: -0.1875, -0.055, 0.5
+          max: 0.1875, 0.238, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt7cef0fad1681c2cea8ae
+          surfaceAxis: XZ
+        - label: Left bezel
+          min: -0.1875, -0.055, 0.3125
+          max: -0.104167, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt20f76e3dfe7852c8bf81
+          surfaceAxis: XZ
+        - label: Right bezel
+          min: 0.104167, -0.055, 0.3125
+          max: 0.1875, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt9be840430e5b56e9e786
+          surfaceAxis: XZ
+        - label: Display glass
+          min: -0.104167, -0.036, 0.3125
+          max: 0.104167, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArtc3b8f48a35e9e2f390dd
+          surfaceAxis: XZ
+        - label: Sill
+          min: -0.1875, -0.055, 0.21875
+          max: 0.1875, 0.238, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArte822e21382a61aec20f3
+          surfaceAxis: XZ
+        - label: Plinth
+          min: -0.1875, -0.055, 0
+          max: 0.1875, 0.238, 0.21875
+          color: '#44444B'
+        - label: Key bed
+          min: -0.1875, -0.21125, 0
+          max: 0.1875, -0.055, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt3cf6e5c004122cc083fb
+          surfaceAxis: XY
+        - label: Key bed
+          min: -0.166667, -0.2425, 0
+          max: 0.166667, -0.21125, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt9766110be3a30f1fd82f
+          surfaceAxis: XY
+        - label: Key bed
+          min: -0.145833, -0.27375, 0
+          max: 0.145833, -0.2425, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt3b351510314f76296847
+          surfaceAxis: XY
+        - label: Rear vents
+          min: -0.1875, 0.238, 0
+          max: 0.1875, 0.242, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArta5b3fb11536e9b457191
+          surfaceAxis: XZ
+        - label: Port profile
+          min: -0.1905, -0.055, 0
+          max: -0.1875, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArta83b31fc512e7a5f69a8
+          surfaceAxis: YZ
+        - label: Starboard profile
+          min: 0.1875, -0.055, 0
+          max: 0.1905, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArta83b31fc512e7a5f69a8
+          surfaceAxis: YZ
+      - parts:
+        - label: Crown
+          min: -0.166667, -0.055, 0.6875
+          max: 0.166667, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArtd834cb21ea3000606a04
+          surfaceAxis: XZ
+        - label: Crown
+          min: -0.1875, -0.055, 0.5
+          max: 0.1875, 0.238, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt7cef0fad1681c2cea8ae
+          surfaceAxis: XZ
+        - label: Left bezel
+          min: -0.1875, -0.055, 0.3125
+          max: -0.104167, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt20f76e3dfe7852c8bf81
+          surfaceAxis: XZ
+        - label: Right bezel
+          min: 0.104167, -0.055, 0.3125
+          max: 0.1875, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt9be840430e5b56e9e786
+          surfaceAxis: XZ
+        - label: Display glass
+          min: -0.104167, -0.036, 0.3125
+          max: 0.104167, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt7e43054202bc129274cb
+          surfaceAxis: XZ
+        - label: Sill
+          min: -0.1875, -0.055, 0.21875
+          max: 0.1875, 0.238, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArte822e21382a61aec20f3
+          surfaceAxis: XZ
+        - label: Plinth
+          min: -0.1875, -0.055, 0
+          max: 0.1875, 0.238, 0.21875
+          color: '#44444B'
+        - label: Key bed
+          min: -0.1875, -0.21125, 0
+          max: 0.1875, -0.055, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt3cf6e5c004122cc083fb
+          surfaceAxis: XY
+        - label: Key bed
+          min: -0.166667, -0.2425, 0
+          max: 0.166667, -0.21125, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt9766110be3a30f1fd82f
+          surfaceAxis: XY
+        - label: Key bed
+          min: -0.145833, -0.27375, 0
+          max: 0.145833, -0.2425, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt3b351510314f76296847
+          surfaceAxis: XY
+        - label: Rear vents
+          min: -0.1875, 0.238, 0
+          max: 0.1875, 0.242, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArta5b3fb11536e9b457191
+          surfaceAxis: XZ
+        - label: Port profile
+          min: -0.1905, -0.055, 0
+          max: -0.1875, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArtc9565631b06b36ca6b8f
+          surfaceAxis: YZ
+        - label: Starboard profile
+          min: 0.1875, -0.055, 0
+          max: 0.1905, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArtc9565631b06b36ca6b8f
+          surfaceAxis: YZ
+      - parts:
+        - label: Crown
+          min: -0.166667, -0.055, 0.6875
+          max: 0.166667, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArtd834cb21ea3000606a04
+          surfaceAxis: XZ
+        - label: Crown
+          min: -0.1875, -0.055, 0.5
+          max: 0.1875, 0.238, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt7cef0fad1681c2cea8ae
+          surfaceAxis: XZ
+        - label: Left bezel
+          min: -0.1875, -0.055, 0.3125
+          max: -0.104167, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt20f76e3dfe7852c8bf81
+          surfaceAxis: XZ
+        - label: Right bezel
+          min: 0.104167, -0.055, 0.3125
+          max: 0.1875, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt9be840430e5b56e9e786
+          surfaceAxis: XZ
+        - label: Display glass
+          min: -0.104167, -0.036, 0.3125
+          max: 0.104167, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt6de2fcca34f1367e902c
+          surfaceAxis: XZ
+        - label: Sill
+          min: -0.1875, -0.055, 0.21875
+          max: 0.1875, 0.238, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArte822e21382a61aec20f3
+          surfaceAxis: XZ
+        - label: Plinth
+          min: -0.1875, -0.055, 0
+          max: 0.1875, 0.238, 0.21875
+          color: '#44444B'
+        - label: Key bed
+          min: -0.1875, -0.21125, 0
+          max: 0.1875, -0.055, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt3cf6e5c004122cc083fb
+          surfaceAxis: XY
+        - label: Key bed
+          min: -0.166667, -0.2425, 0
+          max: 0.166667, -0.21125, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt9766110be3a30f1fd82f
+          surfaceAxis: XY
+        - label: Key bed
+          min: -0.145833, -0.27375, 0
+          max: 0.145833, -0.2425, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt3b351510314f76296847
+          surfaceAxis: XY
+        - label: Rear vents
+          min: -0.1875, 0.238, 0
+          max: 0.1875, 0.242, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArta5b3fb11536e9b457191
+          surfaceAxis: XZ
+        - label: Port profile
+          min: -0.1905, -0.055, 0
+          max: -0.1875, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt38c683a40152ac6550a8
+          surfaceAxis: YZ
+        - label: Starboard profile
+          min: 0.1875, -0.055, 0
+          max: 0.1905, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt38c683a40152ac6550a8
+          surfaceAxis: YZ
+      - parts:
+        - label: Crown
+          min: -0.166667, -0.055, 0.6875
+          max: 0.166667, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArtd834cb21ea3000606a04
+          surfaceAxis: XZ
+        - label: Crown
+          min: -0.1875, -0.055, 0.5
+          max: 0.1875, 0.238, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt7cef0fad1681c2cea8ae
+          surfaceAxis: XZ
+        - label: Left bezel
+          min: -0.1875, -0.055, 0.3125
+          max: -0.104167, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt20f76e3dfe7852c8bf81
+          surfaceAxis: XZ
+        - label: Right bezel
+          min: 0.104167, -0.055, 0.3125
+          max: 0.1875, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt9be840430e5b56e9e786
+          surfaceAxis: XZ
+        - label: Display glass
+          min: -0.104167, -0.036, 0.3125
+          max: 0.104167, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArta20212d3865f4260cc69
+          surfaceAxis: XZ
+        - label: Sill
+          min: -0.1875, -0.055, 0.21875
+          max: 0.1875, 0.238, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArte822e21382a61aec20f3
+          surfaceAxis: XZ
+        - label: Plinth
+          min: -0.1875, -0.055, 0
+          max: 0.1875, 0.238, 0.21875
+          color: '#44444B'
+        - label: Key bed
+          min: -0.1875, -0.21125, 0
+          max: 0.1875, -0.055, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt3cf6e5c004122cc083fb
+          surfaceAxis: XY
+        - label: Key bed
+          min: -0.166667, -0.2425, 0
+          max: 0.166667, -0.21125, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt9766110be3a30f1fd82f
+          surfaceAxis: XY
+        - label: Key bed
+          min: -0.145833, -0.27375, 0
+          max: 0.145833, -0.2425, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt3b351510314f76296847
+          surfaceAxis: XY
+        - label: Rear vents
+          min: -0.1875, 0.238, 0
+          max: 0.1875, 0.242, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArta5b3fb11536e9b457191
+          surfaceAxis: XZ
+        - label: Port profile
+          min: -0.1905, -0.055, 0
+          max: -0.1875, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArtb9d6e1a99f105be4165b
+          surfaceAxis: YZ
+        - label: Starboard profile
+          min: 0.1875, -0.055, 0
+          max: 0.1905, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArtb9d6e1a99f105be4165b
+          surfaceAxis: YZ
+      - parts:
+        - label: Crown
+          min: -0.166667, -0.055, 0.6875
+          max: 0.166667, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArtd834cb21ea3000606a04
+          surfaceAxis: XZ
+        - label: Crown
+          min: -0.1875, -0.055, 0.5
+          max: 0.1875, 0.238, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt7cef0fad1681c2cea8ae
+          surfaceAxis: XZ
+        - label: Left bezel
+          min: -0.1875, -0.055, 0.3125
+          max: -0.104167, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt20f76e3dfe7852c8bf81
+          surfaceAxis: XZ
+        - label: Right bezel
+          min: 0.104167, -0.055, 0.3125
+          max: 0.1875, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt9be840430e5b56e9e786
+          surfaceAxis: XZ
+        - label: Display glass
+          min: -0.104167, -0.036, 0.3125
+          max: 0.104167, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt04b35318a23202e58674
+          surfaceAxis: XZ
+        - label: Sill
+          min: -0.1875, -0.055, 0.21875
+          max: 0.1875, 0.238, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArte822e21382a61aec20f3
+          surfaceAxis: XZ
+        - label: Plinth
+          min: -0.1875, -0.055, 0
+          max: 0.1875, 0.238, 0.21875
+          color: '#44444B'
+        - label: Key bed
+          min: -0.1875, -0.21125, 0
+          max: 0.1875, -0.055, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt3cf6e5c004122cc083fb
+          surfaceAxis: XY
+        - label: Key bed
+          min: -0.166667, -0.2425, 0
+          max: 0.166667, -0.21125, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt9766110be3a30f1fd82f
+          surfaceAxis: XY
+        - label: Key bed
+          min: -0.145833, -0.27375, 0
+          max: 0.145833, -0.2425, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt3b351510314f76296847
+          surfaceAxis: XY
+        - label: Rear vents
+          min: -0.1875, 0.238, 0
+          max: 0.1875, 0.242, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArta5b3fb11536e9b457191
+          surfaceAxis: XZ
+        - label: Port profile
+          min: -0.1905, -0.055, 0
+          max: -0.1875, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArtb9d6e1a99f105be4165b
+          surfaceAxis: YZ
+        - label: Starboard profile
+          min: 0.1875, -0.055, 0
+          max: 0.1905, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArtb9d6e1a99f105be4165b
+          surfaceAxis: YZ
+  description: Four source projections share the original clock. Face inset .019 tile. Inferred .516 tile depth
+    and narrower east casing for the .4 tile paired stations.
+- type: cmu3DModel
+  id: CMU3DShipOperationsWest
+  label: Operations console West
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: RMCGroundsideOperationsConsole
+  referenceRsi: _RMC14/Structures/Machines/rmc_groundside_communications_console.rsi
+  referenceState: 'on'
+  sourceDirections: 4
+  referenceDirection: 3
+  directionalModels: *id002
+  useEntityRotation: true
+  sourceSpriteRotates: true
+  sourceSpriteOffset: 0,0
+  placement: surface
+  parts: &id005
+  - label: Crown
+    min: -0.25, -0.055, 0.6875
+    max: 0.25, 0.238, 0.71875
+    color: '#FFFFFF'
+    surface: CMU3DShipOperationsArtd834cb21ea3000606a04
+    surfaceAxis: XZ
+  - label: Crown
+    min: -0.28125, -0.055, 0.5
+    max: 0.28125, 0.238, 0.6875
+    color: '#FFFFFF'
+    surface: CMU3DShipOperationsArt7cef0fad1681c2cea8ae
+    surfaceAxis: XZ
+  - label: Left bezel
+    min: -0.28125, -0.055, 0.3125
+    max: -0.15625, 0.238, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DShipOperationsArt20f76e3dfe7852c8bf81
+    surfaceAxis: XZ
+  - label: Right bezel
+    min: 0.15625, -0.055, 0.3125
+    max: 0.28125, 0.238, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DShipOperationsArt9be840430e5b56e9e786
+    surfaceAxis: XZ
+  - label: Display glass
+    min: -0.15625, -0.036, 0.3125
+    max: 0.15625, 0.238, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DShipOperationsArtd22b8de1b3e4c8a8a7fc
+    surfaceAxis: XZ
+  - label: Sill
+    min: -0.28125, -0.055, 0.21875
+    max: 0.28125, 0.238, 0.3125
+    color: '#FFFFFF'
+    surface: CMU3DShipOperationsArte822e21382a61aec20f3
+    surfaceAxis: XZ
+  - label: Plinth
+    min: -0.28125, -0.055, 0
+    max: 0.28125, 0.238, 0.21875
+    color: '#44444B'
+  - label: Key bed
+    min: -0.28125, -0.21125, 0
+    max: 0.28125, -0.055, 0.21875
+    color: '#FFFFFF'
+    surface: CMU3DShipOperationsArt3cf6e5c004122cc083fb
+    surfaceAxis: XY
+  - label: Key bed
+    min: -0.25, -0.2425, 0
+    max: 0.25, -0.21125, 0.21875
+    color: '#FFFFFF'
+    surface: CMU3DShipOperationsArt9766110be3a30f1fd82f
+    surfaceAxis: XY
+  - label: Key bed
+    min: -0.21875, -0.27375, 0
+    max: 0.21875, -0.2425, 0.21875
+    color: '#FFFFFF'
+    surface: CMU3DShipOperationsArt3b351510314f76296847
+    surfaceAxis: XY
+  - label: Rear vents
+    min: -0.28125, 0.238, 0
+    max: 0.28125, 0.242, 0.71875
+    color: '#FFFFFF'
+    surface: CMU3DShipOperationsArta5b3fb11536e9b457191
+    surfaceAxis: XZ
+  - label: Port profile
+    min: -0.28425, -0.055, 0
+    max: -0.28125, 0.238, 0.71875
+    color: '#FFFFFF'
+    surface: CMU3DShipOperationsArt38c683a40152ac6550a8
+    surfaceAxis: YZ
+  - label: Starboard profile
+    min: 0.28125, -0.055, 0
+    max: 0.28425, 0.238, 0.71875
+    color: '#FFFFFF'
+    surface: CMU3DShipOperationsArt38c683a40152ac6550a8
+    surfaceAxis: YZ
+  spriteStates:
+    'on':
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 1
+      - 0.1
+      - 0.1
+      - 1
+      frames:
+      - parts: *id005
+      - parts:
+        - label: Crown
+          min: -0.25, -0.055, 0.6875
+          max: 0.25, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArtd834cb21ea3000606a04
+          surfaceAxis: XZ
+        - label: Crown
+          min: -0.28125, -0.055, 0.5
+          max: 0.28125, 0.238, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt7cef0fad1681c2cea8ae
+          surfaceAxis: XZ
+        - label: Left bezel
+          min: -0.28125, -0.055, 0.3125
+          max: -0.15625, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt20f76e3dfe7852c8bf81
+          surfaceAxis: XZ
+        - label: Right bezel
+          min: 0.15625, -0.055, 0.3125
+          max: 0.28125, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt9be840430e5b56e9e786
+          surfaceAxis: XZ
+        - label: Display glass
+          min: -0.15625, -0.036, 0.3125
+          max: 0.15625, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArtf4f8fdb2c8c9a68f4db1
+          surfaceAxis: XZ
+        - label: Sill
+          min: -0.28125, -0.055, 0.21875
+          max: 0.28125, 0.238, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArte822e21382a61aec20f3
+          surfaceAxis: XZ
+        - label: Plinth
+          min: -0.28125, -0.055, 0
+          max: 0.28125, 0.238, 0.21875
+          color: '#44444B'
+        - label: Key bed
+          min: -0.28125, -0.21125, 0
+          max: 0.28125, -0.055, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt3cf6e5c004122cc083fb
+          surfaceAxis: XY
+        - label: Key bed
+          min: -0.25, -0.2425, 0
+          max: 0.25, -0.21125, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt9766110be3a30f1fd82f
+          surfaceAxis: XY
+        - label: Key bed
+          min: -0.21875, -0.27375, 0
+          max: 0.21875, -0.2425, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt3b351510314f76296847
+          surfaceAxis: XY
+        - label: Rear vents
+          min: -0.28125, 0.238, 0
+          max: 0.28125, 0.242, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArta5b3fb11536e9b457191
+          surfaceAxis: XZ
+        - label: Port profile
+          min: -0.28425, -0.055, 0
+          max: -0.28125, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt3fba6008774c2a3e5981
+          surfaceAxis: YZ
+        - label: Starboard profile
+          min: 0.28125, -0.055, 0
+          max: 0.28425, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt3fba6008774c2a3e5981
+          surfaceAxis: YZ
+      - parts:
+        - label: Crown
+          min: -0.25, -0.055, 0.6875
+          max: 0.25, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArtd834cb21ea3000606a04
+          surfaceAxis: XZ
+        - label: Crown
+          min: -0.28125, -0.055, 0.5
+          max: 0.28125, 0.238, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt7cef0fad1681c2cea8ae
+          surfaceAxis: XZ
+        - label: Left bezel
+          min: -0.28125, -0.055, 0.3125
+          max: -0.15625, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt20f76e3dfe7852c8bf81
+          surfaceAxis: XZ
+        - label: Right bezel
+          min: 0.15625, -0.055, 0.3125
+          max: 0.28125, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt9be840430e5b56e9e786
+          surfaceAxis: XZ
+        - label: Display glass
+          min: -0.15625, -0.036, 0.3125
+          max: 0.15625, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt9c1e2e83150b4321a8f6
+          surfaceAxis: XZ
+        - label: Sill
+          min: -0.28125, -0.055, 0.21875
+          max: 0.28125, 0.238, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArte822e21382a61aec20f3
+          surfaceAxis: XZ
+        - label: Plinth
+          min: -0.28125, -0.055, 0
+          max: 0.28125, 0.238, 0.21875
+          color: '#44444B'
+        - label: Key bed
+          min: -0.28125, -0.21125, 0
+          max: 0.28125, -0.055, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt3cf6e5c004122cc083fb
+          surfaceAxis: XY
+        - label: Key bed
+          min: -0.25, -0.2425, 0
+          max: 0.25, -0.21125, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt9766110be3a30f1fd82f
+          surfaceAxis: XY
+        - label: Key bed
+          min: -0.21875, -0.27375, 0
+          max: 0.21875, -0.2425, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt3b351510314f76296847
+          surfaceAxis: XY
+        - label: Rear vents
+          min: -0.28125, 0.238, 0
+          max: 0.28125, 0.242, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArta5b3fb11536e9b457191
+          surfaceAxis: XZ
+        - label: Port profile
+          min: -0.28425, -0.055, 0
+          max: -0.28125, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt2c8ab8a8af7e1af0ef8b
+          surfaceAxis: YZ
+        - label: Starboard profile
+          min: 0.28125, -0.055, 0
+          max: 0.28425, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt2c8ab8a8af7e1af0ef8b
+          surfaceAxis: YZ
+      - parts:
+        - label: Crown
+          min: -0.25, -0.055, 0.6875
+          max: 0.25, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArtd834cb21ea3000606a04
+          surfaceAxis: XZ
+        - label: Crown
+          min: -0.28125, -0.055, 0.5
+          max: 0.28125, 0.238, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt7cef0fad1681c2cea8ae
+          surfaceAxis: XZ
+        - label: Left bezel
+          min: -0.28125, -0.055, 0.3125
+          max: -0.15625, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt20f76e3dfe7852c8bf81
+          surfaceAxis: XZ
+        - label: Right bezel
+          min: 0.15625, -0.055, 0.3125
+          max: 0.28125, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt9be840430e5b56e9e786
+          surfaceAxis: XZ
+        - label: Display glass
+          min: -0.15625, -0.036, 0.3125
+          max: 0.15625, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt3390724e3070d8f567a6
+          surfaceAxis: XZ
+        - label: Sill
+          min: -0.28125, -0.055, 0.21875
+          max: 0.28125, 0.238, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArte822e21382a61aec20f3
+          surfaceAxis: XZ
+        - label: Plinth
+          min: -0.28125, -0.055, 0
+          max: 0.28125, 0.238, 0.21875
+          color: '#44444B'
+        - label: Key bed
+          min: -0.28125, -0.21125, 0
+          max: 0.28125, -0.055, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt3cf6e5c004122cc083fb
+          surfaceAxis: XY
+        - label: Key bed
+          min: -0.25, -0.2425, 0
+          max: 0.25, -0.21125, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt9766110be3a30f1fd82f
+          surfaceAxis: XY
+        - label: Key bed
+          min: -0.21875, -0.27375, 0
+          max: 0.21875, -0.2425, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt3b351510314f76296847
+          surfaceAxis: XY
+        - label: Rear vents
+          min: -0.28125, 0.238, 0
+          max: 0.28125, 0.242, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArta5b3fb11536e9b457191
+          surfaceAxis: XZ
+        - label: Port profile
+          min: -0.28425, -0.055, 0
+          max: -0.28125, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArtcc27fd5307c489f935f5
+          surfaceAxis: YZ
+        - label: Starboard profile
+          min: 0.28125, -0.055, 0
+          max: 0.28425, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArtcc27fd5307c489f935f5
+          surfaceAxis: YZ
+      - parts:
+        - label: Crown
+          min: -0.25, -0.055, 0.6875
+          max: 0.25, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArtd834cb21ea3000606a04
+          surfaceAxis: XZ
+        - label: Crown
+          min: -0.28125, -0.055, 0.5
+          max: 0.28125, 0.238, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt7cef0fad1681c2cea8ae
+          surfaceAxis: XZ
+        - label: Left bezel
+          min: -0.28125, -0.055, 0.3125
+          max: -0.15625, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt20f76e3dfe7852c8bf81
+          surfaceAxis: XZ
+        - label: Right bezel
+          min: 0.15625, -0.055, 0.3125
+          max: 0.28125, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt9be840430e5b56e9e786
+          surfaceAxis: XZ
+        - label: Display glass
+          min: -0.15625, -0.036, 0.3125
+          max: 0.15625, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt906170e9776cd5a0902a
+          surfaceAxis: XZ
+        - label: Sill
+          min: -0.28125, -0.055, 0.21875
+          max: 0.28125, 0.238, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArte822e21382a61aec20f3
+          surfaceAxis: XZ
+        - label: Plinth
+          min: -0.28125, -0.055, 0
+          max: 0.28125, 0.238, 0.21875
+          color: '#44444B'
+        - label: Key bed
+          min: -0.28125, -0.21125, 0
+          max: 0.28125, -0.055, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt3cf6e5c004122cc083fb
+          surfaceAxis: XY
+        - label: Key bed
+          min: -0.25, -0.2425, 0
+          max: 0.25, -0.21125, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt9766110be3a30f1fd82f
+          surfaceAxis: XY
+        - label: Key bed
+          min: -0.21875, -0.27375, 0
+          max: 0.21875, -0.2425, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt3b351510314f76296847
+          surfaceAxis: XY
+        - label: Rear vents
+          min: -0.28125, 0.238, 0
+          max: 0.28125, 0.242, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArta5b3fb11536e9b457191
+          surfaceAxis: XZ
+        - label: Port profile
+          min: -0.28425, -0.055, 0
+          max: -0.28125, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt9daf00678df7540e3350
+          surfaceAxis: YZ
+        - label: Starboard profile
+          min: 0.28125, -0.055, 0
+          max: 0.28425, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt9daf00678df7540e3350
+          surfaceAxis: YZ
+      - parts:
+        - label: Crown
+          min: -0.25, -0.055, 0.6875
+          max: 0.25, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArtd834cb21ea3000606a04
+          surfaceAxis: XZ
+        - label: Crown
+          min: -0.28125, -0.055, 0.5
+          max: 0.28125, 0.238, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt7cef0fad1681c2cea8ae
+          surfaceAxis: XZ
+        - label: Left bezel
+          min: -0.28125, -0.055, 0.3125
+          max: -0.15625, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt20f76e3dfe7852c8bf81
+          surfaceAxis: XZ
+        - label: Right bezel
+          min: 0.15625, -0.055, 0.3125
+          max: 0.28125, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt9be840430e5b56e9e786
+          surfaceAxis: XZ
+        - label: Display glass
+          min: -0.15625, -0.036, 0.3125
+          max: 0.15625, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArtbab8881f434a891da37e
+          surfaceAxis: XZ
+        - label: Sill
+          min: -0.28125, -0.055, 0.21875
+          max: 0.28125, 0.238, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArte822e21382a61aec20f3
+          surfaceAxis: XZ
+        - label: Plinth
+          min: -0.28125, -0.055, 0
+          max: 0.28125, 0.238, 0.21875
+          color: '#44444B'
+        - label: Key bed
+          min: -0.28125, -0.21125, 0
+          max: 0.28125, -0.055, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt3cf6e5c004122cc083fb
+          surfaceAxis: XY
+        - label: Key bed
+          min: -0.25, -0.2425, 0
+          max: 0.25, -0.21125, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt9766110be3a30f1fd82f
+          surfaceAxis: XY
+        - label: Key bed
+          min: -0.21875, -0.27375, 0
+          max: 0.21875, -0.2425, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt3b351510314f76296847
+          surfaceAxis: XY
+        - label: Rear vents
+          min: -0.28125, 0.238, 0
+          max: 0.28125, 0.242, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArta5b3fb11536e9b457191
+          surfaceAxis: XZ
+        - label: Port profile
+          min: -0.28425, -0.055, 0
+          max: -0.28125, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArta14f3e7e98cb4758c972
+          surfaceAxis: YZ
+        - label: Starboard profile
+          min: 0.28125, -0.055, 0
+          max: 0.28425, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArta14f3e7e98cb4758c972
+          surfaceAxis: YZ
+      - parts:
+        - label: Crown
+          min: -0.25, -0.055, 0.6875
+          max: 0.25, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArtd834cb21ea3000606a04
+          surfaceAxis: XZ
+        - label: Crown
+          min: -0.28125, -0.055, 0.5
+          max: 0.28125, 0.238, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt7cef0fad1681c2cea8ae
+          surfaceAxis: XZ
+        - label: Left bezel
+          min: -0.28125, -0.055, 0.3125
+          max: -0.15625, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt20f76e3dfe7852c8bf81
+          surfaceAxis: XZ
+        - label: Right bezel
+          min: 0.15625, -0.055, 0.3125
+          max: 0.28125, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt9be840430e5b56e9e786
+          surfaceAxis: XZ
+        - label: Display glass
+          min: -0.15625, -0.036, 0.3125
+          max: 0.15625, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArta6db896c073ecbe29913
+          surfaceAxis: XZ
+        - label: Sill
+          min: -0.28125, -0.055, 0.21875
+          max: 0.28125, 0.238, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArte822e21382a61aec20f3
+          surfaceAxis: XZ
+        - label: Plinth
+          min: -0.28125, -0.055, 0
+          max: 0.28125, 0.238, 0.21875
+          color: '#44444B'
+        - label: Key bed
+          min: -0.28125, -0.21125, 0
+          max: 0.28125, -0.055, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt3cf6e5c004122cc083fb
+          surfaceAxis: XY
+        - label: Key bed
+          min: -0.25, -0.2425, 0
+          max: 0.25, -0.21125, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt9766110be3a30f1fd82f
+          surfaceAxis: XY
+        - label: Key bed
+          min: -0.21875, -0.27375, 0
+          max: 0.21875, -0.2425, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt3b351510314f76296847
+          surfaceAxis: XY
+        - label: Rear vents
+          min: -0.28125, 0.238, 0
+          max: 0.28125, 0.242, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArta5b3fb11536e9b457191
+          surfaceAxis: XZ
+        - label: Port profile
+          min: -0.28425, -0.055, 0
+          max: -0.28125, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt82185ad784f1f9c9984f
+          surfaceAxis: YZ
+        - label: Starboard profile
+          min: 0.28125, -0.055, 0
+          max: 0.28425, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt82185ad784f1f9c9984f
+          surfaceAxis: YZ
+      - parts:
+        - label: Crown
+          min: -0.25, -0.055, 0.6875
+          max: 0.25, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArtd834cb21ea3000606a04
+          surfaceAxis: XZ
+        - label: Crown
+          min: -0.28125, -0.055, 0.5
+          max: 0.28125, 0.238, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt7cef0fad1681c2cea8ae
+          surfaceAxis: XZ
+        - label: Left bezel
+          min: -0.28125, -0.055, 0.3125
+          max: -0.15625, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt20f76e3dfe7852c8bf81
+          surfaceAxis: XZ
+        - label: Right bezel
+          min: 0.15625, -0.055, 0.3125
+          max: 0.28125, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt9be840430e5b56e9e786
+          surfaceAxis: XZ
+        - label: Display glass
+          min: -0.15625, -0.036, 0.3125
+          max: 0.15625, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArtc3b8f48a35e9e2f390dd
+          surfaceAxis: XZ
+        - label: Sill
+          min: -0.28125, -0.055, 0.21875
+          max: 0.28125, 0.238, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArte822e21382a61aec20f3
+          surfaceAxis: XZ
+        - label: Plinth
+          min: -0.28125, -0.055, 0
+          max: 0.28125, 0.238, 0.21875
+          color: '#44444B'
+        - label: Key bed
+          min: -0.28125, -0.21125, 0
+          max: 0.28125, -0.055, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt3cf6e5c004122cc083fb
+          surfaceAxis: XY
+        - label: Key bed
+          min: -0.25, -0.2425, 0
+          max: 0.25, -0.21125, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt9766110be3a30f1fd82f
+          surfaceAxis: XY
+        - label: Key bed
+          min: -0.21875, -0.27375, 0
+          max: 0.21875, -0.2425, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt3b351510314f76296847
+          surfaceAxis: XY
+        - label: Rear vents
+          min: -0.28125, 0.238, 0
+          max: 0.28125, 0.242, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArta5b3fb11536e9b457191
+          surfaceAxis: XZ
+        - label: Port profile
+          min: -0.28425, -0.055, 0
+          max: -0.28125, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArta83b31fc512e7a5f69a8
+          surfaceAxis: YZ
+        - label: Starboard profile
+          min: 0.28125, -0.055, 0
+          max: 0.28425, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArta83b31fc512e7a5f69a8
+          surfaceAxis: YZ
+      - parts:
+        - label: Crown
+          min: -0.25, -0.055, 0.6875
+          max: 0.25, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArtd834cb21ea3000606a04
+          surfaceAxis: XZ
+        - label: Crown
+          min: -0.28125, -0.055, 0.5
+          max: 0.28125, 0.238, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt7cef0fad1681c2cea8ae
+          surfaceAxis: XZ
+        - label: Left bezel
+          min: -0.28125, -0.055, 0.3125
+          max: -0.15625, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt20f76e3dfe7852c8bf81
+          surfaceAxis: XZ
+        - label: Right bezel
+          min: 0.15625, -0.055, 0.3125
+          max: 0.28125, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt9be840430e5b56e9e786
+          surfaceAxis: XZ
+        - label: Display glass
+          min: -0.15625, -0.036, 0.3125
+          max: 0.15625, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt7e43054202bc129274cb
+          surfaceAxis: XZ
+        - label: Sill
+          min: -0.28125, -0.055, 0.21875
+          max: 0.28125, 0.238, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArte822e21382a61aec20f3
+          surfaceAxis: XZ
+        - label: Plinth
+          min: -0.28125, -0.055, 0
+          max: 0.28125, 0.238, 0.21875
+          color: '#44444B'
+        - label: Key bed
+          min: -0.28125, -0.21125, 0
+          max: 0.28125, -0.055, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt3cf6e5c004122cc083fb
+          surfaceAxis: XY
+        - label: Key bed
+          min: -0.25, -0.2425, 0
+          max: 0.25, -0.21125, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt9766110be3a30f1fd82f
+          surfaceAxis: XY
+        - label: Key bed
+          min: -0.21875, -0.27375, 0
+          max: 0.21875, -0.2425, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt3b351510314f76296847
+          surfaceAxis: XY
+        - label: Rear vents
+          min: -0.28125, 0.238, 0
+          max: 0.28125, 0.242, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArta5b3fb11536e9b457191
+          surfaceAxis: XZ
+        - label: Port profile
+          min: -0.28425, -0.055, 0
+          max: -0.28125, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArtc9565631b06b36ca6b8f
+          surfaceAxis: YZ
+        - label: Starboard profile
+          min: 0.28125, -0.055, 0
+          max: 0.28425, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArtc9565631b06b36ca6b8f
+          surfaceAxis: YZ
+      - parts:
+        - label: Crown
+          min: -0.25, -0.055, 0.6875
+          max: 0.25, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArtd834cb21ea3000606a04
+          surfaceAxis: XZ
+        - label: Crown
+          min: -0.28125, -0.055, 0.5
+          max: 0.28125, 0.238, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt7cef0fad1681c2cea8ae
+          surfaceAxis: XZ
+        - label: Left bezel
+          min: -0.28125, -0.055, 0.3125
+          max: -0.15625, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt20f76e3dfe7852c8bf81
+          surfaceAxis: XZ
+        - label: Right bezel
+          min: 0.15625, -0.055, 0.3125
+          max: 0.28125, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt9be840430e5b56e9e786
+          surfaceAxis: XZ
+        - label: Display glass
+          min: -0.15625, -0.036, 0.3125
+          max: 0.15625, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt6de2fcca34f1367e902c
+          surfaceAxis: XZ
+        - label: Sill
+          min: -0.28125, -0.055, 0.21875
+          max: 0.28125, 0.238, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArte822e21382a61aec20f3
+          surfaceAxis: XZ
+        - label: Plinth
+          min: -0.28125, -0.055, 0
+          max: 0.28125, 0.238, 0.21875
+          color: '#44444B'
+        - label: Key bed
+          min: -0.28125, -0.21125, 0
+          max: 0.28125, -0.055, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt3cf6e5c004122cc083fb
+          surfaceAxis: XY
+        - label: Key bed
+          min: -0.25, -0.2425, 0
+          max: 0.25, -0.21125, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt9766110be3a30f1fd82f
+          surfaceAxis: XY
+        - label: Key bed
+          min: -0.21875, -0.27375, 0
+          max: 0.21875, -0.2425, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt3b351510314f76296847
+          surfaceAxis: XY
+        - label: Rear vents
+          min: -0.28125, 0.238, 0
+          max: 0.28125, 0.242, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArta5b3fb11536e9b457191
+          surfaceAxis: XZ
+        - label: Port profile
+          min: -0.28425, -0.055, 0
+          max: -0.28125, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt38c683a40152ac6550a8
+          surfaceAxis: YZ
+        - label: Starboard profile
+          min: 0.28125, -0.055, 0
+          max: 0.28425, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt38c683a40152ac6550a8
+          surfaceAxis: YZ
+      - parts:
+        - label: Crown
+          min: -0.25, -0.055, 0.6875
+          max: 0.25, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArtd834cb21ea3000606a04
+          surfaceAxis: XZ
+        - label: Crown
+          min: -0.28125, -0.055, 0.5
+          max: 0.28125, 0.238, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt7cef0fad1681c2cea8ae
+          surfaceAxis: XZ
+        - label: Left bezel
+          min: -0.28125, -0.055, 0.3125
+          max: -0.15625, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt20f76e3dfe7852c8bf81
+          surfaceAxis: XZ
+        - label: Right bezel
+          min: 0.15625, -0.055, 0.3125
+          max: 0.28125, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt9be840430e5b56e9e786
+          surfaceAxis: XZ
+        - label: Display glass
+          min: -0.15625, -0.036, 0.3125
+          max: 0.15625, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArta20212d3865f4260cc69
+          surfaceAxis: XZ
+        - label: Sill
+          min: -0.28125, -0.055, 0.21875
+          max: 0.28125, 0.238, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArte822e21382a61aec20f3
+          surfaceAxis: XZ
+        - label: Plinth
+          min: -0.28125, -0.055, 0
+          max: 0.28125, 0.238, 0.21875
+          color: '#44444B'
+        - label: Key bed
+          min: -0.28125, -0.21125, 0
+          max: 0.28125, -0.055, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt3cf6e5c004122cc083fb
+          surfaceAxis: XY
+        - label: Key bed
+          min: -0.25, -0.2425, 0
+          max: 0.25, -0.21125, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt9766110be3a30f1fd82f
+          surfaceAxis: XY
+        - label: Key bed
+          min: -0.21875, -0.27375, 0
+          max: 0.21875, -0.2425, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt3b351510314f76296847
+          surfaceAxis: XY
+        - label: Rear vents
+          min: -0.28125, 0.238, 0
+          max: 0.28125, 0.242, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArta5b3fb11536e9b457191
+          surfaceAxis: XZ
+        - label: Port profile
+          min: -0.28425, -0.055, 0
+          max: -0.28125, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArtb9d6e1a99f105be4165b
+          surfaceAxis: YZ
+        - label: Starboard profile
+          min: 0.28125, -0.055, 0
+          max: 0.28425, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArtb9d6e1a99f105be4165b
+          surfaceAxis: YZ
+      - parts:
+        - label: Crown
+          min: -0.25, -0.055, 0.6875
+          max: 0.25, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArtd834cb21ea3000606a04
+          surfaceAxis: XZ
+        - label: Crown
+          min: -0.28125, -0.055, 0.5
+          max: 0.28125, 0.238, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt7cef0fad1681c2cea8ae
+          surfaceAxis: XZ
+        - label: Left bezel
+          min: -0.28125, -0.055, 0.3125
+          max: -0.15625, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt20f76e3dfe7852c8bf81
+          surfaceAxis: XZ
+        - label: Right bezel
+          min: 0.15625, -0.055, 0.3125
+          max: 0.28125, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt9be840430e5b56e9e786
+          surfaceAxis: XZ
+        - label: Display glass
+          min: -0.15625, -0.036, 0.3125
+          max: 0.15625, 0.238, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt04b35318a23202e58674
+          surfaceAxis: XZ
+        - label: Sill
+          min: -0.28125, -0.055, 0.21875
+          max: 0.28125, 0.238, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArte822e21382a61aec20f3
+          surfaceAxis: XZ
+        - label: Plinth
+          min: -0.28125, -0.055, 0
+          max: 0.28125, 0.238, 0.21875
+          color: '#44444B'
+        - label: Key bed
+          min: -0.28125, -0.21125, 0
+          max: 0.28125, -0.055, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt3cf6e5c004122cc083fb
+          surfaceAxis: XY
+        - label: Key bed
+          min: -0.25, -0.2425, 0
+          max: 0.25, -0.21125, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt9766110be3a30f1fd82f
+          surfaceAxis: XY
+        - label: Key bed
+          min: -0.21875, -0.27375, 0
+          max: 0.21875, -0.2425, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArt3b351510314f76296847
+          surfaceAxis: XY
+        - label: Rear vents
+          min: -0.28125, 0.238, 0
+          max: 0.28125, 0.242, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArta5b3fb11536e9b457191
+          surfaceAxis: XZ
+        - label: Port profile
+          min: -0.28425, -0.055, 0
+          max: -0.28125, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArtb9d6e1a99f105be4165b
+          surfaceAxis: YZ
+        - label: Starboard profile
+          min: 0.28125, -0.055, 0
+          max: 0.28425, 0.238, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShipOperationsArtb9d6e1a99f105be4165b
+          surfaceAxis: YZ
+  description: Four source projections share the original clock. Face inset .019 tile. Inferred .516 tile depth
+    and narrower east casing for the .4 tile paired stations.
+- type: cmu3DSurface
+  id: CMU3DShipOperationsArtd834cb21ea3000606a04
+  atlasIndex: 24345
+  texture: /Textures/CMU14/ThreeD/ShipOperations/CMU3DShipOperationsArtd834cb21ea3000606a04.png
+- type: cmu3DSurface
+  id: CMU3DShipOperationsArt7cef0fad1681c2cea8ae
+  atlasIndex: 24346
+  texture: /Textures/CMU14/ThreeD/ShipOperations/CMU3DShipOperationsArt7cef0fad1681c2cea8ae.png
+- type: cmu3DSurface
+  id: CMU3DShipOperationsArt20f76e3dfe7852c8bf81
+  atlasIndex: 24347
+  texture: /Textures/CMU14/ThreeD/ShipOperations/CMU3DShipOperationsArt20f76e3dfe7852c8bf81.png
+- type: cmu3DSurface
+  id: CMU3DShipOperationsArt9be840430e5b56e9e786
+  atlasIndex: 24348
+  texture: /Textures/CMU14/ThreeD/ShipOperations/CMU3DShipOperationsArt9be840430e5b56e9e786.png
+- type: cmu3DSurface
+  id: CMU3DShipOperationsArtd22b8de1b3e4c8a8a7fc
+  atlasIndex: 24349
+  texture: /Textures/CMU14/ThreeD/ShipOperations/CMU3DShipOperationsArtd22b8de1b3e4c8a8a7fc.png
+- type: cmu3DSurface
+  id: CMU3DShipOperationsArte822e21382a61aec20f3
+  atlasIndex: 24350
+  texture: /Textures/CMU14/ThreeD/ShipOperations/CMU3DShipOperationsArte822e21382a61aec20f3.png
+- type: cmu3DSurface
+  id: CMU3DShipOperationsArt3cf6e5c004122cc083fb
+  atlasIndex: 24351
+  texture: /Textures/CMU14/ThreeD/ShipOperations/CMU3DShipOperationsArt3cf6e5c004122cc083fb.png
+- type: cmu3DSurface
+  id: CMU3DShipOperationsArt9766110be3a30f1fd82f
+  atlasIndex: 24352
+  texture: /Textures/CMU14/ThreeD/ShipOperations/CMU3DShipOperationsArt9766110be3a30f1fd82f.png
+- type: cmu3DSurface
+  id: CMU3DShipOperationsArt3b351510314f76296847
+  atlasIndex: 24353
+  texture: /Textures/CMU14/ThreeD/ShipOperations/CMU3DShipOperationsArt3b351510314f76296847.png
+- type: cmu3DSurface
+  id: CMU3DShipOperationsArta5b3fb11536e9b457191
+  atlasIndex: 24354
+  texture: /Textures/CMU14/ThreeD/ShipOperations/CMU3DShipOperationsArta5b3fb11536e9b457191.png
+- type: cmu3DSurface
+  id: CMU3DShipOperationsArt38c683a40152ac6550a8
+  atlasIndex: 24355
+  texture: /Textures/CMU14/ThreeD/ShipOperations/CMU3DShipOperationsArt38c683a40152ac6550a8.png
+- type: cmu3DSurface
+  id: CMU3DShipOperationsArtf4f8fdb2c8c9a68f4db1
+  atlasIndex: 24356
+  texture: /Textures/CMU14/ThreeD/ShipOperations/CMU3DShipOperationsArtf4f8fdb2c8c9a68f4db1.png
+- type: cmu3DSurface
+  id: CMU3DShipOperationsArt3fba6008774c2a3e5981
+  atlasIndex: 24357
+  texture: /Textures/CMU14/ThreeD/ShipOperations/CMU3DShipOperationsArt3fba6008774c2a3e5981.png
+- type: cmu3DSurface
+  id: CMU3DShipOperationsArt9c1e2e83150b4321a8f6
+  atlasIndex: 24358
+  texture: /Textures/CMU14/ThreeD/ShipOperations/CMU3DShipOperationsArt9c1e2e83150b4321a8f6.png
+- type: cmu3DSurface
+  id: CMU3DShipOperationsArt2c8ab8a8af7e1af0ef8b
+  atlasIndex: 24359
+  texture: /Textures/CMU14/ThreeD/ShipOperations/CMU3DShipOperationsArt2c8ab8a8af7e1af0ef8b.png
+- type: cmu3DSurface
+  id: CMU3DShipOperationsArt3390724e3070d8f567a6
+  atlasIndex: 24360
+  texture: /Textures/CMU14/ThreeD/ShipOperations/CMU3DShipOperationsArt3390724e3070d8f567a6.png
+- type: cmu3DSurface
+  id: CMU3DShipOperationsArtcc27fd5307c489f935f5
+  atlasIndex: 24361
+  texture: /Textures/CMU14/ThreeD/ShipOperations/CMU3DShipOperationsArtcc27fd5307c489f935f5.png
+- type: cmu3DSurface
+  id: CMU3DShipOperationsArt906170e9776cd5a0902a
+  atlasIndex: 24362
+  texture: /Textures/CMU14/ThreeD/ShipOperations/CMU3DShipOperationsArt906170e9776cd5a0902a.png
+- type: cmu3DSurface
+  id: CMU3DShipOperationsArt9daf00678df7540e3350
+  atlasIndex: 24363
+  texture: /Textures/CMU14/ThreeD/ShipOperations/CMU3DShipOperationsArt9daf00678df7540e3350.png
+- type: cmu3DSurface
+  id: CMU3DShipOperationsArtbab8881f434a891da37e
+  atlasIndex: 24364
+  texture: /Textures/CMU14/ThreeD/ShipOperations/CMU3DShipOperationsArtbab8881f434a891da37e.png
+- type: cmu3DSurface
+  id: CMU3DShipOperationsArta14f3e7e98cb4758c972
+  atlasIndex: 24365
+  texture: /Textures/CMU14/ThreeD/ShipOperations/CMU3DShipOperationsArta14f3e7e98cb4758c972.png
+- type: cmu3DSurface
+  id: CMU3DShipOperationsArta6db896c073ecbe29913
+  atlasIndex: 24366
+  texture: /Textures/CMU14/ThreeD/ShipOperations/CMU3DShipOperationsArta6db896c073ecbe29913.png
+- type: cmu3DSurface
+  id: CMU3DShipOperationsArt82185ad784f1f9c9984f
+  atlasIndex: 24367
+  texture: /Textures/CMU14/ThreeD/ShipOperations/CMU3DShipOperationsArt82185ad784f1f9c9984f.png
+- type: cmu3DSurface
+  id: CMU3DShipOperationsArtc3b8f48a35e9e2f390dd
+  atlasIndex: 24368
+  texture: /Textures/CMU14/ThreeD/ShipOperations/CMU3DShipOperationsArtc3b8f48a35e9e2f390dd.png
+- type: cmu3DSurface
+  id: CMU3DShipOperationsArta83b31fc512e7a5f69a8
+  atlasIndex: 24369
+  texture: /Textures/CMU14/ThreeD/ShipOperations/CMU3DShipOperationsArta83b31fc512e7a5f69a8.png
+- type: cmu3DSurface
+  id: CMU3DShipOperationsArt7e43054202bc129274cb
+  atlasIndex: 24370
+  texture: /Textures/CMU14/ThreeD/ShipOperations/CMU3DShipOperationsArt7e43054202bc129274cb.png
+- type: cmu3DSurface
+  id: CMU3DShipOperationsArtc9565631b06b36ca6b8f
+  atlasIndex: 24371
+  texture: /Textures/CMU14/ThreeD/ShipOperations/CMU3DShipOperationsArtc9565631b06b36ca6b8f.png
+- type: cmu3DSurface
+  id: CMU3DShipOperationsArt6de2fcca34f1367e902c
+  atlasIndex: 24372
+  texture: /Textures/CMU14/ThreeD/ShipOperations/CMU3DShipOperationsArt6de2fcca34f1367e902c.png
+- type: cmu3DSurface
+  id: CMU3DShipOperationsArta20212d3865f4260cc69
+  atlasIndex: 24373
+  texture: /Textures/CMU14/ThreeD/ShipOperations/CMU3DShipOperationsArta20212d3865f4260cc69.png
+- type: cmu3DSurface
+  id: CMU3DShipOperationsArtb9d6e1a99f105be4165b
+  atlasIndex: 24374
+  texture: /Textures/CMU14/ThreeD/ShipOperations/CMU3DShipOperationsArtb9d6e1a99f105be4165b.png
+- type: cmu3DSurface
+  id: CMU3DShipOperationsArt04b35318a23202e58674
+  atlasIndex: 24375
+  texture: /Textures/CMU14/ThreeD/ShipOperations/CMU3DShipOperationsArt04b35318a23202e58674.png

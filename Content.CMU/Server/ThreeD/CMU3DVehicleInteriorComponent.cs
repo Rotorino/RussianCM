@@ -1,6 +1,6 @@
 namespace Content.Server.CMU14.ThreeD;
 
-/// <summary>The private interior whose 3D availability follows this vehicle's map.</summary>
+/// <summary>Legacy component retained for vehicles serialized with the original map opt-in.</summary>
 [RegisterComponent]
 public sealed partial class CMU3DVehicleInteriorComponent : Component
 {

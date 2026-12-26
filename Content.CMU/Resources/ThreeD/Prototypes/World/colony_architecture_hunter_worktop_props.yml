@@ -1,0 +1,770 @@
+- type: cmu3DModel
+  id: CMU3DHunterShelfCMUHunterShipPlacedCMUYautjaPolishingRagPolishingRagSouth
+  label: Hunter rack polishing rag
+  status: draft
+  sourcePrototypes:
+  - CMUHunterShipPlacedCMUYautjaPolishingRagPolishingRagSouth
+  referencePrototype: CMUHunterShipPlacedCMUYautjaPolishingRagPolishingRagSouth
+  referenceRsi: CMU14/HunterShip/obj/items/hunter/pred_gear.rsi
+  referenceState: polishing_rag
+  referenceDirection: 0
+  sourceDirections: 1
+  sourcePinnedFacing: true
+  referenceTint: '#FFFFFF'
+  sourceSpriteOffset: 0,0
+  groundOffset: 0.0,0.0
+  parts: &id001
+  - label: folded material
+    min: -0.15625, 0.21875, 0
+    max: 0.15625, 0.25, 0.017188
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArt44b2a4c5d42f74750eff
+    surfaceAxis: XY
+  - label: folded material
+    min: -0.1875, 0.1875, 0
+    max: -0.15625, 0.21875, 0.017188
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArt7f87f0d4b8081eb24836
+    surfaceAxis: XY
+  - label: folded material
+    min: 0.15625, 0.1875, 0
+    max: 0.1875, 0.21875, 0.017188
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArt7f87f0d4b8081eb24836
+    surfaceAxis: XY
+  - label: folded material
+    min: 0.1875, -0.125, 0
+    max: 0.21875, 0.1875, 0.017188
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArtf26e5b685151e4a25e06
+    surfaceAxis: XY
+  - label: folded material
+    min: 0.125, -0.15625, 0
+    max: 0.1875, -0.125, 0.017188
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArtba9eaa43e5b2d8e10b95
+    surfaceAxis: XY
+  - label: folded material
+    min: -0.21875, -0.1875, 0
+    max: -0.1875, 0.1875, 0.017188
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArt9474d91e5ee48e9fa05c
+    surfaceAxis: XY
+  - label: folded material
+    min: 0.09375, -0.1875, 0
+    max: 0.125, -0.15625, 0.017188
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArtcc8eae0aa7ee320bbade
+    surfaceAxis: XY
+  - label: folded material
+    min: -0.1875, -0.21875, 0
+    max: 0.09375, -0.1875, 0.017188
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArtaf7494ec927c1b484e85
+    surfaceAxis: XY
+  - label: folded material
+    min: -0.15625, 0.1875, 0
+    max: 0.15625, 0.21875, 0.030469
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArtce87d9722ed5a0a91ff4
+    surfaceAxis: XY
+  - label: folded material
+    min: 0.15625, -0.09375, 0
+    max: 0.1875, 0.1875, 0.030469
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArtc7b173ce84c3dea6f35a
+    surfaceAxis: XY
+  - label: folded material
+    min: 0.125, -0.125, 0
+    max: 0.1875, -0.09375, 0.030469
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArt8811d04a8f760ce8684e
+    surfaceAxis: XY
+  - label: folded material
+    min: -0.1875, -0.15625, 0
+    max: -0.15625, 0.1875, 0.030469
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArt9564dd8d4e389aa6a91b
+    surfaceAxis: XY
+  - label: folded material
+    min: 0.09375, -0.15625, 0
+    max: 0.125, -0.125, 0.030469
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArtcc8eae0aa7ee320bbade
+    surfaceAxis: XY
+  - label: folded material
+    min: -0.1875, -0.1875, 0
+    max: 0.09375, -0.15625, 0.030469
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArtc48a114659f0f4b1c101
+    surfaceAxis: XY
+  - label: folded material
+    min: -0.15625, -0.09375, 0
+    max: 0.15625, 0.1875, 0.04375
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArt14867ca937a3fbadd5f5
+    surfaceAxis: XY
+  - label: folded material
+    min: -0.15625, -0.125, 0
+    max: 0.125, -0.09375, 0.04375
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArtd58f4ecfab30478b5d91
+    surfaceAxis: XY
+  - label: folded material
+    min: -0.15625, -0.15625, 0
+    max: 0.09375, -0.125, 0.04375
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArtb229a5794c0551a44bef
+    surfaceAxis: XY
+  spriteStates:
+    polishing_rag:
+      frames:
+      - parts: *id001
+      delays:
+      - 1
+  description: Shares the original Hunter rack artwork and inferred thickness. The saved offset follows the current
+    supporting rack or worktop.
+  placement: surface
+- type: cmu3DModel
+  id: CMU3DHunterShelfCMUHunterShipPlacedCMUYautjaToolbeltFilledUtilitybeltPredSouthOffset0x11
+  label: Hunter rack utilitybelt pred
+  status: draft
+  sourcePrototypes:
+  - CMUHunterShipPlacedCMUYautjaToolbeltFilledUtilitybeltPredSouthOffset0x11
+  referencePrototype: CMUHunterShipPlacedCMUYautjaToolbeltFilledUtilitybeltPredSouthOffset0x11
+  referenceRsi: CMU14/HunterShip/obj/items/hunter/pred_gear.rsi
+  referenceState: utilitybelt_pred
+  referenceDirection: 0
+  sourceDirections: 1
+  sourcePinnedFacing: true
+  referenceTint: '#FFFFFF'
+  sourceSpriteOffset: 0,0.3438
+  groundOffset: 0.0,0.34375
+  parts: &id002
+  - label: belt and pouches
+    min: -0.46875, 0.03125, 0
+    max: -0.375, 0.0625, 0.03125
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArt6d43d975a1f67c4a85bb
+    surfaceAxis: XY
+  - label: belt and pouches
+    min: -0.28125, 0.03125, 0
+    max: -0.1875, 0.0625, 0.03125
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArt6d43d975a1f67c4a85bb
+    surfaceAxis: XY
+  - label: belt and pouches
+    min: -0.15625, 0.03125, 0
+    max: -0.0625, 0.0625, 0.03125
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArt6d43d975a1f67c4a85bb
+    surfaceAxis: XY
+  - label: belt and pouches
+    min: 0.0625, 0.03125, 0
+    max: 0.15625, 0.0625, 0.03125
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArt6d43d975a1f67c4a85bb
+    surfaceAxis: XY
+  - label: belt and pouches
+    min: 0.1875, 0.03125, 0
+    max: 0.28125, 0.0625, 0.03125
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArt6d43d975a1f67c4a85bb
+    surfaceAxis: XY
+  - label: belt and pouches
+    min: 0.375, 0.03125, 0
+    max: 0.46875, 0.0625, 0.03125
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArt6d43d975a1f67c4a85bb
+    surfaceAxis: XY
+  - label: belt and pouches
+    min: -0.46875, 0, 0
+    max: -0.4375, 0.03125, 0.03125
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArte392c2666ad9f7d1bc41
+    surfaceAxis: XY
+  - label: belt and pouches
+    min: -0.40625, 0, 0
+    max: -0.375, 0.03125, 0.03125
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArte392c2666ad9f7d1bc41
+    surfaceAxis: XY
+  - label: belt and pouches
+    min: -0.28125, 0, 0
+    max: -0.25, 0.03125, 0.03125
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArte392c2666ad9f7d1bc41
+    surfaceAxis: XY
+  - label: belt and pouches
+    min: -0.21875, 0, 0
+    max: -0.1875, 0.03125, 0.03125
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArte392c2666ad9f7d1bc41
+    surfaceAxis: XY
+  - label: belt and pouches
+    min: -0.15625, 0, 0
+    max: -0.125, 0.03125, 0.03125
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArte392c2666ad9f7d1bc41
+    surfaceAxis: XY
+  - label: belt and pouches
+    min: -0.0625, 0, 0
+    max: -0.03125, 0.03125, 0.03125
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArtfb1374b1f6678710c877
+    surfaceAxis: XY
+  - label: belt and pouches
+    min: 0.03125, 0, 0
+    max: 0.0625, 0.03125, 0.03125
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArtfb1374b1f6678710c877
+    surfaceAxis: XY
+  - label: belt and pouches
+    min: 0.125, 0, 0
+    max: 0.15625, 0.03125, 0.03125
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArte392c2666ad9f7d1bc41
+    surfaceAxis: XY
+  - label: belt and pouches
+    min: 0.1875, 0, 0
+    max: 0.21875, 0.03125, 0.03125
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArte392c2666ad9f7d1bc41
+    surfaceAxis: XY
+  - label: belt and pouches
+    min: 0.25, 0, 0
+    max: 0.28125, 0.03125, 0.03125
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArte392c2666ad9f7d1bc41
+    surfaceAxis: XY
+  - label: belt and pouches
+    min: 0.375, 0, 0
+    max: 0.40625, 0.03125, 0.03125
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArte392c2666ad9f7d1bc41
+    surfaceAxis: XY
+  - label: belt and pouches
+    min: 0.4375, 0, 0
+    max: 0.46875, 0.03125, 0.03125
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArte392c2666ad9f7d1bc41
+    surfaceAxis: XY
+  - label: belt and pouches
+    min: -0.375, -0.03125, 0
+    max: -0.28125, 0, 0.03125
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArt6d43d975a1f67c4a85bb
+    surfaceAxis: XY
+  - label: belt and pouches
+    min: -0.1875, -0.03125, 0
+    max: -0.15625, 0, 0.03125
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArte392c2666ad9f7d1bc41
+    surfaceAxis: XY
+  - label: belt and pouches
+    min: -0.03125, -0.03125, 0
+    max: 0.03125, 0, 0.03125
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArt15e802292a1d26dab503
+    surfaceAxis: XY
+  - label: belt and pouches
+    min: 0.15625, -0.03125, 0
+    max: 0.1875, 0, 0.03125
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArte392c2666ad9f7d1bc41
+    surfaceAxis: XY
+  - label: belt and pouches
+    min: 0.28125, -0.03125, 0
+    max: 0.375, 0, 0.03125
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArt6d43d975a1f67c4a85bb
+    surfaceAxis: XY
+  - label: belt and pouches
+    min: -0.5, -0.15625, 0
+    max: -0.46875, 0, 0.03125
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArt5b2ce3bc9d7bb6b2fa96
+    surfaceAxis: XY
+  - label: belt and pouches
+    min: -0.1875, -0.15625, 0
+    max: -0.15625, -0.125, 0.03125
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArte392c2666ad9f7d1bc41
+    surfaceAxis: XY
+  - label: belt and pouches
+    min: -0.0625, -0.15625, 0
+    max: 0.0625, -0.125, 0.03125
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArta156b25dc6d2bb922678
+    surfaceAxis: XY
+  - label: belt and pouches
+    min: 0.15625, -0.15625, 0
+    max: 0.1875, -0.125, 0.03125
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArte392c2666ad9f7d1bc41
+    surfaceAxis: XY
+  - label: belt and pouches
+    min: 0.46875, -0.15625, 0
+    max: 0.5, 0, 0.03125
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArt5b2ce3bc9d7bb6b2fa96
+    surfaceAxis: XY
+  - label: belt and pouches
+    min: -0.15625, -0.21875, 0
+    max: -0.125, -0.15625, 0.03125
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArt21ac7d42dd317d49071a
+    surfaceAxis: XY
+  - label: belt and pouches
+    min: -0.09375, -0.21875, 0
+    max: -0.0625, -0.15625, 0.03125
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArt21ac7d42dd317d49071a
+    surfaceAxis: XY
+  - label: belt and pouches
+    min: 0.0625, -0.21875, 0
+    max: 0.09375, -0.15625, 0.03125
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArt21ac7d42dd317d49071a
+    surfaceAxis: XY
+  - label: belt and pouches
+    min: 0.125, -0.21875, 0
+    max: 0.15625, -0.15625, 0.03125
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArt21ac7d42dd317d49071a
+    surfaceAxis: XY
+  - label: belt and pouches
+    min: -0.15625, -0.25, 0
+    max: -0.0625, -0.21875, 0.03125
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArt6d43d975a1f67c4a85bb
+    surfaceAxis: XY
+  - label: belt and pouches
+    min: 0.0625, -0.25, 0
+    max: 0.15625, -0.21875, 0.03125
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArt6d43d975a1f67c4a85bb
+    surfaceAxis: XY
+  - label: belt and pouches
+    min: -0.46875, -0.375, 0
+    max: -0.4375, -0.15625, 0.03125
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArt67a786ba9bdab2f7daa9
+    surfaceAxis: XY
+  - label: belt and pouches
+    min: -0.21875, -0.375, 0
+    max: -0.1875, -0.15625, 0.03125
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArtf9f154168585618c8642
+    surfaceAxis: XY
+  - label: belt and pouches
+    min: 0.1875, -0.375, 0
+    max: 0.21875, -0.15625, 0.03125
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArt67a786ba9bdab2f7daa9
+    surfaceAxis: XY
+  - label: belt and pouches
+    min: 0.4375, -0.375, 0
+    max: 0.46875, -0.15625, 0.03125
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArtf9f154168585618c8642
+    surfaceAxis: XY
+  - label: belt and pouches
+    min: -0.46875, -0.40625, 0
+    max: -0.1875, -0.375, 0.03125
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArt48f987e197f2f0108991
+    surfaceAxis: XY
+  - label: belt and pouches
+    min: 0.1875, -0.40625, 0
+    max: 0.46875, -0.375, 0.03125
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArt48f987e197f2f0108991
+    surfaceAxis: XY
+  - label: belt and pouches
+    min: -0.4375, 0, 0
+    max: -0.40625, 0.03125, 0.05625
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArtb0f00e0cd7b25272ffbf
+    surfaceAxis: XY
+  - label: belt and pouches
+    min: -0.25, 0, 0
+    max: -0.21875, 0.03125, 0.05625
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArtb0f00e0cd7b25272ffbf
+    surfaceAxis: XY
+  - label: belt and pouches
+    min: -0.125, 0, 0
+    max: -0.0625, 0.03125, 0.05625
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArt65c6dc47e5931b0ec0fc
+    surfaceAxis: XY
+  - label: belt and pouches
+    min: 0.0625, 0, 0
+    max: 0.125, 0.03125, 0.05625
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArt2ee6c92311a756ff780d
+    surfaceAxis: XY
+  - label: belt and pouches
+    min: 0.21875, 0, 0
+    max: 0.25, 0.03125, 0.05625
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArtb0f00e0cd7b25272ffbf
+    surfaceAxis: XY
+  - label: belt and pouches
+    min: 0.40625, 0, 0
+    max: 0.4375, 0.03125, 0.05625
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArtb0f00e0cd7b25272ffbf
+    surfaceAxis: XY
+  - label: belt and pouches
+    min: -0.40625, -0.03125, 0
+    max: -0.375, 0, 0.05625
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArte392c2666ad9f7d1bc41
+    surfaceAxis: XY
+  - label: belt and pouches
+    min: -0.28125, -0.03125, 0
+    max: -0.25, 0, 0.05625
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArte392c2666ad9f7d1bc41
+    surfaceAxis: XY
+  - label: belt and pouches
+    min: -0.21875, -0.03125, 0
+    max: -0.1875, 0, 0.05625
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArte392c2666ad9f7d1bc41
+    surfaceAxis: XY
+  - label: belt and pouches
+    min: -0.15625, -0.03125, 0
+    max: -0.125, 0, 0.05625
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArte392c2666ad9f7d1bc41
+    surfaceAxis: XY
+  - label: belt and pouches
+    min: -0.0625, -0.03125, 0
+    max: -0.03125, 0, 0.05625
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArtd7adf0ae02c5ffb20168
+    surfaceAxis: XY
+  - label: belt and pouches
+    min: 0.03125, -0.03125, 0
+    max: 0.0625, 0, 0.05625
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArtd7adf0ae02c5ffb20168
+    surfaceAxis: XY
+  - label: belt and pouches
+    min: 0.125, -0.03125, 0
+    max: 0.15625, 0, 0.05625
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArte392c2666ad9f7d1bc41
+    surfaceAxis: XY
+  - label: belt and pouches
+    min: 0.1875, -0.03125, 0
+    max: 0.21875, 0, 0.05625
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArte392c2666ad9f7d1bc41
+    surfaceAxis: XY
+  - label: belt and pouches
+    min: 0.25, -0.03125, 0
+    max: 0.28125, 0, 0.05625
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArte392c2666ad9f7d1bc41
+    surfaceAxis: XY
+  - label: belt and pouches
+    min: 0.375, -0.03125, 0
+    max: 0.40625, 0, 0.05625
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArte392c2666ad9f7d1bc41
+    surfaceAxis: XY
+  - label: belt and pouches
+    min: -0.375, -0.0625, 0
+    max: -0.28125, -0.03125, 0.05625
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArt76f7e7189232659c4653
+    surfaceAxis: XY
+  - label: belt and pouches
+    min: -0.1875, -0.0625, 0
+    max: -0.15625, -0.03125, 0.05625
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArt4662126454794a44a02d
+    surfaceAxis: XY
+  - label: belt and pouches
+    min: -0.03125, -0.0625, 0
+    max: 0.03125, -0.03125, 0.05625
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArt0e8ab03a05f32acbfd8a
+    surfaceAxis: XY
+  - label: belt and pouches
+    min: 0.15625, -0.0625, 0
+    max: 0.1875, -0.03125, 0.05625
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArt4662126454794a44a02d
+    surfaceAxis: XY
+  - label: belt and pouches
+    min: 0.28125, -0.0625, 0
+    max: 0.375, -0.03125, 0.05625
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArt76f7e7189232659c4653
+    surfaceAxis: XY
+  - label: belt and pouches
+    min: -0.1875, -0.125, 0
+    max: -0.15625, -0.09375, 0.05625
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArtde40e5f44f540bcb1d19
+    surfaceAxis: XY
+  - label: belt and pouches
+    min: -0.0625, -0.125, 0
+    max: 0.0625, -0.09375, 0.05625
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArtd26d98636ab5e6139793
+    surfaceAxis: XY
+  - label: belt and pouches
+    min: 0.15625, -0.125, 0
+    max: 0.1875, -0.09375, 0.05625
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArtde40e5f44f540bcb1d19
+    surfaceAxis: XY
+  - label: belt and pouches
+    min: -0.46875, -0.15625, 0
+    max: -0.4375, 0, 0.05625
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArt9e6c16894c9b29683242
+    surfaceAxis: XY
+  - label: belt and pouches
+    min: -0.21875, -0.15625, 0
+    max: -0.1875, -0.125, 0.05625
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArte392c2666ad9f7d1bc41
+    surfaceAxis: XY
+  - label: belt and pouches
+    min: -0.15625, -0.15625, 0
+    max: -0.125, -0.125, 0.05625
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArte392c2666ad9f7d1bc41
+    surfaceAxis: XY
+  - label: belt and pouches
+    min: -0.09375, -0.15625, 0
+    max: -0.0625, -0.125, 0.05625
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArte392c2666ad9f7d1bc41
+    surfaceAxis: XY
+  - label: belt and pouches
+    min: 0.0625, -0.15625, 0
+    max: 0.09375, -0.125, 0.05625
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArte392c2666ad9f7d1bc41
+    surfaceAxis: XY
+  - label: belt and pouches
+    min: 0.125, -0.15625, 0
+    max: 0.15625, -0.125, 0.05625
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArte392c2666ad9f7d1bc41
+    surfaceAxis: XY
+  - label: belt and pouches
+    min: 0.1875, -0.15625, 0
+    max: 0.21875, -0.125, 0.05625
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArte392c2666ad9f7d1bc41
+    surfaceAxis: XY
+  - label: belt and pouches
+    min: 0.4375, -0.15625, 0
+    max: 0.46875, 0, 0.05625
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArt9e6c16894c9b29683242
+    surfaceAxis: XY
+  - label: belt and pouches
+    min: -0.125, -0.21875, 0
+    max: -0.09375, -0.15625, 0.05625
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArt24ba8bff73dfe747bcf3
+    surfaceAxis: XY
+  - label: belt and pouches
+    min: 0.09375, -0.21875, 0
+    max: 0.125, -0.15625, 0.05625
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArt24ba8bff73dfe747bcf3
+    surfaceAxis: XY
+  - label: belt and pouches
+    min: -0.4375, -0.34375, 0
+    max: -0.40625, -0.15625, 0.05625
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArtc82d365fd15857801221
+    surfaceAxis: XY
+  - label: belt and pouches
+    min: -0.25, -0.34375, 0
+    max: -0.21875, -0.15625, 0.05625
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArtc82d365fd15857801221
+    surfaceAxis: XY
+  - label: belt and pouches
+    min: 0.21875, -0.34375, 0
+    max: 0.25, -0.15625, 0.05625
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArtc82d365fd15857801221
+    surfaceAxis: XY
+  - label: belt and pouches
+    min: 0.40625, -0.34375, 0
+    max: 0.4375, -0.15625, 0.05625
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArtc82d365fd15857801221
+    surfaceAxis: XY
+  - label: belt and pouches
+    min: -0.4375, -0.375, 0
+    max: -0.21875, -0.34375, 0.05625
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArt734204f07f828575631e
+    surfaceAxis: XY
+  - label: belt and pouches
+    min: 0.21875, -0.375, 0
+    max: 0.4375, -0.34375, 0.05625
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArt734204f07f828575631e
+    surfaceAxis: XY
+  - label: belt and pouches
+    min: -0.4375, -0.03125, 0
+    max: -0.40625, 0, 0.08125
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArt89884b57cef9cbfca4ba
+    surfaceAxis: XY
+  - label: belt and pouches
+    min: -0.25, -0.03125, 0
+    max: -0.21875, 0, 0.08125
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArt89884b57cef9cbfca4ba
+    surfaceAxis: XY
+  - label: belt and pouches
+    min: -0.125, -0.03125, 0
+    max: -0.0625, 0, 0.08125
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArt3f1a338cf09f67daa707
+    surfaceAxis: XY
+  - label: belt and pouches
+    min: 0.0625, -0.03125, 0
+    max: 0.125, 0, 0.08125
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArte0f8865e5e6bcd7b23e6
+    surfaceAxis: XY
+  - label: belt and pouches
+    min: 0.21875, -0.03125, 0
+    max: 0.25, 0, 0.08125
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArt89884b57cef9cbfca4ba
+    surfaceAxis: XY
+  - label: belt and pouches
+    min: 0.40625, -0.03125, 0
+    max: 0.4375, 0, 0.08125
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArt89884b57cef9cbfca4ba
+    surfaceAxis: XY
+  - label: belt and pouches
+    min: -0.4375, -0.0625, 0
+    max: -0.375, -0.03125, 0.08125
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArtba5895dcf2ddc792870b
+    surfaceAxis: XY
+  - label: belt and pouches
+    min: -0.28125, -0.0625, 0
+    max: -0.1875, -0.03125, 0.08125
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArt0efc9190eddf90e30f6d
+    surfaceAxis: XY
+  - label: belt and pouches
+    min: -0.15625, -0.0625, 0
+    max: -0.03125, -0.03125, 0.08125
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArt29a07571ac6bf7902fca
+    surfaceAxis: XY
+  - label: belt and pouches
+    min: 0.03125, -0.0625, 0
+    max: 0.15625, -0.03125, 0.08125
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArtee6d8981fcea2e9c924d
+    surfaceAxis: XY
+  - label: belt and pouches
+    min: 0.1875, -0.0625, 0
+    max: 0.28125, -0.03125, 0.08125
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArt0efc9190eddf90e30f6d
+    surfaceAxis: XY
+  - label: belt and pouches
+    min: 0.375, -0.0625, 0
+    max: 0.4375, -0.03125, 0.08125
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArt7d7c21d8b2cb26e42ae9
+    surfaceAxis: XY
+  - label: belt and pouches
+    min: -0.4375, -0.09375, 0
+    max: 0.4375, -0.0625, 0.08125
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArt6da9a8f90c9b64bb8dce
+    surfaceAxis: XY
+  - label: belt and pouches
+    min: -0.4375, -0.125, 0
+    max: -0.1875, -0.09375, 0.08125
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArtba7e69fbe2bccd315600
+    surfaceAxis: XY
+  - label: belt and pouches
+    min: -0.15625, -0.125, 0
+    max: -0.0625, -0.09375, 0.08125
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArt2d46c3d50ae139362ff5
+    surfaceAxis: XY
+  - label: belt and pouches
+    min: 0.0625, -0.125, 0
+    max: 0.15625, -0.09375, 0.08125
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArt2d46c3d50ae139362ff5
+    surfaceAxis: XY
+  - label: belt and pouches
+    min: 0.1875, -0.125, 0
+    max: 0.4375, -0.09375, 0.08125
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArtc35958df77a60fbe2285
+    surfaceAxis: XY
+  - label: belt and pouches
+    min: -0.4375, -0.15625, 0
+    max: -0.21875, -0.125, 0.08125
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArt5fcfe65d1ba2feec0406
+    surfaceAxis: XY
+  - label: belt and pouches
+    min: -0.125, -0.15625, 0
+    max: -0.09375, -0.125, 0.08125
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArta0e4b3cde46907b5b6be
+    surfaceAxis: XY
+  - label: belt and pouches
+    min: 0.09375, -0.15625, 0
+    max: 0.125, -0.125, 0.08125
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArta0e4b3cde46907b5b6be
+    surfaceAxis: XY
+  - label: belt and pouches
+    min: 0.21875, -0.15625, 0
+    max: 0.4375, -0.125, 0.08125
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArt5fcfe65d1ba2feec0406
+    surfaceAxis: XY
+  - label: belt and pouches
+    min: -0.40625, -0.34375, 0
+    max: -0.25, -0.15625, 0.08125
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArt567efc577efce4f2cde4
+    surfaceAxis: XY
+  - label: belt and pouches
+    min: 0.25, -0.34375, 0
+    max: 0.40625, -0.15625, 0.08125
+    color: '#FFFFFF'
+    surface: CMU3DHunterShelfArt567efc577efce4f2cde4
+    surfaceAxis: XY
+  spriteStates:
+    utilitybelt_pred:
+      frames:
+      - parts: *id002
+      delays:
+      - 1
+  description: Shares the original Hunter rack artwork and inferred thickness. The saved offset follows the current
+    supporting rack or worktop.
+  placement: surface

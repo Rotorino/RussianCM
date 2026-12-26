@@ -1,10 +1,13 @@
+using System.Linq;
 using Content.Shared._RMC14.Attachable.Components;
 using Content.Shared._RMC14.Attachable.Events;
 using Content.Shared._RMC14.Attachable.Systems;
 using Content.Shared._RMC14.Weapons.Ranged.IFF;
+using Content.Shared.Tag;
 using Content.Shared.Weapons.Ranged.Components;
 using Robust.Shared.Physics.Components;
 using Robust.Shared.Prototypes;
+using Robust.Shared.Random;
 
 namespace Content.Server.CMU14.Expeditions;
 
@@ -12,6 +15,49 @@ public sealed partial class CMUExpeditionAgentSystem
 {
     [Dependency] private AttachableHolderSystem _weaponAttachments = default!;
     [Dependency] private GunIFFSystem _weaponIff = default!;
+    private const string RailSlot = "rmc-aslot-rail";
+    private static readonly ProtoId<TagPrototype> SmgTag = "RMCWeaponSMG";
+
+    private void IssueRifleScopes(IReadOnlyList<EntityUid> members, IReadOnlyList<string>? kits)
+    {
+        // Some MAR40s roll a sight or harness at spawn. Count the whole rifle group,
+        // then choose among free rails without displacing gear or editing custom primaries.
+        var rifles = 0;
+        var free = new List<(EntityUid User, Entity<AttachableHolderComponent> Gun)>();
+        for (var i = 0; i < members.Count; i++)
+        {
+            var uid = members[i];
+            var agent = Comp<CMUExpeditionAgentComponent>(uid);
+            if (agent.CombatRole is not (CMUExpeditionCombatRole.Rifleman or CMUExpeditionCombatRole.Flanker)
+                || agent.AntiVehicle || kits is { Count: > 0 } && kits[i].Split(',').Any(edit => edit.StartsWith("hand=", StringComparison.Ordinal))
+                || !_guns.TryGetGun(uid, out var gun) || _tags.HasTag(gun, SmgTag)
+                || !TryComp<AttachableHolderComponent>(gun, out var holder) || !_weaponAttachments.HasSlot((gun, holder), RailSlot))
+                continue;
+
+            rifles++;
+            if (!_weaponAttachments.TryGetAttachable((gun, holder), RailSlot, out _))
+                free.Add((uid, (gun.Owner, holder)));
+        }
+
+        var remaining = (rifles + _visionRandom.Next(10)) / 10;
+        while (remaining > 0 && free.Count > 0)
+        {
+            var (user, weapon) = _visionRandom.PickAndTake(free);
+            var scope = SpawnAtPosition("RMCAttachmentS42xTelescopicMiniscope", Transform(user).Coordinates);
+            if (!_weaponAttachments.Attach(weapon, scope, user, RailSlot))
+            {
+                Del(scope);
+                continue;
+            }
+            EnsureComp<CMUExpeditionWeaponComponent>(weapon.Owner).IssuedScope = scope;
+            remaining--;
+        }
+    }
+
+    private bool HasIssuedScope(EntityUid weapon) =>
+        TryComp<CMUExpeditionWeaponComponent>(weapon, out var equipment) && equipment.IssuedScope is { } scope
+        && TryComp<AttachableHolderComponent>(weapon, out var holder)
+        && _weaponAttachments.TryGetAttachable((weapon, holder), RailSlot, out var mounted) && mounted.Owner == scope;
 
     private void ConfigureEquipment(EntityUid uid, CMUExpeditionAgentComponent agent, Entity<GunComponent> gun)
     {
@@ -33,7 +79,7 @@ public sealed partial class CMUExpeditionAgentSystem
                 agent.BipodsDeployed++;
                 agent.WeaponDecision = "bipod-deployed";
             }
-        if (_timing.CurTime < agent.NextEquipmentAction)
+        if (agent.ActiveBipod != null || _timing.CurTime < agent.NextEquipmentAction)
             return;
         if (CommittedMovement(agent) || agent.SpacingDestination != null || agent.Action != null || agent.Treatment != null ||
             agent.PendingWeapon != null || agent.RushTarget != null || agent.FlareItem != null || agent.ScavengeTarget != null ||
@@ -50,6 +96,12 @@ public sealed partial class CMUExpeditionAgentSystem
             if (!_weaponAttachments.TryGetAttachable((gun, holder), slot, out var attachment) ||
                 !TryComp<AttachableToggleableComponent>(attachment, out var toggle) || toggle.Active ||
                 toggle.InstantToggle != AttachableInstantToggleConditions.Brace)
+                continue;
+            // A momentary pause between steps is not a firing position. Set up for
+            // orders, supporting a mover or a protected lane with a distant contact.
+            if (!agent.HoldPosition && !agent.Entrench && !HasCoverCommitment(uid, agent, _timing.CurTime) &&
+                agent.Duty is not (CMUSquadDuty.Overwatch or CMUSquadDuty.RearGuard) &&
+                (agent.Target == null || !ShelteredFromKnownThreats(uid, agent, Transform(uid).Coordinates)))
                 continue;
             // Native deployment validates ownership/wielding, braces on suitable surfaces,
             // takes its normal time on the ground, and breaks when moving or turning away.

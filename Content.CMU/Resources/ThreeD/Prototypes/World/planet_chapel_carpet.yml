@@ -1,0 +1,19 @@
+- type: cmu3DModel
+  id: CMU3DPlanetCarpetChapel
+  label: Chapel carpet
+  status: draft
+  description: Woven floor covering using the original chapel motif and the saved entity rotation. Thickness follows the existing CMU carpet models.
+  sourcePrototypes:
+  - CarpetChapel
+  referencePrototype: CarpetChapel
+  referenceRsi: /Textures/Structures/Furniture/Carpets/chapel_carpet.rsi
+  referenceState: chapel
+  sourceDirections: 1
+  useEntityRotation: true
+  parts:
+  - label: Woven carpet tile
+    min: -0.50000, -0.50000, 0.00200
+    max: 0.50000, 0.50000, 0.01400
+    color: '#FFFFFF'
+    surface: CMU3DPlanetChapelCarpetFabric
+    surfaceAxis: XY

@@ -1,0 +1,321 @@
+- type: cmu3DModel
+  id: CMU3DShipShuttleConsoleold
+  label: Shuttle consoleold
+  status: draft
+  referencePrototype: CMComputerDropshipNavigationOldThirdParty
+  sourcePrototypes:
+  - CMComputerDropshipNavigationOldThirdParty
+  referenceRsi: CMU14/Structures/Machines/shuttle_console.rsi
+  referenceState: consoleold
+  sourceDirections: 1
+  sourceSpriteOffset: 0,0
+  useEntityRotation: true
+  sourceSpriteRotates: true
+  parts: &id001
+  - label: pedestal
+    min: -0.45, -0.25, 0
+    max: 0.45, 0.32, 0.5325
+    color: '#41362F'
+  - label: housing
+    min: -0.5, -0.33, 0.5325
+    max: 0.5, 0.33, 0.72
+    color: '#8A7E76'
+  - label: instrument
+    min: -0.21875, 0.158, 1.06375
+    max: 0.21875, 0.34, 1.095
+    color: '#FFFFFF'
+    surface: CMU3DShipShuttleArtc5482eff2021df94c196
+    surfaceAxis: XZ
+  - label: instrument
+    min: -0.25, 0.158, 1.0325
+    max: 0.25, 0.34, 1.06375
+    color: '#FFFFFF'
+    surface: CMU3DShipShuttleArt112bac81fffa432e17b5
+    surfaceAxis: XZ
+  - label: instrument
+    min: -0.28125, 0.158, 1.00125
+    max: 0.28125, 0.34, 1.0325
+    color: '#FFFFFF'
+    surface: CMU3DShipShuttleArtd5bf15e203e748b645bd
+    surfaceAxis: XZ
+  - label: instrument
+    min: -0.375, 0.158, 0.97
+    max: 0.375, 0.34, 1.00125
+    color: '#FFFFFF'
+    surface: CMU3DShipShuttleArtda139dce74a459125386
+    surfaceAxis: XZ
+  - label: instrument
+    min: -0.40625, 0.158, 0.93875
+    max: 0.40625, 0.34, 0.97
+    color: '#FFFFFF'
+    surface: CMU3DShipShuttleArt62e0e79bca1687dc810c
+    surfaceAxis: XZ
+  - label: instrument
+    min: -0.4375, 0.158, 0.9075
+    max: 0.4375, 0.34, 0.93875
+    color: '#FFFFFF'
+    surface: CMU3DShipShuttleArt6b438a0c31a15c959ff8
+    surfaceAxis: XZ
+  - label: instrument
+    min: -0.46875, 0.158, 0.72
+    max: 0.46875, 0.34, 0.9075
+    color: '#FFFFFF'
+    surface: CMU3DShipShuttleArt558deedf66a465f273ef
+    surfaceAxis: XZ
+  - label: keys
+    min: -0.46875, 0.075, 0.72
+    max: 0.46875, 0.158, 0.728
+    color: '#FFFFFF'
+    surface: CMU3DShipShuttleArt51ca008cebd9a8494aca
+    surfaceAxis: XY
+  - label: keys
+    min: -0.5, -0.174, 0.72
+    max: 0.5, 0.075, 0.728
+    color: '#FFFFFF'
+    surface: CMU3DShipShuttleArt7d60c299280ef4e439d4
+    surfaceAxis: XY
+  - label: keys
+    min: -0.4375, -0.34, 0.72
+    max: 0.4375, -0.174, 0.728
+    color: '#FFFFFF'
+    surface: CMU3DShipShuttleArta21ac13be2a76276683f
+    surfaceAxis: XY
+  - label: grille
+    min: -0.4375, -0.352, 0.56375
+    max: 0.4375, -0.33, 0.72
+    color: '#FFFFFF'
+    surface: CMU3DShipShuttleArta5b9dfaf73898feb0168
+    surfaceAxis: XZ
+  spriteStates:
+    consoleold:
+      frames:
+      - parts: *id001
+      delays:
+      - 1
+  description: Stock shuttle art over the shared station pedestal. Inferred .72 deck and 1.1575 maximum height match
+    the adjacent Owl bay.
+- type: cmu3DModel
+  id: CMU3DShipShuttleConsole
+  label: Shuttle console
+  status: draft
+  referencePrototype: CMComputerDropshipNavigation
+  sourcePrototypes:
+  - CMComputerDropshipNavigation
+  - CMComputerDropshipNavigationThirdParty
+  referenceRsi: _RMC14/Structures/Machines/shuttle_console.rsi
+  referenceState: console
+  sourceDirections: 1
+  sourceSpriteOffset: 0,0
+  useEntityRotation: true
+  sourceSpriteRotates: true
+  parts: &id002
+  - label: pedestal
+    min: -0.45, -0.25, 0
+    max: 0.45, 0.32, 0.5325
+    color: '#41362F'
+  - label: housing
+    min: -0.5, -0.33, 0.5325
+    max: 0.5, 0.33, 0.72
+    color: '#8A7E76'
+  - label: instrument
+    min: -0.5, 0.158, 0.72
+    max: 0.5, 0.34, 1.1575
+    color: '#FFFFFF'
+    surface: CMU3DShipShuttleArta3df8034dd8f10ffcaf7
+    surfaceAxis: XZ
+  - label: keys
+    min: -0.5, -0.34, 0.72
+    max: 0.5, 0.158, 0.728
+    color: '#FFFFFF'
+    surface: CMU3DShipShuttleArtf6ba9040882aa84e93d4
+    surfaceAxis: XY
+  - label: grille
+    min: -0.5, -0.352, 0.5325
+    max: 0.5, -0.33, 0.72
+    color: '#FFFFFF'
+    surface: CMU3DShipShuttleArtb9fbb5c6c9133759c66d
+    surfaceAxis: XZ
+  spriteStates:
+    console:
+      frames:
+      - parts: *id002
+      delays:
+      - 1
+  description: Stock shuttle art over the shared station pedestal. Inferred .72 deck and 1.1575 maximum height match
+    the adjacent Owl bay.
+- type: cmu3DModel
+  id: CMU3DShipShuttleConsoleleft
+  label: Shuttle consoleleft
+  status: draft
+  referencePrototype: CMComputerDropshipCamerasAlamo
+  sourcePrototypes:
+  - CMComputerDropshipCamerasAlamo
+  referenceRsi: _RMC14/Structures/Machines/shuttle_console.rsi
+  referenceState: consoleleft
+  sourceDirections: 1
+  sourceSpriteOffset: 0,0
+  useEntityRotation: true
+  sourceSpriteRotates: true
+  parts: &id003
+  - label: pedestal
+    min: -0.45, -0.25, 0
+    max: 0.45, 0.32, 0.5325
+    color: '#41362F'
+  - label: housing
+    min: -0.5, -0.33, 0.5325
+    max: 0.5, 0.33, 0.72
+    color: '#8A7E76'
+  - label: instrument
+    min: -0.5, 0.158, 0.72
+    max: 0.5, 0.34, 1.1575
+    color: '#FFFFFF'
+    surface: CMU3DShipShuttleArt8f9baf27dcc358172913
+    surfaceAxis: XZ
+  - label: keys
+    min: -0.5, -0.34, 0.72
+    max: 0.5, 0.158, 0.728
+    color: '#FFFFFF'
+    surface: CMU3DShipShuttleArt3847e229fcaa88f844d1
+    surfaceAxis: XY
+  - label: grille
+    min: -0.5, -0.352, 0.5325
+    max: 0.5, -0.33, 0.72
+    color: '#FFFFFF'
+    surface: CMU3DShipShuttleArt9257047c2493836220be
+    surfaceAxis: XZ
+  spriteStates:
+    consoleleft:
+      frames:
+      - parts: *id003
+      delays:
+      - 1
+  description: Stock shuttle art over the shared station pedestal. Inferred .72 deck and 1.1575 maximum height match
+    the adjacent Owl bay.
+- type: cmu3DModel
+  id: CMU3DShipShuttleSyndishuttle
+  label: Shuttle syndishuttle
+  status: draft
+  referencePrototype: CMComputerDropshipNavigationERTThirdParty
+  sourcePrototypes:
+  - CMComputerDropshipNavigationERTThirdParty
+  referenceRsi: _RMC14/Structures/Machines/shuttle_console.rsi
+  referenceState: syndishuttle
+  sourceDirections: 1
+  sourceSpriteOffset: 0,0
+  useEntityRotation: true
+  sourceSpriteRotates: true
+  parts: &id004
+  - label: pedestal
+    min: -0.45, -0.25, 0
+    max: 0.45, 0.32, 0.5325
+    color: '#41362F'
+  - label: housing
+    min: -0.5, -0.33, 0.5325
+    max: 0.5, 0.33, 0.72
+    color: '#8A7E76'
+  - label: instrument
+    min: -0.5, 0.158, 0.72
+    max: 0.5, 0.34, 1.1575
+    color: '#FFFFFF'
+    surface: CMU3DShipShuttleArtec1e82e55d38880e61fc
+    surfaceAxis: XZ
+  - label: keys
+    min: -0.5, -0.34, 0.72
+    max: 0.5, 0.158, 0.728
+    color: '#FFFFFF'
+    surface: CMU3DShipShuttleArt6031fa8e24b31c89592e
+    surfaceAxis: XY
+  - label: grille
+    min: -0.5, -0.352, 0.5325
+    max: 0.5, -0.33, 0.72
+    color: '#FFFFFF'
+    surface: CMU3DShipShuttleArtd0e1c39dc81dbf7f3c07
+    surfaceAxis: XZ
+  spriteStates:
+    syndishuttle:
+      frames:
+      - parts: *id004
+      delays:
+      - 1
+  description: Stock shuttle art over the shared station pedestal. Inferred .72 deck and 1.1575 maximum height match
+    the adjacent Owl bay.
+- type: cmu3DSurface
+  id: CMU3DShipShuttleArtc5482eff2021df94c196
+  atlasIndex: 24153
+  texture: /Textures/CMU14/ThreeD/ShuttleConsoleBays/CMU3DShipShuttleArtc5482eff2021df94c196.png
+- type: cmu3DSurface
+  id: CMU3DShipShuttleArt112bac81fffa432e17b5
+  atlasIndex: 24154
+  texture: /Textures/CMU14/ThreeD/ShuttleConsoleBays/CMU3DShipShuttleArt112bac81fffa432e17b5.png
+- type: cmu3DSurface
+  id: CMU3DShipShuttleArtd5bf15e203e748b645bd
+  atlasIndex: 24155
+  texture: /Textures/CMU14/ThreeD/ShuttleConsoleBays/CMU3DShipShuttleArtd5bf15e203e748b645bd.png
+- type: cmu3DSurface
+  id: CMU3DShipShuttleArtda139dce74a459125386
+  atlasIndex: 24156
+  texture: /Textures/CMU14/ThreeD/ShuttleConsoleBays/CMU3DShipShuttleArtda139dce74a459125386.png
+- type: cmu3DSurface
+  id: CMU3DShipShuttleArt62e0e79bca1687dc810c
+  atlasIndex: 24157
+  texture: /Textures/CMU14/ThreeD/ShuttleConsoleBays/CMU3DShipShuttleArt62e0e79bca1687dc810c.png
+- type: cmu3DSurface
+  id: CMU3DShipShuttleArt6b438a0c31a15c959ff8
+  atlasIndex: 24158
+  texture: /Textures/CMU14/ThreeD/ShuttleConsoleBays/CMU3DShipShuttleArt6b438a0c31a15c959ff8.png
+- type: cmu3DSurface
+  id: CMU3DShipShuttleArt558deedf66a465f273ef
+  atlasIndex: 24159
+  texture: /Textures/CMU14/ThreeD/ShuttleConsoleBays/CMU3DShipShuttleArt558deedf66a465f273ef.png
+- type: cmu3DSurface
+  id: CMU3DShipShuttleArt51ca008cebd9a8494aca
+  atlasIndex: 24160
+  texture: /Textures/CMU14/ThreeD/ShuttleConsoleBays/CMU3DShipShuttleArt51ca008cebd9a8494aca.png
+- type: cmu3DSurface
+  id: CMU3DShipShuttleArt7d60c299280ef4e439d4
+  atlasIndex: 24161
+  texture: /Textures/CMU14/ThreeD/ShuttleConsoleBays/CMU3DShipShuttleArt7d60c299280ef4e439d4.png
+- type: cmu3DSurface
+  id: CMU3DShipShuttleArta21ac13be2a76276683f
+  atlasIndex: 24162
+  texture: /Textures/CMU14/ThreeD/ShuttleConsoleBays/CMU3DShipShuttleArta21ac13be2a76276683f.png
+- type: cmu3DSurface
+  id: CMU3DShipShuttleArta5b9dfaf73898feb0168
+  atlasIndex: 24163
+  texture: /Textures/CMU14/ThreeD/ShuttleConsoleBays/CMU3DShipShuttleArta5b9dfaf73898feb0168.png
+- type: cmu3DSurface
+  id: CMU3DShipShuttleArta3df8034dd8f10ffcaf7
+  atlasIndex: 24164
+  texture: /Textures/CMU14/ThreeD/ShuttleConsoleBays/CMU3DShipShuttleArta3df8034dd8f10ffcaf7.png
+- type: cmu3DSurface
+  id: CMU3DShipShuttleArtf6ba9040882aa84e93d4
+  atlasIndex: 24165
+  texture: /Textures/CMU14/ThreeD/ShuttleConsoleBays/CMU3DShipShuttleArtf6ba9040882aa84e93d4.png
+- type: cmu3DSurface
+  id: CMU3DShipShuttleArtb9fbb5c6c9133759c66d
+  atlasIndex: 24166
+  texture: /Textures/CMU14/ThreeD/ShuttleConsoleBays/CMU3DShipShuttleArtb9fbb5c6c9133759c66d.png
+- type: cmu3DSurface
+  id: CMU3DShipShuttleArt8f9baf27dcc358172913
+  atlasIndex: 24167
+  texture: /Textures/CMU14/ThreeD/ShuttleConsoleBays/CMU3DShipShuttleArt8f9baf27dcc358172913.png
+- type: cmu3DSurface
+  id: CMU3DShipShuttleArt3847e229fcaa88f844d1
+  atlasIndex: 24168
+  texture: /Textures/CMU14/ThreeD/ShuttleConsoleBays/CMU3DShipShuttleArt3847e229fcaa88f844d1.png
+- type: cmu3DSurface
+  id: CMU3DShipShuttleArt9257047c2493836220be
+  atlasIndex: 24169
+  texture: /Textures/CMU14/ThreeD/ShuttleConsoleBays/CMU3DShipShuttleArt9257047c2493836220be.png
+- type: cmu3DSurface
+  id: CMU3DShipShuttleArtec1e82e55d38880e61fc
+  atlasIndex: 24170
+  texture: /Textures/CMU14/ThreeD/ShuttleConsoleBays/CMU3DShipShuttleArtec1e82e55d38880e61fc.png
+- type: cmu3DSurface
+  id: CMU3DShipShuttleArt6031fa8e24b31c89592e
+  atlasIndex: 24171
+  texture: /Textures/CMU14/ThreeD/ShuttleConsoleBays/CMU3DShipShuttleArt6031fa8e24b31c89592e.png
+- type: cmu3DSurface
+  id: CMU3DShipShuttleArtd0e1c39dc81dbf7f3c07
+  atlasIndex: 24172
+  texture: /Textures/CMU14/ThreeD/ShuttleConsoleBays/CMU3DShipShuttleArtd0e1c39dc81dbf7f3c07.png

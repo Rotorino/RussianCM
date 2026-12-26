@@ -1,0 +1,591 @@
+- type: cmu3DModel
+  id: CMU3DShipBasket
+  label: Basket
+  status: draft
+  sourcePrototypes:
+  - DogBed
+  referencePrototype: DogBed
+  referenceRsi: Structures/Furniture/furniture.rsi
+  referenceState: dogbed
+  sourceDirections: 1
+  sourceSpriteOffset: 0,0
+  sourceSpriteRotates: false
+  useEntityRotation: false
+  placement: floor
+  description: Woven rim with a lowered front and recessed pad. Inferred .75 tile depth.
+  parts: &id001
+  - label: Woven rim
+    min: -0.1875, 0.325, 0
+    max: 0.1875, 0.375, 0.216
+    color: '#FFFFFF'
+    surface: CMU3DShipFurnishingArt2f07c90f48137f7bcb89
+    surfaceAxis: XY
+  - label: Woven rim
+    min: -0.3125, 0.275, 0
+    max: 0.3125, 0.325, 0.216
+    color: '#FFFFFF'
+    surface: CMU3DShipFurnishingArtb7e6c22939d8e0f9aa6c
+    surfaceAxis: XY
+  - label: Woven rim
+    min: -0.375, 0.225, 0
+    max: 0.375, 0.275, 0.216
+    color: '#FFFFFF'
+    surface: CMU3DShipFurnishingArt3d2c47d090c8c2eaf5f9
+    surfaceAxis: XY
+  - label: Woven rim
+    min: -0.40625, 0.175, 0
+    max: 0.40625, 0.225, 0.216
+    color: '#FFFFFF'
+    surface: CMU3DShipFurnishingArt75f05262912e73013af6
+    surfaceAxis: XY
+  - label: Woven rim
+    min: -0.4375, 0.125, 0
+    max: -0.1875, 0.175, 0.216
+    color: '#FFFFFF'
+    surface: CMU3DShipFurnishingArt416f8d2b85bb3fe34b0b
+    surfaceAxis: XY
+  - label: Pad
+    min: -0.1875, 0.125, 0
+    max: 0.1875, 0.175, 0.104
+    color: '#FFFFFF'
+    surface: CMU3DShipFurnishingArt52fa242392ae0f072449
+    surfaceAxis: XY
+  - label: Woven rim
+    min: 0.1875, 0.125, 0
+    max: 0.4375, 0.175, 0.216
+    color: '#FFFFFF'
+    surface: CMU3DShipFurnishingArt7da028126e316183b125
+    surfaceAxis: XY
+  - label: Woven rim
+    min: -0.4375, 0.075, 0
+    max: -0.28125, 0.125, 0.216
+    color: '#FFFFFF'
+    surface: CMU3DShipFurnishingArt726739a7c5812e858dc0
+    surfaceAxis: XY
+  - label: Pad
+    min: -0.28125, 0.075, 0
+    max: 0.28125, 0.125, 0.104
+    color: '#FFFFFF'
+    surface: CMU3DShipFurnishingArt6e9925a43bc5ef8c41be
+    surfaceAxis: XY
+  - label: Woven rim
+    min: 0.28125, 0.075, 0
+    max: 0.4375, 0.125, 0.216
+    color: '#FFFFFF'
+    surface: CMU3DShipFurnishingArt1f3ba5ef14d073c23c63
+    surfaceAxis: XY
+  - label: Woven rim
+    min: -0.4375, 0.025, 0
+    max: -0.34375, 0.075, 0.216
+    color: '#FFFFFF'
+    surface: CMU3DShipFurnishingArtbfc78f451a7d049a69ae
+    surfaceAxis: XY
+  - label: Pad
+    min: -0.34375, 0.025, 0
+    max: 0.34375, 0.075, 0.104
+    color: '#FFFFFF'
+    surface: CMU3DShipFurnishingArt638d797dd8799d2743bd
+    surfaceAxis: XY
+  - label: Woven rim
+    min: 0.34375, 0.025, 0
+    max: 0.4375, 0.075, 0.216
+    color: '#FFFFFF'
+    surface: CMU3DShipFurnishingArt45a05a8a28760af7aa53
+    surfaceAxis: XY
+  - label: Woven rim
+    min: -0.4375, -0.025, 0
+    max: -0.34375, 0.025, 0.216
+    color: '#FFFFFF'
+    surface: CMU3DShipFurnishingArt2f1f89300c8dcdad866d
+    surfaceAxis: XY
+  - label: Pad
+    min: -0.34375, -0.025, 0
+    max: 0.34375, 0.025, 0.104
+    color: '#FFFFFF'
+    surface: CMU3DShipFurnishingArt56057e00e46ce1c747e9
+    surfaceAxis: XY
+  - label: Woven rim
+    min: 0.34375, -0.025, 0
+    max: 0.4375, 0.025, 0.216
+    color: '#FFFFFF'
+    surface: CMU3DShipFurnishingArtde55d7cd74f6c770448f
+    surfaceAxis: XY
+  - label: Woven rim
+    min: -0.40625, -0.075, 0
+    max: -0.3125, -0.025, 0.216
+    color: '#FFFFFF'
+    surface: CMU3DShipFurnishingArtc61d9b2538c6123a7454
+    surfaceAxis: XY
+  - label: Pad
+    min: -0.3125, -0.075, 0
+    max: 0.3125, -0.025, 0.104
+    color: '#FFFFFF'
+    surface: CMU3DShipFurnishingArt8954f48cd47e359eb210
+    surfaceAxis: XY
+  - label: Woven rim
+    min: 0.3125, -0.075, 0
+    max: 0.40625, -0.025, 0.216
+    color: '#FFFFFF'
+    surface: CMU3DShipFurnishingArtde55d7cd74f6c770448f
+    surfaceAxis: XY
+  - label: Woven rim
+    min: -0.40625, -0.125, 0
+    max: -0.1875, -0.075, 0.216
+    color: '#FFFFFF'
+    surface: CMU3DShipFurnishingArt111d34e6a018eee2b1ab
+    surfaceAxis: XY
+  - label: Pad
+    min: -0.1875, -0.125, 0
+    max: 0.1875, -0.075, 0.104
+    color: '#FFFFFF'
+    surface: CMU3DShipFurnishingArtd47652c640ca89334d76
+    surfaceAxis: XY
+  - label: Woven rim
+    min: 0.1875, -0.125, 0
+    max: 0.40625, -0.075, 0.216
+    color: '#FFFFFF'
+    surface: CMU3DShipFurnishingArt6f031a50c4bc32d3cfa3
+    surfaceAxis: XY
+  - label: Woven rim
+    min: -0.375, -0.175, 0
+    max: -0.1875, -0.125, 0.216
+    color: '#FFFFFF'
+    surface: CMU3DShipFurnishingArtbe571caa469744d4fd74
+    surfaceAxis: XY
+  - label: Pad
+    min: -0.1875, -0.175, 0
+    max: 0.1875, -0.125, 0.104
+    color: '#FFFFFF'
+    surface: CMU3DShipFurnishingArtd426a54a24674e7dcac7
+    surfaceAxis: XY
+  - label: Woven rim
+    min: 0.1875, -0.175, 0
+    max: 0.375, -0.125, 0.216
+    color: '#FFFFFF'
+    surface: CMU3DShipFurnishingArt25327eff29dbee40dc93
+    surfaceAxis: XY
+  - label: Woven rim
+    min: -0.34375, -0.225, 0
+    max: -0.15625, -0.175, 0.216
+    color: '#FFFFFF'
+    surface: CMU3DShipFurnishingArtf4c42b75bd1a638ff520
+    surfaceAxis: XY
+  - label: Pad
+    min: -0.15625, -0.225, 0
+    max: 0.15625, -0.175, 0.104
+    color: '#FFFFFF'
+    surface: CMU3DShipFurnishingArt4ef24c795659bb059f15
+    surfaceAxis: XY
+  - label: Woven rim
+    min: 0.15625, -0.225, 0
+    max: 0.34375, -0.175, 0.216
+    color: '#FFFFFF'
+    surface: CMU3DShipFurnishingArt9398377d455aca936d87
+    surfaceAxis: XY
+  - label: Woven rim
+    min: -0.3125, -0.275, 0
+    max: 0.3125, -0.225, 0.139
+    color: '#FFFFFF'
+    surface: CMU3DShipFurnishingArt0abd4577936f73177dff
+    surfaceAxis: XY
+  - label: Woven rim
+    min: -0.25, -0.325, 0
+    max: 0.25, -0.275, 0.139
+    color: '#FFFFFF'
+    surface: CMU3DShipFurnishingArt02cc74a19fac83c3ece2
+    surfaceAxis: XY
+  - label: Woven rim
+    min: -0.15625, -0.375, 0
+    max: 0.15625, -0.325, 0.139
+    color: '#FFFFFF'
+    surface: CMU3DShipFurnishingArt2d2b96bb894399bd21f0
+    surfaceAxis: XY
+  spriteStates:
+    dogbed:
+      delays:
+      - 1
+      frames:
+      - parts: *id001
+- type: cmu3DModel
+  id: CMU3DShipDeskIndicator
+  label: DeskIndicator
+  status: draft
+  sourcePrototypes:
+  - RMCKeycardDevice
+  referencePrototype: RMCKeycardDevice
+  referenceRsi: _RMC14/Structures/monitors.rsi
+  referenceState: auth_off
+  sourceDirections: 1
+  sourceSpriteOffset: 0,0
+  sourceSpriteRotates: true
+  useEntityRotation: true
+  placement: surface
+  description: Four saved table centers. Inferred .116 depth with .022 recessed lamp face.
+  parts: &id002
+  - label: Lamp panel
+    min: -0.125, 0, 0
+    max: 0.09375, 0.09375, 0.094
+    color: '#FFFFFF'
+    surface: CMU3DShipFurnishingArt7ded84ffa82ed95d1b36
+    surfaceAxis: XY
+  - label: Left housing
+    min: -0.21875, 0, 0
+    max: -0.125, 0.09375, 0.116
+    color: '#FFFFFF'
+    surface: CMU3DShipFurnishingArt80bad121c382faa9d60a
+    surfaceAxis: XY
+  - label: Right housing
+    min: 0.09375, 0, 0
+    max: 0.1875, 0.09375, 0.116
+    color: '#FFFFFF'
+    surface: CMU3DShipFurnishingArt0d89048f2542b972d456
+    surfaceAxis: XY
+  - label: Top
+    min: -0.1875, 0.125, 0
+    max: 0.15625, 0.15625, 0.116
+    color: '#FFFFFF'
+    surface: CMU3DShipFurnishingArtba33a3bf4ace7d978eb7
+    surfaceAxis: XY
+  - label: Top
+    min: -0.21875, 0.09375, 0
+    max: 0.1875, 0.125, 0.116
+    color: '#FFFFFF'
+    surface: CMU3DShipFurnishingArtc627353ff00ea6c290e0
+    surfaceAxis: XY
+  - label: Lower
+    min: -0.21875, -0.125, 0
+    max: 0.1875, 0, 0.116
+    color: '#FFFFFF'
+    surface: CMU3DShipFurnishingArtf84103505f8c342d87f9
+    surfaceAxis: XY
+  - label: Lower
+    min: -0.1875, -0.15625, 0
+    max: 0.15625, -0.125, 0.116
+    color: '#FFFFFF'
+    surface: CMU3DShipFurnishingArt5d30214bcff0844a5074
+    surfaceAxis: XY
+  spriteStates:
+    auth_off:
+      delays:
+      - 1
+      frames:
+      - parts: *id002
+    auth_on:
+      delays:
+      - 0.1
+      - 0.1
+      frames:
+      - parts:
+        - label: Lamp panel
+          min: -0.125, 0, 0
+          max: 0.09375, 0.09375, 0.094
+          color: '#FFFFFF'
+          surface: CMU3DShipFurnishingArt7ded84ffa82ed95d1b36
+          surfaceAxis: XY
+        - label: Left housing
+          min: -0.21875, 0, 0
+          max: -0.125, 0.09375, 0.116
+          color: '#FFFFFF'
+          surface: CMU3DShipFurnishingArt80bad121c382faa9d60a
+          surfaceAxis: XY
+        - label: Right housing
+          min: 0.09375, 0, 0
+          max: 0.1875, 0.09375, 0.116
+          color: '#FFFFFF'
+          surface: CMU3DShipFurnishingArt0d89048f2542b972d456
+          surfaceAxis: XY
+        - label: Top
+          min: -0.1875, 0.125, 0
+          max: 0.15625, 0.15625, 0.116
+          color: '#FFFFFF'
+          surface: CMU3DShipFurnishingArtba33a3bf4ace7d978eb7
+          surfaceAxis: XY
+        - label: Top
+          min: -0.21875, 0.09375, 0
+          max: 0.1875, 0.125, 0.116
+          color: '#FFFFFF'
+          surface: CMU3DShipFurnishingArtc627353ff00ea6c290e0
+          surfaceAxis: XY
+        - label: Lower
+          min: -0.21875, -0.125, 0
+          max: 0.1875, 0, 0.116
+          color: '#FFFFFF'
+          surface: CMU3DShipFurnishingArt545e5b02b28635bec7ba
+          surfaceAxis: XY
+        - label: Lower
+          min: -0.1875, -0.15625, 0
+          max: 0.15625, -0.125, 0.116
+          color: '#FFFFFF'
+          surface: CMU3DShipFurnishingArt5d30214bcff0844a5074
+          surfaceAxis: XY
+      - parts:
+        - label: Lamp panel
+          min: -0.125, 0, 0
+          max: 0.09375, 0.09375, 0.094
+          color: '#FFFFFF'
+          surface: CMU3DShipFurnishingArt4699f190da49a39a9648
+          surfaceAxis: XY
+        - label: Left housing
+          min: -0.21875, 0, 0
+          max: -0.125, 0.09375, 0.116
+          color: '#FFFFFF'
+          surface: CMU3DShipFurnishingArt80bad121c382faa9d60a
+          surfaceAxis: XY
+        - label: Right housing
+          min: 0.09375, 0, 0
+          max: 0.1875, 0.09375, 0.116
+          color: '#FFFFFF'
+          surface: CMU3DShipFurnishingArt0d89048f2542b972d456
+          surfaceAxis: XY
+        - label: Top
+          min: -0.1875, 0.125, 0
+          max: 0.15625, 0.15625, 0.116
+          color: '#FFFFFF'
+          surface: CMU3DShipFurnishingArtba33a3bf4ace7d978eb7
+          surfaceAxis: XY
+        - label: Top
+          min: -0.21875, 0.09375, 0
+          max: 0.1875, 0.125, 0.116
+          color: '#FFFFFF'
+          surface: CMU3DShipFurnishingArtc627353ff00ea6c290e0
+          surfaceAxis: XY
+        - label: Lower
+          min: -0.21875, -0.125, 0
+          max: 0.1875, 0, 0.116
+          color: '#FFFFFF'
+          surface: CMU3DShipFurnishingArt545e5b02b28635bec7ba
+          surfaceAxis: XY
+        - label: Lower
+          min: -0.1875, -0.15625, 0
+          max: 0.15625, -0.125, 0.116
+          color: '#FFFFFF'
+          surface: CMU3DShipFurnishingArt5d30214bcff0844a5074
+          surfaceAxis: XY
+- type: cmu3DModel
+  id: CMU3DShipTelescreen
+  label: Telescreen
+  status: draft
+  sourcePrototypes:
+  - RMCTelescreen
+  referencePrototype: RMCTelescreen
+  referenceRsi: _RMC14/Structures/hybrisa_computer_props.rsi
+  referenceState: telescreen
+  sourceDirections: 1
+  sourceSpriteOffset: 0,0
+  sourceSpriteRotates: true
+  useEntityRotation: true
+  placement: floor
+  description: Wall display with .024 recessed glass at inferred height 1.62.
+  parts: &id003
+  - label: Glass
+    min: -0.3125, -0.572, 1.40125
+    max: 0.3125, -0.478, 1.83875
+    color: '#FFFFFF'
+    surface: CMU3DShipFurnishingArt4ae24b7ca90365c87661
+    surfaceAxis: XZ
+  - label: Top bezel
+    min: -0.40625, -0.596, 1.83875
+    max: 0.40625, -0.478, 1.995
+    color: '#FFFFFF'
+    surface: CMU3DShipFurnishingArt030f7005b160aed175c4
+    surfaceAxis: XZ
+  - label: Left rail
+    min: -0.40625, -0.596, 1.40125
+    max: -0.3125, -0.478, 1.83875
+    color: '#FFFFFF'
+    surface: CMU3DShipFurnishingArta5ec21fb67b57401c712
+    surfaceAxis: XZ
+  - label: Right rail
+    min: 0.3125, -0.596, 1.40125
+    max: 0.40625, -0.478, 1.83875
+    color: '#FFFFFF'
+    surface: CMU3DShipFurnishingArte5e0fe9f638ee04fa401
+    surfaceAxis: XZ
+  - label: Base
+    min: -0.40625, -0.596, 1.245
+    max: 0.40625, -0.478, 1.40125
+    color: '#FFFFFF'
+    surface: CMU3DShipFurnishingArtbafb5b94594dbbdea03e
+    surfaceAxis: XZ
+  spriteStates:
+    telescreen:
+      delays:
+      - 1
+      frames:
+      - parts: *id003
+- type: cmu3DSurface
+  id: CMU3DShipFurnishingArt2f07c90f48137f7bcb89
+  atlasIndex: 24543
+  texture: /Textures/CMU14/ThreeD/ShipFurnishings/CMU3DShipFurnishingArt2f07c90f48137f7bcb89.png
+- type: cmu3DSurface
+  id: CMU3DShipFurnishingArtb7e6c22939d8e0f9aa6c
+  atlasIndex: 24544
+  texture: /Textures/CMU14/ThreeD/ShipFurnishings/CMU3DShipFurnishingArtb7e6c22939d8e0f9aa6c.png
+- type: cmu3DSurface
+  id: CMU3DShipFurnishingArt3d2c47d090c8c2eaf5f9
+  atlasIndex: 24545
+  texture: /Textures/CMU14/ThreeD/ShipFurnishings/CMU3DShipFurnishingArt3d2c47d090c8c2eaf5f9.png
+- type: cmu3DSurface
+  id: CMU3DShipFurnishingArt75f05262912e73013af6
+  atlasIndex: 24546
+  texture: /Textures/CMU14/ThreeD/ShipFurnishings/CMU3DShipFurnishingArt75f05262912e73013af6.png
+- type: cmu3DSurface
+  id: CMU3DShipFurnishingArt416f8d2b85bb3fe34b0b
+  atlasIndex: 24547
+  texture: /Textures/CMU14/ThreeD/ShipFurnishings/CMU3DShipFurnishingArt416f8d2b85bb3fe34b0b.png
+- type: cmu3DSurface
+  id: CMU3DShipFurnishingArt52fa242392ae0f072449
+  atlasIndex: 24548
+  texture: /Textures/CMU14/ThreeD/ShipFurnishings/CMU3DShipFurnishingArt52fa242392ae0f072449.png
+- type: cmu3DSurface
+  id: CMU3DShipFurnishingArt7da028126e316183b125
+  atlasIndex: 24549
+  texture: /Textures/CMU14/ThreeD/ShipFurnishings/CMU3DShipFurnishingArt7da028126e316183b125.png
+- type: cmu3DSurface
+  id: CMU3DShipFurnishingArt726739a7c5812e858dc0
+  atlasIndex: 24550
+  texture: /Textures/CMU14/ThreeD/ShipFurnishings/CMU3DShipFurnishingArt726739a7c5812e858dc0.png
+- type: cmu3DSurface
+  id: CMU3DShipFurnishingArt6e9925a43bc5ef8c41be
+  atlasIndex: 24551
+  texture: /Textures/CMU14/ThreeD/ShipFurnishings/CMU3DShipFurnishingArt6e9925a43bc5ef8c41be.png
+- type: cmu3DSurface
+  id: CMU3DShipFurnishingArt1f3ba5ef14d073c23c63
+  atlasIndex: 24552
+  texture: /Textures/CMU14/ThreeD/ShipFurnishings/CMU3DShipFurnishingArt1f3ba5ef14d073c23c63.png
+- type: cmu3DSurface
+  id: CMU3DShipFurnishingArtbfc78f451a7d049a69ae
+  atlasIndex: 24553
+  texture: /Textures/CMU14/ThreeD/ShipFurnishings/CMU3DShipFurnishingArtbfc78f451a7d049a69ae.png
+- type: cmu3DSurface
+  id: CMU3DShipFurnishingArt638d797dd8799d2743bd
+  atlasIndex: 24554
+  texture: /Textures/CMU14/ThreeD/ShipFurnishings/CMU3DShipFurnishingArt638d797dd8799d2743bd.png
+- type: cmu3DSurface
+  id: CMU3DShipFurnishingArt45a05a8a28760af7aa53
+  atlasIndex: 24555
+  texture: /Textures/CMU14/ThreeD/ShipFurnishings/CMU3DShipFurnishingArt45a05a8a28760af7aa53.png
+- type: cmu3DSurface
+  id: CMU3DShipFurnishingArt2f1f89300c8dcdad866d
+  atlasIndex: 24556
+  texture: /Textures/CMU14/ThreeD/ShipFurnishings/CMU3DShipFurnishingArt2f1f89300c8dcdad866d.png
+- type: cmu3DSurface
+  id: CMU3DShipFurnishingArt56057e00e46ce1c747e9
+  atlasIndex: 24557
+  texture: /Textures/CMU14/ThreeD/ShipFurnishings/CMU3DShipFurnishingArt56057e00e46ce1c747e9.png
+- type: cmu3DSurface
+  id: CMU3DShipFurnishingArtde55d7cd74f6c770448f
+  atlasIndex: 24558
+  texture: /Textures/CMU14/ThreeD/ShipFurnishings/CMU3DShipFurnishingArtde55d7cd74f6c770448f.png
+- type: cmu3DSurface
+  id: CMU3DShipFurnishingArtc61d9b2538c6123a7454
+  atlasIndex: 24559
+  texture: /Textures/CMU14/ThreeD/ShipFurnishings/CMU3DShipFurnishingArtc61d9b2538c6123a7454.png
+- type: cmu3DSurface
+  id: CMU3DShipFurnishingArt8954f48cd47e359eb210
+  atlasIndex: 24560
+  texture: /Textures/CMU14/ThreeD/ShipFurnishings/CMU3DShipFurnishingArt8954f48cd47e359eb210.png
+- type: cmu3DSurface
+  id: CMU3DShipFurnishingArt111d34e6a018eee2b1ab
+  atlasIndex: 24561
+  texture: /Textures/CMU14/ThreeD/ShipFurnishings/CMU3DShipFurnishingArt111d34e6a018eee2b1ab.png
+- type: cmu3DSurface
+  id: CMU3DShipFurnishingArtd47652c640ca89334d76
+  atlasIndex: 24562
+  texture: /Textures/CMU14/ThreeD/ShipFurnishings/CMU3DShipFurnishingArtd47652c640ca89334d76.png
+- type: cmu3DSurface
+  id: CMU3DShipFurnishingArt6f031a50c4bc32d3cfa3
+  atlasIndex: 24563
+  texture: /Textures/CMU14/ThreeD/ShipFurnishings/CMU3DShipFurnishingArt6f031a50c4bc32d3cfa3.png
+- type: cmu3DSurface
+  id: CMU3DShipFurnishingArtbe571caa469744d4fd74
+  atlasIndex: 24564
+  texture: /Textures/CMU14/ThreeD/ShipFurnishings/CMU3DShipFurnishingArtbe571caa469744d4fd74.png
+- type: cmu3DSurface
+  id: CMU3DShipFurnishingArtd426a54a24674e7dcac7
+  atlasIndex: 24565
+  texture: /Textures/CMU14/ThreeD/ShipFurnishings/CMU3DShipFurnishingArtd426a54a24674e7dcac7.png
+- type: cmu3DSurface
+  id: CMU3DShipFurnishingArt25327eff29dbee40dc93
+  atlasIndex: 24566
+  texture: /Textures/CMU14/ThreeD/ShipFurnishings/CMU3DShipFurnishingArt25327eff29dbee40dc93.png
+- type: cmu3DSurface
+  id: CMU3DShipFurnishingArtf4c42b75bd1a638ff520
+  atlasIndex: 24567
+  texture: /Textures/CMU14/ThreeD/ShipFurnishings/CMU3DShipFurnishingArtf4c42b75bd1a638ff520.png
+- type: cmu3DSurface
+  id: CMU3DShipFurnishingArt4ef24c795659bb059f15
+  atlasIndex: 24568
+  texture: /Textures/CMU14/ThreeD/ShipFurnishings/CMU3DShipFurnishingArt4ef24c795659bb059f15.png
+- type: cmu3DSurface
+  id: CMU3DShipFurnishingArt9398377d455aca936d87
+  atlasIndex: 24569
+  texture: /Textures/CMU14/ThreeD/ShipFurnishings/CMU3DShipFurnishingArt9398377d455aca936d87.png
+- type: cmu3DSurface
+  id: CMU3DShipFurnishingArt0abd4577936f73177dff
+  atlasIndex: 24570
+  texture: /Textures/CMU14/ThreeD/ShipFurnishings/CMU3DShipFurnishingArt0abd4577936f73177dff.png
+- type: cmu3DSurface
+  id: CMU3DShipFurnishingArt02cc74a19fac83c3ece2
+  atlasIndex: 24587
+  texture: /Textures/CMU14/ThreeD/ShipFurnishings/CMU3DShipFurnishingArt02cc74a19fac83c3ece2.png
+- type: cmu3DSurface
+  id: CMU3DShipFurnishingArt2d2b96bb894399bd21f0
+  atlasIndex: 24588
+  texture: /Textures/CMU14/ThreeD/ShipFurnishings/CMU3DShipFurnishingArt2d2b96bb894399bd21f0.png
+- type: cmu3DSurface
+  id: CMU3DShipFurnishingArt7ded84ffa82ed95d1b36
+  atlasIndex: 24589
+  texture: /Textures/CMU14/ThreeD/ShipFurnishings/CMU3DShipFurnishingArt7ded84ffa82ed95d1b36.png
+- type: cmu3DSurface
+  id: CMU3DShipFurnishingArt80bad121c382faa9d60a
+  atlasIndex: 24590
+  texture: /Textures/CMU14/ThreeD/ShipFurnishings/CMU3DShipFurnishingArt80bad121c382faa9d60a.png
+- type: cmu3DSurface
+  id: CMU3DShipFurnishingArt0d89048f2542b972d456
+  atlasIndex: 24591
+  texture: /Textures/CMU14/ThreeD/ShipFurnishings/CMU3DShipFurnishingArt0d89048f2542b972d456.png
+- type: cmu3DSurface
+  id: CMU3DShipFurnishingArtba33a3bf4ace7d978eb7
+  atlasIndex: 24592
+  texture: /Textures/CMU14/ThreeD/ShipFurnishings/CMU3DShipFurnishingArtba33a3bf4ace7d978eb7.png
+- type: cmu3DSurface
+  id: CMU3DShipFurnishingArtc627353ff00ea6c290e0
+  atlasIndex: 24593
+  texture: /Textures/CMU14/ThreeD/ShipFurnishings/CMU3DShipFurnishingArtc627353ff00ea6c290e0.png
+- type: cmu3DSurface
+  id: CMU3DShipFurnishingArtf84103505f8c342d87f9
+  atlasIndex: 24594
+  texture: /Textures/CMU14/ThreeD/ShipFurnishings/CMU3DShipFurnishingArtf84103505f8c342d87f9.png
+- type: cmu3DSurface
+  id: CMU3DShipFurnishingArt5d30214bcff0844a5074
+  atlasIndex: 24595
+  texture: /Textures/CMU14/ThreeD/ShipFurnishings/CMU3DShipFurnishingArt5d30214bcff0844a5074.png
+- type: cmu3DSurface
+  id: CMU3DShipFurnishingArt545e5b02b28635bec7ba
+  atlasIndex: 24596
+  texture: /Textures/CMU14/ThreeD/ShipFurnishings/CMU3DShipFurnishingArt545e5b02b28635bec7ba.png
+- type: cmu3DSurface
+  id: CMU3DShipFurnishingArt4699f190da49a39a9648
+  atlasIndex: 24597
+  texture: /Textures/CMU14/ThreeD/ShipFurnishings/CMU3DShipFurnishingArt4699f190da49a39a9648.png
+- type: cmu3DSurface
+  id: CMU3DShipFurnishingArt4ae24b7ca90365c87661
+  atlasIndex: 24598
+  texture: /Textures/CMU14/ThreeD/ShipFurnishings/CMU3DShipFurnishingArt4ae24b7ca90365c87661.png
+- type: cmu3DSurface
+  id: CMU3DShipFurnishingArt030f7005b160aed175c4
+  atlasIndex: 24599
+  texture: /Textures/CMU14/ThreeD/ShipFurnishings/CMU3DShipFurnishingArt030f7005b160aed175c4.png
+- type: cmu3DSurface
+  id: CMU3DShipFurnishingArta5ec21fb67b57401c712
+  atlasIndex: 24929
+  texture: /Textures/CMU14/ThreeD/ShipFurnishings/CMU3DShipFurnishingArta5ec21fb67b57401c712.png
+- type: cmu3DSurface
+  id: CMU3DShipFurnishingArte5e0fe9f638ee04fa401
+  atlasIndex: 24930
+  texture: /Textures/CMU14/ThreeD/ShipFurnishings/CMU3DShipFurnishingArte5e0fe9f638ee04fa401.png
+- type: cmu3DSurface
+  id: CMU3DShipFurnishingArtbafb5b94594dbbdea03e
+  atlasIndex: 24931
+  texture: /Textures/CMU14/ThreeD/ShipFurnishings/CMU3DShipFurnishingArtbafb5b94594dbbdea03e.png

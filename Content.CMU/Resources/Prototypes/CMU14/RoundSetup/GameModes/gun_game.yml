@@ -23,7 +23,7 @@
     spawnSpacing: 6
     moveInterval: 90
     moveWarning: 30
-    # Draw one opener. The remaining pistols join the pool for the other 21 weapons.
+    # Draw one opener. The remaining pistols join the pool for the other 23 weapons.
     pistols:
     - body: CMUGunGameMarine
       weapon: CMWeaponPistolM1984
@@ -117,6 +117,18 @@
     - body: CMUGunGameMarine
       weapon: RMCWeaponPistolHG45Aguila
       magazine: RMCMagazinePistolMK45
+    - body: CMUGunGameMarine
+      weapon: CMU14WeaponPistolGlock77
+      magazine: CMU14MagazinePistolGlock77
+    - body: CMUGunGameMarine
+      weapon: CMUWeaponPistolTPR9Civilian
+      magazine: CMMagazinePistolM1984
+    - body: CMUGunGameMarine
+      weapon: RMCWeaponPistolHG45Marina
+      magazine: RMCMagazinePistolMK45
+    - body: CMUGunGameMarine
+      weapon: AU14WeaponPistolM48A5Officer
+      magazine: AU14MagazinePistolM48A5Super
 
     weapons:
     # Revolvers
@@ -138,6 +150,18 @@
     - body: CMUGunGameMarine
       weapon: RMCWeaponRevolverWarwickMkVII
       magazine: RMCSpeedLoaderM44
+    - body: CMUGunGameMarine
+      weapon: AU14WeaponRevolverM2019
+      magazine: RMCSpeedLoader357
+    - body: CMUGunGameMarine
+      weapon: CMUWeaponRevolverM2049
+      magazine: CMUStripperClipPKD
+    - body: CMUGunGameMarine
+      weapon: CMUWeaponRevolverPKLDouble
+      magazine: CMUStripperClipPKD
+    - body: CMUGunGameMarine
+      weapon: RMCWeaponRevolverMatebaNoStun
+      magazine: RMCSpeedLoaderMateba
 
     # Shotguns
     - body: CMUGunGameMarine
@@ -167,6 +191,15 @@
     - body: CMUGunGameMarine
       weapon: WeaponShotgunMOU53
       magazine: CMShellShotgunFlechette
+    - body: CMUGunGameMarine
+      weapon: CMUWeaponShotgunLACNBreacher
+      magazine: CMShellShotgunBuckshot
+    - body: CMUGunGameMarine
+      weapon: CMUWeaponShotgunOlympiets
+      magazine: RMCShellShotgunHeavyBuckshot
+    - body: CMUGunGameMarine
+      weapon: RMCWeaponShotgunMK481Filled
+      magazine: RMCShellShotgunHDSG
 
     # Submachine guns
     - body: CMUGunGameMarine
@@ -205,6 +238,12 @@
     - body: CMUGunGameMarine
       weapon: RMCWeaponSMGUZI
       magazine: RMCMagazineSMGUZI
+    - body: CMUGunGameMarine
+      weapon: CMU14WeaponSMGMP5SD
+      magazine: CMUMagazineSMGMP5AP
+    - body: CMUGunGameMarine
+      weapon: RMCWeaponSMGPDW90TSE
+      magazine: RMCMagazineSMGPDW90AP
 
     # Rifles
     - body: CMUGunGameMarine
@@ -297,6 +336,42 @@
     - body: CMUGunGameMarine
       weapon: WeaponRifleM4SPRFilled
       magazine: CMMagazineRifleM4SPR
+    - body: CMUGunGameMarine
+      weapon: AU14WeaponRifleL90MFull
+      magazine: AU14MagazineRifleL90M
+    - body: CMUGunGameMarine
+      weapon: AU14WeaponRifleM16A2Larue
+      magazine: RMCMagazineRifleM16
+    - body: CMUGunGameMarine
+      weapon: AU14WeaponRifleprodigyrifleAR
+      magazine: AU14WeaponRifleprodigyrifleMagazineStandard
+    - body: CMUGunGameMarine
+      weapon: CM14WeaponRifleType45
+      magazine: RMCMagazineRifleAK40476x38
+    - body: CMUGunGameMarine
+      weapon: CMU14WeaponRifleXM4RA1SOPMODFilled
+      magazine: CMMagazineRifleM4SPRAP
+    - body: CMUGunGameMarine
+      weapon: CMUWeaponRifleKramerKarbine
+      magazine: AU14WeaponRifleKramerMagazineStandard
+    - body: CMUGunGameMarine
+      weapon: CMUWeaponRifleLW317DMR
+      magazine: CMUMagazineSMGLW317
+    - body: CMUGunGameMarine
+      weapon: CMUWeaponRifleType317
+      magazine: CMUMagazineSMGLW317
+    - body: CMUGunGameMarine
+      weapon: CMUWeaponRifleXM24A
+      magazine: CMUMagazineRifleXM24AHEAP
+    - body: CMUGunGameMarine
+      weapon: CMUWeaponRifleXM43
+      magazine: CMMagazineRifleM54CMK1
+    - body: CMUGunGameMarine
+      weapon: RMCWeaponRifleMAR30
+      magazine: RMCMagazineRifleMAR40
+    - body: CMUGunGameMarine
+      weapon: AU14WeaponSniperRifleM42A2
+      magazine: CMMagazineSniperM96S
 
     # Automatic rifles and light machine guns
     - body: CMUGunGameMarine
@@ -320,6 +395,9 @@
     - body: CMUGunGameMarine
       weapon: RMCWeaponLMGQYJ72
       magazine: RMCMagazineLMGQYJ72
+    - body: CMUGunGameMarine
+      weapon: CMUWeaponRifleKramerLSWShort
+      magazine: AU14WeaponRifleKramerMagazineLSWStandard
 
     # Four different creatures per round.
     threats:
@@ -331,7 +409,7 @@
     - body: CMUWendigoLesser
       label: cmu-gun-game-lesser-wendigo
 
-    # Draw five castes or strains. The last entry is always the finale.
+    # Draw four different xenos, including a random finale.
     xenos:
     - body: CMXenoDrone
     - body: CMXenoSentinel
@@ -372,13 +450,6 @@
       label: rmc-xeno-dancer-name
     - body: RMCXenoCrusherCharger
       label: rmc-xeno-charger-name
-    - body: RMCXenoRavagerBerserker
-      label: rmc-xeno-berserker-name
-    - body: RMCXenoRavagerHedgehog
-      label: rmc-xeno-hedgehog-name
-
-    # Finale
-    - body: CMXenoRavager
 
 - type: entity
   parent: CMMobHuman

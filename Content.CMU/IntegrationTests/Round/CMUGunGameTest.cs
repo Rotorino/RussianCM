@@ -8,7 +8,6 @@ using Content.IntegrationTests.Fixtures;
 using Content.Server.CMU14.Round;
 using Content.Server.CMU14.Round.GunGame;
 using Content.Server.GameTicking;
-using Content.Server.GameTicking.Presets;
 using Content.Server.Ghost;
 using Content.Server.NPC.HTN;
 using Content.Shared._RMC14.TacticalMap;
@@ -18,10 +17,12 @@ using Content.Shared._RMC14.Weapons.Ranged.Whitelist;
 using Content.Shared._RMC14.Xenonids;
 using Content.Shared._RMC14.Xenonids.Evolution;
 using Content.Shared._RMC14.Xenonids.Hive;
+using Content.Shared.CCVar;
 using Content.Shared.CMU14.Round.GunGame;
 using Content.Shared.CMU14.Threats.Mobs.Biomorph;
 using Content.Shared.CMU14.Threats.Mobs.Wendigo.Pack;
 using Content.Shared.CMU14.util;
+using Content.Shared.Containers.ItemSlots;
 using Content.Shared.Damage;
 using Content.Shared.Damage.Systems;
 using Content.Shared.GameTicking;
@@ -39,9 +40,11 @@ using Content.Shared.Weapons.Ranged.Systems;
 using Robust.Client.GameObjects;
 using Robust.Client.UserInterface;
 using Robust.Client.UserInterface.Controls;
+using Robust.Shared.Configuration;
 using Robust.Shared.ContentPack;
 using Robust.Shared.Map;
 using Robust.Shared.Prototypes;
+using Robust.Shared.Serialization.Manager;
 using Robust.Shared.Utility;
 
 namespace Content.IntegrationTests.CMU14.Round;
@@ -50,6 +53,78 @@ public sealed class CMUGunGameTestLateJoin : GameTest
 {
     public override PoolSettings PoolSettings => new() { Dirty = true, InLobby = true };
 
+    private void SetArena(GameTicker ticker)
+    {
+        // Use a fixed, compact planet so the join tests don't depend on the size of a random map's initial state.
+        var preset = Server.ResolveDependency<ISerializationManager>()
+            .CreateCopy(ticker.FindGamePreset("CMUGunGame")!, notNullableOverride: true);
+        preset.SupportedPlanets = ["CMUPlanetFortMcNeil"];
+        ticker.SetGamePreset(preset);
+    }
+
+    [TestCase(false), TestCase(true), CancelAfter(300000)]
+    public async Task FullRimKeepsAnObserverViewUntilASpawnOpens(bool readyAtStart)
+    {
+        var ticker = Server.System<GameTicker>();
+        var minds = Server.System<SharedMindSystem>();
+        CMUGunGameRuleComponent rule = default!;
+        CMUGunGamePlayer waiting = default!;
+        EntityUid blocker = default;
+        await Server.WaitAssertion(() =>
+        {
+            SetArena(ticker);
+            ticker.ToggleReady(ServerSession!, readyAtStart);
+            ticker.StartRound(true);
+            rule = SEntMan.EntityQuery<CMUGunGameRuleComponent>().Single();
+            // Fill a bounded part of the actual arena without creating a full inventory for every opponent.
+            var rim = rule.Spawns.SelectMany(band => band).Take(100).ToList();
+            rule.Spawns = [rim];
+            foreach (var at in rim)
+            {
+                blocker = SSpawnAtPosition(null, at);
+                rule.Players.Add(blocker, new CMUGunGamePlayer(blocker, "Occupant", default) { Body = blocker });
+            }
+
+            if (readyAtStart)
+            {
+                var fighter = rule.Players[minds.GetMind(ServerSession!.UserId)!.Value];
+                Assert.That(ServerSession.AttachedEntity, Is.EqualTo(fighter.Body));
+                Server.System<MobStateSystem>().ChangeMobState(fighter.Body, MobState.Dead, origin: fighter.Body);
+            }
+            else
+                ticker.MakeJoinGame(ServerSession!, EntityUid.Invalid);
+
+            Assert.That(ticker.UserHasJoinedGame(ServerSession!), Is.True);
+            waiting = rule.Players[minds.GetMind(ServerSession!.UserId)!.Value];
+            Assert.That(waiting.Respawning, Is.True);
+        });
+
+        await Pair.RunSeconds(1);
+        await Server.WaitAssertion(() => Assert.That(SEntMan.HasComponent<GhostComponent>(ServerSession!.AttachedEntity), Is.True));
+        await Client.WaitAssertion(() =>
+        {
+            var view = Client.ResolveDependency<Robust.Client.Player.IPlayerManager>().LocalEntity;
+            Assert.That(CEntMan.HasComponent<GhostComponent>(view), Is.True);
+        });
+        await Server.WaitPost(() =>
+        {
+            rule.Players.Remove(blocker);
+            SEntMan.DeleteEntity(blocker);
+        });
+        await Pair.RunSeconds(1);
+        await Server.WaitAssertion(() =>
+        {
+            Assert.That(waiting.Respawning, Is.False);
+            Assert.That(ServerSession!.AttachedEntity, Is.EqualTo(waiting.Body));
+            Assert.That(SComp<CMUGunGameComponent>(waiting.Body).Level, Is.EqualTo(1));
+        });
+        await Client.WaitAssertion(() =>
+        {
+            var view = Client.ResolveDependency<Robust.Client.Player.IPlayerManager>().LocalEntity;
+            Assert.That(CEntMan.HasComponent<CMUGunGameComponent>(view), Is.True);
+        });
+    }
+
     [TestCase(false), TestCase(true), CancelAfter(300000)]
     public async Task JoinFromArmory(bool observeFirst)
     {
@@ -57,15 +132,14 @@ public sealed class CMUGunGameTestLateJoin : GameTest
         var look = new CMUGunGameLook { Hair = new(5, new CMUGunGameTint(80, 125, 200)) };
         await Server.WaitAssertion(() =>
         {
-            // RuMC edit start
-            // A random planet can be too large for a full state without PVS
-            var planets = SProtoMan.Index<GamePresetPrototype>("CMUGunGame").SupportedPlanets!;
-            planets.Clear();
-            planets.Add("CMUPlanetLV624");
-            // RuMC edit end
-            ticker.SetGamePreset("CMUGunGame");
+            var config = Server.ResolveDependency<IConfigurationManager>();
+            config.SetCVar(CCVars.OocEnableDuringRound, false);
+            config.SetCVar(CCVars.OocEnabled, true);
+            SetArena(ticker);
             ticker.StartRound(true);
             Assert.That(ticker.RunLevel, Is.EqualTo(GameRunLevel.InRound));
+            Assert.That(config.GetCVar(CCVars.OocEnabled), Is.True);
+            Assert.That(config.GetCVar(CCVars.OocEnableDuringRound), Is.False, "Other presets keep their OOC policy.");
             Assert.That(ticker.PlayerGameStatuses[ServerSession!.UserId], Is.EqualTo(PlayerGameStatus.NotReadyToPlay));
         });
         await Pair.RunSeconds(1);
@@ -198,20 +272,24 @@ public sealed class CMUGunGameTest : GameTest
             Assert.That(playlist.Select(song => song.ID), Is.Unique);
             music.Open();
             using var hud = new LayoutContainer();
-            var button = new Button { Text = Loc.GetString("cmu-gun-game-music") };
+            var button = new Button { Text = Loc.GetString("cmu-gun-game-music"), Visible = false };
             hud.AddChild(button);
             LayoutContainer.SetAnchorPreset(button, LayoutContainer.LayoutPreset.TopRight);
             LayoutContainer.SetGrowHorizontal(button, LayoutContainer.GrowDirection.Begin);
-            foreach (var (width, scale) in new[] { (800, 1f), (1100, 1.25f), (1920, 2f) })
+            var layouts = new[] { (800, 1f, 0, 0), (1100, 1.25f, 0, 96), (1920, 2f, 140, 36) };
+            foreach (var (width, scale, padX, padY) in layouts)
             {
-                CMUGunGameMusicSystem.PositionSoundtrack(button, width, scale);
+                var panelRect = UIBox2i.FromDimensions(25, 48, width, (int) (600 * scale));
+                var world = new UIBox2i(panelRect.Left + padX, panelRect.Top + padY,
+                    panelRect.Right - padX, panelRect.Bottom - padY);
+                var radar = CMUGunGameOverlay.GetRadarBounds(world);
+                music.PositionSoundtrack(button, radar, panelRect, scale);
                 var size = new Vector2(width / scale, 600);
                 hud.Measure(size);
                 hud.Arrange(new UIBox2(Vector2.Zero, size));
-                Assert.That(button.Position.Y * scale,
-                    Is.GreaterThan(CMUGunGameOverlay.RadarInset + 2 * CMUGunGameOverlay.RadarRadius(width)));
-                Assert.That((button.Position.X + button.Size.X) * scale,
-                    Is.EqualTo(width - CMUGunGameOverlay.RadarInset).Within(1));
+                Assert.That(button.Visible, Is.True);
+                Assert.That(panelRect.Top + button.Position.Y * scale, Is.GreaterThan(radar.Bottom));
+                Assert.That(panelRect.Left + (button.Position.X + button.Size.X) * scale, Is.EqualTo(radar.Right).Within(1));
             }
             using var panel = new CMUGunGameLobbyPanel();
             panel.SetActive(true);
@@ -326,20 +404,28 @@ public sealed class CMUGunGameTest : GameTest
             Assert.That(rule.Pistols.Count, Is.GreaterThan(1));
             Assert.That(rule.Threats.Count, Is.GreaterThan(4));
             Assert.That(configured.Select(s => (s.Weapon ?? s.Body).Id), Is.Unique);
+            foreach (var xeno in rule.Xenos)
+            {
+                var lineage = SProtoMan.EnumerateAllParents<EntityPrototype>(xeno.Body.Id, includeSelf: true);
+                Assert.That(lineage.Select(p => p.id), Does.Not.Contain("RMCXenoRavagerBase"), xeno.Body.Id);
+            }
+            var finales = new HashSet<CMUGunGameStage>();
             CheckRoll(order);
             for (var i = 0; i < 100; i++)
                 CheckRoll(system.RollLadder(rule));
+            Assert.That(finales.Count, Is.GreaterThan(1), "The final xeno should vary across rounds.");
 
             void CheckRoll(IReadOnlyList<CMUGunGameStage> roll)
             {
                 Assert.That(roll.Count, Is.EqualTo(32));
                 Assert.That(rule.Pistols, Does.Contain(roll[0]));
-                Assert.That(roll[^1].Body.Id, Is.EqualTo("CMXenoRavager"));
+                Assert.That(rule.Xenos, Does.Contain(roll[^1]));
+                finales.Add(roll[^1]);
                 Assert.That(roll, Is.SubsetOf(configured));
                 Assert.That(roll.Select(s => (s.Weapon ?? s.Body).Id), Is.Unique);
-                Assert.That(roll.Count(s => s.Weapon != null), Is.EqualTo(22));
+                Assert.That(roll.Count(s => s.Weapon != null), Is.EqualTo(24));
                 Assert.That(roll.Count(rule.Threats.Contains), Is.EqualTo(4));
-                Assert.That(roll.Count(rule.Xenos.Contains), Is.EqualTo(6));
+                Assert.That(roll.Count(rule.Xenos.Contains), Is.EqualTo(4));
                 for (var i = 1; i < roll.Count; i++)
                     Assert.That(roll[i].Weapon != null || roll[i - 1].Weapon != null, Is.True);
             }
@@ -379,7 +465,7 @@ public sealed class CMUGunGameTest : GameTest
             Server.System<DamageableSystem>().TryChangeDamage(victim.Body,
                 new DamageSpecifier { DamageDict = { ["Blunt"] = crit!.Value + 5 } },
                 ignoreResistances: true, origin: attacker.Weapon);
-            Assert.That(attacker.Stage, Is.Zero, "Wait until critical grace expires.");
+            Assert.That(attacker.Stage, Is.EqualTo(1), "The critical hit should advance the attacker immediately.");
         });
 
         await Pair.RunSeconds(1.2f);
@@ -561,7 +647,11 @@ public sealed class CMUGunGameTest : GameTest
             Assert.That(system.PickSpawn(sample, attacker), Is.EqualTo(hidden), "A wall blocks sight.");
             sample.Spawns = [[tooClose], [exposed], [oneObserver]];
             Assert.That(system.PickSpawn(sample, attacker), Is.EqualTo(oneObserver), "Prefer one observer to two.");
-            sample.Spawns = [[tooClose]];
+            sample.Spawns = [[TileAt(11, 5)], [tooClose], [TileAt(12, 5)]];
+            Assert.That(system.PickSpawn(sample, attacker), Is.EqualTo(tooClose), "Use the largest gap when crowded.");
+            sample.Spawns = [[TileAt(10, 9)], [TileAt(11, 5)]];
+            Assert.That(system.PickSpawn(sample, attacker), Is.EqualTo(TileAt(11, 5)), "The larger gap is a wall.");
+            sample.Spawns = [[TileAt(10, 5), TileAt(25, 5)]];
             Assert.That(system.PickSpawn(sample, attacker), Is.Null, "Never stack players on a full rim.");
         }
 
@@ -622,6 +712,10 @@ public sealed class CMUGunGameTest : GameTest
             Assert.That(spares, Has.Count.EqualTo(2), stage.Weapon?.Id);
             foreach (var spare in spares)
                 Assert.That(SComp<MetaDataComponent>(spare).EntityPrototype!.ID, Is.EqualTo(stage.Magazine?.Id), stage.Weapon?.Id);
+            var slots = Server.System<ItemSlotsSystem>();
+            if (SEntMan.HasComponent<ItemSlotsComponent>(gun.Value)
+                && slots.TryGetSlot(gun.Value, "gun_magazine", out var magazineSlot))
+                Assert.That(slots.CanInsert(gun.Value, magazineSlot, spares[0], body, swap: true), Is.True, stage.Weapon?.Id);
         }
     }
 }

@@ -38,6 +38,8 @@ public sealed class MobThresholdMergeRegressionTest : GameTest
                 var thresholds = Server.System<MobThresholdSystem>();
                 Server.System<MobThresholdMergeProbeSystem>().CriticalTransitions = 0;
                 xeno = SEntMan.SpawnEntity("CMXenoDrone", map.GridCoords);
+                // CMU14: opt into grace to exercise its alert independently of the caste default.
+                SEntMan.GetComponent<CriticalGraceTimeComponent>(xeno).GraceDuration = TimeSpan.FromSeconds(1);
                 human = SEntMan.SpawnEntity("MobHuman", map.GridCoords);
                 xenoNet = SEntMan.GetNetEntity(xeno);
                 SEntMan.AddComponent<MobThresholdMergeProbeComponent>(xeno);

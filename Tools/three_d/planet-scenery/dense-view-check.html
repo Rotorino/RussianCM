@@ -1,0 +1,65 @@
+<!doctype html>
+<meta charset="utf-8">
+<canvas width="640" height="360" style="width:640px;height:360px"></canvas>
+<pre id="result">pending</pre>
+<script type="module">
+import {Renderer} from './viewer/renderer.js';
+import {buildEntityGeometry} from './viewer/region-geometry.js';
+import {decalModels} from './viewer/grid-decals.js';
+import {appendTile} from './viewer/terrain.js';
+import {color,lookAt,multiply,perspective} from './viewer/math.js';
+try {
+    const fixture=await (await fetch('./fixture.json')).json();
+    const models=new Map(fixture.models.map(m=>[m.id,m]));
+    for (const [id,model] of decalModels(fixture.art)) models.set(id,model);
+    const renderer=new Renderer(document.querySelector('canvas'));
+    await renderer.loadSurfaces('./surfaces.json');
+    await renderer.terrain.load(fixture.palette);
+    const vertices=[];
+    for (const tile of fixture.tiles) {
+        const base=fixture.palette[tile.palette];
+        appendTile(vertices,tile,renderer.terrain.rects.get(tile.palette+':'+(tile.variant??0)),color(base?.color??'#555555'),
+            base?.allowRotationMirror);
+    }
+    renderer.terrain.setGeometry(new Float32Array(vertices));
+    const [x,y]=fixture.origin,pitch=fixture.pitch;
+    const camera={eye:[x,y,1.65],target:[x,y+Math.cos(pitch),1.65+Math.sin(pitch)],
+        matrix(aspect){return multiply(perspective(75*Math.PI/180,aspect,.01,100),lookAt(this.eye,this.target));}};
+    const options={center:[x,y],radius:27,showKinds:new Set(['exact','inherited','unmapped']),cutaway:false,focusLevel:0};
+    const region=buildEntityGeometry(fixture.entities,models,fixture.variants,renderer.surfaces,options);
+    renderer.setGeometry(region.values,region.rounded,region.cylinders,region.wedges,region.reverseWedges,region.slanted,region.foliage);
+    const frame=poses=>{
+        const ink=buildEntityGeometry(poses,models,{},renderer.surfaces,options);
+        renderer.outdoor=[...region.outdoor,...ink.outdoor];
+        renderer.draw(camera,false,0);
+        const gl=renderer.gl, data=new Uint8Array(renderer.width*renderer.height*4);
+        gl.readPixels(0,0,renderer.width,renderer.height,gl.RGBA,gl.UNSIGNED_BYTE,data);
+        if(gl.getError()!==gl.NO_ERROR) throw new Error('WebGL readback failed');
+        return data;
+    };
+    const stock=frame(fixture.stock);
+    const captures={};
+    function capture(name,data) {
+        const canvas=document.createElement('canvas');
+        canvas.width=renderer.width; canvas.height=renderer.height;
+        const ctx=canvas.getContext('2d'), image=ctx.createImageData(canvas.width,canvas.height);
+        const stride=canvas.width*4;
+        for(let y=0;y<canvas.height;y++) image.data.set(data.subarray(y*stride,(y+1)*stride),(canvas.height-1-y)*stride);
+        ctx.putImageData(image,0,0);
+        captures[name]=canvas.toDataURL().split(',')[1];
+    }
+    const measure=(poses,name)=>{
+        const output=frame(poses);
+        if(fixture.capture&&name) capture(name,output);
+        let differences=0;
+        for(let i=0;i<output.length;i+=4)
+            if(output[i]!==stock[i]||output[i+1]!==stock[i+1]||output[i+2]!==stock[i+2]) differences++;
+        return differences;
+    };
+    const result={width:renderer.width,height:renderer.height,solidParts:region.solidCount,
+        before:measure(fixture.before,'before'),includingTies:measure(fixture.includingTies),after:measure(fixture.after,'after'),captures};
+    document.querySelector('#result').textContent=JSON.stringify(result);
+    renderer.dispose();
+} catch(error) {document.querySelector('#result').textContent=String(error.stack||error);}
+await fetch('/result',{method:'POST',body:document.querySelector('#result').textContent});
+</script>

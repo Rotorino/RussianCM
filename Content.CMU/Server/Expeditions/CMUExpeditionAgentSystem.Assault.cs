@@ -136,7 +136,7 @@ public sealed partial class CMUExpeditionAgentSystem
             }
             // Use the observed position, never the hidden target's current transform.
             var offset = _transform.ToCoordinates(start.EntityId, _transform.ToMapCoordinates(seen)).Position - start.Position;
-            var advance = offset.Length() - agent.PreferredFireRange;
+            var advance = offset.Length() - ApproachRange(uid, agent);
             if (advance <= 0.5f)
                 return SupportAssaultAdvance(uid, agent, damage, now);
             approach = start.Offset(Vector2.Normalize(offset) * Math.Min(advance, 6));

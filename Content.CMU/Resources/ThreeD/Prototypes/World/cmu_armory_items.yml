@@ -1,0 +1,2388 @@
+- type: cmu3DModel
+  id: CMU3DTimerCMUGrenadeElectroshock
+  status: draft
+  label: Grenade Electroshock
+  referencePrototype: CMUGrenadeElectroshock
+  sourcePrototypes:
+  - CMUGrenadeElectroshock
+  referenceRsi: CMU14/Weapons/Throwable/electroshock.rsi
+  referenceState: icon
+  sourceDirections: 1
+  sourceSpriteOffset: 0,0
+  sourceSpriteRotates: true
+  useEntityRotation: true
+  placement: surface
+  parts:
+  - label: Cap
+    min: -0.032,0.016,0
+    max: 0.024,0.024,0.023
+    color: '#FFFFFF'
+    surface: CMU3DArmoryArt62489
+    surfaceAxis: XY
+  - label: Edge
+    min: -0.032,-0.032,0
+    max: -0.024,0.016,0.018
+    color: '#FFFFFF'
+    surface: CMU3DArmoryArt62490
+    surfaceAxis: XY
+  - label: Heel
+    min: -0.032,-0.04,0
+    max: 0.024,-0.032,0.021
+    color: '#FFFFFF'
+    surface: CMU3DArmoryArt62491
+    surfaceAxis: XY
+  - label: Cap
+    min: -0.024,0.024,0
+    max: 0.016,0.032,0.023
+    color: '#FFFFFF'
+    surface: CMU3DArmoryArt62492
+    surfaceAxis: XY
+  - label: Shoulder
+    min: -0.024,-0.032,0
+    max: -0.016,0.016,0.028
+    color: '#FFFFFF'
+    surface: CMU3DArmoryArt62493
+    surfaceAxis: XY
+  - label: Heel
+    min: -0.024,-0.048,0
+    max: 0.016,-0.04,0.021
+    color: '#FFFFFF'
+    surface: CMU3DArmoryArt62494
+    surfaceAxis: XY
+  - label: Cap
+    min: -0.016,0.032,0
+    max: 0.008,0.04,0.023
+    color: '#FFFFFF'
+    surface: CMU3DArmoryArt62495
+    surfaceAxis: XY
+  - label: Body
+    min: -0.016,-0.032,0
+    max: 0.008,0.016,0.029
+    color: '#FFFFFF'
+    surface: CMU3DArmoryArt62496
+    surfaceAxis: XY
+  - label: Shoulder
+    min: 0.008,-0.032,0
+    max: 0.016,0.016,0.028
+    color: '#FFFFFF'
+    surface: CMU3DArmoryArt62497
+    surfaceAxis: XY
+  - label: Edge
+    min: 0.016,-0.032,0
+    max: 0.024,0.016,0.018
+    color: '#FFFFFF'
+    surface: CMU3DArmoryArt62498
+    surfaceAxis: XY
+  spriteStates:
+    icon:
+      frames:
+      - parts:
+        - label: Cap
+          min: -0.032,0.016,0
+          max: 0.024,0.024,0.023
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62489
+          surfaceAxis: XY
+        - label: Edge
+          min: -0.032,-0.032,0
+          max: -0.024,0.016,0.018
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62490
+          surfaceAxis: XY
+        - label: Heel
+          min: -0.032,-0.04,0
+          max: 0.024,-0.032,0.021
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62491
+          surfaceAxis: XY
+        - label: Cap
+          min: -0.024,0.024,0
+          max: 0.016,0.032,0.023
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62492
+          surfaceAxis: XY
+        - label: Shoulder
+          min: -0.024,-0.032,0
+          max: -0.016,0.016,0.028
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62493
+          surfaceAxis: XY
+        - label: Heel
+          min: -0.024,-0.048,0
+          max: 0.016,-0.04,0.021
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62494
+          surfaceAxis: XY
+        - label: Cap
+          min: -0.016,0.032,0
+          max: 0.008,0.04,0.023
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62495
+          surfaceAxis: XY
+        - label: Body
+          min: -0.016,-0.032,0
+          max: 0.008,0.016,0.029
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62496
+          surfaceAxis: XY
+        - label: Shoulder
+          min: 0.008,-0.032,0
+          max: 0.016,0.016,0.028
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62497
+          surfaceAxis: XY
+        - label: Edge
+          min: 0.016,-0.032,0
+          max: 0.024,0.016,0.018
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62498
+          surfaceAxis: XY
+      delays:
+      - 1
+    primed:
+      frames:
+      - parts:
+        - label: Cap
+          min: -0.032,0.024,0
+          max: 0.024,0.04,0.023
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62499
+          surfaceAxis: XY
+        - label: Edge
+          min: -0.032,-0.024,0
+          max: -0.024,0.024,0.018
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62500
+          surfaceAxis: XY
+        - label: Cap
+          min: -0.024,0.04,0
+          max: 0.016,0.048,0.023
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62494
+          surfaceAxis: XY
+        - label: Shoulder
+          min: -0.024,-0.024,0
+          max: -0.016,0.024,0.028
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62501
+          surfaceAxis: XY
+        - label: Heel
+          min: -0.024,-0.032,0
+          max: 0.016,-0.024,0.021
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62492
+          surfaceAxis: XY
+        - label: Body
+          min: -0.016,-0.024,0
+          max: 0.008,0.024,0.029
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62502
+          surfaceAxis: XY
+        - label: Heel
+          min: -0.016,-0.04,0
+          max: 0.008,-0.032,0.021
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62495
+          surfaceAxis: XY
+        - label: Shoulder
+          min: 0.008,-0.024,0
+          max: 0.016,0.024,0.028
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62503
+          surfaceAxis: XY
+        - label: Edge
+          min: 0.016,-0.024,0
+          max: 0.024,0.024,0.018
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62504
+          surfaceAxis: XY
+      - parts:
+        - label: Cap
+          min: -0.04,0.032,0
+          max: 0.032,0.04,0.023
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62505
+          surfaceAxis: XY
+        - label: Edge
+          min: -0.04,-0.024,0
+          max: -0.032,0.032,0.018
+          color: '#F3C59A'
+        - label: Cap
+          min: -0.032,0.04,0
+          max: 0.024,0.048,0.023
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62506
+          surfaceAxis: XY
+        - label: Shoulder
+          min: -0.032,-0.032,0
+          max: -0.024,0.032,0.028
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62507
+          surfaceAxis: XY
+        - label: Cap
+          min: -0.024,0.048,0
+          max: 0.016,0.056,0.023
+          color: '#F3C59A'
+        - label: Body
+          min: -0.024,-0.032,0
+          max: 0.016,0.032,0.029
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62508
+          surfaceAxis: XY
+        - label: Heel
+          min: -0.024,-0.04,0
+          max: 0.016,-0.032,0.021
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62509
+          surfaceAxis: XY
+        - label: Heel
+          min: -0.016,-0.048,0
+          max: 0.008,-0.04,0.021
+          color: '#F3C59A'
+        - label: Shoulder
+          min: 0.016,-0.032,0
+          max: 0.024,0.032,0.028
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62510
+          surfaceAxis: XY
+        - label: Edge
+          min: 0.024,-0.024,0
+          max: 0.032,0.032,0.018
+          color: '#F3C59A'
+      delays:
+      - 0.2
+      - 0.2
+  description: See SOURCES_ARMORY_ITEMS.md for artwork and frame order.
+- type: cmu3DModel
+  id: CMU3DTimerRMCGrenadeBlastM12
+  status: draft
+  label: Grenade Blast M12
+  referencePrototype: RMCGrenadeBlastM12
+  sourcePrototypes:
+  - RMCGrenadeBlastM12
+  referenceRsi: _RMC14/Objects/Weapons/Grenades/m12blast.rsi
+  referenceState: icon
+  sourceDirections: 1
+  sourceSpriteOffset: 0,0
+  sourceSpriteRotates: true
+  useEntityRotation: true
+  placement: surface
+  parts:
+  - label: Cap
+    min: -0.032,0.04,0
+    max: 0.008,0.048,0.023
+    color: '#FFFFFF'
+    surface: CMU3DArmoryArt62511
+    surfaceAxis: XY
+  - label: Cap
+    min: -0.024,0.032,0
+    max: 0.024,0.04,0.023
+    color: '#FFFFFF'
+    surface: CMU3DArmoryArt62512
+    surfaceAxis: XY
+  - label: Cap
+    min: -0.016,0.024,0
+    max: 0.032,0.032,0.023
+    color: '#FFFFFF'
+    surface: CMU3DArmoryArt62513
+    surfaceAxis: XY
+  - label: Body
+    min: -0.024,-0.032,0
+    max: 0.008,0.024,0.029
+    color: '#FFFFFF'
+    surface: CMU3DArmoryArt62514
+    surfaceAxis: XY
+  - label: Body
+    min: 0.024,0.016,0
+    max: 0.032,0.024,0.029
+    color: '#191717'
+  - label: Shoulder
+    min: 0.032,-0.024,0
+    max: 0.04,0.024,0.028
+    color: '#FFFFFF'
+    surface: CMU3DArmoryArt62515
+    surfaceAxis: XY
+  - label: Shoulder
+    min: -0.032,-0.032,0
+    max: -0.024,0.016,0.028
+    color: '#FFFFFF'
+    surface: CMU3DArmoryArt62516
+    surfaceAxis: XY
+  - label: Body
+    min: 0.008,-0.032,0
+    max: 0.016,0.016,0.029
+    color: '#FFFFFF'
+    surface: CMU3DArmoryArt62516
+    surfaceAxis: XY
+  - label: Edge
+    min: -0.04,-0.032,0
+    max: -0.032,0.008,0.018
+    color: '#FFFFFF'
+    surface: CMU3DArmoryArt62517
+    surfaceAxis: XY
+  - label: Body
+    min: 0.016,-0.032,0
+    max: 0.024,0.008,0.029
+    color: '#FFFFFF'
+    surface: CMU3DArmoryArt62517
+    surfaceAxis: XY
+  - label: Edge
+    min: 0.04,-0.032,0
+    max: 0.048,-0.024,0.018
+    color: '#232020'
+  - label: Heel
+    min: -0.032,-0.04,0
+    max: 0.016,-0.032,0.021
+    color: '#FFFFFF'
+    surface: CMU3DArmoryArt62518
+    surfaceAxis: XY
+  - label: Heel
+    min: -0.024,-0.048,0
+    max: 0.008,-0.04,0.021
+    color: '#FFFFFF'
+    surface: CMU3DArmoryArt62519
+    surfaceAxis: XY
+  spriteStates:
+    icon:
+      frames:
+      - parts:
+        - label: Cap
+          min: -0.032,0.04,0
+          max: 0.008,0.048,0.023
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62511
+          surfaceAxis: XY
+        - label: Cap
+          min: -0.024,0.032,0
+          max: 0.024,0.04,0.023
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62512
+          surfaceAxis: XY
+        - label: Cap
+          min: -0.016,0.024,0
+          max: 0.032,0.032,0.023
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62513
+          surfaceAxis: XY
+        - label: Body
+          min: -0.024,-0.032,0
+          max: 0.008,0.024,0.029
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62514
+          surfaceAxis: XY
+        - label: Body
+          min: 0.024,0.016,0
+          max: 0.032,0.024,0.029
+          color: '#191717'
+        - label: Shoulder
+          min: 0.032,-0.024,0
+          max: 0.04,0.024,0.028
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62515
+          surfaceAxis: XY
+        - label: Shoulder
+          min: -0.032,-0.032,0
+          max: -0.024,0.016,0.028
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62516
+          surfaceAxis: XY
+        - label: Body
+          min: 0.008,-0.032,0
+          max: 0.016,0.016,0.029
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62516
+          surfaceAxis: XY
+        - label: Edge
+          min: -0.04,-0.032,0
+          max: -0.032,0.008,0.018
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62517
+          surfaceAxis: XY
+        - label: Body
+          min: 0.016,-0.032,0
+          max: 0.024,0.008,0.029
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62517
+          surfaceAxis: XY
+        - label: Edge
+          min: 0.04,-0.032,0
+          max: 0.048,-0.024,0.018
+          color: '#232020'
+        - label: Heel
+          min: -0.032,-0.04,0
+          max: 0.016,-0.032,0.021
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62518
+          surfaceAxis: XY
+        - label: Heel
+          min: -0.024,-0.048,0
+          max: 0.008,-0.04,0.021
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62519
+          surfaceAxis: XY
+      delays:
+      - 1
+    primed:
+      frames:
+      - parts:
+        - label: Cap
+          min: -0.024,0.032,0
+          max: 0.008,0.048,0.023
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62520
+          surfaceAxis: XY
+        - label: Cap
+          min: -0.016,0.024,0
+          max: 0.008,0.032,0.023
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62521
+          surfaceAxis: XY
+        - label: Body
+          min: -0.024,-0.032,0
+          max: 0.008,0.024,0.029
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62514
+          surfaceAxis: XY
+        - label: Shoulder
+          min: -0.032,-0.032,0
+          max: -0.024,0.016,0.028
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62516
+          surfaceAxis: XY
+        - label: Shoulder
+          min: 0.008,-0.032,0
+          max: 0.016,0.016,0.028
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62516
+          surfaceAxis: XY
+        - label: Edge
+          min: -0.04,-0.032,0
+          max: -0.032,0.008,0.018
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62517
+          surfaceAxis: XY
+        - label: Edge
+          min: 0.016,-0.032,0
+          max: 0.024,0.008,0.018
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62517
+          surfaceAxis: XY
+        - label: Heel
+          min: -0.032,-0.04,0
+          max: 0.016,-0.032,0.021
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62518
+          surfaceAxis: XY
+        - label: Heel
+          min: -0.024,-0.048,0
+          max: 0.008,-0.04,0.021
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62519
+          surfaceAxis: XY
+      - parts:
+        - label: Cap
+          min: -0.024,0.032,0
+          max: 0.008,0.048,0.023
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62522
+          surfaceAxis: XY
+        - label: Cap
+          min: -0.016,0.024,0
+          max: 0.008,0.032,0.023
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62521
+          surfaceAxis: XY
+        - label: Body
+          min: -0.024,-0.032,0
+          max: 0.008,0.024,0.029
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62514
+          surfaceAxis: XY
+        - label: Shoulder
+          min: -0.032,-0.032,0
+          max: -0.024,0.016,0.028
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62516
+          surfaceAxis: XY
+        - label: Shoulder
+          min: 0.008,-0.032,0
+          max: 0.016,0.016,0.028
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62516
+          surfaceAxis: XY
+        - label: Edge
+          min: -0.04,-0.032,0
+          max: -0.032,0.008,0.018
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62517
+          surfaceAxis: XY
+        - label: Edge
+          min: 0.016,-0.032,0
+          max: 0.024,0.008,0.018
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62517
+          surfaceAxis: XY
+        - label: Heel
+          min: -0.032,-0.04,0
+          max: 0.016,-0.032,0.021
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62518
+          surfaceAxis: XY
+        - label: Heel
+          min: -0.024,-0.048,0
+          max: 0.008,-0.04,0.021
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62519
+          surfaceAxis: XY
+      delays:
+      - 0.1
+      - 0.1
+  description: See SOURCES_ARMORY_ITEMS.md for artwork and frame order.
+- type: cmu3DModel
+  id: CMU3DTimerRMCGrenadeFlashBang
+  status: draft
+  label: Grenade Flash Bang
+  referencePrototype: RMCGrenadeFlashBang
+  sourcePrototypes:
+  - RMCGrenadeFlashBang
+  referenceRsi: _RMC14/Objects/Weapons/Grenades/flashbang.rsi
+  referenceState: icon
+  sourceDirections: 1
+  sourceSpriteOffset: 0,0
+  sourceSpriteRotates: true
+  useEntityRotation: true
+  placement: surface
+  parts:
+  - label: Cap
+    min: -0.024,0.048,0
+    max: 0.008,0.072,0.023
+    color: '#FFFFFF'
+    surface: CMU3DArmoryArt62523
+    surfaceAxis: XY
+  - label: Edge
+    min: -0.024,-0.048,0
+    max: -0.016,0.048,0.018
+    color: '#FFFFFF'
+    surface: CMU3DArmoryArt62524
+    surfaceAxis: XY
+  - label: Shoulder
+    min: -0.016,-0.048,0
+    max: 0,0.048,0.028
+    color: '#FFFFFF'
+    surface: CMU3DArmoryArt62525
+    surfaceAxis: XY
+  - label: Edge
+    min: 0,-0.048,0
+    max: 0.008,0.048,0.018
+    color: '#FFFFFF'
+    surface: CMU3DArmoryArt62526
+    surfaceAxis: XY
+  - label: Heel
+    min: -0.024,-0.064,0
+    max: 0.008,-0.048,0.021
+    color: '#FFFFFF'
+    surface: CMU3DArmoryArt62527
+    surfaceAxis: XY
+  spriteStates:
+    icon:
+      frames:
+      - parts:
+        - label: Cap
+          min: -0.024,0.048,0
+          max: 0.008,0.072,0.023
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62523
+          surfaceAxis: XY
+        - label: Edge
+          min: -0.024,-0.048,0
+          max: -0.016,0.048,0.018
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62524
+          surfaceAxis: XY
+        - label: Shoulder
+          min: -0.016,-0.048,0
+          max: 0,0.048,0.028
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62525
+          surfaceAxis: XY
+        - label: Edge
+          min: 0,-0.048,0
+          max: 0.008,0.048,0.018
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62526
+          surfaceAxis: XY
+        - label: Heel
+          min: -0.024,-0.064,0
+          max: 0.008,-0.048,0.021
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62527
+          surfaceAxis: XY
+      delays:
+      - 1
+    primed:
+      frames:
+      - parts:
+        - label: Cap
+          min: -0.024,0.048,0
+          max: 0.008,0.072,0.023
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62523
+          surfaceAxis: XY
+        - label: Edge
+          min: -0.024,-0.048,0
+          max: -0.016,0.048,0.018
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62524
+          surfaceAxis: XY
+        - label: Shoulder
+          min: -0.016,-0.048,0
+          max: 0,0.048,0.028
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62525
+          surfaceAxis: XY
+        - label: Edge
+          min: 0,-0.048,0
+          max: 0.008,0.048,0.018
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62526
+          surfaceAxis: XY
+        - label: Heel
+          min: -0.024,-0.064,0
+          max: 0.008,-0.048,0.021
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62527
+          surfaceAxis: XY
+      - parts:
+        - label: Cap
+          min: -0.032,0.064,0
+          max: 0.016,0.08,0.023
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62528
+          surfaceAxis: XY
+        - label: Edge
+          min: -0.032,-0.064,0
+          max: -0.024,0.064,0.018
+          color: '#85B3C4'
+        - label: Heel
+          min: -0.032,-0.072,0
+          max: 0.016,-0.064,0.021
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62529
+          surfaceAxis: XY
+        - label: Cap
+          min: -0.024,0.08,0
+          max: 0.008,0.088,0.023
+          color: '#85B3C4'
+        - label: Shoulder
+          min: -0.024,-0.064,0
+          max: -0.016,0.064,0.028
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62530
+          surfaceAxis: XY
+        - label: Heel
+          min: -0.024,-0.08,0
+          max: 0.008,-0.072,0.021
+          color: '#85B3C4'
+        - label: Body
+          min: -0.016,-0.064,0
+          max: 0,0.064,0.029
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62531
+          surfaceAxis: XY
+        - label: Shoulder
+          min: 0,-0.064,0
+          max: 0.008,0.064,0.028
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62532
+          surfaceAxis: XY
+        - label: Edge
+          min: 0.008,-0.064,0
+          max: 0.016,0.064,0.018
+          color: '#85B3C4'
+      delays:
+      - 0.1
+      - 0.1
+  description: See SOURCES_ARMORY_ITEMS.md for artwork and frame order.
+- type: cmu3DModel
+  id: CMU3DTimerRMCGrenadeIncendiarySouth
+  status: draft
+  label: Grenade Incendiary
+  referencePrototype: RMCGrenadeIncendiary
+  sourcePrototypes:
+  - RMCGrenadeIncendiary
+  referenceRsi: _RMC14/Objects/Weapons/Grenades/m40hidp.rsi
+  referenceState: icon
+  sourceDirections: 4
+  sourceSpriteOffset: 0,0
+  sourceSpriteRotates: true
+  useEntityRotation: true
+  placement: surface
+  parts:
+  - label: Cap
+    min: -0.024,0.032,0
+    max: 0.008,0.056,0.023
+    color: '#FFFFFF'
+    surface: CMU3DArmoryArt62533
+    surfaceAxis: XY
+  - label: Edge
+    min: -0.024,-0.032,0
+    max: -0.016,0.032,0.018
+    color: '#FFFFFF'
+    surface: CMU3DArmoryArt62534
+    surfaceAxis: XY
+  - label: Shoulder
+    min: -0.016,-0.032,0
+    max: 0,0.032,0.028
+    color: '#FFFFFF'
+    surface: CMU3DArmoryArt62535
+    surfaceAxis: XY
+  - label: Edge
+    min: 0,-0.032,0
+    max: 0.008,0.032,0.018
+    color: '#0C0C0C'
+  - label: Heel
+    min: -0.024,-0.048,0
+    max: 0.008,-0.032,0.021
+    color: '#FFFFFF'
+    surface: CMU3DArmoryArt62536
+    surfaceAxis: XY
+  spriteStates:
+    icon:
+      frames:
+      - parts:
+        - label: Cap
+          min: -0.024,0.032,0
+          max: 0.008,0.056,0.023
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62533
+          surfaceAxis: XY
+        - label: Edge
+          min: -0.024,-0.032,0
+          max: -0.016,0.032,0.018
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62534
+          surfaceAxis: XY
+        - label: Shoulder
+          min: -0.016,-0.032,0
+          max: 0,0.032,0.028
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62535
+          surfaceAxis: XY
+        - label: Edge
+          min: 0,-0.032,0
+          max: 0.008,0.032,0.018
+          color: '#0C0C0C'
+        - label: Heel
+          min: -0.024,-0.048,0
+          max: 0.008,-0.032,0.021
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62536
+          surfaceAxis: XY
+      delays:
+      - 1
+    primed:
+      frames:
+      - parts:
+        - label: Cap
+          min: -0.024,0.016,0
+          max: 0.008,0.04,0.023
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62537
+          surfaceAxis: XY
+        - label: Edge
+          min: -0.024,-0.032,0
+          max: -0.016,0.016,0.018
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62538
+          surfaceAxis: XY
+        - label: Shoulder
+          min: -0.016,-0.032,0
+          max: 0,0.016,0.028
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62539
+          surfaceAxis: XY
+        - label: Edge
+          min: 0,-0.032,0
+          max: 0.008,0.016,0.018
+          color: '#0C0C0C'
+        - label: Heel
+          min: -0.024,-0.048,0
+          max: 0.008,-0.032,0.021
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62536
+          surfaceAxis: XY
+      - parts:
+        - label: Cap
+          min: -0.032,0.024,0
+          max: 0.016,0.04,0.023
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62540
+          surfaceAxis: XY
+        - label: Edge
+          min: -0.032,-0.04,0
+          max: -0.024,0.024,0.018
+          color: '#FF9900'
+        - label: Heel
+          min: -0.032,-0.048,0
+          max: 0.016,-0.04,0.021
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62541
+          surfaceAxis: XY
+        - label: Cap
+          min: -0.024,0.04,0
+          max: 0.008,0.048,0.023
+          color: '#FF9900'
+        - label: Shoulder
+          min: -0.024,-0.04,0
+          max: -0.016,0.024,0.028
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62542
+          surfaceAxis: XY
+        - label: Heel
+          min: -0.024,-0.056,0
+          max: 0.008,-0.048,0.021
+          color: '#FF9900'
+        - label: Body
+          min: -0.016,-0.04,0
+          max: 0,0.024,0.029
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62543
+          surfaceAxis: XY
+        - label: Shoulder
+          min: 0,-0.04,0
+          max: 0.008,0.024,0.028
+          color: '#0C0C0C'
+        - label: Edge
+          min: 0.008,-0.04,0
+          max: 0.016,0.024,0.018
+          color: '#FF9900'
+      delays:
+      - 0.1
+      - 0.2
+  description: See SOURCES_ARMORY_ITEMS.md for artwork and frame order.
+  directionalModels:
+  - CMU3DTimerRMCGrenadeIncendiarySouth
+  - CMU3DTimerRMCGrenadeIncendiaryNorth
+  - CMU3DTimerRMCGrenadeIncendiaryEast
+  - CMU3DTimerRMCGrenadeIncendiaryWest
+  referenceDirection: 0
+- type: cmu3DModel
+  id: CMU3DTimerRMCGrenadeIncendiaryNorth
+  status: draft
+  label: Grenade Incendiary
+  referencePrototype: RMCGrenadeIncendiary
+  sourcePrototypes: []
+  referenceRsi: _RMC14/Objects/Weapons/Grenades/m40hidp.rsi
+  referenceState: icon
+  sourceDirections: 4
+  sourceSpriteOffset: 0,0
+  sourceSpriteRotates: true
+  useEntityRotation: true
+  placement: surface
+  parts:
+  - label: Cap
+    min: -0.024,0.032,0
+    max: 0.008,0.056,0.023
+    color: '#FFFFFF'
+    surface: CMU3DArmoryArt62533
+    surfaceAxis: XY
+  - label: Edge
+    min: -0.024,-0.032,0
+    max: -0.016,0.032,0.018
+    color: '#FFFFFF'
+    surface: CMU3DArmoryArt62534
+    surfaceAxis: XY
+  - label: Shoulder
+    min: -0.016,-0.032,0
+    max: 0,0.032,0.028
+    color: '#FFFFFF'
+    surface: CMU3DArmoryArt62535
+    surfaceAxis: XY
+  - label: Edge
+    min: 0,-0.032,0
+    max: 0.008,0.032,0.018
+    color: '#0C0C0C'
+  - label: Heel
+    min: -0.024,-0.048,0
+    max: 0.008,-0.032,0.021
+    color: '#FFFFFF'
+    surface: CMU3DArmoryArt62536
+    surfaceAxis: XY
+  spriteStates:
+    icon:
+      frames:
+      - parts:
+        - label: Cap
+          min: -0.024,0.032,0
+          max: 0.008,0.056,0.023
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62533
+          surfaceAxis: XY
+        - label: Edge
+          min: -0.024,-0.032,0
+          max: -0.016,0.032,0.018
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62534
+          surfaceAxis: XY
+        - label: Shoulder
+          min: -0.016,-0.032,0
+          max: 0,0.032,0.028
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62535
+          surfaceAxis: XY
+        - label: Edge
+          min: 0,-0.032,0
+          max: 0.008,0.032,0.018
+          color: '#0C0C0C'
+        - label: Heel
+          min: -0.024,-0.048,0
+          max: 0.008,-0.032,0.021
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62536
+          surfaceAxis: XY
+      delays:
+      - 1
+    primed:
+      frames:
+      - parts:
+        - label: Cap
+          min: -0.008,0.016,0
+          max: 0.024,0.04,0.023
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62544
+          surfaceAxis: XY
+        - label: Edge
+          min: -0.008,-0.032,0
+          max: 0,0.016,0.018
+          color: '#0C0C0C'
+        - label: Shoulder
+          min: 0,-0.032,0
+          max: 0.016,0.016,0.028
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62545
+          surfaceAxis: XY
+        - label: Edge
+          min: 0.016,-0.032,0
+          max: 0.024,0.016,0.018
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62538
+          surfaceAxis: XY
+        - label: Heel
+          min: -0.008,-0.048,0
+          max: 0.024,-0.032,0.021
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62546
+          surfaceAxis: XY
+      - parts:
+        - label: Cap
+          min: -0.016,0.024,0
+          max: 0.032,0.04,0.023
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62547
+          surfaceAxis: XY
+        - label: Edge
+          min: -0.016,-0.04,0
+          max: -0.008,0.024,0.018
+          color: '#FF9900'
+        - label: Heel
+          min: -0.016,-0.048,0
+          max: 0.032,-0.04,0.021
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62541
+          surfaceAxis: XY
+        - label: Cap
+          min: -0.008,0.04,0
+          max: 0.024,0.048,0.023
+          color: '#FF9900'
+        - label: Shoulder
+          min: -0.008,-0.04,0
+          max: 0,0.024,0.028
+          color: '#0C0C0C'
+        - label: Heel
+          min: -0.008,-0.056,0
+          max: 0.024,-0.048,0.021
+          color: '#FF9900'
+        - label: Body
+          min: 0,-0.04,0
+          max: 0.016,0.024,0.029
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62548
+          surfaceAxis: XY
+        - label: Shoulder
+          min: 0.016,-0.04,0
+          max: 0.024,0.024,0.028
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62542
+          surfaceAxis: XY
+        - label: Edge
+          min: 0.024,-0.04,0
+          max: 0.032,0.024,0.018
+          color: '#FF9900'
+      delays:
+      - 0.1
+      - 0.2
+  description: See SOURCES_ARMORY_ITEMS.md for artwork and frame order.
+  directionalModels:
+  - CMU3DTimerRMCGrenadeIncendiarySouth
+  - CMU3DTimerRMCGrenadeIncendiaryNorth
+  - CMU3DTimerRMCGrenadeIncendiaryEast
+  - CMU3DTimerRMCGrenadeIncendiaryWest
+  referenceDirection: 1
+- type: cmu3DModel
+  id: CMU3DTimerRMCGrenadeIncendiaryEast
+  status: draft
+  label: Grenade Incendiary
+  referencePrototype: RMCGrenadeIncendiary
+  sourcePrototypes: []
+  referenceRsi: _RMC14/Objects/Weapons/Grenades/m40hidp.rsi
+  referenceState: icon
+  sourceDirections: 4
+  sourceSpriteOffset: 0,0
+  sourceSpriteRotates: true
+  useEntityRotation: true
+  placement: surface
+  parts:
+  - label: Cap
+    min: -0.024,0.032,0
+    max: 0.008,0.056,0.023
+    color: '#FFFFFF'
+    surface: CMU3DArmoryArt62533
+    surfaceAxis: XY
+  - label: Edge
+    min: -0.024,-0.032,0
+    max: -0.016,0.032,0.018
+    color: '#FFFFFF'
+    surface: CMU3DArmoryArt62534
+    surfaceAxis: XY
+  - label: Shoulder
+    min: -0.016,-0.032,0
+    max: 0,0.032,0.028
+    color: '#FFFFFF'
+    surface: CMU3DArmoryArt62535
+    surfaceAxis: XY
+  - label: Edge
+    min: 0,-0.032,0
+    max: 0.008,0.032,0.018
+    color: '#0C0C0C'
+  - label: Heel
+    min: -0.024,-0.048,0
+    max: 0.008,-0.032,0.021
+    color: '#FFFFFF'
+    surface: CMU3DArmoryArt62536
+    surfaceAxis: XY
+  spriteStates:
+    icon:
+      frames:
+      - parts:
+        - label: Cap
+          min: -0.024,0.032,0
+          max: 0.008,0.056,0.023
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62533
+          surfaceAxis: XY
+        - label: Edge
+          min: -0.024,-0.032,0
+          max: -0.016,0.032,0.018
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62534
+          surfaceAxis: XY
+        - label: Shoulder
+          min: -0.016,-0.032,0
+          max: 0,0.032,0.028
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62535
+          surfaceAxis: XY
+        - label: Edge
+          min: 0,-0.032,0
+          max: 0.008,0.032,0.018
+          color: '#0C0C0C'
+        - label: Heel
+          min: -0.024,-0.048,0
+          max: 0.008,-0.032,0.021
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62536
+          surfaceAxis: XY
+      delays:
+      - 1
+    primed:
+      frames:
+      - parts:
+        - label: Cap
+          min: -0.024,0.016,0
+          max: 0.008,0.04,0.023
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62537
+          surfaceAxis: XY
+        - label: Edge
+          min: -0.024,-0.032,0
+          max: -0.016,0.016,0.018
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62538
+          surfaceAxis: XY
+        - label: Shoulder
+          min: -0.016,-0.032,0
+          max: 0,0.016,0.028
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62539
+          surfaceAxis: XY
+        - label: Edge
+          min: 0,-0.032,0
+          max: 0.008,0.016,0.018
+          color: '#0C0C0C'
+        - label: Heel
+          min: -0.024,-0.048,0
+          max: 0.008,-0.032,0.021
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62536
+          surfaceAxis: XY
+      - parts:
+        - label: Cap
+          min: -0.032,0.024,0
+          max: 0.016,0.04,0.023
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62540
+          surfaceAxis: XY
+        - label: Edge
+          min: -0.032,-0.04,0
+          max: -0.024,0.024,0.018
+          color: '#FF9900'
+        - label: Heel
+          min: -0.032,-0.048,0
+          max: 0.016,-0.04,0.021
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62541
+          surfaceAxis: XY
+        - label: Cap
+          min: -0.024,0.04,0
+          max: 0.008,0.048,0.023
+          color: '#FF9900'
+        - label: Shoulder
+          min: -0.024,-0.04,0
+          max: -0.016,0.024,0.028
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62542
+          surfaceAxis: XY
+        - label: Heel
+          min: -0.024,-0.056,0
+          max: 0.008,-0.048,0.021
+          color: '#FF9900'
+        - label: Body
+          min: -0.016,-0.04,0
+          max: 0,0.024,0.029
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62543
+          surfaceAxis: XY
+        - label: Shoulder
+          min: 0,-0.04,0
+          max: 0.008,0.024,0.028
+          color: '#0C0C0C'
+        - label: Edge
+          min: 0.008,-0.04,0
+          max: 0.016,0.024,0.018
+          color: '#FF9900'
+      delays:
+      - 0.1
+      - 0.2
+  description: See SOURCES_ARMORY_ITEMS.md for artwork and frame order.
+  directionalModels:
+  - CMU3DTimerRMCGrenadeIncendiarySouth
+  - CMU3DTimerRMCGrenadeIncendiaryNorth
+  - CMU3DTimerRMCGrenadeIncendiaryEast
+  - CMU3DTimerRMCGrenadeIncendiaryWest
+  referenceDirection: 2
+- type: cmu3DModel
+  id: CMU3DTimerRMCGrenadeIncendiaryWest
+  status: draft
+  label: Grenade Incendiary
+  referencePrototype: RMCGrenadeIncendiary
+  sourcePrototypes: []
+  referenceRsi: _RMC14/Objects/Weapons/Grenades/m40hidp.rsi
+  referenceState: icon
+  sourceDirections: 4
+  sourceSpriteOffset: 0,0
+  sourceSpriteRotates: true
+  useEntityRotation: true
+  placement: surface
+  parts:
+  - label: Cap
+    min: -0.024,0.032,0
+    max: 0.008,0.056,0.023
+    color: '#FFFFFF'
+    surface: CMU3DArmoryArt62533
+    surfaceAxis: XY
+  - label: Edge
+    min: -0.024,-0.032,0
+    max: -0.016,0.032,0.018
+    color: '#FFFFFF'
+    surface: CMU3DArmoryArt62534
+    surfaceAxis: XY
+  - label: Shoulder
+    min: -0.016,-0.032,0
+    max: 0,0.032,0.028
+    color: '#FFFFFF'
+    surface: CMU3DArmoryArt62535
+    surfaceAxis: XY
+  - label: Edge
+    min: 0,-0.032,0
+    max: 0.008,0.032,0.018
+    color: '#0C0C0C'
+  - label: Heel
+    min: -0.024,-0.048,0
+    max: 0.008,-0.032,0.021
+    color: '#FFFFFF'
+    surface: CMU3DArmoryArt62536
+    surfaceAxis: XY
+  spriteStates:
+    icon:
+      frames:
+      - parts:
+        - label: Cap
+          min: -0.024,0.032,0
+          max: 0.008,0.056,0.023
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62533
+          surfaceAxis: XY
+        - label: Edge
+          min: -0.024,-0.032,0
+          max: -0.016,0.032,0.018
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62534
+          surfaceAxis: XY
+        - label: Shoulder
+          min: -0.016,-0.032,0
+          max: 0,0.032,0.028
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62535
+          surfaceAxis: XY
+        - label: Edge
+          min: 0,-0.032,0
+          max: 0.008,0.032,0.018
+          color: '#0C0C0C'
+        - label: Heel
+          min: -0.024,-0.048,0
+          max: 0.008,-0.032,0.021
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62536
+          surfaceAxis: XY
+      delays:
+      - 1
+    primed:
+      frames:
+      - parts:
+        - label: Cap
+          min: -0.008,0.016,0
+          max: 0.024,0.04,0.023
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62544
+          surfaceAxis: XY
+        - label: Edge
+          min: -0.008,-0.032,0
+          max: 0,0.016,0.018
+          color: '#0C0C0C'
+        - label: Shoulder
+          min: 0,-0.032,0
+          max: 0.016,0.016,0.028
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62545
+          surfaceAxis: XY
+        - label: Edge
+          min: 0.016,-0.032,0
+          max: 0.024,0.016,0.018
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62538
+          surfaceAxis: XY
+        - label: Heel
+          min: -0.008,-0.048,0
+          max: 0.024,-0.032,0.021
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62546
+          surfaceAxis: XY
+      - parts:
+        - label: Cap
+          min: -0.016,0.024,0
+          max: 0.032,0.04,0.023
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62547
+          surfaceAxis: XY
+        - label: Edge
+          min: -0.016,-0.04,0
+          max: -0.008,0.024,0.018
+          color: '#FF9900'
+        - label: Heel
+          min: -0.016,-0.048,0
+          max: 0.032,-0.04,0.021
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62541
+          surfaceAxis: XY
+        - label: Cap
+          min: -0.008,0.04,0
+          max: 0.024,0.048,0.023
+          color: '#FF9900'
+        - label: Shoulder
+          min: -0.008,-0.04,0
+          max: 0,0.024,0.028
+          color: '#0C0C0C'
+        - label: Heel
+          min: -0.008,-0.056,0
+          max: 0.024,-0.048,0.021
+          color: '#FF9900'
+        - label: Body
+          min: 0,-0.04,0
+          max: 0.016,0.024,0.029
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62548
+          surfaceAxis: XY
+        - label: Shoulder
+          min: 0.016,-0.04,0
+          max: 0.024,0.024,0.028
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62542
+          surfaceAxis: XY
+        - label: Edge
+          min: 0.024,-0.04,0
+          max: 0.032,0.024,0.018
+          color: '#FF9900'
+      delays:
+      - 0.1
+      - 0.2
+  description: See SOURCES_ARMORY_ITEMS.md for artwork and frame order.
+  directionalModels:
+  - CMU3DTimerRMCGrenadeIncendiarySouth
+  - CMU3DTimerRMCGrenadeIncendiaryNorth
+  - CMU3DTimerRMCGrenadeIncendiaryEast
+  - CMU3DTimerRMCGrenadeIncendiaryWest
+  referenceDirection: 3
+- type: cmu3DModel
+  id: CMU3DTimerCMGrenadeFrag
+  status: draft
+  label: Grenade Frag
+  referencePrototype: CMGrenadeFrag
+  sourcePrototypes:
+  - CMGrenadeFrag
+  referenceRsi: _RMC14/Objects/Weapons/Grenades/m40hefa.rsi
+  referenceState: icon
+  sourceDirections: 1
+  sourceSpriteOffset: 0,0
+  sourceSpriteRotates: true
+  useEntityRotation: true
+  placement: surface
+  parts:
+  - label: Cap
+    min: -0.024,0.032,0
+    max: 0.008,0.056,0.023
+    color: '#FFFFFF'
+    surface: CMU3DArmoryArt62549
+    surfaceAxis: XY
+  - label: Edge
+    min: -0.024,-0.032,0
+    max: -0.016,0.032,0.018
+    color: '#FFFFFF'
+    surface: CMU3DArmoryArt62534
+    surfaceAxis: XY
+  - label: Shoulder
+    min: -0.016,-0.032,0
+    max: 0,0.032,0.028
+    color: '#FFFFFF'
+    surface: CMU3DArmoryArt62535
+    surfaceAxis: XY
+  - label: Edge
+    min: 0,-0.032,0
+    max: 0.008,0.032,0.018
+    color: '#0C0C0C'
+  - label: Heel
+    min: -0.024,-0.048,0
+    max: 0.008,-0.032,0.021
+    color: '#FFFFFF'
+    surface: CMU3DArmoryArt62536
+    surfaceAxis: XY
+  spriteStates:
+    icon:
+      frames:
+      - parts:
+        - label: Cap
+          min: -0.024,0.032,0
+          max: 0.008,0.056,0.023
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62549
+          surfaceAxis: XY
+        - label: Edge
+          min: -0.024,-0.032,0
+          max: -0.016,0.032,0.018
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62534
+          surfaceAxis: XY
+        - label: Shoulder
+          min: -0.016,-0.032,0
+          max: 0,0.032,0.028
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62535
+          surfaceAxis: XY
+        - label: Edge
+          min: 0,-0.032,0
+          max: 0.008,0.032,0.018
+          color: '#0C0C0C'
+        - label: Heel
+          min: -0.024,-0.048,0
+          max: 0.008,-0.032,0.021
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62536
+          surfaceAxis: XY
+      delays:
+      - 1
+    primed:
+      frames:
+      - parts:
+        - label: Cap
+          min: -0.024,0.016,0
+          max: 0.008,0.04,0.023
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62550
+          surfaceAxis: XY
+        - label: Edge
+          min: -0.024,-0.032,0
+          max: -0.016,0.016,0.018
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62538
+          surfaceAxis: XY
+        - label: Shoulder
+          min: -0.016,-0.032,0
+          max: 0,0.016,0.028
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62539
+          surfaceAxis: XY
+        - label: Edge
+          min: 0,-0.032,0
+          max: 0.008,0.016,0.018
+          color: '#0C0C0C'
+        - label: Heel
+          min: -0.024,-0.048,0
+          max: 0.008,-0.032,0.021
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62536
+          surfaceAxis: XY
+      - parts:
+        - label: Cap
+          min: -0.032,0.032,0
+          max: 0.016,0.048,0.023
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62551
+          surfaceAxis: XY
+        - label: Edge
+          min: -0.032,-0.04,0
+          max: -0.024,0.032,0.018
+          color: '#FFE400'
+        - label: Heel
+          min: -0.032,-0.048,0
+          max: 0.016,-0.04,0.021
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62552
+          surfaceAxis: XY
+        - label: Cap
+          min: -0.024,0.048,0
+          max: 0.008,0.056,0.023
+          color: '#FFE400'
+        - label: Shoulder
+          min: -0.024,-0.04,0
+          max: -0.016,0.032,0.028
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62553
+          surfaceAxis: XY
+        - label: Heel
+          min: -0.024,-0.056,0
+          max: 0.008,-0.048,0.021
+          color: '#FFE400'
+        - label: Body
+          min: -0.016,-0.04,0
+          max: 0,0.032,0.029
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62554
+          surfaceAxis: XY
+        - label: Shoulder
+          min: 0,-0.04,0
+          max: 0.008,0.032,0.028
+          color: '#0C0C0C'
+        - label: Edge
+          min: 0.008,-0.04,0
+          max: 0.016,0.032,0.018
+          color: '#FFE400'
+      delays:
+      - 0.1
+      - 0.1
+  description: See SOURCES_ARMORY_ITEMS.md for artwork and frame order.
+- type: cmu3DModel
+  id: CMU3DTimerCMGrenadeFragOld
+  status: draft
+  label: Grenade Frag Old
+  referencePrototype: CMGrenadeFragOld
+  sourcePrototypes:
+  - CMGrenadeFragOld
+  referenceRsi: _RMC14/Objects/Weapons/Grenades/m15frag.rsi
+  referenceState: icon
+  sourceDirections: 1
+  sourceSpriteOffset: 0,0
+  sourceSpriteRotates: true
+  useEntityRotation: true
+  placement: surface
+  parts:
+  - label: Cap
+    min: -0.032,0.04,0
+    max: 0.008,0.048,0.023
+    color: '#FFFFFF'
+    surface: CMU3DArmoryArt62555
+    surfaceAxis: XY
+  - label: Cap
+    min: -0.024,0.032,0
+    max: 0.024,0.04,0.023
+    color: '#FFFFFF'
+    surface: CMU3DArmoryArt62556
+    surfaceAxis: XY
+  - label: Cap
+    min: -0.016,0.024,0
+    max: 0.032,0.032,0.023
+    color: '#FFFFFF'
+    surface: CMU3DArmoryArt62557
+    surfaceAxis: XY
+  - label: Body
+    min: -0.024,-0.032,0
+    max: 0.008,0.024,0.029
+    color: '#FFFFFF'
+    surface: CMU3DArmoryArt62558
+    surfaceAxis: XY
+  - label: Body
+    min: 0.024,0.016,0
+    max: 0.032,0.024,0.029
+    color: '#2A2A2A'
+  - label: Shoulder
+    min: 0.032,-0.024,0
+    max: 0.04,0.024,0.028
+    color: '#FFFFFF'
+    surface: CMU3DArmoryArt62559
+    surfaceAxis: XY
+  - label: Shoulder
+    min: -0.032,-0.032,0
+    max: -0.024,0.016,0.028
+    color: '#FFFFFF'
+    surface: CMU3DArmoryArt62560
+    surfaceAxis: XY
+  - label: Body
+    min: 0.008,-0.032,0
+    max: 0.016,0.016,0.029
+    color: '#FFFFFF'
+    surface: CMU3DArmoryArt62561
+    surfaceAxis: XY
+  - label: Edge
+    min: -0.04,-0.032,0
+    max: -0.032,0.008,0.018
+    color: '#FFFFFF'
+    surface: CMU3DArmoryArt62562
+    surfaceAxis: XY
+  - label: Body
+    min: 0.016,-0.032,0
+    max: 0.024,0.008,0.029
+    color: '#FFFFFF'
+    surface: CMU3DArmoryArt62563
+    surfaceAxis: XY
+  - label: Edge
+    min: 0.04,-0.032,0
+    max: 0.048,-0.024,0.018
+    color: '#2A2A2A'
+  - label: Heel
+    min: -0.032,-0.04,0
+    max: 0.016,-0.032,0.021
+    color: '#FFFFFF'
+    surface: CMU3DArmoryArt62564
+    surfaceAxis: XY
+  - label: Heel
+    min: -0.024,-0.048,0
+    max: 0.008,-0.04,0.021
+    color: '#262A21'
+  spriteStates:
+    icon:
+      frames:
+      - parts:
+        - label: Cap
+          min: -0.032,0.04,0
+          max: 0.008,0.048,0.023
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62555
+          surfaceAxis: XY
+        - label: Cap
+          min: -0.024,0.032,0
+          max: 0.024,0.04,0.023
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62556
+          surfaceAxis: XY
+        - label: Cap
+          min: -0.016,0.024,0
+          max: 0.032,0.032,0.023
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62557
+          surfaceAxis: XY
+        - label: Body
+          min: -0.024,-0.032,0
+          max: 0.008,0.024,0.029
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62558
+          surfaceAxis: XY
+        - label: Body
+          min: 0.024,0.016,0
+          max: 0.032,0.024,0.029
+          color: '#2A2A2A'
+        - label: Shoulder
+          min: 0.032,-0.024,0
+          max: 0.04,0.024,0.028
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62559
+          surfaceAxis: XY
+        - label: Shoulder
+          min: -0.032,-0.032,0
+          max: -0.024,0.016,0.028
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62560
+          surfaceAxis: XY
+        - label: Body
+          min: 0.008,-0.032,0
+          max: 0.016,0.016,0.029
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62561
+          surfaceAxis: XY
+        - label: Edge
+          min: -0.04,-0.032,0
+          max: -0.032,0.008,0.018
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62562
+          surfaceAxis: XY
+        - label: Body
+          min: 0.016,-0.032,0
+          max: 0.024,0.008,0.029
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62563
+          surfaceAxis: XY
+        - label: Edge
+          min: 0.04,-0.032,0
+          max: 0.048,-0.024,0.018
+          color: '#2A2A2A'
+        - label: Heel
+          min: -0.032,-0.04,0
+          max: 0.016,-0.032,0.021
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62564
+          surfaceAxis: XY
+        - label: Heel
+          min: -0.024,-0.048,0
+          max: 0.008,-0.04,0.021
+          color: '#262A21'
+      delays:
+      - 1
+    primed:
+      frames:
+      - parts:
+        - label: Cap
+          min: -0.024,0.032,0
+          max: 0.008,0.048,0.023
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62565
+          surfaceAxis: XY
+        - label: Cap
+          min: -0.016,0.024,0
+          max: 0.008,0.032,0.023
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62566
+          surfaceAxis: XY
+        - label: Body
+          min: -0.024,-0.032,0
+          max: 0.008,0.024,0.029
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62558
+          surfaceAxis: XY
+        - label: Shoulder
+          min: -0.032,-0.032,0
+          max: -0.024,0.016,0.028
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62560
+          surfaceAxis: XY
+        - label: Shoulder
+          min: 0.008,-0.032,0
+          max: 0.016,0.016,0.028
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62561
+          surfaceAxis: XY
+        - label: Edge
+          min: -0.04,-0.032,0
+          max: -0.032,0.008,0.018
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62562
+          surfaceAxis: XY
+        - label: Edge
+          min: 0.016,-0.032,0
+          max: 0.024,0.008,0.018
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62563
+          surfaceAxis: XY
+        - label: Heel
+          min: -0.032,-0.04,0
+          max: 0.016,-0.032,0.021
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62564
+          surfaceAxis: XY
+        - label: Heel
+          min: -0.024,-0.048,0
+          max: 0.008,-0.04,0.021
+          color: '#262A21'
+      - parts:
+        - label: Cap
+          min: -0.024,0.032,0
+          max: 0.008,0.048,0.023
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62567
+          surfaceAxis: XY
+        - label: Cap
+          min: -0.016,0.024,0
+          max: 0.008,0.032,0.023
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62566
+          surfaceAxis: XY
+        - label: Body
+          min: -0.024,-0.032,0
+          max: 0.008,0.024,0.029
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62558
+          surfaceAxis: XY
+        - label: Shoulder
+          min: -0.032,-0.032,0
+          max: -0.024,0.016,0.028
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62560
+          surfaceAxis: XY
+        - label: Shoulder
+          min: 0.008,-0.032,0
+          max: 0.016,0.016,0.028
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62561
+          surfaceAxis: XY
+        - label: Edge
+          min: -0.04,-0.032,0
+          max: -0.032,0.008,0.018
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62562
+          surfaceAxis: XY
+        - label: Edge
+          min: 0.016,-0.032,0
+          max: 0.024,0.008,0.018
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62563
+          surfaceAxis: XY
+        - label: Heel
+          min: -0.032,-0.04,0
+          max: 0.016,-0.032,0.021
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62564
+          surfaceAxis: XY
+        - label: Heel
+          min: -0.024,-0.048,0
+          max: 0.008,-0.04,0.021
+          color: '#262A21'
+      delays:
+      - 0.1
+      - 0.1
+  description: See SOURCES_ARMORY_ITEMS.md for artwork and frame order.
+- type: cmu3DModel
+  id: CMU3DArmoryPacketRMCPacketGrenadeFlashBang
+  status: draft
+  label: Packet Grenade Flash Bang
+  referencePrototype: RMCPacketGrenadeFlashBang
+  sourcePrototypes:
+  - RMCPacketGrenadeFlashBang
+  referenceRsi: _RMC14/Objects/Storage/flashbangs.rsi
+  referenceState: flashbang
+  sourceDirections: 1
+  sourceSpriteOffset: 0,0
+  sourceSpriteRotates: true
+  useEntityRotation: true
+  placement: surface
+  parts:
+  - label: Side fold
+    min: -0.072,-0.072,0
+    max: -0.054,0.072,0.036
+    color: '#FFFFFF'
+    surface: CMU3DArmoryArt62568
+    surfaceAxis: XY
+  - label: Sealed top
+    min: -0.054,0.045,0
+    max: 0.045,0.072,0.045
+    color: '#FFFFFF'
+    surface: CMU3DArmoryArt62569
+    surfaceAxis: XY
+  - label: Side fold
+    min: 0.045,-0.072,0
+    max: 0.063,0.072,0.036
+    color: '#FFFFFF'
+    surface: CMU3DArmoryArt62570
+    surfaceAxis: XY
+  - label: Packet
+    min: -0.054,-0.054,0
+    max: 0.045,0.045,0.051
+    color: '#FFFFFF'
+    surface: CMU3DArmoryArt62571
+    surfaceAxis: XY
+  - label: Seam
+    min: -0.054,-0.072,0
+    max: 0.045,-0.054,0.029
+    color: '#FFFFFF'
+    surface: CMU3DArmoryArt62572
+    surfaceAxis: XY
+  spriteStates:
+    flashbang:
+      frames:
+      - parts:
+        - label: Side fold
+          min: -0.072,-0.072,0
+          max: -0.054,0.072,0.036
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62568
+          surfaceAxis: XY
+        - label: Sealed top
+          min: -0.054,0.045,0
+          max: 0.045,0.072,0.045
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62569
+          surfaceAxis: XY
+        - label: Side fold
+          min: 0.045,-0.072,0
+          max: 0.063,0.072,0.036
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62570
+          surfaceAxis: XY
+        - label: Packet
+          min: -0.054,-0.054,0
+          max: 0.045,0.045,0.051
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62571
+          surfaceAxis: XY
+        - label: Seam
+          min: -0.054,-0.072,0
+          max: 0.045,-0.054,0.029
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62572
+          surfaceAxis: XY
+      delays:
+      - 1
+    flashbang_e:
+      frames:
+      - parts:
+        - label: Side fold
+          min: -0.072,-0.072,0
+          max: -0.054,0.045,0.036
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62573
+          surfaceAxis: XY
+        - label: Open flap
+          min: -0.054,0.018,0
+          max: 0.045,0.045,0.021
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62574
+          surfaceAxis: XY
+        - label: Side fold
+          min: 0.045,-0.072,0
+          max: 0.063,0.045,0.036
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62575
+          surfaceAxis: XY
+        - label: Lining
+          min: -0.054,-0.054,0
+          max: 0.045,0.018,0.018
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62576
+          surfaceAxis: XY
+        - label: Seam
+          min: -0.054,-0.072,0
+          max: 0.045,-0.054,0.029
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62572
+          surfaceAxis: XY
+      delays:
+      - 1
+  description: See SOURCES_ARMORY_ITEMS.md for artwork and frame order.
+- type: cmu3DModel
+  id: CMU3DArmoryPacketRMCPacketGrenadeSmokeFilled
+  status: draft
+  label: Packet Grenade Smoke Filled
+  referencePrototype: RMCPacketGrenadeSmokeFilled
+  sourcePrototypes:
+  - RMCPacketGrenadeSmokeFilled
+  referenceRsi: _RMC14/Objects/Storage/packets.rsi
+  referenceState: hsdp_packet
+  sourceDirections: 1
+  sourceSpriteOffset: 0,0
+  sourceSpriteRotates: true
+  useEntityRotation: true
+  placement: surface
+  parts:
+  - label: Side fold
+    min: -0.072,-0.072,0
+    max: -0.063,0.036,0.036
+    color: '#FFFFFF'
+    surface: CMU3DArmoryArt62577
+    surfaceAxis: XY
+  - label: Sealed top
+    min: -0.063,0.009,0
+    max: 0.045,0.036,0.045
+    color: '#FFFFFF'
+    surface: CMU3DArmoryArt62578
+    surfaceAxis: XY
+  - label: Side fold
+    min: 0.045,-0.072,0
+    max: 0.054,0.036,0.036
+    color: '#FFFFFF'
+    surface: CMU3DArmoryArt62577
+    surfaceAxis: XY
+  - label: Side fold
+    min: -0.081,-0.063,0
+    max: -0.072,0.027,0.036
+    color: '#FFFFFF'
+    surface: CMU3DArmoryArt62579
+    surfaceAxis: XY
+  - label: Side fold
+    min: 0.054,-0.063,0
+    max: 0.063,0.027,0.036
+    color: '#FFFFFF'
+    surface: CMU3DArmoryArt62579
+    surfaceAxis: XY
+  - label: Packet
+    min: -0.063,-0.054,0
+    max: 0.045,0.009,0.051
+    color: '#FFFFFF'
+    surface: CMU3DArmoryArt62580
+    surfaceAxis: XY
+  - label: Seam
+    min: -0.063,-0.072,0
+    max: 0.045,-0.054,0.029
+    color: '#FFFFFF'
+    surface: CMU3DArmoryArt62581
+    surfaceAxis: XY
+  spriteStates:
+    hsdp_packet:
+      frames:
+      - parts:
+        - label: Side fold
+          min: -0.072,-0.072,0
+          max: -0.063,0.036,0.036
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62577
+          surfaceAxis: XY
+        - label: Sealed top
+          min: -0.063,0.009,0
+          max: 0.045,0.036,0.045
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62578
+          surfaceAxis: XY
+        - label: Side fold
+          min: 0.045,-0.072,0
+          max: 0.054,0.036,0.036
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62577
+          surfaceAxis: XY
+        - label: Side fold
+          min: -0.081,-0.063,0
+          max: -0.072,0.027,0.036
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62579
+          surfaceAxis: XY
+        - label: Side fold
+          min: 0.054,-0.063,0
+          max: 0.063,0.027,0.036
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62579
+          surfaceAxis: XY
+        - label: Packet
+          min: -0.063,-0.054,0
+          max: 0.045,0.009,0.051
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62580
+          surfaceAxis: XY
+        - label: Seam
+          min: -0.063,-0.072,0
+          max: 0.045,-0.054,0.029
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62581
+          surfaceAxis: XY
+      delays:
+      - 1
+    hsdp_packet_e:
+      frames:
+      - parts:
+        - label: Open flap
+          min: -0.072,0.009,0
+          max: 0.045,0.036,0.021
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62582
+          surfaceAxis: XY
+        - label: Side fold
+          min: 0.045,-0.072,0
+          max: 0.054,0.036,0.036
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62583
+          surfaceAxis: XY
+        - label: Open flap
+          min: -0.081,0.009,0
+          max: -0.072,0.027,0.021
+          color: '#383839'
+        - label: Side fold
+          min: 0.054,-0.063,0
+          max: 0.063,0.027,0.036
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62584
+          surfaceAxis: XY
+        - label: Lining
+          min: -0.081,-0.072,0
+          max: 0.045,0.009,0.018
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62585
+          surfaceAxis: XY
+        - label: Side fold
+          min: -0.09,-0.09,0
+          max: -0.081,-0.036,0.036
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62586
+          surfaceAxis: XY
+        - label: Side fold
+          min: -0.099,-0.081,0
+          max: -0.09,-0.045,0.036
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62587
+          surfaceAxis: XY
+        - label: Seam
+          min: -0.081,-0.081,0
+          max: 0.027,-0.072,0.029
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62588
+          surfaceAxis: XY
+        - label: Seam
+          min: -0.081,-0.09,0
+          max: 0.018,-0.081,0.029
+          color: '#0C0D0E'
+      delays:
+      - 1
+  description: See SOURCES_ARMORY_ITEMS.md for artwork and frame order.
+- type: cmu3DModel
+  id: CMU3DArmoryPacketCMUPacketGrenadeElectroshockFilled
+  status: draft
+  label: Packet Grenade Electroshock Filled
+  referencePrototype: CMUPacketGrenadeElectroshockFilled
+  sourcePrototypes:
+  - CMUPacketGrenadeElectroshockFilled
+  referenceRsi: _RMC14/Objects/Storage/packets.rsi
+  referenceState: sebb_packet
+  sourceDirections: 1
+  sourceSpriteOffset: 0,0
+  sourceSpriteRotates: true
+  useEntityRotation: true
+  placement: surface
+  parts:
+  - label: Side fold
+    min: -0.072,-0.072,0
+    max: -0.063,0.036,0.036
+    color: '#FFFFFF'
+    surface: CMU3DArmoryArt62577
+    surfaceAxis: XY
+  - label: Sealed top
+    min: -0.063,0.009,0
+    max: 0.045,0.036,0.045
+    color: '#FFFFFF'
+    surface: CMU3DArmoryArt62589
+    surfaceAxis: XY
+  - label: Side fold
+    min: 0.045,-0.072,0
+    max: 0.054,0.036,0.036
+    color: '#FFFFFF'
+    surface: CMU3DArmoryArt62577
+    surfaceAxis: XY
+  - label: Side fold
+    min: -0.081,-0.063,0
+    max: -0.072,0.027,0.036
+    color: '#FFFFFF'
+    surface: CMU3DArmoryArt62579
+    surfaceAxis: XY
+  - label: Side fold
+    min: 0.054,-0.063,0
+    max: 0.063,0.027,0.036
+    color: '#FFFFFF'
+    surface: CMU3DArmoryArt62579
+    surfaceAxis: XY
+  - label: Packet
+    min: -0.063,-0.054,0
+    max: 0.045,0.009,0.051
+    color: '#FFFFFF'
+    surface: CMU3DArmoryArt62590
+    surfaceAxis: XY
+  - label: Seam
+    min: -0.063,-0.072,0
+    max: 0.045,-0.054,0.029
+    color: '#FFFFFF'
+    surface: CMU3DArmoryArt62581
+    surfaceAxis: XY
+  spriteStates:
+    sebb_packet:
+      frames:
+      - parts:
+        - label: Side fold
+          min: -0.072,-0.072,0
+          max: -0.063,0.036,0.036
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62577
+          surfaceAxis: XY
+        - label: Sealed top
+          min: -0.063,0.009,0
+          max: 0.045,0.036,0.045
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62589
+          surfaceAxis: XY
+        - label: Side fold
+          min: 0.045,-0.072,0
+          max: 0.054,0.036,0.036
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62577
+          surfaceAxis: XY
+        - label: Side fold
+          min: -0.081,-0.063,0
+          max: -0.072,0.027,0.036
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62579
+          surfaceAxis: XY
+        - label: Side fold
+          min: 0.054,-0.063,0
+          max: 0.063,0.027,0.036
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62579
+          surfaceAxis: XY
+        - label: Packet
+          min: -0.063,-0.054,0
+          max: 0.045,0.009,0.051
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62590
+          surfaceAxis: XY
+        - label: Seam
+          min: -0.063,-0.072,0
+          max: 0.045,-0.054,0.029
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62581
+          surfaceAxis: XY
+      delays:
+      - 1
+    sebb_packet_e:
+      frames:
+      - parts:
+        - label: Open flap
+          min: -0.072,0.009,0
+          max: 0.045,0.036,0.021
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62582
+          surfaceAxis: XY
+        - label: Side fold
+          min: 0.045,-0.072,0
+          max: 0.054,0.036,0.036
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62583
+          surfaceAxis: XY
+        - label: Open flap
+          min: -0.081,0.009,0
+          max: -0.072,0.027,0.021
+          color: '#383839'
+        - label: Side fold
+          min: 0.054,-0.063,0
+          max: 0.063,0.027,0.036
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62584
+          surfaceAxis: XY
+        - label: Lining
+          min: -0.081,-0.072,0
+          max: 0.045,0.009,0.018
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62591
+          surfaceAxis: XY
+        - label: Side fold
+          min: -0.09,-0.09,0
+          max: -0.081,-0.036,0.036
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62586
+          surfaceAxis: XY
+        - label: Side fold
+          min: -0.099,-0.081,0
+          max: -0.09,-0.045,0.036
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62587
+          surfaceAxis: XY
+        - label: Seam
+          min: -0.081,-0.081,0
+          max: 0.027,-0.072,0.029
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62588
+          surfaceAxis: XY
+        - label: Seam
+          min: -0.081,-0.09,0
+          max: 0.018,-0.081,0.029
+          color: '#0C0D0E'
+      delays:
+      - 1
+  description: See SOURCES_ARMORY_ITEMS.md for artwork and frame order.
+- type: cmu3DModel
+  id: CMU3DArmoryPacketAU14PacketGrenadeFragM12Filled
+  status: draft
+  label: Packet Grenade Frag M12Filled
+  referencePrototype: AU14PacketGrenadeFragM12Filled
+  sourcePrototypes:
+  - AU14PacketGrenadeFragM12Filled
+  referenceRsi: _RMC14/Objects/Storage/packets.rsi
+  referenceState: m15_packet
+  sourceDirections: 1
+  sourceSpriteOffset: 0,0
+  sourceSpriteRotates: true
+  useEntityRotation: true
+  placement: surface
+  parts:
+  - label: Side fold
+    min: -0.072,-0.072,0
+    max: -0.063,0.036,0.036
+    color: '#FFFFFF'
+    surface: CMU3DArmoryArt62577
+    surfaceAxis: XY
+  - label: Sealed top
+    min: -0.063,0.009,0
+    max: 0.045,0.036,0.045
+    color: '#FFFFFF'
+    surface: CMU3DArmoryArt62578
+    surfaceAxis: XY
+  - label: Side fold
+    min: 0.045,-0.072,0
+    max: 0.054,0.036,0.036
+    color: '#FFFFFF'
+    surface: CMU3DArmoryArt62577
+    surfaceAxis: XY
+  - label: Side fold
+    min: -0.081,-0.063,0
+    max: -0.072,0.027,0.036
+    color: '#FFFFFF'
+    surface: CMU3DArmoryArt62579
+    surfaceAxis: XY
+  - label: Side fold
+    min: 0.054,-0.063,0
+    max: 0.063,0.027,0.036
+    color: '#FFFFFF'
+    surface: CMU3DArmoryArt62579
+    surfaceAxis: XY
+  - label: Packet
+    min: -0.063,-0.054,0
+    max: 0.045,0.009,0.051
+    color: '#FFFFFF'
+    surface: CMU3DArmoryArt62592
+    surfaceAxis: XY
+  - label: Seam
+    min: -0.063,-0.072,0
+    max: 0.045,-0.054,0.029
+    color: '#FFFFFF'
+    surface: CMU3DArmoryArt62581
+    surfaceAxis: XY
+  spriteStates:
+    m15_packet:
+      frames:
+      - parts:
+        - label: Side fold
+          min: -0.072,-0.072,0
+          max: -0.063,0.036,0.036
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62577
+          surfaceAxis: XY
+        - label: Sealed top
+          min: -0.063,0.009,0
+          max: 0.045,0.036,0.045
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62578
+          surfaceAxis: XY
+        - label: Side fold
+          min: 0.045,-0.072,0
+          max: 0.054,0.036,0.036
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62577
+          surfaceAxis: XY
+        - label: Side fold
+          min: -0.081,-0.063,0
+          max: -0.072,0.027,0.036
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62579
+          surfaceAxis: XY
+        - label: Side fold
+          min: 0.054,-0.063,0
+          max: 0.063,0.027,0.036
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62579
+          surfaceAxis: XY
+        - label: Packet
+          min: -0.063,-0.054,0
+          max: 0.045,0.009,0.051
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62592
+          surfaceAxis: XY
+        - label: Seam
+          min: -0.063,-0.072,0
+          max: 0.045,-0.054,0.029
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62581
+          surfaceAxis: XY
+      delays:
+      - 1
+    m15_packet_e:
+      frames:
+      - parts:
+        - label: Open flap
+          min: -0.072,0.009,0
+          max: 0.045,0.036,0.021
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62582
+          surfaceAxis: XY
+        - label: Side fold
+          min: 0.045,-0.072,0
+          max: 0.054,0.036,0.036
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62583
+          surfaceAxis: XY
+        - label: Open flap
+          min: -0.081,0.009,0
+          max: -0.072,0.027,0.021
+          color: '#383839'
+        - label: Side fold
+          min: 0.054,-0.063,0
+          max: 0.063,0.027,0.036
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62584
+          surfaceAxis: XY
+        - label: Lining
+          min: -0.081,-0.072,0
+          max: 0.045,0.009,0.018
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62593
+          surfaceAxis: XY
+        - label: Side fold
+          min: -0.09,-0.09,0
+          max: -0.081,-0.036,0.036
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62586
+          surfaceAxis: XY
+        - label: Side fold
+          min: -0.099,-0.081,0
+          max: -0.09,-0.045,0.036
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62587
+          surfaceAxis: XY
+        - label: Seam
+          min: -0.081,-0.081,0
+          max: 0.027,-0.072,0.029
+          color: '#FFFFFF'
+          surface: CMU3DArmoryArt62588
+          surfaceAxis: XY
+        - label: Seam
+          min: -0.081,-0.09,0
+          max: 0.018,-0.081,0.029
+          color: '#0C0D0E'
+      delays:
+      - 1
+  description: See SOURCES_ARMORY_ITEMS.md for artwork and frame order.

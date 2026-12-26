@@ -1,0 +1,226 @@
+- type: cmu3DModel
+  id: CMU3DLowerRampSwitchCMUMohawkMidwayMidwayAft5b1b2c6551
+  label: Mohawk lower ramp switch
+  status: draft
+  sourcePrototypes:
+  - CMUMohawkMidwayMidwayAft5b1b2c6551
+  referencePrototype: CMUMohawkMidwayMidwayAft5b1b2c6551
+  referenceRsi: CMU14/Dropships/Mohawk/obj/structures/machinery/midway/interior_item.rsi
+  referenceState: ramp_control
+  sourceDirections: 1
+  sourceSpriteOffset: 0,0.5
+  sourceSpriteRotates: true
+  useEntityRotation: true
+  yawOffset: 0
+  groundOffset: 0, 0
+  rotateGroundOffset: true
+  parts: &id001
+  - label: Switch enclosure
+    min: -0.1875, 0.445, 1.55
+    max: -0.03125, 0.5, 1.58125
+    color: '#48484B'
+  - label: Switch face
+    min: -0.1875, 0.44, 1.55
+    max: -0.03125, 0.445, 1.58125
+    color: '#FFFFFF'
+    surface: CMU3DMohawkControlFaceb5307d063af70a00ae21
+    surfaceAxis: XZ
+  - label: Switch enclosure
+    min: -0.1875, 0.445, 1.51875
+    max: 0.21875, 0.5, 1.55
+    color: '#48484B'
+  - label: Switch face
+    min: -0.1875, 0.44, 1.51875
+    max: 0.21875, 0.445, 1.55
+    color: '#FFFFFF'
+    surface: CMU3DMohawkControlFacee115c4d8b8c8e1fa3366
+    surfaceAxis: XZ
+  - label: Switch enclosure
+    min: -0.21875, 0.445, 1.26875
+    max: 0.21875, 0.5, 1.51875
+    color: '#48484B'
+  - label: Switch face
+    min: -0.21875, 0.44, 1.26875
+    max: 0.21875, 0.445, 1.51875
+    color: '#FFFFFF'
+    surface: CMU3DMohawkControlFace0a1d753cf962793e65b6
+    surfaceAxis: XZ
+  - label: Switch enclosure
+    min: -0.1875, 0.445, 1.2375
+    max: 0.21875, 0.5, 1.26875
+    color: '#48484B'
+  - label: Switch face
+    min: -0.1875, 0.44, 1.2375
+    max: 0.21875, 0.445, 1.26875
+    color: '#FFFFFF'
+    surface: CMU3DMohawkControlFace4189434a5f36f35fdd50
+    surfaceAxis: XZ
+  - label: Switch enclosure
+    min: -0.1875, 0.445, 1.20625
+    max: 0.1875, 0.5, 1.2375
+    color: '#48484B'
+  - label: Switch face
+    min: -0.1875, 0.44, 1.20625
+    max: 0.1875, 0.445, 1.2375
+    color: '#FFFFFF'
+    surface: CMU3DMohawkControlFace4266634362868f85edd5
+    surfaceAxis: XZ
+  spriteStates:
+    ramp_control:
+      frames:
+      - parts: *id001
+      delays:
+      - 1
+  description: The original case stays visible while the ramp moves. The mount is unresolved. No permanent backing
+    touches the saved case. The switch face reuses the cabin control height and depth.
+- type: cmu3DModel
+  id: CMU3DLowerRampSwitchCMUMohawkMidwayNavyMidwayAft5b1b2c6551
+  label: Mohawk lower ramp switch
+  status: draft
+  sourcePrototypes:
+  - CMUMohawkMidwayNavyMidwayAft5b1b2c6551
+  - CMUMohawkOmahaNavyOmahaAft12a1798b10
+  referencePrototype: CMUMohawkMidwayNavyMidwayAft5b1b2c6551
+  referenceRsi: CMU14/Dropships/Mohawk/obj/structures/machinery/mohawk_navy/interior_item.rsi
+  referenceState: ramp_control
+  sourceDirections: 1
+  sourceSpriteOffset: 0,0.5
+  sourceSpriteRotates: true
+  useEntityRotation: true
+  yawOffset: 0
+  groundOffset: 0, 0
+  rotateGroundOffset: true
+  parts: &id002
+  - label: Switch enclosure
+    min: -0.1875, 0.445, 1.55
+    max: -0.03125, 0.5, 1.58125
+    color: '#48484B'
+  - label: Switch face
+    min: -0.1875, 0.44, 1.55
+    max: -0.03125, 0.445, 1.58125
+    color: '#FFFFFF'
+    surface: CMU3DMohawkControlFacef6a05bda299b04d87822
+    surfaceAxis: XZ
+  - label: Switch enclosure
+    min: -0.1875, 0.445, 1.51875
+    max: 0.21875, 0.5, 1.55
+    color: '#48484B'
+  - label: Switch face
+    min: -0.1875, 0.44, 1.51875
+    max: 0.21875, 0.445, 1.55
+    color: '#FFFFFF'
+    surface: CMU3DMohawkControlFace2dcfff2dfce6019d9598
+    surfaceAxis: XZ
+  - label: Switch enclosure
+    min: -0.21875, 0.445, 1.26875
+    max: 0.21875, 0.5, 1.51875
+    color: '#48484B'
+  - label: Switch face
+    min: -0.21875, 0.44, 1.26875
+    max: 0.21875, 0.445, 1.51875
+    color: '#FFFFFF'
+    surface: CMU3DMohawkControlFace32e9ca35ba50ea723418
+    surfaceAxis: XZ
+  - label: Switch enclosure
+    min: -0.1875, 0.445, 1.2375
+    max: 0.21875, 0.5, 1.26875
+    color: '#48484B'
+  - label: Switch face
+    min: -0.1875, 0.44, 1.2375
+    max: 0.21875, 0.445, 1.26875
+    color: '#FFFFFF'
+    surface: CMU3DMohawkControlFace705c9aa36d6ae833d569
+    surfaceAxis: XZ
+  - label: Switch enclosure
+    min: -0.1875, 0.445, 1.20625
+    max: 0.1875, 0.5, 1.2375
+    color: '#48484B'
+  - label: Switch face
+    min: -0.1875, 0.44, 1.20625
+    max: 0.1875, 0.445, 1.2375
+    color: '#FFFFFF'
+    surface: CMU3DMohawkControlFace6a0568750f9a30c142a2
+    surfaceAxis: XZ
+  spriteStates:
+    ramp_control:
+      frames:
+      - parts: *id002
+      delays:
+      - 1
+  description: The original case stays visible while the ramp moves. The mount is unresolved. No permanent backing
+    touches the saved case. The switch face reuses the cabin control height and depth.
+- type: cmu3DModel
+  id: CMU3DLowerRampSwitchCMUMohawkOmahaOmahaAft12a1798b10
+  label: Mohawk lower ramp switch
+  status: draft
+  sourcePrototypes:
+  - CMUMohawkOmahaOmahaAft12a1798b10
+  referencePrototype: CMUMohawkOmahaOmahaAft12a1798b10
+  referenceRsi: CMU14/Dropships/Mohawk/obj/structures/machinery/omaha/interior_item.rsi
+  referenceState: ramp_control
+  sourceDirections: 1
+  sourceSpriteOffset: 0,0.5
+  sourceSpriteRotates: true
+  useEntityRotation: true
+  yawOffset: 0
+  groundOffset: 0, 0
+  rotateGroundOffset: true
+  parts: &id003
+  - label: Switch enclosure
+    min: -0.1875, 0.445, 1.55
+    max: -0.03125, 0.5, 1.58125
+    color: '#48484B'
+  - label: Switch face
+    min: -0.1875, 0.44, 1.55
+    max: -0.03125, 0.445, 1.58125
+    color: '#FFFFFF'
+    surface: CMU3DMohawkControlFace00f6b1ea4efa12f6a647
+    surfaceAxis: XZ
+  - label: Switch enclosure
+    min: -0.1875, 0.445, 1.51875
+    max: 0.21875, 0.5, 1.55
+    color: '#48484B'
+  - label: Switch face
+    min: -0.1875, 0.44, 1.51875
+    max: 0.21875, 0.445, 1.55
+    color: '#FFFFFF'
+    surface: CMU3DMohawkControlFace2fe0eb6794857493fb02
+    surfaceAxis: XZ
+  - label: Switch enclosure
+    min: -0.21875, 0.445, 1.26875
+    max: 0.21875, 0.5, 1.51875
+    color: '#48484B'
+  - label: Switch face
+    min: -0.21875, 0.44, 1.26875
+    max: 0.21875, 0.445, 1.51875
+    color: '#FFFFFF'
+    surface: CMU3DMohawkControlFacee011e0ba81bb2e612a55
+    surfaceAxis: XZ
+  - label: Switch enclosure
+    min: -0.1875, 0.445, 1.2375
+    max: 0.21875, 0.5, 1.26875
+    color: '#48484B'
+  - label: Switch face
+    min: -0.1875, 0.44, 1.2375
+    max: 0.21875, 0.445, 1.26875
+    color: '#FFFFFF'
+    surface: CMU3DMohawkControlFaceb188c524484eab41cf79
+    surfaceAxis: XZ
+  - label: Switch enclosure
+    min: -0.1875, 0.445, 1.20625
+    max: 0.1875, 0.5, 1.2375
+    color: '#48484B'
+  - label: Switch face
+    min: -0.1875, 0.44, 1.20625
+    max: 0.1875, 0.445, 1.2375
+    color: '#FFFFFF'
+    surface: CMU3DMohawkControlFace7f522ce6d11b881d153e
+    surfaceAxis: XZ
+  spriteStates:
+    ramp_control:
+      frames:
+      - parts: *id003
+      delays:
+      - 1
+  description: The original case stays visible while the ramp moves. The mount is unresolved. No permanent backing
+    touches the saved case. The switch face reuses the cabin control height and depth.

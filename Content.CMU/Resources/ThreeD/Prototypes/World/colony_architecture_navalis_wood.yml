@@ -1,0 +1,40 @@
+- type: cmu3DModel
+  id: CMU3DFieldAU14NavalisSupportBeamBrown1Tile
+  status: draft
+  label: Wooden support beam
+  sourcePrototypes:
+  - AU14NavalisSupportBeamBrown1Tile
+  referencePrototype: AU14NavalisSupportBeamBrown1Tile
+  referenceRsi: CMU14/Structures/navalis_support_beam.rsi
+  referenceState: support_beam_brown
+  useEntityRotation: false
+  parts:
+  - label: XZ braced face -0.5
+    min: -0.5, -0.5, 0
+    max: 0.5, -0.475, 2.8
+    color: '#FFFFFF'
+    surface: CMU3DNavalisBrownSupportArt
+    surfaceAxis: XZ
+  - label: XZ braced face 0.475
+    min: -0.5, 0.475, 0
+    max: 0.5, 0.5, 2.8
+    color: '#FFFFFF'
+    surface: CMU3DNavalisBrownSupportArt
+    surfaceAxis: XZ
+  - label: YZ braced face -0.5
+    min: -0.5, -0.475, 0
+    max: -0.475, 0.475, 2.8
+    color: '#FFFFFF'
+    surface: CMU3DNavalisBrownSupportArt
+    surfaceAxis: YZ
+  - label: YZ braced face 0.475
+    min: 0.475, -0.475, 0
+    max: 0.5, 0.475, 2.8
+    color: '#FFFFFF'
+    surface: CMU3DNavalisBrownSupportArt
+    surfaceAxis: YZ
+  description: Original wood lattice on the matching one-tile Navalis frame. Height and panel thickness are inferred.
+- type: cmu3DSurface
+  id: CMU3DNavalisBrownSupportArt
+  atlasIndex: 31755
+  texture: /Textures/CMU14/ThreeD/NavalisWood/CMU3DNavalisBrownSupportArt.png

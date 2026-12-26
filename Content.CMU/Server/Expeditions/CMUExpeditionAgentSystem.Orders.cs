@@ -42,12 +42,21 @@ public sealed partial class CMUExpeditionAgentSystem
         return true;
     }
 
+    private bool CanDesignate(EntityUid uid, CMUExpeditionAgentComponent agent, EntityUid target) =>
+        uid != target && Exists(target) && HasComp<Robust.Shared.Player.ActorComponent>(target) &&
+        Transform(uid).MapID == Transform(target).MapID && _mobs.IsAlive(target) &&
+        !ProtectedSquadmate(uid, agent, target) && !_factions.IsIgnored(uid, target) &&
+        (!TryComp<NpcFactionMemberComponent>(target, out var faction) ||
+            !faction.Factions.Any(id => agent.FriendlyFactions.Contains(id.Id)));
+
     private bool IsFriendly(EntityUid uid, EntityUid other)
     {
         if (uid == other)
             return true;
         if (TryComp<CMUExpeditionAgentComponent>(uid, out var agent))
         {
+            if (agent.Focus == other && CanDesignate(uid, agent, other))
+                return false;
             var allHostile = TargetsAllHostiles(agent);
             if (allHostile && (ProtectedSquadmate(uid, agent, other) || _factions.IsIgnored(uid, other)))
                 return true;
@@ -91,6 +100,8 @@ public sealed partial class CMUExpeditionAgentSystem
     {
         if (VehicleBody(other))
             return ArmedVehicle(other) && VehicleDisposition(uid, agent, other) > 0;
+        if (agent.Focus == other && CanDesignate(uid, agent, other))
+            return true;
         if (agent.TargetFactions.Count == 0 && !HasComp<NpcFactionMemberComponent>(other) &&
             !_factions.GetHostiles(uid).Contains(other))
             return false;
@@ -114,6 +125,8 @@ public sealed partial class CMUExpeditionAgentSystem
             return false;
         if (VehicleBody(target))
             return ArmedVehicle(target) && VehicleDisposition(uid, agent, target) > 0;
+        if (agent.Focus == target && CanDesignate(uid, agent, target))
+            return true;
         var orderedFaction = agent.TargetFactions.Count > 0 &&
             TryComp<NpcFactionMemberComponent>(target, out var member) &&
             member.Factions.Any(f => agent.TargetFactions.Contains(f.Id));
@@ -208,9 +221,12 @@ public sealed partial class CMUExpeditionAgentSystem
         agent.State = CMUExpeditionAgentState.Guard;
     }
 
-    private bool GrenadeDecisionAvailable(EntityUid uid, CMUExpeditionAgentComponent agent, TimeSpan now)
+    private static readonly TimeSpan BlastCooldown = TimeSpan.FromSeconds(35);
+    private static readonly TimeSpan SmokeCooldown = TimeSpan.FromSeconds(25);
+
+    private bool GrenadeDecisionAvailable(EntityUid uid, CMUExpeditionAgentComponent agent, TimeSpan now, bool smoke)
     {
-        if (now < agent.SquadGrenadeReady && now >= agent.GrenadeWindowEnd)
+        if (now < agent.NextGrenade || !smoke && now < agent.SquadGrenadeReady && now >= agent.GrenadeWindowEnd)
             return false;
         var used = 0;
         var query = EntityQueryEnumerator<CMUExpeditionAgentComponent>();
@@ -218,17 +234,25 @@ public sealed partial class CMUExpeditionAgentSystem
         {
             if (other != uid && !SameSquad(uid, agent, other, buddy))
                 continue;
-            if (buddy.GrenadeReservationUntil > now || buddy.LastGrenade > TimeSpan.Zero && now - buddy.LastGrenade < TimeSpan.FromSeconds(35))
+            // A cancelled screen frees the reservation immediately. Only a real throw
+            // spends the squad's smoke supply for the next withdrawal.
+            var last = smoke ? buddy.LastSmoke : buddy.LastBlast;
+            if (buddy.SmokeGrenade == smoke && buddy.GrenadeReservationUntil > now ||
+                last > TimeSpan.Zero && now - last < (smoke ? SmokeCooldown : BlastCooldown))
+            {
+                if (smoke || other == uid)
+                    return false;
                 used++;
+            }
         }
         return used < 2;
     }
 
     private bool ReserveGrenadeDecision(EntityUid uid, CMUExpeditionAgentComponent agent, TimeSpan now)
     {
-        if (!GrenadeDecisionAvailable(uid, agent, now))
+        if (!GrenadeDecisionAvailable(uid, agent, now, agent.SmokeGrenade))
             return false;
-        if (now >= agent.SquadGrenadeReady)
+        if (!agent.SmokeGrenade && now >= agent.SquadGrenadeReady)
         {
             var query = EntityQueryEnumerator<CMUExpeditionAgentComponent>();
             while (query.MoveNext(out var other, out var buddy))
@@ -236,7 +260,7 @@ public sealed partial class CMUExpeditionAgentSystem
                 if (other != uid && !SameSquad(uid, agent, other, buddy))
                     continue;
                 buddy.GrenadeWindowEnd = now + TimeSpan.FromSeconds(2);
-                buddy.SquadGrenadeReady = now + TimeSpan.FromSeconds(35);
+                buddy.SquadGrenadeReady = now + BlastCooldown;
             }
         }
         agent.GrenadeReservationUntil = now + TimeSpan.FromSeconds(3);

@@ -85,6 +85,7 @@ namespace Content.Server.Database
         protected override void OnModelCreating(ModelBuilder modelBuilder)
         {
             KabanModel.Configure(modelBuilder); // CMU14: RuCM reward economy.
+            CommunityPollModel.Configure(modelBuilder); // RuCM changes: CMU14 community polls.
             modelBuilder.Entity<Preference>()
                 .HasIndex(p => p.UserId)
                 .IsUnique();

@@ -1,0 +1,7 @@
+# Dropped mask
+
+RMCMaskSWAT uses the rotating icon from its original Sprite component at 32 pixels per tile. All nine exposed saves contain only a Transform. Worn appearances remain with the clothing system. The sculpted shell uses the source colors without additional atlas slots. Depth, the raised rear rim and the contact plane across the lenses and lower grille are inferred.
+
+At two Hybrisa sites the masks rest on layered garments. The rear rim clears the glove at the separate desk. On Solaris Ridge the original pivot lies off the tabletop, so contact with the overhanging rim alone cannot lift the mask. The portable replay records the original pivots and every skipped neighbor in fieldmask-placement-review.json. Native verification remains with the combined run.
+
+_RMC14/Objects/Clothing/Mask/swat_mask.rsi. CC-BY-SA-3.0. Taken from CM-SS13 at commit https://github.com/cmss13-devs/cmss13/commit/05eaa3484b1a35aa759300bcfc8f0119f009daae, https://github.com/cmss13-devs/cmss13/blob/106c92cdf232ebc12c9d7a2feb23956c6755496f/icons/mob/humans/onmob/items_righthand_0.dmi, https://github.com/cmss13-devs/cmss13/blob/05eaa3484b1a35aa759300bcfc8f0119f009daae/icons/obj/items/clothing/masks.dmi, equipped-MASK-reptilian edited by Dutch-VanDerLinde, equipped-MASK-avali modified by DasIrrlicht, equipped-MASK-rodentia unmodified from equipped-MASK-reptilian, feorix version modified by Sigma Draconis

@@ -5,6 +5,7 @@ using Content.Shared.Audio.Jukebox;
 using Content.Shared.CCVar;
 using Content.Shared.CMU14.Round.GunGame;
 using Content.Shared.GameTicking;
+using Robust.Client.Graphics;
 using Robust.Client.Player;
 using Robust.Client.ResourceManagement;
 using Robust.Client.UserInterface;
@@ -28,6 +29,7 @@ public sealed partial class CMUGunGameMusicSystem : EntitySystem
     [Dependency] private IResourceCache _resources = default!;
     [Dependency] private SharedAudioSystem _audio = default!;
     [Dependency] private IUserInterfaceManager _ui = default!;
+    [Dependency] private IOverlayManager _overlays = default!;
     [Dependency] private IPlayerManager _players = default!;
     [Dependency] private IRobustRandom _random = default!;
     [Dependency] private IGameTiming _time = default!;
@@ -39,8 +41,7 @@ public sealed partial class CMUGunGameMusicSystem : EntitySystem
     private Label? _nowPlaying;
     private Button? _button;
     private InGameScreen? _screen;
-    private Control? _viewport;
-    private (int Width, float Scale) _layout;
+    private Vector2? _buttonOffset;
     private EntityUid? _stream;
     private JukeboxPrototype? _current;
     private TimeSpan _next;
@@ -150,30 +151,34 @@ public sealed partial class CMUGunGameMusicSystem : EntitySystem
         {
             _screen = screen;
             var parent = screen.FindControl<LayoutContainer>("ViewportContainer");
-            _viewport = screen.FindControl<Control>("MainViewport");
-            _layout = default;
+            _buttonOffset = null;
             _button?.Orphan();
-            _button = new Button { Name = "GunGameSoundtrack", Text = Loc.GetString("cmu-gun-game-music") };
+            _button = new Button { Name = "GunGameSoundtrack", Text = Loc.GetString("cmu-gun-game-music"), Visible = false };
             _button.OnPressed += _ => Open();
             parent.AddChild(_button);
             LayoutContainer.SetAnchorPreset(_button, LayoutContainer.LayoutPreset.TopRight);
             LayoutContainer.SetGrowHorizontal(_button, LayoutContainer.GrowDirection.Begin);
         }
-        if (_viewport != null && _button != null && _layout != (_viewport.PixelWidth, _viewport.UIScale))
-        {
-            _layout = (_viewport.PixelWidth, _viewport.UIScale);
-            PositionSoundtrack(_button, _layout.Width, _layout.Scale);
-        }
+        if (_button?.Parent is { } container
+            && _overlays.TryGetOverlay<CMUGunGameOverlay>(out var overlay)
+            && overlay.RadarBounds is { } radar)
+            PositionSoundtrack(_button, radar, container.GlobalPixelRect, container.UIScale);
+
         if (Enabled && _time.CurTime >= _next)
             Next();
     }
 
-    internal static void PositionSoundtrack(Button button, int width, float scale)
+    // Convert from the drawn radar's screen pixels to margins relative to the panel's top right.
+    internal void PositionSoundtrack(Button button, UIBox2 radar, UIBox2i panel, float scale)
     {
-        // The radar is drawn in viewport pixels. Layout margins use scaled UI units.
-        var bottom = CMUGunGameOverlay.RadarInset + 2 * CMUGunGameOverlay.RadarRadius(width);
-        LayoutContainer.SetMarginRight(button, -CMUGunGameOverlay.RadarInset / scale);
-        LayoutContainer.SetMarginTop(button, (bottom + 8) / scale);
+        var offset = (radar.BottomRight + new Vector2(0, 8) - panel.TopRight) / scale;
+        if (_buttonOffset == offset)
+            return;
+
+        _buttonOffset = offset;
+        LayoutContainer.SetMarginRight(button, offset.X);
+        LayoutContainer.SetMarginTop(button, offset.Y);
+        button.Visible = true;
     }
 
     private void Hide()
@@ -182,7 +187,7 @@ public sealed partial class CMUGunGameMusicSystem : EntitySystem
         _button?.Orphan();
         _button = null;
         _screen = null;
-        _viewport = null;
+        _buttonOffset = null;
         _next = TimeSpan.Zero;
         _queue.Clear();
         Stop();

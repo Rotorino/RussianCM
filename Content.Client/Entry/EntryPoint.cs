@@ -99,6 +99,7 @@ namespace Content.Client.Entry
             Dependencies.BuildGraph();
             Dependencies.InjectDependencies(this);
             InitializeCMUDynamicCassetteNetwork(); // CMU14
+            InitializeCommunityPollNetwork(); // CMU14
 
             _contentLoc.Initialize();
             _componentFactory.DoAutoRegistrations();

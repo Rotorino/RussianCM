@@ -1,28 +1,48 @@
-"""Saved disposal visibility derived from the existing SubFloorHide tile owner."""
+"""Saved fixture visibility derived from the existing SubFloorHide tile owner."""
 from __future__ import annotations
 
 import math
+from beacon_states import OWNERS as BEACONS
+from cable_network_states import PROTOTYPES as CABLES
+from disposal_pipe_states import SOURCES as ANCHOR_PIPES
+from binary_pump_states import OWNERS as BINARY
+from gas_pipe_network import PROTOTYPES as GAS_PIPES
 
-PROTOTYPES = frozenset(('DisposalJunction', 'DisposalJunctionFlipped', 'DisposalXJunction'))
+DISPOSAL_PIPES = frozenset(ANCHOR_PIPES)
+HUNTER_TERMINALS = {f'CMUHunterShipPlacedCableTerminalTerm{direction}Offset{shift}x0'
+                    for direction in ('North','South') for shift in ('3','Neg3')}
+PROTOTYPES = BEACONS | DISPOSAL_PIPES | {'CableTerminal', 'RMCCableTerminal'} | HUNTER_TERMINALS | CABLES | GAS_PIPES.keys() | BINARY.keys()
 
 
 class SubfloorVisibility:
-    def __init__(self, header, records, defaults, tile_definitions, transforms, decode_chunk):
+    def __init__(self, header, records, defaults, tile_definitions, transforms, decode_chunk, tile_aliases=None):
         self.header, self.records, self.defaults = header, records, defaults
         self.definitions, self.transforms, self.decode_chunk = tile_definitions, transforms, decode_chunk
         self.grids = {}
+        self.tile_aliases = tile_aliases or {}
 
-    def check(self, uid):
+    def check(self, uid, *, always_visible_layers=()):
         """Return visible/hidden/unknown without changing source records or gameplay tiles."""
         record = self.records[uid]
         default = self.defaults.get(record['prototype'], {})
         saved = record['components']
+        if set(record.get('missingComponents', ())) & {'Transform', 'SubFloorHide', '?'}:
+            return None, 'Missing saved subfloor visibility owner', None
         if 'SubFloorHide' not in default and 'SubFloorHide' not in saved:
             return None, 'Missing SubFloorHide source owner', None
         owner = {**default.get('SubFloorHide', {}), **saved.get('SubFloorHide', {})}
-        if owner.get('visibleLayers') not in (None, []):
+        layers = owner.get('visibleLayers', [])
+        if layers is None:
+            layers = []
+        if not isinstance(layers, (list,tuple)) or tuple(layers) != tuple(always_visible_layers):
             return None, 'SubFloorHide has independently visible layers', None
         try:
+            if 'CableLayer' not in record.get('missingComponents', ()) and ('CableLayer' in default or 'CableLayer' in saved):
+                buried = {**default.get('CableLayer', {}), **saved.get('CableLayer', {})}.get('buried', True)
+                if type(buried) is not bool:
+                    raise ValueError('Invalid saved cable layer')
+                if not buried:
+                    return True, 'Cable laid above the floor', None
             anchored = self.transforms.local(uid).get('anchored', False)
             if type(anchored) is not bool:
                 raise ValueError('Invalid anchored state')
@@ -55,6 +75,7 @@ class SubfloorVisibility:
             index = self.grids[grid_uid].get(cell, 0)
             palette = self.header.get('tilemap', {})
             tile_id = palette.get(index, palette.get(str(index)))
+            tile_id = self.tile_aliases.get(tile_id, tile_id)
             definition = self.definitions.get(tile_id, {})
             subfloor = definition.get('isSubfloor')
             if type(subfloor) is not bool:

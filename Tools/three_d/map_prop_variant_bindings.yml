@@ -1,0 +1,47 @@
+- file: garrison_decor_final_cloud.yml
+  model: CMU3DCMMemorialMaintainersDecorFinalCloud
+  entitySources:
+    Resources/Prototypes/_RMC14/Entities/Structures/Furniture/memorial.yml:
+      CMMemorialAdmins: CMMemorialMaintainers
+- file: garrison_medical_small_cloud.yml
+  model: CMU3DCMAdvFirstAidKitMedicalSmallCloud
+  entitySources:
+    Resources/Prototypes/_RMC14/Entities/Objects/Medical/firstaidkits.yml:
+      CMAdvFirstAidKitFilled: CMAdvFirstAidKit
+- file: garrison_medical_small_cloud.yml
+  model: CMU3DCMFirstAidO2KitMedicalSmallCloud
+  entitySources:
+    Resources/Prototypes/_RMC14/Entities/Objects/Medical/firstaidkits.yml:
+      CMFirstAidO2KitFilled: CMFirstAidO2Kit
+- file: garrison_drinks_extra_cloud.yml
+  model: CMU3DRMCDrinkAlcoholVodkaDrinksExtraCloud
+  entitySources:
+    Resources/Prototypes/_RMC14/Entities/Objects/Consumables/Drinks/chess_alcohol.yml:
+      RMCDrinkAlcoholVodkaChess: RMCDrinkAlcoholVodka
+- file: garrison_architecture.yml
+  model: CMU3DOrangeDoorButton
+  entitySources:
+    Content.CMU/Resources/Prototypes/CMU14/Entities/Structures/Doors/Shutters/poddoor_buttons.yml:
+      CMUPodDoorButtonMP: RMCPodDoorButtonShip
+    Resources/Prototypes/_RMC14/Entities/Structures/Doors/Shutters/poddoor_buttons.yml:
+      RMCPodDoorButtonWeYa: RMCPodDoorButton
+- file: garrison_service_cloud.yml
+  model: CMU3DVendorChemistryCloud
+  entitySources:
+    Content.CMU/Resources/Prototypes/CMU14/Entities/Structures/Machines/chemistry_vendors.yml:
+      CMUVendorChemistryGovfor: CMVendorChemistry
+- file: garrison_medical_small_cloud.yml
+  model: CMU3DCMFirstAidKitSurgeryMedicalSmallCloud
+  entitySources:
+    Resources/Prototypes/_RMC14/Entities/Objects/Medical/firstaidkits.yml:
+      CMFirstAidKitSurgeryFilled: CMFirstAidKitSurgery
+- file: garrison_machinery_extra_cloud.yml
+  model: CMU3DVehicleSupplyConsoleCloud
+  entitySources:
+    Resources/Prototypes/_RMC14/Entities/Structures/Machines/vehicle_supply.yml:
+      AU14VehicleSupplyConsoleUSCMLimited: VehicleSupplyConsole
+- file: garrison_supplies.yml
+  model: CMU3DRMCBoxPillCanister
+  entitySources:
+    Content.CMU/Resources/Prototypes/CMU14/Entities/Objects/Items/Medical/pill_boxes.yml:
+      CMUBoxPillCanisterNoSkill: RMCBoxPillCanister

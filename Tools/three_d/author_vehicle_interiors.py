@@ -10,6 +10,7 @@ import json
 import math
 from pathlib import Path
 
+import numpy as np
 import yaml
 from PIL import Image, ImageDraw, ImageFont
 
@@ -102,6 +103,20 @@ class Shape:
 
     def face(self, label, rect, low, high, axis='XZ'):
         self.add(label, low, high, '#FFFFFF', surface=self.pool.crop(self.image, rect), surfaceAxis=axis)
+
+
+def stasis_bag_parts(shape, folded):
+    from author_cash_cutlery import rectangles
+
+    rect = shape.image.getbbox()
+    height = .12 if folded else .21
+    label = 'folded wrap' if folded else 'sealed patient bag'
+    for bounds, _ in rectangles(np.asarray(shape.image.getchannel('A')) > 0):
+        shape.region(label, bounds, 0, height, printed=False)
+    low, high = shape.xy(rect)
+    shape.face('folded equipment source finish' if folded else 'source stasis cover',
+               rect, [*low, height], [*high, height + (.003 if folded else .004)], 'XY')
+    return shape.parts
 
 
 def seat(image, pool, uid):
@@ -279,6 +294,8 @@ def structure(image, pool, uid, components):
 
 def furnishing(image,pool,uid,components):
     b=Shape(image,pool);rect=image.getbbox();x0,y0,x1,y1=rect
+    if uid == 'CMStasisBag':
+        return stasis_bag_parts(b, folded=False)
     w=max(.12,(x1-x0)/32);h=max(.18,(y1-y0)/32)
     low=1.0 if 'WallMount' in components or any(t in uid for t in ('Camera','Button','Viewport','Extinguisher','Cassette')) else 0
     if 'AmmoLoader' in uid: low=0
@@ -309,10 +326,6 @@ def furnishing(image,pool,uid,components):
         b.add('bag hook',[-.02,-.025,1.68],[.21,.025,1.73],'#AFB4A3')
         b.add('fluid bag',[.12,-.04,1.14],[.28,.04,1.59],'#C0C9B6')
         b.add('drip tube',[.19,-.012,.47],[.206,.012,1.15],'#959F93')
-    if uid=='CMStasisBag':
-        b.parts=[]
-        b.add('sealed patient bag',[-.35,-.76,.015],[.35,.76,.21],'#3C7778')
-        b.face('source stasis cover',rect,[-.35,-.76,.21],[.35,.76,.214],'XY')
     if uid in ('CMDefibrillator','RMCSheetCardboard25'):
         b.parts=[]
         b.add('portable body',[-w/2,-h/2,.012],[w/2,h/2,.16])
@@ -354,7 +367,7 @@ def main():
     for row in report['rows']:
         uid=row['id'];c=row['components'];sprite=row['sprite']
         if row['models'] or uid in NATIVE:continue
-        image=sources.compose(sprite)
+        image=sources.frame(sprite['sprite'], 'bodybag_closed') if uid == 'CMStasisBag' else sources.compose(sprite)
         signature=json.dumps(sprite,sort_keys=True)
         # Only equivalent seats share geometry; their gameplay roles remain separate.
         if ('Seat' in uid or uid=='VehicleInteriorArmorChair') and signature in groups:
@@ -394,7 +407,11 @@ def main():
                 other=deepcopy(m);other.update(id=name+'Folded',sourcePrototypes=[],folded=True,alternateFoldModel=name)
                 other['referenceState']=folded
                 im=sources.frame(sprite['sprite'],folded);b=Shape(im,pool)
-                b.region('folded equipment',im.getbbox(),.01,.12)
+                if uid == 'CMStasisBag':
+                    stasis_bag_parts(b, folded=True)
+                    other.update(sourcePrototypes=['CMStasisBagFolded'], placement='surface')
+                else:
+                    b.region('folded equipment',im.getbbox(),.01,.12)
                 other['parts']=b.parts
                 m['alternateFoldModel']=other['id'];models.append(other)
         models.append(m);images[name]=image;categories[name]=category

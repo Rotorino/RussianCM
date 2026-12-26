@@ -95,7 +95,6 @@
     maxPlasma: 0
     plasmaRegenOnWeeds: 0
   - type: CMArmor
-    xenoArmor: 5
     explosionArmor: 10
   - type: XenoEvolution
     canEvolveWithoutGranter: true
@@ -112,15 +111,15 @@
     attackRate: 1.4
     damage:
       types:
-        Blunt: 8
-        Slash: 8
-        Piercing: 8
+        Blunt: 7.5
+        Slash: 7.5
+        Piercing: 7.5
   - type: XenoTailStab
     tailDamage:
       types:
-        Blunt: 12
-        Slash: 12
-        Piercing: 12
+        Blunt: 10
+        Slash: 10
+        Piercing: 10
   - type: Tackle
     min: 4
     max: 5
@@ -177,8 +176,8 @@
   - type: MobThresholds
     thresholds: # CMU14
       0: Alive
-      290: Critical
-      380: Dead
+      270: Critical
+      360: Dead
   - type: Xeno
     actionIds:
     - ActionXenoRest
@@ -193,7 +192,7 @@
   - type: XenoBoneChips
   - type: XenoLeap
     delay: 0
-    knockdownTime: 2.2
+    knockdownTime: 2
     leapSound: /Audio/_RMC14/Xeno/alien_pounce.ogg
   - type: MovementSpeedModifier
     baseWalkSpeed: 5.55

@@ -2,6 +2,7 @@ cmu-gun-game-name = Gun Game
 cmu-gun-game-lesser-wendigo = Lesser Wendigo
 cmu-gun-game-suppressed-pistol = Suppressed Beretta M92X
 cmu-gun-game-join = Join Gun Game
+cmu-gun-game-waiting = All Gun Game spawn points are occupied. You'll enter the fight automatically when a spot opens.
 cmu-gun-game-tab-hair = Hair
 cmu-gun-game-look-hair = Hairstyle
 cmu-gun-game-description = Free-for-all. Crit another player to advance and heal. Respawn at your current stage. The first crit on the final stage wins.

@@ -1,0 +1,185 @@
+- type: cmu3DModel
+  id: CMU3DShipBrigTimer
+  label: Brig timer case
+  status: draft
+  sourcePrototypes:
+  - BrigTimer
+  referencePrototype: BrigTimer
+  referenceRsi: Structures/Wallmounts/signalscreen.rsi
+  referenceState: signalscreen
+  sourceDirections: 1
+  sourceSpriteOffset: 0,-0.5
+  sourceSpriteRotates: true
+  useEntityRotation: true
+  parts: &id001
+  - label: bezel
+    min: -0.40625, -0.498, 2.197188
+    max: 0.375, -0.478, 2.2675
+    color: '#FFFFFF'
+    surface: CMU3DShipTimerArtc7e37bee145aa9ba38e3
+    surfaceAxis: XZ
+  - label: bezel
+    min: -0.40625, -0.498, 1.98625
+    max: -0.3125, -0.478, 2.197188
+    color: '#FFFFFF'
+    surface: CMU3DShipTimerArt59f6027ca10852507ec1
+    surfaceAxis: XZ
+  - label: bezel
+    min: 0.28125, -0.498, 1.98625
+    max: 0.375, -0.478, 2.197188
+    color: '#FFFFFF'
+    surface: CMU3DShipTimerArt78a3932594e060120256
+    surfaceAxis: XZ
+  - label: bezel
+    min: -0.375, -0.498, 1.962813
+    max: -0.3125, -0.478, 1.98625
+    color: '#FFFFFF'
+    surface: CMU3DShipTimerArt437bc8e627f74bfe59f5
+    surfaceAxis: XZ
+  - label: bezel
+    min: 0.28125, -0.498, 1.962813
+    max: 0.34375, -0.478, 1.98625
+    color: '#FFFFFF'
+    surface: CMU3DShipTimerArt8df9da86ac8d66daee74
+    surfaceAxis: XZ
+  - label: bezel
+    min: -0.375, -0.498, 1.939375
+    max: 0.34375, -0.478, 1.962813
+    color: '#FFFFFF'
+    surface: CMU3DShipTimerArt9898bdeea3e224c5d468
+    surfaceAxis: XZ
+  - label: bezel
+    min: -0.375, -0.498, 1.915938
+    max: 0.28125, -0.478, 1.939375
+    color: '#FFFFFF'
+    surface: CMU3DShipTimerArtb10a18a2998c95f8a16c
+    surfaceAxis: XZ
+  - label: bezel
+    min: 0.34375, -0.498, 1.915938
+    max: 0.375, -0.478, 1.939375
+    color: '#FFFFFF'
+    surface: CMU3DShipTimerArt30c1fd7e85cdfcaedd6b
+    surfaceAxis: XZ
+  - label: bezel
+    min: -0.34375, -0.498, 1.8925
+    max: -0.25, -0.478, 1.915938
+    color: '#FFFFFF'
+    surface: CMU3DShipTimerArt146f66f10e37895014cd
+    surfaceAxis: XZ
+  - label: bezel
+    min: -0.21875, -0.498, 1.8925
+    max: -0.1875, -0.478, 1.915938
+    color: '#FFFFFF'
+    surface: CMU3DShipTimerArt22397eb44a43edfa51a0
+    surfaceAxis: XZ
+  - label: bezel
+    min: -0.15625, -0.498, 1.8925
+    max: -0.125, -0.478, 1.915938
+    color: '#FFFFFF'
+    surface: CMU3DShipTimerArt22397eb44a43edfa51a0
+    surfaceAxis: XZ
+  - label: bezel
+    min: -0.09375, -0.498, 1.8925
+    max: -0.0625, -0.478, 1.915938
+    color: '#FFFFFF'
+    surface: CMU3DShipTimerArt22397eb44a43edfa51a0
+    surfaceAxis: XZ
+  - label: bezel
+    min: -0.03125, -0.498, 1.8925
+    max: 0, -0.478, 1.915938
+    color: '#FFFFFF'
+    surface: CMU3DShipTimerArt22397eb44a43edfa51a0
+    surfaceAxis: XZ
+  - label: bezel
+    min: 0.03125, -0.498, 1.8925
+    max: 0.0625, -0.478, 1.915938
+    color: '#FFFFFF'
+    surface: CMU3DShipTimerArt22397eb44a43edfa51a0
+    surfaceAxis: XZ
+  - label: bezel
+    min: 0.09375, -0.498, 1.8925
+    max: 0.125, -0.478, 1.915938
+    color: '#FFFFFF'
+    surface: CMU3DShipTimerArt22397eb44a43edfa51a0
+    surfaceAxis: XZ
+  - label: bezel
+    min: 0.15625, -0.498, 1.8925
+    max: 0.1875, -0.478, 1.915938
+    color: '#FFFFFF'
+    surface: CMU3DShipTimerArt22397eb44a43edfa51a0
+    surfaceAxis: XZ
+  - label: bezel
+    min: 0.21875, -0.498, 1.8925
+    max: 0.25, -0.478, 1.915938
+    color: '#FFFFFF'
+    surface: CMU3DShipTimerArt22397eb44a43edfa51a0
+    surfaceAxis: XZ
+  - label: bezel
+    min: 0.28125, -0.498, 1.8925
+    max: 0.34375, -0.478, 1.915938
+    color: '#FFFFFF'
+    surface: CMU3DShipTimerArtb7fd3e4558e0f2e2c3c1
+    surfaceAxis: XZ
+  - label: screen
+    min: -0.3125, -0.494, 1.962813
+    max: 0.28125, -0.478, 2.197188
+    color: '#FFFFFF'
+    surface: CMU3DShipTimerArtc3cc4c6538cdbb78c4f5
+    surfaceAxis: XZ
+  spriteStates:
+    signalscreen:
+      frames:
+      - parts: *id001
+      delays:
+      - 1
+  description: Saved screen on its rotated wall face. Height 2.08 and vertical scale .0234375 inferred to clear
+    closet tops and upper wall trim. Recessed .020 from the .478 bulkhead skin. Neighboring shutters and walls can
+    obscure the face. The stock live text overlay is separate from this casing.
+- type: cmu3DSurface
+  id: CMU3DShipTimerArtc7e37bee145aa9ba38e3
+  atlasIndex: 24173
+  texture: /Textures/CMU14/ThreeD/ShipTimer/CMU3DShipTimerArtc7e37bee145aa9ba38e3.png
+- type: cmu3DSurface
+  id: CMU3DShipTimerArt59f6027ca10852507ec1
+  atlasIndex: 24174
+  texture: /Textures/CMU14/ThreeD/ShipTimer/CMU3DShipTimerArt59f6027ca10852507ec1.png
+- type: cmu3DSurface
+  id: CMU3DShipTimerArt78a3932594e060120256
+  atlasIndex: 24175
+  texture: /Textures/CMU14/ThreeD/ShipTimer/CMU3DShipTimerArt78a3932594e060120256.png
+- type: cmu3DSurface
+  id: CMU3DShipTimerArt437bc8e627f74bfe59f5
+  atlasIndex: 24176
+  texture: /Textures/CMU14/ThreeD/ShipTimer/CMU3DShipTimerArt437bc8e627f74bfe59f5.png
+- type: cmu3DSurface
+  id: CMU3DShipTimerArt8df9da86ac8d66daee74
+  atlasIndex: 24177
+  texture: /Textures/CMU14/ThreeD/ShipTimer/CMU3DShipTimerArt8df9da86ac8d66daee74.png
+- type: cmu3DSurface
+  id: CMU3DShipTimerArt9898bdeea3e224c5d468
+  atlasIndex: 24178
+  texture: /Textures/CMU14/ThreeD/ShipTimer/CMU3DShipTimerArt9898bdeea3e224c5d468.png
+- type: cmu3DSurface
+  id: CMU3DShipTimerArtb10a18a2998c95f8a16c
+  atlasIndex: 24179
+  texture: /Textures/CMU14/ThreeD/ShipTimer/CMU3DShipTimerArtb10a18a2998c95f8a16c.png
+- type: cmu3DSurface
+  id: CMU3DShipTimerArt30c1fd7e85cdfcaedd6b
+  atlasIndex: 24180
+  texture: /Textures/CMU14/ThreeD/ShipTimer/CMU3DShipTimerArt30c1fd7e85cdfcaedd6b.png
+- type: cmu3DSurface
+  id: CMU3DShipTimerArt146f66f10e37895014cd
+  atlasIndex: 24181
+  texture: /Textures/CMU14/ThreeD/ShipTimer/CMU3DShipTimerArt146f66f10e37895014cd.png
+- type: cmu3DSurface
+  id: CMU3DShipTimerArt22397eb44a43edfa51a0
+  atlasIndex: 24182
+  texture: /Textures/CMU14/ThreeD/ShipTimer/CMU3DShipTimerArt22397eb44a43edfa51a0.png
+- type: cmu3DSurface
+  id: CMU3DShipTimerArtb7fd3e4558e0f2e2c3c1
+  atlasIndex: 24183
+  texture: /Textures/CMU14/ThreeD/ShipTimer/CMU3DShipTimerArtb7fd3e4558e0f2e2c3c1.png
+- type: cmu3DSurface
+  id: CMU3DShipTimerArtc3cc4c6538cdbb78c4f5
+  atlasIndex: 24184
+  texture: /Textures/CMU14/ThreeD/ShipTimer/CMU3DShipTimerArtc3cc4c6538cdbb78c4f5.png

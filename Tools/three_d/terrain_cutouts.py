@@ -79,6 +79,38 @@ def part_bounds(part):
     return tuple(v - e for v, e in zip(center, extent)), tuple(v + e for v, e in zip(center, extent))
 
 
+# CMU14 - the Kutjevo border's 32 x 89 course is exposed around the waste
+# intake. Split at the two pixel boundaries around the 1.10-tile recess so
+# each piece still samples the original pixels at their original height.
+def intake_face(part, low, high, a, b):
+    if (part.get('surface') != 'CMU3DPlanetRockSurface28161' or part.get('yaw') or
+            part.get('surfaceFlipU') or part.get('terrainRect') or
+            part.get('surfaceAxis') not in ('XZ', 'YZ') or abs(low[2]) > EPSILON or
+            abs(high[2] - 2.762) > EPSILON or abs(a[2]) > EPSILON or abs(b[2] - 1.1) > EPSILON):
+        return None
+    u = 0 if part['surfaceAxis'] == 'XZ' else 1
+    depth = 1-u
+    if a[depth] > low[depth]+EPSILON or b[depth] < high[depth]-EPSILON:
+        return None
+    # A cut through row 53 leaves two fractions of the same pixel.
+    lower, upper = high[2]*35/89, high[2]*36/89
+    def piece(left, right, bottom, top, rect):
+        start, end = list(low), list(high)
+        start[u], end[u], start[2], end[2] = left, right, bottom, top
+        return dict(part, min=tuple(start), max=tuple(end), terrainRect=rect)
+    pieces = [piece(low[u],high[u],upper,high[2],[0,0,32,53]),
+              piece(low[u],high[u],b[2],upper,[0,53,32,54])]
+    for left,right,edge in ((low[u],a[u],0), (b[u],high[u],1)):
+        if right <= left + EPSILON:
+            continue
+        if not MINIMUM_SLAB_SIZE <= right-left <= (high[u]-low[u])/32:
+            return None
+        column = 31*(edge ^ u)  # YZ runs from north to south.
+        pieces.append(piece(left,right,lower,b[2],[column,53,column+1,54]))
+        pieces.append(piece(left,right,0,lower,[column,54,column+1,89]))
+    return pieces
+
+
 def clip_parts(parts, position, yaw, world_cuts):
     """Return original list on no change or unsupported/budget failure; subtract at most six slabs per input box."""
     quarter = turn(yaw)
@@ -101,6 +133,15 @@ def clip_parts(parts, position, yaw, world_cuts):
             low, high = part_bounds(part)
             if not overlaps(low, high, cut_low, cut_high):
                 following.append(part)
+                continue
+            if part.get('surface') and part.get('shape', 'Box') == 'Box' and not part.get('pitch'):
+                strips = intake_face(part, low, high, cut_low, cut_high)
+                if len(cuts) != 1 or strips is None:
+                    return parts, 'unsupported'
+                following.extend(strips)
+                changed = True
+                if len(following) > MAXIMUM_PARTS:
+                    return parts, 'budget'
                 continue
             part_turn = turn(math.radians(part.get('yaw', 0)))
             if part.get('shape', 'Box') != 'Box' or part.get('pitch', 0) or part.get('surface') or part_turn is None:

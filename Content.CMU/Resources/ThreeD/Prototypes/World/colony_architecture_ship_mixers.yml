@@ -1,0 +1,482 @@
+- type: cmu3DModel
+  id: CMU3DShipMedbayDispenser
+  label: Medbay dispenser
+  status: draft
+  referencePrototype: RMCChemDispenserCorpsmanMedbay
+  sourcePrototypes:
+  - RMCChemDispenserCorpsmanMedbay
+  sourceDirections: 1
+  referenceRsi: _RMC14/Structures/Machines/Science/chem_master.rsi
+  referenceState: mixer_empty
+  sourceSpriteOffset: 0,0
+  useEntityRotation: false
+  sourceSpriteRotates: true
+  placement: floor
+  spriteStates:
+    mixer_empty:
+      delays:
+      - 1
+      frames:
+      - parts: &id001
+        - label: Feed cover
+          min: -0.375, -0.311, 0.9
+          max: -0.09375, 0.35, 1.35
+          color: '#FFFFFF'
+          surface: CMU3DShipMixerArtb4caf9ce1bbd9ca61109
+          surfaceAxis: XZ
+        - label: Fluted bay
+          min: -0.375, -0.276, 0.55
+          max: -0.09375, 0.35, 0.9
+          color: '#FFFFFF'
+          surface: CMU3DShipMixerArta47daa9c3b8627a89472
+          surfaceAxis: XZ
+        - label: Bay controls
+          min: -0.375, -0.362, 0.35
+          max: -0.09375, 0.35, 0.55
+          color: '#FFFFFF'
+          surface: CMU3DShipMixerArt9cec9c2dbd0b2c7cd5b0
+          surfaceAxis: XZ
+        - label: Instrument hood
+          min: -0.09375, -0.35, 0.9
+          max: 0.40625, 0.35, 1.35
+          color: '#FFFFFF'
+          surface: CMU3DShipMixerArt252867bf6b8d79fbe861
+          surfaceAxis: XZ
+        - label: Left rail
+          min: -0.09375, -0.35, 0.6
+          max: 0, 0.35, 0.9
+          color: '#FFFFFF'
+          surface: CMU3DShipMixerArt0863ee5569266e83b722
+          surfaceAxis: XZ
+        - label: Screen
+          min: 0, -0.328, 0.6
+          max: 0.3125, 0.35, 0.9
+          color: '#FFFFFF'
+          surface: CMU3DShipMixerArt6811506818c1320ea48e
+          surfaceAxis: XZ
+        - label: Right rail
+          min: 0.3125, -0.35, 0.6
+          max: 0.40625, 0.35, 0.9
+          color: '#FFFFFF'
+          surface: CMU3DShipMixerArt82f0f19e88da4466a494
+          surfaceAxis: XZ
+        - label: Separator
+          min: -0.09375, -0.35, 0.55
+          max: 0.40625, 0.35, 0.6
+          color: '#FFFFFF'
+          surface: CMU3DShipMixerArtdef959feb567c95cf93b
+          surfaceAxis: XZ
+        - label: Tray left
+          min: -0.09375, -0.35, 0.45
+          max: 0, 0.35, 0.55
+          color: '#FFFFFF'
+          surface: CMU3DShipMixerArt76075e13c5099e31c7e7
+          surfaceAxis: XZ
+        - label: Tray
+          min: 0, -0.281, 0.45
+          max: 0.3125, 0.35, 0.55
+          color: '#FFFFFF'
+          surface: CMU3DShipMixerArt580da7666c828b273cb1
+          surfaceAxis: XZ
+        - label: Tray right
+          min: 0.3125, -0.35, 0.45
+          max: 0.40625, 0.35, 0.55
+          color: '#FFFFFF'
+          surface: CMU3DShipMixerArt84d2910fabace7d022bd
+          surfaceAxis: XZ
+        - label: Lip
+          min: -0.09375, -0.37, 0.35
+          max: 0.40625, 0.35, 0.45
+          color: '#FFFFFF'
+          surface: CMU3DShipMixerArt0dc85d605b165b6e2c0a
+          surfaceAxis: XZ
+        - label: Service base
+          min: -0.375, -0.38, 0
+          max: 0.40625, 0.35, 0.35
+          color: '#FFFFFF'
+          surface: CMU3DShipMixerArtc06fabfb8c9ceea40c5f
+          surfaceAxis: XZ
+    mixer_screen:
+      delays:
+      - 1
+      frames:
+      - parts:
+        - label: Feed cover
+          min: -0.375, -0.311, 0.9
+          max: -0.09375, 0.35, 1.35
+          color: '#FFFFFF'
+          surface: CMU3DShipMixerArtb4caf9ce1bbd9ca61109
+          surfaceAxis: XZ
+        - label: Fluted bay
+          min: -0.375, -0.276, 0.55
+          max: -0.09375, 0.35, 0.9
+          color: '#FFFFFF'
+          surface: CMU3DShipMixerArta47daa9c3b8627a89472
+          surfaceAxis: XZ
+        - label: Bay controls
+          min: -0.375, -0.362, 0.35
+          max: -0.09375, 0.35, 0.55
+          color: '#FFFFFF'
+          surface: CMU3DShipMixerArt9cec9c2dbd0b2c7cd5b0
+          surfaceAxis: XZ
+        - label: Instrument hood
+          min: -0.09375, -0.35, 0.9
+          max: 0.40625, 0.35, 1.35
+          color: '#FFFFFF'
+          surface: CMU3DShipMixerArt252867bf6b8d79fbe861
+          surfaceAxis: XZ
+        - label: Left rail
+          min: -0.09375, -0.35, 0.6
+          max: 0, 0.35, 0.9
+          color: '#FFFFFF'
+          surface: CMU3DShipMixerArt0863ee5569266e83b722
+          surfaceAxis: XZ
+        - label: Screen
+          min: 0, -0.328, 0.6
+          max: 0.3125, 0.35, 0.9
+          color: '#FFFFFF'
+          surface: CMU3DShipMixerArt67bd48b356f4843d9de7
+          surfaceAxis: XZ
+          unshaded: true
+        - label: Right rail
+          min: 0.3125, -0.35, 0.6
+          max: 0.40625, 0.35, 0.9
+          color: '#FFFFFF'
+          surface: CMU3DShipMixerArt82f0f19e88da4466a494
+          surfaceAxis: XZ
+        - label: Separator
+          min: -0.09375, -0.35, 0.55
+          max: 0.40625, 0.35, 0.6
+          color: '#FFFFFF'
+          surface: CMU3DShipMixerArtdef959feb567c95cf93b
+          surfaceAxis: XZ
+        - label: Tray left
+          min: -0.09375, -0.35, 0.45
+          max: 0, 0.35, 0.55
+          color: '#FFFFFF'
+          surface: CMU3DShipMixerArt76075e13c5099e31c7e7
+          surfaceAxis: XZ
+        - label: Tray
+          min: 0, -0.281, 0.45
+          max: 0.3125, 0.35, 0.55
+          color: '#FFFFFF'
+          surface: CMU3DShipMixerArt580da7666c828b273cb1
+          surfaceAxis: XZ
+        - label: Tray right
+          min: 0.3125, -0.35, 0.45
+          max: 0.40625, 0.35, 0.55
+          color: '#FFFFFF'
+          surface: CMU3DShipMixerArt84d2910fabace7d022bd
+          surfaceAxis: XZ
+        - label: Lip
+          min: -0.09375, -0.37, 0.35
+          max: 0.40625, 0.35, 0.45
+          color: '#FFFFFF'
+          surface: CMU3DShipMixerArt0dc85d605b165b6e2c0a
+          surfaceAxis: XZ
+        - label: Service base
+          min: -0.375, -0.38, 0
+          max: 0.40625, 0.35, 0.35
+          color: '#FFFFFF'
+          surface: CMU3DShipMixerArtc06fabfb8c9ceea40c5f
+          surfaceAxis: XZ
+  parts: *id001
+  description: Inferred .73 tile deep floor case, recessed .022 glass and .069 tray. Powered layer follows the original
+    owner.
+- type: cmu3DModel
+  id: CMU3DShipIndustrialMixer
+  label: Industrial mixer
+  status: draft
+  referencePrototype: RMCChemMasterIndustrial
+  sourcePrototypes:
+  - RMCChemMasterIndustrial
+  sourceDirections: 1
+  referenceRsi: _RMC14/Structures/Machines/Science/industry_dispenser.rsi
+  referenceState: industry_mixer0_nopower
+  sourceSpriteOffset: 0,0
+  useEntityRotation: true
+  sourceSpriteRotates: true
+  placement: floor
+  spriteStates:
+    industry_mixer0_nopower:
+      delays:
+      - 1
+      frames:
+      - parts: &id002
+        - label: Feed cover
+          min: -0.4375, -0.311, 1.1
+          max: -0.15625, 0.35, 1.5
+          color: '#FFFFFF'
+          surface: CMU3DShipMixerArta557f25c9e9ed8e8c374
+          surfaceAxis: XZ
+        - label: Fluted bay
+          min: -0.4375, -0.276, 0.65
+          max: -0.15625, 0.35, 1.1
+          color: '#FFFFFF'
+          surface: CMU3DShipMixerArta542a4ff91517bd05517
+          surfaceAxis: XZ
+        - label: Bay controls
+          min: -0.4375, -0.362, 0.4
+          max: -0.15625, 0.35, 0.65
+          color: '#FFFFFF'
+          surface: CMU3DShipMixerArtd9d42efaf36f842447c1
+          surfaceAxis: XZ
+        - label: Instrument hood
+          min: -0.15625, -0.35, 1.1
+          max: 0.4375, 0.35, 1.5
+          color: '#FFFFFF'
+          surface: CMU3DShipMixerArt1bbc57ac08ff8ae417c5
+          surfaceAxis: XZ
+        - label: Left rail
+          min: -0.15625, -0.35, 0.7
+          max: -0.0625, 0.35, 1.1
+          color: '#FFFFFF'
+          surface: CMU3DShipMixerArt1d609d791c78dbdb5121
+          surfaceAxis: XZ
+        - label: Screen
+          min: -0.0625, -0.328, 0.7
+          max: 0.3125, 0.35, 1.1
+          color: '#FFFFFF'
+          surface: CMU3DShipMixerArtc340490ec963a73264e3
+          surfaceAxis: XZ
+        - label: Right rail
+          min: 0.3125, -0.35, 0.7
+          max: 0.4375, 0.35, 1.1
+          color: '#FFFFFF'
+          surface: CMU3DShipMixerArt7acd8ea53776eb23e315
+          surfaceAxis: XZ
+        - label: Separator
+          min: -0.15625, -0.35, 0.65
+          max: 0.4375, 0.35, 0.7
+          color: '#FFFFFF'
+          surface: CMU3DShipMixerArtc6dd74c39ecc3fcda502
+          surfaceAxis: XZ
+        - label: Tray left
+          min: -0.15625, -0.35, 0.55
+          max: -0.0625, 0.35, 0.65
+          color: '#FFFFFF'
+          surface: CMU3DShipMixerArta9f62270ad9b557d43ea
+          surfaceAxis: XZ
+        - label: Tray
+          min: -0.0625, -0.281, 0.55
+          max: 0.3125, 0.35, 0.65
+          color: '#FFFFFF'
+          surface: CMU3DShipMixerArt8b5231c681788cc1ebb9
+          surfaceAxis: XZ
+        - label: Tray right
+          min: 0.3125, -0.35, 0.55
+          max: 0.4375, 0.35, 0.65
+          color: '#FFFFFF'
+          surface: CMU3DShipMixerArt1f178cb3cfb9166b1ec4
+          surfaceAxis: XZ
+        - label: Lip
+          min: -0.15625, -0.37, 0.4
+          max: 0.4375, 0.35, 0.55
+          color: '#FFFFFF'
+          surface: CMU3DShipMixerArte4bfbe658a8a075e60d7
+          surfaceAxis: XZ
+        - label: Service base
+          min: -0.4375, -0.38, 0
+          max: 0.4375, 0.35, 0.4
+          color: '#FFFFFF'
+          surface: CMU3DShipMixerArt53bb019bb20340044a68
+          surfaceAxis: XZ
+    industry_mixer0_screen:
+      delays:
+      - 1
+      frames:
+      - parts:
+        - label: Feed cover
+          min: -0.4375, -0.311, 1.1
+          max: -0.15625, 0.35, 1.5
+          color: '#FFFFFF'
+          surface: CMU3DShipMixerArta557f25c9e9ed8e8c374
+          surfaceAxis: XZ
+        - label: Fluted bay
+          min: -0.4375, -0.276, 0.65
+          max: -0.15625, 0.35, 1.1
+          color: '#FFFFFF'
+          surface: CMU3DShipMixerArta542a4ff91517bd05517
+          surfaceAxis: XZ
+        - label: Bay controls
+          min: -0.4375, -0.362, 0.4
+          max: -0.15625, 0.35, 0.65
+          color: '#FFFFFF'
+          surface: CMU3DShipMixerArtd9d42efaf36f842447c1
+          surfaceAxis: XZ
+        - label: Instrument hood
+          min: -0.15625, -0.35, 1.1
+          max: 0.4375, 0.35, 1.5
+          color: '#FFFFFF'
+          surface: CMU3DShipMixerArt1bbc57ac08ff8ae417c5
+          surfaceAxis: XZ
+        - label: Left rail
+          min: -0.15625, -0.35, 0.7
+          max: -0.0625, 0.35, 1.1
+          color: '#FFFFFF'
+          surface: CMU3DShipMixerArt1d609d791c78dbdb5121
+          surfaceAxis: XZ
+        - label: Screen
+          min: -0.0625, -0.328, 0.7
+          max: 0.3125, 0.35, 1.1
+          color: '#FFFFFF'
+          surface: CMU3DShipMixerArtb24f2d157ef95995f629
+          surfaceAxis: XZ
+          unshaded: true
+        - label: Right rail
+          min: 0.3125, -0.35, 0.7
+          max: 0.4375, 0.35, 1.1
+          color: '#FFFFFF'
+          surface: CMU3DShipMixerArt7acd8ea53776eb23e315
+          surfaceAxis: XZ
+        - label: Separator
+          min: -0.15625, -0.35, 0.65
+          max: 0.4375, 0.35, 0.7
+          color: '#FFFFFF'
+          surface: CMU3DShipMixerArtc6dd74c39ecc3fcda502
+          surfaceAxis: XZ
+        - label: Tray left
+          min: -0.15625, -0.35, 0.55
+          max: -0.0625, 0.35, 0.65
+          color: '#FFFFFF'
+          surface: CMU3DShipMixerArta9f62270ad9b557d43ea
+          surfaceAxis: XZ
+        - label: Tray
+          min: -0.0625, -0.281, 0.55
+          max: 0.3125, 0.35, 0.65
+          color: '#FFFFFF'
+          surface: CMU3DShipMixerArt8b5231c681788cc1ebb9
+          surfaceAxis: XZ
+        - label: Tray right
+          min: 0.3125, -0.35, 0.55
+          max: 0.4375, 0.35, 0.65
+          color: '#FFFFFF'
+          surface: CMU3DShipMixerArt1f178cb3cfb9166b1ec4
+          surfaceAxis: XZ
+        - label: Lip
+          min: -0.15625, -0.37, 0.4
+          max: 0.4375, 0.35, 0.55
+          color: '#FFFFFF'
+          surface: CMU3DShipMixerArte4bfbe658a8a075e60d7
+          surfaceAxis: XZ
+        - label: Service base
+          min: -0.4375, -0.38, 0
+          max: 0.4375, 0.35, 0.4
+          color: '#FFFFFF'
+          surface: CMU3DShipMixerArt53bb019bb20340044a68
+          surfaceAxis: XZ
+  parts: *id002
+  description: Inferred .73 tile deep floor case, recessed .022 glass and .069 tray. Powered layer follows the original
+    owner.
+- type: cmu3DSurface
+  id: CMU3DShipMixerArtb4caf9ce1bbd9ca61109
+  atlasIndex: 24982
+  texture: /Textures/CMU14/ThreeD/ShipMixers/CMU3DShipMixerArtb4caf9ce1bbd9ca61109.png
+- type: cmu3DSurface
+  id: CMU3DShipMixerArta47daa9c3b8627a89472
+  atlasIndex: 24983
+  texture: /Textures/CMU14/ThreeD/ShipMixers/CMU3DShipMixerArta47daa9c3b8627a89472.png
+- type: cmu3DSurface
+  id: CMU3DShipMixerArt9cec9c2dbd0b2c7cd5b0
+  atlasIndex: 24984
+  texture: /Textures/CMU14/ThreeD/ShipMixers/CMU3DShipMixerArt9cec9c2dbd0b2c7cd5b0.png
+- type: cmu3DSurface
+  id: CMU3DShipMixerArt252867bf6b8d79fbe861
+  atlasIndex: 24985
+  texture: /Textures/CMU14/ThreeD/ShipMixers/CMU3DShipMixerArt252867bf6b8d79fbe861.png
+- type: cmu3DSurface
+  id: CMU3DShipMixerArt0863ee5569266e83b722
+  atlasIndex: 24986
+  texture: /Textures/CMU14/ThreeD/ShipMixers/CMU3DShipMixerArt0863ee5569266e83b722.png
+- type: cmu3DSurface
+  id: CMU3DShipMixerArt6811506818c1320ea48e
+  atlasIndex: 24987
+  texture: /Textures/CMU14/ThreeD/ShipMixers/CMU3DShipMixerArt6811506818c1320ea48e.png
+- type: cmu3DSurface
+  id: CMU3DShipMixerArt82f0f19e88da4466a494
+  atlasIndex: 24988
+  texture: /Textures/CMU14/ThreeD/ShipMixers/CMU3DShipMixerArt82f0f19e88da4466a494.png
+- type: cmu3DSurface
+  id: CMU3DShipMixerArtdef959feb567c95cf93b
+  atlasIndex: 24989
+  texture: /Textures/CMU14/ThreeD/ShipMixers/CMU3DShipMixerArtdef959feb567c95cf93b.png
+- type: cmu3DSurface
+  id: CMU3DShipMixerArt76075e13c5099e31c7e7
+  atlasIndex: 24990
+  texture: /Textures/CMU14/ThreeD/ShipMixers/CMU3DShipMixerArt76075e13c5099e31c7e7.png
+- type: cmu3DSurface
+  id: CMU3DShipMixerArt580da7666c828b273cb1
+  atlasIndex: 24991
+  texture: /Textures/CMU14/ThreeD/ShipMixers/CMU3DShipMixerArt580da7666c828b273cb1.png
+- type: cmu3DSurface
+  id: CMU3DShipMixerArt84d2910fabace7d022bd
+  atlasIndex: 24992
+  texture: /Textures/CMU14/ThreeD/ShipMixers/CMU3DShipMixerArt84d2910fabace7d022bd.png
+- type: cmu3DSurface
+  id: CMU3DShipMixerArt0dc85d605b165b6e2c0a
+  atlasIndex: 24993
+  texture: /Textures/CMU14/ThreeD/ShipMixers/CMU3DShipMixerArt0dc85d605b165b6e2c0a.png
+- type: cmu3DSurface
+  id: CMU3DShipMixerArtc06fabfb8c9ceea40c5f
+  atlasIndex: 24994
+  texture: /Textures/CMU14/ThreeD/ShipMixers/CMU3DShipMixerArtc06fabfb8c9ceea40c5f.png
+- type: cmu3DSurface
+  id: CMU3DShipMixerArt67bd48b356f4843d9de7
+  atlasIndex: 24995
+  texture: /Textures/CMU14/ThreeD/ShipMixers/CMU3DShipMixerArt67bd48b356f4843d9de7.png
+- type: cmu3DSurface
+  id: CMU3DShipMixerArta557f25c9e9ed8e8c374
+  atlasIndex: 24996
+  texture: /Textures/CMU14/ThreeD/ShipMixers/CMU3DShipMixerArta557f25c9e9ed8e8c374.png
+- type: cmu3DSurface
+  id: CMU3DShipMixerArta542a4ff91517bd05517
+  atlasIndex: 24997
+  texture: /Textures/CMU14/ThreeD/ShipMixers/CMU3DShipMixerArta542a4ff91517bd05517.png
+- type: cmu3DSurface
+  id: CMU3DShipMixerArtd9d42efaf36f842447c1
+  atlasIndex: 24998
+  texture: /Textures/CMU14/ThreeD/ShipMixers/CMU3DShipMixerArtd9d42efaf36f842447c1.png
+- type: cmu3DSurface
+  id: CMU3DShipMixerArt1bbc57ac08ff8ae417c5
+  atlasIndex: 24999
+  texture: /Textures/CMU14/ThreeD/ShipMixers/CMU3DShipMixerArt1bbc57ac08ff8ae417c5.png
+- type: cmu3DSurface
+  id: CMU3DShipMixerArt1d609d791c78dbdb5121
+  atlasIndex: 47540
+  texture: /Textures/CMU14/ThreeD/ShipMixers/CMU3DShipMixerArt1d609d791c78dbdb5121.png
+- type: cmu3DSurface
+  id: CMU3DShipMixerArtc340490ec963a73264e3
+  atlasIndex: 47541
+  texture: /Textures/CMU14/ThreeD/ShipMixers/CMU3DShipMixerArtc340490ec963a73264e3.png
+- type: cmu3DSurface
+  id: CMU3DShipMixerArt7acd8ea53776eb23e315
+  atlasIndex: 47542
+  texture: /Textures/CMU14/ThreeD/ShipMixers/CMU3DShipMixerArt7acd8ea53776eb23e315.png
+- type: cmu3DSurface
+  id: CMU3DShipMixerArtc6dd74c39ecc3fcda502
+  atlasIndex: 47543
+  texture: /Textures/CMU14/ThreeD/ShipMixers/CMU3DShipMixerArtc6dd74c39ecc3fcda502.png
+- type: cmu3DSurface
+  id: CMU3DShipMixerArta9f62270ad9b557d43ea
+  atlasIndex: 47544
+  texture: /Textures/CMU14/ThreeD/ShipMixers/CMU3DShipMixerArta9f62270ad9b557d43ea.png
+- type: cmu3DSurface
+  id: CMU3DShipMixerArt8b5231c681788cc1ebb9
+  atlasIndex: 47545
+  texture: /Textures/CMU14/ThreeD/ShipMixers/CMU3DShipMixerArt8b5231c681788cc1ebb9.png
+- type: cmu3DSurface
+  id: CMU3DShipMixerArt1f178cb3cfb9166b1ec4
+  atlasIndex: 47546
+  texture: /Textures/CMU14/ThreeD/ShipMixers/CMU3DShipMixerArt1f178cb3cfb9166b1ec4.png
+- type: cmu3DSurface
+  id: CMU3DShipMixerArte4bfbe658a8a075e60d7
+  atlasIndex: 47547
+  texture: /Textures/CMU14/ThreeD/ShipMixers/CMU3DShipMixerArte4bfbe658a8a075e60d7.png
+- type: cmu3DSurface
+  id: CMU3DShipMixerArt53bb019bb20340044a68
+  atlasIndex: 47548
+  texture: /Textures/CMU14/ThreeD/ShipMixers/CMU3DShipMixerArt53bb019bb20340044a68.png
+- type: cmu3DSurface
+  id: CMU3DShipMixerArtb24f2d157ef95995f629
+  atlasIndex: 47549
+  texture: /Textures/CMU14/ThreeD/ShipMixers/CMU3DShipMixerArtb24f2d157ef95995f629.png

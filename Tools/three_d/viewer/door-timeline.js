@@ -4,10 +4,18 @@ export function sampleDoorFrame(model, state, seconds) {
     if (!['closed', 'open', 'opening', 'closing'].includes(state)) return null;
     const definition = model?.doorSpriteStates?.[state];
     if (!definition) return null;
-    if (state === 'open' || state === 'closed') return {state, frame: 0, settled: true};
+    if (state === 'open' || state === 'closed') {
+        const loop = definition.delays.reduce((a,b) => a+b, 0);
+        let time = seconds % loop;
+        for (let frame = 0; frame < definition.delays.length; frame++) {
+            if (time + 1e-9 < definition.delays[frame]) return {state, frame, settled:true};
+            time -= definition.delays[frame];
+        }
+        return {state, frame:0, settled:true};
+    }
     const duration = model.doorAnimationDurations?.[state];
     if (!Number.isFinite(duration)) return null;
-    if (seconds >= duration) return {state: state === 'opening' ? 'open' : 'closed', frame: 0, settled: true};
+    if (seconds >= duration) return sampleDoorFrame(model, state === 'opening' ? 'open' : 'closed', seconds - duration);
     let boundary = 0;
     for (let frame = 0; frame < definition.delays.length; frame++) {
         boundary += definition.delays[frame];

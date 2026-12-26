@@ -1,0 +1,588 @@
+- type: cmu3DModel
+  id: CMU3DHunterMortuaryCaseNorth
+  label: Hunter sarcophagus
+  status: draft
+  sourcePrototypes:
+  - CMUHunterShipPlacedCMUYautjaStructureSarcophagusSarcophagus1NorthOffset0x3
+  referencePrototype: CMUHunterShipPlacedCMUYautjaStructureSarcophagusSarcophagus1NorthOffset0x3
+  referenceRsi: CMU14/Yautja/Structures/sarcophagus.rsi
+  referenceState: sarcophagus1
+  referenceDirection: 1
+  sourceDirections: 4
+  sourcePinnedFacing: true
+  sourceSpriteOffset: 0,0.0938
+  groundOffset: 0,0.09375
+  parts: &id001
+  - label: case underside
+    min: -0.375, -0.625, -0.01
+    max: 0.40625, 0.40625, 0.255
+    color: '#494544'
+  - label: case underside
+    min: -0.3125, 0.71875, 0.054
+    max: 0.34375, 0.75, 0.255
+    color: '#494544'
+  - label: case underside
+    min: -0.34375, 0.6875, 0.054
+    max: 0.375, 0.71875, 0.255
+    color: '#494544'
+  - label: case underside
+    min: -0.375, 0.59375, 0.054
+    max: 0.40625, 0.6875, 0.255
+    color: '#494544'
+  - label: case underside
+    min: -0.375, 0.40625, 0.22375
+    max: 0.40625, 0.59375, 0.255
+    color: '#494544'
+  - label: case side
+    min: -0.3125, 0.71875, 0.255
+    max: -0.28125, 0.75, 0.7
+    color: '#FFFFFF'
+    surface: CMU3DHunterMortuaryArt0b53c42b269eb1f6eb52
+    surfaceAxis: XY
+  - label: case side
+    min: 0.3125, 0.71875, 0.255
+    max: 0.34375, 0.75, 0.7
+    color: '#FFFFFF'
+    surface: CMU3DHunterMortuaryArt0b53c42b269eb1f6eb52
+    surfaceAxis: XY
+  - label: case side
+    min: -0.34375, 0.6875, 0.255
+    max: -0.28125, 0.71875, 0.7
+    color: '#FFFFFF'
+    surface: CMU3DHunterMortuaryArtdaef4ba786572bc2ce16
+    surfaceAxis: XY
+  - label: case side
+    min: 0.3125, 0.6875, 0.255
+    max: 0.375, 0.71875, 0.7
+    color: '#FFFFFF'
+    surface: CMU3DHunterMortuaryArt6b42d4c3b9e3d2aecf9c
+    surfaceAxis: XY
+  - label: case side
+    min: -0.375, -0.3125, 0.255
+    max: -0.28125, 0.6875, 0.7
+    color: '#FFFFFF'
+    surface: CMU3DHunterMortuaryArtdd54d113c6de1a47b477
+    surfaceAxis: XY
+  - label: case side
+    min: -0.375, -0.625, 0.255
+    max: -0.28125, -0.3125, 0.7
+    color: '#FFFFFF'
+    surface: CMU3DHunterMortuaryArt21954b0b5d1fa74ef8d0
+    surfaceAxis: XY
+  - label: case side
+    min: 0.3125, -0.3125, 0.255
+    max: 0.40625, 0.6875, 0.7
+    color: '#FFFFFF'
+    surface: CMU3DHunterMortuaryArtbe637c03bbf52e28af81
+    surfaceAxis: XY
+  - label: case side
+    min: 0.3125, -0.625, 0.255
+    max: 0.40625, -0.3125, 0.7
+    color: '#FFFFFF'
+    surface: CMU3DHunterMortuaryArt6af7ee7d7d342cc3c5b3
+    surfaceAxis: XY
+  - label: case cover
+    min: -0.28125, -0.25, 0.38
+    max: 0.3125, 0.75, 0.7
+    color: '#FFFFFF'
+    surface: CMU3DHunterMortuaryArt3622982ebfb08a8bdc25
+    surfaceAxis: XY
+  - label: case cover
+    min: -0.28125, -0.625, 0.38
+    max: 0.3125, -0.25, 0.7
+    color: '#FFFFFF'
+    surface: CMU3DHunterMortuaryArt8d48a90d7cbd5955b8b3
+    surfaceAxis: XY
+  spriteStates:
+    sarcophagus1:
+      frames:
+      - parts: *id001
+      delays:
+      - 1
+    sarcophagus0:
+      frames:
+      - parts:
+        - label: case underside
+          min: -0.375, -0.625, -0.01
+          max: 0.40625, 0.40625, 0.255
+          color: '#494544'
+        - label: case underside
+          min: -0.3125, 0.71875, 0.054
+          max: 0.34375, 0.75, 0.255
+          color: '#494544'
+        - label: case underside
+          min: -0.34375, 0.6875, 0.054
+          max: 0.375, 0.71875, 0.255
+          color: '#494544'
+        - label: case underside
+          min: -0.375, 0.59375, 0.054
+          max: 0.40625, 0.6875, 0.255
+          color: '#494544'
+        - label: case underside
+          min: -0.375, 0.40625, 0.22375
+          max: 0.40625, 0.59375, 0.255
+          color: '#494544'
+        - label: case side
+          min: -0.3125, 0.71875, 0.255
+          max: -0.28125, 0.75, 0.7
+          color: '#FFFFFF'
+          surface: CMU3DHunterMortuaryArt0b53c42b269eb1f6eb52
+          surfaceAxis: XY
+        - label: case side
+          min: 0.3125, 0.71875, 0.255
+          max: 0.34375, 0.75, 0.7
+          color: '#FFFFFF'
+          surface: CMU3DHunterMortuaryArt0b53c42b269eb1f6eb52
+          surfaceAxis: XY
+        - label: case side
+          min: -0.34375, 0.6875, 0.255
+          max: -0.28125, 0.71875, 0.7
+          color: '#FFFFFF'
+          surface: CMU3DHunterMortuaryArtdaef4ba786572bc2ce16
+          surfaceAxis: XY
+        - label: case side
+          min: 0.3125, 0.6875, 0.255
+          max: 0.375, 0.71875, 0.7
+          color: '#FFFFFF'
+          surface: CMU3DHunterMortuaryArt6b42d4c3b9e3d2aecf9c
+          surfaceAxis: XY
+        - label: case side
+          min: -0.375, -0.3125, 0.255
+          max: -0.28125, 0.6875, 0.7
+          color: '#FFFFFF'
+          surface: CMU3DHunterMortuaryArtdd54d113c6de1a47b477
+          surfaceAxis: XY
+        - label: case side
+          min: -0.375, -0.625, 0.255
+          max: -0.28125, -0.3125, 0.7
+          color: '#FFFFFF'
+          surface: CMU3DHunterMortuaryArt21954b0b5d1fa74ef8d0
+          surfaceAxis: XY
+        - label: case side
+          min: 0.3125, -0.3125, 0.255
+          max: 0.40625, 0.6875, 0.7
+          color: '#FFFFFF'
+          surface: CMU3DHunterMortuaryArtbe637c03bbf52e28af81
+          surfaceAxis: XY
+        - label: case side
+          min: 0.3125, -0.625, 0.255
+          max: 0.40625, -0.3125, 0.7
+          color: '#FFFFFF'
+          surface: CMU3DHunterMortuaryArt6af7ee7d7d342cc3c5b3
+          surfaceAxis: XY
+        - label: case cover
+          min: -0.28125, -0.21875, 0.38
+          max: 0.3125, 0.78125, 0.7
+          color: '#FFFFFF'
+          surface: CMU3DHunterMortuaryArt17aa6b34b5a291dd4943
+          surfaceAxis: XY
+        - label: case cover
+          min: -0.28125, -0.625, 0.38
+          max: 0.3125, -0.21875, 0.7
+          color: '#FFFFFF'
+          surface: CMU3DHunterMortuaryArt340049d279eb43ef680a
+          surfaceAxis: XY
+        - label: tray bed
+          min: -0.1875, 1.4375, 0.255
+          max: 0.21875, 1.46875, 0.3175
+          color: '#FFFFFF'
+          surface: CMU3DHunterMortuaryArt7130dbb8940dbe20e640
+          surfaceAxis: XY
+        - label: tray bed
+          min: -0.21875, 1.40625, 0.255
+          max: 0.25, 1.4375, 0.3175
+          color: '#FFFFFF'
+          surface: CMU3DHunterMortuaryArt34845c557c01be440475
+          surfaceAxis: XY
+        - label: tray bed
+          min: -0.25, 1.375, 0.255
+          max: 0.28125, 1.40625, 0.3175
+          color: '#FFFFFF'
+          surface: CMU3DHunterMortuaryArt6ae2fd25c42aa1876e53
+          surfaceAxis: XY
+        - label: tray bed
+          min: -0.15625, 0.84375, 0.255
+          max: 0.1875, 1.375, 0.3175
+          color: '#FFFFFF'
+          surface: CMU3DHunterMortuaryArtae8b64ecebd5778b82d9
+          surfaceAxis: XY
+        - label: tray bed
+          min: -0.28125, 0.75, 0.255
+          max: 0.3125, 0.84375, 0.3175
+          color: '#FFFFFF'
+          surface: CMU3DHunterMortuaryArt51266012a1a5baf8b503
+          surfaceAxis: XY
+        - label: tray side rail
+          min: -0.28125, 0.84375, 0.255
+          max: -0.15625, 1.375, 0.34875
+          color: '#FFFFFF'
+          surface: CMU3DHunterMortuaryArtdd8f8ed10ff5ff543554
+          surfaceAxis: XY
+        - label: tray side rail
+          min: 0.1875, 0.84375, 0.255
+          max: 0.3125, 1.375, 0.34875
+          color: '#FFFFFF'
+          surface: CMU3DHunterMortuaryArt0ac945a98c1702f16864
+          surfaceAxis: XY
+        - label: concealed slide tongue
+          min: -0.078125, 0.6875, 0.255
+          max: 0.109375, 0.75, 0.28625
+          color: '#393939'
+      delays:
+      - 1
+  description: Saved Hunter sarcophagus with original directional case and tray materials. Underbody, cover elevation,
+    side construction and concealed slide depth are inferred.
+- type: cmu3DModel
+  id: CMU3DHunterMortuaryCaseSouth
+  label: Hunter sarcophagus
+  status: draft
+  sourcePrototypes:
+  - CMUHunterShipPlacedCMUYautjaStructureSarcophagusSarcophagus1SouthOffset0x4
+  referencePrototype: CMUHunterShipPlacedCMUYautjaStructureSarcophagusSarcophagus1SouthOffset0x4
+  referenceRsi: CMU14/Yautja/Structures/sarcophagus.rsi
+  referenceState: sarcophagus1
+  referenceDirection: 0
+  sourceDirections: 4
+  sourcePinnedFacing: true
+  sourceSpriteOffset: 0,0.125
+  groundOffset: 0,0.125
+  parts: &id002
+  - label: case underside
+    min: -0.3125, 0.71875, -0.01
+    max: 0.34375, 0.75, 0.255
+    color: '#494544'
+  - label: case underside
+    min: -0.34375, 0.6875, -0.01
+    max: 0.375, 0.71875, 0.255
+    color: '#494544'
+  - label: case underside
+    min: -0.375, -0.625, -0.01
+    max: 0.40625, 0.6875, 0.255
+    color: '#494544'
+  - label: case side
+    min: -0.3125, 0.71875, 0.255
+    max: -0.28125, 0.75, 0.7
+    color: '#FFFFFF'
+    surface: CMU3DHunterMortuaryArt0b53c42b269eb1f6eb52
+    surfaceAxis: XY
+  - label: case side
+    min: 0.3125, 0.71875, 0.255
+    max: 0.34375, 0.75, 0.7
+    color: '#FFFFFF'
+    surface: CMU3DHunterMortuaryArt0b53c42b269eb1f6eb52
+    surfaceAxis: XY
+  - label: case side
+    min: -0.34375, 0.6875, 0.255
+    max: -0.28125, 0.71875, 0.7
+    color: '#FFFFFF'
+    surface: CMU3DHunterMortuaryArtdaef4ba786572bc2ce16
+    surfaceAxis: XY
+  - label: case side
+    min: 0.3125, 0.6875, 0.255
+    max: 0.375, 0.71875, 0.7
+    color: '#FFFFFF'
+    surface: CMU3DHunterMortuaryArt6b42d4c3b9e3d2aecf9c
+    surfaceAxis: XY
+  - label: case side
+    min: -0.375, -0.3125, 0.255
+    max: -0.28125, 0.6875, 0.7
+    color: '#FFFFFF'
+    surface: CMU3DHunterMortuaryArtdd54d113c6de1a47b477
+    surfaceAxis: XY
+  - label: case side
+    min: -0.375, -0.625, 0.255
+    max: -0.28125, -0.3125, 0.7
+    color: '#FFFFFF'
+    surface: CMU3DHunterMortuaryArte72c121f091c43aeb662
+    surfaceAxis: XY
+  - label: case side
+    min: 0.3125, -0.3125, 0.255
+    max: 0.40625, 0.6875, 0.7
+    color: '#FFFFFF'
+    surface: CMU3DHunterMortuaryArtbe637c03bbf52e28af81
+    surfaceAxis: XY
+  - label: case side
+    min: 0.3125, -0.625, 0.255
+    max: 0.40625, -0.3125, 0.7
+    color: '#FFFFFF'
+    surface: CMU3DHunterMortuaryArtbea48e0d6e1a6aeb5a3f
+    surfaceAxis: XY
+  - label: case cover
+    min: -0.28125, -0.25, 0.38
+    max: 0.3125, 0.75, 0.7
+    color: '#FFFFFF'
+    surface: CMU3DHunterMortuaryArt644de7cdb313d9ee0c75
+    surfaceAxis: XY
+  - label: case cover
+    min: -0.28125, -0.625, 0.38
+    max: 0.3125, -0.25, 0.7
+    color: '#FFFFFF'
+    surface: CMU3DHunterMortuaryArt06e486a519edf61f7872
+    surfaceAxis: XY
+  spriteStates:
+    sarcophagus1:
+      frames:
+      - parts: *id002
+      delays:
+      - 1
+    sarcophagus0:
+      frames:
+      - parts:
+        - label: case underside
+          min: -0.3125, 0.71875, -0.01
+          max: 0.34375, 0.75, 0.255
+          color: '#494544'
+        - label: case underside
+          min: -0.34375, 0.6875, -0.01
+          max: 0.375, 0.71875, 0.255
+          color: '#494544'
+        - label: case underside
+          min: -0.375, -0.625, -0.01
+          max: 0.40625, 0.6875, 0.255
+          color: '#494544'
+        - label: case side
+          min: -0.3125, 0.71875, 0.255
+          max: -0.28125, 0.75, 0.7
+          color: '#FFFFFF'
+          surface: CMU3DHunterMortuaryArt0b53c42b269eb1f6eb52
+          surfaceAxis: XY
+        - label: case side
+          min: 0.3125, 0.71875, 0.255
+          max: 0.34375, 0.75, 0.7
+          color: '#FFFFFF'
+          surface: CMU3DHunterMortuaryArt0b53c42b269eb1f6eb52
+          surfaceAxis: XY
+        - label: case side
+          min: -0.34375, 0.6875, 0.255
+          max: -0.28125, 0.71875, 0.7
+          color: '#FFFFFF'
+          surface: CMU3DHunterMortuaryArtdaef4ba786572bc2ce16
+          surfaceAxis: XY
+        - label: case side
+          min: 0.3125, 0.6875, 0.255
+          max: 0.375, 0.71875, 0.7
+          color: '#FFFFFF'
+          surface: CMU3DHunterMortuaryArt6b42d4c3b9e3d2aecf9c
+          surfaceAxis: XY
+        - label: case side
+          min: -0.375, -0.3125, 0.255
+          max: -0.28125, 0.6875, 0.7
+          color: '#FFFFFF'
+          surface: CMU3DHunterMortuaryArtdd54d113c6de1a47b477
+          surfaceAxis: XY
+        - label: case side
+          min: -0.375, -0.625, 0.255
+          max: -0.28125, -0.3125, 0.7
+          color: '#FFFFFF'
+          surface: CMU3DHunterMortuaryArte72c121f091c43aeb662
+          surfaceAxis: XY
+        - label: case side
+          min: 0.3125, -0.3125, 0.255
+          max: 0.40625, 0.6875, 0.7
+          color: '#FFFFFF'
+          surface: CMU3DHunterMortuaryArtbe637c03bbf52e28af81
+          surfaceAxis: XY
+        - label: case side
+          min: 0.3125, -0.625, 0.255
+          max: 0.40625, -0.3125, 0.7
+          color: '#FFFFFF'
+          surface: CMU3DHunterMortuaryArtbea48e0d6e1a6aeb5a3f
+          surfaceAxis: XY
+        - label: case cover
+          min: -0.28125, -0.25, 0.38
+          max: 0.3125, 0.75, 0.7
+          color: '#FFFFFF'
+          surface: CMU3DHunterMortuaryArt644de7cdb313d9ee0c75
+          surfaceAxis: XY
+        - label: case cover
+          min: -0.28125, -0.625, 0.38
+          max: 0.3125, -0.25, 0.7
+          color: '#FFFFFF'
+          surface: CMU3DHunterMortuaryArt5ac34b044bdffd276881
+          surfaceAxis: XY
+        - label: tray bed
+          min: -0.21875, -0.5, 0.255
+          max: 0.25, -0.46875, 0.3175
+          color: '#FFFFFF'
+          surface: CMU3DHunterMortuaryArtfe8678ec64a6870ae00b
+          surfaceAxis: XY
+        - label: tray bed
+          min: -0.25, -0.53125, 0.255
+          max: 0.28125, -0.5, 0.3175
+          color: '#FFFFFF'
+          surface: CMU3DHunterMortuaryArt439bd9d95a87f8a4950d
+          surfaceAxis: XY
+        - label: tray bed
+          min: -0.28125, -0.5625, 0.255
+          max: 0.3125, -0.53125, 0.3175
+          color: '#FFFFFF'
+          surface: CMU3DHunterMortuaryArt9c4c73283f1ac30a22ee
+          surfaceAxis: XY
+        - label: tray bed
+          min: -0.15625, -1.375, 0.255
+          max: 0.1875, -0.5625, 0.3175
+          color: '#FFFFFF'
+          surface: CMU3DHunterMortuaryArt2f28735ebc672a339ea6
+          surfaceAxis: XY
+        - label: tray bed
+          min: -0.28125, -1.40625, 0.255
+          max: 0.3125, -1.375, 0.3175
+          color: '#FFFFFF'
+          surface: CMU3DHunterMortuaryArt1be8f3e4a828cdd6b6c5
+          surfaceAxis: XY
+        - label: tray bed
+          min: -0.25, -1.4375, 0.255
+          max: 0.28125, -1.40625, 0.3175
+          color: '#FFFFFF'
+          surface: CMU3DHunterMortuaryArt4f5cbc6c3ed81d805fd3
+          surfaceAxis: XY
+        - label: tray bed
+          min: -0.21875, -1.46875, 0.255
+          max: 0.25, -1.4375, 0.3175
+          color: '#FFFFFF'
+          surface: CMU3DHunterMortuaryArt02b0ede367d09980a2af
+          surfaceAxis: XY
+        - label: tray side rail
+          min: -0.28125, -1.375, 0.255
+          max: -0.15625, -0.5625, 0.34875
+          color: '#FFFFFF'
+          surface: CMU3DHunterMortuaryArt71785ef5057b85730e05
+          surfaceAxis: XY
+        - label: tray side rail
+          min: 0.1875, -1.375, 0.255
+          max: 0.3125, -0.5625, 0.34875
+          color: '#FFFFFF'
+          surface: CMU3DHunterMortuaryArt3ff58bd56cd7de91effc
+          surfaceAxis: XY
+      delays:
+      - 1
+  description: Saved Hunter sarcophagus with original directional case and tray materials. Underbody, cover elevation,
+    side construction and concealed slide depth are inferred.
+- type: cmu3DSurface
+  id: CMU3DHunterMortuaryArt0b53c42b269eb1f6eb52
+  atlasIndex: 13738
+  texture: /Textures/CMU14/ThreeD/HunterMortuaryCases/CMU3DHunterMortuaryArt0b53c42b269eb1f6eb52.png
+- type: cmu3DSurface
+  id: CMU3DHunterMortuaryArtdaef4ba786572bc2ce16
+  atlasIndex: 13739
+  texture: /Textures/CMU14/ThreeD/HunterMortuaryCases/CMU3DHunterMortuaryArtdaef4ba786572bc2ce16.png
+- type: cmu3DSurface
+  id: CMU3DHunterMortuaryArt6b42d4c3b9e3d2aecf9c
+  atlasIndex: 13740
+  texture: /Textures/CMU14/ThreeD/HunterMortuaryCases/CMU3DHunterMortuaryArt6b42d4c3b9e3d2aecf9c.png
+- type: cmu3DSurface
+  id: CMU3DHunterMortuaryArtdd54d113c6de1a47b477
+  atlasIndex: 13741
+  texture: /Textures/CMU14/ThreeD/HunterMortuaryCases/CMU3DHunterMortuaryArtdd54d113c6de1a47b477.png
+- type: cmu3DSurface
+  id: CMU3DHunterMortuaryArt21954b0b5d1fa74ef8d0
+  atlasIndex: 13742
+  texture: /Textures/CMU14/ThreeD/HunterMortuaryCases/CMU3DHunterMortuaryArt21954b0b5d1fa74ef8d0.png
+- type: cmu3DSurface
+  id: CMU3DHunterMortuaryArtbe637c03bbf52e28af81
+  atlasIndex: 13743
+  texture: /Textures/CMU14/ThreeD/HunterMortuaryCases/CMU3DHunterMortuaryArtbe637c03bbf52e28af81.png
+- type: cmu3DSurface
+  id: CMU3DHunterMortuaryArt6af7ee7d7d342cc3c5b3
+  atlasIndex: 13744
+  texture: /Textures/CMU14/ThreeD/HunterMortuaryCases/CMU3DHunterMortuaryArt6af7ee7d7d342cc3c5b3.png
+- type: cmu3DSurface
+  id: CMU3DHunterMortuaryArt3622982ebfb08a8bdc25
+  atlasIndex: 13745
+  texture: /Textures/CMU14/ThreeD/HunterMortuaryCases/CMU3DHunterMortuaryArt3622982ebfb08a8bdc25.png
+- type: cmu3DSurface
+  id: CMU3DHunterMortuaryArt8d48a90d7cbd5955b8b3
+  atlasIndex: 13746
+  texture: /Textures/CMU14/ThreeD/HunterMortuaryCases/CMU3DHunterMortuaryArt8d48a90d7cbd5955b8b3.png
+- type: cmu3DSurface
+  id: CMU3DHunterMortuaryArt17aa6b34b5a291dd4943
+  atlasIndex: 13747
+  texture: /Textures/CMU14/ThreeD/HunterMortuaryCases/CMU3DHunterMortuaryArt17aa6b34b5a291dd4943.png
+- type: cmu3DSurface
+  id: CMU3DHunterMortuaryArt340049d279eb43ef680a
+  atlasIndex: 13748
+  texture: /Textures/CMU14/ThreeD/HunterMortuaryCases/CMU3DHunterMortuaryArt340049d279eb43ef680a.png
+- type: cmu3DSurface
+  id: CMU3DHunterMortuaryArt7130dbb8940dbe20e640
+  atlasIndex: 13749
+  texture: /Textures/CMU14/ThreeD/HunterMortuaryCases/CMU3DHunterMortuaryArt7130dbb8940dbe20e640.png
+- type: cmu3DSurface
+  id: CMU3DHunterMortuaryArt34845c557c01be440475
+  atlasIndex: 13750
+  texture: /Textures/CMU14/ThreeD/HunterMortuaryCases/CMU3DHunterMortuaryArt34845c557c01be440475.png
+- type: cmu3DSurface
+  id: CMU3DHunterMortuaryArt6ae2fd25c42aa1876e53
+  atlasIndex: 13751
+  texture: /Textures/CMU14/ThreeD/HunterMortuaryCases/CMU3DHunterMortuaryArt6ae2fd25c42aa1876e53.png
+- type: cmu3DSurface
+  id: CMU3DHunterMortuaryArtae8b64ecebd5778b82d9
+  atlasIndex: 13752
+  texture: /Textures/CMU14/ThreeD/HunterMortuaryCases/CMU3DHunterMortuaryArtae8b64ecebd5778b82d9.png
+- type: cmu3DSurface
+  id: CMU3DHunterMortuaryArt51266012a1a5baf8b503
+  atlasIndex: 13753
+  texture: /Textures/CMU14/ThreeD/HunterMortuaryCases/CMU3DHunterMortuaryArt51266012a1a5baf8b503.png
+- type: cmu3DSurface
+  id: CMU3DHunterMortuaryArtdd8f8ed10ff5ff543554
+  atlasIndex: 13754
+  texture: /Textures/CMU14/ThreeD/HunterMortuaryCases/CMU3DHunterMortuaryArtdd8f8ed10ff5ff543554.png
+- type: cmu3DSurface
+  id: CMU3DHunterMortuaryArt0ac945a98c1702f16864
+  atlasIndex: 13755
+  texture: /Textures/CMU14/ThreeD/HunterMortuaryCases/CMU3DHunterMortuaryArt0ac945a98c1702f16864.png
+- type: cmu3DSurface
+  id: CMU3DHunterMortuaryArte72c121f091c43aeb662
+  atlasIndex: 13756
+  texture: /Textures/CMU14/ThreeD/HunterMortuaryCases/CMU3DHunterMortuaryArte72c121f091c43aeb662.png
+- type: cmu3DSurface
+  id: CMU3DHunterMortuaryArtbea48e0d6e1a6aeb5a3f
+  atlasIndex: 13757
+  texture: /Textures/CMU14/ThreeD/HunterMortuaryCases/CMU3DHunterMortuaryArtbea48e0d6e1a6aeb5a3f.png
+- type: cmu3DSurface
+  id: CMU3DHunterMortuaryArt644de7cdb313d9ee0c75
+  atlasIndex: 13758
+  texture: /Textures/CMU14/ThreeD/HunterMortuaryCases/CMU3DHunterMortuaryArt644de7cdb313d9ee0c75.png
+- type: cmu3DSurface
+  id: CMU3DHunterMortuaryArt06e486a519edf61f7872
+  atlasIndex: 13759
+  texture: /Textures/CMU14/ThreeD/HunterMortuaryCases/CMU3DHunterMortuaryArt06e486a519edf61f7872.png
+- type: cmu3DSurface
+  id: CMU3DHunterMortuaryArt5ac34b044bdffd276881
+  atlasIndex: 13760
+  texture: /Textures/CMU14/ThreeD/HunterMortuaryCases/CMU3DHunterMortuaryArt5ac34b044bdffd276881.png
+- type: cmu3DSurface
+  id: CMU3DHunterMortuaryArtfe8678ec64a6870ae00b
+  atlasIndex: 13761
+  texture: /Textures/CMU14/ThreeD/HunterMortuaryCases/CMU3DHunterMortuaryArtfe8678ec64a6870ae00b.png
+- type: cmu3DSurface
+  id: CMU3DHunterMortuaryArt439bd9d95a87f8a4950d
+  atlasIndex: 13762
+  texture: /Textures/CMU14/ThreeD/HunterMortuaryCases/CMU3DHunterMortuaryArt439bd9d95a87f8a4950d.png
+- type: cmu3DSurface
+  id: CMU3DHunterMortuaryArt9c4c73283f1ac30a22ee
+  atlasIndex: 13763
+  texture: /Textures/CMU14/ThreeD/HunterMortuaryCases/CMU3DHunterMortuaryArt9c4c73283f1ac30a22ee.png
+- type: cmu3DSurface
+  id: CMU3DHunterMortuaryArt2f28735ebc672a339ea6
+  atlasIndex: 13764
+  texture: /Textures/CMU14/ThreeD/HunterMortuaryCases/CMU3DHunterMortuaryArt2f28735ebc672a339ea6.png
+- type: cmu3DSurface
+  id: CMU3DHunterMortuaryArt1be8f3e4a828cdd6b6c5
+  atlasIndex: 13765
+  texture: /Textures/CMU14/ThreeD/HunterMortuaryCases/CMU3DHunterMortuaryArt1be8f3e4a828cdd6b6c5.png
+- type: cmu3DSurface
+  id: CMU3DHunterMortuaryArt4f5cbc6c3ed81d805fd3
+  atlasIndex: 13766
+  texture: /Textures/CMU14/ThreeD/HunterMortuaryCases/CMU3DHunterMortuaryArt4f5cbc6c3ed81d805fd3.png
+- type: cmu3DSurface
+  id: CMU3DHunterMortuaryArt02b0ede367d09980a2af
+  atlasIndex: 13767
+  texture: /Textures/CMU14/ThreeD/HunterMortuaryCases/CMU3DHunterMortuaryArt02b0ede367d09980a2af.png
+- type: cmu3DSurface
+  id: CMU3DHunterMortuaryArt71785ef5057b85730e05
+  atlasIndex: 13768
+  texture: /Textures/CMU14/ThreeD/HunterMortuaryCases/CMU3DHunterMortuaryArt71785ef5057b85730e05.png
+- type: cmu3DSurface
+  id: CMU3DHunterMortuaryArt3ff58bd56cd7de91effc
+  atlasIndex: 13769
+  texture: /Textures/CMU14/ThreeD/HunterMortuaryCases/CMU3DHunterMortuaryArt3ff58bd56cd7de91effc.png

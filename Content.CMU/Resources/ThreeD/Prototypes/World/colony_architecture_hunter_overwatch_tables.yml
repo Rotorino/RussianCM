@@ -1,0 +1,4163 @@
+- type: cmu3DModel
+  id: CMU3DHunterOverwatchTablePort
+  label: Hunter table control console
+  status: draft
+  sourcePrototypes:
+  - CMUHunterShipPlacedCMUYautjaStructureYautjaMachinesOverwatchSouthOffset0x13
+  referencePrototype: CMUHunterShipPlacedCMUYautjaStructureYautjaMachinesOverwatchSouthOffset0x13
+  referenceRsi: CMU14/Yautja/Structures/yautja_machines.rsi
+  referenceState: overwatch
+  sourceDirections: 1
+  referenceDirection: 0
+  sourcePinnedFacing: true
+  sourceSpriteOffset: 0,0.4063
+  groundOffset: 0.0,0.40625
+  placement: surface
+  parts: &id001
+  - label: table foot
+    min: -0.34, -0.37, 0
+    max: -0.215, -0.08, 0.06
+    color: '#353239'
+  - label: table foot
+    min: 0.215, -0.37, 0
+    max: 0.34, -0.08, 0.06
+    color: '#353239'
+  - label: display housing
+    min: -0.46875, -0.2, 0.96625
+    max: -0.25, 0.015, 0.9975
+    color: '#FFFFFF'
+    surface: CMU3DHunterReactorDeskArt7719436b4cfa65e9a55a
+    surfaceAxis: XZ
+  - label: display housing
+    min: -0.21875, -0.2, 0.96625
+    max: 0.21875, 0.015, 0.9975
+    color: '#FFFFFF'
+    surface: CMU3DHunterReactorDeskArtdc4f4611ec86e181f038
+    surfaceAxis: XZ
+  - label: display housing
+    min: 0.25, -0.2, 0.96625
+    max: 0.46875, 0.015, 0.9975
+    color: '#FFFFFF'
+    surface: CMU3DHunterReactorDeskArt7719436b4cfa65e9a55a
+    surfaceAxis: XZ
+  - label: display housing
+    min: -0.5, -0.2, 0.6225
+    max: 0.5, 0.015, 0.96625
+    color: '#FFFFFF'
+    surface: CMU3DHunterReactorDeskArtc962a3f8ed2e6b64cb57
+    surfaceAxis: XZ
+  - label: display housing
+    min: -0.5, -0.2, 0.59125
+    max: 0.46875, 0.015, 0.6225
+    color: '#FFFFFF'
+    surface: CMU3DHunterReactorDeskArt222b6bfaec528b08fb07
+    surfaceAxis: XZ
+  - label: display housing
+    min: -0.46875, -0.2, 0.56
+    max: 0.4375, 0.015, 0.59125
+    color: '#FFFFFF'
+    surface: CMU3DHunterReactorDeskArt4505d5340b29fc50d334
+    surfaceAxis: XZ
+  - label: display housing
+    min: -0.4375, -0.2, 0.31
+    max: 0.4375, 0.015, 0.56
+    color: '#FFFFFF'
+    surface: CMU3DHunterReactorDeskArta182e30460632b67aa02
+    surfaceAxis: XZ
+  - label: terminal recess
+    min: 0.46875, -0.2, 0.59125
+    max: 0.5, 0.015, 0.6225
+    color: '#FFFFFF'
+    surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+    surfaceAxis: XZ
+  - label: terminal recess
+    min: -0.5, -0.2, 0.56
+    max: -0.46875, 0.015, 0.59125
+    color: '#FFFFFF'
+    surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+    surfaceAxis: XZ
+  - label: terminal recess
+    min: -0.5, -0.2, 0.34125
+    max: -0.4375, 0.015, 0.56
+    color: '#FFFFFF'
+    surface: CMU3DHunterReactorDeskArta42ff321dab695ed1741
+    surfaceAxis: XZ
+  - label: terminal recess
+    min: 0.4375, -0.2, 0.34125
+    max: 0.5, 0.015, 0.59125
+    color: '#FFFFFF'
+    surface: CMU3DHunterReactorDeskArtc1bce354b6db2dfe4632
+    surfaceAxis: XZ
+  - label: terminal recess
+    min: -0.46875, -0.2, 0.31
+    max: -0.4375, 0.015, 0.34125
+    color: '#FFFFFF'
+    surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+    surfaceAxis: XZ
+  - label: terminal recess
+    min: 0.4375, -0.2, 0.31
+    max: 0.46875, 0.015, 0.34125
+    color: '#FFFFFF'
+    surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+    surfaceAxis: XZ
+  - label: terminal recess
+    min: -0.5, -0.2, 0.185
+    max: -0.4375, 0.015, 0.31
+    color: '#FFFFFF'
+    surface: CMU3DHunterReactorDeskArteb24666e371a98d6174a
+    surfaceAxis: XZ
+  - label: terminal recess
+    min: 0.4375, -0.2, 0.185
+    max: 0.5, 0.015, 0.31
+    color: '#FFFFFF'
+    surface: CMU3DHunterReactorDeskArt780f2826b73e732a8db1
+    surfaceAxis: XZ
+  - label: terminal recess
+    min: 0.4375, -0.2, 0.15375
+    max: 0.46875, 0.015, 0.185
+    color: '#FFFFFF'
+    surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+    surfaceAxis: XZ
+  - label: terminal recess
+    min: -0.46875, -0.2, 0.1225
+    max: -0.4375, 0.015, 0.185
+    color: '#FFFFFF'
+    surface: CMU3DHunterReactorDeskArt3fd9b9c7aabaf8816038
+    surfaceAxis: XZ
+  - label: key panel
+    min: -0.4375, -0.25, 0.15375
+    max: 0.4375, 0.015, 0.31
+    color: '#FFFFFF'
+    surface: CMU3DHunterReactorDeskArta4b7e02d2cce5cabe5ad
+    surfaceAxis: XZ
+  - label: key panel
+    min: -0.4375, -0.25, 0.1225
+    max: 0.46875, 0.015, 0.15375
+    color: '#FFFFFF'
+    surface: CMU3DHunterReactorDeskArt87105f79b677f0955ff9
+    surfaceAxis: XZ
+  - label: key panel
+    min: -0.46875, -0.25, 0.09125
+    max: 0.46875, 0.015, 0.1225
+    color: '#FFFFFF'
+    surface: CMU3DHunterReactorDeskArtbbbf9aa2b82aed1621bf
+    surfaceAxis: XZ
+  - label: key panel
+    min: -0.4375, -0.25, 0.06
+    max: 0.4375, 0.015, 0.09125
+    color: '#FFFFFF'
+    surface: CMU3DHunterReactorDeskArt2991715f8e9200b66dbd
+    surfaceAxis: XZ
+  spriteStates:
+    overwatch:
+      frames:
+      - parts: *id001
+      - parts:
+        - label: table foot
+          min: -0.34, -0.37, 0
+          max: -0.215, -0.08, 0.06
+          color: '#353239'
+        - label: table foot
+          min: 0.215, -0.37, 0
+          max: 0.34, -0.08, 0.06
+          color: '#353239'
+        - label: display housing
+          min: -0.46875, -0.2, 0.96625
+          max: -0.25, 0.015, 0.9975
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt7719436b4cfa65e9a55a
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.21875, -0.2, 0.96625
+          max: 0.21875, 0.015, 0.9975
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtdc4f4611ec86e181f038
+          surfaceAxis: XZ
+        - label: display housing
+          min: 0.25, -0.2, 0.96625
+          max: 0.46875, 0.015, 0.9975
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt7719436b4cfa65e9a55a
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.5, -0.2, 0.6225
+          max: 0.5, 0.015, 0.96625
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtc962a3f8ed2e6b64cb57
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.5, -0.2, 0.59125
+          max: 0.46875, 0.015, 0.6225
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt222b6bfaec528b08fb07
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.46875, -0.2, 0.56
+          max: 0.4375, 0.015, 0.59125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt4505d5340b29fc50d334
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.4375, -0.2, 0.31
+          max: 0.4375, 0.015, 0.56
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArta182e30460632b67aa02
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.46875, -0.2, 0.59125
+          max: 0.5, 0.015, 0.6225
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.5, -0.2, 0.56
+          max: -0.46875, 0.015, 0.59125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.5, -0.2, 0.52875
+          max: -0.4375, 0.015, 0.56
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt0ba4ba7bc84d03f33465
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.5, -0.2, 0.4975
+          max: -0.46875, 0.015, 0.52875
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.5, -0.2, 0.34125
+          max: -0.4375, 0.015, 0.4975
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArted2c35e225866ea57ffd
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.4375, -0.2, 0.34125
+          max: 0.5, 0.015, 0.59125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtc1bce354b6db2dfe4632
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.46875, -0.2, 0.31
+          max: -0.4375, 0.015, 0.34125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.4375, -0.2, 0.31
+          max: 0.46875, 0.015, 0.34125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.5, -0.2, 0.185
+          max: -0.4375, 0.015, 0.31
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArteb24666e371a98d6174a
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.4375, -0.2, 0.185
+          max: 0.5, 0.015, 0.31
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt780f2826b73e732a8db1
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.4375, -0.2, 0.15375
+          max: 0.46875, 0.015, 0.185
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.46875, -0.2, 0.1225
+          max: -0.4375, 0.015, 0.185
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt3fd9b9c7aabaf8816038
+          surfaceAxis: XZ
+        - label: key panel
+          min: -0.4375, -0.25, 0.15375
+          max: 0.4375, 0.015, 0.31
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtb509cabeda773166f320
+          surfaceAxis: XZ
+        - label: key panel
+          min: -0.4375, -0.25, 0.1225
+          max: 0.46875, 0.015, 0.15375
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt87105f79b677f0955ff9
+          surfaceAxis: XZ
+        - label: key panel
+          min: -0.46875, -0.25, 0.09125
+          max: 0.46875, 0.015, 0.1225
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtbbbf9aa2b82aed1621bf
+          surfaceAxis: XZ
+        - label: key panel
+          min: -0.4375, -0.25, 0.06
+          max: 0.4375, 0.015, 0.09125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt2991715f8e9200b66dbd
+          surfaceAxis: XZ
+      - parts:
+        - label: table foot
+          min: -0.34, -0.37, 0
+          max: -0.215, -0.08, 0.06
+          color: '#353239'
+        - label: table foot
+          min: 0.215, -0.37, 0
+          max: 0.34, -0.08, 0.06
+          color: '#353239'
+        - label: display housing
+          min: -0.46875, -0.2, 0.96625
+          max: -0.25, 0.015, 0.9975
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt7719436b4cfa65e9a55a
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.21875, -0.2, 0.96625
+          max: 0.21875, 0.015, 0.9975
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtdc4f4611ec86e181f038
+          surfaceAxis: XZ
+        - label: display housing
+          min: 0.25, -0.2, 0.96625
+          max: 0.46875, 0.015, 0.9975
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt7719436b4cfa65e9a55a
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.5, -0.2, 0.6225
+          max: 0.5, 0.015, 0.96625
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtc962a3f8ed2e6b64cb57
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.5, -0.2, 0.59125
+          max: 0.46875, 0.015, 0.6225
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt222b6bfaec528b08fb07
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.46875, -0.2, 0.56
+          max: 0.4375, 0.015, 0.59125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt4505d5340b29fc50d334
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.4375, -0.2, 0.31
+          max: 0.4375, 0.015, 0.56
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArta182e30460632b67aa02
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.46875, -0.2, 0.59125
+          max: 0.5, 0.015, 0.6225
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.5, -0.2, 0.56
+          max: -0.46875, 0.015, 0.59125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.5, -0.2, 0.34125
+          max: -0.4375, 0.015, 0.56
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArta42ff321dab695ed1741
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.4375, -0.2, 0.34125
+          max: 0.5, 0.015, 0.59125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtc1bce354b6db2dfe4632
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.46875, -0.2, 0.31
+          max: -0.4375, 0.015, 0.34125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.4375, -0.2, 0.31
+          max: 0.46875, 0.015, 0.34125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.5, -0.2, 0.185
+          max: -0.4375, 0.015, 0.31
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArteb24666e371a98d6174a
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.4375, -0.2, 0.185
+          max: 0.5, 0.015, 0.31
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt780f2826b73e732a8db1
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.4375, -0.2, 0.15375
+          max: 0.46875, 0.015, 0.185
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.46875, -0.2, 0.1225
+          max: -0.4375, 0.015, 0.185
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt3fd9b9c7aabaf8816038
+          surfaceAxis: XZ
+        - label: key panel
+          min: -0.4375, -0.25, 0.15375
+          max: 0.4375, 0.015, 0.31
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtfbb5af7af3682daea533
+          surfaceAxis: XZ
+        - label: key panel
+          min: -0.4375, -0.25, 0.1225
+          max: 0.46875, 0.015, 0.15375
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArte3f350921af69563a091
+          surfaceAxis: XZ
+        - label: key panel
+          min: -0.46875, -0.25, 0.09125
+          max: 0.46875, 0.015, 0.1225
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtbbbf9aa2b82aed1621bf
+          surfaceAxis: XZ
+        - label: key panel
+          min: -0.4375, -0.25, 0.06
+          max: 0.4375, 0.015, 0.09125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt2991715f8e9200b66dbd
+          surfaceAxis: XZ
+      - parts:
+        - label: table foot
+          min: -0.34, -0.37, 0
+          max: -0.215, -0.08, 0.06
+          color: '#353239'
+        - label: table foot
+          min: 0.215, -0.37, 0
+          max: 0.34, -0.08, 0.06
+          color: '#353239'
+        - label: display housing
+          min: -0.46875, -0.2, 0.96625
+          max: -0.25, 0.015, 0.9975
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt7719436b4cfa65e9a55a
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.21875, -0.2, 0.96625
+          max: 0.21875, 0.015, 0.9975
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtdc4f4611ec86e181f038
+          surfaceAxis: XZ
+        - label: display housing
+          min: 0.25, -0.2, 0.96625
+          max: 0.46875, 0.015, 0.9975
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt7719436b4cfa65e9a55a
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.5, -0.2, 0.6225
+          max: 0.5, 0.015, 0.96625
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtc962a3f8ed2e6b64cb57
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.5, -0.2, 0.59125
+          max: 0.46875, 0.015, 0.6225
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt222b6bfaec528b08fb07
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.46875, -0.2, 0.56
+          max: 0.4375, 0.015, 0.59125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt4505d5340b29fc50d334
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.4375, -0.2, 0.31
+          max: 0.4375, 0.015, 0.56
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArta182e30460632b67aa02
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.46875, -0.2, 0.59125
+          max: 0.5, 0.015, 0.6225
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.5, -0.2, 0.56
+          max: -0.46875, 0.015, 0.59125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.5, -0.2, 0.34125
+          max: -0.4375, 0.015, 0.56
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArta42ff321dab695ed1741
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.4375, -0.2, 0.34125
+          max: 0.5, 0.015, 0.59125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtc1bce354b6db2dfe4632
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.46875, -0.2, 0.31
+          max: -0.4375, 0.015, 0.34125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.4375, -0.2, 0.31
+          max: 0.46875, 0.015, 0.34125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.5, -0.2, 0.185
+          max: -0.4375, 0.015, 0.31
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArteb24666e371a98d6174a
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.4375, -0.2, 0.185
+          max: 0.5, 0.015, 0.31
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt780f2826b73e732a8db1
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.4375, -0.2, 0.15375
+          max: 0.46875, 0.015, 0.185
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.46875, -0.2, 0.1225
+          max: -0.4375, 0.015, 0.185
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt3fd9b9c7aabaf8816038
+          surfaceAxis: XZ
+        - label: key panel
+          min: -0.4375, -0.25, 0.15375
+          max: 0.4375, 0.015, 0.31
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt5b02553bd00f8e71bc9f
+          surfaceAxis: XZ
+        - label: key panel
+          min: -0.4375, -0.25, 0.1225
+          max: 0.46875, 0.015, 0.15375
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt60b46aae2ad7454aecc2
+          surfaceAxis: XZ
+        - label: key panel
+          min: -0.46875, -0.25, 0.09125
+          max: 0.46875, 0.015, 0.1225
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtbbbf9aa2b82aed1621bf
+          surfaceAxis: XZ
+        - label: key panel
+          min: -0.4375, -0.25, 0.06
+          max: 0.4375, 0.015, 0.09125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt2991715f8e9200b66dbd
+          surfaceAxis: XZ
+      - parts:
+        - label: table foot
+          min: -0.34, -0.37, 0
+          max: -0.215, -0.08, 0.06
+          color: '#353239'
+        - label: table foot
+          min: 0.215, -0.37, 0
+          max: 0.34, -0.08, 0.06
+          color: '#353239'
+        - label: display housing
+          min: -0.46875, -0.2, 0.96625
+          max: -0.25, 0.015, 0.9975
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt7719436b4cfa65e9a55a
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.21875, -0.2, 0.96625
+          max: 0.21875, 0.015, 0.9975
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtdc4f4611ec86e181f038
+          surfaceAxis: XZ
+        - label: display housing
+          min: 0.25, -0.2, 0.96625
+          max: 0.46875, 0.015, 0.9975
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt7719436b4cfa65e9a55a
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.5, -0.2, 0.6225
+          max: 0.5, 0.015, 0.96625
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtc962a3f8ed2e6b64cb57
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.5, -0.2, 0.59125
+          max: 0.46875, 0.015, 0.6225
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt222b6bfaec528b08fb07
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.46875, -0.2, 0.56
+          max: 0.4375, 0.015, 0.59125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt4505d5340b29fc50d334
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.4375, -0.2, 0.31
+          max: 0.4375, 0.015, 0.56
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArta182e30460632b67aa02
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.46875, -0.2, 0.59125
+          max: 0.5, 0.015, 0.6225
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.5, -0.2, 0.56
+          max: -0.46875, 0.015, 0.59125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.5, -0.2, 0.34125
+          max: -0.4375, 0.015, 0.56
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArta42ff321dab695ed1741
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.4375, -0.2, 0.34125
+          max: 0.5, 0.015, 0.59125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtc1bce354b6db2dfe4632
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.46875, -0.2, 0.31
+          max: -0.4375, 0.015, 0.34125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.4375, -0.2, 0.31
+          max: 0.46875, 0.015, 0.34125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.5, -0.2, 0.185
+          max: -0.4375, 0.015, 0.31
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArteb24666e371a98d6174a
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.4375, -0.2, 0.185
+          max: 0.5, 0.015, 0.31
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt780f2826b73e732a8db1
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.4375, -0.2, 0.15375
+          max: 0.46875, 0.015, 0.185
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.46875, -0.2, 0.1225
+          max: -0.4375, 0.015, 0.185
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt3fd9b9c7aabaf8816038
+          surfaceAxis: XZ
+        - label: key panel
+          min: -0.4375, -0.25, 0.15375
+          max: 0.4375, 0.015, 0.31
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt07e9ab7145b2bf589810
+          surfaceAxis: XZ
+        - label: key panel
+          min: -0.4375, -0.25, 0.1225
+          max: 0.46875, 0.015, 0.15375
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt87105f79b677f0955ff9
+          surfaceAxis: XZ
+        - label: key panel
+          min: -0.46875, -0.25, 0.09125
+          max: 0.46875, 0.015, 0.1225
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtbbbf9aa2b82aed1621bf
+          surfaceAxis: XZ
+        - label: key panel
+          min: -0.4375, -0.25, 0.06
+          max: 0.4375, 0.015, 0.09125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt2991715f8e9200b66dbd
+          surfaceAxis: XZ
+      - parts:
+        - label: table foot
+          min: -0.34, -0.37, 0
+          max: -0.215, -0.08, 0.06
+          color: '#353239'
+        - label: table foot
+          min: 0.215, -0.37, 0
+          max: 0.34, -0.08, 0.06
+          color: '#353239'
+        - label: display housing
+          min: -0.46875, -0.2, 0.96625
+          max: -0.25, 0.015, 0.9975
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt7719436b4cfa65e9a55a
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.21875, -0.2, 0.96625
+          max: 0.21875, 0.015, 0.9975
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtdc4f4611ec86e181f038
+          surfaceAxis: XZ
+        - label: display housing
+          min: 0.25, -0.2, 0.96625
+          max: 0.46875, 0.015, 0.9975
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt7719436b4cfa65e9a55a
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.5, -0.2, 0.6225
+          max: 0.5, 0.015, 0.96625
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtc962a3f8ed2e6b64cb57
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.5, -0.2, 0.59125
+          max: 0.46875, 0.015, 0.6225
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt222b6bfaec528b08fb07
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.46875, -0.2, 0.56
+          max: 0.4375, 0.015, 0.59125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt4505d5340b29fc50d334
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.4375, -0.2, 0.31
+          max: 0.4375, 0.015, 0.56
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArta182e30460632b67aa02
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.46875, -0.2, 0.59125
+          max: 0.5, 0.015, 0.6225
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.5, -0.2, 0.56
+          max: -0.46875, 0.015, 0.59125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.5, -0.2, 0.34125
+          max: -0.4375, 0.015, 0.56
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArta42ff321dab695ed1741
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.4375, -0.2, 0.34125
+          max: 0.5, 0.015, 0.59125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtc1bce354b6db2dfe4632
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.46875, -0.2, 0.31
+          max: -0.4375, 0.015, 0.34125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.4375, -0.2, 0.31
+          max: 0.46875, 0.015, 0.34125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.5, -0.2, 0.185
+          max: -0.4375, 0.015, 0.31
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArteb24666e371a98d6174a
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.4375, -0.2, 0.185
+          max: 0.5, 0.015, 0.31
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt780f2826b73e732a8db1
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.4375, -0.2, 0.15375
+          max: 0.46875, 0.015, 0.185
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.46875, -0.2, 0.1225
+          max: -0.4375, 0.015, 0.185
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt3fd9b9c7aabaf8816038
+          surfaceAxis: XZ
+        - label: key panel
+          min: -0.4375, -0.25, 0.15375
+          max: 0.4375, 0.015, 0.31
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt9744ad39aac52e0d5647
+          surfaceAxis: XZ
+        - label: key panel
+          min: -0.4375, -0.25, 0.1225
+          max: 0.46875, 0.015, 0.15375
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt87105f79b677f0955ff9
+          surfaceAxis: XZ
+        - label: key panel
+          min: -0.46875, -0.25, 0.09125
+          max: 0.46875, 0.015, 0.1225
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtbbbf9aa2b82aed1621bf
+          surfaceAxis: XZ
+        - label: key panel
+          min: -0.4375, -0.25, 0.06
+          max: 0.4375, 0.015, 0.09125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt2991715f8e9200b66dbd
+          surfaceAxis: XZ
+      - parts:
+        - label: table foot
+          min: -0.34, -0.37, 0
+          max: -0.215, -0.08, 0.06
+          color: '#353239'
+        - label: table foot
+          min: 0.215, -0.37, 0
+          max: 0.34, -0.08, 0.06
+          color: '#353239'
+        - label: display housing
+          min: -0.46875, -0.2, 0.96625
+          max: -0.25, 0.015, 0.9975
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt7719436b4cfa65e9a55a
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.21875, -0.2, 0.96625
+          max: 0.21875, 0.015, 0.9975
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtdc4f4611ec86e181f038
+          surfaceAxis: XZ
+        - label: display housing
+          min: 0.25, -0.2, 0.96625
+          max: 0.46875, 0.015, 0.9975
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt7719436b4cfa65e9a55a
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.5, -0.2, 0.6225
+          max: 0.5, 0.015, 0.96625
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtc962a3f8ed2e6b64cb57
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.5, -0.2, 0.59125
+          max: 0.46875, 0.015, 0.6225
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt222b6bfaec528b08fb07
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.46875, -0.2, 0.56
+          max: 0.4375, 0.015, 0.59125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt4505d5340b29fc50d334
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.4375, -0.2, 0.31
+          max: 0.4375, 0.015, 0.56
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArta182e30460632b67aa02
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.46875, -0.2, 0.59125
+          max: 0.5, 0.015, 0.6225
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.5, -0.2, 0.56
+          max: -0.46875, 0.015, 0.59125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.5, -0.2, 0.34125
+          max: -0.4375, 0.015, 0.56
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArta42ff321dab695ed1741
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.4375, -0.2, 0.34125
+          max: 0.5, 0.015, 0.59125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtc1bce354b6db2dfe4632
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.46875, -0.2, 0.31
+          max: -0.4375, 0.015, 0.34125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.4375, -0.2, 0.31
+          max: 0.46875, 0.015, 0.34125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.5, -0.2, 0.185
+          max: -0.4375, 0.015, 0.31
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArteb24666e371a98d6174a
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.4375, -0.2, 0.185
+          max: 0.5, 0.015, 0.31
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt780f2826b73e732a8db1
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.4375, -0.2, 0.15375
+          max: 0.46875, 0.015, 0.185
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.46875, -0.2, 0.1225
+          max: -0.4375, 0.015, 0.185
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt3fd9b9c7aabaf8816038
+          surfaceAxis: XZ
+        - label: key panel
+          min: -0.4375, -0.25, 0.15375
+          max: 0.4375, 0.015, 0.31
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt620dd9e1f3ecb29a4e40
+          surfaceAxis: XZ
+        - label: key panel
+          min: -0.4375, -0.25, 0.1225
+          max: 0.46875, 0.015, 0.15375
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt2f5e5abf1f5178858dbb
+          surfaceAxis: XZ
+        - label: key panel
+          min: -0.46875, -0.25, 0.09125
+          max: 0.46875, 0.015, 0.1225
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtbbbf9aa2b82aed1621bf
+          surfaceAxis: XZ
+        - label: key panel
+          min: -0.4375, -0.25, 0.06
+          max: 0.4375, 0.015, 0.09125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt2991715f8e9200b66dbd
+          surfaceAxis: XZ
+      - parts:
+        - label: table foot
+          min: -0.34, -0.37, 0
+          max: -0.215, -0.08, 0.06
+          color: '#353239'
+        - label: table foot
+          min: 0.215, -0.37, 0
+          max: 0.34, -0.08, 0.06
+          color: '#353239'
+        - label: display housing
+          min: -0.46875, -0.2, 0.96625
+          max: -0.25, 0.015, 0.9975
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt7719436b4cfa65e9a55a
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.21875, -0.2, 0.96625
+          max: 0.21875, 0.015, 0.9975
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtdc4f4611ec86e181f038
+          surfaceAxis: XZ
+        - label: display housing
+          min: 0.25, -0.2, 0.96625
+          max: 0.46875, 0.015, 0.9975
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt7719436b4cfa65e9a55a
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.5, -0.2, 0.6225
+          max: 0.5, 0.015, 0.96625
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtc962a3f8ed2e6b64cb57
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.5, -0.2, 0.59125
+          max: 0.46875, 0.015, 0.6225
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt222b6bfaec528b08fb07
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.46875, -0.2, 0.56
+          max: 0.4375, 0.015, 0.59125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt4505d5340b29fc50d334
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.4375, -0.2, 0.31
+          max: 0.4375, 0.015, 0.56
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArta182e30460632b67aa02
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.46875, -0.2, 0.59125
+          max: 0.5, 0.015, 0.6225
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.5, -0.2, 0.56
+          max: -0.46875, 0.015, 0.59125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.5, -0.2, 0.34125
+          max: -0.4375, 0.015, 0.56
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArta42ff321dab695ed1741
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.4375, -0.2, 0.34125
+          max: 0.5, 0.015, 0.59125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtc1bce354b6db2dfe4632
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.46875, -0.2, 0.31
+          max: -0.4375, 0.015, 0.34125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.4375, -0.2, 0.31
+          max: 0.46875, 0.015, 0.34125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.5, -0.2, 0.185
+          max: -0.4375, 0.015, 0.31
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArteb24666e371a98d6174a
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.4375, -0.2, 0.185
+          max: 0.5, 0.015, 0.31
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt780f2826b73e732a8db1
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.4375, -0.2, 0.15375
+          max: 0.46875, 0.015, 0.185
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.46875, -0.2, 0.1225
+          max: -0.4375, 0.015, 0.185
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt3fd9b9c7aabaf8816038
+          surfaceAxis: XZ
+        - label: key panel
+          min: -0.4375, -0.25, 0.15375
+          max: 0.4375, 0.015, 0.31
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt956ad9d1f6f2d809436f
+          surfaceAxis: XZ
+        - label: key panel
+          min: -0.4375, -0.25, 0.1225
+          max: 0.46875, 0.015, 0.15375
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt85a9887cf36248dc2f01
+          surfaceAxis: XZ
+        - label: key panel
+          min: -0.46875, -0.25, 0.09125
+          max: 0.46875, 0.015, 0.1225
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtbbbf9aa2b82aed1621bf
+          surfaceAxis: XZ
+        - label: key panel
+          min: -0.4375, -0.25, 0.06
+          max: 0.4375, 0.015, 0.09125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt2991715f8e9200b66dbd
+          surfaceAxis: XZ
+      - parts:
+        - label: table foot
+          min: -0.34, -0.37, 0
+          max: -0.215, -0.08, 0.06
+          color: '#353239'
+        - label: table foot
+          min: 0.215, -0.37, 0
+          max: 0.34, -0.08, 0.06
+          color: '#353239'
+        - label: display housing
+          min: -0.46875, -0.2, 0.96625
+          max: -0.25, 0.015, 0.9975
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt7719436b4cfa65e9a55a
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.21875, -0.2, 0.96625
+          max: 0.21875, 0.015, 0.9975
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtdc4f4611ec86e181f038
+          surfaceAxis: XZ
+        - label: display housing
+          min: 0.25, -0.2, 0.96625
+          max: 0.46875, 0.015, 0.9975
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt7719436b4cfa65e9a55a
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.5, -0.2, 0.6225
+          max: 0.5, 0.015, 0.96625
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtc962a3f8ed2e6b64cb57
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.5, -0.2, 0.59125
+          max: 0.46875, 0.015, 0.6225
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt222b6bfaec528b08fb07
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.46875, -0.2, 0.56
+          max: 0.4375, 0.015, 0.59125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt4505d5340b29fc50d334
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.4375, -0.2, 0.31
+          max: 0.4375, 0.015, 0.56
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArta182e30460632b67aa02
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.46875, -0.2, 0.59125
+          max: 0.5, 0.015, 0.6225
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.5, -0.2, 0.56
+          max: -0.46875, 0.015, 0.59125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.5, -0.2, 0.34125
+          max: -0.4375, 0.015, 0.56
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArta42ff321dab695ed1741
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.4375, -0.2, 0.34125
+          max: 0.5, 0.015, 0.59125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtc1bce354b6db2dfe4632
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.46875, -0.2, 0.31
+          max: -0.4375, 0.015, 0.34125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.4375, -0.2, 0.31
+          max: 0.46875, 0.015, 0.34125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.5, -0.2, 0.185
+          max: -0.4375, 0.015, 0.31
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArteb24666e371a98d6174a
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.4375, -0.2, 0.185
+          max: 0.5, 0.015, 0.31
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt780f2826b73e732a8db1
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.4375, -0.2, 0.15375
+          max: 0.46875, 0.015, 0.185
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.46875, -0.2, 0.1225
+          max: -0.4375, 0.015, 0.185
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt3fd9b9c7aabaf8816038
+          surfaceAxis: XZ
+        - label: key panel
+          min: -0.4375, -0.25, 0.15375
+          max: 0.4375, 0.015, 0.31
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt47ae0894d6c1922c9940
+          surfaceAxis: XZ
+        - label: key panel
+          min: -0.4375, -0.25, 0.1225
+          max: 0.46875, 0.015, 0.15375
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt87105f79b677f0955ff9
+          surfaceAxis: XZ
+        - label: key panel
+          min: -0.46875, -0.25, 0.09125
+          max: 0.46875, 0.015, 0.1225
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtbbbf9aa2b82aed1621bf
+          surfaceAxis: XZ
+        - label: key panel
+          min: -0.4375, -0.25, 0.06
+          max: 0.4375, 0.015, 0.09125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt2991715f8e9200b66dbd
+          surfaceAxis: XZ
+      - parts:
+        - label: table foot
+          min: -0.34, -0.37, 0
+          max: -0.215, -0.08, 0.06
+          color: '#353239'
+        - label: table foot
+          min: 0.215, -0.37, 0
+          max: 0.34, -0.08, 0.06
+          color: '#353239'
+        - label: display housing
+          min: -0.46875, -0.2, 0.96625
+          max: -0.25, 0.015, 0.9975
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt7719436b4cfa65e9a55a
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.21875, -0.2, 0.96625
+          max: 0.21875, 0.015, 0.9975
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtdc4f4611ec86e181f038
+          surfaceAxis: XZ
+        - label: display housing
+          min: 0.25, -0.2, 0.96625
+          max: 0.46875, 0.015, 0.9975
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt7719436b4cfa65e9a55a
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.5, -0.2, 0.6225
+          max: 0.5, 0.015, 0.96625
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtc962a3f8ed2e6b64cb57
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.5, -0.2, 0.59125
+          max: 0.46875, 0.015, 0.6225
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt222b6bfaec528b08fb07
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.46875, -0.2, 0.56
+          max: 0.4375, 0.015, 0.59125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt4505d5340b29fc50d334
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.4375, -0.2, 0.31
+          max: 0.4375, 0.015, 0.56
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArta182e30460632b67aa02
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.46875, -0.2, 0.59125
+          max: 0.5, 0.015, 0.6225
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.5, -0.2, 0.56
+          max: -0.46875, 0.015, 0.59125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.5, -0.2, 0.34125
+          max: -0.4375, 0.015, 0.56
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArta42ff321dab695ed1741
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.4375, -0.2, 0.34125
+          max: 0.5, 0.015, 0.59125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtc1bce354b6db2dfe4632
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.46875, -0.2, 0.31
+          max: -0.4375, 0.015, 0.34125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.4375, -0.2, 0.31
+          max: 0.46875, 0.015, 0.34125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.5, -0.2, 0.185
+          max: -0.4375, 0.015, 0.31
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArteb24666e371a98d6174a
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.4375, -0.2, 0.185
+          max: 0.5, 0.015, 0.31
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt780f2826b73e732a8db1
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.4375, -0.2, 0.15375
+          max: 0.46875, 0.015, 0.185
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.46875, -0.2, 0.1225
+          max: -0.4375, 0.015, 0.185
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt3fd9b9c7aabaf8816038
+          surfaceAxis: XZ
+        - label: key panel
+          min: -0.4375, -0.25, 0.15375
+          max: 0.4375, 0.015, 0.31
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArta4b7e02d2cce5cabe5ad
+          surfaceAxis: XZ
+        - label: key panel
+          min: -0.4375, -0.25, 0.1225
+          max: 0.46875, 0.015, 0.15375
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt87105f79b677f0955ff9
+          surfaceAxis: XZ
+        - label: key panel
+          min: -0.46875, -0.25, 0.09125
+          max: 0.46875, 0.015, 0.1225
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtbbbf9aa2b82aed1621bf
+          surfaceAxis: XZ
+        - label: key panel
+          min: -0.4375, -0.25, 0.06
+          max: 0.4375, 0.015, 0.09125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt2991715f8e9200b66dbd
+          surfaceAxis: XZ
+      delays: &id003
+      - 0.2
+      - 0.2
+      - 0.2
+      - 0.2
+      - 0.2
+      - 0.2
+      - 0.2
+      - 0.2
+      - 0.2
+      - 0.2
+  description: Control case over the saved reinforced table. The upright case depth, foot spacing and one-pixel
+    edge return are inferred.
+- type: cmu3DModel
+  id: CMU3DHunterOverwatchTableWestReturn
+  label: Hunter table control console
+  status: draft
+  sourcePrototypes:
+  - CMUHunterShipPlacedCMUHunterShipBloodingConsoleOverwatchSouthOffsetNeg1x13
+  - CMUHunterShipPlacedCMUHunterShipHuntsmastersConsoleOverwatchSouthOffsetNeg1x13
+  referencePrototype: CMUHunterShipPlacedCMUHunterShipBloodingConsoleOverwatchSouthOffsetNeg1x13
+  referenceRsi: CMU14/HunterShip/obj/structures/machinery/yautja_machines.rsi
+  referenceState: overwatch
+  sourceDirections: 1
+  referenceDirection: 0
+  sourcePinnedFacing: true
+  sourceSpriteOffset: -0.0313,0.4063
+  groundOffset: -0.03125,0.40625
+  placement: surface
+  parts: &id002
+  - label: table foot
+    min: -0.34, -0.37, 0
+    max: -0.215, -0.08, 0.06
+    color: '#353239'
+  - label: table foot
+    min: 0.215, -0.37, 0
+    max: 0.34, -0.08, 0.06
+    color: '#353239'
+  - label: display housing
+    min: -0.46875, -0.2, 0.96625
+    max: -0.25, 0.015, 0.9975
+    color: '#FFFFFF'
+    surface: CMU3DHunterReactorDeskArt7719436b4cfa65e9a55a
+    surfaceAxis: XZ
+  - label: display housing
+    min: -0.21875, -0.2, 0.96625
+    max: 0.21875, 0.015, 0.9975
+    color: '#FFFFFF'
+    surface: CMU3DHunterReactorDeskArtdc4f4611ec86e181f038
+    surfaceAxis: XZ
+  - label: display housing
+    min: 0.25, -0.2, 0.96625
+    max: 0.46875, 0.015, 0.9975
+    color: '#FFFFFF'
+    surface: CMU3DHunterReactorDeskArt7719436b4cfa65e9a55a
+    surfaceAxis: XZ
+  - label: display housing
+    min: -0.5, 0.015, 0.6225
+    max: 0.5, 0.048, 0.96625
+    color: '#FFFFFF'
+    surface: CMU3DHunterReactorDeskArtc962a3f8ed2e6b64cb57
+    surfaceAxis: XZ
+  - label: display housing
+    min: -0.5, 0.015, 0.59125
+    max: 0.46875, 0.048, 0.6225
+    color: '#FFFFFF'
+    surface: CMU3DHunterReactorDeskArt222b6bfaec528b08fb07
+    surfaceAxis: XZ
+  - label: display housing
+    min: -0.46875, -0.2, 0.56
+    max: 0.4375, 0.015, 0.59125
+    color: '#FFFFFF'
+    surface: CMU3DHunterReactorDeskArt4505d5340b29fc50d334
+    surfaceAxis: XZ
+  - label: display housing
+    min: -0.4375, -0.2, 0.31
+    max: 0.4375, 0.015, 0.56
+    color: '#FFFFFF'
+    surface: CMU3DHunterReactorDeskArta182e30460632b67aa02
+    surfaceAxis: XZ
+  - label: terminal recess
+    min: 0.46875, -0.2, 0.59125
+    max: 0.5, 0.015, 0.6225
+    color: '#FFFFFF'
+    surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+    surfaceAxis: XZ
+  - label: terminal recess
+    min: -0.5, 0.015, 0.56
+    max: -0.46875, 0.048, 0.59125
+    color: '#FFFFFF'
+    surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+    surfaceAxis: XZ
+  - label: terminal recess
+    min: -0.5, 0.015, 0.34125
+    max: -0.4375, 0.048, 0.56
+    color: '#FFFFFF'
+    surface: CMU3DHunterReactorDeskArta42ff321dab695ed1741
+    surfaceAxis: XZ
+  - label: terminal recess
+    min: 0.4375, -0.2, 0.34125
+    max: 0.5, 0.015, 0.59125
+    color: '#FFFFFF'
+    surface: CMU3DHunterReactorDeskArtc1bce354b6db2dfe4632
+    surfaceAxis: XZ
+  - label: terminal recess
+    min: -0.46875, -0.2, 0.31
+    max: -0.4375, 0.015, 0.34125
+    color: '#FFFFFF'
+    surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+    surfaceAxis: XZ
+  - label: terminal recess
+    min: 0.4375, -0.2, 0.31
+    max: 0.46875, 0.015, 0.34125
+    color: '#FFFFFF'
+    surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+    surfaceAxis: XZ
+  - label: terminal recess
+    min: -0.5, 0.015, 0.185
+    max: -0.4375, 0.048, 0.31
+    color: '#FFFFFF'
+    surface: CMU3DHunterReactorDeskArteb24666e371a98d6174a
+    surfaceAxis: XZ
+  - label: terminal recess
+    min: 0.4375, -0.2, 0.185
+    max: 0.5, 0.015, 0.31
+    color: '#FFFFFF'
+    surface: CMU3DHunterReactorDeskArt780f2826b73e732a8db1
+    surfaceAxis: XZ
+  - label: terminal recess
+    min: 0.4375, -0.2, 0.15375
+    max: 0.46875, 0.015, 0.185
+    color: '#FFFFFF'
+    surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+    surfaceAxis: XZ
+  - label: terminal recess
+    min: -0.46875, -0.2, 0.1225
+    max: -0.4375, 0.015, 0.185
+    color: '#FFFFFF'
+    surface: CMU3DHunterReactorDeskArt3fd9b9c7aabaf8816038
+    surfaceAxis: XZ
+  - label: key panel
+    min: -0.4375, -0.25, 0.15375
+    max: 0.4375, 0.015, 0.31
+    color: '#FFFFFF'
+    surface: CMU3DHunterReactorDeskArta4b7e02d2cce5cabe5ad
+    surfaceAxis: XZ
+  - label: key panel
+    min: -0.4375, -0.25, 0.1225
+    max: 0.46875, 0.015, 0.15375
+    color: '#FFFFFF'
+    surface: CMU3DHunterReactorDeskArt87105f79b677f0955ff9
+    surfaceAxis: XZ
+  - label: key panel
+    min: -0.46875, -0.25, 0.09125
+    max: 0.46875, 0.015, 0.1225
+    color: '#FFFFFF'
+    surface: CMU3DHunterReactorDeskArtbbbf9aa2b82aed1621bf
+    surfaceAxis: XZ
+  - label: key panel
+    min: -0.4375, -0.25, 0.06
+    max: 0.4375, 0.015, 0.09125
+    color: '#FFFFFF'
+    surface: CMU3DHunterReactorDeskArt2991715f8e9200b66dbd
+    surfaceAxis: XZ
+  spriteStates:
+    overwatch:
+      frames:
+      - parts: *id002
+      - parts:
+        - label: table foot
+          min: -0.34, -0.37, 0
+          max: -0.215, -0.08, 0.06
+          color: '#353239'
+        - label: table foot
+          min: 0.215, -0.37, 0
+          max: 0.34, -0.08, 0.06
+          color: '#353239'
+        - label: display housing
+          min: -0.46875, -0.2, 0.96625
+          max: -0.25, 0.015, 0.9975
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt7719436b4cfa65e9a55a
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.21875, -0.2, 0.96625
+          max: 0.21875, 0.015, 0.9975
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtdc4f4611ec86e181f038
+          surfaceAxis: XZ
+        - label: display housing
+          min: 0.25, -0.2, 0.96625
+          max: 0.46875, 0.015, 0.9975
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt7719436b4cfa65e9a55a
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.5, 0.015, 0.6225
+          max: 0.5, 0.048, 0.96625
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtc962a3f8ed2e6b64cb57
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.5, 0.015, 0.59125
+          max: 0.46875, 0.048, 0.6225
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt222b6bfaec528b08fb07
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.46875, -0.2, 0.56
+          max: 0.4375, 0.015, 0.59125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt4505d5340b29fc50d334
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.4375, -0.2, 0.31
+          max: 0.4375, 0.015, 0.56
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArta182e30460632b67aa02
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.46875, -0.2, 0.59125
+          max: 0.5, 0.015, 0.6225
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.5, 0.015, 0.56
+          max: -0.46875, 0.048, 0.59125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.5, 0.015, 0.52875
+          max: -0.4375, 0.048, 0.56
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt0ba4ba7bc84d03f33465
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.5, 0.015, 0.4975
+          max: -0.46875, 0.048, 0.52875
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.5, 0.015, 0.34125
+          max: -0.4375, 0.048, 0.4975
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArted2c35e225866ea57ffd
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.4375, -0.2, 0.34125
+          max: 0.5, 0.015, 0.59125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtc1bce354b6db2dfe4632
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.46875, -0.2, 0.31
+          max: -0.4375, 0.015, 0.34125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.4375, -0.2, 0.31
+          max: 0.46875, 0.015, 0.34125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.5, 0.015, 0.185
+          max: -0.4375, 0.048, 0.31
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArteb24666e371a98d6174a
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.4375, -0.2, 0.185
+          max: 0.5, 0.015, 0.31
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt780f2826b73e732a8db1
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.4375, -0.2, 0.15375
+          max: 0.46875, 0.015, 0.185
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.46875, -0.2, 0.1225
+          max: -0.4375, 0.015, 0.185
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt3fd9b9c7aabaf8816038
+          surfaceAxis: XZ
+        - label: key panel
+          min: -0.4375, -0.25, 0.15375
+          max: 0.4375, 0.015, 0.31
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtb509cabeda773166f320
+          surfaceAxis: XZ
+        - label: key panel
+          min: -0.4375, -0.25, 0.1225
+          max: 0.46875, 0.015, 0.15375
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt87105f79b677f0955ff9
+          surfaceAxis: XZ
+        - label: key panel
+          min: -0.46875, -0.25, 0.09125
+          max: 0.46875, 0.015, 0.1225
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtbbbf9aa2b82aed1621bf
+          surfaceAxis: XZ
+        - label: key panel
+          min: -0.4375, -0.25, 0.06
+          max: 0.4375, 0.015, 0.09125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt2991715f8e9200b66dbd
+          surfaceAxis: XZ
+      - parts:
+        - label: table foot
+          min: -0.34, -0.37, 0
+          max: -0.215, -0.08, 0.06
+          color: '#353239'
+        - label: table foot
+          min: 0.215, -0.37, 0
+          max: 0.34, -0.08, 0.06
+          color: '#353239'
+        - label: display housing
+          min: -0.46875, -0.2, 0.96625
+          max: -0.25, 0.015, 0.9975
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt7719436b4cfa65e9a55a
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.21875, -0.2, 0.96625
+          max: 0.21875, 0.015, 0.9975
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtdc4f4611ec86e181f038
+          surfaceAxis: XZ
+        - label: display housing
+          min: 0.25, -0.2, 0.96625
+          max: 0.46875, 0.015, 0.9975
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt7719436b4cfa65e9a55a
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.5, 0.015, 0.6225
+          max: 0.5, 0.048, 0.96625
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtc962a3f8ed2e6b64cb57
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.5, 0.015, 0.59125
+          max: 0.46875, 0.048, 0.6225
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt222b6bfaec528b08fb07
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.46875, -0.2, 0.56
+          max: 0.4375, 0.015, 0.59125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt4505d5340b29fc50d334
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.4375, -0.2, 0.31
+          max: 0.4375, 0.015, 0.56
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArta182e30460632b67aa02
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.46875, -0.2, 0.59125
+          max: 0.5, 0.015, 0.6225
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.5, 0.015, 0.56
+          max: -0.46875, 0.048, 0.59125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.5, 0.015, 0.34125
+          max: -0.4375, 0.048, 0.56
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArta42ff321dab695ed1741
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.4375, -0.2, 0.34125
+          max: 0.5, 0.015, 0.59125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtc1bce354b6db2dfe4632
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.46875, -0.2, 0.31
+          max: -0.4375, 0.015, 0.34125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.4375, -0.2, 0.31
+          max: 0.46875, 0.015, 0.34125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.5, 0.015, 0.185
+          max: -0.4375, 0.048, 0.31
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArteb24666e371a98d6174a
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.4375, -0.2, 0.185
+          max: 0.5, 0.015, 0.31
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt780f2826b73e732a8db1
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.4375, -0.2, 0.15375
+          max: 0.46875, 0.015, 0.185
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.46875, -0.2, 0.1225
+          max: -0.4375, 0.015, 0.185
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt3fd9b9c7aabaf8816038
+          surfaceAxis: XZ
+        - label: key panel
+          min: -0.4375, -0.25, 0.15375
+          max: 0.4375, 0.015, 0.31
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtfbb5af7af3682daea533
+          surfaceAxis: XZ
+        - label: key panel
+          min: -0.4375, -0.25, 0.1225
+          max: 0.46875, 0.015, 0.15375
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArte3f350921af69563a091
+          surfaceAxis: XZ
+        - label: key panel
+          min: -0.46875, -0.25, 0.09125
+          max: 0.46875, 0.015, 0.1225
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtbbbf9aa2b82aed1621bf
+          surfaceAxis: XZ
+        - label: key panel
+          min: -0.4375, -0.25, 0.06
+          max: 0.4375, 0.015, 0.09125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt2991715f8e9200b66dbd
+          surfaceAxis: XZ
+      - parts:
+        - label: table foot
+          min: -0.34, -0.37, 0
+          max: -0.215, -0.08, 0.06
+          color: '#353239'
+        - label: table foot
+          min: 0.215, -0.37, 0
+          max: 0.34, -0.08, 0.06
+          color: '#353239'
+        - label: display housing
+          min: -0.46875, -0.2, 0.96625
+          max: -0.25, 0.015, 0.9975
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt7719436b4cfa65e9a55a
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.21875, -0.2, 0.96625
+          max: 0.21875, 0.015, 0.9975
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtdc4f4611ec86e181f038
+          surfaceAxis: XZ
+        - label: display housing
+          min: 0.25, -0.2, 0.96625
+          max: 0.46875, 0.015, 0.9975
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt7719436b4cfa65e9a55a
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.5, 0.015, 0.6225
+          max: 0.5, 0.048, 0.96625
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtc962a3f8ed2e6b64cb57
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.5, 0.015, 0.59125
+          max: 0.46875, 0.048, 0.6225
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt222b6bfaec528b08fb07
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.46875, -0.2, 0.56
+          max: 0.4375, 0.015, 0.59125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt4505d5340b29fc50d334
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.4375, -0.2, 0.31
+          max: 0.4375, 0.015, 0.56
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArta182e30460632b67aa02
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.46875, -0.2, 0.59125
+          max: 0.5, 0.015, 0.6225
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.5, 0.015, 0.56
+          max: -0.46875, 0.048, 0.59125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.5, 0.015, 0.34125
+          max: -0.4375, 0.048, 0.56
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArta42ff321dab695ed1741
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.4375, -0.2, 0.34125
+          max: 0.5, 0.015, 0.59125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtc1bce354b6db2dfe4632
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.46875, -0.2, 0.31
+          max: -0.4375, 0.015, 0.34125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.4375, -0.2, 0.31
+          max: 0.46875, 0.015, 0.34125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.5, 0.015, 0.185
+          max: -0.4375, 0.048, 0.31
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArteb24666e371a98d6174a
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.4375, -0.2, 0.185
+          max: 0.5, 0.015, 0.31
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt780f2826b73e732a8db1
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.4375, -0.2, 0.15375
+          max: 0.46875, 0.015, 0.185
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.46875, -0.2, 0.1225
+          max: -0.4375, 0.015, 0.185
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt3fd9b9c7aabaf8816038
+          surfaceAxis: XZ
+        - label: key panel
+          min: -0.4375, -0.25, 0.15375
+          max: 0.4375, 0.015, 0.31
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt5b02553bd00f8e71bc9f
+          surfaceAxis: XZ
+        - label: key panel
+          min: -0.4375, -0.25, 0.1225
+          max: 0.46875, 0.015, 0.15375
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt60b46aae2ad7454aecc2
+          surfaceAxis: XZ
+        - label: key panel
+          min: -0.46875, -0.25, 0.09125
+          max: 0.46875, 0.015, 0.1225
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtbbbf9aa2b82aed1621bf
+          surfaceAxis: XZ
+        - label: key panel
+          min: -0.4375, -0.25, 0.06
+          max: 0.4375, 0.015, 0.09125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt2991715f8e9200b66dbd
+          surfaceAxis: XZ
+      - parts:
+        - label: table foot
+          min: -0.34, -0.37, 0
+          max: -0.215, -0.08, 0.06
+          color: '#353239'
+        - label: table foot
+          min: 0.215, -0.37, 0
+          max: 0.34, -0.08, 0.06
+          color: '#353239'
+        - label: display housing
+          min: -0.46875, -0.2, 0.96625
+          max: -0.25, 0.015, 0.9975
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt7719436b4cfa65e9a55a
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.21875, -0.2, 0.96625
+          max: 0.21875, 0.015, 0.9975
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtdc4f4611ec86e181f038
+          surfaceAxis: XZ
+        - label: display housing
+          min: 0.25, -0.2, 0.96625
+          max: 0.46875, 0.015, 0.9975
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt7719436b4cfa65e9a55a
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.5, 0.015, 0.6225
+          max: 0.5, 0.048, 0.96625
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtc962a3f8ed2e6b64cb57
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.5, 0.015, 0.59125
+          max: 0.46875, 0.048, 0.6225
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt222b6bfaec528b08fb07
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.46875, -0.2, 0.56
+          max: 0.4375, 0.015, 0.59125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt4505d5340b29fc50d334
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.4375, -0.2, 0.31
+          max: 0.4375, 0.015, 0.56
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArta182e30460632b67aa02
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.46875, -0.2, 0.59125
+          max: 0.5, 0.015, 0.6225
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.5, 0.015, 0.56
+          max: -0.46875, 0.048, 0.59125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.5, 0.015, 0.34125
+          max: -0.4375, 0.048, 0.56
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArta42ff321dab695ed1741
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.4375, -0.2, 0.34125
+          max: 0.5, 0.015, 0.59125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtc1bce354b6db2dfe4632
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.46875, -0.2, 0.31
+          max: -0.4375, 0.015, 0.34125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.4375, -0.2, 0.31
+          max: 0.46875, 0.015, 0.34125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.5, 0.015, 0.185
+          max: -0.4375, 0.048, 0.31
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArteb24666e371a98d6174a
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.4375, -0.2, 0.185
+          max: 0.5, 0.015, 0.31
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt780f2826b73e732a8db1
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.4375, -0.2, 0.15375
+          max: 0.46875, 0.015, 0.185
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.46875, -0.2, 0.1225
+          max: -0.4375, 0.015, 0.185
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt3fd9b9c7aabaf8816038
+          surfaceAxis: XZ
+        - label: key panel
+          min: -0.4375, -0.25, 0.15375
+          max: 0.4375, 0.015, 0.31
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt07e9ab7145b2bf589810
+          surfaceAxis: XZ
+        - label: key panel
+          min: -0.4375, -0.25, 0.1225
+          max: 0.46875, 0.015, 0.15375
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt87105f79b677f0955ff9
+          surfaceAxis: XZ
+        - label: key panel
+          min: -0.46875, -0.25, 0.09125
+          max: 0.46875, 0.015, 0.1225
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtbbbf9aa2b82aed1621bf
+          surfaceAxis: XZ
+        - label: key panel
+          min: -0.4375, -0.25, 0.06
+          max: 0.4375, 0.015, 0.09125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt2991715f8e9200b66dbd
+          surfaceAxis: XZ
+      - parts:
+        - label: table foot
+          min: -0.34, -0.37, 0
+          max: -0.215, -0.08, 0.06
+          color: '#353239'
+        - label: table foot
+          min: 0.215, -0.37, 0
+          max: 0.34, -0.08, 0.06
+          color: '#353239'
+        - label: display housing
+          min: -0.46875, -0.2, 0.96625
+          max: -0.25, 0.015, 0.9975
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt7719436b4cfa65e9a55a
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.21875, -0.2, 0.96625
+          max: 0.21875, 0.015, 0.9975
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtdc4f4611ec86e181f038
+          surfaceAxis: XZ
+        - label: display housing
+          min: 0.25, -0.2, 0.96625
+          max: 0.46875, 0.015, 0.9975
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt7719436b4cfa65e9a55a
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.5, 0.015, 0.6225
+          max: 0.5, 0.048, 0.96625
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtc962a3f8ed2e6b64cb57
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.5, 0.015, 0.59125
+          max: 0.46875, 0.048, 0.6225
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt222b6bfaec528b08fb07
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.46875, -0.2, 0.56
+          max: 0.4375, 0.015, 0.59125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt4505d5340b29fc50d334
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.4375, -0.2, 0.31
+          max: 0.4375, 0.015, 0.56
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArta182e30460632b67aa02
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.46875, -0.2, 0.59125
+          max: 0.5, 0.015, 0.6225
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.5, 0.015, 0.56
+          max: -0.46875, 0.048, 0.59125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.5, 0.015, 0.34125
+          max: -0.4375, 0.048, 0.56
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArta42ff321dab695ed1741
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.4375, -0.2, 0.34125
+          max: 0.5, 0.015, 0.59125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtc1bce354b6db2dfe4632
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.46875, -0.2, 0.31
+          max: -0.4375, 0.015, 0.34125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.4375, -0.2, 0.31
+          max: 0.46875, 0.015, 0.34125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.5, 0.015, 0.185
+          max: -0.4375, 0.048, 0.31
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArteb24666e371a98d6174a
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.4375, -0.2, 0.185
+          max: 0.5, 0.015, 0.31
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt780f2826b73e732a8db1
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.4375, -0.2, 0.15375
+          max: 0.46875, 0.015, 0.185
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.46875, -0.2, 0.1225
+          max: -0.4375, 0.015, 0.185
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt3fd9b9c7aabaf8816038
+          surfaceAxis: XZ
+        - label: key panel
+          min: -0.4375, -0.25, 0.15375
+          max: 0.4375, 0.015, 0.31
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt9744ad39aac52e0d5647
+          surfaceAxis: XZ
+        - label: key panel
+          min: -0.4375, -0.25, 0.1225
+          max: 0.46875, 0.015, 0.15375
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt87105f79b677f0955ff9
+          surfaceAxis: XZ
+        - label: key panel
+          min: -0.46875, -0.25, 0.09125
+          max: 0.46875, 0.015, 0.1225
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtbbbf9aa2b82aed1621bf
+          surfaceAxis: XZ
+        - label: key panel
+          min: -0.4375, -0.25, 0.06
+          max: 0.4375, 0.015, 0.09125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt2991715f8e9200b66dbd
+          surfaceAxis: XZ
+      - parts:
+        - label: table foot
+          min: -0.34, -0.37, 0
+          max: -0.215, -0.08, 0.06
+          color: '#353239'
+        - label: table foot
+          min: 0.215, -0.37, 0
+          max: 0.34, -0.08, 0.06
+          color: '#353239'
+        - label: display housing
+          min: -0.46875, -0.2, 0.96625
+          max: -0.25, 0.015, 0.9975
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt7719436b4cfa65e9a55a
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.21875, -0.2, 0.96625
+          max: 0.21875, 0.015, 0.9975
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtdc4f4611ec86e181f038
+          surfaceAxis: XZ
+        - label: display housing
+          min: 0.25, -0.2, 0.96625
+          max: 0.46875, 0.015, 0.9975
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt7719436b4cfa65e9a55a
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.5, 0.015, 0.6225
+          max: 0.5, 0.048, 0.96625
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtc962a3f8ed2e6b64cb57
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.5, 0.015, 0.59125
+          max: 0.46875, 0.048, 0.6225
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt222b6bfaec528b08fb07
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.46875, -0.2, 0.56
+          max: 0.4375, 0.015, 0.59125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt4505d5340b29fc50d334
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.4375, -0.2, 0.31
+          max: 0.4375, 0.015, 0.56
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArta182e30460632b67aa02
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.46875, -0.2, 0.59125
+          max: 0.5, 0.015, 0.6225
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.5, 0.015, 0.56
+          max: -0.46875, 0.048, 0.59125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.5, 0.015, 0.34125
+          max: -0.4375, 0.048, 0.56
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArta42ff321dab695ed1741
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.4375, -0.2, 0.34125
+          max: 0.5, 0.015, 0.59125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtc1bce354b6db2dfe4632
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.46875, -0.2, 0.31
+          max: -0.4375, 0.015, 0.34125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.4375, -0.2, 0.31
+          max: 0.46875, 0.015, 0.34125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.5, 0.015, 0.185
+          max: -0.4375, 0.048, 0.31
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArteb24666e371a98d6174a
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.4375, -0.2, 0.185
+          max: 0.5, 0.015, 0.31
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt780f2826b73e732a8db1
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.4375, -0.2, 0.15375
+          max: 0.46875, 0.015, 0.185
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.46875, -0.2, 0.1225
+          max: -0.4375, 0.015, 0.185
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt3fd9b9c7aabaf8816038
+          surfaceAxis: XZ
+        - label: key panel
+          min: -0.4375, -0.25, 0.15375
+          max: 0.4375, 0.015, 0.31
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt620dd9e1f3ecb29a4e40
+          surfaceAxis: XZ
+        - label: key panel
+          min: -0.4375, -0.25, 0.1225
+          max: 0.46875, 0.015, 0.15375
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt2f5e5abf1f5178858dbb
+          surfaceAxis: XZ
+        - label: key panel
+          min: -0.46875, -0.25, 0.09125
+          max: 0.46875, 0.015, 0.1225
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtbbbf9aa2b82aed1621bf
+          surfaceAxis: XZ
+        - label: key panel
+          min: -0.4375, -0.25, 0.06
+          max: 0.4375, 0.015, 0.09125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt2991715f8e9200b66dbd
+          surfaceAxis: XZ
+      - parts:
+        - label: table foot
+          min: -0.34, -0.37, 0
+          max: -0.215, -0.08, 0.06
+          color: '#353239'
+        - label: table foot
+          min: 0.215, -0.37, 0
+          max: 0.34, -0.08, 0.06
+          color: '#353239'
+        - label: display housing
+          min: -0.46875, -0.2, 0.96625
+          max: -0.25, 0.015, 0.9975
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt7719436b4cfa65e9a55a
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.21875, -0.2, 0.96625
+          max: 0.21875, 0.015, 0.9975
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtdc4f4611ec86e181f038
+          surfaceAxis: XZ
+        - label: display housing
+          min: 0.25, -0.2, 0.96625
+          max: 0.46875, 0.015, 0.9975
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt7719436b4cfa65e9a55a
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.5, 0.015, 0.6225
+          max: 0.5, 0.048, 0.96625
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtc962a3f8ed2e6b64cb57
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.5, 0.015, 0.59125
+          max: 0.46875, 0.048, 0.6225
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt222b6bfaec528b08fb07
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.46875, -0.2, 0.56
+          max: 0.4375, 0.015, 0.59125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt4505d5340b29fc50d334
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.4375, -0.2, 0.31
+          max: 0.4375, 0.015, 0.56
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArta182e30460632b67aa02
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.46875, -0.2, 0.59125
+          max: 0.5, 0.015, 0.6225
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.5, 0.015, 0.56
+          max: -0.46875, 0.048, 0.59125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.5, 0.015, 0.34125
+          max: -0.4375, 0.048, 0.56
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArta42ff321dab695ed1741
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.4375, -0.2, 0.34125
+          max: 0.5, 0.015, 0.59125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtc1bce354b6db2dfe4632
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.46875, -0.2, 0.31
+          max: -0.4375, 0.015, 0.34125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.4375, -0.2, 0.31
+          max: 0.46875, 0.015, 0.34125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.5, 0.015, 0.185
+          max: -0.4375, 0.048, 0.31
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArteb24666e371a98d6174a
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.4375, -0.2, 0.185
+          max: 0.5, 0.015, 0.31
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt780f2826b73e732a8db1
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.4375, -0.2, 0.15375
+          max: 0.46875, 0.015, 0.185
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.46875, -0.2, 0.1225
+          max: -0.4375, 0.015, 0.185
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt3fd9b9c7aabaf8816038
+          surfaceAxis: XZ
+        - label: key panel
+          min: -0.4375, -0.25, 0.15375
+          max: 0.4375, 0.015, 0.31
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt956ad9d1f6f2d809436f
+          surfaceAxis: XZ
+        - label: key panel
+          min: -0.4375, -0.25, 0.1225
+          max: 0.46875, 0.015, 0.15375
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt85a9887cf36248dc2f01
+          surfaceAxis: XZ
+        - label: key panel
+          min: -0.46875, -0.25, 0.09125
+          max: 0.46875, 0.015, 0.1225
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtbbbf9aa2b82aed1621bf
+          surfaceAxis: XZ
+        - label: key panel
+          min: -0.4375, -0.25, 0.06
+          max: 0.4375, 0.015, 0.09125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt2991715f8e9200b66dbd
+          surfaceAxis: XZ
+      - parts:
+        - label: table foot
+          min: -0.34, -0.37, 0
+          max: -0.215, -0.08, 0.06
+          color: '#353239'
+        - label: table foot
+          min: 0.215, -0.37, 0
+          max: 0.34, -0.08, 0.06
+          color: '#353239'
+        - label: display housing
+          min: -0.46875, -0.2, 0.96625
+          max: -0.25, 0.015, 0.9975
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt7719436b4cfa65e9a55a
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.21875, -0.2, 0.96625
+          max: 0.21875, 0.015, 0.9975
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtdc4f4611ec86e181f038
+          surfaceAxis: XZ
+        - label: display housing
+          min: 0.25, -0.2, 0.96625
+          max: 0.46875, 0.015, 0.9975
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt7719436b4cfa65e9a55a
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.5, 0.015, 0.6225
+          max: 0.5, 0.048, 0.96625
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtc962a3f8ed2e6b64cb57
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.5, 0.015, 0.59125
+          max: 0.46875, 0.048, 0.6225
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt222b6bfaec528b08fb07
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.46875, -0.2, 0.56
+          max: 0.4375, 0.015, 0.59125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt4505d5340b29fc50d334
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.4375, -0.2, 0.31
+          max: 0.4375, 0.015, 0.56
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArta182e30460632b67aa02
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.46875, -0.2, 0.59125
+          max: 0.5, 0.015, 0.6225
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.5, 0.015, 0.56
+          max: -0.46875, 0.048, 0.59125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.5, 0.015, 0.34125
+          max: -0.4375, 0.048, 0.56
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArta42ff321dab695ed1741
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.4375, -0.2, 0.34125
+          max: 0.5, 0.015, 0.59125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtc1bce354b6db2dfe4632
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.46875, -0.2, 0.31
+          max: -0.4375, 0.015, 0.34125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.4375, -0.2, 0.31
+          max: 0.46875, 0.015, 0.34125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.5, 0.015, 0.185
+          max: -0.4375, 0.048, 0.31
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArteb24666e371a98d6174a
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.4375, -0.2, 0.185
+          max: 0.5, 0.015, 0.31
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt780f2826b73e732a8db1
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.4375, -0.2, 0.15375
+          max: 0.46875, 0.015, 0.185
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.46875, -0.2, 0.1225
+          max: -0.4375, 0.015, 0.185
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt3fd9b9c7aabaf8816038
+          surfaceAxis: XZ
+        - label: key panel
+          min: -0.4375, -0.25, 0.15375
+          max: 0.4375, 0.015, 0.31
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt47ae0894d6c1922c9940
+          surfaceAxis: XZ
+        - label: key panel
+          min: -0.4375, -0.25, 0.1225
+          max: 0.46875, 0.015, 0.15375
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt87105f79b677f0955ff9
+          surfaceAxis: XZ
+        - label: key panel
+          min: -0.46875, -0.25, 0.09125
+          max: 0.46875, 0.015, 0.1225
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtbbbf9aa2b82aed1621bf
+          surfaceAxis: XZ
+        - label: key panel
+          min: -0.4375, -0.25, 0.06
+          max: 0.4375, 0.015, 0.09125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt2991715f8e9200b66dbd
+          surfaceAxis: XZ
+      - parts:
+        - label: table foot
+          min: -0.34, -0.37, 0
+          max: -0.215, -0.08, 0.06
+          color: '#353239'
+        - label: table foot
+          min: 0.215, -0.37, 0
+          max: 0.34, -0.08, 0.06
+          color: '#353239'
+        - label: display housing
+          min: -0.46875, -0.2, 0.96625
+          max: -0.25, 0.015, 0.9975
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt7719436b4cfa65e9a55a
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.21875, -0.2, 0.96625
+          max: 0.21875, 0.015, 0.9975
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtdc4f4611ec86e181f038
+          surfaceAxis: XZ
+        - label: display housing
+          min: 0.25, -0.2, 0.96625
+          max: 0.46875, 0.015, 0.9975
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt7719436b4cfa65e9a55a
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.5, 0.015, 0.6225
+          max: 0.5, 0.048, 0.96625
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtc962a3f8ed2e6b64cb57
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.5, 0.015, 0.59125
+          max: 0.46875, 0.048, 0.6225
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt222b6bfaec528b08fb07
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.46875, -0.2, 0.56
+          max: 0.4375, 0.015, 0.59125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt4505d5340b29fc50d334
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.4375, -0.2, 0.31
+          max: 0.4375, 0.015, 0.56
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArta182e30460632b67aa02
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.46875, -0.2, 0.59125
+          max: 0.5, 0.015, 0.6225
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.5, 0.015, 0.56
+          max: -0.46875, 0.048, 0.59125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.5, 0.015, 0.34125
+          max: -0.4375, 0.048, 0.56
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArta42ff321dab695ed1741
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.4375, -0.2, 0.34125
+          max: 0.5, 0.015, 0.59125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtc1bce354b6db2dfe4632
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.46875, -0.2, 0.31
+          max: -0.4375, 0.015, 0.34125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.4375, -0.2, 0.31
+          max: 0.46875, 0.015, 0.34125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.5, 0.015, 0.185
+          max: -0.4375, 0.048, 0.31
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArteb24666e371a98d6174a
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.4375, -0.2, 0.185
+          max: 0.5, 0.015, 0.31
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt780f2826b73e732a8db1
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.4375, -0.2, 0.15375
+          max: 0.46875, 0.015, 0.185
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.46875, -0.2, 0.1225
+          max: -0.4375, 0.015, 0.185
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt3fd9b9c7aabaf8816038
+          surfaceAxis: XZ
+        - label: key panel
+          min: -0.4375, -0.25, 0.15375
+          max: 0.4375, 0.015, 0.31
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArta4b7e02d2cce5cabe5ad
+          surfaceAxis: XZ
+        - label: key panel
+          min: -0.4375, -0.25, 0.1225
+          max: 0.46875, 0.015, 0.15375
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt87105f79b677f0955ff9
+          surfaceAxis: XZ
+        - label: key panel
+          min: -0.46875, -0.25, 0.09125
+          max: 0.46875, 0.015, 0.1225
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtbbbf9aa2b82aed1621bf
+          surfaceAxis: XZ
+        - label: key panel
+          min: -0.4375, -0.25, 0.06
+          max: 0.4375, 0.015, 0.09125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt2991715f8e9200b66dbd
+          surfaceAxis: XZ
+      delays: *id003
+  description: Control case over the saved reinforced table. The upright case depth, foot spacing and one-pixel
+    edge return are inferred.
+- type: cmu3DModel
+  id: CMU3DHunterOverwatchTableFlight
+  label: Hunter table control console
+  status: draft
+  sourcePrototypes:
+  - CMUHunterShipPlacedCMUHunterShipFlightConsoleOverwatchSouthOffset0x13
+  referencePrototype: CMUHunterShipPlacedCMUHunterShipFlightConsoleOverwatchSouthOffset0x13
+  referenceRsi: CMU14/HunterShip/obj/structures/machinery/yautja_machines.rsi
+  referenceState: overwatch
+  sourceDirections: 1
+  referenceDirection: 0
+  sourcePinnedFacing: true
+  sourceSpriteOffset: 0,0.4063
+  groundOffset: 0.0,0.40625
+  placement: surface
+  parts: &id004
+  - label: table foot
+    min: -0.34, -0.37, 0
+    max: -0.215, -0.08, 0.06
+    color: '#353239'
+  - label: table foot
+    min: 0.215, -0.37, 0
+    max: 0.34, -0.08, 0.06
+    color: '#353239'
+  - label: display housing
+    min: -0.46875, -0.2, 0.96625
+    max: -0.25, 0.015, 0.9975
+    color: '#FFFFFF'
+    surface: CMU3DHunterReactorDeskArt7719436b4cfa65e9a55a
+    surfaceAxis: XZ
+  - label: display housing
+    min: -0.21875, -0.2, 0.96625
+    max: 0.21875, 0.015, 0.9975
+    color: '#FFFFFF'
+    surface: CMU3DHunterReactorDeskArtdc4f4611ec86e181f038
+    surfaceAxis: XZ
+  - label: display housing
+    min: 0.25, -0.2, 0.96625
+    max: 0.46875, 0.015, 0.9975
+    color: '#FFFFFF'
+    surface: CMU3DHunterReactorDeskArt7719436b4cfa65e9a55a
+    surfaceAxis: XZ
+  - label: display housing
+    min: -0.5, -0.2, 0.6225
+    max: 0.5, 0.015, 0.96625
+    color: '#FFFFFF'
+    surface: CMU3DHunterReactorDeskArtc962a3f8ed2e6b64cb57
+    surfaceAxis: XZ
+  - label: display housing
+    min: -0.5, -0.2, 0.59125
+    max: 0.46875, 0.015, 0.6225
+    color: '#FFFFFF'
+    surface: CMU3DHunterReactorDeskArt222b6bfaec528b08fb07
+    surfaceAxis: XZ
+  - label: display housing
+    min: -0.46875, -0.2, 0.56
+    max: 0.4375, 0.015, 0.59125
+    color: '#FFFFFF'
+    surface: CMU3DHunterReactorDeskArt4505d5340b29fc50d334
+    surfaceAxis: XZ
+  - label: display housing
+    min: -0.4375, -0.2, 0.31
+    max: 0.4375, 0.015, 0.56
+    color: '#FFFFFF'
+    surface: CMU3DHunterReactorDeskArta182e30460632b67aa02
+    surfaceAxis: XZ
+  - label: terminal recess
+    min: 0.46875, -0.2, 0.59125
+    max: 0.5, 0.015, 0.6225
+    color: '#FFFFFF'
+    surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+    surfaceAxis: XZ
+  - label: terminal recess
+    min: -0.5, -0.2, 0.56
+    max: -0.46875, 0.015, 0.59125
+    color: '#FFFFFF'
+    surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+    surfaceAxis: XZ
+  - label: terminal recess
+    min: -0.5, -0.2, 0.34125
+    max: -0.4375, 0.015, 0.56
+    color: '#FFFFFF'
+    surface: CMU3DHunterReactorDeskArta42ff321dab695ed1741
+    surfaceAxis: XZ
+  - label: terminal recess
+    min: 0.4375, -0.2, 0.34125
+    max: 0.5, 0.015, 0.59125
+    color: '#FFFFFF'
+    surface: CMU3DHunterReactorDeskArtc1bce354b6db2dfe4632
+    surfaceAxis: XZ
+  - label: terminal recess
+    min: -0.46875, -0.2, 0.31
+    max: -0.4375, 0.015, 0.34125
+    color: '#FFFFFF'
+    surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+    surfaceAxis: XZ
+  - label: terminal recess
+    min: 0.4375, -0.2, 0.31
+    max: 0.46875, 0.015, 0.34125
+    color: '#FFFFFF'
+    surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+    surfaceAxis: XZ
+  - label: terminal recess
+    min: -0.5, -0.2, 0.185
+    max: -0.4375, 0.015, 0.31
+    color: '#FFFFFF'
+    surface: CMU3DHunterReactorDeskArteb24666e371a98d6174a
+    surfaceAxis: XZ
+  - label: terminal recess
+    min: 0.4375, -0.2, 0.185
+    max: 0.5, 0.015, 0.31
+    color: '#FFFFFF'
+    surface: CMU3DHunterReactorDeskArt780f2826b73e732a8db1
+    surfaceAxis: XZ
+  - label: terminal recess
+    min: 0.4375, -0.2, 0.15375
+    max: 0.46875, 0.015, 0.185
+    color: '#FFFFFF'
+    surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+    surfaceAxis: XZ
+  - label: terminal recess
+    min: -0.46875, -0.2, 0.1225
+    max: -0.4375, 0.015, 0.185
+    color: '#FFFFFF'
+    surface: CMU3DHunterReactorDeskArt3fd9b9c7aabaf8816038
+    surfaceAxis: XZ
+  - label: key panel
+    min: -0.4375, -0.25, 0.15375
+    max: 0.4375, 0.015, 0.31
+    color: '#FFFFFF'
+    surface: CMU3DHunterReactorDeskArta4b7e02d2cce5cabe5ad
+    surfaceAxis: XZ
+  - label: key panel
+    min: -0.4375, -0.25, 0.1225
+    max: 0.46875, 0.015, 0.15375
+    color: '#FFFFFF'
+    surface: CMU3DHunterReactorDeskArt87105f79b677f0955ff9
+    surfaceAxis: XZ
+  - label: key panel
+    min: -0.46875, -0.25, 0.09125
+    max: 0.46875, 0.015, 0.1225
+    color: '#FFFFFF'
+    surface: CMU3DHunterReactorDeskArtbbbf9aa2b82aed1621bf
+    surfaceAxis: XZ
+  - label: key panel
+    min: -0.4375, -0.25, 0.06
+    max: 0.4375, 0.015, 0.09125
+    color: '#FFFFFF'
+    surface: CMU3DHunterReactorDeskArt2991715f8e9200b66dbd
+    surfaceAxis: XZ
+  spriteStates:
+    overwatch:
+      frames:
+      - parts: *id004
+      - parts:
+        - label: table foot
+          min: -0.34, -0.37, 0
+          max: -0.215, -0.08, 0.06
+          color: '#353239'
+        - label: table foot
+          min: 0.215, -0.37, 0
+          max: 0.34, -0.08, 0.06
+          color: '#353239'
+        - label: display housing
+          min: -0.46875, -0.2, 0.96625
+          max: -0.25, 0.015, 0.9975
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt7719436b4cfa65e9a55a
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.21875, -0.2, 0.96625
+          max: 0.21875, 0.015, 0.9975
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtdc4f4611ec86e181f038
+          surfaceAxis: XZ
+        - label: display housing
+          min: 0.25, -0.2, 0.96625
+          max: 0.46875, 0.015, 0.9975
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt7719436b4cfa65e9a55a
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.5, -0.2, 0.6225
+          max: 0.5, 0.015, 0.96625
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtc962a3f8ed2e6b64cb57
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.5, -0.2, 0.59125
+          max: 0.46875, 0.015, 0.6225
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt222b6bfaec528b08fb07
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.46875, -0.2, 0.56
+          max: 0.4375, 0.015, 0.59125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt4505d5340b29fc50d334
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.4375, -0.2, 0.31
+          max: 0.4375, 0.015, 0.56
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArta182e30460632b67aa02
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.46875, -0.2, 0.59125
+          max: 0.5, 0.015, 0.6225
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.5, -0.2, 0.56
+          max: -0.46875, 0.015, 0.59125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.5, -0.2, 0.52875
+          max: -0.4375, 0.015, 0.56
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt0ba4ba7bc84d03f33465
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.5, -0.2, 0.4975
+          max: -0.46875, 0.015, 0.52875
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.5, -0.2, 0.34125
+          max: -0.4375, 0.015, 0.4975
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArted2c35e225866ea57ffd
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.4375, -0.2, 0.34125
+          max: 0.5, 0.015, 0.59125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtc1bce354b6db2dfe4632
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.46875, -0.2, 0.31
+          max: -0.4375, 0.015, 0.34125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.4375, -0.2, 0.31
+          max: 0.46875, 0.015, 0.34125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.5, -0.2, 0.185
+          max: -0.4375, 0.015, 0.31
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArteb24666e371a98d6174a
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.4375, -0.2, 0.185
+          max: 0.5, 0.015, 0.31
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt780f2826b73e732a8db1
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.4375, -0.2, 0.15375
+          max: 0.46875, 0.015, 0.185
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.46875, -0.2, 0.1225
+          max: -0.4375, 0.015, 0.185
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt3fd9b9c7aabaf8816038
+          surfaceAxis: XZ
+        - label: key panel
+          min: -0.4375, -0.25, 0.15375
+          max: 0.4375, 0.015, 0.31
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtb509cabeda773166f320
+          surfaceAxis: XZ
+        - label: key panel
+          min: -0.4375, -0.25, 0.1225
+          max: 0.46875, 0.015, 0.15375
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt87105f79b677f0955ff9
+          surfaceAxis: XZ
+        - label: key panel
+          min: -0.46875, -0.25, 0.09125
+          max: 0.46875, 0.015, 0.1225
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtbbbf9aa2b82aed1621bf
+          surfaceAxis: XZ
+        - label: key panel
+          min: -0.4375, -0.25, 0.06
+          max: 0.4375, 0.015, 0.09125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt2991715f8e9200b66dbd
+          surfaceAxis: XZ
+      - parts:
+        - label: table foot
+          min: -0.34, -0.37, 0
+          max: -0.215, -0.08, 0.06
+          color: '#353239'
+        - label: table foot
+          min: 0.215, -0.37, 0
+          max: 0.34, -0.08, 0.06
+          color: '#353239'
+        - label: display housing
+          min: -0.46875, -0.2, 0.96625
+          max: -0.25, 0.015, 0.9975
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt7719436b4cfa65e9a55a
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.21875, -0.2, 0.96625
+          max: 0.21875, 0.015, 0.9975
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtdc4f4611ec86e181f038
+          surfaceAxis: XZ
+        - label: display housing
+          min: 0.25, -0.2, 0.96625
+          max: 0.46875, 0.015, 0.9975
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt7719436b4cfa65e9a55a
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.5, -0.2, 0.6225
+          max: 0.5, 0.015, 0.96625
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtc962a3f8ed2e6b64cb57
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.5, -0.2, 0.59125
+          max: 0.46875, 0.015, 0.6225
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt222b6bfaec528b08fb07
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.46875, -0.2, 0.56
+          max: 0.4375, 0.015, 0.59125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt4505d5340b29fc50d334
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.4375, -0.2, 0.31
+          max: 0.4375, 0.015, 0.56
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArta182e30460632b67aa02
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.46875, -0.2, 0.59125
+          max: 0.5, 0.015, 0.6225
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.5, -0.2, 0.56
+          max: -0.46875, 0.015, 0.59125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.5, -0.2, 0.34125
+          max: -0.4375, 0.015, 0.56
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArta42ff321dab695ed1741
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.4375, -0.2, 0.34125
+          max: 0.5, 0.015, 0.59125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtc1bce354b6db2dfe4632
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.46875, -0.2, 0.31
+          max: -0.4375, 0.015, 0.34125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.4375, -0.2, 0.31
+          max: 0.46875, 0.015, 0.34125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.5, -0.2, 0.185
+          max: -0.4375, 0.015, 0.31
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArteb24666e371a98d6174a
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.4375, -0.2, 0.185
+          max: 0.5, 0.015, 0.31
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt780f2826b73e732a8db1
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.4375, -0.2, 0.15375
+          max: 0.46875, 0.015, 0.185
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.46875, -0.2, 0.1225
+          max: -0.4375, 0.015, 0.185
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt3fd9b9c7aabaf8816038
+          surfaceAxis: XZ
+        - label: key panel
+          min: -0.4375, -0.25, 0.15375
+          max: 0.4375, 0.015, 0.31
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtfbb5af7af3682daea533
+          surfaceAxis: XZ
+        - label: key panel
+          min: -0.4375, -0.25, 0.1225
+          max: 0.46875, 0.015, 0.15375
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArte3f350921af69563a091
+          surfaceAxis: XZ
+        - label: key panel
+          min: -0.46875, -0.25, 0.09125
+          max: 0.46875, 0.015, 0.1225
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtbbbf9aa2b82aed1621bf
+          surfaceAxis: XZ
+        - label: key panel
+          min: -0.4375, -0.25, 0.06
+          max: 0.4375, 0.015, 0.09125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt2991715f8e9200b66dbd
+          surfaceAxis: XZ
+      - parts:
+        - label: table foot
+          min: -0.34, -0.37, 0
+          max: -0.215, -0.08, 0.06
+          color: '#353239'
+        - label: table foot
+          min: 0.215, -0.37, 0
+          max: 0.34, -0.08, 0.06
+          color: '#353239'
+        - label: display housing
+          min: -0.46875, -0.2, 0.96625
+          max: -0.25, 0.015, 0.9975
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt7719436b4cfa65e9a55a
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.21875, -0.2, 0.96625
+          max: 0.21875, 0.015, 0.9975
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtdc4f4611ec86e181f038
+          surfaceAxis: XZ
+        - label: display housing
+          min: 0.25, -0.2, 0.96625
+          max: 0.46875, 0.015, 0.9975
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt7719436b4cfa65e9a55a
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.5, -0.2, 0.6225
+          max: 0.5, 0.015, 0.96625
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtc962a3f8ed2e6b64cb57
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.5, -0.2, 0.59125
+          max: 0.46875, 0.015, 0.6225
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt222b6bfaec528b08fb07
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.46875, -0.2, 0.56
+          max: 0.4375, 0.015, 0.59125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt4505d5340b29fc50d334
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.4375, -0.2, 0.31
+          max: 0.4375, 0.015, 0.56
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArta182e30460632b67aa02
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.46875, -0.2, 0.59125
+          max: 0.5, 0.015, 0.6225
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.5, -0.2, 0.56
+          max: -0.46875, 0.015, 0.59125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.5, -0.2, 0.34125
+          max: -0.4375, 0.015, 0.56
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArta42ff321dab695ed1741
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.4375, -0.2, 0.34125
+          max: 0.5, 0.015, 0.59125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtc1bce354b6db2dfe4632
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.46875, -0.2, 0.31
+          max: -0.4375, 0.015, 0.34125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.4375, -0.2, 0.31
+          max: 0.46875, 0.015, 0.34125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.5, -0.2, 0.185
+          max: -0.4375, 0.015, 0.31
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArteb24666e371a98d6174a
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.4375, -0.2, 0.185
+          max: 0.5, 0.015, 0.31
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt780f2826b73e732a8db1
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.4375, -0.2, 0.15375
+          max: 0.46875, 0.015, 0.185
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.46875, -0.2, 0.1225
+          max: -0.4375, 0.015, 0.185
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt3fd9b9c7aabaf8816038
+          surfaceAxis: XZ
+        - label: key panel
+          min: -0.4375, -0.25, 0.15375
+          max: 0.4375, 0.015, 0.31
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt5b02553bd00f8e71bc9f
+          surfaceAxis: XZ
+        - label: key panel
+          min: -0.4375, -0.25, 0.1225
+          max: 0.46875, 0.015, 0.15375
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt60b46aae2ad7454aecc2
+          surfaceAxis: XZ
+        - label: key panel
+          min: -0.46875, -0.25, 0.09125
+          max: 0.46875, 0.015, 0.1225
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtbbbf9aa2b82aed1621bf
+          surfaceAxis: XZ
+        - label: key panel
+          min: -0.4375, -0.25, 0.06
+          max: 0.4375, 0.015, 0.09125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt2991715f8e9200b66dbd
+          surfaceAxis: XZ
+      - parts:
+        - label: table foot
+          min: -0.34, -0.37, 0
+          max: -0.215, -0.08, 0.06
+          color: '#353239'
+        - label: table foot
+          min: 0.215, -0.37, 0
+          max: 0.34, -0.08, 0.06
+          color: '#353239'
+        - label: display housing
+          min: -0.46875, -0.2, 0.96625
+          max: -0.25, 0.015, 0.9975
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt7719436b4cfa65e9a55a
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.21875, -0.2, 0.96625
+          max: 0.21875, 0.015, 0.9975
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtdc4f4611ec86e181f038
+          surfaceAxis: XZ
+        - label: display housing
+          min: 0.25, -0.2, 0.96625
+          max: 0.46875, 0.015, 0.9975
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt7719436b4cfa65e9a55a
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.5, -0.2, 0.6225
+          max: 0.5, 0.015, 0.96625
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtc962a3f8ed2e6b64cb57
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.5, -0.2, 0.59125
+          max: 0.46875, 0.015, 0.6225
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt222b6bfaec528b08fb07
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.46875, -0.2, 0.56
+          max: 0.4375, 0.015, 0.59125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt4505d5340b29fc50d334
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.4375, -0.2, 0.31
+          max: 0.4375, 0.015, 0.56
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArta182e30460632b67aa02
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.46875, -0.2, 0.59125
+          max: 0.5, 0.015, 0.6225
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.5, -0.2, 0.56
+          max: -0.46875, 0.015, 0.59125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.5, -0.2, 0.34125
+          max: -0.4375, 0.015, 0.56
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArta42ff321dab695ed1741
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.4375, -0.2, 0.34125
+          max: 0.5, 0.015, 0.59125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtc1bce354b6db2dfe4632
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.46875, -0.2, 0.31
+          max: -0.4375, 0.015, 0.34125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.4375, -0.2, 0.31
+          max: 0.46875, 0.015, 0.34125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.5, -0.2, 0.185
+          max: -0.4375, 0.015, 0.31
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArteb24666e371a98d6174a
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.4375, -0.2, 0.185
+          max: 0.5, 0.015, 0.31
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt780f2826b73e732a8db1
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.4375, -0.2, 0.15375
+          max: 0.46875, 0.015, 0.185
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.46875, -0.2, 0.1225
+          max: -0.4375, 0.015, 0.185
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt3fd9b9c7aabaf8816038
+          surfaceAxis: XZ
+        - label: key panel
+          min: -0.4375, -0.25, 0.15375
+          max: 0.4375, 0.015, 0.31
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt07e9ab7145b2bf589810
+          surfaceAxis: XZ
+        - label: key panel
+          min: -0.4375, -0.25, 0.1225
+          max: 0.46875, 0.015, 0.15375
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt87105f79b677f0955ff9
+          surfaceAxis: XZ
+        - label: key panel
+          min: -0.46875, -0.25, 0.09125
+          max: 0.46875, 0.015, 0.1225
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtbbbf9aa2b82aed1621bf
+          surfaceAxis: XZ
+        - label: key panel
+          min: -0.4375, -0.25, 0.06
+          max: 0.4375, 0.015, 0.09125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt2991715f8e9200b66dbd
+          surfaceAxis: XZ
+      - parts:
+        - label: table foot
+          min: -0.34, -0.37, 0
+          max: -0.215, -0.08, 0.06
+          color: '#353239'
+        - label: table foot
+          min: 0.215, -0.37, 0
+          max: 0.34, -0.08, 0.06
+          color: '#353239'
+        - label: display housing
+          min: -0.46875, -0.2, 0.96625
+          max: -0.25, 0.015, 0.9975
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt7719436b4cfa65e9a55a
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.21875, -0.2, 0.96625
+          max: 0.21875, 0.015, 0.9975
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtdc4f4611ec86e181f038
+          surfaceAxis: XZ
+        - label: display housing
+          min: 0.25, -0.2, 0.96625
+          max: 0.46875, 0.015, 0.9975
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt7719436b4cfa65e9a55a
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.5, -0.2, 0.6225
+          max: 0.5, 0.015, 0.96625
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtc962a3f8ed2e6b64cb57
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.5, -0.2, 0.59125
+          max: 0.46875, 0.015, 0.6225
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt222b6bfaec528b08fb07
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.46875, -0.2, 0.56
+          max: 0.4375, 0.015, 0.59125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt4505d5340b29fc50d334
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.4375, -0.2, 0.31
+          max: 0.4375, 0.015, 0.56
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArta182e30460632b67aa02
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.46875, -0.2, 0.59125
+          max: 0.5, 0.015, 0.6225
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.5, -0.2, 0.56
+          max: -0.46875, 0.015, 0.59125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.5, -0.2, 0.34125
+          max: -0.4375, 0.015, 0.56
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArta42ff321dab695ed1741
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.4375, -0.2, 0.34125
+          max: 0.5, 0.015, 0.59125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtc1bce354b6db2dfe4632
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.46875, -0.2, 0.31
+          max: -0.4375, 0.015, 0.34125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.4375, -0.2, 0.31
+          max: 0.46875, 0.015, 0.34125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.5, -0.2, 0.185
+          max: -0.4375, 0.015, 0.31
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArteb24666e371a98d6174a
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.4375, -0.2, 0.185
+          max: 0.5, 0.015, 0.31
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt780f2826b73e732a8db1
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.4375, -0.2, 0.15375
+          max: 0.46875, 0.015, 0.185
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.46875, -0.2, 0.1225
+          max: -0.4375, 0.015, 0.185
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt3fd9b9c7aabaf8816038
+          surfaceAxis: XZ
+        - label: key panel
+          min: -0.4375, -0.25, 0.15375
+          max: 0.4375, 0.015, 0.31
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt9744ad39aac52e0d5647
+          surfaceAxis: XZ
+        - label: key panel
+          min: -0.4375, -0.25, 0.1225
+          max: 0.46875, 0.015, 0.15375
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt87105f79b677f0955ff9
+          surfaceAxis: XZ
+        - label: key panel
+          min: -0.46875, -0.25, 0.09125
+          max: 0.46875, 0.015, 0.1225
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtbbbf9aa2b82aed1621bf
+          surfaceAxis: XZ
+        - label: key panel
+          min: -0.4375, -0.25, 0.06
+          max: 0.4375, 0.015, 0.09125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt2991715f8e9200b66dbd
+          surfaceAxis: XZ
+      - parts:
+        - label: table foot
+          min: -0.34, -0.37, 0
+          max: -0.215, -0.08, 0.06
+          color: '#353239'
+        - label: table foot
+          min: 0.215, -0.37, 0
+          max: 0.34, -0.08, 0.06
+          color: '#353239'
+        - label: display housing
+          min: -0.46875, -0.2, 0.96625
+          max: -0.25, 0.015, 0.9975
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt7719436b4cfa65e9a55a
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.21875, -0.2, 0.96625
+          max: 0.21875, 0.015, 0.9975
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtdc4f4611ec86e181f038
+          surfaceAxis: XZ
+        - label: display housing
+          min: 0.25, -0.2, 0.96625
+          max: 0.46875, 0.015, 0.9975
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt7719436b4cfa65e9a55a
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.5, -0.2, 0.6225
+          max: 0.5, 0.015, 0.96625
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtc962a3f8ed2e6b64cb57
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.5, -0.2, 0.59125
+          max: 0.46875, 0.015, 0.6225
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt222b6bfaec528b08fb07
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.46875, -0.2, 0.56
+          max: 0.4375, 0.015, 0.59125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt4505d5340b29fc50d334
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.4375, -0.2, 0.31
+          max: 0.4375, 0.015, 0.56
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArta182e30460632b67aa02
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.46875, -0.2, 0.59125
+          max: 0.5, 0.015, 0.6225
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.5, -0.2, 0.56
+          max: -0.46875, 0.015, 0.59125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.5, -0.2, 0.34125
+          max: -0.4375, 0.015, 0.56
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArta42ff321dab695ed1741
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.4375, -0.2, 0.34125
+          max: 0.5, 0.015, 0.59125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtc1bce354b6db2dfe4632
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.46875, -0.2, 0.31
+          max: -0.4375, 0.015, 0.34125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.4375, -0.2, 0.31
+          max: 0.46875, 0.015, 0.34125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.5, -0.2, 0.185
+          max: -0.4375, 0.015, 0.31
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArteb24666e371a98d6174a
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.4375, -0.2, 0.185
+          max: 0.5, 0.015, 0.31
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt780f2826b73e732a8db1
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.4375, -0.2, 0.15375
+          max: 0.46875, 0.015, 0.185
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.46875, -0.2, 0.1225
+          max: -0.4375, 0.015, 0.185
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt3fd9b9c7aabaf8816038
+          surfaceAxis: XZ
+        - label: key panel
+          min: -0.4375, -0.25, 0.15375
+          max: 0.4375, 0.015, 0.31
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt620dd9e1f3ecb29a4e40
+          surfaceAxis: XZ
+        - label: key panel
+          min: -0.4375, -0.25, 0.1225
+          max: 0.46875, 0.015, 0.15375
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt2f5e5abf1f5178858dbb
+          surfaceAxis: XZ
+        - label: key panel
+          min: -0.46875, -0.25, 0.09125
+          max: 0.46875, 0.015, 0.1225
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtbbbf9aa2b82aed1621bf
+          surfaceAxis: XZ
+        - label: key panel
+          min: -0.4375, -0.25, 0.06
+          max: 0.4375, 0.015, 0.09125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt2991715f8e9200b66dbd
+          surfaceAxis: XZ
+      - parts:
+        - label: table foot
+          min: -0.34, -0.37, 0
+          max: -0.215, -0.08, 0.06
+          color: '#353239'
+        - label: table foot
+          min: 0.215, -0.37, 0
+          max: 0.34, -0.08, 0.06
+          color: '#353239'
+        - label: display housing
+          min: -0.46875, -0.2, 0.96625
+          max: -0.25, 0.015, 0.9975
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt7719436b4cfa65e9a55a
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.21875, -0.2, 0.96625
+          max: 0.21875, 0.015, 0.9975
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtdc4f4611ec86e181f038
+          surfaceAxis: XZ
+        - label: display housing
+          min: 0.25, -0.2, 0.96625
+          max: 0.46875, 0.015, 0.9975
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt7719436b4cfa65e9a55a
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.5, -0.2, 0.6225
+          max: 0.5, 0.015, 0.96625
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtc962a3f8ed2e6b64cb57
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.5, -0.2, 0.59125
+          max: 0.46875, 0.015, 0.6225
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt222b6bfaec528b08fb07
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.46875, -0.2, 0.56
+          max: 0.4375, 0.015, 0.59125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt4505d5340b29fc50d334
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.4375, -0.2, 0.31
+          max: 0.4375, 0.015, 0.56
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArta182e30460632b67aa02
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.46875, -0.2, 0.59125
+          max: 0.5, 0.015, 0.6225
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.5, -0.2, 0.56
+          max: -0.46875, 0.015, 0.59125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.5, -0.2, 0.34125
+          max: -0.4375, 0.015, 0.56
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArta42ff321dab695ed1741
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.4375, -0.2, 0.34125
+          max: 0.5, 0.015, 0.59125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtc1bce354b6db2dfe4632
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.46875, -0.2, 0.31
+          max: -0.4375, 0.015, 0.34125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.4375, -0.2, 0.31
+          max: 0.46875, 0.015, 0.34125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.5, -0.2, 0.185
+          max: -0.4375, 0.015, 0.31
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArteb24666e371a98d6174a
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.4375, -0.2, 0.185
+          max: 0.5, 0.015, 0.31
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt780f2826b73e732a8db1
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.4375, -0.2, 0.15375
+          max: 0.46875, 0.015, 0.185
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.46875, -0.2, 0.1225
+          max: -0.4375, 0.015, 0.185
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt3fd9b9c7aabaf8816038
+          surfaceAxis: XZ
+        - label: key panel
+          min: -0.4375, -0.25, 0.15375
+          max: 0.4375, 0.015, 0.31
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt956ad9d1f6f2d809436f
+          surfaceAxis: XZ
+        - label: key panel
+          min: -0.4375, -0.25, 0.1225
+          max: 0.46875, 0.015, 0.15375
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt85a9887cf36248dc2f01
+          surfaceAxis: XZ
+        - label: key panel
+          min: -0.46875, -0.25, 0.09125
+          max: 0.46875, 0.015, 0.1225
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtbbbf9aa2b82aed1621bf
+          surfaceAxis: XZ
+        - label: key panel
+          min: -0.4375, -0.25, 0.06
+          max: 0.4375, 0.015, 0.09125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt2991715f8e9200b66dbd
+          surfaceAxis: XZ
+      - parts:
+        - label: table foot
+          min: -0.34, -0.37, 0
+          max: -0.215, -0.08, 0.06
+          color: '#353239'
+        - label: table foot
+          min: 0.215, -0.37, 0
+          max: 0.34, -0.08, 0.06
+          color: '#353239'
+        - label: display housing
+          min: -0.46875, -0.2, 0.96625
+          max: -0.25, 0.015, 0.9975
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt7719436b4cfa65e9a55a
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.21875, -0.2, 0.96625
+          max: 0.21875, 0.015, 0.9975
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtdc4f4611ec86e181f038
+          surfaceAxis: XZ
+        - label: display housing
+          min: 0.25, -0.2, 0.96625
+          max: 0.46875, 0.015, 0.9975
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt7719436b4cfa65e9a55a
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.5, -0.2, 0.6225
+          max: 0.5, 0.015, 0.96625
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtc962a3f8ed2e6b64cb57
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.5, -0.2, 0.59125
+          max: 0.46875, 0.015, 0.6225
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt222b6bfaec528b08fb07
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.46875, -0.2, 0.56
+          max: 0.4375, 0.015, 0.59125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt4505d5340b29fc50d334
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.4375, -0.2, 0.31
+          max: 0.4375, 0.015, 0.56
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArta182e30460632b67aa02
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.46875, -0.2, 0.59125
+          max: 0.5, 0.015, 0.6225
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.5, -0.2, 0.56
+          max: -0.46875, 0.015, 0.59125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.5, -0.2, 0.34125
+          max: -0.4375, 0.015, 0.56
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArta42ff321dab695ed1741
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.4375, -0.2, 0.34125
+          max: 0.5, 0.015, 0.59125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtc1bce354b6db2dfe4632
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.46875, -0.2, 0.31
+          max: -0.4375, 0.015, 0.34125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.4375, -0.2, 0.31
+          max: 0.46875, 0.015, 0.34125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.5, -0.2, 0.185
+          max: -0.4375, 0.015, 0.31
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArteb24666e371a98d6174a
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.4375, -0.2, 0.185
+          max: 0.5, 0.015, 0.31
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt780f2826b73e732a8db1
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.4375, -0.2, 0.15375
+          max: 0.46875, 0.015, 0.185
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.46875, -0.2, 0.1225
+          max: -0.4375, 0.015, 0.185
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt3fd9b9c7aabaf8816038
+          surfaceAxis: XZ
+        - label: key panel
+          min: -0.4375, -0.25, 0.15375
+          max: 0.4375, 0.015, 0.31
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt47ae0894d6c1922c9940
+          surfaceAxis: XZ
+        - label: key panel
+          min: -0.4375, -0.25, 0.1225
+          max: 0.46875, 0.015, 0.15375
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt87105f79b677f0955ff9
+          surfaceAxis: XZ
+        - label: key panel
+          min: -0.46875, -0.25, 0.09125
+          max: 0.46875, 0.015, 0.1225
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtbbbf9aa2b82aed1621bf
+          surfaceAxis: XZ
+        - label: key panel
+          min: -0.4375, -0.25, 0.06
+          max: 0.4375, 0.015, 0.09125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt2991715f8e9200b66dbd
+          surfaceAxis: XZ
+      - parts:
+        - label: table foot
+          min: -0.34, -0.37, 0
+          max: -0.215, -0.08, 0.06
+          color: '#353239'
+        - label: table foot
+          min: 0.215, -0.37, 0
+          max: 0.34, -0.08, 0.06
+          color: '#353239'
+        - label: display housing
+          min: -0.46875, -0.2, 0.96625
+          max: -0.25, 0.015, 0.9975
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt7719436b4cfa65e9a55a
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.21875, -0.2, 0.96625
+          max: 0.21875, 0.015, 0.9975
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtdc4f4611ec86e181f038
+          surfaceAxis: XZ
+        - label: display housing
+          min: 0.25, -0.2, 0.96625
+          max: 0.46875, 0.015, 0.9975
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt7719436b4cfa65e9a55a
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.5, -0.2, 0.6225
+          max: 0.5, 0.015, 0.96625
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtc962a3f8ed2e6b64cb57
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.5, -0.2, 0.59125
+          max: 0.46875, 0.015, 0.6225
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt222b6bfaec528b08fb07
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.46875, -0.2, 0.56
+          max: 0.4375, 0.015, 0.59125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt4505d5340b29fc50d334
+          surfaceAxis: XZ
+        - label: display housing
+          min: -0.4375, -0.2, 0.31
+          max: 0.4375, 0.015, 0.56
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArta182e30460632b67aa02
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.46875, -0.2, 0.59125
+          max: 0.5, 0.015, 0.6225
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.5, -0.2, 0.56
+          max: -0.46875, 0.015, 0.59125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.5, -0.2, 0.34125
+          max: -0.4375, 0.015, 0.56
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArta42ff321dab695ed1741
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.4375, -0.2, 0.34125
+          max: 0.5, 0.015, 0.59125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtc1bce354b6db2dfe4632
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.46875, -0.2, 0.31
+          max: -0.4375, 0.015, 0.34125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.4375, -0.2, 0.31
+          max: 0.46875, 0.015, 0.34125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.5, -0.2, 0.185
+          max: -0.4375, 0.015, 0.31
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArteb24666e371a98d6174a
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.4375, -0.2, 0.185
+          max: 0.5, 0.015, 0.31
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt780f2826b73e732a8db1
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: 0.4375, -0.2, 0.15375
+          max: 0.46875, 0.015, 0.185
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt30812ebb9f5309148cd7
+          surfaceAxis: XZ
+        - label: terminal recess
+          min: -0.46875, -0.2, 0.1225
+          max: -0.4375, 0.015, 0.185
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt3fd9b9c7aabaf8816038
+          surfaceAxis: XZ
+        - label: key panel
+          min: -0.4375, -0.25, 0.15375
+          max: 0.4375, 0.015, 0.31
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArta4b7e02d2cce5cabe5ad
+          surfaceAxis: XZ
+        - label: key panel
+          min: -0.4375, -0.25, 0.1225
+          max: 0.46875, 0.015, 0.15375
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt87105f79b677f0955ff9
+          surfaceAxis: XZ
+        - label: key panel
+          min: -0.46875, -0.25, 0.09125
+          max: 0.46875, 0.015, 0.1225
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArtbbbf9aa2b82aed1621bf
+          surfaceAxis: XZ
+        - label: key panel
+          min: -0.4375, -0.25, 0.06
+          max: 0.4375, 0.015, 0.09125
+          color: '#FFFFFF'
+          surface: CMU3DHunterReactorDeskArt2991715f8e9200b66dbd
+          surfaceAxis: XZ
+      delays: *id003
+  description: Control case over the saved reinforced table. The upright case depth, foot spacing and one-pixel
+    edge return are inferred.

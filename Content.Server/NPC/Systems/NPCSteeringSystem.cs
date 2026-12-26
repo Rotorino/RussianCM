@@ -328,6 +328,9 @@ public sealed partial class NPCSteeringSystem : SharedNPCSteeringSystem
         }
 
         // No path set from pathfinding or the likes.
+        // CMU14: another member may have completed or interrupted this member's door action.
+        if ((steering.Flags & PathFlags.PreferSharedDoors) != 0)
+            RefreshGroupRoute(steering, xform, curTime);
         if (steering.Status == SteeringStatus.NoPath)
         {
             SetDirection(uid, mover, steering, Vector2.Zero);
@@ -337,6 +340,13 @@ public sealed partial class NPCSteeringSystem : SharedNPCSteeringSystem
         // Can't move at all, just noop input.
         if (!mover.CanMove)
         {
+            // CMU14: the vault controller owns movement until the lesser reaches the surface.
+            if (SwarmVaultInProgress(uid))
+            {
+                SetDirection(uid, mover, steering, Vector2.Zero, false);
+                return;
+            }
+
             SetDirection(uid, mover, steering, Vector2.Zero);
             steering.Status = SteeringStatus.NoPath;
             return;
@@ -418,6 +428,10 @@ public sealed partial class NPCSteeringSystem : SharedNPCSteeringSystem
             resultDirection = new Angle(desiredDirection * InterestRadians).ToVec();
         }
 
+        // CMU14: check the group corridor against the mover footprint.
+        if (steering.PreviewCorridor || (steering.Flags & PathFlags.PreferSharedDoors) != 0)
+            resultDirection = FollowSwarmCorridor(uid, steering, xform, offsetRot, resultDirection);
+
         steering.LastSteerDirection = resultDirection;
         DebugTools.Assert(!float.IsNaN(resultDirection.X));
         SetDirection(uid, mover, steering, resultDirection, false);
@@ -440,7 +454,8 @@ public sealed partial class NPCSteeringSystem : SharedNPCSteeringSystem
         // If we're in range then just beeline them; this can avoid stutter stepping and is an easy way to look nicer.
         // CMU14: keep using A* when a moving target would otherwise trigger a straight-line shortcut.
         // if (steering.Pathfind || targetDistance < steering.RepathRange)
-        var avoidHazards = HasComp<NPCPathAvoidanceComponent>(uid);
+        // CMU14: var avoidHazards = HasComp<NPCPathAvoidanceComponent>(uid);
+        var avoidHazards = HasComp<NPCPathAvoidanceComponent>(uid) || (steering.Flags & PathFlags.AvoidHazards) != 0;
         if (steering.Pathfind || (!avoidHazards && targetDistance < steering.RepathRange))
             return;
 
@@ -466,8 +481,12 @@ public sealed partial class NPCSteeringSystem : SharedNPCSteeringSystem
         var flags = _pathfindingSystem.GetFlags(uid);
 
         // CMU14: hive-controlled swarms have steering capabilities but no HTN blackboard.
+        // CMU14: sessionless castes and rifle teams also set navigation
+        // restrictions on the steering request without an HTN blackboard.
         if (IsSwarmLesser(uid))
             flags = steering.Flags;
+        else
+            flags |= steering.Flags & PathFlags.AvoidHazards;
 
         var result = await _pathfindingSystem.GetPathSafe(
             uid,

@@ -1,0 +1,591 @@
+- type: cmu3DModel
+  id: CMU3DLayeredCMUFirelockClosedSouth
+  label: CMUFirelock Closed
+  status: draft
+  referencePrototype: CMUFirelock
+  sourcePrototypes:
+  - CMUFirelock
+  referenceRsi: CMU14/Structures/Doors/firelock_cm13.rsi
+  referenceState: closed
+  sourceDirections: 1
+  referenceDirection: 0
+  useEntityRotation: true
+  directionalModels: []
+  doorState: Closed
+  alternateDoorModel: CMU3DLayeredCMUFirelockOpenSouth
+  pinnedAirlock: false
+  groundOffset: 0, 0
+  rotateGroundOffset: false
+  airlockLayers:
+    closed:
+      frames:
+      - parts:
+        - label: closed
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinFirelock94af6ef6cbd4a022ce80
+          surfaceAxis: XZ
+      delays:
+      - 1
+    open:
+      frames:
+      - parts:
+        - label: open
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinFirelockf57ae573b2a4c6e3a754
+          surfaceAxis: XZ
+      delays:
+      - 1
+    opening:
+      frames:
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinFirelock6a87378e8711b69bad73
+          surfaceAxis: XZ
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinFirelockfc86e5afed55a35f59aa
+          surfaceAxis: XZ
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinFirelock5372c195a090be07f713
+          surfaceAxis: XZ
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinFirelockcbc2f491c5efdc90e2a2
+          surfaceAxis: XZ
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinFirelocke4fca8520f9eeec5c937
+          surfaceAxis: XZ
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinFirelock85f90b5e98e7e34799e9
+          surfaceAxis: XZ
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+    closing:
+      frames:
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinFirelock85f90b5e98e7e34799e9
+          surfaceAxis: XZ
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinFirelocke4fca8520f9eeec5c937
+          surfaceAxis: XZ
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinFirelockcbc2f491c5efdc90e2a2
+          surfaceAxis: XZ
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinFirelock5372c195a090be07f713
+          surfaceAxis: XZ
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinFirelockfc86e5afed55a35f59aa
+          surfaceAxis: XZ
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinFirelock6a87378e8711b69bad73
+          surfaceAxis: XZ
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+    welded:
+      frames:
+      - parts:
+        - label: welded
+          min: -0.40625, -0.065, 1.105
+          max: 0.375, 0.065, 1.445
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinFirelockfa12963b29c23dd62ba2
+          surfaceAxis: XZ
+      delays:
+      - 1
+    bolted_unlit:
+      frames:
+      - parts:
+        - label: bolted_unlit
+          min: -0.4375, -0.065, 0.51
+          max: 0.4375, 0.065, 2.125
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinFirelockb4fdc2035ca31e8a9bd1
+          surfaceAxis: XZ
+          unshaded: true
+      delays:
+      - 1
+    deny_unlit:
+      frames:
+      - parts:
+        - label: deny_unlit
+          min: -0.4375, -0.065, 0.51
+          max: 0.4375, 0.065, 2.125
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinFirelockb4fdc2035ca31e8a9bd1
+          surfaceAxis: XZ
+          unshaded: true
+      - parts: []
+      - parts:
+        - label: deny_unlit
+          min: -0.4375, -0.065, 0.51
+          max: 0.4375, 0.065, 2.125
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinFirelockb4fdc2035ca31e8a9bd1
+          surfaceAxis: XZ
+          unshaded: true
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+    closed_unlit:
+      frames:
+      - parts: []
+      delays:
+      - 1
+    open_unlit:
+      frames:
+      - parts: []
+      delays:
+      - 1
+    opening_unlit:
+      frames:
+      - parts: []
+      delays:
+      - 1
+    closing_unlit:
+      frames:
+      - parts: []
+      delays:
+      - 1
+    emergency_unlit:
+      frames:
+      - parts: []
+      delays:
+      - 1
+    external/0/panel_open:
+      frames:
+      - parts:
+        - label: external/0/panel_open
+          min: -0.28125, -0.065, 1.53
+          max: 0.25, 0.065, 1.87
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinFirelock1ab0800f4063f2f60317
+          surfaceAxis: XZ
+      delays:
+      - 1
+    external/1/panel_open:
+      frames:
+      - parts:
+        - label: external/1/panel_open
+          min: -0.25, -0.065, 0.85
+          max: 0.28125, 0.065, 1.19
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinFirelock4f568088914b8e0702fc
+          surfaceAxis: XZ
+      delays:
+      - 1
+    external/2/panel_open:
+      frames:
+      - parts:
+        - label: external/2/panel_open
+          min: -0.28125, -0.065, 1.19
+          max: 0.25, 0.065, 1.53
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinFirelock8cd938a35f5a5f6eec3d
+          surfaceAxis: XZ
+      delays:
+      - 1
+    external/3/panel_open:
+      frames:
+      - parts:
+        - label: external/3/panel_open
+          min: -0.25, -0.065, 1.19
+          max: 0.28125, 0.065, 1.53
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinFirelock305e4c027b63ce9e8717
+          surfaceAxis: XZ
+      delays:
+      - 1
+  parts:
+  - label: closed
+    min: -0.5, -0.065, 0
+    max: 0.5, 0.065, 2.72
+    color: '#FFFFFF'
+    surface: CMU3DAirlockSkinFirelock94af6ef6cbd4a022ce80
+    surfaceAxis: XZ
+  description: Original directional base and overlay frames on the door leaf. Height, depth and reverse view are
+    inferred.
+  airlockOverlayRsi: Structures/Doors/Airlocks/Effects/airlock-effects.rsi
+- type: cmu3DModel
+  id: CMU3DLayeredCMUFirelockOpenSouth
+  label: CMUFirelock Open
+  status: draft
+  referencePrototype: CMUFirelock
+  sourcePrototypes: []
+  referenceRsi: CMU14/Structures/Doors/firelock_cm13.rsi
+  referenceState: open
+  sourceDirections: 1
+  referenceDirection: 0
+  useEntityRotation: true
+  directionalModels: []
+  doorState: Open
+  alternateDoorModel: CMU3DLayeredCMUFirelockClosedSouth
+  pinnedAirlock: false
+  groundOffset: 0, 0
+  rotateGroundOffset: false
+  airlockLayers:
+    closed:
+      frames:
+      - parts:
+        - label: closed
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinFirelock94af6ef6cbd4a022ce80
+          surfaceAxis: XZ
+      delays:
+      - 1
+    open:
+      frames:
+      - parts:
+        - label: open
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinFirelockf57ae573b2a4c6e3a754
+          surfaceAxis: XZ
+      delays:
+      - 1
+    opening:
+      frames:
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinFirelock6a87378e8711b69bad73
+          surfaceAxis: XZ
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinFirelockfc86e5afed55a35f59aa
+          surfaceAxis: XZ
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinFirelock5372c195a090be07f713
+          surfaceAxis: XZ
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinFirelockcbc2f491c5efdc90e2a2
+          surfaceAxis: XZ
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinFirelocke4fca8520f9eeec5c937
+          surfaceAxis: XZ
+      - parts:
+        - label: opening
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinFirelock85f90b5e98e7e34799e9
+          surfaceAxis: XZ
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+    closing:
+      frames:
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinFirelock85f90b5e98e7e34799e9
+          surfaceAxis: XZ
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinFirelocke4fca8520f9eeec5c937
+          surfaceAxis: XZ
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinFirelockcbc2f491c5efdc90e2a2
+          surfaceAxis: XZ
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinFirelock5372c195a090be07f713
+          surfaceAxis: XZ
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinFirelockfc86e5afed55a35f59aa
+          surfaceAxis: XZ
+      - parts:
+        - label: closing
+          min: -0.5, -0.065, 0
+          max: 0.5, 0.065, 2.72
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinFirelock6a87378e8711b69bad73
+          surfaceAxis: XZ
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+    welded:
+      frames:
+      - parts:
+        - label: welded
+          min: -0.40625, -0.065, 1.105
+          max: 0.375, 0.065, 1.445
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinFirelockfa12963b29c23dd62ba2
+          surfaceAxis: XZ
+      delays:
+      - 1
+    bolted_unlit:
+      frames:
+      - parts:
+        - label: bolted_unlit
+          min: -0.4375, -0.065, 0.51
+          max: 0.4375, 0.065, 2.125
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinFirelockb4fdc2035ca31e8a9bd1
+          surfaceAxis: XZ
+          unshaded: true
+      delays:
+      - 1
+    deny_unlit:
+      frames:
+      - parts:
+        - label: deny_unlit
+          min: -0.4375, -0.065, 0.51
+          max: 0.4375, 0.065, 2.125
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinFirelockb4fdc2035ca31e8a9bd1
+          surfaceAxis: XZ
+          unshaded: true
+      - parts: []
+      - parts:
+        - label: deny_unlit
+          min: -0.4375, -0.065, 0.51
+          max: 0.4375, 0.065, 2.125
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinFirelockb4fdc2035ca31e8a9bd1
+          surfaceAxis: XZ
+          unshaded: true
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+    closed_unlit:
+      frames:
+      - parts: []
+      delays:
+      - 1
+    open_unlit:
+      frames:
+      - parts: []
+      delays:
+      - 1
+    opening_unlit:
+      frames:
+      - parts: []
+      delays:
+      - 1
+    closing_unlit:
+      frames:
+      - parts: []
+      delays:
+      - 1
+    emergency_unlit:
+      frames:
+      - parts: []
+      delays:
+      - 1
+    external/0/panel_open:
+      frames:
+      - parts:
+        - label: external/0/panel_open
+          min: -0.28125, -0.065, 1.53
+          max: 0.25, 0.065, 1.87
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinFirelock1ab0800f4063f2f60317
+          surfaceAxis: XZ
+      delays:
+      - 1
+    external/1/panel_open:
+      frames:
+      - parts:
+        - label: external/1/panel_open
+          min: -0.25, -0.065, 0.85
+          max: 0.28125, 0.065, 1.19
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinFirelock4f568088914b8e0702fc
+          surfaceAxis: XZ
+      delays:
+      - 1
+    external/2/panel_open:
+      frames:
+      - parts:
+        - label: external/2/panel_open
+          min: -0.28125, -0.065, 1.19
+          max: 0.25, 0.065, 1.53
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinFirelock8cd938a35f5a5f6eec3d
+          surfaceAxis: XZ
+      delays:
+      - 1
+    external/3/panel_open:
+      frames:
+      - parts:
+        - label: external/3/panel_open
+          min: -0.25, -0.065, 1.19
+          max: 0.28125, 0.065, 1.53
+          color: '#FFFFFF'
+          surface: CMU3DAirlockSkinFirelock305e4c027b63ce9e8717
+          surfaceAxis: XZ
+      delays:
+      - 1
+  parts:
+  - label: open
+    min: -0.5, -0.065, 0
+    max: 0.5, 0.065, 2.72
+    color: '#FFFFFF'
+    surface: CMU3DAirlockSkinFirelockf57ae573b2a4c6e3a754
+    surfaceAxis: XZ
+  description: Original directional base and overlay frames on the door leaf. Height, depth and reverse view are
+    inferred.
+  airlockOverlayRsi: Structures/Doors/Airlocks/Effects/airlock-effects.rsi
+- type: cmu3DSurface
+  id: CMU3DAirlockSkinFirelock94af6ef6cbd4a022ce80
+  atlasIndex: 15941
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocksFirelock/CMU3DAirlockSkinFirelock94af6ef6cbd4a022ce80.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkinFirelockf57ae573b2a4c6e3a754
+  atlasIndex: 15953
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocksFirelock/CMU3DAirlockSkinFirelockf57ae573b2a4c6e3a754.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkinFirelock6a87378e8711b69bad73
+  atlasIndex: 15972
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocksFirelock/CMU3DAirlockSkinFirelock6a87378e8711b69bad73.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkinFirelockfc86e5afed55a35f59aa
+  atlasIndex: 16531
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocksFirelock/CMU3DAirlockSkinFirelockfc86e5afed55a35f59aa.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkinFirelock5372c195a090be07f713
+  atlasIndex: 16532
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocksFirelock/CMU3DAirlockSkinFirelock5372c195a090be07f713.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkinFirelockcbc2f491c5efdc90e2a2
+  atlasIndex: 16533
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocksFirelock/CMU3DAirlockSkinFirelockcbc2f491c5efdc90e2a2.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkinFirelocke4fca8520f9eeec5c937
+  atlasIndex: 16534
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocksFirelock/CMU3DAirlockSkinFirelocke4fca8520f9eeec5c937.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkinFirelock85f90b5e98e7e34799e9
+  atlasIndex: 16535
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocksFirelock/CMU3DAirlockSkinFirelock85f90b5e98e7e34799e9.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkinFirelockfa12963b29c23dd62ba2
+  atlasIndex: 16536
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocksFirelock/CMU3DAirlockSkinFirelockfa12963b29c23dd62ba2.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkinFirelockb4fdc2035ca31e8a9bd1
+  atlasIndex: 16537
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocksFirelock/CMU3DAirlockSkinFirelockb4fdc2035ca31e8a9bd1.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkinFirelock1ab0800f4063f2f60317
+  atlasIndex: 16538
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocksFirelock/CMU3DAirlockSkinFirelock1ab0800f4063f2f60317.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkinFirelock4f568088914b8e0702fc
+  atlasIndex: 16539
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocksFirelock/CMU3DAirlockSkinFirelock4f568088914b8e0702fc.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkinFirelock8cd938a35f5a5f6eec3d
+  atlasIndex: 16540
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocksFirelock/CMU3DAirlockSkinFirelock8cd938a35f5a5f6eec3d.png
+- type: cmu3DSurface
+  id: CMU3DAirlockSkinFirelock305e4c027b63ce9e8717
+  atlasIndex: 16541
+  texture: /Textures/CMU14/ThreeD/LayeredAirlocksFirelock/CMU3DAirlockSkinFirelock305e4c027b63ce9e8717.png

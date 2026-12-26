@@ -1,0 +1,779 @@
+- type: cmu3DModel
+  id: CMU3DHunterGroupMonitor0x23
+  label: Hunter hull monitor
+  status: draft
+  sourcePrototypes:
+  - CMUHunterShipPlacedCMUYautjaStructureYautjaMachinesSmallmonitorSouthOffset0x23
+  referencePrototype: CMUHunterShipPlacedCMUYautjaStructureYautjaMachinesSmallmonitorSouthOffset0x23
+  referenceRsi: CMU14/Yautja/Structures/yautja_machines.rsi
+  referenceState: smallmonitor
+  referenceDirection: 0
+  sourceDirections: 4
+  sourcePinnedFacing: true
+  sourceSpriteOffset: 0.0,0.7188
+  groundOffset: 0.0,0
+  parts: &id001
+  - label: rear mounting pad
+    min: -0.28125, 0.49075, 1.5225
+    max: 0.28125, 0.522, 1.96
+    color: '#141414'
+  - label: left bezel lip
+    min: -0.3125, 0.4595, 1.55375
+    max: -0.28125, 0.49075, 1.92875
+    color: '#FFFFFF'
+    surface: CMU3DHunterScreenGroupArt8616812f7f06992c652b
+    surfaceAxis: XZ
+  - label: right bezel lip
+    min: 0.28125, 0.4595, 1.55375
+    max: 0.3125, 0.49075, 1.92875
+    color: '#FFFFFF'
+    surface: CMU3DHunterScreenGroupArt8616812f7f06992c652b
+    surfaceAxis: XZ
+  - label: screen bezel
+    min: -0.28125, 0.42825, 1.86625
+    max: 0.28125, 0.49075, 1.96
+    color: '#FFFFFF'
+    surface: CMU3DHunterScreenGroupArt4eb6a98a0d17c8285047
+    surfaceAxis: XZ
+  - label: screen bezel
+    min: -0.28125, 0.42825, 1.585
+    max: -0.25, 0.49075, 1.86625
+    color: '#FFFFFF'
+    surface: CMU3DHunterScreenGroupArtda76134cbd25494a6aef
+    surfaceAxis: XZ
+  - label: screen bezel
+    min: 0.25, 0.42825, 1.585
+    max: 0.28125, 0.49075, 1.86625
+    color: '#FFFFFF'
+    surface: CMU3DHunterScreenGroupArtda76134cbd25494a6aef
+    surfaceAxis: XZ
+  - label: screen bezel
+    min: -0.28125, 0.42825, 1.5225
+    max: 0.28125, 0.49075, 1.585
+    color: '#FFFFFF'
+    surface: CMU3DHunterScreenGroupArt68b2e181f883480522f9
+    surfaceAxis: XZ
+  - label: inset display
+    min: -0.25, 0.443875, 1.585
+    max: 0.25, 0.49075, 1.86625
+    color: '#FFFFFF'
+    surface: CMU3DHunterScreenGroupArtdb93d9ccae4ccccea810
+    surfaceAxis: XZ
+  spriteStates:
+    smallmonitor:
+      frames:
+      - parts: *id001
+      delays:
+      - 1
+  description: Saved hull contact and source screen registration. Bracket thickness, panel elevation and bezel lip
+    depths are inferred.
+- type: cmu3DModel
+  id: CMU3DHunterGroupMonitor13x23
+  label: Hunter hull monitor
+  status: draft
+  sourcePrototypes:
+  - CMUHunterShipPlacedCMUYautjaStructureYautjaMachinesSmallmonitorSouthOffset13x23
+  referencePrototype: CMUHunterShipPlacedCMUYautjaStructureYautjaMachinesSmallmonitorSouthOffset13x23
+  referenceRsi: CMU14/Yautja/Structures/yautja_machines.rsi
+  referenceState: smallmonitor
+  referenceDirection: 0
+  sourceDirections: 4
+  sourcePinnedFacing: true
+  sourceSpriteOffset: 0.4063,0.7188
+  groundOffset: 0.40625,0
+  parts: &id002
+  - label: rear mounting pad
+    min: -0.28125, 0.49075, 1.5225
+    max: 0.0625, 0.522, 1.96
+    color: '#141414'
+  - label: left bezel lip
+    min: -0.3125, 0.42825, 1.55375
+    max: -0.28125, 0.4595, 1.92875
+    color: '#FFFFFF'
+    surface: CMU3DHunterScreenGroupArt8616812f7f06992c652b
+    surfaceAxis: XZ
+  - label: right bezel lip
+    min: 0.28125, 0.42825, 1.55375
+    max: 0.3125, 0.4595, 1.92875
+    color: '#FFFFFF'
+    surface: CMU3DHunterScreenGroupArt8616812f7f06992c652b
+    surfaceAxis: XZ
+  - label: screen bezel
+    min: -0.28125, 0.42825, 1.86625
+    max: 0.28125, 0.49075, 1.96
+    color: '#FFFFFF'
+    surface: CMU3DHunterScreenGroupArt4eb6a98a0d17c8285047
+    surfaceAxis: XZ
+  - label: screen bezel
+    min: -0.28125, 0.42825, 1.585
+    max: -0.25, 0.49075, 1.86625
+    color: '#FFFFFF'
+    surface: CMU3DHunterScreenGroupArtda76134cbd25494a6aef
+    surfaceAxis: XZ
+  - label: screen bezel
+    min: 0.25, 0.42825, 1.585
+    max: 0.28125, 0.49075, 1.86625
+    color: '#FFFFFF'
+    surface: CMU3DHunterScreenGroupArtda76134cbd25494a6aef
+    surfaceAxis: XZ
+  - label: screen bezel
+    min: -0.28125, 0.42825, 1.5225
+    max: 0.28125, 0.49075, 1.585
+    color: '#FFFFFF'
+    surface: CMU3DHunterScreenGroupArt68b2e181f883480522f9
+    surfaceAxis: XZ
+  - label: inset display
+    min: -0.25, 0.443875, 1.585
+    max: 0.25, 0.49075, 1.86625
+    color: '#FFFFFF'
+    surface: CMU3DHunterScreenGroupArtdb93d9ccae4ccccea810
+    surfaceAxis: XZ
+  spriteStates:
+    smallmonitor:
+      frames:
+      - parts: *id002
+      delays:
+      - 1
+  description: Saved hull contact and source screen registration. Bracket thickness, panel elevation and bezel lip
+    depths are inferred.
+- type: cmu3DModel
+  id: CMU3DHunterGroupMonitor7x23
+  label: Hunter hull monitor
+  status: draft
+  sourcePrototypes:
+  - CMUHunterShipPlacedCMUYautjaStructureYautjaMachinesSmallmonitorSouthOffset7x23
+  referencePrototype: CMUHunterShipPlacedCMUYautjaStructureYautjaMachinesSmallmonitorSouthOffset7x23
+  referenceRsi: CMU14/Yautja/Structures/yautja_machines.rsi
+  referenceState: smallmonitor
+  referenceDirection: 0
+  sourceDirections: 4
+  sourcePinnedFacing: true
+  sourceSpriteOffset: 0.2188,0.7188
+  groundOffset: 0.21875,0
+  parts: &id003
+  - label: rear mounting pad
+    min: -0.28125, 0.49075, 1.5225
+    max: 0.25, 0.522, 1.96
+    color: '#141414'
+  - label: left bezel lip
+    min: -0.3125, 0.42825, 1.55375
+    max: -0.28125, 0.4595, 1.92875
+    color: '#FFFFFF'
+    surface: CMU3DHunterScreenGroupArt8616812f7f06992c652b
+    surfaceAxis: XZ
+  - label: right bezel lip
+    min: 0.28125, 0.4595, 1.55375
+    max: 0.3125, 0.49075, 1.92875
+    color: '#FFFFFF'
+    surface: CMU3DHunterScreenGroupArt8616812f7f06992c652b
+    surfaceAxis: XZ
+  - label: screen bezel
+    min: -0.28125, 0.42825, 1.86625
+    max: 0.28125, 0.49075, 1.96
+    color: '#FFFFFF'
+    surface: CMU3DHunterScreenGroupArt4eb6a98a0d17c8285047
+    surfaceAxis: XZ
+  - label: screen bezel
+    min: -0.28125, 0.42825, 1.585
+    max: -0.25, 0.49075, 1.86625
+    color: '#FFFFFF'
+    surface: CMU3DHunterScreenGroupArtda76134cbd25494a6aef
+    surfaceAxis: XZ
+  - label: screen bezel
+    min: 0.25, 0.42825, 1.585
+    max: 0.28125, 0.49075, 1.86625
+    color: '#FFFFFF'
+    surface: CMU3DHunterScreenGroupArtda76134cbd25494a6aef
+    surfaceAxis: XZ
+  - label: screen bezel
+    min: -0.28125, 0.42825, 1.5225
+    max: 0.28125, 0.49075, 1.585
+    color: '#FFFFFF'
+    surface: CMU3DHunterScreenGroupArt68b2e181f883480522f9
+    surfaceAxis: XZ
+  - label: inset display
+    min: -0.25, 0.443875, 1.585
+    max: 0.25, 0.49075, 1.86625
+    color: '#FFFFFF'
+    surface: CMU3DHunterScreenGroupArtdb93d9ccae4ccccea810
+    surfaceAxis: XZ
+  spriteStates:
+    smallmonitor:
+      frames:
+      - parts: *id003
+      delays:
+      - 1
+  description: Saved hull contact and source screen registration. Bracket thickness, panel elevation and bezel lip
+    depths are inferred.
+- type: cmu3DModel
+  id: CMU3DHunterGroupMonitorNeg16x23
+  label: Hunter hull monitor
+  status: draft
+  sourcePrototypes:
+  - CMUHunterShipPlacedCMUYautjaStructureYautjaMachinesSmallmonitorSouthOffsetNeg16x23
+  referencePrototype: CMUHunterShipPlacedCMUYautjaStructureYautjaMachinesSmallmonitorSouthOffsetNeg16x23
+  referenceRsi: CMU14/Yautja/Structures/yautja_machines.rsi
+  referenceState: smallmonitor
+  referenceDirection: 0
+  sourceDirections: 4
+  sourcePinnedFacing: true
+  sourceSpriteOffset: -0.5,0.7188
+  groundOffset: -0.5,0
+  parts: &id004
+  - label: rear mounting pad
+    min: -0.28125, 0.49075, 1.5225
+    max: -0.03125, 0.522, 1.96
+    color: '#141414'
+  - label: left bezel lip
+    min: -0.3125, 0.42825, 1.55375
+    max: -0.28125, 0.4595, 1.92875
+    color: '#FFFFFF'
+    surface: CMU3DHunterScreenGroupArt8616812f7f06992c652b
+    surfaceAxis: XZ
+  - label: right bezel lip
+    min: 0.28125, 0.4595, 1.55375
+    max: 0.3125, 0.49075, 1.92875
+    color: '#FFFFFF'
+    surface: CMU3DHunterScreenGroupArt8616812f7f06992c652b
+    surfaceAxis: XZ
+  - label: screen bezel
+    min: -0.28125, 0.42825, 1.86625
+    max: 0.28125, 0.49075, 1.96
+    color: '#FFFFFF'
+    surface: CMU3DHunterScreenGroupArt4eb6a98a0d17c8285047
+    surfaceAxis: XZ
+  - label: screen bezel
+    min: -0.28125, 0.42825, 1.585
+    max: -0.25, 0.49075, 1.86625
+    color: '#FFFFFF'
+    surface: CMU3DHunterScreenGroupArtda76134cbd25494a6aef
+    surfaceAxis: XZ
+  - label: screen bezel
+    min: 0.25, 0.42825, 1.585
+    max: 0.28125, 0.49075, 1.86625
+    color: '#FFFFFF'
+    surface: CMU3DHunterScreenGroupArtda76134cbd25494a6aef
+    surfaceAxis: XZ
+  - label: screen bezel
+    min: -0.28125, 0.42825, 1.5225
+    max: 0.28125, 0.49075, 1.585
+    color: '#FFFFFF'
+    surface: CMU3DHunterScreenGroupArt68b2e181f883480522f9
+    surfaceAxis: XZ
+  - label: inset display
+    min: -0.25, 0.443875, 1.585
+    max: 0.25, 0.49075, 1.86625
+    color: '#FFFFFF'
+    surface: CMU3DHunterScreenGroupArtdb93d9ccae4ccccea810
+    surfaceAxis: XZ
+  spriteStates:
+    smallmonitor:
+      frames:
+      - parts: *id004
+      delays:
+      - 1
+  description: Saved hull contact and source screen registration. Bracket thickness, panel elevation and bezel lip
+    depths are inferred.
+- type: cmu3DModel
+  id: CMU3DHunterGroupMonitorNeg6x23
+  label: Hunter hull monitor
+  status: draft
+  sourcePrototypes:
+  - CMUHunterShipPlacedCMUYautjaStructureYautjaMachinesSmallmonitorSouthOffsetNeg6x23
+  referencePrototype: CMUHunterShipPlacedCMUYautjaStructureYautjaMachinesSmallmonitorSouthOffsetNeg6x23
+  referenceRsi: CMU14/Yautja/Structures/yautja_machines.rsi
+  referenceState: smallmonitor
+  referenceDirection: 0
+  sourceDirections: 4
+  sourcePinnedFacing: true
+  sourceSpriteOffset: -0.1875,0.7188
+  groundOffset: -0.1875,0
+  parts: &id005
+  - label: rear mounting pad
+    min: -0.28125, 0.49075, 1.5225
+    max: 0.28125, 0.522, 1.96
+    color: '#141414'
+  - label: left bezel lip
+    min: -0.3125, 0.42825, 1.55375
+    max: -0.28125, 0.4595, 1.92875
+    color: '#FFFFFF'
+    surface: CMU3DHunterScreenGroupArt8616812f7f06992c652b
+    surfaceAxis: XZ
+  - label: right bezel lip
+    min: 0.28125, 0.4595, 1.55375
+    max: 0.3125, 0.49075, 1.92875
+    color: '#FFFFFF'
+    surface: CMU3DHunterScreenGroupArt8616812f7f06992c652b
+    surfaceAxis: XZ
+  - label: screen bezel
+    min: -0.28125, 0.42825, 1.86625
+    max: 0.28125, 0.49075, 1.96
+    color: '#FFFFFF'
+    surface: CMU3DHunterScreenGroupArt4eb6a98a0d17c8285047
+    surfaceAxis: XZ
+  - label: screen bezel
+    min: -0.28125, 0.42825, 1.585
+    max: -0.25, 0.49075, 1.86625
+    color: '#FFFFFF'
+    surface: CMU3DHunterScreenGroupArtda76134cbd25494a6aef
+    surfaceAxis: XZ
+  - label: screen bezel
+    min: 0.25, 0.42825, 1.585
+    max: 0.28125, 0.49075, 1.86625
+    color: '#FFFFFF'
+    surface: CMU3DHunterScreenGroupArtda76134cbd25494a6aef
+    surfaceAxis: XZ
+  - label: screen bezel
+    min: -0.28125, 0.42825, 1.5225
+    max: 0.28125, 0.49075, 1.585
+    color: '#FFFFFF'
+    surface: CMU3DHunterScreenGroupArt68b2e181f883480522f9
+    surfaceAxis: XZ
+  - label: inset display
+    min: -0.25, 0.443875, 1.585
+    max: 0.25, 0.49075, 1.86625
+    color: '#FFFFFF'
+    surface: CMU3DHunterScreenGroupArtdb93d9ccae4ccccea810
+    surfaceAxis: XZ
+  spriteStates:
+    smallmonitor:
+      frames:
+      - parts: *id005
+      delays:
+      - 1
+  description: Saved hull contact and source screen registration. Bracket thickness, panel elevation and bezel lip
+    depths are inferred.
+- type: cmu3DModel
+  id: CMU3DHunterGroupTerminal7x25
+  label: Hunter hull terminal
+  status: draft
+  sourcePrototypes:
+  - CMUHunterShipPlacedCMUYautjaHunterShuttleSupplyTerminalSouthOffset7x25
+  referencePrototype: CMUHunterShipPlacedCMUYautjaHunterShuttleSupplyTerminalSouthOffset7x25
+  referenceRsi: CMU14/Yautja/Structures/yautja_machines.rsi
+  referenceState: terminal
+  referenceDirection: 0
+  sourceDirections: 4
+  sourcePinnedFacing: true
+  sourceSpriteOffset: 0.2188,0.7813
+  groundOffset: 0.21875,0
+  parts: &id006
+  - label: rear mounting pad
+    min: -0.28125, 0.49075, 1.30375
+    max: 0.25, 0.522, 2.0225
+    color: '#141414'
+  - label: left bezel lip
+    min: -0.3125, 0.42825, 1.61625
+    max: -0.28125, 0.4595, 1.99125
+    color: '#FFFFFF'
+    surface: CMU3DHunterScreenGroupArt8616812f7f06992c652b
+    surfaceAxis: XZ
+  - label: right bezel lip
+    min: 0.28125, 0.4595, 1.61625
+    max: 0.3125, 0.49075, 1.99125
+    color: '#FFFFFF'
+    surface: CMU3DHunterScreenGroupArt8616812f7f06992c652b
+    surfaceAxis: XZ
+  - label: screen bezel
+    min: -0.28125, 0.42825, 1.92875
+    max: 0.28125, 0.49075, 2.0225
+    color: '#FFFFFF'
+    surface: CMU3DHunterScreenGroupArt4eb6a98a0d17c8285047
+    surfaceAxis: XZ
+  - label: screen bezel
+    min: -0.28125, 0.42825, 1.6475
+    max: -0.25, 0.49075, 1.92875
+    color: '#FFFFFF'
+    surface: CMU3DHunterScreenGroupArtda76134cbd25494a6aef
+    surfaceAxis: XZ
+  - label: screen bezel
+    min: 0.25, 0.42825, 1.6475
+    max: 0.28125, 0.49075, 1.92875
+    color: '#FFFFFF'
+    surface: CMU3DHunterScreenGroupArtda76134cbd25494a6aef
+    surfaceAxis: XZ
+  - label: screen bezel
+    min: -0.28125, 0.42825, 1.61625
+    max: 0.28125, 0.49075, 1.6475
+    color: '#FFFFFF'
+    surface: CMU3DHunterScreenGroupArtaf27439e7e749bd580bf
+    surfaceAxis: XZ
+  - label: screen bezel
+    min: -0.3125, 0.42825, 1.585
+    max: 0.3125, 0.49075, 1.61625
+    color: '#FFFFFF'
+    surface: CMU3DHunterScreenGroupArt382b0ed362d7a15dd7f2
+    surfaceAxis: XZ
+  - label: inset display
+    min: -0.25, 0.443875, 1.6475
+    max: 0.25, 0.49075, 1.92875
+    color: '#FFFFFF'
+    surface: CMU3DHunterScreenGroupArtdb93d9ccae4ccccea810
+    surfaceAxis: XZ
+  - label: key panel
+    min: -0.3125, 0.397, 1.335
+    max: 0.3125, 0.49075, 1.585
+    color: '#FFFFFF'
+    surface: CMU3DHunterScreenGroupArtb7e2e576509633c11778
+    surfaceAxis: XZ
+  - label: key panel
+    min: -0.28125, 0.397, 1.30375
+    max: 0.28125, 0.49075, 1.335
+    color: '#FFFFFF'
+    surface: CMU3DHunterScreenGroupArtddfb1ba86be0f65e62cf
+    surfaceAxis: XZ
+  spriteStates:
+    terminal:
+      frames:
+      - parts: *id006
+      delays:
+      - 1
+  description: Saved hull contact and source screen registration. Bracket thickness, panel elevation and bezel lip
+    depths are inferred.
+- type: cmu3DModel
+  id: CMU3DHunterGroupTerminal7x27
+  label: Hunter hull terminal
+  status: draft
+  sourcePrototypes:
+  - CMUHunterShipPlacedCMUYautjaHunterShuttleSupplyTerminalSouthOffset7x27
+  referencePrototype: CMUHunterShipPlacedCMUYautjaHunterShuttleSupplyTerminalSouthOffset7x27
+  referenceRsi: CMU14/Yautja/Structures/yautja_machines.rsi
+  referenceState: terminal
+  referenceDirection: 0
+  sourceDirections: 4
+  sourcePinnedFacing: true
+  sourceSpriteOffset: 0.2188,0.8438
+  groundOffset: 0.21875,0
+  parts: &id007
+  - label: rear mounting pad
+    min: -0.28125, 0.49075, 1.36625
+    max: 0.25, 0.522, 2.085
+    color: '#141414'
+  - label: left bezel lip
+    min: -0.3125, 0.42825, 1.67875
+    max: -0.28125, 0.4595, 2.05375
+    color: '#FFFFFF'
+    surface: CMU3DHunterScreenGroupArt8616812f7f06992c652b
+    surfaceAxis: XZ
+  - label: right bezel lip
+    min: 0.28125, 0.4595, 1.67875
+    max: 0.3125, 0.49075, 2.05375
+    color: '#FFFFFF'
+    surface: CMU3DHunterScreenGroupArt8616812f7f06992c652b
+    surfaceAxis: XZ
+  - label: screen bezel
+    min: -0.28125, 0.42825, 1.99125
+    max: 0.28125, 0.49075, 2.085
+    color: '#FFFFFF'
+    surface: CMU3DHunterScreenGroupArt4eb6a98a0d17c8285047
+    surfaceAxis: XZ
+  - label: screen bezel
+    min: -0.28125, 0.42825, 1.71
+    max: -0.25, 0.49075, 1.99125
+    color: '#FFFFFF'
+    surface: CMU3DHunterScreenGroupArtda76134cbd25494a6aef
+    surfaceAxis: XZ
+  - label: screen bezel
+    min: 0.25, 0.42825, 1.71
+    max: 0.28125, 0.49075, 1.99125
+    color: '#FFFFFF'
+    surface: CMU3DHunterScreenGroupArtda76134cbd25494a6aef
+    surfaceAxis: XZ
+  - label: screen bezel
+    min: -0.28125, 0.42825, 1.67875
+    max: 0.28125, 0.49075, 1.71
+    color: '#FFFFFF'
+    surface: CMU3DHunterScreenGroupArtaf27439e7e749bd580bf
+    surfaceAxis: XZ
+  - label: screen bezel
+    min: -0.3125, 0.42825, 1.6475
+    max: 0.3125, 0.49075, 1.67875
+    color: '#FFFFFF'
+    surface: CMU3DHunterScreenGroupArt382b0ed362d7a15dd7f2
+    surfaceAxis: XZ
+  - label: inset display
+    min: -0.25, 0.443875, 1.71
+    max: 0.25, 0.49075, 1.99125
+    color: '#FFFFFF'
+    surface: CMU3DHunterScreenGroupArtdb93d9ccae4ccccea810
+    surfaceAxis: XZ
+  - label: key panel
+    min: -0.3125, 0.397, 1.3975
+    max: 0.3125, 0.49075, 1.6475
+    color: '#FFFFFF'
+    surface: CMU3DHunterScreenGroupArtb7e2e576509633c11778
+    surfaceAxis: XZ
+  - label: key panel
+    min: -0.28125, 0.397, 1.36625
+    max: 0.28125, 0.49075, 1.3975
+    color: '#FFFFFF'
+    surface: CMU3DHunterScreenGroupArtddfb1ba86be0f65e62cf
+    surfaceAxis: XZ
+  spriteStates:
+    terminal:
+      frames:
+      - parts: *id007
+      delays:
+      - 1
+  description: Saved hull contact and source screen registration. Bracket thickness, panel elevation and bezel lip
+    depths are inferred.
+- type: cmu3DModel
+  id: CMU3DHunterGroupTerminalNeg7x25
+  label: Hunter hull terminal
+  status: draft
+  sourcePrototypes:
+  - CMUHunterShipPlacedCMUYautjaHunterShuttleSupplyTerminalSouthOffsetNeg7x25
+  referencePrototype: CMUHunterShipPlacedCMUYautjaHunterShuttleSupplyTerminalSouthOffsetNeg7x25
+  referenceRsi: CMU14/Yautja/Structures/yautja_machines.rsi
+  referenceState: terminal
+  referenceDirection: 0
+  sourceDirections: 4
+  sourcePinnedFacing: true
+  sourceSpriteOffset: -0.2188,0.7813
+  groundOffset: -0.21875,0
+  parts: &id008
+  - label: rear mounting pad
+    min: -0.25, 0.49075, 1.30375
+    max: 0.28125, 0.522, 2.0225
+    color: '#141414'
+  - label: left bezel lip
+    min: -0.3125, 0.42825, 1.61625
+    max: -0.28125, 0.4595, 1.99125
+    color: '#FFFFFF'
+    surface: CMU3DHunterScreenGroupArt8616812f7f06992c652b
+    surfaceAxis: XZ
+  - label: right bezel lip
+    min: 0.28125, 0.4595, 1.61625
+    max: 0.3125, 0.49075, 1.99125
+    color: '#FFFFFF'
+    surface: CMU3DHunterScreenGroupArt8616812f7f06992c652b
+    surfaceAxis: XZ
+  - label: screen bezel
+    min: -0.28125, 0.42825, 1.92875
+    max: 0.28125, 0.49075, 2.0225
+    color: '#FFFFFF'
+    surface: CMU3DHunterScreenGroupArt4eb6a98a0d17c8285047
+    surfaceAxis: XZ
+  - label: screen bezel
+    min: -0.28125, 0.42825, 1.6475
+    max: -0.25, 0.49075, 1.92875
+    color: '#FFFFFF'
+    surface: CMU3DHunterScreenGroupArtda76134cbd25494a6aef
+    surfaceAxis: XZ
+  - label: screen bezel
+    min: 0.25, 0.42825, 1.6475
+    max: 0.28125, 0.49075, 1.92875
+    color: '#FFFFFF'
+    surface: CMU3DHunterScreenGroupArtda76134cbd25494a6aef
+    surfaceAxis: XZ
+  - label: screen bezel
+    min: -0.28125, 0.42825, 1.61625
+    max: 0.28125, 0.49075, 1.6475
+    color: '#FFFFFF'
+    surface: CMU3DHunterScreenGroupArtaf27439e7e749bd580bf
+    surfaceAxis: XZ
+  - label: screen bezel
+    min: -0.3125, 0.42825, 1.585
+    max: 0.3125, 0.49075, 1.61625
+    color: '#FFFFFF'
+    surface: CMU3DHunterScreenGroupArt382b0ed362d7a15dd7f2
+    surfaceAxis: XZ
+  - label: inset display
+    min: -0.25, 0.443875, 1.6475
+    max: 0.25, 0.49075, 1.92875
+    color: '#FFFFFF'
+    surface: CMU3DHunterScreenGroupArtdb93d9ccae4ccccea810
+    surfaceAxis: XZ
+  - label: key panel
+    min: -0.3125, 0.397, 1.335
+    max: 0.3125, 0.49075, 1.585
+    color: '#FFFFFF'
+    surface: CMU3DHunterScreenGroupArtb7e2e576509633c11778
+    surfaceAxis: XZ
+  - label: key panel
+    min: -0.28125, 0.397, 1.30375
+    max: 0.28125, 0.49075, 1.335
+    color: '#FFFFFF'
+    surface: CMU3DHunterScreenGroupArtddfb1ba86be0f65e62cf
+    surfaceAxis: XZ
+  spriteStates:
+    terminal:
+      frames:
+      - parts: *id008
+      delays:
+      - 1
+  description: Saved hull contact and source screen registration. Bracket thickness, panel elevation and bezel lip
+    depths are inferred.
+- type: cmu3DModel
+  id: CMU3DHunterGroupMonitorNeg13x23
+  label: Hunter hull monitor
+  status: draft
+  sourcePrototypes:
+  - CMUHunterShipPlacedCMUYautjaStructureYautjaMachinesSmallmonitorSouthOffsetNeg13x23
+  referencePrototype: CMUHunterShipPlacedCMUYautjaStructureYautjaMachinesSmallmonitorSouthOffsetNeg13x23
+  referenceRsi: CMU14/Yautja/Structures/yautja_machines.rsi
+  referenceState: smallmonitor
+  referenceDirection: 0
+  sourceDirections: 4
+  sourcePinnedFacing: true
+  sourceSpriteOffset: -0.4063,0.7188
+  groundOffset: -0.40625,0
+  parts: &id009
+  - label: rear mounting pad
+    min: -0.0625, 0.49075, 1.5225
+    max: 0.28125, 0.522, 1.96
+    color: '#141414'
+  - label: left bezel lip
+    min: -0.3125, 0.42825, 1.55375
+    max: -0.28125, 0.4595, 1.92875
+    color: '#FFFFFF'
+    surface: CMU3DHunterScreenGroupArt8616812f7f06992c652b
+    surfaceAxis: XZ
+  - label: right bezel lip
+    min: 0.28125, 0.4595, 1.55375
+    max: 0.3125, 0.49075, 1.92875
+    color: '#FFFFFF'
+    surface: CMU3DHunterScreenGroupArt8616812f7f06992c652b
+    surfaceAxis: XZ
+  - label: screen bezel
+    min: -0.28125, 0.42825, 1.86625
+    max: 0.28125, 0.49075, 1.96
+    color: '#FFFFFF'
+    surface: CMU3DHunterScreenGroupArt4eb6a98a0d17c8285047
+    surfaceAxis: XZ
+  - label: screen bezel
+    min: -0.28125, 0.42825, 1.585
+    max: -0.25, 0.49075, 1.86625
+    color: '#FFFFFF'
+    surface: CMU3DHunterScreenGroupArtda76134cbd25494a6aef
+    surfaceAxis: XZ
+  - label: screen bezel
+    min: 0.25, 0.42825, 1.585
+    max: 0.28125, 0.49075, 1.86625
+    color: '#FFFFFF'
+    surface: CMU3DHunterScreenGroupArtda76134cbd25494a6aef
+    surfaceAxis: XZ
+  - label: screen bezel
+    min: -0.28125, 0.42825, 1.5225
+    max: 0.28125, 0.49075, 1.585
+    color: '#FFFFFF'
+    surface: CMU3DHunterScreenGroupArt68b2e181f883480522f9
+    surfaceAxis: XZ
+  - label: inset display
+    min: -0.25, 0.443875, 1.585
+    max: 0.25, 0.49075, 1.86625
+    color: '#FFFFFF'
+    surface: CMU3DHunterScreenGroupArtdb93d9ccae4ccccea810
+    surfaceAxis: XZ
+  spriteStates:
+    smallmonitor:
+      frames:
+      - parts: *id009
+      delays:
+      - 1
+  description: Saved hull contact and source screen registration. Bracket thickness, panel elevation and bezel lip
+    depths are inferred.
+- type: cmu3DModel
+  id: CMU3DHunterGroupMonitor7x23Glass
+  label: Hunter hull monitor
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: CMUHunterShipPlacedCMUYautjaStructureYautjaMachinesSmallmonitorSouthOffset7x23
+  referenceRsi: CMU14/Yautja/Structures/yautja_machines.rsi
+  referenceState: smallmonitor
+  referenceDirection: 0
+  sourceDirections: 4
+  sourcePinnedFacing: true
+  sourceSpriteOffset: 0.2188,0.7188
+  groundOffset: 0.21875,0
+  parts: &id010
+  - label: rear mounting pad
+    min: -0.2812500, 0.5151250, 1.5225000
+    max: 0.2500000, 0.5220000, 1.9600000
+    color: '#141414'
+  - label: left bezel lip
+    min: -0.3125000, 0.5013750, 1.5537500
+    max: -0.2812500, 0.5082500, 1.9287500
+    color: '#FFFFFF'
+    surface: CMU3DHunterScreenGroupArt8616812f7f06992c652b
+    surfaceAxis: XZ
+  - label: right bezel lip
+    min: 0.2812500, 0.4595000, 1.5537500
+    max: 0.3125000, 0.5151250, 1.9287500
+    color: '#FFFFFF'
+    surface: CMU3DHunterScreenGroupArt8616812f7f06992c652b
+    surfaceAxis: XZ
+  - label: screen bezel
+    min: -0.2812500, 0.5013750, 1.8662500
+    max: 0.2812500, 0.5151250, 1.9600000
+    color: '#FFFFFF'
+    surface: CMU3DHunterScreenGroupArt4eb6a98a0d17c8285047
+    surfaceAxis: XZ
+  - label: screen bezel
+    min: -0.2812500, 0.5013750, 1.5850000
+    max: -0.2500000, 0.5151250, 1.8662500
+    color: '#FFFFFF'
+    surface: CMU3DHunterScreenGroupArtda76134cbd25494a6aef
+    surfaceAxis: XZ
+  - label: screen bezel
+    min: 0.2500000, 0.5013750, 1.5850000
+    max: 0.2812500, 0.5151250, 1.8662500
+    color: '#FFFFFF'
+    surface: CMU3DHunterScreenGroupArtda76134cbd25494a6aef
+    surfaceAxis: XZ
+  - label: screen bezel
+    min: -0.2812500, 0.5013750, 1.5225000
+    max: 0.2812500, 0.5151250, 1.5850000
+    color: '#FFFFFF'
+    surface: CMU3DHunterScreenGroupArt68b2e181f883480522f9
+    surfaceAxis: XZ
+  - label: inset display
+    min: -0.2500000, 0.5048125, 1.5850000
+    max: 0.2500000, 0.5151250, 1.8662500
+    color: '#FFFFFF'
+    surface: CMU3DHunterScreenGroupArtdb93d9ccae4ccccea810
+    surfaceAxis: XZ
+  spriteStates:
+    smallmonitor:
+      frames:
+      - parts: *id010
+      delays:
+      - 1
+  description: Low-profile housing at the saved red window. The hull-to-window gap is 0.022 tiles. The right bezel
+    projects beyond the glass to meet the neighboring screen. Housing thickness is inferred.
+- type: cmu3DSurface
+  id: CMU3DHunterScreenGroupArt8616812f7f06992c652b
+  atlasIndex: 13864
+  texture: /Textures/CMU14/ThreeD/HunterScreenGroups/CMU3DHunterScreenGroupArt8616812f7f06992c652b.png
+- type: cmu3DSurface
+  id: CMU3DHunterScreenGroupArt4eb6a98a0d17c8285047
+  atlasIndex: 13865
+  texture: /Textures/CMU14/ThreeD/HunterScreenGroups/CMU3DHunterScreenGroupArt4eb6a98a0d17c8285047.png
+- type: cmu3DSurface
+  id: CMU3DHunterScreenGroupArtda76134cbd25494a6aef
+  atlasIndex: 13866
+  texture: /Textures/CMU14/ThreeD/HunterScreenGroups/CMU3DHunterScreenGroupArtda76134cbd25494a6aef.png
+- type: cmu3DSurface
+  id: CMU3DHunterScreenGroupArt68b2e181f883480522f9
+  atlasIndex: 13867
+  texture: /Textures/CMU14/ThreeD/HunterScreenGroups/CMU3DHunterScreenGroupArt68b2e181f883480522f9.png
+- type: cmu3DSurface
+  id: CMU3DHunterScreenGroupArtdb93d9ccae4ccccea810
+  atlasIndex: 13868
+  texture: /Textures/CMU14/ThreeD/HunterScreenGroups/CMU3DHunterScreenGroupArtdb93d9ccae4ccccea810.png
+- type: cmu3DSurface
+  id: CMU3DHunterScreenGroupArtaf27439e7e749bd580bf
+  atlasIndex: 13869
+  texture: /Textures/CMU14/ThreeD/HunterScreenGroups/CMU3DHunterScreenGroupArtaf27439e7e749bd580bf.png
+- type: cmu3DSurface
+  id: CMU3DHunterScreenGroupArt382b0ed362d7a15dd7f2
+  atlasIndex: 13870
+  texture: /Textures/CMU14/ThreeD/HunterScreenGroups/CMU3DHunterScreenGroupArt382b0ed362d7a15dd7f2.png
+- type: cmu3DSurface
+  id: CMU3DHunterScreenGroupArtb7e2e576509633c11778
+  atlasIndex: 13871
+  texture: /Textures/CMU14/ThreeD/HunterScreenGroups/CMU3DHunterScreenGroupArtb7e2e576509633c11778.png
+- type: cmu3DSurface
+  id: CMU3DHunterScreenGroupArtddfb1ba86be0f65e62cf
+  atlasIndex: 13872
+  texture: /Textures/CMU14/ThreeD/HunterScreenGroups/CMU3DHunterScreenGroupArtddfb1ba86be0f65e62cf.png

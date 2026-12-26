@@ -91,10 +91,6 @@ public abstract partial class SharedSynthSystem : EntitySystem
     // Change any mob to a synth, even after it has already been map-initialized
     private void OnSynthStartup(Entity<SynthComponent> ent, ref ComponentStartup args)
     {
-        // CMU14 Synthetic roles are applied after the human body has initialized.
-        if (HasComp<Content.Shared.CMU14.Medical.Core.CMUHumanGraceComponent>(ent))
-            RemComp<Content.Shared._RMC14.Xenonids.CriticalGrace.CriticalGraceTimeComponent>(ent);
-
         MakeSynth(ent);
     }
 

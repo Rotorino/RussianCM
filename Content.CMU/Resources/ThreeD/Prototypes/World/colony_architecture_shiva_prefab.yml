@@ -1,0 +1,233 @@
+- type: cmu3DModel
+  id: CMU3DCMUWallShivaFabDarkStructuralWall
+  status: draft
+  label: Dark prefabricated wall
+  sourcePrototypes:
+  - CMUWallShivaFabDark
+  referencePrototype: CMUWallShivaFabDark
+  referenceRsi: CMU14/ThreeD/ShivaPrefab/reference.rsi
+  referenceState: CMUWallShivaFabDark
+  description: The connected top uses the original Shiva corner tiles. The sides use the east-west wall image. Recess
+    depth and wall height are inferred.
+  cornerSurfaces:
+  - CMU3DCMUWallShivaFabDarkStructuralWallArt00
+  - CMU3DCMUWallShivaFabDarkStructuralWallArt01
+  - CMU3DCMUWallShivaFabDarkStructuralWallArt02
+  - CMU3DCMUWallShivaFabDarkStructuralWallArt03
+  - CMU3DCMUWallShivaFabDarkStructuralWallArt04
+  - CMU3DCMUWallShivaFabDarkStructuralWallArt05
+  - CMU3DCMUWallShivaFabDarkStructuralWallArt06
+  - CMU3DCMUWallShivaFabDarkStructuralWallArt07
+  - CMU3DCMUWallShivaFabDarkStructuralWallArt00
+  - CMU3DCMUWallShivaFabDarkStructuralWallArt01
+  - CMU3DCMUWallShivaFabDarkStructuralWallArt02
+  - CMU3DCMUWallShivaFabDarkStructuralWallArt03
+  - CMU3DCMUWallShivaFabDarkStructuralWallArt04
+  - CMU3DCMUWallShivaFabDarkStructuralWallArt05
+  - CMU3DCMUWallShivaFabDarkStructuralWallArt06
+  - CMU3DCMUWallShivaFabDarkStructuralWallArt07
+  - CMU3DCMUWallShivaFabDarkStructuralWallArt08
+  - CMU3DCMUWallShivaFabDarkStructuralWallArt09
+  - CMU3DCMUWallShivaFabDarkStructuralWallArt05
+  - CMU3DCMUWallShivaFabDarkStructuralWallArt10
+  - CMU3DCMUWallShivaFabDarkStructuralWallArt11
+  - CMU3DCMUWallShivaFabDarkStructuralWallArt12
+  - CMU3DCMUWallShivaFabDarkStructuralWallArt13
+  - CMU3DCMUWallShivaFabDarkStructuralWallArt14
+  - CMU3DCMUWallShivaFabDarkStructuralWallArt08
+  - CMU3DCMUWallShivaFabDarkStructuralWallArt09
+  - CMU3DCMUWallShivaFabDarkStructuralWallArt05
+  - CMU3DCMUWallShivaFabDarkStructuralWallArt10
+  - CMU3DCMUWallShivaFabDarkStructuralWallArt15
+  - CMU3DCMUWallShivaFabDarkStructuralWallArt16
+  - CMU3DCMUWallShivaFabDarkStructuralWallArt16
+  - CMU3DCMUWallShivaFabDarkStructuralWallArt15
+  parts:
+  - label: SE connected crown
+    min: 0, -0.5, 2.76
+    max: 0.5, 0.3125, 2.8
+    color: '#FFFFFF'
+    surface: CMU3DCMUWallShivaFabDarkStructuralWallArt00
+    surfaceAxis: XY
+  - label: NE connected crown
+    min: 0, 0.3125, 2.76
+    max: 0.5, 0.5, 2.8
+    color: '#FFFFFF'
+    surface: CMU3DCMUWallShivaFabDarkStructuralWallArt02
+    surfaceAxis: XY
+  - label: NW connected crown
+    min: -0.5, 0.3125, 2.76
+    max: 0, 0.5, 2.8
+    color: '#FFFFFF'
+    surface: CMU3DCMUWallShivaFabDarkStructuralWallArt01
+    surfaceAxis: XY
+  - label: SW connected crown
+    min: -0.5, -0.5, 2.76
+    max: 0, 0.3125, 2.8
+    color: '#FFFFFF'
+    surface: CMU3DCMUWallShivaFabDarkStructuralWallArt03
+    surfaceAxis: XY
+  - label: foot core
+    min: -0.492, -0.492, 0
+    max: 0.492, 0.492, 0.24
+    color: '#3B3F45'
+  - label: south foot
+    min: -0.5, -0.5, 0
+    max: 0.5, -0.492, 0.24
+    color: '#FFFFFF'
+    surface: CMU3DCMUWallShivaFabDarkStructuralWallArt17
+    surfaceAxis: XZ
+  - label: north foot
+    min: -0.5, 0.492, 0
+    max: 0.5, 0.5, 0.24
+    color: '#FFFFFF'
+    surface: CMU3DCMUWallShivaFabDarkStructuralWallArt17
+    surfaceAxis: XZ
+  - label: east foot
+    min: 0.492, -0.492, 0
+    max: 0.5, 0.492, 0.24
+    color: '#FFFFFF'
+    surface: CMU3DCMUWallShivaFabDarkStructuralWallArt17
+    surfaceAxis: YZ
+  - label: west foot
+    min: -0.5, -0.492, 0
+    max: -0.492, 0.492, 0.24
+    color: '#FFFFFF'
+    surface: CMU3DCMUWallShivaFabDarkStructuralWallArt17
+    surfaceAxis: YZ
+  - label: panel core
+    min: -0.47, -0.47, 0.24
+    max: 0.47, 0.47, 2.3
+    color: '#354142'
+  - label: south panel
+    min: -0.478, -0.478, 0.24
+    max: 0.478, -0.47, 2.3
+    color: '#FFFFFF'
+    surface: CMU3DCMUWallShivaFabDarkStructuralWallArt18
+    surfaceAxis: XZ
+  - label: north panel
+    min: -0.478, 0.47, 0.24
+    max: 0.478, 0.478, 2.3
+    color: '#FFFFFF'
+    surface: CMU3DCMUWallShivaFabDarkStructuralWallArt18
+    surfaceAxis: XZ
+  - label: east panel
+    min: 0.47, -0.47, 0.24
+    max: 0.478, 0.47, 2.3
+    color: '#FFFFFF'
+    surface: CMU3DCMUWallShivaFabDarkStructuralWallArt18
+    surfaceAxis: YZ
+  - label: west panel
+    min: -0.478, -0.47, 0.24
+    max: -0.47, 0.47, 2.3
+    color: '#FFFFFF'
+    surface: CMU3DCMUWallShivaFabDarkStructuralWallArt18
+    surfaceAxis: YZ
+  - label: head core
+    min: -0.492, -0.492, 2.3
+    max: 0.492, 0.492, 2.76
+    color: '#181D1E'
+  - label: south head
+    min: -0.5, -0.5, 2.3
+    max: 0.5, -0.492, 2.76
+    color: '#FFFFFF'
+    surface: CMU3DCMUWallShivaFabDarkStructuralWallArt19
+    surfaceAxis: XZ
+  - label: north head
+    min: -0.5, 0.492, 2.3
+    max: 0.5, 0.5, 2.76
+    color: '#FFFFFF'
+    surface: CMU3DCMUWallShivaFabDarkStructuralWallArt19
+    surfaceAxis: XZ
+  - label: east head
+    min: 0.492, -0.492, 2.3
+    max: 0.5, 0.492, 2.76
+    color: '#FFFFFF'
+    surface: CMU3DCMUWallShivaFabDarkStructuralWallArt19
+    surfaceAxis: YZ
+  - label: west head
+    min: -0.5, -0.492, 2.3
+    max: -0.492, 0.492, 2.76
+    color: '#FFFFFF'
+    surface: CMU3DCMUWallShivaFabDarkStructuralWallArt19
+    surfaceAxis: YZ
+- type: cmu3DSurface
+  id: CMU3DCMUWallShivaFabDarkStructuralWallArt00
+  atlasIndex: 31735
+  texture: /Textures/CMU14/ThreeD/ShivaPrefab/CMU3DCMUWallShivaFabDarkStructuralWallArt00.png
+- type: cmu3DSurface
+  id: CMU3DCMUWallShivaFabDarkStructuralWallArt01
+  atlasIndex: 31736
+  texture: /Textures/CMU14/ThreeD/ShivaPrefab/CMU3DCMUWallShivaFabDarkStructuralWallArt01.png
+- type: cmu3DSurface
+  id: CMU3DCMUWallShivaFabDarkStructuralWallArt02
+  atlasIndex: 31737
+  texture: /Textures/CMU14/ThreeD/ShivaPrefab/CMU3DCMUWallShivaFabDarkStructuralWallArt02.png
+- type: cmu3DSurface
+  id: CMU3DCMUWallShivaFabDarkStructuralWallArt03
+  atlasIndex: 31738
+  texture: /Textures/CMU14/ThreeD/ShivaPrefab/CMU3DCMUWallShivaFabDarkStructuralWallArt03.png
+- type: cmu3DSurface
+  id: CMU3DCMUWallShivaFabDarkStructuralWallArt04
+  atlasIndex: 31739
+  texture: /Textures/CMU14/ThreeD/ShivaPrefab/CMU3DCMUWallShivaFabDarkStructuralWallArt04.png
+- type: cmu3DSurface
+  id: CMU3DCMUWallShivaFabDarkStructuralWallArt05
+  atlasIndex: 31740
+  texture: /Textures/CMU14/ThreeD/ShivaPrefab/CMU3DCMUWallShivaFabDarkStructuralWallArt05.png
+- type: cmu3DSurface
+  id: CMU3DCMUWallShivaFabDarkStructuralWallArt06
+  atlasIndex: 31741
+  texture: /Textures/CMU14/ThreeD/ShivaPrefab/CMU3DCMUWallShivaFabDarkStructuralWallArt06.png
+- type: cmu3DSurface
+  id: CMU3DCMUWallShivaFabDarkStructuralWallArt07
+  atlasIndex: 31742
+  texture: /Textures/CMU14/ThreeD/ShivaPrefab/CMU3DCMUWallShivaFabDarkStructuralWallArt07.png
+- type: cmu3DSurface
+  id: CMU3DCMUWallShivaFabDarkStructuralWallArt08
+  atlasIndex: 31743
+  texture: /Textures/CMU14/ThreeD/ShivaPrefab/CMU3DCMUWallShivaFabDarkStructuralWallArt08.png
+- type: cmu3DSurface
+  id: CMU3DCMUWallShivaFabDarkStructuralWallArt09
+  atlasIndex: 31744
+  texture: /Textures/CMU14/ThreeD/ShivaPrefab/CMU3DCMUWallShivaFabDarkStructuralWallArt09.png
+- type: cmu3DSurface
+  id: CMU3DCMUWallShivaFabDarkStructuralWallArt10
+  atlasIndex: 31745
+  texture: /Textures/CMU14/ThreeD/ShivaPrefab/CMU3DCMUWallShivaFabDarkStructuralWallArt10.png
+- type: cmu3DSurface
+  id: CMU3DCMUWallShivaFabDarkStructuralWallArt11
+  atlasIndex: 31746
+  texture: /Textures/CMU14/ThreeD/ShivaPrefab/CMU3DCMUWallShivaFabDarkStructuralWallArt11.png
+- type: cmu3DSurface
+  id: CMU3DCMUWallShivaFabDarkStructuralWallArt12
+  atlasIndex: 31747
+  texture: /Textures/CMU14/ThreeD/ShivaPrefab/CMU3DCMUWallShivaFabDarkStructuralWallArt12.png
+- type: cmu3DSurface
+  id: CMU3DCMUWallShivaFabDarkStructuralWallArt13
+  atlasIndex: 31748
+  texture: /Textures/CMU14/ThreeD/ShivaPrefab/CMU3DCMUWallShivaFabDarkStructuralWallArt13.png
+- type: cmu3DSurface
+  id: CMU3DCMUWallShivaFabDarkStructuralWallArt14
+  atlasIndex: 31749
+  texture: /Textures/CMU14/ThreeD/ShivaPrefab/CMU3DCMUWallShivaFabDarkStructuralWallArt14.png
+- type: cmu3DSurface
+  id: CMU3DCMUWallShivaFabDarkStructuralWallArt15
+  atlasIndex: 31750
+  texture: /Textures/CMU14/ThreeD/ShivaPrefab/CMU3DCMUWallShivaFabDarkStructuralWallArt15.png
+- type: cmu3DSurface
+  id: CMU3DCMUWallShivaFabDarkStructuralWallArt16
+  atlasIndex: 31751
+  texture: /Textures/CMU14/ThreeD/ShivaPrefab/CMU3DCMUWallShivaFabDarkStructuralWallArt16.png
+- type: cmu3DSurface
+  id: CMU3DCMUWallShivaFabDarkStructuralWallArt17
+  atlasIndex: 31752
+  texture: /Textures/CMU14/ThreeD/ShivaPrefab/CMU3DCMUWallShivaFabDarkStructuralWallArt17.png
+- type: cmu3DSurface
+  id: CMU3DCMUWallShivaFabDarkStructuralWallArt18
+  atlasIndex: 31753
+  texture: /Textures/CMU14/ThreeD/ShivaPrefab/CMU3DCMUWallShivaFabDarkStructuralWallArt18.png
+- type: cmu3DSurface
+  id: CMU3DCMUWallShivaFabDarkStructuralWallArt19
+  atlasIndex: 31754
+  texture: /Textures/CMU14/ThreeD/ShivaPrefab/CMU3DCMUWallShivaFabDarkStructuralWallArt19.png

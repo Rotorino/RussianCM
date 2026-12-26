@@ -1,0 +1,78 @@
+- type: cmu3DModel
+  id: CMU3DHunterSarcophagusUnderbodyNorth
+  label: Hunter sarcophagus underbody North
+  status: draft
+  sourcePrototypes:
+  - CMUHunterShipPlacedCMUYautjaStructureSarcophagusSarcophagus1NorthOffset0x3
+  referencePrototype: CMUHunterShipPlacedCMUYautjaStructureSarcophagusSarcophagus1NorthOffset0x3
+  referenceRsi: CMU14/Yautja/Structures/sarcophagus.rsi
+  referenceState: sarcophagus1
+  referenceDirection: 1
+  sourceDirections: 4
+  sourcePinnedFacing: true
+  sourceSpriteOffset: 0,0.0938
+  groundOffset: 0,0.09375
+  parts: &id001
+  - label: case underside
+    min: -0.375, -0.625, -0.01
+    max: 0.40625, 0.40625, 0.255
+    color: '#494544'
+  - label: case underside
+    min: -0.3125, 0.71875, 0.054
+    max: 0.34375, 0.75, 0.255
+    color: '#494544'
+  - label: case underside
+    min: -0.34375, 0.6875, 0.054
+    max: 0.375, 0.71875, 0.255
+    color: '#494544'
+  - label: case underside
+    min: -0.375, 0.59375, 0.054
+    max: 0.40625, 0.6875, 0.255
+    color: '#494544'
+  - label: case underside
+    min: -0.375, 0.40625, 0.22375
+    max: 0.40625, 0.59375, 0.255
+    color: '#494544'
+  spriteStates:
+    sarcophagus1:
+      frames:
+      - parts: *id001
+      delays:
+      - 1
+  description: Private structural draft. The underside follows the measured deck at the common case footprint. Web
+    height and concealed material are inferred.
+- type: cmu3DModel
+  id: CMU3DHunterSarcophagusUnderbodySouth
+  label: Hunter sarcophagus underbody South
+  status: draft
+  sourcePrototypes:
+  - CMUHunterShipPlacedCMUYautjaStructureSarcophagusSarcophagus1SouthOffset0x4
+  referencePrototype: CMUHunterShipPlacedCMUYautjaStructureSarcophagusSarcophagus1SouthOffset0x4
+  referenceRsi: CMU14/Yautja/Structures/sarcophagus.rsi
+  referenceState: sarcophagus1
+  referenceDirection: 0
+  sourceDirections: 4
+  sourcePinnedFacing: true
+  sourceSpriteOffset: 0,0.125
+  groundOffset: 0,0.125
+  parts: &id002
+  - label: case underside
+    min: -0.3125, 0.71875, -0.01
+    max: 0.34375, 0.75, 0.255
+    color: '#494544'
+  - label: case underside
+    min: -0.34375, 0.6875, -0.01
+    max: 0.375, 0.71875, 0.255
+    color: '#494544'
+  - label: case underside
+    min: -0.375, -0.625, -0.01
+    max: 0.40625, 0.6875, 0.255
+    color: '#494544'
+  spriteStates:
+    sarcophagus1:
+      frames:
+      - parts: *id002
+      delays:
+      - 1
+  description: Private structural draft. The underside follows the measured deck at the common case footprint. Web
+    height and concealed material are inferred.
