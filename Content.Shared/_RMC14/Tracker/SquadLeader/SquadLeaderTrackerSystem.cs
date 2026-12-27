@@ -7,6 +7,7 @@ using Content.Shared._RMC14.Roles;
 using Content.Shared._RMC14.Vendors;
 using Content.Shared.Administration.Logs;
 using Content.Shared.CMU14.Callsigns; // CMU14
+using Content.Shared.CMU14.Threats.Mobs.CLF; // RuMC
 using Content.Shared.Alert;
 using Content.Shared.Database;
 using Content.Shared.IdentityManagement;
@@ -125,11 +126,18 @@ public sealed partial class SquadLeaderTrackerSystem : EntitySystem
         if ((ent.Comp.Slots & args.SlotFlags) == 0)
             return;
 
-        var leaderTracker = EnsureComp<SquadLeaderTrackerComponent>(args.EquipTarget);
-        leaderTracker.TrackerModes = ent.Comp.TrackerModes;
+        if (_squad.TryGetMemberSquad(args.EquipTarget, out var squad) && squad.Comp.Group == "CLF")
+            return; // RuMC: the cell already has its own compass.
+
+        ApplyGearTracker(args.EquipTarget, ent.Comp);
+    }
+
+    private void ApplyGearTracker(EntityUid wearer, GrantSquadLeaderTrackerComponent gear)
+    {
+        var leaderTracker = EnsureComp<SquadLeaderTrackerComponent>(wearer);
+        leaderTracker.TrackerModes = gear.TrackerModes;
         leaderTracker.ManualMode = false;
-        SetMode((args.EquipTarget, leaderTracker), ent.Comp.DefaultMode);
-        Dirty(args.EquipTarget, leaderTracker);
+        SetMode((wearer, leaderTracker), gear.DefaultMode);
     }
 
     private void OnGotUnequipped(Entity<GrantSquadLeaderTrackerComponent> ent, ref GotUnequippedEvent args)
@@ -139,6 +147,9 @@ public sealed partial class SquadLeaderTrackerSystem : EntitySystem
 
         if ((ent.Comp.Slots & args.SlotFlags) == 0)
             return;
+
+        if (_squad.TryGetMemberSquad(args.EquipTarget, out var squad) && squad.Comp.Group == "CLF")
+            return; // RuMC: removing a headset must not remove the cell compass.
 
         if (!_inventory.TryGetInventoryEntity<GrantSquadLeaderTrackerComponent>(args.EquipTarget, out _))
             RemCompDeferred<SquadLeaderTrackerComponent>(args.EquipTarget);
@@ -195,6 +206,17 @@ public sealed partial class SquadLeaderTrackerSystem : EntitySystem
         if (HasComp<Content.Shared.CMU14.Qualifications.Training.CMUTrainingNavigationComponent>(ent)) return; // CMU14
         if (!_timing.IsFirstTimePredicted)
             return;
+
+        // RuMC: the cell tracker only follows the two leaders in its own squad.
+        if (HasComp<CLFMemberComponent>(ent))
+        {
+            if (args.Mode != SquadLeaderMode && args.Mode != FireteamLeader)
+                return;
+            ent.Comp.ManualMode = true;
+            SetTarget(ent, null);
+            SetMode(ent, args.Mode);
+            return;
+        }
 
         if (!TryFindTargets(args.Mode, out var options, out var trackingOptions))
             return;
@@ -260,6 +282,9 @@ public sealed partial class SquadLeaderTrackerSystem : EntitySystem
 
     private void OnLeaderTrackerSelectTargetEvent(Entity<SquadLeaderTrackerComponent> ent, ref LeaderTrackerSelectTargetEvent args)
     {
+        if (HasComp<CLFMemberComponent>(ent)) // RuMC: ignore an old target selection dialog.
+            return;
+
         if (HasComp<Content.Shared.CMU14.Qualifications.Training.CMUTrainingNavigationComponent>(ent)) return; // CMU14
         ent.Comp.ManualMode = true;
         SetTarget(ent, GetEntity(args.Target));
@@ -584,6 +609,9 @@ public sealed partial class SquadLeaderTrackerSystem : EntitySystem
         // cmu edit start
         CMURestoreFireteamNicknames(squad.Comp.Fireteams, cmuNicknames);
         // cmu edit end
+        // RuMC: resolve leaders after all members have been added, regardless of iteration order.
+        if (squad.Comp.Group == "CLF")
+            CMUPointTrackersAtFireteamLeaders(squad.Comp);
     }
 
     private void AddFireteamMember(FireteamData fireteamData, EntityUid member)
@@ -648,6 +676,8 @@ public sealed partial class SquadLeaderTrackerSystem : EntitySystem
             return;
 
         RemComp<FireteamMemberComponent>(memberId.Value);
+        if (HasComp<CLFMemberComponent>(memberId.Value)) // RuMC: leadership belongs to the old fireteam.
+            RemComp<FireteamLeaderComponent>(memberId.Value);
 
         var updatedEv = new FireteamMemberUpdatedEvent(memberId.Value);
         RaiseLocalEvent(memberId.Value, ref updatedEv, true);
@@ -685,7 +715,7 @@ public sealed partial class SquadLeaderTrackerSystem : EntitySystem
         var alert = trackerMode.Alert;
         var severity = TrackerSystem.CenterSeverity;
 
-        if (ent.Comp.Mode == SquadLeaderMode)
+        if (ent.Comp.Mode == SquadLeaderMode && !HasComp<CLFMemberComponent>(ent)) // RuMC: use the base compass for the cell.
             alert = _prototypeManager.HasIndex<AlertPrototype>(alert + squad)
             ? alert + squad
             : "SquadTrackerFallback"; // this tracker is named: BUG - Fallback Tracker
@@ -861,6 +891,13 @@ public sealed partial class SquadLeaderTrackerSystem : EntitySystem
                     UpdateDirection((uid, tracker), squadLeader, targetSquadName);
                     continue;
                 }
+            }
+
+            // RuMC: never fall back to a foreign leader when a cell post is vacant.
+            if (HasComp<CLFMemberComponent>(uid))
+            {
+                UpdateDirection((uid, tracker));
+                continue;
             }
 
             // New: BattleBuddy mode - if set, point towards your battle buddy

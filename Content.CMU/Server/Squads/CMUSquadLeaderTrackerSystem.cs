@@ -25,7 +25,7 @@ public sealed partial class CMUSquadLeaderTrackerSystem : EntitySystem
 
     private static readonly ProtoId<AlertCategoryPrototype> Category = "CMUSquadLeaderTracker";
     private const string AlertPrefix = "CMUSquadLeaderTracker";
-    private static readonly HashSet<string> Groups = new(StringComparer.OrdinalIgnoreCase) { "GOVFOR", "OPFOR" };
+    private static readonly HashSet<string> Groups = new(StringComparer.OrdinalIgnoreCase) { "GOVFOR", "OPFOR", "CLF" }; // RuMC
     private static readonly TimeSpan UpdateEvery = TimeSpan.FromSeconds(1);
 
     private TimeSpan _nextUpdate;

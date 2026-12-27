@@ -100,6 +100,11 @@ public sealed partial class XenoHeadbuttSystem : EntitySystem
 
     private void OnXenoHeadbuttHit(Entity<XenoHeadbuttComponent> xeno, ref ThrowDoHitEvent args)
     {
+        // RuMC: contact replay during prediction reset must not destroy fixtures
+        // while the client is still iterating the old contact list.
+        if (_timing.ApplyingState)
+            return;
+
         // TODO RMC14 lag compensation
         var targetId = args.Target;
         if (!_xeno.CanAbilityAttackTarget(xeno, targetId))

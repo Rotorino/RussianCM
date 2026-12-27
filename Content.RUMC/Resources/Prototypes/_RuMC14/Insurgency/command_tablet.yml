@@ -1,0 +1,43 @@
+- type: entity
+  parent: RMCTabletCO
+  id: RuMCTabletCLF
+  name: CLF command tablet
+  description: Broadcast to the cell and mark its tactical map. Use the compass on your HUD to manage fireteams.
+  components:
+  - type: AccessReader
+    access: []
+  - type: CMUUserWhitelistUI
+    whitelist:
+      requireAll: true
+      components:
+      - CLFMember
+      - RuMCCellCommander
+    deniedPopup: rumc-cell-tablet-denied
+  - type: MarineCommunicationsComputer
+    faction: clf
+    announceSkillLevel: 0 # The acting commander may be a rifleman.
+    canGiveMedals: false
+    canInitiateEvac: false
+    canDesignateLandingZones: false
+  - type: CMUGroupAnnouncer
+    group: RuMCCell
+    header: rumc-cell-command
+    color: "#78B653"
+    textColor: "#D3EBC4"
+    preset: RuMCAnnouncementCellCommand
+    sound: /Audio/_RMC14/Announcements/Marine/notice2.ogg
+  - type: TacticalMapComputer
+    faction: CLF
+  - type: MarineControlComputer
+    faction: clf
+
+- type: entity
+  parent: CMUAnnouncementMarineCommand
+  id: RuMCAnnouncementCellCommand
+  name: CLF cell command
+  components:
+  - type: CMUAnnouncementPreset
+    title: rumc-cell-command
+    textColor: "#D3EBC4"
+    accentColor: "#78B653"
+    portraitBackgroundColor: "#112411"

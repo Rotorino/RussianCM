@@ -1,24 +1,32 @@
 using System.Linq;
 using Content.IntegrationTests.Fixtures;
+using Content.IntegrationTests.Tests.Helpers;
 using Content.Server._RuMC14.Insurgency;
-using Content.Server._RuMC14.Squads;
 using Content.Server.CMU14.Insurgency;
 using Content.Server.GameTicking;
 using Content.Server.GameTicking.Presets;
-using Content.Shared._RMC14.Marines.Squads;
-using Content.Shared._RMC14.Tracker.SquadLeader;
 using Content.Shared._RMC14.Cryostorage;
-using Content.Shared._RuMC14.Squads;
+using Content.Shared._RMC14.Marines.Announce;
+using Content.Shared._RMC14.Marines.Squads;
+using Content.Shared._RMC14.TacticalMap;
+using Content.Shared._RMC14.Tracker;
+using Content.Shared._RMC14.Tracker.SquadLeader;
+using Content.Shared._RuMC14.Insurgency;
+using Content.Shared.Access.Components;
+using Content.Shared.Alert;
 using Content.Shared.CMU14.Insurgency;
 using Content.Shared.CMU14.Threats.Mobs.CLF;
+using Content.Shared.CMU14.UserInterface;
 using Content.Shared.Hands.EntitySystems;
+using Content.Shared.Interaction.Events;
 using Content.Shared.Mind;
 using Content.Shared.Mobs;
 using Content.Shared.Mobs.Systems;
 using Content.Shared.Roles;
+using Content.Shared.UserInterface;
 using Robust.Shared.GameObjects;
-using Robust.Shared.Localization;
-using Robust.Shared.Map;
+using Robust.Shared.Prototypes;
+using Robust.Shared.Timing;
 
 namespace Content.IntegrationTests._RuMC14.Insurgency;
 
@@ -49,47 +57,19 @@ public sealed class RuMCFieldCommandTest : GameTest
     }
 
     [Test]
-    public async Task PlatoonPanelChangesNativeFireteamsAndRejectsCellMembers()
+    public async Task CellUsesCommandTabletAndSquadCompass()
     {
         var map = await Pair.CreateTestMap();
-        await Server.WaitAssertion(() =>
-        {
-            var user = SEntMan.SpawnAtPosition("CMMobHuman", map.GridCoords);
-            var minds = Server.System<SharedMindSystem>();
-            var mind = minds.TryGetMind(ServerSession!, out var existing, out _)
-                ? existing : minds.CreateMind(ServerSession!.UserId).Owner;
-            minds.TransferTo(mind, user);
-            Server.System<SharedRoleSystem>().MindAddJobRole(mind, silent: true, jobPrototype: "AU14JobGOVFORPlatCo");
-            var squad = SEntMan.Spawn("SquadGovforBravo", MapCoordinates.Nullspace);
-            Server.System<SquadSystem>().AssignSquad(user, squad, null);
-            var control = SEntMan.EnsureComponent<RuMCFieldCommandComponent>(user);
-            var command = Server.System<RuMCFieldCommandSystem>();
-            Assert.That(command.Authorized(user, ServerSession!, false), Is.True);
-            Assert.That(command.Authorized(user, ServerSession!, true), Is.False);
-            var person = command.Snapshot(false, "").Members.Single();
-            var team = person.Teams[2];
-            command.Apply((user, control), false, new RuMCFieldCommandMessage(RuMCFieldOperation.Assign, team, person.Id));
-            command.Apply((user, control), false, new RuMCFieldCommandMessage(RuMCFieldOperation.Promote, team, person.Id));
-            Assert.That(Server.System<SquadLeaderTrackerSystem>().CMUGetFireteam(user), Is.EqualTo(2));
-            Assert.That(SEntMan.HasComponent<FireteamLeaderComponent>(user), Is.True);
-            SEntMan.EnsureComponent<CLFMemberComponent>(user);
-            Assert.That(command.Authorized(user, ServerSession!, false), Is.False);
-            Assert.That(command.Snapshot(false, "").Members, Is.Empty);
-            command.Apply((user, control), false, new RuMCFieldCommandMessage(RuMCFieldOperation.Assign, "", person.Id));
-            Assert.That(Server.System<SquadLeaderTrackerSystem>().CMUGetFireteam(user), Is.EqualTo(2));
-        });
-    }
-
-    [Test]
-    public async Task LeaderlessCellGetsOneKitAndCanManageTheBoard()
-    {
-        var map = await Pair.CreateTestMap();
+        var other = await Server.AddDummySession();
         EntityUid user = default;
+        EntityUid fighter = default;
+        EntityUid tablet = default;
         await Server.WaitAssertion(() =>
         {
             // The test ticker ignores SetGamePreset.
+            ProtoId<GamePresetPrototype> insurgency = "Insurgency";
             typeof(GameTicker).GetProperty(nameof(GameTicker.CurrentPreset))!
-                .SetValue(Server.System<GameTicker>(), SProtoMan.Index<GamePresetPrototype>("Insurgency"));
+                .SetValue(Server.System<GameTicker>(), SProtoMan.Index(insurgency));
             user = SEntMan.SpawnAtPosition("CMMobHuman", map.GridCoords);
             SEntMan.EnsureComponent<CLFMemberComponent>(user);
             var minds = Server.System<SharedMindSystem>();
@@ -97,56 +77,117 @@ public sealed class RuMCFieldCommandTest : GameTest
                 ? existing : minds.CreateMind(ServerSession!.UserId).Owner;
             minds.TransferTo(mind, user);
             Server.System<SharedRoleSystem>().MindAddJobRole(mind, silent: true, jobPrototype: "AU14JobCLFGuerilla");
-
+            fighter = SEntMan.SpawnAtPosition("CMMobHuman", map.GridCoords);
+            var oldTracker = SEntMan.EnsureComponent<SquadLeaderTrackerComponent>(user);
+            oldTracker.ManualMode = true;
+            oldTracker.Target = fighter;
+            var hands = Server.System<SharedHandsSystem>();
+            var card = SEntMan.SpawnAtPosition("AU14IDCardCLFCivilian", map.GridCoords);
+            Assert.That(hands.TryPickup(fighter, card), Is.True);
+            var id = SEntMan.GetComponent<IdCardComponent>(card);
+            var civilianTitle = id.LocalizedJobTitle;
+            SEntMan.EnsureComponent<CLFMemberComponent>(fighter);
+            Server.PlayerMan.SetAttachedEntity(other, fighter);
             var apply = Server.System<InsurgencyFactionApplySystem>();
             apply.ApplyFaction(new FactionDefinition());
             apply.ApplyFaction(new FactionDefinition());
-            var hands = Server.System<SharedHandsSystem>();
+
+            Server.System<SquadSystem>().UpdateSquadTitle(fighter);
+            Assert.That(id.LocalizedJobTitle, Is.EqualTo(civilianTitle));
+            SEntMan.EventBus.RaiseLocalEvent(user, new LeaderTrackerSelectTargetEvent(SEntMan.GetNetEntity(fighter), "SquadLeader"));
+            Assert.That(oldTracker.Target, Is.Null);
+            Assert.That(oldTracker.ManualMode, Is.False);
+            tablet = hands.EnumerateHeld(user).Single(uid => SEntMan.HasComponent<MarineCommunicationsComputerComponent>(uid));
+            Assert.That(SEntMan.HasComponent<TacticalMapComputerComponent>(tablet), Is.True);
             Assert.That(hands.EnumerateHeld(user).Count(uid => SEntMan.HasComponent<InsurgencyCellKitComponent>(uid)), Is.EqualTo(1));
-            var board = Server.System<InsurgentBoardSystem>();
-            Assert.That(board.IsLeader(user), Is.True);
-            var command = Server.System<RuMCFieldCommandSystem>();
-            Assert.That(command.Authorized(user, ServerSession!, false), Is.False);
-            var action = new RuMCFieldCommandActionEvent { Performer = user };
-            SEntMan.EventBus.RaiseLocalEvent(user, action);
-            Assert.That(action.Handled, Is.True);
+            Assert.That(Server.System<CMUUserWhitelistUISystem>().CanUse(tablet, user), Is.True);
+            Assert.That(Server.System<CMUUserWhitelistUISystem>().CanUse(tablet, fighter), Is.False);
+            Assert.That(Server.System<SquadSystem>().AreInSameSquad(user, fighter), Is.True);
+            Assert.That(SEntMan.HasComponent<SquadLeaderComponent>(user), Is.True);
+            Assert.That(SEntMan.HasComponent<SquadLeaderTrackerComponent>(fighter), Is.True);
+            Assert.That(SEntMan.GetComponent<CMUAnnouncementGroupMemberComponent>(fighter).Groups,
+                Does.Contain(SEntMan.GetComponent<CMUGroupAnnouncerComponent>(tablet).Group));
+            var ui = Server.System<SharedUserInterfaceSystem>();
+            Assert.That(Server.System<ActivatableUISystem>().InteractUI(fighter, tablet), Is.False);
+            SEntMan.EventBus.RaiseLocalEvent(tablet, new UseInHandEvent(user));
+            Assert.That(ui.IsUiOpen(tablet, MarineCommunicationsComputerUI.Key, user), Is.True);
+            var alerts = Server.System<AlertsSystem>();
+            ProtoId<AlertPrototype> compass = "SquadTracker";
+            Server.System<SquadLeaderTrackerSystem>().Update(0);
+            Assert.That(alerts.IsShowingAlert(user, compass), Is.True);
+            alerts.ActivateAlert(user, SProtoMan.Index(compass));
+            Assert.That(ui.IsUiOpen(user, SquadLeaderTrackerUI.Key), Is.True);
         });
         await Pair.RunUntilSynced();
         await Server.WaitAssertion(() =>
         {
-            var panel = SEntMan.GetComponent<RuMCFieldCommandComponent>(user).Panel!;
+            var ui = Server.System<SharedUserInterfaceSystem>();
             var board = Server.System<InsurgentBoardSystem>();
-            var target = SEntMan.GetNetEntity(user);
-            panel.HandleMessage(new RuMCFieldCommandMessage(RuMCFieldOperation.Create, "North"));
-            panel.HandleMessage(new RuMCFieldCommandMessage(RuMCFieldOperation.Assign, "North", target));
-            Assert.That(board.Assignment(user), Is.EqualTo(("North", false)));
-            panel.HandleMessage(new RuMCFieldCommandMessage(RuMCFieldOperation.Promote, "North", target));
-            Assert.That(board.Assignment(user), Is.EqualTo(("North", true)));
-            panel.HandleMessage(new RuMCFieldCommandMessage(RuMCFieldOperation.Assign, "Unknown", target));
-            Assert.That(board.Assignment(user), Is.EqualTo(("North", true)));
-            panel.HandleMessage(new RuMCFieldCommandMessage(RuMCFieldOperation.Announce, new string('x', 241)));
-            Assert.That(((RuMCFieldCommandState)panel.GetNewState()).Feedback, Is.EqualTo(Loc.GetString("rumc-field-invalid-text")));
-            panel.HandleMessage(new RuMCFieldCommandMessage(RuMCFieldOperation.Announce, "Hold position"));
-            panel.HandleMessage(new RuMCFieldCommandMessage(RuMCFieldOperation.Announce, "Repeat"));
-            Assert.That(((RuMCFieldCommandState)panel.GetNewState()).Feedback, Is.EqualTo(Loc.GetString("rumc-field-cooldown")));
-            panel.HandleMessage(new RuMCFieldCommandMessage(RuMCFieldOperation.Assign, "", target));
-            Assert.That(board.Assignment(user).Team, Is.Null);
+            var tracker = Server.System<SquadLeaderTrackerSystem>();
+            var target = SEntMan.GetNetEntity(fighter);
+            Assert.That(ui.IsUiOpen(tablet, MarineCommunicationsComputerUI.Key, user), Is.True);
+            ui.RaiseUiMessage(tablet, MarineCommunicationsComputerUI.Key,
+                new MarineCommunicationsOpenMapMsg { Actor = user });
+            Assert.That(ui.IsUiOpen(tablet, TacticalMapComputerUi.Key, user), Is.True);
+            ui.RaiseUiMessage(tablet, MarineCommunicationsComputerUI.Key,
+                new MarineCommunicationsComputerMsg("Hold position") { Actor = user });
+            Assert.That(ui.IsUiOpen(tablet, MarineCommunicationsComputerUI.Key), Is.False);
+
+            ui.RaiseUiMessage(user, SquadLeaderTrackerUI.Key,
+                new SquadLeaderTrackerAssignFireteamMsg(target, 2) { Actor = user });
+            ui.RaiseUiMessage(user, SquadLeaderTrackerUI.Key,
+                new SquadLeaderTrackerPromoteFireteamLeaderMsg(target) { Actor = user });
+            Assert.That(tracker.CMUGetFireteam(fighter), Is.EqualTo(2));
+            Assert.That(SEntMan.HasComponent<FireteamLeaderComponent>(fighter), Is.True);
+            ui.RaiseUiMessage(user, SquadLeaderTrackerUI.Key,
+                new SquadLeaderTrackerSetFireteamNicknameMsg(2, "North") { Actor = user });
+            Assert.That(board.DescribeSquads().Single(), Does.Contain("North"));
+
+            var component = SEntMan.GetComponent<SquadLeaderTrackerComponent>(user);
+            var own = (SquadLeaderTrackerComponentState)SEntMan.GetComponentState(SEntMan.EventBus, component, ServerSession, GameTick.Zero)!;
+            var remote = (SquadLeaderTrackerComponentState)SEntMan.GetComponentState(SEntMan.EventBus, component, other, GameTick.Zero)!;
+            Assert.That(own.Fireteams.Fireteams[2]?.Nickname, Is.EqualTo("North"));
+            Assert.That(remote.Fireteams.Fireteams[2], Is.Null);
+            Assert.That(remote.Fireteams.SquadLeaderId, Is.Null);
+            var request = new BoundUserInterfaceMessageAttempt(fighter, user, SquadLeaderTrackerUI.Key,
+                new SquadLeaderTrackerSetFireteamNicknameMsg(2, "West"));
+            SEntMan.EventBus.RaiseLocalEvent(user, ref request);
+            Assert.That(request.Cancelled, Is.True);
+
+            var fighterTracker = SEntMan.GetComponent<SquadLeaderTrackerComponent>(fighter);
+            fighterTracker.Mode = "FireteamLeader";
+            fighterTracker.Target = user;
+            ui.RaiseUiMessage(user, SquadLeaderTrackerUI.Key,
+                new SquadLeaderTrackerUnassignFireteamMsg(target) { Actor = user });
+            Assert.That(tracker.CMUGetFireteam(fighter), Is.Null);
+            Assert.That(SEntMan.HasComponent<FireteamLeaderComponent>(fighter), Is.False);
+            Assert.That(fighterTracker.Target, Is.Null);
+            Assert.That(fighterTracker.Mode?.Id, Is.EqualTo("SquadLeader"));
+            ui.RaiseUiMessage(user, SquadLeaderTrackerUI.Key,
+                new SquadLeaderTrackerAssignFireteamMsg(target, 2) { Actor = user });
+            ui.RaiseUiMessage(user, SquadLeaderTrackerUI.Key,
+                new SquadLeaderTrackerPromoteFireteamLeaderMsg(target) { Actor = user });
+
             var leader = SEntMan.SpawnAtPosition("CMMobHuman", map.GridCoords);
             SEntMan.EnsureComponent<CLFMemberComponent>(leader);
             var command = Server.System<RuMCCellCommandSystem>();
             command.Update(0);
             command.LeaderArrived(leader);
             Assert.That(board.IsLeader(user), Is.False);
-            Assert.That(SEntMan.HasComponent<RuMCFieldCommandComponent>(leader), Is.True);
+            Assert.That(SEntMan.HasComponent<SquadLeaderComponent>(user), Is.False);
+            Assert.That(Server.System<CMUUserWhitelistUISystem>().CanUse(tablet, user), Is.False);
+            Assert.That(Server.System<CMUUserWhitelistUISystem>().CanUse(tablet, leader), Is.True);
+            Assert.That(ui.IsUiOpen(tablet, TacticalMapComputerUi.Key, user), Is.False);
             Assert.That(Server.System<SharedHandsSystem>().EnumerateHeld(leader), Is.Empty);
-            Assert.That(panel.IsShutDown, Is.True);
-            Assert.That(board.TeamNames, Does.Contain("North"));
+            ui.RaiseUiMessage(user, SquadLeaderTrackerUI.Key,
+                new SquadLeaderTrackerUnassignFireteamMsg(target) { Actor = user });
+            Assert.That(tracker.CMUGetFireteam(fighter), Is.EqualTo(2));
 
             Server.System<MobStateSystem>().ChangeMobState(leader, MobState.Dead);
             command.Update(0);
-            Assert.That(SEntMan.HasComponent<RuMCFieldCommandComponent>(leader), Is.False);
+            Assert.That(SEntMan.HasComponent<RuMCCellCommanderComponent>(leader), Is.False);
             Assert.That(board.IsLeader(user), Is.True);
-            Assert.That(SEntMan.HasComponent<RuMCFieldCommandComponent>(user), Is.True);
+            Assert.That(SEntMan.HasComponent<RuMCCellCommanderComponent>(user), Is.True);
 
             // Cryostorage moves the occupant to a paused map before raising the event.
             var metadata = Server.System<MetaDataSystem>();
@@ -164,7 +205,7 @@ public sealed class RuMCFieldCommandTest : GameTest
             Server.PlayerMan.SetAttachedEntity(ServerSession!, null);
             command.Update(0);
             Assert.That(board.Commander, Is.Null);
-            Assert.That(SEntMan.HasComponent<RuMCFieldCommandComponent>(user), Is.False);
+            Assert.That(SEntMan.HasComponent<RuMCCellCommanderComponent>(user), Is.False);
             Server.PlayerMan.SetAttachedEntity(ServerSession!, user);
             command.Update(0);
             Assert.That(board.IsLeader(user), Is.True);
@@ -175,7 +216,14 @@ public sealed class RuMCFieldCommandTest : GameTest
             command.Update(0);
             Assert.That(board.IsLeader(user), Is.True);
             Assert.That(SEntMan.EntityQuery<InsurgencyCellKitComponent>().Count(), Is.EqualTo(1));
-            Assert.That(board.TeamNames, Does.Contain("North"));
+            Assert.That(board.DescribeSquads().Single(), Does.Contain("North"));
+            Assert.That(SEntMan.EntityQuery<CMUGroupAnnouncerComponent>().Count(a => a.Group == "RuMCCell"), Is.EqualTo(1));
+            SEntMan.RemoveComponent<CLFMemberComponent>(fighter);
+            command.Update(0);
+            Assert.That(Server.System<SquadSystem>().AreInSameSquad(user, fighter), Is.False);
+            Assert.That(SEntMan.HasComponent<FireteamLeaderComponent>(fighter), Is.False);
+            Assert.That(SEntMan.GetComponent<CMUAnnouncementGroupMemberComponent>(fighter).Groups, Does.Not.Contain("RuMCCell"));
+            Server.PlayerMan.SetAttachedEntity(other, null);
         });
         await Pair.RunUntilSynced();
     }

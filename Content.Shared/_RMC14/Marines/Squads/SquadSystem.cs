@@ -562,16 +562,20 @@ public sealed partial class SquadSystem : EntitySystem
         member.BlacklistedSquadArmor = team.Comp.BlacklistedSquadArmor;
         Dirty(marine, member);
 
-        var grant = EnsureComp<SquadGrantAccessComponent>(marine);
-        grant.AccessLevels = team.Comp.AccessLevels;
+        // RuMC: joining the cell must not expose an insurgent on their civilian ID.
+        if (team.Comp.Group != "CLF")
+        {
+            var grant = EnsureComp<SquadGrantAccessComponent>(marine);
+            grant.AccessLevels = team.Comp.AccessLevels;
 
-        if (_prototypes.TryIndex(job, out var jobProto))
-            grant.RoleName = $"{Name(team)} {jobProto.LocalizedName}";
-        else if (_mind.TryGetMind(marine, out var mindId, out _)
-            && _job.MindTryGetJobName(mindId, out var name))
-            MarineSetTitle(marine, $"{Name(team)} {name}");
+            if (_prototypes.TryIndex(job, out var jobProto))
+                grant.RoleName = $"{Name(team)} {jobProto.LocalizedName}";
+            else if (_mind.TryGetMind(marine, out var mindId, out _)
+                && _job.MindTryGetJobName(mindId, out var name))
+                MarineSetTitle(marine, $"{Name(team)} {name}");
 
-        Dirty(marine, grant);
+            Dirty(marine, grant);
+        }
 
         team.Comp.Members.Add(marine);
         if (role != null)
@@ -594,6 +598,9 @@ public sealed partial class SquadSystem : EntitySystem
 
         if (Prototype(team)?.ID is { } squadProto)
             _appearance.SetData(marine, SquadVisuals.Squad, squadProto);
+
+        if (team.Comp.Group == "CLF") // RuMC: keep civilian gear, keys and credentials.
+            return;
 
         UpdateSquadTitle(marine);
 
@@ -727,6 +734,10 @@ public sealed partial class SquadSystem : EntitySystem
 
     public void MarineSetTitle(EntityUid marine, string title)
     {
+        // RuMC: vendors and skill pamphlets can refresh the title long after joining the cell.
+        if (TryGetMemberSquad(marine, out var squad) && squad.Comp.Group == "CLF")
+            return;
+
         foreach (var item in _inventory.GetHandOrInventoryEntities(marine))
         {
             if (TryComp(item, out IdCardComponent? idCard))
