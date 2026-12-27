@@ -734,6 +734,10 @@ public sealed partial class SquadSystem : EntitySystem
 
     public void MarineSetTitle(EntityUid marine, string title)
     {
+        // RuMC: vendors and skill pamphlets can refresh the title long after joining the cell.
+        if (TryGetMemberSquad(marine, out var squad) && squad.Comp.Group == "CLF")
+            return;
+
         foreach (var item in _inventory.GetHandOrInventoryEntities(marine))
         {
             if (TryComp(item, out IdCardComponent? idCard))

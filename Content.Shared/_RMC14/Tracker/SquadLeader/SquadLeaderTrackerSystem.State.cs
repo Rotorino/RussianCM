@@ -9,6 +9,13 @@ public sealed partial class SquadLeaderTrackerSystem
     [SubscribeLocalEvent]
     private void OnSquadLeaderTrackerComponentGetState(Entity<SquadLeaderTrackerComponent> ent, ref ComponentGetState args)
     {
+        // RuMC: nearby clients do not need the cell roster, nicknames or selected target.
+        if (args.Player is { } player && !RuMCCanViewTracker(ent, player.AttachedEntity))
+        {
+            args.State = new SquadLeaderTrackerComponentState();
+            return;
+        }
+
         // References can outlive their entities. Build a safe snapshot without mutating gameplay state.
         TryGetNetEntity(ent.Comp.Target, out var netTarget);
         TryGetNetEntity(ent.Comp.BattleBuddy, out var netBattleBuddy);

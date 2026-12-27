@@ -125,10 +125,12 @@ public sealed partial class RuMCCellCommandSystem : EntitySystem
     private void JoinCell(EntityUid member, Entity<SquadTeamComponent> squad)
     {
         EnsureComp<CMUAnnouncementGroupMemberComponent>(member).Groups.Add(AnnouncementGroup);
-        var newTracker = _tracker.CMUTryGrantSquadVisorTracker(member);
         if (!_squads.TryGetMemberSquad(member, out var current) || current.Owner != squad.Owner)
+        {
+            _tracker.RuMCInitCellTracker(member);
             _squads.AssignSquad(member, squad.AsNullable(), null);
-        else if (newTracker)
+        }
+        else if (_tracker.CMUTryGrantSquadVisorTracker(member))
             _tracker.RuMCRefreshCell(squad);
     }
 
@@ -146,7 +148,7 @@ public sealed partial class RuMCCellCommandSystem : EntitySystem
         _ui.CloseUi(member, SquadLeaderTrackerUI.Key);
         RemComp<FireteamLeaderComponent>(member);
         _squads.RemoveSquad(member, null);
-        _tracker.CMURemoveSquadVisorTracker(member);
+        _tracker.RuMCRemoveCellTracker(member);
     }
 
     private void SelectCommander()
