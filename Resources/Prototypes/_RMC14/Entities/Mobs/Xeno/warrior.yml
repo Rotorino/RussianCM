@@ -24,7 +24,7 @@
   - type: GhostRole
     name: cmu-job-name-xeno-unknown
   - type: Sprite
-    sprite: CMU14/Mobs/Xenos/Warrior/warrior.rsi # AU14-Edit
+    sprite: _RuMC14/Mobs/Xenos/Warrior/warrior.rsi # RuMC-Edit
   - type: MobState
     allowedStates:
     - Alive
@@ -33,8 +33,8 @@
   - type: MobThresholds
     thresholds:
       0: Alive
-      500: Critical
-      600: Dead
+      520: Critical
+      620: Dead
   - type: Xeno
     role: CMXenoWarrior
     actionIds:
@@ -95,16 +95,16 @@
     strains:
     - CMXenoWarriorBulwark
   - type: CMArmor
-    xenoArmor: 20
+    xenoArmor: 25
     explosionArmor: 40
   - type: XenoClaws
     clawType: Sharp
   - type: MeleeWeapon
     damage:
       types:
-        Blunt: 11.66
-        Slash: 11.67
-        Piercing: 11.67
+        Blunt: 12
+        Slash: 12
+        Piercing: 12
   - type: XenoTailStab
     tailDamage:
       types:
