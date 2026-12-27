@@ -31,7 +31,8 @@ public sealed partial class InsurgencyFactionSelectionSystem : EntitySystem
     [Dependency] private IPlayerManager _players = default!;
 
     public IEnumerable<CMUInsurgencyFactionPrototype> Factions =>
-        _prototypes.EnumeratePrototypes<CMUInsurgencyFactionPrototype>();
+        _prototypes.EnumeratePrototypes<CMUInsurgencyFactionPrototype>()
+            .Where(faction => faction.RuMCBallot); // RuMC edit
 
     public bool IsAvailable(CMUInsurgencyFactionPrototype faction) =>
         faction.OpposesAll || _platoons.SelectedGovforPlatoon is { } platoon &&
@@ -101,6 +102,6 @@ public sealed partial class InsurgencyFactionSelectionSystem : EntitySystem
             _excluded.TryGetValue(voter, out var veto) && veto.Contains(id))).OrderBy(group => group.Key).First();
         var winners = finalists.GroupBy(id => voters.Count(voter => _votes.TryGetValue(voter, out var choice) && choice == id))
             .OrderByDescending(group => group.Key).First().ToList();
-        _apply.ApplyFaction(candidates[_random.Pick(winners)].Definition);
+        _apply.ApplyFaction(candidates[_random.Pick(winners)]);
     }
 }

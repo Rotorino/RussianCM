@@ -6,6 +6,11 @@
   parent: VehicleAPCBase
   id: CMUVehicleAPCWolfpack
   components:
+  # RuMC edit start
+  - type: CMUCinematicEmitter
+    headlightSpread: 0.9
+    headlightForward: 0.55, 0.5
+  # RuMC edit end
   - type: CMUVehiclePermanentWreck
   - type: HardpointState
   - type: ContainerContainer

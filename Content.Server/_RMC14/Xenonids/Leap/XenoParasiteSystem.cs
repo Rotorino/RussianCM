@@ -39,6 +39,10 @@ public sealed partial class XenoParasiteSystem : SharedXenoParasiteSystem
 
     protected override void ParasiteLeapHit(Entity<XenoParasiteComponent> parasite)
     {
+        // CMU14: the manual infector can answer while still playing the lesser drone.
+        if (parasite.Comp.CMUInfectorDrone is { } drone)
+            OpenLarvaClaimPrompt(drone, parasite);
+
         if (!TryComp(parasite, out ActorComponent? actor))
             return;
 
@@ -58,7 +62,9 @@ public sealed partial class XenoParasiteSystem : SharedXenoParasiteSystem
         {
             EnsureComp<InfectionSuccessComponent>(ghost.Value);
             _popup.PopupEntity(Loc.GetString("rmc-xeno-egg-ghost-bypass-time"), ghost.Value, ghost.Value, PopupType.Medium);
-            OpenLarvaClaimPrompt(ghost.Value, parasite);
+            // CMU14: OpenLarvaClaimPrompt(ghost.Value, parasite);
+            if (parasite.Comp.CMUInfectorDrone == null)
+                OpenLarvaClaimPrompt(ghost.Value, parasite);
         }
 
         _db.IncreaseInfects(session.UserId);
@@ -137,6 +143,10 @@ public sealed partial class XenoParasiteSystem : SharedXenoParasiteSystem
         if (!TryGetLarvaClaimUser(victim, out var userId))
             return false;
 
+        // CMU14: a full hive saves the burst.
+        if (victim.Comp.Hive is { } hive && _larvaQueue.CMUAtLimit(hive, spawned))
+            return false;
+
         // CMU14: the queue got there first. without this the per-tick retry kicked the queued player back out
         // of the larva as soon as the infector ghosted
         if (TryComp(spawned, out MindContainerComponent? larvaMind) && larvaMind.HasMind)
@@ -151,7 +161,8 @@ public sealed partial class XenoParasiteSystem : SharedXenoParasiteSystem
         if (!_player.TryGetSessionById(userId, out var session))
             return false;
 
-        if (session.AttachedEntity is not { } attached || !HasComp<GhostComponent>(attached))
+        // CMU14: if (session.AttachedEntity is not { } attached || !HasComp<GhostComponent>(attached))
+        if (session.AttachedEntity is not { } attached || !_larvaQueue.CMUCanClaimInfection(attached, victim.Comp))
             return false;
 
         if (!_mind.TryGetMind(session, out var mindId, out var mind))

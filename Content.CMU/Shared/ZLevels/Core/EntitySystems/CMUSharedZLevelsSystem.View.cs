@@ -66,9 +66,12 @@ public abstract partial class CMUSharedZLevelsSystem
 
         args.Handled = true;
 
-        // AU14 (building overhaul): three-state cycle. Press 1: faint upper ghost (rooftop awareness).
-        // Press 2: full look up (view + aim shift, original behaviour). Press 3: back to normal.
-        if (ent.Comp.LookUp)
+        // RuMC edit start: faint only, full look up is on the wheel
+        // // AU14 (building overhaul): three-state cycle. Press 1: faint upper ghost (rooftop awareness).
+        // // Press 2: full look up (view + aim shift, original behaviour). Press 3: back to normal.
+        // if (ent.Comp.LookUp)
+        if (ent.Comp.LookUp || ent.Comp.FaintUp)
+        // RuMC edit end
         {
             ent.Comp.LookUp = false;
             ent.Comp.FaintUp = false;
@@ -94,11 +97,40 @@ public abstract partial class CMUSharedZLevelsSystem
             return;
         }
 
-        // Faint -> full look up (original gates apply; on failure we stay in faint mode).
+        // RuMC edit start: moved to TryEnableLookUp
+        // // Faint -> full look up (original gates apply; on failure we stay in faint mode).
+        // if (HasOpaqueAbove(_vehicleView.GetViewSource(ent)))
+        // {
+        //     _popup.PopupEntity(Loc.GetString("cmu-zlevel-look-up-fail"), ent, ent, PopupType.SmallCaution);
+        //     return;
+        // }
+        //
+        // ent.Comp.LookUp = true;
+        // DirtyField(ent, ent.Comp, nameof(CMUZLevelViewerComponent.LookUp));
+        //
+        // var ev = new CMUZLevelLookUpEnabledEvent();
+        // RaiseLocalEvent(ent, ev);
+        //
+        // _popup.PopupEntity(Loc.GetString("cmu-zlevel-look-up-enabled"), ent, ent, PopupType.SmallCaution);
+        // RuMC edit end
+    }
+
+    // RuMC edit start: full look up for the wheel
+    public bool TryEnableLookUp(Entity<CMUZLevelViewerComponent> ent)
+    {
+        if (ent.Comp.LookUp)
+            return true;
+
+        if (HasComp<XenoNestedComponent>(ent))
+        {
+            _popup.PopupClient(Loc.GetString("cmu-zlevel-look-up-nested"), ent, ent, PopupType.SmallCaution);
+            return false;
+        }
+
         if (HasOpaqueAbove(_vehicleView.GetViewSource(ent)))
         {
-            _popup.PopupEntity(Loc.GetString("cmu-zlevel-look-up-fail"), ent, ent, PopupType.SmallCaution);
-            return;
+            _popup.PopupClient(Loc.GetString("cmu-zlevel-look-up-fail"), ent, ent, PopupType.SmallCaution);
+            return false;
         }
 
         ent.Comp.LookUp = true;
@@ -107,8 +139,10 @@ public abstract partial class CMUSharedZLevelsSystem
         var ev = new CMUZLevelLookUpEnabledEvent();
         RaiseLocalEvent(ent, ev);
 
-        _popup.PopupEntity(Loc.GetString("cmu-zlevel-look-up-enabled"), ent, ent, PopupType.SmallCaution);
+        // the caller shows the level popup
+        return true;
     }
+    // RuMC edit end
 
     public bool TryDisableLookUp(EntityUid uid)
     {

@@ -1,5 +1,6 @@
 using System.Collections.Frozen;
 using System.Linq;
+using Content.Server._RuMC14.WorkingJoe; // RuMC edit
 using Content.Server.Access.Systems;
 using Content.Server.CMU14.Roles;
 using Content.Server.CMU14.Diagnostics.Performance; // CMU14
@@ -317,7 +318,10 @@ public sealed partial class StationSpawningSystem : SharedStationSpawningSystem
         if (prototype?.JobEntity != null)
         {
             DebugTools.Assert(entity is null);
-            var jobEntity = Spawn(prototype.JobEntity, coordinates);
+            // RuMC edit Start
+            var jobBody = RuMCDzhoAssignment.ResolveBody(_platoonSpawnRuleSystem, originalJob?.Id, prototype.JobEntity.Value);
+            var jobEntity = Spawn(jobBody, coordinates);
+            // RuMC edit End
             _mindSystem.MakeSentient(jobEntity);
 
             if (profile != null &&

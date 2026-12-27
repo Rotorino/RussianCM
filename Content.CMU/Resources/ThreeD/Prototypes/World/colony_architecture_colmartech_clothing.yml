@@ -1,0 +1,610 @@
+- type: cmu3DModel
+  id: CMU3DShipColMarTechClothing
+  label: ColMarTech clothing cabinet
+  status: draft
+  referencePrototype: ColMarTechCargoUniform
+  sourcePrototypes:
+  - ColMarTechCargoUniform
+  - ColMarTechCommandingOfficerClothing
+  - ColMarTechCrewCombatCorrespondent
+  - ColMarTechCrewMaintTech
+  - ColMarTechFLEquipment
+  - ColMarTechMedicalEquipment
+  - ColMarTechSCTEquipment
+  - ColMarTechSGEquipment
+  - ColMarTechSLEquipment
+  - ColMarTechSWSEquipment
+  - ColMarTechSurplus
+  - ColMarTechWardenEquipment
+  referenceRsi: _RMC14/Structures/Machines/VendingMachines/ColMarTech/clothing.rsi
+  referenceState: base
+  sourceDirections: 1
+  sourceSpriteOffset: 0,0
+  useEntityRotation: true
+  sourceSpriteRotates: true
+  parts: &id001
+  - label: Light box
+    min: -0.5, -0.35, 1.421053
+    max: 0.5, 0.34, 1.684211
+    color: '#7E8386'
+  - label: Light box face
+    min: -0.5, -0.351, 1.421053
+    max: 0.5, -0.35, 1.684211
+    color: '#FFFFFF'
+    surface: CMU3DClothingCabinetArtdf68ecb2136012ff31ae
+    surfaceAxis: XZ
+  - label: Side posts
+    min: -0.5, -0.36, 0
+    max: -0.40625, 0.34, 1.421053
+    color: '#44494A'
+  - label: Side posts
+    min: 0.4375, -0.36, 0
+    max: 0.5, 0.34, 1.421053
+    color: '#44494A'
+  - label: Side posts face
+    min: -0.5, -0.361, 0
+    max: 0.5, -0.36, 1.421053
+    color: '#FFFFFF'
+    surface: CMU3DClothingCabinetArt53edae4f482abd7b08e0
+    surfaceAxis: XZ
+  - label: Kick plate
+    min: -0.40625, -0.335, 0
+    max: 0.4375, 0.34, 0.210526
+    color: '#4B4746'
+  - label: Kick plate face
+    min: -0.40625, -0.336, 0
+    max: 0.4375, -0.335, 0.210526
+    color: '#FFFFFF'
+    surface: CMU3DClothingCabinetArte699fd295e7e64674f6e
+    surfaceAxis: XZ
+  - label: Opening rails
+    min: -0.40625, -0.35, 1.368421
+    max: 0.4375, 0.34, 1.421053
+    color: '#515354'
+  - label: Opening rails
+    min: -0.40625, -0.35, 0.210526
+    max: 0.4375, 0.34, 0.263158
+    color: '#515354'
+  - label: Opening rails face
+    min: -0.40625, -0.351, 0.210526
+    max: 0.4375, -0.35, 1.421053
+    color: '#FFFFFF'
+    surface: CMU3DClothingCabinetArt86afa97a2d80a00264ff
+    surfaceAxis: XZ
+  - label: Top shelf
+    min: -0.40625, -0.325, 1.052632
+    max: 0.4375, 0.34, 1.105263
+    color: '#5E5E5E'
+  - label: Top shelf face
+    min: -0.40625, -0.326, 1.052632
+    max: 0.4375, -0.325, 1.105263
+    color: '#FFFFFF'
+    surface: CMU3DClothingCabinetArtf6e2e8158fa18a442517
+    surfaceAxis: XZ
+  - label: Upper supplies
+    min: -0.40625, -0.24, 1.105263
+    max: 0.4375, 0.34, 1.368421
+    color: '#2C2C2C'
+  - label: Upper supplies face
+    min: -0.40625, -0.241, 1.105263
+    max: 0.4375, -0.24, 1.368421
+    color: '#FFFFFF'
+    surface: CMU3DClothingCabinetArt214542efc004339ab2f2
+    surfaceAxis: XZ
+  - label: Drawer fronts
+    min: -0.40625, -0.31, 0.631579
+    max: 0, 0.34, 0.684211
+    color: '#867872'
+  - label: Drawer fronts
+    min: -0.40625, -0.31, 0.421053
+    max: 0, 0.34, 0.473684
+    color: '#867872'
+  - label: Drawer fronts
+    min: -0.40625, -0.31, 0.263158
+    max: 0, 0.34, 0.315789
+    color: '#867872'
+  - label: Drawer fronts face
+    min: -0.40625, -0.311, 0.263158
+    max: 0, -0.31, 0.684211
+    color: '#FFFFFF'
+    surface: CMU3DClothingCabinetArt909652b09b30963a2a20
+    surfaceAxis: XZ
+  - label: Folded clothing
+    min: -0.40625, -0.23, 0.684211
+    max: 0, 0.34, 1.052632
+    color: '#3B3B3B'
+  - label: Folded clothing
+    min: -0.40625, -0.23, 0.473684
+    max: 0, 0.34, 0.631579
+    color: '#3B3B3B'
+  - label: Folded clothing
+    min: -0.40625, -0.23, 0.315789
+    max: 0, 0.34, 0.421053
+    color: '#3B3B3B'
+  - label: Folded clothing face
+    min: -0.40625, -0.231, 0.315789
+    max: 0, -0.23, 1.052632
+    color: '#FFFFFF'
+    surface: CMU3DClothingCabinetArt1f6e2b953cb285f0aabf
+    surfaceAxis: XZ
+  - label: Control pad
+    min: 0.28125, -0.29, 0.263158
+    max: 0.4375, 0.34, 0.421053
+    color: '#5E5754'
+  - label: Control pad face
+    min: 0.28125, -0.291, 0.263158
+    max: 0.4375, -0.29, 0.421053
+    color: '#FFFFFF'
+    surface: CMU3DClothingCabinetArt1a4181a83278b9c69620
+    surfaceAxis: XZ
+  - label: Hanging uniforms
+    min: 0, -0.225, 0.631579
+    max: 0.4375, 0.34, 1.052632
+    color: '#232424'
+  - label: Hanging uniforms face
+    min: 0, -0.226, 0.631579
+    max: 0.4375, -0.225, 1.052632
+    color: '#FFFFFF'
+    surface: CMU3DClothingCabinetArt0d2d24ed2dbe38f7f1b5
+    surfaceAxis: XZ
+  - label: Lower well
+    min: 0, -0.145, 0.421053
+    max: 0.4375, 0.34, 0.631579
+    color: '#1C1C1D'
+  - label: Lower well
+    min: 0, -0.145, 0.263158
+    max: 0.28125, 0.34, 0.421053
+    color: '#1C1C1D'
+  - label: Lower well face
+    min: 0, -0.146, 0.263158
+    max: 0.4375, -0.145, 0.631579
+    color: '#FFFFFF'
+    surface: CMU3DClothingCabinetArt526d923f7d5ef3837fa0
+    surfaceAxis: XZ
+  spriteStates:
+    'off':
+      delays:
+      - 1
+      frames:
+      - parts:
+        - label: Light box
+          min: -0.5, -0.35, 1.421053
+          max: 0.5, 0.34, 1.684211
+          color: '#7E8386'
+        - label: Light box face
+          min: -0.5, -0.351, 1.421053
+          max: 0.5, -0.35, 1.684211
+          color: '#FFFFFF'
+          surface: CMU3DClothingCabinetArtdf68ecb2136012ff31ae
+          surfaceAxis: XZ
+        - label: Side posts
+          min: -0.5, -0.36, 0
+          max: -0.40625, 0.34, 1.421053
+          color: '#44494A'
+        - label: Side posts
+          min: 0.4375, -0.36, 0
+          max: 0.5, 0.34, 1.421053
+          color: '#44494A'
+        - label: Side posts face
+          min: -0.5, -0.361, 0
+          max: 0.5, -0.36, 1.421053
+          color: '#FFFFFF'
+          surface: CMU3DClothingCabinetArt7ab649ce9c9fcf8c8c66
+          surfaceAxis: XZ
+        - label: Kick plate
+          min: -0.40625, -0.335, 0
+          max: 0.4375, 0.34, 0.210526
+          color: '#4B4746'
+        - label: Kick plate face
+          min: -0.40625, -0.336, 0
+          max: 0.4375, -0.335, 0.210526
+          color: '#FFFFFF'
+          surface: CMU3DClothingCabinetArte699fd295e7e64674f6e
+          surfaceAxis: XZ
+        - label: Opening rails
+          min: -0.40625, -0.35, 1.368421
+          max: 0.4375, 0.34, 1.421053
+          color: '#515354'
+        - label: Opening rails
+          min: -0.40625, -0.35, 0.210526
+          max: 0.4375, 0.34, 0.263158
+          color: '#515354'
+        - label: Opening rails face
+          min: -0.40625, -0.351, 0.210526
+          max: 0.4375, -0.35, 1.421053
+          color: '#FFFFFF'
+          surface: CMU3DClothingCabinetArtcb069db3253a0d58fd6d
+          surfaceAxis: XZ
+        - label: Frame
+          min: -0.40625, -0.325, 1.157895
+          max: 0.4375, 0.34, 1.368421
+          color: '#6A6A6A'
+        - label: Frame
+          min: -0.40625, -0.325, 0.368421
+          max: -0.3125, 0.34, 1.157895
+          color: '#6A6A6A'
+        - label: Frame
+          min: 0.375, -0.325, 0.368421
+          max: 0.4375, 0.34, 1.157895
+          color: '#6A6A6A'
+        - label: Frame
+          min: -0.40625, -0.325, 0.263158
+          max: 0.4375, 0.34, 0.368421
+          color: '#6A6A6A'
+        - label: Frame face
+          min: -0.40625, -0.326, 0.263158
+          max: 0.4375, -0.325, 1.368421
+          color: '#FFFFFF'
+          surface: CMU3DClothingCabinetArtbc27ce2fff839cae905f
+          surfaceAxis: XZ
+        - label: Shutter ribs
+          min: -0.125, -0.315, 0.368421
+          max: -0.09375, 0.34, 1.157895
+          color: '#44494A'
+        - label: Shutter ribs
+          min: 0.125, -0.315, 0.368421
+          max: 0.15625, 0.34, 1.157895
+          color: '#44494A'
+        - label: Shutter ribs face
+          min: -0.125, -0.316, 0.368421
+          max: 0.15625, -0.315, 1.157895
+          color: '#FFFFFF'
+          surface: CMU3DClothingCabinetArt236a5ddf3dfc5add2f5d
+          surfaceAxis: XZ
+        - label: Shutter panels
+          min: -0.3125, -0.29, 0.368421
+          max: -0.125, 0.34, 1.157895
+          color: '#5E5E5E'
+        - label: Shutter panels
+          min: -0.09375, -0.29, 0.368421
+          max: 0.125, 0.34, 1.157895
+          color: '#5E5E5E'
+        - label: Shutter panels
+          min: 0.15625, -0.29, 0.368421
+          max: 0.375, 0.34, 1.157895
+          color: '#5E5E5E'
+        - label: Shutter panels face
+          min: -0.3125, -0.291, 0.368421
+          max: 0.375, -0.29, 1.157895
+          color: '#FFFFFF'
+          surface: CMU3DClothingCabinetArt4601de65406a857ff83c
+          surfaceAxis: XZ
+    base:
+      delays:
+      - 1
+      frames:
+      - parts: *id001
+  description: Shelf depths are inferred from the visible fronts. The cabinet follows the ColMarTech scale of 19
+    vertical pixels per tile.
+- type: cmu3DModel
+  id: CMU3DShipColMarTechPolice
+  label: ColMarTech police cabinet
+  status: draft
+  referencePrototype: ColMarTechMilitaryPoliceEquipment
+  sourcePrototypes:
+  - ColMarTechMilitaryPoliceEquipment
+  referenceRsi: _RMC14/Structures/Machines/VendingMachines/ColMarTech/clothing.rsi
+  referenceState: base
+  sourceDirections: 1
+  sourceSpriteOffset: 0,0
+  useEntityRotation: true
+  sourceSpriteRotates: true
+  parts: &id002
+  - label: Light box
+    min: -0.375, -0.35, 1.421053
+    max: 0.375, 0.34, 1.684211
+    color: '#7E8386'
+  - label: Light box face
+    min: -0.375, -0.351, 1.421053
+    max: 0.375, -0.35, 1.684211
+    color: '#FFFFFF'
+    surface: CMU3DClothingCabinetArtdf68ecb2136012ff31ae
+    surfaceAxis: XZ
+  - label: Side posts
+    min: -0.375, -0.36, 0
+    max: -0.304688, 0.34, 1.421053
+    color: '#44494A'
+  - label: Side posts
+    min: 0.328125, -0.36, 0
+    max: 0.375, 0.34, 1.421053
+    color: '#44494A'
+  - label: Side posts face
+    min: -0.375, -0.361, 0
+    max: 0.375, -0.36, 1.421053
+    color: '#FFFFFF'
+    surface: CMU3DClothingCabinetArt53edae4f482abd7b08e0
+    surfaceAxis: XZ
+  - label: Kick plate
+    min: -0.304688, -0.335, 0
+    max: 0.328125, 0.34, 0.210526
+    color: '#4B4746'
+  - label: Kick plate face
+    min: -0.304688, -0.336, 0
+    max: 0.328125, -0.335, 0.210526
+    color: '#FFFFFF'
+    surface: CMU3DClothingCabinetArte699fd295e7e64674f6e
+    surfaceAxis: XZ
+  - label: Opening rails
+    min: -0.304688, -0.35, 1.368421
+    max: 0.328125, 0.34, 1.421053
+    color: '#515354'
+  - label: Opening rails
+    min: -0.304688, -0.35, 0.210526
+    max: 0.328125, 0.34, 0.263158
+    color: '#515354'
+  - label: Opening rails face
+    min: -0.304688, -0.351, 0.210526
+    max: 0.328125, -0.35, 1.421053
+    color: '#FFFFFF'
+    surface: CMU3DClothingCabinetArt86afa97a2d80a00264ff
+    surfaceAxis: XZ
+  - label: Top shelf
+    min: -0.304688, -0.325, 1.052632
+    max: 0.328125, 0.34, 1.105263
+    color: '#5E5E5E'
+  - label: Top shelf face
+    min: -0.304688, -0.326, 1.052632
+    max: 0.328125, -0.325, 1.105263
+    color: '#FFFFFF'
+    surface: CMU3DClothingCabinetArtf6e2e8158fa18a442517
+    surfaceAxis: XZ
+  - label: Upper supplies
+    min: -0.304688, -0.24, 1.105263
+    max: 0.328125, 0.34, 1.368421
+    color: '#2C2C2C'
+  - label: Upper supplies face
+    min: -0.304688, -0.241, 1.105263
+    max: 0.328125, -0.24, 1.368421
+    color: '#FFFFFF'
+    surface: CMU3DClothingCabinetArt214542efc004339ab2f2
+    surfaceAxis: XZ
+  - label: Drawer fronts
+    min: -0.304688, -0.31, 0.631579
+    max: 0, 0.34, 0.684211
+    color: '#867872'
+  - label: Drawer fronts
+    min: -0.304688, -0.31, 0.421053
+    max: 0, 0.34, 0.473684
+    color: '#867872'
+  - label: Drawer fronts
+    min: -0.304688, -0.31, 0.263158
+    max: 0, 0.34, 0.315789
+    color: '#867872'
+  - label: Drawer fronts face
+    min: -0.304688, -0.311, 0.263158
+    max: 0, -0.31, 0.684211
+    color: '#FFFFFF'
+    surface: CMU3DClothingCabinetArt909652b09b30963a2a20
+    surfaceAxis: XZ
+  - label: Folded clothing
+    min: -0.304688, -0.23, 0.684211
+    max: 0, 0.34, 1.052632
+    color: '#3B3B3B'
+  - label: Folded clothing
+    min: -0.304688, -0.23, 0.473684
+    max: 0, 0.34, 0.631579
+    color: '#3B3B3B'
+  - label: Folded clothing
+    min: -0.304688, -0.23, 0.315789
+    max: 0, 0.34, 0.421053
+    color: '#3B3B3B'
+  - label: Folded clothing face
+    min: -0.304688, -0.231, 0.315789
+    max: 0, -0.23, 1.052632
+    color: '#FFFFFF'
+    surface: CMU3DClothingCabinetArt1f6e2b953cb285f0aabf
+    surfaceAxis: XZ
+  - label: Control pad
+    min: 0.210938, -0.29, 0.263158
+    max: 0.328125, 0.34, 0.421053
+    color: '#5E5754'
+  - label: Control pad face
+    min: 0.210938, -0.291, 0.263158
+    max: 0.328125, -0.29, 0.421053
+    color: '#FFFFFF'
+    surface: CMU3DClothingCabinetArt1a4181a83278b9c69620
+    surfaceAxis: XZ
+  - label: Hanging uniforms
+    min: 0, -0.225, 0.631579
+    max: 0.328125, 0.34, 1.052632
+    color: '#232424'
+  - label: Hanging uniforms face
+    min: 0, -0.226, 0.631579
+    max: 0.328125, -0.225, 1.052632
+    color: '#FFFFFF'
+    surface: CMU3DClothingCabinetArt0d2d24ed2dbe38f7f1b5
+    surfaceAxis: XZ
+  - label: Lower well
+    min: 0, -0.145, 0.421053
+    max: 0.328125, 0.34, 0.631579
+    color: '#1C1C1D'
+  - label: Lower well
+    min: 0, -0.145, 0.263158
+    max: 0.210938, 0.34, 0.421053
+    color: '#1C1C1D'
+  - label: Lower well face
+    min: 0, -0.146, 0.263158
+    max: 0.328125, -0.145, 0.631579
+    color: '#FFFFFF'
+    surface: CMU3DClothingCabinetArt526d923f7d5ef3837fa0
+    surfaceAxis: XZ
+  spriteStates:
+    'off':
+      delays:
+      - 1
+      frames:
+      - parts:
+        - label: Light box
+          min: -0.375, -0.35, 1.421053
+          max: 0.375, 0.34, 1.684211
+          color: '#7E8386'
+        - label: Light box face
+          min: -0.375, -0.351, 1.421053
+          max: 0.375, -0.35, 1.684211
+          color: '#FFFFFF'
+          surface: CMU3DClothingCabinetArtdf68ecb2136012ff31ae
+          surfaceAxis: XZ
+        - label: Side posts
+          min: -0.375, -0.36, 0
+          max: -0.304688, 0.34, 1.421053
+          color: '#44494A'
+        - label: Side posts
+          min: 0.328125, -0.36, 0
+          max: 0.375, 0.34, 1.421053
+          color: '#44494A'
+        - label: Side posts face
+          min: -0.375, -0.361, 0
+          max: 0.375, -0.36, 1.421053
+          color: '#FFFFFF'
+          surface: CMU3DClothingCabinetArt7ab649ce9c9fcf8c8c66
+          surfaceAxis: XZ
+        - label: Kick plate
+          min: -0.304688, -0.335, 0
+          max: 0.328125, 0.34, 0.210526
+          color: '#4B4746'
+        - label: Kick plate face
+          min: -0.304688, -0.336, 0
+          max: 0.328125, -0.335, 0.210526
+          color: '#FFFFFF'
+          surface: CMU3DClothingCabinetArte699fd295e7e64674f6e
+          surfaceAxis: XZ
+        - label: Opening rails
+          min: -0.304688, -0.35, 1.368421
+          max: 0.328125, 0.34, 1.421053
+          color: '#515354'
+        - label: Opening rails
+          min: -0.304688, -0.35, 0.210526
+          max: 0.328125, 0.34, 0.263158
+          color: '#515354'
+        - label: Opening rails face
+          min: -0.304688, -0.351, 0.210526
+          max: 0.328125, -0.35, 1.421053
+          color: '#FFFFFF'
+          surface: CMU3DClothingCabinetArtcb069db3253a0d58fd6d
+          surfaceAxis: XZ
+        - label: Frame
+          min: -0.304688, -0.325, 1.157895
+          max: 0.328125, 0.34, 1.368421
+          color: '#6A6A6A'
+        - label: Frame
+          min: -0.304688, -0.325, 0.368421
+          max: -0.234375, 0.34, 1.157895
+          color: '#6A6A6A'
+        - label: Frame
+          min: 0.28125, -0.325, 0.368421
+          max: 0.328125, 0.34, 1.157895
+          color: '#6A6A6A'
+        - label: Frame
+          min: -0.304688, -0.325, 0.263158
+          max: 0.328125, 0.34, 0.368421
+          color: '#6A6A6A'
+        - label: Frame face
+          min: -0.304688, -0.326, 0.263158
+          max: 0.328125, -0.325, 1.368421
+          color: '#FFFFFF'
+          surface: CMU3DClothingCabinetArtbc27ce2fff839cae905f
+          surfaceAxis: XZ
+        - label: Shutter ribs
+          min: -0.09375, -0.315, 0.368421
+          max: -0.070312, 0.34, 1.157895
+          color: '#44494A'
+        - label: Shutter ribs
+          min: 0.09375, -0.315, 0.368421
+          max: 0.117188, 0.34, 1.157895
+          color: '#44494A'
+        - label: Shutter ribs face
+          min: -0.09375, -0.316, 0.368421
+          max: 0.117188, -0.315, 1.157895
+          color: '#FFFFFF'
+          surface: CMU3DClothingCabinetArt236a5ddf3dfc5add2f5d
+          surfaceAxis: XZ
+        - label: Shutter panels
+          min: -0.234375, -0.29, 0.368421
+          max: -0.09375, 0.34, 1.157895
+          color: '#5E5E5E'
+        - label: Shutter panels
+          min: -0.070312, -0.29, 0.368421
+          max: 0.09375, 0.34, 1.157895
+          color: '#5E5E5E'
+        - label: Shutter panels
+          min: 0.117188, -0.29, 0.368421
+          max: 0.28125, 0.34, 1.157895
+          color: '#5E5E5E'
+        - label: Shutter panels face
+          min: -0.234375, -0.291, 0.368421
+          max: 0.28125, -0.29, 1.157895
+          color: '#FFFFFF'
+          surface: CMU3DClothingCabinetArt4601de65406a857ff83c
+          surfaceAxis: XZ
+    base:
+      delays:
+      - 1
+      frames:
+      - parts: *id002
+  description: Shelf depths are inferred from the visible fronts. The cabinet follows the ColMarTech scale of 19
+    vertical pixels per tile. Police machines retain the full print within a .75-tile housing to clear the .76-tile
+    gap between the saved window sills.
+- type: cmu3DSurface
+  id: CMU3DClothingCabinetArtdf68ecb2136012ff31ae
+  atlasIndex: 21542
+  texture: /Textures/CMU14/ThreeD/ArchitectureColMarTechClothing/CMU3DClothingCabinetArtdf68ecb2136012ff31ae.png
+- type: cmu3DSurface
+  id: CMU3DClothingCabinetArt7ab649ce9c9fcf8c8c66
+  atlasIndex: 21543
+  texture: /Textures/CMU14/ThreeD/ArchitectureColMarTechClothing/CMU3DClothingCabinetArt7ab649ce9c9fcf8c8c66.png
+- type: cmu3DSurface
+  id: CMU3DClothingCabinetArte699fd295e7e64674f6e
+  atlasIndex: 21544
+  texture: /Textures/CMU14/ThreeD/ArchitectureColMarTechClothing/CMU3DClothingCabinetArte699fd295e7e64674f6e.png
+- type: cmu3DSurface
+  id: CMU3DClothingCabinetArtcb069db3253a0d58fd6d
+  atlasIndex: 21545
+  texture: /Textures/CMU14/ThreeD/ArchitectureColMarTechClothing/CMU3DClothingCabinetArtcb069db3253a0d58fd6d.png
+- type: cmu3DSurface
+  id: CMU3DClothingCabinetArtbc27ce2fff839cae905f
+  atlasIndex: 21546
+  texture: /Textures/CMU14/ThreeD/ArchitectureColMarTechClothing/CMU3DClothingCabinetArtbc27ce2fff839cae905f.png
+- type: cmu3DSurface
+  id: CMU3DClothingCabinetArt236a5ddf3dfc5add2f5d
+  atlasIndex: 21547
+  texture: /Textures/CMU14/ThreeD/ArchitectureColMarTechClothing/CMU3DClothingCabinetArt236a5ddf3dfc5add2f5d.png
+- type: cmu3DSurface
+  id: CMU3DClothingCabinetArt4601de65406a857ff83c
+  atlasIndex: 21548
+  texture: /Textures/CMU14/ThreeD/ArchitectureColMarTechClothing/CMU3DClothingCabinetArt4601de65406a857ff83c.png
+- type: cmu3DSurface
+  id: CMU3DClothingCabinetArt53edae4f482abd7b08e0
+  atlasIndex: 21549
+  texture: /Textures/CMU14/ThreeD/ArchitectureColMarTechClothing/CMU3DClothingCabinetArt53edae4f482abd7b08e0.png
+- type: cmu3DSurface
+  id: CMU3DClothingCabinetArt86afa97a2d80a00264ff
+  atlasIndex: 21550
+  texture: /Textures/CMU14/ThreeD/ArchitectureColMarTechClothing/CMU3DClothingCabinetArt86afa97a2d80a00264ff.png
+- type: cmu3DSurface
+  id: CMU3DClothingCabinetArtf6e2e8158fa18a442517
+  atlasIndex: 21551
+  texture: /Textures/CMU14/ThreeD/ArchitectureColMarTechClothing/CMU3DClothingCabinetArtf6e2e8158fa18a442517.png
+- type: cmu3DSurface
+  id: CMU3DClothingCabinetArt214542efc004339ab2f2
+  atlasIndex: 21552
+  texture: /Textures/CMU14/ThreeD/ArchitectureColMarTechClothing/CMU3DClothingCabinetArt214542efc004339ab2f2.png
+- type: cmu3DSurface
+  id: CMU3DClothingCabinetArt909652b09b30963a2a20
+  atlasIndex: 21553
+  texture: /Textures/CMU14/ThreeD/ArchitectureColMarTechClothing/CMU3DClothingCabinetArt909652b09b30963a2a20.png
+- type: cmu3DSurface
+  id: CMU3DClothingCabinetArt1f6e2b953cb285f0aabf
+  atlasIndex: 21554
+  texture: /Textures/CMU14/ThreeD/ArchitectureColMarTechClothing/CMU3DClothingCabinetArt1f6e2b953cb285f0aabf.png
+- type: cmu3DSurface
+  id: CMU3DClothingCabinetArt1a4181a83278b9c69620
+  atlasIndex: 21555
+  texture: /Textures/CMU14/ThreeD/ArchitectureColMarTechClothing/CMU3DClothingCabinetArt1a4181a83278b9c69620.png
+- type: cmu3DSurface
+  id: CMU3DClothingCabinetArt0d2d24ed2dbe38f7f1b5
+  atlasIndex: 21556
+  texture: /Textures/CMU14/ThreeD/ArchitectureColMarTechClothing/CMU3DClothingCabinetArt0d2d24ed2dbe38f7f1b5.png
+- type: cmu3DSurface
+  id: CMU3DClothingCabinetArt526d923f7d5ef3837fa0
+  atlasIndex: 21557
+  texture: /Textures/CMU14/ThreeD/ArchitectureColMarTechClothing/CMU3DClothingCabinetArt526d923f7d5ef3837fa0.png

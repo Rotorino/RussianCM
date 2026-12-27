@@ -26,7 +26,8 @@ namespace Content.IntegrationTests.CMU14.Hud;
 [TestFixture, NonParallelizable]
 public sealed class CmuHudFamilyReflowTest : GameTest
 {
-    public override PoolSettings PoolSettings => new() { Connected = true, Dirty = true };
+    // Cached screen widgets can retain visibility and slot state from earlier borrowers.
+    public override PoolSettings PoolSettings => new() { Connected = true, Fresh = true, Dirty = true };
 
     [TestCase(false, false)]
     [TestCase(false, true)]
@@ -122,6 +123,7 @@ public sealed class CmuHudFamilyReflowTest : GameTest
                 {
                     var entry = controller.GetEntries().Single(e => e.Id == id);
                     var root = entry.Control;
+                    Assert.That(root.VisibleInTree, Is.True, id + " must be visible before resizing");
                     var parents = items.Select(c => c.Parent).ToArray();
                     var oldSetSize = root.SetSize;
                     var oldMaxSize = root.MaxSize;

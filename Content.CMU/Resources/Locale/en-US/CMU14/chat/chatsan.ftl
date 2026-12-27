@@ -63,9 +63,6 @@ cm-chatsan-replacement-skrell = frog host
 cm-chatsan-word-slopcade = slopcade
 cm-chatsan-replacement-slopcade = bad cades
 
-cm-chatsan-word-admins-marine = admins
-cm-chatsan-replacement-admins-marine = high command
-
 cm-chatsan-word-eorg-marine = eorg
 cm-chatsan-replacement-eorg-marine = warcrimes
 
@@ -93,7 +90,7 @@ cm-chatsan-word-sniper = sniper
 cm-chatsan-replacement-sniper = long spitter
 
 cm-chatsan-word-m34 = m34
-cm-chatsan-word-replacement-m34 = fire spitter
+cm-chatsan-replacement-m34 = fire spitter
 
 cm-chatsan-word-flare = flare
 cm-chatsan-replacement-flare = glow stick
@@ -602,6 +599,9 @@ cm-chatsan-replacement-jesus = queen mother
 cm-chatsan-word-xesus = xesus
 cm-chatsan-replacement-xesus = queen mother
 
+cm-chatsan-word-christ = christ
+cm-chatsan-replacement-christ = queen mother
+
 cm-chatsan-word-jesus-christ = jesus christ
 cm-chatsan-replacement-jesus-christ = queen mother
 
@@ -807,7 +807,7 @@ cm-chatsan-word-m42a2 = m42a2
 cm-chatsan-word-replacement-m42a2 = scatter spitter
 
 cm-chatsan-word-m54 = m54
-cm-chatsan-word-replacement-m54 = fire spitter  # (inferred from m34 as per prototype? m54 is present, but m34 is not in ordering; we match m54)
+cm-chatsan-word-replacement-m54 = fire spitter
 
 cm-chatsan-word-c4 = c4
 cm-chatsan-word-replacement-c4 = boom node
@@ -892,3 +892,62 @@ cm-chatsan-word-replacement-pheros = pheromones
 
 cm-chatsan-word-gens = gens
 cm-chatsan-word-replacement-gens = light cores
+
+cm-chatsan-word-fish = fish
+cm-chatsan-word-carp = carp
+cm-chatsan-replacement-fish = aquatic creature
+
+cm-chatsan-word-spam = spam
+cm-chatsan-replacement-spam = flood
+
+cm-chatsan-word-froot = froot
+cm-chatsan-replacement-froot = fruit
+
+cm-chatsan-word-para = para
+cm-chatsan-word-parasite = parasite
+cm-chatsan-replacement-parasite = child
+
+cm-chatsan-word-paras = paras
+cm-chatsan-word-parasites = parasites
+cm-chatsan-replacement-parasites = children
+
+cm-chatsan-word-flashbang = flashbang
+cm-chatsan-replacement-flashbang = bright bang
+
+cm-chatsan-word-console = console
+cm-chatsan-word-computer = computer
+cm-chatsan-word-radio = radio
+cm-chatsan-word-terminal = terminal
+cm-chatsan-word-tablet = tablet
+cm-chatsan-replacement-console = talk box
+
+cm-chatsan-word-disk = disk
+cm-chatsan-word-disc = disc
+cm-chatsan-replacement-disk = memory wheel
+
+cm-chatsan-word-window = window
+cm-chatsan-replacement-window = tall membrane
+
+cm-chatsan-word-windows = windows
+cm-chatsan-replacement-windows = tall membranes
+
+cm-chatsan-word-crate = crate
+cm-chatsan-replacement-crate = containment box
+
+cm-chatsan-word-crates = crates
+cm-chatsan-replacement-crates = containment boxes
+
+cm-chatsan-word-folders = folders
+cm-chatsan-replacement-folders = sheet holders
+
+cm-chatsan-word-zerker = zerker
+cm-chatsan-word-replacement-zerker = berserker
+
+cm-chatsan-word-zerkers = zerkers
+cm-chatsan-word-replacement-zerkers = berserkers
+
+cm-chatsan-word-hivey = hivey
+cm-chatsan-word-replacement-hivey = hivelord
+
+cm-chatsan-word-hiveys = hiveys
+cm-chatsan-word-replacement-hiveys = hivelords

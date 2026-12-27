@@ -74,6 +74,7 @@
 #    - ActionXenoRoyalJelly
 #    - ActionXenoMarkResin
     tier: 0
+    cmuDisplayTier: 4 # CMU14: admin display only
     bypassTierCount: true
     showInWatchWindowFilter: false # CMU14: keep the queen out of the watch window tier filter
     unlockAt: 0
@@ -114,7 +115,7 @@
   - type: XenoPsychicCommunication
   - type: VehicleDamageMultiplier
     multiplier: 4
-  - type: InnateCommandSpeech
+  - type: StaticCommandSpeech # CMU14: RMC-14/RMC-14#10523, no toggle for xeno rulers
   - type: RMCInnateRadioTextIncrease
     radioTextIncrease: 3
     instrinsic: true
@@ -128,9 +129,9 @@
   - type: MeleeWeapon
     damage:
       types:
-        Blunt: 17 # RuMC edit
-        Slash: 17 # RuMC edit
-        Piercing: 17 # RuMC edit
+        Blunt: 13.33
+        Slash: 13.33
+        Piercing: 13.34
   - type: XenoTailStab
     tailDamage:
       types:

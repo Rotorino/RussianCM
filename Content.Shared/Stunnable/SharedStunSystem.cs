@@ -624,8 +624,12 @@ public abstract partial class SharedStunSystem : EntitySystem
     {
         TryUnstun(args.Target);
 
-        if (_explicitParalyzeClears.Contains(args.Target))
-            TryCompleteExplicitParalyzeClear(args.Target, explicitClear: true);
+        // CMU14: A combined effect must release stun before standing, regardless of component dispatch order.
+        // if (_explicitParalyzeClears.Contains(args.Target))
+        //     TryCompleteExplicitParalyzeClear(args.Target, explicitClear: true);
+        var explicitClear = _explicitParalyzeClears.Contains(args.Target);
+        if (explicitClear || HasComp<KnockdownStatusEffectComponent>(entity.Owner))
+            TryCompleteExplicitParalyzeClear(args.Target, explicitClear);
     }
 
     private void OnStunEndAttempt(Entity<StunnedStatusEffectComponent> entity, ref StatusEffectRelayedEvent<StunEndAttemptEvent> args)
@@ -661,6 +665,10 @@ public abstract partial class SharedStunSystem : EntitySystem
 
     private void OnKnockdownStatusRemoved(Entity<KnockdownStatusEffectComponent> entity, ref StatusEffectRemovedEvent args)
     {
+        // CMU14: OnStunStatusRemoved handles both parts of a combined effect.
+        if (HasComp<StunnedStatusEffectComponent>(entity.Owner))
+            return;
+
         TryCompleteExplicitParalyzeClear(args.Target, _explicitParalyzeClears.Contains(args.Target));
     }
 

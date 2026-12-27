@@ -1,0 +1,2274 @@
+- type: cmu3DModel
+  id: CMU3DShipColMarTechMedicalGear
+  label: ColMarTech medical gear cabinet
+  status: draft
+  referencePrototype: ColMarTechMedicalGear
+  sourcePrototypes:
+  - ColMarTechMedicalGear
+  referenceRsi: _RMC14/Structures/Machines/VendingMachines/ColMarTech/medical_gear.rsi
+  referenceState: base
+  sourceDirections: 1
+  sourceSpriteOffset: 0,0
+  useEntityRotation: true
+  sourceSpriteRotates: true
+  parts: &id001
+  - label: Light box
+    min: -0.5, -0.35, 1.421053
+    max: 0.5, 0.34, 1.684211
+    color: '#7E8386'
+  - label: Light box face
+    min: -0.5, -0.351, 1.421053
+    max: 0.5, -0.35, 1.684211
+    color: '#FFFFFF'
+    surface: CMU3DGearCabinetArtdf68ecb2136012ff31ae
+    surfaceAxis: XZ
+  - label: Side posts
+    min: -0.5, -0.36, 0
+    max: -0.40625, 0.34, 1.421053
+    color: '#44494A'
+  - label: Side posts
+    min: 0.4375, -0.36, 0
+    max: 0.5, 0.34, 1.421053
+    color: '#44494A'
+  - label: Side posts face
+    min: -0.5, -0.361, 0
+    max: 0.5, -0.36, 1.421053
+    color: '#FFFFFF'
+    surface: CMU3DGearCabinetArt3a43764f2391cdbd18e6
+    surfaceAxis: XZ
+  - label: Kick plate
+    min: -0.40625, -0.335, 0
+    max: 0.4375, 0.34, 0.210526
+    color: '#4B4746'
+  - label: Kick plate face
+    min: -0.40625, -0.336, 0
+    max: 0.4375, -0.335, 0.210526
+    color: '#FFFFFF'
+    surface: CMU3DGearCabinetArte699fd295e7e64674f6e
+    surfaceAxis: XZ
+  - label: Opening rails
+    min: -0.40625, -0.35, 1.368421
+    max: 0.4375, 0.34, 1.421053
+    color: '#515354'
+  - label: Opening rails
+    min: -0.40625, -0.35, 0.210526
+    max: 0.4375, 0.34, 0.263158
+    color: '#515354'
+  - label: Opening rails face
+    min: -0.40625, -0.351, 0.210526
+    max: 0.4375, -0.35, 1.421053
+    color: '#FFFFFF'
+    surface: CMU3DGearCabinetArt86afa97a2d80a00264ff
+    surfaceAxis: XZ
+  - label: Shelf lips
+    min: -0.40625, -0.33, 1.052632
+    max: 0.4375, 0.34, 1.157895
+    color: '#6A6D6E'
+  - label: Shelf lips
+    min: -0.40625, -0.33, 0.684211
+    max: 0.4375, 0.34, 0.789474
+    color: '#6A6D6E'
+  - label: Shelf lips face
+    min: -0.40625, -0.331, 0.684211
+    max: 0.4375, -0.33, 1.157895
+    color: '#FFFFFF'
+    surface: CMU3DGearCabinetArt201366ae6cd1d87f4086
+    surfaceAxis: XZ
+  - label: Upper display
+    min: -0.40625, -0.24, 1.157895
+    max: 0.4375, 0.34, 1.368421
+    color: '#53472B'
+  - label: Upper display face
+    min: -0.40625, -0.241, 1.157895
+    max: 0.4375, -0.24, 1.368421
+    color: '#FFFFFF'
+    surface: CMU3DGearCabinetArtb82679d56eadba7b2fbd
+    surfaceAxis: XZ
+  - label: Middle display
+    min: -0.40625, -0.228, 0.789474
+    max: 0.4375, 0.34, 1.052632
+    color: '#3C3A30'
+  - label: Middle display face
+    min: -0.40625, -0.229, 0.789474
+    max: 0.4375, -0.228, 1.052632
+    color: '#FFFFFF'
+    surface: CMU3DGearCabinetArt2043f6fc6d12242dd138
+    surfaceAxis: XZ
+  - label: Lower containers
+    min: -0.40625, -0.205, 0.263158
+    max: 0.4375, 0.34, 0.631579
+    color: '#565146'
+  - label: Lower containers face
+    min: -0.40625, -0.206, 0.263158
+    max: 0.4375, -0.205, 0.631579
+    color: '#FFFFFF'
+    surface: CMU3DGearCabinetArtd3bba7187d25b2e7e375
+    surfaceAxis: XZ
+  - label: Display backing
+    min: -0.40625, -0.13, 0.631579
+    max: 0.4375, 0.34, 0.684211
+    color: '#2D2E30'
+  - label: Display backing face
+    min: -0.40625, -0.131, 0.631579
+    max: 0.4375, -0.13, 0.684211
+    color: '#FFFFFF'
+    surface: CMU3DGearCabinetArta9577de6bb7d47a78982
+    surfaceAxis: XZ
+  spriteStates:
+    'off':
+      delays:
+      - 1
+      frames:
+      - parts:
+        - label: Light box
+          min: -0.5, -0.35, 1.421053
+          max: 0.5, 0.34, 1.684211
+          color: '#7E8386'
+        - label: Light box face
+          min: -0.5, -0.351, 1.421053
+          max: 0.5, -0.35, 1.684211
+          color: '#FFFFFF'
+          surface: CMU3DGearCabinetArtdf68ecb2136012ff31ae
+          surfaceAxis: XZ
+        - label: Side posts
+          min: -0.5, -0.36, 0
+          max: -0.40625, 0.34, 1.421053
+          color: '#44494A'
+        - label: Side posts
+          min: 0.4375, -0.36, 0
+          max: 0.5, 0.34, 1.421053
+          color: '#44494A'
+        - label: Side posts face
+          min: -0.5, -0.361, 0
+          max: 0.5, -0.36, 1.421053
+          color: '#FFFFFF'
+          surface: CMU3DGearCabinetArt7ab649ce9c9fcf8c8c66
+          surfaceAxis: XZ
+        - label: Kick plate
+          min: -0.40625, -0.335, 0
+          max: 0.4375, 0.34, 0.210526
+          color: '#4B4746'
+        - label: Kick plate face
+          min: -0.40625, -0.336, 0
+          max: 0.4375, -0.335, 0.210526
+          color: '#FFFFFF'
+          surface: CMU3DGearCabinetArte699fd295e7e64674f6e
+          surfaceAxis: XZ
+        - label: Opening rails
+          min: -0.40625, -0.35, 1.368421
+          max: 0.4375, 0.34, 1.421053
+          color: '#515354'
+        - label: Opening rails
+          min: -0.40625, -0.35, 0.210526
+          max: 0.4375, 0.34, 0.263158
+          color: '#515354'
+        - label: Opening rails face
+          min: -0.40625, -0.351, 0.210526
+          max: 0.4375, -0.35, 1.421053
+          color: '#FFFFFF'
+          surface: CMU3DGearCabinetArtcb069db3253a0d58fd6d
+          surfaceAxis: XZ
+        - label: Frame
+          min: -0.40625, -0.325, 1.157895
+          max: 0.4375, 0.34, 1.368421
+          color: '#6A6A6A'
+        - label: Frame
+          min: -0.40625, -0.325, 0.368421
+          max: -0.3125, 0.34, 1.157895
+          color: '#6A6A6A'
+        - label: Frame
+          min: 0.375, -0.325, 0.368421
+          max: 0.4375, 0.34, 1.157895
+          color: '#6A6A6A'
+        - label: Frame
+          min: -0.40625, -0.325, 0.263158
+          max: 0.4375, 0.34, 0.368421
+          color: '#6A6A6A'
+        - label: Frame face
+          min: -0.40625, -0.326, 0.263158
+          max: 0.4375, -0.325, 1.368421
+          color: '#FFFFFF'
+          surface: CMU3DGearCabinetArtbc27ce2fff839cae905f
+          surfaceAxis: XZ
+        - label: Shutter ribs
+          min: -0.125, -0.315, 0.368421
+          max: -0.09375, 0.34, 1.157895
+          color: '#44494A'
+        - label: Shutter ribs
+          min: 0.125, -0.315, 0.368421
+          max: 0.15625, 0.34, 1.157895
+          color: '#44494A'
+        - label: Shutter ribs face
+          min: -0.125, -0.316, 0.368421
+          max: 0.15625, -0.315, 1.157895
+          color: '#FFFFFF'
+          surface: CMU3DGearCabinetArt236a5ddf3dfc5add2f5d
+          surfaceAxis: XZ
+        - label: Shutter panels
+          min: -0.3125, -0.29, 0.368421
+          max: -0.125, 0.34, 1.157895
+          color: '#5E5E5E'
+        - label: Shutter panels
+          min: -0.09375, -0.29, 0.368421
+          max: 0.125, 0.34, 1.157895
+          color: '#5E5E5E'
+        - label: Shutter panels
+          min: 0.15625, -0.29, 0.368421
+          max: 0.375, 0.34, 1.157895
+          color: '#5E5E5E'
+        - label: Shutter panels face
+          min: -0.3125, -0.291, 0.368421
+          max: 0.375, -0.29, 1.157895
+          color: '#FFFFFF'
+          surface: CMU3DGearCabinetArt4601de65406a857ff83c
+          surfaceAxis: XZ
+    base:
+      delays:
+      - 1
+      frames:
+      - parts: *id001
+  description: Shelf positions follow the painted rails. Stock relief, hidden sides and shelf depth are inferred
+    at the ColMarTech scale of 19 vertical pixels per tile.
+- type: cmu3DModel
+  id: CMU3DShipColMarTechCombatTechnicianGear
+  label: ColMarTech combat technician gear cabinet
+  status: draft
+  referencePrototype: AU14EngineeringStaffVendor
+  sourcePrototypes:
+  - AU14EngineeringStaffVendor
+  - ColMarTechSCTGear
+  referenceRsi: _RMC14/Structures/Machines/VendingMachines/ColMarTech/combat_technician_gear.rsi
+  referenceState: base
+  sourceDirections: 1
+  sourceSpriteOffset: 0,0
+  useEntityRotation: true
+  sourceSpriteRotates: true
+  parts: &id002
+  - label: Light box
+    min: -0.5, -0.35, 1.421053
+    max: 0.5, 0.34, 1.684211
+    color: '#7E8386'
+  - label: Light box face
+    min: -0.5, -0.351, 1.421053
+    max: 0.5, -0.35, 1.684211
+    color: '#FFFFFF'
+    surface: CMU3DGearCabinetArtdf68ecb2136012ff31ae
+    surfaceAxis: XZ
+  - label: Side posts
+    min: -0.5, -0.36, 0
+    max: -0.40625, 0.34, 1.421053
+    color: '#44494A'
+  - label: Side posts
+    min: 0.4375, -0.36, 0
+    max: 0.5, 0.34, 1.421053
+    color: '#44494A'
+  - label: Side posts face
+    min: -0.5, -0.361, 0
+    max: 0.5, -0.36, 1.421053
+    color: '#FFFFFF'
+    surface: CMU3DGearCabinetArtcea8336a18c4cc21928c
+    surfaceAxis: XZ
+  - label: Kick plate
+    min: -0.40625, -0.335, 0
+    max: 0.4375, 0.34, 0.210526
+    color: '#4B4746'
+  - label: Kick plate face
+    min: -0.40625, -0.336, 0
+    max: 0.4375, -0.335, 0.210526
+    color: '#FFFFFF'
+    surface: CMU3DGearCabinetArte699fd295e7e64674f6e
+    surfaceAxis: XZ
+  - label: Opening rails
+    min: -0.40625, -0.35, 1.368421
+    max: 0.4375, 0.34, 1.421053
+    color: '#515354'
+  - label: Opening rails
+    min: -0.40625, -0.35, 0.210526
+    max: 0.4375, 0.34, 0.263158
+    color: '#515354'
+  - label: Opening rails face
+    min: -0.40625, -0.351, 0.210526
+    max: 0.4375, -0.35, 1.421053
+    color: '#FFFFFF'
+    surface: CMU3DGearCabinetArt86afa97a2d80a00264ff
+    surfaceAxis: XZ
+  - label: Shelf lips
+    min: -0.40625, -0.33, 1.052632
+    max: 0.4375, 0.34, 1.157895
+    color: '#6A6D6E'
+  - label: Shelf lips face
+    min: -0.40625, -0.331, 1.052632
+    max: 0.4375, -0.33, 1.157895
+    color: '#FFFFFF'
+    surface: CMU3DGearCabinetArt035c3a5c646768ec5326
+    surfaceAxis: XZ
+  - label: Upper display
+    min: -0.40625, -0.24, 1.157895
+    max: 0.4375, 0.34, 1.368421
+    color: '#3F4434'
+  - label: Upper display face
+    min: -0.40625, -0.241, 1.157895
+    max: 0.4375, -0.24, 1.368421
+    color: '#FFFFFF'
+    surface: CMU3DGearCabinetArt568efc592ede3036dff5
+    surfaceAxis: XZ
+  - label: Left drawers
+    min: -0.40625, -0.285, 0.263158
+    max: -0.09375, 0.34, 0.631579
+    color: '#5E5E5E'
+  - label: Left drawers face
+    min: -0.40625, -0.286, 0.263158
+    max: -0.09375, -0.285, 0.631579
+    color: '#FFFFFF'
+    surface: CMU3DGearCabinetArt70227497f31242018c3f
+    surfaceAxis: XZ
+  - label: Right drawers
+    min: 0.125, -0.285, 0.263158
+    max: 0.4375, 0.34, 0.526316
+    color: '#7D7577'
+  - label: Right drawers face
+    min: 0.125, -0.286, 0.263158
+    max: 0.4375, -0.285, 0.526316
+    color: '#FFFFFF'
+    surface: CMU3DGearCabinetArt2b18f4dd1aa25c15cef0
+    surfaceAxis: XZ
+  - label: Tool bays
+    min: -0.40625, -0.212, 0.631579
+    max: 0.4375, 0.34, 0.842105
+    color: '#544838'
+  - label: Tool bays
+    min: -0.09375, -0.212, 0.526316
+    max: 0.4375, 0.34, 0.631579
+    color: '#544838'
+  - label: Tool bays
+    min: -0.09375, -0.212, 0.263158
+    max: 0.125, 0.34, 0.526316
+    color: '#544838'
+  - label: Tool bays face
+    min: -0.40625, -0.213, 0.263158
+    max: 0.4375, -0.212, 0.842105
+    color: '#FFFFFF'
+    surface: CMU3DGearCabinetArt82359c4ffc898e043d0b
+    surfaceAxis: XZ
+  - label: Display backing
+    min: -0.40625, -0.13, 0.842105
+    max: 0.4375, 0.34, 1.052632
+    color: '#2D2E30'
+  - label: Display backing face
+    min: -0.40625, -0.131, 0.842105
+    max: 0.4375, -0.13, 1.052632
+    color: '#FFFFFF'
+    surface: CMU3DGearCabinetArt3b6e94cb6e20b87e4509
+    surfaceAxis: XZ
+  spriteStates:
+    'off':
+      delays:
+      - 1
+      frames:
+      - parts:
+        - label: Light box
+          min: -0.5, -0.35, 1.421053
+          max: 0.5, 0.34, 1.684211
+          color: '#7E8386'
+        - label: Light box face
+          min: -0.5, -0.351, 1.421053
+          max: 0.5, -0.35, 1.684211
+          color: '#FFFFFF'
+          surface: CMU3DGearCabinetArtdf68ecb2136012ff31ae
+          surfaceAxis: XZ
+        - label: Side posts
+          min: -0.5, -0.36, 0
+          max: -0.40625, 0.34, 1.421053
+          color: '#44494A'
+        - label: Side posts
+          min: 0.4375, -0.36, 0
+          max: 0.5, 0.34, 1.421053
+          color: '#44494A'
+        - label: Side posts face
+          min: -0.5, -0.361, 0
+          max: 0.5, -0.36, 1.421053
+          color: '#FFFFFF'
+          surface: CMU3DGearCabinetArt7ab649ce9c9fcf8c8c66
+          surfaceAxis: XZ
+        - label: Kick plate
+          min: -0.40625, -0.335, 0
+          max: 0.4375, 0.34, 0.210526
+          color: '#4B4746'
+        - label: Kick plate face
+          min: -0.40625, -0.336, 0
+          max: 0.4375, -0.335, 0.210526
+          color: '#FFFFFF'
+          surface: CMU3DGearCabinetArte699fd295e7e64674f6e
+          surfaceAxis: XZ
+        - label: Opening rails
+          min: -0.40625, -0.35, 1.368421
+          max: 0.4375, 0.34, 1.421053
+          color: '#515354'
+        - label: Opening rails
+          min: -0.40625, -0.35, 0.210526
+          max: 0.4375, 0.34, 0.263158
+          color: '#515354'
+        - label: Opening rails face
+          min: -0.40625, -0.351, 0.210526
+          max: 0.4375, -0.35, 1.421053
+          color: '#FFFFFF'
+          surface: CMU3DGearCabinetArtcb069db3253a0d58fd6d
+          surfaceAxis: XZ
+        - label: Frame
+          min: -0.40625, -0.325, 1.157895
+          max: 0.4375, 0.34, 1.368421
+          color: '#6A6A6A'
+        - label: Frame
+          min: -0.40625, -0.325, 0.368421
+          max: -0.3125, 0.34, 1.157895
+          color: '#6A6A6A'
+        - label: Frame
+          min: 0.375, -0.325, 0.368421
+          max: 0.4375, 0.34, 1.157895
+          color: '#6A6A6A'
+        - label: Frame
+          min: -0.40625, -0.325, 0.263158
+          max: 0.4375, 0.34, 0.368421
+          color: '#6A6A6A'
+        - label: Frame face
+          min: -0.40625, -0.326, 0.263158
+          max: 0.4375, -0.325, 1.368421
+          color: '#FFFFFF'
+          surface: CMU3DGearCabinetArtbc27ce2fff839cae905f
+          surfaceAxis: XZ
+        - label: Shutter ribs
+          min: -0.125, -0.315, 0.368421
+          max: -0.09375, 0.34, 1.157895
+          color: '#44494A'
+        - label: Shutter ribs
+          min: 0.125, -0.315, 0.368421
+          max: 0.15625, 0.34, 1.157895
+          color: '#44494A'
+        - label: Shutter ribs face
+          min: -0.125, -0.316, 0.368421
+          max: 0.15625, -0.315, 1.157895
+          color: '#FFFFFF'
+          surface: CMU3DGearCabinetArt236a5ddf3dfc5add2f5d
+          surfaceAxis: XZ
+        - label: Shutter panels
+          min: -0.3125, -0.29, 0.368421
+          max: -0.125, 0.34, 1.157895
+          color: '#5E5E5E'
+        - label: Shutter panels
+          min: -0.09375, -0.29, 0.368421
+          max: 0.125, 0.34, 1.157895
+          color: '#5E5E5E'
+        - label: Shutter panels
+          min: 0.15625, -0.29, 0.368421
+          max: 0.375, 0.34, 1.157895
+          color: '#5E5E5E'
+        - label: Shutter panels face
+          min: -0.3125, -0.291, 0.368421
+          max: 0.375, -0.29, 1.157895
+          color: '#FFFFFF'
+          surface: CMU3DGearCabinetArt4601de65406a857ff83c
+          surfaceAxis: XZ
+    base:
+      delays:
+      - 1
+      frames:
+      - parts: *id002
+  description: Shelf positions follow the painted rails. Stock relief, hidden sides and shelf depth are inferred
+    at the ColMarTech scale of 19 vertical pixels per tile.
+- type: cmu3DModel
+  id: CMU3DShipColMarTechFireteamLeaderGear
+  label: ColMarTech fireteam leader gear cabinet
+  status: draft
+  referencePrototype: ColMarTechFLGear
+  sourcePrototypes:
+  - ColMarTechFLGear
+  referenceRsi: _RMC14/Structures/Machines/VendingMachines/ColMarTech/fireteam_leader_gear.rsi
+  referenceState: base
+  sourceDirections: 1
+  sourceSpriteOffset: 0,0
+  useEntityRotation: true
+  sourceSpriteRotates: true
+  parts: &id003
+  - label: Light box
+    min: -0.5, -0.35, 1.421053
+    max: 0.5, 0.34, 1.684211
+    color: '#7E8386'
+  - label: Light box face
+    min: -0.5, -0.351, 1.421053
+    max: 0.5, -0.35, 1.684211
+    color: '#FFFFFF'
+    surface: CMU3DGearCabinetArtdf68ecb2136012ff31ae
+    surfaceAxis: XZ
+  - label: Side posts
+    min: -0.5, -0.36, 0
+    max: -0.40625, 0.34, 1.421053
+    color: '#44494A'
+  - label: Side posts
+    min: 0.4375, -0.36, 0
+    max: 0.5, 0.34, 1.421053
+    color: '#44494A'
+  - label: Side posts face
+    min: -0.5, -0.361, 0
+    max: 0.5, -0.36, 1.421053
+    color: '#FFFFFF'
+    surface: CMU3DGearCabinetArtc2a59888fc97ddd9917b
+    surfaceAxis: XZ
+  - label: Kick plate
+    min: -0.40625, -0.335, 0
+    max: 0.4375, 0.34, 0.210526
+    color: '#4B4746'
+  - label: Kick plate face
+    min: -0.40625, -0.336, 0
+    max: 0.4375, -0.335, 0.210526
+    color: '#FFFFFF'
+    surface: CMU3DGearCabinetArte699fd295e7e64674f6e
+    surfaceAxis: XZ
+  - label: Opening rails
+    min: -0.40625, -0.35, 1.368421
+    max: 0.4375, 0.34, 1.421053
+    color: '#515354'
+  - label: Opening rails
+    min: -0.40625, -0.35, 0.210526
+    max: 0.4375, 0.34, 0.263158
+    color: '#515354'
+  - label: Opening rails face
+    min: -0.40625, -0.351, 0.210526
+    max: 0.4375, -0.35, 1.421053
+    color: '#FFFFFF'
+    surface: CMU3DGearCabinetArt86afa97a2d80a00264ff
+    surfaceAxis: XZ
+  - label: Shelf lips
+    min: -0.40625, -0.33, 0.894737
+    max: 0.4375, 0.34, 1
+    color: '#6A6D6E'
+  - label: Shelf lips
+    min: -0.40625, -0.33, 0.315789
+    max: 0.4375, 0.34, 0.421053
+    color: '#6A6D6E'
+  - label: Shelf lips face
+    min: -0.40625, -0.331, 0.315789
+    max: 0.4375, -0.33, 1
+    color: '#FFFFFF'
+    surface: CMU3DGearCabinetArt9100e8c63aed579f4045
+    surfaceAxis: XZ
+  - label: Upper display
+    min: -0.40625, -0.24, 1
+    max: 0.4375, 0.34, 1.368421
+    color: '#343434'
+  - label: Upper display face
+    min: -0.40625, -0.241, 1
+    max: 0.4375, -0.24, 1.368421
+    color: '#FFFFFF'
+    surface: CMU3DGearCabinetArtcc681dc6c56b1e481bf3
+    surfaceAxis: XZ
+  - label: Lower display
+    min: -0.40625, -0.225, 0.421053
+    max: 0.4375, 0.34, 0.842105
+    color: '#343437'
+  - label: Lower display face
+    min: -0.40625, -0.226, 0.421053
+    max: 0.4375, -0.225, 0.842105
+    color: '#FFFFFF'
+    surface: CMU3DGearCabinetArtfb0f450035af95f66f2a
+    surfaceAxis: XZ
+  - label: Display backing
+    min: -0.40625, -0.13, 0.842105
+    max: 0.4375, 0.34, 0.894737
+    color: '#2D2E30'
+  - label: Display backing
+    min: -0.40625, -0.13, 0.263158
+    max: 0.4375, 0.34, 0.315789
+    color: '#2D2E30'
+  - label: Display backing face
+    min: -0.40625, -0.131, 0.263158
+    max: 0.4375, -0.13, 0.894737
+    color: '#FFFFFF'
+    surface: CMU3DGearCabinetArta34e366f293c9fe76290
+    surfaceAxis: XZ
+  spriteStates:
+    'off':
+      delays:
+      - 1
+      frames:
+      - parts:
+        - label: Light box
+          min: -0.5, -0.35, 1.421053
+          max: 0.5, 0.34, 1.684211
+          color: '#7E8386'
+        - label: Light box face
+          min: -0.5, -0.351, 1.421053
+          max: 0.5, -0.35, 1.684211
+          color: '#FFFFFF'
+          surface: CMU3DGearCabinetArtdf68ecb2136012ff31ae
+          surfaceAxis: XZ
+        - label: Side posts
+          min: -0.5, -0.36, 0
+          max: -0.40625, 0.34, 1.421053
+          color: '#44494A'
+        - label: Side posts
+          min: 0.4375, -0.36, 0
+          max: 0.5, 0.34, 1.421053
+          color: '#44494A'
+        - label: Side posts face
+          min: -0.5, -0.361, 0
+          max: 0.5, -0.36, 1.421053
+          color: '#FFFFFF'
+          surface: CMU3DGearCabinetArt7ab649ce9c9fcf8c8c66
+          surfaceAxis: XZ
+        - label: Kick plate
+          min: -0.40625, -0.335, 0
+          max: 0.4375, 0.34, 0.210526
+          color: '#4B4746'
+        - label: Kick plate face
+          min: -0.40625, -0.336, 0
+          max: 0.4375, -0.335, 0.210526
+          color: '#FFFFFF'
+          surface: CMU3DGearCabinetArte699fd295e7e64674f6e
+          surfaceAxis: XZ
+        - label: Opening rails
+          min: -0.40625, -0.35, 1.368421
+          max: 0.4375, 0.34, 1.421053
+          color: '#515354'
+        - label: Opening rails
+          min: -0.40625, -0.35, 0.210526
+          max: 0.4375, 0.34, 0.263158
+          color: '#515354'
+        - label: Opening rails face
+          min: -0.40625, -0.351, 0.210526
+          max: 0.4375, -0.35, 1.421053
+          color: '#FFFFFF'
+          surface: CMU3DGearCabinetArtcb069db3253a0d58fd6d
+          surfaceAxis: XZ
+        - label: Frame
+          min: -0.40625, -0.325, 1.157895
+          max: 0.4375, 0.34, 1.368421
+          color: '#6A6A6A'
+        - label: Frame
+          min: -0.40625, -0.325, 0.368421
+          max: -0.3125, 0.34, 1.157895
+          color: '#6A6A6A'
+        - label: Frame
+          min: 0.375, -0.325, 0.368421
+          max: 0.4375, 0.34, 1.157895
+          color: '#6A6A6A'
+        - label: Frame
+          min: -0.40625, -0.325, 0.263158
+          max: 0.4375, 0.34, 0.368421
+          color: '#6A6A6A'
+        - label: Frame face
+          min: -0.40625, -0.326, 0.263158
+          max: 0.4375, -0.325, 1.368421
+          color: '#FFFFFF'
+          surface: CMU3DGearCabinetArtbc27ce2fff839cae905f
+          surfaceAxis: XZ
+        - label: Shutter ribs
+          min: -0.125, -0.315, 0.368421
+          max: -0.09375, 0.34, 1.157895
+          color: '#44494A'
+        - label: Shutter ribs
+          min: 0.125, -0.315, 0.368421
+          max: 0.15625, 0.34, 1.157895
+          color: '#44494A'
+        - label: Shutter ribs face
+          min: -0.125, -0.316, 0.368421
+          max: 0.15625, -0.315, 1.157895
+          color: '#FFFFFF'
+          surface: CMU3DGearCabinetArt236a5ddf3dfc5add2f5d
+          surfaceAxis: XZ
+        - label: Shutter panels
+          min: -0.3125, -0.29, 0.368421
+          max: -0.125, 0.34, 1.157895
+          color: '#5E5E5E'
+        - label: Shutter panels
+          min: -0.09375, -0.29, 0.368421
+          max: 0.125, 0.34, 1.157895
+          color: '#5E5E5E'
+        - label: Shutter panels
+          min: 0.15625, -0.29, 0.368421
+          max: 0.375, 0.34, 1.157895
+          color: '#5E5E5E'
+        - label: Shutter panels face
+          min: -0.3125, -0.291, 0.368421
+          max: 0.375, -0.29, 1.157895
+          color: '#FFFFFF'
+          surface: CMU3DGearCabinetArt4601de65406a857ff83c
+          surfaceAxis: XZ
+    base:
+      delays:
+      - 1
+      frames:
+      - parts: *id003
+  description: Shelf positions follow the painted rails. Stock relief, hidden sides and shelf depth are inferred
+    at the ColMarTech scale of 19 vertical pixels per tile.
+- type: cmu3DModel
+  id: CMU3DShipColMarTechGear
+  label: ColMarTech gear cabinet
+  status: draft
+  referencePrototype: ColMarTechSLGear
+  sourcePrototypes:
+  - ColMarTechSLGear
+  referenceRsi: _RMC14/Structures/Machines/VendingMachines/ColMarTech/gear.rsi
+  referenceState: base
+  sourceDirections: 1
+  sourceSpriteOffset: 0,0
+  useEntityRotation: true
+  sourceSpriteRotates: true
+  parts: &id004
+  - label: Light box
+    min: -0.5, -0.35, 1.421053
+    max: 0.5, 0.34, 1.684211
+    color: '#7E8386'
+  - label: Light box face
+    min: -0.5, -0.351, 1.421053
+    max: 0.5, -0.35, 1.684211
+    color: '#FFFFFF'
+    surface: CMU3DGearCabinetArtdf68ecb2136012ff31ae
+    surfaceAxis: XZ
+  - label: Side posts
+    min: -0.5, -0.36, 0
+    max: -0.40625, 0.34, 1.421053
+    color: '#44494A'
+  - label: Side posts
+    min: 0.4375, -0.36, 0
+    max: 0.5, 0.34, 1.421053
+    color: '#44494A'
+  - label: Side posts face
+    min: -0.5, -0.361, 0
+    max: 0.5, -0.36, 1.421053
+    color: '#FFFFFF'
+    surface: CMU3DGearCabinetArt0c31f039bd3b6033c262
+    surfaceAxis: XZ
+  - label: Kick plate
+    min: -0.40625, -0.335, 0
+    max: 0.4375, 0.34, 0.210526
+    color: '#4B4746'
+  - label: Kick plate face
+    min: -0.40625, -0.336, 0
+    max: 0.4375, -0.335, 0.210526
+    color: '#FFFFFF'
+    surface: CMU3DGearCabinetArte699fd295e7e64674f6e
+    surfaceAxis: XZ
+  - label: Opening rails
+    min: -0.40625, -0.35, 1.368421
+    max: 0.4375, 0.34, 1.421053
+    color: '#515354'
+  - label: Opening rails
+    min: -0.40625, -0.35, 0.210526
+    max: 0.4375, 0.34, 0.263158
+    color: '#515354'
+  - label: Opening rails face
+    min: -0.40625, -0.351, 0.210526
+    max: 0.4375, -0.35, 1.421053
+    color: '#FFFFFF'
+    surface: CMU3DGearCabinetArt86afa97a2d80a00264ff
+    surfaceAxis: XZ
+  - label: Shelf lips
+    min: -0.40625, -0.33, 1.052632
+    max: 0.4375, 0.34, 1.157895
+    color: '#6A6D6E'
+  - label: Shelf lips
+    min: -0.40625, -0.33, 0.684211
+    max: 0.4375, 0.34, 0.789474
+    color: '#6A6D6E'
+  - label: Shelf lips face
+    min: -0.40625, -0.331, 0.684211
+    max: 0.4375, -0.33, 1.157895
+    color: '#FFFFFF'
+    surface: CMU3DGearCabinetArt201366ae6cd1d87f4086
+    surfaceAxis: XZ
+  - label: Upper display
+    min: -0.40625, -0.24, 1.157895
+    max: 0.4375, 0.34, 1.368421
+    color: '#4C4B3C'
+  - label: Upper display face
+    min: -0.40625, -0.241, 1.157895
+    max: 0.4375, -0.24, 1.368421
+    color: '#FFFFFF'
+    surface: CMU3DGearCabinetArte2d9f197b81cbf75dba5
+    surfaceAxis: XZ
+  - label: Middle display
+    min: -0.40625, -0.228, 0.789474
+    max: 0.4375, 0.34, 1.052632
+    color: '#4E3430'
+  - label: Middle display face
+    min: -0.40625, -0.229, 0.789474
+    max: 0.4375, -0.228, 1.052632
+    color: '#FFFFFF'
+    surface: CMU3DGearCabinetArtaa42d9195079b2520142
+    surfaceAxis: XZ
+  - label: Lower containers
+    min: -0.40625, -0.205, 0.263158
+    max: 0.4375, 0.34, 0.631579
+    color: '#685E5E'
+  - label: Lower containers face
+    min: -0.40625, -0.206, 0.263158
+    max: 0.4375, -0.205, 0.631579
+    color: '#FFFFFF'
+    surface: CMU3DGearCabinetArtef5a5b8eb51bd513f559
+    surfaceAxis: XZ
+  - label: Display backing
+    min: -0.40625, -0.13, 0.631579
+    max: 0.4375, 0.34, 0.684211
+    color: '#2D2E30'
+  - label: Display backing face
+    min: -0.40625, -0.131, 0.631579
+    max: 0.4375, -0.13, 0.684211
+    color: '#FFFFFF'
+    surface: CMU3DGearCabinetArta9577de6bb7d47a78982
+    surfaceAxis: XZ
+  spriteStates:
+    'off':
+      delays:
+      - 1
+      frames:
+      - parts:
+        - label: Light box
+          min: -0.5, -0.35, 1.421053
+          max: 0.5, 0.34, 1.684211
+          color: '#7E8386'
+        - label: Light box face
+          min: -0.5, -0.351, 1.421053
+          max: 0.5, -0.35, 1.684211
+          color: '#FFFFFF'
+          surface: CMU3DGearCabinetArtdf68ecb2136012ff31ae
+          surfaceAxis: XZ
+        - label: Side posts
+          min: -0.5, -0.36, 0
+          max: -0.40625, 0.34, 1.421053
+          color: '#44494A'
+        - label: Side posts
+          min: 0.4375, -0.36, 0
+          max: 0.5, 0.34, 1.421053
+          color: '#44494A'
+        - label: Side posts face
+          min: -0.5, -0.361, 0
+          max: 0.5, -0.36, 1.421053
+          color: '#FFFFFF'
+          surface: CMU3DGearCabinetArt7ab649ce9c9fcf8c8c66
+          surfaceAxis: XZ
+        - label: Kick plate
+          min: -0.40625, -0.335, 0
+          max: 0.4375, 0.34, 0.210526
+          color: '#4B4746'
+        - label: Kick plate face
+          min: -0.40625, -0.336, 0
+          max: 0.4375, -0.335, 0.210526
+          color: '#FFFFFF'
+          surface: CMU3DGearCabinetArte699fd295e7e64674f6e
+          surfaceAxis: XZ
+        - label: Opening rails
+          min: -0.40625, -0.35, 1.368421
+          max: 0.4375, 0.34, 1.421053
+          color: '#515354'
+        - label: Opening rails
+          min: -0.40625, -0.35, 0.210526
+          max: 0.4375, 0.34, 0.263158
+          color: '#515354'
+        - label: Opening rails face
+          min: -0.40625, -0.351, 0.210526
+          max: 0.4375, -0.35, 1.421053
+          color: '#FFFFFF'
+          surface: CMU3DGearCabinetArtcb069db3253a0d58fd6d
+          surfaceAxis: XZ
+        - label: Frame
+          min: -0.40625, -0.325, 1.157895
+          max: 0.4375, 0.34, 1.368421
+          color: '#6A6A6A'
+        - label: Frame
+          min: -0.40625, -0.325, 0.368421
+          max: -0.3125, 0.34, 1.157895
+          color: '#6A6A6A'
+        - label: Frame
+          min: 0.375, -0.325, 0.368421
+          max: 0.4375, 0.34, 1.157895
+          color: '#6A6A6A'
+        - label: Frame
+          min: -0.40625, -0.325, 0.263158
+          max: 0.4375, 0.34, 0.368421
+          color: '#6A6A6A'
+        - label: Frame face
+          min: -0.40625, -0.326, 0.263158
+          max: 0.4375, -0.325, 1.368421
+          color: '#FFFFFF'
+          surface: CMU3DGearCabinetArtbc27ce2fff839cae905f
+          surfaceAxis: XZ
+        - label: Shutter ribs
+          min: -0.125, -0.315, 0.368421
+          max: -0.09375, 0.34, 1.157895
+          color: '#44494A'
+        - label: Shutter ribs
+          min: 0.125, -0.315, 0.368421
+          max: 0.15625, 0.34, 1.157895
+          color: '#44494A'
+        - label: Shutter ribs face
+          min: -0.125, -0.316, 0.368421
+          max: 0.15625, -0.315, 1.157895
+          color: '#FFFFFF'
+          surface: CMU3DGearCabinetArt236a5ddf3dfc5add2f5d
+          surfaceAxis: XZ
+        - label: Shutter panels
+          min: -0.3125, -0.29, 0.368421
+          max: -0.125, 0.34, 1.157895
+          color: '#5E5E5E'
+        - label: Shutter panels
+          min: -0.09375, -0.29, 0.368421
+          max: 0.125, 0.34, 1.157895
+          color: '#5E5E5E'
+        - label: Shutter panels
+          min: 0.15625, -0.29, 0.368421
+          max: 0.375, 0.34, 1.157895
+          color: '#5E5E5E'
+        - label: Shutter panels face
+          min: -0.3125, -0.291, 0.368421
+          max: 0.375, -0.29, 1.157895
+          color: '#FFFFFF'
+          surface: CMU3DGearCabinetArt4601de65406a857ff83c
+          surfaceAxis: XZ
+    base:
+      delays:
+      - 1
+      frames:
+      - parts: *id004
+  description: Shelf positions follow the painted rails. Stock relief, hidden sides and shelf depth are inferred
+    at the ColMarTech scale of 19 vertical pixels per tile.
+- type: cmu3DModel
+  id: CMU3DShipColMarTechSmartGunOperatorGear
+  label: ColMarTech smart gun operator gear cabinet
+  status: draft
+  referencePrototype: ColMarTechSGGear
+  sourcePrototypes:
+  - ColMarTechSGGear
+  referenceRsi: _RMC14/Structures/Machines/VendingMachines/ColMarTech/smart_gun_operator_gear.rsi
+  referenceState: base
+  sourceDirections: 1
+  sourceSpriteOffset: 0,0
+  useEntityRotation: true
+  sourceSpriteRotates: true
+  parts: &id005
+  - label: Light box
+    min: -0.5, -0.35, 1.421053
+    max: 0.5, 0.34, 1.684211
+    color: '#7E8386'
+  - label: Light box face
+    min: -0.5, -0.351, 1.421053
+    max: 0.5, -0.35, 1.684211
+    color: '#FFFFFF'
+    surface: CMU3DGearCabinetArtdf68ecb2136012ff31ae
+    surfaceAxis: XZ
+  - label: Side posts
+    min: -0.5, -0.36, 0
+    max: -0.40625, 0.34, 1.421053
+    color: '#44494A'
+  - label: Side posts
+    min: 0.4375, -0.36, 0
+    max: 0.5, 0.34, 1.421053
+    color: '#44494A'
+  - label: Side posts face
+    min: -0.5, -0.361, 0
+    max: 0.5, -0.36, 1.421053
+    color: '#FFFFFF'
+    surface: CMU3DGearCabinetArt72ee4cc7e46e94855474
+    surfaceAxis: XZ
+  - label: Kick plate
+    min: -0.40625, -0.335, 0
+    max: 0.4375, 0.34, 0.210526
+    color: '#4B4746'
+  - label: Kick plate face
+    min: -0.40625, -0.336, 0
+    max: 0.4375, -0.335, 0.210526
+    color: '#FFFFFF'
+    surface: CMU3DGearCabinetArte699fd295e7e64674f6e
+    surfaceAxis: XZ
+  - label: Opening rails
+    min: -0.40625, -0.35, 1.368421
+    max: 0.4375, 0.34, 1.421053
+    color: '#515354'
+  - label: Opening rails
+    min: -0.40625, -0.35, 0.210526
+    max: 0.4375, 0.34, 0.263158
+    color: '#515354'
+  - label: Opening rails face
+    min: -0.40625, -0.351, 0.210526
+    max: 0.4375, -0.35, 1.421053
+    color: '#FFFFFF'
+    surface: CMU3DGearCabinetArt86afa97a2d80a00264ff
+    surfaceAxis: XZ
+  - label: Shelf lips
+    min: -0.40625, -0.33, 0.947368
+    max: 0.4375, 0.34, 1.052632
+    color: '#6A6D6E'
+  - label: Shelf lips face
+    min: -0.40625, -0.331, 0.947368
+    max: 0.4375, -0.33, 1.052632
+    color: '#FFFFFF'
+    surface: CMU3DGearCabinetArt035c3a5c646768ec5326
+    surfaceAxis: XZ
+  - label: Upper display
+    min: -0.40625, -0.24, 1.052632
+    max: 0.4375, 0.34, 1.368421
+    color: '#343437'
+  - label: Upper display face
+    min: -0.40625, -0.241, 1.052632
+    max: 0.4375, -0.24, 1.368421
+    color: '#FFFFFF'
+    surface: CMU3DGearCabinetArt7d8d067b193f4d17278e
+    surfaceAxis: XZ
+  - label: Center display
+    min: -0.21875, -0.24, 0.368421
+    max: 0.25, 0.34, 0.736842
+    color: '#454745'
+  - label: Center display face
+    min: -0.21875, -0.241, 0.368421
+    max: 0.25, -0.24, 0.736842
+    color: '#FFFFFF'
+    surface: CMU3DGearCabinetArt7f24c24825dff1badbf4
+    surfaceAxis: XZ
+  - label: Display backing
+    min: -0.40625, -0.13, 0.736842
+    max: 0.4375, 0.34, 0.947368
+    color: '#28292B'
+  - label: Display backing
+    min: -0.40625, -0.13, 0.368421
+    max: -0.21875, 0.34, 0.736842
+    color: '#28292B'
+  - label: Display backing
+    min: 0.25, -0.13, 0.368421
+    max: 0.4375, 0.34, 0.736842
+    color: '#28292B'
+  - label: Display backing
+    min: -0.40625, -0.13, 0.263158
+    max: 0.4375, 0.34, 0.368421
+    color: '#28292B'
+  - label: Display backing face
+    min: -0.40625, -0.131, 0.263158
+    max: 0.4375, -0.13, 0.947368
+    color: '#FFFFFF'
+    surface: CMU3DGearCabinetArt395e6e9f982bc450bfe0
+    surfaceAxis: XZ
+  spriteStates:
+    'off':
+      delays:
+      - 1
+      frames:
+      - parts:
+        - label: Light box
+          min: -0.5, -0.35, 1.421053
+          max: 0.5, 0.34, 1.684211
+          color: '#7E8386'
+        - label: Light box face
+          min: -0.5, -0.351, 1.421053
+          max: 0.5, -0.35, 1.684211
+          color: '#FFFFFF'
+          surface: CMU3DGearCabinetArtdf68ecb2136012ff31ae
+          surfaceAxis: XZ
+        - label: Side posts
+          min: -0.5, -0.36, 0
+          max: -0.40625, 0.34, 1.421053
+          color: '#44494A'
+        - label: Side posts
+          min: 0.4375, -0.36, 0
+          max: 0.5, 0.34, 1.421053
+          color: '#44494A'
+        - label: Side posts face
+          min: -0.5, -0.361, 0
+          max: 0.5, -0.36, 1.421053
+          color: '#FFFFFF'
+          surface: CMU3DGearCabinetArt7ab649ce9c9fcf8c8c66
+          surfaceAxis: XZ
+        - label: Kick plate
+          min: -0.40625, -0.335, 0
+          max: 0.4375, 0.34, 0.210526
+          color: '#4B4746'
+        - label: Kick plate face
+          min: -0.40625, -0.336, 0
+          max: 0.4375, -0.335, 0.210526
+          color: '#FFFFFF'
+          surface: CMU3DGearCabinetArte699fd295e7e64674f6e
+          surfaceAxis: XZ
+        - label: Opening rails
+          min: -0.40625, -0.35, 1.368421
+          max: 0.4375, 0.34, 1.421053
+          color: '#515354'
+        - label: Opening rails
+          min: -0.40625, -0.35, 0.210526
+          max: 0.4375, 0.34, 0.263158
+          color: '#515354'
+        - label: Opening rails face
+          min: -0.40625, -0.351, 0.210526
+          max: 0.4375, -0.35, 1.421053
+          color: '#FFFFFF'
+          surface: CMU3DGearCabinetArtcb069db3253a0d58fd6d
+          surfaceAxis: XZ
+        - label: Frame
+          min: -0.40625, -0.325, 1.157895
+          max: 0.4375, 0.34, 1.368421
+          color: '#6A6A6A'
+        - label: Frame
+          min: -0.40625, -0.325, 0.368421
+          max: -0.3125, 0.34, 1.157895
+          color: '#6A6A6A'
+        - label: Frame
+          min: 0.375, -0.325, 0.368421
+          max: 0.4375, 0.34, 1.157895
+          color: '#6A6A6A'
+        - label: Frame
+          min: -0.40625, -0.325, 0.263158
+          max: 0.4375, 0.34, 0.368421
+          color: '#6A6A6A'
+        - label: Frame face
+          min: -0.40625, -0.326, 0.263158
+          max: 0.4375, -0.325, 1.368421
+          color: '#FFFFFF'
+          surface: CMU3DGearCabinetArtbc27ce2fff839cae905f
+          surfaceAxis: XZ
+        - label: Shutter ribs
+          min: -0.125, -0.315, 0.368421
+          max: -0.09375, 0.34, 1.157895
+          color: '#44494A'
+        - label: Shutter ribs
+          min: 0.125, -0.315, 0.368421
+          max: 0.15625, 0.34, 1.157895
+          color: '#44494A'
+        - label: Shutter ribs face
+          min: -0.125, -0.316, 0.368421
+          max: 0.15625, -0.315, 1.157895
+          color: '#FFFFFF'
+          surface: CMU3DGearCabinetArt236a5ddf3dfc5add2f5d
+          surfaceAxis: XZ
+        - label: Shutter panels
+          min: -0.3125, -0.29, 0.368421
+          max: -0.125, 0.34, 1.157895
+          color: '#5E5E5E'
+        - label: Shutter panels
+          min: -0.09375, -0.29, 0.368421
+          max: 0.125, 0.34, 1.157895
+          color: '#5E5E5E'
+        - label: Shutter panels
+          min: 0.15625, -0.29, 0.368421
+          max: 0.375, 0.34, 1.157895
+          color: '#5E5E5E'
+        - label: Shutter panels face
+          min: -0.3125, -0.291, 0.368421
+          max: 0.375, -0.29, 1.157895
+          color: '#FFFFFF'
+          surface: CMU3DGearCabinetArt4601de65406a857ff83c
+          surfaceAxis: XZ
+    base:
+      delays:
+      - 1
+      frames:
+      - parts: *id005
+  description: Shelf positions follow the painted rails. Stock relief, hidden sides and shelf depth are inferred
+    at the ColMarTech scale of 19 vertical pixels per tile.
+- type: cmu3DModel
+  id: CMU3DShipColMarTechSpecialistGear
+  label: ColMarTech specialist gear cabinet
+  status: draft
+  referencePrototype: ColMarTechSWSGear
+  sourcePrototypes:
+  - ColMarTechSWSGear
+  referenceRsi: _RMC14/Structures/Machines/VendingMachines/ColMarTech/specialist_gear.rsi
+  referenceState: base
+  sourceDirections: 1
+  sourceSpriteOffset: 0,0
+  useEntityRotation: true
+  sourceSpriteRotates: true
+  parts: &id006
+  - label: Light box
+    min: -0.5, -0.35, 1.421053
+    max: 0.5, 0.34, 1.684211
+    color: '#7E8386'
+  - label: Light box face
+    min: -0.5, -0.351, 1.421053
+    max: 0.5, -0.35, 1.684211
+    color: '#FFFFFF'
+    surface: CMU3DGearCabinetArtdf68ecb2136012ff31ae
+    surfaceAxis: XZ
+  - label: Side posts
+    min: -0.5, -0.36, 0
+    max: -0.40625, 0.34, 1.421053
+    color: '#44494A'
+  - label: Side posts
+    min: 0.4375, -0.36, 0
+    max: 0.5, 0.34, 1.421053
+    color: '#44494A'
+  - label: Side posts face
+    min: -0.5, -0.361, 0
+    max: 0.5, -0.36, 1.421053
+    color: '#FFFFFF'
+    surface: CMU3DGearCabinetArt8acd17dbaceeb6d2f077
+    surfaceAxis: XZ
+  - label: Kick plate
+    min: -0.40625, -0.335, 0
+    max: 0.4375, 0.34, 0.210526
+    color: '#4B4746'
+  - label: Kick plate face
+    min: -0.40625, -0.336, 0
+    max: 0.4375, -0.335, 0.210526
+    color: '#FFFFFF'
+    surface: CMU3DGearCabinetArte699fd295e7e64674f6e
+    surfaceAxis: XZ
+  - label: Opening rails
+    min: -0.40625, -0.35, 1.368421
+    max: 0.4375, 0.34, 1.421053
+    color: '#515354'
+  - label: Opening rails
+    min: -0.40625, -0.35, 0.210526
+    max: 0.4375, 0.34, 0.263158
+    color: '#515354'
+  - label: Opening rails face
+    min: -0.40625, -0.351, 0.210526
+    max: 0.4375, -0.35, 1.421053
+    color: '#FFFFFF'
+    surface: CMU3DGearCabinetArt86afa97a2d80a00264ff
+    surfaceAxis: XZ
+  - label: Shelf lips
+    min: -0.40625, -0.33, 1
+    max: 0.4375, 0.34, 1.105263
+    color: '#6A6D6E'
+  - label: Shelf lips face
+    min: -0.40625, -0.331, 1
+    max: 0.4375, -0.33, 1.105263
+    color: '#FFFFFF'
+    surface: CMU3DGearCabinetArt035c3a5c646768ec5326
+    surfaceAxis: XZ
+  - label: Upper display
+    min: -0.40625, -0.24, 1.105263
+    max: 0.4375, 0.34, 1.368421
+    color: '#343437'
+  - label: Upper display face
+    min: -0.40625, -0.241, 1.105263
+    max: 0.4375, -0.24, 1.368421
+    color: '#FFFFFF'
+    surface: CMU3DGearCabinetArt5c757f6924376aa4f4a1
+    surfaceAxis: XZ
+  - label: Left display
+    min: -0.40625, -0.22, 0.421053
+    max: 0, 0.34, 0.947368
+    color: '#3D3E2F'
+  - label: Left display face
+    min: -0.40625, -0.221, 0.421053
+    max: 0, -0.22, 0.947368
+    color: '#FFFFFF'
+    surface: CMU3DGearCabinetArt9a2f2a53a55e79fabdb4
+    surfaceAxis: XZ
+  - label: Right display
+    min: 0, -0.187, 0.263158
+    max: 0.4375, 0.34, 0.684211
+    color: '#30302C'
+  - label: Right display face
+    min: 0, -0.188, 0.263158
+    max: 0.4375, -0.187, 0.684211
+    color: '#FFFFFF'
+    surface: CMU3DGearCabinetArtdd46ba2f54d9cb5bbfcf
+    surfaceAxis: XZ
+  - label: Display backing
+    min: -0.40625, -0.13, 0.947368
+    max: 0.4375, 0.34, 1
+    color: '#2E2E30'
+  - label: Display backing
+    min: 0, -0.13, 0.684211
+    max: 0.4375, 0.34, 0.947368
+    color: '#2E2E30'
+  - label: Display backing
+    min: -0.40625, -0.13, 0.263158
+    max: 0, 0.34, 0.421053
+    color: '#2E2E30'
+  - label: Display backing face
+    min: -0.40625, -0.131, 0.263158
+    max: 0.4375, -0.13, 1
+    color: '#FFFFFF'
+    surface: CMU3DGearCabinetArtd921b42cb3c905b22808
+    surfaceAxis: XZ
+  spriteStates:
+    'off':
+      delays:
+      - 1
+      frames:
+      - parts:
+        - label: Light box
+          min: -0.5, -0.35, 1.421053
+          max: 0.5, 0.34, 1.684211
+          color: '#7E8386'
+        - label: Light box face
+          min: -0.5, -0.351, 1.421053
+          max: 0.5, -0.35, 1.684211
+          color: '#FFFFFF'
+          surface: CMU3DGearCabinetArtdf68ecb2136012ff31ae
+          surfaceAxis: XZ
+        - label: Side posts
+          min: -0.5, -0.36, 0
+          max: -0.40625, 0.34, 1.421053
+          color: '#44494A'
+        - label: Side posts
+          min: 0.4375, -0.36, 0
+          max: 0.5, 0.34, 1.421053
+          color: '#44494A'
+        - label: Side posts face
+          min: -0.5, -0.361, 0
+          max: 0.5, -0.36, 1.421053
+          color: '#FFFFFF'
+          surface: CMU3DGearCabinetArt7ab649ce9c9fcf8c8c66
+          surfaceAxis: XZ
+        - label: Kick plate
+          min: -0.40625, -0.335, 0
+          max: 0.4375, 0.34, 0.210526
+          color: '#4B4746'
+        - label: Kick plate face
+          min: -0.40625, -0.336, 0
+          max: 0.4375, -0.335, 0.210526
+          color: '#FFFFFF'
+          surface: CMU3DGearCabinetArte699fd295e7e64674f6e
+          surfaceAxis: XZ
+        - label: Opening rails
+          min: -0.40625, -0.35, 1.368421
+          max: 0.4375, 0.34, 1.421053
+          color: '#515354'
+        - label: Opening rails
+          min: -0.40625, -0.35, 0.210526
+          max: 0.4375, 0.34, 0.263158
+          color: '#515354'
+        - label: Opening rails face
+          min: -0.40625, -0.351, 0.210526
+          max: 0.4375, -0.35, 1.421053
+          color: '#FFFFFF'
+          surface: CMU3DGearCabinetArtcb069db3253a0d58fd6d
+          surfaceAxis: XZ
+        - label: Frame
+          min: -0.40625, -0.325, 1.157895
+          max: 0.4375, 0.34, 1.368421
+          color: '#6A6A6A'
+        - label: Frame
+          min: -0.40625, -0.325, 0.368421
+          max: -0.3125, 0.34, 1.157895
+          color: '#6A6A6A'
+        - label: Frame
+          min: 0.375, -0.325, 0.368421
+          max: 0.4375, 0.34, 1.157895
+          color: '#6A6A6A'
+        - label: Frame
+          min: -0.40625, -0.325, 0.263158
+          max: 0.4375, 0.34, 0.368421
+          color: '#6A6A6A'
+        - label: Frame face
+          min: -0.40625, -0.326, 0.263158
+          max: 0.4375, -0.325, 1.368421
+          color: '#FFFFFF'
+          surface: CMU3DGearCabinetArtbc27ce2fff839cae905f
+          surfaceAxis: XZ
+        - label: Shutter ribs
+          min: -0.125, -0.315, 0.368421
+          max: -0.09375, 0.34, 1.157895
+          color: '#44494A'
+        - label: Shutter ribs
+          min: 0.125, -0.315, 0.368421
+          max: 0.15625, 0.34, 1.157895
+          color: '#44494A'
+        - label: Shutter ribs face
+          min: -0.125, -0.316, 0.368421
+          max: 0.15625, -0.315, 1.157895
+          color: '#FFFFFF'
+          surface: CMU3DGearCabinetArt236a5ddf3dfc5add2f5d
+          surfaceAxis: XZ
+        - label: Shutter panels
+          min: -0.3125, -0.29, 0.368421
+          max: -0.125, 0.34, 1.157895
+          color: '#5E5E5E'
+        - label: Shutter panels
+          min: -0.09375, -0.29, 0.368421
+          max: 0.125, 0.34, 1.157895
+          color: '#5E5E5E'
+        - label: Shutter panels
+          min: 0.15625, -0.29, 0.368421
+          max: 0.375, 0.34, 1.157895
+          color: '#5E5E5E'
+        - label: Shutter panels face
+          min: -0.3125, -0.291, 0.368421
+          max: 0.375, -0.29, 1.157895
+          color: '#FFFFFF'
+          surface: CMU3DGearCabinetArt4601de65406a857ff83c
+          surfaceAxis: XZ
+    base:
+      delays:
+      - 1
+      frames:
+      - parts: *id006
+  description: Shelf positions follow the painted rails. Stock relief, hidden sides and shelf depth are inferred
+    at the ColMarTech scale of 19 vertical pixels per tile.
+- type: cmu3DModel
+  id: CMU3DShipColMarTechMedicalEquipment
+  label: ColMarTech medical equipment cabinet
+  status: draft
+  referencePrototype: ColMarTechCrewMedicalEquipment
+  sourcePrototypes:
+  - ColMarTechCrewMedicalEquipment
+  referenceRsi: _RMC14/Structures/Machines/VendingMachines/ColMarTech/medical_equipment.rsi
+  referenceState: base
+  sourceDirections: 1
+  sourceSpriteOffset: 0,0
+  useEntityRotation: true
+  sourceSpriteRotates: true
+  parts: &id007
+  - label: Light box
+    min: -0.5, -0.35, 1.421053
+    max: 0.5, 0.34, 1.684211
+    color: '#7E8386'
+  - label: Light box face
+    min: -0.5, -0.351, 1.421053
+    max: 0.5, -0.35, 1.684211
+    color: '#FFFFFF'
+    surface: CMU3DGearCabinetArtdf68ecb2136012ff31ae
+    surfaceAxis: XZ
+  - label: Side posts
+    min: -0.5, -0.36, 0
+    max: -0.40625, 0.34, 1.421053
+    color: '#44494A'
+  - label: Side posts
+    min: 0.4375, -0.36, 0
+    max: 0.5, 0.34, 1.421053
+    color: '#44494A'
+  - label: Side posts face
+    min: -0.5, -0.361, 0
+    max: 0.5, -0.36, 1.421053
+    color: '#FFFFFF'
+    surface: CMU3DGearCabinetArt7b5756899c8b650705e5
+    surfaceAxis: XZ
+  - label: Kick plate
+    min: -0.40625, -0.335, 0
+    max: 0.4375, 0.34, 0.210526
+    color: '#4B4746'
+  - label: Kick plate face
+    min: -0.40625, -0.336, 0
+    max: 0.4375, -0.335, 0.210526
+    color: '#FFFFFF'
+    surface: CMU3DGearCabinetArte699fd295e7e64674f6e
+    surfaceAxis: XZ
+  - label: Opening rails
+    min: -0.40625, -0.35, 1.368421
+    max: 0.4375, 0.34, 1.421053
+    color: '#515354'
+  - label: Opening rails
+    min: -0.40625, -0.35, 0.210526
+    max: 0.4375, 0.34, 0.263158
+    color: '#515354'
+  - label: Opening rails face
+    min: -0.40625, -0.351, 0.210526
+    max: 0.4375, -0.35, 1.421053
+    color: '#FFFFFF'
+    surface: CMU3DGearCabinetArt86afa97a2d80a00264ff
+    surfaceAxis: XZ
+  - label: Shelf lips
+    min: -0.40625, -0.33, 1.052632
+    max: 0.4375, 0.34, 1.157895
+    color: '#6A6D6E'
+  - label: Shelf lips
+    min: -0.40625, -0.33, 0.684211
+    max: 0.4375, 0.34, 0.789474
+    color: '#6A6D6E'
+  - label: Shelf lips face
+    min: -0.40625, -0.331, 0.684211
+    max: 0.4375, -0.33, 1.157895
+    color: '#FFFFFF'
+    surface: CMU3DGearCabinetArt201366ae6cd1d87f4086
+    surfaceAxis: XZ
+  - label: Upper display
+    min: -0.40625, -0.24, 1.157895
+    max: 0.4375, 0.34, 1.368421
+    color: '#423158'
+  - label: Upper display face
+    min: -0.40625, -0.241, 1.157895
+    max: 0.4375, -0.24, 1.368421
+    color: '#FFFFFF'
+    surface: CMU3DGearCabinetArtdfbdea2a96f527f196cc
+    surfaceAxis: XZ
+  - label: Middle display
+    min: -0.40625, -0.228, 0.789474
+    max: 0.4375, 0.34, 1.052632
+    color: '#393934'
+  - label: Middle display face
+    min: -0.40625, -0.229, 0.789474
+    max: 0.4375, -0.228, 1.052632
+    color: '#FFFFFF'
+    surface: CMU3DGearCabinetArt5e4e7bd16d4aa466e30e
+    surfaceAxis: XZ
+  - label: Lower containers
+    min: -0.40625, -0.205, 0.263158
+    max: 0.4375, 0.34, 0.631579
+    color: '#735951'
+  - label: Lower containers face
+    min: -0.40625, -0.206, 0.263158
+    max: 0.4375, -0.205, 0.631579
+    color: '#FFFFFF'
+    surface: CMU3DGearCabinetArtf9f9f3a1423c5561d68e
+    surfaceAxis: XZ
+  - label: Display backing
+    min: -0.40625, -0.13, 0.631579
+    max: 0.4375, 0.34, 0.684211
+    color: '#2D2E30'
+  - label: Display backing face
+    min: -0.40625, -0.131, 0.631579
+    max: 0.4375, -0.13, 0.684211
+    color: '#FFFFFF'
+    surface: CMU3DGearCabinetArta9577de6bb7d47a78982
+    surfaceAxis: XZ
+  spriteStates:
+    'off':
+      delays:
+      - 1
+      frames:
+      - parts:
+        - label: Light box
+          min: -0.5, -0.35, 1.421053
+          max: 0.5, 0.34, 1.684211
+          color: '#7E8386'
+        - label: Light box face
+          min: -0.5, -0.351, 1.421053
+          max: 0.5, -0.35, 1.684211
+          color: '#FFFFFF'
+          surface: CMU3DGearCabinetArtdf68ecb2136012ff31ae
+          surfaceAxis: XZ
+        - label: Side posts
+          min: -0.5, -0.36, 0
+          max: -0.40625, 0.34, 1.421053
+          color: '#44494A'
+        - label: Side posts
+          min: 0.4375, -0.36, 0
+          max: 0.5, 0.34, 1.421053
+          color: '#44494A'
+        - label: Side posts face
+          min: -0.5, -0.361, 0
+          max: 0.5, -0.36, 1.421053
+          color: '#FFFFFF'
+          surface: CMU3DGearCabinetArt7ab649ce9c9fcf8c8c66
+          surfaceAxis: XZ
+        - label: Kick plate
+          min: -0.40625, -0.335, 0
+          max: 0.4375, 0.34, 0.210526
+          color: '#4B4746'
+        - label: Kick plate face
+          min: -0.40625, -0.336, 0
+          max: 0.4375, -0.335, 0.210526
+          color: '#FFFFFF'
+          surface: CMU3DGearCabinetArte699fd295e7e64674f6e
+          surfaceAxis: XZ
+        - label: Opening rails
+          min: -0.40625, -0.35, 1.368421
+          max: 0.4375, 0.34, 1.421053
+          color: '#515354'
+        - label: Opening rails
+          min: -0.40625, -0.35, 0.210526
+          max: 0.4375, 0.34, 0.263158
+          color: '#515354'
+        - label: Opening rails face
+          min: -0.40625, -0.351, 0.210526
+          max: 0.4375, -0.35, 1.421053
+          color: '#FFFFFF'
+          surface: CMU3DGearCabinetArtcb069db3253a0d58fd6d
+          surfaceAxis: XZ
+        - label: Frame
+          min: -0.40625, -0.325, 1.157895
+          max: 0.4375, 0.34, 1.368421
+          color: '#6A6A6A'
+        - label: Frame
+          min: -0.40625, -0.325, 0.368421
+          max: -0.3125, 0.34, 1.157895
+          color: '#6A6A6A'
+        - label: Frame
+          min: 0.375, -0.325, 0.368421
+          max: 0.4375, 0.34, 1.157895
+          color: '#6A6A6A'
+        - label: Frame
+          min: -0.40625, -0.325, 0.263158
+          max: 0.4375, 0.34, 0.368421
+          color: '#6A6A6A'
+        - label: Frame face
+          min: -0.40625, -0.326, 0.263158
+          max: 0.4375, -0.325, 1.368421
+          color: '#FFFFFF'
+          surface: CMU3DGearCabinetArtbc27ce2fff839cae905f
+          surfaceAxis: XZ
+        - label: Shutter ribs
+          min: -0.125, -0.315, 0.368421
+          max: -0.09375, 0.34, 1.157895
+          color: '#44494A'
+        - label: Shutter ribs
+          min: 0.125, -0.315, 0.368421
+          max: 0.15625, 0.34, 1.157895
+          color: '#44494A'
+        - label: Shutter ribs face
+          min: -0.125, -0.316, 0.368421
+          max: 0.15625, -0.315, 1.157895
+          color: '#FFFFFF'
+          surface: CMU3DGearCabinetArt236a5ddf3dfc5add2f5d
+          surfaceAxis: XZ
+        - label: Shutter panels
+          min: -0.3125, -0.29, 0.368421
+          max: -0.125, 0.34, 1.157895
+          color: '#5E5E5E'
+        - label: Shutter panels
+          min: -0.09375, -0.29, 0.368421
+          max: 0.125, 0.34, 1.157895
+          color: '#5E5E5E'
+        - label: Shutter panels
+          min: 0.15625, -0.29, 0.368421
+          max: 0.375, 0.34, 1.157895
+          color: '#5E5E5E'
+        - label: Shutter panels face
+          min: -0.3125, -0.291, 0.368421
+          max: 0.375, -0.29, 1.157895
+          color: '#FFFFFF'
+          surface: CMU3DGearCabinetArt4601de65406a857ff83c
+          surfaceAxis: XZ
+    base:
+      delays:
+      - 1
+      frames:
+      - parts: *id007
+  description: Shelf positions follow the painted rails. Stock relief, hidden sides and shelf depth are inferred
+    at the ColMarTech scale of 19 vertical pixels per tile.
+- type: cmu3DModel
+  id: CMU3DShipColMarTechIntel
+  label: ColMarTech intel cabinet
+  status: draft
+  referencePrototype: ColMarTechIntelGear
+  sourcePrototypes:
+  - ColMarTechIntelGear
+  referenceRsi: _RMC14/Structures/Machines/VendingMachines/ColMarTech/intel.rsi
+  referenceState: base
+  sourceDirections: 1
+  sourceSpriteOffset: 0,0
+  useEntityRotation: true
+  sourceSpriteRotates: true
+  parts: &id008
+  - label: Light box
+    min: -0.5, -0.35, 1.421053
+    max: 0.5, 0.34, 1.684211
+    color: '#7E8386'
+  - label: Light box face
+    min: -0.5, -0.351, 1.421053
+    max: 0.5, -0.35, 1.684211
+    color: '#FFFFFF'
+    surface: CMU3DGearCabinetArtdf68ecb2136012ff31ae
+    surfaceAxis: XZ
+  - label: Side posts
+    min: -0.5, -0.36, 0
+    max: -0.40625, 0.34, 1.421053
+    color: '#44494A'
+  - label: Side posts
+    min: 0.4375, -0.36, 0
+    max: 0.5, 0.34, 1.421053
+    color: '#44494A'
+  - label: Side posts face
+    min: -0.5, -0.361, 0
+    max: 0.5, -0.36, 1.421053
+    color: '#FFFFFF'
+    surface: CMU3DGearCabinetArtc2a59888fc97ddd9917b
+    surfaceAxis: XZ
+  - label: Kick plate
+    min: -0.40625, -0.335, 0
+    max: 0.4375, 0.34, 0.210526
+    color: '#4B4746'
+  - label: Kick plate face
+    min: -0.40625, -0.336, 0
+    max: 0.4375, -0.335, 0.210526
+    color: '#FFFFFF'
+    surface: CMU3DGearCabinetArte699fd295e7e64674f6e
+    surfaceAxis: XZ
+  - label: Opening rails
+    min: -0.40625, -0.35, 1.368421
+    max: 0.4375, 0.34, 1.421053
+    color: '#515354'
+  - label: Opening rails
+    min: -0.40625, -0.35, 0.210526
+    max: 0.4375, 0.34, 0.263158
+    color: '#515354'
+  - label: Opening rails face
+    min: -0.40625, -0.351, 0.210526
+    max: 0.4375, -0.35, 1.421053
+    color: '#FFFFFF'
+    surface: CMU3DGearCabinetArt86afa97a2d80a00264ff
+    surfaceAxis: XZ
+  - label: Shelf lips
+    min: -0.40625, -0.33, 0.894737
+    max: 0.4375, 0.34, 1
+    color: '#6A6D6E'
+  - label: Shelf lips
+    min: -0.40625, -0.33, 0.315789
+    max: 0.4375, 0.34, 0.421053
+    color: '#6A6D6E'
+  - label: Shelf lips face
+    min: -0.40625, -0.331, 0.315789
+    max: 0.4375, -0.33, 1
+    color: '#FFFFFF'
+    surface: CMU3DGearCabinetArt9100e8c63aed579f4045
+    surfaceAxis: XZ
+  - label: Upper display
+    min: -0.40625, -0.24, 1
+    max: 0.4375, 0.34, 1.368421
+    color: '#343434'
+  - label: Upper display face
+    min: -0.40625, -0.241, 1
+    max: 0.4375, -0.24, 1.368421
+    color: '#FFFFFF'
+    surface: CMU3DGearCabinetArtcc681dc6c56b1e481bf3
+    surfaceAxis: XZ
+  - label: Lower display
+    min: -0.40625, -0.225, 0.421053
+    max: 0.4375, 0.34, 0.842105
+    color: '#343437'
+  - label: Lower display face
+    min: -0.40625, -0.226, 0.421053
+    max: 0.4375, -0.225, 0.842105
+    color: '#FFFFFF'
+    surface: CMU3DGearCabinetArtfb0f450035af95f66f2a
+    surfaceAxis: XZ
+  - label: Display backing
+    min: -0.40625, -0.13, 0.842105
+    max: 0.4375, 0.34, 0.894737
+    color: '#2D2E30'
+  - label: Display backing
+    min: -0.40625, -0.13, 0.263158
+    max: 0.4375, 0.34, 0.315789
+    color: '#2D2E30'
+  - label: Display backing face
+    min: -0.40625, -0.131, 0.263158
+    max: 0.4375, -0.13, 0.894737
+    color: '#FFFFFF'
+    surface: CMU3DGearCabinetArta34e366f293c9fe76290
+    surfaceAxis: XZ
+  spriteStates:
+    'off':
+      delays:
+      - 1
+      frames:
+      - parts:
+        - label: Light box
+          min: -0.5, -0.35, 1.421053
+          max: 0.5, 0.34, 1.684211
+          color: '#7E8386'
+        - label: Light box face
+          min: -0.5, -0.351, 1.421053
+          max: 0.5, -0.35, 1.684211
+          color: '#FFFFFF'
+          surface: CMU3DGearCabinetArtdf68ecb2136012ff31ae
+          surfaceAxis: XZ
+        - label: Side posts
+          min: -0.5, -0.36, 0
+          max: -0.40625, 0.34, 1.421053
+          color: '#44494A'
+        - label: Side posts
+          min: 0.4375, -0.36, 0
+          max: 0.5, 0.34, 1.421053
+          color: '#44494A'
+        - label: Side posts face
+          min: -0.5, -0.361, 0
+          max: 0.5, -0.36, 1.421053
+          color: '#FFFFFF'
+          surface: CMU3DGearCabinetArt7ab649ce9c9fcf8c8c66
+          surfaceAxis: XZ
+        - label: Kick plate
+          min: -0.40625, -0.335, 0
+          max: 0.4375, 0.34, 0.210526
+          color: '#4B4746'
+        - label: Kick plate face
+          min: -0.40625, -0.336, 0
+          max: 0.4375, -0.335, 0.210526
+          color: '#FFFFFF'
+          surface: CMU3DGearCabinetArte699fd295e7e64674f6e
+          surfaceAxis: XZ
+        - label: Opening rails
+          min: -0.40625, -0.35, 1.368421
+          max: 0.4375, 0.34, 1.421053
+          color: '#515354'
+        - label: Opening rails
+          min: -0.40625, -0.35, 0.210526
+          max: 0.4375, 0.34, 0.263158
+          color: '#515354'
+        - label: Opening rails face
+          min: -0.40625, -0.351, 0.210526
+          max: 0.4375, -0.35, 1.421053
+          color: '#FFFFFF'
+          surface: CMU3DGearCabinetArtcb069db3253a0d58fd6d
+          surfaceAxis: XZ
+        - label: Frame
+          min: -0.40625, -0.325, 1.157895
+          max: 0.4375, 0.34, 1.368421
+          color: '#6A6A6A'
+        - label: Frame
+          min: -0.40625, -0.325, 0.368421
+          max: -0.3125, 0.34, 1.157895
+          color: '#6A6A6A'
+        - label: Frame
+          min: 0.375, -0.325, 0.368421
+          max: 0.4375, 0.34, 1.157895
+          color: '#6A6A6A'
+        - label: Frame
+          min: -0.40625, -0.325, 0.263158
+          max: 0.4375, 0.34, 0.368421
+          color: '#6A6A6A'
+        - label: Frame face
+          min: -0.40625, -0.326, 0.263158
+          max: 0.4375, -0.325, 1.368421
+          color: '#FFFFFF'
+          surface: CMU3DGearCabinetArtbc27ce2fff839cae905f
+          surfaceAxis: XZ
+        - label: Shutter ribs
+          min: -0.125, -0.315, 0.368421
+          max: -0.09375, 0.34, 1.157895
+          color: '#44494A'
+        - label: Shutter ribs
+          min: 0.125, -0.315, 0.368421
+          max: 0.15625, 0.34, 1.157895
+          color: '#44494A'
+        - label: Shutter ribs face
+          min: -0.125, -0.316, 0.368421
+          max: 0.15625, -0.315, 1.157895
+          color: '#FFFFFF'
+          surface: CMU3DGearCabinetArt236a5ddf3dfc5add2f5d
+          surfaceAxis: XZ
+        - label: Shutter panels
+          min: -0.3125, -0.29, 0.368421
+          max: -0.125, 0.34, 1.157895
+          color: '#5E5E5E'
+        - label: Shutter panels
+          min: -0.09375, -0.29, 0.368421
+          max: 0.125, 0.34, 1.157895
+          color: '#5E5E5E'
+        - label: Shutter panels
+          min: 0.15625, -0.29, 0.368421
+          max: 0.375, 0.34, 1.157895
+          color: '#5E5E5E'
+        - label: Shutter panels face
+          min: -0.3125, -0.291, 0.368421
+          max: 0.375, -0.29, 1.157895
+          color: '#FFFFFF'
+          surface: CMU3DGearCabinetArt4601de65406a857ff83c
+          surfaceAxis: XZ
+    base:
+      delays:
+      - 1
+      frames:
+      - parts: *id008
+  description: Shelf positions follow the painted rails. Stock relief, hidden sides and shelf depth are inferred
+    at the ColMarTech scale of 19 vertical pixels per tile.
+- type: cmu3DModel
+  id: CMU3DShipColMarTechRequisitionsAmmo
+  label: ColMarTech requisitions ammo cabinet
+  status: draft
+  referencePrototype: ColMarTechMunitions
+  sourcePrototypes:
+  - AU14NSPAequipmentvendor
+  - AU14PaPequipmentvendor
+  - ColMarTechMunitions
+  referenceRsi: _RMC14/Structures/Machines/VendingMachines/ColMarTech/requisitions_ammo.rsi
+  referenceState: base
+  sourceDirections: 1
+  sourceSpriteOffset: 0,0
+  useEntityRotation: true
+  sourceSpriteRotates: true
+  parts: &id009
+  - label: Light box
+    min: -0.5, -0.35, 1.421053
+    max: 0.5, 0.34, 1.684211
+    color: '#7E8386'
+  - label: Light box face
+    min: -0.5, -0.351, 1.421053
+    max: 0.5, -0.35, 1.684211
+    color: '#FFFFFF'
+    surface: CMU3DGearCabinetArtdf68ecb2136012ff31ae
+    surfaceAxis: XZ
+  - label: Side posts
+    min: -0.5, -0.36, 0
+    max: -0.40625, 0.34, 1.421053
+    color: '#44494A'
+  - label: Side posts
+    min: 0.4375, -0.36, 0
+    max: 0.5, 0.34, 1.421053
+    color: '#44494A'
+  - label: Side posts face
+    min: -0.5, -0.361, 0
+    max: 0.5, -0.36, 1.421053
+    color: '#FFFFFF'
+    surface: CMU3DGearCabinetArt7ab649ce9c9fcf8c8c66
+    surfaceAxis: XZ
+  - label: Kick plate
+    min: -0.40625, -0.335, 0
+    max: 0.4375, 0.34, 0.210526
+    color: '#4B4746'
+  - label: Kick plate face
+    min: -0.40625, -0.336, 0
+    max: 0.4375, -0.335, 0.210526
+    color: '#FFFFFF'
+    surface: CMU3DGearCabinetArte699fd295e7e64674f6e
+    surfaceAxis: XZ
+  - label: Opening rails
+    min: -0.40625, -0.35, 1.368421
+    max: 0.4375, 0.34, 1.421053
+    color: '#515354'
+  - label: Opening rails
+    min: -0.40625, -0.35, 0.210526
+    max: 0.4375, 0.34, 0.263158
+    color: '#515354'
+  - label: Opening rails face
+    min: -0.40625, -0.351, 0.210526
+    max: 0.4375, -0.35, 1.421053
+    color: '#FFFFFF'
+    surface: CMU3DGearCabinetArt86afa97a2d80a00264ff
+    surfaceAxis: XZ
+  - label: Shelf lips
+    min: -0.40625, -0.33, 1.052632
+    max: 0.4375, 0.34, 1.157895
+    color: '#6A6D6E'
+  - label: Shelf lips face
+    min: -0.40625, -0.331, 1.052632
+    max: 0.4375, -0.33, 1.157895
+    color: '#FFFFFF'
+    surface: CMU3DGearCabinetArt035c3a5c646768ec5326
+    surfaceAxis: XZ
+  - label: Upper display
+    min: -0.40625, -0.24, 1.157895
+    max: 0.4375, 0.34, 1.368421
+    color: '#343434'
+  - label: Upper display face
+    min: -0.40625, -0.241, 1.157895
+    max: 0.4375, -0.24, 1.368421
+    color: '#FFFFFF'
+    surface: CMU3DGearCabinetArtf8fae23f60bb7d67de47
+    surfaceAxis: XZ
+  - label: Lower drawers
+    min: -0.40625, -0.29, 0.263158
+    max: 0.4375, 0.34, 0.526316
+    color: '#5E5754'
+  - label: Lower drawers face
+    min: -0.40625, -0.291, 0.263158
+    max: 0.4375, -0.29, 0.526316
+    color: '#FFFFFF'
+    surface: CMU3DGearCabinetArt50487ef278ba5418e8b5
+    surfaceAxis: XZ
+  - label: Right display
+    min: -0.03125, -0.217, 0.526316
+    max: 0.4375, 0.34, 0.789474
+    color: '#2F2A2A'
+  - label: Right display face
+    min: -0.03125, -0.218, 0.526316
+    max: 0.4375, -0.217, 0.789474
+    color: '#FFFFFF'
+    surface: CMU3DGearCabinetArtef5fa49485c854fbd156
+    surfaceAxis: XZ
+  - label: Display backing
+    min: -0.40625, -0.13, 0.789474
+    max: 0.4375, 0.34, 1.052632
+    color: '#2D2E30'
+  - label: Display backing
+    min: -0.40625, -0.13, 0.526316
+    max: -0.03125, 0.34, 0.789474
+    color: '#2D2E30'
+  - label: Display backing face
+    min: -0.40625, -0.131, 0.526316
+    max: 0.4375, -0.13, 1.052632
+    color: '#FFFFFF'
+    surface: CMU3DGearCabinetArtc6c7457012737bd5a368
+    surfaceAxis: XZ
+  spriteStates:
+    'off':
+      delays:
+      - 1
+      frames:
+      - parts:
+        - label: Light box
+          min: -0.5, -0.35, 1.421053
+          max: 0.5, 0.34, 1.684211
+          color: '#7E8386'
+        - label: Light box face
+          min: -0.5, -0.351, 1.421053
+          max: 0.5, -0.35, 1.684211
+          color: '#FFFFFF'
+          surface: CMU3DGearCabinetArtdf68ecb2136012ff31ae
+          surfaceAxis: XZ
+        - label: Side posts
+          min: -0.5, -0.36, 0
+          max: -0.40625, 0.34, 1.421053
+          color: '#44494A'
+        - label: Side posts
+          min: 0.4375, -0.36, 0
+          max: 0.5, 0.34, 1.421053
+          color: '#44494A'
+        - label: Side posts face
+          min: -0.5, -0.361, 0
+          max: 0.5, -0.36, 1.421053
+          color: '#FFFFFF'
+          surface: CMU3DGearCabinetArt7ab649ce9c9fcf8c8c66
+          surfaceAxis: XZ
+        - label: Kick plate
+          min: -0.40625, -0.335, 0
+          max: 0.4375, 0.34, 0.210526
+          color: '#4B4746'
+        - label: Kick plate face
+          min: -0.40625, -0.336, 0
+          max: 0.4375, -0.335, 0.210526
+          color: '#FFFFFF'
+          surface: CMU3DGearCabinetArte699fd295e7e64674f6e
+          surfaceAxis: XZ
+        - label: Opening rails
+          min: -0.40625, -0.35, 1.368421
+          max: 0.4375, 0.34, 1.421053
+          color: '#515354'
+        - label: Opening rails
+          min: -0.40625, -0.35, 0.210526
+          max: 0.4375, 0.34, 0.263158
+          color: '#515354'
+        - label: Opening rails face
+          min: -0.40625, -0.351, 0.210526
+          max: 0.4375, -0.35, 1.421053
+          color: '#FFFFFF'
+          surface: CMU3DGearCabinetArtcb069db3253a0d58fd6d
+          surfaceAxis: XZ
+        - label: Frame
+          min: -0.40625, -0.325, 1.157895
+          max: 0.4375, 0.34, 1.368421
+          color: '#6A6A6A'
+        - label: Frame
+          min: -0.40625, -0.325, 0.368421
+          max: -0.3125, 0.34, 1.157895
+          color: '#6A6A6A'
+        - label: Frame
+          min: 0.375, -0.325, 0.368421
+          max: 0.4375, 0.34, 1.157895
+          color: '#6A6A6A'
+        - label: Frame
+          min: -0.40625, -0.325, 0.263158
+          max: 0.4375, 0.34, 0.368421
+          color: '#6A6A6A'
+        - label: Frame face
+          min: -0.40625, -0.326, 0.263158
+          max: 0.4375, -0.325, 1.368421
+          color: '#FFFFFF'
+          surface: CMU3DGearCabinetArtbc27ce2fff839cae905f
+          surfaceAxis: XZ
+        - label: Shutter ribs
+          min: -0.125, -0.315, 0.368421
+          max: -0.09375, 0.34, 1.157895
+          color: '#44494A'
+        - label: Shutter ribs
+          min: 0.125, -0.315, 0.368421
+          max: 0.15625, 0.34, 1.157895
+          color: '#44494A'
+        - label: Shutter ribs face
+          min: -0.125, -0.316, 0.368421
+          max: 0.15625, -0.315, 1.157895
+          color: '#FFFFFF'
+          surface: CMU3DGearCabinetArt236a5ddf3dfc5add2f5d
+          surfaceAxis: XZ
+        - label: Shutter panels
+          min: -0.3125, -0.29, 0.368421
+          max: -0.125, 0.34, 1.157895
+          color: '#5E5E5E'
+        - label: Shutter panels
+          min: -0.09375, -0.29, 0.368421
+          max: 0.125, 0.34, 1.157895
+          color: '#5E5E5E'
+        - label: Shutter panels
+          min: 0.15625, -0.29, 0.368421
+          max: 0.375, 0.34, 1.157895
+          color: '#5E5E5E'
+        - label: Shutter panels face
+          min: -0.3125, -0.291, 0.368421
+          max: 0.375, -0.29, 1.157895
+          color: '#FFFFFF'
+          surface: CMU3DGearCabinetArt4601de65406a857ff83c
+          surfaceAxis: XZ
+    base:
+      delays:
+      - 1
+      frames:
+      - parts: *id009
+  description: Shelf positions follow the painted rails. Stock relief, hidden sides and shelf depth are inferred
+    at the ColMarTech scale of 19 vertical pixels per tile.
+- type: cmu3DSurface
+  id: CMU3DGearCabinetArtdf68ecb2136012ff31ae
+  atlasIndex: 21558
+  texture: /Textures/CMU14/ThreeD/ArchitectureColMarTechGear/CMU3DGearCabinetArtdf68ecb2136012ff31ae.png
+- type: cmu3DSurface
+  id: CMU3DGearCabinetArt7ab649ce9c9fcf8c8c66
+  atlasIndex: 21559
+  texture: /Textures/CMU14/ThreeD/ArchitectureColMarTechGear/CMU3DGearCabinetArt7ab649ce9c9fcf8c8c66.png
+- type: cmu3DSurface
+  id: CMU3DGearCabinetArte699fd295e7e64674f6e
+  atlasIndex: 21560
+  texture: /Textures/CMU14/ThreeD/ArchitectureColMarTechGear/CMU3DGearCabinetArte699fd295e7e64674f6e.png
+- type: cmu3DSurface
+  id: CMU3DGearCabinetArtcb069db3253a0d58fd6d
+  atlasIndex: 21561
+  texture: /Textures/CMU14/ThreeD/ArchitectureColMarTechGear/CMU3DGearCabinetArtcb069db3253a0d58fd6d.png
+- type: cmu3DSurface
+  id: CMU3DGearCabinetArtbc27ce2fff839cae905f
+  atlasIndex: 21562
+  texture: /Textures/CMU14/ThreeD/ArchitectureColMarTechGear/CMU3DGearCabinetArtbc27ce2fff839cae905f.png
+- type: cmu3DSurface
+  id: CMU3DGearCabinetArt236a5ddf3dfc5add2f5d
+  atlasIndex: 21563
+  texture: /Textures/CMU14/ThreeD/ArchitectureColMarTechGear/CMU3DGearCabinetArt236a5ddf3dfc5add2f5d.png
+- type: cmu3DSurface
+  id: CMU3DGearCabinetArt4601de65406a857ff83c
+  atlasIndex: 21564
+  texture: /Textures/CMU14/ThreeD/ArchitectureColMarTechGear/CMU3DGearCabinetArt4601de65406a857ff83c.png
+- type: cmu3DSurface
+  id: CMU3DGearCabinetArt3a43764f2391cdbd18e6
+  atlasIndex: 21565
+  texture: /Textures/CMU14/ThreeD/ArchitectureColMarTechGear/CMU3DGearCabinetArt3a43764f2391cdbd18e6.png
+- type: cmu3DSurface
+  id: CMU3DGearCabinetArt86afa97a2d80a00264ff
+  atlasIndex: 21566
+  texture: /Textures/CMU14/ThreeD/ArchitectureColMarTechGear/CMU3DGearCabinetArt86afa97a2d80a00264ff.png
+- type: cmu3DSurface
+  id: CMU3DGearCabinetArt201366ae6cd1d87f4086
+  atlasIndex: 21567
+  texture: /Textures/CMU14/ThreeD/ArchitectureColMarTechGear/CMU3DGearCabinetArt201366ae6cd1d87f4086.png
+- type: cmu3DSurface
+  id: CMU3DGearCabinetArtb82679d56eadba7b2fbd
+  atlasIndex: 21568
+  texture: /Textures/CMU14/ThreeD/ArchitectureColMarTechGear/CMU3DGearCabinetArtb82679d56eadba7b2fbd.png
+- type: cmu3DSurface
+  id: CMU3DGearCabinetArt2043f6fc6d12242dd138
+  atlasIndex: 21569
+  texture: /Textures/CMU14/ThreeD/ArchitectureColMarTechGear/CMU3DGearCabinetArt2043f6fc6d12242dd138.png
+- type: cmu3DSurface
+  id: CMU3DGearCabinetArtd3bba7187d25b2e7e375
+  atlasIndex: 21570
+  texture: /Textures/CMU14/ThreeD/ArchitectureColMarTechGear/CMU3DGearCabinetArtd3bba7187d25b2e7e375.png
+- type: cmu3DSurface
+  id: CMU3DGearCabinetArta9577de6bb7d47a78982
+  atlasIndex: 21571
+  texture: /Textures/CMU14/ThreeD/ArchitectureColMarTechGear/CMU3DGearCabinetArta9577de6bb7d47a78982.png
+- type: cmu3DSurface
+  id: CMU3DGearCabinetArtcea8336a18c4cc21928c
+  atlasIndex: 21572
+  texture: /Textures/CMU14/ThreeD/ArchitectureColMarTechGear/CMU3DGearCabinetArtcea8336a18c4cc21928c.png
+- type: cmu3DSurface
+  id: CMU3DGearCabinetArt035c3a5c646768ec5326
+  atlasIndex: 21573
+  texture: /Textures/CMU14/ThreeD/ArchitectureColMarTechGear/CMU3DGearCabinetArt035c3a5c646768ec5326.png
+- type: cmu3DSurface
+  id: CMU3DGearCabinetArt568efc592ede3036dff5
+  atlasIndex: 21574
+  texture: /Textures/CMU14/ThreeD/ArchitectureColMarTechGear/CMU3DGearCabinetArt568efc592ede3036dff5.png
+- type: cmu3DSurface
+  id: CMU3DGearCabinetArt70227497f31242018c3f
+  atlasIndex: 21575
+  texture: /Textures/CMU14/ThreeD/ArchitectureColMarTechGear/CMU3DGearCabinetArt70227497f31242018c3f.png
+- type: cmu3DSurface
+  id: CMU3DGearCabinetArt2b18f4dd1aa25c15cef0
+  atlasIndex: 21576
+  texture: /Textures/CMU14/ThreeD/ArchitectureColMarTechGear/CMU3DGearCabinetArt2b18f4dd1aa25c15cef0.png
+- type: cmu3DSurface
+  id: CMU3DGearCabinetArt82359c4ffc898e043d0b
+  atlasIndex: 21577
+  texture: /Textures/CMU14/ThreeD/ArchitectureColMarTechGear/CMU3DGearCabinetArt82359c4ffc898e043d0b.png
+- type: cmu3DSurface
+  id: CMU3DGearCabinetArt3b6e94cb6e20b87e4509
+  atlasIndex: 21578
+  texture: /Textures/CMU14/ThreeD/ArchitectureColMarTechGear/CMU3DGearCabinetArt3b6e94cb6e20b87e4509.png
+- type: cmu3DSurface
+  id: CMU3DGearCabinetArtc2a59888fc97ddd9917b
+  atlasIndex: 21579
+  texture: /Textures/CMU14/ThreeD/ArchitectureColMarTechGear/CMU3DGearCabinetArtc2a59888fc97ddd9917b.png
+- type: cmu3DSurface
+  id: CMU3DGearCabinetArt9100e8c63aed579f4045
+  atlasIndex: 21580
+  texture: /Textures/CMU14/ThreeD/ArchitectureColMarTechGear/CMU3DGearCabinetArt9100e8c63aed579f4045.png
+- type: cmu3DSurface
+  id: CMU3DGearCabinetArtcc681dc6c56b1e481bf3
+  atlasIndex: 21581
+  texture: /Textures/CMU14/ThreeD/ArchitectureColMarTechGear/CMU3DGearCabinetArtcc681dc6c56b1e481bf3.png
+- type: cmu3DSurface
+  id: CMU3DGearCabinetArtfb0f450035af95f66f2a
+  atlasIndex: 21582
+  texture: /Textures/CMU14/ThreeD/ArchitectureColMarTechGear/CMU3DGearCabinetArtfb0f450035af95f66f2a.png
+- type: cmu3DSurface
+  id: CMU3DGearCabinetArta34e366f293c9fe76290
+  atlasIndex: 21583
+  texture: /Textures/CMU14/ThreeD/ArchitectureColMarTechGear/CMU3DGearCabinetArta34e366f293c9fe76290.png
+- type: cmu3DSurface
+  id: CMU3DGearCabinetArt0c31f039bd3b6033c262
+  atlasIndex: 21584
+  texture: /Textures/CMU14/ThreeD/ArchitectureColMarTechGear/CMU3DGearCabinetArt0c31f039bd3b6033c262.png
+- type: cmu3DSurface
+  id: CMU3DGearCabinetArte2d9f197b81cbf75dba5
+  atlasIndex: 21585
+  texture: /Textures/CMU14/ThreeD/ArchitectureColMarTechGear/CMU3DGearCabinetArte2d9f197b81cbf75dba5.png
+- type: cmu3DSurface
+  id: CMU3DGearCabinetArtaa42d9195079b2520142
+  atlasIndex: 21586
+  texture: /Textures/CMU14/ThreeD/ArchitectureColMarTechGear/CMU3DGearCabinetArtaa42d9195079b2520142.png
+- type: cmu3DSurface
+  id: CMU3DGearCabinetArtef5a5b8eb51bd513f559
+  atlasIndex: 21587
+  texture: /Textures/CMU14/ThreeD/ArchitectureColMarTechGear/CMU3DGearCabinetArtef5a5b8eb51bd513f559.png
+- type: cmu3DSurface
+  id: CMU3DGearCabinetArt72ee4cc7e46e94855474
+  atlasIndex: 21588
+  texture: /Textures/CMU14/ThreeD/ArchitectureColMarTechGear/CMU3DGearCabinetArt72ee4cc7e46e94855474.png
+- type: cmu3DSurface
+  id: CMU3DGearCabinetArt7d8d067b193f4d17278e
+  atlasIndex: 21589
+  texture: /Textures/CMU14/ThreeD/ArchitectureColMarTechGear/CMU3DGearCabinetArt7d8d067b193f4d17278e.png
+- type: cmu3DSurface
+  id: CMU3DGearCabinetArt7f24c24825dff1badbf4
+  atlasIndex: 21590
+  texture: /Textures/CMU14/ThreeD/ArchitectureColMarTechGear/CMU3DGearCabinetArt7f24c24825dff1badbf4.png
+- type: cmu3DSurface
+  id: CMU3DGearCabinetArt395e6e9f982bc450bfe0
+  atlasIndex: 21591
+  texture: /Textures/CMU14/ThreeD/ArchitectureColMarTechGear/CMU3DGearCabinetArt395e6e9f982bc450bfe0.png
+- type: cmu3DSurface
+  id: CMU3DGearCabinetArt8acd17dbaceeb6d2f077
+  atlasIndex: 21592
+  texture: /Textures/CMU14/ThreeD/ArchitectureColMarTechGear/CMU3DGearCabinetArt8acd17dbaceeb6d2f077.png
+- type: cmu3DSurface
+  id: CMU3DGearCabinetArt5c757f6924376aa4f4a1
+  atlasIndex: 21593
+  texture: /Textures/CMU14/ThreeD/ArchitectureColMarTechGear/CMU3DGearCabinetArt5c757f6924376aa4f4a1.png
+- type: cmu3DSurface
+  id: CMU3DGearCabinetArt9a2f2a53a55e79fabdb4
+  atlasIndex: 21594
+  texture: /Textures/CMU14/ThreeD/ArchitectureColMarTechGear/CMU3DGearCabinetArt9a2f2a53a55e79fabdb4.png
+- type: cmu3DSurface
+  id: CMU3DGearCabinetArtdd46ba2f54d9cb5bbfcf
+  atlasIndex: 21595
+  texture: /Textures/CMU14/ThreeD/ArchitectureColMarTechGear/CMU3DGearCabinetArtdd46ba2f54d9cb5bbfcf.png
+- type: cmu3DSurface
+  id: CMU3DGearCabinetArtd921b42cb3c905b22808
+  atlasIndex: 21596
+  texture: /Textures/CMU14/ThreeD/ArchitectureColMarTechGear/CMU3DGearCabinetArtd921b42cb3c905b22808.png
+- type: cmu3DSurface
+  id: CMU3DGearCabinetArt7b5756899c8b650705e5
+  atlasIndex: 21597
+  texture: /Textures/CMU14/ThreeD/ArchitectureColMarTechGear/CMU3DGearCabinetArt7b5756899c8b650705e5.png
+- type: cmu3DSurface
+  id: CMU3DGearCabinetArtdfbdea2a96f527f196cc
+  atlasIndex: 21598
+  texture: /Textures/CMU14/ThreeD/ArchitectureColMarTechGear/CMU3DGearCabinetArtdfbdea2a96f527f196cc.png
+- type: cmu3DSurface
+  id: CMU3DGearCabinetArt5e4e7bd16d4aa466e30e
+  atlasIndex: 21599
+  texture: /Textures/CMU14/ThreeD/ArchitectureColMarTechGear/CMU3DGearCabinetArt5e4e7bd16d4aa466e30e.png
+- type: cmu3DSurface
+  id: CMU3DGearCabinetArtf9f9f3a1423c5561d68e
+  atlasIndex: 21600
+  texture: /Textures/CMU14/ThreeD/ArchitectureColMarTechGear/CMU3DGearCabinetArtf9f9f3a1423c5561d68e.png
+- type: cmu3DSurface
+  id: CMU3DGearCabinetArtf8fae23f60bb7d67de47
+  atlasIndex: 21601
+  texture: /Textures/CMU14/ThreeD/ArchitectureColMarTechGear/CMU3DGearCabinetArtf8fae23f60bb7d67de47.png
+- type: cmu3DSurface
+  id: CMU3DGearCabinetArt50487ef278ba5418e8b5
+  atlasIndex: 21602
+  texture: /Textures/CMU14/ThreeD/ArchitectureColMarTechGear/CMU3DGearCabinetArt50487ef278ba5418e8b5.png
+- type: cmu3DSurface
+  id: CMU3DGearCabinetArtef5fa49485c854fbd156
+  atlasIndex: 21603
+  texture: /Textures/CMU14/ThreeD/ArchitectureColMarTechGear/CMU3DGearCabinetArtef5fa49485c854fbd156.png
+- type: cmu3DSurface
+  id: CMU3DGearCabinetArtc6c7457012737bd5a368
+  atlasIndex: 21604
+  texture: /Textures/CMU14/ThreeD/ArchitectureColMarTechGear/CMU3DGearCabinetArtc6c7457012737bd5a368.png

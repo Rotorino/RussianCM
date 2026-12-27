@@ -30,14 +30,15 @@
   - type: AU14CallToAttentionAbility
   - type: AU14CallsignRole
     suffix: "01"
-  - type: ANPRCRadioUser # radio trained so an SL can run the manpack if the RTO drops, they don't spawn with one
   - type: CMVendorUser
     id: AU14JobSquadSergeantBase
     points: 42
   - type: Skills
     preset: AU14SkillPresetPlatoonSergeant
-  - type: RMCSpeechBubbleSpecificStyle
-    speechStyleClass: commanderSpeech
+    skills:
+      CMUSkillRadio: 1
+      RMCSkillMedical: 1
+  - type: InnateCommandSpeech # RMC-14/RMC-14#10523: command speech is toggled with an action
   - type: JobPrefix
     prefix: au14-job-prefix-govforsquadsergeant
   - type: TacticalMapIcon
@@ -143,9 +144,9 @@
   basePlaytimeTracker: true
   special:
   - !type:AddComponentSpecial
+    removeExisting: false
     components:
-    - type: RMCSpeechBubbleSpecificStyle
-      speechStyleClass: commanderSpeech
+    - type: InnateCommandSpeech # RMC-14/RMC-14#10523: toggled with an action
 
 - type: roleLoadout
   id: JobAU14JobGOVFORSquadSergeant

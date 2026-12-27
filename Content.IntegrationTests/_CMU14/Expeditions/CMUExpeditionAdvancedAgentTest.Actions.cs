@@ -201,6 +201,9 @@ public sealed partial class CMUExpeditionAdvancedAgentTest
             {
                 var agent = SEntMan.GetComponent<CMUExpeditionAgentComponent>(guard);
                 agent.Squad = 7;
+                // A runner entering the predicted blast area must cancel the throw.
+                // Hold all three clear of it while testing the shared grenade limit.
+                agent.HoldPosition = true;
                 // Give all three grenade candidates the same acquired contact. This isolates
                 // the shared two-throw budget from each rifle's opening reaction/volley timing.
                 agent.Target = arena.Enemy;

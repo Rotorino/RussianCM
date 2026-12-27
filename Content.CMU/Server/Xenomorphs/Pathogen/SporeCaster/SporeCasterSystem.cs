@@ -196,6 +196,8 @@ public sealed partial class CMUPathogenSporecasterSystem : EntitySystem
                     continue;
                 if (_mobState.IsDead(target))
                     continue;
+                if (_hive.IsAllyOfHive(target, _hive.GetHive(uid)))
+                    continue;
                 if (_protection.IsProtected(target))
                 {
                     // Adjacency is not free: slow mask erosion on the same tick as releases.

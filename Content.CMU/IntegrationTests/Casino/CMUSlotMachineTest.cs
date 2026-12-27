@@ -34,7 +34,7 @@ public sealed class CMUSlotMachineTest : InteractionTest
         var claim = new CMUSlotMachineClaimMessage { Actor = SPlayer, UiKey = CMUSlotMachineUiKey.Key };
         await Spawn("CMSheetMetal", PlayerCoords);
         await Spawn("CMSheetGlass", PlayerCoords);
-        await Spawn("RMCCableCoil", PlayerCoords);
+        await Spawn("CMUCableThinLVStack", PlayerCoords);
         await CraftItem("CMUSlotMachineFlatpack", shouldSucceed: false);
         await Server.WaitAssertion(() =>
         {
@@ -130,7 +130,10 @@ public sealed class CMUSlotMachineTest : InteractionTest
             machine.SpinEnd = now;
         });
 
-        var expectedEntry = string.Empty;
+        // RuMC edit start
+        // var expectedEntry = string.Empty;
+        (string, object)[] entryArgs = null;
+        // RuMC edit end
         await RunTicks(2);
         await Server.WaitAssertion(() =>
         {
@@ -145,8 +148,12 @@ public sealed class CMUSlotMachineTest : InteractionTest
             Assert.That(player.Jackpots, Is.EqualTo(1));
             Assert.That(SEntMan.GetComponent<CMUSlotMachineComponent>(other).Players, Is.Empty);
 
-            expectedEntry = Loc.GetString("cmu-slot-machine-ledger-player", ("name", player.Name), ("spins", 1),
-                ("jackpots", 1), ("wagered", machine.SpinPrice), ("paid", payout), ("net", payout - machine.SpinPrice));
+            // RuMC edit start
+            // expectedEntry = Loc.GetString("cmu-slot-machine-ledger-player", ("name", player.Name), ("spins", 1),
+            //     ("jackpots", 1), ("wagered", machine.SpinPrice), ("paid", payout), ("net", payout - machine.SpinPrice));
+            entryArgs = new (string, object)[] { ("name", player.Name), ("spins", 1),
+                ("jackpots", 1), ("wagered", machine.SpinPrice), ("paid", payout), ("net", payout - machine.SpinPrice) };
+            // RuMC edit end
 
             var verbs = Server.System<SharedVerbSystem>();
             var cashOut = verbs.GetLocalVerbs(uid, SPlayer, typeof(Verb))
@@ -167,6 +174,9 @@ public sealed class CMUSlotMachineTest : InteractionTest
             var windows = Client.ResolveDependency<IUserInterfaceManager>().WindowRoot.Children;
             var panel = windows.OfType<CMUSlotMachineOwnerWindow>().Single();
             var rows = Descendants(panel).OfType<RichTextLabel>();
+            // RuMC edit start: client culture can differ from the server one
+            var expectedEntry = Loc.GetString("cmu-slot-machine-ledger-player", entryArgs);
+            // RuMC edit end
             Assert.That(rows.Any(row => row.GetMessage() == expectedEntry), Is.True,
                 "Opening management must deliver the player's private ledger to the mob client.");
         });

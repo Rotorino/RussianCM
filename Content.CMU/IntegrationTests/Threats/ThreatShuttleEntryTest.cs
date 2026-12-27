@@ -62,6 +62,8 @@ public sealed class ThreatShuttleEntryTest
     {
         await using var pair = await PoolManager.GetServerClient(new PoolSettings
         {
+            // Exercise the real round start without carrying over a previous test's ticker or deployment state.
+            Fresh = true,
             Connected = true,
             Dirty = true,
             DummyTicker = false,

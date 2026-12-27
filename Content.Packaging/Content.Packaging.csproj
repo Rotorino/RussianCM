@@ -6,6 +6,12 @@
   </PropertyGroup>
 
   <Import Project="../MSBuild/Content.props" />
+  <!-- CMU14: bake optional 3D art before the stock client resource passes. -->
+  <ItemGroup>
+    <PackageReference Include="SixLabors.ImageSharp" />
+    <PackageReference Include="YamlDotNet" />
+    <Compile Include="..\Content.CMU\Packaging\**\*.cs" Link="CMU14\%(RecursiveDir)%(Filename)%(Extension)" />
+  </ItemGroup>
 
   <Import Project="..\RobustToolbox\MSBuild\Robust.Properties.targets" />
 

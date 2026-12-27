@@ -5,6 +5,7 @@ using Content.Shared.CMU14.Input;
 using Content.Shared.CMU14.Inventory;
 using Content.Shared.CMU14.ZLevels; // CMU14
 using Content.Shared._RMC14.Input;
+using Content.Shared._RuMC14.Input; // RuMC edit
 using Content.Shared.CCVar;
 using Content.Shared.Chat.Prototypes;
 using Content.Shared.Input;
@@ -285,6 +286,11 @@ namespace Content.Client.Options.UI.Tabs
             AddHeader("ui-options-header-cmu-zlevels");
             AddToggleCvarCheckBox("ui-options-cmu-zlevels-look-aim", CMUZLevelsCVars.LookAim); // CMU14
             AddButton(CMUKeyFunctions.CMUToggleShootDownZLevel);
+            // RuMC edit start
+            AddButton(RuMCKeyFunctions.RuMCLookLevelUp);
+            AddButton(RuMCKeyFunctions.RuMCLookLevelDown);
+            AddButton(RuMCKeyFunctions.RuMCLookLevelWheel);
+            // RuMC edit end
 
             AddHeader("ui-options-header-cmu-gunship");
             AddButton(CMUKeyFunctions.CMUGunshipForward);

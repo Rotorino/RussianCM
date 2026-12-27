@@ -1,0 +1,18 @@
+#include "/Textures/Shaders/CMU14/Cinematic/frame.swsl"
+
+// Seven samplers with the FOV map. Clyde binds custom textures starting at
+// unit 6, leaving room for three more on renderers with 16 combined units.
+uniform sampler2D scene_texture;
+uniform sampler2D surface_texture;
+uniform sampler2D bloom_compact;
+uniform sampler2D bloom_medium;
+uniform sampler2D bloom_wide;
+uniform sampler2D blocker_texture;
+
+// The geometric pass already excluded the lamp, caster and higher surfaces.
+highp float receivedShadow(highp vec3 body, highp vec3 receiver, highp float object_visible)
+{
+    if (max(body.r, body.b) > 0.5 / 255.0 && receiver.r < 0.08 && object_visible > 0.0)
+        return min(0.58, (1.65 * receiver.b) / (1.0 + 1.10 * receiver.b)) * object_visible;
+    return 0.0;
+}

@@ -83,6 +83,10 @@ public sealed partial class RMCHijackRandomDamageSystem : EntitySystem
 
     private void OnDropshipHijackLanded(ref DropshipHijackLandedEvent ev)
     {
+        // CMU14 The intact hull absorbs the crash without secondary damage.
+        if (HasComp<Content.Server.CMU14.Ship.CMUSealedCrashComponent>(ev.Map))
+            return;
+
         _wallTargets.Clear();
         _windowTargets.Clear();
         _windoorTargets.Clear();

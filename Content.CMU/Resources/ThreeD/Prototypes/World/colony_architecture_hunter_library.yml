@@ -1,0 +1,1079 @@
+- type: cmu3DModel
+  id: CMU3DHunterBookcase
+  status: draft
+  label: Hunter bookcase
+  sourcePrototypes:
+  - CMUHunterShipBookcaseBookRandomx6
+  - CMUHunterShipBookcaseBookRandomx7
+  - CMUHunterShipBookcaseBookRandomx8
+  referencePrototype: CMUHunterShipBookcaseBookRandomx6
+  referenceRsi: CMU14/HunterShip/obj/structures/bookshelf.rsi
+  referenceState: book-3
+  sourceDirections: 1
+  sourceSpriteOffset: 0,0
+  parts: &id001
+  - label: spines
+    min: -0.28125, -0.184, 0.75
+    max: -0.15625, 0.24, 1.1
+    color: '#FFFFFF'
+    surface: CMU3DHunterLibraryArt13088c94e726e1cd00a3
+    surfaceAxis: XZ
+  - label: spines
+    min: -0.03125, -0.184, 0.75
+    max: 0.0625, 0.24, 1.1
+    color: '#FFFFFF'
+    surface: CMU3DHunterLibraryArtba2cbab24428537b2b87
+    surfaceAxis: XZ
+  - label: spines
+    min: -0.28125, -0.184, 0.2
+    max: -0.1875, 0.24, 0.6
+    color: '#FFFFFF'
+    surface: CMU3DHunterLibraryArtb9495141a0cb4e3f1fc5
+    surfaceAxis: XZ
+  - label: posts
+    min: -0.40625, -0.24, 1.4
+    max: -0.34375, 0.24, 1.45
+    color: '#FFFFFF'
+    surface: CMU3DHunterLibraryArtc9c09e06da88aecc868f
+    surfaceAxis: XZ
+  - label: posts
+    min: 0.34375, -0.24, 1.4
+    max: 0.40625, 0.24, 1.45
+    color: '#FFFFFF'
+    surface: CMU3DHunterLibraryArtc9c09e06da88aecc868f
+    surfaceAxis: XZ
+  - label: posts
+    min: -0.4375, -0.24, 0
+    max: -0.34375, 0.24, 1.4
+    color: '#FFFFFF'
+    surface: CMU3DHunterLibraryArt46d8cc965668623d1310
+    surfaceAxis: XZ
+  - label: posts
+    min: 0.34375, -0.24, 0
+    max: 0.4375, 0.24, 1.4
+    color: '#FFFFFF'
+    surface: CMU3DHunterLibraryArte02ba4b81a1a10e25c65
+    surfaceAxis: XZ
+  - label: shelves
+    min: -0.34375, -0.228, 1.1
+    max: 0.34375, 0.24, 1.45
+    color: '#FFFFFF'
+    surface: CMU3DHunterLibraryArt223edba094e17ae896cb
+    surfaceAxis: XZ
+  - label: shelves
+    min: -0.34375, -0.228, 0.6
+    max: 0.34375, 0.24, 0.75
+    color: '#FFFFFF'
+    surface: CMU3DHunterLibraryArtc34c5fb4079c7405dc3a
+    surfaceAxis: XZ
+  - label: shelves
+    min: -0.34375, -0.228, 0
+    max: 0.34375, 0.24, 0.2
+    color: '#FFFFFF'
+    surface: CMU3DHunterLibraryArtdcb6770f4d9349234995
+    surfaceAxis: XZ
+  - label: back
+    min: -0.34375, 0.207, 0.75
+    max: -0.28125, 0.24, 1.1
+    color: '#FFFFFF'
+    surface: CMU3DHunterLibraryArtf48a3e9027db9cae879e
+    surfaceAxis: XZ
+  - label: back
+    min: -0.15625, 0.207, 0.75
+    max: -0.03125, 0.24, 1.1
+    color: '#FFFFFF'
+    surface: CMU3DHunterLibraryArt3d2df251484de820953b
+    surfaceAxis: XZ
+  - label: back
+    min: 0.0625, 0.207, 0.75
+    max: 0.34375, 0.24, 1.1
+    color: '#FFFFFF'
+    surface: CMU3DHunterLibraryArtd74ff4c71bddc19825e7
+    surfaceAxis: XZ
+  - label: back
+    min: -0.34375, 0.207, 0.2
+    max: -0.28125, 0.24, 0.6
+    color: '#FFFFFF'
+    surface: CMU3DHunterLibraryArt3a03839ffb1e85cb3eaf
+    surfaceAxis: XZ
+  - label: back
+    min: -0.1875, 0.207, 0.2
+    max: 0.34375, 0.24, 0.6
+    color: '#FFFFFF'
+    surface: CMU3DHunterLibraryArtd06b633bae781d7d2bb1
+    surfaceAxis: XZ
+  spriteStates:
+    book-0:
+      frames:
+      - parts:
+        - label: posts
+          min: -0.40625, -0.24, 1.4
+          max: -0.34375, 0.24, 1.45
+          color: '#FFFFFF'
+          surface: CMU3DHunterLibraryArtc9c09e06da88aecc868f
+          surfaceAxis: XZ
+        - label: posts
+          min: 0.34375, -0.24, 1.4
+          max: 0.40625, 0.24, 1.45
+          color: '#FFFFFF'
+          surface: CMU3DHunterLibraryArtc9c09e06da88aecc868f
+          surfaceAxis: XZ
+        - label: posts
+          min: -0.4375, -0.24, 0
+          max: -0.34375, 0.24, 1.4
+          color: '#FFFFFF'
+          surface: CMU3DHunterLibraryArt46d8cc965668623d1310
+          surfaceAxis: XZ
+        - label: posts
+          min: 0.34375, -0.24, 0
+          max: 0.4375, 0.24, 1.4
+          color: '#FFFFFF'
+          surface: CMU3DHunterLibraryArte02ba4b81a1a10e25c65
+          surfaceAxis: XZ
+        - label: shelves
+          min: -0.34375, -0.228, 1.1
+          max: 0.34375, 0.24, 1.45
+          color: '#FFFFFF'
+          surface: CMU3DHunterLibraryArt223edba094e17ae896cb
+          surfaceAxis: XZ
+        - label: shelves
+          min: -0.34375, -0.228, 0.6
+          max: 0.34375, 0.24, 0.75
+          color: '#FFFFFF'
+          surface: CMU3DHunterLibraryArtc34c5fb4079c7405dc3a
+          surfaceAxis: XZ
+        - label: shelves
+          min: -0.34375, -0.228, 0
+          max: 0.34375, 0.24, 0.2
+          color: '#FFFFFF'
+          surface: CMU3DHunterLibraryArtdcb6770f4d9349234995
+          surfaceAxis: XZ
+        - label: back
+          min: -0.34375, 0.207, 0.75
+          max: 0.34375, 0.24, 1.1
+          color: '#FFFFFF'
+          surface: CMU3DHunterLibraryArt880c574904092ff2bd30
+          surfaceAxis: XZ
+        - label: back
+          min: -0.34375, 0.207, 0.2
+          max: 0.34375, 0.24, 0.6
+          color: '#FFFFFF'
+          surface: CMU3DHunterLibraryArtba90041e2db5342fcbe4
+          surfaceAxis: XZ
+      delays:
+      - 1
+    book-1:
+      frames:
+      - parts:
+        - label: spines
+          min: -0.28125, -0.184, 0.75
+          max: -0.15625, 0.24, 1.1
+          color: '#FFFFFF'
+          surface: CMU3DHunterLibraryArt13088c94e726e1cd00a3
+          surfaceAxis: XZ
+        - label: posts
+          min: -0.40625, -0.24, 1.4
+          max: -0.34375, 0.24, 1.45
+          color: '#FFFFFF'
+          surface: CMU3DHunterLibraryArtc9c09e06da88aecc868f
+          surfaceAxis: XZ
+        - label: posts
+          min: 0.34375, -0.24, 1.4
+          max: 0.40625, 0.24, 1.45
+          color: '#FFFFFF'
+          surface: CMU3DHunterLibraryArtc9c09e06da88aecc868f
+          surfaceAxis: XZ
+        - label: posts
+          min: -0.4375, -0.24, 0
+          max: -0.34375, 0.24, 1.4
+          color: '#FFFFFF'
+          surface: CMU3DHunterLibraryArt46d8cc965668623d1310
+          surfaceAxis: XZ
+        - label: posts
+          min: 0.34375, -0.24, 0
+          max: 0.4375, 0.24, 1.4
+          color: '#FFFFFF'
+          surface: CMU3DHunterLibraryArte02ba4b81a1a10e25c65
+          surfaceAxis: XZ
+        - label: shelves
+          min: -0.34375, -0.228, 1.1
+          max: 0.34375, 0.24, 1.45
+          color: '#FFFFFF'
+          surface: CMU3DHunterLibraryArt223edba094e17ae896cb
+          surfaceAxis: XZ
+        - label: shelves
+          min: -0.34375, -0.228, 0.6
+          max: 0.34375, 0.24, 0.75
+          color: '#FFFFFF'
+          surface: CMU3DHunterLibraryArtc34c5fb4079c7405dc3a
+          surfaceAxis: XZ
+        - label: shelves
+          min: -0.34375, -0.228, 0
+          max: 0.34375, 0.24, 0.2
+          color: '#FFFFFF'
+          surface: CMU3DHunterLibraryArtdcb6770f4d9349234995
+          surfaceAxis: XZ
+        - label: back
+          min: -0.34375, 0.207, 0.75
+          max: -0.28125, 0.24, 1.1
+          color: '#FFFFFF'
+          surface: CMU3DHunterLibraryArtf48a3e9027db9cae879e
+          surfaceAxis: XZ
+        - label: back
+          min: -0.15625, 0.207, 0.75
+          max: 0.34375, 0.24, 1.1
+          color: '#FFFFFF'
+          surface: CMU3DHunterLibraryArt7988ccdec2525444556f
+          surfaceAxis: XZ
+        - label: back
+          min: -0.34375, 0.207, 0.2
+          max: 0.34375, 0.24, 0.6
+          color: '#FFFFFF'
+          surface: CMU3DHunterLibraryArtba90041e2db5342fcbe4
+          surfaceAxis: XZ
+      delays:
+      - 1
+    book-2:
+      frames:
+      - parts:
+        - label: spines
+          min: -0.28125, -0.184, 0.75
+          max: -0.15625, 0.24, 1.1
+          color: '#FFFFFF'
+          surface: CMU3DHunterLibraryArt13088c94e726e1cd00a3
+          surfaceAxis: XZ
+        - label: spines
+          min: -0.03125, -0.184, 0.75
+          max: 0.0625, 0.24, 1.1
+          color: '#FFFFFF'
+          surface: CMU3DHunterLibraryArtba2cbab24428537b2b87
+          surfaceAxis: XZ
+        - label: posts
+          min: -0.40625, -0.24, 1.4
+          max: -0.34375, 0.24, 1.45
+          color: '#FFFFFF'
+          surface: CMU3DHunterLibraryArtc9c09e06da88aecc868f
+          surfaceAxis: XZ
+        - label: posts
+          min: 0.34375, -0.24, 1.4
+          max: 0.40625, 0.24, 1.45
+          color: '#FFFFFF'
+          surface: CMU3DHunterLibraryArtc9c09e06da88aecc868f
+          surfaceAxis: XZ
+        - label: posts
+          min: -0.4375, -0.24, 0
+          max: -0.34375, 0.24, 1.4
+          color: '#FFFFFF'
+          surface: CMU3DHunterLibraryArt46d8cc965668623d1310
+          surfaceAxis: XZ
+        - label: posts
+          min: 0.34375, -0.24, 0
+          max: 0.4375, 0.24, 1.4
+          color: '#FFFFFF'
+          surface: CMU3DHunterLibraryArte02ba4b81a1a10e25c65
+          surfaceAxis: XZ
+        - label: shelves
+          min: -0.34375, -0.228, 1.1
+          max: 0.34375, 0.24, 1.45
+          color: '#FFFFFF'
+          surface: CMU3DHunterLibraryArt223edba094e17ae896cb
+          surfaceAxis: XZ
+        - label: shelves
+          min: -0.34375, -0.228, 0.6
+          max: 0.34375, 0.24, 0.75
+          color: '#FFFFFF'
+          surface: CMU3DHunterLibraryArtc34c5fb4079c7405dc3a
+          surfaceAxis: XZ
+        - label: shelves
+          min: -0.34375, -0.228, 0
+          max: 0.34375, 0.24, 0.2
+          color: '#FFFFFF'
+          surface: CMU3DHunterLibraryArtdcb6770f4d9349234995
+          surfaceAxis: XZ
+        - label: back
+          min: -0.34375, 0.207, 0.75
+          max: -0.28125, 0.24, 1.1
+          color: '#FFFFFF'
+          surface: CMU3DHunterLibraryArtf48a3e9027db9cae879e
+          surfaceAxis: XZ
+        - label: back
+          min: -0.15625, 0.207, 0.75
+          max: -0.03125, 0.24, 1.1
+          color: '#FFFFFF'
+          surface: CMU3DHunterLibraryArt3d2df251484de820953b
+          surfaceAxis: XZ
+        - label: back
+          min: 0.0625, 0.207, 0.75
+          max: 0.34375, 0.24, 1.1
+          color: '#FFFFFF'
+          surface: CMU3DHunterLibraryArtd74ff4c71bddc19825e7
+          surfaceAxis: XZ
+        - label: back
+          min: -0.34375, 0.207, 0.2
+          max: 0.34375, 0.24, 0.6
+          color: '#FFFFFF'
+          surface: CMU3DHunterLibraryArtba90041e2db5342fcbe4
+          surfaceAxis: XZ
+      delays:
+      - 1
+    book-3:
+      frames:
+      - parts: *id001
+      delays:
+      - 1
+    book-4:
+      frames:
+      - parts:
+        - label: spines
+          min: -0.28125, -0.184, 0.75
+          max: -0.15625, 0.24, 1.1
+          color: '#FFFFFF'
+          surface: CMU3DHunterLibraryArt13088c94e726e1cd00a3
+          surfaceAxis: XZ
+        - label: spines
+          min: -0.03125, -0.184, 0.75
+          max: 0.0625, 0.24, 1.1
+          color: '#FFFFFF'
+          surface: CMU3DHunterLibraryArtba2cbab24428537b2b87
+          surfaceAxis: XZ
+        - label: spines
+          min: -0.28125, -0.184, 0.2
+          max: -0.1875, 0.24, 0.6
+          color: '#FFFFFF'
+          surface: CMU3DHunterLibraryArtb9495141a0cb4e3f1fc5
+          surfaceAxis: XZ
+        - label: spines
+          min: -0.125, -0.184, 0.2
+          max: 0.03125, 0.24, 0.6
+          color: '#FFFFFF'
+          surface: CMU3DHunterLibraryArt3719b6b5007bff4cb0e0
+          surfaceAxis: XZ
+        - label: posts
+          min: -0.40625, -0.24, 1.4
+          max: -0.34375, 0.24, 1.45
+          color: '#FFFFFF'
+          surface: CMU3DHunterLibraryArtc9c09e06da88aecc868f
+          surfaceAxis: XZ
+        - label: posts
+          min: 0.34375, -0.24, 1.4
+          max: 0.40625, 0.24, 1.45
+          color: '#FFFFFF'
+          surface: CMU3DHunterLibraryArtc9c09e06da88aecc868f
+          surfaceAxis: XZ
+        - label: posts
+          min: -0.4375, -0.24, 0
+          max: -0.34375, 0.24, 1.4
+          color: '#FFFFFF'
+          surface: CMU3DHunterLibraryArt46d8cc965668623d1310
+          surfaceAxis: XZ
+        - label: posts
+          min: 0.34375, -0.24, 0
+          max: 0.4375, 0.24, 1.4
+          color: '#FFFFFF'
+          surface: CMU3DHunterLibraryArte02ba4b81a1a10e25c65
+          surfaceAxis: XZ
+        - label: shelves
+          min: -0.34375, -0.228, 1.1
+          max: 0.34375, 0.24, 1.45
+          color: '#FFFFFF'
+          surface: CMU3DHunterLibraryArt223edba094e17ae896cb
+          surfaceAxis: XZ
+        - label: shelves
+          min: -0.34375, -0.228, 0.6
+          max: 0.34375, 0.24, 0.75
+          color: '#FFFFFF'
+          surface: CMU3DHunterLibraryArtc34c5fb4079c7405dc3a
+          surfaceAxis: XZ
+        - label: shelves
+          min: -0.34375, -0.228, 0
+          max: 0.34375, 0.24, 0.2
+          color: '#FFFFFF'
+          surface: CMU3DHunterLibraryArtdcb6770f4d9349234995
+          surfaceAxis: XZ
+        - label: back
+          min: -0.34375, 0.207, 0.75
+          max: -0.28125, 0.24, 1.1
+          color: '#FFFFFF'
+          surface: CMU3DHunterLibraryArtf48a3e9027db9cae879e
+          surfaceAxis: XZ
+        - label: back
+          min: -0.15625, 0.207, 0.75
+          max: -0.03125, 0.24, 1.1
+          color: '#FFFFFF'
+          surface: CMU3DHunterLibraryArt3d2df251484de820953b
+          surfaceAxis: XZ
+        - label: back
+          min: 0.0625, 0.207, 0.75
+          max: 0.34375, 0.24, 1.1
+          color: '#FFFFFF'
+          surface: CMU3DHunterLibraryArtd74ff4c71bddc19825e7
+          surfaceAxis: XZ
+        - label: back
+          min: -0.34375, 0.207, 0.2
+          max: -0.28125, 0.24, 0.6
+          color: '#FFFFFF'
+          surface: CMU3DHunterLibraryArt3a03839ffb1e85cb3eaf
+          surfaceAxis: XZ
+        - label: back
+          min: -0.1875, 0.207, 0.2
+          max: -0.125, 0.24, 0.6
+          color: '#FFFFFF'
+          surface: CMU3DHunterLibraryArt3a03839ffb1e85cb3eaf
+          surfaceAxis: XZ
+        - label: back
+          min: 0.03125, 0.207, 0.2
+          max: 0.34375, 0.24, 0.6
+          color: '#FFFFFF'
+          surface: CMU3DHunterLibraryArt2ca73e191c803d6351ea
+          surfaceAxis: XZ
+      delays:
+      - 1
+  description: All five stock fill levels. Inferred .48 depth and 1.45 height with inset spines. Two cases rest
+    on raised deck tiles.
+- type: cmu3DModel
+  id: CMU3DHunterBookcaseRaisedDeck
+  status: draft
+  label: Hunter bookcase
+  sourcePrototypes: []
+  referencePrototype: CMUHunterShipBookcaseBookRandomx6
+  referenceRsi: CMU14/HunterShip/obj/structures/bookshelf.rsi
+  referenceState: book-3
+  sourceDirections: 1
+  sourceSpriteOffset: 0,0
+  parts: &id002
+  - label: spines
+    min: -0.28125, -0.184, 0.804000
+    max: -0.15625, 0.24, 1.154000
+    color: '#FFFFFF'
+    surface: CMU3DHunterLibraryArt13088c94e726e1cd00a3
+    surfaceAxis: XZ
+  - label: spines
+    min: -0.03125, -0.184, 0.804000
+    max: 0.0625, 0.24, 1.154000
+    color: '#FFFFFF'
+    surface: CMU3DHunterLibraryArtba2cbab24428537b2b87
+    surfaceAxis: XZ
+  - label: spines
+    min: -0.28125, -0.184, 0.254000
+    max: -0.1875, 0.24, 0.654000
+    color: '#FFFFFF'
+    surface: CMU3DHunterLibraryArtb9495141a0cb4e3f1fc5
+    surfaceAxis: XZ
+  - label: posts
+    min: -0.40625, -0.24, 1.454000
+    max: -0.34375, 0.24, 1.504000
+    color: '#FFFFFF'
+    surface: CMU3DHunterLibraryArtc9c09e06da88aecc868f
+    surfaceAxis: XZ
+  - label: posts
+    min: 0.34375, -0.24, 1.454000
+    max: 0.40625, 0.24, 1.504000
+    color: '#FFFFFF'
+    surface: CMU3DHunterLibraryArtc9c09e06da88aecc868f
+    surfaceAxis: XZ
+  - label: posts
+    min: -0.4375, -0.24, 0.054000
+    max: -0.34375, 0.24, 1.454000
+    color: '#FFFFFF'
+    surface: CMU3DHunterLibraryArt46d8cc965668623d1310
+    surfaceAxis: XZ
+  - label: posts
+    min: 0.34375, -0.24, 0.054000
+    max: 0.4375, 0.24, 1.454000
+    color: '#FFFFFF'
+    surface: CMU3DHunterLibraryArte02ba4b81a1a10e25c65
+    surfaceAxis: XZ
+  - label: shelves
+    min: -0.34375, -0.228, 1.154000
+    max: 0.34375, 0.24, 1.504000
+    color: '#FFFFFF'
+    surface: CMU3DHunterLibraryArt223edba094e17ae896cb
+    surfaceAxis: XZ
+  - label: shelves
+    min: -0.34375, -0.228, 0.654000
+    max: 0.34375, 0.24, 0.804000
+    color: '#FFFFFF'
+    surface: CMU3DHunterLibraryArtc34c5fb4079c7405dc3a
+    surfaceAxis: XZ
+  - label: shelves
+    min: -0.34375, -0.228, 0.054000
+    max: 0.34375, 0.24, 0.254000
+    color: '#FFFFFF'
+    surface: CMU3DHunterLibraryArtdcb6770f4d9349234995
+    surfaceAxis: XZ
+  - label: back
+    min: -0.34375, 0.207, 0.804000
+    max: -0.28125, 0.24, 1.154000
+    color: '#FFFFFF'
+    surface: CMU3DHunterLibraryArtf48a3e9027db9cae879e
+    surfaceAxis: XZ
+  - label: back
+    min: -0.15625, 0.207, 0.804000
+    max: -0.03125, 0.24, 1.154000
+    color: '#FFFFFF'
+    surface: CMU3DHunterLibraryArt3d2df251484de820953b
+    surfaceAxis: XZ
+  - label: back
+    min: 0.0625, 0.207, 0.804000
+    max: 0.34375, 0.24, 1.154000
+    color: '#FFFFFF'
+    surface: CMU3DHunterLibraryArtd74ff4c71bddc19825e7
+    surfaceAxis: XZ
+  - label: back
+    min: -0.34375, 0.207, 0.254000
+    max: -0.28125, 0.24, 0.654000
+    color: '#FFFFFF'
+    surface: CMU3DHunterLibraryArt3a03839ffb1e85cb3eaf
+    surfaceAxis: XZ
+  - label: back
+    min: -0.1875, 0.207, 0.254000
+    max: 0.34375, 0.24, 0.654000
+    color: '#FFFFFF'
+    surface: CMU3DHunterLibraryArtd06b633bae781d7d2bb1
+    surfaceAxis: XZ
+  spriteStates:
+    book-0:
+      frames:
+      - parts:
+        - label: posts
+          min: -0.40625, -0.24, 1.454000
+          max: -0.34375, 0.24, 1.504000
+          color: '#FFFFFF'
+          surface: CMU3DHunterLibraryArtc9c09e06da88aecc868f
+          surfaceAxis: XZ
+        - label: posts
+          min: 0.34375, -0.24, 1.454000
+          max: 0.40625, 0.24, 1.504000
+          color: '#FFFFFF'
+          surface: CMU3DHunterLibraryArtc9c09e06da88aecc868f
+          surfaceAxis: XZ
+        - label: posts
+          min: -0.4375, -0.24, 0.054000
+          max: -0.34375, 0.24, 1.454000
+          color: '#FFFFFF'
+          surface: CMU3DHunterLibraryArt46d8cc965668623d1310
+          surfaceAxis: XZ
+        - label: posts
+          min: 0.34375, -0.24, 0.054000
+          max: 0.4375, 0.24, 1.454000
+          color: '#FFFFFF'
+          surface: CMU3DHunterLibraryArte02ba4b81a1a10e25c65
+          surfaceAxis: XZ
+        - label: shelves
+          min: -0.34375, -0.228, 1.154000
+          max: 0.34375, 0.24, 1.504000
+          color: '#FFFFFF'
+          surface: CMU3DHunterLibraryArt223edba094e17ae896cb
+          surfaceAxis: XZ
+        - label: shelves
+          min: -0.34375, -0.228, 0.654000
+          max: 0.34375, 0.24, 0.804000
+          color: '#FFFFFF'
+          surface: CMU3DHunterLibraryArtc34c5fb4079c7405dc3a
+          surfaceAxis: XZ
+        - label: shelves
+          min: -0.34375, -0.228, 0.054000
+          max: 0.34375, 0.24, 0.254000
+          color: '#FFFFFF'
+          surface: CMU3DHunterLibraryArtdcb6770f4d9349234995
+          surfaceAxis: XZ
+        - label: back
+          min: -0.34375, 0.207, 0.804000
+          max: 0.34375, 0.24, 1.154000
+          color: '#FFFFFF'
+          surface: CMU3DHunterLibraryArt880c574904092ff2bd30
+          surfaceAxis: XZ
+        - label: back
+          min: -0.34375, 0.207, 0.254000
+          max: 0.34375, 0.24, 0.654000
+          color: '#FFFFFF'
+          surface: CMU3DHunterLibraryArtba90041e2db5342fcbe4
+          surfaceAxis: XZ
+      delays:
+      - 1
+    book-1:
+      frames:
+      - parts:
+        - label: spines
+          min: -0.28125, -0.184, 0.804000
+          max: -0.15625, 0.24, 1.154000
+          color: '#FFFFFF'
+          surface: CMU3DHunterLibraryArt13088c94e726e1cd00a3
+          surfaceAxis: XZ
+        - label: posts
+          min: -0.40625, -0.24, 1.454000
+          max: -0.34375, 0.24, 1.504000
+          color: '#FFFFFF'
+          surface: CMU3DHunterLibraryArtc9c09e06da88aecc868f
+          surfaceAxis: XZ
+        - label: posts
+          min: 0.34375, -0.24, 1.454000
+          max: 0.40625, 0.24, 1.504000
+          color: '#FFFFFF'
+          surface: CMU3DHunterLibraryArtc9c09e06da88aecc868f
+          surfaceAxis: XZ
+        - label: posts
+          min: -0.4375, -0.24, 0.054000
+          max: -0.34375, 0.24, 1.454000
+          color: '#FFFFFF'
+          surface: CMU3DHunterLibraryArt46d8cc965668623d1310
+          surfaceAxis: XZ
+        - label: posts
+          min: 0.34375, -0.24, 0.054000
+          max: 0.4375, 0.24, 1.454000
+          color: '#FFFFFF'
+          surface: CMU3DHunterLibraryArte02ba4b81a1a10e25c65
+          surfaceAxis: XZ
+        - label: shelves
+          min: -0.34375, -0.228, 1.154000
+          max: 0.34375, 0.24, 1.504000
+          color: '#FFFFFF'
+          surface: CMU3DHunterLibraryArt223edba094e17ae896cb
+          surfaceAxis: XZ
+        - label: shelves
+          min: -0.34375, -0.228, 0.654000
+          max: 0.34375, 0.24, 0.804000
+          color: '#FFFFFF'
+          surface: CMU3DHunterLibraryArtc34c5fb4079c7405dc3a
+          surfaceAxis: XZ
+        - label: shelves
+          min: -0.34375, -0.228, 0.054000
+          max: 0.34375, 0.24, 0.254000
+          color: '#FFFFFF'
+          surface: CMU3DHunterLibraryArtdcb6770f4d9349234995
+          surfaceAxis: XZ
+        - label: back
+          min: -0.34375, 0.207, 0.804000
+          max: -0.28125, 0.24, 1.154000
+          color: '#FFFFFF'
+          surface: CMU3DHunterLibraryArtf48a3e9027db9cae879e
+          surfaceAxis: XZ
+        - label: back
+          min: -0.15625, 0.207, 0.804000
+          max: 0.34375, 0.24, 1.154000
+          color: '#FFFFFF'
+          surface: CMU3DHunterLibraryArt7988ccdec2525444556f
+          surfaceAxis: XZ
+        - label: back
+          min: -0.34375, 0.207, 0.254000
+          max: 0.34375, 0.24, 0.654000
+          color: '#FFFFFF'
+          surface: CMU3DHunterLibraryArtba90041e2db5342fcbe4
+          surfaceAxis: XZ
+      delays:
+      - 1
+    book-2:
+      frames:
+      - parts:
+        - label: spines
+          min: -0.28125, -0.184, 0.804000
+          max: -0.15625, 0.24, 1.154000
+          color: '#FFFFFF'
+          surface: CMU3DHunterLibraryArt13088c94e726e1cd00a3
+          surfaceAxis: XZ
+        - label: spines
+          min: -0.03125, -0.184, 0.804000
+          max: 0.0625, 0.24, 1.154000
+          color: '#FFFFFF'
+          surface: CMU3DHunterLibraryArtba2cbab24428537b2b87
+          surfaceAxis: XZ
+        - label: posts
+          min: -0.40625, -0.24, 1.454000
+          max: -0.34375, 0.24, 1.504000
+          color: '#FFFFFF'
+          surface: CMU3DHunterLibraryArtc9c09e06da88aecc868f
+          surfaceAxis: XZ
+        - label: posts
+          min: 0.34375, -0.24, 1.454000
+          max: 0.40625, 0.24, 1.504000
+          color: '#FFFFFF'
+          surface: CMU3DHunterLibraryArtc9c09e06da88aecc868f
+          surfaceAxis: XZ
+        - label: posts
+          min: -0.4375, -0.24, 0.054000
+          max: -0.34375, 0.24, 1.454000
+          color: '#FFFFFF'
+          surface: CMU3DHunterLibraryArt46d8cc965668623d1310
+          surfaceAxis: XZ
+        - label: posts
+          min: 0.34375, -0.24, 0.054000
+          max: 0.4375, 0.24, 1.454000
+          color: '#FFFFFF'
+          surface: CMU3DHunterLibraryArte02ba4b81a1a10e25c65
+          surfaceAxis: XZ
+        - label: shelves
+          min: -0.34375, -0.228, 1.154000
+          max: 0.34375, 0.24, 1.504000
+          color: '#FFFFFF'
+          surface: CMU3DHunterLibraryArt223edba094e17ae896cb
+          surfaceAxis: XZ
+        - label: shelves
+          min: -0.34375, -0.228, 0.654000
+          max: 0.34375, 0.24, 0.804000
+          color: '#FFFFFF'
+          surface: CMU3DHunterLibraryArtc34c5fb4079c7405dc3a
+          surfaceAxis: XZ
+        - label: shelves
+          min: -0.34375, -0.228, 0.054000
+          max: 0.34375, 0.24, 0.254000
+          color: '#FFFFFF'
+          surface: CMU3DHunterLibraryArtdcb6770f4d9349234995
+          surfaceAxis: XZ
+        - label: back
+          min: -0.34375, 0.207, 0.804000
+          max: -0.28125, 0.24, 1.154000
+          color: '#FFFFFF'
+          surface: CMU3DHunterLibraryArtf48a3e9027db9cae879e
+          surfaceAxis: XZ
+        - label: back
+          min: -0.15625, 0.207, 0.804000
+          max: -0.03125, 0.24, 1.154000
+          color: '#FFFFFF'
+          surface: CMU3DHunterLibraryArt3d2df251484de820953b
+          surfaceAxis: XZ
+        - label: back
+          min: 0.0625, 0.207, 0.804000
+          max: 0.34375, 0.24, 1.154000
+          color: '#FFFFFF'
+          surface: CMU3DHunterLibraryArtd74ff4c71bddc19825e7
+          surfaceAxis: XZ
+        - label: back
+          min: -0.34375, 0.207, 0.254000
+          max: 0.34375, 0.24, 0.654000
+          color: '#FFFFFF'
+          surface: CMU3DHunterLibraryArtba90041e2db5342fcbe4
+          surfaceAxis: XZ
+      delays:
+      - 1
+    book-3:
+      frames:
+      - parts: *id002
+      delays:
+      - 1
+    book-4:
+      frames:
+      - parts:
+        - label: spines
+          min: -0.28125, -0.184, 0.804000
+          max: -0.15625, 0.24, 1.154000
+          color: '#FFFFFF'
+          surface: CMU3DHunterLibraryArt13088c94e726e1cd00a3
+          surfaceAxis: XZ
+        - label: spines
+          min: -0.03125, -0.184, 0.804000
+          max: 0.0625, 0.24, 1.154000
+          color: '#FFFFFF'
+          surface: CMU3DHunterLibraryArtba2cbab24428537b2b87
+          surfaceAxis: XZ
+        - label: spines
+          min: -0.28125, -0.184, 0.254000
+          max: -0.1875, 0.24, 0.654000
+          color: '#FFFFFF'
+          surface: CMU3DHunterLibraryArtb9495141a0cb4e3f1fc5
+          surfaceAxis: XZ
+        - label: spines
+          min: -0.125, -0.184, 0.254000
+          max: 0.03125, 0.24, 0.654000
+          color: '#FFFFFF'
+          surface: CMU3DHunterLibraryArt3719b6b5007bff4cb0e0
+          surfaceAxis: XZ
+        - label: posts
+          min: -0.40625, -0.24, 1.454000
+          max: -0.34375, 0.24, 1.504000
+          color: '#FFFFFF'
+          surface: CMU3DHunterLibraryArtc9c09e06da88aecc868f
+          surfaceAxis: XZ
+        - label: posts
+          min: 0.34375, -0.24, 1.454000
+          max: 0.40625, 0.24, 1.504000
+          color: '#FFFFFF'
+          surface: CMU3DHunterLibraryArtc9c09e06da88aecc868f
+          surfaceAxis: XZ
+        - label: posts
+          min: -0.4375, -0.24, 0.054000
+          max: -0.34375, 0.24, 1.454000
+          color: '#FFFFFF'
+          surface: CMU3DHunterLibraryArt46d8cc965668623d1310
+          surfaceAxis: XZ
+        - label: posts
+          min: 0.34375, -0.24, 0.054000
+          max: 0.4375, 0.24, 1.454000
+          color: '#FFFFFF'
+          surface: CMU3DHunterLibraryArte02ba4b81a1a10e25c65
+          surfaceAxis: XZ
+        - label: shelves
+          min: -0.34375, -0.228, 1.154000
+          max: 0.34375, 0.24, 1.504000
+          color: '#FFFFFF'
+          surface: CMU3DHunterLibraryArt223edba094e17ae896cb
+          surfaceAxis: XZ
+        - label: shelves
+          min: -0.34375, -0.228, 0.654000
+          max: 0.34375, 0.24, 0.804000
+          color: '#FFFFFF'
+          surface: CMU3DHunterLibraryArtc34c5fb4079c7405dc3a
+          surfaceAxis: XZ
+        - label: shelves
+          min: -0.34375, -0.228, 0.054000
+          max: 0.34375, 0.24, 0.254000
+          color: '#FFFFFF'
+          surface: CMU3DHunterLibraryArtdcb6770f4d9349234995
+          surfaceAxis: XZ
+        - label: back
+          min: -0.34375, 0.207, 0.804000
+          max: -0.28125, 0.24, 1.154000
+          color: '#FFFFFF'
+          surface: CMU3DHunterLibraryArtf48a3e9027db9cae879e
+          surfaceAxis: XZ
+        - label: back
+          min: -0.15625, 0.207, 0.804000
+          max: -0.03125, 0.24, 1.154000
+          color: '#FFFFFF'
+          surface: CMU3DHunterLibraryArt3d2df251484de820953b
+          surfaceAxis: XZ
+        - label: back
+          min: 0.0625, 0.207, 0.804000
+          max: 0.34375, 0.24, 1.154000
+          color: '#FFFFFF'
+          surface: CMU3DHunterLibraryArtd74ff4c71bddc19825e7
+          surfaceAxis: XZ
+        - label: back
+          min: -0.34375, 0.207, 0.254000
+          max: -0.28125, 0.24, 0.654000
+          color: '#FFFFFF'
+          surface: CMU3DHunterLibraryArt3a03839ffb1e85cb3eaf
+          surfaceAxis: XZ
+        - label: back
+          min: -0.1875, 0.207, 0.254000
+          max: -0.125, 0.24, 0.654000
+          color: '#FFFFFF'
+          surface: CMU3DHunterLibraryArt3a03839ffb1e85cb3eaf
+          surfaceAxis: XZ
+        - label: back
+          min: 0.03125, 0.207, 0.254000
+          max: 0.34375, 0.24, 0.654000
+          color: '#FFFFFF'
+          surface: CMU3DHunterLibraryArt2ca73e191c803d6351ea
+          surfaceAxis: XZ
+      delays:
+      - 1
+  description: All five stock fill levels. Inferred .48 depth and 1.45 height with inset spines. Two cases rest
+    on raised deck tiles.
+- type: cmu3DModel
+  id: CMU3DHunterPaperBin5x7
+  label: Hunter paper bin
+  status: draft
+  sourcePrototypes:
+  - CMUHunterShipPlacedCMPaperBinPaperBin1SouthOffset5x7
+  referencePrototype: CMUHunterShipPlacedCMPaperBinPaperBin1SouthOffset5x7
+  referenceRsi: CMU14/HunterShip/obj/items/paper.rsi
+  referenceState: paper_bin1
+  sourceDirections: 1
+  referenceDirection: 0
+  sourcePinnedFacing: true
+  sourceSpriteOffset: 0.1563,0.2188
+  groundOffset: 0.15625,0.21875
+  placement: surface
+  parts: &id003
+  - label: front
+    min: -0.15, -0.245, 0
+    max: 0.15, -0.225, 0.12
+    color: '#FFFFFF'
+    surface: CMU3DHunterLibraryArtfd70ed640102dad675a8
+    surfaceAxis: XZ
+  - label: rim
+    min: -0.15, 0.075, 0
+    max: 0.15, 0.125, 0.12
+    color: '#FFFFFF'
+    surface: CMU3DHunterLibraryArt65122d1a53bdcaf46c6f
+    surfaceAxis: XY
+  - label: rim
+    min: -0.15, -0.2, 0
+    max: -0.1, 0.075, 0.12
+    color: '#FFFFFF'
+    surface: CMU3DHunterLibraryArt9e93f77f0a420e982c6e
+    surfaceAxis: XY
+  - label: rim
+    min: 0.1, -0.2, 0
+    max: 0.15, 0.075, 0.12
+    color: '#FFFFFF'
+    surface: CMU3DHunterLibraryArtbfbb727942a28240a7b5
+    surfaceAxis: XY
+  - label: rim
+    min: -0.15, -0.225, 0
+    max: 0.15, -0.2, 0.12
+    color: '#FFFFFF'
+    surface: CMU3DHunterLibraryArt1c6c39c6211c9a67e83d
+    surfaceAxis: XY
+  - label: paper
+    min: -0.1, -0.2, 0
+    max: 0.1, 0.075, 0.109
+    color: '#FFFFFF'
+    surface: CMU3DHunterLibraryArt9adf781fbaacad108753
+    surfaceAxis: XY
+  spriteStates:
+    paper_bin1:
+      frames:
+      - parts: *id003
+      delays:
+      - 1
+  description: Single visible paper layer at saved offset. Inferred .30 width and .12 rim height.
+- type: cmu3DModel
+  id: CMU3DHunterPaperBinNeg6x7
+  label: Hunter paper bin
+  status: draft
+  sourcePrototypes:
+  - CMUHunterShipPlacedCMPaperBinPaperBin1SouthOffsetNeg6x7
+  referencePrototype: CMUHunterShipPlacedCMPaperBinPaperBin1SouthOffsetNeg6x7
+  referenceRsi: CMU14/HunterShip/obj/items/paper.rsi
+  referenceState: paper_bin1
+  sourceDirections: 1
+  referenceDirection: 0
+  sourcePinnedFacing: true
+  sourceSpriteOffset: -0.1875,0.2188
+  groundOffset: -0.1875,0.21875
+  placement: surface
+  parts: &id004
+  - label: front
+    min: -0.15, -0.245, 0
+    max: 0.15, -0.225, 0.12
+    color: '#FFFFFF'
+    surface: CMU3DHunterLibraryArtfd70ed640102dad675a8
+    surfaceAxis: XZ
+  - label: rim
+    min: -0.15, 0.075, 0
+    max: 0.15, 0.125, 0.12
+    color: '#FFFFFF'
+    surface: CMU3DHunterLibraryArt65122d1a53bdcaf46c6f
+    surfaceAxis: XY
+  - label: rim
+    min: -0.15, -0.2, 0
+    max: -0.1, 0.075, 0.12
+    color: '#FFFFFF'
+    surface: CMU3DHunterLibraryArt9e93f77f0a420e982c6e
+    surfaceAxis: XY
+  - label: rim
+    min: 0.1, -0.2, 0
+    max: 0.15, 0.075, 0.12
+    color: '#FFFFFF'
+    surface: CMU3DHunterLibraryArtbfbb727942a28240a7b5
+    surfaceAxis: XY
+  - label: rim
+    min: -0.15, -0.225, 0
+    max: 0.15, -0.2, 0.12
+    color: '#FFFFFF'
+    surface: CMU3DHunterLibraryArt1c6c39c6211c9a67e83d
+    surfaceAxis: XY
+  - label: paper
+    min: -0.1, -0.2, 0
+    max: 0.1, 0.075, 0.109
+    color: '#FFFFFF'
+    surface: CMU3DHunterLibraryArt9adf781fbaacad108753
+    surfaceAxis: XY
+  spriteStates:
+    paper_bin1:
+      frames:
+      - parts: *id004
+      delays:
+      - 1
+  description: Single visible paper layer at saved offset. Inferred .30 width and .12 rim height.
+- type: cmu3DSurface
+  id: CMU3DHunterLibraryArtc9c09e06da88aecc868f
+  atlasIndex: 23067
+  texture: /Textures/CMU14/ThreeD/HunterLibrary/CMU3DHunterLibraryArtc9c09e06da88aecc868f.png
+- type: cmu3DSurface
+  id: CMU3DHunterLibraryArt46d8cc965668623d1310
+  atlasIndex: 23068
+  texture: /Textures/CMU14/ThreeD/HunterLibrary/CMU3DHunterLibraryArt46d8cc965668623d1310.png
+- type: cmu3DSurface
+  id: CMU3DHunterLibraryArte02ba4b81a1a10e25c65
+  atlasIndex: 23069
+  texture: /Textures/CMU14/ThreeD/HunterLibrary/CMU3DHunterLibraryArte02ba4b81a1a10e25c65.png
+- type: cmu3DSurface
+  id: CMU3DHunterLibraryArt223edba094e17ae896cb
+  atlasIndex: 23070
+  texture: /Textures/CMU14/ThreeD/HunterLibrary/CMU3DHunterLibraryArt223edba094e17ae896cb.png
+- type: cmu3DSurface
+  id: CMU3DHunterLibraryArtc34c5fb4079c7405dc3a
+  atlasIndex: 23071
+  texture: /Textures/CMU14/ThreeD/HunterLibrary/CMU3DHunterLibraryArtc34c5fb4079c7405dc3a.png
+- type: cmu3DSurface
+  id: CMU3DHunterLibraryArtdcb6770f4d9349234995
+  atlasIndex: 23072
+  texture: /Textures/CMU14/ThreeD/HunterLibrary/CMU3DHunterLibraryArtdcb6770f4d9349234995.png
+- type: cmu3DSurface
+  id: CMU3DHunterLibraryArt880c574904092ff2bd30
+  atlasIndex: 23073
+  texture: /Textures/CMU14/ThreeD/HunterLibrary/CMU3DHunterLibraryArt880c574904092ff2bd30.png
+- type: cmu3DSurface
+  id: CMU3DHunterLibraryArtba90041e2db5342fcbe4
+  atlasIndex: 23074
+  texture: /Textures/CMU14/ThreeD/HunterLibrary/CMU3DHunterLibraryArtba90041e2db5342fcbe4.png
+- type: cmu3DSurface
+  id: CMU3DHunterLibraryArt13088c94e726e1cd00a3
+  atlasIndex: 23075
+  texture: /Textures/CMU14/ThreeD/HunterLibrary/CMU3DHunterLibraryArt13088c94e726e1cd00a3.png
+- type: cmu3DSurface
+  id: CMU3DHunterLibraryArtf48a3e9027db9cae879e
+  atlasIndex: 23076
+  texture: /Textures/CMU14/ThreeD/HunterLibrary/CMU3DHunterLibraryArtf48a3e9027db9cae879e.png
+- type: cmu3DSurface
+  id: CMU3DHunterLibraryArt7988ccdec2525444556f
+  atlasIndex: 23077
+  texture: /Textures/CMU14/ThreeD/HunterLibrary/CMU3DHunterLibraryArt7988ccdec2525444556f.png
+- type: cmu3DSurface
+  id: CMU3DHunterLibraryArtba2cbab24428537b2b87
+  atlasIndex: 23078
+  texture: /Textures/CMU14/ThreeD/HunterLibrary/CMU3DHunterLibraryArtba2cbab24428537b2b87.png
+- type: cmu3DSurface
+  id: CMU3DHunterLibraryArt3d2df251484de820953b
+  atlasIndex: 23079
+  texture: /Textures/CMU14/ThreeD/HunterLibrary/CMU3DHunterLibraryArt3d2df251484de820953b.png
+- type: cmu3DSurface
+  id: CMU3DHunterLibraryArtd74ff4c71bddc19825e7
+  atlasIndex: 23080
+  texture: /Textures/CMU14/ThreeD/HunterLibrary/CMU3DHunterLibraryArtd74ff4c71bddc19825e7.png
+- type: cmu3DSurface
+  id: CMU3DHunterLibraryArtb9495141a0cb4e3f1fc5
+  atlasIndex: 23081
+  texture: /Textures/CMU14/ThreeD/HunterLibrary/CMU3DHunterLibraryArtb9495141a0cb4e3f1fc5.png
+- type: cmu3DSurface
+  id: CMU3DHunterLibraryArt3a03839ffb1e85cb3eaf
+  atlasIndex: 23082
+  texture: /Textures/CMU14/ThreeD/HunterLibrary/CMU3DHunterLibraryArt3a03839ffb1e85cb3eaf.png
+- type: cmu3DSurface
+  id: CMU3DHunterLibraryArtd06b633bae781d7d2bb1
+  atlasIndex: 23083
+  texture: /Textures/CMU14/ThreeD/HunterLibrary/CMU3DHunterLibraryArtd06b633bae781d7d2bb1.png
+- type: cmu3DSurface
+  id: CMU3DHunterLibraryArt3719b6b5007bff4cb0e0
+  atlasIndex: 23084
+  texture: /Textures/CMU14/ThreeD/HunterLibrary/CMU3DHunterLibraryArt3719b6b5007bff4cb0e0.png
+- type: cmu3DSurface
+  id: CMU3DHunterLibraryArt2ca73e191c803d6351ea
+  atlasIndex: 23085
+  texture: /Textures/CMU14/ThreeD/HunterLibrary/CMU3DHunterLibraryArt2ca73e191c803d6351ea.png
+- type: cmu3DSurface
+  id: CMU3DHunterLibraryArtfd70ed640102dad675a8
+  atlasIndex: 23086
+  texture: /Textures/CMU14/ThreeD/HunterLibrary/CMU3DHunterLibraryArtfd70ed640102dad675a8.png
+- type: cmu3DSurface
+  id: CMU3DHunterLibraryArt65122d1a53bdcaf46c6f
+  atlasIndex: 23087
+  texture: /Textures/CMU14/ThreeD/HunterLibrary/CMU3DHunterLibraryArt65122d1a53bdcaf46c6f.png
+- type: cmu3DSurface
+  id: CMU3DHunterLibraryArt9e93f77f0a420e982c6e
+  atlasIndex: 23088
+  texture: /Textures/CMU14/ThreeD/HunterLibrary/CMU3DHunterLibraryArt9e93f77f0a420e982c6e.png
+- type: cmu3DSurface
+  id: CMU3DHunterLibraryArtbfbb727942a28240a7b5
+  atlasIndex: 23089
+  texture: /Textures/CMU14/ThreeD/HunterLibrary/CMU3DHunterLibraryArtbfbb727942a28240a7b5.png
+- type: cmu3DSurface
+  id: CMU3DHunterLibraryArt1c6c39c6211c9a67e83d
+  atlasIndex: 23090
+  texture: /Textures/CMU14/ThreeD/HunterLibrary/CMU3DHunterLibraryArt1c6c39c6211c9a67e83d.png
+- type: cmu3DSurface
+  id: CMU3DHunterLibraryArt9adf781fbaacad108753
+  atlasIndex: 23091
+  texture: /Textures/CMU14/ThreeD/HunterLibrary/CMU3DHunterLibraryArt9adf781fbaacad108753.png

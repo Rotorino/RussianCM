@@ -10,6 +10,7 @@ using Content.Shared._RMC14.Weapons.Ranged;
 using Content.Shared._RMC14.Weapons.Ranged.Flamer;
 using Content.Shared._RMC14.Weapons.Ranged.Prediction;
 using Content.Shared._RMC14.Vehicle;
+using Content.Shared._RuMC14.ZLevels.Shot; // RuMC edit
 using Content.Shared.CMU14.Weapons.Ranged; // CMU14
 using Content.Shared.CMU14.ZLevels.Core.EntitySystems;
 using Content.Shared.ActionBlocker;
@@ -93,6 +94,7 @@ public abstract partial class SharedGunSystem : EntitySystem
     [Dependency] private VehicleWeaponsSystem _rmcVehicleWeapons = default!;
     [Dependency] private RMCSharedWeaponControllerSystem _rmcSharedWeaponController = default!;
     [Dependency] private CMUZLevelShootingSystem _zLevelShooting = default!;
+    [Dependency] private RuMCZShotSystem _zShot = default!; // RuMC edit
     [Dependency] private CMUSharedZLevelsSystem _zLevels = default!;
 
     /// <summary>
@@ -140,6 +142,7 @@ public abstract partial class SharedGunSystem : EntitySystem
         InitializeContainer();
         InitializeSolution();
         InitializeTargetedProjectile();
+        InitializeRuMCBurst(); // RuMC edit
 
         // Interactions
         SubscribeLocalEvent<GunComponent, GetVerbsEvent<AlternativeVerb>>(OnAltVerb);
@@ -454,6 +457,10 @@ public abstract partial class SharedGunSystem : EntitySystem
             }
             gun.Comp.BurstActivated = false;
             gun.Comp.BurstShotsCount = 0;
+            // RuMC edit start: sync burst reset
+            DirtyField(gun.AsNullable(), nameof(GunComponent.BurstActivated));
+            DirtyField(gun.AsNullable(), nameof(GunComponent.BurstShotsCount));
+            // RuMC edit end
             gun.Comp.NextFire = attemptEv.ResetCooldown
                 ? curTime
                 : TimeSpan.FromSeconds(Math.Max(
@@ -502,6 +509,10 @@ public abstract partial class SharedGunSystem : EntitySystem
 
             gun.Comp.BurstActivated = false;
             gun.Comp.BurstShotsCount = 0;
+            // RuMC edit start: sync burst reset
+            DirtyField(gun.AsNullable(), nameof(GunComponent.BurstActivated));
+            DirtyField(gun.AsNullable(), nameof(GunComponent.BurstShotsCount));
+            // RuMC edit end
             gun.Comp.NextFire += TimeSpan.FromSeconds(gun.Comp.BurstCooldown);
 
             // Play empty gun sounds if relevant
@@ -560,6 +571,7 @@ public abstract partial class SharedGunSystem : EntitySystem
                 predictedProjectiles,
                 userSession);
             _zLevelShooting.ApplyProjectileVisualOffset(projectiles, projectileVisualOffset);
+            _zShot.Apply(projectiles, projectileVisualOffset, fromCoordinates, toCoordinates.Value); // RuMC edit
             _zLevelShooting.ApplyCrossZShotOrigin(projectiles, sourceFromCoordinates, fromCoordinates); // CMU14
         }
 
@@ -757,11 +769,17 @@ public abstract partial class SharedGunSystem : EntitySystem
             PlayCMUTransientSound(cartridge.EjectSound, entity, audioParams);
         }
 
-        if (TryComp<CartridgeAmmoComponent>(entity, out var spent) && spent.Spent) // CMU14
+        // CMU14: Only the server may strip a spent casing's stack. Prediction rollback
+        // re-adds a blank StackComponent before its state, which lacks the prototype's stack type.
+        // if (TryComp<CartridgeAmmoComponent>(entity, out var spent) && spent.Spent)
+        if (_netManager.IsServer && TryComp<CartridgeAmmoComponent>(entity, out var spent) && spent.Spent)
         {
             EnsureComp<CMUSpentCasingComponent>(entity).EjectedAt = Timing.CurTime;
             // CMU14: spent casings must not stack with or split into live cartridges (infinite ammo laundering)
-            RemComp<StackComponent>(entity);
+            // RuMC edit start: client reset re-adds stack without type
+            if (!_netManager.IsClient || IsClientSide(entity))
+                RemComp<StackComponent>(entity);
+            // RuMC edit end
         }
     }
 
@@ -916,6 +934,9 @@ public abstract partial class SharedGunSystem : EntitySystem
     public sealed partial class HitscanEvent : EntityEventArgs
     {
         public List<(NetCoordinates coordinates, Angle angle, SpriteSpecifier Sprite, float Distance)> Sprites = [];
+
+        // CMU14: set when the shot has a CMULaserBeam, so the client animates it as a growing beam.
+        public Content.Shared.CMU14.Weapons.LaserBeam.CMULaserBeamVisuals? CMUBeam;
     }
 
     /// <summary>

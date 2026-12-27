@@ -89,6 +89,9 @@ public sealed partial class VictimInfectedComponent : Component
     /// </summary>
     public NetUserId? InfectorUser;
 
+    // CMU14: keep the manual infector's body identity after the parasite falls off.
+    public EntityUid? CMUInfectorDrone;
+
     // CMU14: retain the prompt's infection identity after the spent parasite is deleted.
     public NetEntity? InfectorParasite;
 

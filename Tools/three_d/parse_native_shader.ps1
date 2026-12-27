@@ -3,7 +3,13 @@
 param(
     [string] $Root = (Join-Path $PSScriptRoot '../..'),
     [string] $Shader = 'Content.CMU/Resources/Textures/CMU14/Interface/three_d_scene.swsl',
-    [switch] $Benchmark
+    [switch] $Benchmark,
+    [switch] $StainOrderCheck,
+    [string] $TreadBoxes,
+    [string] $CaveBoards,
+    [switch] $HunterGlows,
+    [switch] $HunterPelts,
+    [string] $FoamContact
 )
 $ErrorActionPreference = 'Stop'
 $Root = (Resolve-Path -LiteralPath $Root).Path
@@ -49,8 +55,19 @@ try {
     $code = $clydeType.GetMethod('GetShaderCode', $flags).Invoke($clyde, @($parsed))
 
     # Exercise the actual content encoder and picker from the same built client, without IoC/UI.
-    $content = [System.Reflection.Assembly]::Load([System.IO.File]::ReadAllBytes((Join-Path $assemblyDirectory 'Content.Client.dll')))
+    $clientFile = if ($env:CMU_PLANET_CLIENT_DLL) { $env:CMU_PLANET_CLIENT_DLL } else { Join-Path $assemblyDirectory 'Content.Client.dll' }
+    $content = [System.Reflection.Assembly]::Load([System.IO.File]::ReadAllBytes($clientFile))
     $boxType = $content.GetType('Content.Client.CMU14.ThreeD.Scene.CMU3DSceneBox', $true)
+    $stainOrder = @()
+    if ($StainOrderCheck) {
+        $stainKey = $content.GetType('Content.Client.CMU14.ThreeD.Scene.CMU3DOutdoorAppearance').GetMethod('StainDrawOrder',[Reflection.BindingFlags]'Static,NonPublic')
+        $uidType = $stainKey.GetParameters()[4].ParameterType
+        $stainOrder = foreach ($n in 10981,10873) {
+            $uid = [Activator]::CreateInstance($uidType,@([int]$n))
+            $key = $stainKey.Invoke($null,@([int]0,[uint32]0,[float]53.5,[float]-1.5,$uid))
+            [pscustomobject]@{uid=$n;key=$key}
+        }
+    }
     $encodingType = $content.GetType('Content.Client.CMU14.ThreeD.Scene.CMU3DSceneEncoding', $true)
     $constructor = $boxType.GetConstructors() | Where-Object { $_.GetParameters().Count -eq 10 }
     $boxShape = [Enum]::ToObject($constructor.GetParameters()[5].ParameterType, 0)
@@ -98,6 +115,9 @@ try {
     # Asymmetric source pixels exercise atlas row addressing, cutouts and room-side mirroring.
     $surfaceType = $content.GetType('Content.Client.CMU14.ThreeD.Scene.CMU3DSceneSurfaces', $true)
     $surfaces = [Activator]::CreateInstance($surfaceType)
+    # The packed floor projection uses an independent 16-bit tile index.
+    $addImage = $surfaceType.GetMethod('AddImage', [Reflection.BindingFlags]'NonPublic, Instance')
+    $tileOffset = $surfaceType.GetField('TileOffset', [Reflection.BindingFlags]'NonPublic, Static').GetRawConstantValue()
     $pixelType = $surfaceType.GetMethod('Add').GetParameters()[3].ParameterType.GetElementType()
     $pixelConstructor = $pixelType.GetConstructor(@([byte], [byte], [byte], [byte]))
     $pixels = [Array]::CreateInstance($pixelType, 4)
@@ -105,16 +125,28 @@ try {
     for ($i = 0; $i -lt 4; $i++) {
         $pixels.SetValue($pixelConstructor.Invoke(@([byte]$palette[$i][0], [byte]$palette[$i][1], [byte]$palette[$i][2], [byte]$palette[$i][3])), $i)
     }
-    foreach ($slot in @(17, 256, 4095)) {
-        $surfaceType.GetMethod('Add').Invoke($surfaces, @([ushort]$slot, 2, 2, $pixels)) | Out-Null
+    foreach ($slot in @(17, 4095, 4096, 65535)) {
+        $slotPixels = $pixels.Clone()
+        if ($slot -eq 65535) {
+            # 65535 and 4095 have the same low twelve bits. Distinct colors detect page aliasing.
+            $slotPixels[0] = $pixels[2]
+            $slotPixels[2] = $pixels[0]
+        }
+        $surfaceType.GetMethod('Add').Invoke($surfaces, @([ushort]$slot, 2, 2, $slotPixels)) | Out-Null
+        $addImage.Invoke($surfaces, @(($tileOffset + $slot), 2, 2, $slotPixels)) | Out-Null
+    }
+    if ($surfaces.Width * $surfaces.Height -gt 32) {
+        throw 'Sparse surface IDs must not reserve unused texture cells.'
     }
     $white = $colorConstructor.Invoke(@([float]1, [float]1, [float]1, [float]1))
     $yellow = $colorConstructor.Invoke(@([float]1, [float]1, [float]0, [float]1))
     $surfaceSmokes = @()
+    $packedSurfacePixels = PackedPixels $surfaces.AtlasPixels()
+    $packedSurfaceInfo = PackedPixels $surfaces.Information
     $wedgeShape = [Enum]::ToObject($constructor.GetParameters()[5].ParameterType, 5)
     $reverseWedgeShape = [Enum]::ToObject($constructor.GetParameters()[5].ParameterType, 6)
     foreach ($surfaceShape in @($boxShape, $wedgeShape, $reverseWedgeShape)) {
-    foreach ($slot in @(17, 256, 4095)) {
+    foreach ($slot in @(17, 4095, 4096, 65535)) {
     foreach ($flip in @($false, $true)) {
       foreach ($vScale in @([float]1, [float]0.5)) {
         $panelBoxes = [Array]::CreateInstance($boxType, 2)
@@ -130,6 +162,9 @@ try {
             if ($vScale -lt 1) { $sourceCorner = $sourceCorner -bor 2 }
             $expectedIndex = if ($sourceCorner -eq 3) { 0 } else { 1 }
             $expectedColor = @(@(255,0,0), @(0,255,0), @(0,0,255), @(255,255,0))[$sourceCorner]
+            if ($slot -eq 65535 -and $sourceCorner -in 0, 2) {
+                $expectedColor = @($expectedColor[2], $expectedColor[1], $expectedColor[0])
+            }
             $pixel = [System.Numerics.Vector2]::new($sample[1]+.5,65-($sample[2]+.5))
             $ray = $frameType.GetMethod('RayDirection').Invoke($frame,@($pixel))
             $arguments = @($origin,$ray,$null,$surfaces)
@@ -141,7 +176,7 @@ try {
         $surfaceSmokes += @{
             name=$surfaceShape.ToString(); width=65; height=65; flipU=$flip; vScale=$vScale; surfaceFixture=$true; surfaceSlot=$slot
             surfaceWidth=$surfaces.Width; surfaceHeight=$surfaces.Height
-            surfacePixels=PackedPixels $surfaces.AtlasPixels(); surfaceInformation=PackedPixels $surfaces.Information
+            surfacePixels=$packedSurfacePixels; surfaceInformation=$packedSurfaceInfo
             boxRows=$encodingType.GetField('BoxTextureHeight').GetRawConstantValue()
             origin=@(0,-5,1.3); forward=@(0,1,0); right=@(1,0,0); up=@(0,0,1)
             sceneZ=@($panelEncoding.MinZ,$panelEncoding.MaxZ)
@@ -151,6 +186,169 @@ try {
       }
     }
     }
+    }
+    # Stock grid UVs at top-left, top-right, bottom-left and bottom-right for each quarter turn.
+    $tileCorners = @(@(0,1,2,3), @(1,3,0,2), @(3,2,1,0), @(2,0,3,1))
+    $floorAxis = [Enum]::ToObject($surfaceAxis.GetType(), 0)
+    $floorOrigin = [System.Numerics.Vector3]::new(0,0,6)
+    # Use the same C# shape metadata and XY source atlas as a connected wall crown.
+    $crown = $constructor.Invoke(@([System.Numerics.Vector3]::new(0,0,2.78),
+        [System.Numerics.Vector3]::new(.5,.5,.02),[float]0,$white,$null,$boxShape,[ushort]17,
+        [Enum]::ToObject($surfaceAxis.GetType(),2),[float]1,$false))
+    $boxType.GetProperty('WallCrown').SetValue($crown,$true)
+    $crownBoxes = [Array]::CreateInstance($boxType,1)
+    $crownBoxes.SetValue($crown,0)
+    $crownEncoding = [Activator]::CreateInstance($encodingType)
+    $encodingType.GetMethod('Build').Invoke($crownEncoding,@(,$crownBoxes)) | Out-Null
+    $wallStain = @{
+        name='crown-source-projection';width=65;height=65
+        origin=@(0,0,5);forward=@(0,0,-1);right=@(1,0,0);up=@(0,1,0)
+        boxRows=$encodingType.GetField('BoxTextureHeight').GetRawConstantValue()
+        sceneZ=@($crownEncoding.MinZ,$crownEncoding.MaxZ)
+        boxPixels=PackedPixels $crownEncoding.BoxPixels;gridPixels=PackedPixels $crownEncoding.GridPixels
+        surfaceWidth=$surfaces.Width;surfaceHeight=$surfaces.Height
+        surfacePixels=$packedSurfacePixels;surfaceInformation=$packedSurfaceInfo
+        billboard=@{y=0;z=.01;tilt=-1.570796327;emissive=-1.25;alpha=198}
+        samples=@(@{name='stain-over-red-crown';pixel=@(27,37);cpuBoxIndex=0;greenRange=@(180,240)})
+    }
+    $foamCase = $null
+    if ($FoamContact) {
+        $foamCase = & (Join-Path $PSScriptRoot 'planet-scenery/encode_foam_contact.ps1') (Get-Content -LiteralPath $FoamContact -Raw | ConvertFrom-Json)
+    }
+    $glowCases = @()
+    if ($HunterGlows) {
+        foreach ($thresholds in @(,@(0)) + @(,@(1)) + @(,@(0,1)) + @(,@(1,0))) {
+            $glowBoxes = [Array]::CreateInstance($boxType,$thresholds.Count)
+            for ($i = 0; $i -lt $thresholds.Count; $i++) {
+                $cap = $constructor.Invoke(@([System.Numerics.Vector3]::new(0,0,.22),
+                    [System.Numerics.Vector3]::new(.5,.5,.01),[float]0,$white,$null,$boxShape,[ushort]17,
+                    [Enum]::ToObject($surfaceAxis.GetType(),2),[float]1,$false))
+                $boxType.GetProperty('HunterGlowThreshold').SetValue($cap,[byte]$thresholds[$i])
+                $glowBoxes.SetValue($cap,$i)
+            }
+            $glowEncoding = [Activator]::CreateInstance($encodingType)
+            $encodingType.GetMethod('Build').Invoke($glowEncoding,@(,$glowBoxes)) | Out-Null
+            $case = $wallStain.Clone()
+            $case.name = "hunter-glow-overlap-" + ($thresholds -join '-')
+            $case.boxPixels = PackedPixels $glowEncoding.BoxPixels
+            $case.gridPixels = PackedPixels $glowEncoding.GridPixels
+            $case.sceneZ = @($glowEncoding.MinZ,$glowEncoding.MaxZ)
+            $glowCases += $case
+        }
+    }
+    $peltCases=@()
+    if ($HunterPelts) {
+        # Use the two surface heights at upper-deck UIDs 303110 and 303058.
+        $green=$colorConstructor.Invoke(@([float]0,[float]1,[float]0,[float]1))
+        foreach ($height in .055,.30) {
+            $peltBoxes=[Array]::CreateInstance($boxType,2)
+            $peltBoxes.SetValue($constructor.Invoke(@([Numerics.Vector3]::new(0,0,$height-.0005),
+                [Numerics.Vector3]::new(.5,.5,.0005),[float]0,$green,$null,$boxShape,[ushort]0,$floorAxis,[float]1,$false)),0)
+            $trim=$constructor.Invoke(@([Numerics.Vector3]::new(0,0,.21925),
+                [Numerics.Vector3]::new(.5,.5,.0005),[float]0,$white,$null,$boxShape,[ushort]17,
+                [Enum]::ToObject($surfaceAxis.GetType(),2),[float]1,$false))
+            $boxType.GetProperty('HunterGlowThreshold').SetValue($trim,[byte]0)
+            $peltBoxes.SetValue($trim,1)
+            $packed=[Activator]::CreateInstance($encodingType)
+            $packed.GetType().GetMethod('Build').Invoke($packed,@(,$peltBoxes)) | Out-Null
+            $case=$wallStain.Clone()
+            $case.Remove('billboard')
+            $case.boxPixels=PackedPixels $packed.BoxPixels
+            $case.gridPixels=PackedPixels $packed.GridPixels
+            $case.sceneZ=@($packed.MinZ,$packed.MaxZ)
+            $peltCases+=$case
+        }
+    }
+    function New-ReceiverScene($parts,$receiver) {
+        $treadBoxArray = [Array]::CreateInstance($boxType,$parts.Count)
+        for ($i = 0; $i -lt $parts.Count; $i++) {
+            $p = $parts[$i]
+            $box = $constructor.Invoke(@([System.Numerics.Vector3]::new($p[0],$p[1],$p[2]),
+                [System.Numerics.Vector3]::new($p[3],$p[4],$p[5]),[float]$p[6],$red,$null,$boxShape,
+                [ushort]0,$floorAxis,[float]1,$false))
+            $boxType.GetProperty($receiver).SetValue($box,$true)
+            $treadBoxArray.SetValue($box,$i)
+        }
+        $encoded = [Activator]::CreateInstance($encodingType)
+        $encodingType.GetMethod('Build').Invoke($encoded,@(,$treadBoxArray)) | Out-Null
+        $treads = $wallStain.Clone()
+        $treads.boxPixels = PackedPixels $encoded.BoxPixels
+        $treads.gridPixels = PackedPixels $encoded.GridPixels
+        $treads.sceneZ = @($encoded.MinZ,$encoded.MaxZ)
+        return $treads
+    }
+    $treadCases = @()
+    if ($TreadBoxes) { $treadCases = @(New-ReceiverScene ($TreadBoxes | ConvertFrom-Json) StairTread) }
+    $caveCases = @()
+    if ($CaveBoards) {
+        foreach ($pose in ($CaveBoards | ConvertFrom-Json)) {
+            $caveCases += New-ReceiverScene $pose.boxes CaveBoardTop
+        }
+    }
+    $floorFrame = $frameType.GetConstructors()[0].Invoke(@($floorOrigin, -[System.Numerics.Vector3]::UnitZ,
+        [System.Numerics.Vector3]::UnitX, [System.Numerics.Vector3]::UnitY,
+        [float](32.5 / [Math]::Tan([Math]::PI / 8)), [System.Numerics.Vector2]::new(32.5,32.5)))
+    $magenta = $colorConstructor.Invoke(@([float]1,[float]0,[float]1,[float]1))
+    $lowerDeck = $constructor.Invoke(@([System.Numerics.Vector3]::new(0,0,0), [System.Numerics.Vector3]::new(1,1,.08),
+        [float]0, $magenta, $null, $boxShape, [ushort]0, $floorAxis, [float]1, $false))
+    $rampTransform = $surfaceType.GetMethod('RampFloorRotation')
+    $ascentConstructor = $rampTransform.GetParameters()[1].ParameterType.GetConstructor(@([int],[int]))
+    $floorCases = foreach ($flags in 0..7) {
+        @{ Name="floor-$flags"; Flags=$flags; LocalFlags=$flags; Shape=$boxShape; Yaw=[float]0 }
+        @{ Name="edge-floor-$flags"; Flags=$flags; LocalFlags=$flags; Shape=$boxShape; Yaw=[float]0; Edge=$true }
+        foreach ($dir in @(@(0,1),@(1,0),@(0,-1),@(-1,0))) {
+            $ascent = $ascentConstructor.Invoke(@($dir[0],$dir[1]))
+            $localFlags = $rampTransform.Invoke($null,@([byte]$flags,$ascent))
+            @{ Name="ramp-$($dir[0])-$($dir[1])-$flags"; Flags=$flags; LocalFlags=$localFlags; Shape=$wedgeShape;
+               Yaw=[float][Math]::Atan2(-$dir[0],$dir[1]) }
+        }
+    }
+    foreach ($case in $floorCases) {
+        $flags = $case.Flags
+        $floor = $constructor.Invoke(@([System.Numerics.Vector3]::new(0,0,1), [System.Numerics.Vector3]::new(1,1,.08),
+            $case.Yaw, $yellow, $null, $case.Shape, [ushort]17, $floorAxis, [float]1, $false))
+        $boxType.GetProperty('TileRotationMirroring').SetValue($floor,[byte]$case.LocalFlags)
+        if ($case.Edge) {
+            # The second layer reverses red/blue. A transparent corner reveals the independently rotated base.
+            $boxType.GetProperty('FloorEdges').SetValue($floor,[ushort[]]@(4096,65535))
+        }
+        $floorBoxes = [Array]::CreateInstance($boxType,2)
+        $floorBoxes.SetValue($floor,0)
+        $floorBoxes.SetValue($lowerDeck,1)
+        $floorEncoding = [Activator]::CreateInstance($encodingType)
+        $encodingType.GetMethod('Build').Invoke($floorEncoding,@(,$floorBoxes)) | Out-Null
+        $floorSamples = @()
+        foreach ($corner in 0..3) {
+            $worldCorner = if ($flags -ge 4) { $corner -bxor 1 } else { $corner }
+            $sourceCorner = $tileCorners[$flags % 4][$worldCorner]
+            $x = if ($corner % 2) { 39 } else { 25 }
+            $y = if ($corner -lt 2) { 39 } else { 25 }
+            $local = [System.Numerics.Vector3]::new([Math]::Sign($x-32)*.25,[Math]::Sign($y-32)*.25,.5)
+            $local = [System.Numerics.Vector3]::Transform($local,[System.Numerics.Matrix4x4]::CreateRotationZ(-$case.Yaw))
+            $uv = $surfaceType.GetMethod('FloorCoordinates').Invoke($null,@($local,[byte]$case.LocalFlags))
+            $texel = $surfaceType.GetMethod('Sample').Invoke($surfaces,@([ushort]17,$uv))
+            if ($texel -ne $pixels[$sourceCorner]) { throw "CPU floor UV mismatch at corner $corner with flags $flags" }
+            $pixel = [System.Numerics.Vector2]::new($x+.5,65-($y+.5))
+            $ray = $frameType.GetMethod('RayDirection').Invoke($floorFrame,@($pixel))
+            $arguments = @($floorOrigin,$ray,$null,$surfaces)
+            $found = $encodingType.GetMethod('TryPick').Invoke($floorEncoding,$arguments)
+            $index = if ($found) { $arguments[2].BoxIndex } else { -1 }
+            $expectedIndex = if ($sourceCorner -eq 3 -and (!$case.Edge -or $corner -eq 3)) { 1 } else { 0 }
+            if ($index -ne $expectedIndex) { throw "CPU picked floor $index at corner $corner with flags $flags" }
+            $expectedColor = @(@(255,0,0),@(0,255,0),@(0,0,255),@(255,0,255))[$sourceCorner]
+            if ($case.Edge -and $corner -lt 3) { $expectedColor = @(@(0,0,255),@(0,255,0),@(255,0,0))[$corner] }
+            $floorSamples += @{ name="$($case.Name)-$corner"; pixel=@($x,$y); cpuBoxIndex=$index; expectedRGB=$expectedColor }
+        }
+        $surfaceSmokes += @{
+            name=$case.Name; width=65; height=65; surfaceFixture=$true; surfaceSlot=17
+            surfaceWidth=$surfaces.Width; surfaceHeight=$surfaces.Height
+            surfacePixels=$packedSurfacePixels; surfaceInformation=$packedSurfaceInfo
+            boxRows=$encodingType.GetField('BoxTextureHeight').GetRawConstantValue()
+            origin=@(0,0,6); forward=@(0,0,-1); right=@(1,0,0); up=@(0,1,0)
+            sceneZ=@($floorEncoding.MinZ,$floorEncoding.MaxZ)
+            boxPixels=PackedPixels $floorEncoding.BoxPixels; gridPixels=PackedPixels $floorEncoding.GridPixels
+            samples=$floorSamples
+        }
     }
     $wedgeSmokes = @()
     foreach ($testedWedge in @($wedgeShape, $reverseWedgeShape)) {
@@ -288,39 +486,53 @@ try {
     # while picking remains continuous for retained pixels (not checkerboard holes).
     $alphaSmokes = @()
     $pattern = @(0,8,2,10,12,4,14,6,3,11,1,9,15,7,13,5)
-    foreach ($case in @(@(255, .5), @(128, 1.0), @(128, .5), @(255, 0.0), @(127, 1.0))) {
+    foreach ($case in @(@(255, .5), @(128, 1.0), @(128, .5), @(255, 0.0), @(127, 1.0),
+                        @(0, 1.0, 'floor'), @(64, 1.0, 'floor'), @(127, 1.0, 'floor'))) {
+        $isFloor = $case.Length -eq 3
         $alphaSurfaces = [Activator]::CreateInstance($surfaceType)
         $alphaPixels = [Array]::CreateInstance($pixelType, 1)
         $alphaPixels.SetValue($pixelConstructor.Invoke(@([byte]255,[byte]0,[byte]0,[byte]$case[0])),0)
-        $surfaceType.GetMethod('Add').Invoke($alphaSurfaces,@([ushort]1,1,1,$alphaPixels)) | Out-Null
+        $alphaSlot = if ($isFloor) { $tileOffset + 1 } else { 1 }
+        $addImage.Invoke($alphaSurfaces,@($alphaSlot,1,1,$alphaPixels)) | Out-Null
         $paint = $colorConstructor.Invoke(@([float]1,[float]1,[float]1,[float]$case[1]))
         $alphaBoxes = [Array]::CreateInstance($boxType,2)
         $alphaBoxes.SetValue($constructor.Invoke(@([System.Numerics.Vector3]::new(0,.5,1.3),
             [System.Numerics.Vector3]::new(1.2,.05,1.2),[float]0,$yellow,$null,$boxShape,[ushort]0,$surfaceAxis,[float]1,$false)),0)
         $alphaBoxes.SetValue($constructor.Invoke(@([System.Numerics.Vector3]::new(0,0,1.3),
             [System.Numerics.Vector3]::new(.8,.05,.8),[float]0,$paint,$null,$boxShape,[ushort]1,$surfaceAxis,[float]1,$false)),1)
+        $alphaFrame = $frame
+        $alphaOrigin = $origin
+        $basis = @{ origin=@(0,-5,1.3);forward=@(0,1,0);right=@(1,0,0);up=@(0,0,1) }
+        if ($isFloor) {
+            $alphaBoxes.SetValue($constructor.Invoke(@([System.Numerics.Vector3]::new(0,0,0),
+                [System.Numerics.Vector3]::new(1.2,1.2,.05),[float]0,$yellow,$null,$boxShape,[ushort]0,$floorAxis,[float]1,$false)),0)
+            $alphaBoxes.SetValue($constructor.Invoke(@([System.Numerics.Vector3]::new(0,0,1),
+                [System.Numerics.Vector3]::new(.8,.8,.05),[float]0,$paint,$null,$boxShape,[ushort]1,$floorAxis,[float]1,$false)),1)
+            $alphaFrame = $floorFrame
+            $alphaOrigin = $floorOrigin
+            $basis = @{ origin=@(0,0,6);forward=@(0,0,-1);right=@(1,0,0);up=@(0,1,0) }
+        }
         $alphaEncoding = [Activator]::CreateInstance($encodingType)
         $encodingType.GetMethod('Build').Invoke($alphaEncoding,@(,$alphaBoxes)) | Out-Null
         if ($alphaEncoding.AcceptedBoxes -ne 2) { throw 'Alpha fixture rejected by encoder.' }
         $alphaSamples = @()
         foreach ($y in 28..31) { foreach ($x in 28..31) {
-            $ray = $frameType.GetMethod('RayDirection').Invoke($frame,@([System.Numerics.Vector2]::new($x+.5,65-($y+.5))))
-            $arguments = @($origin,$ray,$null,$alphaSurfaces)
+            $ray = $frameType.GetMethod('RayDirection').Invoke($alphaFrame,@([System.Numerics.Vector2]::new($x+.5,65-($y+.5))))
+            $arguments = @($alphaOrigin,$ray,$null,$alphaSurfaces)
             $found = $encodingType.GetMethod('TryPick').Invoke($alphaEncoding,$arguments)
             $index = if ($found) { $arguments[2].BoxIndex } else { -1 }
             $expectedIndex = if ($case[0] -ge 128 -and $case[1] -gt 0) { 1 } else { 0 }
             if ($index -ne $expectedIndex) { throw "Alpha picking mismatch for $case" }
             $coverage = $case[0] / 255.0 * $alphaEncoding.BoxPixels[10].A / 255.0
-            $retained = $case[0] -ge 128 -and $coverage -ge (($pattern[($y % 4)*4 + ($x % 4)] + .5) / 16.0)
+            $retained = ($isFloor -or $case[0] -ge 128) -and $coverage -ge (($pattern[($y % 4)*4 + ($x % 4)] + .5) / 16.0)
             $expectedColor = if ($retained) { @(255,0,0) } else { @(255,255,0) }
             $alphaSamples += @{ name="alpha-$x-$y";pixel=@($x,$y);cpuBoxIndex=$index;expectedRGB=$expectedColor }
         } }
-        $alphaSmokes += @{
-            name="source-$($case[0])/paint-$($case[1])";width=65;height=65
+        $alphaSmokes += $basis + @{
+            name="source-$($case[0])/paint-$($case[1])/floor-$isFloor";width=65;height=65
             surfaceWidth=$alphaSurfaces.Width;surfaceHeight=$alphaSurfaces.Height
             surfacePixels=PackedPixels $alphaSurfaces.AtlasPixels();surfaceInformation=PackedPixels $alphaSurfaces.Information
             boxRows=$encodingType.GetField('BoxTextureHeight').GetRawConstantValue()
-            origin=@(0,-5,1.3);forward=@(0,1,0);right=@(1,0,0);up=@(0,0,1)
             sceneZ=@($alphaEncoding.MinZ,$alphaEncoding.MaxZ)
             boxPixels=PackedPixels $alphaEncoding.BoxPixels;gridPixels=PackedPixels $alphaEncoding.GridPixels
             samples=$alphaSamples
@@ -440,6 +652,13 @@ try {
         fragment = $code.Item2
         library = [System.IO.File]::ReadAllText((Join-Path $shaderDirectory 'z-library.glsl'))
         surfaceSmokes = $surfaceSmokes
+        wallStain = $wallStain
+        caveBoards = $caveCases
+        remainsTreads = $treadCases
+        hunterGlows = $glowCases
+        foamContact = $foamCase
+        hunterPelts = $peltCases
+        coincidentStainOrder = @(($stainOrder | Sort-Object key).uid)
         cylinderSmokes = $cylinderSmokes
         alphaSmokes = $alphaSmokes
         wedgeSmokes = $wedgeSmokes
@@ -469,12 +688,12 @@ try {
     # Packed lists vary in length per snapshot. Derive each fixture's own rows
     # from its actual byte payload; reusing another fixture's height is incorrect.
     $gridWidth = [int]$encodingType.GetField('GridTextureWidth').GetRawConstantValue()
-    foreach ($scene in @($validation.smoke) + $surfaceSmokes + $cylinderSmokes + $alphaSmokes +
+    foreach ($scene in @($validation.smoke,$wallStain) + $treadCases + $caveCases + $glowCases + $peltCases + $surfaceSmokes + $cylinderSmokes + $alphaSmokes +
         $wedgeSmokes + $slantedSmokes + $foliageSmokes + $tiltSmokes) {
         $scene.gridRows = [Convert]::FromBase64String($scene.gridPixels).Length / ($gridWidth * 4)
         $scene.gridLayout = @($encoding.SpatialSize,$encoding.SpatialMin,$scene.gridRows,$encoding.BoxRows)
     }
-    foreach ($scene in @($validation.smoke,$validation.extendedSmoke) + $surfaceSmokes + $cylinderSmokes + $alphaSmokes +
+    foreach ($scene in @($validation.smoke,$validation.extendedSmoke,$wallStain) + $treadCases + $caveCases + $glowCases + $peltCases + $surfaceSmokes + $cylinderSmokes + $alphaSmokes +
         $wedgeSmokes + $slantedSmokes + $foliageSmokes + $tiltSmokes + $capacitySmokes) {
         $scene.gridWidth = $gridWidth
         $layoutEncoding = if ($scene.gridLayout[0] -eq 64) { $extended } else { $encoding }

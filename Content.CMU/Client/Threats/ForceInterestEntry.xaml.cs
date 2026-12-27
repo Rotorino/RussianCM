@@ -17,9 +17,9 @@ public sealed partial class ForceInterestEntry : BoxContainer
         Counts.Text = Loc.GetString("cmu-force-interest-counts", ("roles", force.TotalRoles),
             ("interested", force.InterestedPlayers), ("required", force.RequiredPlayers));
         Status.Text = Loc.GetString(force.Ready ? "cmu-force-interest-waiting" : "cmu-force-interest-scheduled");
-        InterestButton.Text = Loc.GetString(force.Interested ? "cmu-force-interest-withdraw" : "cmu-force-interest-join");
-        InterestButton.Disabled = !force.Interested && !force.CanJoin;
+        InterestButton.Text = Loc.GetString(force.Interested ? "cmu-force-interest-locked" : "cmu-force-interest-join");
+        InterestButton.Disabled = force.Interested || !force.CanJoin;
         InterestButton.ToolTip = Loc.GetString("cmu-force-interest-help");
-        InterestButton.OnPressed += _ => OnInterestChanged?.Invoke(force.Identifier, !force.Interested);
+        InterestButton.OnPressed += _ => OnInterestChanged?.Invoke(force.Identifier, true);
     }
 }

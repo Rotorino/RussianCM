@@ -1,3 +1,4 @@
+using Content.Shared.Chat.Prototypes; // RuMC edit
 using Robust.Shared.GameStates;
 using Robust.Shared.Prototypes;
 
@@ -6,6 +7,8 @@ namespace Content.Shared.CMU14.Threats.Mobs.WorkingJoe;
 [RegisterComponent, NetworkedComponent]
 public sealed partial class WorkingJoeVoiceComponent : Component
 {
+    public static readonly ProtoId<EmoteSoundsPrototype> RussianSounds = "CMUWorkingJoeRussianSounds"; // RuMC edit
+
     [DataField]
     public EntProtoId Action = "ActionWorkingJoeVoice";
 

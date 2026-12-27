@@ -1,0 +1,2021 @@
+- type: cmu3DModel
+  id: CMU3DMohawkNanoMedWest
+  label: NanoMed dispenser
+  status: draft
+  sourcePrototypes:
+  - CMUMohawkOmahaNavyWallMedd286513314
+  - CMUMohawkOmahaWallMedd286513314
+  referencePrototype: CMUMohawkOmahaNavyWallMedd286513314
+  referenceRsi: _RMC14/Structures/Machines/VendingMachines/nanomed.rsi
+  referenceState: normal-unshaded
+  sourceDirections: 1
+  sourceSpriteOffset: -0.9375,0
+  useEntityRotation: true
+  sourceSpriteRotates: true
+  parts:
+  - label: Header cap
+    min: -0.21875, 0.391000, 1.538462
+    max: 0.25, 0.500000, 1.615385
+    color: '#313131'
+    shape: Box
+  - label: Header cap face
+    min: -0.21875, 0.390000, 1.538462
+    max: 0.25, 0.391000, 1.615385
+    color: '#FFFFFF'
+    shape: Box
+    surface: CMU3DMapNanoMedNanoMedHeadercap
+    surfaceAxis: XZ
+  - label: Header slot
+    min: -0.21875, 0.441000, 1.5
+    max: 0.25, 0.500000, 1.538462
+    color: '#2A2926'
+    shape: Box
+  - label: Header slot face
+    min: -0.21875, 0.440000, 1.5
+    max: 0.25, 0.441000, 1.538462
+    color: '#FFFFFF'
+    shape: Box
+    surface: CMU3DMapNanoMedNanoMedHeaderslot
+    surfaceAxis: XZ
+  - label: Light box
+    min: -0.21875, 0.396000, 1.423077
+    max: 0.25, 0.500000, 1.5
+    color: '#9D9A93'
+    shape: Box
+  - label: Light box face
+    min: -0.21875, 0.395000, 1.423077
+    max: 0.25, 0.396000, 1.5
+    color: '#FFFFFF'
+    shape: Box
+    surface: CMU3DMapNanoMedNanoMedLightbox
+    surfaceAxis: XZ
+  - label: Right control rail
+    min: 0.15625, 0.396000, 1.0
+    max: 0.25, 0.500000, 1.423077
+    color: '#313131'
+    shape: Box
+  - label: Right control rail face
+    min: 0.15625, 0.395000, 1.0
+    max: 0.25, 0.396000, 1.423077
+    color: '#FFFFFF'
+    shape: Box
+    surface: CMU3DMapNanoMedNanoMedRightcontrolrail
+    surfaceAxis: XZ
+  - label: Left stile
+    min: -0.21875, 0.396000, 1.0
+    max: -0.125, 0.500000, 1.423077
+    color: '#313131'
+    shape: Box
+  - label: Left stile face
+    min: -0.21875, 0.395000, 1.0
+    max: -0.125, 0.396000, 1.423077
+    color: '#FFFFFF'
+    shape: Box
+    surface: CMU3DMapNanoMedNanoMedLeftstile
+    surfaceAxis: XZ
+  - label: Bottom sill
+    min: -0.125, 0.386000, 1.0
+    max: 0.15625, 0.500000, 1.076923
+    color: '#676562'
+    shape: Box
+  - label: Bottom sill face
+    min: -0.125, 0.385000, 1.0
+    max: 0.15625, 0.386000, 1.076923
+    color: '#FFFFFF'
+    shape: Box
+    surface: CMU3DMapNanoMedNanoMedBottomsill
+    surfaceAxis: XZ
+  - label: Cross panel
+    min: -0.125, 0.411000, 1.076923
+    max: 0.15625, 0.500000, 1.423077
+    color: '#426A58'
+    shape: Box
+  - label: Cross panel face
+    min: -0.125, 0.410000, 1.076923
+    max: 0.15625, 0.411000, 1.423077
+    color: '#FFFFFF'
+    shape: Box
+    surface: CMU3DMapNanoMedNanoMedCrosspanel
+    surfaceAxis: XZ
+  - label: Indicator lights
+    min: 0.1875, 0.393000, 1.153846
+    max: 0.21875, 0.395000, 1.346154
+    color: '#FFFFFF'
+    shape: Box
+    surface: CMU3DMapNanoMedNormal0
+    surfaceAxis: XZ
+  spriteStates:
+    'off':
+      frames:
+      - parts:
+        - label: Header cap
+          min: -0.21875, 0.391000, 1.538462
+          max: 0.25, 0.500000, 1.615385
+          color: '#313131'
+          shape: Box
+        - label: Header cap face
+          min: -0.21875, 0.390000, 1.538462
+          max: 0.25, 0.391000, 1.615385
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedHeadercap
+          surfaceAxis: XZ
+        - label: Header slot
+          min: -0.21875, 0.441000, 1.5
+          max: 0.25, 0.500000, 1.538462
+          color: '#2A2926'
+          shape: Box
+        - label: Header slot face
+          min: -0.21875, 0.440000, 1.5
+          max: 0.25, 0.441000, 1.538462
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedHeaderslot
+          surfaceAxis: XZ
+        - label: Light box
+          min: -0.21875, 0.396000, 1.423077
+          max: 0.25, 0.500000, 1.5
+          color: '#9D9A93'
+          shape: Box
+        - label: Light box face
+          min: -0.21875, 0.395000, 1.423077
+          max: 0.25, 0.396000, 1.5
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedLightbox
+          surfaceAxis: XZ
+        - label: Right control rail
+          min: 0.15625, 0.396000, 1.0
+          max: 0.25, 0.500000, 1.423077
+          color: '#313131'
+          shape: Box
+        - label: Right control rail face
+          min: 0.15625, 0.395000, 1.0
+          max: 0.25, 0.396000, 1.423077
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedRightcontrolrail
+          surfaceAxis: XZ
+        - label: Left stile
+          min: -0.21875, 0.396000, 1.0
+          max: -0.125, 0.500000, 1.423077
+          color: '#313131'
+          shape: Box
+        - label: Left stile face
+          min: -0.21875, 0.395000, 1.0
+          max: -0.125, 0.396000, 1.423077
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedLeftstile
+          surfaceAxis: XZ
+        - label: Bottom sill
+          min: -0.125, 0.386000, 1.0
+          max: 0.15625, 0.500000, 1.076923
+          color: '#676562'
+          shape: Box
+        - label: Bottom sill face
+          min: -0.125, 0.385000, 1.0
+          max: 0.15625, 0.386000, 1.076923
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedBottomsill
+          surfaceAxis: XZ
+        - label: Cross panel
+          min: -0.125, 0.411000, 1.076923
+          max: 0.15625, 0.500000, 1.423077
+          color: '#426A58'
+          shape: Box
+        - label: Cross panel face
+          min: -0.125, 0.410000, 1.076923
+          max: 0.15625, 0.411000, 1.423077
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedCrosspanel
+          surfaceAxis: XZ
+      delays:
+      - 1
+    normal-unshaded:
+      frames:
+      - parts:
+        - label: Header cap
+          min: -0.21875, 0.391000, 1.538462
+          max: 0.25, 0.500000, 1.615385
+          color: '#313131'
+          shape: Box
+        - label: Header cap face
+          min: -0.21875, 0.390000, 1.538462
+          max: 0.25, 0.391000, 1.615385
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedHeadercap
+          surfaceAxis: XZ
+        - label: Header slot
+          min: -0.21875, 0.441000, 1.5
+          max: 0.25, 0.500000, 1.538462
+          color: '#2A2926'
+          shape: Box
+        - label: Header slot face
+          min: -0.21875, 0.440000, 1.5
+          max: 0.25, 0.441000, 1.538462
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedHeaderslot
+          surfaceAxis: XZ
+        - label: Light box
+          min: -0.21875, 0.396000, 1.423077
+          max: 0.25, 0.500000, 1.5
+          color: '#9D9A93'
+          shape: Box
+        - label: Light box face
+          min: -0.21875, 0.395000, 1.423077
+          max: 0.25, 0.396000, 1.5
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedLightbox
+          surfaceAxis: XZ
+        - label: Right control rail
+          min: 0.15625, 0.396000, 1.0
+          max: 0.25, 0.500000, 1.423077
+          color: '#313131'
+          shape: Box
+        - label: Right control rail face
+          min: 0.15625, 0.395000, 1.0
+          max: 0.25, 0.396000, 1.423077
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedRightcontrolrail
+          surfaceAxis: XZ
+        - label: Left stile
+          min: -0.21875, 0.396000, 1.0
+          max: -0.125, 0.500000, 1.423077
+          color: '#313131'
+          shape: Box
+        - label: Left stile face
+          min: -0.21875, 0.395000, 1.0
+          max: -0.125, 0.396000, 1.423077
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedLeftstile
+          surfaceAxis: XZ
+        - label: Bottom sill
+          min: -0.125, 0.386000, 1.0
+          max: 0.15625, 0.500000, 1.076923
+          color: '#676562'
+          shape: Box
+        - label: Bottom sill face
+          min: -0.125, 0.385000, 1.0
+          max: 0.15625, 0.386000, 1.076923
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedBottomsill
+          surfaceAxis: XZ
+        - label: Cross panel
+          min: -0.125, 0.411000, 1.076923
+          max: 0.15625, 0.500000, 1.423077
+          color: '#426A58'
+          shape: Box
+        - label: Cross panel face
+          min: -0.125, 0.410000, 1.076923
+          max: 0.15625, 0.411000, 1.423077
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedCrosspanel
+          surfaceAxis: XZ
+        - label: Indicator lights
+          min: 0.1875, 0.393000, 1.153846
+          max: 0.21875, 0.395000, 1.346154
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNormal0
+          surfaceAxis: XZ
+      delays:
+      - 1
+    eject-unshaded:
+      frames:
+      - parts:
+        - label: Header cap
+          min: -0.21875, 0.391000, 1.538462
+          max: 0.25, 0.500000, 1.615385
+          color: '#313131'
+          shape: Box
+        - label: Header cap face
+          min: -0.21875, 0.390000, 1.538462
+          max: 0.25, 0.391000, 1.615385
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedHeadercap
+          surfaceAxis: XZ
+        - label: Header slot
+          min: -0.21875, 0.441000, 1.5
+          max: 0.25, 0.500000, 1.538462
+          color: '#2A2926'
+          shape: Box
+        - label: Header slot face
+          min: -0.21875, 0.440000, 1.5
+          max: 0.25, 0.441000, 1.538462
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedHeaderslot
+          surfaceAxis: XZ
+        - label: Light box
+          min: -0.21875, 0.396000, 1.423077
+          max: 0.25, 0.500000, 1.5
+          color: '#9D9A93'
+          shape: Box
+        - label: Light box face
+          min: -0.21875, 0.395000, 1.423077
+          max: 0.25, 0.396000, 1.5
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedLightbox
+          surfaceAxis: XZ
+        - label: Right control rail
+          min: 0.15625, 0.396000, 1.0
+          max: 0.25, 0.500000, 1.423077
+          color: '#313131'
+          shape: Box
+        - label: Right control rail face
+          min: 0.15625, 0.395000, 1.0
+          max: 0.25, 0.396000, 1.423077
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedRightcontrolrail
+          surfaceAxis: XZ
+        - label: Left stile
+          min: -0.21875, 0.396000, 1.0
+          max: -0.125, 0.500000, 1.423077
+          color: '#313131'
+          shape: Box
+        - label: Left stile face
+          min: -0.21875, 0.395000, 1.0
+          max: -0.125, 0.396000, 1.423077
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedLeftstile
+          surfaceAxis: XZ
+        - label: Bottom sill
+          min: -0.125, 0.386000, 1.0
+          max: 0.15625, 0.500000, 1.076923
+          color: '#676562'
+          shape: Box
+        - label: Bottom sill face
+          min: -0.125, 0.385000, 1.0
+          max: 0.15625, 0.386000, 1.076923
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedBottomsill
+          surfaceAxis: XZ
+        - label: Cross panel
+          min: -0.125, 0.411000, 1.076923
+          max: 0.15625, 0.500000, 1.423077
+          color: '#426A58'
+          shape: Box
+        - label: Cross panel face
+          min: -0.125, 0.410000, 1.076923
+          max: 0.15625, 0.411000, 1.423077
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedCrosspanel
+          surfaceAxis: XZ
+        - label: Indicator lights
+          min: 0.1875, 0.393000, 1.153846
+          max: 0.21875, 0.395000, 1.346154
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedEject0
+          surfaceAxis: XZ
+      - parts:
+        - label: Header cap
+          min: -0.21875, 0.391000, 1.538462
+          max: 0.25, 0.500000, 1.615385
+          color: '#313131'
+          shape: Box
+        - label: Header cap face
+          min: -0.21875, 0.390000, 1.538462
+          max: 0.25, 0.391000, 1.615385
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedHeadercap
+          surfaceAxis: XZ
+        - label: Header slot
+          min: -0.21875, 0.441000, 1.5
+          max: 0.25, 0.500000, 1.538462
+          color: '#2A2926'
+          shape: Box
+        - label: Header slot face
+          min: -0.21875, 0.440000, 1.5
+          max: 0.25, 0.441000, 1.538462
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedHeaderslot
+          surfaceAxis: XZ
+        - label: Light box
+          min: -0.21875, 0.396000, 1.423077
+          max: 0.25, 0.500000, 1.5
+          color: '#9D9A93'
+          shape: Box
+        - label: Light box face
+          min: -0.21875, 0.395000, 1.423077
+          max: 0.25, 0.396000, 1.5
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedLightbox
+          surfaceAxis: XZ
+        - label: Right control rail
+          min: 0.15625, 0.396000, 1.0
+          max: 0.25, 0.500000, 1.423077
+          color: '#313131'
+          shape: Box
+        - label: Right control rail face
+          min: 0.15625, 0.395000, 1.0
+          max: 0.25, 0.396000, 1.423077
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedRightcontrolrail
+          surfaceAxis: XZ
+        - label: Left stile
+          min: -0.21875, 0.396000, 1.0
+          max: -0.125, 0.500000, 1.423077
+          color: '#313131'
+          shape: Box
+        - label: Left stile face
+          min: -0.21875, 0.395000, 1.0
+          max: -0.125, 0.396000, 1.423077
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedLeftstile
+          surfaceAxis: XZ
+        - label: Bottom sill
+          min: -0.125, 0.386000, 1.0
+          max: 0.15625, 0.500000, 1.076923
+          color: '#676562'
+          shape: Box
+        - label: Bottom sill face
+          min: -0.125, 0.385000, 1.0
+          max: 0.15625, 0.386000, 1.076923
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedBottomsill
+          surfaceAxis: XZ
+        - label: Cross panel
+          min: -0.125, 0.411000, 1.076923
+          max: 0.15625, 0.500000, 1.423077
+          color: '#426A58'
+          shape: Box
+        - label: Cross panel face
+          min: -0.125, 0.410000, 1.076923
+          max: 0.15625, 0.411000, 1.423077
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedCrosspanel
+          surfaceAxis: XZ
+        - label: Indicator lights
+          min: 0.1875, 0.393000, 1.153846
+          max: 0.21875, 0.395000, 1.346154
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedEject1
+          surfaceAxis: XZ
+      delays:
+      - 0.1
+      - 0.1
+    deny-unshaded:
+      frames:
+      - parts:
+        - label: Header cap
+          min: -0.21875, 0.391000, 1.538462
+          max: 0.25, 0.500000, 1.615385
+          color: '#313131'
+          shape: Box
+        - label: Header cap face
+          min: -0.21875, 0.390000, 1.538462
+          max: 0.25, 0.391000, 1.615385
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedHeadercap
+          surfaceAxis: XZ
+        - label: Header slot
+          min: -0.21875, 0.441000, 1.5
+          max: 0.25, 0.500000, 1.538462
+          color: '#2A2926'
+          shape: Box
+        - label: Header slot face
+          min: -0.21875, 0.440000, 1.5
+          max: 0.25, 0.441000, 1.538462
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedHeaderslot
+          surfaceAxis: XZ
+        - label: Light box
+          min: -0.21875, 0.396000, 1.423077
+          max: 0.25, 0.500000, 1.5
+          color: '#9D9A93'
+          shape: Box
+        - label: Light box face
+          min: -0.21875, 0.395000, 1.423077
+          max: 0.25, 0.396000, 1.5
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedLightbox
+          surfaceAxis: XZ
+        - label: Right control rail
+          min: 0.15625, 0.396000, 1.0
+          max: 0.25, 0.500000, 1.423077
+          color: '#313131'
+          shape: Box
+        - label: Right control rail face
+          min: 0.15625, 0.395000, 1.0
+          max: 0.25, 0.396000, 1.423077
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedRightcontrolrail
+          surfaceAxis: XZ
+        - label: Left stile
+          min: -0.21875, 0.396000, 1.0
+          max: -0.125, 0.500000, 1.423077
+          color: '#313131'
+          shape: Box
+        - label: Left stile face
+          min: -0.21875, 0.395000, 1.0
+          max: -0.125, 0.396000, 1.423077
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedLeftstile
+          surfaceAxis: XZ
+        - label: Bottom sill
+          min: -0.125, 0.386000, 1.0
+          max: 0.15625, 0.500000, 1.076923
+          color: '#676562'
+          shape: Box
+        - label: Bottom sill face
+          min: -0.125, 0.385000, 1.0
+          max: 0.15625, 0.386000, 1.076923
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedBottomsill
+          surfaceAxis: XZ
+        - label: Cross panel
+          min: -0.125, 0.411000, 1.076923
+          max: 0.15625, 0.500000, 1.423077
+          color: '#426A58'
+          shape: Box
+        - label: Cross panel face
+          min: -0.125, 0.410000, 1.076923
+          max: 0.15625, 0.411000, 1.423077
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedCrosspanel
+          surfaceAxis: XZ
+        - label: Indicator lights
+          min: 0.1875, 0.393000, 1.153846
+          max: 0.21875, 0.395000, 1.346154
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedDeny0
+          surfaceAxis: XZ
+      - parts:
+        - label: Header cap
+          min: -0.21875, 0.391000, 1.538462
+          max: 0.25, 0.500000, 1.615385
+          color: '#313131'
+          shape: Box
+        - label: Header cap face
+          min: -0.21875, 0.390000, 1.538462
+          max: 0.25, 0.391000, 1.615385
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedHeadercap
+          surfaceAxis: XZ
+        - label: Header slot
+          min: -0.21875, 0.441000, 1.5
+          max: 0.25, 0.500000, 1.538462
+          color: '#2A2926'
+          shape: Box
+        - label: Header slot face
+          min: -0.21875, 0.440000, 1.5
+          max: 0.25, 0.441000, 1.538462
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedHeaderslot
+          surfaceAxis: XZ
+        - label: Light box
+          min: -0.21875, 0.396000, 1.423077
+          max: 0.25, 0.500000, 1.5
+          color: '#9D9A93'
+          shape: Box
+        - label: Light box face
+          min: -0.21875, 0.395000, 1.423077
+          max: 0.25, 0.396000, 1.5
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedLightbox
+          surfaceAxis: XZ
+        - label: Right control rail
+          min: 0.15625, 0.396000, 1.0
+          max: 0.25, 0.500000, 1.423077
+          color: '#313131'
+          shape: Box
+        - label: Right control rail face
+          min: 0.15625, 0.395000, 1.0
+          max: 0.25, 0.396000, 1.423077
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedRightcontrolrail
+          surfaceAxis: XZ
+        - label: Left stile
+          min: -0.21875, 0.396000, 1.0
+          max: -0.125, 0.500000, 1.423077
+          color: '#313131'
+          shape: Box
+        - label: Left stile face
+          min: -0.21875, 0.395000, 1.0
+          max: -0.125, 0.396000, 1.423077
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedLeftstile
+          surfaceAxis: XZ
+        - label: Bottom sill
+          min: -0.125, 0.386000, 1.0
+          max: 0.15625, 0.500000, 1.076923
+          color: '#676562'
+          shape: Box
+        - label: Bottom sill face
+          min: -0.125, 0.385000, 1.0
+          max: 0.15625, 0.386000, 1.076923
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedBottomsill
+          surfaceAxis: XZ
+        - label: Cross panel
+          min: -0.125, 0.411000, 1.076923
+          max: 0.15625, 0.500000, 1.423077
+          color: '#426A58'
+          shape: Box
+        - label: Cross panel face
+          min: -0.125, 0.410000, 1.076923
+          max: 0.15625, 0.411000, 1.423077
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedCrosspanel
+          surfaceAxis: XZ
+        - label: Indicator lights
+          min: 0.1875, 0.393000, 1.153846
+          max: 0.21875, 0.395000, 1.346154
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedDeny1
+          surfaceAxis: XZ
+      delays:
+      - 0.1
+      - 0.1
+  description: Stock NanoMed casing and indicators on the adjacent cabin bulkhead selected by the saved sprite offset.
+    Inferred depth and mounting height follow the original ThreeD dispenser.
+  yawOffset: 90
+- type: cmu3DModel
+  id: CMU3DMohawkNanoMedEast
+  label: NanoMed dispenser
+  status: draft
+  sourcePrototypes:
+  - CMUMohawkOmahaNavyWallMedcc93eb820a
+  - CMUMohawkOmahaWallMedcc93eb820a
+  referencePrototype: CMUMohawkOmahaNavyWallMedcc93eb820a
+  referenceRsi: _RMC14/Structures/Machines/VendingMachines/nanomed.rsi
+  referenceState: normal-unshaded
+  sourceDirections: 1
+  sourceSpriteOffset: 0.9375,0
+  useEntityRotation: true
+  sourceSpriteRotates: true
+  parts:
+  - label: Header cap
+    min: -0.21875, 0.391000, 1.538462
+    max: 0.25, 0.500000, 1.615385
+    color: '#313131'
+    shape: Box
+  - label: Header cap face
+    min: -0.21875, 0.390000, 1.538462
+    max: 0.25, 0.391000, 1.615385
+    color: '#FFFFFF'
+    shape: Box
+    surface: CMU3DMapNanoMedNanoMedHeadercap
+    surfaceAxis: XZ
+  - label: Header slot
+    min: -0.21875, 0.441000, 1.5
+    max: 0.25, 0.500000, 1.538462
+    color: '#2A2926'
+    shape: Box
+  - label: Header slot face
+    min: -0.21875, 0.440000, 1.5
+    max: 0.25, 0.441000, 1.538462
+    color: '#FFFFFF'
+    shape: Box
+    surface: CMU3DMapNanoMedNanoMedHeaderslot
+    surfaceAxis: XZ
+  - label: Light box
+    min: -0.21875, 0.396000, 1.423077
+    max: 0.25, 0.500000, 1.5
+    color: '#9D9A93'
+    shape: Box
+  - label: Light box face
+    min: -0.21875, 0.395000, 1.423077
+    max: 0.25, 0.396000, 1.5
+    color: '#FFFFFF'
+    shape: Box
+    surface: CMU3DMapNanoMedNanoMedLightbox
+    surfaceAxis: XZ
+  - label: Right control rail
+    min: 0.15625, 0.396000, 1.0
+    max: 0.25, 0.500000, 1.423077
+    color: '#313131'
+    shape: Box
+  - label: Right control rail face
+    min: 0.15625, 0.395000, 1.0
+    max: 0.25, 0.396000, 1.423077
+    color: '#FFFFFF'
+    shape: Box
+    surface: CMU3DMapNanoMedNanoMedRightcontrolrail
+    surfaceAxis: XZ
+  - label: Left stile
+    min: -0.21875, 0.396000, 1.0
+    max: -0.125, 0.500000, 1.423077
+    color: '#313131'
+    shape: Box
+  - label: Left stile face
+    min: -0.21875, 0.395000, 1.0
+    max: -0.125, 0.396000, 1.423077
+    color: '#FFFFFF'
+    shape: Box
+    surface: CMU3DMapNanoMedNanoMedLeftstile
+    surfaceAxis: XZ
+  - label: Bottom sill
+    min: -0.125, 0.386000, 1.0
+    max: 0.15625, 0.500000, 1.076923
+    color: '#676562'
+    shape: Box
+  - label: Bottom sill face
+    min: -0.125, 0.385000, 1.0
+    max: 0.15625, 0.386000, 1.076923
+    color: '#FFFFFF'
+    shape: Box
+    surface: CMU3DMapNanoMedNanoMedBottomsill
+    surfaceAxis: XZ
+  - label: Cross panel
+    min: -0.125, 0.411000, 1.076923
+    max: 0.15625, 0.500000, 1.423077
+    color: '#426A58'
+    shape: Box
+  - label: Cross panel face
+    min: -0.125, 0.410000, 1.076923
+    max: 0.15625, 0.411000, 1.423077
+    color: '#FFFFFF'
+    shape: Box
+    surface: CMU3DMapNanoMedNanoMedCrosspanel
+    surfaceAxis: XZ
+  - label: Indicator lights
+    min: 0.1875, 0.393000, 1.153846
+    max: 0.21875, 0.395000, 1.346154
+    color: '#FFFFFF'
+    shape: Box
+    surface: CMU3DMapNanoMedNormal0
+    surfaceAxis: XZ
+  spriteStates:
+    'off':
+      frames:
+      - parts:
+        - label: Header cap
+          min: -0.21875, 0.391000, 1.538462
+          max: 0.25, 0.500000, 1.615385
+          color: '#313131'
+          shape: Box
+        - label: Header cap face
+          min: -0.21875, 0.390000, 1.538462
+          max: 0.25, 0.391000, 1.615385
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedHeadercap
+          surfaceAxis: XZ
+        - label: Header slot
+          min: -0.21875, 0.441000, 1.5
+          max: 0.25, 0.500000, 1.538462
+          color: '#2A2926'
+          shape: Box
+        - label: Header slot face
+          min: -0.21875, 0.440000, 1.5
+          max: 0.25, 0.441000, 1.538462
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedHeaderslot
+          surfaceAxis: XZ
+        - label: Light box
+          min: -0.21875, 0.396000, 1.423077
+          max: 0.25, 0.500000, 1.5
+          color: '#9D9A93'
+          shape: Box
+        - label: Light box face
+          min: -0.21875, 0.395000, 1.423077
+          max: 0.25, 0.396000, 1.5
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedLightbox
+          surfaceAxis: XZ
+        - label: Right control rail
+          min: 0.15625, 0.396000, 1.0
+          max: 0.25, 0.500000, 1.423077
+          color: '#313131'
+          shape: Box
+        - label: Right control rail face
+          min: 0.15625, 0.395000, 1.0
+          max: 0.25, 0.396000, 1.423077
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedRightcontrolrail
+          surfaceAxis: XZ
+        - label: Left stile
+          min: -0.21875, 0.396000, 1.0
+          max: -0.125, 0.500000, 1.423077
+          color: '#313131'
+          shape: Box
+        - label: Left stile face
+          min: -0.21875, 0.395000, 1.0
+          max: -0.125, 0.396000, 1.423077
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedLeftstile
+          surfaceAxis: XZ
+        - label: Bottom sill
+          min: -0.125, 0.386000, 1.0
+          max: 0.15625, 0.500000, 1.076923
+          color: '#676562'
+          shape: Box
+        - label: Bottom sill face
+          min: -0.125, 0.385000, 1.0
+          max: 0.15625, 0.386000, 1.076923
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedBottomsill
+          surfaceAxis: XZ
+        - label: Cross panel
+          min: -0.125, 0.411000, 1.076923
+          max: 0.15625, 0.500000, 1.423077
+          color: '#426A58'
+          shape: Box
+        - label: Cross panel face
+          min: -0.125, 0.410000, 1.076923
+          max: 0.15625, 0.411000, 1.423077
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedCrosspanel
+          surfaceAxis: XZ
+      delays:
+      - 1
+    normal-unshaded:
+      frames:
+      - parts:
+        - label: Header cap
+          min: -0.21875, 0.391000, 1.538462
+          max: 0.25, 0.500000, 1.615385
+          color: '#313131'
+          shape: Box
+        - label: Header cap face
+          min: -0.21875, 0.390000, 1.538462
+          max: 0.25, 0.391000, 1.615385
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedHeadercap
+          surfaceAxis: XZ
+        - label: Header slot
+          min: -0.21875, 0.441000, 1.5
+          max: 0.25, 0.500000, 1.538462
+          color: '#2A2926'
+          shape: Box
+        - label: Header slot face
+          min: -0.21875, 0.440000, 1.5
+          max: 0.25, 0.441000, 1.538462
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedHeaderslot
+          surfaceAxis: XZ
+        - label: Light box
+          min: -0.21875, 0.396000, 1.423077
+          max: 0.25, 0.500000, 1.5
+          color: '#9D9A93'
+          shape: Box
+        - label: Light box face
+          min: -0.21875, 0.395000, 1.423077
+          max: 0.25, 0.396000, 1.5
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedLightbox
+          surfaceAxis: XZ
+        - label: Right control rail
+          min: 0.15625, 0.396000, 1.0
+          max: 0.25, 0.500000, 1.423077
+          color: '#313131'
+          shape: Box
+        - label: Right control rail face
+          min: 0.15625, 0.395000, 1.0
+          max: 0.25, 0.396000, 1.423077
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedRightcontrolrail
+          surfaceAxis: XZ
+        - label: Left stile
+          min: -0.21875, 0.396000, 1.0
+          max: -0.125, 0.500000, 1.423077
+          color: '#313131'
+          shape: Box
+        - label: Left stile face
+          min: -0.21875, 0.395000, 1.0
+          max: -0.125, 0.396000, 1.423077
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedLeftstile
+          surfaceAxis: XZ
+        - label: Bottom sill
+          min: -0.125, 0.386000, 1.0
+          max: 0.15625, 0.500000, 1.076923
+          color: '#676562'
+          shape: Box
+        - label: Bottom sill face
+          min: -0.125, 0.385000, 1.0
+          max: 0.15625, 0.386000, 1.076923
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedBottomsill
+          surfaceAxis: XZ
+        - label: Cross panel
+          min: -0.125, 0.411000, 1.076923
+          max: 0.15625, 0.500000, 1.423077
+          color: '#426A58'
+          shape: Box
+        - label: Cross panel face
+          min: -0.125, 0.410000, 1.076923
+          max: 0.15625, 0.411000, 1.423077
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedCrosspanel
+          surfaceAxis: XZ
+        - label: Indicator lights
+          min: 0.1875, 0.393000, 1.153846
+          max: 0.21875, 0.395000, 1.346154
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNormal0
+          surfaceAxis: XZ
+      delays:
+      - 1
+    eject-unshaded:
+      frames:
+      - parts:
+        - label: Header cap
+          min: -0.21875, 0.391000, 1.538462
+          max: 0.25, 0.500000, 1.615385
+          color: '#313131'
+          shape: Box
+        - label: Header cap face
+          min: -0.21875, 0.390000, 1.538462
+          max: 0.25, 0.391000, 1.615385
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedHeadercap
+          surfaceAxis: XZ
+        - label: Header slot
+          min: -0.21875, 0.441000, 1.5
+          max: 0.25, 0.500000, 1.538462
+          color: '#2A2926'
+          shape: Box
+        - label: Header slot face
+          min: -0.21875, 0.440000, 1.5
+          max: 0.25, 0.441000, 1.538462
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedHeaderslot
+          surfaceAxis: XZ
+        - label: Light box
+          min: -0.21875, 0.396000, 1.423077
+          max: 0.25, 0.500000, 1.5
+          color: '#9D9A93'
+          shape: Box
+        - label: Light box face
+          min: -0.21875, 0.395000, 1.423077
+          max: 0.25, 0.396000, 1.5
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedLightbox
+          surfaceAxis: XZ
+        - label: Right control rail
+          min: 0.15625, 0.396000, 1.0
+          max: 0.25, 0.500000, 1.423077
+          color: '#313131'
+          shape: Box
+        - label: Right control rail face
+          min: 0.15625, 0.395000, 1.0
+          max: 0.25, 0.396000, 1.423077
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedRightcontrolrail
+          surfaceAxis: XZ
+        - label: Left stile
+          min: -0.21875, 0.396000, 1.0
+          max: -0.125, 0.500000, 1.423077
+          color: '#313131'
+          shape: Box
+        - label: Left stile face
+          min: -0.21875, 0.395000, 1.0
+          max: -0.125, 0.396000, 1.423077
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedLeftstile
+          surfaceAxis: XZ
+        - label: Bottom sill
+          min: -0.125, 0.386000, 1.0
+          max: 0.15625, 0.500000, 1.076923
+          color: '#676562'
+          shape: Box
+        - label: Bottom sill face
+          min: -0.125, 0.385000, 1.0
+          max: 0.15625, 0.386000, 1.076923
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedBottomsill
+          surfaceAxis: XZ
+        - label: Cross panel
+          min: -0.125, 0.411000, 1.076923
+          max: 0.15625, 0.500000, 1.423077
+          color: '#426A58'
+          shape: Box
+        - label: Cross panel face
+          min: -0.125, 0.410000, 1.076923
+          max: 0.15625, 0.411000, 1.423077
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedCrosspanel
+          surfaceAxis: XZ
+        - label: Indicator lights
+          min: 0.1875, 0.393000, 1.153846
+          max: 0.21875, 0.395000, 1.346154
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedEject0
+          surfaceAxis: XZ
+      - parts:
+        - label: Header cap
+          min: -0.21875, 0.391000, 1.538462
+          max: 0.25, 0.500000, 1.615385
+          color: '#313131'
+          shape: Box
+        - label: Header cap face
+          min: -0.21875, 0.390000, 1.538462
+          max: 0.25, 0.391000, 1.615385
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedHeadercap
+          surfaceAxis: XZ
+        - label: Header slot
+          min: -0.21875, 0.441000, 1.5
+          max: 0.25, 0.500000, 1.538462
+          color: '#2A2926'
+          shape: Box
+        - label: Header slot face
+          min: -0.21875, 0.440000, 1.5
+          max: 0.25, 0.441000, 1.538462
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedHeaderslot
+          surfaceAxis: XZ
+        - label: Light box
+          min: -0.21875, 0.396000, 1.423077
+          max: 0.25, 0.500000, 1.5
+          color: '#9D9A93'
+          shape: Box
+        - label: Light box face
+          min: -0.21875, 0.395000, 1.423077
+          max: 0.25, 0.396000, 1.5
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedLightbox
+          surfaceAxis: XZ
+        - label: Right control rail
+          min: 0.15625, 0.396000, 1.0
+          max: 0.25, 0.500000, 1.423077
+          color: '#313131'
+          shape: Box
+        - label: Right control rail face
+          min: 0.15625, 0.395000, 1.0
+          max: 0.25, 0.396000, 1.423077
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedRightcontrolrail
+          surfaceAxis: XZ
+        - label: Left stile
+          min: -0.21875, 0.396000, 1.0
+          max: -0.125, 0.500000, 1.423077
+          color: '#313131'
+          shape: Box
+        - label: Left stile face
+          min: -0.21875, 0.395000, 1.0
+          max: -0.125, 0.396000, 1.423077
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedLeftstile
+          surfaceAxis: XZ
+        - label: Bottom sill
+          min: -0.125, 0.386000, 1.0
+          max: 0.15625, 0.500000, 1.076923
+          color: '#676562'
+          shape: Box
+        - label: Bottom sill face
+          min: -0.125, 0.385000, 1.0
+          max: 0.15625, 0.386000, 1.076923
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedBottomsill
+          surfaceAxis: XZ
+        - label: Cross panel
+          min: -0.125, 0.411000, 1.076923
+          max: 0.15625, 0.500000, 1.423077
+          color: '#426A58'
+          shape: Box
+        - label: Cross panel face
+          min: -0.125, 0.410000, 1.076923
+          max: 0.15625, 0.411000, 1.423077
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedCrosspanel
+          surfaceAxis: XZ
+        - label: Indicator lights
+          min: 0.1875, 0.393000, 1.153846
+          max: 0.21875, 0.395000, 1.346154
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedEject1
+          surfaceAxis: XZ
+      delays:
+      - 0.1
+      - 0.1
+    deny-unshaded:
+      frames:
+      - parts:
+        - label: Header cap
+          min: -0.21875, 0.391000, 1.538462
+          max: 0.25, 0.500000, 1.615385
+          color: '#313131'
+          shape: Box
+        - label: Header cap face
+          min: -0.21875, 0.390000, 1.538462
+          max: 0.25, 0.391000, 1.615385
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedHeadercap
+          surfaceAxis: XZ
+        - label: Header slot
+          min: -0.21875, 0.441000, 1.5
+          max: 0.25, 0.500000, 1.538462
+          color: '#2A2926'
+          shape: Box
+        - label: Header slot face
+          min: -0.21875, 0.440000, 1.5
+          max: 0.25, 0.441000, 1.538462
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedHeaderslot
+          surfaceAxis: XZ
+        - label: Light box
+          min: -0.21875, 0.396000, 1.423077
+          max: 0.25, 0.500000, 1.5
+          color: '#9D9A93'
+          shape: Box
+        - label: Light box face
+          min: -0.21875, 0.395000, 1.423077
+          max: 0.25, 0.396000, 1.5
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedLightbox
+          surfaceAxis: XZ
+        - label: Right control rail
+          min: 0.15625, 0.396000, 1.0
+          max: 0.25, 0.500000, 1.423077
+          color: '#313131'
+          shape: Box
+        - label: Right control rail face
+          min: 0.15625, 0.395000, 1.0
+          max: 0.25, 0.396000, 1.423077
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedRightcontrolrail
+          surfaceAxis: XZ
+        - label: Left stile
+          min: -0.21875, 0.396000, 1.0
+          max: -0.125, 0.500000, 1.423077
+          color: '#313131'
+          shape: Box
+        - label: Left stile face
+          min: -0.21875, 0.395000, 1.0
+          max: -0.125, 0.396000, 1.423077
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedLeftstile
+          surfaceAxis: XZ
+        - label: Bottom sill
+          min: -0.125, 0.386000, 1.0
+          max: 0.15625, 0.500000, 1.076923
+          color: '#676562'
+          shape: Box
+        - label: Bottom sill face
+          min: -0.125, 0.385000, 1.0
+          max: 0.15625, 0.386000, 1.076923
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedBottomsill
+          surfaceAxis: XZ
+        - label: Cross panel
+          min: -0.125, 0.411000, 1.076923
+          max: 0.15625, 0.500000, 1.423077
+          color: '#426A58'
+          shape: Box
+        - label: Cross panel face
+          min: -0.125, 0.410000, 1.076923
+          max: 0.15625, 0.411000, 1.423077
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedCrosspanel
+          surfaceAxis: XZ
+        - label: Indicator lights
+          min: 0.1875, 0.393000, 1.153846
+          max: 0.21875, 0.395000, 1.346154
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedDeny0
+          surfaceAxis: XZ
+      - parts:
+        - label: Header cap
+          min: -0.21875, 0.391000, 1.538462
+          max: 0.25, 0.500000, 1.615385
+          color: '#313131'
+          shape: Box
+        - label: Header cap face
+          min: -0.21875, 0.390000, 1.538462
+          max: 0.25, 0.391000, 1.615385
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedHeadercap
+          surfaceAxis: XZ
+        - label: Header slot
+          min: -0.21875, 0.441000, 1.5
+          max: 0.25, 0.500000, 1.538462
+          color: '#2A2926'
+          shape: Box
+        - label: Header slot face
+          min: -0.21875, 0.440000, 1.5
+          max: 0.25, 0.441000, 1.538462
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedHeaderslot
+          surfaceAxis: XZ
+        - label: Light box
+          min: -0.21875, 0.396000, 1.423077
+          max: 0.25, 0.500000, 1.5
+          color: '#9D9A93'
+          shape: Box
+        - label: Light box face
+          min: -0.21875, 0.395000, 1.423077
+          max: 0.25, 0.396000, 1.5
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedLightbox
+          surfaceAxis: XZ
+        - label: Right control rail
+          min: 0.15625, 0.396000, 1.0
+          max: 0.25, 0.500000, 1.423077
+          color: '#313131'
+          shape: Box
+        - label: Right control rail face
+          min: 0.15625, 0.395000, 1.0
+          max: 0.25, 0.396000, 1.423077
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedRightcontrolrail
+          surfaceAxis: XZ
+        - label: Left stile
+          min: -0.21875, 0.396000, 1.0
+          max: -0.125, 0.500000, 1.423077
+          color: '#313131'
+          shape: Box
+        - label: Left stile face
+          min: -0.21875, 0.395000, 1.0
+          max: -0.125, 0.396000, 1.423077
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedLeftstile
+          surfaceAxis: XZ
+        - label: Bottom sill
+          min: -0.125, 0.386000, 1.0
+          max: 0.15625, 0.500000, 1.076923
+          color: '#676562'
+          shape: Box
+        - label: Bottom sill face
+          min: -0.125, 0.385000, 1.0
+          max: 0.15625, 0.386000, 1.076923
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedBottomsill
+          surfaceAxis: XZ
+        - label: Cross panel
+          min: -0.125, 0.411000, 1.076923
+          max: 0.15625, 0.500000, 1.423077
+          color: '#426A58'
+          shape: Box
+        - label: Cross panel face
+          min: -0.125, 0.410000, 1.076923
+          max: 0.15625, 0.411000, 1.423077
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedCrosspanel
+          surfaceAxis: XZ
+        - label: Indicator lights
+          min: 0.1875, 0.393000, 1.153846
+          max: 0.21875, 0.395000, 1.346154
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedDeny1
+          surfaceAxis: XZ
+      delays:
+      - 0.1
+      - 0.1
+  description: Stock NanoMed casing and indicators on the adjacent cabin bulkhead selected by the saved sprite offset.
+    Inferred depth and mounting height follow the original ThreeD dispenser.
+  yawOffset: -90
+- type: cmu3DModel
+  id: CMU3DMohawkNanoMedNorth
+  label: NanoMed dispenser
+  status: draft
+  sourcePrototypes:
+  - CMUMohawkMidwayNavyWallMede96e054ca8
+  - CMUMohawkMidwayWallMede96e054ca8
+  - CMUMohawkOmahaNavyWallMede96e054ca8
+  - CMUMohawkOmahaWallMede96e054ca8
+  referencePrototype: CMUMohawkMidwayNavyWallMede96e054ca8
+  referenceRsi: _RMC14/Structures/Machines/VendingMachines/nanomed.rsi
+  referenceState: normal-unshaded
+  sourceDirections: 1
+  sourceSpriteOffset: 0,0.84375
+  useEntityRotation: true
+  sourceSpriteRotates: true
+  parts:
+  - label: Header cap
+    min: -0.21875, 0.391000, 1.538462
+    max: 0.25, 0.500000, 1.615385
+    color: '#313131'
+    shape: Box
+  - label: Header cap face
+    min: -0.21875, 0.390000, 1.538462
+    max: 0.25, 0.391000, 1.615385
+    color: '#FFFFFF'
+    shape: Box
+    surface: CMU3DMapNanoMedNanoMedHeadercap
+    surfaceAxis: XZ
+  - label: Header slot
+    min: -0.21875, 0.441000, 1.5
+    max: 0.25, 0.500000, 1.538462
+    color: '#2A2926'
+    shape: Box
+  - label: Header slot face
+    min: -0.21875, 0.440000, 1.5
+    max: 0.25, 0.441000, 1.538462
+    color: '#FFFFFF'
+    shape: Box
+    surface: CMU3DMapNanoMedNanoMedHeaderslot
+    surfaceAxis: XZ
+  - label: Light box
+    min: -0.21875, 0.396000, 1.423077
+    max: 0.25, 0.500000, 1.5
+    color: '#9D9A93'
+    shape: Box
+  - label: Light box face
+    min: -0.21875, 0.395000, 1.423077
+    max: 0.25, 0.396000, 1.5
+    color: '#FFFFFF'
+    shape: Box
+    surface: CMU3DMapNanoMedNanoMedLightbox
+    surfaceAxis: XZ
+  - label: Right control rail
+    min: 0.15625, 0.396000, 1.0
+    max: 0.25, 0.500000, 1.423077
+    color: '#313131'
+    shape: Box
+  - label: Right control rail face
+    min: 0.15625, 0.395000, 1.0
+    max: 0.25, 0.396000, 1.423077
+    color: '#FFFFFF'
+    shape: Box
+    surface: CMU3DMapNanoMedNanoMedRightcontrolrail
+    surfaceAxis: XZ
+  - label: Left stile
+    min: -0.21875, 0.396000, 1.0
+    max: -0.125, 0.500000, 1.423077
+    color: '#313131'
+    shape: Box
+  - label: Left stile face
+    min: -0.21875, 0.395000, 1.0
+    max: -0.125, 0.396000, 1.423077
+    color: '#FFFFFF'
+    shape: Box
+    surface: CMU3DMapNanoMedNanoMedLeftstile
+    surfaceAxis: XZ
+  - label: Bottom sill
+    min: -0.125, 0.386000, 1.0
+    max: 0.15625, 0.500000, 1.076923
+    color: '#676562'
+    shape: Box
+  - label: Bottom sill face
+    min: -0.125, 0.385000, 1.0
+    max: 0.15625, 0.386000, 1.076923
+    color: '#FFFFFF'
+    shape: Box
+    surface: CMU3DMapNanoMedNanoMedBottomsill
+    surfaceAxis: XZ
+  - label: Cross panel
+    min: -0.125, 0.411000, 1.076923
+    max: 0.15625, 0.500000, 1.423077
+    color: '#426A58'
+    shape: Box
+  - label: Cross panel face
+    min: -0.125, 0.410000, 1.076923
+    max: 0.15625, 0.411000, 1.423077
+    color: '#FFFFFF'
+    shape: Box
+    surface: CMU3DMapNanoMedNanoMedCrosspanel
+    surfaceAxis: XZ
+  - label: Indicator lights
+    min: 0.1875, 0.393000, 1.153846
+    max: 0.21875, 0.395000, 1.346154
+    color: '#FFFFFF'
+    shape: Box
+    surface: CMU3DMapNanoMedNormal0
+    surfaceAxis: XZ
+  spriteStates:
+    'off':
+      frames:
+      - parts:
+        - label: Header cap
+          min: -0.21875, 0.391000, 1.538462
+          max: 0.25, 0.500000, 1.615385
+          color: '#313131'
+          shape: Box
+        - label: Header cap face
+          min: -0.21875, 0.390000, 1.538462
+          max: 0.25, 0.391000, 1.615385
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedHeadercap
+          surfaceAxis: XZ
+        - label: Header slot
+          min: -0.21875, 0.441000, 1.5
+          max: 0.25, 0.500000, 1.538462
+          color: '#2A2926'
+          shape: Box
+        - label: Header slot face
+          min: -0.21875, 0.440000, 1.5
+          max: 0.25, 0.441000, 1.538462
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedHeaderslot
+          surfaceAxis: XZ
+        - label: Light box
+          min: -0.21875, 0.396000, 1.423077
+          max: 0.25, 0.500000, 1.5
+          color: '#9D9A93'
+          shape: Box
+        - label: Light box face
+          min: -0.21875, 0.395000, 1.423077
+          max: 0.25, 0.396000, 1.5
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedLightbox
+          surfaceAxis: XZ
+        - label: Right control rail
+          min: 0.15625, 0.396000, 1.0
+          max: 0.25, 0.500000, 1.423077
+          color: '#313131'
+          shape: Box
+        - label: Right control rail face
+          min: 0.15625, 0.395000, 1.0
+          max: 0.25, 0.396000, 1.423077
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedRightcontrolrail
+          surfaceAxis: XZ
+        - label: Left stile
+          min: -0.21875, 0.396000, 1.0
+          max: -0.125, 0.500000, 1.423077
+          color: '#313131'
+          shape: Box
+        - label: Left stile face
+          min: -0.21875, 0.395000, 1.0
+          max: -0.125, 0.396000, 1.423077
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedLeftstile
+          surfaceAxis: XZ
+        - label: Bottom sill
+          min: -0.125, 0.386000, 1.0
+          max: 0.15625, 0.500000, 1.076923
+          color: '#676562'
+          shape: Box
+        - label: Bottom sill face
+          min: -0.125, 0.385000, 1.0
+          max: 0.15625, 0.386000, 1.076923
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedBottomsill
+          surfaceAxis: XZ
+        - label: Cross panel
+          min: -0.125, 0.411000, 1.076923
+          max: 0.15625, 0.500000, 1.423077
+          color: '#426A58'
+          shape: Box
+        - label: Cross panel face
+          min: -0.125, 0.410000, 1.076923
+          max: 0.15625, 0.411000, 1.423077
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedCrosspanel
+          surfaceAxis: XZ
+      delays:
+      - 1
+    normal-unshaded:
+      frames:
+      - parts:
+        - label: Header cap
+          min: -0.21875, 0.391000, 1.538462
+          max: 0.25, 0.500000, 1.615385
+          color: '#313131'
+          shape: Box
+        - label: Header cap face
+          min: -0.21875, 0.390000, 1.538462
+          max: 0.25, 0.391000, 1.615385
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedHeadercap
+          surfaceAxis: XZ
+        - label: Header slot
+          min: -0.21875, 0.441000, 1.5
+          max: 0.25, 0.500000, 1.538462
+          color: '#2A2926'
+          shape: Box
+        - label: Header slot face
+          min: -0.21875, 0.440000, 1.5
+          max: 0.25, 0.441000, 1.538462
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedHeaderslot
+          surfaceAxis: XZ
+        - label: Light box
+          min: -0.21875, 0.396000, 1.423077
+          max: 0.25, 0.500000, 1.5
+          color: '#9D9A93'
+          shape: Box
+        - label: Light box face
+          min: -0.21875, 0.395000, 1.423077
+          max: 0.25, 0.396000, 1.5
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedLightbox
+          surfaceAxis: XZ
+        - label: Right control rail
+          min: 0.15625, 0.396000, 1.0
+          max: 0.25, 0.500000, 1.423077
+          color: '#313131'
+          shape: Box
+        - label: Right control rail face
+          min: 0.15625, 0.395000, 1.0
+          max: 0.25, 0.396000, 1.423077
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedRightcontrolrail
+          surfaceAxis: XZ
+        - label: Left stile
+          min: -0.21875, 0.396000, 1.0
+          max: -0.125, 0.500000, 1.423077
+          color: '#313131'
+          shape: Box
+        - label: Left stile face
+          min: -0.21875, 0.395000, 1.0
+          max: -0.125, 0.396000, 1.423077
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedLeftstile
+          surfaceAxis: XZ
+        - label: Bottom sill
+          min: -0.125, 0.386000, 1.0
+          max: 0.15625, 0.500000, 1.076923
+          color: '#676562'
+          shape: Box
+        - label: Bottom sill face
+          min: -0.125, 0.385000, 1.0
+          max: 0.15625, 0.386000, 1.076923
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedBottomsill
+          surfaceAxis: XZ
+        - label: Cross panel
+          min: -0.125, 0.411000, 1.076923
+          max: 0.15625, 0.500000, 1.423077
+          color: '#426A58'
+          shape: Box
+        - label: Cross panel face
+          min: -0.125, 0.410000, 1.076923
+          max: 0.15625, 0.411000, 1.423077
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedCrosspanel
+          surfaceAxis: XZ
+        - label: Indicator lights
+          min: 0.1875, 0.393000, 1.153846
+          max: 0.21875, 0.395000, 1.346154
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNormal0
+          surfaceAxis: XZ
+      delays:
+      - 1
+    eject-unshaded:
+      frames:
+      - parts:
+        - label: Header cap
+          min: -0.21875, 0.391000, 1.538462
+          max: 0.25, 0.500000, 1.615385
+          color: '#313131'
+          shape: Box
+        - label: Header cap face
+          min: -0.21875, 0.390000, 1.538462
+          max: 0.25, 0.391000, 1.615385
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedHeadercap
+          surfaceAxis: XZ
+        - label: Header slot
+          min: -0.21875, 0.441000, 1.5
+          max: 0.25, 0.500000, 1.538462
+          color: '#2A2926'
+          shape: Box
+        - label: Header slot face
+          min: -0.21875, 0.440000, 1.5
+          max: 0.25, 0.441000, 1.538462
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedHeaderslot
+          surfaceAxis: XZ
+        - label: Light box
+          min: -0.21875, 0.396000, 1.423077
+          max: 0.25, 0.500000, 1.5
+          color: '#9D9A93'
+          shape: Box
+        - label: Light box face
+          min: -0.21875, 0.395000, 1.423077
+          max: 0.25, 0.396000, 1.5
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedLightbox
+          surfaceAxis: XZ
+        - label: Right control rail
+          min: 0.15625, 0.396000, 1.0
+          max: 0.25, 0.500000, 1.423077
+          color: '#313131'
+          shape: Box
+        - label: Right control rail face
+          min: 0.15625, 0.395000, 1.0
+          max: 0.25, 0.396000, 1.423077
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedRightcontrolrail
+          surfaceAxis: XZ
+        - label: Left stile
+          min: -0.21875, 0.396000, 1.0
+          max: -0.125, 0.500000, 1.423077
+          color: '#313131'
+          shape: Box
+        - label: Left stile face
+          min: -0.21875, 0.395000, 1.0
+          max: -0.125, 0.396000, 1.423077
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedLeftstile
+          surfaceAxis: XZ
+        - label: Bottom sill
+          min: -0.125, 0.386000, 1.0
+          max: 0.15625, 0.500000, 1.076923
+          color: '#676562'
+          shape: Box
+        - label: Bottom sill face
+          min: -0.125, 0.385000, 1.0
+          max: 0.15625, 0.386000, 1.076923
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedBottomsill
+          surfaceAxis: XZ
+        - label: Cross panel
+          min: -0.125, 0.411000, 1.076923
+          max: 0.15625, 0.500000, 1.423077
+          color: '#426A58'
+          shape: Box
+        - label: Cross panel face
+          min: -0.125, 0.410000, 1.076923
+          max: 0.15625, 0.411000, 1.423077
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedCrosspanel
+          surfaceAxis: XZ
+        - label: Indicator lights
+          min: 0.1875, 0.393000, 1.153846
+          max: 0.21875, 0.395000, 1.346154
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedEject0
+          surfaceAxis: XZ
+      - parts:
+        - label: Header cap
+          min: -0.21875, 0.391000, 1.538462
+          max: 0.25, 0.500000, 1.615385
+          color: '#313131'
+          shape: Box
+        - label: Header cap face
+          min: -0.21875, 0.390000, 1.538462
+          max: 0.25, 0.391000, 1.615385
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedHeadercap
+          surfaceAxis: XZ
+        - label: Header slot
+          min: -0.21875, 0.441000, 1.5
+          max: 0.25, 0.500000, 1.538462
+          color: '#2A2926'
+          shape: Box
+        - label: Header slot face
+          min: -0.21875, 0.440000, 1.5
+          max: 0.25, 0.441000, 1.538462
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedHeaderslot
+          surfaceAxis: XZ
+        - label: Light box
+          min: -0.21875, 0.396000, 1.423077
+          max: 0.25, 0.500000, 1.5
+          color: '#9D9A93'
+          shape: Box
+        - label: Light box face
+          min: -0.21875, 0.395000, 1.423077
+          max: 0.25, 0.396000, 1.5
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedLightbox
+          surfaceAxis: XZ
+        - label: Right control rail
+          min: 0.15625, 0.396000, 1.0
+          max: 0.25, 0.500000, 1.423077
+          color: '#313131'
+          shape: Box
+        - label: Right control rail face
+          min: 0.15625, 0.395000, 1.0
+          max: 0.25, 0.396000, 1.423077
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedRightcontrolrail
+          surfaceAxis: XZ
+        - label: Left stile
+          min: -0.21875, 0.396000, 1.0
+          max: -0.125, 0.500000, 1.423077
+          color: '#313131'
+          shape: Box
+        - label: Left stile face
+          min: -0.21875, 0.395000, 1.0
+          max: -0.125, 0.396000, 1.423077
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedLeftstile
+          surfaceAxis: XZ
+        - label: Bottom sill
+          min: -0.125, 0.386000, 1.0
+          max: 0.15625, 0.500000, 1.076923
+          color: '#676562'
+          shape: Box
+        - label: Bottom sill face
+          min: -0.125, 0.385000, 1.0
+          max: 0.15625, 0.386000, 1.076923
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedBottomsill
+          surfaceAxis: XZ
+        - label: Cross panel
+          min: -0.125, 0.411000, 1.076923
+          max: 0.15625, 0.500000, 1.423077
+          color: '#426A58'
+          shape: Box
+        - label: Cross panel face
+          min: -0.125, 0.410000, 1.076923
+          max: 0.15625, 0.411000, 1.423077
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedCrosspanel
+          surfaceAxis: XZ
+        - label: Indicator lights
+          min: 0.1875, 0.393000, 1.153846
+          max: 0.21875, 0.395000, 1.346154
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedEject1
+          surfaceAxis: XZ
+      delays:
+      - 0.1
+      - 0.1
+    deny-unshaded:
+      frames:
+      - parts:
+        - label: Header cap
+          min: -0.21875, 0.391000, 1.538462
+          max: 0.25, 0.500000, 1.615385
+          color: '#313131'
+          shape: Box
+        - label: Header cap face
+          min: -0.21875, 0.390000, 1.538462
+          max: 0.25, 0.391000, 1.615385
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedHeadercap
+          surfaceAxis: XZ
+        - label: Header slot
+          min: -0.21875, 0.441000, 1.5
+          max: 0.25, 0.500000, 1.538462
+          color: '#2A2926'
+          shape: Box
+        - label: Header slot face
+          min: -0.21875, 0.440000, 1.5
+          max: 0.25, 0.441000, 1.538462
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedHeaderslot
+          surfaceAxis: XZ
+        - label: Light box
+          min: -0.21875, 0.396000, 1.423077
+          max: 0.25, 0.500000, 1.5
+          color: '#9D9A93'
+          shape: Box
+        - label: Light box face
+          min: -0.21875, 0.395000, 1.423077
+          max: 0.25, 0.396000, 1.5
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedLightbox
+          surfaceAxis: XZ
+        - label: Right control rail
+          min: 0.15625, 0.396000, 1.0
+          max: 0.25, 0.500000, 1.423077
+          color: '#313131'
+          shape: Box
+        - label: Right control rail face
+          min: 0.15625, 0.395000, 1.0
+          max: 0.25, 0.396000, 1.423077
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedRightcontrolrail
+          surfaceAxis: XZ
+        - label: Left stile
+          min: -0.21875, 0.396000, 1.0
+          max: -0.125, 0.500000, 1.423077
+          color: '#313131'
+          shape: Box
+        - label: Left stile face
+          min: -0.21875, 0.395000, 1.0
+          max: -0.125, 0.396000, 1.423077
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedLeftstile
+          surfaceAxis: XZ
+        - label: Bottom sill
+          min: -0.125, 0.386000, 1.0
+          max: 0.15625, 0.500000, 1.076923
+          color: '#676562'
+          shape: Box
+        - label: Bottom sill face
+          min: -0.125, 0.385000, 1.0
+          max: 0.15625, 0.386000, 1.076923
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedBottomsill
+          surfaceAxis: XZ
+        - label: Cross panel
+          min: -0.125, 0.411000, 1.076923
+          max: 0.15625, 0.500000, 1.423077
+          color: '#426A58'
+          shape: Box
+        - label: Cross panel face
+          min: -0.125, 0.410000, 1.076923
+          max: 0.15625, 0.411000, 1.423077
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedCrosspanel
+          surfaceAxis: XZ
+        - label: Indicator lights
+          min: 0.1875, 0.393000, 1.153846
+          max: 0.21875, 0.395000, 1.346154
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedDeny0
+          surfaceAxis: XZ
+      - parts:
+        - label: Header cap
+          min: -0.21875, 0.391000, 1.538462
+          max: 0.25, 0.500000, 1.615385
+          color: '#313131'
+          shape: Box
+        - label: Header cap face
+          min: -0.21875, 0.390000, 1.538462
+          max: 0.25, 0.391000, 1.615385
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedHeadercap
+          surfaceAxis: XZ
+        - label: Header slot
+          min: -0.21875, 0.441000, 1.5
+          max: 0.25, 0.500000, 1.538462
+          color: '#2A2926'
+          shape: Box
+        - label: Header slot face
+          min: -0.21875, 0.440000, 1.5
+          max: 0.25, 0.441000, 1.538462
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedHeaderslot
+          surfaceAxis: XZ
+        - label: Light box
+          min: -0.21875, 0.396000, 1.423077
+          max: 0.25, 0.500000, 1.5
+          color: '#9D9A93'
+          shape: Box
+        - label: Light box face
+          min: -0.21875, 0.395000, 1.423077
+          max: 0.25, 0.396000, 1.5
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedLightbox
+          surfaceAxis: XZ
+        - label: Right control rail
+          min: 0.15625, 0.396000, 1.0
+          max: 0.25, 0.500000, 1.423077
+          color: '#313131'
+          shape: Box
+        - label: Right control rail face
+          min: 0.15625, 0.395000, 1.0
+          max: 0.25, 0.396000, 1.423077
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedRightcontrolrail
+          surfaceAxis: XZ
+        - label: Left stile
+          min: -0.21875, 0.396000, 1.0
+          max: -0.125, 0.500000, 1.423077
+          color: '#313131'
+          shape: Box
+        - label: Left stile face
+          min: -0.21875, 0.395000, 1.0
+          max: -0.125, 0.396000, 1.423077
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedLeftstile
+          surfaceAxis: XZ
+        - label: Bottom sill
+          min: -0.125, 0.386000, 1.0
+          max: 0.15625, 0.500000, 1.076923
+          color: '#676562'
+          shape: Box
+        - label: Bottom sill face
+          min: -0.125, 0.385000, 1.0
+          max: 0.15625, 0.386000, 1.076923
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedBottomsill
+          surfaceAxis: XZ
+        - label: Cross panel
+          min: -0.125, 0.411000, 1.076923
+          max: 0.15625, 0.500000, 1.423077
+          color: '#426A58'
+          shape: Box
+        - label: Cross panel face
+          min: -0.125, 0.410000, 1.076923
+          max: 0.15625, 0.411000, 1.423077
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedNanoMedCrosspanel
+          surfaceAxis: XZ
+        - label: Indicator lights
+          min: 0.1875, 0.393000, 1.153846
+          max: 0.21875, 0.395000, 1.346154
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DMapNanoMedDeny1
+          surfaceAxis: XZ
+      delays:
+      - 0.1
+      - 0.1
+  description: Stock NanoMed casing and indicators on the adjacent cabin bulkhead selected by the saved sprite offset.
+    Inferred depth and mounting height follow the original ThreeD dispenser.
+  yawOffset: 0

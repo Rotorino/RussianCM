@@ -68,6 +68,9 @@ public sealed partial class GhostThirdPartyCallSystem : EntitySystem
         if (caller.AttachedEntity is not { } entity || !HasComp<GhostComponent>(entity))
             return;
 
+        if (_thirdParty.ReinforcementsBlocked(entity))
+            return;
+
         if (PendingParty() is { } pending)
         {
             Deny(caller, "cmu-ghost-call-deny-pending",

@@ -1,4 +1,5 @@
 using Content.Shared._RMC14.Input;
+using Content.Shared._RuMC14.Input; // RuMC edit
 using Content.Shared.CMU14.Input;
 using Content.Shared.Input;
 using Robust.Shared.Input;
@@ -100,6 +101,10 @@ namespace Content.Client.Input
             // actions should be common (for ghosts, mobs, etc)
             common.AddFunction(ContentKeyFunctions.OpenActionsMenu);
             common.AddFunction(CMUKeyFunctions.CMUOpenPhraseWheel); // CMU14: quick phrase wheel
+            // RuMC edit start
+            common.AddFunction(RuMCKeyFunctions.RuMCLookLevelUp);
+            common.AddFunction(RuMCKeyFunctions.RuMCLookLevelDown);
+            // RuMC edit end
 
             foreach (var boundKey in ContentKeyFunctions.GetHotbarBoundKeys())
             {

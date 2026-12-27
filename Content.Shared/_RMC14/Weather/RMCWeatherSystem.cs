@@ -5,6 +5,7 @@ using Content.Shared.Light.Components;
 using Content.Shared.Light.EntitySystems;
 using Content.Shared.Weather;
 using Robust.Shared.Audio.Systems;
+using Robust.Shared.Configuration;
 using Robust.Shared.Map;
 using Robust.Shared.Map.Components;
 using Robust.Shared.Network;
@@ -17,6 +18,7 @@ namespace Content.Shared._RMC14.Weather;
 
 public sealed partial class RMCWeatherSystem : EntitySystem
 {
+    [Dependency] private IConfigurationManager _config = default!;
     [Dependency] private IGameTiming _timing = default!;
     [Dependency] private SharedMapSystem _mapSystem = default!;
     [Dependency] private SharedRoofSystem _roof = default!;
@@ -38,8 +40,24 @@ public sealed partial class RMCWeatherSystem : EntitySystem
         SubscribeLocalEvent<RMCWeatherCycleComponent, MapInitEvent>(OnMapInit);
     }
 
-    private void OnMapInit(Entity<RMCWeatherCycleComponent> ent, ref MapInitEvent args)
+    // CMU14 Begin: the server selects the climate once the game map and its floors are known.
+    public void ConfigureWinter(Entity<RMCWeatherCycleComponent> ent)
     {
+        ent.Comp.WeatherEvents = new()
+        {
+            new() { WeatherType = "WeatherSnowfallLight", Duration = TimeSpan.FromMinutes(3) },
+            new() { WeatherType = "WeatherSnowfallMedium", Duration = TimeSpan.FromMinutes(2) },
+        };
+        ent.Comp.MinTimeBetweenEvents = TimeSpan.FromMinutes(6);
+        ent.Comp.MinTimeVariance = TimeSpan.FromMinutes(4);
+        InitializeCycle(ent);
+    }
+
+    private void OnMapInit(Entity<RMCWeatherCycleComponent> ent, ref MapInitEvent args) => InitializeCycle(ent);
+
+    private void InitializeCycle(Entity<RMCWeatherCycleComponent> ent)
+    {
+        // CMU14 End
         if (ent.Comp.WeatherEvents.Count <= 0)
             return;
 
@@ -58,6 +76,10 @@ public sealed partial class RMCWeatherSystem : EntitySystem
             return false;
 
         if (!_area.IsWeatherEnabled((uid, grid), tileRef.GridIndices))
+            return false;
+
+        // Area grids bypass the generic upper-floor check in SharedWeatherSystem.
+        if (_config.GetCVar(WinterCVars.Enabled) && _zLevels.HasTileAbove(tileRef.GridIndices, uid))
             return false;
 
         var anchoredEntities = _mapSystem.GetAnchoredEntities(uid, grid, tileRef.GridIndices);
@@ -118,7 +140,7 @@ public sealed partial class RMCWeatherSystem : EntitySystem
             cycle.LastEventCooldown -= TimeSpan.FromSeconds(frameTime);
 
             // Process whether to start a weather event
-            if(cycle.LastEventCooldown <= TimeSpan.Zero)
+            if (cycle.LastEventCooldown <= TimeSpan.Zero && cycle.WeatherEvents.Count > 0)
             {
                 var weatherPick = _random.Pick(cycle.WeatherEvents);
                 cycle.CurrentEvent = weatherPick;

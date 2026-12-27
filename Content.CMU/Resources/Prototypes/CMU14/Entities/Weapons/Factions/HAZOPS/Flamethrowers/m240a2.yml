@@ -4,6 +4,8 @@
   name: M240A2 heavy incinerator unit
   description: The USCMC's answer to WY's Flammerwerfer 3. Much more effective than the standard M240, but inflicts a movement penality. Typically issued to HAZOPS.
   components:
+  - type: CMUGunDistantSound
+    maxRange: 0
   - type: RMCMagneticItem
   - type: Sprite
     sprite: CMU14/Weapons/Guns/HAZOPS/M240A2.rsi
@@ -25,7 +27,7 @@
     - Back
   - type: Gun
     cameraRecoilScalar: 0
-    fireRate: 0.8
+    fireRate: 0.77
     selectedMode: FullAuto
     availableModes:
     - FullAuto

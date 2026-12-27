@@ -16,6 +16,8 @@
       metabolismRate: 0.2 # a full 5u shell keeps someone under for about 25 seconds
       effects:
       - !type:GenericStatusEffect
+        conditions:
+        - !type:CMUSusceptibleToSedation
         key: Unconscious
         component: RMCUnconscious
         type: Update

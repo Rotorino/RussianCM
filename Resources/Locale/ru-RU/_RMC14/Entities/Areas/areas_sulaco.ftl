@@ -20,9 +20,9 @@ ent-RMCAreaShuttleDistressTransitBig = Аварийный шаттл «Боль�
 
 ent-RMCAreaShuttleDistressStartBig = Аварийный шаттл Большой
 
-ent-RMCAreaShuttleDistressTransitUpp = Аварийный шаттл СПП Транзит
+ent-RMCAreaShuttleDistressTransitUpp = Аварийный шаттл СПН Транзит
 
-ent-RMCAreaShuttleDistressStartUpp = Аварийный шаттл СПП
+ent-RMCAreaShuttleDistressStartUpp = Аварийный шаттл СПН
 
 ent-RMCAreaShuttleDistressTransitPmc = Аварийный шаттл ЧВК Транзит
 

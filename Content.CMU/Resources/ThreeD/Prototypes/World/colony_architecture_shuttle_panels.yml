@@ -1,0 +1,53 @@
+# wall1.png, CC-BY-SA-3.0. Taken from cmss13, icons/turf/shuttle.dmi at
+# https://github.com/cmss13-devs/cmss13/blob/24f6af93a52fe4099f05b27ec77c59877ddc662d/icons/turf/shuttle.dmi
+- type: cmu3DSurface
+  id: CMU3DWhiteShuttleWallSkin
+  atlasIndex: 19500
+  texture: /Textures/_RMC14/Structures/Walls/shuttle.rsi/wall1.png
+
+- type: cmu3DModel
+  id: CMU3DWhiteShuttlePanelWall
+  label: White shuttle panel wall
+  status: draft
+  sourcePrototypes:
+  - CMWallShuttleWhite
+  referencePrototype: CMWallShuttleWhite
+  referenceRsi: _RMC14/Structures/Walls/shuttle.rsi
+  referenceState: wall1
+  description: The original paired white panel and recessed grey surround form the crown. The exposed
+    elevations repeat the panels on a darker frame. Height follows the adjacent orange shuttle wall.
+  parts:
+  - label: dark backing and reveal
+    min: -0.5, -0.5, 0
+    max: 0.5, 0.5, 2.78
+    color: '#4D4D4D'
+  - label: original shuttle panel crown
+    min: -0.5, -0.5, 2.78
+    max: 0.5, 0.5, 2.80
+    color: '#FFFFFF'
+    surface: CMU3DWhiteShuttleWallSkin
+    surfaceAxis: XY
+  - label: south inset panels
+    min: -0.465, -0.515, 0.10
+    max: 0.465, -0.5, 2.69
+    color: '#FFFFFF'
+    surface: CMU3DWhiteShuttleWallSkin
+    surfaceAxis: XZ
+  - label: north inset panels
+    min: -0.465, 0.5, 0.10
+    max: 0.465, 0.515, 2.69
+    color: '#FFFFFF'
+    surface: CMU3DWhiteShuttleWallSkin
+    surfaceAxis: XZ
+  - label: west inset panels
+    min: -0.515, -0.465, 0.10
+    max: -0.5, 0.465, 2.69
+    color: '#FFFFFF'
+    surface: CMU3DWhiteShuttleWallSkin
+    surfaceAxis: YZ
+  - label: east inset panels
+    min: 0.5, -0.465, 0.10
+    max: 0.515, 0.465, 2.69
+    color: '#FFFFFF'
+    surface: CMU3DWhiteShuttleWallSkin
+    surfaceAxis: YZ

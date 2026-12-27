@@ -1,3 +1,4 @@
+using Content.Shared.Administration; // CMU14: staff skins
 using Robust.Shared.Prototypes;
 using Robust.Shared.Utility;
 
@@ -34,8 +35,16 @@ public sealed partial class RMCDonorGhostPrototype : IPrototype
     [DataField]
     public bool Free { get; private set; }
 
-    public bool HasAccess(Content.Shared._RMC14.LinkAccount.SharedRMCPatronTier? tier)
+    // CMU14 Begin: a subscription cannot unlock a staff uniform.
+    [DataField]
+    public bool AdminOnly { get; private set; }
+
+    public bool HasAccess(Content.Shared._RMC14.LinkAccount.SharedRMCPatronTier? tier, AdminData? admin = null)
     {
+        if (AdminOnly)
+            return admin != null && (admin.HasFlag(AdminFlags.Admin) || admin.HasFlag(AdminFlags.Host));
+
+        // CMU14 End
         return Free || Content.Shared._RMC14.DonorCapes.DonorCapeAccess.HasAccess(tier, RequiredPriority);
     }
 }

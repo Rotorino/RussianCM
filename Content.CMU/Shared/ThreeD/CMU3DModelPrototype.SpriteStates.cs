@@ -16,6 +16,9 @@ public sealed partial class CMU3DModelPrototype
     /// <summary>Opt in to an audited rotating source sprite instead of the default no-rotation frame contract.</summary>
     [DataField]
     public bool SourceSpriteRotates;
+
+    [DataField]
+    public bool SourcePinnedFacing;
 }
 
 [DataDefinition]

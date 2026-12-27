@@ -1,6 +1,7 @@
-﻿<Control
+<Control
     xmlns="https://spacestation14.io"
     xmlns:cc="clr-namespace:Content.Client.Administration.UI.CustomControls"
+    xmlns:polls="clr-namespace:Content.Client.RUMC.CommunityPolls"
     xmlns:controls="clr-namespace:Content.Client.UserInterface.Controls"
     Margin="4"
     MinSize="50 50">
@@ -11,6 +12,8 @@
             <cc:CommandButton Name="SetLoocButton" Command="togglechat LOOC" Text="{Loc server-looc-toggle}" ToggleMode="True" />
             <cc:CommandButton Name="SetDeadChatButton" Command="togglechat Dead" Text="{Loc server-dead-chat-toggle}" ToggleMode="True" />
         </GridContainer>
+        <!-- CMU14: community poll administration -->
+        <polls:CommunityPollAdminButton Name="CommunityPolls" Text="{Loc 'cmu-polls-title'}" />
 
         <BoxContainer Orientation="Vertical">
             <Label Text="{Loc server-afk-timers}" />

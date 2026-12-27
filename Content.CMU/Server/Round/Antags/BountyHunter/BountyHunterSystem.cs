@@ -1,4 +1,7 @@
 using Content.Server.Antag;
+using Content.Server.CMU14.Round.Antags.ColonyBounty;
+using Content.Server.CMU14.Systems;
+using Robust.Shared.Utility;
 using Content.Server.Station.Systems;
 using Content.Shared.StationRecords.Systems;
 using Content.Shared.CriminalRecords;
@@ -21,6 +24,7 @@ public sealed partial class BountyHunterSystem : EntitySystem
     [Dependency] private Content.Shared.CMU14.CriminalRecords.CMUUniversalRecordsSystem _universalRecords = default!;
     [Dependency] private StationRecordsSystem _stationRecords = default!;
     [Dependency] private IGameTiming _timing = default!;
+    [Dependency] private WantedSystem _wanted = default!;
 
     public override void Initialize()
     {
@@ -39,6 +43,11 @@ public sealed partial class BountyHunterSystem : EntitySystem
                 continue;
 
             comp.Faxed = true;
+            var heading = Loc.GetString("cmu-bounty-hunter-notice");
+            var body = Loc.GetString("cmu-bounty-hunter-authorized", ("hunter", FormattedMessage.EscapeText(MetaData(uid).EntityName)));
+            _wanted.SendFaxToGroup(ColonyCmbFax.MarshalBureauFaxGroup, heading, ColonyCmbFax.Build(heading, body),
+                "paper_stamp-cmb", [new() { StampedColor = Color.FromHex("#b0901b"), StampedName = "CMB" }],
+                ColonyCmbFax.CmbPaperPrototype);
             _antag.SendBriefing(uid, BuildTargetList(uid, comp), Color.FromHex("#b0901b"), null);
         }
     }
@@ -60,6 +69,7 @@ public sealed partial class BountyHunterSystem : EntitySystem
                 lines.Add(Loc.GetString("cmu-bounty-hunter-entry",
                     ("name", name),
                     ("bounty", record.Bounty),
+                    ("live", record.Bounty * 2),
                     ("reason", record.Reason ?? string.Empty)));
             }
         }

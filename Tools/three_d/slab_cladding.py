@@ -1,8 +1,9 @@
-"""Plain thin-cladding aperture fitting; caller proves exact source, anchoring and shared tile."""
+"""Thin floor-cladding aperture fitting; caller proves exact source, anchoring and shared tile."""
 from copy import deepcopy
 import math
 
 import slab_openings
+from deck_grate_runs import GRATE_RUNS
 
 TARGETS = frozenset(('CMCatwalk', 'CMCatwalkPrison', 'RMCCatwalkHybrisaElevator'))
 
@@ -17,13 +18,13 @@ def _vector(value, size):
     return result
 
 
-def clip_parts(parts, target_offset_gridXY, relative_yaw, openings):
+def clip_parts(parts, target_offset_gridXY, relative_yaw, openings, *, _pixel_run=False):
     """Return target-model-local parts; entity yaw/renderOffset must remain unchanged.
 
     Offset is the target pivot from tile center in grid XY; relative_yaw is target
     yaw minus grid yaw, in radians. The caller must also prove zero target Z offset.
     An unsupported part or aggregate fragment budget rejects the entire operation.
-    Textured parts are deliberately unsupported: resizing their bounds would stretch UVs.
+    Only known grate textures can be clipped. Decompose cut parts to avoid stretching UVs.
     """
     offset = _vector(target_offset_gridXY, 2)
     if not math.isfinite(relative_yaw):
@@ -33,10 +34,14 @@ def clip_parts(parts, target_offset_gridXY, relative_yaw, openings):
     # Validate even an empty/fully removed target against the entire opening contract.
     slab_openings.subtract((-.5, -.5, .5, .5), openings)
     c, s = math.cos(relative_yaw), math.sin(relative_yaw)
+    # Cardinal transforms must not turn a shared pixel edge into a sliver.
+    if (_pixel_run or any(p.get('surface') in GRATE_RUNS for p in parts)) and abs(c - round(c)) < 1e-9 and abs(s - round(s)) < 1e-9:
+        c, s = round(c), round(s)
     result = []
     for part in parts:
-        if part.get('shape', 'Box') != 'Box' or part.get('surface') or part.get('pitch', 0) != 0:
-            raise ValueError('Cladding aperture requires untextured, untilted boxes')
+        surface = part.get('surface')
+        if part.get('shape', 'Box') != 'Box' or (surface and surface not in GRATE_RUNS) or part.get('pitch', 0) != 0:
+            raise ValueError('Unsupported cladding surface, shape or pitch')
         lo, hi = _vector(part['min'], 3), _vector(part['max'], 3)
         if any(a >= b for a, b in zip(lo, hi)) or lo[2] < -.1 or hi[2] > .04:
             raise ValueError('Cladding must be wholly inside Z [-.1,.04] with positive dimensions')
@@ -53,7 +58,20 @@ def clip_parts(parts, target_offset_gridXY, relative_yaw, openings):
         hx, hy = (half[1], half[0]) if turn % 2 else (half[0], half[1])
         slab = (gx-hx, gy-hy, gx+hx, gy+hy)
         rectangles = slab_openings.subtract(slab, openings)
-        if rectangles == [slab]:
+        if surface:
+            width, height, pixels = GRATE_RUNS[surface]
+            if (part.get('surfaceAxis') != 'XY' or part.get('surfaceFlipU') or yaw or
+                    abs(half[0]*64-width) > .001 or abs(half[1]*64-height) > .001):
+                raise ValueError('Unexpected deck grate bounds or orientation')
+        if surface and rectangles and rectangles != [slab]:
+            # Reuse the plain-box clipping path for just the strips straddling the cut.
+            solid = {k: v for k, v in part.items() if not k.startswith('surface')}
+            for left, top, right, bottom, color in pixels:
+                strip = dict(solid, color=color,
+                             min=[lo[0]+left/32, hi[1]-bottom/32, lo[2]],
+                             max=[lo[0]+right/32, hi[1]-top/32, hi[2]])
+                result.extend(clip_parts([strip], offset, relative_yaw, openings, _pixel_run=True))
+        elif rectangles == [slab]:
             unchanged = deepcopy(part)
             unchanged.update(min=list(lo), max=list(hi))
             result.append(unchanged)

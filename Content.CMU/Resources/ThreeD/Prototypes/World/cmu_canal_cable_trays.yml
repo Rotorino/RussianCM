@@ -1,0 +1,1108 @@
+- type: cmu3DModel
+  id: CMU3DOverheadLatticeHorizontal5D
+  status: draft
+  label: Canal overhead lattice Horizontal5D
+  sourcePrototypes:
+  - RMCOverheadLatticeHorizontal5D
+  referencePrototype: RMCOverheadLatticeHorizontal5D
+  referenceRsi: _RMC14/Structures/overhead_lattice_hybrisa.rsi
+  referenceState: lattice5_d
+  placement: floor
+  sourceDirections: 1
+  sourceSpriteRotates: true
+  useEntityRotation: true
+  sourceSpriteOffset: 0, 0.5
+  description: Raised steel flanges and shallow cable runs. Inferred height matches the existing overhead
+    lattice.
+  parts:
+  - label: closed tip
+    color: '#FFFFFF'
+    surface: CMU3DCanalSteel54480
+    surfaceAxis: XY
+    min: 0.21875, -0.34375, 2.82000
+    max: 0.28125, 0.34375, 2.94000
+  - label: return lip
+    color: '#FFFFFF'
+    surface: CMU3DCanalSteel54481
+    surfaceAxis: XY
+    min: 0.28125, -0.3125, 2.83000
+    max: 0.3125, 0.3125, 2.93000
+  - label: north flange
+    color: '#FFFFFF'
+    surface: CMU3DCanalSteel54482
+    surfaceAxis: XY
+    min: -0.5, 0.1875, 2.82000
+    max: 0.21875, 0.34375, 2.94000
+  - label: south flange
+    color: '#FFFFFF'
+    surface: CMU3DCanalSteel54483
+    surfaceAxis: XY
+    min: -0.5, -0.34375, 2.82000
+    max: 0.21875, -0.15625, 2.94000
+  - label: yellow cable
+    color: '#FFFFFF'
+    surface: CMU3DCanalSteel54484
+    surfaceAxis: XY
+    min: -0.5, 0.15625, 2.84100
+    max: -0.28125, 0.1875, 2.91900
+  - label: braided channel
+    color: '#FFFFFF'
+    surface: CMU3DCanalSteel54485
+    surfaceAxis: XY
+    min: -0.5, -0.125, 2.84950
+    max: -0.28125, 0.15625, 2.91050
+  - label: blue cable
+    color: '#FFFFFF'
+    surface: CMU3DCanalSteel54486
+    surfaceAxis: XY
+    min: -0.5, -0.15625, 2.84100
+    max: -0.28125, -0.125, 2.91900
+  - label: clamp
+    color: '#FFFFFF'
+    surface: CMU3DCanalSteel54487
+    surfaceAxis: XY
+    min: -0.28125, -0.15625, 2.82850
+    max: -0.15625, 0.1875, 2.93150
+  - label: yellow cable
+    color: '#FFFFFF'
+    surface: CMU3DCanalSteel54488
+    surfaceAxis: XY
+    min: -0.15625, 0.15625, 2.84100
+    max: -0.03125, 0.1875, 2.91900
+  - label: braided channel
+    color: '#FFFFFF'
+    surface: CMU3DCanalSteel54489
+    surfaceAxis: XY
+    min: -0.15625, -0.125, 2.84950
+    max: -0.03125, 0.15625, 2.91050
+  - label: blue cable
+    color: '#FFFFFF'
+    surface: CMU3DCanalSteel54490
+    surfaceAxis: XY
+    min: -0.15625, -0.15625, 2.84100
+    max: -0.03125, -0.125, 2.91900
+  - label: clamp
+    color: '#FFFFFF'
+    surface: CMU3DCanalSteel54491
+    surfaceAxis: XY
+    min: -0.03125, -0.15625, 2.82850
+    max: 0.09375, 0.1875, 2.93150
+  - label: yellow cable
+    color: '#FFFFFF'
+    surface: CMU3DCanalSteel54492
+    surfaceAxis: XY
+    min: 0.09375, 0.15625, 2.84100
+    max: 0.21875, 0.1875, 2.91900
+  - label: braided channel
+    color: '#FFFFFF'
+    surface: CMU3DCanalSteel54493
+    surfaceAxis: XY
+    min: 0.09375, -0.125, 2.84950
+    max: 0.21875, 0.15625, 2.91050
+  - label: blue cable
+    color: '#FFFFFF'
+    surface: CMU3DCanalSteel54494
+    surfaceAxis: XY
+    min: 0.09375, -0.15625, 2.84100
+    max: 0.21875, -0.125, 2.91900
+  spriteStates:
+    lattice5_d:
+      frames:
+      - parts:
+        - label: closed tip
+          color: '#FFFFFF'
+          surface: CMU3DCanalSteel54480
+          surfaceAxis: XY
+          min: 0.21875, -0.34375, 2.82000
+          max: 0.28125, 0.34375, 2.94000
+        - label: return lip
+          color: '#FFFFFF'
+          surface: CMU3DCanalSteel54481
+          surfaceAxis: XY
+          min: 0.28125, -0.3125, 2.83000
+          max: 0.3125, 0.3125, 2.93000
+        - label: north flange
+          color: '#FFFFFF'
+          surface: CMU3DCanalSteel54482
+          surfaceAxis: XY
+          min: -0.5, 0.1875, 2.82000
+          max: 0.21875, 0.34375, 2.94000
+        - label: south flange
+          color: '#FFFFFF'
+          surface: CMU3DCanalSteel54483
+          surfaceAxis: XY
+          min: -0.5, -0.34375, 2.82000
+          max: 0.21875, -0.15625, 2.94000
+        - label: yellow cable
+          color: '#FFFFFF'
+          surface: CMU3DCanalSteel54484
+          surfaceAxis: XY
+          min: -0.5, 0.15625, 2.84100
+          max: -0.28125, 0.1875, 2.91900
+        - label: braided channel
+          color: '#FFFFFF'
+          surface: CMU3DCanalSteel54485
+          surfaceAxis: XY
+          min: -0.5, -0.125, 2.84950
+          max: -0.28125, 0.15625, 2.91050
+        - label: blue cable
+          color: '#FFFFFF'
+          surface: CMU3DCanalSteel54486
+          surfaceAxis: XY
+          min: -0.5, -0.15625, 2.84100
+          max: -0.28125, -0.125, 2.91900
+        - label: clamp
+          color: '#FFFFFF'
+          surface: CMU3DCanalSteel54487
+          surfaceAxis: XY
+          min: -0.28125, -0.15625, 2.82850
+          max: -0.15625, 0.1875, 2.93150
+        - label: yellow cable
+          color: '#FFFFFF'
+          surface: CMU3DCanalSteel54488
+          surfaceAxis: XY
+          min: -0.15625, 0.15625, 2.84100
+          max: -0.03125, 0.1875, 2.91900
+        - label: braided channel
+          color: '#FFFFFF'
+          surface: CMU3DCanalSteel54489
+          surfaceAxis: XY
+          min: -0.15625, -0.125, 2.84950
+          max: -0.03125, 0.15625, 2.91050
+        - label: blue cable
+          color: '#FFFFFF'
+          surface: CMU3DCanalSteel54490
+          surfaceAxis: XY
+          min: -0.15625, -0.15625, 2.84100
+          max: -0.03125, -0.125, 2.91900
+        - label: clamp
+          color: '#FFFFFF'
+          surface: CMU3DCanalSteel54491
+          surfaceAxis: XY
+          min: -0.03125, -0.15625, 2.82850
+          max: 0.09375, 0.1875, 2.93150
+        - label: yellow cable
+          color: '#FFFFFF'
+          surface: CMU3DCanalSteel54492
+          surfaceAxis: XY
+          min: 0.09375, 0.15625, 2.84100
+          max: 0.21875, 0.1875, 2.91900
+        - label: braided channel
+          color: '#FFFFFF'
+          surface: CMU3DCanalSteel54493
+          surfaceAxis: XY
+          min: 0.09375, -0.125, 2.84950
+          max: 0.21875, 0.15625, 2.91050
+        - label: blue cable
+          color: '#FFFFFF'
+          surface: CMU3DCanalSteel54494
+          surfaceAxis: XY
+          min: 0.09375, -0.15625, 2.84100
+          max: 0.21875, -0.125, 2.91900
+      delays:
+      - 1
+- type: cmu3DModel
+  id: CMU3DOverheadLatticeHorizontal6D
+  status: draft
+  label: Canal overhead lattice Horizontal6D
+  sourcePrototypes:
+  - RMCOverheadLatticeHorizontal6D
+  referencePrototype: RMCOverheadLatticeHorizontal6D
+  referenceRsi: _RMC14/Structures/overhead_lattice_hybrisa.rsi
+  referenceState: lattice6_d
+  placement: floor
+  sourceDirections: 1
+  sourceSpriteRotates: true
+  useEntityRotation: true
+  sourceSpriteOffset: 0, 0.5
+  description: Raised steel flanges and shallow cable runs. Inferred height matches the existing overhead
+    lattice.
+  parts:
+  - label: north flange
+    color: '#FFFFFF'
+    surface: CMU3DCanalSteel54495
+    surfaceAxis: XY
+    min: -0.5, 0.1875, 2.82000
+    max: 0.5, 0.34375, 2.94000
+  - label: south flange
+    color: '#FFFFFF'
+    surface: CMU3DCanalSteel54496
+    surfaceAxis: XY
+    min: -0.5, -0.34375, 2.82000
+    max: 0.5, -0.15625, 2.94000
+  - label: yellow cable
+    color: '#FFFFFF'
+    surface: CMU3DCanalSteel54497
+    surfaceAxis: XY
+    min: -0.5, 0.15625, 2.84100
+    max: -0.0625, 0.1875, 2.91900
+  - label: braided channel
+    color: '#FFFFFF'
+    surface: CMU3DCanalSteel54498
+    surfaceAxis: XY
+    min: -0.5, -0.125, 2.84950
+    max: -0.0625, 0.15625, 2.91050
+  - label: blue cable
+    color: '#FFFFFF'
+    surface: CMU3DCanalSteel54499
+    surfaceAxis: XY
+    min: -0.5, -0.15625, 2.84100
+    max: -0.0625, -0.125, 2.91900
+  - label: clamp
+    color: '#FFFFFF'
+    surface: CMU3DCanalSteel54500
+    surfaceAxis: XY
+    min: -0.0625, -0.15625, 2.82850
+    max: 0.0625, 0.1875, 2.93150
+  - label: yellow cable
+    color: '#FFFFFF'
+    surface: CMU3DCanalSteel54488
+    surfaceAxis: XY
+    min: 0.0625, 0.15625, 2.84100
+    max: 0.1875, 0.1875, 2.91900
+  - label: braided channel
+    color: '#FFFFFF'
+    surface: CMU3DCanalSteel54501
+    surfaceAxis: XY
+    min: 0.0625, -0.125, 2.84950
+    max: 0.1875, 0.15625, 2.91050
+  - label: blue cable
+    color: '#FFFFFF'
+    surface: CMU3DCanalSteel54490
+    surfaceAxis: XY
+    min: 0.0625, -0.15625, 2.84100
+    max: 0.1875, -0.125, 2.91900
+  - label: clamp
+    color: '#FFFFFF'
+    surface: CMU3DCanalSteel54502
+    surfaceAxis: XY
+    min: 0.1875, -0.15625, 2.82850
+    max: 0.3125, 0.1875, 2.93150
+  - label: yellow cable
+    color: '#FFFFFF'
+    surface: CMU3DCanalSteel54503
+    surfaceAxis: XY
+    min: 0.3125, 0.15625, 2.84100
+    max: 0.5, 0.1875, 2.91900
+  - label: braided channel
+    color: '#FFFFFF'
+    surface: CMU3DCanalSteel54504
+    surfaceAxis: XY
+    min: 0.3125, -0.125, 2.84950
+    max: 0.5, 0.15625, 2.91050
+  - label: blue cable
+    color: '#FFFFFF'
+    surface: CMU3DCanalSteel54505
+    surfaceAxis: XY
+    min: 0.3125, -0.15625, 2.84100
+    max: 0.5, -0.125, 2.91900
+  spriteStates:
+    lattice6_d:
+      frames:
+      - parts:
+        - label: north flange
+          color: '#FFFFFF'
+          surface: CMU3DCanalSteel54495
+          surfaceAxis: XY
+          min: -0.5, 0.1875, 2.82000
+          max: 0.5, 0.34375, 2.94000
+        - label: south flange
+          color: '#FFFFFF'
+          surface: CMU3DCanalSteel54496
+          surfaceAxis: XY
+          min: -0.5, -0.34375, 2.82000
+          max: 0.5, -0.15625, 2.94000
+        - label: yellow cable
+          color: '#FFFFFF'
+          surface: CMU3DCanalSteel54497
+          surfaceAxis: XY
+          min: -0.5, 0.15625, 2.84100
+          max: -0.0625, 0.1875, 2.91900
+        - label: braided channel
+          color: '#FFFFFF'
+          surface: CMU3DCanalSteel54498
+          surfaceAxis: XY
+          min: -0.5, -0.125, 2.84950
+          max: -0.0625, 0.15625, 2.91050
+        - label: blue cable
+          color: '#FFFFFF'
+          surface: CMU3DCanalSteel54499
+          surfaceAxis: XY
+          min: -0.5, -0.15625, 2.84100
+          max: -0.0625, -0.125, 2.91900
+        - label: clamp
+          color: '#FFFFFF'
+          surface: CMU3DCanalSteel54500
+          surfaceAxis: XY
+          min: -0.0625, -0.15625, 2.82850
+          max: 0.0625, 0.1875, 2.93150
+        - label: yellow cable
+          color: '#FFFFFF'
+          surface: CMU3DCanalSteel54488
+          surfaceAxis: XY
+          min: 0.0625, 0.15625, 2.84100
+          max: 0.1875, 0.1875, 2.91900
+        - label: braided channel
+          color: '#FFFFFF'
+          surface: CMU3DCanalSteel54501
+          surfaceAxis: XY
+          min: 0.0625, -0.125, 2.84950
+          max: 0.1875, 0.15625, 2.91050
+        - label: blue cable
+          color: '#FFFFFF'
+          surface: CMU3DCanalSteel54490
+          surfaceAxis: XY
+          min: 0.0625, -0.15625, 2.84100
+          max: 0.1875, -0.125, 2.91900
+        - label: clamp
+          color: '#FFFFFF'
+          surface: CMU3DCanalSteel54502
+          surfaceAxis: XY
+          min: 0.1875, -0.15625, 2.82850
+          max: 0.3125, 0.1875, 2.93150
+        - label: yellow cable
+          color: '#FFFFFF'
+          surface: CMU3DCanalSteel54503
+          surfaceAxis: XY
+          min: 0.3125, 0.15625, 2.84100
+          max: 0.5, 0.1875, 2.91900
+        - label: braided channel
+          color: '#FFFFFF'
+          surface: CMU3DCanalSteel54504
+          surfaceAxis: XY
+          min: 0.3125, -0.125, 2.84950
+          max: 0.5, 0.15625, 2.91050
+        - label: blue cable
+          color: '#FFFFFF'
+          surface: CMU3DCanalSteel54505
+          surfaceAxis: XY
+          min: 0.3125, -0.15625, 2.84100
+          max: 0.5, -0.125, 2.91900
+      delays:
+      - 1
+- type: cmu3DModel
+  id: CMU3DOverheadLatticeVertical1B
+  status: draft
+  label: Canal overhead lattice Vertical1B
+  sourcePrototypes:
+  - RMCOverheadLatticeVertical1B
+  referencePrototype: RMCOverheadLatticeVertical1B
+  referenceRsi: _RMC14/Structures/overhead_lattice_hybrisa.rsi
+  referenceState: lattice1_b
+  placement: floor
+  sourceDirections: 1
+  sourceSpriteRotates: true
+  useEntityRotation: true
+  sourceSpriteOffset: 0.25, 0.5
+  description: Raised steel flanges and shallow cable runs. Inferred height matches the existing overhead
+    lattice.
+  parts:
+  - label: south sill
+    color: '#FFFFFF'
+    surface: CMU3DCanalSteel54506
+    surfaceAxis: XY
+    min: -0.3125, -0.34375, 2.82000
+    max: 0.3125, -0.21875, 2.94000
+  - label: return lip
+    color: '#FFFFFF'
+    surface: CMU3DCanalSteel54507
+    surfaceAxis: XY
+    min: -0.28125, -0.375, 2.83000
+    max: 0.28125, -0.34375, 2.93000
+  - label: west flange
+    color: '#FFFFFF'
+    surface: CMU3DCanalSteel54508
+    surfaceAxis: XY
+    min: -0.3125, -0.21875, 2.82000
+    max: -0.15625, 0.5, 2.94000
+  - label: east flange
+    color: '#FFFFFF'
+    surface: CMU3DCanalSteel54509
+    surfaceAxis: XY
+    min: 0.15625, -0.21875, 2.82000
+    max: 0.3125, 0.5, 2.94000
+  - label: cable channel
+    color: '#FFFFFF'
+    surface: CMU3DCanalSteel54510
+    surfaceAxis: XY
+    min: -0.15625, 0.28125, 2.84450
+    max: 0.15625, 0.5, 2.91550
+  - label: clamp
+    color: '#FFFFFF'
+    surface: CMU3DCanalSteel54511
+    surfaceAxis: XY
+    min: -0.15625, 0.15625, 2.82850
+    max: 0.15625, 0.28125, 2.93150
+  - label: cable channel
+    color: '#FFFFFF'
+    surface: CMU3DCanalSteel54512
+    surfaceAxis: XY
+    min: -0.15625, 0.03125, 2.84450
+    max: 0.15625, 0.15625, 2.91550
+  - label: clamp
+    color: '#FFFFFF'
+    surface: CMU3DCanalSteel54511
+    surfaceAxis: XY
+    min: -0.15625, -0.09375, 2.82850
+    max: 0.15625, 0.03125, 2.93150
+  - label: cable channel
+    color: '#FFFFFF'
+    surface: CMU3DCanalSteel54513
+    surfaceAxis: XY
+    min: -0.15625, -0.21875, 2.84450
+    max: 0.15625, -0.09375, 2.91550
+  spriteStates:
+    lattice1_b:
+      frames:
+      - parts:
+        - label: south sill
+          color: '#FFFFFF'
+          surface: CMU3DCanalSteel54506
+          surfaceAxis: XY
+          min: -0.3125, -0.34375, 2.82000
+          max: 0.3125, -0.21875, 2.94000
+        - label: return lip
+          color: '#FFFFFF'
+          surface: CMU3DCanalSteel54507
+          surfaceAxis: XY
+          min: -0.28125, -0.375, 2.83000
+          max: 0.28125, -0.34375, 2.93000
+        - label: west flange
+          color: '#FFFFFF'
+          surface: CMU3DCanalSteel54508
+          surfaceAxis: XY
+          min: -0.3125, -0.21875, 2.82000
+          max: -0.15625, 0.5, 2.94000
+        - label: east flange
+          color: '#FFFFFF'
+          surface: CMU3DCanalSteel54509
+          surfaceAxis: XY
+          min: 0.15625, -0.21875, 2.82000
+          max: 0.3125, 0.5, 2.94000
+        - label: cable channel
+          color: '#FFFFFF'
+          surface: CMU3DCanalSteel54510
+          surfaceAxis: XY
+          min: -0.15625, 0.28125, 2.84450
+          max: 0.15625, 0.5, 2.91550
+        - label: clamp
+          color: '#FFFFFF'
+          surface: CMU3DCanalSteel54511
+          surfaceAxis: XY
+          min: -0.15625, 0.15625, 2.82850
+          max: 0.15625, 0.28125, 2.93150
+        - label: cable channel
+          color: '#FFFFFF'
+          surface: CMU3DCanalSteel54512
+          surfaceAxis: XY
+          min: -0.15625, 0.03125, 2.84450
+          max: 0.15625, 0.15625, 2.91550
+        - label: clamp
+          color: '#FFFFFF'
+          surface: CMU3DCanalSteel54511
+          surfaceAxis: XY
+          min: -0.15625, -0.09375, 2.82850
+          max: 0.15625, 0.03125, 2.93150
+        - label: cable channel
+          color: '#FFFFFF'
+          surface: CMU3DCanalSteel54513
+          surfaceAxis: XY
+          min: -0.15625, -0.21875, 2.84450
+          max: 0.15625, -0.09375, 2.91550
+      delays:
+      - 1
+- type: cmu3DModel
+  id: CMU3DOverheadLatticeVertical1C
+  status: draft
+  label: Canal overhead lattice Vertical1C
+  sourcePrototypes:
+  - RMCOverheadLatticeVertical1C
+  referencePrototype: RMCOverheadLatticeVertical1C
+  referenceRsi: _RMC14/Structures/overhead_lattice_hybrisa.rsi
+  referenceState: lattice1_c
+  placement: floor
+  sourceDirections: 1
+  sourceSpriteRotates: true
+  useEntityRotation: true
+  sourceSpriteOffset: 0.25, 0.5
+  description: Raised steel flanges and shallow cable runs. Inferred height matches the existing overhead
+    lattice.
+  parts:
+  - label: south sill
+    color: '#FFFFFF'
+    surface: CMU3DCanalSteel54506
+    surfaceAxis: XY
+    min: -0.3125, -0.34375, 2.82000
+    max: 0.3125, -0.21875, 2.94000
+  - label: return lip
+    color: '#FFFFFF'
+    surface: CMU3DCanalSteel54507
+    surfaceAxis: XY
+    min: -0.28125, -0.375, 2.83000
+    max: 0.28125, -0.34375, 2.93000
+  - label: west flange
+    color: '#FFFFFF'
+    surface: CMU3DCanalSteel54514
+    surfaceAxis: XY
+    min: -0.3125, -0.21875, 2.82000
+    max: -0.15625, 0.5, 2.94000
+  - label: east flange
+    color: '#FFFFFF'
+    surface: CMU3DCanalSteel54515
+    surfaceAxis: XY
+    min: 0.15625, -0.21875, 2.82000
+    max: 0.3125, 0.5, 2.94000
+  - label: cable channel
+    color: '#FFFFFF'
+    surface: CMU3DCanalSteel54516
+    surfaceAxis: XY
+    min: -0.15625, 0.28125, 2.84800
+    max: 0.15625, 0.5, 2.91200
+  - label: clamp
+    color: '#FFFFFF'
+    surface: CMU3DCanalSteel54517
+    surfaceAxis: XY
+    min: -0.15625, 0.15625, 2.82850
+    max: 0.15625, 0.28125, 2.93150
+  - label: cable channel
+    color: '#FFFFFF'
+    surface: CMU3DCanalSteel54518
+    surfaceAxis: XY
+    min: -0.15625, 0.03125, 2.84800
+    max: 0.15625, 0.15625, 2.91200
+  - label: clamp
+    color: '#FFFFFF'
+    surface: CMU3DCanalSteel54519
+    surfaceAxis: XY
+    min: -0.15625, -0.09375, 2.82850
+    max: 0.15625, 0.03125, 2.93150
+  - label: cable channel
+    color: '#FFFFFF'
+    surface: CMU3DCanalSteel54520
+    surfaceAxis: XY
+    min: -0.15625, -0.21875, 2.84800
+    max: 0.15625, -0.09375, 2.91200
+  spriteStates:
+    lattice1_c:
+      frames:
+      - parts:
+        - label: south sill
+          color: '#FFFFFF'
+          surface: CMU3DCanalSteel54506
+          surfaceAxis: XY
+          min: -0.3125, -0.34375, 2.82000
+          max: 0.3125, -0.21875, 2.94000
+        - label: return lip
+          color: '#FFFFFF'
+          surface: CMU3DCanalSteel54507
+          surfaceAxis: XY
+          min: -0.28125, -0.375, 2.83000
+          max: 0.28125, -0.34375, 2.93000
+        - label: west flange
+          color: '#FFFFFF'
+          surface: CMU3DCanalSteel54514
+          surfaceAxis: XY
+          min: -0.3125, -0.21875, 2.82000
+          max: -0.15625, 0.5, 2.94000
+        - label: east flange
+          color: '#FFFFFF'
+          surface: CMU3DCanalSteel54515
+          surfaceAxis: XY
+          min: 0.15625, -0.21875, 2.82000
+          max: 0.3125, 0.5, 2.94000
+        - label: cable channel
+          color: '#FFFFFF'
+          surface: CMU3DCanalSteel54516
+          surfaceAxis: XY
+          min: -0.15625, 0.28125, 2.84800
+          max: 0.15625, 0.5, 2.91200
+        - label: clamp
+          color: '#FFFFFF'
+          surface: CMU3DCanalSteel54517
+          surfaceAxis: XY
+          min: -0.15625, 0.15625, 2.82850
+          max: 0.15625, 0.28125, 2.93150
+        - label: cable channel
+          color: '#FFFFFF'
+          surface: CMU3DCanalSteel54518
+          surfaceAxis: XY
+          min: -0.15625, 0.03125, 2.84800
+          max: 0.15625, 0.15625, 2.91200
+        - label: clamp
+          color: '#FFFFFF'
+          surface: CMU3DCanalSteel54519
+          surfaceAxis: XY
+          min: -0.15625, -0.09375, 2.82850
+          max: 0.15625, 0.03125, 2.93150
+        - label: cable channel
+          color: '#FFFFFF'
+          surface: CMU3DCanalSteel54520
+          surfaceAxis: XY
+          min: -0.15625, -0.21875, 2.84800
+          max: 0.15625, -0.09375, 2.91200
+      delays:
+      - 1
+- type: cmu3DModel
+  id: CMU3DOverheadLatticeVertical2B
+  status: draft
+  label: Canal overhead lattice Vertical2B
+  sourcePrototypes:
+  - RMCOverheadLatticeVertical2B
+  referencePrototype: RMCOverheadLatticeVertical2B
+  referenceRsi: _RMC14/Structures/overhead_lattice_hybrisa.rsi
+  referenceState: lattice2_b
+  placement: floor
+  sourceDirections: 1
+  sourceSpriteRotates: true
+  useEntityRotation: true
+  sourceSpriteOffset: 0.25, 0.5
+  description: Raised steel flanges and shallow cable runs. Inferred height matches the existing overhead
+    lattice.
+  parts:
+  - label: north sill
+    color: '#FFFFFF'
+    surface: CMU3DCanalSteel54521
+    surfaceAxis: XY
+    min: -0.3125, 0.1875, 2.82000
+    max: 0.3125, 0.28125, 2.94000
+  - label: return lip
+    color: '#FFFFFF'
+    surface: CMU3DCanalSteel54522
+    surfaceAxis: XY
+    min: -0.28125, 0.28125, 2.83000
+    max: 0.28125, 0.3125, 2.93000
+  - label: west flange
+    color: '#FFFFFF'
+    surface: CMU3DCanalSteel54523
+    surfaceAxis: XY
+    min: -0.3125, -0.5, 2.82000
+    max: -0.15625, 0.1875, 2.94000
+  - label: east flange
+    color: '#FFFFFF'
+    surface: CMU3DCanalSteel54524
+    surfaceAxis: XY
+    min: 0.15625, -0.5, 2.82000
+    max: 0.3125, 0.1875, 2.94000
+  - label: cable channel
+    color: '#FFFFFF'
+    surface: CMU3DCanalSteel54525
+    surfaceAxis: XY
+    min: -0.15625, 0.125, 2.84450
+    max: 0.15625, 0.1875, 2.91550
+  - label: clamp
+    color: '#FFFFFF'
+    surface: CMU3DCanalSteel54511
+    surfaceAxis: XY
+    min: -0.15625, 0.0, 2.82850
+    max: 0.15625, 0.125, 2.93150
+  - label: cable channel
+    color: '#FFFFFF'
+    surface: CMU3DCanalSteel54526
+    surfaceAxis: XY
+    min: -0.15625, -0.5, 2.84450
+    max: 0.15625, 0.0, 2.91550
+  spriteStates:
+    lattice2_b:
+      frames:
+      - parts:
+        - label: north sill
+          color: '#FFFFFF'
+          surface: CMU3DCanalSteel54521
+          surfaceAxis: XY
+          min: -0.3125, 0.1875, 2.82000
+          max: 0.3125, 0.28125, 2.94000
+        - label: return lip
+          color: '#FFFFFF'
+          surface: CMU3DCanalSteel54522
+          surfaceAxis: XY
+          min: -0.28125, 0.28125, 2.83000
+          max: 0.28125, 0.3125, 2.93000
+        - label: west flange
+          color: '#FFFFFF'
+          surface: CMU3DCanalSteel54523
+          surfaceAxis: XY
+          min: -0.3125, -0.5, 2.82000
+          max: -0.15625, 0.1875, 2.94000
+        - label: east flange
+          color: '#FFFFFF'
+          surface: CMU3DCanalSteel54524
+          surfaceAxis: XY
+          min: 0.15625, -0.5, 2.82000
+          max: 0.3125, 0.1875, 2.94000
+        - label: cable channel
+          color: '#FFFFFF'
+          surface: CMU3DCanalSteel54525
+          surfaceAxis: XY
+          min: -0.15625, 0.125, 2.84450
+          max: 0.15625, 0.1875, 2.91550
+        - label: clamp
+          color: '#FFFFFF'
+          surface: CMU3DCanalSteel54511
+          surfaceAxis: XY
+          min: -0.15625, 0.0, 2.82850
+          max: 0.15625, 0.125, 2.93150
+        - label: cable channel
+          color: '#FFFFFF'
+          surface: CMU3DCanalSteel54526
+          surfaceAxis: XY
+          min: -0.15625, -0.5, 2.84450
+          max: 0.15625, 0.0, 2.91550
+      delays:
+      - 1
+- type: cmu3DModel
+  id: CMU3DOverheadLatticeVertical2C
+  status: draft
+  label: Canal overhead lattice Vertical2C
+  sourcePrototypes:
+  - RMCOverheadLatticeVertical2C
+  referencePrototype: RMCOverheadLatticeVertical2C
+  referenceRsi: _RMC14/Structures/overhead_lattice_hybrisa.rsi
+  referenceState: lattice2_c
+  placement: floor
+  sourceDirections: 1
+  sourceSpriteRotates: true
+  useEntityRotation: true
+  sourceSpriteOffset: 0.25, 0.5
+  description: Raised steel flanges and shallow cable runs. Inferred height matches the existing overhead
+    lattice.
+  parts:
+  - label: north sill
+    color: '#FFFFFF'
+    surface: CMU3DCanalSteel54527
+    surfaceAxis: XY
+    min: -0.3125, 0.1875, 2.82000
+    max: 0.3125, 0.28125, 2.94000
+  - label: return lip
+    color: '#FFFFFF'
+    surface: CMU3DCanalSteel54522
+    surfaceAxis: XY
+    min: -0.28125, 0.28125, 2.83000
+    max: 0.28125, 0.3125, 2.93000
+  - label: west flange
+    color: '#FFFFFF'
+    surface: CMU3DCanalSteel54528
+    surfaceAxis: XY
+    min: -0.3125, -0.5, 2.82000
+    max: -0.15625, 0.1875, 2.94000
+  - label: east flange
+    color: '#FFFFFF'
+    surface: CMU3DCanalSteel54529
+    surfaceAxis: XY
+    min: 0.15625, -0.5, 2.82000
+    max: 0.3125, 0.1875, 2.94000
+  - label: cable channel
+    color: '#FFFFFF'
+    surface: CMU3DCanalSteel54530
+    surfaceAxis: XY
+    min: -0.15625, 0.125, 2.84800
+    max: 0.15625, 0.1875, 2.91200
+  - label: clamp
+    color: '#FFFFFF'
+    surface: CMU3DCanalSteel54531
+    surfaceAxis: XY
+    min: -0.15625, 0.0, 2.82850
+    max: 0.15625, 0.125, 2.93150
+  - label: cable channel
+    color: '#FFFFFF'
+    surface: CMU3DCanalSteel54532
+    surfaceAxis: XY
+    min: -0.15625, -0.125, 2.84800
+    max: 0.15625, 0.0, 2.91200
+  - label: clamp
+    color: '#FFFFFF'
+    surface: CMU3DCanalSteel54533
+    surfaceAxis: XY
+    min: -0.15625, -0.25, 2.82850
+    max: 0.15625, -0.125, 2.93150
+  - label: cable channel
+    color: '#FFFFFF'
+    surface: CMU3DCanalSteel54534
+    surfaceAxis: XY
+    min: -0.15625, -0.375, 2.84800
+    max: 0.15625, -0.25, 2.91200
+  - label: clamp
+    color: '#FFFFFF'
+    surface: CMU3DCanalSteel54535
+    surfaceAxis: XY
+    min: -0.15625, -0.5, 2.82850
+    max: 0.15625, -0.375, 2.93150
+  spriteStates:
+    lattice2_c:
+      frames:
+      - parts:
+        - label: north sill
+          color: '#FFFFFF'
+          surface: CMU3DCanalSteel54527
+          surfaceAxis: XY
+          min: -0.3125, 0.1875, 2.82000
+          max: 0.3125, 0.28125, 2.94000
+        - label: return lip
+          color: '#FFFFFF'
+          surface: CMU3DCanalSteel54522
+          surfaceAxis: XY
+          min: -0.28125, 0.28125, 2.83000
+          max: 0.28125, 0.3125, 2.93000
+        - label: west flange
+          color: '#FFFFFF'
+          surface: CMU3DCanalSteel54528
+          surfaceAxis: XY
+          min: -0.3125, -0.5, 2.82000
+          max: -0.15625, 0.1875, 2.94000
+        - label: east flange
+          color: '#FFFFFF'
+          surface: CMU3DCanalSteel54529
+          surfaceAxis: XY
+          min: 0.15625, -0.5, 2.82000
+          max: 0.3125, 0.1875, 2.94000
+        - label: cable channel
+          color: '#FFFFFF'
+          surface: CMU3DCanalSteel54530
+          surfaceAxis: XY
+          min: -0.15625, 0.125, 2.84800
+          max: 0.15625, 0.1875, 2.91200
+        - label: clamp
+          color: '#FFFFFF'
+          surface: CMU3DCanalSteel54531
+          surfaceAxis: XY
+          min: -0.15625, 0.0, 2.82850
+          max: 0.15625, 0.125, 2.93150
+        - label: cable channel
+          color: '#FFFFFF'
+          surface: CMU3DCanalSteel54532
+          surfaceAxis: XY
+          min: -0.15625, -0.125, 2.84800
+          max: 0.15625, 0.0, 2.91200
+        - label: clamp
+          color: '#FFFFFF'
+          surface: CMU3DCanalSteel54533
+          surfaceAxis: XY
+          min: -0.15625, -0.25, 2.82850
+          max: 0.15625, -0.125, 2.93150
+        - label: cable channel
+          color: '#FFFFFF'
+          surface: CMU3DCanalSteel54534
+          surfaceAxis: XY
+          min: -0.15625, -0.375, 2.84800
+          max: 0.15625, -0.25, 2.91200
+        - label: clamp
+          color: '#FFFFFF'
+          surface: CMU3DCanalSteel54535
+          surfaceAxis: XY
+          min: -0.15625, -0.5, 2.82850
+          max: 0.15625, -0.375, 2.93150
+      delays:
+      - 1
+- type: cmu3DModel
+  id: CMU3DOverheadLatticeVertical3B
+  status: draft
+  label: Canal overhead lattice Vertical3B
+  sourcePrototypes:
+  - RMCOverheadLatticeVertical3B
+  referencePrototype: RMCOverheadLatticeVertical3B
+  referenceRsi: _RMC14/Structures/overhead_lattice_hybrisa.rsi
+  referenceState: lattice3_b
+  placement: floor
+  sourceDirections: 1
+  sourceSpriteRotates: true
+  useEntityRotation: true
+  sourceSpriteOffset: 0.25, 0.5
+  description: Raised steel flanges and shallow cable runs. Inferred height matches the existing overhead
+    lattice.
+  parts:
+  - label: west flange
+    color: '#FFFFFF'
+    surface: CMU3DCanalSteel54536
+    surfaceAxis: XY
+    min: -0.3125, -0.5, 2.82000
+    max: -0.15625, 0.5, 2.94000
+  - label: east flange
+    color: '#FFFFFF'
+    surface: CMU3DCanalSteel54537
+    surfaceAxis: XY
+    min: 0.15625, -0.5, 2.82000
+    max: 0.3125, 0.5, 2.94000
+  - label: cable channel
+    color: '#FFFFFF'
+    surface: CMU3DCanalSteel54538
+    surfaceAxis: XY
+    min: -0.15625, 0.25, 2.84450
+    max: 0.15625, 0.5, 2.91550
+  - label: clamp
+    color: '#FFFFFF'
+    surface: CMU3DCanalSteel54511
+    surfaceAxis: XY
+    min: -0.15625, 0.125, 2.82850
+    max: 0.15625, 0.25, 2.93150
+  - label: cable channel
+    color: '#FFFFFF'
+    surface: CMU3DCanalSteel54512
+    surfaceAxis: XY
+    min: -0.15625, 0.0, 2.84450
+    max: 0.15625, 0.125, 2.91550
+  - label: clamp
+    color: '#FFFFFF'
+    surface: CMU3DCanalSteel54511
+    surfaceAxis: XY
+    min: -0.15625, -0.125, 2.82850
+    max: 0.15625, 0.0, 2.93150
+  - label: cable channel
+    color: '#FFFFFF'
+    surface: CMU3DCanalSteel54539
+    surfaceAxis: XY
+    min: -0.15625, -0.5, 2.84450
+    max: 0.15625, -0.125, 2.91550
+  spriteStates:
+    lattice3_b:
+      frames:
+      - parts:
+        - label: west flange
+          color: '#FFFFFF'
+          surface: CMU3DCanalSteel54536
+          surfaceAxis: XY
+          min: -0.3125, -0.5, 2.82000
+          max: -0.15625, 0.5, 2.94000
+        - label: east flange
+          color: '#FFFFFF'
+          surface: CMU3DCanalSteel54537
+          surfaceAxis: XY
+          min: 0.15625, -0.5, 2.82000
+          max: 0.3125, 0.5, 2.94000
+        - label: cable channel
+          color: '#FFFFFF'
+          surface: CMU3DCanalSteel54538
+          surfaceAxis: XY
+          min: -0.15625, 0.25, 2.84450
+          max: 0.15625, 0.5, 2.91550
+        - label: clamp
+          color: '#FFFFFF'
+          surface: CMU3DCanalSteel54511
+          surfaceAxis: XY
+          min: -0.15625, 0.125, 2.82850
+          max: 0.15625, 0.25, 2.93150
+        - label: cable channel
+          color: '#FFFFFF'
+          surface: CMU3DCanalSteel54512
+          surfaceAxis: XY
+          min: -0.15625, 0.0, 2.84450
+          max: 0.15625, 0.125, 2.91550
+        - label: clamp
+          color: '#FFFFFF'
+          surface: CMU3DCanalSteel54511
+          surfaceAxis: XY
+          min: -0.15625, -0.125, 2.82850
+          max: 0.15625, 0.0, 2.93150
+        - label: cable channel
+          color: '#FFFFFF'
+          surface: CMU3DCanalSteel54539
+          surfaceAxis: XY
+          min: -0.15625, -0.5, 2.84450
+          max: 0.15625, -0.125, 2.91550
+      delays:
+      - 1
+- type: cmu3DModel
+  id: CMU3DOverheadLatticeVertical3C
+  status: draft
+  label: Canal overhead lattice Vertical3C
+  sourcePrototypes:
+  - RMCOverheadLatticeVertical3C
+  referencePrototype: RMCOverheadLatticeVertical3C
+  referenceRsi: _RMC14/Structures/overhead_lattice_hybrisa.rsi
+  referenceState: lattice3_c
+  placement: floor
+  sourceDirections: 1
+  sourceSpriteRotates: true
+  useEntityRotation: true
+  sourceSpriteOffset: 0.25, 0.5
+  description: Raised steel flanges and shallow cable runs. Inferred height matches the existing overhead
+    lattice.
+  parts:
+  - label: west flange
+    color: '#FFFFFF'
+    surface: CMU3DCanalSteel54540
+    surfaceAxis: XY
+    min: -0.3125, -0.5, 2.82000
+    max: -0.15625, 0.5, 2.94000
+  - label: east flange
+    color: '#FFFFFF'
+    surface: CMU3DCanalSteel54541
+    surfaceAxis: XY
+    min: 0.15625, -0.5, 2.82000
+    max: 0.3125, 0.5, 2.94000
+  - label: cable channel
+    color: '#FFFFFF'
+    surface: CMU3DCanalSteel54542
+    surfaceAxis: XY
+    min: -0.15625, 0.25, 2.84800
+    max: 0.15625, 0.5, 2.91200
+  - label: clamp
+    color: '#FFFFFF'
+    surface: CMU3DCanalSteel54543
+    surfaceAxis: XY
+    min: -0.15625, 0.125, 2.82850
+    max: 0.15625, 0.25, 2.93150
+  - label: cable channel
+    color: '#FFFFFF'
+    surface: CMU3DCanalSteel54544
+    surfaceAxis: XY
+    min: -0.15625, 0.0, 2.84800
+    max: 0.15625, 0.125, 2.91200
+  - label: clamp
+    color: '#FFFFFF'
+    surface: CMU3DCanalSteel54545
+    surfaceAxis: XY
+    min: -0.15625, -0.125, 2.82850
+    max: 0.15625, 0.0, 2.93150
+  - label: cable channel
+    color: '#FFFFFF'
+    surface: CMU3DCanalSteel54546
+    surfaceAxis: XY
+    min: -0.15625, -0.5, 2.84800
+    max: 0.15625, -0.125, 2.91200
+  spriteStates:
+    lattice3_c:
+      frames:
+      - parts:
+        - label: west flange
+          color: '#FFFFFF'
+          surface: CMU3DCanalSteel54540
+          surfaceAxis: XY
+          min: -0.3125, -0.5, 2.82000
+          max: -0.15625, 0.5, 2.94000
+        - label: east flange
+          color: '#FFFFFF'
+          surface: CMU3DCanalSteel54541
+          surfaceAxis: XY
+          min: 0.15625, -0.5, 2.82000
+          max: 0.3125, 0.5, 2.94000
+        - label: cable channel
+          color: '#FFFFFF'
+          surface: CMU3DCanalSteel54542
+          surfaceAxis: XY
+          min: -0.15625, 0.25, 2.84800
+          max: 0.15625, 0.5, 2.91200
+        - label: clamp
+          color: '#FFFFFF'
+          surface: CMU3DCanalSteel54543
+          surfaceAxis: XY
+          min: -0.15625, 0.125, 2.82850
+          max: 0.15625, 0.25, 2.93150
+        - label: cable channel
+          color: '#FFFFFF'
+          surface: CMU3DCanalSteel54544
+          surfaceAxis: XY
+          min: -0.15625, 0.0, 2.84800
+          max: 0.15625, 0.125, 2.91200
+        - label: clamp
+          color: '#FFFFFF'
+          surface: CMU3DCanalSteel54545
+          surfaceAxis: XY
+          min: -0.15625, -0.125, 2.82850
+          max: 0.15625, 0.0, 2.93150
+        - label: cable channel
+          color: '#FFFFFF'
+          surface: CMU3DCanalSteel54546
+          surfaceAxis: XY
+          min: -0.15625, -0.5, 2.84800
+          max: 0.15625, -0.125, 2.91200
+      delays:
+      - 1

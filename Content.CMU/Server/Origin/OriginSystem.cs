@@ -29,7 +29,7 @@ public sealed partial class OriginSystem : EntitySystem
         if (HasComp<YautjaComponent>(mob))
             return;
 
-        // Everyone carries the passport of their allegiance (or origin), origin or not.
+        // Citizenship may be selected even without a birthplace.
         _passport.GivePassport(mob, profile, job);
 
         if (profile.Origin == null)

@@ -1,0 +1,36 @@
+- type: cmu3DModel
+  id: CMU3DShipPrintCMPosterMissApril35
+  status: draft
+  label: CMPosterMissApril35
+  sourcePrototypes:
+  - CMPosterMissApril35
+  referencePrototype: CMPosterMissApril35
+  referenceRsi: _RMC14/Structures/Wallmounts/posters.rsi
+  referenceState: miss_april
+  sourceDirections: 1
+  useEntityRotation: true
+  parts: &id001
+  - label: Paper
+    min: -0.15875, 0.33225, 1.49375
+    max: 0.27875, 0.34025, 2.11875
+    color: '#B8AD95'
+  - label: Print
+    min: -0.15875, 0.33025, 1.49375
+    max: 0.27875, 0.33225, 2.11875
+    color: '#FFFFFF'
+    surface: CMU3DShipPosterArt9c08b0f5d43f26ddf64b
+    surfaceAxis: XZ
+  description: Stock printed pixels and saved facing. Inferred .010 paper depth and 1.9 center height. Osprey interior
+    skin at .34125 from saved pivot. Inferred .06 right adjustment clears the curved corner.
+  sourceSpriteOffset: 0,0
+  sourceSpriteRotates: true
+  spriteStates:
+    miss_april:
+      delays:
+      - 1
+      frames:
+      - parts: *id001
+- type: cmu3DSurface
+  id: CMU3DShipPosterArt9c08b0f5d43f26ddf64b
+  atlasIndex: 44916
+  texture: /Textures/CMU14/ThreeD/ShipPosters/CMU3DShipPosterArt9c08b0f5d43f26ddf64b.png

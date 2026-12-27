@@ -19,6 +19,29 @@ Skills provide relevant workflows, not additional approval gates. Reuse
 authorization already given. If an instruction blocks progress, identify
 its file, quote the relevant rule, and explain the remaining dependency.
 
+## Main and PvE
+
+Use [cmss13-devs/ColonialMarines14](https://github.com/cmss13-devs/ColonialMarines14)
+for both branches. Main uses `master` and PvE uses `pve`. Verify the remote URL,
+current branch and upstream before pushing. Older checkouts may still point
+to the former PvE repository.
+
+- Target Main changes and pull requests at `master`. Target PvE operations,
+  GM tools, lobby changes and server packaging at `pve`. Check the current
+  `master` changes before starting PvE work and bring them into `pve` when syncing.
+- Keep fixes that both servers need in separate commits. When updating both
+  branches, apply those commits to each and verify the resulting diffs.
+  Keep PvE gameplay and deployment settings out of Main.
+- Main and PvE share PostgreSQL. Preserve concurrent updates to the same
+  account. Credit overlapping playtime once per tracker and retain progress
+  on distinct roles. Test shared writes with `CMUSharedSave` against a disposable
+  local PostgreSQL database. Include the playtime and SQLite regression tests.
+- Treat a Git push and a live rollout as separate actions. For a shared-save
+  rollout, flush both servers, back up the database and let Main apply migrations.
+  Verify the secondary login has the required grants and both servers use the
+  same write protocol before admitting players. Follow the
+  [shared save guide](Tools/_CMU14/shared-saves/README.md).
+
 ## Ground changes in the source
 
 Read the relevant implementation and callers before editing. Verify APIs,

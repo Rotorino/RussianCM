@@ -1,12 +1,12 @@
 ent-CMUExpeditionScavenger = armed scavenger
     .desc = A survivor holding the wreck perimeter. Their battered rifle is very real.
 cmu-expedition-scavenger-identity = armed scavenger
-cmd-cmu-expedition-ai-desc = Spawn a scavenger squad here on any map, or at an expedition objective.
+cmd-cmu-expedition-ai-desc = Spawn a human AI squad here on any map, or at an expedition objective.
 cmd-cmu-expedition-ai-help = cmu-expedition-ai <map ID|here> [count: 1-12] [variant] [outfit]. Use Tab to browse roles, squad compositions and faction clothing. Outfits do not change friendlies, targets or IFF.
 cmu-expedition-here-no-player = The 'here' option needs your attached player or observer on a map with ground.
 cmu-expedition-ai-use-here = This map has no expedition objective. Stand or ghost over the desired ground and use cmu-expedition-ai here instead.
 cmu-expedition-ai-no-space = No safe ground was found nearby. Move away from cliffs, solid water boundaries, fire, or occupied ground.
-cmu-expedition-ai-deployed = Deployed {$count}/{$requested} {$variant} scavengers in squad {$squad} on map {$map}. Use cmu-expedition-orders to direct them.
+cmu-expedition-ai-deployed = Deployed {$count}/{$requested} {$variant} soldiers in squad {$squad} on map {$map}. Use cmu-expedition-orders to direct them.
 cmu-expedition-orders-none = No guards accepted the order. Check the squad ID and clear ground. Patrols need 2-8 waypoints; dead or player-controlled guards cannot receive movement orders.
 cmu-expedition-ai-orders-status = Orders: destination {$destination}, patrol {$patrolling}, waypoint {$waypoint}/{$points}, blocked {$blocked} (automatic retry).
 ent-CMUExpeditionScavengerPoor = scavenger scrapper

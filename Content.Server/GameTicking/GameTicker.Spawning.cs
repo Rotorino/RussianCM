@@ -258,14 +258,14 @@ namespace Content.Server.GameTicking
             bool force)
         {
             _distressSignal.TheHive = _hive.CreateHive("Xenomorph Prime", "CMXenoHive");
-            _hive.CreateHive("Mycelial Confluence", "CMUPathogenHive");
+            var pathogenHive = _hive.CreateHive("Mycelial Confluence", "CMUPathogenHive"); // CMU14
 
             // For presets without CMDistressSignalRule (e.g. AU14 DistressSignal), the planet map
             // has already been loaded by LoadMaps and CMDistressSignalRuleSystem.OnRulePlayerSpawning
             // won't run, so map-placed weeds/tunnels need their hive assigned here. CMDistressSignal
             // handles its own assignment after it loads the planet via SpawnXenoMap.
             if (!IsGameRuleActive<CMDistressSignalRuleComponent>())
-                _distressSignal.SetFriendlyHives(_distressSignal.TheHive);
+                _distressSignal.SetFriendlyHives(_distressSignal.TheHive, pathogenHive); // CMU14
 
             // Allow game rules to spawn players by themselves if needed. (For example, nuke ops or wizard)
             RaiseLocalEvent(new RulePlayerSpawningEvent(readyPlayers, profiles, force));
@@ -612,7 +612,6 @@ namespace Content.Server.GameTicking
             bool lateJoin = true,
             bool silent = false)
         {
-            if (!DiscordGate.EnsureCanPlay(player)) return; // CMU14
             if (IsThreatVoteRoundJoinBlocked(player))
                 return;
 
@@ -671,7 +670,6 @@ namespace Content.Server.GameTicking
             bool lateJoin = true,
             bool silent = false)
         {
-            if (!DiscordGate.EnsureCanPlay(player)) return; // CMU14
             // Can't spawn players with a dummy ticker!
             if (DummyTicker)
                 return;
@@ -1004,7 +1002,6 @@ namespace Content.Server.GameTicking
         /// <param name="silent" >Whether the player should be greeted upon joining</param>
         public void MakeJoinGame(ICommonSession player, EntityUid station, string? jobId = null, bool silent = false)
         {
-            if (!DiscordGate.EnsureCanPlay(player)) return; // CMU14
             if (!_playerGameStatuses.ContainsKey(player.UserId))
                 return;
 
@@ -1019,7 +1016,6 @@ namespace Content.Server.GameTicking
         /// </summary>
         public void JoinAsObserver(ICommonSession player)
         {
-            if (!DiscordGate.EnsureCanPlay(player)) return; // CMU14
             // Can't spawn players with a dummy ticker!
             if (DummyTicker)
                 return;
@@ -1034,7 +1030,6 @@ namespace Content.Server.GameTicking
         /// </summary>
         public void SpawnObserver(ICommonSession player)
         {
-            if (!DiscordGate.EnsureCanPlay(player)) return; // CMU14
             if (DummyTicker)
                 return;
 

@@ -1,0 +1,43 @@
+<DefaultWindow xmlns="https://spacestation14.io"
+               xmlns:controls="clr-namespace:Content.Client.UserInterface.Controls"
+               xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+               Title="{Loc 'cmu-polls-title'}" MinSize="620 370">
+    <PanelContainer Name="Backdrop">
+        <BoxContainer Orientation="Vertical" Margin="12" SeparationOverride="10">
+            <BoxContainer Orientation="Horizontal" SeparationOverride="6" MinHeight="34">
+                <Button Name="ActiveTab" Text="{Loc 'cmu-polls-active'}" MinWidth="118" />
+                <Button Name="ArchiveTab" Text="{Loc 'cmu-polls-archive'}" MinWidth="94" />
+                <Label Name="Status" HorizontalExpand="True" Align="Right" ClipText="True" Margin="6 0" />
+                <Button Name="CreatePoll" Text="{Loc 'cmu-polls-create'}" Visible="False" />
+                <Button Name="Reload" Text="{Loc 'cmu-polls-reload'}" />
+            </BoxContainer>
+            <BoxContainer Orientation="Horizontal" VerticalExpand="True" SeparationOverride="12">
+                <BoxContainer Name="Sidebar" Orientation="Vertical" SetWidth="264" SeparationOverride="8">
+                    <ScrollContainer Name="CardScroll" HScrollEnabled="False" VerticalExpand="True">
+                        <BoxContainer Name="Cards" Orientation="Vertical" SeparationOverride="8" HorizontalExpand="True" />
+                    </ScrollContainer>
+                    <BoxContainer Name="Pages" Orientation="Horizontal" Visible="False" SeparationOverride="5">
+                        <Button Name="Previous" HorizontalExpand="True" Text="{Loc 'cmu-polls-previous'}" />
+                        <Label Name="PageNumber" Margin="6 0" />
+                        <Button Name="Next" HorizontalExpand="True" Text="{Loc 'cmu-polls-next'}" />
+                    </BoxContainer>
+                </BoxContainer>
+                <PanelContainer Name="Sheet" HorizontalExpand="True">
+                    <BoxContainer Orientation="Vertical" Margin="18 16" SeparationOverride="12">
+                        <Label Name="Heading" StyleClasses="CrtHeadingSmall" ClipText="True" />
+                        <ScrollContainer Name="AnswerScroll" HScrollEnabled="False" VerticalExpand="True">
+                            <BoxContainer Name="Details" Orientation="Vertical" SeparationOverride="12"
+                                          HorizontalExpand="True" Margin="0 0 6 0" />
+                        </ScrollContainer>
+                        <controls:ConfirmButton Name="EndPoll" Text="{Loc 'cmu-polls-end'}"
+                                                ConfirmationText="{Loc 'cmu-polls-end-confirm'}" Visible="False" />
+                        <BoxContainer Name="Actions" Orientation="Vertical" SeparationOverride="8" Visible="False">
+                            <RichTextLabel Name="Notice" Text="{Loc 'cmu-polls-final'}" />
+                            <Button Name="Confirm" Text="{Loc 'cmu-polls-send'}" MinHeight="42" />
+                        </BoxContainer>
+                    </BoxContainer>
+                </PanelContainer>
+            </BoxContainer>
+        </BoxContainer>
+    </PanelContainer>
+</DefaultWindow>

@@ -38,12 +38,13 @@
     - state: base
       map: ["enum.TriggerVisualLayers.Base"]
     - state: wires
+  - type: BlastFishing
   - type: ExplodeOnTrigger
   - type: Explosive
     maxIntensity: 20
     intensitySlope: 8
     totalIntensity: 100
-    deleteAfterExplosion: false
+    deleteAfterExplosion: true
   - type: TriggerOnIgniterUse
     keyOut: ignite
   - type: TimerTrigger

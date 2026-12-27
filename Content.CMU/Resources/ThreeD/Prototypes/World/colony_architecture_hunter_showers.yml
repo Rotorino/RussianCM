@@ -1,0 +1,287 @@
+- type: cmu3DModel
+  id: CMU3DHunterShowerEast
+  status: draft
+  label: Hunter shower East
+  sourcePrototypes:
+  - CMUHunterShipPlacedBaseMachinePoweredShowerEast
+  referencePrototype: CMUHunterShipPlacedBaseMachinePoweredShowerEast
+  referenceRsi: CMU14/HunterShip/obj/structures/props/watercloset.rsi
+  referenceState: shower
+  referenceDirection: 2
+  sourceDirections: 4
+  sourcePinnedFacing: true
+  referenceTint: '#c1a384'
+  sourceSpriteOffset: 0,0
+  parts: &id001
+  - label: head
+    min: -0.397, -0.095, 2.23
+    max: -0.272, 0.095, 2.28
+    color: '#c1a384'
+    surface: CMU3DHunterShowerArt439c291b76dca5fde33f
+    surfaceAxis: XZ
+  - label: head
+    min: -0.42825, -0.095, 2.18
+    max: -0.24075, 0.095, 2.23
+    color: '#c1a384'
+    surface: CMU3DHunterShowerArtb1f045759fdfd13c2a5b
+    surfaceAxis: XZ
+  - label: head
+    min: -0.4595, -0.095, 2.13
+    max: -0.24075, 0.095, 2.18
+    color: '#c1a384'
+    surface: CMU3DHunterShowerArt8e6ee02038ba15ff0952
+    surfaceAxis: XZ
+  - label: head
+    min: -0.49075, -0.095, 2.08
+    max: -0.272, 0.095, 2.13
+    color: '#c1a384'
+    surface: CMU3DHunterShowerArtbc46b78ad6c2a349fa05
+    surfaceAxis: XZ
+  - label: head
+    min: -0.49075, -0.095, 2.03
+    max: -0.30325, 0.095, 2.08
+    color: '#c1a384'
+    surface: CMU3DHunterShowerArt51cf39fb26b0ff7384d0
+    surfaceAxis: XZ
+  - label: head
+    min: -0.522, -0.095, 1.98
+    max: -0.42825, 0.095, 2.03
+    color: '#c1a384'
+    surface: CMU3DHunterShowerArt53a056390d0a176ec500
+    surfaceAxis: XZ
+  - label: head
+    min: -0.397, -0.095, 1.98
+    max: -0.3345, 0.095, 2.03
+    color: '#c1a384'
+    surface: CMU3DHunterShowerArt1a45d393040bee2e9c55
+    surfaceAxis: XZ
+  - label: collar
+    min: -0.522, -0.076, 1.28
+    max: -0.397, 0.076, 1.48
+    color: '#c1a384'
+    surface: CMU3DHunterShowerArt003e5d5615cc0f307539
+    surfaceAxis: XZ
+  - label: pipe
+    min: -0.522, -0.043, 1.48
+    max: -0.42825, 0.043, 1.98
+    color: '#c1a384'
+    surface: CMU3DHunterShowerArt70d4efc2b2333709ac87
+    surfaceAxis: XZ
+  spriteStates:
+    shower:
+      frames:
+      - parts: *id001
+      delays:
+      - 1
+  description: Stock shower facing mounted to the recessed wall at .522. Height 1.28 to 2.28, hidden riser, elbow
+    and thickness are inferred.
+- type: cmu3DModel
+  id: CMU3DHunterShowerNorth
+  status: draft
+  label: Hunter shower North
+  sourcePrototypes:
+  - CMUHunterShipPlacedBaseMachinePoweredShowerNorth
+  referencePrototype: CMUHunterShipPlacedBaseMachinePoweredShowerNorth
+  referenceRsi: CMU14/HunterShip/obj/structures/props/watercloset.rsi
+  referenceState: shower
+  referenceDirection: 1
+  sourceDirections: 4
+  sourcePinnedFacing: true
+  referenceTint: '#c1a384'
+  sourceSpriteOffset: 0,0
+  parts: &id002
+  - label: lower collar
+    min: -0.075, -0.522, 1.28
+    max: 0.044, -0.408, 1.48
+    color: '#534739'
+  - label: riser
+    min: -0.054, -0.519, 1.48
+    max: 0.023, -0.442, 2.17
+    color: '#75634E'
+  - label: head
+    min: -0.0625, -0.272, 2.17
+    max: 0.03125, -0.24075, 2.27
+    color: '#c1a384'
+    surface: CMU3DHunterShowerArt0393fc64885a1c0ff03a
+    surfaceAxis: XY
+  - label: head
+    min: -0.09375, -0.30325, 2.17
+    max: 0.0625, -0.272, 2.27
+    color: '#c1a384'
+    surface: CMU3DHunterShowerArtccd899fa8d0e00e40735
+    surfaceAxis: XY
+  - label: head
+    min: -0.125, -0.36575, 2.17
+    max: 0.09375, -0.30325, 2.27
+    color: '#c1a384'
+    surface: CMU3DHunterShowerArt46df412556e96d87efcd
+    surfaceAxis: XY
+  - label: head
+    min: -0.09375, -0.397, 2.17
+    max: 0.0625, -0.36575, 2.27
+    color: '#c1a384'
+    surface: CMU3DHunterShowerArt42de37f521127b584638
+    surfaceAxis: XY
+  - label: collar
+    min: -0.0625, -0.522, 2.17
+    max: 0.03125, -0.397, 2.25
+    color: '#c1a384'
+    surface: CMU3DHunterShowerArt2723745272c5714d9904
+    surfaceAxis: XY
+  spriteStates:
+    shower:
+      frames:
+      - parts: *id002
+      delays:
+      - 1
+  description: Stock shower facing mounted to the recessed wall at .522. Height 1.28 to 2.28, hidden riser, elbow
+    and thickness are inferred.
+- type: cmu3DModel
+  id: CMU3DHunterShowerSouth
+  status: draft
+  label: Hunter shower South
+  sourcePrototypes:
+  - CMUHunterShipPlacedBaseMachinePoweredShowerSouthOffset0x22
+  referencePrototype: CMUHunterShipPlacedBaseMachinePoweredShowerSouthOffset0x22
+  referenceRsi: CMU14/HunterShip/obj/structures/props/watercloset.rsi
+  referenceState: shower
+  referenceDirection: 0
+  sourceDirections: 4
+  sourcePinnedFacing: true
+  referenceTint: '#c1a384'
+  sourceSpriteOffset: 0,0.6875
+  parts: &id003
+  - label: head
+    min: -0.0625, 0.22, 2.23
+    max: 0.03125, 0.38, 2.28
+    color: '#c1a384'
+    surface: CMU3DHunterShowerArt0393fc64885a1c0ff03a
+    surfaceAxis: XZ
+  - label: head
+    min: -0.09375, 0.22, 2.18
+    max: 0.0625, 0.38, 2.23
+    color: '#c1a384'
+    surface: CMU3DHunterShowerArt54077ea1728655d9d03d
+    surfaceAxis: XZ
+  - label: head
+    min: -0.125, 0.22, 2.08
+    max: 0.09375, 0.38, 2.18
+    color: '#c1a384'
+    surface: CMU3DHunterShowerArtc1ad03463c2565d1dbfb
+    surfaceAxis: XZ
+  - label: head
+    min: -0.09375, 0.22, 2.03
+    max: 0.0625, 0.38, 2.08
+    color: '#c1a384'
+    surface: CMU3DHunterShowerArtf958394ad3297871e2e2
+    surfaceAxis: XZ
+  - label: head
+    min: -0.0625, 0.22, 1.98
+    max: 0.03125, 0.38, 2.03
+    color: '#c1a384'
+    surface: CMU3DHunterShowerArtdb24e6ce82732d9d2b0a
+    surfaceAxis: XZ
+  - label: collar
+    min: -0.09375, 0.39, 1.28
+    max: 0.0625, 0.522, 1.48
+    color: '#c1a384'
+    surface: CMU3DHunterShowerArtc4171f88aca0f632a00e
+    surfaceAxis: XZ
+  - label: pipe
+    min: -0.0625, 0.407, 1.48
+    max: 0.03125, 0.502, 1.98
+    color: '#c1a384'
+    surface: CMU3DHunterShowerArt9ed4f0519f7d11dc067c
+    surfaceAxis: XZ
+  - label: elbow
+    min: -0.052, 0.38, 2.01
+    max: 0.021, 0.502, 2.09
+    color: '#655643'
+  spriteStates:
+    shower:
+      frames:
+      - parts: *id003
+      delays:
+      - 1
+  description: Stock shower facing mounted to the recessed wall at .522. Height 1.28 to 2.28, hidden riser, elbow
+    and thickness are inferred.
+- type: cmu3DSurface
+  id: CMU3DHunterShowerArt439c291b76dca5fde33f
+  atlasIndex: 22926
+  texture: /Textures/CMU14/ThreeD/HunterShowers/CMU3DHunterShowerArt439c291b76dca5fde33f.png
+- type: cmu3DSurface
+  id: CMU3DHunterShowerArtb1f045759fdfd13c2a5b
+  atlasIndex: 22927
+  texture: /Textures/CMU14/ThreeD/HunterShowers/CMU3DHunterShowerArtb1f045759fdfd13c2a5b.png
+- type: cmu3DSurface
+  id: CMU3DHunterShowerArt8e6ee02038ba15ff0952
+  atlasIndex: 22928
+  texture: /Textures/CMU14/ThreeD/HunterShowers/CMU3DHunterShowerArt8e6ee02038ba15ff0952.png
+- type: cmu3DSurface
+  id: CMU3DHunterShowerArtbc46b78ad6c2a349fa05
+  atlasIndex: 22929
+  texture: /Textures/CMU14/ThreeD/HunterShowers/CMU3DHunterShowerArtbc46b78ad6c2a349fa05.png
+- type: cmu3DSurface
+  id: CMU3DHunterShowerArt51cf39fb26b0ff7384d0
+  atlasIndex: 22930
+  texture: /Textures/CMU14/ThreeD/HunterShowers/CMU3DHunterShowerArt51cf39fb26b0ff7384d0.png
+- type: cmu3DSurface
+  id: CMU3DHunterShowerArt53a056390d0a176ec500
+  atlasIndex: 22931
+  texture: /Textures/CMU14/ThreeD/HunterShowers/CMU3DHunterShowerArt53a056390d0a176ec500.png
+- type: cmu3DSurface
+  id: CMU3DHunterShowerArt1a45d393040bee2e9c55
+  atlasIndex: 22932
+  texture: /Textures/CMU14/ThreeD/HunterShowers/CMU3DHunterShowerArt1a45d393040bee2e9c55.png
+- type: cmu3DSurface
+  id: CMU3DHunterShowerArt003e5d5615cc0f307539
+  atlasIndex: 22933
+  texture: /Textures/CMU14/ThreeD/HunterShowers/CMU3DHunterShowerArt003e5d5615cc0f307539.png
+- type: cmu3DSurface
+  id: CMU3DHunterShowerArt70d4efc2b2333709ac87
+  atlasIndex: 22934
+  texture: /Textures/CMU14/ThreeD/HunterShowers/CMU3DHunterShowerArt70d4efc2b2333709ac87.png
+- type: cmu3DSurface
+  id: CMU3DHunterShowerArt0393fc64885a1c0ff03a
+  atlasIndex: 22935
+  texture: /Textures/CMU14/ThreeD/HunterShowers/CMU3DHunterShowerArt0393fc64885a1c0ff03a.png
+- type: cmu3DSurface
+  id: CMU3DHunterShowerArtccd899fa8d0e00e40735
+  atlasIndex: 22936
+  texture: /Textures/CMU14/ThreeD/HunterShowers/CMU3DHunterShowerArtccd899fa8d0e00e40735.png
+- type: cmu3DSurface
+  id: CMU3DHunterShowerArt46df412556e96d87efcd
+  atlasIndex: 22937
+  texture: /Textures/CMU14/ThreeD/HunterShowers/CMU3DHunterShowerArt46df412556e96d87efcd.png
+- type: cmu3DSurface
+  id: CMU3DHunterShowerArt42de37f521127b584638
+  atlasIndex: 22938
+  texture: /Textures/CMU14/ThreeD/HunterShowers/CMU3DHunterShowerArt42de37f521127b584638.png
+- type: cmu3DSurface
+  id: CMU3DHunterShowerArt2723745272c5714d9904
+  atlasIndex: 22939
+  texture: /Textures/CMU14/ThreeD/HunterShowers/CMU3DHunterShowerArt2723745272c5714d9904.png
+- type: cmu3DSurface
+  id: CMU3DHunterShowerArt54077ea1728655d9d03d
+  atlasIndex: 22940
+  texture: /Textures/CMU14/ThreeD/HunterShowers/CMU3DHunterShowerArt54077ea1728655d9d03d.png
+- type: cmu3DSurface
+  id: CMU3DHunterShowerArtc1ad03463c2565d1dbfb
+  atlasIndex: 22941
+  texture: /Textures/CMU14/ThreeD/HunterShowers/CMU3DHunterShowerArtc1ad03463c2565d1dbfb.png
+- type: cmu3DSurface
+  id: CMU3DHunterShowerArtf958394ad3297871e2e2
+  atlasIndex: 22942
+  texture: /Textures/CMU14/ThreeD/HunterShowers/CMU3DHunterShowerArtf958394ad3297871e2e2.png
+- type: cmu3DSurface
+  id: CMU3DHunterShowerArtdb24e6ce82732d9d2b0a
+  atlasIndex: 22943
+  texture: /Textures/CMU14/ThreeD/HunterShowers/CMU3DHunterShowerArtdb24e6ce82732d9d2b0a.png
+- type: cmu3DSurface
+  id: CMU3DHunterShowerArtc4171f88aca0f632a00e
+  atlasIndex: 22944
+  texture: /Textures/CMU14/ThreeD/HunterShowers/CMU3DHunterShowerArtc4171f88aca0f632a00e.png
+- type: cmu3DSurface
+  id: CMU3DHunterShowerArt9ed4f0519f7d11dc067c
+  atlasIndex: 22945
+  texture: /Textures/CMU14/ThreeD/HunterShowers/CMU3DHunterShowerArt9ed4f0519f7d11dc067c.png

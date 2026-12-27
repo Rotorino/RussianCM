@@ -112,9 +112,9 @@ ent-RMCAreaStrataInteriorOutpostAdmin = Аванпост - Администра�
 
 ent-RMCAreaStrataInteriorOutpostSecurity = Аванпост - Безопасность
 
-ent-RMCAreaStrataInteriorSupplyShuttleSof = СПП-ДС-3 «Волк»
+ent-RMCAreaStrataInteriorSupplyShuttleSof = СПН-ДС-3 «Волк»
 
-ent-RMCAreaStrataInteriorShuttleSof = СПП-ДС-3 «Ворон»
+ent-RMCAreaStrataInteriorShuttleSof = СПН-ДС-3 «Ворон»
 
 ent-RMCAreaStrataInteriorOutpostEngiDromeShuttleMK3 = ВДВК Орел Мк 3
 

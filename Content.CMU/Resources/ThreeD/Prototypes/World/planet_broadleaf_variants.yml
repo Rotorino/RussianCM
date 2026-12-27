@@ -1,0 +1,5617 @@
+- type: cmu3DModel
+  id: CMU3DPlanetTree01
+  randomSpritePrototypes:
+  - CMUFloraTree
+  randomSpriteLayer: body
+  label: CMU broadleaf tree01
+  sourcePrototypes: []
+  status: draft
+  description: Uses the CMU3DBroadleafTree01 geometry for CMUFloraTree's selected body state tree01. The source
+    sprite controls variant selection.
+  referencePrototype: CMUFloraTree
+  referenceRsi: /Textures/Objects/Decoration/Flora/flora_trees.rsi
+  referenceState: tree01
+  sourceDirections: 1
+  parts:
+  - label: Ground shadow
+    min: -1.5, -0.6, 0.007
+    max: 1.5, 2.4, 0.01
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35910
+    surfaceAxis: XY
+  - label: foliage 0 1
+    min: -0.65625, -0.196144, 2.34375
+    max: -0.34375, 0.117686, 2.5625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35911
+    surfaceAxis: XZ
+  - label: limb 0 1
+    shape: Ellipsoid
+    min: -0.40625, 0, 2.34375
+    max: -0.34375, 0.239296, 2.53125
+    color: '#5B703B'
+  - label: foliage 0 2
+    min: -0.34375, -0.36679, 2.34375
+    max: -0.03125, 0.220074, 2.65625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35912
+    surfaceAxis: XZ
+  - label: limb 0 2
+    shape: Ellipsoid
+    min: -0.34375, 0, 2.34375
+    max: -0.03125, 0.447483, 2.5625
+    color: '#5C853F'
+  - label: foliage 0 3
+    min: -0.03125, -0.336257, 2.34375
+    max: 0.28125, 0.201754, 2.625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35913
+    surfaceAxis: XZ
+  - label: limb 0 3
+    shape: Ellipsoid
+    min: -0.03125, 0, 2.34375
+    max: 0.0625, 0.410233, 2.59375
+    color: '#5B703B'
+  - label: foliage 0 4
+    min: 0.28125, -0.288743, 2.34375
+    max: 0.59375, 0.173246, 2.625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35914
+    surfaceAxis: XZ
+  - label: limb 0 4
+    shape: Ellipsoid
+    min: 0.28125, 0, 2.34375
+    max: 0.53125, 0.352267, 2.46875
+    color: '#5C853F'
+  - label: foliage 0 5
+    min: 0.59375, -0.280869, 2.375
+    max: 0.65625, 0.168521, 2.46875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35915
+    surfaceAxis: XZ
+  - label: limb 0 5
+    shape: Ellipsoid
+    min: 0.59375, 0, 2.375
+    max: 0.65625, 0.34266, 2.4375
+    color: '#535A37'
+  - label: foliage 1 0
+    min: -0.71875, -0.242246, 2
+    max: -0.65625, 0.145348, 2.34375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35916
+    surfaceAxis: XZ
+  - label: limb 1 0
+    shape: Ellipsoid
+    min: -0.71875, 0, 2.25
+    max: -0.65625, 0.29554, 2.3125
+    color: '#424437'
+  - label: foliage 1 1
+    min: -0.65625, -0.545103, 2
+    max: -0.34375, 0.327062, 2.34375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35917
+    surfaceAxis: XZ
+  - label: limb 1 1
+    shape: Ellipsoid
+    min: -0.59375, 0, 2
+    max: -0.34375, 0.665026, 2.34375
+    color: '#45482F'
+  - label: foliage 1 2
+    min: -0.34375, -0.6905, 2
+    max: -0.03125, 0.4143, 2.34375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35918
+    surfaceAxis: XZ
+  - label: limb 1 2
+    shape: Ellipsoid
+    min: -0.34375, 0, 2
+    max: -0.03125, 0.84241, 2.34375
+    color: '#45482F'
+  - label: foliage 1 3
+    min: -0.03125, -0.7145, 2
+    max: 0.28125, 0.4287, 2.34375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35919
+    surfaceAxis: XZ
+  - label: limb 1 3
+    shape: Ellipsoid
+    min: -0.03125, 0, 2
+    max: 0.28125, 0.87169, 2.34375
+    color: '#535A37'
+  - label: foliage 1 4
+    min: 0.28125, -0.537886, 2
+    max: 0.59375, 0.322731, 2.34375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35920
+    surfaceAxis: XZ
+  - label: limb 1 4
+    shape: Ellipsoid
+    min: 0.28125, 0, 2.03125
+    max: 0.59375, 0.65622, 2.15625
+    color: '#535A37'
+  - label: foliage 1 5
+    min: 0.59375, -0.361168, 2
+    max: 0.8125, 0.216701, 2.21875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35921
+    surfaceAxis: XZ
+  - label: limb 1 5
+    shape: Ellipsoid
+    min: 0.59375, 0, 2.0625
+    max: 0.75, 0.440624, 2.1875
+    color: '#3E3634'
+  - label: foliage 2 0
+    min: -0.875, -0.379123, 1.6875
+    max: -0.65625, 0.227474, 2
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35922
+    surfaceAxis: XZ
+  - label: limb 2 0
+    shape: Ellipsoid
+    min: -0.78125, 0, 1.6875
+    max: -0.65625, 0.46253, 1.96875
+    color: '#4A5731'
+  - label: foliage 2 1
+    min: -0.65625, -0.5705, 1.6875
+    max: -0.34375, 0.3423, 2
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35923
+    surfaceAxis: XZ
+  - label: limb 2 1
+    shape: Ellipsoid
+    min: -0.65625, 0, 1.6875
+    max: -0.34375, 0.69601, 2
+    color: '#5B703B'
+  - label: foliage 2 2
+    min: -0.34375, -0.6905, 1.6875
+    max: -0.03125, 0.4143, 2
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35924
+    surfaceAxis: XZ
+  - label: limb 2 2
+    shape: Ellipsoid
+    min: -0.34375, 0, 1.6875
+    max: -0.03125, 0.84241, 2
+    color: '#535A37'
+  - label: foliage 2 3
+    min: -0.03125, -0.696921, 1.6875
+    max: 0.28125, 0.418152, 2
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35925
+    surfaceAxis: XZ
+  - label: limb 2 3
+    shape: Ellipsoid
+    min: -0.03125, 0, 1.8125
+    max: 0.28125, 0.850243, 2
+    color: '#231D1B'
+  - label: foliage 2 4
+    min: 0.28125, -0.5945, 1.6875
+    max: 0.59375, 0.3567, 2
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35926
+    surfaceAxis: XZ
+  - label: limb 2 4
+    shape: Ellipsoid
+    min: 0.28125, 0, 1.6875
+    max: 0.59375, 0.72529, 2
+    color: '#39382F'
+  - label: foliage 2 5
+    min: 0.59375, -0.337907, 1.6875
+    max: 0.8125, 0.202744, 2
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35927
+    surfaceAxis: XZ
+  - label: limb 2 5
+    shape: Ellipsoid
+    min: 0.59375, 0, 1.6875
+    max: 0.65625, 0.412246, 1.96875
+    color: '#4A5731'
+  - label: foliage 3 0
+    min: -0.96875, -0.351573, 1.34375
+    max: -0.65625, 0.210944, 1.6875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35928
+    surfaceAxis: XZ
+  - label: limb 3 0
+    shape: Ellipsoid
+    min: -0.90625, 0, 1.375
+    max: -0.65625, 0.428919, 1.5625
+    color: '#5C853F'
+  - label: foliage 3 1
+    min: -0.65625, -0.566229, 1.34375
+    max: -0.34375, 0.339737, 1.6875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35929
+    surfaceAxis: XZ
+  - label: limb 3 1
+    shape: Ellipsoid
+    min: -0.625, 0, 1.34375
+    max: -0.34375, 0.690799, 1.6875
+    color: '#302927'
+  - label: foliage 3 2
+    min: -0.34375, -0.6905, 1.34375
+    max: -0.03125, 0.4143, 1.6875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35930
+    surfaceAxis: XZ
+  - label: limb 3 2
+    shape: Ellipsoid
+    min: -0.34375, 0, 1.34375
+    max: -0.03125, 0.84241, 1.6875
+    color: '#39382F'
+  - label: foliage 3 3
+    min: -0.03125, -0.709151, 1.34375
+    max: 0.28125, 0.425491, 1.6875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35931
+    surfaceAxis: XZ
+  - label: limb 3 3
+    shape: Ellipsoid
+    min: -0.03125, 0, 1.375
+    max: 0.28125, 0.865164, 1.6875
+    color: '#3E3634'
+  - label: foliage 3 4
+    min: 0.28125, -0.590049, 1.34375
+    max: 0.59375, 0.35403, 1.6875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35932
+    surfaceAxis: XZ
+  - label: limb 3 4
+    shape: Ellipsoid
+    min: 0.28125, 0, 1.375
+    max: 0.59375, 0.71986, 1.6875
+    color: '#535A37'
+  - label: foliage 3 5
+    min: 0.59375, -0.422553, 1.34375
+    max: 0.90625, 0.253532, 1.6875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35933
+    surfaceAxis: XZ
+  - label: limb 3 5
+    shape: Ellipsoid
+    min: 0.59375, 0, 1.375
+    max: 0.84375, 0.515514, 1.6875
+    color: '#424437'
+  - label: foliage 4 0
+    min: -0.96875, -0.272214, 1
+    max: -0.65625, 0.163328, 1.34375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35934
+    surfaceAxis: XZ
+  - label: limb 4 0
+    shape: Ellipsoid
+    min: -0.71875, 0, 1.09375
+    max: -0.65625, 0.332101, 1.34375
+    color: '#45482F'
+  - label: foliage 4 1
+    min: -0.65625, -0.557733, 1
+    max: -0.34375, 0.33464, 1.34375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35935
+    surfaceAxis: XZ
+  - label: limb 4 1
+    shape: Ellipsoid
+    min: -0.625, 0, 1.1875
+    max: -0.34375, 0.680434, 1.34375
+    color: '#5C853F'
+  - label: foliage 4 2
+    min: -0.34375, -0.6905, 1
+    max: -0.03125, 0.4143, 1.34375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35936
+    surfaceAxis: XZ
+  - label: limb 4 2
+    shape: Ellipsoid
+    min: -0.34375, 0, 1
+    max: -0.03125, 0.84241, 1.34375
+    color: '#424437'
+  - label: foliage 4 3
+    min: -0.03125, -0.709151, 1
+    max: 0.28125, 0.425491, 1.34375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35937
+    surfaceAxis: XZ
+  - label: limb 4 3
+    shape: Ellipsoid
+    min: -0.03125, 0, 1
+    max: 0.28125, 0.865164, 1.3125
+    color: '#39382F'
+  - label: foliage 4 4
+    min: 0.28125, -0.56368, 1
+    max: 0.59375, 0.338208, 1.34375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35938
+    surfaceAxis: XZ
+  - label: limb 4 4
+    shape: Ellipsoid
+    min: 0.28125, 0, 1
+    max: 0.59375, 0.68769, 1.1875
+    color: '#45482F'
+  - label: foliage 4 5
+    min: 0.59375, -0.338017, 1
+    max: 0.9375, 0.20281, 1.34375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35939
+    surfaceAxis: XZ
+  - label: limb 4 5
+    shape: Ellipsoid
+    min: 0.59375, 0, 1.125
+    max: 0.8125, 0.412381, 1.3125
+    color: '#5C853F'
+  - label: foliage 5 0
+    min: -0.71875, -0.419488, 0.75
+    max: -0.65625, 0.251693, 0.90625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35940
+    surfaceAxis: XZ
+  - label: limb 5 0
+    shape: Ellipsoid
+    min: -0.71875, 0, 0.78125
+    max: -0.65625, 0.511775, 0.875
+    color: '#535A37'
+  - label: foliage 5 1
+    min: -0.65625, -0.385257, 0.6875
+    max: -0.34375, 0.231154, 1
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35941
+    surfaceAxis: XZ
+  - label: limb 5 1
+    shape: Ellipsoid
+    min: -0.65625, 0, 0.78125
+    max: -0.5625, 0.470013, 0.90625
+    color: '#3E3634'
+  - label: foliage 5 2
+    min: -0.34375, -0.623756, 0.6875
+    max: -0.03125, 0.374254, 1
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35942
+    surfaceAxis: XZ
+  - label: limb 5 2
+    shape: Ellipsoid
+    min: -0.28125, 0, 0.75
+    max: -0.03125, 0.760983, 1
+    color: '#231D1B'
+  - label: foliage 5 3
+    min: -0.03125, -0.7145, 0.6875
+    max: 0.28125, 0.4287, 1
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35943
+    surfaceAxis: XZ
+  - label: limb 5 3
+    shape: Ellipsoid
+    min: -0.03125, 0, 0.6875
+    max: 0.28125, 0.87169, 1
+    color: '#39382F'
+  - label: foliage 5 4
+    min: 0.28125, -0.509347, 0.6875
+    max: 0.59375, 0.305608, 1
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35944
+    surfaceAxis: XZ
+  - label: limb 5 4
+    shape: Ellipsoid
+    min: 0.28125, 0, 0.875
+    max: 0.59375, 0.621403, 1
+    color: '#45482F'
+  - label: foliage 5 5
+    min: 0.59375, -0.271793, 0.6875
+    max: 0.71875, 0.163076, 1
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35945
+    surfaceAxis: XZ
+  - label: limb 5 5
+    shape: Ellipsoid
+    min: 0.59375, 0, 0.9375
+    max: 0.71875, 0.331588, 1
+    color: '#45482F'
+  - label: foliage 6 1
+    min: -0.625, -0.133333, 0.34375
+    max: -0.34375, 0.08, 0.6875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35946
+    surfaceAxis: XZ
+  - label: limb 6 1
+    shape: CylinderZ
+    min: -0.5, 0, 0.34375
+    max: -0.34375, 0.162667, 0.40625
+    color: '#2E2623'
+  - label: foliage 6 2
+    min: -0.34375, -0.162727, 0.34375
+    max: -0.03125, 0.0976364, 0.6875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35947
+    surfaceAxis: XZ
+  - label: limb 6 2
+    shape: CylinderZ
+    min: -0.28125, 0, 0.34375
+    max: -0.03125, 0.198527, 0.4375
+    color: '#231D1B'
+  - label: foliage 6 3
+    min: -0.03125, -0.188182, 0.34375
+    max: 0.28125, 0.112909, 0.6875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35948
+    surfaceAxis: XZ
+  - label: limb 6 3
+    shape: CylinderZ
+    min: -0.03125, 0, 0.34375
+    max: 0.0625, 0.229582, 0.6875
+    color: '#231D1B'
+  - label: foliage 6 4
+    min: 0.28125, -0.149091, 0.34375
+    max: 0.59375, 0.0894545, 0.6875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35949
+    surfaceAxis: XZ
+  - label: limb 6 4
+    shape: CylinderZ
+    min: 0.34375, 0, 0.5625
+    max: 0.5, 0.181891, 0.6875
+    color: '#424437'
+  - label: foliage 6 5
+    min: 0.59375, -0.2, 0.59375
+    max: 0.65625, 0.12, 0.6875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35950
+    surfaceAxis: XZ
+  - label: limb 6 5
+    shape: CylinderZ
+    min: 0.59375, 0, 0.59375
+    max: 0.65625, 0.244, 0.6875
+    color: '#3E3634'
+  - label: foliage 7 1
+    min: -0.5625, -0.128571, 0.28125
+    max: -0.34375, 0.0771429, 0.34375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35951
+    surfaceAxis: XZ
+  - label: foliage 7 2
+    min: -0.34375, -0.142222, 0.0625
+    max: -0.03125, 0.0853333, 0.34375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35952
+    surfaceAxis: XZ
+  - label: limb 7 2
+    shape: CylinderZ
+    min: -0.3125, 0, 0.1875
+    max: -0.1875, 0.173511, 0.25
+    color: '#231D1B'
+  - label: foliage 7 3
+    min: -0.03125, -0.145556, 0.0625
+    max: 0.28125, 0.0873333, 0.34375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35953
+    surfaceAxis: XZ
+  - label: limb 7 3
+    shape: CylinderZ
+    min: 0.125, 0, 0.09375
+    max: 0.21875, 0.177578, 0.21875
+    color: '#2E2623'
+  - label: foliage 7 4
+    min: 0.28125, -0.133636, 0
+    max: 0.59375, 0.0801818, 0.34375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35954
+    surfaceAxis: XZ
+  - label: limb 7 4
+    shape: CylinderZ
+    min: 0.34375, 0, 0.1875
+    max: 0.53125, 0.163036, 0.25
+    color: '#231D1B'
+  - label: foliage 7 5
+    min: 0.59375, -0.183333, 0.1875
+    max: 0.65625, 0.11, 0.28125
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35955
+    surfaceAxis: XZ
+  - label: limb 7 5
+    shape: CylinderZ
+    min: 0.59375, 0, 0.1875
+    max: 0.65625, 0.223667, 0.25
+    color: '#231D1B'
+- type: cmu3DModel
+  id: CMU3DPlanetTree02
+  randomSpritePrototypes:
+  - CMUFloraTree
+  randomSpriteLayer: body
+  label: CMU broadleaf tree02
+  sourcePrototypes: []
+  status: draft
+  description: Uses the CMU3DBroadleafTree02 geometry for CMUFloraTree's selected body state tree02. The source
+    sprite controls variant selection.
+  referencePrototype: CMUFloraTree
+  referenceRsi: /Textures/Objects/Decoration/Flora/flora_trees.rsi
+  referenceState: tree02
+  sourceDirections: 1
+  parts:
+  - label: Ground shadow
+    min: -1.5, -0.6, 0.007
+    max: 1.5, 2.4, 0.01
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35995
+    surfaceAxis: XY
+  - label: foliage 0 1
+    min: -0.53125, -0.38874, 2.0625
+    max: -0.5, 0.233244, 2.09375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35996
+    surfaceAxis: XZ
+  - label: foliage 0 2
+    min: -0.5, -0.316168, 1.96875
+    max: -0.15625, 0.189701, 2.21875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35997
+    surfaceAxis: XZ
+  - label: limb 0 2
+    shape: Ellipsoid
+    min: -0.25, 0, 1.96875
+    max: -0.15625, 0.385725, 2.1875
+    color: '#5B703B'
+  - label: foliage 0 3
+    min: -0.15625, -0.388412, 1.96875
+    max: 0.1875, 0.233047, 2.25
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35998
+    surfaceAxis: XZ
+  - label: limb 0 3
+    shape: Ellipsoid
+    min: -0.15625, 0, 1.96875
+    max: 0.15625, 0.473863, 2.09375
+    color: '#3E3634'
+  - label: foliage 0 4
+    min: 0.1875, -0.295686, 1.96875
+    max: 0.53125, 0.177411, 2.1875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35999
+    surfaceAxis: XZ
+  - label: limb 0 4
+    shape: Ellipsoid
+    min: 0.1875, 0, 1.96875
+    max: 0.53125, 0.360737, 2.03125
+    color: '#535A37'
+  - label: foliage 0 5
+    min: 0.53125, -0.280563, 1.96875
+    max: 0.59375, 0.168338, 2.0625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface36415
+    surfaceAxis: XZ
+  - label: foliage 1 1
+    min: -0.8125, -0.48218, 1.6875
+    max: -0.5, 0.289308, 1.96875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface36416
+    surfaceAxis: XZ
+  - label: limb 1 1
+    shape: Ellipsoid
+    min: -0.71875, 0, 1.6875
+    max: -0.5, 0.588259, 1.90625
+    color: '#39382F'
+  - label: foliage 1 2
+    min: -0.5, -0.693187, 1.6875
+    max: -0.15625, 0.415912, 1.96875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface36417
+    surfaceAxis: XZ
+  - label: limb 1 2
+    shape: Ellipsoid
+    min: -0.46875, 0, 1.6875
+    max: -0.15625, 0.845688, 1.96875
+    color: '#424437'
+  - label: foliage 1 3
+    min: -0.15625, -0.819, 1.6875
+    max: 0.1875, 0.4914, 1.96875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface36418
+    surfaceAxis: XZ
+  - label: limb 1 3
+    shape: Ellipsoid
+    min: -0.15625, 0, 1.6875
+    max: 0.1875, 0.99918, 1.96875
+    color: '#424437'
+  - label: foliage 1 4
+    min: 0.1875, -0.675596, 1.6875
+    max: 0.53125, 0.405357, 1.96875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface36419
+    surfaceAxis: XZ
+  - label: limb 1 4
+    shape: Ellipsoid
+    min: 0.1875, 0, 1.6875
+    max: 0.5, 0.824227, 1.9375
+    color: '#4A5731'
+  - label: foliage 1 5
+    min: 0.53125, -0.262706, 1.6875
+    max: 0.625, 0.157624, 1.96875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface36420
+    surfaceAxis: XZ
+  - label: foliage 2 0
+    min: -1.15625, -0.35781, 1.40625
+    max: -0.84375, 0.214686, 1.5625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface36421
+    surfaceAxis: XZ
+  - label: limb 2 0
+    shape: Ellipsoid
+    min: -1.125, 0, 1.40625
+    max: -0.875, 0.436528, 1.5
+    color: '#535A37'
+  - label: foliage 2 1
+    min: -0.84375, -0.446278, 1.40625
+    max: -0.5, 0.267767, 1.6875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface36422
+    surfaceAxis: XZ
+  - label: limb 2 1
+    shape: Ellipsoid
+    min: -0.6875, 0, 1.53125
+    max: -0.5, 0.544459, 1.6875
+    color: '#231D1B'
+  - label: foliage 2 2
+    min: -0.5, -0.699, 1.40625
+    max: -0.15625, 0.4194, 1.6875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface36423
+    surfaceAxis: XZ
+  - label: limb 2 2
+    shape: Ellipsoid
+    min: -0.5, 0, 1.40625
+    max: -0.15625, 0.85278, 1.6875
+    color: '#45482F'
+  - label: foliage 2 3
+    min: -0.15625, -0.819, 1.40625
+    max: 0.1875, 0.4914, 1.6875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface36424
+    surfaceAxis: XZ
+  - label: limb 2 3
+    shape: Ellipsoid
+    min: -0.15625, 0, 1.40625
+    max: 0.1875, 0.99918, 1.6875
+    color: '#5B703B'
+  - label: foliage 2 4
+    min: 0.1875, -0.681286, 1.40625
+    max: 0.53125, 0.408772, 1.6875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface36425
+    surfaceAxis: XZ
+  - label: limb 2 4
+    shape: Ellipsoid
+    min: 0.1875, 0, 1.40625
+    max: 0.46875, 0.831169, 1.6875
+    color: '#424437'
+  - label: foliage 2 5
+    min: 0.53125, -0.439146, 1.40625
+    max: 0.6875, 0.263487, 1.6875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface36426
+    surfaceAxis: XZ
+  - label: limb 2 5
+    shape: Ellipsoid
+    min: 0.53125, 0, 1.5625
+    max: 0.65625, 0.535758, 1.6875
+    color: '#45482F'
+  - label: foliage 3 0
+    min: -1.1875, -0.382248, 1.125
+    max: -0.84375, 0.229349, 1.40625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface36427
+    surfaceAxis: XZ
+  - label: limb 3 0
+    shape: Ellipsoid
+    min: -1.0625, 0, 1.125
+    max: -0.84375, 0.466342, 1.40625
+    color: '#424437'
+  - label: foliage 3 1
+    min: -0.84375, -0.567, 1.125
+    max: -0.5, 0.3402, 1.40625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface36428
+    surfaceAxis: XZ
+  - label: limb 3 1
+    shape: Ellipsoid
+    min: -0.84375, 0, 1.125
+    max: -0.5, 0.69174, 1.40625
+    color: '#535A37'
+  - label: foliage 3 2
+    min: -0.5, -0.699, 1.125
+    max: -0.15625, 0.4194, 1.40625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface36429
+    surfaceAxis: XZ
+  - label: limb 3 2
+    shape: Ellipsoid
+    min: -0.5, 0, 1.125
+    max: -0.15625, 0.85278, 1.40625
+    color: '#535A37'
+  - label: foliage 3 3
+    min: -0.15625, -0.819, 1.125
+    max: 0.1875, 0.4914, 1.40625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface36430
+    surfaceAxis: XZ
+  - label: limb 3 3
+    shape: Ellipsoid
+    min: -0.15625, 0, 1.125
+    max: 0.1875, 0.99918, 1.40625
+    color: '#535A37'
+  - label: foliage 3 4
+    min: 0.1875, -0.687, 1.125
+    max: 0.53125, 0.4122, 1.40625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface36431
+    surfaceAxis: XZ
+  - label: limb 3 4
+    shape: Ellipsoid
+    min: 0.1875, 0, 1.125
+    max: 0.53125, 0.83814, 1.40625
+    color: '#5B703B'
+  - label: foliage 3 5
+    min: 0.53125, -0.462652, 1.125
+    max: 0.84375, 0.277591, 1.40625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface36432
+    surfaceAxis: XZ
+  - label: limb 3 5
+    shape: Ellipsoid
+    min: 0.53125, 0, 1.125
+    max: 0.78125, 0.564435, 1.28125
+    color: '#5B703B'
+  - label: foliage 4 0
+    min: -1.09375, -0.316601, 0.9375
+    max: -0.84375, 0.189961, 1.125
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface36433
+    surfaceAxis: XZ
+  - label: limb 4 0
+    shape: Ellipsoid
+    min: -1.09375, 0, 1.0625
+    max: -0.84375, 0.386253, 1.125
+    color: '#362E2C'
+  - label: foliage 4 1
+    min: -0.84375, -0.54361, 0.84375
+    max: -0.5, 0.326166, 1.125
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface36434
+    surfaceAxis: XZ
+  - label: limb 4 1
+    shape: Ellipsoid
+    min: -0.75, 0, 0.84375
+    max: -0.5, 0.663204, 1.125
+    color: '#45482F'
+  - label: foliage 4 2
+    min: -0.5, -0.693187, 0.84375
+    max: -0.15625, 0.415912, 1.125
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface36435
+    surfaceAxis: XZ
+  - label: limb 4 2
+    shape: Ellipsoid
+    min: -0.5, 0, 0.84375
+    max: -0.25, 0.845688, 1.125
+    color: '#362E2C'
+  - label: foliage 4 3
+    min: -0.15625, -0.819, 0.84375
+    max: 0.1875, 0.4914, 1.125
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface36436
+    surfaceAxis: XZ
+  - label: limb 4 3
+    shape: Ellipsoid
+    min: -0.15625, 0, 0.84375
+    max: 0.1875, 0.99918, 1.125
+    color: '#231D1B'
+  - label: foliage 4 4
+    min: 0.1875, -0.687, 0.84375
+    max: 0.53125, 0.4122, 1.125
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface36437
+    surfaceAxis: XZ
+  - label: limb 4 4
+    shape: Ellipsoid
+    min: 0.1875, 0, 0.84375
+    max: 0.53125, 0.83814, 1.125
+    color: '#45482F'
+  - label: foliage 4 5
+    min: 0.53125, -0.412396, 0.84375
+    max: 0.875, 0.247438, 1.125
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface36438
+    surfaceAxis: XZ
+  - label: limb 4 5
+    shape: Ellipsoid
+    min: 0.53125, 0, 0.9375
+    max: 0.75, 0.503123, 1.125
+    color: '#39382F'
+  - label: foliage 5 1
+    min: -0.84375, -0.413141, 0.5625
+    max: -0.5, 0.247885, 0.84375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface36439
+    surfaceAxis: XZ
+  - label: limb 5 1
+    shape: Ellipsoid
+    min: -0.78125, 0, 0.71875
+    max: -0.5625, 0.504032, 0.84375
+    color: '#302927'
+  - label: foliage 5 2
+    min: -0.5, -0.576459, 0.5625
+    max: -0.15625, 0.345876, 0.84375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface36440
+    surfaceAxis: XZ
+  - label: limb 5 2
+    shape: Ellipsoid
+    min: -0.46875, 0, 0.6875
+    max: -0.25, 0.70328, 0.84375
+    color: '#231D1B'
+  - label: foliage 5 3
+    min: -0.15625, -0.765269, 0.5625
+    max: 0.1875, 0.459161, 0.84375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface36441
+    surfaceAxis: XZ
+  - label: limb 5 3
+    shape: Ellipsoid
+    min: -0.15625, 0, 0.71875
+    max: 0.1875, 0.933628, 0.84375
+    color: '#3E3634'
+  - label: foliage 5 4
+    min: 0.1875, -0.609083, 0.5625
+    max: 0.53125, 0.36545, 0.84375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface36442
+    surfaceAxis: XZ
+  - label: limb 5 4
+    shape: Ellipsoid
+    min: 0.1875, 0, 0.6875
+    max: 0.53125, 0.743081, 0.84375
+    color: '#362E2C'
+  - label: foliage 5 5
+    min: 0.53125, -0.461262, 0.59375
+    max: 0.71875, 0.276757, 0.84375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface36443
+    surfaceAxis: XZ
+  - label: limb 5 5
+    shape: Ellipsoid
+    min: 0.53125, 0, 0.65625
+    max: 0.65625, 0.56274, 0.8125
+    color: '#362E2C'
+  - label: foliage 6 1
+    min: -0.6875, -0.148148, 0.28125
+    max: -0.5, 0.0888889, 0.5625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface36444
+    surfaceAxis: XZ
+  - label: limb 6 1
+    shape: CylinderZ
+    min: -0.65625, 0, 0.4375
+    max: -0.5625, 0.180741, 0.53125
+    color: '#4A5731'
+  - label: foliage 6 2
+    min: -0.5, -0.150505, 0.28125
+    max: -0.15625, 0.090303, 0.5625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface36445
+    surfaceAxis: XZ
+  - label: limb 6 2
+    shape: CylinderZ
+    min: -0.40625, 0, 0.28125
+    max: -0.15625, 0.183616, 0.34375
+    color: '#231D1B'
+  - label: foliage 6 3
+    min: -0.15625, -0.179798, 0.28125
+    max: 0.1875, 0.107879, 0.5625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface36446
+    surfaceAxis: XZ
+  - label: limb 6 3
+    shape: CylinderZ
+    min: -0.125, 0, 0.3125
+    max: 0.1875, 0.219354, 0.40625
+    color: '#362E2C'
+  - label: foliage 6 4
+    min: 0.1875, -0.169136, 0.28125
+    max: 0.46875, 0.101481, 0.5625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface36447
+    surfaceAxis: XZ
+  - label: limb 6 4
+    shape: CylinderZ
+    min: 0.1875, 0, 0.3125
+    max: 0.40625, 0.206346, 0.40625
+    color: '#2E2623'
+  - label: foliage 7 1
+    min: -0.6875, -0.175, 0.21875
+    max: -0.5, 0.105, 0.28125
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface36448
+    surfaceAxis: XZ
+  - label: limb 7 1
+    shape: CylinderZ
+    min: -0.65625, 0, 0.21875
+    max: -0.5, 0.2135, 0.25
+    color: '#2E2623'
+  - label: foliage 7 2
+    min: -0.5, -0.150505, 0
+    max: -0.15625, 0.090303, 0.28125
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface36449
+    surfaceAxis: XZ
+  - label: limb 7 2
+    shape: CylinderZ
+    min: -0.3125, 0, 0.1875
+    max: -0.15625, 0.183616, 0.28125
+    color: '#231D1B'
+  - label: foliage 7 3
+    min: -0.15625, -0.171212, 0.09375
+    max: 0.1875, 0.102727, 0.28125
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface36450
+    surfaceAxis: XZ
+  - label: limb 7 3
+    shape: CylinderZ
+    min: -0.09375, 0, 0.125
+    max: 0.1875, 0.208879, 0.1875
+    color: '#231D1B'
+  - label: foliage 7 4
+    min: 0.1875, -0.133333, 0.03125
+    max: 0.46875, 0.08, 0.28125
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface36451
+    surfaceAxis: XZ
+  - label: limb 7 4
+    shape: CylinderZ
+    min: 0.1875, 0, 0.125
+    max: 0.3125, 0.162667, 0.1875
+    color: '#231D1B'
+- type: cmu3DModel
+  id: CMU3DPlanetTree03
+  randomSpritePrototypes:
+  - CMUFloraTree
+  randomSpriteLayer: body
+  label: CMU broadleaf tree03
+  sourcePrototypes: []
+  status: draft
+  description: Uses the CMU3DBroadleafTree03 geometry for CMUFloraTree's selected body state tree03. The source
+    sprite controls variant selection.
+  referencePrototype: CMUFloraTree
+  referenceRsi: /Textures/Objects/Decoration/Flora/flora_trees.rsi
+  referenceState: tree03
+  sourceDirections: 1
+  parts:
+  - label: Ground shadow
+    min: -1.5, -0.6, 0.007
+    max: 1.5, 2.4, 0.01
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface36452
+    surfaceAxis: XY
+  - label: foliage 0 1
+    min: -0.5625, -0.243983, 2.375
+    max: -0.40625, 0.14639, 2.5625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface36453
+    surfaceAxis: XZ
+  - label: limb 0 1
+    shape: Ellipsoid
+    min: -0.53125, 0, 2.375
+    max: -0.4375, 0.297659, 2.46875
+    color: '#5C853F'
+  - label: foliage 0 2
+    min: -0.40625, -0.355915, 2.375
+    max: -0.0625, 0.213549, 2.65625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface36454
+    surfaceAxis: XZ
+  - label: limb 0 2
+    shape: Ellipsoid
+    min: -0.375, 0, 2.375
+    max: -0.0625, 0.434216, 2.5
+    color: '#5B703B'
+  - label: foliage 0 3
+    min: -0.0625, -0.379204, 2.375
+    max: 0.28125, 0.227522, 2.6875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface36455
+    surfaceAxis: XZ
+  - label: limb 0 3
+    shape: Ellipsoid
+    min: -0.0625, 0, 2.375
+    max: 0.28125, 0.462628, 2.53125
+    color: '#5B703B'
+  - label: foliage 0 4
+    min: 0.28125, -0.307974, 2.375
+    max: 0.46875, 0.184785, 2.625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface36456
+    surfaceAxis: XZ
+  - label: limb 0 4
+    shape: Ellipsoid
+    min: 0.28125, 0, 2.375
+    max: 0.375, 0.375729, 2.59375
+    color: '#535A37'
+  - label: foliage 1 0
+    min: -0.9375, -0.33436, 2.03125
+    max: -0.75, 0.200616, 2.21875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface36457
+    surfaceAxis: XZ
+  - label: limb 1 0
+    shape: Ellipsoid
+    min: -0.84375, 0, 2.03125
+    max: -0.75, 0.407919, 2.1875
+    color: '#5B703B'
+  - label: foliage 1 1
+    min: -0.75, -0.426038, 2.03125
+    max: -0.40625, 0.255623, 2.375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface36458
+    surfaceAxis: XZ
+  - label: limb 1 1
+    shape: Ellipsoid
+    min: -0.53125, 0, 2.03125
+    max: -0.40625, 0.519767, 2.34375
+    color: '#39382F'
+  - label: foliage 1 2
+    min: -0.40625, -0.7225, 2.03125
+    max: -0.0625, 0.4335, 2.375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface36459
+    surfaceAxis: XZ
+  - label: limb 1 2
+    shape: Ellipsoid
+    min: -0.40625, 0, 2.03125
+    max: -0.0625, 0.88145, 2.375
+    color: '#535A37'
+  - label: foliage 1 3
+    min: -0.0625, -0.7705, 2.03125
+    max: 0.28125, 0.4623, 2.375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface36460
+    surfaceAxis: XZ
+  - label: limb 1 3
+    shape: Ellipsoid
+    min: -0.0625, 0, 2.03125
+    max: 0.28125, 0.94001, 2.375
+    color: '#424437'
+  - label: foliage 1 4
+    min: 0.28125, -0.583103, 2.03125
+    max: 0.625, 0.349862, 2.375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface36461
+    surfaceAxis: XZ
+  - label: limb 1 4
+    shape: Ellipsoid
+    min: 0.28125, 0, 2.03125
+    max: 0.5625, 0.711386, 2.3125
+    color: '#4A5731'
+  - label: foliage 1 5
+    min: 0.625, -0.456514, 2.03125
+    max: 0.78125, 0.273908, 2.28125
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface36462
+    surfaceAxis: XZ
+  - label: limb 1 5
+    shape: Ellipsoid
+    min: 0.625, 0, 2.03125
+    max: 0.71875, 0.556947, 2.28125
+    color: '#5B703B'
+  - label: foliage 2 0
+    min: -0.96875, -0.322019, 1.6875
+    max: -0.75, 0.193212, 2.03125
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface36463
+    surfaceAxis: XZ
+  - label: limb 2 0
+    shape: Ellipsoid
+    min: -0.84375, 0, 1.75
+    max: -0.75, 0.392864, 2.03125
+    color: '#5B703B'
+  - label: foliage 2 1
+    min: -0.75, -0.5905, 1.6875
+    max: -0.40625, 0.3543, 2.03125
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface36464
+    surfaceAxis: XZ
+  - label: limb 2 1
+    shape: Ellipsoid
+    min: -0.75, 0, 1.6875
+    max: -0.40625, 0.72041, 2.03125
+    color: '#5B703B'
+  - label: foliage 2 2
+    min: -0.40625, -0.717582, 1.6875
+    max: -0.0625, 0.430549, 2.03125
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface36465
+    surfaceAxis: XZ
+  - label: limb 2 2
+    shape: Ellipsoid
+    min: -0.40625, 0, 1.71875
+    max: -0.0625, 0.87545, 2.03125
+    color: '#362E2C'
+  - label: foliage 2 3
+    min: -0.0625, -0.765255, 1.6875
+    max: 0.28125, 0.459153, 2.03125
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface36466
+    surfaceAxis: XZ
+  - label: limb 2 3
+    shape: Ellipsoid
+    min: -0.0625, 0, 1.71875
+    max: 0.28125, 0.933611, 2.03125
+    color: '#39382F'
+  - label: foliage 2 4
+    min: 0.28125, -0.612635, 1.6875
+    max: 0.625, 0.367581, 2.03125
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface36467
+    surfaceAxis: XZ
+  - label: limb 2 4
+    shape: Ellipsoid
+    min: 0.28125, 0, 1.6875
+    max: 0.5625, 0.747414, 2
+    color: '#4A5731'
+  - label: foliage 2 5
+    min: 0.625, -0.395448, 1.6875
+    max: 0.875, 0.237269, 2.03125
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface36468
+    surfaceAxis: XZ
+  - label: limb 2 5
+    shape: Ellipsoid
+    min: 0.625, 0, 1.71875
+    max: 0.8125, 0.482446, 1.90625
+    color: '#535A37'
+  - label: foliage 3 0
+    min: -1, -0.241207, 1.34375
+    max: -0.75, 0.144724, 1.6875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface36469
+    surfaceAxis: XZ
+  - label: limb 3 0
+    shape: Ellipsoid
+    min: -0.8125, 0, 1.53125
+    max: -0.75, 0.294273, 1.6875
+    color: '#45482F'
+  - label: foliage 3 1
+    min: -0.75, -0.55871, 1.34375
+    max: -0.40625, 0.335226, 1.6875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface36470
+    surfaceAxis: XZ
+  - label: limb 3 1
+    shape: Ellipsoid
+    min: -0.65625, 0, 1.34375
+    max: -0.40625, 0.681627, 1.6875
+    color: '#5C853F'
+  - label: foliage 3 2
+    min: -0.40625, -0.702924, 1.34375
+    max: -0.0625, 0.421754, 1.6875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface36471
+    surfaceAxis: XZ
+  - label: limb 3 2
+    shape: Ellipsoid
+    min: -0.40625, 0, 1.34375
+    max: -0.0625, 0.857567, 1.59375
+    color: '#39382F'
+  - label: foliage 3 3
+    min: -0.0625, -0.760027, 1.34375
+    max: 0.28125, 0.456016, 1.6875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface36472
+    surfaceAxis: XZ
+  - label: limb 3 3
+    shape: Ellipsoid
+    min: -0.0625, 0, 1.34375
+    max: 0.28125, 0.927233, 1.65625
+    color: '#45482F'
+  - label: foliage 3 4
+    min: 0.28125, -0.546155, 1.34375
+    max: 0.625, 0.327693, 1.6875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface36473
+    surfaceAxis: XZ
+  - label: limb 3 4
+    shape: Ellipsoid
+    min: 0.28125, 0, 1.40625
+    max: 0.4375, 0.666309, 1.6875
+    color: '#39382F'
+  - label: foliage 3 5
+    min: 0.625, -0.308508, 1.34375
+    max: 0.96875, 0.185105, 1.6875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface36474
+    surfaceAxis: XZ
+  - label: limb 3 5
+    shape: Ellipsoid
+    min: 0.625, 0, 1.34375
+    max: 0.9375, 0.37638, 1.4375
+    color: '#535A37'
+  - label: foliage 4 0
+    min: -1.0625, -0.349601, 1.03125
+    max: -0.75, 0.209761, 1.34375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface36475
+    surfaceAxis: XZ
+  - label: limb 4 0
+    shape: Ellipsoid
+    min: -1.03125, 0, 1.1875
+    max: -0.75, 0.426514, 1.34375
+    color: '#5B703B'
+  - label: foliage 4 1
+    min: -0.75, -0.586079, 1.03125
+    max: -0.40625, 0.351648, 1.34375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface36476
+    surfaceAxis: XZ
+  - label: limb 4 1
+    shape: Ellipsoid
+    min: -0.75, 0, 1.03125
+    max: -0.40625, 0.715017, 1.28125
+    color: '#5C853F'
+  - label: foliage 4 2
+    min: -0.40625, -0.695649, 1.03125
+    max: -0.0625, 0.417389, 1.34375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface36477
+    surfaceAxis: XZ
+  - label: limb 4 2
+    shape: Ellipsoid
+    min: -0.40625, 0, 1.03125
+    max: -0.0625, 0.848692, 1.1875
+    color: '#424437'
+  - label: foliage 4 3
+    min: -0.0625, -0.7705, 1.03125
+    max: 0.28125, 0.4623, 1.34375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface36478
+    surfaceAxis: XZ
+  - label: limb 4 3
+    shape: Ellipsoid
+    min: -0.0625, 0, 1.03125
+    max: 0.28125, 0.94001, 1.34375
+    color: '#2E2623'
+  - label: foliage 4 4
+    min: 0.28125, -0.63372, 1.03125
+    max: 0.625, 0.380232, 1.34375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface36479
+    surfaceAxis: XZ
+  - label: limb 4 4
+    shape: Ellipsoid
+    min: 0.28125, 0, 1.03125
+    max: 0.625, 0.773138, 1.3125
+    color: '#5C853F'
+  - label: foliage 4 5
+    min: 0.625, -0.41195, 1.03125
+    max: 0.875, 0.24717, 1.34375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface36480
+    surfaceAxis: XZ
+  - label: limb 4 5
+    shape: Ellipsoid
+    min: 0.625, 0, 1.09375
+    max: 0.75, 0.502579, 1.34375
+    color: '#4A5731'
+  - label: foliage 5 0
+    min: -0.8125, -0.380816, 0.84375
+    max: -0.75, 0.22849, 0.9375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface36481
+    surfaceAxis: XZ
+  - label: foliage 5 1
+    min: -0.75, -0.439941, 0.6875
+    max: -0.40625, 0.263965, 1.03125
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface36482
+    surfaceAxis: XZ
+  - label: limb 5 1
+    shape: Ellipsoid
+    min: -0.5625, 0, 0.875
+    max: -0.40625, 0.536728, 1.03125
+    color: '#45482F'
+  - label: foliage 5 2
+    min: -0.40625, -0.655106, 0.6875
+    max: -0.0625, 0.393063, 1.03125
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface36483
+    surfaceAxis: XZ
+  - label: limb 5 2
+    shape: Ellipsoid
+    min: -0.40625, 0, 0.8125
+    max: -0.0625, 0.799229, 1.03125
+    color: '#39382F'
+  - label: foliage 5 3
+    min: -0.0625, -0.634892, 0.6875
+    max: 0.28125, 0.380935, 1.03125
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface36484
+    surfaceAxis: XZ
+  - label: limb 5 3
+    shape: Ellipsoid
+    min: -0.0625, 0, 0.875
+    max: 0.28125, 0.774568, 1.03125
+    color: '#2B2321'
+  - label: foliage 5 4
+    min: 0.28125, -0.510355, 0.6875
+    max: 0.625, 0.306213, 1.03125
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface36485
+    surfaceAxis: XZ
+  - label: limb 5 4
+    shape: Ellipsoid
+    min: 0.28125, 0, 0.90625
+    max: 0.625, 0.622633, 1.03125
+    color: '#45482F'
+  - label: foliage 5 5
+    min: 0.625, -0.495107, 0.875
+    max: 0.71875, 0.297064, 1.03125
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface36486
+    surfaceAxis: XZ
+  - label: limb 5 5
+    shape: Ellipsoid
+    min: 0.625, 0, 0.90625
+    max: 0.6875, 0.60403, 1.03125
+    color: '#424437'
+  - label: foliage 6 1
+    min: -0.65625, -0.142045, 0.34375
+    max: -0.40625, 0.0852273, 0.6875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface36487
+    surfaceAxis: XZ
+  - label: limb 6 1
+    shape: CylinderZ
+    min: -0.625, 0, 0.5625
+    max: -0.53125, 0.173295, 0.65625
+    color: '#5C853F'
+  - label: foliage 6 2
+    min: -0.40625, -0.171074, 0.34375
+    max: -0.0625, 0.102645, 0.6875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface36488
+    surfaceAxis: XZ
+  - label: limb 6 2
+    shape: CylinderZ
+    min: -0.21875, 0, 0.34375
+    max: -0.09375, 0.208711, 0.625
+    color: '#2B2321'
+  - label: foliage 6 3
+    min: -0.0625, -0.171901, 0.34375
+    max: 0.28125, 0.10314, 0.6875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface36489
+    surfaceAxis: XZ
+  - label: limb 6 3
+    shape: CylinderZ
+    min: -0.03125, 0, 0.5
+    max: 0.15625, 0.209719, 0.6875
+    color: '#362E2C'
+  - label: foliage 6 4
+    min: 0.28125, -0.138017, 0.34375
+    max: 0.625, 0.0828099, 0.6875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface36490
+    surfaceAxis: XZ
+  - label: limb 6 4
+    shape: CylinderZ
+    min: 0.28125, 0, 0.5625
+    max: 0.40625, 0.16838, 0.65625
+    color: '#4A5731'
+  - label: foliage 6 5
+    min: 0.625, -0.2, 0.625
+    max: 0.65625, 0.12, 0.6875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface36491
+    surfaceAxis: XZ
+  - label: foliage 7 1
+    min: -0.59375, -0.15, 0.21875
+    max: -0.40625, 0.09, 0.34375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface36492
+    surfaceAxis: XZ
+  - label: limb 7 1
+    shape: CylinderZ
+    min: -0.53125, 0, 0.21875
+    max: -0.40625, 0.183, 0.28125
+    color: '#231D1B'
+  - label: foliage 7 2
+    min: -0.40625, -0.150505, 0.0625
+    max: -0.0625, 0.090303, 0.34375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface36493
+    surfaceAxis: XZ
+  - label: limb 7 2
+    shape: CylinderZ
+    min: -0.1875, 0, 0.125
+    max: -0.09375, 0.183616, 0.34375
+    color: '#3E3634'
+  - label: foliage 7 3
+    min: 0, -0.135354, 0
+    max: 0.28125, 0.0812121, 0.34375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface36494
+    surfaceAxis: XZ
+  - label: limb 7 3
+    shape: CylinderZ
+    min: 0.09375, 0, 0.21875
+    max: 0.25, 0.165131, 0.3125
+    color: '#424437'
+  - label: foliage 7 4
+    min: 0.28125, -0.14127, 0.0625
+    max: 0.5, 0.0847619, 0.34375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface36495
+    surfaceAxis: XZ
+  - label: limb 7 4
+    shape: CylinderZ
+    min: 0.28125, 0, 0.0625
+    max: 0.34375, 0.172349, 0.25
+    color: '#362E2C'
+- type: cmu3DModel
+  id: CMU3DPlanetTree04
+  randomSpritePrototypes:
+  - CMUFloraTree
+  randomSpriteLayer: body
+  label: CMU broadleaf tree04
+  sourcePrototypes: []
+  status: draft
+  description: Uses the CMU3DBroadleafTree04 geometry for CMUFloraTree's selected body state tree04. The source
+    sprite controls variant selection.
+  referencePrototype: CMUFloraTree
+  referenceRsi: /Textures/Objects/Decoration/Flora/flora_trees.rsi
+  referenceState: tree04
+  sourceDirections: 1
+  parts:
+  - label: Ground shadow
+    min: -1.5, -0.6, 0.007
+    max: 1.5, 2.4, 0.01
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface36496
+    surfaceAxis: XY
+  - label: foliage 0 0
+    min: -0.6875, -0.31279, 2.375
+    max: -0.65625, 0.187674, 2.4375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface36491
+    surfaceAxis: XZ
+  - label: foliage 0 1
+    min: -0.65625, -0.262826, 2.34375
+    max: -0.34375, 0.157696, 2.625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface36497
+    surfaceAxis: XZ
+  - label: limb 0 1
+    shape: Ellipsoid
+    min: -0.65625, 0, 2.375
+    max: -0.34375, 0.320648, 2.46875
+    color: '#5C853F'
+  - label: foliage 0 2
+    min: -0.34375, -0.321527, 2.34375
+    max: -0.03125, 0.192916, 2.625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface36498
+    surfaceAxis: XZ
+  - label: limb 0 2
+    shape: Ellipsoid
+    min: -0.34375, 0, 2.34375
+    max: -0.15625, 0.392263, 2.4375
+    color: '#5B703B'
+  - label: foliage 0 3
+    min: -0.03125, -0.382941, 2.34375
+    max: 0.28125, 0.229765, 2.65625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface36499
+    surfaceAxis: XZ
+  - label: limb 0 3
+    shape: Ellipsoid
+    min: -0.03125, 0, 2.34375
+    max: 0.28125, 0.467188, 2.5625
+    color: '#5C853F'
+  - label: foliage 0 4
+    min: 0.28125, -0.213543, 2.34375
+    max: 0.59375, 0.128126, 2.59375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface36500
+    surfaceAxis: XZ
+  - label: limb 0 4
+    shape: Ellipsoid
+    min: 0.28125, 0, 2.34375
+    max: 0.375, 0.260523, 2.53125
+    color: '#5B703B'
+  - label: foliage 0 5
+    min: 0.59375, -0.32767, 2.34375
+    max: 0.625, 0.196602, 2.375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30916
+    surfaceAxis: XZ
+  - label: foliage 1 0
+    min: -0.84375, -0.362085, 2
+    max: -0.65625, 0.217251, 2.1875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30917
+    surfaceAxis: XZ
+  - label: limb 1 0
+    shape: Ellipsoid
+    min: -0.78125, 0, 2.0625
+    max: -0.65625, 0.441744, 2.1875
+    color: '#3E3634'
+  - label: foliage 1 1
+    min: -0.65625, -0.499975, 2
+    max: -0.34375, 0.299985, 2.34375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30918
+    surfaceAxis: XZ
+  - label: limb 1 1
+    shape: Ellipsoid
+    min: -0.65625, 0, 2.03125
+    max: -0.34375, 0.60997, 2.15625
+    color: '#535A37'
+  - label: foliage 1 2
+    min: -0.34375, -0.6905, 2
+    max: -0.03125, 0.4143, 2.34375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30919
+    surfaceAxis: XZ
+  - label: limb 1 2
+    shape: Ellipsoid
+    min: -0.34375, 0, 2
+    max: -0.03125, 0.84241, 2.34375
+    color: '#535A37'
+  - label: foliage 1 3
+    min: -0.03125, -0.7145, 2
+    max: 0.28125, 0.4287, 2.34375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30920
+    surfaceAxis: XZ
+  - label: limb 1 3
+    shape: Ellipsoid
+    min: -0.03125, 0, 2
+    max: 0.28125, 0.87169, 2.34375
+    color: '#45482F'
+  - label: foliage 1 4
+    min: 0.28125, -0.585614, 2
+    max: 0.59375, 0.351369, 2.34375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30921
+    surfaceAxis: XZ
+  - label: limb 1 4
+    shape: Ellipsoid
+    min: 0.28125, 0, 2
+    max: 0.5625, 0.71445, 2.34375
+    color: '#45482F'
+  - label: foliage 1 5
+    min: 0.59375, -0.289079, 2
+    max: 0.6875, 0.173447, 2.34375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30922
+    surfaceAxis: XZ
+  - label: limb 1 5
+    shape: Ellipsoid
+    min: 0.59375, 0, 2.25
+    max: 0.65625, 0.352676, 2.34375
+    color: '#535A37'
+  - label: foliage 2 0
+    min: -0.84375, -0.321754, 1.6875
+    max: -0.65625, 0.193052, 1.96875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30923
+    surfaceAxis: XZ
+  - label: limb 2 0
+    shape: Ellipsoid
+    min: -0.8125, 0, 1.78125
+    max: -0.65625, 0.39254, 1.84375
+    color: '#45482F'
+  - label: foliage 2 1
+    min: -0.65625, -0.5705, 1.6875
+    max: -0.34375, 0.3423, 2
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30924
+    surfaceAxis: XZ
+  - label: limb 2 1
+    shape: Ellipsoid
+    min: -0.65625, 0, 1.6875
+    max: -0.34375, 0.69601, 2
+    color: '#39382F'
+  - label: foliage 2 2
+    min: -0.34375, -0.673511, 1.6875
+    max: -0.03125, 0.404107, 2
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30925
+    surfaceAxis: XZ
+  - label: limb 2 2
+    shape: Ellipsoid
+    min: -0.34375, 0, 1.8125
+    max: -0.03125, 0.821684, 2
+    color: '#231D1B'
+  - label: foliage 2 3
+    min: -0.03125, -0.7145, 1.6875
+    max: 0.28125, 0.4287, 2
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30926
+    surfaceAxis: XZ
+  - label: limb 2 3
+    shape: Ellipsoid
+    min: -0.03125, 0, 1.6875
+    max: 0.28125, 0.87169, 2
+    color: '#535A37'
+  - label: foliage 2 4
+    min: 0.28125, -0.5945, 1.6875
+    max: 0.59375, 0.3567, 2
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30927
+    surfaceAxis: XZ
+  - label: limb 2 4
+    shape: Ellipsoid
+    min: 0.28125, 0, 1.6875
+    max: 0.59375, 0.72529, 2
+    color: '#5B703B'
+  - label: foliage 2 5
+    min: 0.59375, -0.40478, 1.6875
+    max: 0.84375, 0.242868, 2
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30928
+    surfaceAxis: XZ
+  - label: limb 2 5
+    shape: Ellipsoid
+    min: 0.59375, 0, 1.6875
+    max: 0.75, 0.493832, 1.96875
+    color: '#4A5731'
+  - label: foliage 3 0
+    min: -0.9375, -0.40114, 1.34375
+    max: -0.65625, 0.240684, 1.6875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30929
+    surfaceAxis: XZ
+  - label: limb 3 0
+    shape: Ellipsoid
+    min: -0.875, 0, 1.375
+    max: -0.65625, 0.489391, 1.6875
+    color: '#424437'
+  - label: foliage 3 1
+    min: -0.65625, -0.5705, 1.34375
+    max: -0.34375, 0.3423, 1.6875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30930
+    surfaceAxis: XZ
+  - label: limb 3 1
+    shape: Ellipsoid
+    min: -0.65625, 0, 1.34375
+    max: -0.34375, 0.69601, 1.6875
+    color: '#535A37'
+  - label: foliage 3 2
+    min: -0.34375, -0.68018, 1.34375
+    max: -0.03125, 0.408108, 1.6875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30931
+    surfaceAxis: XZ
+  - label: limb 3 2
+    shape: Ellipsoid
+    min: -0.34375, 0, 1.375
+    max: -0.03125, 0.829819, 1.6875
+    color: '#3E3634'
+  - label: foliage 3 3
+    min: -0.03125, -0.7145, 1.34375
+    max: 0.28125, 0.4287, 1.6875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30932
+    surfaceAxis: XZ
+  - label: limb 3 3
+    shape: Ellipsoid
+    min: -0.03125, 0, 1.34375
+    max: 0.28125, 0.87169, 1.6875
+    color: '#39382F'
+  - label: foliage 3 4
+    min: 0.28125, -0.5945, 1.34375
+    max: 0.59375, 0.3567, 1.6875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30933
+    surfaceAxis: XZ
+  - label: limb 3 4
+    shape: Ellipsoid
+    min: 0.28125, 0, 1.34375
+    max: 0.59375, 0.72529, 1.6875
+    color: '#302927'
+  - label: foliage 3 5
+    min: 0.59375, -0.371606, 1.34375
+    max: 0.9375, 0.222964, 1.6875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30934
+    surfaceAxis: XZ
+  - label: limb 3 5
+    shape: Ellipsoid
+    min: 0.59375, 0, 1.375
+    max: 0.875, 0.45336, 1.5625
+    color: '#5C853F'
+  - label: foliage 4 0
+    min: -0.96875, -0.313548, 1
+    max: -0.65625, 0.188129, 1.34375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30935
+    surfaceAxis: XZ
+  - label: limb 4 0
+    shape: Ellipsoid
+    min: -0.84375, 0, 1.125
+    max: -0.65625, 0.382529, 1.3125
+    color: '#5C853F'
+  - label: foliage 4 1
+    min: -0.65625, -0.540924, 1
+    max: -0.34375, 0.324555, 1.34375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30936
+    surfaceAxis: XZ
+  - label: limb 4 1
+    shape: Ellipsoid
+    min: -0.65625, 0, 1
+    max: -0.4375, 0.659927, 1.28125
+    color: '#535A37'
+  - label: foliage 4 2
+    min: -0.34375, -0.685331, 1
+    max: -0.03125, 0.411198, 1.34375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30937
+    surfaceAxis: XZ
+  - label: limb 4 2
+    shape: Ellipsoid
+    min: -0.34375, 0, 1
+    max: -0.03125, 0.836103, 1.3125
+    color: '#39382F'
+  - label: foliage 4 3
+    min: -0.03125, -0.7145, 1
+    max: 0.28125, 0.4287, 1.34375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30938
+    surfaceAxis: XZ
+  - label: limb 4 3
+    shape: Ellipsoid
+    min: -0.03125, 0, 1
+    max: 0.28125, 0.87169, 1.34375
+    color: '#424437'
+  - label: foliage 4 4
+    min: 0.28125, -0.585614, 1
+    max: 0.59375, 0.351369, 1.34375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30939
+    surfaceAxis: XZ
+  - label: limb 4 4
+    shape: Ellipsoid
+    min: 0.28125, 0, 1
+    max: 0.4375, 0.71445, 1.34375
+    color: '#535A37'
+  - label: foliage 4 5
+    min: 0.59375, -0.29556, 1
+    max: 0.9375, 0.177336, 1.34375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30940
+    surfaceAxis: XZ
+  - label: limb 4 5
+    shape: Ellipsoid
+    min: 0.59375, 0, 1.09375
+    max: 0.6875, 0.360584, 1.28125
+    color: '#39382F'
+  - label: foliage 5 0
+    min: -0.75, -0.40616, 0.90625
+    max: -0.65625, 0.243696, 1
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30941
+    surfaceAxis: XZ
+  - label: limb 5 0
+    shape: Ellipsoid
+    min: -0.75, 0, 0.9375
+    max: -0.65625, 0.495516, 1
+    color: '#45482F'
+  - label: foliage 5 1
+    min: -0.65625, -0.475749, 0.6875
+    max: -0.34375, 0.28545, 1
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30942
+    surfaceAxis: XZ
+  - label: limb 5 1
+    shape: Ellipsoid
+    min: -0.65625, 0, 0.875
+    max: -0.34375, 0.580414, 1
+    color: '#45482F'
+  - label: foliage 5 2
+    min: -0.34375, -0.6905, 0.6875
+    max: -0.03125, 0.4143, 1
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30943
+    surfaceAxis: XZ
+  - label: limb 5 2
+    shape: Ellipsoid
+    min: -0.34375, 0, 0.6875
+    max: -0.03125, 0.84241, 1
+    color: '#39382F'
+  - label: foliage 5 3
+    min: -0.03125, -0.668086, 0.6875
+    max: 0.28125, 0.400852, 1
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30944
+    surfaceAxis: XZ
+  - label: limb 5 3
+    shape: Ellipsoid
+    min: -0.03125, 0, 0.75
+    max: 0.25, 0.815065, 1
+    color: '#231D1B'
+  - label: foliage 5 4
+    min: 0.28125, -0.401464, 0.6875
+    max: 0.59375, 0.240878, 1
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30945
+    surfaceAxis: XZ
+  - label: limb 5 4
+    shape: Ellipsoid
+    min: 0.40625, 0, 0.9375
+    max: 0.5625, 0.489786, 1
+    color: '#362E2C'
+  - label: foliage 5 5
+    min: 0.59375, -0.353525, 0.75
+    max: 0.6875, 0.212115, 1
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30946
+    surfaceAxis: XZ
+  - label: limb 5 5
+    shape: Ellipsoid
+    min: 0.59375, 0, 0.78125
+    max: 0.6875, 0.4313, 0.875
+    color: '#535A37'
+  - label: foliage 6 0
+    min: -0.6875, -0.2, 0.59375
+    max: -0.65625, 0.12, 0.6875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30947
+    surfaceAxis: XZ
+  - label: foliage 6 1
+    min: -0.65625, -0.156667, 0.40625
+    max: -0.34375, 0.094, 0.6875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30948
+    surfaceAxis: XZ
+  - label: limb 6 1
+    shape: CylinderZ
+    min: -0.53125, 0, 0.5625
+    max: -0.375, 0.191133, 0.6875
+    color: '#424437'
+  - label: foliage 6 2
+    min: -0.34375, -0.183636, 0.34375
+    max: -0.03125, 0.110182, 0.6875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30949
+    surfaceAxis: XZ
+  - label: limb 6 2
+    shape: CylinderZ
+    min: -0.28125, 0, 0.34375
+    max: -0.1875, 0.224036, 0.6875
+    color: '#3E3634'
+  - label: foliage 6 3
+    min: -0.03125, -0.169091, 0.34375
+    max: 0.28125, 0.101455, 0.6875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30950
+    surfaceAxis: XZ
+  - label: limb 6 3
+    shape: CylinderZ
+    min: -0.03125, 0, 0.46875
+    max: 0.09375, 0.206291, 0.6875
+    color: '#2E2623'
+  - label: foliage 6 4
+    min: 0.28125, -0.133636, 0.34375
+    max: 0.59375, 0.0801818, 0.6875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30951
+    surfaceAxis: XZ
+  - label: limb 6 4
+    shape: CylinderZ
+    min: 0.28125, 0, 0.34375
+    max: 0.46875, 0.163036, 0.40625
+    color: '#2E2623'
+  - label: foliage 7 0
+    min: -0.6875, -0.2, 0.1875
+    max: -0.65625, 0.12, 0.25
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30952
+    surfaceAxis: XZ
+  - label: foliage 7 1
+    min: -0.65625, -0.131818, 0
+    max: -0.34375, 0.0790909, 0.34375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30953
+    surfaceAxis: XZ
+  - label: limb 7 1
+    shape: CylinderZ
+    min: -0.5625, 0, 0.1875
+    max: -0.375, 0.160818, 0.25
+    color: '#231D1B'
+  - label: foliage 7 2
+    min: -0.34375, -0.148889, 0.0625
+    max: -0.03125, 0.0893333, 0.34375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30954
+    surfaceAxis: XZ
+  - label: limb 7 2
+    shape: CylinderZ
+    min: -0.25, 0, 0.09375
+    max: -0.15625, 0.181644, 0.21875
+    color: '#2E2623'
+  - label: foliage 7 3
+    min: -0.03125, -0.141111, 0.0625
+    max: 0.28125, 0.0846667, 0.34375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30955
+    surfaceAxis: XZ
+  - label: limb 7 3
+    shape: CylinderZ
+    min: -0.03125, 0, 0.28125
+    max: 0.09375, 0.172156, 0.34375
+    color: '#231D1B'
+  - label: foliage 7 4
+    min: 0.28125, -0.114583, 0.15625
+    max: 0.53125, 0.06875, 0.34375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30956
+    surfaceAxis: XZ
+- type: cmu3DModel
+  id: CMU3DPlanetTree05
+  randomSpritePrototypes:
+  - CMUFloraTree
+  randomSpriteLayer: body
+  label: CMU broadleaf tree05
+  sourcePrototypes: []
+  status: draft
+  description: Uses the CMU3DBroadleafTree05 geometry for CMUFloraTree's selected body state tree05. The source
+    sprite controls variant selection.
+  referencePrototype: CMUFloraTree
+  referenceRsi: /Textures/Objects/Decoration/Flora/flora_trees.rsi
+  referenceState: tree05
+  sourceDirections: 1
+  parts:
+  - label: Ground shadow
+    min: -1.5, -0.6, 0.007
+    max: 1.5, 2.4, 0.01
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30957
+    surfaceAxis: XY
+  - label: foliage 0 0
+    min: -0.71875, -0.25845, 1.96875
+    max: -0.65625, 0.15507, 2.0625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30958
+    surfaceAxis: XZ
+  - label: foliage 0 1
+    min: -0.65625, -0.275027, 1.96875
+    max: -0.3125, 0.165016, 2.1875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30959
+    surfaceAxis: XZ
+  - label: limb 0 1
+    shape: Ellipsoid
+    min: -0.65625, 0, 1.96875
+    max: -0.3125, 0.335532, 2.03125
+    color: '#535A37'
+  - label: foliage 0 2
+    min: -0.3125, -0.365648, 1.96875
+    max: 0.03125, 0.219389, 2.25
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30960
+    surfaceAxis: XZ
+  - label: limb 0 2
+    shape: Ellipsoid
+    min: -0.28125, 0, 1.96875
+    max: 0.03125, 0.446091, 2.09375
+    color: '#535A37'
+  - label: foliage 0 3
+    min: 0.03125, -0.337879, 1.96875
+    max: 0.375, 0.202728, 2.21875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30961
+    surfaceAxis: XZ
+  - label: limb 0 3
+    shape: Ellipsoid
+    min: 0.03125, 0, 1.96875
+    max: 0.125, 0.412213, 2.1875
+    color: '#5B703B'
+  - label: foliage 0 4
+    min: 0.375, -0.4185, 2.0625
+    max: 0.40625, 0.2511, 2.09375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35996
+    surfaceAxis: XZ
+  - label: foliage 1 0
+    min: -0.75, -0.241794, 1.6875
+    max: -0.65625, 0.145077, 1.96875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30962
+    surfaceAxis: XZ
+  - label: foliage 1 1
+    min: -0.65625, -0.628392, 1.6875
+    max: -0.3125, 0.377035, 1.96875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30963
+    surfaceAxis: XZ
+  - label: limb 1 1
+    shape: Ellipsoid
+    min: -0.625, 0, 1.6875
+    max: -0.3125, 0.766639, 1.9375
+    color: '#45482F'
+  - label: foliage 1 2
+    min: -0.3125, -0.771, 1.6875
+    max: 0.03125, 0.4626, 1.96875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30964
+    surfaceAxis: XZ
+  - label: limb 1 2
+    shape: Ellipsoid
+    min: -0.3125, 0, 1.6875
+    max: 0.03125, 0.94062, 1.96875
+    color: '#424437'
+  - label: foliage 1 3
+    min: 0.03125, -0.740787, 1.6875
+    max: 0.375, 0.444472, 1.96875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30965
+    surfaceAxis: XZ
+  - label: limb 1 3
+    shape: Ellipsoid
+    min: 0.03125, 0, 1.6875
+    max: 0.34375, 0.903761, 1.96875
+    color: '#5B703B'
+  - label: foliage 1 4
+    min: 0.375, -0.522572, 1.6875
+    max: 0.6875, 0.313543, 1.96875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30966
+    surfaceAxis: XZ
+  - label: limb 1 4
+    shape: Ellipsoid
+    min: 0.375, 0, 1.6875
+    max: 0.59375, 0.637537, 1.90625
+    color: '#39382F'
+  - label: foliage 2 0
+    min: -0.8125, -0.403479, 1.40625
+    max: -0.65625, 0.242088, 1.6875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30967
+    surfaceAxis: XZ
+  - label: limb 2 0
+    shape: Ellipsoid
+    min: -0.78125, 0, 1.5625
+    max: -0.65625, 0.492245, 1.6875
+    color: '#362E2C'
+  - label: foliage 2 1
+    min: -0.65625, -0.633686, 1.40625
+    max: -0.3125, 0.380211, 1.6875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30968
+    surfaceAxis: XZ
+  - label: limb 2 1
+    shape: Ellipsoid
+    min: -0.59375, 0, 1.40625
+    max: -0.3125, 0.773096, 1.6875
+    color: '#424437'
+  - label: foliage 2 2
+    min: -0.3125, -0.771, 1.40625
+    max: 0.03125, 0.4626, 1.6875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30969
+    surfaceAxis: XZ
+  - label: limb 2 2
+    shape: Ellipsoid
+    min: -0.3125, 0, 1.40625
+    max: 0.03125, 0.94062, 1.6875
+    color: '#5B703B'
+  - label: foliage 2 3
+    min: 0.03125, -0.747, 1.40625
+    max: 0.375, 0.4482, 1.6875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30970
+    surfaceAxis: XZ
+  - label: limb 2 3
+    shape: Ellipsoid
+    min: 0.03125, 0, 1.40625
+    max: 0.375, 0.91134, 1.6875
+    color: '#45482F'
+  - label: foliage 2 4
+    min: 0.375, -0.484058, 1.40625
+    max: 0.71875, 0.290435, 1.6875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30971
+    surfaceAxis: XZ
+  - label: limb 2 4
+    shape: Ellipsoid
+    min: 0.375, 0, 1.53125
+    max: 0.5625, 0.590551, 1.6875
+    color: '#45482F'
+  - label: foliage 2 5
+    min: 0.71875, -0.396755, 1.40625
+    max: 1.03125, 0.238053, 1.5625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30972
+    surfaceAxis: XZ
+  - label: limb 2 5
+    shape: Ellipsoid
+    min: 0.75, 0, 1.40625
+    max: 1, 0.484041, 1.5
+    color: '#5B703B'
+  - label: foliage 3 0
+    min: -0.96875, -0.423067, 1.125
+    max: -0.65625, 0.25384, 1.40625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30973
+    surfaceAxis: XZ
+  - label: limb 3 0
+    shape: Ellipsoid
+    min: -0.90625, 0, 1.125
+    max: -0.65625, 0.516141, 1.28125
+    color: '#5B703B'
+  - label: foliage 3 1
+    min: -0.65625, -0.639, 1.125
+    max: -0.3125, 0.3834, 1.40625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30974
+    surfaceAxis: XZ
+  - label: limb 3 1
+    shape: Ellipsoid
+    min: -0.65625, 0, 1.125
+    max: -0.3125, 0.77958, 1.40625
+    color: '#5B703B'
+  - label: foliage 3 2
+    min: -0.3125, -0.771, 1.125
+    max: 0.03125, 0.4626, 1.40625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30975
+    surfaceAxis: XZ
+  - label: limb 3 2
+    shape: Ellipsoid
+    min: -0.3125, 0, 1.125
+    max: 0.03125, 0.94062, 1.40625
+    color: '#535A37'
+  - label: foliage 3 3
+    min: 0.03125, -0.747, 1.125
+    max: 0.375, 0.4482, 1.40625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30976
+    surfaceAxis: XZ
+  - label: limb 3 3
+    shape: Ellipsoid
+    min: 0.03125, 0, 1.125
+    max: 0.375, 0.91134, 1.40625
+    color: '#535A37'
+  - label: foliage 3 4
+    min: 0.375, -0.615, 1.125
+    max: 0.71875, 0.369, 1.40625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30977
+    surfaceAxis: XZ
+  - label: limb 3 4
+    shape: Ellipsoid
+    min: 0.375, 0, 1.125
+    max: 0.71875, 0.7503, 1.40625
+    color: '#535A37'
+  - label: foliage 3 5
+    min: 0.71875, -0.424427, 1.125
+    max: 1.0625, 0.254656, 1.40625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30978
+    surfaceAxis: XZ
+  - label: limb 3 5
+    shape: Ellipsoid
+    min: 0.71875, 0, 1.125
+    max: 0.9375, 0.517801, 1.40625
+    color: '#424437'
+  - label: foliage 4 0
+    min: -1, -0.376729, 0.84375
+    max: -0.65625, 0.226037, 1.125
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30979
+    surfaceAxis: XZ
+  - label: limb 4 0
+    shape: Ellipsoid
+    min: -0.875, 0, 0.9375
+    max: -0.65625, 0.45961, 1.125
+    color: '#39382F'
+  - label: foliage 4 1
+    min: -0.65625, -0.639, 0.84375
+    max: -0.3125, 0.3834, 1.125
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30980
+    surfaceAxis: XZ
+  - label: limb 4 1
+    shape: Ellipsoid
+    min: -0.65625, 0, 0.84375
+    max: -0.3125, 0.77958, 1.125
+    color: '#45482F'
+  - label: foliage 4 2
+    min: -0.3125, -0.771, 0.84375
+    max: 0.03125, 0.4626, 1.125
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30981
+    surfaceAxis: XZ
+  - label: limb 4 2
+    shape: Ellipsoid
+    min: -0.3125, 0, 0.84375
+    max: 0.03125, 0.94062, 1.125
+    color: '#231D1B'
+  - label: foliage 4 3
+    min: 0.03125, -0.740787, 0.84375
+    max: 0.375, 0.444472, 1.125
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30982
+    surfaceAxis: XZ
+  - label: limb 4 3
+    shape: Ellipsoid
+    min: 0.125, 0, 0.84375
+    max: 0.375, 0.903761, 1.125
+    color: '#39382F'
+  - label: foliage 4 4
+    min: 0.375, -0.58963, 0.84375
+    max: 0.71875, 0.353778, 1.125
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30983
+    surfaceAxis: XZ
+  - label: limb 4 4
+    shape: Ellipsoid
+    min: 0.375, 0, 0.84375
+    max: 0.625, 0.719348, 1.125
+    color: '#39382F'
+  - label: foliage 4 5
+    min: 0.71875, -0.350148, 0.9375
+    max: 0.96875, 0.210089, 1.125
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30984
+    surfaceAxis: XZ
+  - label: limb 4 5
+    shape: Ellipsoid
+    min: 0.71875, 0, 1.0625
+    max: 0.96875, 0.427181, 1.125
+    color: '#362E2C'
+  - label: foliage 5 0
+    min: -0.84375, -0.423415, 0.59375
+    max: -0.65625, 0.254049, 0.84375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30985
+    surfaceAxis: XZ
+  - label: limb 5 0
+    shape: Ellipsoid
+    min: -0.78125, 0, 0.65625
+    max: -0.65625, 0.516566, 0.8125
+    color: '#362E2C'
+  - label: foliage 5 1
+    min: -0.65625, -0.566527, 0.5625
+    max: -0.3125, 0.339916, 0.84375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30986
+    surfaceAxis: XZ
+  - label: limb 5 1
+    shape: Ellipsoid
+    min: -0.65625, 0, 0.6875
+    max: -0.3125, 0.691162, 0.84375
+    color: '#362E2C'
+  - label: foliage 5 2
+    min: -0.3125, -0.720418, 0.5625
+    max: 0.03125, 0.432251, 0.84375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30987
+    surfaceAxis: XZ
+  - label: limb 5 2
+    shape: Ellipsoid
+    min: -0.3125, 0, 0.71875
+    max: 0.03125, 0.87891, 0.84375
+    color: '#3E3634'
+  - label: foliage 5 3
+    min: 0.03125, -0.616044, 0.5625
+    max: 0.375, 0.369627, 0.84375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30988
+    surfaceAxis: XZ
+  - label: limb 5 3
+    shape: Ellipsoid
+    min: 0.125, 0, 0.6875
+    max: 0.34375, 0.751574, 0.84375
+    color: '#231D1B'
+  - label: foliage 5 4
+    min: 0.375, -0.448116, 0.5625
+    max: 0.71875, 0.26887, 0.84375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30989
+    surfaceAxis: XZ
+  - label: limb 5 4
+    shape: Ellipsoid
+    min: 0.4375, 0, 0.71875
+    max: 0.65625, 0.546701, 0.84375
+    color: '#302927'
+  - label: foliage 6 1
+    min: -0.59375, -0.169136, 0.28125
+    max: -0.3125, 0.101481, 0.5625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30990
+    surfaceAxis: XZ
+  - label: limb 6 1
+    shape: CylinderZ
+    min: -0.53125, 0, 0.3125
+    max: -0.3125, 0.206346, 0.40625
+    color: '#2E2623'
+  - label: foliage 6 2
+    min: -0.3125, -0.179798, 0.28125
+    max: 0.03125, 0.107879, 0.5625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30991
+    surfaceAxis: XZ
+  - label: limb 6 2
+    shape: CylinderZ
+    min: -0.3125, 0, 0.3125
+    max: 0, 0.219354, 0.40625
+    color: '#231D1B'
+  - label: foliage 6 3
+    min: 0.03125, -0.150505, 0.28125
+    max: 0.375, 0.090303, 0.5625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30992
+    surfaceAxis: XZ
+  - label: limb 6 3
+    shape: CylinderZ
+    min: 0.03125, 0, 0.28125
+    max: 0.28125, 0.183616, 0.34375
+    color: '#3E3634'
+  - label: foliage 6 4
+    min: 0.375, -0.148148, 0.28125
+    max: 0.5625, 0.0888889, 0.5625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30993
+    surfaceAxis: XZ
+  - label: limb 6 4
+    shape: CylinderZ
+    min: 0.4375, 0, 0.4375
+    max: 0.53125, 0.180741, 0.53125
+    color: '#4A5731'
+  - label: foliage 7 1
+    min: -0.59375, -0.133333, 0.03125
+    max: -0.3125, 0.08, 0.28125
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30994
+    surfaceAxis: XZ
+  - label: limb 7 1
+    shape: CylinderZ
+    min: -0.4375, 0, 0.125
+    max: -0.3125, 0.162667, 0.1875
+    color: '#231D1B'
+  - label: foliage 7 2
+    min: -0.3125, -0.171212, 0.09375
+    max: 0.03125, 0.102727, 0.28125
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30995
+    surfaceAxis: XZ
+  - label: limb 7 2
+    shape: CylinderZ
+    min: -0.3125, 0, 0.125
+    max: -0.03125, 0.208879, 0.1875
+    color: '#231D1B'
+  - label: foliage 7 3
+    min: 0.03125, -0.150505, 0
+    max: 0.375, 0.090303, 0.28125
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30996
+    surfaceAxis: XZ
+  - label: limb 7 3
+    shape: CylinderZ
+    min: 0.03125, 0, 0.1875
+    max: 0.1875, 0.183616, 0.28125
+    color: '#231D1B'
+  - label: foliage 7 4
+    min: 0.375, -0.175, 0.21875
+    max: 0.5625, 0.105, 0.28125
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30997
+    surfaceAxis: XZ
+  - label: limb 7 4
+    shape: CylinderZ
+    min: 0.375, 0, 0.21875
+    max: 0.53125, 0.2135, 0.25
+    color: '#2E2623'
+- type: cmu3DModel
+  id: CMU3DPlanetTree06
+  randomSpritePrototypes:
+  - CMUFloraTree
+  randomSpriteLayer: body
+  label: CMU broadleaf tree06
+  sourcePrototypes: []
+  status: draft
+  description: Uses the CMU3DBroadleafTree06 geometry for CMUFloraTree's selected body state tree06. The source
+    sprite controls variant selection.
+  referencePrototype: CMUFloraTree
+  referenceRsi: /Textures/Objects/Decoration/Flora/flora_trees.rsi
+  referenceState: tree06
+  sourceDirections: 1
+  parts:
+  - label: Ground shadow
+    min: -1.5, -0.6, 0.007
+    max: 1.5, 2.4, 0.01
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30998
+    surfaceAxis: XY
+  - label: foliage 0 1
+    min: -0.46875, -0.29306, 2.375
+    max: -0.3125, 0.175836, 2.625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30999
+    surfaceAxis: XZ
+  - label: limb 0 1
+    shape: Ellipsoid
+    min: -0.375, 0, 2.375
+    max: -0.3125, 0.357534, 2.625
+    color: '#535A37'
+  - label: foliage 0 2
+    min: -0.3125, -0.367002, 2.375
+    max: 0.03125, 0.220201, 2.6875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface33618
+    surfaceAxis: XZ
+  - label: limb 0 2
+    shape: Ellipsoid
+    min: -0.3125, 0, 2.375
+    max: 0.03125, 0.447742, 2.53125
+    color: '#5B703B'
+  - label: foliage 0 3
+    min: 0.03125, -0.372101, 2.375
+    max: 0.375, 0.223261, 2.65625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface33619
+    surfaceAxis: XZ
+  - label: limb 0 3
+    shape: Ellipsoid
+    min: 0.03125, 0, 2.375
+    max: 0.375, 0.453963, 2.5
+    color: '#5B703B'
+  - label: foliage 0 4
+    min: 0.375, -0.246319, 2.375
+    max: 0.5625, 0.147792, 2.59375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface33620
+    surfaceAxis: XZ
+  - label: limb 0 4
+    shape: Ellipsoid
+    min: 0.4375, 0, 2.375
+    max: 0.53125, 0.300509, 2.46875
+    color: '#5C853F'
+  - label: foliage 1 0
+    min: -0.78125, -0.431296, 2.03125
+    max: -0.65625, 0.258777, 2.28125
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface33621
+    surfaceAxis: XZ
+  - label: limb 1 0
+    shape: Ellipsoid
+    min: -0.75, 0, 2.0625
+    max: -0.65625, 0.526181, 2.25
+    color: '#5B703B'
+  - label: foliage 1 1
+    min: -0.65625, -0.559935, 2.03125
+    max: -0.3125, 0.335961, 2.375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface33622
+    surfaceAxis: XZ
+  - label: limb 1 1
+    shape: Ellipsoid
+    min: -0.65625, 0, 2.03125
+    max: -0.3125, 0.68312, 2.25
+    color: '#5C853F'
+  - label: foliage 1 2
+    min: -0.3125, -0.7585, 2.03125
+    max: 0.03125, 0.4551, 2.375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface33623
+    surfaceAxis: XZ
+  - label: limb 1 2
+    shape: Ellipsoid
+    min: -0.3125, 0, 2.03125
+    max: 0.03125, 0.92537, 2.375
+    color: '#424437'
+  - label: foliage 1 3
+    min: 0.03125, -0.7345, 2.03125
+    max: 0.375, 0.4407, 2.375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface33624
+    surfaceAxis: XZ
+  - label: limb 1 3
+    shape: Ellipsoid
+    min: 0.03125, 0, 2.03125
+    max: 0.375, 0.89609, 2.375
+    color: '#535A37'
+  - label: foliage 1 4
+    min: 0.375, -0.45966, 2.03125
+    max: 0.71875, 0.275796, 2.375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface33625
+    surfaceAxis: XZ
+  - label: limb 1 4
+    shape: Ellipsoid
+    min: 0.375, 0, 2.03125
+    max: 0.53125, 0.560786, 2.34375
+    color: '#39382F'
+  - label: foliage 1 5
+    min: 0.71875, -0.342537, 2.03125
+    max: 0.9375, 0.205522, 2.21875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface33626
+    surfaceAxis: XZ
+  - label: limb 1 5
+    shape: Ellipsoid
+    min: 0.71875, 0, 2.03125
+    max: 0.84375, 0.417895, 2.15625
+    color: '#535A37'
+  - label: foliage 2 0
+    min: -0.875, -0.374091, 1.6875
+    max: -0.65625, 0.224455, 2.03125
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface33627
+    surfaceAxis: XZ
+  - label: limb 2 0
+    shape: Ellipsoid
+    min: -0.8125, 0, 1.71875
+    max: -0.65625, 0.456391, 1.90625
+    color: '#535A37'
+  - label: foliage 2 1
+    min: -0.65625, -0.601121, 1.6875
+    max: -0.3125, 0.360672, 2.03125
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface33628
+    surfaceAxis: XZ
+  - label: limb 2 1
+    shape: Ellipsoid
+    min: -0.5625, 0, 1.6875
+    max: -0.3125, 0.733367, 2
+    color: '#4A5731'
+  - label: foliage 2 2
+    min: -0.3125, -0.753337, 1.6875
+    max: 0.03125, 0.452002, 2.03125
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface33629
+    surfaceAxis: XZ
+  - label: limb 2 2
+    shape: Ellipsoid
+    min: -0.3125, 0, 1.71875
+    max: 0.03125, 0.919071, 2.03125
+    color: '#362E2C'
+  - label: foliage 2 3
+    min: 0.03125, -0.7295, 1.6875
+    max: 0.375, 0.4377, 2.03125
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface33630
+    surfaceAxis: XZ
+  - label: limb 2 3
+    shape: Ellipsoid
+    min: 0.03125, 0, 1.71875
+    max: 0.375, 0.88999, 2.03125
+    color: '#45482F'
+  - label: foliage 2 4
+    min: 0.375, -0.6025, 1.6875
+    max: 0.71875, 0.3615, 2.03125
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface33631
+    surfaceAxis: XZ
+  - label: limb 2 4
+    shape: Ellipsoid
+    min: 0.375, 0, 1.6875
+    max: 0.71875, 0.73505, 2.03125
+    color: '#535A37'
+  - label: foliage 2 5
+    min: 0.71875, -0.34464, 1.6875
+    max: 0.96875, 0.206784, 2.03125
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface33632
+    surfaceAxis: XZ
+  - label: limb 2 5
+    shape: Ellipsoid
+    min: 0.71875, 0, 1.75
+    max: 0.84375, 0.420461, 2.03125
+    color: '#5B703B'
+  - label: foliage 3 0
+    min: -0.96875, -0.299473, 1.34375
+    max: -0.65625, 0.179684, 1.6875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface33633
+    surfaceAxis: XZ
+  - label: limb 3 0
+    shape: Ellipsoid
+    min: -0.9375, 0, 1.34375
+    max: -0.65625, 0.365357, 1.4375
+    color: '#535A37'
+  - label: foliage 3 1
+    min: -0.65625, -0.520139, 1.34375
+    max: -0.3125, 0.312084, 1.6875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface33634
+    surfaceAxis: XZ
+  - label: limb 3 1
+    shape: Ellipsoid
+    min: -0.4375, 0, 1.40625
+    max: -0.3125, 0.63457, 1.6875
+    color: '#39382F'
+  - label: foliage 3 2
+    min: -0.3125, -0.74819, 1.34375
+    max: 0.03125, 0.448914, 1.6875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface33635
+    surfaceAxis: XZ
+  - label: limb 3 2
+    shape: Ellipsoid
+    min: -0.3125, 0, 1.34375
+    max: 0.03125, 0.912792, 1.65625
+    color: '#39382F'
+  - label: foliage 3 3
+    min: 0.03125, -0.714599, 1.34375
+    max: 0.375, 0.428759, 1.6875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface33636
+    surfaceAxis: XZ
+  - label: limb 3 3
+    shape: Ellipsoid
+    min: 0.03125, 0, 1.34375
+    max: 0.375, 0.87181, 1.59375
+    color: '#45482F'
+  - label: foliage 3 4
+    min: 0.375, -0.586175, 1.34375
+    max: 0.71875, 0.351705, 1.6875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface33637
+    surfaceAxis: XZ
+  - label: limb 3 4
+    shape: Ellipsoid
+    min: 0.375, 0, 1.34375
+    max: 0.65625, 0.715134, 1.6875
+    color: '#5C853F'
+  - label: foliage 3 5
+    min: 0.71875, -0.254945, 1.34375
+    max: 1, 0.152967, 1.6875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface33638
+    surfaceAxis: XZ
+  - label: limb 3 5
+    shape: Ellipsoid
+    min: 0.71875, 0, 1.5625
+    max: 0.8125, 0.311033, 1.6875
+    color: '#45482F'
+  - label: foliage 4 0
+    min: -0.875, -0.392383, 1.03125
+    max: -0.65625, 0.23543, 1.34375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface33639
+    surfaceAxis: XZ
+  - label: limb 4 0
+    shape: Ellipsoid
+    min: -0.84375, 0, 1.21875
+    max: -0.65625, 0.478707, 1.34375
+    color: '#4A5731'
+  - label: foliage 4 1
+    min: -0.65625, -0.62181, 1.03125
+    max: -0.3125, 0.373086, 1.34375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface33640
+    surfaceAxis: XZ
+  - label: limb 4 1
+    shape: Ellipsoid
+    min: -0.65625, 0, 1.03125
+    max: -0.3125, 0.758608, 1.3125
+    color: '#535A37'
+  - label: foliage 4 2
+    min: -0.3125, -0.7585, 1.03125
+    max: 0.03125, 0.4551, 1.34375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface33641
+    surfaceAxis: XZ
+  - label: limb 4 2
+    shape: Ellipsoid
+    min: -0.3125, 0, 1.03125
+    max: 0.03125, 0.92537, 1.34375
+    color: '#231D1B'
+  - label: foliage 4 3
+    min: 0.03125, -0.707203, 1.03125
+    max: 0.375, 0.424322, 1.34375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface33642
+    surfaceAxis: XZ
+  - label: limb 4 3
+    shape: Ellipsoid
+    min: 0.03125, 0, 1.03125
+    max: 0.375, 0.862787, 1.1875
+    color: '#535A37'
+  - label: foliage 4 4
+    min: 0.375, -0.597989, 1.03125
+    max: 0.71875, 0.358794, 1.34375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface33643
+    surfaceAxis: XZ
+  - label: limb 4 4
+    shape: Ellipsoid
+    min: 0.375, 0, 1.03125
+    max: 0.71875, 0.729547, 1.28125
+    color: '#5B703B'
+  - label: foliage 4 5
+    min: 0.71875, -0.36405, 1.03125
+    max: 1.0625, 0.21843, 1.34375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface33644
+    surfaceAxis: XZ
+  - label: limb 4 5
+    shape: Ellipsoid
+    min: 0.71875, 0, 1.1875
+    max: 1.03125, 0.444141, 1.34375
+    color: '#5B703B'
+  - label: foliage 5 0
+    min: -0.71875, -0.50414, 0.875
+    max: -0.65625, 0.302484, 1.03125
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface33645
+    surfaceAxis: XZ
+  - label: limb 5 0
+    shape: Ellipsoid
+    min: -0.71875, 0, 0.875
+    max: -0.65625, 0.615051, 0.96875
+    color: '#424437'
+  - label: foliage 5 1
+    min: -0.65625, -0.481734, 0.6875
+    max: -0.3125, 0.289041, 1.03125
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface33646
+    surfaceAxis: XZ
+  - label: limb 5 1
+    shape: Ellipsoid
+    min: -0.65625, 0, 0.90625
+    max: -0.3125, 0.587716, 1.03125
+    color: '#39382F'
+  - label: foliage 5 2
+    min: -0.3125, -0.625004, 0.6875
+    max: 0.03125, 0.375003, 1.03125
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface33647
+    surfaceAxis: XZ
+  - label: limb 5 2
+    shape: Ellipsoid
+    min: -0.3125, 0, 0.875
+    max: 0.03125, 0.762505, 1.03125
+    color: '#2B2321'
+  - label: foliage 5 3
+    min: 0.03125, -0.661215, 0.6875
+    max: 0.375, 0.396729, 1.03125
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface33648
+    surfaceAxis: XZ
+  - label: limb 5 3
+    shape: Ellipsoid
+    min: 0.0625, 0, 0.8125
+    max: 0.375, 0.806682, 1.03125
+    color: '#39382F'
+  - label: foliage 5 4
+    min: 0.375, -0.46328, 0.6875
+    max: 0.71875, 0.277968, 1.03125
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface33649
+    surfaceAxis: XZ
+  - label: limb 5 4
+    shape: Ellipsoid
+    min: 0.375, 0, 0.78125
+    max: 0.5, 0.565202, 1.03125
+    color: '#39382F'
+  - label: foliage 5 5
+    min: 0.71875, -0.317552, 0.8125
+    max: 0.8125, 0.190531, 1.03125
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface33650
+    surfaceAxis: XZ
+  - label: limb 5 5
+    shape: Ellipsoid
+    min: 0.71875, 0, 0.84375
+    max: 0.78125, 0.387413, 0.9375
+    color: '#4A5731'
+  - label: foliage 6 1
+    min: -0.65625, -0.132231, 0.34375
+    max: -0.3125, 0.0793388, 0.6875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface33651
+    surfaceAxis: XZ
+  - label: limb 6 1
+    shape: CylinderZ
+    min: -0.40625, 0, 0.5625
+    max: -0.3125, 0.161322, 0.65625
+    color: '#4A5731'
+  - label: foliage 6 2
+    min: -0.3125, -0.17438, 0.34375
+    max: 0.03125, 0.104628, 0.6875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface33652
+    surfaceAxis: XZ
+  - label: limb 6 2
+    shape: CylinderZ
+    min: -0.15625, 0, 0.5
+    max: 0.03125, 0.212744, 0.6875
+    color: '#2B2321'
+  - label: foliage 6 3
+    min: 0.03125, -0.17438, 0.34375
+    max: 0.375, 0.104628, 0.6875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface33653
+    surfaceAxis: XZ
+  - label: limb 6 3
+    shape: CylinderZ
+    min: 0.09375, 0, 0.34375
+    max: 0.21875, 0.212744, 0.625
+    color: '#231D1B'
+  - label: foliage 6 4
+    min: 0.375, -0.139394, 0.34375
+    max: 0.65625, 0.0836364, 0.6875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface33654
+    surfaceAxis: XZ
+  - label: limb 6 4
+    shape: CylinderZ
+    min: 0.375, 0, 0.40625
+    max: 0.53125, 0.170061, 0.46875
+    color: '#2E2623'
+  - label: foliage 7 1
+    min: -0.5, -0.133333, 0.0625
+    max: -0.3125, 0.08, 0.34375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface33655
+    surfaceAxis: XZ
+  - label: limb 7 1
+    shape: CylinderZ
+    min: -0.4375, 0, 0.28125
+    max: -0.3125, 0.162667, 0.34375
+    color: '#2E2623'
+  - label: foliage 7 2
+    min: -0.3125, -0.139091, 0
+    max: 0, 0.0834545, 0.34375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface33656
+    surfaceAxis: XZ
+  - label: limb 7 2
+    shape: CylinderZ
+    min: -0.25, 0, 0.21875
+    max: -0.09375, 0.169691, 0.3125
+    color: '#424437'
+  - label: foliage 7 3
+    min: 0.0625, -0.152222, 0.0625
+    max: 0.375, 0.0913333, 0.34375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface33657
+    surfaceAxis: XZ
+  - label: limb 7 3
+    shape: CylinderZ
+    min: 0.09375, 0, 0.125
+    max: 0.1875, 0.185711, 0.34375
+    color: '#3E3634'
+  - label: foliage 7 4
+    min: 0.375, -0.153571, 0.21875
+    max: 0.59375, 0.0921429, 0.34375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface33658
+    surfaceAxis: XZ
+  - label: limb 7 4
+    shape: CylinderZ
+    min: 0.40625, 0, 0.21875
+    max: 0.53125, 0.187357, 0.28125
+    color: '#2E2623'
+- type: cmu3DModel
+  id: CMU3DPlanetTreelarge01
+  randomSpritePrototypes:
+  - CMUFloraTreeLarge
+  randomSpriteLayer: body
+  label: CMU broadleaf treelarge01
+  sourcePrototypes: []
+  status: draft
+  description: Uses the CMU3DBroadleafTreeLarge01 geometry for CMUFloraTreeLarge's selected body state treelarge01.
+    The source sprite controls variant selection.
+  referencePrototype: CMUFloraTreeLarge
+  referenceRsi: /Textures/Objects/Decoration/Flora/flora_treeslarge.rsi
+  referenceState: treelarge01
+  sourceDirections: 1
+  parts:
+  - label: Ground shadow
+    min: -2, -0.95, 0.007
+    max: 2, 4.05, 0.01
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35956
+    surfaceAxis: XY
+  - label: foliage 0 1
+    min: -0.75, -0.494692, 3.59375
+    max: -0.46875, 0.296815, 3.875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35957
+    surfaceAxis: XZ
+  - label: limb 0 1
+    shape: Ellipsoid
+    min: -0.65625, 0, 3.59375
+    max: -0.46875, 0.603525, 3.8125
+    color: '#535A37'
+  - label: foliage 0 2
+    min: -0.46875, -0.528414, 3.59375
+    max: 0.03125, 0.317048, 4.09375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35958
+    surfaceAxis: XZ
+  - label: limb 0 2
+    shape: Ellipsoid
+    min: -0.46875, 0, 3.59375
+    max: 0.03125, 0.644665, 3.8125
+    color: '#5B703B'
+  - label: foliage 0 3
+    min: 0.03125, -0.548387, 3.59375
+    max: 0.53125, 0.329032, 4.0625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35959
+    surfaceAxis: XZ
+  - label: limb 0 3
+    shape: Ellipsoid
+    min: 0.03125, 0, 3.59375
+    max: 0.53125, 0.669032, 3.84375
+    color: '#535A37'
+  - label: foliage 0 4
+    min: 0.53125, -0.431432, 3.59375
+    max: 1.03125, 0.258859, 3.90625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35960
+    surfaceAxis: XZ
+  - label: limb 0 4
+    shape: Ellipsoid
+    min: 0.53125, 0, 3.59375
+    max: 1.03125, 0.526347, 3.75
+    color: '#424437'
+  - label: foliage 0 5
+    min: 1.03125, -0.367865, 3.59375
+    max: 1.125, 0.220719, 3.71875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35961
+    surfaceAxis: XZ
+  - label: limb 0 5
+    shape: Ellipsoid
+    min: 1.03125, 0, 3.59375
+    max: 1.09375, 0.448795, 3.6875
+    color: '#535A37'
+  - label: foliage 1 0
+    min: -1.09375, -0.582554, 3.09375
+    max: -0.96875, 0.349532, 3.28125
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35962
+    surfaceAxis: XZ
+  - label: limb 1 0
+    shape: Ellipsoid
+    min: -1.0625, 0, 3.09375
+    max: -0.96875, 0.710715, 3.1875
+    color: '#5B703B'
+  - label: foliage 1 1
+    min: -0.96875, -0.675908, 3.09375
+    max: -0.46875, 0.405545, 3.59375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35963
+    surfaceAxis: XZ
+  - label: limb 1 1
+    shape: Ellipsoid
+    min: -0.96875, 0, 3.09375
+    max: -0.46875, 0.824608, 3.25
+    color: '#5B703B'
+  - label: foliage 1 2
+    min: -0.46875, -1.08169, 3.09375
+    max: 0.03125, 0.649017, 3.59375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35964
+    surfaceAxis: XZ
+  - label: limb 1 2
+    shape: Ellipsoid
+    min: -0.28125, 0, 3.09375
+    max: 0.03125, 1.31967, 3.59375
+    color: '#332B28'
+  - label: foliage 1 3
+    min: 0.03125, -1.0762, 3.09375
+    max: 0.53125, 0.64572, 3.59375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35965
+    surfaceAxis: XZ
+  - label: limb 1 3
+    shape: Ellipsoid
+    min: 0.03125, 0, 3.09375
+    max: 0.21875, 1.31296, 3.59375
+    color: '#3A382F'
+  - label: foliage 1 4
+    min: 0.53125, -0.851744, 3.09375
+    max: 1.03125, 0.511046, 3.59375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35966
+    surfaceAxis: XZ
+  - label: limb 1 4
+    shape: Ellipsoid
+    min: 0.53125, 0, 3.09375
+    max: 0.875, 1.03913, 3.46875
+    color: '#495231'
+  - label: foliage 1 5
+    min: 1.03125, -0.454506, 3.09375
+    max: 1.4375, 0.272704, 3.59375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35967
+    surfaceAxis: XZ
+  - label: limb 1 5
+    shape: Ellipsoid
+    min: 1.03125, 0, 3.09375
+    max: 1.34375, 0.554497, 3.25
+    color: '#5C853F'
+  - label: foliage 2 0
+    min: -1.4375, -0.413683, 2.5625
+    max: -0.96875, 0.24821, 3.09375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35968
+    surfaceAxis: XZ
+  - label: limb 2 0
+    shape: Ellipsoid
+    min: -1.34375, 0, 2.5625
+    max: -1.03125, 0.504693, 2.71875
+    color: '#5C853F'
+  - label: foliage 2 1
+    min: -0.96875, -0.886038, 2.5625
+    max: -0.46875, 0.531623, 3.09375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35969
+    surfaceAxis: XZ
+  - label: limb 2 1
+    shape: Ellipsoid
+    min: -0.71875, 0, 2.5625
+    max: -0.46875, 1.08097, 3.09375
+    color: '#5C853F'
+  - label: foliage 2 2
+    min: -0.46875, -1.1285, 2.5625
+    max: 0.03125, 0.6771, 3.09375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35970
+    surfaceAxis: XZ
+  - label: limb 2 2
+    shape: Ellipsoid
+    min: -0.46875, 0, 2.5625
+    max: 0.03125, 1.37677, 3.09375
+    color: '#495231'
+  - label: foliage 2 3
+    min: 0.03125, -1.06136, 2.5625
+    max: 0.53125, 0.636816, 3.09375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35971
+    surfaceAxis: XZ
+  - label: limb 2 3
+    shape: Ellipsoid
+    min: 0.03125, 0, 2.6875
+    max: 0.46875, 1.29486, 3.0625
+    color: '#5B703B'
+  - label: foliage 2 4
+    min: 0.53125, -0.792012, 2.5625
+    max: 1.03125, 0.475207, 3.09375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35972
+    surfaceAxis: XZ
+  - label: limb 2 4
+    shape: Ellipsoid
+    min: 0.53125, 0, 2.5625
+    max: 1.03125, 0.966255, 2.71875
+    color: '#535A37'
+  - label: foliage 2 5
+    min: 1.03125, -0.587795, 2.5625
+    max: 1.5625, 0.352677, 3.09375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35973
+    surfaceAxis: XZ
+  - label: limb 2 5
+    shape: Ellipsoid
+    min: 1.03125, 0, 2.6875
+    max: 1.4375, 0.71711, 3.09375
+    color: '#5B703B'
+  - label: foliage 3 0
+    min: -1.46875, -0.500926, 2.0625
+    max: -0.96875, 0.300556, 2.5625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35974
+    surfaceAxis: XZ
+  - label: limb 3 0
+    shape: Ellipsoid
+    min: -1.3125, 0, 2.34375
+    max: -0.96875, 0.61113, 2.5625
+    color: '#5B703B'
+  - label: foliage 3 1
+    min: -0.96875, -0.927467, 2.0625
+    max: -0.46875, 0.55648, 2.5625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35975
+    surfaceAxis: XZ
+  - label: limb 3 1
+    shape: Ellipsoid
+    min: -0.96875, 0, 2.09375
+    max: -0.46875, 1.13151, 2.5625
+    color: '#44452F'
+  - label: foliage 3 2
+    min: -0.46875, -1.12487, 2.0625
+    max: 0.03125, 0.67492, 2.5625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35976
+    surfaceAxis: XZ
+  - label: limb 3 2
+    shape: Ellipsoid
+    min: -0.46875, 0, 2.25
+    max: 0.03125, 1.37234, 2.5625
+    color: '#38302D'
+  - label: foliage 3 3
+    min: 0.03125, -1.06918, 2.0625
+    max: 0.53125, 0.641508, 2.5625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35977
+    surfaceAxis: XZ
+  - label: limb 3 3
+    shape: Ellipsoid
+    min: 0.03125, 0, 2.0625
+    max: 0.53125, 1.3044, 2.46875
+    color: '#535A37'
+  - label: foliage 3 4
+    min: 0.53125, -0.894937, 2.0625
+    max: 1.03125, 0.536962, 2.5625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35978
+    surfaceAxis: XZ
+  - label: limb 3 4
+    shape: Ellipsoid
+    min: 0.59375, 0, 2.0625
+    max: 1.03125, 1.09182, 2.5625
+    color: '#424437'
+  - label: foliage 3 5
+    min: 1.03125, -0.572737, 2.0625
+    max: 1.4375, 0.343642, 2.5625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35979
+    surfaceAxis: XZ
+  - label: limb 3 5
+    shape: Ellipsoid
+    min: 1.03125, 0, 2.0625
+    max: 1.34375, 0.698739, 2.375
+    color: '#5B703B'
+  - label: foliage 4 0
+    min: -1.28125, -0.570667, 1.5625
+    max: -0.96875, 0.3424, 2.0625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35980
+    surfaceAxis: XZ
+  - label: limb 4 0
+    shape: Ellipsoid
+    min: -1.15625, 0, 1.625
+    max: -0.96875, 0.696214, 1.96875
+    color: '#5B703B'
+  - label: foliage 4 1
+    min: -0.96875, -0.755581, 1.5625
+    max: -0.46875, 0.453349, 2.0625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35981
+    surfaceAxis: XZ
+  - label: limb 4 1
+    shape: Ellipsoid
+    min: -0.96875, 0, 1.6875
+    max: -0.6875, 0.921809, 1.9375
+    color: '#44452F'
+  - label: foliage 4 2
+    min: -0.46875, -1.02192, 1.5625
+    max: 0.03125, 0.613149, 2.0625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35982
+    surfaceAxis: XZ
+  - label: limb 4 2
+    shape: Ellipsoid
+    min: -0.46875, 0, 1.90625
+    max: 0.03125, 1.24674, 2.0625
+    color: '#535A37'
+  - label: foliage 4 3
+    min: 0.03125, -1.04478, 1.5625
+    max: 0.53125, 0.626869, 2.0625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35983
+    surfaceAxis: XZ
+  - label: limb 4 3
+    shape: Ellipsoid
+    min: 0.03125, 0, 1.78125
+    max: 0.34375, 1.27463, 2.0625
+    color: '#424437'
+  - label: foliage 4 4
+    min: 0.53125, -0.712501, 1.5625
+    max: 1.03125, 0.4275, 2.0625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35984
+    surfaceAxis: XZ
+  - label: limb 4 4
+    shape: Ellipsoid
+    min: 0.53125, 0, 1.84375
+    max: 1.03125, 0.869251, 2.0625
+    color: '#495231'
+  - label: foliage 4 5
+    min: 1.03125, -0.545818, 1.875
+    max: 1.40625, 0.327491, 2.0625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35985
+    surfaceAxis: XZ
+  - label: limb 4 5
+    shape: Ellipsoid
+    min: 1.03125, 0, 2
+    max: 1.40625, 0.665898, 2.0625
+    color: '#44452F'
+  - label: foliage 5 1
+    min: -0.90625, -0.551679, 1.15625
+    max: -0.46875, 0.331007, 1.5625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35986
+    surfaceAxis: XZ
+  - label: limb 5 1
+    shape: Ellipsoid
+    min: -0.6875, 0, 1.28125
+    max: -0.5625, 0.673048, 1.4375
+    color: '#3E3634'
+  - label: foliage 5 2
+    min: -0.46875, -0.858471, 1.03125
+    max: 0.03125, 0.515083, 1.5625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35987
+    surfaceAxis: XZ
+  - label: limb 5 2
+    shape: Ellipsoid
+    min: -0.15625, 0, 1.03125
+    max: 0.03125, 1.04733, 1.5625
+    color: '#3D3634'
+  - label: foliage 5 3
+    min: 0.03125, -0.930672, 1.03125
+    max: 0.53125, 0.558403, 1.5625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35988
+    surfaceAxis: XZ
+  - label: limb 5 3
+    shape: Ellipsoid
+    min: 0.03125, 0, 1.375
+    max: 0.53125, 1.13542, 1.5625
+    color: '#495231'
+  - label: foliage 5 4
+    min: 0.53125, -0.490674, 1.03125
+    max: 1, 0.294405, 1.5625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35989
+    surfaceAxis: XZ
+  - label: limb 5 4
+    shape: Ellipsoid
+    min: 0.53125, 0, 1.28125
+    max: 0.59375, 0.598623, 1.5625
+    color: '#38302D'
+  - label: foliage 6 2
+    min: -0.40625, -0.15625, 0.53125
+    max: 0.03125, 0.09375, 1.03125
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35990
+    surfaceAxis: XZ
+  - label: limb 6 2
+    shape: CylinderZ
+    min: -0.15625, 0, 0.53125
+    max: 0.03125, 0.190625, 1.03125
+    color: '#3D3634'
+  - label: foliage 6 3
+    min: 0.03125, -0.150781, 0.53125
+    max: 0.53125, 0.0904688, 1.03125
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35991
+    surfaceAxis: XZ
+  - label: limb 6 3
+    shape: CylinderZ
+    min: 0.03125, 0, 0.53125
+    max: 0.125, 0.183953, 1.03125
+    color: '#4C403A'
+  - label: foliage 6 4
+    min: 0.53125, -0.2, 0.71875
+    max: 0.5625, 0.12, 0.8125
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35992
+    surfaceAxis: XZ
+  - label: foliage 7 2
+    min: -0.34375, -0.162255, 0
+    max: 0.03125, 0.0973529, 0.53125
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35993
+    surfaceAxis: XZ
+  - label: limb 7 2
+    shape: CylinderZ
+    min: -0.1875, 0, 0.125
+    max: 0.03125, 0.197951, 0.53125
+    color: '#3D3634'
+  - label: foliage 7 3
+    min: 0.03125, -0.166061, 0.0625
+    max: 0.375, 0.0996364, 0.53125
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35994
+    surfaceAxis: XZ
+  - label: limb 7 3
+    shape: CylinderZ
+    min: 0.03125, 0, 0.125
+    max: 0.1875, 0.202594, 0.53125
+    color: '#3D3634'
+- type: cmu3DModel
+  id: CMU3DPlanetTreelarge02
+  randomSpritePrototypes:
+  - CMUFloraTreeLarge
+  randomSpriteLayer: body
+  label: CMU broadleaf treelarge02
+  sourcePrototypes: []
+  status: draft
+  description: Uses the CMU3DBroadleafTreeLarge02 geometry for CMUFloraTreeLarge's selected body state treelarge02.
+    The source sprite controls variant selection.
+  referencePrototype: CMUFloraTreeLarge
+  referenceRsi: /Textures/Objects/Decoration/Flora/flora_treeslarge.rsi
+  referenceState: treelarge02
+  sourceDirections: 1
+  parts:
+  - label: Ground shadow
+    min: -2, -0.95, 0.007
+    max: 2, 4.05, 0.01
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface33659
+    surfaceAxis: XY
+  - label: foliage 0 0
+    min: -1.21875, -0.281243, 3.71875
+    max: -0.96875, 0.168746, 3.875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface33660
+    surfaceAxis: XZ
+  - label: limb 0 0
+    shape: Ellipsoid
+    min: -1.21875, 0, 3.71875
+    max: -0.96875, 0.343116, 3.75
+    color: '#5B703B'
+  - label: foliage 0 1
+    min: -0.96875, -0.496412, 3.71875
+    max: -0.46875, 0.297847, 4.125
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface33661
+    surfaceAxis: XZ
+  - label: limb 0 1
+    shape: Ellipsoid
+    min: -0.9375, 0, 3.71875
+    max: -0.5, 0.605623, 4
+    color: '#5C853F'
+  - label: foliage 0 2
+    min: -0.46875, -0.492562, 3.71875
+    max: 0.0625, 0.295537, 4.25
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface33662
+    surfaceAxis: XZ
+  - label: limb 0 2
+    shape: Ellipsoid
+    min: -0.21875, 0, 3.71875
+    max: 0.0625, 0.600926, 4.125
+    color: '#5C853F'
+  - label: foliage 0 3
+    min: 0.0625, -0.498254, 3.71875
+    max: 0.5625, 0.298952, 4.21875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface33663
+    surfaceAxis: XZ
+  - label: limb 0 3
+    shape: Ellipsoid
+    min: 0.0625, 0, 3.71875
+    max: 0.5625, 0.607869, 3.90625
+    color: '#44452F'
+  - label: foliage 0 4
+    min: 0.5625, -0.437092, 3.71875
+    max: 1.03125, 0.262255, 4.09375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface33664
+    surfaceAxis: XZ
+  - label: limb 0 4
+    shape: Ellipsoid
+    min: 0.5625, 0, 3.71875
+    max: 0.84375, 0.533253, 4.03125
+    color: '#5B703B'
+  - label: foliage 1 0
+    min: -1.40625, -0.629063, 3.1875
+    max: -0.96875, 0.377438, 3.71875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface33665
+    surfaceAxis: XZ
+  - label: limb 1 0
+    shape: Ellipsoid
+    min: -1.3125, 0, 3.3125
+    max: -0.96875, 0.767456, 3.65625
+    color: '#535A37'
+  - label: foliage 1 1
+    min: -0.96875, -0.940384, 3.1875
+    max: -0.46875, 0.56423, 3.71875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface33666
+    surfaceAxis: XZ
+  - label: limb 1 1
+    shape: Ellipsoid
+    min: -0.96875, 0, 3.1875
+    max: -0.46875, 1.14727, 3.5625
+    color: '#44452F'
+  - label: foliage 1 2
+    min: -0.46875, -1.0196, 3.1875
+    max: 0.0625, 0.611759, 3.71875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface33667
+    surfaceAxis: XZ
+  - label: limb 1 2
+    shape: Ellipsoid
+    min: -0.46875, 0, 3.5
+    max: 0.0625, 1.24391, 3.71875
+    color: '#44452F'
+  - label: foliage 1 3
+    min: 0.0625, -1.10165, 3.1875
+    max: 0.5625, 0.660991, 3.71875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface33668
+    surfaceAxis: XZ
+  - label: limb 1 3
+    shape: Ellipsoid
+    min: 0.0625, 0, 3.1875
+    max: 0.40625, 1.34401, 3.71875
+    color: '#44452F'
+  - label: foliage 1 4
+    min: 0.5625, -0.913, 3.1875
+    max: 1.0625, 0.5478, 3.71875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface33669
+    surfaceAxis: XZ
+  - label: limb 1 4
+    shape: Ellipsoid
+    min: 0.5625, 0, 3.1875
+    max: 1.0625, 1.11386, 3.71875
+    color: '#5C853F'
+  - label: foliage 1 5
+    min: 1.0625, -0.510551, 3.1875
+    max: 1.375, 0.306331, 3.6875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface33670
+    surfaceAxis: XZ
+  - label: limb 1 5
+    shape: Ellipsoid
+    min: 1.0625, 0, 3.1875
+    max: 1.28125, 0.622872, 3.4375
+    color: '#44452F'
+  - label: foliage 2 0
+    min: -1.46875, -0.644226, 2.65625
+    max: -0.96875, 0.386536, 3.1875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface33671
+    surfaceAxis: XZ
+  - label: limb 2 0
+    shape: Ellipsoid
+    min: -1.375, 0, 2.6875
+    max: -0.96875, 0.785956, 3.0625
+    color: '#535A37'
+  - label: foliage 2 1
+    min: -0.96875, -0.881119, 2.65625
+    max: -0.46875, 0.528671, 3.1875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface33672
+    surfaceAxis: XZ
+  - label: limb 2 1
+    shape: Ellipsoid
+    min: -0.71875, 0, 2.65625
+    max: -0.46875, 1.07497, 3.1875
+    color: '#495231'
+  - label: foliage 2 2
+    min: -0.46875, -1.13068, 2.65625
+    max: 0.0625, 0.678411, 3.1875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface33673
+    surfaceAxis: XZ
+  - label: limb 2 2
+    shape: Ellipsoid
+    min: -0.46875, 0, 2.75
+    max: 0.0625, 1.37943, 3.125
+    color: '#44452F'
+  - label: foliage 2 3
+    min: 0.0625, -1.105, 2.65625
+    max: 0.5625, 0.663, 3.1875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface33674
+    surfaceAxis: XZ
+  - label: limb 2 3
+    shape: Ellipsoid
+    min: 0.0625, 0, 2.65625
+    max: 0.5625, 1.3481, 3.1875
+    color: '#5B703B'
+  - label: foliage 2 4
+    min: 0.5625, -0.913, 2.65625
+    max: 1.0625, 0.5478, 3.1875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface33675
+    surfaceAxis: XZ
+  - label: limb 2 4
+    shape: Ellipsoid
+    min: 0.5625, 0, 2.65625
+    max: 1.0625, 1.11386, 3.1875
+    color: '#44452F'
+  - label: foliage 2 5
+    min: 1.0625, -0.486692, 2.65625
+    max: 1.59375, 0.292015, 3.1875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface33676
+    surfaceAxis: XZ
+  - label: limb 2 5
+    shape: Ellipsoid
+    min: 1.0625, 0, 2.65625
+    max: 1.46875, 0.593765, 2.90625
+    color: '#5B703B'
+  - label: foliage 3 0
+    min: -1.375, -0.528243, 2.125
+    max: -0.96875, 0.316946, 2.65625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface33677
+    surfaceAxis: XZ
+  - label: limb 3 0
+    shape: Ellipsoid
+    min: -1.125, 0, 2.15625
+    max: -0.96875, 0.644457, 2.5625
+    color: '#5C853F'
+  - label: foliage 3 1
+    min: -0.96875, -0.940384, 2.125
+    max: -0.46875, 0.56423, 2.65625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface33678
+    surfaceAxis: XZ
+  - label: limb 3 1
+    shape: Ellipsoid
+    min: -0.90625, 0, 2.125
+    max: -0.46875, 1.14727, 2.65625
+    color: '#5B703B'
+  - label: foliage 3 2
+    min: -0.46875, -1.12743, 2.125
+    max: 0.0625, 0.676461, 2.65625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface33679
+    surfaceAxis: XZ
+  - label: limb 3 2
+    shape: Ellipsoid
+    min: -0.46875, 0, 2.125
+    max: -0.03125, 1.37547, 2.65625
+    color: '#37302D'
+  - label: foliage 3 3
+    min: 0.0625, -1.01628, 2.125
+    max: 0.5625, 0.609766, 2.65625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface33680
+    surfaceAxis: XZ
+  - label: limb 3 3
+    shape: Ellipsoid
+    min: 0.0625, 0, 2.125
+    max: 0.4375, 1.23986, 2.46875
+    color: '#44452F'
+  - label: foliage 3 4
+    min: 0.5625, -0.756597, 2.125
+    max: 1.0625, 0.453958, 2.65625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface33681
+    surfaceAxis: XZ
+  - label: limb 3 4
+    shape: Ellipsoid
+    min: 0.8125, 0, 2.34375
+    max: 1.0625, 0.923049, 2.65625
+    color: '#495231'
+  - label: foliage 3 5
+    min: 1.0625, -0.508839, 2.125
+    max: 1.5625, 0.305304, 2.65625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface33682
+    surfaceAxis: XZ
+  - label: limb 3 5
+    shape: Ellipsoid
+    min: 1.0625, 0, 2.34375
+    max: 1.4375, 0.620784, 2.65625
+    color: '#3A382F'
+  - label: foliage 4 0
+    min: -1.3125, -0.547167, 1.59375
+    max: -0.96875, 0.3283, 2.125
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface33683
+    surfaceAxis: XZ
+  - label: limb 4 0
+    shape: Ellipsoid
+    min: -1.21875, 0, 1.65625
+    max: -0.96875, 0.667544, 1.90625
+    color: '#44452F'
+  - label: foliage 4 1
+    min: -0.96875, -0.926106, 1.59375
+    max: -0.46875, 0.555664, 2.125
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface33684
+    surfaceAxis: XZ
+  - label: limb 4 1
+    shape: Ellipsoid
+    min: -0.96875, 0, 1.71875
+    max: -0.46875, 1.12985, 2
+    color: '#44452F'
+  - label: foliage 4 2
+    min: -0.46875, -1.147, 1.59375
+    max: 0.0625, 0.6882, 2.125
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface33685
+    surfaceAxis: XZ
+  - label: limb 4 2
+    shape: Ellipsoid
+    min: -0.46875, 0, 1.59375
+    max: 0.0625, 1.39934, 2.125
+    color: '#5B703B'
+  - label: foliage 4 3
+    min: 0.0625, -1.09497, 1.59375
+    max: 0.5625, 0.65698, 2.125
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface33686
+    surfaceAxis: XZ
+  - label: limb 4 3
+    shape: Ellipsoid
+    min: 0.0625, 0, 1.59375
+    max: 0.375, 1.33586, 2.125
+    color: '#37302D'
+  - label: foliage 4 4
+    min: 0.5625, -0.893714, 1.59375
+    max: 1.0625, 0.536228, 2.125
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface33687
+    surfaceAxis: XZ
+  - label: limb 4 4
+    shape: Ellipsoid
+    min: 0.6875, 0, 1.59375
+    max: 1.0625, 1.09033, 2.09375
+    color: '#3A382F'
+  - label: foliage 4 5
+    min: 1.0625, -0.590285, 1.59375
+    max: 1.53125, 0.354171, 2.125
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface33688
+    surfaceAxis: XZ
+  - label: limb 4 5
+    shape: Ellipsoid
+    min: 1.0625, 0, 1.59375
+    max: 1.3125, 0.720147, 2.125
+    color: '#535A37'
+  - label: foliage 5 1
+    min: -0.90625, -0.55123, 1.0625
+    max: -0.46875, 0.330738, 1.59375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface33689
+    surfaceAxis: XZ
+  - label: limb 5 1
+    shape: Ellipsoid
+    min: -0.625, 0, 1.25
+    max: -0.5, 0.6725, 1.375
+    color: '#535A37'
+  - label: foliage 5 2
+    min: -0.46875, -0.899338, 1.0625
+    max: 0.0625, 0.539603, 1.59375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface33690
+    surfaceAxis: XZ
+  - label: limb 5 2
+    shape: Ellipsoid
+    min: -0.09375, 0, 1.0625
+    max: 0.0625, 1.09719, 1.59375
+    color: '#2E2623'
+  - label: foliage 5 3
+    min: 0.0625, -0.909586, 1.0625
+    max: 0.5625, 0.545751, 1.59375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface33691
+    surfaceAxis: XZ
+  - label: limb 5 3
+    shape: Ellipsoid
+    min: 0.0625, 0, 1.09375
+    max: 0.25, 1.10969, 1.59375
+    color: '#2E2623'
+  - label: foliage 5 4
+    min: 0.5625, -0.623371, 1.0625
+    max: 1.0625, 0.374023, 1.59375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface33692
+    surfaceAxis: XZ
+  - label: limb 5 4
+    shape: Ellipsoid
+    min: 0.5625, 0, 1.53125
+    max: 1.03125, 0.760513, 1.59375
+    color: '#3A382F'
+  - label: foliage 5 5
+    min: 1.0625, -0.474644, 1.5
+    max: 1.28125, 0.284786, 1.59375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface33693
+    surfaceAxis: XZ
+  - label: limb 5 5
+    shape: Ellipsoid
+    min: 1.09375, 0, 1.53125
+    max: 1.1875, 0.579065, 1.59375
+    color: '#3A382F'
+  - label: foliage 6 1
+    min: -0.5625, -0.177778, 0.96875
+    max: -0.46875, 0.106667, 1.0625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface33694
+    surfaceAxis: XZ
+  - label: limb 6 1
+    shape: CylinderZ
+    min: -0.5625, 0, 1
+    max: -0.46875, 0.216889, 1.0625
+    color: '#424437'
+  - label: foliage 6 2
+    min: -0.46875, -0.158131, 0.53125
+    max: 0.0625, 0.0948789, 1.0625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface33695
+    surfaceAxis: XZ
+  - label: limb 6 2
+    shape: CylinderZ
+    min: -0.125, 0, 0.53125
+    max: 0.0625, 0.19292, 1.0625
+    color: '#4C403A'
+  - label: foliage 6 3
+    min: 0.0625, -0.149632, 0.53125
+    max: 0.5625, 0.0897794, 1.0625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface33696
+    surfaceAxis: XZ
+  - label: limb 6 3
+    shape: CylinderZ
+    min: 0.0625, 0, 0.53125
+    max: 0.1875, 0.182551, 1.0625
+    color: '#362E2C'
+  - label: foliage 6 4
+    min: 0.5625, -0.144706, 0.53125
+    max: 0.71875, 0.0868235, 1.0625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface33697
+    surfaceAxis: XZ
+  - label: limb 6 4
+    shape: CylinderZ
+    min: 0.6875, 0, 0.6875
+    max: 0.71875, 0.176541, 1.0625
+    color: '#3E3634'
+  - label: foliage 7 2
+    min: -0.3125, -0.160938, 0.03125
+    max: 0.0625, 0.0965625, 0.53125
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface33698
+    surfaceAxis: XZ
+  - label: limb 7 2
+    shape: CylinderZ
+    min: -0.1875, 0, 0.25
+    max: 0.0625, 0.196344, 0.53125
+    color: '#5D5047'
+  - label: foliage 7 3
+    min: 0.0625, -0.165882, 0
+    max: 0.375, 0.0995294, 0.53125
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface33699
+    surfaceAxis: XZ
+  - label: limb 7 3
+    shape: CylinderZ
+    min: 0.0625, 0, 0.21875
+    max: 0.28125, 0.202376, 0.53125
+    color: '#3D3634'
+- type: cmu3DModel
+  id: CMU3DPlanetTreelarge03
+  randomSpritePrototypes:
+  - CMUFloraTreeLarge
+  randomSpriteLayer: body
+  label: CMU broadleaf treelarge03
+  sourcePrototypes: []
+  status: draft
+  description: Uses the CMU3DBroadleafTreeLarge03 geometry for CMUFloraTreeLarge's selected body state treelarge03.
+    The source sprite controls variant selection.
+  referencePrototype: CMUFloraTreeLarge
+  referenceRsi: /Textures/Objects/Decoration/Flora/flora_treeslarge.rsi
+  referenceState: treelarge03
+  sourceDirections: 1
+  parts:
+  - label: Ground shadow
+    min: -2, -0.95, 0.007
+    max: 2, 4.05, 0.01
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30418
+    surfaceAxis: XY
+  - label: foliage 0 0
+    min: -1.375, -0.430796, 3.46875
+    max: -1.15625, 0.258478, 3.65625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30419
+    surfaceAxis: XZ
+  - label: limb 0 0
+    shape: Ellipsoid
+    min: -1.28125, 0, 3.46875
+    max: -1.15625, 0.525572, 3.625
+    color: '#5B703B'
+  - label: foliage 0 1
+    min: -1.15625, -0.599642, 3.46875
+    max: -0.5625, 0.359785, 3.9375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30420
+    surfaceAxis: XZ
+  - label: limb 0 1
+    shape: Ellipsoid
+    min: -1.09375, 0, 3.53125
+    max: -0.59375, 0.731563, 3.84375
+    color: '#5B703B'
+  - label: foliage 0 2
+    min: -0.5625, -0.63189, 3.46875
+    max: 0.03125, 0.379134, 3.875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30421
+    surfaceAxis: XZ
+  - label: limb 0 2
+    shape: Ellipsoid
+    min: -0.5625, 0, 3.46875
+    max: -0.1875, 0.770906, 3.84375
+    color: '#5C853F'
+  - label: foliage 0 3
+    min: 0.03125, -0.580246, 3.46875
+    max: 0.59375, 0.348147, 3.78125
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30422
+    surfaceAxis: XZ
+  - label: limb 0 3
+    shape: Ellipsoid
+    min: 0.21875, 0, 3.46875
+    max: 0.59375, 0.7079, 3.6875
+    color: '#5B703B'
+  - label: foliage 0 4
+    min: 0.59375, -0.451761, 3.46875
+    max: 1.1875, 0.271057, 3.625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30423
+    surfaceAxis: XZ
+  - label: limb 0 4
+    shape: Ellipsoid
+    min: 0.78125, 0, 3.46875
+    max: 1.03125, 0.551149, 3.5625
+    color: '#5B703B'
+  - label: foliage 0 5
+    min: 1.1875, -0.450586, 3.46875
+    max: 1.53125, 0.270352, 3.625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30424
+    surfaceAxis: XZ
+  - label: limb 0 5
+    shape: Ellipsoid
+    min: 1.1875, 0, 3.46875
+    max: 1.4375, 0.549715, 3.59375
+    color: '#5B703B'
+  - label: foliage 1 0
+    min: -1.71875, -0.753492, 2.96875
+    max: -1.15625, 0.452095, 3.46875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30425
+    surfaceAxis: XZ
+  - label: limb 1 0
+    shape: Ellipsoid
+    min: -1.5625, 0, 2.96875
+    max: -1.15625, 0.91926, 3.4375
+    color: '#5B703B'
+  - label: foliage 1 1
+    min: -1.15625, -1.01551, 2.96875
+    max: -0.5625, 0.609304, 3.46875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30426
+    surfaceAxis: XZ
+  - label: limb 1 1
+    shape: Ellipsoid
+    min: -1.15625, 0, 3.125
+    max: -0.5625, 1.23892, 3.46875
+    color: '#5C853F'
+  - label: foliage 1 2
+    min: -0.5625, -1.27695, 2.96875
+    max: 0.03125, 0.766168, 3.46875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30427
+    surfaceAxis: XZ
+  - label: limb 1 2
+    shape: Ellipsoid
+    min: -0.5625, 0, 2.96875
+    max: 0.03125, 1.55788, 3.375
+    color: '#424437'
+  - label: foliage 1 3
+    min: 0.03125, -1.26537, 2.96875
+    max: 0.59375, 0.759224, 3.46875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30428
+    surfaceAxis: XZ
+  - label: limb 1 3
+    shape: Ellipsoid
+    min: 0.03125, 0, 2.96875
+    max: 0.59375, 1.54376, 3.28125
+    color: '#424437'
+  - label: foliage 1 4
+    min: 0.59375, -1.01817, 2.96875
+    max: 1.1875, 0.610901, 3.46875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30429
+    surfaceAxis: XZ
+  - label: limb 1 4
+    shape: Ellipsoid
+    min: 0.59375, 0, 2.96875
+    max: 1, 1.24216, 3.40625
+    color: '#3A382F'
+  - label: foliage 1 5
+    min: 1.1875, -0.689756, 2.96875
+    max: 1.78125, 0.413853, 3.46875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30430
+    surfaceAxis: XZ
+  - label: limb 1 5
+    shape: Ellipsoid
+    min: 1.21875, 0, 2.96875
+    max: 1.53125, 0.841502, 3.46875
+    color: '#535A37'
+  - label: foliage 2 0
+    min: -1.65625, -0.752552, 2.46875
+    max: -1.15625, 0.451531, 2.96875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30431
+    surfaceAxis: XZ
+  - label: limb 2 0
+    shape: Ellipsoid
+    min: -1.5625, 0, 2.46875
+    max: -1.15625, 0.918114, 2.84375
+    color: '#535A37'
+  - label: foliage 2 1
+    min: -1.15625, -1.0671, 2.46875
+    max: -0.5625, 0.640259, 2.96875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30432
+    surfaceAxis: XZ
+  - label: limb 2 1
+    shape: Ellipsoid
+    min: -1.03125, 0, 2.46875
+    max: -0.5625, 1.30186, 2.96875
+    color: '#5B703B'
+  - label: foliage 2 2
+    min: -0.5625, -1.298, 2.46875
+    max: 0.03125, 0.7788, 2.96875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30433
+    surfaceAxis: XZ
+  - label: limb 2 2
+    shape: Ellipsoid
+    min: -0.5625, 0, 2.46875
+    max: 0.03125, 1.58356, 2.96875
+    color: '#5B703B'
+  - label: foliage 2 3
+    min: 0.03125, -1.27634, 2.46875
+    max: 0.59375, 0.765802, 2.96875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30434
+    surfaceAxis: XZ
+  - label: limb 2 3
+    shape: Ellipsoid
+    min: 0.03125, 0, 2.65625
+    max: 0.59375, 1.55713, 2.96875
+    color: '#535A37'
+  - label: foliage 2 4
+    min: 0.59375, -0.943407, 2.46875
+    max: 1.1875, 0.566044, 2.96875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30435
+    surfaceAxis: XZ
+  - label: limb 2 4
+    shape: Ellipsoid
+    min: 0.59375, 0, 2.53125
+    max: 1, 1.15096, 2.96875
+    color: '#424437'
+  - label: foliage 2 5
+    min: 1.1875, -0.623971, 2.59375
+    max: 1.75, 0.374383, 2.96875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30436
+    surfaceAxis: XZ
+  - label: limb 2 5
+    shape: Ellipsoid
+    min: 1.1875, 0, 2.71875
+    max: 1.625, 0.761245, 2.96875
+    color: '#44452F'
+  - label: foliage 3 0
+    min: -1.625, -0.40097, 1.96875
+    max: -1.15625, 0.240582, 2.46875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30437
+    surfaceAxis: XZ
+  - label: limb 3 0
+    shape: Ellipsoid
+    min: -1.3125, 0, 2.28125
+    max: -1.15625, 0.489183, 2.46875
+    color: '#495231'
+  - label: foliage 3 1
+    min: -1.15625, -0.940407, 1.96875
+    max: -0.5625, 0.564244, 2.46875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30438
+    surfaceAxis: XZ
+  - label: limb 3 1
+    shape: Ellipsoid
+    min: -1.03125, 0, 2.1875
+    max: -0.5625, 1.1473, 2.46875
+    color: '#495231'
+  - label: foliage 3 2
+    min: -0.5625, -1.18762, 1.96875
+    max: 0.03125, 0.71257, 2.46875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30439
+    surfaceAxis: XZ
+  - label: limb 3 2
+    shape: Ellipsoid
+    min: -0.5625, 0, 2.15625
+    max: -0.15625, 1.44889, 2.46875
+    color: '#3A382F'
+  - label: foliage 3 3
+    min: 0.03125, -1.27268, 1.96875
+    max: 0.59375, 0.763606, 2.46875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30440
+    surfaceAxis: XZ
+  - label: limb 3 3
+    shape: Ellipsoid
+    min: 0.0625, 0, 2.03125
+    max: 0.59375, 1.55267, 2.46875
+    color: '#5B703B'
+  - label: foliage 3 4
+    min: 0.59375, -0.900385, 1.96875
+    max: 1.1875, 0.540231, 2.46875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30441
+    surfaceAxis: XZ
+  - label: limb 3 4
+    shape: Ellipsoid
+    min: 0.59375, 0, 1.96875
+    max: 1.1875, 1.09847, 2.25
+    color: '#5B703B'
+  - label: foliage 3 5
+    min: 1.1875, -0.676442, 1.96875
+    max: 1.53125, 0.405865, 2.46875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30442
+    surfaceAxis: XZ
+  - label: limb 3 5
+    shape: Ellipsoid
+    min: 1.1875, 0, 1.96875
+    max: 1.4375, 0.825259, 2.3125
+    color: '#535A37'
+  - label: foliage 4 0
+    min: -1.65625, -0.618639, 1.5
+    max: -1.15625, 0.371183, 1.96875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30443
+    surfaceAxis: XZ
+  - label: limb 4 0
+    shape: Ellipsoid
+    min: -1.5, 0, 1.5
+    max: -1.15625, 0.754739, 1.75
+    color: '#535A37'
+  - label: foliage 4 1
+    min: -1.15625, -1.07, 1.5
+    max: -0.5625, 0.642, 1.96875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30444
+    surfaceAxis: XZ
+  - label: limb 4 1
+    shape: Ellipsoid
+    min: -1.15625, 0, 1.5
+    max: -0.5625, 1.3054, 1.96875
+    color: '#3A382F'
+  - label: foliage 4 2
+    min: -0.5625, -1.26439, 1.5
+    max: 0.03125, 0.758636, 1.96875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30445
+    surfaceAxis: XZ
+  - label: limb 4 2
+    shape: Ellipsoid
+    min: -0.5625, 0, 1.53125
+    max: 0.03125, 1.54256, 1.875
+    color: '#535A37'
+  - label: foliage 4 3
+    min: 0.03125, -1.28, 1.5
+    max: 0.59375, 0.768, 1.96875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30446
+    surfaceAxis: XZ
+  - label: limb 4 3
+    shape: Ellipsoid
+    min: 0.03125, 0, 1.5
+    max: 0.59375, 1.5616, 1.96875
+    color: '#44452F'
+  - label: foliage 4 4
+    min: 0.59375, -0.918732, 1.5
+    max: 1.1875, 0.551239, 1.96875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30447
+    surfaceAxis: XZ
+  - label: limb 4 4
+    shape: Ellipsoid
+    min: 0.78125, 0, 1.65625
+    max: 1.1875, 1.12085, 1.96875
+    color: '#44452F'
+  - label: foliage 4 5
+    min: 1.1875, -0.555262, 1.5625
+    max: 1.5, 0.333157, 1.96875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30448
+    surfaceAxis: XZ
+  - label: limb 4 5
+    shape: Ellipsoid
+    min: 1.1875, 0, 1.65625
+    max: 1.34375, 0.67742, 1.90625
+    color: '#44452F'
+  - label: foliage 5 0
+    min: -1.625, -0.602736, 1.3125
+    max: -1.15625, 0.361642, 1.5
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30449
+    surfaceAxis: XZ
+  - label: limb 5 0
+    shape: Ellipsoid
+    min: -1.625, 0, 1.4375
+    max: -1.15625, 0.735338, 1.5
+    color: '#38302D'
+  - label: foliage 5 1
+    min: -1.15625, -0.717078, 1
+    max: -0.5625, 0.430247, 1.5
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30450
+    surfaceAxis: XZ
+  - label: limb 5 1
+    shape: Ellipsoid
+    min: -0.9375, 0, 1.28125
+    max: -0.5625, 0.874835, 1.5
+    color: '#44452F'
+  - label: foliage 5 2
+    min: -0.5625, -1.08838, 1
+    max: 0.03125, 0.653026, 1.5
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30451
+    surfaceAxis: XZ
+  - label: limb 5 2
+    shape: Ellipsoid
+    min: -0.125, 0, 1
+    max: 0.03125, 1.32782, 1.5
+    color: '#403631'
+  - label: foliage 5 3
+    min: 0.03125, -0.954299, 1
+    max: 0.59375, 0.572579, 1.5
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30452
+    surfaceAxis: XZ
+  - label: limb 5 3
+    shape: Ellipsoid
+    min: 0.03125, 0, 1
+    max: 0.21875, 1.16424, 1.5
+    color: '#332B28'
+  - label: foliage 5 4
+    min: 0.59375, -0.566934, 1
+    max: 1.15625, 0.34016, 1.5
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30453
+    surfaceAxis: XZ
+  - label: limb 5 4
+    shape: Ellipsoid
+    min: 0.59375, 0, 1.25
+    max: 0.8125, 0.691659, 1.34375
+    color: '#3E3634'
+  - label: foliage 6 1
+    min: -0.71875, -0.18, 0.9375
+    max: -0.5625, 0.108, 1
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30454
+    surfaceAxis: XZ
+  - label: limb 6 1
+    shape: CylinderZ
+    min: -0.65625, 0, 0.9375
+    max: -0.5625, 0.2196, 1
+    color: '#2E2623'
+  - label: foliage 6 2
+    min: -0.5625, -0.147039, 0.5
+    max: 0.03125, 0.0882237, 1
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30455
+    surfaceAxis: XZ
+  - label: limb 6 2
+    shape: CylinderZ
+    min: -0.09375, 0, 0.5
+    max: 0.03125, 0.179388, 1
+    color: '#5D5047'
+  - label: foliage 6 3
+    min: 0.03125, -0.150347, 0.5
+    max: 0.59375, 0.0902083, 1
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30456
+    surfaceAxis: XZ
+  - label: limb 6 3
+    shape: CylinderZ
+    min: 0.03125, 0, 0.5
+    max: 0.21875, 0.183424, 1
+    color: '#424437'
+  - label: foliage 6 4
+    min: 0.59375, -0.163333, 0.8125
+    max: 0.75, 0.098, 1
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30457
+    surfaceAxis: XZ
+  - label: limb 6 4
+    shape: CylinderZ
+    min: 0.625, 0, 0.875
+    max: 0.71875, 0.199267, 0.96875
+    color: '#5B703B'
+  - label: foliage 7 2
+    min: -0.40625, -0.147959, 0.0625
+    max: 0.03125, 0.0887755, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30458
+    surfaceAxis: XZ
+  - label: limb 7 2
+    shape: CylinderZ
+    min: -0.125, 0, 0.15625
+    max: 0.03125, 0.18051, 0.5
+    color: '#362E2C'
+  - label: foliage 7 3
+    min: 0.03125, -0.164062, 0
+    max: 0.40625, 0.0984375, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30459
+    surfaceAxis: XZ
+  - label: limb 7 3
+    shape: CylinderZ
+    min: 0.03125, 0, 0.15625
+    max: 0.25, 0.200156, 0.5
+    color: '#5D5047'
+- type: cmu3DModel
+  id: CMU3DPlanetTreelarge04
+  randomSpritePrototypes:
+  - CMUFloraTreeLarge
+  randomSpriteLayer: body
+  label: CMU broadleaf treelarge04
+  sourcePrototypes: []
+  status: draft
+  description: Uses the CMU3DBroadleafTreeLarge04 geometry for CMUFloraTreeLarge's selected body state treelarge04.
+    The source sprite controls variant selection.
+  referencePrototype: CMUFloraTreeLarge
+  referenceRsi: /Textures/Objects/Decoration/Flora/flora_treeslarge.rsi
+  referenceState: treelarge04
+  sourceDirections: 1
+  parts:
+  - label: Ground shadow
+    min: -2, -0.95, 0.007
+    max: 2, 4.05, 0.01
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30460
+    surfaceAxis: XY
+  - label: foliage 0 0
+    min: -1.125, -0.3651, 3.59375
+    max: -1.0625, 0.21906, 3.6875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30461
+    surfaceAxis: XZ
+  - label: foliage 0 1
+    min: -1.0625, -0.41319, 3.59375
+    max: -0.5625, 0.247914, 3.90625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30462
+    surfaceAxis: XZ
+  - label: limb 0 1
+    shape: Ellipsoid
+    min: -1.03125, 0, 3.59375
+    max: -0.5625, 0.504091, 3.75
+    color: '#424437'
+  - label: foliage 0 2
+    min: -0.5625, -0.555826, 3.59375
+    max: -0.0625, 0.333495, 4.03125
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30463
+    surfaceAxis: XZ
+  - label: limb 0 2
+    shape: Ellipsoid
+    min: -0.5625, 0, 3.59375
+    max: -0.0625, 0.678107, 3.84375
+    color: '#535A37'
+  - label: foliage 0 3
+    min: -0.0625, -0.548082, 3.59375
+    max: 0.4375, 0.328849, 4.09375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30464
+    surfaceAxis: XZ
+  - label: limb 0 3
+    shape: Ellipsoid
+    min: -0.0625, 0, 3.59375
+    max: 0.4375, 0.66866, 3.8125
+    color: '#5B703B'
+  - label: foliage 0 4
+    min: 0.4375, -0.503383, 3.59375
+    max: 0.75, 0.30203, 3.875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30465
+    surfaceAxis: XZ
+  - label: limb 0 4
+    shape: Ellipsoid
+    min: 0.4375, 0, 3.59375
+    max: 0.65625, 0.614128, 3.8125
+    color: '#535A37'
+  - label: foliage 1 0
+    min: -1.4375, -0.437616, 3.09375
+    max: -1.0625, 0.262569, 3.59375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30466
+    surfaceAxis: XZ
+  - label: limb 1 0
+    shape: Ellipsoid
+    min: -1.3125, 0, 3.09375
+    max: -1.0625, 0.533891, 3.28125
+    color: '#5C853F'
+  - label: foliage 1 1
+    min: -1.0625, -0.832138, 3.09375
+    max: -0.5625, 0.499283, 3.59375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30467
+    surfaceAxis: XZ
+  - label: limb 1 1
+    shape: Ellipsoid
+    min: -0.875, 0, 3.09375
+    max: -0.5625, 1.01521, 3.46875
+    color: '#495231'
+  - label: foliage 1 2
+    min: -0.5625, -1.06451, 3.09375
+    max: -0.0625, 0.638704, 3.59375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30468
+    surfaceAxis: XZ
+  - label: limb 1 2
+    shape: Ellipsoid
+    min: -0.5625, 0, 3.09375
+    max: -0.28125, 1.2987, 3.375
+    color: '#424437'
+  - label: foliage 1 3
+    min: -0.0625, -1.0968, 3.09375
+    max: 0.4375, 0.658081, 3.59375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30469
+    surfaceAxis: XZ
+  - label: limb 1 3
+    shape: Ellipsoid
+    min: -0.0625, 0, 3.09375
+    max: 0.28125, 1.3381, 3.59375
+    color: '#332B28'
+  - label: foliage 1 4
+    min: 0.4375, -0.705674, 3.09375
+    max: 0.9375, 0.423404, 3.59375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30470
+    surfaceAxis: XZ
+  - label: limb 1 4
+    shape: Ellipsoid
+    min: 0.4375, 0, 3.09375
+    max: 0.9375, 0.860922, 3.25
+    color: '#5B703B'
+  - label: foliage 1 5
+    min: 0.9375, -0.588902, 3.09375
+    max: 1.09375, 0.353341, 3.3125
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30471
+    surfaceAxis: XZ
+  - label: limb 1 5
+    shape: Ellipsoid
+    min: 0.9375, 0, 3.09375
+    max: 1, 0.71846, 3.28125
+    color: '#535A37'
+  - label: foliage 2 0
+    min: -1.5625, -0.575393, 2.5625
+    max: -1.0625, 0.345236, 3.09375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30472
+    surfaceAxis: XZ
+  - label: limb 2 0
+    shape: Ellipsoid
+    min: -1.4375, 0, 2.6875
+    max: -1.0625, 0.70198, 3.09375
+    color: '#5B703B'
+  - label: foliage 2 1
+    min: -1.0625, -0.784152, 2.5625
+    max: -0.5625, 0.470491, 3.09375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30473
+    surfaceAxis: XZ
+  - label: limb 2 1
+    shape: Ellipsoid
+    min: -1.0625, 0, 2.5625
+    max: -0.5625, 0.956666, 2.71875
+    color: '#535A37'
+  - label: foliage 2 2
+    min: -0.5625, -1.04658, 2.5625
+    max: -0.0625, 0.627948, 3.09375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30474
+    surfaceAxis: XZ
+  - label: limb 2 2
+    shape: Ellipsoid
+    min: -0.46875, 0, 2.6875
+    max: -0.0625, 1.27683, 3.0625
+    color: '#5B703B'
+  - label: foliage 2 3
+    min: -0.0625, -1.1405, 2.5625
+    max: 0.4375, 0.6843, 3.09375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30475
+    surfaceAxis: XZ
+  - label: limb 2 3
+    shape: Ellipsoid
+    min: -0.0625, 0, 2.5625
+    max: 0.4375, 1.39141, 3.09375
+    color: '#495231'
+  - label: foliage 2 4
+    min: 0.4375, -0.917106, 2.5625
+    max: 0.9375, 0.550264, 3.09375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30476
+    surfaceAxis: XZ
+  - label: limb 2 4
+    shape: Ellipsoid
+    min: 0.4375, 0, 2.5625
+    max: 0.71875, 1.11887, 3.09375
+    color: '#5C853F'
+  - label: foliage 2 5
+    min: 0.9375, -0.423139, 2.5625
+    max: 1.4375, 0.253884, 3.09375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30477
+    surfaceAxis: XZ
+  - label: limb 2 5
+    shape: Ellipsoid
+    min: 1.03125, 0, 2.5625
+    max: 1.34375, 0.51623, 2.71875
+    color: '#5C853F'
+  - label: foliage 3 0
+    min: -1.4375, -0.555276, 2.0625
+    max: -1.0625, 0.333166, 2.5625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30478
+    surfaceAxis: XZ
+  - label: limb 3 0
+    shape: Ellipsoid
+    min: -1.34375, 0, 2.0625
+    max: -1.0625, 0.677437, 2.375
+    color: '#5B703B'
+  - label: foliage 3 1
+    min: -1.0625, -0.894705, 2.0625
+    max: -0.5625, 0.536823, 2.5625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30479
+    surfaceAxis: XZ
+  - label: limb 3 1
+    shape: Ellipsoid
+    min: -1.0625, 0, 2.0625
+    max: -0.59375, 1.09154, 2.5625
+    color: '#424437'
+  - label: foliage 3 2
+    min: -0.5625, -1.04374, 2.0625
+    max: -0.0625, 0.626244, 2.5625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30480
+    surfaceAxis: XZ
+  - label: limb 3 2
+    shape: Ellipsoid
+    min: -0.53125, 0, 2.0625
+    max: -0.0625, 1.27336, 2.46875
+    color: '#535A37'
+  - label: foliage 3 3
+    min: -0.0625, -1.13683, 2.0625
+    max: 0.4375, 0.682096, 2.5625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30481
+    surfaceAxis: XZ
+  - label: limb 3 3
+    shape: Ellipsoid
+    min: -0.0625, 0, 2.25
+    max: 0.4375, 1.38693, 2.5625
+    color: '#38302D'
+  - label: foliage 3 4
+    min: 0.4375, -0.939351, 2.0625
+    max: 0.9375, 0.563611, 2.5625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30482
+    surfaceAxis: XZ
+  - label: limb 3 4
+    shape: Ellipsoid
+    min: 0.4375, 0, 2.09375
+    max: 0.9375, 1.14601, 2.5625
+    color: '#44452F'
+  - label: foliage 3 5
+    min: 0.9375, -0.518137, 2.0625
+    max: 1.46875, 0.310882, 2.5625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30483
+    surfaceAxis: XZ
+  - label: limb 3 5
+    shape: Ellipsoid
+    min: 0.9375, 0, 2.34375
+    max: 1.3125, 0.632127, 2.5625
+    color: '#5B703B'
+  - label: foliage 4 0
+    min: -1.40625, -0.591191, 1.90625
+    max: -1.0625, 0.354714, 2.0625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30484
+    surfaceAxis: XZ
+  - label: limb 4 0
+    shape: Ellipsoid
+    min: -1.40625, 0, 2
+    max: -1.0625, 0.721253, 2.0625
+    color: '#44452F'
+  - label: foliage 4 1
+    min: -1.0625, -0.690284, 1.5625
+    max: -0.5625, 0.414171, 2.0625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30485
+    surfaceAxis: XZ
+  - label: limb 4 1
+    shape: Ellipsoid
+    min: -1.03125, 0, 1.8125
+    max: -0.59375, 0.842147, 2.0625
+    color: '#495231'
+  - label: foliage 4 2
+    min: -0.5625, -1.01635, 1.5625
+    max: -0.0625, 0.609813, 2.0625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30486
+    surfaceAxis: XZ
+  - label: limb 4 2
+    shape: Ellipsoid
+    min: -0.34375, 0, 1.78125
+    max: -0.0625, 1.23995, 2.0625
+    color: '#424437'
+  - label: foliage 4 3
+    min: -0.0625, -1.04685, 1.5625
+    max: 0.4375, 0.62811, 2.0625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30487
+    surfaceAxis: XZ
+  - label: limb 4 3
+    shape: Ellipsoid
+    min: -0.0625, 0, 1.5625
+    max: 0.125, 1.27716, 2.0625
+    color: '#3A382F'
+  - label: foliage 4 4
+    min: 0.4375, -0.768026, 1.5625
+    max: 0.9375, 0.460815, 2.0625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30488
+    surfaceAxis: XZ
+  - label: limb 4 4
+    shape: Ellipsoid
+    min: 0.6875, 0, 1.6875
+    max: 0.9375, 0.936991, 1.9375
+    color: '#44452F'
+  - label: foliage 4 5
+    min: 0.9375, -0.576963, 1.5625
+    max: 1.28125, 0.346178, 2.0625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30489
+    surfaceAxis: XZ
+  - label: limb 4 5
+    shape: Ellipsoid
+    min: 0.9375, 0, 1.6875
+    max: 1.21875, 0.703895, 1.9375
+    color: '#535A37'
+  - label: foliage 5 1
+    min: -1, -0.473423, 1.03125
+    max: -0.5625, 0.284054, 1.5625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30490
+    surfaceAxis: XZ
+  - label: limb 5 1
+    shape: Ellipsoid
+    min: -0.875, 0, 1.40625
+    max: -0.78125, 0.577576, 1.5625
+    color: '#424437'
+  - label: foliage 5 2
+    min: -0.5625, -0.905348, 1.03125
+    max: -0.0625, 0.543209, 1.5625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30491
+    surfaceAxis: XZ
+  - label: limb 5 2
+    shape: Ellipsoid
+    min: -0.5625, 0, 1.375
+    max: -0.0625, 1.10452, 1.5625
+    color: '#495231'
+  - label: foliage 5 3
+    min: -0.0625, -0.892067, 1.03125
+    max: 0.4375, 0.53524, 1.5625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30492
+    surfaceAxis: XZ
+  - label: limb 5 3
+    shape: Ellipsoid
+    min: -0.0625, 0, 1.03125
+    max: 0.15625, 1.08832, 1.5625
+    color: '#3D3634'
+  - label: foliage 5 4
+    min: 0.4375, -0.546483, 1.125
+    max: 0.90625, 0.32789, 1.5625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30493
+    surfaceAxis: XZ
+  - label: limb 5 4
+    shape: Ellipsoid
+    min: 0.5625, 0, 1.28125
+    max: 0.6875, 0.666709, 1.4375
+    color: '#3E3634'
+  - label: foliage 6 2
+    min: -0.5625, -0.145703, 0.53125
+    max: -0.0625, 0.0874219, 1.03125
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30494
+    surfaceAxis: XZ
+  - label: limb 6 2
+    shape: CylinderZ
+    min: -0.125, 0, 0.53125
+    max: -0.0625, 0.177758, 1.03125
+    color: '#4C403A'
+  - label: foliage 6 3
+    min: -0.0625, -0.159167, 0.53125
+    max: 0.40625, 0.0955, 1.03125
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30495
+    surfaceAxis: XZ
+  - label: limb 6 3
+    shape: CylinderZ
+    min: -0.0625, 0, 0.53125
+    max: 0.15625, 0.194183, 1.03125
+    color: '#3D3634'
+  - label: foliage 7 2
+    min: -0.375, -0.164, 0.0625
+    max: -0.0625, 0.0984, 0.53125
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30496
+    surfaceAxis: XZ
+  - label: limb 7 2
+    shape: CylinderZ
+    min: -0.1875, 0, 0.125
+    max: -0.0625, 0.20008, 0.53125
+    color: '#3D3634'
+  - label: foliage 7 3
+    min: -0.0625, -0.163348, 0
+    max: 0.34375, 0.098009, 0.53125
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30497
+    surfaceAxis: XZ
+  - label: limb 7 3
+    shape: CylinderZ
+    min: -0.0625, 0, 0.125
+    max: 0.1875, 0.199285, 0.53125
+    color: '#3D3634'
+- type: cmu3DModel
+  id: CMU3DPlanetTreelarge05
+  randomSpritePrototypes:
+  - CMUFloraTreeLarge
+  randomSpriteLayer: body
+  label: CMU broadleaf treelarge05
+  sourcePrototypes: []
+  status: draft
+  description: Uses the CMU3DBroadleafTreeLarge05 geometry for CMUFloraTreeLarge's selected body state treelarge05.
+    The source sprite controls variant selection.
+  referencePrototype: CMUFloraTreeLarge
+  referenceRsi: /Textures/Objects/Decoration/Flora/flora_treeslarge.rsi
+  referenceState: treelarge05
+  sourceDirections: 1
+  parts:
+  - label: Ground shadow
+    min: -2, -0.95, 0.007
+    max: 2, 4.05, 0.01
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30498
+    surfaceAxis: XY
+  - label: foliage 0 1
+    min: -1.03125, -0.427888, 3.71875
+    max: -0.59375, 0.256733, 4.09375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface30499
+    surfaceAxis: XZ
+  - label: limb 0 1
+    shape: Ellipsoid
+    min: -0.875, 0, 3.71875
+    max: -0.59375, 0.522023, 4
+    color: '#5C853F'
+  - label: foliage 0 2
+    min: -0.59375, -0.496771, 3.71875
+    max: -0.0625, 0.298062, 4.21875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface34221
+    surfaceAxis: XZ
+  - label: limb 0 2
+    shape: Ellipsoid
+    min: -0.59375, 0, 3.71875
+    max: -0.0625, 0.60606, 3.90625
+    color: '#44452F'
+  - label: foliage 0 3
+    min: -0.0625, -0.504506, 3.71875
+    max: 0.4375, 0.302704, 4.25
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface34222
+    surfaceAxis: XZ
+  - label: limb 0 3
+    shape: Ellipsoid
+    min: -0.0625, 0, 3.71875
+    max: 0.21875, 0.615498, 4.125
+    color: '#5C853F'
+  - label: foliage 0 4
+    min: 0.4375, -0.500512, 3.71875
+    max: 0.9375, 0.300307, 4.125
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface34223
+    surfaceAxis: XZ
+  - label: limb 0 4
+    shape: Ellipsoid
+    min: 0.5, 0, 3.71875
+    max: 0.9375, 0.610625, 4
+    color: '#5B703B'
+  - label: foliage 0 5
+    min: 0.9375, -0.28569, 3.71875
+    max: 1.21875, 0.171414, 3.90625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface34224
+    surfaceAxis: XZ
+  - label: limb 0 5
+    shape: Ellipsoid
+    min: 0.9375, 0, 3.71875
+    max: 1.21875, 0.348542, 3.75
+    color: '#5B703B'
+  - label: foliage 1 0
+    min: -1.375, -0.544315, 3.1875
+    max: -1.09375, 0.326589, 3.59375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface34225
+    surfaceAxis: XZ
+  - label: limb 1 0
+    shape: Ellipsoid
+    min: -1.28125, 0, 3.1875
+    max: -1.09375, 0.664064, 3.4375
+    color: '#44452F'
+  - label: foliage 1 1
+    min: -1.09375, -0.898269, 3.1875
+    max: -0.59375, 0.538961, 3.71875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface34226
+    surfaceAxis: XZ
+  - label: limb 1 1
+    shape: Ellipsoid
+    min: -1.09375, 0, 3.1875
+    max: -0.59375, 1.09589, 3.6875
+    color: '#5B703B'
+  - label: foliage 1 2
+    min: -0.59375, -1.09586, 3.1875
+    max: -0.0625, 0.657519, 3.71875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface34227
+    surfaceAxis: XZ
+  - label: limb 1 2
+    shape: Ellipsoid
+    min: -0.40625, 0, 3.1875
+    max: -0.0625, 1.33696, 3.71875
+    color: '#44452F'
+  - label: foliage 1 3
+    min: -0.0625, -1.02046, 3.1875
+    max: 0.4375, 0.612278, 3.71875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface34228
+    surfaceAxis: XZ
+  - label: limb 1 3
+    shape: Ellipsoid
+    min: -0.0625, 0, 3.1875
+    max: 0.15625, 1.24496, 3.71875
+    color: '#535A37'
+  - label: foliage 1 4
+    min: 0.4375, -0.949375, 3.1875
+    max: 0.9375, 0.569625, 3.71875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface34229
+    surfaceAxis: XZ
+  - label: limb 1 4
+    shape: Ellipsoid
+    min: 0.46875, 0, 3.1875
+    max: 0.9375, 1.15824, 3.5625
+    color: '#44452F'
+  - label: foliage 1 5
+    min: 0.9375, -0.642954, 3.1875
+    max: 1.40625, 0.385773, 3.71875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface34230
+    surfaceAxis: XZ
+  - label: limb 1 5
+    shape: Ellipsoid
+    min: 0.9375, 0, 3.3125
+    max: 1.28125, 0.784404, 3.6875
+    color: '#535A37'
+  - label: foliage 2 0
+    min: -1.59375, -0.469822, 2.65625
+    max: -1.09375, 0.281893, 3.1875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface34231
+    surfaceAxis: XZ
+  - label: limb 2 0
+    shape: Ellipsoid
+    min: -1.46875, 0, 2.65625
+    max: -1.09375, 0.573183, 2.90625
+    color: '#5B703B'
+  - label: foliage 2 1
+    min: -1.09375, -0.901, 2.65625
+    max: -0.59375, 0.5406, 3.1875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface34232
+    surfaceAxis: XZ
+  - label: limb 2 1
+    shape: Ellipsoid
+    min: -1.09375, 0, 2.65625
+    max: -0.59375, 1.09922, 3.1875
+    color: '#44452F'
+  - label: foliage 2 2
+    min: -0.59375, -1.099, 2.65625
+    max: -0.0625, 0.6594, 3.1875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface34233
+    surfaceAxis: XZ
+  - label: limb 2 2
+    shape: Ellipsoid
+    min: -0.59375, 0, 2.65625
+    max: -0.0625, 1.34078, 3.1875
+    color: '#5B703B'
+  - label: foliage 2 3
+    min: -0.0625, -1.13558, 2.65625
+    max: 0.4375, 0.681347, 3.1875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface34234
+    surfaceAxis: XZ
+  - label: limb 2 3
+    shape: Ellipsoid
+    min: -0.0625, 0, 2.75
+    max: 0.4375, 1.3854, 3.125
+    color: '#44452F'
+  - label: foliage 2 4
+    min: 0.4375, -0.892261, 2.65625
+    max: 0.9375, 0.535356, 3.1875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface34235
+    surfaceAxis: XZ
+  - label: limb 2 4
+    shape: Ellipsoid
+    min: 0.4375, 0, 2.65625
+    max: 0.71875, 1.08856, 3.1875
+    color: '#495231'
+  - label: foliage 2 5
+    min: 0.9375, -0.655777, 2.65625
+    max: 1.46875, 0.393466, 3.1875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface34236
+    surfaceAxis: XZ
+  - label: limb 2 5
+    shape: Ellipsoid
+    min: 0.9375, 0, 2.6875
+    max: 1.375, 0.800048, 3.0625
+    color: '#535A37'
+  - label: foliage 3 0
+    min: -1.5625, -0.499591, 2.125
+    max: -1.09375, 0.299754, 2.65625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface34237
+    surfaceAxis: XZ
+  - label: limb 3 0
+    shape: Ellipsoid
+    min: -1.4375, 0, 2.34375
+    max: -1.09375, 0.6095, 2.65625
+    color: '#3A382F'
+  - label: foliage 3 1
+    min: -1.09375, -0.736687, 2.125
+    max: -0.59375, 0.442012, 2.65625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface34238
+    surfaceAxis: XZ
+  - label: limb 3 1
+    shape: Ellipsoid
+    min: -1.09375, 0, 2.34375
+    max: -0.8125, 0.898759, 2.65625
+    color: '#495231'
+  - label: foliage 3 2
+    min: -0.59375, -1.01585, 2.125
+    max: -0.0625, 0.609511, 2.65625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface34239
+    surfaceAxis: XZ
+  - label: limb 3 2
+    shape: Ellipsoid
+    min: -0.4375, 0, 2.125
+    max: -0.0625, 1.23934, 2.46875
+    color: '#44452F'
+  - label: foliage 3 3
+    min: -0.0625, -1.13211, 2.125
+    max: 0.4375, 0.679265, 2.65625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface34240
+    surfaceAxis: XZ
+  - label: limb 3 3
+    shape: Ellipsoid
+    min: 0.03125, 0, 2.125
+    max: 0.4375, 1.38117, 2.65625
+    color: '#37302D'
+  - label: foliage 3 4
+    min: 0.4375, -0.958087, 2.125
+    max: 0.9375, 0.574852, 2.65625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface34241
+    surfaceAxis: XZ
+  - label: limb 3 4
+    shape: Ellipsoid
+    min: 0.4375, 0, 2.125
+    max: 0.90625, 1.16887, 2.65625
+    color: '#5B703B'
+  - label: foliage 3 5
+    min: 0.9375, -0.544032, 2.125
+    max: 1.375, 0.326419, 2.65625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface34242
+    surfaceAxis: XZ
+  - label: limb 3 5
+    shape: Ellipsoid
+    min: 0.9375, 0, 2.15625
+    max: 1.125, 0.663719, 2.5625
+    color: '#5C853F'
+  - label: foliage 4 0
+    min: -1.53125, -0.576241, 1.59375
+    max: -1.09375, 0.345745, 2.125
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface34243
+    surfaceAxis: XZ
+  - label: limb 4 0
+    shape: Ellipsoid
+    min: -1.3125, 0, 1.59375
+    max: -1.09375, 0.703014, 2.125
+    color: '#535A37'
+  - label: foliage 4 1
+    min: -1.09375, -0.881967, 1.59375
+    max: -0.59375, 0.52918, 2.125
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface34244
+    surfaceAxis: XZ
+  - label: limb 4 1
+    shape: Ellipsoid
+    min: -1.09375, 0, 1.59375
+    max: -0.6875, 1.076, 2.09375
+    color: '#3A382F'
+  - label: foliage 4 2
+    min: -0.59375, -1.08961, 1.59375
+    max: -0.0625, 0.653764, 2.125
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface34245
+    surfaceAxis: XZ
+  - label: limb 4 2
+    shape: Ellipsoid
+    min: -0.375, 0, 1.59375
+    max: -0.0625, 1.32932, 2.125
+    color: '#37302D'
+  - label: foliage 4 3
+    min: -0.0625, -1.153, 1.59375
+    max: 0.4375, 0.6918, 2.125
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface34246
+    surfaceAxis: XZ
+  - label: limb 4 3
+    shape: Ellipsoid
+    min: -0.0625, 0, 1.59375
+    max: 0.4375, 1.40666, 2.125
+    color: '#5B703B'
+  - label: foliage 4 4
+    min: 0.4375, -0.9407, 1.59375
+    max: 0.9375, 0.56442, 2.125
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface34247
+    surfaceAxis: XZ
+  - label: limb 4 4
+    shape: Ellipsoid
+    min: 0.4375, 0, 1.71875
+    max: 0.8125, 1.14765, 2.125
+    color: '#5B703B'
+  - label: foliage 4 5
+    min: 0.9375, -0.567154, 1.59375
+    max: 1.3125, 0.340293, 2.125
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface34248
+    surfaceAxis: XZ
+  - label: limb 4 5
+    shape: Ellipsoid
+    min: 0.9375, 0, 1.65625
+    max: 1.1875, 0.691928, 1.9375
+    color: '#44452F'
+  - label: foliage 5 0
+    min: -1.28125, -0.483028, 1.5
+    max: -1.09375, 0.289817, 1.59375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface34249
+    surfaceAxis: XZ
+  - label: limb 5 0
+    shape: Ellipsoid
+    min: -1.1875, 0, 1.53125
+    max: -1.09375, 0.589294, 1.59375
+    color: '#3A382F'
+  - label: foliage 5 1
+    min: -1.09375, -0.585852, 1.0625
+    max: -0.59375, 0.351511, 1.59375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface34250
+    surfaceAxis: XZ
+  - label: limb 5 1
+    shape: Ellipsoid
+    min: -1.03125, 0, 1.53125
+    max: -0.59375, 0.714739, 1.59375
+    color: '#3A382F'
+  - label: foliage 5 2
+    min: -0.59375, -0.906972, 1.0625
+    max: -0.0625, 0.544183, 1.59375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface34251
+    surfaceAxis: XZ
+  - label: limb 5 2
+    shape: Ellipsoid
+    min: -0.25, 0, 1.09375
+    max: -0.0625, 1.10651, 1.59375
+    color: '#2E2623'
+  - label: foliage 5 3
+    min: -0.0625, -0.914333, 1.0625
+    max: 0.4375, 0.5486, 1.59375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface34252
+    surfaceAxis: XZ
+  - label: limb 5 3
+    shape: Ellipsoid
+    min: -0.0625, 0, 1.0625
+    max: 0.09375, 1.11549, 1.59375
+    color: '#2E2623'
+  - label: foliage 5 4
+    min: 0.4375, -0.559326, 1.0625
+    max: 0.90625, 0.335596, 1.59375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface34253
+    surfaceAxis: XZ
+  - label: limb 5 4
+    shape: Ellipsoid
+    min: 0.5, 0, 1.25
+    max: 0.625, 0.682378, 1.375
+    color: '#3E3634'
+  - label: foliage 6 1
+    min: -0.71875, -0.152941, 0.53125
+    max: -0.59375, 0.0917647, 1.0625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface34254
+    surfaceAxis: XZ
+  - label: limb 6 1
+    shape: CylinderZ
+    min: -0.71875, 0, 0.6875
+    max: -0.6875, 0.186588, 1.0625
+    color: '#3E3634'
+  - label: foliage 6 2
+    min: -0.59375, -0.147405, 0.53125
+    max: -0.0625, 0.0884429, 1.0625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface34255
+    surfaceAxis: XZ
+  - label: limb 6 2
+    shape: CylinderZ
+    min: -0.1875, 0, 0.53125
+    max: -0.0625, 0.179834, 1.0625
+    color: '#424437'
+  - label: foliage 6 3
+    min: -0.0625, -0.161397, 0.53125
+    max: 0.4375, 0.0968382, 1.0625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface34256
+    surfaceAxis: XZ
+  - label: limb 6 3
+    shape: CylinderZ
+    min: -0.0625, 0, 0.53125
+    max: 0.125, 0.196904, 1.0625
+    color: '#362E2C'
+  - label: foliage 6 4
+    min: 0.4375, -0.166667, 0.96875
+    max: 0.5625, 0.1, 1.0625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface34257
+    surfaceAxis: XZ
+  - label: limb 6 4
+    shape: CylinderZ
+    min: 0.46875, 0, 1
+    max: 0.5625, 0.203333, 1.0625
+    color: '#424437'
+  - label: foliage 7 2
+    min: -0.375, -0.165882, 0
+    max: -0.0625, 0.0995294, 0.53125
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface34258
+    surfaceAxis: XZ
+  - label: limb 7 2
+    shape: CylinderZ
+    min: -0.28125, 0, 0.21875
+    max: -0.0625, 0.202376, 0.53125
+    color: '#3D3634'
+  - label: foliage 7 3
+    min: -0.0625, -0.160938, 0.03125
+    max: 0.3125, 0.0965625, 0.53125
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface34259
+    surfaceAxis: XZ
+  - label: limb 7 3
+    shape: CylinderZ
+    min: -0.0625, 0, 0.25
+    max: 0.1875, 0.196344, 0.53125
+    color: '#4C403A'
+- type: cmu3DModel
+  id: CMU3DPlanetTreelarge06
+  randomSpritePrototypes:
+  - CMUFloraTreeLarge
+  randomSpriteLayer: body
+  label: CMU broadleaf treelarge06
+  sourcePrototypes: []
+  status: draft
+  description: Uses the CMU3DBroadleafTreeLarge06 geometry for CMUFloraTreeLarge's selected body state treelarge06.
+    The source sprite controls variant selection.
+  referencePrototype: CMUFloraTreeLarge
+  referenceRsi: /Textures/Objects/Decoration/Flora/flora_treeslarge.rsi
+  referenceState: treelarge06
+  sourceDirections: 1
+  parts:
+  - label: Ground shadow
+    min: -2, -0.95, 0.007
+    max: 2, 4.05, 0.01
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface34260
+    surfaceAxis: XY
+  - label: foliage 0 0
+    min: -1.53125, -0.438654, 3.46875
+    max: -1.21875, 0.263192, 3.625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface34261
+    surfaceAxis: XZ
+  - label: limb 0 0
+    shape: Ellipsoid
+    min: -1.4375, 0, 3.46875
+    max: -1.21875, 0.535157, 3.59375
+    color: '#5B703B'
+  - label: foliage 0 1
+    min: -1.21875, -0.446637, 3.46875
+    max: -0.625, 0.267982, 3.625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface34262
+    surfaceAxis: XZ
+  - label: limb 0 1
+    shape: Ellipsoid
+    min: -1.03125, 0, 3.46875
+    max: -0.78125, 0.544897, 3.5625
+    color: '#535A37'
+  - label: foliage 0 2
+    min: -0.625, -0.573098, 3.46875
+    max: -0.03125, 0.343859, 3.78125
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface34263
+    surfaceAxis: XZ
+  - label: limb 0 2
+    shape: Ellipsoid
+    min: -0.59375, 0, 3.46875
+    max: -0.21875, 0.69918, 3.6875
+    color: '#535A37'
+  - label: foliage 0 3
+    min: -0.03125, -0.628273, 3.46875
+    max: 0.53125, 0.376964, 3.875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface34264
+    surfaceAxis: XZ
+  - label: limb 0 3
+    shape: Ellipsoid
+    min: 0.1875, 0, 3.46875
+    max: 0.53125, 0.766493, 3.84375
+    color: '#5C853F'
+  - label: foliage 0 4
+    min: 0.53125, -0.615653, 3.46875
+    max: 1.125, 0.369392, 3.9375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface34265
+    surfaceAxis: XZ
+  - label: limb 0 4
+    shape: Ellipsoid
+    min: 0.53125, 0, 3.53125
+    max: 1.09375, 0.751097, 3.8125
+    color: '#5B703B'
+  - label: foliage 0 5
+    min: 1.125, -0.358283, 3.46875
+    max: 1.375, 0.21497, 3.75
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface34266
+    surfaceAxis: XZ
+  - label: limb 0 5
+    shape: Ellipsoid
+    min: 1.125, 0, 3.46875
+    max: 1.28125, 0.437105, 3.625
+    color: '#5B703B'
+  - label: foliage 1 0
+    min: -1.78125, -0.679546, 2.96875
+    max: -1.21875, 0.407727, 3.46875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface34267
+    surfaceAxis: XZ
+  - label: limb 1 0
+    shape: Ellipsoid
+    min: -1.53125, 0, 2.96875
+    max: -1.21875, 0.829046, 3.46875
+    color: '#424437'
+  - label: foliage 1 1
+    min: -1.21875, -1.00662, 2.96875
+    max: -0.625, 0.603972, 3.46875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface34268
+    surfaceAxis: XZ
+  - label: limb 1 1
+    shape: Ellipsoid
+    min: -1, 0, 2.96875
+    max: -0.625, 1.22808, 3.40625
+    color: '#3A382F'
+  - label: foliage 1 2
+    min: -0.625, -1.25677, 2.96875
+    max: -0.03125, 0.754061, 3.46875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface34269
+    surfaceAxis: XZ
+  - label: limb 1 2
+    shape: Ellipsoid
+    min: -0.625, 0, 2.96875
+    max: -0.03125, 1.53326, 3.28125
+    color: '#424437'
+  - label: foliage 1 3
+    min: -0.03125, -1.28168, 2.96875
+    max: 0.53125, 0.769008, 3.46875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface34270
+    surfaceAxis: XZ
+  - label: limb 1 3
+    shape: Ellipsoid
+    min: -0.03125, 0, 2.96875
+    max: 0.53125, 1.56365, 3.375
+    color: '#424437'
+  - label: foliage 1 4
+    min: 0.53125, -1.0269, 2.96875
+    max: 1.125, 0.616138, 3.46875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface34271
+    surfaceAxis: XZ
+  - label: limb 1 4
+    shape: Ellipsoid
+    min: 0.53125, 0, 3.125
+    max: 1.125, 1.25281, 3.46875
+    color: '#535A37'
+  - label: foliage 1 5
+    min: 1.125, -0.763699, 2.96875
+    max: 1.71875, 0.458219, 3.46875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface34272
+    surfaceAxis: XZ
+  - label: limb 1 5
+    shape: Ellipsoid
+    min: 1.125, 0, 2.96875
+    max: 1.5625, 0.931712, 3.4375
+    color: '#5B703B'
+  - label: foliage 2 0
+    min: -1.75, -0.616736, 2.59375
+    max: -1.21875, 0.370042, 2.96875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface34273
+    surfaceAxis: XZ
+  - label: limb 2 0
+    shape: Ellipsoid
+    min: -1.625, 0, 2.71875
+    max: -1.21875, 0.752418, 2.96875
+    color: '#44452F'
+  - label: foliage 2 1
+    min: -1.21875, -0.913982, 2.46875
+    max: -0.625, 0.548389, 2.96875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface34274
+    surfaceAxis: XZ
+  - label: limb 2 1
+    shape: Ellipsoid
+    min: -1.21875, 0, 2.6875
+    max: -0.625, 1.11506, 2.96875
+    color: '#3E3634'
+  - label: foliage 2 2
+    min: -0.625, -1.27054, 2.46875
+    max: -0.03125, 0.762327, 2.96875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface34275
+    surfaceAxis: XZ
+  - label: limb 2 2
+    shape: Ellipsoid
+    min: -0.625, 0, 2.46875
+    max: -0.25, 1.55006, 2.96875
+    color: '#5B703B'
+  - label: foliage 2 3
+    min: -0.03125, -1.304, 2.46875
+    max: 0.53125, 0.7824, 2.96875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface34276
+    surfaceAxis: XZ
+  - label: limb 2 3
+    shape: Ellipsoid
+    min: -0.03125, 0, 2.46875
+    max: 0.53125, 1.59088, 2.96875
+    color: '#5B703B'
+  - label: foliage 2 4
+    min: 0.53125, -1.07907, 2.46875
+    max: 1.125, 0.647439, 2.96875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface34277
+    surfaceAxis: XZ
+  - label: limb 2 4
+    shape: Ellipsoid
+    min: 0.53125, 0, 2.46875
+    max: 1.03125, 1.31646, 2.96875
+    color: '#5B703B'
+  - label: foliage 2 5
+    min: 1.125, -0.763977, 2.46875
+    max: 1.65625, 0.458386, 2.96875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface34278
+    surfaceAxis: XZ
+  - label: limb 2 5
+    shape: Ellipsoid
+    min: 1.125, 0, 2.46875
+    max: 1.5625, 0.932052, 2.84375
+    color: '#535A37'
+  - label: foliage 3 0
+    min: -1.53125, -0.681677, 1.96875
+    max: -1.21875, 0.409006, 2.4375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface34279
+    surfaceAxis: XZ
+  - label: limb 3 0
+    shape: Ellipsoid
+    min: -1.4375, 0, 1.96875
+    max: -1.21875, 0.831646, 2.3125
+    color: '#535A37'
+  - label: foliage 3 1
+    min: -1.21875, -0.890173, 1.96875
+    max: -0.625, 0.534104, 2.46875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface34280
+    surfaceAxis: XZ
+  - label: limb 3 1
+    shape: Ellipsoid
+    min: -1.21875, 0, 1.96875
+    max: -0.625, 1.08601, 2.25
+    color: '#535A37'
+  - label: foliage 3 2
+    min: -0.625, -1.26709, 1.96875
+    max: -0.03125, 0.760256, 2.46875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface34281
+    surfaceAxis: XZ
+  - label: limb 3 2
+    shape: Ellipsoid
+    min: -0.625, 0, 2.03125
+    max: -0.0625, 1.54585, 2.46875
+    color: '#5B703B'
+  - label: foliage 3 3
+    min: -0.03125, -1.19066, 1.96875
+    max: 0.53125, 0.714394, 2.46875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface34282
+    surfaceAxis: XZ
+  - label: limb 3 3
+    shape: Ellipsoid
+    min: 0.15625, 0, 2.15625
+    max: 0.53125, 1.4526, 2.46875
+    color: '#3A382F'
+  - label: foliage 3 4
+    min: 0.53125, -0.962029, 1.96875
+    max: 1.125, 0.577218, 2.46875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface34283
+    surfaceAxis: XZ
+  - label: limb 3 4
+    shape: Ellipsoid
+    min: 0.53125, 0, 2.1875
+    max: 1.03125, 1.17368, 2.46875
+    color: '#495231'
+  - label: foliage 3 5
+    min: 1.125, -0.418115, 1.96875
+    max: 1.625, 0.250869, 2.46875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface34284
+    surfaceAxis: XZ
+  - label: limb 3 5
+    shape: Ellipsoid
+    min: 1.125, 0, 2.28125
+    max: 1.3125, 0.510101, 2.46875
+    color: '#495231'
+  - label: foliage 4 0
+    min: -1.5, -0.540771, 1.59375
+    max: -1.21875, 0.324463, 1.96875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface34285
+    surfaceAxis: XZ
+  - label: limb 4 0
+    shape: Ellipsoid
+    min: -1.34375, 0, 1.65625
+    max: -1.21875, 0.659741, 1.90625
+    color: '#44452F'
+  - label: foliage 4 1
+    min: -1.21875, -0.902658, 1.5
+    max: -0.625, 0.541595, 1.96875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface34286
+    surfaceAxis: XZ
+  - label: limb 4 1
+    shape: Ellipsoid
+    min: -1.21875, 0, 1.65625
+    max: -0.78125, 1.10124, 1.96875
+    color: '#44452F'
+  - label: foliage 4 2
+    min: -0.625, -1.274, 1.5
+    max: -0.03125, 0.7644, 1.96875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface34287
+    surfaceAxis: XZ
+  - label: limb 4 2
+    shape: Ellipsoid
+    min: -0.625, 0, 1.5
+    max: -0.03125, 1.55428, 1.96875
+    color: '#44452F'
+  - label: foliage 4 3
+    min: -0.03125, -1.26838, 1.5
+    max: 0.53125, 0.761025, 1.96875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface34288
+    surfaceAxis: XZ
+  - label: limb 4 3
+    shape: Ellipsoid
+    min: -0.03125, 0, 1.53125
+    max: 0.53125, 1.54742, 1.875
+    color: '#535A37'
+  - label: foliage 4 4
+    min: 0.53125, -1.082, 1.5
+    max: 1.125, 0.6492, 1.96875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface34289
+    surfaceAxis: XZ
+  - label: limb 4 4
+    shape: Ellipsoid
+    min: 0.53125, 0, 1.5
+    max: 1.125, 1.32004, 1.96875
+    color: '#44452F'
+  - label: foliage 4 5
+    min: 1.125, -0.636204, 1.5
+    max: 1.65625, 0.381722, 1.96875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface34290
+    surfaceAxis: XZ
+  - label: limb 4 5
+    shape: Ellipsoid
+    min: 1.125, 0, 1.5
+    max: 1.5, 0.776169, 1.75
+    color: '#535A37'
+  - label: foliage 5 1
+    min: -1.15625, -0.55567, 1
+    max: -0.625, 0.333402, 1.5
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface34291
+    surfaceAxis: XZ
+  - label: limb 5 1
+    shape: Ellipsoid
+    min: -0.78125, 0, 1.25
+    max: -0.625, 0.677918, 1.375
+    color: '#3E3634'
+  - label: foliage 5 2
+    min: -0.625, -0.944652, 1
+    max: -0.03125, 0.566791, 1.5
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface34292
+    surfaceAxis: XZ
+  - label: limb 5 2
+    shape: Ellipsoid
+    min: -0.21875, 0, 1
+    max: -0.03125, 1.15247, 1.5
+    color: '#2E2623'
+  - label: foliage 5 3
+    min: -0.03125, -1.10283, 1
+    max: 0.53125, 0.661697, 1.5
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface34293
+    surfaceAxis: XZ
+  - label: limb 5 3
+    shape: Ellipsoid
+    min: -0.03125, 0, 1
+    max: 0.125, 1.34545, 1.5
+    color: '#403631'
+  - label: foliage 5 4
+    min: 0.53125, -0.73977, 1
+    max: 1.125, 0.443862, 1.5
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface34294
+    surfaceAxis: XZ
+  - label: limb 5 4
+    shape: Ellipsoid
+    min: 0.53125, 0, 1.28125
+    max: 0.9375, 0.902519, 1.5
+    color: '#44452F'
+  - label: foliage 5 5
+    min: 1.125, -0.60944, 1.3125
+    max: 1.625, 0.365664, 1.5
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface34295
+    surfaceAxis: XZ
+  - label: limb 5 5
+    shape: Ellipsoid
+    min: 1.125, 0, 1.4375
+    max: 1.625, 0.743516, 1.5
+    color: '#38302D'
+  - label: foliage 6 1
+    min: -0.75, -0.170833, 0.8125
+    max: -0.625, 0.1025, 1
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface34296
+    surfaceAxis: XZ
+  - label: limb 6 1
+    shape: CylinderZ
+    min: -0.71875, 0, 0.875
+    max: -0.625, 0.208417, 0.96875
+    color: '#5B703B'
+  - label: foliage 6 2
+    min: -0.625, -0.148355, 0.5
+    max: -0.03125, 0.0890132, 1
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface34297
+    surfaceAxis: XZ
+  - label: limb 6 2
+    shape: CylinderZ
+    min: -0.21875, 0, 0.5
+    max: -0.03125, 0.180993, 1
+    color: '#3D3634'
+  - label: foliage 6 3
+    min: -0.03125, -0.148958, 0.5
+    max: 0.53125, 0.089375, 1
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface34298
+    surfaceAxis: XZ
+  - label: limb 6 3
+    shape: CylinderZ
+    min: -0.03125, 0, 0.5
+    max: 0.09375, 0.181729, 1
+    color: '#424437'
+  - label: foliage 6 4
+    min: 0.53125, -0.183333, 0.9375
+    max: 0.71875, 0.11, 1
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface34299
+    surfaceAxis: XZ
+  - label: limb 6 4
+    shape: CylinderZ
+    min: 0.53125, 0, 0.9375
+    max: 0.65625, 0.223667, 1
+    color: '#2E2623'
+  - label: foliage 7 2
+    min: -0.40625, -0.164062, 0
+    max: -0.03125, 0.0984375, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface29121
+    surfaceAxis: XZ
+  - label: limb 7 2
+    shape: CylinderZ
+    min: -0.25, 0, 0.15625
+    max: -0.03125, 0.200156, 0.5
+    color: '#5D5047'
+  - label: foliage 7 3
+    min: -0.03125, -0.147959, 0.0625
+    max: 0.40625, 0.0887755, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface29122
+    surfaceAxis: XZ
+  - label: limb 7 3
+    shape: CylinderZ
+    min: -0.03125, 0, 0.15625
+    max: 0.125, 0.18051, 0.5
+    color: '#362E2C'

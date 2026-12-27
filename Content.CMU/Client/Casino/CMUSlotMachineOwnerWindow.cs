@@ -249,7 +249,7 @@ public sealed class CMUSlotMachineOwnerWindow : DefaultWindow
         row.AddChild(name);
 
         row.AddChild(new Label { Text = Loc.GetString("cmu-slot-machine-owner-chips") });
-        var chips = new LineEdit { Text = symbol.Chips.ToString(), MinWidth = 44 };
+        var chips = new LineEdit { Text = symbol.Chips.ToString(), MinWidth = 44, Editable = false }; // RuMC edit
         row.AddChild(chips);
 
         var apply = new Button { Text = Loc.GetString("cmu-slot-machine-owner-apply") };

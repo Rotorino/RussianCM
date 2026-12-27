@@ -19,6 +19,42 @@ public sealed class CMUCorporateRelationsTest
     private const string Faction = "UPP";
 
     [Test]
+    public async Task RepeatedCallInsOnlyChargeOneFee()
+    {
+        await using var pair = await PoolManager.GetServerClient();
+        var server = pair.Server;
+        var map = await pair.CreateTestMap();
+        var entities = server.EntMan;
+        var relations = server.System<CMUCorporateRelationsSystem>();
+        EntityUid admin = default, console = default, user = default;
+        await server.WaitPost(() =>
+        {
+            entities.EventBus.RaiseEvent(EventSource.Local, new RoundRestartCleanupEvent());
+            admin = entities.SpawnEntity("AU14AdminConsole", map.GridCoords);
+            console = entities.SpawnEntity("AU14CorporateConsole", map.GridCoords);
+            user = entities.SpawnEntity("CMMobHuman", map.GridCoords);
+            server.System<ColonyBudgetSystem>().SetBudget(0);
+        });
+        await server.WaitRunTicks(2);
+        await server.WaitAssertion(() =>
+        {
+            const string colony = CMUCorporateRelationsSystem.ColonyBorrower;
+            Assert.That(relations.GetOwed(colony), Is.EqualTo(1725));
+            for (var attempt = 0; attempt < 20; attempt++)
+            {
+                entities.EventBus.RaiseLocalEvent(console, (object) new CMUContractsCallInLoanBuiMsg(colony) { Actor = user });
+                Assert.That(relations.GetOwed(colony), Is.EqualTo(1984));
+            }
+
+            entities.DeleteEntity(console);
+            entities.DeleteEntity(admin);
+            entities.DeleteEntity(user);
+            entities.EventBus.RaiseEvent(EventSource.Local, new RoundRestartCleanupEvent());
+        });
+        await pair.CleanReturnAsync();
+    }
+
+    [Test]
     public async Task LoansRentWorkOrdersAndWithdrawalMoveTheRightMoney()
     {
         await using var pair = await PoolManager.GetServerClient();
@@ -61,29 +97,33 @@ public sealed class CMUCorporateRelationsTest
                 Assert.That(relations.GetOwed(Faction), Is.EqualTo(2400));
             });
 
-            // A work order for 10 steel ore at +20%: $20 held, then paid to the colony on delivery
-            // while WY takes half the delivery's value as resale margin.
-            Raise(corporateConsole, new CMUContractsPostWorkOrderBuiMsg("CMUWorkOrderSteelOre", 10, 20));
+            // RuCM changes — CFB-07: reserve $20 across two orders for the same commodity.
+            Raise(corporateConsole, new CMUContractsPostWorkOrderBuiMsg("CMUWorkOrderSteelOre", 4, 20)); // RuCM changes
+            Raise(corporateConsole, new CMUContractsPostWorkOrderBuiMsg("CMUWorkOrderSteelOre", 6, 20)); // RuCM changes
             Assert.That(corporate.GetCorporateBudget(), Is.EqualTo(7980));
             var ore = entities.SpawnEntity(null, map.GridCoords);
             server.System<TagSystem>().AddTag(ore, "SteelOre");
-            relations.OnDelivery(ore, 10, 100);
+            // RuCM changes — CFB-07: four units close the first order, two count towards the second.
+            relations.OnDelivery(ore, 6, 60); // RuCM changes
+            Assert.That(colony.GetBudget(), Is.EqualTo(5012)); // RuCM changes
+            Assert.That(corporate.GetCorporateBudget(), Is.EqualTo(7980 + 33)); // RuCM changes
+            // RuCM changes — CFB-07: only the four remaining units earn premiums and 55% resale.
+            relations.OnDelivery(ore, 6, 60); // RuCM changes
             Assert.Multiple(() =>
             {
                 Assert.That(colony.GetBudget(), Is.EqualTo(5020));
-                Assert.That(corporate.GetCorporateBudget(), Is.EqualTo(8030));
+                Assert.That(corporate.GetCorporateBudget(), Is.EqualTo(8035)); // RuCM changes — CFB-07
             });
             entities.DeleteEntity(ore);
 
-            // Rent and instalments: $500 rent to the colony, a third of each loan back to WY ($575 of the
-            // colony's $1725 starting debt, $800 of UPP's $2400).
+            // First dawn collects rent and ordinary loans only.
             Raise(adminConsole, new CMUContractsSetRentBuiMsg(500));
             relations.RunCycle();
             Assert.Multiple(() =>
             {
-                Assert.That(colony.GetBudget(), Is.EqualTo(5020 + 500 - 575));
-                Assert.That(corporate.GetCorporateBudget(), Is.EqualTo(8030 - 500 + 575 + 800));
-                Assert.That(relations.GetOwed(CMUCorporateRelationsSystem.ColonyBorrower), Is.EqualTo(1150));
+                Assert.That(colony.GetBudget(), Is.EqualTo(5020 + 500));
+                Assert.That(corporate.GetCorporateBudget(), Is.EqualTo(8035 - 500 + 800)); // RuCM changes — CFB-07
+                Assert.That(relations.GetOwed(CMUCorporateRelationsSystem.ColonyBorrower), Is.EqualTo(1725));
                 Assert.That(relations.GetOwed(Faction), Is.EqualTo(1600));
             });
 
@@ -91,8 +131,10 @@ public sealed class CMUCorporateRelationsTest
             // The third miss in a row is collected by force, into the red: $1600 -> 1920 -> 2304, then $1152 taken.
             ambassador.AdjustFactionBudget(Faction, -ambassador.GetFactionBudget(Faction));
             relations.RunCycle();
+            Assert.That(relations.GetOwed(CMUCorporateRelationsSystem.ColonyBorrower), Is.EqualTo(1150));
             Assert.That(relations.GetOwed(Faction), Is.EqualTo(1920));
             relations.RunCycle();
+            Assert.That(relations.GetOwed(CMUCorporateRelationsSystem.ColonyBorrower), Is.EqualTo(1150));
             Assert.That(relations.GetOwed(Faction), Is.EqualTo(2304));
             relations.RunCycle();
             Assert.Multiple(() =>

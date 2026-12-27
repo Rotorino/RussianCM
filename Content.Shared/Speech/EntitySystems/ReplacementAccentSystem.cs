@@ -4,6 +4,7 @@ using Content.Shared.Random.Helpers;
 using Content.Shared.Speech.Components;
 using Content.Shared.Speech.Prototypes;
 using JetBrains.Annotations;
+using Robust.Shared.Localization; // RuMC edit
 using Robust.Shared.Prototypes;
 using Robust.Shared.Random;
 using Robust.Shared.Timing;
@@ -18,6 +19,8 @@ public sealed partial class ReplacementAccentSystem : RelayAccentSystem<Replacem
 {
     [Dependency] private IGameTiming _timing = default!;
     [Dependency] private IRobustRandom _random = default!;
+    [Dependency] private ILocalizationManager _loc = default!; // RuMC edit
+    private System.Globalization.CultureInfo? _cachedCulture; // RuMC edit
 
     private readonly Dictionary<ProtoId<ReplacementAccentPrototype>, (Regex regex, string replacement)[]>
         _cachedReplacements = new();
@@ -124,6 +127,14 @@ public sealed partial class ReplacementAccentSystem : RelayAccentSystem<Replacem
 
     private (Regex regex, string replacement)[] GetCachedReplacements(ReplacementAccentPrototype prototype)
     {
+        // RuMC edit start: words come from the current locale
+        if (!Equals(_cachedCulture, _loc.DefaultCulture))
+        {
+            _cachedReplacements.Clear();
+            _cachedCulture = _loc.DefaultCulture;
+        }
+        // RuMC edit end
+
         if (_cachedReplacements.TryGetValue(prototype.ID, out var replacements))
             return replacements;
 

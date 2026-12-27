@@ -48,6 +48,10 @@ public sealed partial class NameModifierSystem : EntitySystem
     /// </remarks>
     public void RefreshNameModifiers(Entity<NameModifierComponent?> entity)
     {
+        // CMU14: Shutdown can release a name identifier after the modifier has been removed.
+        if (TerminatingOrDeleted(entity.Owner))
+            return;
+
         var meta = MetaData(entity);
         var baseName = meta.EntityName;
         if (Resolve(entity, ref entity.Comp, logMissing: false))

@@ -1,0 +1,452 @@
+- type: cmu3DModel
+  id: CMU3DPlanetDecorMinecart
+  referencePrototype: DecorMinecart
+  sourcePrototypes:
+  - DecorMinecart
+  - SalvageSpawnerMinecart
+  referenceRsi: CMU14/N14content/cave_decor.rsi
+  referenceState: minecart_fallen
+  label: minecart fallen
+  status: draft
+  useEntityRotation: false
+  parts:
+  - label: wheel ends section 1
+    min: 0.375, -0.18525, 0.46875
+    max: 0.4375, 0.00375, 0.65625
+    color: '#28231E'
+  - label: wheel ends section 2
+    min: 0.4375, -0.18525, 0.5
+    max: 0.46875, 0.00375, 0.625
+    color: '#28231E'
+  - label: wheel ends section 3
+    min: 0.34375, -0.18525, 0.09375
+    max: 0.40625, 0.00375, 0.28125
+    color: '#28231E'
+  - label: wheel ends section 4
+    min: 0.40625, -0.18525, 0.125
+    max: 0.4375, 0.00375, 0.25
+    color: '#28231E'
+  - label: wheel ends original face
+    min: 0.34375, -0.18625, 0.09375
+    max: 0.46875, -0.18525, 0.65625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetMineSurface33920
+    surfaceAxis: XZ
+  - label: far rim section 1
+    min: 0, -0.12525, 0.78125
+    max: 0.09375, 0.02375, 0.84375
+    color: '#39322C'
+  - label: far rim section 2
+    min: -0.0625, -0.12525, 0.75
+    max: 0, 0.02375, 0.8125
+    color: '#39322C'
+  - label: far rim section 3
+    min: -0.125, -0.12525, 0.71875
+    max: -0.0625, 0.02375, 0.78125
+    color: '#39322C'
+  - label: far rim section 4
+    min: 0.03125, -0.12525, 0.65625
+    max: 0.09375, 0.02375, 0.78125
+    color: '#39322C'
+  - label: far rim section 5
+    min: -0.15625, -0.12525, 0.6875
+    max: -0.125, 0.02375, 0.75
+    color: '#39322C'
+  - label: far rim section 6
+    min: 0, -0.12525, 0.65625
+    max: 0.03125, 0.02375, 0.75
+    color: '#39322C'
+  - label: far rim section 7
+    min: -0.21875, -0.12525, 0.65625
+    max: -0.15625, 0.02375, 0.71875
+    color: '#39322C'
+  - label: far rim original face
+    min: -0.21875, -0.12625, 0.65625
+    max: 0.09375, -0.12525, 0.84375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetMineSurface33921
+    surfaceAxis: XZ
+  - label: rear ore section 1
+    min: 0, -0.20525, 0.75
+    max: 0.03125, -0.04625, 0.78125
+    color: '#332019'
+  - label: rear ore section 2
+    min: -0.0625, -0.20525, 0.53125
+    max: 0, -0.04625, 0.75
+    color: '#332019'
+  - label: rear ore section 3
+    min: -0.125, -0.20525, 0.53125
+    max: -0.0625, -0.04625, 0.71875
+    color: '#332019'
+  - label: rear ore section 4
+    min: -0.15625, -0.20525, 0.53125
+    max: -0.125, -0.04625, 0.6875
+    color: '#332019'
+  - label: rear ore section 5
+    min: -0.25, -0.20525, 0.53125
+    max: -0.15625, -0.04625, 0.625
+    color: '#332019'
+  - label: rear ore section 6
+    min: -0.375, -0.20525, 0.53125
+    max: -0.3125, -0.04625, 0.59375
+    color: '#332019'
+  - label: rear ore section 7
+    min: -0.40625, -0.20525, 0.53125
+    max: -0.375, -0.04625, 0.5625
+    color: '#332019'
+  - label: rear ore section 8
+    min: -0.3125, -0.20525, 0.53125
+    max: -0.25, -0.04625, 0.5625
+    color: '#332019'
+  - label: rear ore section 9
+    min: 0.34375, -0.20525, 0.53125
+    max: 0.375, -0.04625, 0.5625
+    color: '#332019'
+  - label: rear ore original face
+    min: -0.40625, -0.20625, 0.53125
+    max: 0.375, -0.20525, 0.78125
+    color: '#FFFFFF'
+    surface: CMU3DPlanetMineSurface33922
+    surfaceAxis: XZ
+  - label: bin side section 1
+    min: 0.09375, -0.30025, 0.28125
+    max: 0.1875, -0.08625, 0.84375
+    color: '#4F4640'
+  - label: bin side section 2
+    min: 0.1875, -0.30025, 0.28125
+    max: 0.25, -0.08625, 0.8125
+    color: '#4F4640'
+  - label: bin side section 3
+    min: 0.25, -0.30025, 0.28125
+    max: 0.3125, -0.08625, 0.78125
+    color: '#4F4640'
+  - label: bin side section 4
+    min: 0.3125, -0.30025, 0.34375
+    max: 0.34375, -0.08625, 0.75
+    color: '#4F4640'
+  - label: bin side section 5
+    min: 0.34375, -0.30025, 0.5625
+    max: 0.375, -0.08625, 0.71875
+    color: '#4F4640'
+  - label: bin side section 6
+    min: -0.25, -0.30025, 0.625
+    max: -0.15625, -0.08625, 0.65625
+    color: '#4F4640'
+  - label: bin side section 7
+    min: 0, -0.30025, 0.28125
+    max: 0.09375, -0.08625, 0.65625
+    color: '#4F4640'
+  - label: bin side section 8
+    min: -0.03125, -0.30025, 0.28125
+    max: 0, -0.08625, 0.53125
+    color: '#4F4640'
+  - label: bin side section 9
+    min: 0.34375, -0.30025, 0.46875
+    max: 0.375, -0.08625, 0.53125
+    color: '#4F4640'
+  - label: bin side section 10
+    min: -0.0625, -0.30025, 0.28125
+    max: -0.03125, -0.08625, 0.34375
+    color: '#4F4640'
+  - label: bin side original face
+    min: -0.25, -0.30125, 0.28125
+    max: 0.375, -0.30025, 0.84375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetMineSurface33923
+    surfaceAxis: XZ
+  - label: spilled ore section 1
+    min: -0.40625, -0.31025, 0.4375
+    max: -0.03125, -0.16625, 0.53125
+    color: '#3F281E'
+  - label: spilled ore section 2
+    min: 0.34375, -0.31025, 0.375
+    max: 0.375, -0.16625, 0.46875
+    color: '#3F281E'
+  - label: spilled ore section 3
+    min: -0.375, -0.31025, 0.40625
+    max: -0.03125, -0.16625, 0.4375
+    color: '#3F281E'
+  - label: spilled ore section 4
+    min: -0.25, -0.31025, 0.34375
+    max: -0.03125, -0.16625, 0.40625
+    color: '#3F281E'
+  - label: spilled ore section 5
+    min: -0.25, -0.31025, 0.28125
+    max: -0.0625, -0.16625, 0.34375
+    color: '#3F281E'
+  - label: spilled ore section 6
+    min: 0.3125, -0.31025, 0.28125
+    max: 0.34375, -0.16625, 0.34375
+    color: '#3F281E'
+  - label: spilled ore original face
+    min: -0.40625, -0.31125, 0.28125
+    max: 0.375, -0.31025, 0.53125
+    color: '#FFFFFF'
+    surface: CMU3DPlanetMineSurface33924
+    surfaceAxis: XZ
+  - label: near end panel section 1
+    min: -0.0625, -0.36025, 0.125
+    max: 0.3125, -0.27125, 0.28125
+    color: '#39322C'
+  - label: near end panel section 2
+    min: -0.15625, -0.36025, 0.09375
+    max: -0.0625, -0.27125, 0.25
+    color: '#39322C'
+  - label: near end panel section 3
+    min: 0.3125, -0.36025, 0.1875
+    max: 0.34375, -0.27125, 0.25
+    color: '#39322C'
+  - label: near end panel section 4
+    min: -0.21875, -0.36025, 0.09375
+    max: -0.15625, -0.27125, 0.21875
+    color: '#39322C'
+  - label: near end panel section 5
+    min: -0.28125, -0.36025, 0.125
+    max: -0.21875, -0.27125, 0.1875
+    color: '#39322C'
+  - label: near end panel section 6
+    min: -0.0625, -0.36025, 0.0625
+    max: 0.1875, -0.27125, 0.125
+    color: '#39322C'
+  - label: near end panel section 7
+    min: 0.25, -0.36025, 0.09375
+    max: 0.28125, -0.27125, 0.125
+    color: '#39322C'
+  - label: near end panel section 8
+    min: -0.125, -0.36025, 0.0625
+    max: -0.0625, -0.27125, 0.09375
+    color: '#39322C'
+  - label: near end panel section 9
+    min: 0.1875, -0.36025, 0
+    max: 0.25, -0.27125, 0.09375
+    color: '#39322C'
+  - label: near end panel section 10
+    min: 0.28125, -0.36025, 0.0625
+    max: 0.3125, -0.27125, 0.09375
+    color: '#39322C'
+  - label: near end panel section 11
+    min: -0.03125, -0.36025, 0.03125
+    max: 0.1875, -0.27125, 0.0625
+    color: '#39322C'
+  - label: near end panel section 12
+    min: 0.25, -0.36025, 0
+    max: 0.28125, -0.27125, 0.03125
+    color: '#39322C'
+  - label: near end panel original face
+    min: -0.28125, -0.36125, 0
+    max: 0.34375, -0.36025, 0.28125
+    color: '#FFFFFF'
+    surface: CMU3DPlanetMineSurface33925
+    surfaceAxis: XZ
+  - label: fallen ore section 1
+    min: -0.46875, -0.40525, 0.28125
+    max: -0.40625, -0.26625, 0.40625
+    color: '#332019'
+  - label: fallen ore section 2
+    min: -0.375, -0.40525, 0.34375
+    max: -0.25, -0.26625, 0.40625
+    color: '#332019'
+  - label: fallen ore section 3
+    min: -0.40625, -0.40525, 0.28125
+    max: -0.375, -0.26625, 0.375
+    color: '#332019'
+  - label: fallen ore section 4
+    min: -0.5, -0.40525, 0.28125
+    max: -0.46875, -0.26625, 0.34375
+    color: '#332019'
+  - label: fallen ore section 5
+    min: -0.375, -0.40525, 0.28125
+    max: -0.34375, -0.26625, 0.34375
+    color: '#332019'
+  - label: fallen ore section 6
+    min: -0.28125, -0.40525, 0.1875
+    max: -0.25, -0.26625, 0.34375
+    color: '#332019'
+  - label: fallen ore section 7
+    min: -0.3125, -0.40525, 0.15625
+    max: -0.28125, -0.26625, 0.3125
+    color: '#332019'
+  - label: fallen ore section 8
+    min: -0.46875, -0.40525, 0.25
+    max: -0.4375, -0.26625, 0.28125
+    color: '#332019'
+  - label: fallen ore section 9
+    min: -0.34375, -0.40525, 0
+    max: -0.3125, -0.26625, 0.28125
+    color: '#332019'
+  - label: fallen ore section 10
+    min: -0.25, -0.40525, 0.25
+    max: -0.0625, -0.26625, 0.28125
+    color: '#332019'
+  - label: fallen ore section 11
+    min: 0.3125, -0.40525, 0.25
+    max: 0.34375, -0.26625, 0.28125
+    color: '#332019'
+  - label: fallen ore section 12
+    min: -0.4375, -0.40525, 0.125
+    max: -0.34375, -0.26625, 0.25
+    color: '#332019'
+  - label: fallen ore section 13
+    min: -0.25, -0.40525, 0.21875
+    max: -0.15625, -0.26625, 0.25
+    color: '#332019'
+  - label: fallen ore section 14
+    min: -0.25, -0.40525, 0.1875
+    max: -0.21875, -0.26625, 0.21875
+    color: '#332019'
+  - label: fallen ore section 15
+    min: -0.46875, -0.40525, 0.15625
+    max: -0.4375, -0.26625, 0.1875
+    color: '#332019'
+  - label: fallen ore section 16
+    min: 0.3125, -0.40525, 0.125
+    max: 0.34375, -0.26625, 0.1875
+    color: '#332019'
+  - label: fallen ore section 17
+    min: -0.40625, -0.40525, 0.03125
+    max: -0.34375, -0.26625, 0.125
+    color: '#332019'
+  - label: fallen ore section 18
+    min: -0.3125, -0.40525, 0.03125
+    max: -0.21875, -0.26625, 0.125
+    color: '#332019'
+  - label: fallen ore section 19
+    min: 0.1875, -0.40525, 0.09375
+    max: 0.25, -0.26625, 0.125
+    color: '#332019'
+  - label: fallen ore section 20
+    min: 0.28125, -0.40525, 0.09375
+    max: 0.3125, -0.26625, 0.125
+    color: '#332019'
+  - label: fallen ore section 21
+    min: -0.4375, -0.40525, 0.03125
+    max: -0.40625, -0.26625, 0.09375
+    color: '#332019'
+  - label: fallen ore section 22
+    min: -0.21875, -0.40525, 0.0625
+    max: -0.125, -0.26625, 0.09375
+    color: '#332019'
+  - label: fallen ore section 23
+    min: 0.25, -0.40525, 0.03125
+    max: 0.28125, -0.26625, 0.09375
+    color: '#332019'
+  - label: fallen ore section 24
+    min: -0.125, -0.40525, 0.03125
+    max: -0.03125, -0.26625, 0.0625
+    color: '#332019'
+  - label: fallen ore section 25
+    min: 0.28125, -0.40525, 0.03125
+    max: 0.3125, -0.26625, 0.0625
+    color: '#332019'
+  - label: fallen ore section 26
+    min: -0.375, -0.40525, 0
+    max: -0.34375, -0.26625, 0.03125
+    color: '#332019'
+  - label: fallen ore section 27
+    min: -0.3125, -0.40525, 0
+    max: -0.25, -0.26625, 0.03125
+    color: '#332019'
+  - label: fallen ore section 28
+    min: 0, -0.40525, 0
+    max: 0.1875, -0.26625, 0.03125
+    color: '#332019'
+  - label: fallen ore original face
+    min: -0.5, -0.40625, 0
+    max: 0.34375, -0.40525, 0.40625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetMineSurface33926
+    surfaceAxis: XZ
+- type: cmu3DModel
+  id: CMU3DPlanetDecorSignLeftMine
+  referencePrototype: DecorSignLeftMine
+  sourcePrototypes:
+  - DecorSignLeftMine
+  referenceRsi: CMU14/N14content/cave_decor.rsi
+  referenceState: sign_left
+  label: sign left
+  status: draft
+  useEntityRotation: false
+  parts:
+  - label: wooden post section 1
+    min: -0.09375, -0.15275, 0
+    max: 0.09375, 0.00625, 0.6875
+    color: '#463021'
+  - label: wooden post original face
+    min: -0.09375, -0.15375, 0
+    max: 0.09375, -0.15275, 0.6875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetMineSurface33927
+    surfaceAxis: XZ
+  - label: carved arrow board section 1
+    min: -0.15625, -0.21775, 0.34375
+    max: 0.25, -0.14175, 0.5625
+    color: '#533D27'
+  - label: carved arrow board section 2
+    min: -0.1875, -0.21775, 0.375
+    max: -0.15625, -0.14175, 0.53125
+    color: '#533D27'
+  - label: carved arrow board section 3
+    min: -0.25, -0.21775, 0.40625
+    max: -0.1875, -0.14175, 0.5
+    color: '#533D27'
+  - label: carved arrow board section 4
+    min: -0.28125, -0.21775, 0.40625
+    max: -0.25, -0.14175, 0.46875
+    color: '#533D27'
+  - label: carved arrow board section 5
+    min: -0.21875, -0.21775, 0.375
+    max: -0.1875, -0.14175, 0.40625
+    color: '#533D27'
+  - label: carved arrow board original face
+    min: -0.28125, -0.21875, 0.34375
+    max: 0.25, -0.21775, 0.5625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetMineSurface33928
+    surfaceAxis: XZ
+- type: cmu3DModel
+  id: CMU3DPlanetDecorSignRightMine
+  referencePrototype: DecorSignRightMine
+  sourcePrototypes:
+  - DecorSignRightMine
+  referenceRsi: CMU14/N14content/cave_decor.rsi
+  referenceState: sign_right
+  label: sign right
+  status: draft
+  useEntityRotation: false
+  parts:
+  - label: wooden post section 1
+    min: -0.09375, -0.15275, 0
+    max: 0.09375, 0.00625, 0.6875
+    color: '#463021'
+  - label: wooden post original face
+    min: -0.09375, -0.15375, 0
+    max: 0.09375, -0.15275, 0.6875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetMineSurface33929
+    surfaceAxis: XZ
+  - label: carved arrow board section 1
+    min: -0.25, -0.21775, 0.34375
+    max: 0.15625, -0.14175, 0.5625
+    color: '#533D27'
+  - label: carved arrow board section 2
+    min: 0.15625, -0.21775, 0.375
+    max: 0.1875, -0.14175, 0.53125
+    color: '#533D27'
+  - label: carved arrow board section 3
+    min: 0.1875, -0.21775, 0.40625
+    max: 0.25, -0.14175, 0.5
+    color: '#533D27'
+  - label: carved arrow board section 4
+    min: 0.25, -0.21775, 0.40625
+    max: 0.28125, -0.14175, 0.46875
+    color: '#533D27'
+  - label: carved arrow board section 5
+    min: 0.1875, -0.21775, 0.375
+    max: 0.21875, -0.14175, 0.40625
+    color: '#533D27'
+  - label: carved arrow board original face
+    min: -0.25, -0.21875, 0.34375
+    max: 0.28125, -0.21775, 0.5625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetMineSurface33930
+    surfaceAxis: XZ

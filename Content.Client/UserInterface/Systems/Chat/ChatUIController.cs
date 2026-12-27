@@ -841,6 +841,8 @@ public sealed partial class ChatUIController : UIController
         // because ????????
 
         ChatSelectChannel chatChannel;
+        // CMU14 Resolve the same alias for the channel preview and the submitted text.
+        text = ResolveRadioShortcut(text);
         if (TryGetRadioChannel(text, out var radioChannel))
             chatChannel = ChatSelectChannel.Radio;
         else
@@ -874,6 +876,14 @@ public sealed partial class ChatUIController : UIController
 
         if (string.IsNullOrWhiteSpace(text))
             return;
+
+        // CMU14 An unavailable shortcut must never send the message on a different channel.
+        if (IsUnavailableShortcut(text.Trim()))
+        {
+            var warning = Loc.GetString("cmu-radio-key-unavailable");
+            box.AddLine(warning, Color.Orange, default, warning, ChatChannel.Server, true);
+            return;
+        }
 
         (var prefixChannel, text, var _) = SplitInputContents(text);
 

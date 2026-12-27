@@ -5,6 +5,7 @@ using Content.Shared.Administration;
 using Content.Shared.CMU14.ThreeD;
 using Content.Shared.CMU14.ZLevels.Core.Components;
 using Content.Shared.CMU14.ZLevels.Core.EntitySystems;
+using Content.Shared.Mobs.Systems;
 using Robust.Server.GameObjects;
 using Robust.Server.Player;
 using Robust.Shared.Configuration;
@@ -21,6 +22,7 @@ namespace Content.Server.CMU14.ThreeD;
 public sealed partial class CMU3DViewSystem : EntitySystem
 {
     [Dependency] private IAdminManager _admins = default!;
+    [Dependency] private MobStateSystem _mobState = default!;
     [Dependency] private IPlayerManager _players = default!;
     [Dependency] private IConfigurationManager _config = default!;
     [Dependency] private CMUSharedZLevelsSystem _zLevels = default!;
@@ -91,8 +93,7 @@ public sealed partial class CMU3DViewSystem : EntitySystem
             foreach (var map in maps)
             {
                 if (!TerminatingOrDeleted(map) && _zLevels.IsSameZNetwork(map, actorMap) &&
-                    Math.Abs((long) Depth(map) - depth) <= CMU3DViewRequest.MaximumDepth &&
-                    (_admins.HasAdminFlag(session, AdminFlags.Debug) || HasComp<CMU3DMapComponent>(map)))
+                    Math.Abs((long) Depth(map) - depth) <= CMU3DViewRequest.MaximumDepth)
                     _wanted.Add(map);
             }
             _probeSnapshot.Clear();
@@ -133,13 +134,15 @@ public sealed partial class CMU3DViewSystem : EntitySystem
     private int Depth(EntityUid map) => TryComp(map, out CMUZLevelMapComponent? level) ? level.Depth : 0;
 
     private bool CanUseView(ICommonSession session) =>
-        _admins.HasAdminFlag(session, AdminFlags.Debug) ||
-        TryComp(session.AttachedEntity, out TransformComponent? transform) &&
-        transform.MapUid is { } map && HasComp<CMU3DMapComponent>(map);
+        session.AttachedEntity is { } actor && !TerminatingOrDeleted(actor) &&
+        TryComp(actor, out TransformComponent? transform) && transform.MapUid != null &&
+        transform.MapID != MapId.Nullspace &&
+        (_admins.HasAdminFlag(session, AdminFlags.Debug) || !_mobState.IsIncapacitated(actor));
 
     private void OnPermissionsChanged(AdminPermsChangedEventArgs args)
     {
-        if (!CanUseView(args.Player))
+        // Drop any privileged subscription immediately. An active player view can request a bounded one again.
+        if (!_admins.HasAdminFlag(args.Player, AdminFlags.Debug) || !CanUseView(args.Player))
             Close(args.Player);
     }
 

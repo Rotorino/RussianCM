@@ -5,7 +5,6 @@ using System.Reflection;
 using Content.Server.CMU14.Round;
 using Content.Server.GameTicking;
 using Content.Server.GameTicking.Presets;
-using Content.Server._RuCM.Discord;
 using Content.Shared._RMC14.Rules;
 using Content.Shared.CMU14.Threats;
 using Content.Shared.GameTicking;
@@ -13,7 +12,6 @@ using Content.Tests;
 using Moq;
 using NUnit.Framework;
 using Robust.Server.Player;
-using Robust.Shared.Configuration;
 using Robust.Shared.GameObjects;
 using Robust.Shared.IoC;
 using Robust.Shared.Network;
@@ -32,6 +30,7 @@ public sealed class CMUSurvivorSchedulingTest : ContentUnitTest
     private IPrototypeManager _prototypes = default!;
     private AuRoundSystem _round = default!;
     private Dictionary<NetUserId, PlayerGameStatus> _statuses = default!;
+    private int _connected = 100;
 
     [OneTimeSetUp]
     public void InitializePrototypes()
@@ -79,7 +78,7 @@ public sealed class CMUSurvivorSchedulingTest : ContentUnitTest
     public void SetUpScheduler()
     {
         var players = new Mock<IPlayerManager>();
-        players.SetupGet(manager => manager.PlayerCount).Returns(100);
+        players.SetupGet(manager => manager.PlayerCount).Returns(() => _connected);
         ICommonSession session = Mock.Of<ICommonSession>();
         players.Setup(manager => manager.TryGetSessionById(It.IsAny<NetUserId>(), out session)).Returns(true);
 
@@ -94,17 +93,8 @@ public sealed class CMUSurvivorSchedulingTest : ContentUnitTest
         var systems = new Mock<IEntitySystemManager>();
         systems.Setup(manager => manager.GetEntitySystem<PlatoonSpawnRuleSystem>())
             .Returns(new PlatoonSpawnRuleSystem());
-        var config = new Mock<IConfigurationManager>();
-        config.Setup(manager => manager.GetCVar(DiscordLinkingCVars.Required)).Returns(false);
-        var discordGate = new DiscordLinkGateSystem();
-        SetField(discordGate, "_config", config.Object);
-        systems.Setup(manager => manager.GetEntitySystem<DiscordLinkGateSystem>()).Returns(discordGate);
         var entities = new Mock<IEntityManager>();
         entities.SetupGet(manager => manager.EntitySysManager).Returns(systems.Object);
-        var tickerEntities = new Mock<EntityManager>();
-        typeof(EntityManager).GetField("_entitySystemManager", BindingFlags.Instance | BindingFlags.NonPublic)!
-            .SetValue(tickerEntities.Object, systems.Object);
-        SetField(ticker, "EntityManager", tickerEntities.Object);
         var random = new Mock<IRobustRandom>();
         random.Setup(value => value.Next(It.IsAny<int>())).Returns(0);
 
@@ -127,32 +117,48 @@ public sealed class CMUSurvivorSchedulingTest : ContentUnitTest
     }
 
     [Test]
-    public void SurvivorRosterUsesReadyPopulationAndCappedThreatBodies()
+    public void SurvivorRosterUsesConnectedPopulationAndCappedThreatBodies()
     {
-        SetReadyPlayers(40);
+        SetConnectedPlayers(40);
 
         Assert.That(_round.TryLockDistressSignalThirdParties(out var survivors), Is.True);
 
-        // 100 connected players and a 20-body template must not override the four planned threat bodies.
+        // 40 connected players and a 20-body template must not override the four planned threat bodies.
         Assert.That(survivors, Is.EqualTo(4));
+        Assert.That(_round.VehiclePopulation, Is.EqualTo(40), "Vehicle access uses connected players, including unready players.");
         Assert.That(_round.SelectedThirdParties.Select(party => party.ID),
             Is.EqualTo(new[] { "CMUTestSmallSurvivors" }));
     }
 
     [Test]
-    public void RoundStartRevalidationReplacesOversizedRosterAndClearsItWithoutReadyPlayers()
+    public void VehicleAccessUsesTheFirstCountUntilTheLobbyResets()
     {
-        SetReadyPlayers(100);
+        var state = new AuRoundSelectionState();
+        state.LockVehiclePopulation(79);
+        state.LockVehiclePopulation(120);
+        Assert.That(state.VehiclePopulation, Is.EqualTo(79));
+        state.ResetDistressSignalThirdPartyLock();
+        Assert.That(state.VehiclePopulation, Is.Null);
+        state.LockVehiclePopulation(100);
+        Assert.That(state.VehiclePopulation, Is.EqualTo(100));
+        state.Reset();
+        Assert.That(state.VehiclePopulation, Is.Null);
+    }
+
+    [Test]
+    public void RoundStartRevalidationReplacesOversizedRosterAndClearsItWithoutPlayers()
+    {
+        SetConnectedPlayers(100);
         Assert.That(_round.TryLockDistressSignalThirdParties(out var announced), Is.True);
         Assert.That(announced, Is.EqualTo(10));
 
-        SetReadyPlayers(40);
+        SetConnectedPlayers(40);
         Assert.That(_round.TryLockDistressSignalThirdParties(out var survivors, revalidate: true), Is.True);
         Assert.That(survivors, Is.EqualTo(4));
         Assert.That(_round.SelectedThirdParties.Select(party => party.ID),
             Is.EqualTo(new[] { "CMUTestSmallSurvivors" }));
 
-        SetReadyPlayers(0);
+        SetConnectedPlayers(0);
         Assert.That(_round.TryLockDistressSignalThirdParties(out survivors, revalidate: true), Is.True);
         Assert.That(survivors, Is.Zero);
         Assert.That(_round.SelectedThirdParties, Is.Empty);
@@ -161,26 +167,25 @@ public sealed class CMUSurvivorSchedulingTest : ContentUnitTest
     [Test]
     public void RoundStartRevalidationFillsEmptyRosterButPreservesAGroupThatStillFits()
     {
-        SetReadyPlayers(0);
+        SetConnectedPlayers(0);
         Assert.That(_round.TryLockDistressSignalThirdParties(out var survivors), Is.True);
         Assert.That(survivors, Is.Zero);
 
-        SetReadyPlayers(40);
+        SetConnectedPlayers(40);
         Assert.That(_round.TryLockDistressSignalThirdParties(out survivors, revalidate: true), Is.True);
         Assert.That(survivors, Is.EqualTo(4));
         var announcedParty = _round.SelectedThirdParties.Single();
 
-        SetReadyPlayers(100);
+        SetConnectedPlayers(100);
         Assert.That(_round.TryLockDistressSignalThirdParties(out survivors, revalidate: true), Is.True);
         Assert.That(survivors, Is.EqualTo(4));
         Assert.That(_round.SelectedThirdParties.Single(), Is.SameAs(announcedParty));
     }
 
-    private void SetReadyPlayers(int count)
+    // CMU14: the survivor roster goes by everyone connected; readying up changes nothing
+    private void SetConnectedPlayers(int count)
     {
-        var index = 0;
-        foreach (var user in _statuses.Keys.ToArray())
-            _statuses[user] = index++ < count ? PlayerGameStatus.ReadyToPlay : PlayerGameStatus.NotReadyToPlay;
+        _connected = count;
     }
 
     private static void SetField(object target, string name, object value)

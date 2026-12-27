@@ -1,0 +1,29 @@
+preset raw;
+light_mode unshaded;
+blend_mode none;
+
+#include "/Textures/Shaders/CMU14/Cinematic/frame.swsl"
+
+varying highp vec4 receiver_data;
+
+void vertex()
+{
+    // The vertex colour is numeric data. Preserve the owner bytes and height
+    // ramp without sRGB conversion, light modulation or alpha blending.
+    receiver_data = modulate;
+    VERTEX = pixel_snap(apply_mvp(VERTEX));
+}
+
+void fragment()
+{
+    // Sample the binary silhouette at texel centres even on a filtered atlas.
+    highp vec2 uv = (floor(UV) + 0.5) * TEXTURE_PIXEL_SIZE;
+    highp vec3 section = texture2D(TEXTURE, uv).rgb;
+    if (section.r < 0.5)
+        discard;
+    if (visibleAt(UV2) < 0.5 || visibleAt(frameWorld(frameUv(FRAGCOORD.xy))) < 0.5)
+        discard;
+
+    highp float height = receiver_data.g * clamp(receiver_data.a, 0.0, 1.0) * section.b;
+    COLOR = vec4(receiver_data.r, height, receiver_data.b, 1.0);
+}

@@ -1,0 +1,15 @@
+- type: entity
+  id: CMUExposedHatch
+  name: exposed crew member
+  description: A crew member is looking out through the hatch.
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Clickable
+  - type: Sprite
+    drawdepth: Overdoors
+    offset: 0, -0.22
+    layers:
+    - sprite: Mobs/Species/Human/parts.rsi
+      state: head_m
+    - sprite: _RMC14/Objects/Clothing/Head/Helmets/m10/standard/jungle.rsi
+      state: equipped-HELMET

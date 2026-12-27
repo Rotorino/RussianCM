@@ -1,5 +1,6 @@
 # Rules
 cmu-guidebook-history-back = Back
+cmu-guidebook-pop-out = Pop out
 cmu-guidebook-history-forward = Forward
 cmu-guide-entry-ship-weapons = Ship Orbital Support Weapons
 cmu-guide-entry-rules-overview = Rules Overview

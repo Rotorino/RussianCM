@@ -68,6 +68,7 @@ public static partial class CMUVendorLocalization
         ["Clothes"] = "cmu-vendor-category-clothes",
         ["Clothing"] = "cmu-vendor-category-clothing",
         ["Clothing Accessory (CHOOSE 1)"] = "cmu-vendor-category-clothing-accessory-choose-1",
+        ["Clothing and Armor"] = "rumc-vendor-category-clothing-and-armor", // RuMC edit
         ["Clothing Items"] = "cmu-vendor-category-clothing-items",
         ["Coat"] = "cmu-vendor-category-coat",
         ["Coats"] = "cmu-vendor-category-coats",
@@ -424,6 +425,7 @@ public static partial class CMUVendorLocalization
         ["Utensils"] = "cmu-vendor-category-utensils",
         ["Utilities"] = "cmu-vendor-category-utilities",
         ["Utility"] = "cmu-vendor-category-utility",
+        ["Utility (choose one)"] = "rumc-vendor-category-utility-choose-one", // RuMC edit
         ["Utility Extras"] = "cmu-vendor-category-utility-extras",
         ["Vest"] = "cmu-vendor-category-vest",
         ["Warrant Officers"] = "cmu-vendor-category-warrant-officers",

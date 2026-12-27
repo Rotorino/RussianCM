@@ -4,6 +4,8 @@
   name: small floodlight
   description: A small bit of light in the darkness.
   components:
+  - type: CMUCinematicEmitter # CMU14
+    profile: CMUSmallFloodlight
   - type: XenoCrusherChargable
     instantDestroy: true
     passOnDestroy: true
@@ -87,6 +89,8 @@
   placement:
     mode: SnapgridCenter
   components:
+  - type: CMUCinematicEmitter # CMU14
+    profile: CMUFloodlight
   - type: VehicleSmashable
     selfDamageMultiplier: 0.25 # CMU14: unplowed light-pole impacts still damage the vehicle.
   - type: Transform
@@ -204,12 +208,14 @@
     noRot: true
     sprite: _RMC14/Objects/Misc/Lights/floodlight.rsi
     state: magical
+  - type: CMUCinematicEmitter # CMU14
+    profile: CMULandingFloodlight
   - type: InteractionOutline
   - type: PointLight
     enabled: true
     radius: 6
     energy: 2
-    netsync: false
+    netsync: true # CMU14: replicate the warship alert power and dimming state.
     color: "#ECFFFF"
   - type: Fixtures
     fixtures:
@@ -353,6 +359,8 @@
   id: RMCStreetlight
   name: colony streetlight
   components:
+  - type: CMUCinematicEmitter # CMU14
+    profile: CMUStreetlight
   - type: Fixtures
     fixtures:
       fix1:

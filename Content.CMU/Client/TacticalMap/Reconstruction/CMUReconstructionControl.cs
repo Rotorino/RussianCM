@@ -1,6 +1,7 @@
 using System.Diagnostics;
 using System.Numerics;
 using Content.Shared.Maps;
+using Content.Client.CMU14.Round.GunGame;
 using Content.Shared.CMU14.TacticalMap.Reconstruction;
 using Robust.Client.GameObjects;
 using Robust.Client.Graphics;
@@ -400,6 +401,9 @@ public sealed partial class CMUReconstructionControl : Control
             else DrawStroke(handle, draft.Points, InkColor(draft.Ink), draft.Width);
         }
         if (_stroke.Count > 0) DrawStroke(handle, _stroke, InkColor(Ink), StrokeWidth);
+        var floor = _selectedLevel * CMUReconGeometry.LevelHeight + CMUReconGeometry.FloorHeight + 0.05f;
+        _entities.System<CMUGunGameHudSystem>().DrawMap(handle, point =>
+            Project(new Vector3(point - (Vector2) scene.Origin, floor)));
         DrawContacts(handle);
     }
     private void DrawMarker(DrawingHandleScreen handle, Vector2i tile, Color color, string text)

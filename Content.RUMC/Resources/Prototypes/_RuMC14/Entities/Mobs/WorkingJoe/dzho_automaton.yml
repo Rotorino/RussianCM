@@ -1,0 +1,73 @@
+- type: entity
+  parent: AU14MobWorkingJoeGOVFOR
+  id: RuMCMobDzhoAutomaton
+  suffix: BEAR/UPP, GOVFOR
+  components:
+  - type: Synth
+    canUseGuns: true
+    critThreshold: 199
+    deadThreshold: 200
+  - type: RuMCArmorRestriction
+    allowedEquipment:
+    - CMBootsBlack
+    - RMCHandsVeteranSPP
+  - type: Skills
+    preset: CMUSkillPresetDzhoAutomaton
+  - type: RMCRandomName
+    baseName: cmu-species-name-dzho-automaton
+    postFix: cmu-species-name-dzho-automaton-postfix
+    maxNumber: 9999
+  - type: WorkingJoeVoice
+    voiceTag: CMUUPPJoeVoice
+    soundPrefix: CMU
+    deathSounds:
+    - CMUUPPJoeDeath1
+    - CMUUPPJoeDeath2
+    - CMUUPPJoeDeath3
+    - CMUUPPJoeDeath4
+    - CMUUPPJoeDeath5
+  - type: NpcFactionMember
+    factions:
+    - AUUpp
+  - type: Loadout
+    prototypes: [RuMCGearDzhoAutomaton]
+
+- type: startingGear
+  id: RuMCGearDzhoAutomaton
+  equipment:
+    id: AU14IDCardGOVFORWorkingJoe
+    shoes: CMBootsBlack
+    jumpsuit: AU14JoeUPP
+    gloves: RMCHandsVeteranSPP
+    ears: AU14HeadsetGovforMarineMP
+    ears2: RMCM5CameraGear
+    belt: AU14BeltHolsterPistolUPPFull
+    back: RuMCUPPNavalInfantryBackpack
+    pocket1: RuMCUPPPouchToolsFull
+    pocket2: RMCPouchConstructionFillFull
+  storage:
+    back:
+    - AU14SprayCleanerExperimental
+    - RMCBucketJanitorial
+    - CMMop
+    - RMCTelescopicBaton
+    - RMCZipties
+    - RMCZipties
+    - RMCSynthResetKeyHyperdyne
+    - RMCLightReplacer
+  inhand: []
+
+- type: entity
+  parent: RuMCMobDzhoAutomaton
+  id: RuMCMobDzhoAutomatonOPFOR
+  suffix: BEAR/UPP, OPFOR
+  components:
+  - type: Loadout
+    prototypes: [RuMCGearDzhoAutomatonOPFOR]
+
+- type: startingGear
+  parent: RuMCGearDzhoAutomaton
+  id: RuMCGearDzhoAutomatonOPFOR
+  equipment:
+    id: AU14IDCardOPFORWorkingJoe
+    ears: AU14HeadsetOpforMarineMP

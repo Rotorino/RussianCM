@@ -1,0 +1,1696 @@
+- type: cmu3DModel
+  id: CMU3DShipFreezer
+  label: Ship gas cooler
+  status: draft
+  referencePrototype: CMUGasThermoMachineFreezer
+  sourcePrototypes:
+  - CMUGasThermoMachineFreezer
+  referenceRsi: Structures/Piping/Atmospherics/thermomachine.rsi
+  referenceState: freezerOff
+  sourceDirections: 1
+  sourceSpriteOffset: 0,0
+  sourceSpriteRotates: true
+  placement: floor
+  parts: &id001
+  - &id002
+    label: Back
+    min: -0.26087, 0.217391, 0
+    max: 0.23913, 0.23913, 0.81
+    color: '#FFFFFF'
+    surface: CMU3DShipFreezerArtdecb86a2e4c9b303d622
+    surfaceAxis: XY
+  - &id003
+    label: Back
+    min: -0.282609, 0.195652, 0
+    max: 0.26087, 0.217391, 0.81
+    color: '#FFFFFF'
+    surface: CMU3DShipFreezerArt08076c49f04466bf72f2
+    surfaceAxis: XY
+  - &id004
+    label: Back
+    min: -0.304348, 0.173913, 0
+    max: 0.282609, 0.195652, 0.81
+    color: '#FFFFFF'
+    surface: CMU3DShipFreezerArt58a9e19d5985f3eab18c
+    surfaceAxis: XY
+  - &id005
+    label: Switch
+    min: -0.326087, 0.021739, 0
+    max: -0.086957, 0.173913, 0.809
+    color: '#FFFFFF'
+    surface: CMU3DShipFreezerArt6d858f6a1b58bfff2feb
+    surfaceAxis: XY
+  - &id006
+    label: Gauge
+    min: -0.086957, 0.021739, 0
+    max: 0.195652, 0.173913, 0.794
+    color: '#FFFFFF'
+    surface: CMU3DShipFreezerArt0f751fa164af01bda875
+    surfaceAxis: XY
+  - &id007
+    label: Rim
+    min: 0.195652, 0.021739, 0
+    max: 0.304348, 0.173913, 0.81
+    color: '#FFFFFF'
+    surface: CMU3DShipFreezerArte15c32ad59a2f56171f7
+    surfaceAxis: XY
+  - &id008
+    label: Housing
+    min: -0.326087, -0.065217, 0
+    max: 0.304348, 0.021739, 0.806
+    color: '#FFFFFF'
+    surface: CMU3DShipFreezerArtf8a4f7d6356679502811
+    surfaceAxis: XY
+  - &id009
+    label: Loop
+    min: 0.304348, 0.021739, 0.32
+    max: 0.326087, 0.043478, 0.69
+    color: '#FFFFFF'
+    surface: CMU3DShipFreezerArt1e1b476d7923ae1d7116
+    surfaceAxis: XY
+  - &id010
+    label: Loop
+    min: 0.304348, -0.065217, 0.32
+    max: 0.347826, 0.021739, 0.69
+    color: '#FFFFFF'
+    surface: CMU3DShipFreezerArtddbb12745895bc08c021
+    surfaceAxis: XY
+  - &id011
+    label: Loop
+    min: 0.326087, -0.086957, 0.32
+    max: 0.347826, -0.065217, 0.69
+    color: '#FFFFFF'
+    surface: CMU3DShipFreezerArt327b2faaf7dc734ea65c
+    surfaceAxis: XY
+  - &id012
+    label: Rib
+    min: -0.326087, -0.304348, 0
+    max: -0.26087, -0.065217, 0.8
+    color: '#FFFFFF'
+    surface: CMU3DShipFreezerArt764decf7f137da81403c
+    surfaceAxis: XY
+  - &id013
+    label: Rib
+    min: -0.304348, -0.326087, 0
+    max: -0.26087, -0.304348, 0.8
+    color: '#FFFFFF'
+    surface: CMU3DShipFreezerArt83db5bb15cdb4bd3f62b
+    surfaceAxis: XY
+  - &id014
+    label: Left grille
+    min: -0.26087, -0.326087, 0
+    max: -0.065217, -0.065217, 0.782
+    color: '#FFFFFF'
+    surface: CMU3DShipFreezerArte896003067de0e922777
+    surfaceAxis: XY
+  - &id015
+    label: Fastener
+    min: -0.065217, -0.326087, 0
+    max: 0.065217, -0.065217, 0.8
+    color: '#FFFFFF'
+    surface: CMU3DShipFreezerArt904c28b276192293ec00
+    surfaceAxis: XY
+  - &id016
+    label: Right grille
+    min: 0.065217, -0.326087, 0
+    max: 0.23913, -0.065217, 0.782
+    color: '#FFFFFF'
+    surface: CMU3DShipFreezerArt94f95a4095af350e0c44
+    surfaceAxis: XY
+  - &id017
+    label: Rib
+    min: 0.23913, -0.304348, 0
+    max: 0.304348, -0.065217, 0.8
+    color: '#FFFFFF'
+    surface: CMU3DShipFreezerArt5fc2d4faf93cbb4e4fdc
+    surfaceAxis: XY
+  - &id018
+    label: Rib
+    min: 0.23913, -0.326087, 0
+    max: 0.282609, -0.304348, 0.8
+    color: '#FFFFFF'
+    surface: CMU3DShipFreezerArt83db5bb15cdb4bd3f62b
+    surfaceAxis: XY
+  spriteStates:
+    freezerOff:
+      delays:
+      - 1
+      frames:
+      - parts: *id001
+    freezerOn:
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      frames:
+      - parts:
+        - label: Back
+          min: -0.26087, 0.217391, 0
+          max: 0.23913, 0.23913, 0.81
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArtdecb86a2e4c9b303d622
+          surfaceAxis: XY
+        - label: Back
+          min: -0.282609, 0.195652, 0
+          max: 0.26087, 0.217391, 0.81
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt08076c49f04466bf72f2
+          surfaceAxis: XY
+        - label: Back
+          min: -0.304348, 0.173913, 0
+          max: 0.282609, 0.195652, 0.81
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt58a9e19d5985f3eab18c
+          surfaceAxis: XY
+        - label: Switch
+          min: -0.326087, 0.021739, 0
+          max: -0.086957, 0.173913, 0.809
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArtb10bf452eb1fe756a985
+          surfaceAxis: XY
+        - label: Gauge
+          min: -0.086957, 0.021739, 0
+          max: 0.195652, 0.173913, 0.794
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt0f751fa164af01bda875
+          surfaceAxis: XY
+        - label: Rim
+          min: 0.195652, 0.021739, 0
+          max: 0.304348, 0.173913, 0.81
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArte15c32ad59a2f56171f7
+          surfaceAxis: XY
+        - label: Housing
+          min: -0.326087, -0.065217, 0
+          max: 0.304348, 0.021739, 0.806
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArtf8a4f7d6356679502811
+          surfaceAxis: XY
+        - label: Loop
+          min: 0.304348, 0.021739, 0.32
+          max: 0.326087, 0.043478, 0.69
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt1e1b476d7923ae1d7116
+          surfaceAxis: XY
+        - label: Loop
+          min: 0.304348, -0.065217, 0.32
+          max: 0.347826, 0.021739, 0.69
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArtddbb12745895bc08c021
+          surfaceAxis: XY
+        - label: Loop
+          min: 0.326087, -0.086957, 0.32
+          max: 0.347826, -0.065217, 0.69
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt327b2faaf7dc734ea65c
+          surfaceAxis: XY
+        - label: Rib
+          min: -0.326087, -0.304348, 0
+          max: -0.26087, -0.065217, 0.8
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt764decf7f137da81403c
+          surfaceAxis: XY
+        - label: Rib
+          min: -0.304348, -0.326087, 0
+          max: -0.26087, -0.304348, 0.8
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt83db5bb15cdb4bd3f62b
+          surfaceAxis: XY
+        - label: Left grille
+          min: -0.26087, -0.326087, 0
+          max: -0.065217, -0.065217, 0.782
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArte896003067de0e922777
+          surfaceAxis: XY
+        - label: Fastener
+          min: -0.065217, -0.326087, 0
+          max: 0.065217, -0.065217, 0.8
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt904c28b276192293ec00
+          surfaceAxis: XY
+        - label: Right grille
+          min: 0.065217, -0.326087, 0
+          max: 0.23913, -0.065217, 0.782
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt94f95a4095af350e0c44
+          surfaceAxis: XY
+        - label: Rib
+          min: 0.23913, -0.304348, 0
+          max: 0.304348, -0.065217, 0.8
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt5fc2d4faf93cbb4e4fdc
+          surfaceAxis: XY
+        - label: Rib
+          min: 0.23913, -0.326087, 0
+          max: 0.282609, -0.304348, 0.8
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt83db5bb15cdb4bd3f62b
+          surfaceAxis: XY
+      - parts:
+        - label: Back
+          min: -0.26087, 0.217391, 0
+          max: 0.23913, 0.23913, 0.81
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArtdecb86a2e4c9b303d622
+          surfaceAxis: XY
+        - label: Back
+          min: -0.282609, 0.195652, 0
+          max: 0.26087, 0.217391, 0.81
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt08076c49f04466bf72f2
+          surfaceAxis: XY
+        - label: Back
+          min: -0.304348, 0.173913, 0
+          max: 0.282609, 0.195652, 0.81
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt58a9e19d5985f3eab18c
+          surfaceAxis: XY
+        - label: Switch
+          min: -0.326087, 0.021739, 0
+          max: -0.086957, 0.173913, 0.809
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt98443ff2aa6afede9660
+          surfaceAxis: XY
+        - label: Gauge
+          min: -0.086957, 0.021739, 0
+          max: 0.195652, 0.173913, 0.794
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt94bcc3f31f64f60e7390
+          surfaceAxis: XY
+        - label: Rim
+          min: 0.195652, 0.021739, 0
+          max: 0.304348, 0.173913, 0.81
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArte15c32ad59a2f56171f7
+          surfaceAxis: XY
+        - label: Housing
+          min: -0.326087, -0.065217, 0
+          max: 0.304348, 0.021739, 0.806
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArtf8a4f7d6356679502811
+          surfaceAxis: XY
+        - label: Loop
+          min: 0.304348, 0.021739, 0.32
+          max: 0.326087, 0.043478, 0.69
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt1e1b476d7923ae1d7116
+          surfaceAxis: XY
+        - label: Loop
+          min: 0.304348, -0.065217, 0.32
+          max: 0.347826, 0.021739, 0.69
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArtcb9061f8426b5dc156dc
+          surfaceAxis: XY
+        - label: Loop
+          min: 0.326087, -0.086957, 0.32
+          max: 0.347826, -0.065217, 0.69
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArte021bcfe98c451970163
+          surfaceAxis: XY
+        - label: Rib
+          min: -0.326087, -0.304348, 0
+          max: -0.26087, -0.065217, 0.8
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt764decf7f137da81403c
+          surfaceAxis: XY
+        - label: Rib
+          min: -0.304348, -0.326087, 0
+          max: -0.26087, -0.304348, 0.8
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt83db5bb15cdb4bd3f62b
+          surfaceAxis: XY
+        - label: Left grille
+          min: -0.26087, -0.326087, 0
+          max: -0.065217, -0.065217, 0.782
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArte896003067de0e922777
+          surfaceAxis: XY
+        - label: Fastener
+          min: -0.065217, -0.326087, 0
+          max: 0.065217, -0.065217, 0.8
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt8ff8b26017ccd74ad853
+          surfaceAxis: XY
+        - label: Right grille
+          min: 0.065217, -0.326087, 0
+          max: 0.23913, -0.065217, 0.782
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt94f95a4095af350e0c44
+          surfaceAxis: XY
+        - label: Rib
+          min: 0.23913, -0.304348, 0
+          max: 0.304348, -0.065217, 0.8
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt5fc2d4faf93cbb4e4fdc
+          surfaceAxis: XY
+        - label: Rib
+          min: 0.23913, -0.326087, 0
+          max: 0.282609, -0.304348, 0.8
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt83db5bb15cdb4bd3f62b
+          surfaceAxis: XY
+      - parts:
+        - label: Back
+          min: -0.26087, 0.217391, 0
+          max: 0.23913, 0.23913, 0.81
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArtdecb86a2e4c9b303d622
+          surfaceAxis: XY
+        - label: Back
+          min: -0.282609, 0.195652, 0
+          max: 0.26087, 0.217391, 0.81
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt08076c49f04466bf72f2
+          surfaceAxis: XY
+        - label: Back
+          min: -0.304348, 0.173913, 0
+          max: 0.282609, 0.195652, 0.81
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt58a9e19d5985f3eab18c
+          surfaceAxis: XY
+        - label: Switch
+          min: -0.326087, 0.021739, 0
+          max: -0.086957, 0.173913, 0.809
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArtb10bf452eb1fe756a985
+          surfaceAxis: XY
+        - label: Gauge
+          min: -0.086957, 0.152174, 0
+          max: 0.195652, 0.173913, 0.794
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt2042478d70b274ffe3a5
+          surfaceAxis: XY
+        - label: Gauge
+          min: -0.086957, 0.130435, 0
+          max: -0.065217, 0.152174, 0.794
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt3d26a3289ed6d18a978b
+          surfaceAxis: XY
+        - label: Gauge
+          min: -0.021739, 0.130435, 0
+          max: 0.195652, 0.152174, 0.794
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt8dfa7b06cd10c36a8d4a
+          surfaceAxis: XY
+        - label: Gauge
+          min: -0.086957, 0.021739, 0
+          max: 0.195652, 0.130435, 0.794
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt1a8071cb75d72da211b5
+          surfaceAxis: XY
+        - label: Rim
+          min: 0.195652, 0.021739, 0
+          max: 0.304348, 0.173913, 0.81
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArte15c32ad59a2f56171f7
+          surfaceAxis: XY
+        - label: Housing
+          min: -0.326087, -0.065217, 0
+          max: 0.304348, 0.021739, 0.806
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArtf8a4f7d6356679502811
+          surfaceAxis: XY
+        - label: Loop
+          min: 0.304348, 0.021739, 0.32
+          max: 0.326087, 0.043478, 0.69
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt1e1b476d7923ae1d7116
+          surfaceAxis: XY
+        - label: Loop
+          min: 0.304348, -0.065217, 0.32
+          max: 0.347826, 0.021739, 0.69
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArtcb9061f8426b5dc156dc
+          surfaceAxis: XY
+        - label: Loop
+          min: 0.326087, -0.086957, 0.32
+          max: 0.347826, -0.065217, 0.69
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArte021bcfe98c451970163
+          surfaceAxis: XY
+        - label: Rib
+          min: -0.326087, -0.304348, 0
+          max: -0.26087, -0.065217, 0.8
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt764decf7f137da81403c
+          surfaceAxis: XY
+        - label: Rib
+          min: -0.304348, -0.326087, 0
+          max: -0.26087, -0.304348, 0.8
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt83db5bb15cdb4bd3f62b
+          surfaceAxis: XY
+        - label: Left grille
+          min: -0.26087, -0.326087, 0
+          max: -0.065217, -0.065217, 0.782
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArte896003067de0e922777
+          surfaceAxis: XY
+        - label: Fastener
+          min: -0.065217, -0.326087, 0
+          max: 0.065217, -0.065217, 0.8
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt904c28b276192293ec00
+          surfaceAxis: XY
+        - label: Right grille
+          min: 0.065217, -0.326087, 0
+          max: 0.23913, -0.065217, 0.782
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt94f95a4095af350e0c44
+          surfaceAxis: XY
+        - label: Rib
+          min: 0.23913, -0.304348, 0
+          max: 0.304348, -0.065217, 0.8
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt5fc2d4faf93cbb4e4fdc
+          surfaceAxis: XY
+        - label: Rib
+          min: 0.23913, -0.326087, 0
+          max: 0.282609, -0.304348, 0.8
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt83db5bb15cdb4bd3f62b
+          surfaceAxis: XY
+      - parts:
+        - label: Back
+          min: -0.26087, 0.217391, 0
+          max: 0.23913, 0.23913, 0.81
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArtdecb86a2e4c9b303d622
+          surfaceAxis: XY
+        - label: Back
+          min: -0.282609, 0.195652, 0
+          max: 0.26087, 0.217391, 0.81
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt08076c49f04466bf72f2
+          surfaceAxis: XY
+        - label: Back
+          min: -0.304348, 0.173913, 0
+          max: 0.282609, 0.195652, 0.81
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt58a9e19d5985f3eab18c
+          surfaceAxis: XY
+        - label: Switch
+          min: -0.326087, 0.021739, 0
+          max: -0.086957, 0.173913, 0.809
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt98443ff2aa6afede9660
+          surfaceAxis: XY
+        - label: Gauge
+          min: -0.086957, 0.152174, 0
+          max: 0.195652, 0.173913, 0.794
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt2042478d70b274ffe3a5
+          surfaceAxis: XY
+        - label: Gauge
+          min: -0.086957, 0.130435, 0
+          max: -0.065217, 0.152174, 0.794
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt3d26a3289ed6d18a978b
+          surfaceAxis: XY
+        - label: Gauge
+          min: 0, 0.130435, 0
+          max: 0.195652, 0.152174, 0.794
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt90dcf83fdc01b691b959
+          surfaceAxis: XY
+        - label: Gauge
+          min: -0.086957, 0.021739, 0
+          max: 0.195652, 0.130435, 0.794
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt1a8071cb75d72da211b5
+          surfaceAxis: XY
+        - label: Rim
+          min: 0.195652, 0.021739, 0
+          max: 0.304348, 0.173913, 0.81
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArte15c32ad59a2f56171f7
+          surfaceAxis: XY
+        - label: Housing
+          min: -0.326087, -0.065217, 0
+          max: 0.304348, 0.021739, 0.806
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArtf8a4f7d6356679502811
+          surfaceAxis: XY
+        - label: Loop
+          min: 0.304348, 0.021739, 0.32
+          max: 0.326087, 0.043478, 0.69
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt1e1b476d7923ae1d7116
+          surfaceAxis: XY
+        - label: Loop
+          min: 0.304348, -0.065217, 0.32
+          max: 0.347826, 0.021739, 0.69
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArtcb9061f8426b5dc156dc
+          surfaceAxis: XY
+        - label: Loop
+          min: 0.326087, -0.086957, 0.32
+          max: 0.347826, -0.065217, 0.69
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArte021bcfe98c451970163
+          surfaceAxis: XY
+        - label: Rib
+          min: -0.326087, -0.304348, 0
+          max: -0.26087, -0.065217, 0.8
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt764decf7f137da81403c
+          surfaceAxis: XY
+        - label: Rib
+          min: -0.304348, -0.326087, 0
+          max: -0.26087, -0.304348, 0.8
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt83db5bb15cdb4bd3f62b
+          surfaceAxis: XY
+        - label: Left grille
+          min: -0.26087, -0.326087, 0
+          max: -0.065217, -0.065217, 0.782
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArte896003067de0e922777
+          surfaceAxis: XY
+        - label: Fastener
+          min: -0.065217, -0.326087, 0
+          max: 0.065217, -0.065217, 0.8
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt8ff8b26017ccd74ad853
+          surfaceAxis: XY
+        - label: Right grille
+          min: 0.065217, -0.326087, 0
+          max: 0.23913, -0.065217, 0.782
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt94f95a4095af350e0c44
+          surfaceAxis: XY
+        - label: Rib
+          min: 0.23913, -0.304348, 0
+          max: 0.304348, -0.065217, 0.8
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt5fc2d4faf93cbb4e4fdc
+          surfaceAxis: XY
+        - label: Rib
+          min: 0.23913, -0.326087, 0
+          max: 0.282609, -0.304348, 0.8
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt83db5bb15cdb4bd3f62b
+          surfaceAxis: XY
+      - parts:
+        - label: Back
+          min: -0.26087, 0.217391, 0
+          max: 0.23913, 0.23913, 0.81
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArtdecb86a2e4c9b303d622
+          surfaceAxis: XY
+        - label: Back
+          min: -0.282609, 0.195652, 0
+          max: 0.26087, 0.217391, 0.81
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt08076c49f04466bf72f2
+          surfaceAxis: XY
+        - label: Back
+          min: -0.304348, 0.173913, 0
+          max: 0.282609, 0.195652, 0.81
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt58a9e19d5985f3eab18c
+          surfaceAxis: XY
+        - label: Switch
+          min: -0.326087, 0.021739, 0
+          max: -0.086957, 0.173913, 0.809
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArtb10bf452eb1fe756a985
+          surfaceAxis: XY
+        - label: Gauge
+          min: -0.086957, 0.152174, 0
+          max: 0.195652, 0.173913, 0.794
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt2042478d70b274ffe3a5
+          surfaceAxis: XY
+        - label: Gauge
+          min: -0.086957, 0.130435, 0
+          max: -0.065217, 0.152174, 0.794
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt3d26a3289ed6d18a978b
+          surfaceAxis: XY
+        - label: Gauge
+          min: 0, 0.130435, 0
+          max: 0.195652, 0.152174, 0.794
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt30f5c8ccc5add2b228d0
+          surfaceAxis: XY
+        - label: Gauge
+          min: -0.086957, 0.021739, 0
+          max: 0.195652, 0.130435, 0.794
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt1a8071cb75d72da211b5
+          surfaceAxis: XY
+        - label: Rim
+          min: 0.195652, 0.021739, 0
+          max: 0.304348, 0.173913, 0.81
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArte15c32ad59a2f56171f7
+          surfaceAxis: XY
+        - label: Housing
+          min: -0.326087, -0.065217, 0
+          max: 0.304348, 0.021739, 0.806
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArtf8a4f7d6356679502811
+          surfaceAxis: XY
+        - label: Loop
+          min: 0.304348, 0.021739, 0.32
+          max: 0.326087, 0.043478, 0.69
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt1e1b476d7923ae1d7116
+          surfaceAxis: XY
+        - label: Loop
+          min: 0.304348, -0.065217, 0.32
+          max: 0.347826, 0.021739, 0.69
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArtcb9061f8426b5dc156dc
+          surfaceAxis: XY
+        - label: Loop
+          min: 0.326087, -0.086957, 0.32
+          max: 0.347826, -0.065217, 0.69
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArte021bcfe98c451970163
+          surfaceAxis: XY
+        - label: Rib
+          min: -0.326087, -0.304348, 0
+          max: -0.26087, -0.065217, 0.8
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt764decf7f137da81403c
+          surfaceAxis: XY
+        - label: Rib
+          min: -0.304348, -0.326087, 0
+          max: -0.26087, -0.304348, 0.8
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt83db5bb15cdb4bd3f62b
+          surfaceAxis: XY
+        - label: Left grille
+          min: -0.26087, -0.326087, 0
+          max: -0.065217, -0.065217, 0.782
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArte896003067de0e922777
+          surfaceAxis: XY
+        - label: Fastener
+          min: -0.065217, -0.326087, 0
+          max: 0.065217, -0.065217, 0.8
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt904c28b276192293ec00
+          surfaceAxis: XY
+        - label: Right grille
+          min: 0.065217, -0.326087, 0
+          max: 0.23913, -0.065217, 0.782
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt94f95a4095af350e0c44
+          surfaceAxis: XY
+        - label: Rib
+          min: 0.23913, -0.304348, 0
+          max: 0.304348, -0.065217, 0.8
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt5fc2d4faf93cbb4e4fdc
+          surfaceAxis: XY
+        - label: Rib
+          min: 0.23913, -0.326087, 0
+          max: 0.282609, -0.304348, 0.8
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt83db5bb15cdb4bd3f62b
+          surfaceAxis: XY
+      - parts:
+        - label: Back
+          min: -0.26087, 0.217391, 0
+          max: 0.23913, 0.23913, 0.81
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArtdecb86a2e4c9b303d622
+          surfaceAxis: XY
+        - label: Back
+          min: -0.282609, 0.195652, 0
+          max: 0.26087, 0.217391, 0.81
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt08076c49f04466bf72f2
+          surfaceAxis: XY
+        - label: Back
+          min: -0.304348, 0.173913, 0
+          max: 0.282609, 0.195652, 0.81
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt58a9e19d5985f3eab18c
+          surfaceAxis: XY
+        - label: Switch
+          min: -0.326087, 0.021739, 0
+          max: -0.086957, 0.173913, 0.809
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt98443ff2aa6afede9660
+          surfaceAxis: XY
+        - label: Gauge
+          min: -0.086957, 0.152174, 0
+          max: 0.195652, 0.173913, 0.794
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt2042478d70b274ffe3a5
+          surfaceAxis: XY
+        - label: Gauge
+          min: -0.086957, 0.130435, 0
+          max: -0.065217, 0.152174, 0.794
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt3d26a3289ed6d18a978b
+          surfaceAxis: XY
+        - label: Gauge
+          min: 0, 0.130435, 0
+          max: 0.195652, 0.152174, 0.794
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt2ce6d892007c82a73de0
+          surfaceAxis: XY
+        - label: Gauge
+          min: -0.086957, 0.021739, 0
+          max: 0.195652, 0.130435, 0.794
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt1a8071cb75d72da211b5
+          surfaceAxis: XY
+        - label: Rim
+          min: 0.195652, 0.021739, 0
+          max: 0.304348, 0.173913, 0.81
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArte15c32ad59a2f56171f7
+          surfaceAxis: XY
+        - label: Housing
+          min: -0.326087, -0.065217, 0
+          max: 0.304348, 0.021739, 0.806
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArtf8a4f7d6356679502811
+          surfaceAxis: XY
+        - label: Loop
+          min: 0.304348, 0.021739, 0.32
+          max: 0.326087, 0.043478, 0.69
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt1e1b476d7923ae1d7116
+          surfaceAxis: XY
+        - label: Loop
+          min: 0.304348, -0.065217, 0.32
+          max: 0.347826, 0.021739, 0.69
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArtcb9061f8426b5dc156dc
+          surfaceAxis: XY
+        - label: Loop
+          min: 0.326087, -0.086957, 0.32
+          max: 0.347826, -0.065217, 0.69
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArte021bcfe98c451970163
+          surfaceAxis: XY
+        - label: Rib
+          min: -0.326087, -0.304348, 0
+          max: -0.26087, -0.065217, 0.8
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt764decf7f137da81403c
+          surfaceAxis: XY
+        - label: Rib
+          min: -0.304348, -0.326087, 0
+          max: -0.26087, -0.304348, 0.8
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt83db5bb15cdb4bd3f62b
+          surfaceAxis: XY
+        - label: Left grille
+          min: -0.26087, -0.326087, 0
+          max: -0.065217, -0.065217, 0.782
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArte896003067de0e922777
+          surfaceAxis: XY
+        - label: Fastener
+          min: -0.065217, -0.326087, 0
+          max: 0.065217, -0.065217, 0.8
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt8ff8b26017ccd74ad853
+          surfaceAxis: XY
+        - label: Right grille
+          min: 0.065217, -0.326087, 0
+          max: 0.23913, -0.065217, 0.782
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt94f95a4095af350e0c44
+          surfaceAxis: XY
+        - label: Rib
+          min: 0.23913, -0.304348, 0
+          max: 0.304348, -0.065217, 0.8
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt5fc2d4faf93cbb4e4fdc
+          surfaceAxis: XY
+        - label: Rib
+          min: 0.23913, -0.326087, 0
+          max: 0.282609, -0.304348, 0.8
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt83db5bb15cdb4bd3f62b
+          surfaceAxis: XY
+      - parts:
+        - label: Back
+          min: -0.26087, 0.217391, 0
+          max: 0.23913, 0.23913, 0.81
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArtdecb86a2e4c9b303d622
+          surfaceAxis: XY
+        - label: Back
+          min: -0.282609, 0.195652, 0
+          max: 0.26087, 0.217391, 0.81
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt08076c49f04466bf72f2
+          surfaceAxis: XY
+        - label: Back
+          min: -0.304348, 0.173913, 0
+          max: 0.282609, 0.195652, 0.81
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt58a9e19d5985f3eab18c
+          surfaceAxis: XY
+        - label: Switch
+          min: -0.326087, 0.021739, 0
+          max: -0.086957, 0.173913, 0.809
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArtb10bf452eb1fe756a985
+          surfaceAxis: XY
+        - label: Gauge
+          min: -0.086957, 0.152174, 0
+          max: 0.195652, 0.173913, 0.794
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt2042478d70b274ffe3a5
+          surfaceAxis: XY
+        - label: Gauge
+          min: -0.086957, 0.130435, 0
+          max: -0.065217, 0.152174, 0.794
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt3d26a3289ed6d18a978b
+          surfaceAxis: XY
+        - label: Gauge
+          min: 0, 0.130435, 0
+          max: 0.195652, 0.152174, 0.794
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt2ce6d892007c82a73de0
+          surfaceAxis: XY
+        - label: Gauge
+          min: -0.086957, 0.086957, 0
+          max: 0.195652, 0.130435, 0.794
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt895cac7d115753e39f13
+          surfaceAxis: XY
+        - label: Gauge
+          min: -0.086957, 0.065217, 0
+          max: -0.065217, 0.086957, 0.794
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt3d26a3289ed6d18a978b
+          surfaceAxis: XY
+        - label: Gauge
+          min: -0.021739, 0.065217, 0
+          max: 0.195652, 0.086957, 0.794
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt75d703e95292ebf020b0
+          surfaceAxis: XY
+        - label: Gauge
+          min: -0.086957, 0.021739, 0
+          max: 0.195652, 0.065217, 0.794
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArtcb450a6df72be59f474e
+          surfaceAxis: XY
+        - label: Rim
+          min: 0.195652, 0.021739, 0
+          max: 0.304348, 0.173913, 0.81
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArte15c32ad59a2f56171f7
+          surfaceAxis: XY
+        - label: Housing
+          min: -0.326087, -0.065217, 0
+          max: 0.304348, 0.021739, 0.806
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArtf8a4f7d6356679502811
+          surfaceAxis: XY
+        - label: Loop
+          min: 0.304348, 0.021739, 0.32
+          max: 0.326087, 0.043478, 0.69
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt1e1b476d7923ae1d7116
+          surfaceAxis: XY
+        - label: Loop
+          min: 0.304348, -0.065217, 0.32
+          max: 0.347826, 0.021739, 0.69
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArtcb9061f8426b5dc156dc
+          surfaceAxis: XY
+        - label: Loop
+          min: 0.326087, -0.086957, 0.32
+          max: 0.347826, -0.065217, 0.69
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArte021bcfe98c451970163
+          surfaceAxis: XY
+        - label: Rib
+          min: -0.326087, -0.304348, 0
+          max: -0.26087, -0.065217, 0.8
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt764decf7f137da81403c
+          surfaceAxis: XY
+        - label: Rib
+          min: -0.304348, -0.326087, 0
+          max: -0.26087, -0.304348, 0.8
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt83db5bb15cdb4bd3f62b
+          surfaceAxis: XY
+        - label: Left grille
+          min: -0.26087, -0.326087, 0
+          max: -0.065217, -0.065217, 0.782
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArte896003067de0e922777
+          surfaceAxis: XY
+        - label: Fastener
+          min: -0.065217, -0.326087, 0
+          max: 0.065217, -0.065217, 0.8
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt904c28b276192293ec00
+          surfaceAxis: XY
+        - label: Right grille
+          min: 0.065217, -0.326087, 0
+          max: 0.23913, -0.065217, 0.782
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt94f95a4095af350e0c44
+          surfaceAxis: XY
+        - label: Rib
+          min: 0.23913, -0.304348, 0
+          max: 0.304348, -0.065217, 0.8
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt5fc2d4faf93cbb4e4fdc
+          surfaceAxis: XY
+        - label: Rib
+          min: 0.23913, -0.326087, 0
+          max: 0.282609, -0.304348, 0.8
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt83db5bb15cdb4bd3f62b
+          surfaceAxis: XY
+      - parts:
+        - label: Back
+          min: -0.26087, 0.217391, 0
+          max: 0.23913, 0.23913, 0.81
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArtdecb86a2e4c9b303d622
+          surfaceAxis: XY
+        - label: Back
+          min: -0.282609, 0.195652, 0
+          max: 0.26087, 0.217391, 0.81
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt08076c49f04466bf72f2
+          surfaceAxis: XY
+        - label: Back
+          min: -0.304348, 0.173913, 0
+          max: 0.282609, 0.195652, 0.81
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt58a9e19d5985f3eab18c
+          surfaceAxis: XY
+        - label: Switch
+          min: -0.326087, 0.021739, 0
+          max: -0.086957, 0.173913, 0.809
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt98443ff2aa6afede9660
+          surfaceAxis: XY
+        - label: Gauge
+          min: -0.086957, 0.152174, 0
+          max: 0.195652, 0.173913, 0.794
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt2042478d70b274ffe3a5
+          surfaceAxis: XY
+        - label: Gauge
+          min: -0.086957, 0.130435, 0
+          max: -0.065217, 0.152174, 0.794
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt3d26a3289ed6d18a978b
+          surfaceAxis: XY
+        - label: Gauge
+          min: 0, 0.130435, 0
+          max: 0.195652, 0.152174, 0.794
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt2ce6d892007c82a73de0
+          surfaceAxis: XY
+        - label: Gauge
+          min: -0.086957, 0.086957, 0
+          max: 0.195652, 0.130435, 0.794
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt895cac7d115753e39f13
+          surfaceAxis: XY
+        - label: Gauge
+          min: -0.086957, 0.065217, 0
+          max: -0.065217, 0.086957, 0.794
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt3d26a3289ed6d18a978b
+          surfaceAxis: XY
+        - label: Gauge
+          min: 0, 0.065217, 0
+          max: 0.195652, 0.086957, 0.794
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArtb4a323728b629202ed5a
+          surfaceAxis: XY
+        - label: Gauge
+          min: -0.086957, 0.021739, 0
+          max: 0.195652, 0.065217, 0.794
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArtcb450a6df72be59f474e
+          surfaceAxis: XY
+        - label: Rim
+          min: 0.195652, 0.021739, 0
+          max: 0.304348, 0.173913, 0.81
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArte15c32ad59a2f56171f7
+          surfaceAxis: XY
+        - label: Housing
+          min: -0.326087, -0.065217, 0
+          max: 0.304348, 0.021739, 0.806
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArtf8a4f7d6356679502811
+          surfaceAxis: XY
+        - label: Loop
+          min: 0.304348, 0.021739, 0.32
+          max: 0.326087, 0.043478, 0.69
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt1e1b476d7923ae1d7116
+          surfaceAxis: XY
+        - label: Loop
+          min: 0.304348, -0.065217, 0.32
+          max: 0.347826, 0.021739, 0.69
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArtcb9061f8426b5dc156dc
+          surfaceAxis: XY
+        - label: Loop
+          min: 0.326087, -0.086957, 0.32
+          max: 0.347826, -0.065217, 0.69
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArte021bcfe98c451970163
+          surfaceAxis: XY
+        - label: Rib
+          min: -0.326087, -0.304348, 0
+          max: -0.26087, -0.065217, 0.8
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt764decf7f137da81403c
+          surfaceAxis: XY
+        - label: Rib
+          min: -0.304348, -0.326087, 0
+          max: -0.26087, -0.304348, 0.8
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt83db5bb15cdb4bd3f62b
+          surfaceAxis: XY
+        - label: Left grille
+          min: -0.26087, -0.326087, 0
+          max: -0.065217, -0.065217, 0.782
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArte896003067de0e922777
+          surfaceAxis: XY
+        - label: Fastener
+          min: -0.065217, -0.326087, 0
+          max: 0.065217, -0.065217, 0.8
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt8ff8b26017ccd74ad853
+          surfaceAxis: XY
+        - label: Right grille
+          min: 0.065217, -0.326087, 0
+          max: 0.23913, -0.065217, 0.782
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt94f95a4095af350e0c44
+          surfaceAxis: XY
+        - label: Rib
+          min: 0.23913, -0.304348, 0
+          max: 0.304348, -0.065217, 0.8
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt5fc2d4faf93cbb4e4fdc
+          surfaceAxis: XY
+        - label: Rib
+          min: 0.23913, -0.326087, 0
+          max: 0.282609, -0.304348, 0.8
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt83db5bb15cdb4bd3f62b
+          surfaceAxis: XY
+      - parts:
+        - label: Back
+          min: -0.26087, 0.217391, 0
+          max: 0.23913, 0.23913, 0.81
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArtdecb86a2e4c9b303d622
+          surfaceAxis: XY
+        - label: Back
+          min: -0.282609, 0.195652, 0
+          max: 0.26087, 0.217391, 0.81
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt08076c49f04466bf72f2
+          surfaceAxis: XY
+        - label: Back
+          min: -0.304348, 0.173913, 0
+          max: 0.282609, 0.195652, 0.81
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt58a9e19d5985f3eab18c
+          surfaceAxis: XY
+        - label: Switch
+          min: -0.326087, 0.021739, 0
+          max: -0.086957, 0.173913, 0.809
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArtb10bf452eb1fe756a985
+          surfaceAxis: XY
+        - label: Gauge
+          min: -0.086957, 0.152174, 0
+          max: 0.195652, 0.173913, 0.794
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt2042478d70b274ffe3a5
+          surfaceAxis: XY
+        - label: Gauge
+          min: -0.086957, 0.130435, 0
+          max: -0.065217, 0.152174, 0.794
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt3d26a3289ed6d18a978b
+          surfaceAxis: XY
+        - label: Gauge
+          min: 0, 0.130435, 0
+          max: 0.195652, 0.152174, 0.794
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt2ce6d892007c82a73de0
+          surfaceAxis: XY
+        - label: Gauge
+          min: -0.086957, 0.086957, 0
+          max: 0.195652, 0.130435, 0.794
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt895cac7d115753e39f13
+          surfaceAxis: XY
+        - label: Gauge
+          min: -0.086957, 0.065217, 0
+          max: -0.065217, 0.086957, 0.794
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt3d26a3289ed6d18a978b
+          surfaceAxis: XY
+        - label: Gauge
+          min: 0, 0.065217, 0
+          max: 0.195652, 0.086957, 0.794
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt9587ae5d2ef3a6ede0b6
+          surfaceAxis: XY
+        - label: Gauge
+          min: -0.086957, 0.021739, 0
+          max: 0.195652, 0.065217, 0.794
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArtcb450a6df72be59f474e
+          surfaceAxis: XY
+        - label: Rim
+          min: 0.195652, 0.021739, 0
+          max: 0.304348, 0.173913, 0.81
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArte15c32ad59a2f56171f7
+          surfaceAxis: XY
+        - label: Housing
+          min: -0.326087, -0.065217, 0
+          max: 0.304348, 0.021739, 0.806
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArtf8a4f7d6356679502811
+          surfaceAxis: XY
+        - label: Loop
+          min: 0.304348, 0.021739, 0.32
+          max: 0.326087, 0.043478, 0.69
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt1e1b476d7923ae1d7116
+          surfaceAxis: XY
+        - label: Loop
+          min: 0.304348, -0.065217, 0.32
+          max: 0.347826, 0.021739, 0.69
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArtcb9061f8426b5dc156dc
+          surfaceAxis: XY
+        - label: Loop
+          min: 0.326087, -0.086957, 0.32
+          max: 0.347826, -0.065217, 0.69
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArte021bcfe98c451970163
+          surfaceAxis: XY
+        - label: Rib
+          min: -0.326087, -0.304348, 0
+          max: -0.26087, -0.065217, 0.8
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt764decf7f137da81403c
+          surfaceAxis: XY
+        - label: Rib
+          min: -0.304348, -0.326087, 0
+          max: -0.26087, -0.304348, 0.8
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt83db5bb15cdb4bd3f62b
+          surfaceAxis: XY
+        - label: Left grille
+          min: -0.26087, -0.326087, 0
+          max: -0.065217, -0.065217, 0.782
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArte896003067de0e922777
+          surfaceAxis: XY
+        - label: Fastener
+          min: -0.065217, -0.326087, 0
+          max: 0.065217, -0.065217, 0.8
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt904c28b276192293ec00
+          surfaceAxis: XY
+        - label: Right grille
+          min: 0.065217, -0.326087, 0
+          max: 0.23913, -0.065217, 0.782
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt94f95a4095af350e0c44
+          surfaceAxis: XY
+        - label: Rib
+          min: 0.23913, -0.304348, 0
+          max: 0.304348, -0.065217, 0.8
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt5fc2d4faf93cbb4e4fdc
+          surfaceAxis: XY
+        - label: Rib
+          min: 0.23913, -0.326087, 0
+          max: 0.282609, -0.304348, 0.8
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt83db5bb15cdb4bd3f62b
+          surfaceAxis: XY
+      - parts:
+        - label: Back
+          min: -0.26087, 0.217391, 0
+          max: 0.23913, 0.23913, 0.81
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArtdecb86a2e4c9b303d622
+          surfaceAxis: XY
+        - label: Back
+          min: -0.282609, 0.195652, 0
+          max: 0.26087, 0.217391, 0.81
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt08076c49f04466bf72f2
+          surfaceAxis: XY
+        - label: Back
+          min: -0.304348, 0.173913, 0
+          max: 0.282609, 0.195652, 0.81
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt58a9e19d5985f3eab18c
+          surfaceAxis: XY
+        - label: Switch
+          min: -0.326087, 0.021739, 0
+          max: -0.086957, 0.173913, 0.809
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt98443ff2aa6afede9660
+          surfaceAxis: XY
+        - label: Gauge
+          min: -0.086957, 0.152174, 0
+          max: 0.195652, 0.173913, 0.794
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt2042478d70b274ffe3a5
+          surfaceAxis: XY
+        - label: Gauge
+          min: -0.086957, 0.130435, 0
+          max: -0.065217, 0.152174, 0.794
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt3d26a3289ed6d18a978b
+          surfaceAxis: XY
+        - label: Gauge
+          min: 0, 0.130435, 0
+          max: 0.195652, 0.152174, 0.794
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt2ce6d892007c82a73de0
+          surfaceAxis: XY
+        - label: Gauge
+          min: -0.086957, 0.086957, 0
+          max: 0.195652, 0.130435, 0.794
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt895cac7d115753e39f13
+          surfaceAxis: XY
+        - label: Gauge
+          min: -0.086957, 0.065217, 0
+          max: -0.065217, 0.086957, 0.794
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt3d26a3289ed6d18a978b
+          surfaceAxis: XY
+        - label: Gauge
+          min: 0, 0.065217, 0
+          max: 0.195652, 0.086957, 0.794
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt85e02fa94e0ea0ec374a
+          surfaceAxis: XY
+        - label: Gauge
+          min: -0.086957, 0.021739, 0
+          max: 0.195652, 0.065217, 0.794
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArtcb450a6df72be59f474e
+          surfaceAxis: XY
+        - label: Rim
+          min: 0.195652, 0.021739, 0
+          max: 0.304348, 0.173913, 0.81
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArte15c32ad59a2f56171f7
+          surfaceAxis: XY
+        - label: Housing
+          min: -0.326087, -0.065217, 0
+          max: 0.304348, 0.021739, 0.806
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArtf8a4f7d6356679502811
+          surfaceAxis: XY
+        - label: Loop
+          min: 0.304348, 0.021739, 0.32
+          max: 0.326087, 0.043478, 0.69
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt1e1b476d7923ae1d7116
+          surfaceAxis: XY
+        - label: Loop
+          min: 0.304348, -0.065217, 0.32
+          max: 0.347826, 0.021739, 0.69
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArtcb9061f8426b5dc156dc
+          surfaceAxis: XY
+        - label: Loop
+          min: 0.326087, -0.086957, 0.32
+          max: 0.347826, -0.065217, 0.69
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArte021bcfe98c451970163
+          surfaceAxis: XY
+        - label: Rib
+          min: -0.326087, -0.304348, 0
+          max: -0.26087, -0.065217, 0.8
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt764decf7f137da81403c
+          surfaceAxis: XY
+        - label: Rib
+          min: -0.304348, -0.326087, 0
+          max: -0.26087, -0.304348, 0.8
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt83db5bb15cdb4bd3f62b
+          surfaceAxis: XY
+        - label: Left grille
+          min: -0.26087, -0.326087, 0
+          max: -0.065217, -0.065217, 0.782
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArte896003067de0e922777
+          surfaceAxis: XY
+        - label: Fastener
+          min: -0.065217, -0.326087, 0
+          max: 0.065217, -0.065217, 0.8
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt8ff8b26017ccd74ad853
+          surfaceAxis: XY
+        - label: Right grille
+          min: 0.065217, -0.326087, 0
+          max: 0.23913, -0.065217, 0.782
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt94f95a4095af350e0c44
+          surfaceAxis: XY
+        - label: Rib
+          min: 0.23913, -0.304348, 0
+          max: 0.304348, -0.065217, 0.8
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt5fc2d4faf93cbb4e4fdc
+          surfaceAxis: XY
+        - label: Rib
+          min: 0.23913, -0.326087, 0
+          max: 0.282609, -0.304348, 0.8
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt83db5bb15cdb4bd3f62b
+          surfaceAxis: XY
+    freezerPanelOpen:
+      delays:
+      - 1
+      frames:
+      - parts:
+        - *id002
+        - *id003
+        - *id004
+        - *id005
+        - *id006
+        - *id007
+        - *id008
+        - *id009
+        - *id010
+        - *id011
+        - *id012
+        - *id013
+        - *id014
+        - *id015
+        - *id016
+        - *id017
+        - *id018
+        - label: Panel
+          min: -0.23913, 0.304348, 0.81
+          max: -0.108696, 0.326087, 0.829
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArte3ecb24d09a3d7dad4a9
+          surfaceAxis: XY
+        - label: Panel
+          min: -0.26087, 0.173913, 0.81
+          max: -0.086957, 0.304348, 0.829
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt02153dedb2abba3a4dcc
+          surfaceAxis: XY
+        - label: Panel
+          min: -0.23913, 0.021739, 0.81
+          max: -0.108696, 0.173913, 0.829
+          color: '#FFFFFF'
+          surface: CMU3DShipFreezerArt776e07b98ee0aed0a595
+          surfaceAxis: XY
+  description: Inferred .81 housing and 46 pixels per tile inside the west handrail. Fixed stock casing and independent
+    cardinal pipe. Saved state is the stock pre-power pose.
+- type: cmu3DModel
+  id: CMU3DShipFreezerPipe0
+  label: Cooler connector 0
+  status: draft
+  referencePrototype: CMUGasThermoMachineFreezer
+  sourcePrototypes: []
+  referenceRsi: Structures/Piping/Atmospherics/thermomachine.rsi
+  referenceState: pipe
+  sourceDirections: 4
+  referenceDirection: 0
+  parts:
+  - label: Pipe
+    min: -0.043478, -0.282609, 0.8
+    max: 0.021739, -0.26087, 0.838
+    color: '#FFFFFF'
+    surface: CMU3DShipFreezerArtbbdbb8e0c66b2e7ed935
+    surfaceAxis: XY
+  - label: Pipe
+    min: -0.065217, -0.347826, 0.8
+    max: 0.043478, -0.282609, 0.838
+    color: '#FFFFFF'
+    surface: CMU3DShipFreezerArt6da1123128c3d339fd48
+    surfaceAxis: XY
+- type: cmu3DModel
+  id: CMU3DShipFreezerPipe1
+  label: Cooler connector 1
+  status: draft
+  referencePrototype: CMUGasThermoMachineFreezer
+  sourcePrototypes: []
+  referenceRsi: Structures/Piping/Atmospherics/thermomachine.rsi
+  referenceState: pipe
+  sourceDirections: 4
+  referenceDirection: 1
+  parts:
+  - label: Pipe
+    min: -0.065217, 0.23913, 0.8
+    max: 0.043478, 0.347826, 0.838
+    color: '#FFFFFF'
+    surface: CMU3DShipFreezerArt9da8c1655988889b5933
+    surfaceAxis: XY
+- type: cmu3DModel
+  id: CMU3DShipFreezerPipe2
+  label: Cooler connector 2
+  status: draft
+  referencePrototype: CMUGasThermoMachineFreezer
+  sourcePrototypes: []
+  referenceRsi: Structures/Piping/Atmospherics/thermomachine.rsi
+  referenceState: pipe
+  sourceDirections: 4
+  referenceDirection: 2
+  parts:
+  - label: Pipe
+    min: 0.282609, -0.043478, 0.8
+    max: 0.347826, 0.065217, 0.838
+    color: '#FFFFFF'
+    surface: CMU3DShipFreezerArt02b660ab2f405120f219
+    surfaceAxis: XY
+  - label: Pipe
+    min: 0.326087, -0.086957, 0.8
+    max: 0.347826, -0.043478, 0.838
+    color: '#FFFFFF'
+    surface: CMU3DShipFreezerArt7e2102c043c696f96766
+    surfaceAxis: XY
+- type: cmu3DModel
+  id: CMU3DShipFreezerPipe3
+  label: Cooler connector 3
+  status: draft
+  referencePrototype: CMUGasThermoMachineFreezer
+  sourcePrototypes: []
+  referenceRsi: Structures/Piping/Atmospherics/thermomachine.rsi
+  referenceState: pipe
+  sourceDirections: 4
+  referenceDirection: 3
+  parts:
+  - label: Pipe
+    min: -0.347826, -0.043478, 0.8
+    max: -0.304348, 0.065217, 0.838
+    color: '#FFFFFF'
+    surface: CMU3DShipFreezerArtd94d413fabc065e53ecf
+    surfaceAxis: XY
+- type: cmu3DSurface
+  id: CMU3DShipFreezerArtdecb86a2e4c9b303d622
+  atlasIndex: 31430
+  texture: /Textures/CMU14/ThreeD/ShipFreezer/CMU3DShipFreezerArtdecb86a2e4c9b303d622.png
+- type: cmu3DSurface
+  id: CMU3DShipFreezerArt08076c49f04466bf72f2
+  atlasIndex: 31431
+  texture: /Textures/CMU14/ThreeD/ShipFreezer/CMU3DShipFreezerArt08076c49f04466bf72f2.png
+- type: cmu3DSurface
+  id: CMU3DShipFreezerArt58a9e19d5985f3eab18c
+  atlasIndex: 31432
+  texture: /Textures/CMU14/ThreeD/ShipFreezer/CMU3DShipFreezerArt58a9e19d5985f3eab18c.png
+- type: cmu3DSurface
+  id: CMU3DShipFreezerArt6d858f6a1b58bfff2feb
+  atlasIndex: 31433
+  texture: /Textures/CMU14/ThreeD/ShipFreezer/CMU3DShipFreezerArt6d858f6a1b58bfff2feb.png
+- type: cmu3DSurface
+  id: CMU3DShipFreezerArt0f751fa164af01bda875
+  atlasIndex: 31434
+  texture: /Textures/CMU14/ThreeD/ShipFreezer/CMU3DShipFreezerArt0f751fa164af01bda875.png
+- type: cmu3DSurface
+  id: CMU3DShipFreezerArte15c32ad59a2f56171f7
+  atlasIndex: 31435
+  texture: /Textures/CMU14/ThreeD/ShipFreezer/CMU3DShipFreezerArte15c32ad59a2f56171f7.png
+- type: cmu3DSurface
+  id: CMU3DShipFreezerArtf8a4f7d6356679502811
+  atlasIndex: 31436
+  texture: /Textures/CMU14/ThreeD/ShipFreezer/CMU3DShipFreezerArtf8a4f7d6356679502811.png
+- type: cmu3DSurface
+  id: CMU3DShipFreezerArt1e1b476d7923ae1d7116
+  atlasIndex: 31437
+  texture: /Textures/CMU14/ThreeD/ShipFreezer/CMU3DShipFreezerArt1e1b476d7923ae1d7116.png
+- type: cmu3DSurface
+  id: CMU3DShipFreezerArtddbb12745895bc08c021
+  atlasIndex: 31438
+  texture: /Textures/CMU14/ThreeD/ShipFreezer/CMU3DShipFreezerArtddbb12745895bc08c021.png
+- type: cmu3DSurface
+  id: CMU3DShipFreezerArt327b2faaf7dc734ea65c
+  atlasIndex: 31439
+  texture: /Textures/CMU14/ThreeD/ShipFreezer/CMU3DShipFreezerArt327b2faaf7dc734ea65c.png
+- type: cmu3DSurface
+  id: CMU3DShipFreezerArt764decf7f137da81403c
+  atlasIndex: 31440
+  texture: /Textures/CMU14/ThreeD/ShipFreezer/CMU3DShipFreezerArt764decf7f137da81403c.png
+- type: cmu3DSurface
+  id: CMU3DShipFreezerArt83db5bb15cdb4bd3f62b
+  atlasIndex: 31441
+  texture: /Textures/CMU14/ThreeD/ShipFreezer/CMU3DShipFreezerArt83db5bb15cdb4bd3f62b.png
+- type: cmu3DSurface
+  id: CMU3DShipFreezerArte896003067de0e922777
+  atlasIndex: 31442
+  texture: /Textures/CMU14/ThreeD/ShipFreezer/CMU3DShipFreezerArte896003067de0e922777.png
+- type: cmu3DSurface
+  id: CMU3DShipFreezerArt904c28b276192293ec00
+  atlasIndex: 31443
+  texture: /Textures/CMU14/ThreeD/ShipFreezer/CMU3DShipFreezerArt904c28b276192293ec00.png
+- type: cmu3DSurface
+  id: CMU3DShipFreezerArt94f95a4095af350e0c44
+  atlasIndex: 31444
+  texture: /Textures/CMU14/ThreeD/ShipFreezer/CMU3DShipFreezerArt94f95a4095af350e0c44.png
+- type: cmu3DSurface
+  id: CMU3DShipFreezerArt5fc2d4faf93cbb4e4fdc
+  atlasIndex: 31445
+  texture: /Textures/CMU14/ThreeD/ShipFreezer/CMU3DShipFreezerArt5fc2d4faf93cbb4e4fdc.png
+- type: cmu3DSurface
+  id: CMU3DShipFreezerArtb10bf452eb1fe756a985
+  atlasIndex: 31446
+  texture: /Textures/CMU14/ThreeD/ShipFreezer/CMU3DShipFreezerArtb10bf452eb1fe756a985.png
+- type: cmu3DSurface
+  id: CMU3DShipFreezerArt98443ff2aa6afede9660
+  atlasIndex: 31447
+  texture: /Textures/CMU14/ThreeD/ShipFreezer/CMU3DShipFreezerArt98443ff2aa6afede9660.png
+- type: cmu3DSurface
+  id: CMU3DShipFreezerArt94bcc3f31f64f60e7390
+  atlasIndex: 31448
+  texture: /Textures/CMU14/ThreeD/ShipFreezer/CMU3DShipFreezerArt94bcc3f31f64f60e7390.png
+- type: cmu3DSurface
+  id: CMU3DShipFreezerArtcb9061f8426b5dc156dc
+  atlasIndex: 31449
+  texture: /Textures/CMU14/ThreeD/ShipFreezer/CMU3DShipFreezerArtcb9061f8426b5dc156dc.png
+- type: cmu3DSurface
+  id: CMU3DShipFreezerArte021bcfe98c451970163
+  atlasIndex: 31450
+  texture: /Textures/CMU14/ThreeD/ShipFreezer/CMU3DShipFreezerArte021bcfe98c451970163.png
+- type: cmu3DSurface
+  id: CMU3DShipFreezerArt8ff8b26017ccd74ad853
+  atlasIndex: 31451
+  texture: /Textures/CMU14/ThreeD/ShipFreezer/CMU3DShipFreezerArt8ff8b26017ccd74ad853.png
+- type: cmu3DSurface
+  id: CMU3DShipFreezerArt2042478d70b274ffe3a5
+  atlasIndex: 31452
+  texture: /Textures/CMU14/ThreeD/ShipFreezer/CMU3DShipFreezerArt2042478d70b274ffe3a5.png
+- type: cmu3DSurface
+  id: CMU3DShipFreezerArt3d26a3289ed6d18a978b
+  atlasIndex: 31453
+  texture: /Textures/CMU14/ThreeD/ShipFreezer/CMU3DShipFreezerArt3d26a3289ed6d18a978b.png
+- type: cmu3DSurface
+  id: CMU3DShipFreezerArt8dfa7b06cd10c36a8d4a
+  atlasIndex: 31454
+  texture: /Textures/CMU14/ThreeD/ShipFreezer/CMU3DShipFreezerArt8dfa7b06cd10c36a8d4a.png
+- type: cmu3DSurface
+  id: CMU3DShipFreezerArt1a8071cb75d72da211b5
+  atlasIndex: 31455
+  texture: /Textures/CMU14/ThreeD/ShipFreezer/CMU3DShipFreezerArt1a8071cb75d72da211b5.png
+- type: cmu3DSurface
+  id: CMU3DShipFreezerArt90dcf83fdc01b691b959
+  atlasIndex: 31456
+  texture: /Textures/CMU14/ThreeD/ShipFreezer/CMU3DShipFreezerArt90dcf83fdc01b691b959.png
+- type: cmu3DSurface
+  id: CMU3DShipFreezerArt30f5c8ccc5add2b228d0
+  atlasIndex: 31457
+  texture: /Textures/CMU14/ThreeD/ShipFreezer/CMU3DShipFreezerArt30f5c8ccc5add2b228d0.png
+- type: cmu3DSurface
+  id: CMU3DShipFreezerArt2ce6d892007c82a73de0
+  atlasIndex: 31458
+  texture: /Textures/CMU14/ThreeD/ShipFreezer/CMU3DShipFreezerArt2ce6d892007c82a73de0.png
+- type: cmu3DSurface
+  id: CMU3DShipFreezerArt895cac7d115753e39f13
+  atlasIndex: 31459
+  texture: /Textures/CMU14/ThreeD/ShipFreezer/CMU3DShipFreezerArt895cac7d115753e39f13.png
+- type: cmu3DSurface
+  id: CMU3DShipFreezerArt75d703e95292ebf020b0
+  atlasIndex: 31460
+  texture: /Textures/CMU14/ThreeD/ShipFreezer/CMU3DShipFreezerArt75d703e95292ebf020b0.png
+- type: cmu3DSurface
+  id: CMU3DShipFreezerArtcb450a6df72be59f474e
+  atlasIndex: 31461
+  texture: /Textures/CMU14/ThreeD/ShipFreezer/CMU3DShipFreezerArtcb450a6df72be59f474e.png
+- type: cmu3DSurface
+  id: CMU3DShipFreezerArtb4a323728b629202ed5a
+  atlasIndex: 31462
+  texture: /Textures/CMU14/ThreeD/ShipFreezer/CMU3DShipFreezerArtb4a323728b629202ed5a.png
+- type: cmu3DSurface
+  id: CMU3DShipFreezerArt9587ae5d2ef3a6ede0b6
+  atlasIndex: 31463
+  texture: /Textures/CMU14/ThreeD/ShipFreezer/CMU3DShipFreezerArt9587ae5d2ef3a6ede0b6.png
+- type: cmu3DSurface
+  id: CMU3DShipFreezerArt85e02fa94e0ea0ec374a
+  atlasIndex: 31464
+  texture: /Textures/CMU14/ThreeD/ShipFreezer/CMU3DShipFreezerArt85e02fa94e0ea0ec374a.png
+- type: cmu3DSurface
+  id: CMU3DShipFreezerArte3ecb24d09a3d7dad4a9
+  atlasIndex: 31465
+  texture: /Textures/CMU14/ThreeD/ShipFreezer/CMU3DShipFreezerArte3ecb24d09a3d7dad4a9.png
+- type: cmu3DSurface
+  id: CMU3DShipFreezerArt02153dedb2abba3a4dcc
+  atlasIndex: 31466
+  texture: /Textures/CMU14/ThreeD/ShipFreezer/CMU3DShipFreezerArt02153dedb2abba3a4dcc.png
+- type: cmu3DSurface
+  id: CMU3DShipFreezerArt776e07b98ee0aed0a595
+  atlasIndex: 31467
+  texture: /Textures/CMU14/ThreeD/ShipFreezer/CMU3DShipFreezerArt776e07b98ee0aed0a595.png
+- type: cmu3DSurface
+  id: CMU3DShipFreezerArtbbdbb8e0c66b2e7ed935
+  atlasIndex: 31468
+  texture: /Textures/CMU14/ThreeD/ShipFreezer/CMU3DShipFreezerArtbbdbb8e0c66b2e7ed935.png
+- type: cmu3DSurface
+  id: CMU3DShipFreezerArt6da1123128c3d339fd48
+  atlasIndex: 31469
+  texture: /Textures/CMU14/ThreeD/ShipFreezer/CMU3DShipFreezerArt6da1123128c3d339fd48.png
+- type: cmu3DSurface
+  id: CMU3DShipFreezerArt9da8c1655988889b5933
+  atlasIndex: 31470
+  texture: /Textures/CMU14/ThreeD/ShipFreezer/CMU3DShipFreezerArt9da8c1655988889b5933.png
+- type: cmu3DSurface
+  id: CMU3DShipFreezerArt02b660ab2f405120f219
+  atlasIndex: 31471
+  texture: /Textures/CMU14/ThreeD/ShipFreezer/CMU3DShipFreezerArt02b660ab2f405120f219.png
+- type: cmu3DSurface
+  id: CMU3DShipFreezerArt7e2102c043c696f96766
+  atlasIndex: 31472
+  texture: /Textures/CMU14/ThreeD/ShipFreezer/CMU3DShipFreezerArt7e2102c043c696f96766.png
+- type: cmu3DSurface
+  id: CMU3DShipFreezerArtd94d413fabc065e53ecf
+  atlasIndex: 31473
+  texture: /Textures/CMU14/ThreeD/ShipFreezer/CMU3DShipFreezerArtd94d413fabc065e53ecf.png

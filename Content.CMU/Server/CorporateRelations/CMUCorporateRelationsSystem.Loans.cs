@@ -40,6 +40,7 @@ public sealed partial class CMUCorporateRelationsSystem
         public float Owed;
         public int InstallmentsLeft;
         public bool StartingDebt;
+        public bool CalledIn;
         public int MissedInARow;
     }
 
@@ -83,14 +84,15 @@ public sealed partial class CMUCorporateRelationsSystem
             loan.InterestPercent,
             (int) MathF.Ceiling(loan.Owed),
             loan.InstallmentsLeft,
-            loan.StartingDebt);
+            loan.StartingDebt,
+            loan.CalledIn);
     }
 
-    private void CollectInstallments()
+    private void CollectInstallments(bool startingDebtDue)
     {
         foreach (var loan in _loans.Values.ToList())
         {
-            if (loan.Stage != CMULoanStage.Active)
+            if (loan.Stage != CMULoanStage.Active || (loan.StartingDebt && !startingDebtDue))
                 continue;
 
             var installment = MathF.Min(loan.Owed, MathF.Ceiling(loan.Owed / Math.Max(1, loan.InstallmentsLeft)));
@@ -236,7 +238,7 @@ public sealed partial class CMUCorporateRelationsSystem
     {
         if (ent.Comp.Side != CMUContractsSide.Corporate ||
             !_loans.TryGetValue(args.Borrower, out var loan) ||
-            loan.Stage != CMULoanStage.Active)
+            loan.Stage != CMULoanStage.Active || loan.CalledIn)
         {
             return;
         }
@@ -250,6 +252,7 @@ public sealed partial class CMUCorporateRelationsSystem
         {
             // Can't pay it all now: everything falls due at the next cycle, with the late fee, and
             // the usual run of misses before it's forced.
+            loan.CalledIn = true;
             ApplyLateFee(loan);
             loan.InstallmentsLeft = 1;
             Announce("cmu-contracts-announce-loan-called-short", ("borrower", BorrowerName(loan.Borrower)), ("owed", (int) loan.Owed));

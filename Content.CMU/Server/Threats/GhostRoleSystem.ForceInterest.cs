@@ -1,16 +1,52 @@
 using Content.Server.Ghost.Roles.Components;
+using Content.Server.Chat.Managers;
 using Content.Server.CMU14.Threats;
 using Content.Shared.CMU14.Threats;
 using Content.Shared.Roles;
 using Content.Shared.Roles.Components;
 using Robust.Shared.Player;
 using Robust.Shared.Prototypes;
+using Robust.Shared.Random;
 using Robust.Shared.Utility;
 
 namespace Content.Server.Ghost.Roles;
 
 public sealed partial class GhostRoleSystem
 {
+    [Dependency] private IChatManager _forceChat = default!;
+
+    private ForceInterestSystem ForceCommitments => EntityManager.System<ForceInterestSystem>();
+
+    internal bool TryEnterForceRaffle(ICommonSession player, HashSet<EntityUid> bodies)
+    {
+        var candidates = new List<uint>();
+        foreach (var body in bodies)
+        {
+            if (TerminatingOrDeleted(body) || EntityManager.IsQueuedForDeletion(body) ||
+                !TryComp<GhostRoleComponent>(body, out var role) || role.Taken || role.RaffleConfig == null ||
+                !_ghostRoles.TryGetValue(role.Identifier, out var current) || current.Owner != body ||
+                HasCallInWinner(body) || !CanRequestGhostRole(player, current))
+                continue;
+            candidates.Add(role.Identifier);
+        }
+
+        if (candidates.Count == 0)
+            return false;
+
+        var selected = _random.Pick(candidates);
+        JoinRaffle(player, selected);
+        if (!_ghostRoleRaffles.TryGetValue(selected, out var draw) || !draw.Comp.CurrentMembers.Contains(player))
+            return false;
+
+        _forceChat.DispatchServerMessage(player, Loc.GetString("cmu-force-interest-auto-entered",
+            ("role", _ghostRoles[selected].Comp.RoleName)));
+        return true;
+    }
+
+    internal bool CanChooseForceBody(ICommonSession session, EntityUid body) =>
+        TryComp(body, out GhostRoleComponent? role) && CanRequestGhostRole(session) &&
+        MetaData(body).EntityPrototype is { } prototype && CanJoinForceRole(session, prototype.ID, role.JobProto);
+
     /// <summary>Hides a staged body until the deployment has assigned its volunteers.</summary>
     internal void HoldForceRole(EntityUid body)
     {

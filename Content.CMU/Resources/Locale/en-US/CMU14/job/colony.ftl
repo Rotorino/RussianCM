@@ -34,8 +34,8 @@ au14-department-colony-medical-description = Responsible for healthcare and emer
 au14-department-colony-security = Colony Security and Law Enforcement
 au14-department-colony-security-description = Enforces law, conducts arrests, protects personnel, and upholds order.
 
-au14-department-orbitalstation = Orbital Station
-au14-department-orbitalstation-description = Operates the orbital station, managing trade and salvage, handle cargo and docking, enforce regulations, and administer justice.
+au14-department-orbitalstation = Interstellar Commerce Commission
+au14-department-orbitalstation-description = The ICC oversees colonial commerce, hears disputes and administers justice under interstellar law.
 
 au14-job-supervisors-colonycivilian = Colony Administrator
 au14-job-supervisors-colonyadministrator = The Colonial Administration
@@ -201,21 +201,21 @@ au14-job-name-civiliancolonypilot = Commercial Pilot
 au14-job-description-civiliancolonypilot = Fly commercial dropships from and to the orbital station.
 au14-job-prefix-civiliancolonypilot = ComPil
 
-au14-job-name-civilianorbitalmanager = Orbital Manager
-au14-job-description-civilianorbitalmanager = Manage your orbital station effectively.
-au14-job-prefix-orbitalmanager = Orb. Man.
+au14-job-name-civilianorbitalmanager = ICC Commissioner
+au14-job-description-civilianorbitalmanager = Direct the local ICC office and oversee compliance with interstellar trade agreements.
+au14-job-prefix-orbitalmanager = ICC Comm.
 
-au14-job-name-orbitalsecurity = Orbital Security
-au14-job-description-orbitalsecurity = Ensure orbital manager and station are safe.
-au14-job-prefix-orbitalsecurity = Orb. Sec.
+au14-job-name-orbitalsecurity = ICC Security
+au14-job-description-orbitalsecurity = Protect the commission's personnel and maintain order during hearings.
+au14-job-prefix-orbitalsecurity = ICC Sec.
 
-au14-job-name-orbitalarbiter = Orbital Arbiter
-au14-job-description-orbitalarbiter = Uphold justice. Interpret the law, deliver verdicts and preside over court trials.
-au14-job-prefix-orbitalarbiter = Orb. Arb.
+au14-job-name-orbitalarbiter = ICC Arbiter
+au14-job-description-orbitalarbiter = Preside over hearings, interpret colonial law and issue verdicts for the ICC.
+au14-job-prefix-orbitalarbiter = ICC Arb.
 
-au14-job-name-orbitallawyer = Orbital Counsel
-au14-job-description-orbitallawyer = Defend the innocent (and guilty), prosecute, or just argue until someone pays you.
-au14-job-prefix-orbitallawyer = Orb. Cnsl.
+au14-job-name-orbitallawyer = ICC Consultor
+au14-job-description-orbitallawyer = Advise colonists on their rights, prepare cases and represent parties before the ICC Arbiter.
+au14-job-prefix-orbitallawyer = ICC Cons.
 
 au14-job-name-civiliancolonyadminasssistant = Deputy Administrator
 au14-job-description-civiliancolonyadminassistant = Be the right hand of the Colony Administrator.

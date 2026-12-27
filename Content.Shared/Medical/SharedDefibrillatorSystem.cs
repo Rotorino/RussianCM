@@ -294,6 +294,15 @@ public abstract partial class SharedDefibrillatorSystem : EntitySystem
             }
             else
             {
+                // CMU14 Reset the intended living synthetic only after the normal key do-after and charge checks.
+                if (isOriginal && target != user && HasComp<Content.Shared.CMU14.SynthRepairer.SynthRepairerComponent>(ent) &&
+                    HasComp<Content.Shared._RMC14.Synth.SynthComponent>(target) && _mobState.IsAlive(target))
+                {
+                    var reset = new Content.Shared.CMU14.SynthRepairer.CMULiveSynthResetEvent(target);
+                    RaiseLocalEvent(ent.Owner, ref reset);
+                    return !reset.Success;
+                }
+                // CMU14 end
                 _damageable.TryChangeDamage(target, heal, true, origin: user);
             }
 

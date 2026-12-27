@@ -51,7 +51,7 @@ function render() {
                 : part.shape?.startsWith('Slanted') ? slanted[['SlantedX','SlantedXReverse','SlantedY','SlantedYReverse'].indexOf(part.shape)]
                 : part.shape==='Foliage' ? foliage : boxes;
             appendBox(target, part.min, part.max, part.color, [0,0,0], selectedYaw(), 0, {partYaw:part.yaw, partPitch:part.pitch,
-                surface:renderer.surfaces.get(part.surface), surfaceAxis:part.surfaceAxis, surfaceFlipU:part.surfaceFlipU});
+                unshaded:part.unshaded, surface:renderer.surfaces.get(part.surface), surfaceAxis:part.surfaceAxis, surfaceFlipU:part.surfaceFlipU});
         }
         renderer.setGeometry(boxes, rounded, cylinders, wedges, reverse, slanted, foliage);
         $('source').src = source;

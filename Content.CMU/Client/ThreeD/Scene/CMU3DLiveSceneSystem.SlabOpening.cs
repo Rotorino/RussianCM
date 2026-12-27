@@ -1,5 +1,6 @@
 using System.Numerics;
 using Content.Shared.CMU14.ThreeD;
+using Content.Shared.Maps;
 using Robust.Client.GameObjects;
 using Robust.Shared.Map.Components;
 
@@ -8,28 +9,58 @@ namespace Content.Client.CMU14.ThreeD.Scene;
 public sealed partial class CMU3DLiveSceneSystem
 {
     private readonly List<(int Index, EntityUid Grid, Vector2i Tile, bool Ceiling)> _slabTiles = [];
-    private readonly Dictionary<EntityUid, (EntityUid Grid, Vector2i Tile, Box2? Floor, Box2? Ceiling, bool PreserveCladding)> _slabPlans = [];
+    private readonly Dictionary<EntityUid, (EntityUid Grid, Vector2i Tile, Box2? Floor, Box2? Ceiling, bool PreserveCladding, int Radius)> _slabPlans = [];
     private readonly HashSet<EntityUid> _slabAdmitted = [];
     private readonly Dictionary<EntityUid, (EntityUid Grid, Vector2i Tile, Vector2 Center, float GridYaw)> _slabCladdings = [];
 
-    private static bool HasSlabOpening(CMU3DModelPrototype model) => model.FloorOpening != null || model.CeilingOpening != null;
+    private static bool HasSlabOpening(CMU3DModelPrototype model) =>
+        model.FloorOpening != null || model.CeilingOpening != null || model.ID == "CMU3DShipCargoElevator";
 
-    private bool TrySlabPlan(EntityUid uid, SpriteComponent sprite, CMU3DModelPrototype model, float entityYaw)
+    internal bool TrySlabPlan(EntityUid uid, SpriteComponent sprite, CMU3DModelPrototype model, float entityYaw, Vector2 sourceTranslation = default)
     {
-        if (!TryComp(uid, out TransformComponent? xform) || !xform.Anchored ||
+        var isLift = model.ID == "CMU3DShipCargoElevator";
+        if (!TryComp(uid, out TransformComponent? xform) ||
             !TryComp(xform.GridUid, out MapGridComponent? grid) || grid.TileSize != 1 ||
             model.GroundOffset != Vector2.Zero || model.Placement != "floor" ||
-            model.SpriteStates.Count != 1 || model.SourceDirections != 1)
+            model.SpriteStates.Count != (isLift ? 4 : 1) || model.SourceDirections != 1)
             return false;
         var gridUid = xform.GridUid!.Value;
         var tile = _map.TileIndicesFor(gridUid, grid, xform.Coordinates);
+        var traversal = HasComp<Content.Shared.CMU14.ZLevels.Core.Components.CMUZLevelLadderComponent>(uid);
+        if (traversal && _map.GetTileRef(gridUid, grid, tile).Tile.IsEmpty)
+            return true;
+        if (model.Anchored == true && _tiles[_map.GetTileRef(gridUid, grid, tile).Tile.TypeId] is not ContentTileDefinition { IsSubFloor: true })
+            return false;
         var gridYaw = (float) _transform.GetWorldRotation(gridUid).Theta;
         var delta = _transform.GetWorldPosition(xform) - _map.GridTileToWorldPos(gridUid, grid, tile);
         var c = MathF.Cos(gridYaw);
         var s = MathF.Sin(gridYaw);
-        var offset = new Vector2(c * delta.X + s * delta.Y, -s * delta.X + c * delta.Y);
+        var offset = xform.ParentUid == gridUid
+            ? xform.LocalPosition - new Vector2(tile.X + .5f, tile.Y + .5f)
+            : new Vector2(c * delta.X + s * delta.Y, -s * delta.X + c * delta.Y);
+        if (!xform.Anchored && !(traversal && MathF.Abs(offset.X)<.0001f && MathF.Abs(offset.Y)<.0001f))
+            return false;
+        offset += new Vector2(c * sourceTranslation.X + s * sourceTranslation.Y, -s * sourceTranslation.X + c * sourceTranslation.Y);
         var yaw = CMU3DSceneLayout.RenderYaw(model, entityYaw, sprite.NoRotation, sprite.SnapCardinals) +
                   (float) sprite.Rotation.Theta;
+        if (isLift)
+        {
+            if (MetaData(uid).EntityPrototype?.ID != "CMCargoElevator" || !xform.Anchored ||
+                xform.ParentUid != gridUid || offset.LengthSquared() > .00000001f ||
+                MathF.Abs(MathF.IEEERemainder(yaw - gridYaw, MathF.PI / 2)) > .0001f ||
+                !HasComp<Content.Shared._RMC14.Requisitions.Components.RequisitionsElevatorComponent>(uid) ||
+                !_sprites.LayerMapTryGet((uid, sprite), Content.Shared._RMC14.Requisitions.Components.RequisitionsElevatorLayers.Base,
+                    out var layer, false) || layer != 0)
+                return false;
+            for (var i = -2; i <= 2; i++)
+            for (var j = -2; j <= 2; j++)
+            {
+                if (_map.GetTileRef(gridUid, grid, tile + new Vector2i(i, j)).Tile.IsEmpty)
+                    return false;
+            }
+            _slabPlans[uid] = (gridUid, tile, new Box2(-.5f, -.5f, .5f, .5f), null, true, 2);
+            return true;
+        }
         Box2? floor = null;
         Box2? ceiling = null;
         if (model.FloorOpening != null)
@@ -44,7 +75,7 @@ public sealed partial class CMU3DLiveSceneSystem
                 return false;
             ceiling = opening;
         }
-        _slabPlans[uid] = (gridUid, tile, floor, ceiling, model.PreserveSlabCladding);
+        _slabPlans[uid] = (gridUid, tile, floor, ceiling, model.PreserveSlabCladding, 0);
         return true;
     }
 
@@ -81,7 +112,8 @@ public sealed partial class CMU3DLiveSceneSystem
             foreach (var uid in _slabAdmitted)
             {
                 var plan = _slabPlans[uid];
-                if (plan.Grid != grid || plan.Tile != tile)
+                if (plan.Grid != grid || Math.Abs(plan.Tile.X - tile.X) > plan.Radius ||
+                    Math.Abs(plan.Tile.Y - tile.Y) > plan.Radius)
                     continue;
                 if ((ceiling ? plan.Ceiling : plan.Floor) is { } opening)
                     openings.Add(opening);
@@ -104,6 +136,8 @@ public sealed partial class CMU3DLiveSceneSystem
                 {
                     Center = box.Center + new Vector3(c * center.X - s * center.Y, s * center.X + c * center.Y, 0),
                     HalfSize = new Vector3(fragment.Width / 2, fragment.Height / 2, box.HalfSize.Z),
+                    // Cropped shaft surrounds retain the material color without stretching a full tile across each fragment.
+                    SurfaceIndex = 0,
                 });
             }
             replacements[index] = boxes;

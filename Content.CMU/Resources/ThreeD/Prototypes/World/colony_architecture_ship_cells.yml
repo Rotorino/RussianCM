@@ -1,0 +1,1288 @@
+- type: cmu3DModel
+  id: CMU3DShipCellCharger
+  label: Tabletop cell recharger
+  status: draft
+  referencePrototype: PowerCellRecharger
+  sourcePrototypes:
+  - PowerCellRecharger
+  referenceRsi: Structures/Power/cell_recharger.rsi
+  referenceState: empty
+  sourceDirections: 1
+  sourceSpriteOffset: 0,0
+  sourceSpriteRotates: true
+  useEntityRotation: false
+  placement: surface
+  spriteStates:
+    light-off:
+      delays:
+      - 1
+      frames:
+      - parts:
+        - label: Base
+          min: -0.3125, -0.453125, 0
+          max: 0.34375, -0.21875, 0.09375
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt16f975150539a24dbd08
+          surfaceAxis: XZ
+        - label: Left rim
+          min: -0.3125, -0.42825, 0.09375
+          max: -0.28125, -0.21875, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArtd5b328b4da5f864e6666
+          surfaceAxis: XZ
+        - label: Cap
+          min: -0.28125, -0.39425, 0.375
+          max: -0.09375, -0.21875, 0.53125
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArtf72916373a37bee11310
+          surfaceAxis: XZ
+        - label: Tower
+          min: -0.28125, -0.40925, 0.125
+          max: -0.21875, -0.21875, 0.375
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArte628f38ac3a938e36f80
+          surfaceAxis: XZ
+        - label: Tower
+          min: -0.15625, -0.40925, 0.125
+          max: -0.09375, -0.21875, 0.375
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArtdf34684c296383992ebf
+          surfaceAxis: XZ
+        - label: Gauge
+          min: -0.21875, -0.40325, 0.3125
+          max: -0.15625, -0.21875, 0.375
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt773f495017a53962a546
+          surfaceAxis: XZ
+        - label: Gauge
+          min: -0.21875, -0.40325, 0.25
+          max: -0.15625, -0.21875, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt773f495017a53962a546
+          surfaceAxis: XZ
+        - label: Gauge
+          min: -0.21875, -0.40325, 0.1875
+          max: -0.15625, -0.21875, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt773f495017a53962a546
+          surfaceAxis: XZ
+        - label: Gauge
+          min: -0.21875, -0.40325, 0.125
+          max: -0.15625, -0.21875, 0.1875
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt773f495017a53962a546
+          surfaceAxis: XZ
+        - label: Support
+          min: -0.28125, -0.41925, 0.09375
+          max: -0.09375, -0.21875, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt0fea2be50c415d9cbc8f
+          surfaceAxis: XZ
+        - label: Contact
+          min: -0.09375, -0.40025, 0.09375
+          max: -0.0625, -0.21875, 0.34375
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt3d3af26f3c87cb48f43d
+          surfaceAxis: XZ
+        - label: Rim
+          min: 0.28125, -0.42825, 0.09375
+          max: 0.34375, -0.21875, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArtd240fbf507035669c8c4
+          surfaceAxis: XZ
+        - label: Cradle
+          min: -0.0625, -0.36925, 0.09375
+          max: 0.28125, -0.21875, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt867d95d12df0b3ebd41f
+          surfaceAxis: XZ
+    empty:
+      delays:
+      - 1
+      frames:
+      - parts: &id001
+        - label: Base
+          min: -0.3125, -0.453125, 0
+          max: 0.34375, -0.21875, 0.09375
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt16f975150539a24dbd08
+          surfaceAxis: XZ
+        - label: Left rim
+          min: -0.3125, -0.42825, 0.09375
+          max: -0.28125, -0.21875, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArtd5b328b4da5f864e6666
+          surfaceAxis: XZ
+        - label: Cap
+          min: -0.28125, -0.39425, 0.375
+          max: -0.09375, -0.21875, 0.53125
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArtf72916373a37bee11310
+          surfaceAxis: XZ
+        - label: Tower
+          min: -0.28125, -0.40925, 0.125
+          max: -0.21875, -0.21875, 0.375
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArte628f38ac3a938e36f80
+          surfaceAxis: XZ
+        - label: Tower
+          min: -0.15625, -0.40925, 0.125
+          max: -0.09375, -0.21875, 0.375
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArtdf34684c296383992ebf
+          surfaceAxis: XZ
+        - label: Gauge
+          min: -0.21875, -0.40325, 0.3125
+          max: -0.15625, -0.21875, 0.375
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt773f495017a53962a546
+          surfaceAxis: XZ
+        - label: Gauge
+          min: -0.21875, -0.40325, 0.25
+          max: -0.15625, -0.21875, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt773f495017a53962a546
+          surfaceAxis: XZ
+        - label: Gauge
+          min: -0.21875, -0.40325, 0.1875
+          max: -0.15625, -0.21875, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt773f495017a53962a546
+          surfaceAxis: XZ
+        - label: Gauge
+          min: -0.21875, -0.40325, 0.125
+          max: -0.15625, -0.21875, 0.1875
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt773f495017a53962a546
+          surfaceAxis: XZ
+        - label: Support
+          min: -0.28125, -0.41925, 0.09375
+          max: -0.09375, -0.21875, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt0fea2be50c415d9cbc8f
+          surfaceAxis: XZ
+        - label: Contact
+          min: -0.09375, -0.40025, 0.09375
+          max: -0.0625, -0.21875, 0.34375
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt3d3af26f3c87cb48f43d
+          surfaceAxis: XZ
+        - label: Rim
+          min: 0.28125, -0.42825, 0.09375
+          max: 0.34375, -0.21875, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArtd240fbf507035669c8c4
+          surfaceAxis: XZ
+        - label: Cradle
+          min: -0.0625, -0.36925, 0.09375
+          max: 0.28125, -0.21875, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt867d95d12df0b3ebd41f
+          surfaceAxis: XZ
+    full:
+      delays:
+      - 1
+      frames:
+      - parts:
+        - label: Base
+          min: -0.3125, -0.453125, 0
+          max: 0.34375, -0.21875, 0.09375
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt16f975150539a24dbd08
+          surfaceAxis: XZ
+        - label: Left rim
+          min: -0.3125, -0.42825, 0.09375
+          max: -0.28125, -0.21875, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArtd5b328b4da5f864e6666
+          surfaceAxis: XZ
+        - label: Cap
+          min: -0.28125, -0.39425, 0.375
+          max: -0.09375, -0.21875, 0.53125
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArtf72916373a37bee11310
+          surfaceAxis: XZ
+        - label: Tower
+          min: -0.28125, -0.40925, 0.125
+          max: -0.21875, -0.21875, 0.375
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArte628f38ac3a938e36f80
+          surfaceAxis: XZ
+        - label: Tower
+          min: -0.15625, -0.40925, 0.125
+          max: -0.09375, -0.21875, 0.375
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArtdf34684c296383992ebf
+          surfaceAxis: XZ
+        - label: Gauge
+          min: -0.21875, -0.40325, 0.3125
+          max: -0.15625, -0.21875, 0.375
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt773f495017a53962a546
+          surfaceAxis: XZ
+        - label: Gauge
+          min: -0.21875, -0.40325, 0.25
+          max: -0.15625, -0.21875, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt773f495017a53962a546
+          surfaceAxis: XZ
+        - label: Gauge
+          min: -0.21875, -0.40325, 0.1875
+          max: -0.15625, -0.21875, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt773f495017a53962a546
+          surfaceAxis: XZ
+        - label: Gauge
+          min: -0.21875, -0.40325, 0.125
+          max: -0.15625, -0.21875, 0.1875
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt773f495017a53962a546
+          surfaceAxis: XZ
+        - label: Support
+          min: -0.28125, -0.41925, 0.09375
+          max: -0.09375, -0.21875, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt0fea2be50c415d9cbc8f
+          surfaceAxis: XZ
+        - label: Contact
+          min: -0.09375, -0.40025, 0.09375
+          max: -0.0625, -0.21875, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt9cf04584d6b7e61269bf
+          surfaceAxis: XZ
+        - label: Rim
+          min: 0.28125, -0.42825, 0.09375
+          max: 0.34375, -0.21875, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArtd240fbf507035669c8c4
+          surfaceAxis: XZ
+        - label: Cell
+          min: -0.0625, -0.44225, 0.25
+          max: 0.28125, -0.21875, 0.40625
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt280ca2967d30d921bb25
+          surfaceAxis: XZ
+        - label: Cell
+          min: -0.0625, -0.44225, 0.1875
+          max: 0.0625, -0.21875, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt3839db353161a949eb71
+          surfaceAxis: XZ
+        - label: Indicator
+          min: 0.0625, -0.44225, 0.1875
+          max: 0.125, -0.21875, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt0cac1a8ae8795f793936
+          surfaceAxis: XZ
+        - label: Cell
+          min: 0.125, -0.44225, 0.1875
+          max: 0.28125, -0.21875, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt0eeea5026977cee619c9
+          surfaceAxis: XZ
+        - label: Cell
+          min: -0.0625, -0.44225, 0.09375
+          max: 0.28125, -0.21875, 0.1875
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt16f9c5ee195aff4a24fd
+          surfaceAxis: XZ
+    open:
+      delays:
+      - 1
+      frames:
+      - parts:
+        - label: Base
+          min: -0.3125, -0.453125, 0
+          max: 0.34375, -0.21875, 0.09375
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt16f975150539a24dbd08
+          surfaceAxis: XZ
+        - label: Left rim
+          min: -0.3125, -0.42825, 0.09375
+          max: -0.28125, -0.21875, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArtd5b328b4da5f864e6666
+          surfaceAxis: XZ
+        - label: Cap
+          min: -0.28125, -0.39425, 0.375
+          max: -0.09375, -0.21875, 0.53125
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArtf72916373a37bee11310
+          surfaceAxis: XZ
+        - label: Tower
+          min: -0.28125, -0.40925, 0.125
+          max: -0.21875, -0.21875, 0.375
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArte628f38ac3a938e36f80
+          surfaceAxis: XZ
+        - label: Tower
+          min: -0.15625, -0.40925, 0.125
+          max: -0.09375, -0.21875, 0.375
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArtdf34684c296383992ebf
+          surfaceAxis: XZ
+        - label: Gauge
+          min: -0.21875, -0.40325, 0.3125
+          max: -0.15625, -0.21875, 0.375
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArtd013d1bc9cd5986003ff
+          surfaceAxis: XZ
+        - label: Gauge
+          min: -0.21875, -0.40325, 0.25
+          max: -0.15625, -0.21875, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt20c864f0fcccc39f7f75
+          surfaceAxis: XZ
+        - label: Gauge
+          min: -0.21875, -0.40325, 0.1875
+          max: -0.15625, -0.21875, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArtde62b72c249259cb5fa5
+          surfaceAxis: XZ
+        - label: Gauge
+          min: -0.21875, -0.40325, 0.125
+          max: -0.15625, -0.21875, 0.1875
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt01aa87b104e5ae04028d
+          surfaceAxis: XZ
+        - label: Support
+          min: -0.28125, -0.41925, 0.09375
+          max: -0.09375, -0.21875, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt0fea2be50c415d9cbc8f
+          surfaceAxis: XZ
+        - label: Contact
+          min: -0.09375, -0.40025, 0.09375
+          max: -0.0625, -0.21875, 0.34375
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt3d3af26f3c87cb48f43d
+          surfaceAxis: XZ
+        - label: Rim
+          min: 0.28125, -0.42825, 0.09375
+          max: 0.34375, -0.21875, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArtd240fbf507035669c8c4
+          surfaceAxis: XZ
+        - label: Cradle
+          min: -0.0625, -0.36925, 0.09375
+          max: 0.28125, -0.21875, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt867d95d12df0b3ebd41f
+          surfaceAxis: XZ
+    light-charging:
+      delays:
+      - 0.3
+      - 0.3
+      - 0.3
+      - 0.3
+      frames:
+      - parts:
+        - label: Base
+          min: -0.3125, -0.453125, 0
+          max: 0.34375, -0.21875, 0.09375
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt16f975150539a24dbd08
+          surfaceAxis: XZ
+        - label: Left rim
+          min: -0.3125, -0.42825, 0.09375
+          max: -0.28125, -0.21875, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArtd5b328b4da5f864e6666
+          surfaceAxis: XZ
+        - label: Cap
+          min: -0.28125, -0.39425, 0.375
+          max: -0.09375, -0.21875, 0.53125
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArtf72916373a37bee11310
+          surfaceAxis: XZ
+        - label: Tower
+          min: -0.28125, -0.40925, 0.125
+          max: -0.21875, -0.21875, 0.375
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArte628f38ac3a938e36f80
+          surfaceAxis: XZ
+        - label: Tower
+          min: -0.15625, -0.40925, 0.125
+          max: -0.09375, -0.21875, 0.375
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArtdf34684c296383992ebf
+          surfaceAxis: XZ
+        - label: Gauge
+          min: -0.21875, -0.40325, 0.3125
+          max: -0.15625, -0.21875, 0.375
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt773f495017a53962a546
+          surfaceAxis: XZ
+        - label: Gauge
+          min: -0.21875, -0.40325, 0.25
+          max: -0.15625, -0.21875, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt773f495017a53962a546
+          surfaceAxis: XZ
+        - label: Gauge
+          min: -0.21875, -0.40325, 0.1875
+          max: -0.15625, -0.21875, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt773f495017a53962a546
+          surfaceAxis: XZ
+        - label: Gauge
+          min: -0.21875, -0.40325, 0.125
+          max: -0.15625, -0.21875, 0.1875
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt3f297c96143834aba8a6
+          surfaceAxis: XZ
+          unshaded: true
+        - label: Support
+          min: -0.28125, -0.41925, 0.09375
+          max: -0.09375, -0.21875, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt0fea2be50c415d9cbc8f
+          surfaceAxis: XZ
+        - label: Contact
+          min: -0.09375, -0.40025, 0.09375
+          max: -0.0625, -0.21875, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt9cf04584d6b7e61269bf
+          surfaceAxis: XZ
+        - label: Rim
+          min: 0.28125, -0.42825, 0.09375
+          max: 0.34375, -0.21875, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArtd240fbf507035669c8c4
+          surfaceAxis: XZ
+        - label: Cell
+          min: -0.0625, -0.44225, 0.25
+          max: 0.28125, -0.21875, 0.40625
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt280ca2967d30d921bb25
+          surfaceAxis: XZ
+        - label: Cell
+          min: -0.0625, -0.44225, 0.1875
+          max: 0.0625, -0.21875, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt3839db353161a949eb71
+          surfaceAxis: XZ
+        - label: Indicator
+          min: 0.0625, -0.44225, 0.1875
+          max: 0.125, -0.21875, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt77fb577268811ae40781
+          surfaceAxis: XZ
+          unshaded: true
+        - label: Cell
+          min: 0.125, -0.44225, 0.1875
+          max: 0.28125, -0.21875, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt0eeea5026977cee619c9
+          surfaceAxis: XZ
+        - label: Cell
+          min: -0.0625, -0.44225, 0.09375
+          max: 0.28125, -0.21875, 0.1875
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt16f9c5ee195aff4a24fd
+          surfaceAxis: XZ
+      - parts:
+        - label: Base
+          min: -0.3125, -0.453125, 0
+          max: 0.34375, -0.21875, 0.09375
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt16f975150539a24dbd08
+          surfaceAxis: XZ
+        - label: Left rim
+          min: -0.3125, -0.42825, 0.09375
+          max: -0.28125, -0.21875, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArtd5b328b4da5f864e6666
+          surfaceAxis: XZ
+        - label: Cap
+          min: -0.28125, -0.39425, 0.375
+          max: -0.09375, -0.21875, 0.53125
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArtf72916373a37bee11310
+          surfaceAxis: XZ
+        - label: Tower
+          min: -0.28125, -0.40925, 0.125
+          max: -0.21875, -0.21875, 0.375
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArte628f38ac3a938e36f80
+          surfaceAxis: XZ
+        - label: Tower
+          min: -0.15625, -0.40925, 0.125
+          max: -0.09375, -0.21875, 0.375
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArtdf34684c296383992ebf
+          surfaceAxis: XZ
+        - label: Gauge
+          min: -0.21875, -0.40325, 0.3125
+          max: -0.15625, -0.21875, 0.375
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt773f495017a53962a546
+          surfaceAxis: XZ
+        - label: Gauge
+          min: -0.21875, -0.40325, 0.25
+          max: -0.15625, -0.21875, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt773f495017a53962a546
+          surfaceAxis: XZ
+        - label: Gauge
+          min: -0.21875, -0.40325, 0.1875
+          max: -0.15625, -0.21875, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt4e6dfeb63921f32d41b2
+          surfaceAxis: XZ
+          unshaded: true
+        - label: Gauge
+          min: -0.21875, -0.40325, 0.125
+          max: -0.15625, -0.21875, 0.1875
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt3f297c96143834aba8a6
+          surfaceAxis: XZ
+          unshaded: true
+        - label: Support
+          min: -0.28125, -0.41925, 0.09375
+          max: -0.09375, -0.21875, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt0fea2be50c415d9cbc8f
+          surfaceAxis: XZ
+        - label: Contact
+          min: -0.09375, -0.40025, 0.09375
+          max: -0.0625, -0.21875, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt9cf04584d6b7e61269bf
+          surfaceAxis: XZ
+        - label: Rim
+          min: 0.28125, -0.42825, 0.09375
+          max: 0.34375, -0.21875, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArtd240fbf507035669c8c4
+          surfaceAxis: XZ
+        - label: Cell
+          min: -0.0625, -0.44225, 0.25
+          max: 0.28125, -0.21875, 0.40625
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt280ca2967d30d921bb25
+          surfaceAxis: XZ
+        - label: Cell
+          min: -0.0625, -0.44225, 0.1875
+          max: 0.0625, -0.21875, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt3839db353161a949eb71
+          surfaceAxis: XZ
+        - label: Indicator
+          min: 0.0625, -0.44225, 0.1875
+          max: 0.125, -0.21875, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt77fb577268811ae40781
+          surfaceAxis: XZ
+          unshaded: true
+        - label: Cell
+          min: 0.125, -0.44225, 0.1875
+          max: 0.28125, -0.21875, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt0eeea5026977cee619c9
+          surfaceAxis: XZ
+        - label: Cell
+          min: -0.0625, -0.44225, 0.09375
+          max: 0.28125, -0.21875, 0.1875
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt16f9c5ee195aff4a24fd
+          surfaceAxis: XZ
+      - parts:
+        - label: Base
+          min: -0.3125, -0.453125, 0
+          max: 0.34375, -0.21875, 0.09375
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt16f975150539a24dbd08
+          surfaceAxis: XZ
+        - label: Left rim
+          min: -0.3125, -0.42825, 0.09375
+          max: -0.28125, -0.21875, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArtd5b328b4da5f864e6666
+          surfaceAxis: XZ
+        - label: Cap
+          min: -0.28125, -0.39425, 0.375
+          max: -0.09375, -0.21875, 0.53125
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArtf72916373a37bee11310
+          surfaceAxis: XZ
+        - label: Tower
+          min: -0.28125, -0.40925, 0.125
+          max: -0.21875, -0.21875, 0.375
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArte628f38ac3a938e36f80
+          surfaceAxis: XZ
+        - label: Tower
+          min: -0.15625, -0.40925, 0.125
+          max: -0.09375, -0.21875, 0.375
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArtdf34684c296383992ebf
+          surfaceAxis: XZ
+        - label: Gauge
+          min: -0.21875, -0.40325, 0.3125
+          max: -0.15625, -0.21875, 0.375
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt773f495017a53962a546
+          surfaceAxis: XZ
+        - label: Gauge
+          min: -0.21875, -0.40325, 0.25
+          max: -0.15625, -0.21875, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt4e6dfeb63921f32d41b2
+          surfaceAxis: XZ
+          unshaded: true
+        - label: Gauge
+          min: -0.21875, -0.40325, 0.1875
+          max: -0.15625, -0.21875, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt4e6dfeb63921f32d41b2
+          surfaceAxis: XZ
+          unshaded: true
+        - label: Gauge
+          min: -0.21875, -0.40325, 0.125
+          max: -0.15625, -0.21875, 0.1875
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt3f297c96143834aba8a6
+          surfaceAxis: XZ
+          unshaded: true
+        - label: Support
+          min: -0.28125, -0.41925, 0.09375
+          max: -0.09375, -0.21875, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt0fea2be50c415d9cbc8f
+          surfaceAxis: XZ
+        - label: Contact
+          min: -0.09375, -0.40025, 0.09375
+          max: -0.0625, -0.21875, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt9cf04584d6b7e61269bf
+          surfaceAxis: XZ
+        - label: Rim
+          min: 0.28125, -0.42825, 0.09375
+          max: 0.34375, -0.21875, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArtd240fbf507035669c8c4
+          surfaceAxis: XZ
+        - label: Cell
+          min: -0.0625, -0.44225, 0.25
+          max: 0.28125, -0.21875, 0.40625
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt280ca2967d30d921bb25
+          surfaceAxis: XZ
+        - label: Cell
+          min: -0.0625, -0.44225, 0.1875
+          max: 0.0625, -0.21875, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt3839db353161a949eb71
+          surfaceAxis: XZ
+        - label: Indicator
+          min: 0.0625, -0.44225, 0.1875
+          max: 0.125, -0.21875, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt77fb577268811ae40781
+          surfaceAxis: XZ
+          unshaded: true
+        - label: Cell
+          min: 0.125, -0.44225, 0.1875
+          max: 0.28125, -0.21875, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt0eeea5026977cee619c9
+          surfaceAxis: XZ
+        - label: Cell
+          min: -0.0625, -0.44225, 0.09375
+          max: 0.28125, -0.21875, 0.1875
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt16f9c5ee195aff4a24fd
+          surfaceAxis: XZ
+      - parts:
+        - label: Base
+          min: -0.3125, -0.453125, 0
+          max: 0.34375, -0.21875, 0.09375
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt16f975150539a24dbd08
+          surfaceAxis: XZ
+        - label: Left rim
+          min: -0.3125, -0.42825, 0.09375
+          max: -0.28125, -0.21875, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArtd5b328b4da5f864e6666
+          surfaceAxis: XZ
+        - label: Cap
+          min: -0.28125, -0.39425, 0.375
+          max: -0.09375, -0.21875, 0.53125
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArtf72916373a37bee11310
+          surfaceAxis: XZ
+        - label: Tower
+          min: -0.28125, -0.40925, 0.125
+          max: -0.21875, -0.21875, 0.375
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArte628f38ac3a938e36f80
+          surfaceAxis: XZ
+        - label: Tower
+          min: -0.15625, -0.40925, 0.125
+          max: -0.09375, -0.21875, 0.375
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArtdf34684c296383992ebf
+          surfaceAxis: XZ
+        - label: Gauge
+          min: -0.21875, -0.40325, 0.3125
+          max: -0.15625, -0.21875, 0.375
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArtcd41521ae0b4865fc568
+          surfaceAxis: XZ
+          unshaded: true
+        - label: Gauge
+          min: -0.21875, -0.40325, 0.25
+          max: -0.15625, -0.21875, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt4e6dfeb63921f32d41b2
+          surfaceAxis: XZ
+          unshaded: true
+        - label: Gauge
+          min: -0.21875, -0.40325, 0.1875
+          max: -0.15625, -0.21875, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt4e6dfeb63921f32d41b2
+          surfaceAxis: XZ
+          unshaded: true
+        - label: Gauge
+          min: -0.21875, -0.40325, 0.125
+          max: -0.15625, -0.21875, 0.1875
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt3f297c96143834aba8a6
+          surfaceAxis: XZ
+          unshaded: true
+        - label: Support
+          min: -0.28125, -0.41925, 0.09375
+          max: -0.09375, -0.21875, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt0fea2be50c415d9cbc8f
+          surfaceAxis: XZ
+        - label: Contact
+          min: -0.09375, -0.40025, 0.09375
+          max: -0.0625, -0.21875, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt9cf04584d6b7e61269bf
+          surfaceAxis: XZ
+        - label: Rim
+          min: 0.28125, -0.42825, 0.09375
+          max: 0.34375, -0.21875, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArtd240fbf507035669c8c4
+          surfaceAxis: XZ
+        - label: Cell
+          min: -0.0625, -0.44225, 0.25
+          max: 0.28125, -0.21875, 0.40625
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt280ca2967d30d921bb25
+          surfaceAxis: XZ
+        - label: Cell
+          min: -0.0625, -0.44225, 0.1875
+          max: 0.0625, -0.21875, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt3839db353161a949eb71
+          surfaceAxis: XZ
+        - label: Indicator
+          min: 0.0625, -0.44225, 0.1875
+          max: 0.125, -0.21875, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt77fb577268811ae40781
+          surfaceAxis: XZ
+          unshaded: true
+        - label: Cell
+          min: 0.125, -0.44225, 0.1875
+          max: 0.28125, -0.21875, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt0eeea5026977cee619c9
+          surfaceAxis: XZ
+        - label: Cell
+          min: -0.0625, -0.44225, 0.09375
+          max: 0.28125, -0.21875, 0.1875
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt16f9c5ee195aff4a24fd
+          surfaceAxis: XZ
+    light-charged:
+      delays:
+      - 0.6
+      - 0.6
+      frames:
+      - parts:
+        - label: Base
+          min: -0.3125, -0.453125, 0
+          max: 0.34375, -0.21875, 0.09375
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt16f975150539a24dbd08
+          surfaceAxis: XZ
+        - label: Left rim
+          min: -0.3125, -0.42825, 0.09375
+          max: -0.28125, -0.21875, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArtd5b328b4da5f864e6666
+          surfaceAxis: XZ
+        - label: Cap
+          min: -0.28125, -0.39425, 0.375
+          max: -0.09375, -0.21875, 0.53125
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArtf72916373a37bee11310
+          surfaceAxis: XZ
+        - label: Tower
+          min: -0.28125, -0.40925, 0.125
+          max: -0.21875, -0.21875, 0.375
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArte628f38ac3a938e36f80
+          surfaceAxis: XZ
+        - label: Tower
+          min: -0.15625, -0.40925, 0.125
+          max: -0.09375, -0.21875, 0.375
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArtdf34684c296383992ebf
+          surfaceAxis: XZ
+        - label: Gauge
+          min: -0.21875, -0.40325, 0.3125
+          max: -0.15625, -0.21875, 0.375
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArtcd41521ae0b4865fc568
+          surfaceAxis: XZ
+          unshaded: true
+        - label: Gauge
+          min: -0.21875, -0.40325, 0.25
+          max: -0.15625, -0.21875, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt4e6dfeb63921f32d41b2
+          surfaceAxis: XZ
+          unshaded: true
+        - label: Gauge
+          min: -0.21875, -0.40325, 0.1875
+          max: -0.15625, -0.21875, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt4e6dfeb63921f32d41b2
+          surfaceAxis: XZ
+          unshaded: true
+        - label: Gauge
+          min: -0.21875, -0.40325, 0.125
+          max: -0.15625, -0.21875, 0.1875
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt3f297c96143834aba8a6
+          surfaceAxis: XZ
+          unshaded: true
+        - label: Support
+          min: -0.28125, -0.41925, 0.09375
+          max: -0.09375, -0.21875, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt0fea2be50c415d9cbc8f
+          surfaceAxis: XZ
+        - label: Contact
+          min: -0.09375, -0.40025, 0.09375
+          max: -0.0625, -0.21875, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt9cf04584d6b7e61269bf
+          surfaceAxis: XZ
+        - label: Rim
+          min: 0.28125, -0.42825, 0.09375
+          max: 0.34375, -0.21875, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArtd240fbf507035669c8c4
+          surfaceAxis: XZ
+        - label: Cell
+          min: -0.0625, -0.44225, 0.25
+          max: 0.28125, -0.21875, 0.40625
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt280ca2967d30d921bb25
+          surfaceAxis: XZ
+        - label: Cell
+          min: -0.0625, -0.44225, 0.1875
+          max: 0.0625, -0.21875, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt3839db353161a949eb71
+          surfaceAxis: XZ
+        - label: Indicator
+          min: 0.0625, -0.44225, 0.1875
+          max: 0.125, -0.21875, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt49abacabf9c8b993e221
+          surfaceAxis: XZ
+          unshaded: true
+        - label: Cell
+          min: 0.125, -0.44225, 0.1875
+          max: 0.28125, -0.21875, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt0eeea5026977cee619c9
+          surfaceAxis: XZ
+        - label: Cell
+          min: -0.0625, -0.44225, 0.09375
+          max: 0.28125, -0.21875, 0.1875
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt16f9c5ee195aff4a24fd
+          surfaceAxis: XZ
+      - parts:
+        - label: Base
+          min: -0.3125, -0.453125, 0
+          max: 0.34375, -0.21875, 0.09375
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt16f975150539a24dbd08
+          surfaceAxis: XZ
+        - label: Left rim
+          min: -0.3125, -0.42825, 0.09375
+          max: -0.28125, -0.21875, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArtd5b328b4da5f864e6666
+          surfaceAxis: XZ
+        - label: Cap
+          min: -0.28125, -0.39425, 0.375
+          max: -0.09375, -0.21875, 0.53125
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArtf72916373a37bee11310
+          surfaceAxis: XZ
+        - label: Tower
+          min: -0.28125, -0.40925, 0.125
+          max: -0.21875, -0.21875, 0.375
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArte628f38ac3a938e36f80
+          surfaceAxis: XZ
+        - label: Tower
+          min: -0.15625, -0.40925, 0.125
+          max: -0.09375, -0.21875, 0.375
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArtdf34684c296383992ebf
+          surfaceAxis: XZ
+        - label: Gauge
+          min: -0.21875, -0.40325, 0.3125
+          max: -0.15625, -0.21875, 0.375
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt773f495017a53962a546
+          surfaceAxis: XZ
+        - label: Gauge
+          min: -0.21875, -0.40325, 0.25
+          max: -0.15625, -0.21875, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt773f495017a53962a546
+          surfaceAxis: XZ
+        - label: Gauge
+          min: -0.21875, -0.40325, 0.1875
+          max: -0.15625, -0.21875, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt773f495017a53962a546
+          surfaceAxis: XZ
+        - label: Gauge
+          min: -0.21875, -0.40325, 0.125
+          max: -0.15625, -0.21875, 0.1875
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt773f495017a53962a546
+          surfaceAxis: XZ
+        - label: Support
+          min: -0.28125, -0.41925, 0.09375
+          max: -0.09375, -0.21875, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt0fea2be50c415d9cbc8f
+          surfaceAxis: XZ
+        - label: Contact
+          min: -0.09375, -0.40025, 0.09375
+          max: -0.0625, -0.21875, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt9cf04584d6b7e61269bf
+          surfaceAxis: XZ
+        - label: Rim
+          min: 0.28125, -0.42825, 0.09375
+          max: 0.34375, -0.21875, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArtd240fbf507035669c8c4
+          surfaceAxis: XZ
+        - label: Cell
+          min: -0.0625, -0.44225, 0.25
+          max: 0.28125, -0.21875, 0.40625
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt280ca2967d30d921bb25
+          surfaceAxis: XZ
+        - label: Cell
+          min: -0.0625, -0.44225, 0.1875
+          max: 0.0625, -0.21875, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt3839db353161a949eb71
+          surfaceAxis: XZ
+        - label: Indicator
+          min: 0.0625, -0.44225, 0.1875
+          max: 0.125, -0.21875, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt49abacabf9c8b993e221
+          surfaceAxis: XZ
+          unshaded: true
+        - label: Cell
+          min: 0.125, -0.44225, 0.1875
+          max: 0.28125, -0.21875, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt0eeea5026977cee619c9
+          surfaceAxis: XZ
+        - label: Cell
+          min: -0.0625, -0.44225, 0.09375
+          max: 0.28125, -0.21875, 0.1875
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt16f9c5ee195aff4a24fd
+          surfaceAxis: XZ
+    light-empty:
+      delays:
+      - 0.8
+      - 0.8
+      frames:
+      - parts:
+        - label: Base
+          min: -0.3125, -0.453125, 0
+          max: 0.34375, -0.21875, 0.09375
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt16f975150539a24dbd08
+          surfaceAxis: XZ
+        - label: Left rim
+          min: -0.3125, -0.42825, 0.09375
+          max: -0.28125, -0.21875, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArtd5b328b4da5f864e6666
+          surfaceAxis: XZ
+        - label: Cap
+          min: -0.28125, -0.39425, 0.375
+          max: -0.09375, -0.21875, 0.53125
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArtf72916373a37bee11310
+          surfaceAxis: XZ
+        - label: Tower
+          min: -0.28125, -0.40925, 0.125
+          max: -0.21875, -0.21875, 0.375
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArte628f38ac3a938e36f80
+          surfaceAxis: XZ
+        - label: Tower
+          min: -0.15625, -0.40925, 0.125
+          max: -0.09375, -0.21875, 0.375
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArtdf34684c296383992ebf
+          surfaceAxis: XZ
+        - label: Gauge
+          min: -0.21875, -0.40325, 0.3125
+          max: -0.15625, -0.21875, 0.375
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt773f495017a53962a546
+          surfaceAxis: XZ
+        - label: Gauge
+          min: -0.21875, -0.40325, 0.25
+          max: -0.15625, -0.21875, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt773f495017a53962a546
+          surfaceAxis: XZ
+        - label: Gauge
+          min: -0.21875, -0.40325, 0.1875
+          max: -0.15625, -0.21875, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt773f495017a53962a546
+          surfaceAxis: XZ
+        - label: Gauge
+          min: -0.21875, -0.40325, 0.125
+          max: -0.15625, -0.21875, 0.1875
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt773f495017a53962a546
+          surfaceAxis: XZ
+        - label: Support
+          min: -0.28125, -0.41925, 0.09375
+          max: -0.09375, -0.21875, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt0fea2be50c415d9cbc8f
+          surfaceAxis: XZ
+        - label: Contact
+          min: -0.09375, -0.40025, 0.09375
+          max: -0.0625, -0.21875, 0.34375
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt3d3af26f3c87cb48f43d
+          surfaceAxis: XZ
+        - label: Rim
+          min: 0.28125, -0.42825, 0.09375
+          max: 0.34375, -0.21875, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArtd240fbf507035669c8c4
+          surfaceAxis: XZ
+        - label: Cradle
+          min: -0.0625, -0.36925, 0.09375
+          max: 0.28125, -0.21875, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt867d95d12df0b3ebd41f
+          surfaceAxis: XZ
+      - parts:
+        - label: Base
+          min: -0.3125, -0.453125, 0
+          max: 0.34375, -0.21875, 0.09375
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt16f975150539a24dbd08
+          surfaceAxis: XZ
+        - label: Left rim
+          min: -0.3125, -0.42825, 0.09375
+          max: -0.28125, -0.21875, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArtd5b328b4da5f864e6666
+          surfaceAxis: XZ
+        - label: Cap
+          min: -0.28125, -0.39425, 0.375
+          max: -0.09375, -0.21875, 0.53125
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArtf72916373a37bee11310
+          surfaceAxis: XZ
+        - label: Tower
+          min: -0.28125, -0.40925, 0.125
+          max: -0.21875, -0.21875, 0.375
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArte628f38ac3a938e36f80
+          surfaceAxis: XZ
+        - label: Tower
+          min: -0.15625, -0.40925, 0.125
+          max: -0.09375, -0.21875, 0.375
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArtdf34684c296383992ebf
+          surfaceAxis: XZ
+        - label: Gauge
+          min: -0.21875, -0.40325, 0.3125
+          max: -0.15625, -0.21875, 0.375
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt773f495017a53962a546
+          surfaceAxis: XZ
+        - label: Gauge
+          min: -0.21875, -0.40325, 0.25
+          max: -0.15625, -0.21875, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt773f495017a53962a546
+          surfaceAxis: XZ
+        - label: Gauge
+          min: -0.21875, -0.40325, 0.1875
+          max: -0.15625, -0.21875, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt773f495017a53962a546
+          surfaceAxis: XZ
+        - label: Gauge
+          min: -0.21875, -0.40325, 0.125
+          max: -0.15625, -0.21875, 0.1875
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt3f297c96143834aba8a6
+          surfaceAxis: XZ
+          unshaded: true
+        - label: Support
+          min: -0.28125, -0.41925, 0.09375
+          max: -0.09375, -0.21875, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt0fea2be50c415d9cbc8f
+          surfaceAxis: XZ
+        - label: Contact
+          min: -0.09375, -0.40025, 0.09375
+          max: -0.0625, -0.21875, 0.34375
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt3d3af26f3c87cb48f43d
+          surfaceAxis: XZ
+        - label: Rim
+          min: 0.28125, -0.42825, 0.09375
+          max: 0.34375, -0.21875, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArtd240fbf507035669c8c4
+          surfaceAxis: XZ
+        - label: Cradle
+          min: -0.0625, -0.36925, 0.09375
+          max: 0.28125, -0.21875, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DShipCellArt867d95d12df0b3ebd41f
+          surfaceAxis: XZ
+  parts: *id001
+  description: Inferred .234375 depth at front of worktop for same-tile stationery. Stock cardinal snap and one
+    direction. Cover replaces four gauge strips only.
+- type: cmu3DSurface
+  id: CMU3DShipCellArt16f975150539a24dbd08
+  atlasIndex: 47759
+  texture: /Textures/CMU14/ThreeD/ShipCellCharger/CMU3DShipCellArt16f975150539a24dbd08.png
+- type: cmu3DSurface
+  id: CMU3DShipCellArtd5b328b4da5f864e6666
+  atlasIndex: 47760
+  texture: /Textures/CMU14/ThreeD/ShipCellCharger/CMU3DShipCellArtd5b328b4da5f864e6666.png
+- type: cmu3DSurface
+  id: CMU3DShipCellArtf72916373a37bee11310
+  atlasIndex: 47761
+  texture: /Textures/CMU14/ThreeD/ShipCellCharger/CMU3DShipCellArtf72916373a37bee11310.png
+- type: cmu3DSurface
+  id: CMU3DShipCellArte628f38ac3a938e36f80
+  atlasIndex: 47762
+  texture: /Textures/CMU14/ThreeD/ShipCellCharger/CMU3DShipCellArte628f38ac3a938e36f80.png
+- type: cmu3DSurface
+  id: CMU3DShipCellArtdf34684c296383992ebf
+  atlasIndex: 47763
+  texture: /Textures/CMU14/ThreeD/ShipCellCharger/CMU3DShipCellArtdf34684c296383992ebf.png
+- type: cmu3DSurface
+  id: CMU3DShipCellArt773f495017a53962a546
+  atlasIndex: 47764
+  texture: /Textures/CMU14/ThreeD/ShipCellCharger/CMU3DShipCellArt773f495017a53962a546.png
+- type: cmu3DSurface
+  id: CMU3DShipCellArt0fea2be50c415d9cbc8f
+  atlasIndex: 47765
+  texture: /Textures/CMU14/ThreeD/ShipCellCharger/CMU3DShipCellArt0fea2be50c415d9cbc8f.png
+- type: cmu3DSurface
+  id: CMU3DShipCellArt3d3af26f3c87cb48f43d
+  atlasIndex: 47766
+  texture: /Textures/CMU14/ThreeD/ShipCellCharger/CMU3DShipCellArt3d3af26f3c87cb48f43d.png
+- type: cmu3DSurface
+  id: CMU3DShipCellArtd240fbf507035669c8c4
+  atlasIndex: 47767
+  texture: /Textures/CMU14/ThreeD/ShipCellCharger/CMU3DShipCellArtd240fbf507035669c8c4.png
+- type: cmu3DSurface
+  id: CMU3DShipCellArt867d95d12df0b3ebd41f
+  atlasIndex: 47768
+  texture: /Textures/CMU14/ThreeD/ShipCellCharger/CMU3DShipCellArt867d95d12df0b3ebd41f.png
+- type: cmu3DSurface
+  id: CMU3DShipCellArt9cf04584d6b7e61269bf
+  atlasIndex: 47769
+  texture: /Textures/CMU14/ThreeD/ShipCellCharger/CMU3DShipCellArt9cf04584d6b7e61269bf.png
+- type: cmu3DSurface
+  id: CMU3DShipCellArt280ca2967d30d921bb25
+  atlasIndex: 47770
+  texture: /Textures/CMU14/ThreeD/ShipCellCharger/CMU3DShipCellArt280ca2967d30d921bb25.png
+- type: cmu3DSurface
+  id: CMU3DShipCellArt3839db353161a949eb71
+  atlasIndex: 47771
+  texture: /Textures/CMU14/ThreeD/ShipCellCharger/CMU3DShipCellArt3839db353161a949eb71.png
+- type: cmu3DSurface
+  id: CMU3DShipCellArt0cac1a8ae8795f793936
+  atlasIndex: 47772
+  texture: /Textures/CMU14/ThreeD/ShipCellCharger/CMU3DShipCellArt0cac1a8ae8795f793936.png
+- type: cmu3DSurface
+  id: CMU3DShipCellArt0eeea5026977cee619c9
+  atlasIndex: 47773
+  texture: /Textures/CMU14/ThreeD/ShipCellCharger/CMU3DShipCellArt0eeea5026977cee619c9.png
+- type: cmu3DSurface
+  id: CMU3DShipCellArt16f9c5ee195aff4a24fd
+  atlasIndex: 47774
+  texture: /Textures/CMU14/ThreeD/ShipCellCharger/CMU3DShipCellArt16f9c5ee195aff4a24fd.png
+- type: cmu3DSurface
+  id: CMU3DShipCellArtd013d1bc9cd5986003ff
+  atlasIndex: 47775
+  texture: /Textures/CMU14/ThreeD/ShipCellCharger/CMU3DShipCellArtd013d1bc9cd5986003ff.png
+- type: cmu3DSurface
+  id: CMU3DShipCellArt20c864f0fcccc39f7f75
+  atlasIndex: 47776
+  texture: /Textures/CMU14/ThreeD/ShipCellCharger/CMU3DShipCellArt20c864f0fcccc39f7f75.png
+- type: cmu3DSurface
+  id: CMU3DShipCellArtde62b72c249259cb5fa5
+  atlasIndex: 47777
+  texture: /Textures/CMU14/ThreeD/ShipCellCharger/CMU3DShipCellArtde62b72c249259cb5fa5.png
+- type: cmu3DSurface
+  id: CMU3DShipCellArt01aa87b104e5ae04028d
+  atlasIndex: 47778
+  texture: /Textures/CMU14/ThreeD/ShipCellCharger/CMU3DShipCellArt01aa87b104e5ae04028d.png
+- type: cmu3DSurface
+  id: CMU3DShipCellArt3f297c96143834aba8a6
+  atlasIndex: 47779
+  texture: /Textures/CMU14/ThreeD/ShipCellCharger/CMU3DShipCellArt3f297c96143834aba8a6.png
+- type: cmu3DSurface
+  id: CMU3DShipCellArt77fb577268811ae40781
+  atlasIndex: 47780
+  texture: /Textures/CMU14/ThreeD/ShipCellCharger/CMU3DShipCellArt77fb577268811ae40781.png
+- type: cmu3DSurface
+  id: CMU3DShipCellArt4e6dfeb63921f32d41b2
+  atlasIndex: 47781
+  texture: /Textures/CMU14/ThreeD/ShipCellCharger/CMU3DShipCellArt4e6dfeb63921f32d41b2.png
+- type: cmu3DSurface
+  id: CMU3DShipCellArtcd41521ae0b4865fc568
+  atlasIndex: 47782
+  texture: /Textures/CMU14/ThreeD/ShipCellCharger/CMU3DShipCellArtcd41521ae0b4865fc568.png
+- type: cmu3DSurface
+  id: CMU3DShipCellArt49abacabf9c8b993e221
+  atlasIndex: 47783
+  texture: /Textures/CMU14/ThreeD/ShipCellCharger/CMU3DShipCellArt49abacabf9c8b993e221.png

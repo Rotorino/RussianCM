@@ -1,0 +1,27 @@
+- type: entity
+  parent: CMUHeadsetGovforMarineAuxiliary
+  id: CMUHeadsetGovforCorpsman
+  name: GOVFOR corpsman headset
+  description: A squad headset with auxiliary and JTAC channels for coordinating casualty pickup with pilots.
+  components:
+  - type: ContainerFill
+    containers:
+      key_slots:
+      - AU14EncryptionKeyGovfor
+      - CMUEncryptionKeyGovforMedical
+      - AU14EncryptionKeyGovforIntel
+      - AU14EncryptionKeyGovforJTAC
+
+- type: entity
+  parent: CMUHeadsetOpforMarineAuxiliary
+  id: CMUHeadsetOpforCorpsman
+  name: OPFOR corpsman headset
+  description: A squad headset with auxiliary and JTAC channels for coordinating casualty pickup with pilots.
+  components:
+  - type: ContainerFill
+    containers:
+      key_slots:
+      - AU14EncryptionKeyOpfor
+      - CMUEncryptionKeyOpforMedical
+      - AU14EncryptionKeyOpforIntel
+      - AU14EncryptionKeyOpforJTAC

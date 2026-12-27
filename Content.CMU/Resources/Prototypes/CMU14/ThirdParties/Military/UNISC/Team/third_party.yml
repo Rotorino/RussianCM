@@ -1,4 +1,14 @@
 - type: partySpawn
+  id: CMUColonyFallUNISCSpawn
+  leadersToSpawn:
+    AU14JobUNISCSquadleader: 1
+  gruntsToSpawn:
+    AU14JobUNISCRifleman: 2
+    AU14JobUNISCCorpsman: 1
+  scalewithpop: false
+  spawnTogether: true
+
+- type: partySpawn
   id: UNISCTeamSpawn
   leadersToSpawn:
     AU14JobUNISCPltOpsCO: 1
@@ -44,6 +54,7 @@
 - type: thirdParty
   parent: UNISCTeamParty
   id: CMUUNISCMohawk
+  allowSavedCharacters: true
   displayName: cmu-third-party-unisc-mohawk
   partyspawn: CMUUNISCMohawkSpawn
   dropshippath: /Maps/CMU14/Dropships/Mohawk/omaha_deployment.yml

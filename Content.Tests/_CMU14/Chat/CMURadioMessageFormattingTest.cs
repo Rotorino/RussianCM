@@ -70,6 +70,32 @@ public sealed class CMURadioMessageFormattingTest : ContentUnitTest
             "The legacy presentation still needs one channel label in its wrapper.");
     }
 
+    [TestCase("ru-RU", false)]
+    [TestCase("ru-RU", true)]
+    [TestCase("en-US", false)]
+    [TestCase("en-US", true)]
+    public void RadioCallsignSurvivesChannelPrefixRemoval(string locale, bool bold)
+    {
+        var localization = IoCManager.Resolve<ILocalizationManager>();
+        localization.SetCulture(new CultureInfo(locale, false));
+        const string body = "Сотрудника ВП ко входу в бриг.";
+        const string callsign = "ХАОС 05-3";
+        var verb = locale == "ru-RU" ? "говорит" : "says";
+        var markup = localization.GetString(bold ? "cmu-chat-radio-callsign-wrap-bold" : "cmu-chat-radio-callsign-wrap",
+            ("color", "#E92211"), ("fontType", "NotoSans"), ("fontSize", 12),
+            ("channel", @"\[ВОЕНПОЛ\]"), ("name", callsign), ("verb", verb), ("message", body));
+        var formatted = FormattedMessage.FromMarkupOrThrow(markup);
+        var message = new ChatMessage(ChatChannel.Radio, body, markup, default, null,
+            display: new ChatDisplayMetadata(ChatDisplayKind.Radio, senderName: callsign, channelLabel: "ВОЕНПОЛ"));
+        var output = CMUChatMessageFormatting.StripChannelPrefix(formatted, message);
+
+        var quoted = locale == "ru-RU" ? $"\"{body}\"" : $"“{body}”";
+        Assert.That(output.ToString(), Is.EqualTo($"{callsign} {verb}, {quoted}"));
+        Assert.That(formatted.ToString(), Does.StartWith("[ВОЕНПОЛ]"));
+        Assert.That(markup, Does.Contain($"[bold]{callsign}[/bold]"));
+        Assert.That(markup.Contains($"[bold]{quoted}[/bold]"), Is.EqualTo(bold));
+    }
+
     [TestCase("ru-RU")]
     [TestCase("en-US")]
     public void InterceptWrapperDoesNotRevealAutomaticSenderIdentity(string locale)

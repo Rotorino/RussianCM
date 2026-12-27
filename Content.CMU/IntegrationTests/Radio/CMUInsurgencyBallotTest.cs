@@ -13,6 +13,38 @@ public sealed class CMUInsurgencyBallotTest : GameTest
 {
     public override PoolSettings PoolSettings => new() { Connected = true };
 
+    // RuMC edit start: test factions
+    [TestPrototypes]
+    private const string Prototypes = """
+    - type: cmuInsurgencyFaction
+      id: RuMCTestBallotAny
+      ballotId: 9001
+      opposesAll: true
+      ruMCBallot: true
+      definition:
+        metadata:
+          title: Test Ballot Any
+    - type: cmuInsurgencyFaction
+      id: RuMCTestBallotAvailable
+      ballotId: 9002
+      ruMCBallot: true
+      definition:
+        metadata:
+          title: Test Ballot Available
+          opposedGovforFactions:
+          - UPP
+    - type: cmuInsurgencyFaction
+      id: RuMCTestBallotUnavailable
+      ballotId: 9003
+      ruMCBallot: true
+      definition:
+        metadata:
+          title: Test Ballot Unavailable
+          opposedGovforFactions:
+          - USCM
+    """;
+    // RuMC edit end
+
     [Test]
     public async Task CellMembersVoteForAnAvailableFactionPrototype()
     {
@@ -30,24 +62,28 @@ public sealed class CMUInsurgencyBallotTest : GameTest
                 SEntMan.EnsureComponent<InsurgencyPendingFactionSelectionComponent>(body);
                 Server.PlayerMan.SetAttachedEntity(member, body);
             }
-            var clf = SProtoMan.Index<CMUInsurgencyFactionPrototype>("CMUInsforCLF");
-            var atnr = SProtoMan.Index<CMUInsurgencyFactionPrototype>("CMUInsforATNR");
-            var unavailable = SProtoMan.Index<CMUInsurgencyFactionPrototype>("CMUInsforUPPCLF");
-            Assert.That(ballot.Vote(lead, clf.BallotId), Is.True);
+            // RuMC edit start
+            var any = SProtoMan.Index<CMUInsurgencyFactionPrototype>("RuMCTestBallotAny");
+            var available = SProtoMan.Index<CMUInsurgencyFactionPrototype>("RuMCTestBallotAvailable");
+            var unavailable = SProtoMan.Index<CMUInsurgencyFactionPrototype>("RuMCTestBallotUnavailable");
+            Assert.That(ballot.Vote(lead, any.BallotId), Is.True);
+            // RuMC edit end
             Assert.That(ballot.Vote(lead, unavailable.BallotId), Is.False);
-            Assert.That(ballot.Vote(recruits[0], atnr.BallotId), Is.True);
-            ballot.SetExclusions(recruits[1], [atnr.BallotId]);
-            Assert.That(ballot.Vote(recruits[1], atnr.BallotId), Is.False);
+            // RuMC edit start
+            Assert.That(ballot.Vote(recruits[0], available.BallotId), Is.True);
+            ballot.SetExclusions(recruits[1], [available.BallotId]);
+            Assert.That(ballot.Vote(recruits[1], available.BallotId), Is.False);
+            // RuMC edit end
             ballot.SetExclusions(recruits[1], []);
-            Assert.That(ballot.Vote(recruits[1], atnr.BallotId), Is.True);
+            Assert.That(ballot.Vote(recruits[1], available.BallotId), Is.True); // RuMC edit
         });
 
         await Pair.RunSeconds(46);
         await Server.WaitAssertion(() =>
         {
-            var atnr = SProtoMan.Index<CMUInsurgencyFactionPrototype>("CMUInsforATNR");
+            var available = SProtoMan.Index<CMUInsurgencyFactionPrototype>("RuMCTestBallotAvailable"); // RuMC edit
             var active = Server.System<InsurgencyFactionApplySystem>().GetActiveFaction();
-            Assert.That(active?.Metadata.Title, Is.EqualTo(FactionMetadata.Localize(atnr.Definition.Metadata.Title)));
+            Assert.That(active?.Metadata.Title, Is.EqualTo(FactionMetadata.Localize(available.Definition.Metadata.Title))); // RuMC edit
         });
     }
 }

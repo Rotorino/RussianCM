@@ -1,0 +1,206 @@
+- type: cmu3DModel
+  id: CMU3DHunterSideMonitorEast
+  label: Hunter side monitor
+  sourcePrototypes:
+  - CMUHunterShipPlacedCMUYautjaStructureYautjaMachinesSmallmonitorEastOffset16x0
+  referencePrototype: CMUHunterShipPlacedCMUYautjaStructureYautjaMachinesSmallmonitorEastOffset16x0
+  referenceRsi: CMU14/Yautja/Structures/yautja_machines.rsi
+  status: draft
+  sourcePinnedFacing: true
+  referenceDirection: 2
+  sourceDirections: 4
+  referenceState: smallmonitor
+  sourceSpriteOffset: 0.5,0
+  groundOffset: 0,0
+  parts: &id001
+  - label: housing
+    min: 0.42825, 0.163352, 1.694375
+    max: 0.522, 0.276989, 1.725625
+    color: '#FFFFFF'
+    surface: CMU3DHunterSideMonitorArteba91a3ffd6dbec11139
+    surfaceAxis: YZ
+  - label: housing
+    min: 0.42825, -0.177557, 1.663125
+    max: 0.522, 0.333807, 1.694375
+    color: '#FFFFFF'
+    surface: CMU3DHunterSideMonitorArt95f4774278082e49e81b
+    surfaceAxis: YZ
+  - label: housing
+    min: 0.42825, -0.234375, 1.631875
+    max: 0.522, 0.333807, 1.663125
+    color: '#FFFFFF'
+    surface: CMU3DHunterSideMonitorArt6eb63ae3ddad4da99141
+    surfaceAxis: YZ
+  - label: housing
+    min: 0.42825, -0.234375, 1.600625
+    max: 0.522, 0.390625, 1.631875
+    color: '#FFFFFF'
+    surface: CMU3DHunterSideMonitorArt1f598db85c918f4c85b7
+    surfaceAxis: YZ
+  - label: housing
+    min: 0.42825, 0.22017, 1.319375
+    max: 0.522, 0.390625, 1.600625
+    color: '#FFFFFF'
+    surface: CMU3DHunterSideMonitorArt1a6adfac28474678bc3f
+    surfaceAxis: YZ
+  - label: housing
+    min: 0.42825, -0.234375, 1.319375
+    max: 0.522, -0.120739, 1.600625
+    color: '#FFFFFF'
+    surface: CMU3DHunterSideMonitorArt57ae04ab5a5c8b95bb0b
+    surfaceAxis: YZ
+  - label: housing
+    min: 0.42825, -0.234375, 1.288125
+    max: 0.522, 0.390625, 1.319375
+    color: '#FFFFFF'
+    surface: CMU3DHunterSideMonitorArt797c33798e7786e0987f
+    surfaceAxis: YZ
+  - label: housing
+    min: 0.42825, -0.177557, 1.225625
+    max: 0.522, 0.390625, 1.288125
+    color: '#FFFFFF'
+    surface: CMU3DHunterSideMonitorArt875aa70c24b110b4a48c
+    surfaceAxis: YZ
+  - label: housing
+    min: 0.42825, -0.120739, 1.194375
+    max: 0.522, 0.390625, 1.225625
+    color: '#FFFFFF'
+    surface: CMU3DHunterSideMonitorArtdedfca88e425d9e5e332
+    surfaceAxis: YZ
+  - label: glass
+    min: 0.443875, -0.120739, 1.319375
+    max: 0.522, 0.22017, 1.600625
+    color: '#FFFFFF'
+    surface: CMU3DHunterSideMonitorArt84c74bc995d83ea292d6
+    surfaceAxis: YZ
+  spriteStates:
+    smallmonitor:
+      delays:
+      - 1
+      frames:
+      - parts: *id001
+  description: The saved oblique monitor is straightened along its diagonal bezel. The housing meets the measured
+    hull at 0.522 tile. Height, depth and width from the south view are inferred.
+- type: cmu3DModel
+  id: CMU3DHunterSideMonitorWest
+  label: Hunter side monitor
+  sourcePrototypes:
+  - CMUHunterShipPlacedCMUYautjaStructureYautjaMachinesSmallmonitorWestOffsetNeg16x0
+  referencePrototype: CMUHunterShipPlacedCMUYautjaStructureYautjaMachinesSmallmonitorWestOffsetNeg16x0
+  referenceRsi: CMU14/Yautja/Structures/yautja_machines.rsi
+  status: draft
+  sourcePinnedFacing: true
+  referenceDirection: 3
+  sourceDirections: 4
+  referenceState: smallmonitor
+  sourceSpriteOffset: -0.5,0
+  groundOffset: 0,0
+  parts: &id002
+  - label: housing
+    min: -0.522, 0.163352, 1.694375
+    max: -0.42825, 0.276989, 1.725625
+    color: '#FFFFFF'
+    surface: CMU3DHunterSideMonitorArteba91a3ffd6dbec11139
+    surfaceAxis: YZ
+  - label: housing
+    min: -0.522, -0.177557, 1.663125
+    max: -0.42825, 0.333807, 1.694375
+    color: '#FFFFFF'
+    surface: CMU3DHunterSideMonitorArt95f4774278082e49e81b
+    surfaceAxis: YZ
+  - label: housing
+    min: -0.522, -0.234375, 1.631875
+    max: -0.42825, 0.333807, 1.663125
+    color: '#FFFFFF'
+    surface: CMU3DHunterSideMonitorArt6eb63ae3ddad4da99141
+    surfaceAxis: YZ
+  - label: housing
+    min: -0.522, -0.234375, 1.600625
+    max: -0.42825, 0.390625, 1.631875
+    color: '#FFFFFF'
+    surface: CMU3DHunterSideMonitorArt1f598db85c918f4c85b7
+    surfaceAxis: YZ
+  - label: housing
+    min: -0.522, 0.22017, 1.319375
+    max: -0.42825, 0.390625, 1.600625
+    color: '#FFFFFF'
+    surface: CMU3DHunterSideMonitorArt1a6adfac28474678bc3f
+    surfaceAxis: YZ
+  - label: housing
+    min: -0.522, -0.234375, 1.319375
+    max: -0.42825, -0.120739, 1.600625
+    color: '#FFFFFF'
+    surface: CMU3DHunterSideMonitorArt57ae04ab5a5c8b95bb0b
+    surfaceAxis: YZ
+  - label: housing
+    min: -0.522, -0.234375, 1.288125
+    max: -0.42825, 0.390625, 1.319375
+    color: '#FFFFFF'
+    surface: CMU3DHunterSideMonitorArt797c33798e7786e0987f
+    surfaceAxis: YZ
+  - label: housing
+    min: -0.522, -0.177557, 1.225625
+    max: -0.42825, 0.390625, 1.288125
+    color: '#FFFFFF'
+    surface: CMU3DHunterSideMonitorArt875aa70c24b110b4a48c
+    surfaceAxis: YZ
+  - label: housing
+    min: -0.522, -0.120739, 1.194375
+    max: -0.42825, 0.390625, 1.225625
+    color: '#FFFFFF'
+    surface: CMU3DHunterSideMonitorArtdedfca88e425d9e5e332
+    surfaceAxis: YZ
+  - label: glass
+    min: -0.522, -0.120739, 1.319375
+    max: -0.443875, 0.22017, 1.600625
+    color: '#FFFFFF'
+    surface: CMU3DHunterSideMonitorArt84c74bc995d83ea292d6
+    surfaceAxis: YZ
+  spriteStates:
+    smallmonitor:
+      delays:
+      - 1
+      frames:
+      - parts: *id002
+  description: The saved oblique monitor is straightened along its diagonal bezel. The housing meets the measured
+    hull at 0.522 tile. Height, depth and width from the south view are inferred.
+- type: cmu3DSurface
+  id: CMU3DHunterSideMonitorArteba91a3ffd6dbec11139
+  atlasIndex: 21302
+  texture: /Textures/CMU14/ThreeD/HunterSideMonitors/CMU3DHunterSideMonitorArteba91a3ffd6dbec11139.png
+- type: cmu3DSurface
+  id: CMU3DHunterSideMonitorArt95f4774278082e49e81b
+  atlasIndex: 21303
+  texture: /Textures/CMU14/ThreeD/HunterSideMonitors/CMU3DHunterSideMonitorArt95f4774278082e49e81b.png
+- type: cmu3DSurface
+  id: CMU3DHunterSideMonitorArt6eb63ae3ddad4da99141
+  atlasIndex: 21304
+  texture: /Textures/CMU14/ThreeD/HunterSideMonitors/CMU3DHunterSideMonitorArt6eb63ae3ddad4da99141.png
+- type: cmu3DSurface
+  id: CMU3DHunterSideMonitorArt1f598db85c918f4c85b7
+  atlasIndex: 21305
+  texture: /Textures/CMU14/ThreeD/HunterSideMonitors/CMU3DHunterSideMonitorArt1f598db85c918f4c85b7.png
+- type: cmu3DSurface
+  id: CMU3DHunterSideMonitorArt1a6adfac28474678bc3f
+  atlasIndex: 21306
+  texture: /Textures/CMU14/ThreeD/HunterSideMonitors/CMU3DHunterSideMonitorArt1a6adfac28474678bc3f.png
+- type: cmu3DSurface
+  id: CMU3DHunterSideMonitorArt57ae04ab5a5c8b95bb0b
+  atlasIndex: 21307
+  texture: /Textures/CMU14/ThreeD/HunterSideMonitors/CMU3DHunterSideMonitorArt57ae04ab5a5c8b95bb0b.png
+- type: cmu3DSurface
+  id: CMU3DHunterSideMonitorArt797c33798e7786e0987f
+  atlasIndex: 21308
+  texture: /Textures/CMU14/ThreeD/HunterSideMonitors/CMU3DHunterSideMonitorArt797c33798e7786e0987f.png
+- type: cmu3DSurface
+  id: CMU3DHunterSideMonitorArt875aa70c24b110b4a48c
+  atlasIndex: 21309
+  texture: /Textures/CMU14/ThreeD/HunterSideMonitors/CMU3DHunterSideMonitorArt875aa70c24b110b4a48c.png
+- type: cmu3DSurface
+  id: CMU3DHunterSideMonitorArtdedfca88e425d9e5e332
+  atlasIndex: 21310
+  texture: /Textures/CMU14/ThreeD/HunterSideMonitors/CMU3DHunterSideMonitorArtdedfca88e425d9e5e332.png
+- type: cmu3DSurface
+  id: CMU3DHunterSideMonitorArt84c74bc995d83ea292d6
+  atlasIndex: 21311
+  texture: /Textures/CMU14/ThreeD/HunterSideMonitors/CMU3DHunterSideMonitorArt84c74bc995d83ea292d6.png

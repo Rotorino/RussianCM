@@ -189,6 +189,8 @@ public sealed partial class RequisitionsSystem
             {
                 if (entry.Crate.Id == "CMUCrateHazardGear")
                     entry.Crate = "CMUCrateHazardGearMilitary";
+
+                // RuMC edit: vehicle ammo delays moved to rumcRequisitions
             }
         }
 
@@ -205,7 +207,10 @@ public sealed partial class RequisitionsSystem
             }
         }
 
+        _requisitionsSettings.Apply(comp.Categories, _requisitionsSettings.GetSettings(comp.Faction)); // RuMC edit: vendor prices use tuned ones
         AppendFactionVendorGear(consoleUid, comp);
+
+        SplitGovforLauncherCrates(comp); // RuMC edit: for any faction
     }
 
     private void AppendFactionVendorGear(EntityUid consoleUid, RequisitionsComputerComponent comp)

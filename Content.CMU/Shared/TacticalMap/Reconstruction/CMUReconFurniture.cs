@@ -188,5 +188,7 @@ public static class CMUReconFurniture
         return pixels;
     }
 
-    private static byte Encode(float value) => checked((byte) MathF.Round(value * 100));
+    // The 297.0.6 client sandbox cannot read the conv.ovf.u1 emitted by a checked byte cast.
+    private static byte Encode(float value)
+        => byte.CreateChecked(MathF.Round(value * 100));
 }

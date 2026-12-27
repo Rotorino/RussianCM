@@ -121,6 +121,13 @@ public sealed partial class CMUQueenSwarmSystem
             _steering.Unregister(member);
         }
 
+        // A crowded ramp can push a lesser past the opening on the original floor.
+        // Walk back through the lane for a full approach if the crossing missed the transition.
+        if (traversal.Crossing && from == selected.FromMap && Vector2.Distance(position, selected.Exit) < 0.3f)
+            traversal.ReturningToApproach = true;
+        if (from == selected.ToMap || Vector2.Distance(position, selected.Approach) < 0.3f)
+            traversal.ReturningToApproach = false;
+
         // Crossing changes maps between swarm updates. Steering marks its old map's
         // destination NoPath and will not resume just because Register changes the target.
         if (traversal.Crossing && TryComp<NPCSteeringComponent>(member, out var previous) &&
@@ -130,7 +137,7 @@ public sealed partial class CMUQueenSwarmSystem
         // Navigate normally to the entrance. Only the short stair crossing bypasses the
         // 2D navmesh: its upper shaft is empty space, supported by the ramp below.
         // Movement and Z physics perform the transition; no teleport is used here.
-        var destination = traversal.Crossing ? selected.Exit : selected.Approach;
+        var destination = traversal.Crossing && !traversal.ReturningToApproach ? selected.Exit : selected.Approach;
         var xform = Transform(member);
         var steering = _steering.Register(member, _transform.ToCoordinates(xform.GridUid ?? from,
             new MapCoordinates(destination, xform.MapID)));
@@ -204,6 +211,7 @@ public sealed partial class CMUQueenSwarmSystem
     {
         traversal.Route = null;
         traversal.Crossing = false;
+        traversal.ReturningToApproach = false;
         traversal.NextUse = TimeSpan.Zero;
         _steering.Unregister(member);
     }

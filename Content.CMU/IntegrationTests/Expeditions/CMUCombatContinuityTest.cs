@@ -34,6 +34,118 @@ public sealed class CMUCombatContinuityTest : GameTest
     private static readonly ProtoId<NpcFactionPrototype> FriendlyFaction = "CMUExpeditionHostile";
 
     [Test]
+    public async Task SquadEquipmentOverridesStayWithTheirMember()
+    {
+        var map = await Pair.CreateTestMap();
+        await Server.WaitAssertion(() =>
+        {
+            Floor(map.Grid, map.Tile.Tile);
+            var start = new EntityCoordinates(map.Grid, 7.5f, 6.5f);
+            var agents = Server.System<CMUExpeditionAgentSystem>();
+            var inventory = Server.System<Content.Shared.Inventory.InventorySystem>();
+            string? Prototype(EntityUid item) => SEntMan.GetComponent<MetaDataComponent>(item).EntityPrototype?.ID;
+            foreach (var invalid in new[] { "id=Pen", "head=BadItemId", "hand=Pen", "hand=WeaponRifleMAR40,hand=WeaponRifleMAR40" })
+                Assert.That(agents.SpawnSquad(start, 1, "regular", out _, kits: [invalid]), Is.Zero);
+            Assert.That(agents.SpawnSquad(start, 2, "regular", out _, kits: ["head=-"]), Is.Zero);
+            Assert.That(agents.SpawnSquad(start, 2, "regular", out _, kits: ["head=-", "head=Pen"]), Is.Zero);
+            Assert.That(agents.SquadPanelState(null, "").Members, Is.Empty);
+            Assert.That(agents.SpawnSquad(start, 2, "regular", out _, kits:
+                ["head=ArmorHelmetM10,hand=RMCWeaponRifleM54C,pack=Pen", ""]), Is.EqualTo(2));
+            var members = agents.SquadPanelState(null, "").Members.Select(m => SEntMan.GetEntity(m.Entity)).ToArray();
+            Assert.That(members, Has.Length.EqualTo(2));
+            Assert.That(members.Select(m => SEntMan.GetComponent<MetaDataComponent>(m).EntityName).Distinct().Count(), Is.EqualTo(2));
+            foreach (var member in members)
+            {
+                Assert.That(SEntMan.HasComponent<Content.Shared._RMC14.IdentityManagement.FixedIdentityComponent>(member), Is.False);
+                Assert.That(SEntMan.GetComponent<MetaDataComponent>(member).EntityName.ToLowerInvariant(), Does.Not.Contain("scavenger"));
+                Assert.That(inventory.TryGetSlotEntity(member, "head", out var head), Is.True);
+                var edited = Prototype(head!.Value) == "ArmorHelmetM10";
+                var gun = SEntMan.GetComponent<CMUExpeditionAgentComponent>(member).Rifle;
+                Assert.That(Prototype(gun!.Value), Is.EqualTo(edited ? "RMCWeaponRifleM54C" : "WeaponRifleMAR40"));
+                Assert.That(inventory.TryGetSlotEntity(member, "back", out var back), Is.True);
+                var bag = SEntMan.GetComponent<Content.Shared.Storage.StorageComponent>(back!.Value);
+                Assert.That(bag.Container.ContainedEntities.Any(item => Prototype(item) == "Pen"), Is.EqualTo(edited));
+            }
+            Assert.That(members.Count(member => Prototype(SEntMan.GetComponent<CMUExpeditionAgentComponent>(member).Rifle!.Value)
+                == "RMCWeaponRifleM54C"), Is.EqualTo(1));
+        });
+    }
+
+    [TestCase("upp", "auto", "UPP")]
+    [TestCase("scavenger", "lacn", "LACN")]
+    [TestCase("uscm", "none", "")]
+    public async Task SquadNamesFollowPlatoon(string outfit, string nameUnit, string prefix)
+    {
+        var map = await Pair.CreateTestMap();
+        await Server.WaitAssertion(() =>
+        {
+            Floor(map.Grid, map.Tile.Tile);
+            var start = new EntityCoordinates(map.Grid, 7.5f, 6.5f);
+            var agents = Server.System<CMUExpeditionAgentSystem>();
+            Assert.That(agents.SpawnSquad(start, 1, "regular", out _, nameUnit: "invalid"), Is.Zero);
+            Assert.That(agents.SpawnSquad(start, 2, "regular", out _, outfit, nameUnit: nameUnit), Is.EqualTo(2));
+            var soldiers = agents.SquadPanelState(null, "").Members;
+            Assert.That(soldiers.Select(m => m.Name).Distinct().Count(), Is.EqualTo(2));
+            foreach (var member in soldiers)
+            {
+                var uid = SEntMan.GetEntity(member.Entity);
+                Assert.That(SEntMan.HasComponent<Content.Shared._RMC14.IdentityManagement.FixedIdentityComponent>(uid), Is.False);
+                Assert.That(member.Name, Is.EqualTo(SEntMan.GetComponent<MetaDataComponent>(uid).EntityName));
+                Assert.That(member.Name.ToLowerInvariant(), Does.Not.Contain("scavenger"));
+                if (prefix.Length == 0)
+                    Assert.That(member.Name, Does.Not.Contain("USCM"));
+                else
+                    Assert.That(member.Name, Does.StartWith(prefix));
+            }
+        });
+    }
+
+    [Test]
+    public async Task FocusOrderUsesOneLivingBodyAndCanBeCleared()
+    {
+        var map = await Pair.CreateTestMap();
+        var subject = await Server.AddDummySession();
+        await Server.WaitAssertion(() =>
+        {
+            Floor(map.Grid, map.Tile.Tile);
+            var start = new EntityCoordinates(map.Grid, 7.5f, 6.5f);
+            var body = SEntMan.SpawnEntity("CMMobHuman", start.Offset(new Vector2(4, 0)));
+            Server.PlayerMan.SetAttachedEntity(subject, body);
+            var agents = Server.System<CMUExpeditionAgentSystem>();
+            var roles = agents.SquadPanelState(null, "").Roles;
+            Assert.That(agents.SpawnSquad(start, 2, "mixed", out _, roles: ["invalid", roles[0]]), Is.Zero);
+            Assert.That(agents.SpawnSquad(start, 2, "mixed", out _, roles: [roles[0], roles[1]]), Is.EqualTo(2));
+            var state = agents.SquadPanelState(null, "");
+            var selected = state.Selected;
+            var target = SEntMan.GetNetEntity(body);
+            Assert.That(state.FocusOptions.Any(option => option.Body == target), Is.True);
+            var member = state.Members[1].Entity;
+            var single = new CMUSquadPanelMessage
+            {
+                Root = selected, Member = member, Action = CMUSquadPanelAction.AimSkill, AimSkillPercent = 23,
+            };
+            agents.ControlSquad(ServerSession!, single, ref selected);
+            Assert.That(agents.SquadPanelState(selected, "", member).AimSkillPercent, Is.EqualTo(23));
+            Assert.That(agents.SquadPanelState(selected, "").AimSkillPercent, Is.EqualTo(state.AimSkillPercent));
+            single.Member = target;
+            single.AimSkillPercent = 99;
+            agents.ControlSquad(ServerSession!, single, ref selected);
+            Assert.That(agents.SquadPanelState(selected, "", member).AimSkillPercent, Is.EqualTo(23));
+            Assert.That(agents.SquadPanelState(selected, "").AimSkillPercent, Is.EqualTo(state.AimSkillPercent));
+            var command = new CMUSquadPanelMessage { Action = CMUSquadPanelAction.Focus, Root = selected, Focus = target };
+            agents.ControlSquad(ServerSession!, command, ref selected);
+            Assert.That(agents.SquadPanelState(selected, "").Focus, Is.EqualTo(target));
+            command.Action = CMUSquadPanelAction.ClearFocus;
+            agents.ControlSquad(ServerSession!, command, ref selected);
+            Assert.That(agents.SquadPanelState(selected, "").Focus, Is.Null);
+            Server.PlayerMan.SetAttachedEntity(subject, null);
+            command.Action = CMUSquadPanelAction.Focus;
+            agents.ControlSquad(ServerSession!, command, ref selected);
+            Assert.That(agents.SquadPanelState(selected, "").Focus, Is.Null, "A stale player list cannot target a vacated body.");
+        });
+    }
+
+    [Test]
     public async Task SmokeThrowCommitsToWithdrawalWithoutCoveringFire()
     {
         var map = await Pair.CreateTestMap();

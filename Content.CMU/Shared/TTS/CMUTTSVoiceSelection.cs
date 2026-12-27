@@ -13,7 +13,7 @@ public static class CMUTTSVoiceSelection
     public const string DefaultYautjaVoice = "REXXAR";
 
     /// <summary>
-    /// The curated masculine voices available to every Yautja, regardless of sex.
+    /// The curated voices available to every Yautja, regardless of sex.
     /// Shared by the editor, profile persistence and server-side checks.
     /// </summary>
     public static readonly string[] YautjaVoiceIds =
@@ -24,6 +24,9 @@ public static class CMUTTSVoiceSelection
         "ARTHAS",
         "LORD_HARKON",
         "SUPER_MUTANT_FL3",
+        "ULFRIC",
+        "LEGION_COMMANDER_DOTA_2",
+        "SIRONA_RYAN",
     ];
 
     public static bool IsYautjaVoice(string? voiceId)
@@ -34,7 +37,7 @@ public static class CMUTTSVoiceSelection
     public static bool IsYautjaSelectable(TTSVoicePrototype voice)
     {
         return IsYautjaVoice(voice.ID)
-            && voice.Sex == Sex.Male
+            && voice.Sex == (voice.ID is "LEGION_COMMANDER_DOTA_2" or "SIRONA_RYAN" ? Sex.Female : Sex.Male)
             && voice.RoundStart
             && !voice.SponsorOnly;
     }

@@ -1,0 +1,463 @@
+- type: cmu3DModel
+  id: CMU3DMapStorageCrateSecure_Basic
+  label: Secure_Basic crate
+  status: draft
+  sourcePrototypes:
+  - RMCCrateResearchPhoron
+  referencePrototype: RMCCrateResearchPhoron
+  referenceRsi: _RMC14/Structures/Storage/Crates/secure_basic.rsi
+  referenceState: locked
+  sourceDirections: 1
+  sourceSpriteOffset: 0,0
+  parts:
+  - label: Floor pan
+    min: -0.40625, -0.4255, 0
+    max: 0.40625, 0.3175, 0.035
+    color: '#7E7E8C'
+    shape: Box
+  - label: Front lip
+    min: -0.4375, -0.4375, 0.4355
+    max: 0.4375, -0.328214, 0.4375
+    color: '#FFFFFF'
+    shape: Box
+    surface: CMU3DShipResearchCaseArtecb4b7245bed783d851f
+    surfaceAxis: XY
+  - label: Front wall
+    min: -0.4375, -0.4375, 0
+    max: 0.4375, -0.4255, 0.4375
+    color: '#FFFFFF'
+    shape: Box
+    surface: CMU3DShipResearchCaseArte342a31056cfb6d0f59c
+    surfaceAxis: XZ
+  - label: Back lip
+    min: -0.4375, 0.218214, 0.4355
+    max: 0.4375, 0.3275, 0.4375
+    color: '#FFFFFF'
+    shape: Box
+    surface: CMU3DShipResearchCaseArt6aae4559e72e832245ce
+    surfaceAxis: XY
+  - label: Interior back
+    min: -0.40625, 0.3175, 0.068219
+    max: 0.40625, 0.3275, 0.380719
+    color: '#FFFFFF'
+    shape: Box
+    surface: CMU3DShipResearchCaseArt6cd72620bbaaeb3fa7cd
+    surfaceAxis: XZ
+  - label: Rear panel
+    min: -0.4375, 0.3195, 0.025
+    max: 0.4375, 0.3275, 0.4355
+    color: '#7E7E8C'
+    shape: Box
+  - label: Left side
+    min: -0.4375, -0.328214, 0
+    max: -0.40625, 0.218214, 0.4375
+    color: '#FFFFFF'
+    shape: Box
+    surface: CMU3DShipResearchCaseArtfd03acdec27a9cd5a56b
+    surfaceAxis: XY
+  - label: Right side
+    min: 0.40625, -0.328214, 0
+    max: 0.4375, 0.218214, 0.4375
+    color: '#FFFFFF'
+    shape: Box
+    surface: CMU3DShipResearchCaseArt21f4e454837db3085da1
+    surfaceAxis: XY
+  - label: Lid top
+    min: -0.4375, -0.4375, 0.6
+    max: 0.4375, 0.3275, 0.625
+    color: '#FFFFFF'
+    shape: Box
+    surface: CMU3DShipResearchCaseArt7bbf33e81d79059fac51
+    surfaceAxis: XY
+  - label: Lid apron 0
+    min: -0.4375, -0.4495, 0.319363
+    max: 0.4375, -0.4375, 0.631863
+    color: '#FFFFFF'
+    shape: Box
+    surface: CMU3DShipResearchCaseArtf3b9a9f89f2bc7d9b62a
+    surfaceAxis: XZ
+  - label: Lid apron 1
+    min: -0.34375, -0.4495, 0.256863
+    max: -0.28125, -0.4375, 0.319363
+    color: '#FFFFFF'
+    shape: Box
+    surface: CMU3DShipResearchCaseArt82b139e1a3bb2680e2a9
+    surfaceAxis: XZ
+  - label: Lid apron 2
+    min: 0.25, -0.4495, 0.256863
+    max: 0.375, -0.4375, 0.319363
+    color: '#FFFFFF'
+    shape: Box
+    surface: CMU3DShipResearchCaseArtfff3ec6c722542e0301d
+    surfaceAxis: XZ
+  - label: Lock lamp
+    min: -0.25, -0.4435, 0.128431
+    max: -0.15625, -0.4375, 0.253431
+    color: '#FFFFFF'
+    shape: Box
+    surface: CMU3DShipResearchCaseArtfdc34856c440ce496277
+    unshaded: true
+    surfaceAxis: XZ
+  spriteStates:
+    open:
+      frames:
+      - parts:
+        - label: Exposed well floor
+          min: -0.40625, -0.4255, 0
+          max: 0.40625, 0.3175, 0.035
+          color: '#7E7E8C'
+          shape: Box
+        - label: Front lip
+          min: -0.4375, -0.4375, 0.4355
+          max: 0.4375, -0.328214, 0.4375
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipResearchCaseArtecb4b7245bed783d851f
+          surfaceAxis: XY
+        - label: Front wall
+          min: -0.4375, -0.4375, 0
+          max: 0.4375, -0.4255, 0.4375
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipResearchCaseArte342a31056cfb6d0f59c
+          surfaceAxis: XZ
+        - label: Back lip
+          min: -0.4375, 0.218214, 0.4355
+          max: 0.4375, 0.3275, 0.4375
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipResearchCaseArt6aae4559e72e832245ce
+          surfaceAxis: XY
+        - label: Interior back
+          min: -0.40625, 0.3175, 0.068219
+          max: 0.40625, 0.3275, 0.380719
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipResearchCaseArt6cd72620bbaaeb3fa7cd
+          surfaceAxis: XZ
+        - label: Rear panel
+          min: -0.4375, 0.3195, 0.025
+          max: 0.4375, 0.3275, 0.4355
+          color: '#7E7E8C'
+          shape: Box
+        - label: Left side
+          min: -0.4375, -0.328214, 0
+          max: -0.40625, 0.218214, 0.4375
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipResearchCaseArtfd03acdec27a9cd5a56b
+          surfaceAxis: XY
+        - label: Right side
+          min: 0.40625, -0.328214, 0
+          max: 0.4375, 0.218214, 0.4375
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipResearchCaseArt21f4e454837db3085da1
+          surfaceAxis: XY
+        - label: Raised lid 0
+          min: -0.34375, 0.3275, 1.0625
+          max: -0.3125, 0.3505, 1.125
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipResearchCaseArte92805804c5b1f97dc73
+          surfaceAxis: XZ
+        - label: Raised lid 1
+          min: -0.28125, 0.3275, 1.0625
+          max: -0.25, 0.3505, 1.125
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipResearchCaseArt764ef790af32b5b7cd0b
+          surfaceAxis: XZ
+        - label: Raised lid 2
+          min: -0.09375, 0.3275, 1.0625
+          max: 0.0625, 0.3505, 1.125
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipResearchCaseArtd1465986e1351392c015
+          surfaceAxis: XZ
+        - label: Raised lid 3
+          min: 0.25, 0.3275, 1.0625
+          max: 0.28125, 0.3505, 1.125
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipResearchCaseArte92805804c5b1f97dc73
+          surfaceAxis: XZ
+        - label: Raised lid 4
+          min: 0.3125, 0.3275, 1.0625
+          max: 0.34375, 0.3505, 1.125
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipResearchCaseArt764ef790af32b5b7cd0b
+          surfaceAxis: XZ
+        - label: Raised lid 5
+          min: -0.4375, 0.3275, 0.5
+          max: 0.4375, 0.3505, 1.0625
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipResearchCaseArt1ec4ce2ba8d61e5f37a7
+          surfaceAxis: XZ
+        - label: Raised lid 6
+          min: -0.40625, 0.3275, 0.4375
+          max: 0.40625, 0.3505, 0.5
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipResearchCaseArtf716ccd49a7b7be44bff
+          surfaceAxis: XZ
+      delays:
+      - 1
+    locked:
+      delays:
+      - 1
+      frames:
+      - parts:
+        - label: Floor pan
+          min: -0.40625, -0.4255, 0
+          max: 0.40625, 0.3175, 0.035
+          color: '#7E7E8C'
+          shape: Box
+        - label: Front lip
+          min: -0.4375, -0.4375, 0.4355
+          max: 0.4375, -0.328214, 0.4375
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipResearchCaseArtecb4b7245bed783d851f
+          surfaceAxis: XY
+        - label: Front wall
+          min: -0.4375, -0.4375, 0
+          max: 0.4375, -0.4255, 0.4375
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipResearchCaseArte342a31056cfb6d0f59c
+          surfaceAxis: XZ
+        - label: Back lip
+          min: -0.4375, 0.218214, 0.4355
+          max: 0.4375, 0.3275, 0.4375
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipResearchCaseArt6aae4559e72e832245ce
+          surfaceAxis: XY
+        - label: Interior back
+          min: -0.40625, 0.3175, 0.068219
+          max: 0.40625, 0.3275, 0.380719
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipResearchCaseArt6cd72620bbaaeb3fa7cd
+          surfaceAxis: XZ
+        - label: Rear panel
+          min: -0.4375, 0.3195, 0.025
+          max: 0.4375, 0.3275, 0.4355
+          color: '#7E7E8C'
+          shape: Box
+        - label: Left side
+          min: -0.4375, -0.328214, 0
+          max: -0.40625, 0.218214, 0.4375
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipResearchCaseArtfd03acdec27a9cd5a56b
+          surfaceAxis: XY
+        - label: Right side
+          min: 0.40625, -0.328214, 0
+          max: 0.4375, 0.218214, 0.4375
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipResearchCaseArt21f4e454837db3085da1
+          surfaceAxis: XY
+        - label: Lid top
+          min: -0.4375, -0.4375, 0.6
+          max: 0.4375, 0.3275, 0.625
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipResearchCaseArt7bbf33e81d79059fac51
+          surfaceAxis: XY
+        - label: Lid apron 0
+          min: -0.4375, -0.4495, 0.319363
+          max: 0.4375, -0.4375, 0.631863
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipResearchCaseArtf3b9a9f89f2bc7d9b62a
+          surfaceAxis: XZ
+        - label: Lid apron 1
+          min: -0.34375, -0.4495, 0.256863
+          max: -0.28125, -0.4375, 0.319363
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipResearchCaseArt82b139e1a3bb2680e2a9
+          surfaceAxis: XZ
+        - label: Lid apron 2
+          min: 0.25, -0.4495, 0.256863
+          max: 0.375, -0.4375, 0.319363
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipResearchCaseArtfff3ec6c722542e0301d
+          surfaceAxis: XZ
+        - label: Lock lamp
+          min: -0.25, -0.4435, 0.128431
+          max: -0.15625, -0.4375, 0.253431
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipResearchCaseArtfdc34856c440ce496277
+          unshaded: true
+          surfaceAxis: XZ
+    unlocked:
+      delays:
+      - 1
+      frames:
+      - parts:
+        - label: Floor pan
+          min: -0.40625, -0.4255, 0
+          max: 0.40625, 0.3175, 0.035
+          color: '#7E7E8C'
+          shape: Box
+        - label: Front lip
+          min: -0.4375, -0.4375, 0.4355
+          max: 0.4375, -0.328214, 0.4375
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipResearchCaseArtecb4b7245bed783d851f
+          surfaceAxis: XY
+        - label: Front wall
+          min: -0.4375, -0.4375, 0
+          max: 0.4375, -0.4255, 0.4375
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipResearchCaseArte342a31056cfb6d0f59c
+          surfaceAxis: XZ
+        - label: Back lip
+          min: -0.4375, 0.218214, 0.4355
+          max: 0.4375, 0.3275, 0.4375
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipResearchCaseArt6aae4559e72e832245ce
+          surfaceAxis: XY
+        - label: Interior back
+          min: -0.40625, 0.3175, 0.068219
+          max: 0.40625, 0.3275, 0.380719
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipResearchCaseArt6cd72620bbaaeb3fa7cd
+          surfaceAxis: XZ
+        - label: Rear panel
+          min: -0.4375, 0.3195, 0.025
+          max: 0.4375, 0.3275, 0.4355
+          color: '#7E7E8C'
+          shape: Box
+        - label: Left side
+          min: -0.4375, -0.328214, 0
+          max: -0.40625, 0.218214, 0.4375
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipResearchCaseArtfd03acdec27a9cd5a56b
+          surfaceAxis: XY
+        - label: Right side
+          min: 0.40625, -0.328214, 0
+          max: 0.4375, 0.218214, 0.4375
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipResearchCaseArt21f4e454837db3085da1
+          surfaceAxis: XY
+        - label: Lid top
+          min: -0.4375, -0.4375, 0.6
+          max: 0.4375, 0.3275, 0.625
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipResearchCaseArt7bbf33e81d79059fac51
+          surfaceAxis: XY
+        - label: Lid apron 0
+          min: -0.4375, -0.4495, 0.319363
+          max: 0.4375, -0.4375, 0.631863
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipResearchCaseArtf3b9a9f89f2bc7d9b62a
+          surfaceAxis: XZ
+        - label: Lid apron 1
+          min: -0.34375, -0.4495, 0.256863
+          max: -0.28125, -0.4375, 0.319363
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipResearchCaseArt82b139e1a3bb2680e2a9
+          surfaceAxis: XZ
+        - label: Lid apron 2
+          min: 0.25, -0.4495, 0.256863
+          max: 0.375, -0.4375, 0.319363
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipResearchCaseArtfff3ec6c722542e0301d
+          surfaceAxis: XZ
+        - label: Lock lamp
+          min: -0.25, -0.4435, 0.128431
+          max: -0.15625, -0.4375, 0.253431
+          color: '#FFFFFF'
+          shape: Box
+          surface: CMU3DShipResearchCaseArt91f6d412f2fcadacf942
+          unshaded: true
+          surfaceAxis: XZ
+  description: Inherited .765 well depth and .023 raised lid thickness. Inferred .006 lamp relief. The open pose
+    hides the lock light.
+- type: cmu3DSurface
+  id: CMU3DShipResearchCaseArtecb4b7245bed783d851f
+  atlasIndex: 29378
+  texture: /Textures/CMU14/ThreeD/ShipResearchCase/CMU3DShipResearchCaseArtecb4b7245bed783d851f.png
+- type: cmu3DSurface
+  id: CMU3DShipResearchCaseArte342a31056cfb6d0f59c
+  atlasIndex: 29379
+  texture: /Textures/CMU14/ThreeD/ShipResearchCase/CMU3DShipResearchCaseArte342a31056cfb6d0f59c.png
+- type: cmu3DSurface
+  id: CMU3DShipResearchCaseArt6aae4559e72e832245ce
+  atlasIndex: 29380
+  texture: /Textures/CMU14/ThreeD/ShipResearchCase/CMU3DShipResearchCaseArt6aae4559e72e832245ce.png
+- type: cmu3DSurface
+  id: CMU3DShipResearchCaseArt6cd72620bbaaeb3fa7cd
+  atlasIndex: 29381
+  texture: /Textures/CMU14/ThreeD/ShipResearchCase/CMU3DShipResearchCaseArt6cd72620bbaaeb3fa7cd.png
+- type: cmu3DSurface
+  id: CMU3DShipResearchCaseArtfd03acdec27a9cd5a56b
+  atlasIndex: 29382
+  texture: /Textures/CMU14/ThreeD/ShipResearchCase/CMU3DShipResearchCaseArtfd03acdec27a9cd5a56b.png
+- type: cmu3DSurface
+  id: CMU3DShipResearchCaseArt21f4e454837db3085da1
+  atlasIndex: 29383
+  texture: /Textures/CMU14/ThreeD/ShipResearchCase/CMU3DShipResearchCaseArt21f4e454837db3085da1.png
+- type: cmu3DSurface
+  id: CMU3DShipResearchCaseArt7bbf33e81d79059fac51
+  atlasIndex: 29384
+  texture: /Textures/CMU14/ThreeD/ShipResearchCase/CMU3DShipResearchCaseArt7bbf33e81d79059fac51.png
+- type: cmu3DSurface
+  id: CMU3DShipResearchCaseArtf3b9a9f89f2bc7d9b62a
+  atlasIndex: 29385
+  texture: /Textures/CMU14/ThreeD/ShipResearchCase/CMU3DShipResearchCaseArtf3b9a9f89f2bc7d9b62a.png
+- type: cmu3DSurface
+  id: CMU3DShipResearchCaseArt82b139e1a3bb2680e2a9
+  atlasIndex: 29386
+  texture: /Textures/CMU14/ThreeD/ShipResearchCase/CMU3DShipResearchCaseArt82b139e1a3bb2680e2a9.png
+- type: cmu3DSurface
+  id: CMU3DShipResearchCaseArtfff3ec6c722542e0301d
+  atlasIndex: 29387
+  texture: /Textures/CMU14/ThreeD/ShipResearchCase/CMU3DShipResearchCaseArtfff3ec6c722542e0301d.png
+- type: cmu3DSurface
+  id: CMU3DShipResearchCaseArte92805804c5b1f97dc73
+  atlasIndex: 29388
+  texture: /Textures/CMU14/ThreeD/ShipResearchCase/CMU3DShipResearchCaseArte92805804c5b1f97dc73.png
+- type: cmu3DSurface
+  id: CMU3DShipResearchCaseArt764ef790af32b5b7cd0b
+  atlasIndex: 29389
+  texture: /Textures/CMU14/ThreeD/ShipResearchCase/CMU3DShipResearchCaseArt764ef790af32b5b7cd0b.png
+- type: cmu3DSurface
+  id: CMU3DShipResearchCaseArtd1465986e1351392c015
+  atlasIndex: 29390
+  texture: /Textures/CMU14/ThreeD/ShipResearchCase/CMU3DShipResearchCaseArtd1465986e1351392c015.png
+- type: cmu3DSurface
+  id: CMU3DShipResearchCaseArt1ec4ce2ba8d61e5f37a7
+  atlasIndex: 29391
+  texture: /Textures/CMU14/ThreeD/ShipResearchCase/CMU3DShipResearchCaseArt1ec4ce2ba8d61e5f37a7.png
+- type: cmu3DSurface
+  id: CMU3DShipResearchCaseArtf716ccd49a7b7be44bff
+  atlasIndex: 29392
+  texture: /Textures/CMU14/ThreeD/ShipResearchCase/CMU3DShipResearchCaseArtf716ccd49a7b7be44bff.png
+- type: cmu3DSurface
+  id: CMU3DShipResearchCaseArtfdc34856c440ce496277
+  atlasIndex: 29393
+  texture: /Textures/CMU14/ThreeD/ShipResearchCase/CMU3DShipResearchCaseArtfdc34856c440ce496277.png
+- type: cmu3DSurface
+  id: CMU3DShipResearchCaseArt91f6d412f2fcadacf942
+  atlasIndex: 29394
+  texture: /Textures/CMU14/ThreeD/ShipResearchCase/CMU3DShipResearchCaseArt91f6d412f2fcadacf942.png

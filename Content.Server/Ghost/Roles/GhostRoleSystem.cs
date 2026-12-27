@@ -371,6 +371,7 @@ public sealed partial class GhostRoleSystem : EntitySystem
 
     private void RemoveRaffleAndUpdateEui(EntityUid entityUid, GhostRoleRaffleComponent raffle)
     {
+        ForceCommitments.FinishDraw(entityUid); // CMU14
         _ghostRoleRaffles.Remove(raffle.Identifier);
         if (!raffle.Deleted)
             RemComp(entityUid, raffle);
@@ -508,6 +509,8 @@ public sealed partial class GhostRoleSystem : EntitySystem
             return;
         }
 
+        ForceCommitments.EnterDraw(player.UserId, roleEnt.Owner); // CMU14
+
         // if this is the first time the player joins this raffle, and the player wasn't the starter of the raffle:
         // extend the countdown, but only if doing so will not make the raffle take longer than the maximum
         // duration
@@ -527,6 +530,10 @@ public sealed partial class GhostRoleSystem : EntitySystem
     public void LeaveRaffle(ICommonSession player, uint identifier)
     {
         if (!_ghostRoleRaffles.TryGetValue(identifier, out var raffleEnt))
+            return;
+
+        // CMU14 A confirmed deployment remains binding during its draw.
+        if (ForceCommitments.IsCommitted(player.UserId))
             return;
 
         if (raffleEnt.Comp.CurrentMembers.Remove(player))
@@ -668,7 +675,6 @@ public sealed partial class GhostRoleSystem : EntitySystem
     /// <returns>True if takeover was successful, otherwise false.</returns>
     public bool Takeover(ICommonSession player, uint identifier)
     {
-        if (!EntityManager.System<Content.Server._RuCM.Discord.DiscordLinkGateSystem>().EnsureCanPlay(player)) return false; // CMU14
         // UI entry points validate ghost/lobby state and role eligibility before reaching this raw API.
         // Keeping the gate here prevents sequential programmatic takeovers and leaves spawned roles unusable.
         if (!_ghostRoles.TryGetValue(identifier, out var role))

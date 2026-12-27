@@ -1,0 +1,2362 @@
+- type: cmu3DModel
+  id: CMU3DReduxCMUZLevelHatchThroughDown
+  label: CMUZLevelHatchThroughDown
+  status: draft
+  sourcePrototypes:
+  - CMUZLevelHatchThroughDown
+  - RMCLadderHatch
+  referencePrototype: CMUZLevelHatchThroughDown
+  referenceState: maintenancehatch_alt
+  referenceRsi: _RMC14/Structures/Xenos/xeno_tunnel.rsi
+  referenceDirection: 0
+  sourceDirections: 1
+  useEntityRotation: true
+  sourceSpriteOffset: 0, 0.2
+  parts:
+  - label: closed access cover
+    min: -0.40625, 0, 0.003
+    max: 0.40625, 0.03125, 0.068
+    color: '#FFFFFF'
+    surface: CMU3DShortLadderArt6159250c5e94b39270e4
+    surfaceAxis: XY
+  - label: closed access cover
+    min: -0.4375, -0.4375, 0.003
+    max: 0.4375, 0, 0.068
+    color: '#FFFFFF'
+    surface: CMU3DShortLadderArt40db67e0c4b7c8a15540
+    surfaceAxis: XY
+  - label: closed access cover
+    min: -0.40625, -0.46875, 0.003
+    max: 0.40625, -0.4375, 0.068
+    color: '#FFFFFF'
+    surface: CMU3DShortLadderArt6159250c5e94b39270e4
+    surfaceAxis: XY
+  spriteStates:
+    maintenancehatch_alt:
+      frames:
+      - parts:
+        - label: closed access cover
+          min: -0.40625, 0, 0.003
+          max: 0.40625, 0.03125, 0.068
+          color: '#FFFFFF'
+          surface: CMU3DShortLadderArt6159250c5e94b39270e4
+          surfaceAxis: XY
+        - label: closed access cover
+          min: -0.4375, -0.4375, 0.003
+          max: 0.4375, 0, 0.068
+          color: '#FFFFFF'
+          surface: CMU3DShortLadderArt40db67e0c4b7c8a15540
+          surfaceAxis: XY
+        - label: closed access cover
+          min: -0.40625, -0.46875, 0.003
+          max: 0.40625, -0.4375, 0.068
+          color: '#FFFFFF'
+          surface: CMU3DShortLadderArt6159250c5e94b39270e4
+          surfaceAxis: XY
+      delays:
+      - 1
+  description: Source-matched ladder, rope or access cover. Continuation height, depth and hidden structure are
+    inferred.
+  sourceSpriteRotates: true
+  groundOffset: 0, 0.2
+  rotateGroundOffset: true
+- type: cmu3DModel
+  id: CMU3DArchRMCLadderRope
+  label: RMCLadderRope
+  status: draft
+  sourcePrototypes:
+  - RMCLadderRope
+  referencePrototype: RMCLadderRope
+  referenceState: rope
+  referenceRsi: _RMC14/Structures/ladder.rsi
+  referenceDirection: 0
+  sourceDirections: 1
+  useEntityRotation: true
+  sourceSpriteOffset: 0, 0
+  parts:
+  - label: hanging rope
+    min: -0.03125, -0.14, 0
+    max: 0.03125, -0.078125, 0.875
+    color: '#FFFFFF'
+    surface: CMU3DShortLadderArtd51ca9860fab32d1ba73
+    surfaceAxis: XZ
+  - label: hanging rope
+    min: -0.03125, -0.14, 0.875
+    max: 0.03125, -0.078125, 1.75
+    color: '#FFFFFF'
+    surface: CMU3DShortLadderArtd51ca9860fab32d1ba73
+    surfaceAxis: XZ
+  - label: hanging rope
+    min: -0.03125, -0.14, 1.75
+    max: 0.03125, -0.078125, 2.625
+    color: '#FFFFFF'
+    surface: CMU3DShortLadderArtd51ca9860fab32d1ba73
+    surfaceAxis: XZ
+  - label: hanging rope
+    min: -0.03125, -0.14, 2.625
+    max: 0.03125, -0.078125, 2.95
+    color: '#FFFFFF'
+    surface: CMU3DShortLadderArtd51ca9860fab32d1ba73
+    surfaceAxis: XZ
+  spriteStates:
+    rope:
+      frames:
+      - parts:
+        - label: hanging rope
+          min: -0.03125, -0.14, 0
+          max: 0.03125, -0.078125, 0.875
+          color: '#FFFFFF'
+          surface: CMU3DShortLadderArtd51ca9860fab32d1ba73
+          surfaceAxis: XZ
+        - label: hanging rope
+          min: -0.03125, -0.14, 0.875
+          max: 0.03125, -0.078125, 1.75
+          color: '#FFFFFF'
+          surface: CMU3DShortLadderArtd51ca9860fab32d1ba73
+          surfaceAxis: XZ
+        - label: hanging rope
+          min: -0.03125, -0.14, 1.75
+          max: 0.03125, -0.078125, 2.625
+          color: '#FFFFFF'
+          surface: CMU3DShortLadderArtd51ca9860fab32d1ba73
+          surfaceAxis: XZ
+        - label: hanging rope
+          min: -0.03125, -0.14, 2.625
+          max: 0.03125, -0.078125, 2.95
+          color: '#FFFFFF'
+          surface: CMU3DShortLadderArtd51ca9860fab32d1ba73
+          surfaceAxis: XZ
+      delays:
+      - 1
+  description: Source-matched ladder, rope or access cover. Continuation height, depth and hidden structure are
+    inferred.
+  sourceSpriteRotates: true
+  groundOffset: 0, 0
+  rotateGroundOffset: true
+- type: cmu3DModel
+  id: CMU3DArchCMUZLevelLadderThroughDown2
+  label: CMUZLevelLadderThroughDown2
+  status: draft
+  sourcePrototypes:
+  - CMUZLevelLadderThroughDown2
+  referencePrototype: CMUZLevelLadderThroughDown2
+  referenceState: ladder00
+  referenceRsi: _RMC14/Structures/ladder.rsi
+  referenceDirection: 0
+  sourceDirections: 1
+  useEntityRotation: true
+  sourceSpriteOffset: 0, 0
+  parts:
+  - label: source ladder segment
+    min: -0.21875, -0.14, 0.65625
+    max: -0.09375, -0.078125, 0.71875
+    color: '#FFFFFF'
+    surface: CMU3DShortLadderArt1686702a5c7ad019ba90
+    surfaceAxis: XZ
+  - label: source ladder segment
+    min: -0.21875, -0.14, 0.625
+    max: 0.03125, -0.078125, 0.65625
+    color: '#FFFFFF'
+    surface: CMU3DShortLadderArtb22447df2b3c90402f58
+    surfaceAxis: XZ
+  - label: source ladder segment
+    min: 0.1875, -0.14, 0.625
+    max: 0.3125, -0.078125, 0.6875
+    color: '#FFFFFF'
+    surface: CMU3DShortLadderArt79be3dec436de0fdfb44
+    surfaceAxis: XZ
+  - label: source ladder segment
+    min: -0.25, -0.14, 0.53125
+    max: 0.3125, -0.078125, 0.625
+    color: '#FFFFFF'
+    surface: CMU3DShortLadderArt95d32f976fda05490a36
+    surfaceAxis: XZ
+  - label: source ladder segment
+    min: -0.25, -0.14, 0.5
+    max: -0.125, -0.078125, 0.53125
+    color: '#FFFFFF'
+    surface: CMU3DShortLadderArt64890ff3b77e7415125a
+    surfaceAxis: XZ
+  - label: source ladder segment
+    min: 0.03125, -0.14, 0.5
+    max: 0.3125, -0.078125, 0.53125
+    color: '#FFFFFF'
+    surface: CMU3DShortLadderArt92ba5e4dd8dba049a4d0
+    surfaceAxis: XZ
+  - label: source ladder segment
+    min: 0.1875, -0.14, 0.46875
+    max: 0.3125, -0.078125, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DShortLadderArtfecff67fa4e1bbf460c8
+    surfaceAxis: XZ
+  - label: source ladder segment
+    min: -0.28125, -0.14, 0.4375
+    max: -0.15625, -0.078125, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DShortLadderArt7e223f65fcae05c1beaa
+    surfaceAxis: XZ
+  - label: source ladder segment
+    min: -0.28125, -0.14, 0.40625
+    max: 0.03125, -0.078125, 0.4375
+    color: '#FFFFFF'
+    surface: CMU3DShortLadderArte01d2566b2c1d2d96e16
+    surfaceAxis: XZ
+  - label: source ladder segment
+    min: 0.15625, -0.14, 0.40625
+    max: 0.28125, -0.078125, 0.46875
+    color: '#FFFFFF'
+    surface: CMU3DShortLadderArt7bf705511b5bb3ec3d61
+    surfaceAxis: XZ
+  - label: source ladder segment
+    min: -0.28125, -0.14, 0.3125
+    max: 0.28125, -0.078125, 0.40625
+    color: '#FFFFFF'
+    surface: CMU3DShortLadderArt213c8417d8218e573504
+    surfaceAxis: XZ
+  - label: source ladder segment
+    min: -0.28125, -0.14, 0.28125
+    max: -0.15625, -0.078125, 0.3125
+    color: '#FFFFFF'
+    surface: CMU3DShortLadderArt64890ff3b77e7415125a
+    surfaceAxis: XZ
+  - label: source ladder segment
+    min: 0.03125, -0.14, 0.28125
+    max: 0.28125, -0.078125, 0.3125
+    color: '#FFFFFF'
+    surface: CMU3DShortLadderArt0ec84a4dd88bb8febd3f
+    surfaceAxis: XZ
+  - label: source ladder segment
+    min: -0.28125, -0.14, 0.25
+    max: -0.1875, -0.078125, 0.28125
+    color: '#FFFFFF'
+    surface: CMU3DShortLadderArte4d5f4016d61420bd992
+    surfaceAxis: XZ
+  - label: source ladder segment
+    min: 0.15625, -0.14, 0.25
+    max: 0.28125, -0.078125, 0.28125
+    color: '#FFFFFF'
+    surface: CMU3DShortLadderArtfecff67fa4e1bbf460c8
+    surfaceAxis: XZ
+  - label: source ladder segment
+    min: -0.28125, -0.14, 0.21875
+    max: -0.0625, -0.078125, 0.25
+    color: '#FFFFFF'
+    surface: CMU3DShortLadderArte101be8fc9e08ccd2d58
+    surfaceAxis: XZ
+  - label: source ladder segment
+    min: -0.28125, -0.14, 0.1875
+    max: 0.03125, -0.078125, 0.21875
+    color: '#FFFFFF'
+    surface: CMU3DShortLadderArtfb34a5ae9e141eff3cb7
+    surfaceAxis: XZ
+  - label: source ladder segment
+    min: 0.125, -0.14, 0.1875
+    max: 0.25, -0.078125, 0.25
+    color: '#FFFFFF'
+    surface: CMU3DShortLadderArt67462bb5a4461d9e5bcd
+    surfaceAxis: XZ
+  - label: source ladder segment
+    min: -0.28125, -0.14, 0.125
+    max: 0.25, -0.078125, 0.1875
+    color: '#FFFFFF'
+    surface: CMU3DShortLadderArt8993a1d58103e91851d8
+    surfaceAxis: XZ
+  - label: source ladder segment
+    min: -0.28125, -0.14, 0.09375
+    max: -0.15625, -0.078125, 0.125
+    color: '#FFFFFF'
+    surface: CMU3DShortLadderArtbf869016824d178870b1
+    surfaceAxis: XZ
+  - label: source ladder segment
+    min: -0.0625, -0.14, 0.09375
+    max: 0.25, -0.078125, 0.125
+    color: '#FFFFFF'
+    surface: CMU3DShortLadderArt0f8a89a6434874706bd3
+    surfaceAxis: XZ
+  - label: source ladder segment
+    min: -0.28125, -0.14, 0.0625
+    max: -0.1875, -0.078125, 0.09375
+    color: '#FFFFFF'
+    surface: CMU3DShortLadderArtc0cffe7203aabfe806c7
+    surfaceAxis: XZ
+  - label: source ladder segment
+    min: 0.03125, -0.14, 0.0625
+    max: 0.25, -0.078125, 0.09375
+    color: '#FFFFFF'
+    surface: CMU3DShortLadderArtda000e511e2f2733101c
+    surfaceAxis: XZ
+  - label: source ladder segment
+    min: 0.125, -0.14, 0.03125
+    max: 0.25, -0.078125, 0.0625
+    color: '#FFFFFF'
+    surface: CMU3DShortLadderArtdc8ba663a6b15f5f5491
+    surfaceAxis: XZ
+  - label: source ladder segment
+    min: 0.15625, -0.14, 0
+    max: 0.25, -0.078125, 0.03125
+    color: '#FFFFFF'
+    surface: CMU3DShortLadderArtc0cffe7203aabfe806c7
+    surfaceAxis: XZ
+  - label: continuation rail
+    min: -0.25, -0.14, -0.8
+    max: -0.1875, -0.078125, 0
+    color: '#1D1D23'
+  - label: continuation rail
+    min: 0.21875, -0.14, -0.8
+    max: 0.28125, -0.078125, 0
+    color: '#1D1D23'
+  - label: continuation rung
+    min: -0.1875, -0.15, -0.72
+    max: 0.21875, -0.078125, -0.66
+    color: '#404046'
+  - label: continuation rung
+    min: -0.1875, -0.15, -0.46
+    max: 0.21875, -0.078125, -0.4
+    color: '#404046'
+  - label: continuation rung
+    min: -0.1875, -0.15, -0.2
+    max: 0.21875, -0.078125, -0.14
+    color: '#404046'
+  spriteStates:
+    ladder00:
+      frames:
+      - parts:
+        - label: source ladder segment
+          min: -0.21875, -0.14, 0.65625
+          max: -0.09375, -0.078125, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShortLadderArt1686702a5c7ad019ba90
+          surfaceAxis: XZ
+        - label: source ladder segment
+          min: -0.21875, -0.14, 0.625
+          max: 0.03125, -0.078125, 0.65625
+          color: '#FFFFFF'
+          surface: CMU3DShortLadderArtb22447df2b3c90402f58
+          surfaceAxis: XZ
+        - label: source ladder segment
+          min: 0.1875, -0.14, 0.625
+          max: 0.3125, -0.078125, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShortLadderArt79be3dec436de0fdfb44
+          surfaceAxis: XZ
+        - label: source ladder segment
+          min: -0.25, -0.14, 0.53125
+          max: 0.3125, -0.078125, 0.625
+          color: '#FFFFFF'
+          surface: CMU3DShortLadderArt95d32f976fda05490a36
+          surfaceAxis: XZ
+        - label: source ladder segment
+          min: -0.25, -0.14, 0.5
+          max: -0.125, -0.078125, 0.53125
+          color: '#FFFFFF'
+          surface: CMU3DShortLadderArt64890ff3b77e7415125a
+          surfaceAxis: XZ
+        - label: source ladder segment
+          min: 0.03125, -0.14, 0.5
+          max: 0.3125, -0.078125, 0.53125
+          color: '#FFFFFF'
+          surface: CMU3DShortLadderArt92ba5e4dd8dba049a4d0
+          surfaceAxis: XZ
+        - label: source ladder segment
+          min: 0.1875, -0.14, 0.46875
+          max: 0.3125, -0.078125, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShortLadderArtfecff67fa4e1bbf460c8
+          surfaceAxis: XZ
+        - label: source ladder segment
+          min: -0.28125, -0.14, 0.4375
+          max: -0.15625, -0.078125, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShortLadderArt7e223f65fcae05c1beaa
+          surfaceAxis: XZ
+        - label: source ladder segment
+          min: -0.28125, -0.14, 0.40625
+          max: 0.03125, -0.078125, 0.4375
+          color: '#FFFFFF'
+          surface: CMU3DShortLadderArte01d2566b2c1d2d96e16
+          surfaceAxis: XZ
+        - label: source ladder segment
+          min: 0.15625, -0.14, 0.40625
+          max: 0.28125, -0.078125, 0.46875
+          color: '#FFFFFF'
+          surface: CMU3DShortLadderArt7bf705511b5bb3ec3d61
+          surfaceAxis: XZ
+        - label: source ladder segment
+          min: -0.28125, -0.14, 0.3125
+          max: 0.28125, -0.078125, 0.40625
+          color: '#FFFFFF'
+          surface: CMU3DShortLadderArt213c8417d8218e573504
+          surfaceAxis: XZ
+        - label: source ladder segment
+          min: -0.28125, -0.14, 0.28125
+          max: -0.15625, -0.078125, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DShortLadderArt64890ff3b77e7415125a
+          surfaceAxis: XZ
+        - label: source ladder segment
+          min: 0.03125, -0.14, 0.28125
+          max: 0.28125, -0.078125, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DShortLadderArt0ec84a4dd88bb8febd3f
+          surfaceAxis: XZ
+        - label: source ladder segment
+          min: -0.28125, -0.14, 0.25
+          max: -0.1875, -0.078125, 0.28125
+          color: '#FFFFFF'
+          surface: CMU3DShortLadderArte4d5f4016d61420bd992
+          surfaceAxis: XZ
+        - label: source ladder segment
+          min: 0.15625, -0.14, 0.25
+          max: 0.28125, -0.078125, 0.28125
+          color: '#FFFFFF'
+          surface: CMU3DShortLadderArtfecff67fa4e1bbf460c8
+          surfaceAxis: XZ
+        - label: source ladder segment
+          min: -0.28125, -0.14, 0.21875
+          max: -0.0625, -0.078125, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShortLadderArte101be8fc9e08ccd2d58
+          surfaceAxis: XZ
+        - label: source ladder segment
+          min: -0.28125, -0.14, 0.1875
+          max: 0.03125, -0.078125, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShortLadderArtfb34a5ae9e141eff3cb7
+          surfaceAxis: XZ
+        - label: source ladder segment
+          min: 0.125, -0.14, 0.1875
+          max: 0.25, -0.078125, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShortLadderArt67462bb5a4461d9e5bcd
+          surfaceAxis: XZ
+        - label: source ladder segment
+          min: -0.28125, -0.14, 0.125
+          max: 0.25, -0.078125, 0.1875
+          color: '#FFFFFF'
+          surface: CMU3DShortLadderArt8993a1d58103e91851d8
+          surfaceAxis: XZ
+        - label: source ladder segment
+          min: -0.28125, -0.14, 0.09375
+          max: -0.15625, -0.078125, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DShortLadderArtbf869016824d178870b1
+          surfaceAxis: XZ
+        - label: source ladder segment
+          min: -0.0625, -0.14, 0.09375
+          max: 0.25, -0.078125, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DShortLadderArt0f8a89a6434874706bd3
+          surfaceAxis: XZ
+        - label: source ladder segment
+          min: -0.28125, -0.14, 0.0625
+          max: -0.1875, -0.078125, 0.09375
+          color: '#FFFFFF'
+          surface: CMU3DShortLadderArtc0cffe7203aabfe806c7
+          surfaceAxis: XZ
+        - label: source ladder segment
+          min: 0.03125, -0.14, 0.0625
+          max: 0.25, -0.078125, 0.09375
+          color: '#FFFFFF'
+          surface: CMU3DShortLadderArtda000e511e2f2733101c
+          surfaceAxis: XZ
+        - label: source ladder segment
+          min: 0.125, -0.14, 0.03125
+          max: 0.25, -0.078125, 0.0625
+          color: '#FFFFFF'
+          surface: CMU3DShortLadderArtdc8ba663a6b15f5f5491
+          surfaceAxis: XZ
+        - label: source ladder segment
+          min: 0.15625, -0.14, 0
+          max: 0.25, -0.078125, 0.03125
+          color: '#FFFFFF'
+          surface: CMU3DShortLadderArtc0cffe7203aabfe806c7
+          surfaceAxis: XZ
+        - label: continuation rail
+          min: -0.25, -0.14, -0.8
+          max: -0.1875, -0.078125, 0
+          color: '#1D1D23'
+        - label: continuation rail
+          min: 0.21875, -0.14, -0.8
+          max: 0.28125, -0.078125, 0
+          color: '#1D1D23'
+        - label: continuation rung
+          min: -0.1875, -0.15, -0.72
+          max: 0.21875, -0.078125, -0.66
+          color: '#404046'
+        - label: continuation rung
+          min: -0.1875, -0.15, -0.46
+          max: 0.21875, -0.078125, -0.4
+          color: '#404046'
+        - label: continuation rung
+          min: -0.1875, -0.15, -0.2
+          max: 0.21875, -0.078125, -0.14
+          color: '#404046'
+      delays:
+      - 1
+  description: Source-matched ladder, rope or access cover. Continuation height, depth and hidden structure are
+    inferred.
+  floorOpening:
+    min: -0.28125, -0.4375
+    max: 0.28125, -0.03125
+- type: cmu3DModel
+  id: CMU3DReduxCMUZLevelLadderThroughUp2
+  label: CMUZLevelLadderThroughUp2
+  status: draft
+  sourcePrototypes:
+  - CMUZLevelLadderThroughUp2
+  referencePrototype: CMUZLevelLadderThroughUp2
+  referenceState: ladder00
+  referenceRsi: _RMC14/Structures/ladder.rsi
+  referenceDirection: 0
+  sourceDirections: 1
+  useEntityRotation: true
+  sourceSpriteOffset: 0, 0
+  parts:
+  - label: source ladder segment
+    min: -0.21875, -0.14, 0.65625
+    max: -0.09375, -0.078125, 0.71875
+    color: '#FFFFFF'
+    surface: CMU3DShortLadderArt1686702a5c7ad019ba90
+    surfaceAxis: XZ
+  - label: source ladder segment
+    min: -0.21875, -0.14, 0.625
+    max: 0.03125, -0.078125, 0.65625
+    color: '#FFFFFF'
+    surface: CMU3DShortLadderArtb22447df2b3c90402f58
+    surfaceAxis: XZ
+  - label: source ladder segment
+    min: 0.1875, -0.14, 0.625
+    max: 0.3125, -0.078125, 0.6875
+    color: '#FFFFFF'
+    surface: CMU3DShortLadderArt79be3dec436de0fdfb44
+    surfaceAxis: XZ
+  - label: source ladder segment
+    min: -0.25, -0.14, 0.53125
+    max: 0.3125, -0.078125, 0.625
+    color: '#FFFFFF'
+    surface: CMU3DShortLadderArt95d32f976fda05490a36
+    surfaceAxis: XZ
+  - label: source ladder segment
+    min: -0.25, -0.14, 0.5
+    max: -0.125, -0.078125, 0.53125
+    color: '#FFFFFF'
+    surface: CMU3DShortLadderArt64890ff3b77e7415125a
+    surfaceAxis: XZ
+  - label: source ladder segment
+    min: 0.03125, -0.14, 0.5
+    max: 0.3125, -0.078125, 0.53125
+    color: '#FFFFFF'
+    surface: CMU3DShortLadderArt92ba5e4dd8dba049a4d0
+    surfaceAxis: XZ
+  - label: source ladder segment
+    min: 0.1875, -0.14, 0.46875
+    max: 0.3125, -0.078125, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DShortLadderArtfecff67fa4e1bbf460c8
+    surfaceAxis: XZ
+  - label: source ladder segment
+    min: -0.28125, -0.14, 0.4375
+    max: -0.15625, -0.078125, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DShortLadderArt7e223f65fcae05c1beaa
+    surfaceAxis: XZ
+  - label: source ladder segment
+    min: -0.28125, -0.14, 0.40625
+    max: 0.03125, -0.078125, 0.4375
+    color: '#FFFFFF'
+    surface: CMU3DShortLadderArte01d2566b2c1d2d96e16
+    surfaceAxis: XZ
+  - label: source ladder segment
+    min: 0.15625, -0.14, 0.40625
+    max: 0.28125, -0.078125, 0.46875
+    color: '#FFFFFF'
+    surface: CMU3DShortLadderArt7bf705511b5bb3ec3d61
+    surfaceAxis: XZ
+  - label: source ladder segment
+    min: -0.28125, -0.14, 0.3125
+    max: 0.28125, -0.078125, 0.40625
+    color: '#FFFFFF'
+    surface: CMU3DShortLadderArt213c8417d8218e573504
+    surfaceAxis: XZ
+  - label: source ladder segment
+    min: -0.28125, -0.14, 0.28125
+    max: -0.15625, -0.078125, 0.3125
+    color: '#FFFFFF'
+    surface: CMU3DShortLadderArt64890ff3b77e7415125a
+    surfaceAxis: XZ
+  - label: source ladder segment
+    min: 0.03125, -0.14, 0.28125
+    max: 0.28125, -0.078125, 0.3125
+    color: '#FFFFFF'
+    surface: CMU3DShortLadderArt0ec84a4dd88bb8febd3f
+    surfaceAxis: XZ
+  - label: source ladder segment
+    min: -0.28125, -0.14, 0.25
+    max: -0.1875, -0.078125, 0.28125
+    color: '#FFFFFF'
+    surface: CMU3DShortLadderArte4d5f4016d61420bd992
+    surfaceAxis: XZ
+  - label: source ladder segment
+    min: 0.15625, -0.14, 0.25
+    max: 0.28125, -0.078125, 0.28125
+    color: '#FFFFFF'
+    surface: CMU3DShortLadderArtfecff67fa4e1bbf460c8
+    surfaceAxis: XZ
+  - label: source ladder segment
+    min: -0.28125, -0.14, 0.21875
+    max: -0.0625, -0.078125, 0.25
+    color: '#FFFFFF'
+    surface: CMU3DShortLadderArte101be8fc9e08ccd2d58
+    surfaceAxis: XZ
+  - label: source ladder segment
+    min: -0.28125, -0.14, 0.1875
+    max: 0.03125, -0.078125, 0.21875
+    color: '#FFFFFF'
+    surface: CMU3DShortLadderArtfb34a5ae9e141eff3cb7
+    surfaceAxis: XZ
+  - label: source ladder segment
+    min: 0.125, -0.14, 0.1875
+    max: 0.25, -0.078125, 0.25
+    color: '#FFFFFF'
+    surface: CMU3DShortLadderArt67462bb5a4461d9e5bcd
+    surfaceAxis: XZ
+  - label: source ladder segment
+    min: -0.28125, -0.14, 0.125
+    max: 0.25, -0.078125, 0.1875
+    color: '#FFFFFF'
+    surface: CMU3DShortLadderArt8993a1d58103e91851d8
+    surfaceAxis: XZ
+  - label: source ladder segment
+    min: -0.28125, -0.14, 0.09375
+    max: -0.15625, -0.078125, 0.125
+    color: '#FFFFFF'
+    surface: CMU3DShortLadderArtbf869016824d178870b1
+    surfaceAxis: XZ
+  - label: source ladder segment
+    min: -0.0625, -0.14, 0.09375
+    max: 0.25, -0.078125, 0.125
+    color: '#FFFFFF'
+    surface: CMU3DShortLadderArt0f8a89a6434874706bd3
+    surfaceAxis: XZ
+  - label: source ladder segment
+    min: -0.28125, -0.14, 0.0625
+    max: -0.1875, -0.078125, 0.09375
+    color: '#FFFFFF'
+    surface: CMU3DShortLadderArtc0cffe7203aabfe806c7
+    surfaceAxis: XZ
+  - label: source ladder segment
+    min: 0.03125, -0.14, 0.0625
+    max: 0.25, -0.078125, 0.09375
+    color: '#FFFFFF'
+    surface: CMU3DShortLadderArtda000e511e2f2733101c
+    surfaceAxis: XZ
+  - label: source ladder segment
+    min: 0.125, -0.14, 0.03125
+    max: 0.25, -0.078125, 0.0625
+    color: '#FFFFFF'
+    surface: CMU3DShortLadderArtdc8ba663a6b15f5f5491
+    surfaceAxis: XZ
+  - label: source ladder segment
+    min: 0.15625, -0.14, 0
+    max: 0.25, -0.078125, 0.03125
+    color: '#FFFFFF'
+    surface: CMU3DShortLadderArtc0cffe7203aabfe806c7
+    surfaceAxis: XZ
+  - label: continuation rail
+    min: -0.25, -0.14, 0.71875
+    max: -0.1875, -0.078125, 2.95
+    color: '#1D1D23'
+  - label: continuation rail
+    min: 0.21875, -0.14, 0.71875
+    max: 0.28125, -0.078125, 2.95
+    color: '#1D1D23'
+  - label: continuation rung
+    min: -0.1875, -0.15, 0.79875
+    max: 0.21875, -0.078125, 0.85875
+    color: '#404046'
+  - label: continuation rung
+    min: -0.1875, -0.15, 1.05875
+    max: 0.21875, -0.078125, 1.11875
+    color: '#404046'
+  - label: continuation rung
+    min: -0.1875, -0.15, 1.31875
+    max: 0.21875, -0.078125, 1.37875
+    color: '#404046'
+  - label: continuation rung
+    min: -0.1875, -0.15, 1.57875
+    max: 0.21875, -0.078125, 1.63875
+    color: '#404046'
+  - label: continuation rung
+    min: -0.1875, -0.15, 1.83875
+    max: 0.21875, -0.078125, 1.89875
+    color: '#404046'
+  - label: continuation rung
+    min: -0.1875, -0.15, 2.09875
+    max: 0.21875, -0.078125, 2.15875
+    color: '#404046'
+  - label: continuation rung
+    min: -0.1875, -0.15, 2.35875
+    max: 0.21875, -0.078125, 2.41875
+    color: '#404046'
+  - label: continuation rung
+    min: -0.1875, -0.15, 2.61875
+    max: 0.21875, -0.078125, 2.67875
+    color: '#404046'
+  - label: continuation rung
+    min: -0.1875, -0.15, 2.87875
+    max: 0.21875, -0.078125, 2.93875
+    color: '#404046'
+  spriteStates:
+    ladder00:
+      frames:
+      - parts:
+        - label: source ladder segment
+          min: -0.21875, -0.14, 0.65625
+          max: -0.09375, -0.078125, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShortLadderArt1686702a5c7ad019ba90
+          surfaceAxis: XZ
+        - label: source ladder segment
+          min: -0.21875, -0.14, 0.625
+          max: 0.03125, -0.078125, 0.65625
+          color: '#FFFFFF'
+          surface: CMU3DShortLadderArtb22447df2b3c90402f58
+          surfaceAxis: XZ
+        - label: source ladder segment
+          min: 0.1875, -0.14, 0.625
+          max: 0.3125, -0.078125, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DShortLadderArt79be3dec436de0fdfb44
+          surfaceAxis: XZ
+        - label: source ladder segment
+          min: -0.25, -0.14, 0.53125
+          max: 0.3125, -0.078125, 0.625
+          color: '#FFFFFF'
+          surface: CMU3DShortLadderArt95d32f976fda05490a36
+          surfaceAxis: XZ
+        - label: source ladder segment
+          min: -0.25, -0.14, 0.5
+          max: -0.125, -0.078125, 0.53125
+          color: '#FFFFFF'
+          surface: CMU3DShortLadderArt64890ff3b77e7415125a
+          surfaceAxis: XZ
+        - label: source ladder segment
+          min: 0.03125, -0.14, 0.5
+          max: 0.3125, -0.078125, 0.53125
+          color: '#FFFFFF'
+          surface: CMU3DShortLadderArt92ba5e4dd8dba049a4d0
+          surfaceAxis: XZ
+        - label: source ladder segment
+          min: 0.1875, -0.14, 0.46875
+          max: 0.3125, -0.078125, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShortLadderArtfecff67fa4e1bbf460c8
+          surfaceAxis: XZ
+        - label: source ladder segment
+          min: -0.28125, -0.14, 0.4375
+          max: -0.15625, -0.078125, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShortLadderArt7e223f65fcae05c1beaa
+          surfaceAxis: XZ
+        - label: source ladder segment
+          min: -0.28125, -0.14, 0.40625
+          max: 0.03125, -0.078125, 0.4375
+          color: '#FFFFFF'
+          surface: CMU3DShortLadderArte01d2566b2c1d2d96e16
+          surfaceAxis: XZ
+        - label: source ladder segment
+          min: 0.15625, -0.14, 0.40625
+          max: 0.28125, -0.078125, 0.46875
+          color: '#FFFFFF'
+          surface: CMU3DShortLadderArt7bf705511b5bb3ec3d61
+          surfaceAxis: XZ
+        - label: source ladder segment
+          min: -0.28125, -0.14, 0.3125
+          max: 0.28125, -0.078125, 0.40625
+          color: '#FFFFFF'
+          surface: CMU3DShortLadderArt213c8417d8218e573504
+          surfaceAxis: XZ
+        - label: source ladder segment
+          min: -0.28125, -0.14, 0.28125
+          max: -0.15625, -0.078125, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DShortLadderArt64890ff3b77e7415125a
+          surfaceAxis: XZ
+        - label: source ladder segment
+          min: 0.03125, -0.14, 0.28125
+          max: 0.28125, -0.078125, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DShortLadderArt0ec84a4dd88bb8febd3f
+          surfaceAxis: XZ
+        - label: source ladder segment
+          min: -0.28125, -0.14, 0.25
+          max: -0.1875, -0.078125, 0.28125
+          color: '#FFFFFF'
+          surface: CMU3DShortLadderArte4d5f4016d61420bd992
+          surfaceAxis: XZ
+        - label: source ladder segment
+          min: 0.15625, -0.14, 0.25
+          max: 0.28125, -0.078125, 0.28125
+          color: '#FFFFFF'
+          surface: CMU3DShortLadderArtfecff67fa4e1bbf460c8
+          surfaceAxis: XZ
+        - label: source ladder segment
+          min: -0.28125, -0.14, 0.21875
+          max: -0.0625, -0.078125, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShortLadderArte101be8fc9e08ccd2d58
+          surfaceAxis: XZ
+        - label: source ladder segment
+          min: -0.28125, -0.14, 0.1875
+          max: 0.03125, -0.078125, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShortLadderArtfb34a5ae9e141eff3cb7
+          surfaceAxis: XZ
+        - label: source ladder segment
+          min: 0.125, -0.14, 0.1875
+          max: 0.25, -0.078125, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShortLadderArt67462bb5a4461d9e5bcd
+          surfaceAxis: XZ
+        - label: source ladder segment
+          min: -0.28125, -0.14, 0.125
+          max: 0.25, -0.078125, 0.1875
+          color: '#FFFFFF'
+          surface: CMU3DShortLadderArt8993a1d58103e91851d8
+          surfaceAxis: XZ
+        - label: source ladder segment
+          min: -0.28125, -0.14, 0.09375
+          max: -0.15625, -0.078125, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DShortLadderArtbf869016824d178870b1
+          surfaceAxis: XZ
+        - label: source ladder segment
+          min: -0.0625, -0.14, 0.09375
+          max: 0.25, -0.078125, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DShortLadderArt0f8a89a6434874706bd3
+          surfaceAxis: XZ
+        - label: source ladder segment
+          min: -0.28125, -0.14, 0.0625
+          max: -0.1875, -0.078125, 0.09375
+          color: '#FFFFFF'
+          surface: CMU3DShortLadderArtc0cffe7203aabfe806c7
+          surfaceAxis: XZ
+        - label: source ladder segment
+          min: 0.03125, -0.14, 0.0625
+          max: 0.25, -0.078125, 0.09375
+          color: '#FFFFFF'
+          surface: CMU3DShortLadderArtda000e511e2f2733101c
+          surfaceAxis: XZ
+        - label: source ladder segment
+          min: 0.125, -0.14, 0.03125
+          max: 0.25, -0.078125, 0.0625
+          color: '#FFFFFF'
+          surface: CMU3DShortLadderArtdc8ba663a6b15f5f5491
+          surfaceAxis: XZ
+        - label: source ladder segment
+          min: 0.15625, -0.14, 0
+          max: 0.25, -0.078125, 0.03125
+          color: '#FFFFFF'
+          surface: CMU3DShortLadderArtc0cffe7203aabfe806c7
+          surfaceAxis: XZ
+        - label: continuation rail
+          min: -0.25, -0.14, 0.71875
+          max: -0.1875, -0.078125, 2.95
+          color: '#1D1D23'
+        - label: continuation rail
+          min: 0.21875, -0.14, 0.71875
+          max: 0.28125, -0.078125, 2.95
+          color: '#1D1D23'
+        - label: continuation rung
+          min: -0.1875, -0.15, 0.79875
+          max: 0.21875, -0.078125, 0.85875
+          color: '#404046'
+        - label: continuation rung
+          min: -0.1875, -0.15, 1.05875
+          max: 0.21875, -0.078125, 1.11875
+          color: '#404046'
+        - label: continuation rung
+          min: -0.1875, -0.15, 1.31875
+          max: 0.21875, -0.078125, 1.37875
+          color: '#404046'
+        - label: continuation rung
+          min: -0.1875, -0.15, 1.57875
+          max: 0.21875, -0.078125, 1.63875
+          color: '#404046'
+        - label: continuation rung
+          min: -0.1875, -0.15, 1.83875
+          max: 0.21875, -0.078125, 1.89875
+          color: '#404046'
+        - label: continuation rung
+          min: -0.1875, -0.15, 2.09875
+          max: 0.21875, -0.078125, 2.15875
+          color: '#404046'
+        - label: continuation rung
+          min: -0.1875, -0.15, 2.35875
+          max: 0.21875, -0.078125, 2.41875
+          color: '#404046'
+        - label: continuation rung
+          min: -0.1875, -0.15, 2.61875
+          max: 0.21875, -0.078125, 2.67875
+          color: '#404046'
+        - label: continuation rung
+          min: -0.1875, -0.15, 2.87875
+          max: 0.21875, -0.078125, 2.93875
+          color: '#404046'
+      delays:
+      - 1
+  description: Source-matched ladder, rope or access cover. Continuation height, depth and hidden structure are
+    inferred.
+  ceilingOpening:
+    min: -0.28125, -0.4375
+    max: 0.28125, -0.03125
+- type: cmu3DModel
+  id: CMU3DReduxCMUDeployableZLevelLadderThroughUp
+  label: CMUDeployableZLevelLadderThroughUp
+  status: draft
+  sourcePrototypes:
+  - CMUDeployableZLevelLadderThroughUp
+  referencePrototype: CMUDeployableZLevelLadderThroughUp
+  referenceState: deployed
+  referenceRsi: CMU14/Structures/deployableladder.rsi
+  referenceDirection: 0
+  sourceDirections: 1
+  useEntityRotation: true
+  sourceSpriteOffset: 0, 0
+  parts:
+  - label: source ladder segment
+    min: -0.21875, -0.14, 0.65625
+    max: -0.125, -0.078125, 0.71875
+    color: '#FFFFFF'
+    surface: CMU3DShortLadderArtbe23420ed0787b075d31
+    surfaceAxis: XZ
+  - label: source ladder segment
+    min: 0.125, -0.14, 0.65625
+    max: 0.21875, -0.078125, 0.71875
+    color: '#FFFFFF'
+    surface: CMU3DShortLadderArtbe23420ed0787b075d31
+    surfaceAxis: XZ
+  - label: source ladder segment
+    min: -0.21875, -0.14, 0.59375
+    max: 0.21875, -0.078125, 0.65625
+    color: '#FFFFFF'
+    surface: CMU3DShortLadderArt836cb67bd0d52eb5088d
+    surfaceAxis: XZ
+  - label: source ladder segment
+    min: -0.21875, -0.14, 0.5625
+    max: -0.125, -0.078125, 0.59375
+    color: '#FFFFFF'
+    surface: CMU3DShortLadderArt48d96dd885c1e4d0a04a
+    surfaceAxis: XZ
+  - label: source ladder segment
+    min: 0.125, -0.14, 0.5625
+    max: 0.21875, -0.078125, 0.59375
+    color: '#FFFFFF'
+    surface: CMU3DShortLadderArt48d96dd885c1e4d0a04a
+    surfaceAxis: XZ
+  - label: source ladder segment
+    min: -0.21875, -0.14, 0.5
+    max: 0.21875, -0.078125, 0.5625
+    color: '#FFFFFF'
+    surface: CMU3DShortLadderArt8aef730e410a195608c0
+    surfaceAxis: XZ
+  - label: source ladder segment
+    min: -0.21875, -0.14, 0.46875
+    max: -0.125, -0.078125, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DShortLadderArte9599098785204787156
+    surfaceAxis: XZ
+  - label: source ladder segment
+    min: 0.125, -0.14, 0.46875
+    max: 0.21875, -0.078125, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DShortLadderArte9599098785204787156
+    surfaceAxis: XZ
+  - label: source ladder segment
+    min: -0.21875, -0.14, 0.40625
+    max: 0.21875, -0.078125, 0.46875
+    color: '#FFFFFF'
+    surface: CMU3DShortLadderArt0e078415f477b9879a3f
+    surfaceAxis: XZ
+  - label: source ladder segment
+    min: -0.21875, -0.14, 0.375
+    max: -0.125, -0.078125, 0.40625
+    color: '#FFFFFF'
+    surface: CMU3DShortLadderArtdfa62f2946ea24908f36
+    surfaceAxis: XZ
+  - label: source ladder segment
+    min: 0.125, -0.14, 0.375
+    max: 0.21875, -0.078125, 0.40625
+    color: '#FFFFFF'
+    surface: CMU3DShortLadderArtdfa62f2946ea24908f36
+    surfaceAxis: XZ
+  - label: source ladder segment
+    min: -0.21875, -0.14, 0.3125
+    max: 0.21875, -0.078125, 0.375
+    color: '#FFFFFF'
+    surface: CMU3DShortLadderArt1b68ea8b21436381da10
+    surfaceAxis: XZ
+  - label: source ladder segment
+    min: -0.21875, -0.14, 0.28125
+    max: -0.125, -0.078125, 0.3125
+    color: '#FFFFFF'
+    surface: CMU3DShortLadderArte9599098785204787156
+    surfaceAxis: XZ
+  - label: source ladder segment
+    min: 0.125, -0.14, 0.28125
+    max: 0.21875, -0.078125, 0.3125
+    color: '#FFFFFF'
+    surface: CMU3DShortLadderArte9599098785204787156
+    surfaceAxis: XZ
+  - label: source ladder segment
+    min: -0.21875, -0.14, 0.21875
+    max: 0.21875, -0.078125, 0.28125
+    color: '#FFFFFF'
+    surface: CMU3DShortLadderArt0e078415f477b9879a3f
+    surfaceAxis: XZ
+  - label: source ladder segment
+    min: -0.21875, -0.14, 0.1875
+    max: -0.125, -0.078125, 0.21875
+    color: '#FFFFFF'
+    surface: CMU3DShortLadderArtdfa62f2946ea24908f36
+    surfaceAxis: XZ
+  - label: source ladder segment
+    min: 0.125, -0.14, 0.1875
+    max: 0.21875, -0.078125, 0.21875
+    color: '#FFFFFF'
+    surface: CMU3DShortLadderArtdfa62f2946ea24908f36
+    surfaceAxis: XZ
+  - label: source ladder segment
+    min: -0.21875, -0.14, 0.125
+    max: 0.21875, -0.078125, 0.1875
+    color: '#FFFFFF'
+    surface: CMU3DShortLadderArt1b68ea8b21436381da10
+    surfaceAxis: XZ
+  - label: source ladder segment
+    min: -0.21875, -0.14, 0.09375
+    max: -0.125, -0.078125, 0.125
+    color: '#FFFFFF'
+    surface: CMU3DShortLadderArte9599098785204787156
+    surfaceAxis: XZ
+  - label: source ladder segment
+    min: 0.125, -0.14, 0.09375
+    max: 0.21875, -0.078125, 0.125
+    color: '#FFFFFF'
+    surface: CMU3DShortLadderArte9599098785204787156
+    surfaceAxis: XZ
+  - label: source ladder segment
+    min: -0.21875, -0.14, 0.03125
+    max: 0.21875, -0.078125, 0.09375
+    color: '#FFFFFF'
+    surface: CMU3DShortLadderArt8581b1355f0958743e86
+    surfaceAxis: XZ
+  - label: source ladder segment
+    min: -0.21875, -0.14, 0
+    max: -0.125, -0.078125, 0.03125
+    color: '#FFFFFF'
+    surface: CMU3DShortLadderArtdfa62f2946ea24908f36
+    surfaceAxis: XZ
+  - label: source ladder segment
+    min: 0.125, -0.14, 0
+    max: 0.21875, -0.078125, 0.03125
+    color: '#FFFFFF'
+    surface: CMU3DShortLadderArtdfa62f2946ea24908f36
+    surfaceAxis: XZ
+  - label: continuation rail
+    min: -0.1875, -0.14, 0.71875
+    max: -0.125, -0.078125, 2.95
+    color: '#1E1E24'
+  - label: continuation rail
+    min: 0.125, -0.14, 0.71875
+    max: 0.1875, -0.078125, 2.95
+    color: '#1E1E24'
+  - label: continuation rung
+    min: -0.125, -0.15, 0.79875
+    max: 0.125, -0.078125, 0.85875
+    color: '#060607'
+  - label: continuation rung
+    min: -0.125, -0.15, 1.05875
+    max: 0.125, -0.078125, 1.11875
+    color: '#060607'
+  - label: continuation rung
+    min: -0.125, -0.15, 1.31875
+    max: 0.125, -0.078125, 1.37875
+    color: '#060607'
+  - label: continuation rung
+    min: -0.125, -0.15, 1.57875
+    max: 0.125, -0.078125, 1.63875
+    color: '#060607'
+  - label: continuation rung
+    min: -0.125, -0.15, 1.83875
+    max: 0.125, -0.078125, 1.89875
+    color: '#060607'
+  - label: continuation rung
+    min: -0.125, -0.15, 2.09875
+    max: 0.125, -0.078125, 2.15875
+    color: '#060607'
+  - label: continuation rung
+    min: -0.125, -0.15, 2.35875
+    max: 0.125, -0.078125, 2.41875
+    color: '#060607'
+  - label: continuation rung
+    min: -0.125, -0.15, 2.61875
+    max: 0.125, -0.078125, 2.67875
+    color: '#060607'
+  - label: continuation rung
+    min: -0.125, -0.15, 2.87875
+    max: 0.125, -0.078125, 2.93875
+    color: '#060607'
+  spriteStates:
+    deployed:
+      frames:
+      - parts:
+        - label: source ladder segment
+          min: -0.21875, -0.14, 0.65625
+          max: -0.125, -0.078125, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShortLadderArtbe23420ed0787b075d31
+          surfaceAxis: XZ
+        - label: source ladder segment
+          min: 0.125, -0.14, 0.65625
+          max: 0.21875, -0.078125, 0.71875
+          color: '#FFFFFF'
+          surface: CMU3DShortLadderArtbe23420ed0787b075d31
+          surfaceAxis: XZ
+        - label: source ladder segment
+          min: -0.21875, -0.14, 0.59375
+          max: 0.21875, -0.078125, 0.65625
+          color: '#FFFFFF'
+          surface: CMU3DShortLadderArt836cb67bd0d52eb5088d
+          surfaceAxis: XZ
+        - label: source ladder segment
+          min: -0.21875, -0.14, 0.5625
+          max: -0.125, -0.078125, 0.59375
+          color: '#FFFFFF'
+          surface: CMU3DShortLadderArt48d96dd885c1e4d0a04a
+          surfaceAxis: XZ
+        - label: source ladder segment
+          min: 0.125, -0.14, 0.5625
+          max: 0.21875, -0.078125, 0.59375
+          color: '#FFFFFF'
+          surface: CMU3DShortLadderArt48d96dd885c1e4d0a04a
+          surfaceAxis: XZ
+        - label: source ladder segment
+          min: -0.21875, -0.14, 0.5
+          max: 0.21875, -0.078125, 0.5625
+          color: '#FFFFFF'
+          surface: CMU3DShortLadderArt8aef730e410a195608c0
+          surfaceAxis: XZ
+        - label: source ladder segment
+          min: -0.21875, -0.14, 0.46875
+          max: -0.125, -0.078125, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShortLadderArte9599098785204787156
+          surfaceAxis: XZ
+        - label: source ladder segment
+          min: 0.125, -0.14, 0.46875
+          max: 0.21875, -0.078125, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShortLadderArte9599098785204787156
+          surfaceAxis: XZ
+        - label: source ladder segment
+          min: -0.21875, -0.14, 0.40625
+          max: 0.21875, -0.078125, 0.46875
+          color: '#FFFFFF'
+          surface: CMU3DShortLadderArt0e078415f477b9879a3f
+          surfaceAxis: XZ
+        - label: source ladder segment
+          min: -0.21875, -0.14, 0.375
+          max: -0.125, -0.078125, 0.40625
+          color: '#FFFFFF'
+          surface: CMU3DShortLadderArtdfa62f2946ea24908f36
+          surfaceAxis: XZ
+        - label: source ladder segment
+          min: 0.125, -0.14, 0.375
+          max: 0.21875, -0.078125, 0.40625
+          color: '#FFFFFF'
+          surface: CMU3DShortLadderArtdfa62f2946ea24908f36
+          surfaceAxis: XZ
+        - label: source ladder segment
+          min: -0.21875, -0.14, 0.3125
+          max: 0.21875, -0.078125, 0.375
+          color: '#FFFFFF'
+          surface: CMU3DShortLadderArt1b68ea8b21436381da10
+          surfaceAxis: XZ
+        - label: source ladder segment
+          min: -0.21875, -0.14, 0.28125
+          max: -0.125, -0.078125, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DShortLadderArte9599098785204787156
+          surfaceAxis: XZ
+        - label: source ladder segment
+          min: 0.125, -0.14, 0.28125
+          max: 0.21875, -0.078125, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DShortLadderArte9599098785204787156
+          surfaceAxis: XZ
+        - label: source ladder segment
+          min: -0.21875, -0.14, 0.21875
+          max: 0.21875, -0.078125, 0.28125
+          color: '#FFFFFF'
+          surface: CMU3DShortLadderArt0e078415f477b9879a3f
+          surfaceAxis: XZ
+        - label: source ladder segment
+          min: -0.21875, -0.14, 0.1875
+          max: -0.125, -0.078125, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShortLadderArtdfa62f2946ea24908f36
+          surfaceAxis: XZ
+        - label: source ladder segment
+          min: 0.125, -0.14, 0.1875
+          max: 0.21875, -0.078125, 0.21875
+          color: '#FFFFFF'
+          surface: CMU3DShortLadderArtdfa62f2946ea24908f36
+          surfaceAxis: XZ
+        - label: source ladder segment
+          min: -0.21875, -0.14, 0.125
+          max: 0.21875, -0.078125, 0.1875
+          color: '#FFFFFF'
+          surface: CMU3DShortLadderArt1b68ea8b21436381da10
+          surfaceAxis: XZ
+        - label: source ladder segment
+          min: -0.21875, -0.14, 0.09375
+          max: -0.125, -0.078125, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DShortLadderArte9599098785204787156
+          surfaceAxis: XZ
+        - label: source ladder segment
+          min: 0.125, -0.14, 0.09375
+          max: 0.21875, -0.078125, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DShortLadderArte9599098785204787156
+          surfaceAxis: XZ
+        - label: source ladder segment
+          min: -0.21875, -0.14, 0.03125
+          max: 0.21875, -0.078125, 0.09375
+          color: '#FFFFFF'
+          surface: CMU3DShortLadderArt8581b1355f0958743e86
+          surfaceAxis: XZ
+        - label: source ladder segment
+          min: -0.21875, -0.14, 0
+          max: -0.125, -0.078125, 0.03125
+          color: '#FFFFFF'
+          surface: CMU3DShortLadderArtdfa62f2946ea24908f36
+          surfaceAxis: XZ
+        - label: source ladder segment
+          min: 0.125, -0.14, 0
+          max: 0.21875, -0.078125, 0.03125
+          color: '#FFFFFF'
+          surface: CMU3DShortLadderArtdfa62f2946ea24908f36
+          surfaceAxis: XZ
+        - label: continuation rail
+          min: -0.1875, -0.14, 0.71875
+          max: -0.125, -0.078125, 2.95
+          color: '#1E1E24'
+        - label: continuation rail
+          min: 0.125, -0.14, 0.71875
+          max: 0.1875, -0.078125, 2.95
+          color: '#1E1E24'
+        - label: continuation rung
+          min: -0.125, -0.15, 0.79875
+          max: 0.125, -0.078125, 0.85875
+          color: '#060607'
+        - label: continuation rung
+          min: -0.125, -0.15, 1.05875
+          max: 0.125, -0.078125, 1.11875
+          color: '#060607'
+        - label: continuation rung
+          min: -0.125, -0.15, 1.31875
+          max: 0.125, -0.078125, 1.37875
+          color: '#060607'
+        - label: continuation rung
+          min: -0.125, -0.15, 1.57875
+          max: 0.125, -0.078125, 1.63875
+          color: '#060607'
+        - label: continuation rung
+          min: -0.125, -0.15, 1.83875
+          max: 0.125, -0.078125, 1.89875
+          color: '#060607'
+        - label: continuation rung
+          min: -0.125, -0.15, 2.09875
+          max: 0.125, -0.078125, 2.15875
+          color: '#060607'
+        - label: continuation rung
+          min: -0.125, -0.15, 2.35875
+          max: 0.125, -0.078125, 2.41875
+          color: '#060607'
+        - label: continuation rung
+          min: -0.125, -0.15, 2.61875
+          max: 0.125, -0.078125, 2.67875
+          color: '#060607'
+        - label: continuation rung
+          min: -0.125, -0.15, 2.87875
+          max: 0.125, -0.078125, 2.93875
+          color: '#060607'
+      delays:
+      - 1
+  description: Source-matched ladder, rope or access cover. Continuation height, depth and hidden structure are
+    inferred.
+  ceilingOpening:
+    min: -0.28125, -0.4375
+    max: 0.28125, -0.03125
+- type: cmu3DModel
+  id: CMU3DArchCMUDeployableZLevelLadderThroughDown
+  label: Deployable descending ladder
+  status: draft
+  sourcePrototypes:
+  - CMUDeployableZLevelLadderThroughDown
+  referencePrototype: CMUDeployableZLevelLadderThroughDown
+  referenceRsi: CMU14/Structures/deployableladder.rsi
+  referenceState: deployed
+  referenceDirection: 0
+  sourceDirections: 1
+  useEntityRotation: true
+  yawOffset: 0
+  placement: floor
+  groundOffset: 0, 0
+  sourceSpriteOffset: 0, 0
+  description: The upper rails and seven steps follow the deployed sprite. Shaft depth and the lower run
+    are inferred.
+  parts:
+  - label: telescoping rail
+    color: '#060607'
+    min: -0.21875, -0.15625, 0.6875
+    max: -0.125, -0.0625, 0.71875
+  - label: telescoping rail
+    color: '#060607'
+    min: 0.125, -0.15625, 0.6875
+    max: 0.21875, -0.0625, 0.71875
+  - label: telescoping rail
+    color: '#060607'
+    min: -0.21875, -0.15625, 0.65625
+    max: -0.1875, -0.0625, 0.6875
+  - label: telescoping rail
+    color: '#1E1E24'
+    min: -0.1875, -0.15625, 0.65625
+    max: -0.15625, -0.0625, 0.6875
+  - label: telescoping rail
+    color: '#060607'
+    min: -0.15625, -0.15625, 0.65625
+    max: -0.125, -0.0625, 0.6875
+  - label: telescoping rail
+    color: '#060607'
+    min: 0.125, -0.15625, 0.65625
+    max: 0.15625, -0.0625, 0.6875
+  - label: telescoping rail
+    color: '#1E1E24'
+    min: 0.15625, -0.15625, 0.65625
+    max: 0.1875, -0.0625, 0.6875
+  - label: telescoping rail
+    color: '#060607'
+    min: 0.1875, -0.15625, 0.65625
+    max: 0.21875, -0.0625, 0.6875
+  - label: telescoping rail
+    color: '#1E1E24'
+    min: -0.21875, -0.15625, 0.625
+    max: -0.1875, -0.0625, 0.65625
+  - label: telescoping rail
+    color: '#34343C'
+    min: -0.1875, -0.15625, 0.625
+    max: -0.15625, -0.0625, 0.65625
+  - label: telescoping rail
+    color: '#1E1E24'
+    min: -0.15625, -0.15625, 0.625
+    max: -0.125, -0.0625, 0.65625
+  - label: telescoping rail
+    color: '#1E1E24'
+    min: 0.125, -0.15625, 0.625
+    max: 0.15625, -0.0625, 0.65625
+  - label: telescoping rail
+    color: '#34343C'
+    min: 0.15625, -0.15625, 0.625
+    max: 0.1875, -0.0625, 0.65625
+  - label: telescoping rail
+    color: '#1E1E24'
+    min: 0.1875, -0.15625, 0.625
+    max: 0.21875, -0.0625, 0.65625
+  - label: telescoping rail
+    color: '#34343C'
+    min: -0.21875, -0.15625, 0.5625
+    max: -0.1875, -0.0625, 0.625
+  - label: telescoping rail
+    color: '#575765'
+    min: -0.1875, -0.15625, 0.5625
+    max: -0.15625, -0.0625, 0.625
+  - label: telescoping rail
+    color: '#34343C'
+    min: -0.15625, -0.15625, 0.5625
+    max: -0.125, -0.0625, 0.625
+  - label: telescoping rail
+    color: '#34343C'
+    min: 0.125, -0.15625, 0.5625
+    max: 0.15625, -0.0625, 0.625
+  - label: telescoping rail
+    color: '#575765'
+    min: 0.15625, -0.15625, 0.5625
+    max: 0.1875, -0.0625, 0.625
+  - label: telescoping rail
+    color: '#34343C'
+    min: 0.1875, -0.15625, 0.5625
+    max: 0.21875, -0.0625, 0.625
+  - label: telescoping rail
+    color: '#1E1E24'
+    min: -0.21875, -0.15625, 0.4375
+    max: -0.1875, -0.0625, 0.5625
+  - label: telescoping rail
+    color: '#34343C'
+    min: -0.1875, -0.15625, 0.4375
+    max: -0.15625, -0.0625, 0.5625
+  - label: telescoping rail
+    color: '#1E1E24'
+    min: -0.15625, -0.15625, 0.4375
+    max: -0.125, -0.0625, 0.5625
+  - label: telescoping rail
+    color: '#1E1E24'
+    min: 0.125, -0.15625, 0.4375
+    max: 0.15625, -0.0625, 0.5625
+  - label: telescoping rail
+    color: '#34343C'
+    min: 0.15625, -0.15625, 0.4375
+    max: 0.1875, -0.0625, 0.5625
+  - label: telescoping rail
+    color: '#1E1E24'
+    min: 0.1875, -0.15625, 0.4375
+    max: 0.21875, -0.0625, 0.5625
+  - label: telescoping rail
+    color: '#060607'
+    min: -0.21875, -0.15625, 0.375
+    max: -0.1875, -0.0625, 0.4375
+  - label: telescoping rail
+    color: '#1E1E24'
+    min: -0.1875, -0.15625, 0.40625
+    max: -0.15625, -0.0625, 0.4375
+  - label: telescoping rail
+    color: '#060607'
+    min: -0.15625, -0.15625, 0.375
+    max: -0.125, -0.0625, 0.4375
+  - label: telescoping rail
+    color: '#060607'
+    min: 0.125, -0.15625, 0.375
+    max: 0.15625, -0.0625, 0.4375
+  - label: telescoping rail
+    color: '#1E1E24'
+    min: 0.15625, -0.15625, 0.40625
+    max: 0.1875, -0.0625, 0.4375
+  - label: telescoping rail
+    color: '#060607'
+    min: 0.1875, -0.15625, 0.375
+    max: 0.21875, -0.0625, 0.4375
+  - label: telescoping rail
+    color: '#060607'
+    min: -0.1875, -0.15625, 0.375
+    max: -0.15625, -0.0625, 0.40625
+  - label: telescoping rail
+    color: '#060607'
+    min: 0.15625, -0.15625, 0.375
+    max: 0.1875, -0.0625, 0.40625
+  - label: telescoping rail
+    color: '#34343C'
+    min: -0.21875, -0.15625, 0.34375
+    max: -0.1875, -0.0625, 0.375
+  - label: telescoping rail
+    color: '#575765'
+    min: -0.1875, -0.15625, 0.34375
+    max: -0.15625, -0.0625, 0.375
+  - label: telescoping rail
+    color: '#34343C'
+    min: -0.15625, -0.15625, 0.34375
+    max: -0.125, -0.0625, 0.375
+  - label: telescoping rail
+    color: '#34343C'
+    min: 0.125, -0.15625, 0.34375
+    max: 0.15625, -0.0625, 0.375
+  - label: telescoping rail
+    color: '#575765'
+    min: 0.15625, -0.15625, 0.34375
+    max: 0.1875, -0.0625, 0.375
+  - label: telescoping rail
+    color: '#34343C'
+    min: 0.1875, -0.15625, 0.34375
+    max: 0.21875, -0.0625, 0.375
+  - label: telescoping rail
+    color: '#1E1E24'
+    min: -0.21875, -0.15625, 0.25
+    max: -0.1875, -0.0625, 0.34375
+  - label: telescoping rail
+    color: '#34343C'
+    min: -0.1875, -0.15625, 0.25
+    max: -0.15625, -0.0625, 0.34375
+  - label: telescoping rail
+    color: '#1E1E24'
+    min: -0.15625, -0.15625, 0.25
+    max: -0.125, -0.0625, 0.34375
+  - label: telescoping rail
+    color: '#1E1E24'
+    min: 0.125, -0.15625, 0.25
+    max: 0.15625, -0.0625, 0.34375
+  - label: telescoping rail
+    color: '#34343C'
+    min: 0.15625, -0.15625, 0.25
+    max: 0.1875, -0.0625, 0.34375
+  - label: telescoping rail
+    color: '#1E1E24'
+    min: 0.1875, -0.15625, 0.25
+    max: 0.21875, -0.0625, 0.34375
+  - label: telescoping rail
+    color: '#060607'
+    min: -0.21875, -0.15625, 0.1875
+    max: -0.1875, -0.0625, 0.25
+  - label: telescoping rail
+    color: '#1E1E24'
+    min: -0.1875, -0.15625, 0.21875
+    max: -0.15625, -0.0625, 0.25
+  - label: telescoping rail
+    color: '#060607'
+    min: -0.15625, -0.15625, 0.1875
+    max: -0.125, -0.0625, 0.25
+  - label: telescoping rail
+    color: '#060607'
+    min: 0.125, -0.15625, 0.1875
+    max: 0.15625, -0.0625, 0.25
+  - label: telescoping rail
+    color: '#1E1E24'
+    min: 0.15625, -0.15625, 0.21875
+    max: 0.1875, -0.0625, 0.25
+  - label: telescoping rail
+    color: '#060607'
+    min: 0.1875, -0.15625, 0.1875
+    max: 0.21875, -0.0625, 0.25
+  - label: telescoping rail
+    color: '#060607'
+    min: -0.1875, -0.15625, 0.1875
+    max: -0.15625, -0.0625, 0.21875
+  - label: telescoping rail
+    color: '#060607'
+    min: 0.15625, -0.15625, 0.1875
+    max: 0.1875, -0.0625, 0.21875
+  - label: telescoping rail
+    color: '#34343C'
+    min: -0.21875, -0.15625, 0.15625
+    max: -0.1875, -0.0625, 0.1875
+  - label: telescoping rail
+    color: '#575765'
+    min: -0.1875, -0.15625, 0.15625
+    max: -0.15625, -0.0625, 0.1875
+  - label: telescoping rail
+    color: '#34343C'
+    min: -0.15625, -0.15625, 0.15625
+    max: -0.125, -0.0625, 0.1875
+  - label: telescoping rail
+    color: '#34343C'
+    min: 0.125, -0.15625, 0.15625
+    max: 0.15625, -0.0625, 0.1875
+  - label: telescoping rail
+    color: '#575765'
+    min: 0.15625, -0.15625, 0.15625
+    max: 0.1875, -0.0625, 0.1875
+  - label: telescoping rail
+    color: '#34343C'
+    min: 0.1875, -0.15625, 0.15625
+    max: 0.21875, -0.0625, 0.1875
+  - label: telescoping rail
+    color: '#1E1E24'
+    min: -0.21875, -0.15625, 0.09375
+    max: -0.1875, -0.0625, 0.15625
+  - label: telescoping rail
+    color: '#34343C'
+    min: -0.1875, -0.15625, 0.09375
+    max: -0.15625, -0.0625, 0.15625
+  - label: telescoping rail
+    color: '#1E1E24'
+    min: -0.15625, -0.15625, 0.09375
+    max: -0.125, -0.0625, 0.15625
+  - label: telescoping rail
+    color: '#1E1E24'
+    min: 0.125, -0.15625, 0.09375
+    max: 0.15625, -0.0625, 0.15625
+  - label: telescoping rail
+    color: '#34343C'
+    min: 0.15625, -0.15625, 0.09375
+    max: 0.1875, -0.0625, 0.15625
+  - label: telescoping rail
+    color: '#1E1E24'
+    min: 0.1875, -0.15625, 0.09375
+    max: 0.21875, -0.0625, 0.15625
+  - label: telescoping rail
+    color: '#060607'
+    min: -0.21875, -0.15625, 0.0
+    max: -0.1875, -0.0625, 0.09375
+  - label: telescoping rail
+    color: '#1E1E24'
+    min: -0.1875, -0.15625, 0.03125
+    max: -0.15625, -0.0625, 0.09375
+  - label: telescoping rail
+    color: '#060607'
+    min: -0.15625, -0.15625, 0.0
+    max: -0.125, -0.0625, 0.09375
+  - label: telescoping rail
+    color: '#060607'
+    min: 0.125, -0.15625, 0.0
+    max: 0.15625, -0.0625, 0.09375
+  - label: telescoping rail
+    color: '#1E1E24'
+    min: 0.15625, -0.15625, 0.03125
+    max: 0.1875, -0.0625, 0.09375
+  - label: telescoping rail
+    color: '#060607'
+    min: 0.1875, -0.15625, 0.0
+    max: 0.21875, -0.0625, 0.09375
+  - label: telescoping rail
+    color: '#060607'
+    min: -0.1875, -0.15625, 0.0
+    max: -0.15625, -0.0625, 0.03125
+  - label: telescoping rail
+    color: '#060607'
+    min: 0.15625, -0.15625, 0.0
+    max: 0.1875, -0.0625, 0.03125
+  - label: step
+    color: '#060607'
+    min: -0.125, -0.14, 0.59375
+    max: 0.125, -0.078125, 0.65625
+  - label: step face
+    color: '#1E1E24'
+    min: -0.0625, -0.146, 0.59375
+    max: 0.0625, -0.14, 0.625
+  - label: tread
+    color: '#1E1E24'
+    min: -0.09375, -0.146, 0.625
+    max: 0.09375, -0.14, 0.65625
+  - label: step nosing
+    color: '#34343C'
+    min: -0.0625, -0.152, 0.625
+    max: 0.0625, -0.146, 0.65625
+  - label: step
+    color: '#060607'
+    min: -0.125, -0.14, 0.5
+    max: 0.125, -0.078125, 0.5625
+  - label: step face
+    color: '#1E1E24'
+    min: -0.0625, -0.146, 0.5
+    max: 0.0625, -0.14, 0.53125
+  - label: tread
+    color: '#1E1E24'
+    min: -0.09375, -0.146, 0.53125
+    max: 0.09375, -0.14, 0.5625
+  - label: step nosing
+    color: '#34343C'
+    min: -0.0625, -0.152, 0.53125
+    max: 0.0625, -0.146, 0.5625
+  - label: step
+    color: '#060607'
+    min: -0.125, -0.14, 0.40625
+    max: 0.125, -0.078125, 0.46875
+  - label: step face
+    color: '#1E1E24'
+    min: -0.0625, -0.146, 0.40625
+    max: 0.0625, -0.14, 0.4375
+  - label: tread
+    color: '#1E1E24'
+    min: -0.09375, -0.146, 0.4375
+    max: 0.09375, -0.14, 0.46875
+  - label: step nosing
+    color: '#34343C'
+    min: -0.0625, -0.152, 0.4375
+    max: 0.0625, -0.146, 0.46875
+  - label: step
+    color: '#060607'
+    min: -0.125, -0.14, 0.3125
+    max: 0.125, -0.078125, 0.375
+  - label: step face
+    color: '#1E1E24'
+    min: -0.0625, -0.146, 0.3125
+    max: 0.0625, -0.14, 0.34375
+  - label: tread
+    color: '#1E1E24'
+    min: -0.09375, -0.146, 0.34375
+    max: 0.09375, -0.14, 0.375
+  - label: step nosing
+    color: '#34343C'
+    min: -0.0625, -0.152, 0.34375
+    max: 0.0625, -0.146, 0.375
+  - label: step
+    color: '#060607'
+    min: -0.125, -0.14, 0.21875
+    max: 0.125, -0.078125, 0.28125
+  - label: step face
+    color: '#1E1E24'
+    min: -0.0625, -0.146, 0.21875
+    max: 0.0625, -0.14, 0.25
+  - label: tread
+    color: '#1E1E24'
+    min: -0.09375, -0.146, 0.25
+    max: 0.09375, -0.14, 0.28125
+  - label: step nosing
+    color: '#34343C'
+    min: -0.0625, -0.152, 0.25
+    max: 0.0625, -0.146, 0.28125
+  - label: step
+    color: '#060607'
+    min: -0.125, -0.14, 0.125
+    max: 0.125, -0.078125, 0.1875
+  - label: step face
+    color: '#1E1E24'
+    min: -0.0625, -0.146, 0.125
+    max: 0.0625, -0.14, 0.15625
+  - label: tread
+    color: '#1E1E24'
+    min: -0.09375, -0.146, 0.15625
+    max: 0.09375, -0.14, 0.1875
+  - label: step nosing
+    color: '#34343C'
+    min: -0.0625, -0.152, 0.15625
+    max: 0.0625, -0.146, 0.1875
+  - label: step
+    color: '#060607'
+    min: -0.125, -0.14, 0.03125
+    max: 0.125, -0.078125, 0.09375
+  - label: step face
+    color: '#1E1E24'
+    min: -0.0625, -0.146, 0.03125
+    max: 0.0625, -0.14, 0.0625
+  - label: tread
+    color: '#1E1E24'
+    min: -0.09375, -0.146, 0.0625
+    max: 0.09375, -0.14, 0.09375
+  - label: step nosing
+    color: '#34343C'
+    min: -0.0625, -0.152, 0.0625
+    max: 0.0625, -0.146, 0.09375
+  - label: lower rail
+    color: '#34343C'
+    min: -0.21875, -0.15625, -0.8
+    max: -0.125, -0.0625, 0
+  - label: lower rail
+    color: '#34343C'
+    min: 0.125, -0.15625, -0.8
+    max: 0.21875, -0.0625, 0
+  - label: lower step
+    color: '#1E1E24'
+    min: -0.125, -0.14, -0.125
+    max: 0.125, -0.078125, -0.0625
+  - label: lower step
+    color: '#1E1E24'
+    min: -0.125, -0.14, -0.21875
+    max: 0.125, -0.078125, -0.15625
+  - label: lower step
+    color: '#1E1E24'
+    min: -0.125, -0.14, -0.3125
+    max: 0.125, -0.078125, -0.25
+  - label: lower step
+    color: '#1E1E24'
+    min: -0.125, -0.14, -0.40625
+    max: 0.125, -0.078125, -0.34375
+  - label: lower step
+    color: '#1E1E24'
+    min: -0.125, -0.14, -0.5
+    max: 0.125, -0.078125, -0.4375
+  - label: lower step
+    color: '#1E1E24'
+    min: -0.125, -0.14, -0.59375
+    max: 0.125, -0.078125, -0.53125
+  - label: lower step
+    color: '#1E1E24'
+    min: -0.125, -0.14, -0.6875
+    max: 0.125, -0.078125, -0.625
+  - label: lower step
+    color: '#1E1E24'
+    min: -0.125, -0.14, -0.78125
+    max: 0.125, -0.078125, -0.71875
+  spriteStates:
+    deployed:
+      frames:
+      - parts:
+        - label: telescoping rail
+          color: '#060607'
+          min: -0.21875, -0.15625, 0.6875
+          max: -0.125, -0.0625, 0.71875
+        - label: telescoping rail
+          color: '#060607'
+          min: 0.125, -0.15625, 0.6875
+          max: 0.21875, -0.0625, 0.71875
+        - label: telescoping rail
+          color: '#060607'
+          min: -0.21875, -0.15625, 0.65625
+          max: -0.1875, -0.0625, 0.6875
+        - label: telescoping rail
+          color: '#1E1E24'
+          min: -0.1875, -0.15625, 0.65625
+          max: -0.15625, -0.0625, 0.6875
+        - label: telescoping rail
+          color: '#060607'
+          min: -0.15625, -0.15625, 0.65625
+          max: -0.125, -0.0625, 0.6875
+        - label: telescoping rail
+          color: '#060607'
+          min: 0.125, -0.15625, 0.65625
+          max: 0.15625, -0.0625, 0.6875
+        - label: telescoping rail
+          color: '#1E1E24'
+          min: 0.15625, -0.15625, 0.65625
+          max: 0.1875, -0.0625, 0.6875
+        - label: telescoping rail
+          color: '#060607'
+          min: 0.1875, -0.15625, 0.65625
+          max: 0.21875, -0.0625, 0.6875
+        - label: telescoping rail
+          color: '#1E1E24'
+          min: -0.21875, -0.15625, 0.625
+          max: -0.1875, -0.0625, 0.65625
+        - label: telescoping rail
+          color: '#34343C'
+          min: -0.1875, -0.15625, 0.625
+          max: -0.15625, -0.0625, 0.65625
+        - label: telescoping rail
+          color: '#1E1E24'
+          min: -0.15625, -0.15625, 0.625
+          max: -0.125, -0.0625, 0.65625
+        - label: telescoping rail
+          color: '#1E1E24'
+          min: 0.125, -0.15625, 0.625
+          max: 0.15625, -0.0625, 0.65625
+        - label: telescoping rail
+          color: '#34343C'
+          min: 0.15625, -0.15625, 0.625
+          max: 0.1875, -0.0625, 0.65625
+        - label: telescoping rail
+          color: '#1E1E24'
+          min: 0.1875, -0.15625, 0.625
+          max: 0.21875, -0.0625, 0.65625
+        - label: telescoping rail
+          color: '#34343C'
+          min: -0.21875, -0.15625, 0.5625
+          max: -0.1875, -0.0625, 0.625
+        - label: telescoping rail
+          color: '#575765'
+          min: -0.1875, -0.15625, 0.5625
+          max: -0.15625, -0.0625, 0.625
+        - label: telescoping rail
+          color: '#34343C'
+          min: -0.15625, -0.15625, 0.5625
+          max: -0.125, -0.0625, 0.625
+        - label: telescoping rail
+          color: '#34343C'
+          min: 0.125, -0.15625, 0.5625
+          max: 0.15625, -0.0625, 0.625
+        - label: telescoping rail
+          color: '#575765'
+          min: 0.15625, -0.15625, 0.5625
+          max: 0.1875, -0.0625, 0.625
+        - label: telescoping rail
+          color: '#34343C'
+          min: 0.1875, -0.15625, 0.5625
+          max: 0.21875, -0.0625, 0.625
+        - label: telescoping rail
+          color: '#1E1E24'
+          min: -0.21875, -0.15625, 0.4375
+          max: -0.1875, -0.0625, 0.5625
+        - label: telescoping rail
+          color: '#34343C'
+          min: -0.1875, -0.15625, 0.4375
+          max: -0.15625, -0.0625, 0.5625
+        - label: telescoping rail
+          color: '#1E1E24'
+          min: -0.15625, -0.15625, 0.4375
+          max: -0.125, -0.0625, 0.5625
+        - label: telescoping rail
+          color: '#1E1E24'
+          min: 0.125, -0.15625, 0.4375
+          max: 0.15625, -0.0625, 0.5625
+        - label: telescoping rail
+          color: '#34343C'
+          min: 0.15625, -0.15625, 0.4375
+          max: 0.1875, -0.0625, 0.5625
+        - label: telescoping rail
+          color: '#1E1E24'
+          min: 0.1875, -0.15625, 0.4375
+          max: 0.21875, -0.0625, 0.5625
+        - label: telescoping rail
+          color: '#060607'
+          min: -0.21875, -0.15625, 0.375
+          max: -0.1875, -0.0625, 0.4375
+        - label: telescoping rail
+          color: '#1E1E24'
+          min: -0.1875, -0.15625, 0.40625
+          max: -0.15625, -0.0625, 0.4375
+        - label: telescoping rail
+          color: '#060607'
+          min: -0.15625, -0.15625, 0.375
+          max: -0.125, -0.0625, 0.4375
+        - label: telescoping rail
+          color: '#060607'
+          min: 0.125, -0.15625, 0.375
+          max: 0.15625, -0.0625, 0.4375
+        - label: telescoping rail
+          color: '#1E1E24'
+          min: 0.15625, -0.15625, 0.40625
+          max: 0.1875, -0.0625, 0.4375
+        - label: telescoping rail
+          color: '#060607'
+          min: 0.1875, -0.15625, 0.375
+          max: 0.21875, -0.0625, 0.4375
+        - label: telescoping rail
+          color: '#060607'
+          min: -0.1875, -0.15625, 0.375
+          max: -0.15625, -0.0625, 0.40625
+        - label: telescoping rail
+          color: '#060607'
+          min: 0.15625, -0.15625, 0.375
+          max: 0.1875, -0.0625, 0.40625
+        - label: telescoping rail
+          color: '#34343C'
+          min: -0.21875, -0.15625, 0.34375
+          max: -0.1875, -0.0625, 0.375
+        - label: telescoping rail
+          color: '#575765'
+          min: -0.1875, -0.15625, 0.34375
+          max: -0.15625, -0.0625, 0.375
+        - label: telescoping rail
+          color: '#34343C'
+          min: -0.15625, -0.15625, 0.34375
+          max: -0.125, -0.0625, 0.375
+        - label: telescoping rail
+          color: '#34343C'
+          min: 0.125, -0.15625, 0.34375
+          max: 0.15625, -0.0625, 0.375
+        - label: telescoping rail
+          color: '#575765'
+          min: 0.15625, -0.15625, 0.34375
+          max: 0.1875, -0.0625, 0.375
+        - label: telescoping rail
+          color: '#34343C'
+          min: 0.1875, -0.15625, 0.34375
+          max: 0.21875, -0.0625, 0.375
+        - label: telescoping rail
+          color: '#1E1E24'
+          min: -0.21875, -0.15625, 0.25
+          max: -0.1875, -0.0625, 0.34375
+        - label: telescoping rail
+          color: '#34343C'
+          min: -0.1875, -0.15625, 0.25
+          max: -0.15625, -0.0625, 0.34375
+        - label: telescoping rail
+          color: '#1E1E24'
+          min: -0.15625, -0.15625, 0.25
+          max: -0.125, -0.0625, 0.34375
+        - label: telescoping rail
+          color: '#1E1E24'
+          min: 0.125, -0.15625, 0.25
+          max: 0.15625, -0.0625, 0.34375
+        - label: telescoping rail
+          color: '#34343C'
+          min: 0.15625, -0.15625, 0.25
+          max: 0.1875, -0.0625, 0.34375
+        - label: telescoping rail
+          color: '#1E1E24'
+          min: 0.1875, -0.15625, 0.25
+          max: 0.21875, -0.0625, 0.34375
+        - label: telescoping rail
+          color: '#060607'
+          min: -0.21875, -0.15625, 0.1875
+          max: -0.1875, -0.0625, 0.25
+        - label: telescoping rail
+          color: '#1E1E24'
+          min: -0.1875, -0.15625, 0.21875
+          max: -0.15625, -0.0625, 0.25
+        - label: telescoping rail
+          color: '#060607'
+          min: -0.15625, -0.15625, 0.1875
+          max: -0.125, -0.0625, 0.25
+        - label: telescoping rail
+          color: '#060607'
+          min: 0.125, -0.15625, 0.1875
+          max: 0.15625, -0.0625, 0.25
+        - label: telescoping rail
+          color: '#1E1E24'
+          min: 0.15625, -0.15625, 0.21875
+          max: 0.1875, -0.0625, 0.25
+        - label: telescoping rail
+          color: '#060607'
+          min: 0.1875, -0.15625, 0.1875
+          max: 0.21875, -0.0625, 0.25
+        - label: telescoping rail
+          color: '#060607'
+          min: -0.1875, -0.15625, 0.1875
+          max: -0.15625, -0.0625, 0.21875
+        - label: telescoping rail
+          color: '#060607'
+          min: 0.15625, -0.15625, 0.1875
+          max: 0.1875, -0.0625, 0.21875
+        - label: telescoping rail
+          color: '#34343C'
+          min: -0.21875, -0.15625, 0.15625
+          max: -0.1875, -0.0625, 0.1875
+        - label: telescoping rail
+          color: '#575765'
+          min: -0.1875, -0.15625, 0.15625
+          max: -0.15625, -0.0625, 0.1875
+        - label: telescoping rail
+          color: '#34343C'
+          min: -0.15625, -0.15625, 0.15625
+          max: -0.125, -0.0625, 0.1875
+        - label: telescoping rail
+          color: '#34343C'
+          min: 0.125, -0.15625, 0.15625
+          max: 0.15625, -0.0625, 0.1875
+        - label: telescoping rail
+          color: '#575765'
+          min: 0.15625, -0.15625, 0.15625
+          max: 0.1875, -0.0625, 0.1875
+        - label: telescoping rail
+          color: '#34343C'
+          min: 0.1875, -0.15625, 0.15625
+          max: 0.21875, -0.0625, 0.1875
+        - label: telescoping rail
+          color: '#1E1E24'
+          min: -0.21875, -0.15625, 0.09375
+          max: -0.1875, -0.0625, 0.15625
+        - label: telescoping rail
+          color: '#34343C'
+          min: -0.1875, -0.15625, 0.09375
+          max: -0.15625, -0.0625, 0.15625
+        - label: telescoping rail
+          color: '#1E1E24'
+          min: -0.15625, -0.15625, 0.09375
+          max: -0.125, -0.0625, 0.15625
+        - label: telescoping rail
+          color: '#1E1E24'
+          min: 0.125, -0.15625, 0.09375
+          max: 0.15625, -0.0625, 0.15625
+        - label: telescoping rail
+          color: '#34343C'
+          min: 0.15625, -0.15625, 0.09375
+          max: 0.1875, -0.0625, 0.15625
+        - label: telescoping rail
+          color: '#1E1E24'
+          min: 0.1875, -0.15625, 0.09375
+          max: 0.21875, -0.0625, 0.15625
+        - label: telescoping rail
+          color: '#060607'
+          min: -0.21875, -0.15625, 0.0
+          max: -0.1875, -0.0625, 0.09375
+        - label: telescoping rail
+          color: '#1E1E24'
+          min: -0.1875, -0.15625, 0.03125
+          max: -0.15625, -0.0625, 0.09375
+        - label: telescoping rail
+          color: '#060607'
+          min: -0.15625, -0.15625, 0.0
+          max: -0.125, -0.0625, 0.09375
+        - label: telescoping rail
+          color: '#060607'
+          min: 0.125, -0.15625, 0.0
+          max: 0.15625, -0.0625, 0.09375
+        - label: telescoping rail
+          color: '#1E1E24'
+          min: 0.15625, -0.15625, 0.03125
+          max: 0.1875, -0.0625, 0.09375
+        - label: telescoping rail
+          color: '#060607'
+          min: 0.1875, -0.15625, 0.0
+          max: 0.21875, -0.0625, 0.09375
+        - label: telescoping rail
+          color: '#060607'
+          min: -0.1875, -0.15625, 0.0
+          max: -0.15625, -0.0625, 0.03125
+        - label: telescoping rail
+          color: '#060607'
+          min: 0.15625, -0.15625, 0.0
+          max: 0.1875, -0.0625, 0.03125
+        - label: step
+          color: '#060607'
+          min: -0.125, -0.14, 0.59375
+          max: 0.125, -0.078125, 0.65625
+        - label: step face
+          color: '#1E1E24'
+          min: -0.0625, -0.146, 0.59375
+          max: 0.0625, -0.14, 0.625
+        - label: tread
+          color: '#1E1E24'
+          min: -0.09375, -0.146, 0.625
+          max: 0.09375, -0.14, 0.65625
+        - label: step nosing
+          color: '#34343C'
+          min: -0.0625, -0.152, 0.625
+          max: 0.0625, -0.146, 0.65625
+        - label: step
+          color: '#060607'
+          min: -0.125, -0.14, 0.5
+          max: 0.125, -0.078125, 0.5625
+        - label: step face
+          color: '#1E1E24'
+          min: -0.0625, -0.146, 0.5
+          max: 0.0625, -0.14, 0.53125
+        - label: tread
+          color: '#1E1E24'
+          min: -0.09375, -0.146, 0.53125
+          max: 0.09375, -0.14, 0.5625
+        - label: step nosing
+          color: '#34343C'
+          min: -0.0625, -0.152, 0.53125
+          max: 0.0625, -0.146, 0.5625
+        - label: step
+          color: '#060607'
+          min: -0.125, -0.14, 0.40625
+          max: 0.125, -0.078125, 0.46875
+        - label: step face
+          color: '#1E1E24'
+          min: -0.0625, -0.146, 0.40625
+          max: 0.0625, -0.14, 0.4375
+        - label: tread
+          color: '#1E1E24'
+          min: -0.09375, -0.146, 0.4375
+          max: 0.09375, -0.14, 0.46875
+        - label: step nosing
+          color: '#34343C'
+          min: -0.0625, -0.152, 0.4375
+          max: 0.0625, -0.146, 0.46875
+        - label: step
+          color: '#060607'
+          min: -0.125, -0.14, 0.3125
+          max: 0.125, -0.078125, 0.375
+        - label: step face
+          color: '#1E1E24'
+          min: -0.0625, -0.146, 0.3125
+          max: 0.0625, -0.14, 0.34375
+        - label: tread
+          color: '#1E1E24'
+          min: -0.09375, -0.146, 0.34375
+          max: 0.09375, -0.14, 0.375
+        - label: step nosing
+          color: '#34343C'
+          min: -0.0625, -0.152, 0.34375
+          max: 0.0625, -0.146, 0.375
+        - label: step
+          color: '#060607'
+          min: -0.125, -0.14, 0.21875
+          max: 0.125, -0.078125, 0.28125
+        - label: step face
+          color: '#1E1E24'
+          min: -0.0625, -0.146, 0.21875
+          max: 0.0625, -0.14, 0.25
+        - label: tread
+          color: '#1E1E24'
+          min: -0.09375, -0.146, 0.25
+          max: 0.09375, -0.14, 0.28125
+        - label: step nosing
+          color: '#34343C'
+          min: -0.0625, -0.152, 0.25
+          max: 0.0625, -0.146, 0.28125
+        - label: step
+          color: '#060607'
+          min: -0.125, -0.14, 0.125
+          max: 0.125, -0.078125, 0.1875
+        - label: step face
+          color: '#1E1E24'
+          min: -0.0625, -0.146, 0.125
+          max: 0.0625, -0.14, 0.15625
+        - label: tread
+          color: '#1E1E24'
+          min: -0.09375, -0.146, 0.15625
+          max: 0.09375, -0.14, 0.1875
+        - label: step nosing
+          color: '#34343C'
+          min: -0.0625, -0.152, 0.15625
+          max: 0.0625, -0.146, 0.1875
+        - label: step
+          color: '#060607'
+          min: -0.125, -0.14, 0.03125
+          max: 0.125, -0.078125, 0.09375
+        - label: step face
+          color: '#1E1E24'
+          min: -0.0625, -0.146, 0.03125
+          max: 0.0625, -0.14, 0.0625
+        - label: tread
+          color: '#1E1E24'
+          min: -0.09375, -0.146, 0.0625
+          max: 0.09375, -0.14, 0.09375
+        - label: step nosing
+          color: '#34343C'
+          min: -0.0625, -0.152, 0.0625
+          max: 0.0625, -0.146, 0.09375
+        - label: lower rail
+          color: '#34343C'
+          min: -0.21875, -0.15625, -0.8
+          max: -0.125, -0.0625, 0
+        - label: lower rail
+          color: '#34343C'
+          min: 0.125, -0.15625, -0.8
+          max: 0.21875, -0.0625, 0
+        - label: lower step
+          color: '#1E1E24'
+          min: -0.125, -0.14, -0.125
+          max: 0.125, -0.078125, -0.0625
+        - label: lower step
+          color: '#1E1E24'
+          min: -0.125, -0.14, -0.21875
+          max: 0.125, -0.078125, -0.15625
+        - label: lower step
+          color: '#1E1E24'
+          min: -0.125, -0.14, -0.3125
+          max: 0.125, -0.078125, -0.25
+        - label: lower step
+          color: '#1E1E24'
+          min: -0.125, -0.14, -0.40625
+          max: 0.125, -0.078125, -0.34375
+        - label: lower step
+          color: '#1E1E24'
+          min: -0.125, -0.14, -0.5
+          max: 0.125, -0.078125, -0.4375
+        - label: lower step
+          color: '#1E1E24'
+          min: -0.125, -0.14, -0.59375
+          max: 0.125, -0.078125, -0.53125
+        - label: lower step
+          color: '#1E1E24'
+          min: -0.125, -0.14, -0.6875
+          max: 0.125, -0.078125, -0.625
+        - label: lower step
+          color: '#1E1E24'
+          min: -0.125, -0.14, -0.78125
+          max: 0.125, -0.078125, -0.71875
+      delays:
+      - 1
+  floorOpening:
+    min: -0.21875, -0.4375
+    max: 0.21875, -0.03125
+- type: cmu3DSurface
+  id: CMU3DShortLadderArt6159250c5e94b39270e4
+  atlasIndex: 9083
+  texture: /Textures/CMU14/ThreeD/ShortLaddersAndHatches/CMU3DShortLadderArt6159250c5e94b39270e4.png
+- type: cmu3DSurface
+  id: CMU3DShortLadderArt40db67e0c4b7c8a15540
+  atlasIndex: 9084
+  texture: /Textures/CMU14/ThreeD/ShortLaddersAndHatches/CMU3DShortLadderArt40db67e0c4b7c8a15540.png
+- type: cmu3DSurface
+  id: CMU3DShortLadderArtd51ca9860fab32d1ba73
+  atlasIndex: 9368
+  texture: /Textures/CMU14/ThreeD/ShortLaddersAndHatches/CMU3DShortLadderArtd51ca9860fab32d1ba73.png
+- type: cmu3DSurface
+  id: CMU3DShortLadderArt1686702a5c7ad019ba90
+  atlasIndex: 9086
+  texture: /Textures/CMU14/ThreeD/ShortLaddersAndHatches/CMU3DShortLadderArt1686702a5c7ad019ba90.png
+- type: cmu3DSurface
+  id: CMU3DShortLadderArtb22447df2b3c90402f58
+  atlasIndex: 9087
+  texture: /Textures/CMU14/ThreeD/ShortLaddersAndHatches/CMU3DShortLadderArtb22447df2b3c90402f58.png
+- type: cmu3DSurface
+  id: CMU3DShortLadderArt79be3dec436de0fdfb44
+  atlasIndex: 9088
+  texture: /Textures/CMU14/ThreeD/ShortLaddersAndHatches/CMU3DShortLadderArt79be3dec436de0fdfb44.png
+- type: cmu3DSurface
+  id: CMU3DShortLadderArt95d32f976fda05490a36
+  atlasIndex: 9089
+  texture: /Textures/CMU14/ThreeD/ShortLaddersAndHatches/CMU3DShortLadderArt95d32f976fda05490a36.png
+- type: cmu3DSurface
+  id: CMU3DShortLadderArt64890ff3b77e7415125a
+  atlasIndex: 9090
+  texture: /Textures/CMU14/ThreeD/ShortLaddersAndHatches/CMU3DShortLadderArt64890ff3b77e7415125a.png
+- type: cmu3DSurface
+  id: CMU3DShortLadderArt92ba5e4dd8dba049a4d0
+  atlasIndex: 9091
+  texture: /Textures/CMU14/ThreeD/ShortLaddersAndHatches/CMU3DShortLadderArt92ba5e4dd8dba049a4d0.png
+- type: cmu3DSurface
+  id: CMU3DShortLadderArtfecff67fa4e1bbf460c8
+  atlasIndex: 9092
+  texture: /Textures/CMU14/ThreeD/ShortLaddersAndHatches/CMU3DShortLadderArtfecff67fa4e1bbf460c8.png
+- type: cmu3DSurface
+  id: CMU3DShortLadderArt7e223f65fcae05c1beaa
+  atlasIndex: 9093
+  texture: /Textures/CMU14/ThreeD/ShortLaddersAndHatches/CMU3DShortLadderArt7e223f65fcae05c1beaa.png
+- type: cmu3DSurface
+  id: CMU3DShortLadderArte01d2566b2c1d2d96e16
+  atlasIndex: 9094
+  texture: /Textures/CMU14/ThreeD/ShortLaddersAndHatches/CMU3DShortLadderArte01d2566b2c1d2d96e16.png
+- type: cmu3DSurface
+  id: CMU3DShortLadderArt7bf705511b5bb3ec3d61
+  atlasIndex: 9095
+  texture: /Textures/CMU14/ThreeD/ShortLaddersAndHatches/CMU3DShortLadderArt7bf705511b5bb3ec3d61.png
+- type: cmu3DSurface
+  id: CMU3DShortLadderArt213c8417d8218e573504
+  atlasIndex: 9096
+  texture: /Textures/CMU14/ThreeD/ShortLaddersAndHatches/CMU3DShortLadderArt213c8417d8218e573504.png
+- type: cmu3DSurface
+  id: CMU3DShortLadderArt0ec84a4dd88bb8febd3f
+  atlasIndex: 9097
+  texture: /Textures/CMU14/ThreeD/ShortLaddersAndHatches/CMU3DShortLadderArt0ec84a4dd88bb8febd3f.png
+- type: cmu3DSurface
+  id: CMU3DShortLadderArte4d5f4016d61420bd992
+  atlasIndex: 9098
+  texture: /Textures/CMU14/ThreeD/ShortLaddersAndHatches/CMU3DShortLadderArte4d5f4016d61420bd992.png
+- type: cmu3DSurface
+  id: CMU3DShortLadderArte101be8fc9e08ccd2d58
+  atlasIndex: 9099
+  texture: /Textures/CMU14/ThreeD/ShortLaddersAndHatches/CMU3DShortLadderArte101be8fc9e08ccd2d58.png
+- type: cmu3DSurface
+  id: CMU3DShortLadderArtfb34a5ae9e141eff3cb7
+  atlasIndex: 9100
+  texture: /Textures/CMU14/ThreeD/ShortLaddersAndHatches/CMU3DShortLadderArtfb34a5ae9e141eff3cb7.png
+- type: cmu3DSurface
+  id: CMU3DShortLadderArt67462bb5a4461d9e5bcd
+  atlasIndex: 9101
+  texture: /Textures/CMU14/ThreeD/ShortLaddersAndHatches/CMU3DShortLadderArt67462bb5a4461d9e5bcd.png
+- type: cmu3DSurface
+  id: CMU3DShortLadderArt8993a1d58103e91851d8
+  atlasIndex: 9102
+  texture: /Textures/CMU14/ThreeD/ShortLaddersAndHatches/CMU3DShortLadderArt8993a1d58103e91851d8.png
+- type: cmu3DSurface
+  id: CMU3DShortLadderArtbf869016824d178870b1
+  atlasIndex: 9103
+  texture: /Textures/CMU14/ThreeD/ShortLaddersAndHatches/CMU3DShortLadderArtbf869016824d178870b1.png
+- type: cmu3DSurface
+  id: CMU3DShortLadderArt0f8a89a6434874706bd3
+  atlasIndex: 9104
+  texture: /Textures/CMU14/ThreeD/ShortLaddersAndHatches/CMU3DShortLadderArt0f8a89a6434874706bd3.png
+- type: cmu3DSurface
+  id: CMU3DShortLadderArtc0cffe7203aabfe806c7
+  atlasIndex: 9105
+  texture: /Textures/CMU14/ThreeD/ShortLaddersAndHatches/CMU3DShortLadderArtc0cffe7203aabfe806c7.png
+- type: cmu3DSurface
+  id: CMU3DShortLadderArtda000e511e2f2733101c
+  atlasIndex: 9106
+  texture: /Textures/CMU14/ThreeD/ShortLaddersAndHatches/CMU3DShortLadderArtda000e511e2f2733101c.png
+- type: cmu3DSurface
+  id: CMU3DShortLadderArtdc8ba663a6b15f5f5491
+  atlasIndex: 9107
+  texture: /Textures/CMU14/ThreeD/ShortLaddersAndHatches/CMU3DShortLadderArtdc8ba663a6b15f5f5491.png
+- type: cmu3DSurface
+  id: CMU3DShortLadderArtbe23420ed0787b075d31
+  atlasIndex: 9108
+  texture: /Textures/CMU14/ThreeD/ShortLaddersAndHatches/CMU3DShortLadderArtbe23420ed0787b075d31.png
+- type: cmu3DSurface
+  id: CMU3DShortLadderArt836cb67bd0d52eb5088d
+  atlasIndex: 9109
+  texture: /Textures/CMU14/ThreeD/ShortLaddersAndHatches/CMU3DShortLadderArt836cb67bd0d52eb5088d.png
+- type: cmu3DSurface
+  id: CMU3DShortLadderArt48d96dd885c1e4d0a04a
+  atlasIndex: 9110
+  texture: /Textures/CMU14/ThreeD/ShortLaddersAndHatches/CMU3DShortLadderArt48d96dd885c1e4d0a04a.png
+- type: cmu3DSurface
+  id: CMU3DShortLadderArt8aef730e410a195608c0
+  atlasIndex: 9111
+  texture: /Textures/CMU14/ThreeD/ShortLaddersAndHatches/CMU3DShortLadderArt8aef730e410a195608c0.png
+- type: cmu3DSurface
+  id: CMU3DShortLadderArte9599098785204787156
+  atlasIndex: 9112
+  texture: /Textures/CMU14/ThreeD/ShortLaddersAndHatches/CMU3DShortLadderArte9599098785204787156.png
+- type: cmu3DSurface
+  id: CMU3DShortLadderArt0e078415f477b9879a3f
+  atlasIndex: 9113
+  texture: /Textures/CMU14/ThreeD/ShortLaddersAndHatches/CMU3DShortLadderArt0e078415f477b9879a3f.png
+- type: cmu3DSurface
+  id: CMU3DShortLadderArtdfa62f2946ea24908f36
+  atlasIndex: 9114
+  texture: /Textures/CMU14/ThreeD/ShortLaddersAndHatches/CMU3DShortLadderArtdfa62f2946ea24908f36.png
+- type: cmu3DSurface
+  id: CMU3DShortLadderArt1b68ea8b21436381da10
+  atlasIndex: 9115
+  texture: /Textures/CMU14/ThreeD/ShortLaddersAndHatches/CMU3DShortLadderArt1b68ea8b21436381da10.png
+- type: cmu3DSurface
+  id: CMU3DShortLadderArt8581b1355f0958743e86
+  atlasIndex: 9116
+  texture: /Textures/CMU14/ThreeD/ShortLaddersAndHatches/CMU3DShortLadderArt8581b1355f0958743e86.png

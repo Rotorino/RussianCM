@@ -26,7 +26,7 @@ au14-job-prefix-clfmachinegunner = CIV
 AU14JobCLFMachineGunner = CLF Machine Gunner
 
 au14-job-name-clfradiooperator = CLF Radio Operator
-au14-job-description-clfradiooperator = Carry the cell's AN/PRC-117G, keep the net alive and relay word between the Cell Leader and the fighters in the field.
+au14-job-description-clfradiooperator = Use the AN/PRC-117G to monitor enemy traffic and report to the cell leader on the command channel. The cell net works without a relay.
 au14-job-prefix-clfradiooperator = CIV
 AU14JobCLFRadioOperator = CLF Radio Operator
 
@@ -34,6 +34,10 @@ au14-job-name-clfcellleader = CLF Cell Leader
 au14-job-description-clfcellleader = Lead your men and take over the colony. Push out, capture and/or kill any government forces that don't surrender. Convince the local civilians to join your cause.
 au14-job-prefix-clfcellleader = CIV
 AU14JobCLFCellLeader = CLF Cell Leader
+
+au14-job-prefix-clfkommissar = KOMM
+au14-job-prefix-clfcombatlifesaver = CLS
+au14-job-prefix-clfrifleman = GRL
 
 au14-clfsurv-greeting = Your cell has had no choice but to expose itself after the horrors of the last few days.
 
@@ -44,4 +48,4 @@ au14-clfsurv-greeting = Your cell has had no choice but to expose itself after t
 
 au14-clfsurv-desription = You are a fighter for the Colonial Liberation Front. But right now you are fighting for your survival.
 
-au14-clfsurv-rules = You are HOSTILE to the LOCAL government and not subject to any other besides the CLF. You are fully aware of the local threat after having witnessed it for several days.
+au14-clfsurv-rules = You have poor or tense relations with the local government. You answer only to the CLF. You are fully aware of the local threat after having witnessed it for several days.

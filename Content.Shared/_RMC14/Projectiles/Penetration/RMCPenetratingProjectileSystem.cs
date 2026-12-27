@@ -130,4 +130,9 @@ public sealed partial class RMCPenetratingProjectileSystem : EntitySystem
 ///     Raised on a projectile after it has hit an entity.
 /// </summary>
 [ByRefEvent]
-public record struct AfterProjectileHitEvent(Entity<ProjectileComponent> Projectile, EntityUid Target);
+public record struct AfterProjectileHitEvent(Entity<ProjectileComponent> Projectile, EntityUid Target)
+{
+    // CMU14 Begin - capture the surface before damage can destroy the target.
+    public CMUImpactSurface? BulletSurface;
+    // CMU14 End
+}

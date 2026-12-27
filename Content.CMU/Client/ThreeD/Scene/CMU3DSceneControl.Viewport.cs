@@ -38,11 +38,28 @@ public sealed partial class CMU3DSceneControl : IViewportControl
         var found = _encoding.TryPick(camera.Origin, ray, out var hit, _surfaces) && hit.Distance <= limit;
         var distance = found ? hit.Distance : Math.Min(SceneRadius, limit);
         target = found ? hit.Source : null;
-        PickBillboards(camera.Origin, ray, ref distance, ref target);
+        CMU3DSceneHit? crown = null;
+        if (found && ray.Z < 0 && _encoding.Boxes[hit.BoxIndex] is var box && (box.WallCrown || box.StairTread || box.CaveBoardTop || box.HunterGlowThreshold.HasValue) &&
+            MathF.Abs(hit.Position.Z - box.Center.Z - box.HalfSize.Z) < .001f)
+            crown = hit;
+        PickBillboards(camera.Origin, ray, ref distance, ref target, crown);
         var point = camera.Origin + ray * distance;
-        var map = target is { } uid && _entities.TryGetComponent(uid, out TransformComponent? transform)
-            ? transform.MapID : SceneMap;
+        var map = ResolveTargetMap(_entities, SceneMap, ref target);
         return new MapCoordinates(SceneOrigin + new Vector2(point.X, point.Y), map);
+    }
+
+    // A captured scene can outlive an entity that left the visible area.
+    // Clear the stale hit so the normal map picker can resolve the same input.
+    internal static MapId ResolveTargetMap(IEntityManager entities, MapId fallback, ref EntityUid? target)
+    {
+        if (target is { } uid &&
+            entities.TryGetComponent(uid, out MetaDataComponent? meta) &&
+            meta.EntityLifeStage < EntityLifeStage.Terminating &&
+            entities.TryGetComponent(uid, out TransformComponent? transform))
+            return transform.MapID;
+
+        target = null;
+        return fallback;
     }
 
     public MapCoordinates PixelToMap(Vector2 point) => Aim(point, out _);

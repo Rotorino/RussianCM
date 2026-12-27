@@ -17,12 +17,29 @@ namespace Content.Client.CMU14.Interface;
 ///     </para>
 ///     <para>
 ///     Three channels carry the state, and they are meant to be redundant: the fill inverts, the
-///     leading edge changes colour, and the label gains slashes. Any one of them alone would be a
+///     leading edge changes colour, and the label changes. Any one of them alone would be a
 ///     detail someone could miss on a lobby they are not looking directly at.
 ///     </para>
 /// </remarks>
 public static class CmuReadyToggle
 {
+    // Only the desktop names the next action. Classic, hunt and squad opt-in retain their labels.
+    internal static void ApplyLobby(Button button, bool desktop)
+    {
+        if (!desktop)
+        {
+            button.RemoveStyleClass("CmuRoundAction");
+            Apply(button, button.Pressed);
+            return;
+        }
+
+        if (!button.HasStyleClass("CmuRoundAction"))
+            button.AddStyleClass("CmuRoundAction");
+        Apply(button, button.Pressed, "cmu-brief-unready", "cmu-brief-ready");
+        if (!button.Pressed)
+            button.Label.FontColorOverride = CrtTerminalPalette.TextBright;
+    }
+
     /// <summary>
     ///     Put <paramref name="button"/> into the look for <paramref name="ready"/>.
     /// </summary>
@@ -49,11 +66,11 @@ public static class CmuReadyToggle
 
         button.Text = Loc.GetString(ready ? onKey : offKey);
 
-        // Dark on the lit fill, dim on the inert one. A plain property, so it beats any rule and
+        // Dark on the lit fill, normal text on the inert one. A plain property, so it beats any rule and
         // cannot be lost to the specificity problem above.
         button.Label.FontColorOverride = ready
             ? CrtTerminalPalette.Surface0
-            : CrtTerminalPalette.TextDim;
+            : CrtTerminalPalette.Text;
 
         button.Label.HorizontalExpand = true;
 

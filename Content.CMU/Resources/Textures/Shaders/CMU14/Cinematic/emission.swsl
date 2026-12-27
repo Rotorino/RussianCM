@@ -1,0 +1,100 @@
+light_mode unshaded;
+blend_mode add;
+
+#include "/Textures/Shaders/CMU14/Cinematic/source.swsl"
+
+uniform bool sprite_emission;
+uniform highp vec2 emission_size;
+uniform highp vec4 emission_region;
+uniform highp float emission_threshold;
+uniform highp float emission_chroma;
+uniform highp float core_strength;
+uniform highp float texture_weight;
+uniform highp float bloom_strength;
+uniform bool authored_mask;
+uniform highp vec4 seed_region;
+
+// Both ends of the tube are clipped by the original light's visibility mesh.
+highp float muzzleEmission(highp vec2 world)
+{
+    highp vec2 local = muzzleLocal(world - emission_position);
+    highp vec2 p = local / max(emission_size, vec2(0.02));
+    if (muzzle_axis.z > 0.5)
+    {
+        // The main jet starts at the exhaust nozzle and expands behind the gunner.
+        highp float width = 0.43 + 1.18 * max(p.x, 0.0);
+        highp float across = p.y / width;
+        highp float gas = smoothstep(-0.07, 0.055, p.x) * (1.0 - smoothstep(0.24, 1.0, p.x))
+            * exp(-across * across);
+        highp vec2 tip = muzzleLocal(source_position - world) / vec2(0.25, 0.075);
+        highp float spark = smoothstep(-0.24, 0.15, tip.x) * (1.0 - smoothstep(0.2, 1.0, tip.x))
+            * exp(-tip.y * tip.y);
+        return gas * visibleAt(emission_position) + 0.16 * spark;
+    }
+    // Rifle and pistol flashes have a narrow core and two shorter side jets.
+    highp float x = clamp(p.x, 0.0, 1.0);
+    highp float edge = smoothstep(-0.14, 0.08, p.x) * (1.0 - smoothstep(0.38, 1.0, p.x));
+    highp float lateral = abs(p.y);
+    highp float core = lateral / (0.24 + (1.0 - x) * 0.36);
+    highp float jets = (lateral - x * 3.0) / 0.27;
+    return edge * (exp(-core * core) + 0.53 * exp(-jets * jets - x * x * 5.5));
+}
+
+void fragment()
+{
+    highp vec2 seed_uv = (frameUv(FRAGCOORD.xy) - seed_region.xy) / seed_region.zw;
+    // A source outside this viewport must never spill into the adjacent atlas field.
+    if (seed_uv.x < 0.0 || seed_uv.y < 0.0 || seed_uv.x > 1.0 || seed_uv.y > 1.0)
+        discard;
+    highp vec2 world = frameWorld(seed_uv);
+    if (visibleAt(source_position) < 0.5 || visibleAt(world) < 0.5)
+        discard;
+    highp vec3 hue = source_color;
+    highp float mask;
+    if (sprite_emission)
+    {
+        highp vec4 pixel = texture2D(TEXTURE, UV);
+        // Profile-colored tubes use luminous intensity, so bright orange end caps do not
+        // become a second core. Color-preserving displays retain saturated red/blue LEDs.
+        highp float brightness = texture_weight > 0.5
+            ? max(max(pixel.r, pixel.g), pixel.b)
+            : dot(pixel.rgb, vec3(0.2126, 0.7152, 0.0722));
+        // The cropped quad already limits the exact Content-authored luminous region.
+        // Its UVs still sample the real current RSI frame; alpha and animation remain authoritative.
+        mask = pixel.a
+            * smoothstep(max(0.0, emission_threshold - 0.08), emission_threshold + 0.08, brightness);
+        if (emission_chroma > 0.0 && (!authored_mask || texture_weight > 0.5))
+        {
+            // Color selection is perceptual; linear-light chroma makes beige monitor housings
+            // look saturated and incorrectly turns their keyboards into emissive surfaces.
+            highp vec3 perceptual = sqrt(max(pixel.rgb, vec3(0.0)));
+            highp float peak = max(max(perceptual.r, perceptual.g), perceptual.b);
+            highp float chroma = peak - min(min(perceptual.r, perceptual.g), perceptual.b);
+            mask *= smoothstep(emission_chroma * 0.75, emission_chroma * 1.25,
+                chroma / max(peak, 0.001));
+        }
+        hue = mix(source_color, pixel.rgb / max(brightness, 0.001), texture_weight);
+    }
+    else
+    {
+        if (muzzle_axis.z < 0.5 && visibleAt(emission_position) < 0.5)
+            discard;
+        if (dot(muzzle_axis.xy, muzzle_axis.xy) > 0.5)
+        {
+            mask = muzzleEmission(world);
+            // Keep the broad bloom amber. Only the narrow, hot central jet goes pale.
+            if (bloom_strength == 1.0)
+                hue = mix(hue, vec3(1.0, 0.85, 0.52), 0.84 * smoothstep(0.22, 0.8, mask));
+        }
+        else
+        {
+            highp vec2 delta = (world - emission_position) / max(emission_size, vec2(0.02));
+            if (dot(headlight_axis, headlight_axis) > 0.5)
+                delta = headlightLocal(world) / vec2(0.085, 0.12);
+            mask = exp(-dot(delta, delta) * 3.5);
+        }
+    }
+    if (mask < 0.001)
+        discard;
+    COLOR = vec4(hue * core_strength * bloom_strength * source_energy * mask, 1.0);
+}

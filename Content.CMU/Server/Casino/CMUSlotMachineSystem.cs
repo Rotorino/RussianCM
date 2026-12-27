@@ -82,6 +82,7 @@ public sealed partial class CMUSlotMachineSystem : EntitySystem
 
     private void OnMapInit(Entity<CMUSlotMachineComponent> ent, ref MapInitEvent args)
     {
+        ent.Comp.RuMCSeedMoney = ent.Comp.Jackpot + ent.Comp.PrizePool; // RuMC edit
         ent.Comp.Grid = RollGrid(ent.Comp);
         ent.Comp.NextIdle = _timing.CurTime + RandomIdleDelay(ent.Comp);
         Dirty(ent);
@@ -162,10 +163,10 @@ public sealed partial class CMUSlotMachineSystem : EntitySystem
 
     private void OnDestruction(Entity<CMUSlotMachineComponent> ent, ref DestructionEventArgs args)
     {
-        // Busting it open spills everything inside: the player's balance, the prize pool and the jackpot.
+        // Busting it open spills the player's balance and money put in, not the starting seed. // RuMC edit
         // A pending win would have come out of the pool, so it isn't added on top.
         var comp = ent.Comp;
-        var amount = comp.Balance + comp.PrizePool + comp.Jackpot;
+        var amount = comp.Balance + Math.Max(0, comp.PrizePool + comp.Jackpot - comp.RuMCSeedMoney); // RuMC edit
         Dispense(ent, amount, null);
         comp.Balance = 0;
         comp.PrizePool = 0;
@@ -239,7 +240,7 @@ public sealed partial class CMUSlotMachineSystem : EntitySystem
     private void OnSetPayout(Entity<CMUSlotMachineComponent> ent, ref CMUSlotMachineSetPayoutMessage args)
     {
         if (!IsMob(args.Actor) || ent.Comp.Spinning ||
-            args.Divisor is < 1 or > CMUSlotMachineComponent.MaxScoreDivisor || args.JackpotPercent is < 0 or > 100)
+            args.Divisor is < CMUSlotMachineComponent.RuMCMinScoreDivisor or > CMUSlotMachineComponent.MaxScoreDivisor || args.JackpotPercent is < 0 or > 100) // RuMC edit
             return;
 
         ent.Comp.ScoreDivisor = args.Divisor;
@@ -402,7 +403,7 @@ public sealed partial class CMUSlotMachineSystem : EntitySystem
             name = name[..MaxNameLength];
 
         symbol.CustomName = name.Length == 0 ? null : name;
-        symbol.Chips = Math.Clamp(args.Chips, MinChips, MaxChips);
+        // symbol.Chips = Math.Clamp(args.Chips, MinChips, MaxChips); // RuMC edit
         Dirty(ent);
     }
 
@@ -515,8 +516,10 @@ public sealed partial class CMUSlotMachineSystem : EntitySystem
         }
         else
         {
-            // Like CM13, a win bigger than the pool is still paid; the pool just runs dry.
-            comp.PrizePool = Math.Max(0, comp.PrizePool - result.Payout);
+            // RuMC edit start: a win never pays more than the pool holds
+            result.Payout = Math.Clamp(result.Payout, 0, comp.PrizePool);
+            comp.PrizePool -= result.Payout;
+            // RuMC edit end
         }
 
         if (comp.CurrentPlayer is { } player)

@@ -1,7 +1,8 @@
 using System.Numerics;
 using Robust.Client.Graphics;
-using Robust.Shared.Serialization.TypeSerializers.Implementations.Custom;
-using Robust.Shared.Serialization.TypeSerializers.Implementations.Generic;
+// CMU14: Scroll deadlines are client runtime state.
+// using Robust.Shared.Serialization.TypeSerializers.Implementations.Custom;
+// using Robust.Shared.Serialization.TypeSerializers.Implementations.Generic;
 
 namespace Content.Client.TextScreen;
 
@@ -86,7 +87,8 @@ public sealed partial class TextScreenVisualsComponent : Component
     /// <summary>
     /// The next time that the text on each row should be scrolled.
     /// </summary>
-    [DataField(customTypeSerializer: typeof(CustomArraySerializer<TimeSpan, TimeOffsetSerializer>))]
+    // CMU14: ResetScrollingState sets deadlines from appearance data. The idle sentinel is not a prototype offset.
+    // [DataField(customTypeSerializer: typeof(CustomArraySerializer<TimeSpan, TimeOffsetSerializer>))]
     public TimeSpan[] NextScrollTime = [TimeSpan.MaxValue, TimeSpan.MaxValue];
 
     /// <summary>

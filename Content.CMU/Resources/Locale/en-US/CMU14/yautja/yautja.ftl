@@ -915,6 +915,7 @@ cmu-yautja-hunter-spear-fishing-caught-self = You quickly stab the {$spear} into
 cmu-yautja-ceremonial-dagger-flay-non-human = You can only use this dagger to flay humanoids!
 cmu-yautja-ceremonial-dagger-flay-not-strong = You're not strong enough to rip an entire humanoid apart. Also, that's kind of fucked up.
 cmu-yautja-ceremonial-dagger-flay-yautja = ARE YOU OUT OF YOUR MIND!?
+cmu-yautja-fabricate-rope = Fabricate hanging rope
 cmu-yautja-rope-wrong-body = {CAPITALIZE(THE($target))} has the wrong body plan to hang up.
 cmu-yautja-rope-not-strong = You're not strong enough to lift {THE($target)} up with a rope. Also, that's kind of fucked up.
 cmu-yautja-rope-no-ceiling = There's nothing to hang them from!

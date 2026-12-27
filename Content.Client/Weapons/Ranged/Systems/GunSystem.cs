@@ -135,6 +135,14 @@ public sealed partial class GunSystem : SharedGunSystem
     {
         // ALL I WANT IS AN ANIMATED EFFECT
 
+        // CMU14: Starlight-style growing laser beam
+        if (ev.CMUBeam is { } cmuBeam)
+        {
+            EntityManager.System<Content.Client.CMU14.Weapons.LaserBeam.CMULaserBeamSystem>().PlayHitscan(ev, cmuBeam);
+            return;
+        }
+        // CMU14
+
         // TODO EFFECTS
         // This is very jank
         // because the effect consists of three unrelatd entities, the hitscan beam can be split appart.
@@ -273,7 +281,9 @@ public sealed partial class GunSystem : SharedGunSystem
         var zAim = mousePos;
         var crossZ = !firstPerson &&
             EntityManager.System<CMU14.ZLevels.Core.CMUZLevelAimSystem>().TryGetCrossZAim(entity, mousePos, out zAim);
-        var coordinates = GetAimCoordinates(TransformSystem, coordinateEntity, zAim); // CMU14
+        var coordinates = crossZ && zAim.MapId != mousePos.MapId // RuCM changes — CFB-05
+            ? TransformSystem.ToCoordinates(zAim) // RuCM changes
+            : GetAimCoordinates(TransformSystem, coordinateEntity, zAim); // RuCM changes
 
         // CMU14: preserve special aim paths; only search the fallback when no eligible cursor hit exists.
         var target = crossZ ? null : firstPerson ? GetNetEntity(firstPersonTarget)
@@ -434,6 +444,7 @@ public sealed partial class GunSystem : SharedGunSystem
                 case HitscanAmmoComponent:
                     PlayGunshotSound(gun.Comp.SoundGunshotModified, gun, user);
                     Recoil(user, mapDirection, gun.Comp.CameraRecoilScalarModified);
+                    EntityManager.System<Content.Client.CMU14.Weapons.LaserBeam.CMULaserBeamSystem>().PredictShot(ent, gun, user, fromCoordinates, mapDirection); // CMU14
                     break;
                 case RMCFlamerAmmoProviderComponent flamer when ent != null:
                     _flamer.ShootFlamer((ent.Value, flamer), gun, user, fromCoordinates, toCoordinates);
@@ -605,6 +616,26 @@ public sealed partial class GunSystem : SharedGunSystem
             track.OriginOffset = originOffset; // RMC14
         }
 
+        // CMU14 Begin - use the rendered gun before the first TrackUser update. All
+        // emitters see the same tip, even on a rotating or translating gunship.
+        var particles = EntityManager.System<CMU14.PlanetSky.CMUCombatParticleSystem>();
+        var direction = message.Angle.ToVec();
+        if (!droneFlash && TryComp(ent, out TrackUserComponent? tracking))
+        {
+            var worldOffset = particles.MuzzleOffset(gunUid, message.Angle, offset, originOffset);
+            tracking.Offset = (-message.Angle).RotateVec(worldOffset);
+            tracking.OriginOffset = Vector2.Zero;
+            Transform(ent).ActivelyLerping = false;
+            TransformSystem.SetWorldPosition(ent, TransformSystem.GetWorldPosition(gunXform) + worldOffset);
+        }
+        var cmuFlashEv = new CMU14.Particles.CMUMuzzleFlashCreatedEvent(ent, message.Angle);
+        RaiseLocalEvent(gunUid, ref cmuFlashEv);
+        if (!TryComp<Content.Shared.CMU14.Particles.ParticleOnMuzzleFlashComponent>(gunUid, out var authored) || authored.Reverse)
+            particles.Smoke(ent, Vector2.Zero, direction, weapon: gunUid);
+        if (authored == null)
+            particles.Backblast(gunUid, direction);
+        // CMU14 End
+
         var lifetime = 0.4f;
 
         if (TryComp<TimedDespawnComponent>(gunUid, out var despawn))
@@ -632,6 +663,14 @@ public sealed partial class GunSystem : SharedGunSystem
         };
 
         _animPlayer.Play(ent, anim, "muzzle-flash");
+        // CMU14 Begin: suppress the light track too, including lights supplied by the prototype.
+        if (_cfg.GetCVar(CCVars.DisableFlashEffect))
+        {
+            if (TryComp(ent, out PointLightComponent? existing))
+                Lights.SetEnabled(ent, false, existing);
+            return;
+        }
+        // CMU14 End
         if (!TryComp(ent, out PointLightComponent? light))
         {
             light = Factory.GetComponent<PointLightComponent>();
@@ -640,6 +679,7 @@ public sealed partial class GunSystem : SharedGunSystem
         }
 
         ConfigureMuzzleFlashLight(ent, light, Lights); // CMU14
+        EntityManager.System<Content.Client.CMU14.Lighting.CinematicReactiveLightSystem>().MuzzleFlash(ent, gunUid); // CMU14
 
         var animTwo = new Animation()
         {

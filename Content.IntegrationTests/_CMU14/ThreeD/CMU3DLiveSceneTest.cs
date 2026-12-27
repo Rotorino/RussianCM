@@ -10,9 +10,25 @@ using Content.Server.CMU14.ThreeD;
 using Content.Shared.CMU14.ZLevels.Core.Components;
 using Content.Shared.Administration;
 using Content.Shared.CMU14.ThreeD;
+using Content.Shared._RMC14.Teleporter;
+using Content.Shared.Physics;
+using Content.Shared.Movement.Components;
+using Content.Shared.Movement.Systems;
 using Robust.Client.UserInterface;
 using Robust.Shared.Containers;
 using Robust.Shared.Map.Components;
+using Robust.Shared.Physics.Components;
+// CMU14: Exercise the normal player command on shipped map and grid saves.
+using Content.Client.Gameplay;
+using Content.Client.Audio;
+using Content.Shared.Audio;
+using Robust.Shared.Audio;
+using Robust.Client.Graphics;
+using Robust.Client.State;
+using Robust.Shared.Console;
+using Robust.Shared.EntitySerialization;
+using Robust.Shared.EntitySerialization.Systems;
+using Robust.Shared.Utility;
 
 namespace Content.IntegrationTests.CMU14.ThreeD;
 
@@ -20,11 +36,385 @@ namespace Content.IntegrationTests.CMU14.ThreeD;
 [TestOf(typeof(CMU3DLiveSceneSystem))]
 public sealed class CMU3DLiveSceneTest : GameTest
 {
+    // CMU14: A portable GLB cannot exercise the stock map loader, PVS and first-person viewport.
+    [TestCase("/Maps/CMU14/Dropships/lasalle_remedy.yml", "RMCSeatWhite", true)]
+    [TestCase("/Maps/CMU14/Dropships/lasalle_remedy_thirdparty.yml", "RMCSeatWhite", true)]
+    [TestCase("/Maps/CMU14/Ships/Vigilance/vigilance.yml", "CMWallReinforcedHeavyAlmayer", false)]
+    [TestCase("/Maps/CMU14/Ships/Vigilance/vigilance_lower.yml", "CMWallReinforcedHeavyAlmayer", false)]
+    [TestCase("/Maps/CMU14/Ships/Vigilance/vigilance_upper.yml", "CMWallReinforcedHeavyAlmayer", false)]
+    [TestCase("/Maps/CMU14/Vehicles/Interiors/MPhumvee.yml", "RMCSeatHumveePassenger", false)]
+    [TestCase("/Maps/CMU14/Dropships/f84owl.yml", "CMNormandyWall16", true)]
+    [TestCase("/Maps/CMU14/Dropships/Mohawk/midway.yml", "CMUMohawkMidwayOmahaPassenger7794d520d1", true)]
+    [TestCase("/Maps/CMU14/Dropships/civshuttle.yml", "CMSeatPassenger", false)]
+    [TestCase("/Maps/CMU14/Dropships/civshuttleextraseating.yml", "CMSeatPassenger", false)]
+    [TestCase("/Maps/CMU14/Vehicles/Interiors/van_interior.yml", "CMChairComfy", false)]
+    [TestCase("/Maps/CMU14/Planets/HopesRetreat/HopesRetreatMultiZ2.yml", "CMWallReinforcedHeavyAlmayerWhite", false)]
+    [TestCase("/Maps/CMU14/Planets/Flight/flight.yml", "CMWallReinforcedHeavyAlmayerWhite", false)]
+    [TestCase("/Maps/CMU14/Planets/FortMcNeil/FortMcNeilMultiZ0.yml", "CMRack", false)]
+    [TestCase("/Maps/CMU14/Planets/PortNereid/portneroidmultiz0.yml", "Bonfire", false)]
+    [TestCase("/Maps/CMU14/Test/water.yml", "CMWallMetal", false)]
+    [TestCase("/Maps/CMU14/Planets/Legacy/Barkers/barkers-1.yml", "CMRack", false)]
+    [TestCase("/Maps/CMU14/Planets/BarkersLament/BarkersLamentMultiZ-1.yml", "CMRack", false)]
+    [TestCase("/Maps/CMU14/Ships/Legacy/station.yml", "CMRack", false)]
+    [TestCase("/Maps/CMU14/Ships/Legacy/almayer_rucm.yml", "CMWallMetalAlmayer", false)]
+    [TestCase("/Maps/CMU14/Ships/Legacy/USSBush_2025.yml", "CMWallMetalAlmayer", false)]
+    [TestCase("/Maps/CMU14/Ships/USSBush/USSBushMultiZ2.yml", "CMTableReinforcedRequisition", false)]
+    public Task PlayerSeesSavedFixtureInFirstPerson(string path, string fixture, bool standaloneGrid)
+        => PlayerSeesSavedFixtureInFirstPerson(path, fixture, null, standaloneGrid);
+
+    [TestCase("/Maps/CMU14/HuntingGrounds/desert_moon.yml", "CMUYautjaPreserveRock", "CMUYautjaHuntingGroundCaves", false)]
+    [TestCase("/Maps/CMU14/HuntingGrounds/desert_moon_caves.yml", "CMUYautjaPreserveRock", "CMUYautjaHuntingGroundDesert", false)]
+    [TestCase("/Maps/CMU14/HuntingGrounds/jungle_moon.yml", "RMCWallStrataIce", "CMUYautjaHuntingGroundJungle", false)]
+    public Task PlayerSeesSavedFixtureInFirstPerson(string path, string fixture, string? ambience, bool standaloneGrid)
+        => ObserveSavedFixture(path, fixture, ambience, standaloneGrid);
+
+    // CMU14: These three instances of the same sign stand on the floor, a platform and a counter.
+    [TestCase(158.95921f, 192.9656f, 0f)]
+    [TestCase(49.980034f, 50.958157f, .39f)]
+    [TestCase(142.5f, 41.5f, .86f)]
+    public Task BosenmoriLandingSignRestsOnSavedSupport(float x, float y, float supportHeight)
+        => ObserveSavedFixture("/Maps/CMU14/Planets/BosenmoriBasho/BosenmoriBashoMultiZ0.yml",
+            "RMCLazarusLandingSignFixed", null, false, new Vector2(x, y), supportHeight);
+
+    [TestCase("CMUHunterShipPlacedCMUYautjaStructureN32x32HunterPropsPredTrophyVendorBottomLeftSouth", 35.5f, 67.5f, .049f)]
+    [TestCase("CMUHunterShipPlacedCMUYautjaStructureN32x32HunterPropsPredTrophyVendorBottomLeftSouth", 52.5f, 67.5f, .049f)]
+    [TestCase("CMUHunterShipPlacedCMUYautjaStructureN32x32HunterPropsPredTrophyVendorBottomRightSouth", 37.5f, 67.5f, .049f)]
+    [TestCase("CMUHunterShipPlacedCMUYautjaStructureN32x32HunterPropsPredTrophyVendorBottomRightSouth", 54.5f, 67.5f, .049f)]
+    [TestCase("CMUHunterShipPlacedCMUYautjaStructureN32x32HunterPropsPredTrophyVendorBottomLeftSouth", 36.5f, 52.5f, 0f)]
+    public Task HunterRackFootMeetsSavedDeck(string prototype, float x, float y, float height)
+        => ObserveSavedFixture("/Maps/CMU14/Ships/HunterShip/huntership_upper.yml", prototype,
+            null, false, new Vector2(x, y), rackFootHeight: height);
+
+    [TestCase("CMUHunterShipPlacedObjItemWeaponShieldRiotYautjaAncientAncientShieldSouthOffset0x31", 46.5f, 17.5f)]
+    [TestCase("CMUHunterShipPlacedObjItemSkullCorroderCorroderSkullSouthOffset0x46", 40.5f, 47.5f)]
+    public Task HunterGalleryPropIsVisible(string prototype, float x, float y)
+        => ObserveSavedFixture(prototype.Contains("Corroder") ? "/Maps/CMU14/Ships/HunterShip/huntership.yml"
+            : "/Maps/CMU14/Ships/HunterShip/huntership_upper.yml", prototype, null, false, new Vector2(x, y));
+
+    [Test]
+    public Task HunterCommunicatorsStackOnTheirSavedRack()
+        => ObserveSavedFixture("/Maps/CMU14/Ships/HunterShip/huntership.yml",
+            "CMUHunterShipPlacedCMUYautjaCommunicatorCommunicatorSouthOffset4xNeg2", null, false,
+            new Vector2(36.5f, 67.5f), displayedCount: 10);
+
+    private async Task ObserveSavedFixture(string path, string fixture, string? ambience, bool standaloneGrid,
+        Vector2? savedPosition = null, float? supportHeight = null, float? rackFootHeight = null, int? displayedCount = null)
+    {
+        var session = ServerSession!;
+        var previous = session.AttachedEntity;
+        EntityUid mapRoot = default;
+        EntityUid target = default;
+        NetEntity ambientNet = default;
+        try
+        {
+            await Server.WaitAssertion(() =>
+            {
+                var loader = Server.System<MapLoaderSystem>();
+                if (standaloneGrid)
+                {
+                    mapRoot = Server.System<SharedMapSystem>().CreateMap(out var mapId);
+                    Assert.That(loader.TryLoadGrid(mapId, new ResPath(path), out _), Is.True);
+                }
+                else
+                {
+                    Assert.That(loader.TryLoadMap(new ResPath(path), out var loaded, out _,
+                        DeserializationOptions.Default with { InitializeMaps = true }), Is.True);
+                    mapRoot = loaded!.Value.Owner;
+                }
+
+                var query = SEntMan.AllEntityQueryEnumerator<MetaDataComponent, TransformComponent>();
+                while (query.MoveNext(out var uid, out var metadata, out var transform))
+                {
+                    if (transform.MapUid != mapRoot || metadata.EntityPrototype?.ID != fixture)
+                        continue;
+                    if (savedPosition is { } location && Vector2.DistanceSquared(transform.LocalPosition, location) > .000001f)
+                        continue;
+                    target = uid;
+                    break;
+                }
+                Assert.That(target.IsValid(), Is.True, $"Could not find the saved {fixture} in {path}");
+                if (ambience != null)
+                {
+                    var sounds = SEntMan.AllEntityQueryEnumerator<AmbientSoundComponent, TransformComponent>();
+                    var sources = new List<EntityUid>();
+                    while (sounds.MoveNext(out var uid, out var sound, out var transform))
+                    {
+                        if (transform.MapUid == mapRoot && sound.Sound is SoundCollectionSpecifier spec &&
+                            spec.Collection == ambience)
+                            sources.Add(uid);
+                    }
+                    Assert.That(sources, Has.Count.EqualTo(1), $"Expected one saved {ambience} source on {path}");
+                    ambientNet = SEntMan.GetNetEntity(sources[0]);
+                }
+                var adjacent = FindObserverPosition(target);
+                var actor = SSpawnAtPosition("MobHuman", adjacent);
+                Server.PlayerMan.SetAttachedEntity(session, actor);
+                Server.ResolveDependency<IAdminManager>().DeAdmin(session);
+            });
+
+            await RunTicksSync(10);
+            await Pair.RunUntilSynced();
+            await Client.WaitPost(() => Client.ResolveDependency<IStateManager>().RequestStateChange<GameplayState>());
+            await RunTicksSync(1);
+            await Client.WaitPost(() => Client.ResolveDependency<IConsoleHost>().ExecuteCommand("cmu3d"));
+            await RunTicksSync(30);
+            await Pair.RunUntilSynced();
+            await Client.WaitAssertion(() =>
+            {
+                var scene = Client.System<CMU3DLiveSceneSystem>();
+                scene.FrameUpdate(1);
+                Assert.That(scene.IsOpen, Is.True);
+                var viewport = Client.ResolveDependency<IEyeManager>().MainViewport;
+                Assert.That(viewport, Is.TypeOf<CMU3DSceneControl>());
+                var clientTarget = ToClientUid(target);
+                // CMU14: Record the observed wall and camera positions when a saved fixture is absent.
+                var snapshot = Snapshot((CMU3DSceneControl) viewport!);
+                var origin = GetPrivate<Vector2>(scene, "_sceneOrigin");
+                var worldPosition = Client.System<SharedTransformSystem>().GetWorldPosition(clientTarget);
+                Assert.That(snapshot.Count(box => box.Source == clientTarget), Is.GreaterThan(1),
+                    $"Expected {fixture} at {worldPosition} in {path}, scene origin {origin}, {snapshot.Count} solids");
+                if (displayedCount is { } count)
+                {
+                    var transform = CEntMan.GetComponent<TransformComponent>(clientTarget);
+                    var query = CEntMan.AllEntityQueryEnumerator<MetaDataComponent, TransformComponent>();
+                    var heights = new List<float>();
+                    while (query.MoveNext(out var uid, out var meta, out var peer))
+                    {
+                        if (meta.EntityPrototype?.ID != fixture || peer.Coordinates != transform.Coordinates)
+                            continue;
+                        var boxes = snapshot.Where(box => box.Source == uid).ToArray();
+                        Assert.That(boxes, Is.Not.Empty);
+                        heights.Add(boxes.Min(box => box.Center.Z - box.HalfSize.Z));
+                    }
+                    Assert.That(heights, Has.Count.EqualTo(count));
+                    heights.Sort();
+                    Assert.That(heights[0], Is.GreaterThan(.5f));
+                    for (var i = 1; i < heights.Count; i++)
+                        Assert.That(heights[i] - heights[i - 1], Is.GreaterThan(.03f));
+                }
+                if (rackFootHeight is { } foot)
+                {
+                    var lower = snapshot.Where(box => box.Source == clientTarget).ToArray();
+                    Assert.That(lower.Min(box => box.Center.Z - box.HalfSize.Z), Is.EqualTo(foot).Within(.0001f));
+                    Assert.That(lower.Max(box => box.Center.Z + box.HalfSize.Z), Is.EqualTo(1f).Within(.0001f));
+                }
+                if (supportHeight is { } height)
+                {
+                    var sign = snapshot.Where(box => box.Source == clientTarget).ToArray();
+                    if (height == 0)
+                        Assert.That(sign.Min(box => box.Center.Z - box.HalfSize.Z), Is.EqualTo(0).Within(.0001f));
+                    else
+                        Assert.That(sign.Count(box => MathF.Abs(box.Center.Z - box.HalfSize.Z - height) < .0001f &&
+                            Vector3.DistanceSquared(box.HalfSize, new Vector3(1f/32, 1f/64, 1f/128)) < .00000001f),
+                            Is.EqualTo(2), $"Expected both mounting shoes on the support at {savedPosition}");
+                }
+                if (ambience != null)
+                {
+                    var clientMap = ToClientUid(mapRoot);
+                    var mapId = CEntMan.GetComponent<TransformComponent>(clientMap).MapID;
+                    Assert.That(CEntMan.TryGetEntity(ambientNet, out var source), Is.True,
+                        $"The client did not receive the saved {ambience} source {ambientNet} on {path}");
+                    var sound = CEntMan.GetComponent<AmbientSoundComponent>(source!.Value);
+                    var transform = CEntMan.GetComponent<TransformComponent>(source.Value);
+                    Assert.That(transform.MapUid, Is.EqualTo(clientMap), $"Ambient map on {path}");
+                    Assert.That(sound.Sound, Is.TypeOf<SoundCollectionSpecifier>());
+                    Assert.That(((SoundCollectionSpecifier)sound.Sound).Collection, Is.EqualTo(ambience));
+                    Assert.That(sound.Range, Is.EqualTo(512));
+                    Assert.That(sound.Enabled, Is.True);
+                    var tree = Client.System<AmbientSoundTreeSystem>();
+                    var emitters = tree.QueryAabb(mapId, new Box2(127, -1, 129, 1), approx: false)
+                        .Where(entry => entry.Component.Sound is SoundCollectionSpecifier spec && spec.Collection == ambience)
+                        .ToArray();
+                    Assert.That(emitters, Has.Length.EqualTo(1),
+                        $"Expected {ambience} at 128 tiles from the origin, tree {sound.TreeUid}, map {clientMap}, position {transform.LocalPosition}");
+                    var emitter = emitters[0];
+                    // CMU14: The loader can attach an emitter at the map origin to the grid beneath it.
+                    Assert.That(emitter.Uid, Is.EqualTo(source.Value));
+                    Assert.That(Client.System<SharedTransformSystem>().GetWorldPosition(source.Value),
+                        Is.EqualTo(Vector2.Zero));
+                    Assert.That(emitter.Component.Range, Is.EqualTo(512));
+                    Assert.That(emitter.Component.Volume, Is.EqualTo(-8));
+                }
+            });
+        }
+        finally
+        {
+            await Client.WaitPost(() => Client.System<CMU3DLiveSceneSystem>().Close());
+            await Server.WaitPost(() => Server.PlayerMan.SetAttachedEntity(session, previous));
+            if (mapRoot.IsValid())
+                // CMU14: terminate owners together with their actions and ammunition.
+                // await Pair.DeleteEntityTreeLeafFirst(mapRoot);
+                await Server.WaitPost(() => SEntMan.DeleteEntity(mapRoot));
+        }
+    }
+
+    private EntityCoordinates FindObserverPosition(EntityUid fixture)
+    {
+        var transform = SEntMan.GetComponent<TransformComponent>(fixture);
+        var position = transform.Coordinates;
+        var east = position.Offset(Vector2.UnitX);
+        if (transform.GridUid is not { } grid || !SEntMan.TryGetComponent<MapGridComponent>(grid, out var mapGrid))
+            return east;
+
+        var maps = Server.System<SharedMapSystem>();
+        // CMU14: Spawn on a walkable tile. On Flight, spawning inside the neighboring wall
+        // pushes the observer onto a teleporter that takes them 70 tiles away.
+        foreach (var direction in new[] { Vector2.UnitX, Vector2.UnitY, -Vector2.UnitX, -Vector2.UnitY })
+        {
+            var candidate = position.Offset(direction);
+            if (maps.GetTileRef(grid, mapGrid, candidate).Tile.IsEmpty)
+                continue;
+            var anchored = maps.GetAnchoredEntities(grid, mapGrid, candidate);
+            if (!anchored.Any(uid => SEntMan.HasComponent<RMCTeleporterComponent>(uid) ||
+                SEntMan.TryGetComponent<PhysicsComponent>(uid, out var body) && body.CanCollide &&
+                (body.CollisionLayer & (int) CollisionGroup.MobMask) != 0))
+                return candidate;
+        }
+
+        return east;
+    }
+
     public override PoolSettings PoolSettings => new()
     {
         Connected = true,
         Dirty = true,
     };
+
+    [TestCase(false)]
+    [TestCase(true)]
+    public async Task MohawkPassengerCameraFollowsTheCabinMountUntilUnbuckled(bool savedCabin)
+    {
+        var map = await Pair.CreateTestMap();
+        var session = ServerSession!;
+        var original = session.AttachedEntity;
+        EntityUid seat = default;
+        EntityUid rider = default;
+        EntityUid hull = default;
+        var prototype = savedCabin ? "CMUMohawkOmahaOmahaPassenger735764f85c" : "CMUMohawkOmahaNavyOmahaPassenger735764f85c";
+        try
+        {
+            await Server.WaitAssertion(() =>
+            {
+                if (savedCabin)
+                {
+                    var mapRoot = Server.System<SharedMapSystem>().CreateMap(out var mapId);
+                    var path = new ResPath("/Maps/CMU14/Dropships/Mohawk/omaha.yml");
+                    Assert.That(Server.System<MapLoaderSystem>().TryLoadGrid(mapId, path, out _), Is.True);
+                    var entities = SEntMan.AllEntityQueryEnumerator<MetaDataComponent, TransformComponent>();
+                    while (entities.MoveNext(out var uid, out var meta, out var transform))
+                    {
+                        if (transform.MapUid != mapRoot)
+                            continue;
+                        if (meta.EntityPrototype?.ID == prototype && transform.LocalPosition == new Vector2(-.5f, -7.5f))
+                            seat = uid;
+                        if (meta.EntityPrototype?.ID == "CMUMohawkOmahaDropshipOmahacc59123a16" &&
+                            transform.LocalPosition == new Vector2(-.5f, -6.5f))
+                            hull = uid;
+                    }
+                    Assert.That(seat.IsValid() && hull.IsValid(), Is.True, "Expected the saved passenger seat and its adjacent bulkhead.");
+                }
+                else
+                {
+                    seat = SSpawnAtPosition(prototype, map.GridCoords);
+                    Server.System<SharedTransformSystem>().SetLocalRotation(seat, Angle.FromDegrees(90));
+                }
+                rider = SSpawnAtPosition("CMMobHuman", SEntMan.GetComponent<TransformComponent>(seat).Coordinates);
+                Server.PlayerMan.SetAttachedEntity(session, rider);
+                Assert.That(Server.System<Content.Shared.Buckle.SharedBuckleSystem>().TryBuckle(rider, rider, seat), Is.True);
+                Server.ResolveDependency<IAdminManager>().DeAdmin(session);
+            });
+            await Pair.RunUntilSynced();
+            await Client.WaitPost(() => Client.ResolveDependency<IStateManager>().RequestStateChange<GameplayState>());
+            await RunTicksSync(1);
+            await Client.WaitPost(() => Client.ResolveDependency<IConsoleHost>().ExecuteCommand("cmu3d"));
+            await RunTicksSync(30);
+            await Pair.RunUntilSynced();
+            await CheckEye(true);
+
+            await Server.WaitPost(() => Server.System<Content.Shared.Buckle.SharedBuckleSystem>().Unbuckle(rider, null));
+            await RunTicksSync(10);
+            await Pair.RunUntilSynced();
+            await CheckEye(false);
+            if (savedCabin)
+            {
+                var start = Vector2.Zero;
+                await Server.WaitPost(() =>
+                {
+                    start = Server.System<SharedTransformSystem>().GetWorldPosition(rider);
+                    Server.System<SharedMoverController>().SetVelocityDirection(
+                        (rider, SEntMan.GetComponent<InputMoverComponent>(rider)), Direction.West, ushort.MaxValue, true);
+                });
+                await RunTicksSync(20);
+                await Server.WaitAssertion(() =>
+                {
+                    Server.System<SharedMoverController>().SetVelocityDirection(
+                        (rider, SEntMan.GetComponent<InputMoverComponent>(rider)), Direction.West, ushort.MaxValue, false);
+                    var position = Server.System<SharedTransformSystem>().GetWorldPosition(rider);
+                    Assert.That(start.X - position.X, Is.GreaterThan(.15f), "The unbuckled passenger should be able to walk into the aisle.");
+                });
+            }
+        }
+        finally
+        {
+            await Client.WaitPost(() => Client.System<CMU3DLiveSceneSystem>().Close());
+            await Server.WaitPost(() => Server.PlayerMan.SetAttachedEntity(session, original));
+        }
+
+        async Task CheckEye(bool buckled)
+        {
+            await Client.WaitAssertion(() =>
+            {
+                var scene = Client.System<CMU3DLiveSceneSystem>();
+                scene.FrameUpdate(1);
+                var view = Client.ResolveDependency<IEyeManager>().MainViewport;
+                Assert.That(view, Is.TypeOf<CMU3DSceneControl>());
+                var frame = GetPrivate<CMU3DCameraFrame?>((CMU3DSceneControl) view!, "_cameraOverride");
+                Assert.That(frame, Is.Not.Null);
+                var eye = frame!.Value.Origin;
+                var worldEye = GetPrivate<Vector2>(scene, "_sceneOrigin") + new Vector2(eye.X, eye.Y);
+                var transforms = Client.System<SharedTransformSystem>();
+                var clientSeat = ToClientUid(seat);
+                var actorPosition = transforms.GetWorldPosition(ToClientUid(rider));
+                if (!buckled)
+                {
+                    Assert.That(Vector2.Distance(worldEye, actorPosition), Is.LessThan(.001f));
+                    return;
+                }
+
+                var catalog = GetPrivate<CMU3DSceneCatalog>(scene, "_catalog");
+                var model = catalog.Resolve(prototype);
+                Assert.That(model, Is.Not.Null);
+                var expected = transforms.GetWorldPosition(clientSeat) +
+                    transforms.GetWorldRotation(clientSeat).RotateVec(model!.Value.Model.GroundOffset);
+                Assert.That(Vector2.Distance(worldEye, expected), Is.LessThan(.001f));
+                Assert.That(Vector2.Distance(worldEye, actorPosition), Is.GreaterThan(.1f));
+
+                if (savedCabin)
+                {
+                    var control = (CMU3DSceneControl) view!;
+                    var clientHull = ToClientUid(hull);
+                    Assert.That(Snapshot(control).Any(box => box.Source == clientHull), Is.True);
+                    var towardCabin = new Vector3(actorPosition - worldEye, 0);
+                    var encoding = GetPrivate<CMU3DSceneEncoding>(control, "_encoding");
+                    var surfaces = GetPrivate<CMU3DSceneSurfaces?>(control, "_surfaces");
+                    if (encoding.TryPick(eye, Vector3.Normalize(towardCabin), out var hit, surfaces))
+                        Assert.That(hit.Distance, Is.GreaterThanOrEqualTo(towardCabin.Length() - .001f),
+                            "The rendered bulkhead or another fixture blocks the view back into the cabin.");
+                }
+
+                var eyeXY = new Vector2(eye.X, eye.Y);
+                Assert.That(Snapshot((CMU3DSceneControl) view!).Any(box =>
+                {
+                    if (box.Source != clientSeat || box.Center.Z >= eye.Z)
+                        return false;
+
+                    var local = new Angle(-box.Yaw).RotateVec(eyeXY - new Vector2(box.Center.X, box.Center.Y));
+                    return MathF.Abs(local.X) <= box.HalfSize.X + .001f &&
+                        MathF.Abs(local.Y) <= box.HalfSize.Y + .001f;
+                }), Is.True, "The buckled player's eye must lie above the rendered seat.");
+            });
+        }
+    }
 
     [Test]
     public async Task FirstPersonLookRemainsLocalUntilPredictionTick()
@@ -361,7 +751,7 @@ public sealed class CMU3DLiveSceneTest : GameTest
     private static CMU3DSceneControl View(CMU3DLiveSceneSystem scene) =>
         GetPrivate<CMU3DLiveSceneWindow>(scene, "_window").FindControl<CMU3DSceneControl>("View");
 
-    private static IReadOnlyList<CMU3DSceneBox> Snapshot(CMU3DSceneControl view) =>
+    internal static IReadOnlyList<CMU3DSceneBox> Snapshot(CMU3DSceneControl view) =>
         GetPrivate<List<CMU3DSceneBox>>(view, "_snapshot");
 
     private static T GetPrivate<T>(object instance, string field) =>

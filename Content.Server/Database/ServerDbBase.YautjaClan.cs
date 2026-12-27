@@ -356,6 +356,7 @@ public abstract partial class ServerDbBase
     {
         await using var db = await GetDb();
         await using var transaction = await db.DbContext.Database.BeginTransactionAsync();
+        await LockAccount(db.DbContext, userId); // CMU14: serialize simultaneous round payouts.
 
         var player = await db.DbContext.Player.SingleOrDefaultAsync(entry => entry.UserId == userId);
         if (player == null)

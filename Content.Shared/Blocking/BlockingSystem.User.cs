@@ -20,6 +20,7 @@ public sealed partial class BlockingSystem
 
     private void InitializeUser()
     {
+        RuMCInitializeUser(); // RuMC edit
         SubscribeLocalEvent<BlockingUserComponent, DamageModifyEvent>(OnUserDamageModified);
         SubscribeLocalEvent<BlockingUserComponent, EntParentChangedMessage>(OnParentChanged);
         SubscribeLocalEvent<BlockingUserComponent, ContainerGettingInsertedAttemptEvent>(OnInsertAttempt);
@@ -49,13 +50,11 @@ public sealed partial class BlockingSystem
     {
         if (entity.Comp.BlockingItem is not { } item || !_blockQuery.TryComp(item, out var blocking))
             return;
-        if (TryComp<YautjaSourceShieldBlockComponent>(item, out var sourceBlock) &&
-            sourceBlock.ShieldType is YautjaSourceShieldType.Directional or YautjaSourceShieldType.DirectionalTwoHands &&
-            args.Origin is { } attacker &&
-            !IsShieldFacingAttacker(entity, attacker))
-        {
+        // RuMC edit start: every shield covers only the side its holder faces
+        TryComp<YautjaSourceShieldBlockComponent>(item, out var sourceBlock);
+        if (!RuMCShieldCovers(entity, args, sourceBlock))
             return;
-        }
+        // RuMC edit end
 
         if (sourceBlock != null)
         {
@@ -98,8 +97,11 @@ public sealed partial class BlockingSystem
         if (delta.LengthSquared() <= 0.0001f)
             return true;
 
-        var forward = _transformSystem.GetWorldRotation(user).ToWorldVec();
-        return Vector2.Dot(forward, delta) >= 0;
+        // RuMC edit start
+        // var forward = _transformSystem.GetWorldRotation(user).ToWorldVec();
+        // return Vector2.Dot(forward, delta) >= 0;
+        return RuMCInShieldArc(user, delta);
+        // RuMC edit end
     }
 
     private void OnEntityTerminating(Entity<BlockingUserComponent> entity, ref EntityTerminatingEvent args)

@@ -105,7 +105,9 @@ cmu-antag-wy-agent-greeting = You are a Weyland-Yutani field operative. Company 
 
 cmu-bounty-hunter-empty = No active bounties on the colony's books. Someone always owes someone, though. Keep your ears open.
 cmu-bounty-hunter-list = Current bounties on the colony's books:
-cmu-bounty-hunter-entry = - { $name }: { $bounty } credits ({ $reason })
+cmu-bounty-hunter-entry = - { $name } ({ $reason }) — live booking { $live } credits, dead { $bounty } credits
+cmu-bounty-hunter-notice = Licensed bounty hunter
+cmu-bounty-hunter-authorized = Headquarters has cleared { $hunter } to pursue posted bounties. Coordinate live handovers at the precinct. This authorization grants no general police powers.
 cmu-bounty-hunter-unknown-name = Unknown
 suspect-description-male = Male
 suspect-description-female = Female
@@ -179,7 +181,7 @@ cmu-runaway-synth-fax-list = Witness descriptions:
 wanted-poster-verb-text = Print wanted posters
 wanted-poster-printed = Printed {$count} wanted posters.
 wanted-poster-none = No active bounties to print.
-wanted-poster-content = {$name} is wanted by the Colonial Marshals Bureau.
+wanted-poster-content = {$name} is wanted by the Colonial Marshal Bureau.
 
     Bounty: ${$bounty}, payable on capture.
 

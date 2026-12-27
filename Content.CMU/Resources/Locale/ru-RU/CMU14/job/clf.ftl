@@ -26,7 +26,7 @@ au14-job-prefix-clfmachinegunner = CIV
 AU14JobCLFMachineGunner = Пулемётчик КОФ
 
 au14-job-name-clfradiooperator = Радист КОФ
-au14-job-description-clfradiooperator = Носите радиостанцию AN/PRC-117G своей ячейки, поддерживайте связь и передавайте сообщения между лидером ячейки и бойцами в поле.
+au14-job-description-clfradiooperator = Ведите радиоразведку с помощью AN/PRC-117G и докладывайте лидеру по командному каналу. Основная сеть ячейки работает без ретранслятора.
 au14-job-prefix-clfradiooperator = CIV
 AU14JobCLFRadioOperator = Радист КОФ
 

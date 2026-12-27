@@ -154,6 +154,8 @@
   name: RSP-3 signal flare
   description: A UPP signal flare with a green flame. Used for marking friendly positions or safe landing zones.
   components:
+  - type: CMUCinematicEmitter # CMU14
+    profile: CMUFlareLight
   - type: Fixtures
     fixtures:
       fix1:

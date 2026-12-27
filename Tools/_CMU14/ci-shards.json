@@ -10,14 +10,40 @@
   },
   {
     "name": "mapping_and_diagnostics",
+    "min_parts": 2,
     "filter": "FullyQualifiedName~Content.IntegrationTests.Tests.GameRules. | FullyQualifiedName~Content.IntegrationTests.Tests.Mapping. | FullyQualifiedName~Content.IntegrationTests.Tests.Procedural. | FullyQualifiedName~Content.IntegrationTests.Tests.Replays. | FullyQualifiedName~Content.IntegrationTests.Tests.Round. | FullyQualifiedName~Content.IntegrationTests.Tests.Shuttle. | FullyQualifiedName~Content.IntegrationTests.Tests.Station. | FullyQualifiedName~Content.IntegrationTests.Tests.Tiles. | FullyQualifiedName~Content.IntegrationTests.Tests.Chasm. | FullyQualifiedName~Content.IntegrationTests.Tests.EntityTable. | FullyQualifiedName~CMU14.Diagnostics. | FullyQualifiedName~Content.IntegrationTests.Tests.Performance.",
     "merged_from": ["mapping_station_shuttle_round", "cmu_diagnostics", "tests_unlisted"],
     "include_unlisted": true
   },
   {
     "name": "gameplay_serial",
-    "filter": "FullyQualifiedName~RMC14.PlanetMapLoadTests. | FullyQualifiedName~CMU14.Dropship.MohawkLandingTest. | FullyQualifiedName~CMU14.Movement. | FullyQualifiedName~CMU14.ThreeD. | FullyQualifiedName~CMU14.Yautja.YautjaSmokeTest.",
-    "merged_from": ["map_loading", "cmu_threed", "cmu_yautja_smoke"]
+    "min_parts": 2,
+    "filter": "FullyQualifiedName~RMC14.PlanetMapLoadTests. | FullyQualifiedName~CMU14.Dropship.MohawkLandingTest. | FullyQualifiedName~CMU14.Movement. | FullyQualifiedName~CMU14.Yautja.YautjaSmokeTest.",
+    "merged_from": ["map_loading", "cmu_yautja_smoke"]
+  },
+  {
+    "name": "cmu_3d_models",
+    "filter": "FullyQualifiedName~CMU14.ThreeD. & FullyQualifiedName!~CMU14.ThreeD.CMU3DHunter & FullyQualifiedName!~CMU14.ThreeD.CMU3DShipDeskRowsTest. & FullyQualifiedName!~CMU14.ThreeD.CMU3DLiveSceneTest. & FullyQualifiedName!~CMU14.ThreeD.CMU3DAccessTest. & FullyQualifiedName!~CMU14.ThreeD.CMU3DModelLoadingTest."
+  },
+  {
+    "name": "cmu_3d_live",
+    "filter": "FullyQualifiedName~CMU14.ThreeD.CMU3DLiveSceneTest. | FullyQualifiedName~CMU14.ThreeD.CMU3DAccessTest. | FullyQualifiedName~CMU14.ThreeD.CMU3DModelLoadingTest."
+  },
+  {
+    "name": "cmu_3d_hunter",
+    "filter": "FullyQualifiedName~CMU14.ThreeD.CMU3DHunter"
+  },
+  {
+    "name": "cmu_3d_decks",
+    "filter": "FullyQualifiedName~CMU14.ThreeD.CMU3DShipDeskRowsTest.SavedHunter | FullyQualifiedName~CMU14.ThreeD.CMU3DShipDeskRowsTest.SavedMohawk"
+  },
+  {
+    "name": "cmu_3d_cabins",
+    "filter": "FullyQualifiedName~CMU14.ThreeD.CMU3DShipDeskRowsTest.SavedBush | FullyQualifiedName~CMU14.ThreeD.CMU3DShipDeskRowsTest.SavedShip | FullyQualifiedName~CMU14.ThreeD.CMU3DShipDeskRowsTest.SavedGalley"
+  },
+  {
+    "name": "cmu_3d_fittings",
+    "filter": "FullyQualifiedName~CMU14.ThreeD.CMU3DShipDeskRowsTest. & FullyQualifiedName!~CMU14.ThreeD.CMU3DShipDeskRowsTest.SavedHunter & FullyQualifiedName!~CMU14.ThreeD.CMU3DShipDeskRowsTest.SavedMohawk & FullyQualifiedName!~CMU14.ThreeD.CMU3DShipDeskRowsTest.SavedBush & FullyQualifiedName!~CMU14.ThreeD.CMU3DShipDeskRowsTest.SavedShip & FullyQualifiedName!~CMU14.ThreeD.CMU3DShipDeskRowsTest.SavedGalley"
   },
   {
     "name": "cmu_preset_vote",

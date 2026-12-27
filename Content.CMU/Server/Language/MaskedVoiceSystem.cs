@@ -1,5 +1,4 @@
 using Content.Server._RMC14.Marines.Roles.Ranks;
-using Content.Server.CMU14.Callsigns;
 using Content.Server.CMU14.Radio;
 using Content.Shared._RMC14.Language.Components;
 using Content.Shared.Chat;
@@ -18,7 +17,7 @@ public sealed partial class MaskedVoiceSystem : EntitySystem
         SubscribeLocalEvent<IdentityComponent, FaceCoverageUpdatedEvent>(OnCoverageUpdated);
         SubscribeNetworkEvent<SetMaskedVoiceEvent>(OnSetMaskedVoice);
         SubscribeLocalEvent<MaskedVoiceComponent, TransformSpeakerNameEvent>(OnSpeakerName,
-            after: [typeof(RankSystem)], before: [typeof(AU14CallsignSystem), typeof(ANPRCRadioSystem)]);
+            after: [typeof(RankSystem)], before: [typeof(ANPRCRadioSystem)]);
     }
 
     private void OnCoverageUpdated(Entity<IdentityComponent> ent, ref FaceCoverageUpdatedEvent args)

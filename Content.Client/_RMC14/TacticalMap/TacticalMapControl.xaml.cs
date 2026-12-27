@@ -577,6 +577,9 @@ public sealed partial class TacticalMapControl : TextureRect
         // swallow—blips are non-critical; the rest of the UI should render.
         catch (Exception ex) { Logger.GetSawmill("tacmap").Error($"[DrawBlips] Failed to run: {ex}"); }
 
+        // CMU14: project the Gun Game arena in the same grid coordinates as the tactical blips.
+        _entityManager.System<Content.Client.CMU14.Round.GunGame.CMUGunGameHudSystem>().DrawMap(handle, point =>
+            actualTopLeft + new Vector2(point.X - _min.X, _delta.Y + _min.Y + 1 - point.Y) * MapScale * overlayScale);
         DrawGhostLocator(handle, actualTopLeft, overlayScale, curTime); // CMU14
         DrawLines(handle, overlayScale, actualTopLeft);
         DrawPreviewLine(handle, overlayScale, actualTopLeft);

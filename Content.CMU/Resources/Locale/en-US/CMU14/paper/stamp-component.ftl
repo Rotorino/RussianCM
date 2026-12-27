@@ -49,9 +49,9 @@ stamp-component-stamped-name-au14-kw = Kelland Warden
 stamp-component-stamped-name-au14-joe = Working Joe
 stamp-component-stamped-name-au14-uarec = UA Recruiter
 
-stamp-component-stamped-name-au14-oman = Orbital Manager
-stamp-component-stamped-name-au14-oarb = Orbital Arbiter
-stamp-component-stamped-name-au14-ocnsl = Orbital Counsel
+stamp-component-stamped-name-au14-oman = ICC Commissioner
+stamp-component-stamped-name-au14-oarb = ICC Arbiter
+stamp-component-stamped-name-au14-ocnsl = ICC Consultor
 
 stamp-component-stamped-name-au14-ihro = Interstellar Human Rights Observer
 stamp-component-stamped-name-au14-nspa = NSPA Inspector
@@ -62,3 +62,5 @@ stamp-component-stamped-name-au14-clfcel = CLF Cell Leader
 
 stamp-component-stamped-name-au14-approve = APPROVED
 stamp-component-stamped-name-au14-deny = DENIED
+
+stamp-component-stamped-name-cmu-lasalle-board = Lasalle Bionational Executive Board

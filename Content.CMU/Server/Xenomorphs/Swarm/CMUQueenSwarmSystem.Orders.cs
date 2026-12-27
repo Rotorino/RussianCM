@@ -28,6 +28,10 @@ public sealed partial class CMUQueenSwarmSystem
 
     private void OnOviChanged(Entity<CMUQueenSwarmComponent> ent, ref XenoOvipositorChangedEvent args)
     {
+        // Removing the ovipositor during deletion must not recreate the queen's commander.
+        if (TerminatingOrDeleted(ent.Owner))
+            return;
+
         SetCommandAccess(ent, args.Attached);
     }
 

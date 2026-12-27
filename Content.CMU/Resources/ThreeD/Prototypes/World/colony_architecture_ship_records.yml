@@ -1,0 +1,877 @@
+- type: cmu3DModel
+  id: CMU3DShipAllianceSouth
+  label: Alliance terminal South
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: AU14AllianceConsoleGovfor
+  referenceRsi: _RMC14/Structures/Machines/computer.rsi
+  referenceState: terminal
+  referenceDirection: 0
+  sourceDirections: 4
+  sourceSpriteOffset: 0,0
+  sourceSpriteRotates: true
+  useEntityRotation: true
+  directionalModels: &id002
+  - CMU3DShipAllianceSouth
+  - CMU3DShipAllianceNorth
+  - CMU3DShipAllianceEast
+  - CMU3DShipAllianceWest
+  placement: surface
+  parts: &id001
+  - label: monitor rear casting
+    min: -0.18593750, -0.01750000, 0.21912500
+    max: 0.18593750, 0.20300000, 0.54725000
+    color: '#867872'
+  - label: stepped crown
+    min: -0.17500000, -0.06370000, 0.54725000
+    max: 0.17500000, 0.20300000, 0.56912500
+    color: '#867872'
+  - label: upper monitor bezel
+    min: -0.19687500, -0.06650000, 0.43787500
+    max: 0.19687500, 0.20300000, 0.54725000
+    color: '#867872'
+  - label: left monitor bezel
+    min: -0.19687500, -0.06650000, 0.21912500
+    max: -0.13125000, 0.20300000, 0.43787500
+    color: '#867872'
+  - label: right monitor bezel
+    min: 0.13125000, -0.06650000, 0.21912500
+    max: 0.19687500, 0.20300000, 0.43787500
+    color: '#867872'
+  - label: lower monitor bezel
+    min: -0.13125000, -0.06650000, 0.21912500
+    max: 0.13125000, 0.20300000, 0.28475000
+    color: '#867872'
+  - label: original front bezel
+    min: -0.19687500, -0.07000000, 0.21912500
+    max: 0.19687500, -0.06790000, 0.56912500
+    color: '#FFFFFF'
+    surface: CMU3DShipRecordsArt39adbc06dab55a7d6ebd
+    surfaceAxis: XZ
+  - label: recessed display glass
+    min: -0.13125000, -0.03850000, 0.28475000
+    max: 0.13125000, -0.03640000, 0.43787500
+    color: '#FFFFFF'
+    surface: CMU3DShipRecordsArt9108ab6eb7cb1c2047ad
+    surfaceAxis: XZ
+  - label: source keyboard on sloping deck
+    min: -0.19687500, -0.23800000, 0.06600000
+    max: 0.19687500, -0.06650000, 0.21912500
+    color: '#FFFFFF'
+    shape: WedgeY
+    surface: CMU3DShipRecordsArt7ac3da567db1a9a867a6
+    surfaceAxis: XY
+  - label: keyboard lower foot
+    min: -0.17500000, -0.22400000, 0.06600000
+    max: 0.17500000, 0.20300000, 0.08787500
+    color: '#363431'
+  - label: rear base and hinge
+    min: -0.18593750, -0.06650000, 0.06600000
+    max: 0.18593750, 0.20300000, 0.21912500
+    color: '#4F4A47'
+  - label: original rear service cover
+    min: -0.19687500, 0.20370000, 0.08787500
+    max: 0.19687500, 0.20580000, 0.56912500
+    color: '#FFFFFF'
+    surface: CMU3DShipRecordsArta5b3fb11536e9b457191
+    surfaceAxis: XZ
+  - label: original left monitor profile
+    min: -0.19897500, -0.06650000, 0.06600000
+    max: -0.19757500, 0.20580000, 0.56912500
+    color: '#FFFFFF'
+    surface: CMU3DShipRecordsArt6be2e43d8662bcb8aebf
+    surfaceAxis: YZ
+  - label: original right monitor profile
+    min: 0.19757500, -0.06650000, 0.06600000
+    max: 0.19897500, 0.20580000, 0.56912500
+    color: '#FFFFFF'
+    surface: CMU3DShipRecordsArt6be2e43d8662bcb8aebf
+    surfaceAxis: YZ
+  - label: side foot
+    min: -0.188, -0.125, 0
+    max: -0.176, 0.174, 0.066
+    color: '#363431'
+  - label: side foot
+    min: 0.176, -0.125, 0
+    max: 0.188, 0.174, 0.066
+    color: '#363431'
+  spriteStates:
+    terminal:
+      delays:
+      - 1
+      frames:
+      - parts: *id001
+  description: Source-specific display, keyboard and service panels. Hidden depth is inferred. Uniform .70 scale
+    clears the neighboring withdrawal computer. Inferred side feet clear the saved pen. The shared FactionTerminal
+    binding is retained as the identity owner.
+- type: cmu3DModel
+  id: CMU3DShipAllianceNorth
+  label: Alliance terminal North
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: AU14AllianceConsoleGovfor
+  referenceRsi: _RMC14/Structures/Machines/computer.rsi
+  referenceState: terminal
+  referenceDirection: 1
+  sourceDirections: 4
+  sourceSpriteOffset: 0,0
+  sourceSpriteRotates: true
+  useEntityRotation: true
+  directionalModels: *id002
+  placement: surface
+  parts: &id003
+  - label: monitor rear casting
+    min: -0.18593750, -0.01750000, 0.21912500
+    max: 0.18593750, 0.20300000, 0.54725000
+    color: '#867872'
+  - label: stepped crown
+    min: -0.17500000, -0.06370000, 0.54725000
+    max: 0.17500000, 0.20300000, 0.56912500
+    color: '#867872'
+  - label: upper monitor bezel
+    min: -0.19687500, -0.06650000, 0.43787500
+    max: 0.19687500, 0.20300000, 0.54725000
+    color: '#867872'
+  - label: left monitor bezel
+    min: -0.19687500, -0.06650000, 0.21912500
+    max: -0.13125000, 0.20300000, 0.43787500
+    color: '#867872'
+  - label: right monitor bezel
+    min: 0.13125000, -0.06650000, 0.21912500
+    max: 0.19687500, 0.20300000, 0.43787500
+    color: '#867872'
+  - label: lower monitor bezel
+    min: -0.13125000, -0.06650000, 0.21912500
+    max: 0.13125000, 0.20300000, 0.28475000
+    color: '#867872'
+  - label: original front bezel
+    min: -0.19687500, -0.07000000, 0.21912500
+    max: 0.19687500, -0.06790000, 0.56912500
+    color: '#FFFFFF'
+    surface: CMU3DShipRecordsArt39adbc06dab55a7d6ebd
+    surfaceAxis: XZ
+  - label: recessed display glass
+    min: -0.13125000, -0.03850000, 0.28475000
+    max: 0.13125000, -0.03640000, 0.43787500
+    color: '#FFFFFF'
+    surface: CMU3DShipRecordsArt9108ab6eb7cb1c2047ad
+    surfaceAxis: XZ
+  - label: source keyboard on sloping deck
+    min: -0.19687500, -0.23800000, 0.06600000
+    max: 0.19687500, -0.06650000, 0.21912500
+    color: '#FFFFFF'
+    shape: WedgeY
+    surface: CMU3DShipRecordsArt7ac3da567db1a9a867a6
+    surfaceAxis: XY
+  - label: keyboard lower foot
+    min: -0.17500000, -0.22400000, 0.06600000
+    max: 0.17500000, 0.20300000, 0.08787500
+    color: '#363431'
+  - label: rear base and hinge
+    min: -0.18593750, -0.06650000, 0.06600000
+    max: 0.18593750, 0.20300000, 0.21912500
+    color: '#4F4A47'
+  - label: original rear service cover
+    min: -0.19687500, 0.20370000, 0.08787500
+    max: 0.19687500, 0.20580000, 0.56912500
+    color: '#FFFFFF'
+    surface: CMU3DShipRecordsArta5b3fb11536e9b457191
+    surfaceAxis: XZ
+  - label: original left monitor profile
+    min: -0.19897500, -0.06650000, 0.06600000
+    max: -0.19757500, 0.20580000, 0.56912500
+    color: '#FFFFFF'
+    surface: CMU3DShipRecordsArt6be2e43d8662bcb8aebf
+    surfaceAxis: YZ
+  - label: original right monitor profile
+    min: 0.19757500, -0.06650000, 0.06600000
+    max: 0.19897500, 0.20580000, 0.56912500
+    color: '#FFFFFF'
+    surface: CMU3DShipRecordsArt6be2e43d8662bcb8aebf
+    surfaceAxis: YZ
+  - label: side foot
+    min: -0.188, -0.125, 0
+    max: -0.176, 0.174, 0.066
+    color: '#363431'
+  - label: side foot
+    min: 0.176, -0.125, 0
+    max: 0.188, 0.174, 0.066
+    color: '#363431'
+  spriteStates:
+    terminal:
+      delays:
+      - 1
+      frames:
+      - parts: *id003
+  description: Source-specific display, keyboard and service panels. Hidden depth is inferred. Uniform .70 scale
+    clears the neighboring withdrawal computer. Inferred side feet clear the saved pen. The shared FactionTerminal
+    binding is retained as the identity owner.
+- type: cmu3DModel
+  id: CMU3DShipAllianceEast
+  label: Alliance terminal East
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: AU14AllianceConsoleGovfor
+  referenceRsi: _RMC14/Structures/Machines/computer.rsi
+  referenceState: terminal
+  referenceDirection: 2
+  sourceDirections: 4
+  sourceSpriteOffset: 0,0
+  sourceSpriteRotates: true
+  useEntityRotation: true
+  directionalModels: *id002
+  placement: surface
+  parts: &id004
+  - label: monitor rear casting
+    min: -0.18593750, -0.01750000, 0.21912500
+    max: 0.18593750, 0.20300000, 0.54725000
+    color: '#867872'
+  - label: stepped crown
+    min: -0.17500000, -0.06370000, 0.54725000
+    max: 0.17500000, 0.20300000, 0.56912500
+    color: '#867872'
+  - label: upper monitor bezel
+    min: -0.19687500, -0.06650000, 0.43787500
+    max: 0.19687500, 0.20300000, 0.54725000
+    color: '#867872'
+  - label: left monitor bezel
+    min: -0.19687500, -0.06650000, 0.21912500
+    max: -0.13125000, 0.20300000, 0.43787500
+    color: '#867872'
+  - label: right monitor bezel
+    min: 0.13125000, -0.06650000, 0.21912500
+    max: 0.19687500, 0.20300000, 0.43787500
+    color: '#867872'
+  - label: lower monitor bezel
+    min: -0.13125000, -0.06650000, 0.21912500
+    max: 0.13125000, 0.20300000, 0.28475000
+    color: '#867872'
+  - label: original front bezel
+    min: -0.19687500, -0.07000000, 0.21912500
+    max: 0.19687500, -0.06790000, 0.56912500
+    color: '#FFFFFF'
+    surface: CMU3DShipRecordsArt39adbc06dab55a7d6ebd
+    surfaceAxis: XZ
+  - label: recessed display glass
+    min: -0.13125000, -0.03850000, 0.28475000
+    max: 0.13125000, -0.03640000, 0.43787500
+    color: '#FFFFFF'
+    surface: CMU3DShipRecordsArt9108ab6eb7cb1c2047ad
+    surfaceAxis: XZ
+  - label: source keyboard on sloping deck
+    min: -0.19687500, -0.23800000, 0.06600000
+    max: 0.19687500, -0.06650000, 0.21912500
+    color: '#FFFFFF'
+    shape: WedgeY
+    surface: CMU3DShipRecordsArtec9c84159c0ebfb18ab6
+    surfaceAxis: XY
+  - label: keyboard lower foot
+    min: -0.17500000, -0.22400000, 0.06600000
+    max: 0.17500000, 0.20300000, 0.08787500
+    color: '#363431'
+  - label: rear base and hinge
+    min: -0.18593750, -0.06650000, 0.06600000
+    max: 0.18593750, 0.20300000, 0.21912500
+    color: '#4F4A47'
+  - label: original rear service cover
+    min: -0.19687500, 0.20370000, 0.08787500
+    max: 0.19687500, 0.20580000, 0.56912500
+    color: '#FFFFFF'
+    surface: CMU3DShipRecordsArta5b3fb11536e9b457191
+    surfaceAxis: XZ
+  - label: original left monitor profile
+    min: -0.19897500, -0.06650000, 0.06600000
+    max: -0.19757500, 0.20580000, 0.56912500
+    color: '#FFFFFF'
+    surface: CMU3DShipRecordsArt6be2e43d8662bcb8aebf
+    surfaceAxis: YZ
+  - label: original right monitor profile
+    min: 0.19757500, -0.06650000, 0.06600000
+    max: 0.19897500, 0.20580000, 0.56912500
+    color: '#FFFFFF'
+    surface: CMU3DShipRecordsArt6be2e43d8662bcb8aebf
+    surfaceAxis: YZ
+  - label: side foot
+    min: -0.188, -0.125, 0
+    max: -0.176, 0.174, 0.066
+    color: '#363431'
+  - label: side foot
+    min: 0.176, -0.125, 0
+    max: 0.188, 0.174, 0.066
+    color: '#363431'
+  spriteStates:
+    terminal:
+      delays:
+      - 1
+      frames:
+      - parts: *id004
+  description: Source-specific display, keyboard and service panels. Hidden depth is inferred. Uniform .70 scale
+    clears the neighboring withdrawal computer. Inferred side feet clear the saved pen. The shared FactionTerminal
+    binding is retained as the identity owner.
+- type: cmu3DModel
+  id: CMU3DShipAllianceWest
+  label: Alliance terminal West
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: AU14AllianceConsoleGovfor
+  referenceRsi: _RMC14/Structures/Machines/computer.rsi
+  referenceState: terminal
+  referenceDirection: 3
+  sourceDirections: 4
+  sourceSpriteOffset: 0,0
+  sourceSpriteRotates: true
+  useEntityRotation: true
+  directionalModels: *id002
+  placement: surface
+  parts: &id005
+  - label: monitor rear casting
+    min: -0.18593750, -0.01750000, 0.21912500
+    max: 0.18593750, 0.20300000, 0.54725000
+    color: '#867872'
+  - label: stepped crown
+    min: -0.17500000, -0.06370000, 0.54725000
+    max: 0.17500000, 0.20300000, 0.56912500
+    color: '#867872'
+  - label: upper monitor bezel
+    min: -0.19687500, -0.06650000, 0.43787500
+    max: 0.19687500, 0.20300000, 0.54725000
+    color: '#867872'
+  - label: left monitor bezel
+    min: -0.19687500, -0.06650000, 0.21912500
+    max: -0.13125000, 0.20300000, 0.43787500
+    color: '#867872'
+  - label: right monitor bezel
+    min: 0.13125000, -0.06650000, 0.21912500
+    max: 0.19687500, 0.20300000, 0.43787500
+    color: '#867872'
+  - label: lower monitor bezel
+    min: -0.13125000, -0.06650000, 0.21912500
+    max: 0.13125000, 0.20300000, 0.28475000
+    color: '#867872'
+  - label: original front bezel
+    min: -0.19687500, -0.07000000, 0.21912500
+    max: 0.19687500, -0.06790000, 0.56912500
+    color: '#FFFFFF'
+    surface: CMU3DShipRecordsArt39adbc06dab55a7d6ebd
+    surfaceAxis: XZ
+  - label: recessed display glass
+    min: -0.13125000, -0.03850000, 0.28475000
+    max: 0.13125000, -0.03640000, 0.43787500
+    color: '#FFFFFF'
+    surface: CMU3DShipRecordsArt9108ab6eb7cb1c2047ad
+    surfaceAxis: XZ
+  - label: source keyboard on sloping deck
+    min: -0.19687500, -0.23800000, 0.06600000
+    max: 0.19687500, -0.06650000, 0.21912500
+    color: '#FFFFFF'
+    shape: WedgeY
+    surface: CMU3DShipRecordsArtdaf1e1be7f33def7859a
+    surfaceAxis: XY
+  - label: keyboard lower foot
+    min: -0.17500000, -0.22400000, 0.06600000
+    max: 0.17500000, 0.20300000, 0.08787500
+    color: '#363431'
+  - label: rear base and hinge
+    min: -0.18593750, -0.06650000, 0.06600000
+    max: 0.18593750, 0.20300000, 0.21912500
+    color: '#4F4A47'
+  - label: original rear service cover
+    min: -0.19687500, 0.20370000, 0.08787500
+    max: 0.19687500, 0.20580000, 0.56912500
+    color: '#FFFFFF'
+    surface: CMU3DShipRecordsArta5b3fb11536e9b457191
+    surfaceAxis: XZ
+  - label: original left monitor profile
+    min: -0.19897500, -0.06650000, 0.06600000
+    max: -0.19757500, 0.20580000, 0.56912500
+    color: '#FFFFFF'
+    surface: CMU3DShipRecordsArt6be2e43d8662bcb8aebf
+    surfaceAxis: YZ
+  - label: original right monitor profile
+    min: 0.19757500, -0.06650000, 0.06600000
+    max: 0.19897500, 0.20580000, 0.56912500
+    color: '#FFFFFF'
+    surface: CMU3DShipRecordsArt6be2e43d8662bcb8aebf
+    surfaceAxis: YZ
+  - label: side foot
+    min: -0.188, -0.125, 0
+    max: -0.176, 0.174, 0.066
+    color: '#363431'
+  - label: side foot
+    min: 0.176, -0.125, 0
+    max: 0.188, 0.174, 0.066
+    color: '#363431'
+  spriteStates:
+    terminal:
+      delays:
+      - 1
+      frames:
+      - parts: *id005
+  description: Source-specific display, keyboard and service panels. Hidden depth is inferred. Uniform .70 scale
+    clears the neighboring withdrawal computer. Inferred side feet clear the saved pen. The shared FactionTerminal
+    binding is retained as the identity owner.
+- type: cmu3DModel
+  id: CMU3DShipRecordsSouth
+  label: Records terminal South
+  status: draft
+  sourcePrototypes:
+  - RMCSecurityRecordsConsole
+  referencePrototype: RMCSecurityRecordsConsole
+  referenceRsi: _RMC14/Structures/Machines/computer.rsi
+  referenceState: jas
+  referenceDirection: 0
+  sourceDirections: 4
+  sourceSpriteOffset: 0,0
+  sourceSpriteRotates: true
+  useEntityRotation: true
+  directionalModels: &id007
+  - CMU3DShipRecordsSouth
+  - CMU3DShipRecordsNorth
+  - CMU3DShipRecordsEast
+  - CMU3DShipRecordsWest
+  placement: surface
+  parts: &id006
+  - label: crown
+    min: -0.375, -0.1, 0.50300000
+    max: 0.375, 0.277, 0.72175000
+    color: '#45494E'
+  - label: left upright
+    min: -0.375, -0.1, 0.31550000
+    max: -0.25, 0.277, 0.50300000
+    color: '#45494E'
+  - label: right upright
+    min: 0.1875, -0.1, 0.31550000
+    max: 0.375, 0.277, 0.50300000
+    color: '#45494E'
+  - label: base
+    min: -0.375, -0.1, 0.22175000
+    max: 0.375, 0.277, 0.31550000
+    color: '#45494E'
+  - label: display well
+    min: -0.25, -0.052, 0.31550000
+    max: 0.1875, 0.277, 0.50300000
+    color: '#2C3037'
+  - label: glass
+    min: -0.25, -0.055, 0.31550000
+    max: 0.1875, -0.052, 0.50300000
+    color: '#FFFFFF'
+    surface: CMU3DShipRecordsArt2eb19c2b305d3737ed90
+    surfaceAxis: XZ
+  - label: bezel
+    min: -0.375, -0.103, 0.22175000
+    max: 0.375, -0.1, 0.72175000
+    color: '#FFFFFF'
+    surface: CMU3DShipRecordsArt33d612574a80c8465f3e
+    surfaceAxis: XZ
+  - label: foot
+    min: -0.36, -0.1, 0.00300000
+    max: 0.36, 0.277, 0.22175000
+    color: '#40454D'
+  - label: keyboard
+    min: -0.375, -0.34, 0.00300000
+    max: 0.375, -0.1, 0.22175000
+    color: '#FFFFFF'
+    surface: CMU3DShipRecordsArtfd02a49de26b231d06f8
+    surfaceAxis: XY
+    shape: WedgeY
+  - label: rear
+    min: -0.375, 0.277, 0.00300000
+    max: 0.375, 0.28, 0.72175000
+    color: '#FFFFFF'
+    surface: CMU3DShipRecordsArt9042769c3f1652ac8741
+    surfaceAxis: XZ
+  - label: side profile
+    min: -0.378, -0.1, 0.00300000
+    max: -0.375, 0.28, 0.72175000
+    color: '#FFFFFF'
+    surface: CMU3DShipRecordsArtd609a867100daba1940c
+    surfaceAxis: YZ
+  - label: side profile
+    min: 0.375, -0.1, 0.00300000
+    max: 0.378, 0.28, 0.72175000
+    color: '#FFFFFF'
+    surface: CMU3DShipRecordsArtd609a867100daba1940c
+    surfaceAxis: YZ
+  - label: outboard foot
+    min: -0.428, -0.095, 0
+    max: -0.404, 0.22, 0.026
+    color: '#40454D'
+  - label: foot flange
+    min: -0.404, -0.095, 0.012
+    max: -0.36, 0.22, 0.026
+    color: '#40454D'
+  - label: outboard foot
+    min: 0.404, -0.095, 0
+    max: 0.428, 0.22, 0.026
+    color: '#40454D'
+  - label: foot flange
+    min: 0.36, -0.095, 0.012
+    max: 0.404, 0.22, 0.026
+    color: '#40454D'
+  spriteStates:
+    jas:
+      delays:
+      - 1
+      frames:
+      - parts: *id006
+  description: Source-specific display, keyboard and service panels. Hidden depth is inferred. The lower casing
+    allows .003 tiles above the nominal surface bias for raised tabletop strips and the beige inset.
+- type: cmu3DModel
+  id: CMU3DShipRecordsNorth
+  label: Records terminal North
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: RMCSecurityRecordsConsole
+  referenceRsi: _RMC14/Structures/Machines/computer.rsi
+  referenceState: jas
+  referenceDirection: 1
+  sourceDirections: 4
+  sourceSpriteOffset: 0,0
+  sourceSpriteRotates: true
+  useEntityRotation: true
+  directionalModels: *id007
+  placement: surface
+  parts: &id008
+  - label: crown
+    min: -0.375, -0.1, 0.50300000
+    max: 0.375, 0.277, 0.72175000
+    color: '#45494E'
+  - label: left upright
+    min: -0.375, -0.1, 0.31550000
+    max: -0.25, 0.277, 0.50300000
+    color: '#45494E'
+  - label: right upright
+    min: 0.1875, -0.1, 0.31550000
+    max: 0.375, 0.277, 0.50300000
+    color: '#45494E'
+  - label: base
+    min: -0.375, -0.1, 0.22175000
+    max: 0.375, 0.277, 0.31550000
+    color: '#45494E'
+  - label: display well
+    min: -0.25, -0.052, 0.31550000
+    max: 0.1875, 0.277, 0.50300000
+    color: '#2C3037'
+  - label: glass
+    min: -0.25, -0.055, 0.31550000
+    max: 0.1875, -0.052, 0.50300000
+    color: '#FFFFFF'
+    surface: CMU3DShipRecordsArt2eb19c2b305d3737ed90
+    surfaceAxis: XZ
+  - label: bezel
+    min: -0.375, -0.103, 0.22175000
+    max: 0.375, -0.1, 0.72175000
+    color: '#FFFFFF'
+    surface: CMU3DShipRecordsArt33d612574a80c8465f3e
+    surfaceAxis: XZ
+  - label: foot
+    min: -0.36, -0.1, 0.00300000
+    max: 0.36, 0.277, 0.22175000
+    color: '#40454D'
+  - label: keyboard
+    min: -0.375, -0.34, 0.00300000
+    max: 0.375, -0.1, 0.22175000
+    color: '#FFFFFF'
+    surface: CMU3DShipRecordsArtfd02a49de26b231d06f8
+    surfaceAxis: XY
+    shape: WedgeY
+  - label: rear
+    min: -0.375, 0.277, 0.00300000
+    max: 0.375, 0.28, 0.72175000
+    color: '#FFFFFF'
+    surface: CMU3DShipRecordsArt9042769c3f1652ac8741
+    surfaceAxis: XZ
+  - label: side profile
+    min: -0.378, -0.1, 0.00300000
+    max: -0.375, 0.28, 0.72175000
+    color: '#FFFFFF'
+    surface: CMU3DShipRecordsArtd609a867100daba1940c
+    surfaceAxis: YZ
+  - label: side profile
+    min: 0.375, -0.1, 0.00300000
+    max: 0.378, 0.28, 0.72175000
+    color: '#FFFFFF'
+    surface: CMU3DShipRecordsArtd609a867100daba1940c
+    surfaceAxis: YZ
+  - label: outboard foot
+    min: -0.428, -0.095, 0
+    max: -0.404, 0.22, 0.026
+    color: '#40454D'
+  - label: foot flange
+    min: -0.404, -0.095, 0.012
+    max: -0.36, 0.22, 0.026
+    color: '#40454D'
+  - label: outboard foot
+    min: 0.404, -0.095, 0
+    max: 0.428, 0.22, 0.026
+    color: '#40454D'
+  - label: foot flange
+    min: 0.36, -0.095, 0.012
+    max: 0.404, 0.22, 0.026
+    color: '#40454D'
+  spriteStates:
+    jas:
+      delays:
+      - 1
+      frames:
+      - parts: *id008
+  description: Source-specific display, keyboard and service panels. Hidden depth is inferred. The lower casing
+    allows .003 tiles above the nominal surface bias for raised tabletop strips and the beige inset.
+- type: cmu3DModel
+  id: CMU3DShipRecordsEast
+  label: Records terminal East
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: RMCSecurityRecordsConsole
+  referenceRsi: _RMC14/Structures/Machines/computer.rsi
+  referenceState: jas
+  referenceDirection: 2
+  sourceDirections: 4
+  sourceSpriteOffset: 0,0
+  sourceSpriteRotates: true
+  useEntityRotation: true
+  directionalModels: *id007
+  placement: surface
+  parts: &id009
+  - label: crown
+    min: -0.375, -0.1, 0.50300000
+    max: 0.375, 0.277, 0.72175000
+    color: '#45494E'
+  - label: left upright
+    min: -0.375, -0.1, 0.31550000
+    max: -0.25, 0.277, 0.50300000
+    color: '#45494E'
+  - label: right upright
+    min: 0.1875, -0.1, 0.31550000
+    max: 0.375, 0.277, 0.50300000
+    color: '#45494E'
+  - label: base
+    min: -0.375, -0.1, 0.22175000
+    max: 0.375, 0.277, 0.31550000
+    color: '#45494E'
+  - label: display well
+    min: -0.25, -0.052, 0.31550000
+    max: 0.1875, 0.277, 0.50300000
+    color: '#2C3037'
+  - label: glass
+    min: -0.25, -0.055, 0.31550000
+    max: 0.1875, -0.052, 0.50300000
+    color: '#FFFFFF'
+    surface: CMU3DShipRecordsArt2eb19c2b305d3737ed90
+    surfaceAxis: XZ
+  - label: bezel
+    min: -0.375, -0.103, 0.22175000
+    max: 0.375, -0.1, 0.72175000
+    color: '#FFFFFF'
+    surface: CMU3DShipRecordsArt33d612574a80c8465f3e
+    surfaceAxis: XZ
+  - label: foot
+    min: -0.36, -0.1, 0.00300000
+    max: 0.36, 0.277, 0.22175000
+    color: '#40454D'
+  - label: keyboard
+    min: -0.375, -0.34, 0.00300000
+    max: 0.375, -0.1, 0.22175000
+    color: '#FFFFFF'
+    surface: CMU3DShipRecordsArt139e945e463fd82de869
+    surfaceAxis: XY
+    shape: WedgeY
+  - label: rear
+    min: -0.375, 0.277, 0.00300000
+    max: 0.375, 0.28, 0.72175000
+    color: '#FFFFFF'
+    surface: CMU3DShipRecordsArt9042769c3f1652ac8741
+    surfaceAxis: XZ
+  - label: side profile
+    min: -0.378, -0.1, 0.00300000
+    max: -0.375, 0.28, 0.72175000
+    color: '#FFFFFF'
+    surface: CMU3DShipRecordsArtd609a867100daba1940c
+    surfaceAxis: YZ
+  - label: side profile
+    min: 0.375, -0.1, 0.00300000
+    max: 0.378, 0.28, 0.72175000
+    color: '#FFFFFF'
+    surface: CMU3DShipRecordsArtd609a867100daba1940c
+    surfaceAxis: YZ
+  - label: outboard foot
+    min: -0.428, -0.095, 0
+    max: -0.404, 0.22, 0.026
+    color: '#40454D'
+  - label: foot flange
+    min: -0.404, -0.095, 0.012
+    max: -0.36, 0.22, 0.026
+    color: '#40454D'
+  - label: outboard foot
+    min: 0.404, -0.095, 0
+    max: 0.428, 0.22, 0.026
+    color: '#40454D'
+  - label: foot flange
+    min: 0.36, -0.095, 0.012
+    max: 0.404, 0.22, 0.026
+    color: '#40454D'
+  spriteStates:
+    jas:
+      delays:
+      - 1
+      frames:
+      - parts: *id009
+  description: Source-specific display, keyboard and service panels. Hidden depth is inferred. The lower casing
+    allows .003 tiles above the nominal surface bias for raised tabletop strips and the beige inset.
+- type: cmu3DModel
+  id: CMU3DShipRecordsWest
+  label: Records terminal West
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: RMCSecurityRecordsConsole
+  referenceRsi: _RMC14/Structures/Machines/computer.rsi
+  referenceState: jas
+  referenceDirection: 3
+  sourceDirections: 4
+  sourceSpriteOffset: 0,0
+  sourceSpriteRotates: true
+  useEntityRotation: true
+  directionalModels: *id007
+  placement: surface
+  parts: &id010
+  - label: crown
+    min: -0.375, -0.1, 0.50300000
+    max: 0.375, 0.277, 0.72175000
+    color: '#45494E'
+  - label: left upright
+    min: -0.375, -0.1, 0.31550000
+    max: -0.25, 0.277, 0.50300000
+    color: '#45494E'
+  - label: right upright
+    min: 0.1875, -0.1, 0.31550000
+    max: 0.375, 0.277, 0.50300000
+    color: '#45494E'
+  - label: base
+    min: -0.375, -0.1, 0.22175000
+    max: 0.375, 0.277, 0.31550000
+    color: '#45494E'
+  - label: display well
+    min: -0.25, -0.052, 0.31550000
+    max: 0.1875, 0.277, 0.50300000
+    color: '#2C3037'
+  - label: glass
+    min: -0.25, -0.055, 0.31550000
+    max: 0.1875, -0.052, 0.50300000
+    color: '#FFFFFF'
+    surface: CMU3DShipRecordsArt2eb19c2b305d3737ed90
+    surfaceAxis: XZ
+  - label: bezel
+    min: -0.375, -0.103, 0.22175000
+    max: 0.375, -0.1, 0.72175000
+    color: '#FFFFFF'
+    surface: CMU3DShipRecordsArt33d612574a80c8465f3e
+    surfaceAxis: XZ
+  - label: foot
+    min: -0.36, -0.1, 0.00300000
+    max: 0.36, 0.277, 0.22175000
+    color: '#40454D'
+  - label: keyboard
+    min: -0.375, -0.34, 0.00300000
+    max: 0.375, -0.1, 0.22175000
+    color: '#FFFFFF'
+    surface: CMU3DShipRecordsArt4d5d4d3e5bb82dc230d9
+    surfaceAxis: XY
+    shape: WedgeY
+  - label: rear
+    min: -0.375, 0.277, 0.00300000
+    max: 0.375, 0.28, 0.72175000
+    color: '#FFFFFF'
+    surface: CMU3DShipRecordsArt9042769c3f1652ac8741
+    surfaceAxis: XZ
+  - label: side profile
+    min: -0.378, -0.1, 0.00300000
+    max: -0.375, 0.28, 0.72175000
+    color: '#FFFFFF'
+    surface: CMU3DShipRecordsArtd609a867100daba1940c
+    surfaceAxis: YZ
+  - label: side profile
+    min: 0.375, -0.1, 0.00300000
+    max: 0.378, 0.28, 0.72175000
+    color: '#FFFFFF'
+    surface: CMU3DShipRecordsArtd609a867100daba1940c
+    surfaceAxis: YZ
+  - label: outboard foot
+    min: -0.428, -0.095, 0
+    max: -0.404, 0.22, 0.026
+    color: '#40454D'
+  - label: foot flange
+    min: -0.404, -0.095, 0.012
+    max: -0.36, 0.22, 0.026
+    color: '#40454D'
+  - label: outboard foot
+    min: 0.404, -0.095, 0
+    max: 0.428, 0.22, 0.026
+    color: '#40454D'
+  - label: foot flange
+    min: 0.36, -0.095, 0.012
+    max: 0.404, 0.22, 0.026
+    color: '#40454D'
+  spriteStates:
+    jas:
+      delays:
+      - 1
+      frames:
+      - parts: *id010
+  description: Source-specific display, keyboard and service panels. Hidden depth is inferred. The lower casing
+    allows .003 tiles above the nominal surface bias for raised tabletop strips and the beige inset.
+- type: cmu3DSurface
+  id: CMU3DShipRecordsArt39adbc06dab55a7d6ebd
+  atlasIndex: 21883
+  texture: /Textures/CMU14/ThreeD/ArchitectureShipRecords/CMU3DShipRecordsArt39adbc06dab55a7d6ebd.png
+- type: cmu3DSurface
+  id: CMU3DShipRecordsArt9108ab6eb7cb1c2047ad
+  atlasIndex: 21884
+  texture: /Textures/CMU14/ThreeD/ArchitectureShipRecords/CMU3DShipRecordsArt9108ab6eb7cb1c2047ad.png
+- type: cmu3DSurface
+  id: CMU3DShipRecordsArt7ac3da567db1a9a867a6
+  atlasIndex: 21885
+  texture: /Textures/CMU14/ThreeD/ArchitectureShipRecords/CMU3DShipRecordsArt7ac3da567db1a9a867a6.png
+- type: cmu3DSurface
+  id: CMU3DShipRecordsArta5b3fb11536e9b457191
+  atlasIndex: 21886
+  texture: /Textures/CMU14/ThreeD/ArchitectureShipRecords/CMU3DShipRecordsArta5b3fb11536e9b457191.png
+- type: cmu3DSurface
+  id: CMU3DShipRecordsArt6be2e43d8662bcb8aebf
+  atlasIndex: 21887
+  texture: /Textures/CMU14/ThreeD/ArchitectureShipRecords/CMU3DShipRecordsArt6be2e43d8662bcb8aebf.png
+- type: cmu3DSurface
+  id: CMU3DShipRecordsArtec9c84159c0ebfb18ab6
+  atlasIndex: 21888
+  texture: /Textures/CMU14/ThreeD/ArchitectureShipRecords/CMU3DShipRecordsArtec9c84159c0ebfb18ab6.png
+- type: cmu3DSurface
+  id: CMU3DShipRecordsArtdaf1e1be7f33def7859a
+  atlasIndex: 21889
+  texture: /Textures/CMU14/ThreeD/ArchitectureShipRecords/CMU3DShipRecordsArtdaf1e1be7f33def7859a.png
+- type: cmu3DSurface
+  id: CMU3DShipRecordsArt2eb19c2b305d3737ed90
+  atlasIndex: 21890
+  texture: /Textures/CMU14/ThreeD/ArchitectureShipRecords/CMU3DShipRecordsArt2eb19c2b305d3737ed90.png
+- type: cmu3DSurface
+  id: CMU3DShipRecordsArt33d612574a80c8465f3e
+  atlasIndex: 21891
+  texture: /Textures/CMU14/ThreeD/ArchitectureShipRecords/CMU3DShipRecordsArt33d612574a80c8465f3e.png
+- type: cmu3DSurface
+  id: CMU3DShipRecordsArtfd02a49de26b231d06f8
+  atlasIndex: 21892
+  texture: /Textures/CMU14/ThreeD/ArchitectureShipRecords/CMU3DShipRecordsArtfd02a49de26b231d06f8.png
+- type: cmu3DSurface
+  id: CMU3DShipRecordsArt9042769c3f1652ac8741
+  atlasIndex: 21893
+  texture: /Textures/CMU14/ThreeD/ArchitectureShipRecords/CMU3DShipRecordsArt9042769c3f1652ac8741.png
+- type: cmu3DSurface
+  id: CMU3DShipRecordsArtd609a867100daba1940c
+  atlasIndex: 21894
+  texture: /Textures/CMU14/ThreeD/ArchitectureShipRecords/CMU3DShipRecordsArtd609a867100daba1940c.png
+- type: cmu3DSurface
+  id: CMU3DShipRecordsArt139e945e463fd82de869
+  atlasIndex: 21895
+  texture: /Textures/CMU14/ThreeD/ArchitectureShipRecords/CMU3DShipRecordsArt139e945e463fd82de869.png
+- type: cmu3DSurface
+  id: CMU3DShipRecordsArt4d5d4d3e5bb82dc230d9
+  atlasIndex: 21896
+  texture: /Textures/CMU14/ThreeD/ArchitectureShipRecords/CMU3DShipRecordsArt4d5d4d3e5bb82dc230d9.png

@@ -15,6 +15,7 @@ public sealed partial class CMUSquadPanelEui : BaseEui
     [Dependency] private IGameTiming _timing = default!;
     private CMUExpeditionAgentSystem _agents = default!;
     private NetEntity? _selected;
+    private NetEntity? _member;
     private string _status = "";
     private TimeSpan _nextRequest;
     private TimeSpan _nextRefresh;
@@ -46,7 +47,7 @@ public sealed partial class CMUSquadPanelEui : BaseEui
     }
 
     public override EuiStateBase GetNewState() => _admin.HasAdminFlag(Player, AdminFlags.Admin)
-        ? _agents.SquadPanelState(_selected, _status) : new CMUSquadPanelState();
+        ? _agents.SquadPanelState(_selected, _status, _member) : new CMUSquadPanelState();
 
     public override void HandleMessage(EuiMessageBase message)
     {
@@ -70,6 +71,7 @@ public sealed partial class CMUSquadPanelEui : BaseEui
                 return;
             _nextRequest = _timing.CurTime + TimeSpan.FromSeconds(.1);
         }
+        _member = request.Action == CMUSquadPanelAction.Spawn ? null : request.Member;
         _status = _agents.ControlSquad(Player, request, ref _selected);
         StateDirty();
     }

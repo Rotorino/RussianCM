@@ -27,7 +27,8 @@ public sealed partial class CMUExpeditionAgentComponent
     public bool SmokeGrenade;
     public TimeSpan NextGrenade;
     public TimeSpan FirstContact;
-    public TimeSpan LastGrenade;
+    public TimeSpan LastBlast;
+    public TimeSpan LastSmoke;
     public TimeSpan GrenadeReservationUntil;
     public TimeSpan GrenadeWindowEnd;
     public TimeSpan SquadGrenadeReady;

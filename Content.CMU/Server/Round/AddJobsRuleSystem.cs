@@ -1,4 +1,5 @@
 using System.Linq;
+using Content.Server._RuMC14.WorkingJoe; // RuMC edit
 using Content.Server.CMU14.Round;
 using Content.Server.GameTicking;
 using Content.Server.GameTicking.Rules;
@@ -229,6 +230,7 @@ public sealed partial class AddJobsRuleSystem : GameRuleSystem<AddJobsRuleCompon
         }
 
         // If there are no jobs to add, return early
+        RuMCDzhoAssignment.ApplySlots(component.Jobs, component.ShipFaction, platoon?.ID); // RuMC edit
         if (component.Jobs == null || component.Jobs.Count == 0)
             return;
 

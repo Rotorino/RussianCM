@@ -71,6 +71,7 @@ public sealed partial class GuidebookWindow : FancyWindow, ILinkClickHandler, IA
         };
         BackButton.OnPressed += _ => NavigateHistory(_historyIndex - 1);
         ForwardButton.OnPressed += _ => NavigateHistory(_historyIndex + 1);
+        PopOutButton.OnPressed += _ => OpenCMUReference(); // CMU14
         // CMU14 End
     }
 
@@ -92,6 +93,7 @@ public sealed partial class GuidebookWindow : FancyWindow, ILinkClickHandler, IA
         _cfg.UnsubValueChanged(CCVars.CrtUiColor, OnCrtUiColorChanged);
         _cfg.UnsubValueChanged(CCVars.CrtUiEnabled, OnCrtUiEnabledChanged);
         _subscribedToCvars = false;
+        _reference?.Close(); // CMU14
     }
 
     private void OnCrtUiColorChanged(string _)
@@ -370,6 +372,9 @@ public sealed partial class GuidebookWindow : FancyWindow, ILinkClickHandler, IA
         if (sameAsLastUpdate)
         {
             _entries = entries;
+            // CMU14: preserve the permitted roots when opening a second copy.
+            _referenceRoots = rootEntries;
+            _referenceRoot = forceRoot;
             RepopulateTree(rootEntries, forceRoot);
             // CMU14 Begin: history cannot point into a replaced guide set.
             _history.Clear();

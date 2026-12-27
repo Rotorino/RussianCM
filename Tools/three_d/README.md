@@ -1,10 +1,72 @@
-# Garrison 3D asset production
+# CMU 3D map and asset production
 
-**Playing on Stable Garrison Redux:** run `cmu3d` in the client console to toggle first person.
+**Playing in first person:** run `cmu3d` in the client console to toggle first person.
 The opening popup shows your mouse-capture shortcut (Alt+F8 by default) and links to its
 binding under **Options → Controls → Camera → 3D: Toggle mouse capture**.
-See [player controls and current limits](FIRST_PERSON_WALK.md). First person is available
-to players only on Redux; the separate live scene workbench still requires debug permission.
+See [player controls and current limits](FIRST_PERSON_WALK.md). Players can enable first person on any map. The live scene workbench requires debug permission.
+
+## Export all maps
+
+To rebuild the maps from the repository root, run
+
+```sh
+python Tools/three_d/export_maps.py
+```
+
+Open `Tools/three_d/generated/map-library/README.md` for the resulting GLBs and placement reports. Each configured ship or planet includes all its decks in one file. Standalone shuttles, interiors and test grids have their own entries. A report lists the source prototype, deck, reason and count for every omitted placement.
+
+Use `--map USSBushRedux` or `--map /Maps/CMU14/Dropships/f84owl.yml` for a smaller library. Repeat `--map` to select several maps. To reuse a current inventory, pass `--inventory Tools/three_d/generated/inventory.json`. Use `--output` to choose the directory for the index and exports.
+
+Use `--models PATH` to export a frozen directory of world model and surface definitions. Run the command in the game checkout so the exporter can read the map files, original textures and draw-depth definitions used to place wall artwork.
+
+For a forest or cave preview, add `--scenery-seed 0`. Where a map leaves a tree or mineral appearance to the running game, the exporter picks from that prototype’s fully modeled source states. The seed, source map path and saved entity ID make each choice repeatable across full-map and standalone deck exports. Saved choices take precedence. Generated nodes carry `matchKind: scenery-preview` and their seed. The placement report counts them by prototype under `seededSceneryPlacements`.
+
+To preview storage after round start, add `--round-start-storage` to `scene.py` or `export_maps.py`. The default export uses saved map membership. The option applies storage changes observed during server map initialization and uses connected-client transforms for released items. Each deck records its source SHA-256 and counts of stored and released items. A changed map needs a new capture. Pass an explicit capture path to replay a different observation.
+
+To find which objects still need work, count the placements in the exported GLBs and their matching omission reports.
+
+```sh
+python Tools/three_d/placement_coverage.py Tools/three_d/generated/map-library --output Tools/three_d/generated/map-library/placement-coverage.json
+```
+
+The report ranks prototypes by omitted placements and includes their rendered counts and omission reasons. It counts shared decks once per configuration under `configured` and once per source file under `distinct`. If configurations give different placement coverage for the same deck, the report lists those files and leaves the distinct total undefined.
+
+## Review another map
+
+Select a gameMap prototype ID for planets, ships and test maps, or a resource path such as
+`/Maps/CMU14/Dropships/f84owl.yml` for a standalone grid. From the repository root:
+
+```sh
+python Tools/three_d/inventory.py --all-cmu-maps
+python Tools/three_d/coverage.py
+python Tools/three_d/build_models.py --no-review
+python Tools/three_d/scene.py --variant USSBushRedux --level 0 --output Tools/three_d/generated/bush.json
+```
+
+Use `--map USSBushRedux` in place of `--all-cmu-maps` for a smaller inventory.
+Coverage reports placements in distinct map files and in each map configuration. Configurations that share a floor each include its placements.
+To measure the integrated library, pass `--models Content.CMU/Resources/Models/CMU14/Garrison/manifest.json` to `coverage.py`. It checks each GLB against its manifest digest and reads the bindings embedded in the file. The default input counts authored YAML models.
+The scene exporter resolves containment, visibility and supported sprite states separately.
+To share a portable region around the scene's default focus, pass the scene and radius to `export_scene.py`. Use `--center X Y Z` to select another location.
+Floor tops retain the source tile pixels, variant, rotation, mirroring and any openings.
+
+```sh
+python Tools/three_d/export_scene.py --scene Tools/three_d/generated/bush.json --radius 12 --output Tools/three_d/generated/bush-region.glb
+```
+
+Add `--all-levels` to both commands to export a region across every configured deck. Each deck has its own group in the GLB, with its source map and physical height. For example, this exports a five-deck section of the USS George Bush.
+
+```sh
+python Tools/three_d/scene.py --variant USSBushRedux --all-levels --region 3 7 25 29 --output Tools/three_d/generated/bush-stack.json
+python Tools/three_d/export_scene.py --scene Tools/three_d/generated/bush-stack.json --all-levels --center 14 18 0 --radius 11 --output Tools/three_d/generated/bush-stack.glb
+```
+
+For a complete ship or planet, generate its scene at full extent and export it with `--whole-scene`. Each placement keeps its world transform and saved ID. Repeated assemblies share a mesh, so large maps can open as a single standard GLB. Each deck is independently selectable. The JSON report alongside the GLB lists omitted placements by prototype, deck and reason. When the scene reader can identify an appearance issue, the row's `details` field counts its specific causes. For example, a tree can have all its models available while the map leaves the choice of sprite to the running game.
+
+```sh
+python Tools/three_d/scene.py --variant CMUYautjaHunterShip --all-levels --output Tools/three_d/generated/hunter.json
+python Tools/three_d/export_scene.py --scene Tools/three_d/generated/hunter.json --whole-scene --output Tools/three_d/generated/hunter.glb
+```
 
 <!-- CMU14 -->
 The latest [Redux coverage pass](../../Content.CMU/Resources/Models/CMU14/Garrison/Reviews/ReduxCoverage/README.md)
@@ -144,6 +206,12 @@ Three large jungle-bush drafts add twelve classic placements with distinct sourc
 
 ## Inspect the current assets
 
+To audit the integrated models against their source artwork, run the following command. It checks each installed GLB and its regenerated bytes against the manifest, resolves the original sprite or icon, and records the source frame’s pixel digest. The report identifies fully transparent and missing frames. Use `--source` and `--manifest` to select a frozen build.
+
+```sh
+python Tools/three_d/source_review.py --output Tools/three_d/generated/model-source-review.json
+```
+
 While connected to a server, open the client console and run:
 
 ```text
@@ -237,7 +305,7 @@ Parts may specify local `yaw` (degrees, ±360) and `pitch` (degrees, ±90), appl
 
 Part volumes must be finite and strictly positive; at most 128 parts are accepted by the exporter. The initial assets use flat materials and individually named nodes, so they remain editable after export. Printed surfaces use original PNG artwork with planar UVs; skinning and animation remain unfinished. The review rasterizer uses a depth buffer. Review-sheet source images show a first available frame, not a complete live layered sprite. Browser/native/review images multiply source and paint alpha for screen-door coverage. Source pixels below alpha 128 are cutouts; retained partial-alpha surfaces remain selectable, while fully clear paint passes picking through. GLBs use BLEND for fractional materials and MASK for binary PNG cutouts; PNG data remains unchanged.
 
-`cmu3DSurface` resources define a PNG `texture` and unique `atlasIndex` in 1..4095. Images are at most 256 by 256 pixels and packed without resampling. Native and browser atlases choose the smallest power-of-two cell that fits the loaded images. The current 484 images use 64-pixel cells and 64 columns in a 4096 by 512 atlas (8 MiB RGBA). The information texture is 4096 by 1. Only occupied rows are allocated. A Box, WedgeY or WedgeYReverse part can reference `surface` and `surfaceAxis: XZ` (front), `XY` (floor) or `YZ` (side). Source alpha below 128 is a cutout in the browser, review sheets and native renderer/picker. GLBs use MASK for binary cutouts and BLEND for retained fractional alpha. PNGs are embedded in portable GLBs; original source attribution must accompany them. Room-side fixture variants reverse U to preserve reading direction; cutaways retain the lower image portion. Connected untextured support models extend the part named by `supportSurface` to each joined tile edge; `omitWhenConnected` uses north/south/east/west bits 1/2/4/8 for internal edge trim. Curved or automatically connected textured parts are rejected until their UV transforms are implemented. The current 168 textured drafts include signs, flags, carpets, freight containers, supplies, bedding, planter details, water/shorelines, trucks, compact cars, vans/ambulances, small and long trucks, heavy loaders, cranes, mining van, road reflectors and a machinery monitor; their evidence is in `SOURCES_SURFACES.md`, `SOURCES_CONTAINERS.md`, `SOURCES_MACHINERY_DEBRIS.md`, `SOURCES_SUPPLIES.md`, `SOURCES_FURNITURE.md`, `SOURCES_REMAINING_PLANTS.md`, `SOURCES_WATER.md`, `SOURCES_HEMETT.md`, `SOURCES_COMPACT_CARS.md`, `SOURCES_VANS.md`, `SOURCES_SMALL_TRUCKS.md`, `SOURCES_LONG_TRUCKS.md`, `SOURCES_LOADER_TRUCKS.md`, `SOURCES_CRANES.md` and their generated source/placement audits. Animation, emissive lighting and physically folded cloth remain unfinished.
+`cmu3DSurface` resources define a PNG `texture` and unique `atlasIndex` from 1 to 65,535. Native and browser atlases pack images at their source dimensions, up to 256 by 256 pixels each. The native renderer stores dimensions and packed pixel origins in a 4096 by 32 information texture. A Box, WedgeY or WedgeYReverse part can reference `surface` and `surfaceAxis: XZ` (front), `XY` (floor) or `YZ` (side). Floor rendering uses screen-door coverage across the full source opacity range. The native CPU picker and rigid object cutouts use a source alpha threshold of 128. Source tile openings extend through the floor slab and expose lower decks. Portable GLBs use MASK for binary cutouts and BLEND for the full range of fractional source or paint opacity, including faint decal pixels below alpha 128. PNGs are embedded in portable GLBs; original source attribution must accompany them. Room-side fixture variants reverse U to preserve reading direction; cutaways retain the lower image portion. Connected untextured support models extend the part named by `supportSurface` to each joined tile edge; `omitWhenConnected` uses north/south/east/west bits 1/2/4/8 for internal edge trim. Curved or automatically connected textured parts are rejected until their UV transforms are implemented. The current 168 textured drafts include signs, flags, carpets, freight containers, supplies, bedding, planter details, water/shorelines, trucks, compact cars, vans/ambulances, small and long trucks, heavy loaders, cranes, mining van, road reflectors and a machinery monitor; their evidence is in `SOURCES_SURFACES.md`, `SOURCES_CONTAINERS.md`, `SOURCES_MACHINERY_DEBRIS.md`, `SOURCES_SUPPLIES.md`, `SOURCES_FURNITURE.md`, `SOURCES_REMAINING_PLANTS.md`, `SOURCES_WATER.md`, `SOURCES_HEMETT.md`, `SOURCES_COMPACT_CARS.md`, `SOURCES_VANS.md`, `SOURCES_SMALL_TRUCKS.md`, `SOURCES_LONG_TRUCKS.md`, `SOURCES_LOADER_TRUCKS.md`, `SOURCES_CRANES.md` and their generated source/placement audits. Animation, emissive lighting and physically folded cloth remain unfinished.
 
 `SlantedX`/`SlantedY` and their `Reverse` variants are closed continuous tapered leaves: the selected horizontal coordinate of the unit sphere becomes `sqrt(1-k*k)*coordinate + k*z`, with `k=0.85` (Reverse: `-0.85`). Their 224 triangles remain inside the authored bounds. Normals use the inverse transpose; native picking/rendering invert the same transform. glTF records actual sampled bounds. They do not support source textures. The twenty short-grass drafts use these leaves, original palettes and 161 inspected source groups; all 75 classic placements preserve `noRot` and zero offsets. See `SOURCES_GRASS.md` for source comparisons, limitations and context contacts.
 

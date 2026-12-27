@@ -3,6 +3,8 @@ namespace Content.Client.CMU14.ThreeD.Scene;
 /// <summary>RSI authoring accepts texture-relative and resource-rooted paths.</summary>
 public static class CMU3DSourceReference
 {
+    public static string RelativePath(string path) => path[RelativeStart(path)..];
+
     public static bool Matches(string? actual, string? reference)
     {
         if (actual == null || reference == null)

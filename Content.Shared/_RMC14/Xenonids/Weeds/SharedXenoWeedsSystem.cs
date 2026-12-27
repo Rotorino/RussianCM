@@ -314,6 +314,7 @@ public abstract partial class SharedXenoWeedsSystem : EntitySystem
         var anySlowResin = false;
         var anyFastResin = false;
         var friendlyWeeds = false;
+        var alliedContact = false; // CMU14
         var entriesResin = 0;
         var entriesWeeds = 0;
 
@@ -329,16 +330,24 @@ public abstract partial class SharedXenoWeedsSystem : EntitySystem
                 _intersecting.Add(anchored);
             }
         }
-        Entity<HiveComponent>? contactHive;
         foreach (var contacting in _intersecting)
         {
-            contactHive = _hive.GetHive(contacting);
+            // CMU14: clients can receive the contact before the hive and its alliances.
+            if (!_slowResinQuery.HasComp(contacting) && !_fastResinQuery.HasComp(contacting) &&
+                !_weedsQuery.HasComp(contacting))
+                continue;
+            var contactHive = _hive.GetHive(contacting);
+            var allied = _net.IsClient && contactHive == null
+                ? ent.Comp.CMUAlliedContact
+                : _hive.IsAllyOfHive(ent, contactHive);
+            alliedContact |= allied;
+            // CMU14 end
             if (_slowResinQuery.TryComp(contacting, out var slowResin))
             {
                 // CMU14: CMUIgnoreResinSlowdown skips sticky resin's outsider slow (always < 1). fast resin below is untouched
-                if (!ignoreWeedSlowdown && !HasComp<Content.Shared.CMU14.Xenos.CMUIgnoreResinSlowdownComponent>(ent) && (stepperHive == null || !_hive.IsMember(contacting, stepperHive.Hive)) && !_hive.IsAllyOfHive(ent, contactHive))
+                if (!ignoreWeedSlowdown && !HasComp<Content.Shared.CMU14.Xenos.CMUIgnoreResinSlowdownComponent>(ent) && (stepperHive == null || !_hive.IsMember(contacting, stepperHive.Hive)) && !allied) // CMU14
                 {
-                    if (HasComp<RMCArmorSpeedTierUserComponent>(contacting))
+                    if (HasComp<RMCArmorSpeedTierUserComponent>(ent)) // CMU14: the wearer sets the tier.
                         speedResin += slowResin.OutsiderSpeedModifierArmor;
                     else
                         speedResin += slowResin.OutsiderSpeedModifier;
@@ -351,8 +360,7 @@ public abstract partial class SharedXenoWeedsSystem : EntitySystem
 
             if (_fastResinQuery.TryComp(contacting, out var fastResin))
             {
-                if (isXeno && stepperHive != null && (_hive.IsMember(contacting, stepperHive.Hive) | _hive.IsAllyOfHive(ent,
-                    contactHive)))
+                if (isXeno && stepperHive != null && (_hive.IsMember(contacting, stepperHive.Hive) || allied)) // CMU14
                 {
                     speedResin += fastResin.HiveSpeedModifier;
                     entriesResin++;
@@ -372,11 +380,11 @@ public abstract partial class SharedXenoWeedsSystem : EntitySystem
                 friendlyWeeds = true;
                 entriesWeeds++;
             }
-            else if ((stepperHive == null || !_hive.IsMember(contacting, stepperHive.Hive)) && !_hive.IsAllyOfHive(ent, contactHive))
+            else if ((stepperHive == null || !_hive.IsMember(contacting, stepperHive.Hive)) && !allied) // CMU14
             {
                 if (!ignoreWeedSlowdown)
                 {
-                    if (HasComp<RMCArmorSpeedTierUserComponent>(contacting))
+                    if (HasComp<RMCArmorSpeedTierUserComponent>(ent)) // CMU14: the wearer sets the tier.
                         speedWeeds += weeds.SpeedMultiplierOutsiderArmor;
                     else
                         speedWeeds += weeds.SpeedMultiplierOutsider;
@@ -412,6 +420,8 @@ public abstract partial class SharedXenoWeedsSystem : EntitySystem
 
         ent.Comp.OnXenoWeeds = anyWeeds;
         ent.Comp.OnFriendlyWeeds = friendlyWeeds;
+        if (_net.IsServer) // CMU14
+            ent.Comp.CMUAlliedContact = alliedContact;
         ent.Comp.OnXenoSlowResin = anySlowResin;
         ent.Comp.OnXenoFastResin = anyFastResin;
         Dirty(ent);
@@ -580,11 +590,19 @@ public abstract partial class SharedXenoWeedsSystem : EntitySystem
 
         if (spreadFrom is { } spreadOrigin && !TerminatingOrDeleted(spreadOrigin))
         {
-            var originPos = _transform.GetMoverCoordinates(spreadOrigin).Position;
-            var direction = (tile - originPos).Normalized();
+            // CMU14: reject spreading out of solid/airtight blockers and aim from tile center to tile center.
+            var originCoords = _transform.GetMoverCoordinates(spreadOrigin);
+            var originTile = _mapSystem.CoordinatesToTile(grid, grid, originCoords);
+            if (HasStructureBlockingWeeds(grid, originTile))
+                return false;
+
+            var originPos = originCoords.Position;
+            var targetPos = _mapSystem.GridTileToLocal(grid, grid, tileIndex).Position;
+            var diff = targetPos - originPos;
             // CMU14: barricades only, like natural spreading. the default mask also hit a closed
             // resin door standing on the origin weeds, so nothing could be expanded out of a door tile
-            if (_directionBlocker.IsDirectionBlocked(spreadOrigin, direction, collisionGroup: CollisionGroup.BarricadeImpassable))
+            if (diff != Vector2.Zero &&
+                _directionBlocker.IsDirectionBlocked(spreadOrigin, diff.Normalized(), collisionGroup: CollisionGroup.BarricadeImpassable))
                 return false;
         }
 
@@ -678,7 +696,7 @@ public abstract partial class SharedXenoWeedsSystem : EntitySystem
 
     private bool HasWeedBlocker(Entity<MapGridComponent> grid, Vector2i tile)
     {
-        if (HasBlocker(grid, tile))
+        if (HasBlocker(grid, tile, checkStructures: true))
             return true;
 
         // CMU: boarding ramps overlap the landing site's grid. Check the same
@@ -695,24 +713,39 @@ public abstract partial class SharedXenoWeedsSystem : EntitySystem
         foreach (var other in grids)
         {
             if (other.Owner != grid.Owner &&
-                HasBlocker(other, _mapSystem.WorldToTile(other, other, coordinates.Position)))
+                HasBlocker(other, _mapSystem.WorldToTile(other, other, coordinates.Position), checkStructures: false))
                 return true;
         }
 
         return false;
 
-        bool HasBlocker(Entity<MapGridComponent> owner, Vector2i indices)
+        bool HasBlocker(Entity<MapGridComponent> owner, Vector2i indices, bool checkStructures)
         {
             var anchored = _mapSystem.GetAnchoredEntities(owner, owner, indices);
             while (anchored.MoveNext(out var uid))
             {
-                if (_blockWeedsQuery.HasComp(uid))
+                if (_blockWeedsQuery.HasComp(uid) || (checkStructures && IsTileStructureBlockingWeeds(uid.Value)))
                     return true;
             }
 
             return false;
         }
     }
+
+    // CMU14: keep manual weed expansion/planting aligned with natural spreading structure blockers.
+    protected bool HasStructureBlockingWeeds(Entity<MapGridComponent> grid, Vector2i tile)
+    {
+        var anchored = _mapSystem.GetAnchoredEntities(grid, grid, tile);
+        while (anchored.MoveNext(out var uid))
+        {
+            if (IsTileStructureBlockingWeeds(uid.Value))
+                return true;
+        }
+
+        return false;
+    }
+
+    protected virtual bool IsTileStructureBlockingWeeds(EntityUid uid) => false;
 
     public void UpdateQueued(EntityUid update)
     {

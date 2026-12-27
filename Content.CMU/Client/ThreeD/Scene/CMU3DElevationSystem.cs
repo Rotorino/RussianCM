@@ -35,7 +35,8 @@ public sealed partial class CMU3DElevationSystem : EntitySystem
             return 0;
         var local = Vector2.Transform(_transform.GetWorldPosition(xform), _transform.GetInvWorldMatrix(grid));
         if (stairBase && TryComp(uid, out MetaDataComponent? meta) &&
-            field.Ramp(local) is { } ramp && meta.EntityPrototype?.ID == ramp.SourcePrototype)
+            field.Ramp(local) is { } ramp && meta.EntityPrototype is { } proto &&
+            (proto.ID == ramp.SourcePrototype || ramp.BaseTrim.Contains(proto.ID)))
             return ramp.Bottom;
         return field.Height(local);
     }
@@ -133,6 +134,8 @@ public sealed class CMU3DElevationField
     private readonly Dictionary<Vector2i, float> _heights = [];
     private readonly Dictionary<Vector2i, CMU3DElevationRamp> _ramps = [];
 
+    private readonly Dictionary<Vector2i, List<(CMU3DElevationRamp Ramp, float Cos, float Sin)>> _sourceTreads = [];
+
     public readonly HashSet<(Vector2i Tile, string Prototype)> SuppressedStairs = [];
     public readonly HashSet<Vector2i> StairOpenings = [];
 
@@ -155,13 +158,38 @@ public sealed class CMU3DElevationField
         }
         foreach (var ramp in profile.Ramps)
         {
-            if (Math.Abs(ramp.Direction.X) + Math.Abs(ramp.Direction.Y) != 1 ||
+            var dx = (long) ramp.Direction.X;
+            var dy = (long) ramp.Direction.Y;
+            var diagonal = Math.Abs(dx) == 1 && Math.Abs(dy) == 1;
+            if ((Math.Abs(dx) + Math.Abs(dy) != 1 && !(diagonal && ramp.Treads.Count > 0)) ||
                 !float.IsFinite(ramp.Bottom) || !float.IsFinite(ramp.Top) ||
                 ramp.Top <= ramp.Bottom || ramp.Top - ramp.Bottom > 4)
                 throw new ArgumentException("Elevation ramps require a cardinal ascent and positive finite rise.");
             _ramps.Add(ramp.Tile, ramp);
+            if (ramp.Treads.Count == 0)
+                continue;
+            if (string.IsNullOrEmpty(ramp.SourcePrototype) || !float.IsFinite(ramp.TreadYaw) ||
+                !float.IsFinite(ramp.TreadScale) || ramp.TreadScale <= 0 ||
+                ramp.Treads.Exists(t => !Valid(t.Bounds, -.5f, .5f) || !float.IsFinite(t.Height) ||
+                    t.Height <= 0 || t.Height > ramp.Top - ramp.Bottom + .00001f) ||
+                ramp.LandingStrips.Exists(b => !Valid(b, 0, 1)))
+                throw new ArgumentException("Invalid source stair footprint.");
+            var yaw = ramp.TreadYaw * MathF.PI / 180;
+            // A rotated one-tile flight can overlap the immediately adjoining tiles.
+            for (var y = -1; y <= 1; y++)
+            for (var x = -1; x <= 1; x++)
+            {
+                var key = ramp.Tile + new Vector2i(x, y);
+                if (!_sourceTreads.TryGetValue(key, out var nearby))
+                    _sourceTreads[key] = nearby = [];
+                nearby.Add((ramp, MathF.Cos(yaw), MathF.Sin(yaw)));
+            }
         }
     }
+
+    private static bool Valid(Box2 bounds, float min, float max) =>
+        bounds.Left >= min && bounds.Bottom >= min && bounds.Right <= max && bounds.Top <= max &&
+        bounds.Width > 0 && bounds.Height > 0;
 
     private static bool Integer(float value) => float.IsFinite(value) && value == MathF.Floor(value);
 
@@ -173,9 +201,27 @@ public sealed class CMU3DElevationField
     public float Height(Vector2 local)
     {
         var tile = new Vector2i((int) MathF.Floor(local.X), (int) MathF.Floor(local.Y));
-        if (!_ramps.TryGetValue(tile, out var ramp))
-            return Floor(tile);
-        return ramp.Bottom + Progress(ramp, local) * (ramp.Top - ramp.Bottom);
+        var height = Floor(tile);
+        if (_ramps.TryGetValue(tile, out var ramp))
+        {
+            if (ramp.Treads.Count == 0)
+                return ramp.Bottom + Progress(ramp, local) * (ramp.Top - ramp.Bottom);
+            var fraction = local - (Vector2) tile;
+            foreach (var strip in ramp.LandingStrips)
+                if (strip.Contains(fraction))
+                    return ramp.Top;
+        }
+        if (!_sourceTreads.TryGetValue(tile, out var nearby))
+            return height;
+        foreach (var (source, c, s) in nearby)
+        {
+            var delta = local - (Vector2) source.Tile - new Vector2(.5f);
+            var point = new Vector2(c * delta.X + s * delta.Y, -s * delta.X + c * delta.Y);
+            foreach (var tread in source.Treads)
+                if (tread.Bounds.Contains(point))
+                    height = MathF.Max(height, source.Bottom + tread.Height);
+        }
+        return height;
     }
 
     public static float Progress(CMU3DElevationRamp ramp, Vector2 local)

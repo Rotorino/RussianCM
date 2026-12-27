@@ -33,6 +33,11 @@ namespace Content.IntegrationTests.Tests;
 [TestFixture]
 public sealed class PrototypeSaveTest : GameTest
 {
+    // RuMC edit start
+    // A preset left on a pooled pair filters vendor entries
+    public override PoolSettings PoolSettings => new() { Fresh = true };
+    // RuMC edit end
+
     [Test]
     public async Task UninitializedSaveTest()
     {

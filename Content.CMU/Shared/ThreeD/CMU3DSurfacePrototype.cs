@@ -8,14 +8,14 @@ namespace Content.Shared.CMU14.ThreeD;
 [Prototype("cmu3DSurface")]
 public sealed partial class CMU3DSurfacePrototype : IPrototype
 {
-    public const ushort MaximumAtlasIndex = 4095;
+    public const ushort MaximumAtlasIndex = ushort.MaxValue;
     [IdDataField]
     public string ID { get; private set; } = string.Empty;
 
     [DataField(required: true)]
     public ResPath Texture;
 
-    /// <summary>Stable unique slot, 1..4095. Zero means an untextured part.</summary>
+    /// <summary>Stable unique slot, 1..65535. Zero means an untextured part.</summary>
     [DataField(required: true)]
     public ushort AtlasIndex;
 }
@@ -23,6 +23,7 @@ public sealed partial class CMU3DSurfacePrototype : IPrototype
 /// <summary>Planar coordinates: image right/up are +X/+Z, +X/+Y, or -Y/+Z respectively.</summary>
 public enum CMU3DSurfaceAxis : byte
 {
+    Floor = 0,
     XZ = 1,
     XY = 2,
     YZ = 3,

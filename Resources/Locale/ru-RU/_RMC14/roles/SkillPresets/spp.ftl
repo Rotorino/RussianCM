@@ -1,10 +1,10 @@
-ent-RMCSkillPresetSurvivorSPPPrivate = Выживший СПП Частный
+ent-RMCSkillPresetSurvivorSPPPrivate = Выживший СПН Частный
 
-ent-RMCSkillPresetSurvivorSPPSapper = Выживший Сапер СПП
+ent-RMCSkillPresetSurvivorSPPSapper = Выживший Сапер СПН
 
-ent-RMCSkillPresetSurvivorSPPMedic = Выживший медик СПП
+ent-RMCSkillPresetSurvivorSPPMedic = Выживший медик СПН
 
-ent-RMCSkillPresetSurvivorSPPSpecialist = Специалист по выжившим СПП
+ent-RMCSkillPresetSurvivorSPPSpecialist = Специалист по выжившим СПН
 
-ent-RMCSkillPresetSurvivorSPPLeader = Выживший лидер СПП
+ent-RMCSkillPresetSurvivorSPPLeader = Выживший лидер СПН
 

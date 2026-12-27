@@ -71,22 +71,22 @@ origin-twe-ireland-name = ИТМ - Ирландия
 origin-twe-ireland-description = Родом из Ирландии, входящей в состав Третьей Римской Империи.
 
 # Происхождение — Центральноафриканская Конфедерация
-origin-cca-southafrica-name = ККА - Южная Африка
+origin-cca-southafrica-name = КЦА - Южная Африка
 origin-cca-southafrica-description = Родом из Южной Африки, входящей в состав Центральноафриканской Конфедерации.
-origin-cca-zimbabwe-name = ККА - Зимбабве
+origin-cca-zimbabwe-name = КЦА - Зимбабве
 origin-cca-zimbabwe-description = Родом из Зимбабве, входящего в состав Центральноафриканской Конфедерации.
-origin-cca-nigeria-name = ККА - Нигерия
+origin-cca-nigeria-name = КЦА - Нигерия
 origin-cca-nigeria-description = Родом из Нигерии, входящей в состав Центральноафриканской Конфедерации.
-origin-cca-botswana-name = ККА - Ботсвана
+origin-cca-botswana-name = КЦА - Ботсвана
 origin-cca-botswana-description = Родом из Ботсваны, входящей в состав Центральноафриканской Конфедерации.
-origin-cca-colonies-name = ККА - Колонии
-origin-cca-colonies-description = Выросли в одной из внесолнечных колоний ККА.
-origin-cca-tunisia-name = ККА - Тунис
+origin-cca-colonies-name = КЦА - Колонии
+origin-cca-colonies-description = Выросли в одной из внесолнечных колоний КЦА.
+origin-cca-tunisia-name = КЦА - Тунис
 origin-cca-tunisia-description = Родом из Туниса, входящего в состав Центральноафриканской Конфедерации.
-origin-cca-other-name = ККА - Другое
+origin-cca-other-name = КЦА - Другое
 origin-cca-other-description = Родом из другого региона Центральноафриканской Конфедерации.
-origin-cca-luna-name = ККА - Рождённый на Луне
-origin-cca-luna-description = Родились на борту корабля или космической станции ККА.
+origin-cca-luna-name = КЦА - Рождённый на Луне
+origin-cca-luna-description = Родились на борту корабля или космической станции КЦА.
 
 # Происхождение — Союз Прогрессивных Народов
 origin-upp-russia-name = СПН - Россия

@@ -1,0 +1,16 @@
+cmu-door-access-search = Search by job, access level or ID…
+cmu-support-open = Allow the entire cell to call reinforcements
+cmu-support-restrict = Restrict reinforcement calls
+cmu-support-opened = All cell members can now call reinforcements.
+cmu-support-restricted = Reinforcement calls are restricted to leadership, radio operators and physicians.
+cmu-reinforcement-blackout = Long-range communications offline. Try again in {$seconds} seconds.
+cmu-colony-comms-denied = Access denied. Present an authorized ID.
+cmu-clf-inspect = Check for CLF markings
+cmu-clf-unmarked = You find no CLF markings.
+cmu-clf-marked = You identify CLF markings. The member's role is unknown.
+cmu-clf-identified = You identify a CLF member. Their role was {$role}.
+cmu-aim-at = Aim at
+cmu-aim-lower = Lower weapon
+cmu-aim-hostage = Hold hostage
+cmu-aim-warning = {CAPITALIZE(THE($user))} aims a gun at you!
+cmu-aim-grabbed = {CAPITALIZE(THE($user))} holds a gun to your head!

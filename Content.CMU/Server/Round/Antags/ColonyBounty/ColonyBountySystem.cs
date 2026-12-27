@@ -76,7 +76,7 @@ public sealed partial class ColonyBountySystem : EntitySystem
             if (comp.Captured && !comp.CoverBlown)
                 BlowCover(uid, comp);
             _wanted.SendPaperToGroup(ColonyCmbFax.MarshalBureauFaxGroup, paper, comp.CapturedFaxExtraRecipient);
-            _colonyBudget.AddToBudget(comp.Bounty);
+            _colonyBudget.AddToBudget(captured ? comp.Bounty * 2 : comp.Bounty);
         }
     }
 
@@ -250,10 +250,8 @@ public sealed partial class ColonyBountySystem : EntitySystem
     {
         captured = false;
 
-        if (comp.DeadCounts
-            && EntityManager.GetComponentOrNull<MobStateComponent>(uid)?.CurrentState
-                is MobState.Dead or MobState.Invalid)
-            return true;
+        if (CompOrNull<MobStateComponent>(uid)?.CurrentState is MobState.Dead or MobState.Invalid)
+            return comp.DeadCounts;
 
         if (!comp.CaptureCounts)
             return false;

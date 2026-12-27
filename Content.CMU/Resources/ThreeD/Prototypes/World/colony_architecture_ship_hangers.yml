@@ -1,0 +1,834 @@
+- type: cmu3DModel
+  id: CMU3DShipGalleyRack
+  label: Galley hanging rack
+  status: draft
+  sourcePrototypes:
+  - KitchenSpike
+  referencePrototype: KitchenSpike
+  referenceRsi: Structures/meat_spike.rsi
+  referenceState: spike
+  sourceDirections: 1
+  sourceSpriteRotates: true
+  useEntityRotation: false
+  sourceSpriteOffset: 0,0
+  parts: &id001
+  - label: feet
+    min: -0.3125, 0.092, 0.134
+    max: 0.28125, 0.188, 0.201
+    color: '#FFFFFF'
+    surface: CMU3DShipGalleyArt18cefe78a8551458fe9e
+    surfaceAxis: XZ
+  - label: feet
+    min: -0.34375, 0.092, 0.067
+    max: -0.25, 0.188, 0.134
+    color: '#FFFFFF'
+    surface: CMU3DShipGalleyArt32f4bd1bd67176745fa7
+    surfaceAxis: XZ
+  - label: feet
+    min: 0.21875, 0.092, 0.067
+    max: 0.3125, 0.188, 0.134
+    color: '#FFFFFF'
+    surface: CMU3DShipGalleyArt2e3917cc3fc20fb55008
+    surfaceAxis: XZ
+  - label: feet
+    min: -0.375, 0.092, 0
+    max: -0.3125, 0.188, 0.067
+    color: '#FFFFFF'
+    surface: CMU3DShipGalleyArtc97305eb71f0980b232a
+    surfaceAxis: XZ
+  - label: feet
+    min: 0.28125, 0.092, 0
+    max: 0.34375, 0.188, 0.067
+    color: '#FFFFFF'
+    surface: CMU3DShipGalleyArt09bc08371ea6f75fcd07
+    surfaceAxis: XZ
+  - label: cross rail
+    min: -0.28125, 0.098, 1.943
+    max: 0.25, 0.182, 2.01
+    color: '#FFFFFF'
+    surface: CMU3DShipGalleyArt90b8257d076b18d8098e
+    surfaceAxis: XZ
+  - label: cross rail
+    min: -0.28125, 0.098, 1.876
+    max: -0.25, 0.182, 1.943
+    color: '#FFFFFF'
+    surface: CMU3DShipGalleyArt554e79d8ae54c70c86cb
+    surfaceAxis: XZ
+  - label: cross rail
+    min: -0.21875, 0.098, 1.876
+    max: -0.1875, 0.182, 1.943
+    color: '#FFFFFF'
+    surface: CMU3DShipGalleyArtb4c089ea0afc64b05c64
+    surfaceAxis: XZ
+  - label: cross rail
+    min: -0.15625, 0.098, 1.876
+    max: -0.125, 0.182, 1.943
+    color: '#FFFFFF'
+    surface: CMU3DShipGalleyArtb4c089ea0afc64b05c64
+    surfaceAxis: XZ
+  - label: cross rail
+    min: -0.09375, 0.098, 1.876
+    max: -0.0625, 0.182, 1.943
+    color: '#FFFFFF'
+    surface: CMU3DShipGalleyArtb4c089ea0afc64b05c64
+    surfaceAxis: XZ
+  - label: cross rail
+    min: -0.03125, 0.098, 1.876
+    max: 0, 0.182, 1.943
+    color: '#FFFFFF'
+    surface: CMU3DShipGalleyArtb4c089ea0afc64b05c64
+    surfaceAxis: XZ
+  - label: cross rail
+    min: 0.03125, 0.098, 1.876
+    max: 0.0625, 0.182, 1.943
+    color: '#FFFFFF'
+    surface: CMU3DShipGalleyArtb4c089ea0afc64b05c64
+    surfaceAxis: XZ
+  - label: cross rail
+    min: 0.09375, 0.098, 1.876
+    max: 0.125, 0.182, 1.943
+    color: '#FFFFFF'
+    surface: CMU3DShipGalleyArtb4c089ea0afc64b05c64
+    surfaceAxis: XZ
+  - label: cross rail
+    min: 0.15625, 0.098, 1.876
+    max: 0.1875, 0.182, 1.943
+    color: '#FFFFFF'
+    surface: CMU3DShipGalleyArtb4c089ea0afc64b05c64
+    surfaceAxis: XZ
+  - label: cross rail
+    min: 0.21875, 0.098, 1.876
+    max: 0.25, 0.182, 1.943
+    color: '#FFFFFF'
+    surface: CMU3DShipGalleyArt554e79d8ae54c70c86cb
+    surfaceAxis: XZ
+  - label: cross rail
+    min: -0.28125, 0.098, 1.809
+    max: 0.25, 0.182, 1.876
+    color: '#FFFFFF'
+    surface: CMU3DShipGalleyArt8ce8444fa1a15a90b5ac
+    surfaceAxis: XZ
+  - label: uprights
+    min: -0.28125, 0.105, 1.407
+    max: -0.25, 0.175, 1.809
+    color: '#FFFFFF'
+    surface: CMU3DShipGalleyArt59a47bbb1b5439c4b41c
+    surfaceAxis: XZ
+  - label: uprights
+    min: 0.21875, 0.105, 1.407
+    max: 0.25, 0.175, 1.809
+    color: '#FFFFFF'
+    surface: CMU3DShipGalleyArt59a47bbb1b5439c4b41c
+    surfaceAxis: XZ
+  - label: uprights
+    min: -0.3125, 0.105, 1.273
+    max: -0.25, 0.175, 1.407
+    color: '#FFFFFF'
+    surface: CMU3DShipGalleyArt857eb78179eedb8dc20a
+    surfaceAxis: XZ
+  - label: uprights
+    min: 0.21875, 0.105, 1.273
+    max: 0.28125, 0.175, 1.407
+    color: '#FFFFFF'
+    surface: CMU3DShipGalleyArtdd5cbea24b8afa6bc14f
+    surfaceAxis: XZ
+  - label: uprights
+    min: -0.3125, 0.105, 1.206
+    max: -0.21875, 0.175, 1.273
+    color: '#FFFFFF'
+    surface: CMU3DShipGalleyArt8923fc1d00af9f53a2cb
+    surfaceAxis: XZ
+  - label: uprights
+    min: 0.1875, 0.105, 1.206
+    max: 0.28125, 0.175, 1.273
+    color: '#FFFFFF'
+    surface: CMU3DShipGalleyArt1264291877a599584e0b
+    surfaceAxis: XZ
+  - label: uprights
+    min: -0.21875, 0.105, 1.139
+    max: -0.1875, 0.175, 1.206
+    color: '#FFFFFF'
+    surface: CMU3DShipGalleyArt4c143a19ed9ee374a9e6
+    surfaceAxis: XZ
+  - label: uprights
+    min: 0.15625, 0.105, 1.139
+    max: 0.1875, 0.175, 1.206
+    color: '#FFFFFF'
+    surface: CMU3DShipGalleyArt4c143a19ed9ee374a9e6
+    surfaceAxis: XZ
+  - label: uprights
+    min: -0.3125, 0.105, 0.469
+    max: -0.25, 0.175, 1.206
+    color: '#FFFFFF'
+    surface: CMU3DShipGalleyArt707164492de72b91693c
+    surfaceAxis: XZ
+  - label: uprights
+    min: 0.21875, 0.105, 0.469
+    max: 0.28125, 0.175, 1.206
+    color: '#FFFFFF'
+    surface: CMU3DShipGalleyArt193904fbe4e6e6af6839
+    surfaceAxis: XZ
+  - label: uprights
+    min: -0.3125, 0.105, 0.402
+    max: -0.21875, 0.175, 0.469
+    color: '#FFFFFF'
+    surface: CMU3DShipGalleyArt19c34850c4e17fe91e77
+    surfaceAxis: XZ
+  - label: uprights
+    min: 0.1875, 0.105, 0.402
+    max: 0.28125, 0.175, 0.469
+    color: '#FFFFFF'
+    surface: CMU3DShipGalleyArtbcf72f571e7765b450d2
+    surfaceAxis: XZ
+  - label: uprights
+    min: -0.21875, 0.105, 0.335
+    max: -0.1875, 0.175, 0.402
+    color: '#FFFFFF'
+    surface: CMU3DShipGalleyArt4c143a19ed9ee374a9e6
+    surfaceAxis: XZ
+  - label: uprights
+    min: 0.15625, 0.105, 0.335
+    max: 0.1875, 0.175, 0.402
+    color: '#FFFFFF'
+    surface: CMU3DShipGalleyArt4c143a19ed9ee374a9e6
+    surfaceAxis: XZ
+  - label: uprights
+    min: -0.3125, 0.105, 0.201
+    max: -0.25, 0.175, 0.402
+    color: '#FFFFFF'
+    surface: CMU3DShipGalleyArt5183ee292e5f9a599b5f
+    surfaceAxis: XZ
+  - label: uprights
+    min: 0.21875, 0.105, 0.201
+    max: 0.28125, 0.175, 0.402
+    color: '#FFFFFF'
+    surface: CMU3DShipGalleyArt8d616b5ee4a395f8ea9f
+    surfaceAxis: XZ
+  - label: hangers
+    min: -0.15625, 0.122, 1.608
+    max: -0.125, 0.158, 1.809
+    color: '#FFFFFF'
+    surface: CMU3DShipGalleyArt6ce8b78ee056b7e99b64
+    surfaceAxis: XZ
+  - label: hangers
+    min: -0.09375, 0.122, 1.608
+    max: -0.0625, 0.158, 1.675
+    color: '#FFFFFF'
+    surface: CMU3DShipGalleyArt4c143a19ed9ee374a9e6
+    surfaceAxis: XZ
+  - label: hangers
+    min: 0.03125, 0.122, 1.608
+    max: 0.0625, 0.158, 1.675
+    color: '#FFFFFF'
+    surface: CMU3DShipGalleyArt4c143a19ed9ee374a9e6
+    surfaceAxis: XZ
+  - label: hangers
+    min: 0.09375, 0.122, 1.608
+    max: 0.125, 0.158, 1.809
+    color: '#FFFFFF'
+    surface: CMU3DShipGalleyArtb828722828cca1a6a84e
+    surfaceAxis: XZ
+  - label: hangers
+    min: -0.125, 0.122, 1.541
+    max: -0.09375, 0.158, 1.608
+    color: '#FFFFFF'
+    surface: CMU3DShipGalleyArt4c143a19ed9ee374a9e6
+    surfaceAxis: XZ
+  - label: hangers
+    min: 0.0625, 0.122, 1.541
+    max: 0.09375, 0.158, 1.608
+    color: '#FFFFFF'
+    surface: CMU3DShipGalleyArt4c143a19ed9ee374a9e6
+    surfaceAxis: XZ
+  - label: foot web
+    min: -0.34375, 0.15, 0.045
+    max: -0.25, 0.17, 0.16
+    color: '#54463C'
+  - label: foot web
+    min: 0.21875, 0.15, 0.045
+    max: 0.3125, 0.17, 0.16
+    color: '#54463C'
+  spriteStates:
+    spike:
+      delays:
+      - 1
+      frames:
+      - parts: *id001
+    spikebloody:
+      delays:
+      - 1
+      frames:
+      - parts:
+        - label: feet
+          min: -0.3125, 0.092, 0.134
+          max: 0.28125, 0.188, 0.201
+          color: '#FFFFFF'
+          surface: CMU3DShipGalleyArt18cefe78a8551458fe9e
+          surfaceAxis: XZ
+        - label: feet
+          min: -0.34375, 0.092, 0.067
+          max: -0.25, 0.188, 0.134
+          color: '#FFFFFF'
+          surface: CMU3DShipGalleyArt32f4bd1bd67176745fa7
+          surfaceAxis: XZ
+        - label: feet
+          min: 0.21875, 0.092, 0.067
+          max: 0.3125, 0.188, 0.134
+          color: '#FFFFFF'
+          surface: CMU3DShipGalleyArt2e3917cc3fc20fb55008
+          surfaceAxis: XZ
+        - label: feet
+          min: -0.375, 0.092, 0
+          max: -0.3125, 0.188, 0.067
+          color: '#FFFFFF'
+          surface: CMU3DShipGalleyArtc97305eb71f0980b232a
+          surfaceAxis: XZ
+        - label: feet
+          min: 0.28125, 0.092, 0
+          max: 0.34375, 0.188, 0.067
+          color: '#FFFFFF'
+          surface: CMU3DShipGalleyArt09bc08371ea6f75fcd07
+          surfaceAxis: XZ
+        - label: cross rail
+          min: -0.28125, 0.098, 1.943
+          max: 0.25, 0.182, 2.01
+          color: '#FFFFFF'
+          surface: CMU3DShipGalleyArt90b8257d076b18d8098e
+          surfaceAxis: XZ
+        - label: cross rail
+          min: -0.28125, 0.098, 1.876
+          max: -0.25, 0.182, 1.943
+          color: '#FFFFFF'
+          surface: CMU3DShipGalleyArt554e79d8ae54c70c86cb
+          surfaceAxis: XZ
+        - label: cross rail
+          min: -0.21875, 0.098, 1.876
+          max: -0.1875, 0.182, 1.943
+          color: '#FFFFFF'
+          surface: CMU3DShipGalleyArtb4c089ea0afc64b05c64
+          surfaceAxis: XZ
+        - label: cross rail
+          min: -0.15625, 0.098, 1.876
+          max: -0.125, 0.182, 1.943
+          color: '#FFFFFF'
+          surface: CMU3DShipGalleyArtb4c089ea0afc64b05c64
+          surfaceAxis: XZ
+        - label: cross rail
+          min: -0.09375, 0.098, 1.876
+          max: -0.0625, 0.182, 1.943
+          color: '#FFFFFF'
+          surface: CMU3DShipGalleyArtb4c089ea0afc64b05c64
+          surfaceAxis: XZ
+        - label: cross rail
+          min: -0.03125, 0.098, 1.876
+          max: 0, 0.182, 1.943
+          color: '#FFFFFF'
+          surface: CMU3DShipGalleyArtb4c089ea0afc64b05c64
+          surfaceAxis: XZ
+        - label: cross rail
+          min: 0.03125, 0.098, 1.876
+          max: 0.0625, 0.182, 1.943
+          color: '#FFFFFF'
+          surface: CMU3DShipGalleyArtb4c089ea0afc64b05c64
+          surfaceAxis: XZ
+        - label: cross rail
+          min: 0.09375, 0.098, 1.876
+          max: 0.125, 0.182, 1.943
+          color: '#FFFFFF'
+          surface: CMU3DShipGalleyArtb4c089ea0afc64b05c64
+          surfaceAxis: XZ
+        - label: cross rail
+          min: 0.15625, 0.098, 1.876
+          max: 0.1875, 0.182, 1.943
+          color: '#FFFFFF'
+          surface: CMU3DShipGalleyArtb4c089ea0afc64b05c64
+          surfaceAxis: XZ
+        - label: cross rail
+          min: 0.21875, 0.098, 1.876
+          max: 0.25, 0.182, 1.943
+          color: '#FFFFFF'
+          surface: CMU3DShipGalleyArt554e79d8ae54c70c86cb
+          surfaceAxis: XZ
+        - label: cross rail
+          min: -0.28125, 0.098, 1.809
+          max: 0.25, 0.182, 1.876
+          color: '#FFFFFF'
+          surface: CMU3DShipGalleyArt8ce8444fa1a15a90b5ac
+          surfaceAxis: XZ
+        - label: uprights
+          min: -0.28125, 0.105, 1.407
+          max: -0.25, 0.175, 1.809
+          color: '#FFFFFF'
+          surface: CMU3DShipGalleyArt59a47bbb1b5439c4b41c
+          surfaceAxis: XZ
+        - label: uprights
+          min: 0.21875, 0.105, 1.407
+          max: 0.25, 0.175, 1.809
+          color: '#FFFFFF'
+          surface: CMU3DShipGalleyArt59a47bbb1b5439c4b41c
+          surfaceAxis: XZ
+        - label: uprights
+          min: -0.3125, 0.105, 1.273
+          max: -0.25, 0.175, 1.407
+          color: '#FFFFFF'
+          surface: CMU3DShipGalleyArt857eb78179eedb8dc20a
+          surfaceAxis: XZ
+        - label: uprights
+          min: 0.21875, 0.105, 1.273
+          max: 0.28125, 0.175, 1.407
+          color: '#FFFFFF'
+          surface: CMU3DShipGalleyArtdd5cbea24b8afa6bc14f
+          surfaceAxis: XZ
+        - label: uprights
+          min: -0.3125, 0.105, 1.206
+          max: -0.21875, 0.175, 1.273
+          color: '#FFFFFF'
+          surface: CMU3DShipGalleyArt8923fc1d00af9f53a2cb
+          surfaceAxis: XZ
+        - label: uprights
+          min: 0.1875, 0.105, 1.206
+          max: 0.28125, 0.175, 1.273
+          color: '#FFFFFF'
+          surface: CMU3DShipGalleyArt1264291877a599584e0b
+          surfaceAxis: XZ
+        - label: uprights
+          min: -0.21875, 0.105, 1.139
+          max: -0.1875, 0.175, 1.206
+          color: '#FFFFFF'
+          surface: CMU3DShipGalleyArt4c143a19ed9ee374a9e6
+          surfaceAxis: XZ
+        - label: uprights
+          min: 0.15625, 0.105, 1.139
+          max: 0.1875, 0.175, 1.206
+          color: '#FFFFFF'
+          surface: CMU3DShipGalleyArt4c143a19ed9ee374a9e6
+          surfaceAxis: XZ
+        - label: uprights
+          min: -0.3125, 0.105, 0.737
+          max: -0.25, 0.175, 1.206
+          color: '#FFFFFF'
+          surface: CMU3DShipGalleyArt45060ef2fba73e15a191
+          surfaceAxis: XZ
+        - label: uprights
+          min: -0.21875, 0.105, 0.737
+          max: -0.1875, 0.175, 0.804
+          color: '#FFFFFF'
+          surface: CMU3DShipGalleyArt2868e54a15ac15b4468d
+          surfaceAxis: XZ
+        - label: uprights
+          min: 0.15625, 0.105, 0.737
+          max: 0.1875, 0.175, 1.005
+          color: '#FFFFFF'
+          surface: CMU3DShipGalleyArt85eedda43b89d07066ae
+          surfaceAxis: XZ
+        - label: uprights
+          min: 0.21875, 0.105, 0.737
+          max: 0.28125, 0.175, 1.206
+          color: '#FFFFFF'
+          surface: CMU3DShipGalleyArtab78de1431adc8f59158
+          surfaceAxis: XZ
+        - label: uprights
+          min: -0.3125, 0.105, 0.268
+          max: -0.1875, 0.175, 0.737
+          color: '#FFFFFF'
+          surface: CMU3DShipGalleyArtb31a75d25821968d3d84
+          surfaceAxis: XZ
+        - label: uprights
+          min: 0.15625, 0.105, 0.268
+          max: 0.28125, 0.175, 0.737
+          color: '#FFFFFF'
+          surface: CMU3DShipGalleyArt98f234f389bb996766eb
+          surfaceAxis: XZ
+        - label: uprights
+          min: -0.3125, 0.105, 0.201
+          max: -0.25, 0.175, 0.268
+          color: '#FFFFFF'
+          surface: CMU3DShipGalleyArt0fd94bea23e170b12ebf
+          surfaceAxis: XZ
+        - label: uprights
+          min: -0.21875, 0.105, 0.201
+          max: -0.1875, 0.175, 0.268
+          color: '#FFFFFF'
+          surface: CMU3DShipGalleyArt18ebebaeeeb28d7387d1
+          surfaceAxis: XZ
+        - label: uprights
+          min: 0.15625, 0.105, 0.201
+          max: 0.1875, 0.175, 0.268
+          color: '#FFFFFF'
+          surface: CMU3DShipGalleyArt18ebebaeeeb28d7387d1
+          surfaceAxis: XZ
+        - label: uprights
+          min: 0.21875, 0.105, 0.201
+          max: 0.28125, 0.175, 0.268
+          color: '#FFFFFF'
+          surface: CMU3DShipGalleyArt254f61abb0df2070f781
+          surfaceAxis: XZ
+        - label: hangers
+          min: -0.15625, 0.122, 1.675
+          max: -0.125, 0.158, 1.809
+          color: '#FFFFFF'
+          surface: CMU3DShipGalleyArtd890992a29a6644210b7
+          surfaceAxis: XZ
+        - label: hangers
+          min: 0.09375, 0.122, 1.675
+          max: 0.125, 0.158, 1.809
+          color: '#FFFFFF'
+          surface: CMU3DShipGalleyArtd890992a29a6644210b7
+          surfaceAxis: XZ
+        - label: hangers
+          min: -0.1875, 0.122, 1.608
+          max: -0.0625, 0.158, 1.675
+          color: '#FFFFFF'
+          surface: CMU3DShipGalleyArt64e938360ff7ddb76a3c
+          surfaceAxis: XZ
+        - label: hangers
+          min: 0.03125, 0.122, 1.608
+          max: 0.15625, 0.158, 1.675
+          color: '#FFFFFF'
+          surface: CMU3DShipGalleyArte3c93a872819c8db2ba5
+          surfaceAxis: XZ
+        - label: hangers
+          min: -0.1875, 0.122, 1.541
+          max: -0.03125, 0.158, 1.608
+          color: '#FFFFFF'
+          surface: CMU3DShipGalleyArt0cbe5aa7c1c2c513d7f5
+          surfaceAxis: XZ
+        - label: hangers
+          min: 0, 0.122, 1.541
+          max: 0.15625, 0.158, 1.608
+          color: '#FFFFFF'
+          surface: CMU3DShipGalleyArtabfd2599710486ebb441
+          surfaceAxis: XZ
+        - label: hangers
+          min: -0.15625, 0.122, 1.407
+          max: -0.0625, 0.158, 1.541
+          color: '#FFFFFF'
+          surface: CMU3DShipGalleyArtc2f44d0f110a122ab22b
+          surfaceAxis: XZ
+        - label: hangers
+          min: 0.03125, 0.122, 1.407
+          max: 0.125, 0.158, 1.541
+          color: '#FFFFFF'
+          surface: CMU3DShipGalleyArt5a0c5df4b3845e826116
+          surfaceAxis: XZ
+        - label: hangers
+          min: -0.15625, 0.122, 1.34
+          max: 0.125, 0.158, 1.407
+          color: '#FFFFFF'
+          surface: CMU3DShipGalleyArtdd70e0786486fe776609
+          surfaceAxis: XZ
+        - label: hangers
+          min: -0.125, 0.122, 1.139
+          max: 0.09375, 0.158, 1.34
+          color: '#FFFFFF'
+          surface: CMU3DShipGalleyArt9356272b7f42e0b52258
+          surfaceAxis: XZ
+        - label: hangers
+          min: -0.125, 0.122, 1.072
+          max: 0.0625, 0.158, 1.139
+          color: '#FFFFFF'
+          surface: CMU3DShipGalleyArt707eeb6dcf6b012f6df6
+          surfaceAxis: XZ
+        - label: hangers
+          min: 0.09375, 0.122, 1.072
+          max: 0.125, 0.158, 1.139
+          color: '#FFFFFF'
+          surface: CMU3DShipGalleyArtbc572af7b9a99bc723e7
+          surfaceAxis: XZ
+        - label: hangers
+          min: 0.125, 0.122, 1.005
+          max: 0.15625, 0.158, 1.072
+          color: '#FFFFFF'
+          surface: CMU3DShipGalleyArtbc572af7b9a99bc723e7
+          surfaceAxis: XZ
+        - label: hangers
+          min: -0.125, 0.122, 0.938
+          max: 0.09375, 0.158, 1.072
+          color: '#FFFFFF'
+          surface: CMU3DShipGalleyArtb87aaaa14299aa73d100
+          surfaceAxis: XZ
+        - label: hangers
+          min: -0.15625, 0.122, 0.871
+          max: 0.125, 0.158, 0.938
+          color: '#FFFFFF'
+          surface: CMU3DShipGalleyArta6655387cee225a64057
+          surfaceAxis: XZ
+        - label: hangers
+          min: -0.1875, 0.122, 0.67
+          max: 0.15625, 0.158, 0.871
+          color: '#FFFFFF'
+          surface: CMU3DShipGalleyArt573b764332948972a79a
+          surfaceAxis: XZ
+        - label: hangers
+          min: -0.1875, 0.122, 0.603
+          max: -0.15625, 0.158, 0.67
+          color: '#FFFFFF'
+          surface: CMU3DShipGalleyArt77da3acffd622f9729a0
+          surfaceAxis: XZ
+        - label: hangers
+          min: -0.125, 0.122, 0.603
+          max: 0.09375, 0.158, 0.67
+          color: '#FFFFFF'
+          surface: CMU3DShipGalleyArt2ea4c06dd4ac8f11ecdc
+          surfaceAxis: XZ
+        - label: hangers
+          min: 0.125, 0.122, 0.603
+          max: 0.15625, 0.158, 0.67
+          color: '#FFFFFF'
+          surface: CMU3DShipGalleyArt77da3acffd622f9729a0
+          surfaceAxis: XZ
+        - label: hangers
+          min: -0.1875, 0.122, 0.402
+          max: 0.15625, 0.158, 0.603
+          color: '#FFFFFF'
+          surface: CMU3DShipGalleyArt617445c4bce259757003
+          surfaceAxis: XZ
+        - label: hangers
+          min: -0.1875, 0.122, 0.335
+          max: -0.125, 0.158, 0.402
+          color: '#FFFFFF'
+          surface: CMU3DShipGalleyArta0e0991b7bdf2bbe4b03
+          surfaceAxis: XZ
+        - label: hangers
+          min: -0.09375, 0.122, 0.335
+          max: 0.0625, 0.158, 0.402
+          color: '#FFFFFF'
+          surface: CMU3DShipGalleyArt14f606ad50f0baca554a
+          surfaceAxis: XZ
+        - label: hangers
+          min: 0.09375, 0.122, 0.335
+          max: 0.15625, 0.158, 0.402
+          color: '#FFFFFF'
+          surface: CMU3DShipGalleyArt76f1ead640d505dfe8c8
+          surfaceAxis: XZ
+        - label: hangers
+          min: -0.1875, 0.122, 0.268
+          max: -0.15625, 0.158, 0.335
+          color: '#FFFFFF'
+          surface: CMU3DShipGalleyArt18ebebaeeeb28d7387d1
+          surfaceAxis: XZ
+        - label: hangers
+          min: 0.125, 0.122, 0.268
+          max: 0.15625, 0.158, 0.335
+          color: '#FFFFFF'
+          surface: CMU3DShipGalleyArt18ebebaeeeb28d7387d1
+          surfaceAxis: XZ
+        - label: foot web
+          min: -0.34375, 0.15, 0.045
+          max: -0.25, 0.17, 0.16
+          color: '#54463C'
+        - label: foot web
+          min: 0.21875, 0.15, 0.045
+          max: 0.3125, 0.17, 0.16
+          color: '#54463C'
+  placement: floor
+  description: Same inferred .14 rear registration, .096 foot depth and 2.01 height as the Hunter rack. Two stock
+    visualizer states. Raise by supporting catwalk bars plus .002.
+- type: cmu3DSurface
+  id: CMU3DShipGalleyArt18cefe78a8551458fe9e
+  atlasIndex: 44743
+  texture: /Textures/CMU14/ThreeD/ShipGalleyRack/CMU3DShipGalleyArt18cefe78a8551458fe9e.png
+- type: cmu3DSurface
+  id: CMU3DShipGalleyArt32f4bd1bd67176745fa7
+  atlasIndex: 44744
+  texture: /Textures/CMU14/ThreeD/ShipGalleyRack/CMU3DShipGalleyArt32f4bd1bd67176745fa7.png
+- type: cmu3DSurface
+  id: CMU3DShipGalleyArt2e3917cc3fc20fb55008
+  atlasIndex: 44745
+  texture: /Textures/CMU14/ThreeD/ShipGalleyRack/CMU3DShipGalleyArt2e3917cc3fc20fb55008.png
+- type: cmu3DSurface
+  id: CMU3DShipGalleyArtc97305eb71f0980b232a
+  atlasIndex: 44746
+  texture: /Textures/CMU14/ThreeD/ShipGalleyRack/CMU3DShipGalleyArtc97305eb71f0980b232a.png
+- type: cmu3DSurface
+  id: CMU3DShipGalleyArt09bc08371ea6f75fcd07
+  atlasIndex: 44747
+  texture: /Textures/CMU14/ThreeD/ShipGalleyRack/CMU3DShipGalleyArt09bc08371ea6f75fcd07.png
+- type: cmu3DSurface
+  id: CMU3DShipGalleyArt90b8257d076b18d8098e
+  atlasIndex: 44748
+  texture: /Textures/CMU14/ThreeD/ShipGalleyRack/CMU3DShipGalleyArt90b8257d076b18d8098e.png
+- type: cmu3DSurface
+  id: CMU3DShipGalleyArt554e79d8ae54c70c86cb
+  atlasIndex: 44749
+  texture: /Textures/CMU14/ThreeD/ShipGalleyRack/CMU3DShipGalleyArt554e79d8ae54c70c86cb.png
+- type: cmu3DSurface
+  id: CMU3DShipGalleyArtb4c089ea0afc64b05c64
+  atlasIndex: 44750
+  texture: /Textures/CMU14/ThreeD/ShipGalleyRack/CMU3DShipGalleyArtb4c089ea0afc64b05c64.png
+- type: cmu3DSurface
+  id: CMU3DShipGalleyArt8ce8444fa1a15a90b5ac
+  atlasIndex: 44751
+  texture: /Textures/CMU14/ThreeD/ShipGalleyRack/CMU3DShipGalleyArt8ce8444fa1a15a90b5ac.png
+- type: cmu3DSurface
+  id: CMU3DShipGalleyArt59a47bbb1b5439c4b41c
+  atlasIndex: 44752
+  texture: /Textures/CMU14/ThreeD/ShipGalleyRack/CMU3DShipGalleyArt59a47bbb1b5439c4b41c.png
+- type: cmu3DSurface
+  id: CMU3DShipGalleyArt857eb78179eedb8dc20a
+  atlasIndex: 44753
+  texture: /Textures/CMU14/ThreeD/ShipGalleyRack/CMU3DShipGalleyArt857eb78179eedb8dc20a.png
+- type: cmu3DSurface
+  id: CMU3DShipGalleyArtdd5cbea24b8afa6bc14f
+  atlasIndex: 44754
+  texture: /Textures/CMU14/ThreeD/ShipGalleyRack/CMU3DShipGalleyArtdd5cbea24b8afa6bc14f.png
+- type: cmu3DSurface
+  id: CMU3DShipGalleyArt8923fc1d00af9f53a2cb
+  atlasIndex: 44755
+  texture: /Textures/CMU14/ThreeD/ShipGalleyRack/CMU3DShipGalleyArt8923fc1d00af9f53a2cb.png
+- type: cmu3DSurface
+  id: CMU3DShipGalleyArt1264291877a599584e0b
+  atlasIndex: 44756
+  texture: /Textures/CMU14/ThreeD/ShipGalleyRack/CMU3DShipGalleyArt1264291877a599584e0b.png
+- type: cmu3DSurface
+  id: CMU3DShipGalleyArt4c143a19ed9ee374a9e6
+  atlasIndex: 44757
+  texture: /Textures/CMU14/ThreeD/ShipGalleyRack/CMU3DShipGalleyArt4c143a19ed9ee374a9e6.png
+- type: cmu3DSurface
+  id: CMU3DShipGalleyArt707164492de72b91693c
+  atlasIndex: 44758
+  texture: /Textures/CMU14/ThreeD/ShipGalleyRack/CMU3DShipGalleyArt707164492de72b91693c.png
+- type: cmu3DSurface
+  id: CMU3DShipGalleyArt193904fbe4e6e6af6839
+  atlasIndex: 44759
+  texture: /Textures/CMU14/ThreeD/ShipGalleyRack/CMU3DShipGalleyArt193904fbe4e6e6af6839.png
+- type: cmu3DSurface
+  id: CMU3DShipGalleyArt19c34850c4e17fe91e77
+  atlasIndex: 44760
+  texture: /Textures/CMU14/ThreeD/ShipGalleyRack/CMU3DShipGalleyArt19c34850c4e17fe91e77.png
+- type: cmu3DSurface
+  id: CMU3DShipGalleyArtbcf72f571e7765b450d2
+  atlasIndex: 44761
+  texture: /Textures/CMU14/ThreeD/ShipGalleyRack/CMU3DShipGalleyArtbcf72f571e7765b450d2.png
+- type: cmu3DSurface
+  id: CMU3DShipGalleyArt5183ee292e5f9a599b5f
+  atlasIndex: 44762
+  texture: /Textures/CMU14/ThreeD/ShipGalleyRack/CMU3DShipGalleyArt5183ee292e5f9a599b5f.png
+- type: cmu3DSurface
+  id: CMU3DShipGalleyArt8d616b5ee4a395f8ea9f
+  atlasIndex: 44763
+  texture: /Textures/CMU14/ThreeD/ShipGalleyRack/CMU3DShipGalleyArt8d616b5ee4a395f8ea9f.png
+- type: cmu3DSurface
+  id: CMU3DShipGalleyArt6ce8b78ee056b7e99b64
+  atlasIndex: 44764
+  texture: /Textures/CMU14/ThreeD/ShipGalleyRack/CMU3DShipGalleyArt6ce8b78ee056b7e99b64.png
+- type: cmu3DSurface
+  id: CMU3DShipGalleyArtb828722828cca1a6a84e
+  atlasIndex: 44765
+  texture: /Textures/CMU14/ThreeD/ShipGalleyRack/CMU3DShipGalleyArtb828722828cca1a6a84e.png
+- type: cmu3DSurface
+  id: CMU3DShipGalleyArt45060ef2fba73e15a191
+  atlasIndex: 44766
+  texture: /Textures/CMU14/ThreeD/ShipGalleyRack/CMU3DShipGalleyArt45060ef2fba73e15a191.png
+- type: cmu3DSurface
+  id: CMU3DShipGalleyArt2868e54a15ac15b4468d
+  atlasIndex: 44767
+  texture: /Textures/CMU14/ThreeD/ShipGalleyRack/CMU3DShipGalleyArt2868e54a15ac15b4468d.png
+- type: cmu3DSurface
+  id: CMU3DShipGalleyArt85eedda43b89d07066ae
+  atlasIndex: 44768
+  texture: /Textures/CMU14/ThreeD/ShipGalleyRack/CMU3DShipGalleyArt85eedda43b89d07066ae.png
+- type: cmu3DSurface
+  id: CMU3DShipGalleyArtab78de1431adc8f59158
+  atlasIndex: 44769
+  texture: /Textures/CMU14/ThreeD/ShipGalleyRack/CMU3DShipGalleyArtab78de1431adc8f59158.png
+- type: cmu3DSurface
+  id: CMU3DShipGalleyArtb31a75d25821968d3d84
+  atlasIndex: 44770
+  texture: /Textures/CMU14/ThreeD/ShipGalleyRack/CMU3DShipGalleyArtb31a75d25821968d3d84.png
+- type: cmu3DSurface
+  id: CMU3DShipGalleyArt98f234f389bb996766eb
+  atlasIndex: 44771
+  texture: /Textures/CMU14/ThreeD/ShipGalleyRack/CMU3DShipGalleyArt98f234f389bb996766eb.png
+- type: cmu3DSurface
+  id: CMU3DShipGalleyArt0fd94bea23e170b12ebf
+  atlasIndex: 44772
+  texture: /Textures/CMU14/ThreeD/ShipGalleyRack/CMU3DShipGalleyArt0fd94bea23e170b12ebf.png
+- type: cmu3DSurface
+  id: CMU3DShipGalleyArt18ebebaeeeb28d7387d1
+  atlasIndex: 44773
+  texture: /Textures/CMU14/ThreeD/ShipGalleyRack/CMU3DShipGalleyArt18ebebaeeeb28d7387d1.png
+- type: cmu3DSurface
+  id: CMU3DShipGalleyArt254f61abb0df2070f781
+  atlasIndex: 44774
+  texture: /Textures/CMU14/ThreeD/ShipGalleyRack/CMU3DShipGalleyArt254f61abb0df2070f781.png
+- type: cmu3DSurface
+  id: CMU3DShipGalleyArtd890992a29a6644210b7
+  atlasIndex: 44775
+  texture: /Textures/CMU14/ThreeD/ShipGalleyRack/CMU3DShipGalleyArtd890992a29a6644210b7.png
+- type: cmu3DSurface
+  id: CMU3DShipGalleyArt64e938360ff7ddb76a3c
+  atlasIndex: 44776
+  texture: /Textures/CMU14/ThreeD/ShipGalleyRack/CMU3DShipGalleyArt64e938360ff7ddb76a3c.png
+- type: cmu3DSurface
+  id: CMU3DShipGalleyArte3c93a872819c8db2ba5
+  atlasIndex: 44777
+  texture: /Textures/CMU14/ThreeD/ShipGalleyRack/CMU3DShipGalleyArte3c93a872819c8db2ba5.png
+- type: cmu3DSurface
+  id: CMU3DShipGalleyArt0cbe5aa7c1c2c513d7f5
+  atlasIndex: 44778
+  texture: /Textures/CMU14/ThreeD/ShipGalleyRack/CMU3DShipGalleyArt0cbe5aa7c1c2c513d7f5.png
+- type: cmu3DSurface
+  id: CMU3DShipGalleyArtabfd2599710486ebb441
+  atlasIndex: 44779
+  texture: /Textures/CMU14/ThreeD/ShipGalleyRack/CMU3DShipGalleyArtabfd2599710486ebb441.png
+- type: cmu3DSurface
+  id: CMU3DShipGalleyArtc2f44d0f110a122ab22b
+  atlasIndex: 44780
+  texture: /Textures/CMU14/ThreeD/ShipGalleyRack/CMU3DShipGalleyArtc2f44d0f110a122ab22b.png
+- type: cmu3DSurface
+  id: CMU3DShipGalleyArt5a0c5df4b3845e826116
+  atlasIndex: 44781
+  texture: /Textures/CMU14/ThreeD/ShipGalleyRack/CMU3DShipGalleyArt5a0c5df4b3845e826116.png
+- type: cmu3DSurface
+  id: CMU3DShipGalleyArtdd70e0786486fe776609
+  atlasIndex: 44782
+  texture: /Textures/CMU14/ThreeD/ShipGalleyRack/CMU3DShipGalleyArtdd70e0786486fe776609.png
+- type: cmu3DSurface
+  id: CMU3DShipGalleyArt9356272b7f42e0b52258
+  atlasIndex: 44783
+  texture: /Textures/CMU14/ThreeD/ShipGalleyRack/CMU3DShipGalleyArt9356272b7f42e0b52258.png
+- type: cmu3DSurface
+  id: CMU3DShipGalleyArt707eeb6dcf6b012f6df6
+  atlasIndex: 44784
+  texture: /Textures/CMU14/ThreeD/ShipGalleyRack/CMU3DShipGalleyArt707eeb6dcf6b012f6df6.png
+- type: cmu3DSurface
+  id: CMU3DShipGalleyArtbc572af7b9a99bc723e7
+  atlasIndex: 44785
+  texture: /Textures/CMU14/ThreeD/ShipGalleyRack/CMU3DShipGalleyArtbc572af7b9a99bc723e7.png
+- type: cmu3DSurface
+  id: CMU3DShipGalleyArtb87aaaa14299aa73d100
+  atlasIndex: 44786
+  texture: /Textures/CMU14/ThreeD/ShipGalleyRack/CMU3DShipGalleyArtb87aaaa14299aa73d100.png
+- type: cmu3DSurface
+  id: CMU3DShipGalleyArta6655387cee225a64057
+  atlasIndex: 44787
+  texture: /Textures/CMU14/ThreeD/ShipGalleyRack/CMU3DShipGalleyArta6655387cee225a64057.png
+- type: cmu3DSurface
+  id: CMU3DShipGalleyArt573b764332948972a79a
+  atlasIndex: 44788
+  texture: /Textures/CMU14/ThreeD/ShipGalleyRack/CMU3DShipGalleyArt573b764332948972a79a.png
+- type: cmu3DSurface
+  id: CMU3DShipGalleyArt77da3acffd622f9729a0
+  atlasIndex: 44789
+  texture: /Textures/CMU14/ThreeD/ShipGalleyRack/CMU3DShipGalleyArt77da3acffd622f9729a0.png
+- type: cmu3DSurface
+  id: CMU3DShipGalleyArt2ea4c06dd4ac8f11ecdc
+  atlasIndex: 44790
+  texture: /Textures/CMU14/ThreeD/ShipGalleyRack/CMU3DShipGalleyArt2ea4c06dd4ac8f11ecdc.png
+- type: cmu3DSurface
+  id: CMU3DShipGalleyArt617445c4bce259757003
+  atlasIndex: 44791
+  texture: /Textures/CMU14/ThreeD/ShipGalleyRack/CMU3DShipGalleyArt617445c4bce259757003.png
+- type: cmu3DSurface
+  id: CMU3DShipGalleyArta0e0991b7bdf2bbe4b03
+  atlasIndex: 44792
+  texture: /Textures/CMU14/ThreeD/ShipGalleyRack/CMU3DShipGalleyArta0e0991b7bdf2bbe4b03.png
+- type: cmu3DSurface
+  id: CMU3DShipGalleyArt14f606ad50f0baca554a
+  atlasIndex: 44793
+  texture: /Textures/CMU14/ThreeD/ShipGalleyRack/CMU3DShipGalleyArt14f606ad50f0baca554a.png
+- type: cmu3DSurface
+  id: CMU3DShipGalleyArt76f1ead640d505dfe8c8
+  atlasIndex: 44794
+  texture: /Textures/CMU14/ThreeD/ShipGalleyRack/CMU3DShipGalleyArt76f1ead640d505dfe8c8.png

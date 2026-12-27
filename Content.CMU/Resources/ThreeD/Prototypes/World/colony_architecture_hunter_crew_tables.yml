@@ -1,0 +1,4500 @@
+- type: cmu3DModel
+  id: CMU3DHunterCrewTableLeft
+  label: Hunter crew monitor
+  status: draft
+  sourcePrototypes:
+  - CMUHunterShipPlacedComputerCrewMonitoringCrewNorthOffset4x1
+  referencePrototype: CMUHunterShipPlacedComputerCrewMonitoringCrewNorthOffset4x1
+  referenceRsi: CMU14/HunterShip/obj/structures/machinery/yautja_machines.rsi
+  referenceState: crew
+  referenceDirection: 1
+  sourceDirections: 4
+  sourcePinnedFacing: true
+  sourceSpriteOffset: 0.125,0.0313
+  groundOffset: 0.125,0.03125
+  placement: surface
+  parts: &id001
+  - label: monitor foot
+    min: -0.1875, -0.125, 0
+    max: 0.1875, 0.09375, 0.045
+    color: '#292729'
+  - label: rear display case rim 0
+    min: -0.28125, 0.34375, 0.045
+    max: 0.28125, 0.375, 0.368
+    color: '#383436'
+  - label: rear display case 0
+    min: -0.28125, 0.34375, 0.368
+    max: 0.28125, 0.375, 0.38
+    color: '#FFFFFF'
+    surface: CMU3DHunterCrewTableArtddfb1ba86be0f65e62cf
+    surfaceAxis: XY
+    unshaded: true
+  - label: rear display case rim 1
+    min: -0.3125, 0.09375, 0.045
+    max: 0.3125, 0.34375, 0.368
+    color: '#383436'
+  - label: rear display case 1
+    min: -0.3125, 0.09375, 0.368
+    max: 0.3125, 0.34375, 0.38
+    color: '#FFFFFF'
+    surface: CMU3DHunterCrewTableArte0d93b092e9b6f62c121
+    surfaceAxis: XY
+    unshaded: true
+  - label: rear display case rim 2
+    min: -0.3125, -0.0625, 0.045
+    max: 0.28125, 0.09375, 0.368
+    color: '#383436'
+  - label: rear display case 2
+    min: -0.3125, -0.0625, 0.368
+    max: 0.28125, 0.09375, 0.38
+    color: '#FFFFFF'
+    surface: CMU3DHunterCrewTableArtd0cb11bb6e4dc7b31c31
+    surfaceAxis: XY
+    unshaded: true
+  - label: control case rim 0
+    min: -0.3125, -0.1875, 0.045
+    max: 0.28125, -0.0625, 0.288
+    color: '#383436'
+  - label: control case 0
+    min: -0.3125, -0.1875, 0.288
+    max: 0.28125, -0.0625, 0.3
+    color: '#FFFFFF'
+    surface: CMU3DHunterCrewTableArt7172656960a70679611c
+    surfaceAxis: XY
+    unshaded: true
+  - label: control case rim 1
+    min: -0.28125, -0.21875, 0.045
+    max: 0.28125, -0.1875, 0.288
+    color: '#383436'
+  - label: control case 1
+    min: -0.28125, -0.21875, 0.288
+    max: 0.28125, -0.1875, 0.3
+    color: '#FFFFFF'
+    surface: CMU3DHunterCrewTableArtddfb1ba86be0f65e62cf
+    surfaceAxis: XY
+    unshaded: true
+  - label: side housing rim 0
+    min: -0.4375, 0.09375, 0.045
+    max: -0.3125, 0.125, 0.198
+    color: '#383436'
+  - label: side housing 0
+    min: -0.4375, 0.09375, 0.198
+    max: -0.3125, 0.125, 0.21
+    color: '#FFFFFF'
+    surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+    surfaceAxis: XY
+    unshaded: true
+  - label: side housing rim 1
+    min: -0.46875, -0.1875, 0.045
+    max: -0.3125, 0.09375, 0.198
+    color: '#383436'
+  - label: side housing 1
+    min: -0.46875, -0.1875, 0.198
+    max: -0.3125, 0.09375, 0.21
+    color: '#FFFFFF'
+    surface: CMU3DHunterCrewTableArt3b27d4e891b5078b8667
+    surfaceAxis: XY
+    unshaded: true
+  - label: side housing rim 2
+    min: -0.4375, -0.21875, 0.045
+    max: -0.3125, -0.1875, 0.198
+    color: '#383436'
+  - label: side housing 2
+    min: -0.4375, -0.21875, 0.198
+    max: -0.3125, -0.1875, 0.21
+    color: '#FFFFFF'
+    surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+    surfaceAxis: XY
+    unshaded: true
+  - label: shared housing rim 0
+    min: 0.3125, 0.09375, 0.045
+    max: 0.4375, 0.125, 0.168
+    color: '#383436'
+  - label: shared housing 0
+    min: 0.3125, 0.09375, 0.168
+    max: 0.4375, 0.125, 0.18
+    color: '#FFFFFF'
+    surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+    surfaceAxis: XY
+    unshaded: true
+  - label: shared housing rim 1
+    min: 0.28125, -0.1875, 0.045
+    max: 0.46875, 0.09375, 0.168
+    color: '#383436'
+  - label: shared housing 1
+    min: 0.28125, -0.1875, 0.168
+    max: 0.46875, 0.09375, 0.18
+    color: '#FFFFFF'
+    surface: CMU3DHunterCrewTableArt9b798ee96ddaf10674bf
+    surfaceAxis: XY
+    unshaded: true
+  - label: shared housing rim 2
+    min: 0.3125, -0.21875, 0.045
+    max: 0.4375, -0.1875, 0.168
+    color: '#383436'
+  - label: shared housing 2
+    min: 0.3125, -0.21875, 0.168
+    max: 0.4375, -0.1875, 0.18
+    color: '#FFFFFF'
+    surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+    surfaceAxis: XY
+    unshaded: true
+  spriteStates:
+    crew:
+      frames:
+      - parts: *id001
+      - parts:
+        - label: monitor foot
+          min: -0.1875, -0.125, 0
+          max: 0.1875, 0.09375, 0.045
+          color: '#292729'
+        - label: rear display case rim 0
+          min: -0.28125, 0.34375, 0.045
+          max: 0.28125, 0.375, 0.368
+          color: '#383436'
+        - label: rear display case 0
+          min: -0.28125, 0.34375, 0.368
+          max: 0.28125, 0.375, 0.38
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+          unshaded: true
+        - label: rear display case rim 1
+          min: -0.3125, 0.09375, 0.045
+          max: 0.3125, 0.34375, 0.368
+          color: '#383436'
+        - label: rear display case 1
+          min: -0.3125, 0.09375, 0.368
+          max: 0.3125, 0.34375, 0.38
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArte0d93b092e9b6f62c121
+          surfaceAxis: XY
+          unshaded: true
+        - label: rear display case rim 2
+          min: -0.3125, -0.0625, 0.045
+          max: 0.28125, 0.09375, 0.368
+          color: '#383436'
+        - label: rear display case 2
+          min: -0.3125, -0.0625, 0.368
+          max: 0.28125, 0.09375, 0.38
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArtd0cb11bb6e4dc7b31c31
+          surfaceAxis: XY
+          unshaded: true
+        - label: control case rim 0
+          min: -0.3125, -0.1875, 0.045
+          max: 0.28125, -0.0625, 0.288
+          color: '#383436'
+        - label: control case 0
+          min: -0.3125, -0.1875, 0.288
+          max: 0.28125, -0.0625, 0.3
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt7172656960a70679611c
+          surfaceAxis: XY
+          unshaded: true
+        - label: control case rim 1
+          min: -0.28125, -0.21875, 0.045
+          max: 0.28125, -0.1875, 0.288
+          color: '#383436'
+        - label: control case 1
+          min: -0.28125, -0.21875, 0.288
+          max: 0.28125, -0.1875, 0.3
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+          unshaded: true
+        - label: side housing rim 0
+          min: -0.4375, 0.09375, 0.045
+          max: -0.3125, 0.125, 0.198
+          color: '#383436'
+        - label: side housing 0
+          min: -0.4375, 0.09375, 0.198
+          max: -0.3125, 0.125, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+        - label: side housing rim 1
+          min: -0.46875, -0.1875, 0.045
+          max: -0.3125, 0.09375, 0.198
+          color: '#383436'
+        - label: side housing 1
+          min: -0.46875, -0.1875, 0.198
+          max: -0.3125, 0.09375, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt3b27d4e891b5078b8667
+          surfaceAxis: XY
+          unshaded: true
+        - label: side housing rim 2
+          min: -0.4375, -0.21875, 0.045
+          max: -0.3125, -0.1875, 0.198
+          color: '#383436'
+        - label: side housing 2
+          min: -0.4375, -0.21875, 0.198
+          max: -0.3125, -0.1875, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+        - label: shared housing rim 0
+          min: 0.3125, 0.09375, 0.045
+          max: 0.4375, 0.125, 0.168
+          color: '#383436'
+        - label: shared housing 0
+          min: 0.3125, 0.09375, 0.168
+          max: 0.4375, 0.125, 0.18
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+        - label: shared housing rim 1
+          min: 0.28125, -0.1875, 0.045
+          max: 0.46875, 0.09375, 0.168
+          color: '#383436'
+        - label: shared housing 1
+          min: 0.28125, -0.1875, 0.168
+          max: 0.46875, 0.09375, 0.18
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt9b798ee96ddaf10674bf
+          surfaceAxis: XY
+          unshaded: true
+        - label: shared housing rim 2
+          min: 0.3125, -0.21875, 0.045
+          max: 0.4375, -0.1875, 0.168
+          color: '#383436'
+        - label: shared housing 2
+          min: 0.3125, -0.21875, 0.168
+          max: 0.4375, -0.1875, 0.18
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+      - parts:
+        - label: monitor foot
+          min: -0.1875, -0.125, 0
+          max: 0.1875, 0.09375, 0.045
+          color: '#292729'
+        - label: rear display case rim 0
+          min: -0.28125, 0.34375, 0.045
+          max: 0.28125, 0.375, 0.368
+          color: '#383436'
+        - label: rear display case 0
+          min: -0.28125, 0.34375, 0.368
+          max: 0.28125, 0.375, 0.38
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+          unshaded: true
+        - label: rear display case rim 1
+          min: -0.3125, 0.09375, 0.045
+          max: 0.3125, 0.34375, 0.368
+          color: '#383436'
+        - label: rear display case 1
+          min: -0.3125, 0.09375, 0.368
+          max: 0.3125, 0.34375, 0.38
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArte0d93b092e9b6f62c121
+          surfaceAxis: XY
+          unshaded: true
+        - label: rear display case rim 2
+          min: -0.3125, -0.0625, 0.045
+          max: 0.28125, 0.09375, 0.368
+          color: '#383436'
+        - label: rear display case 2
+          min: -0.3125, -0.0625, 0.368
+          max: 0.28125, 0.09375, 0.38
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArtd0cb11bb6e4dc7b31c31
+          surfaceAxis: XY
+          unshaded: true
+        - label: control case rim 0
+          min: -0.3125, -0.1875, 0.045
+          max: 0.28125, -0.0625, 0.288
+          color: '#383436'
+        - label: control case 0
+          min: -0.3125, -0.1875, 0.288
+          max: 0.28125, -0.0625, 0.3
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt7172656960a70679611c
+          surfaceAxis: XY
+          unshaded: true
+        - label: control case rim 1
+          min: -0.28125, -0.21875, 0.045
+          max: 0.28125, -0.1875, 0.288
+          color: '#383436'
+        - label: control case 1
+          min: -0.28125, -0.21875, 0.288
+          max: 0.28125, -0.1875, 0.3
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+          unshaded: true
+        - label: side housing rim 0
+          min: -0.4375, 0.09375, 0.045
+          max: -0.3125, 0.125, 0.198
+          color: '#383436'
+        - label: side housing 0
+          min: -0.4375, 0.09375, 0.198
+          max: -0.3125, 0.125, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+        - label: side housing rim 1
+          min: -0.46875, -0.1875, 0.045
+          max: -0.3125, 0.09375, 0.198
+          color: '#383436'
+        - label: side housing 1
+          min: -0.46875, -0.1875, 0.198
+          max: -0.3125, 0.09375, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt3b27d4e891b5078b8667
+          surfaceAxis: XY
+          unshaded: true
+        - label: side housing rim 2
+          min: -0.4375, -0.21875, 0.045
+          max: -0.3125, -0.1875, 0.198
+          color: '#383436'
+        - label: side housing 2
+          min: -0.4375, -0.21875, 0.198
+          max: -0.3125, -0.1875, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+        - label: shared housing rim 0
+          min: 0.3125, 0.09375, 0.045
+          max: 0.4375, 0.125, 0.168
+          color: '#383436'
+        - label: shared housing 0
+          min: 0.3125, 0.09375, 0.168
+          max: 0.4375, 0.125, 0.18
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+        - label: shared housing rim 1
+          min: 0.28125, -0.1875, 0.045
+          max: 0.46875, 0.09375, 0.168
+          color: '#383436'
+        - label: shared housing 1
+          min: 0.28125, -0.1875, 0.168
+          max: 0.46875, 0.09375, 0.18
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt9b798ee96ddaf10674bf
+          surfaceAxis: XY
+          unshaded: true
+        - label: shared housing rim 2
+          min: 0.3125, -0.21875, 0.045
+          max: 0.4375, -0.1875, 0.168
+          color: '#383436'
+        - label: shared housing 2
+          min: 0.3125, -0.21875, 0.168
+          max: 0.4375, -0.1875, 0.18
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+      - parts:
+        - label: monitor foot
+          min: -0.1875, -0.125, 0
+          max: 0.1875, 0.09375, 0.045
+          color: '#292729'
+        - label: rear display case rim 0
+          min: -0.28125, 0.34375, 0.045
+          max: 0.28125, 0.375, 0.368
+          color: '#383436'
+        - label: rear display case 0
+          min: -0.28125, 0.34375, 0.368
+          max: 0.28125, 0.375, 0.38
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+          unshaded: true
+        - label: rear display case rim 1
+          min: -0.3125, 0.09375, 0.045
+          max: 0.3125, 0.34375, 0.368
+          color: '#383436'
+        - label: rear display case 1
+          min: -0.3125, 0.09375, 0.368
+          max: 0.3125, 0.34375, 0.38
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArte0d93b092e9b6f62c121
+          surfaceAxis: XY
+          unshaded: true
+        - label: rear display case rim 2
+          min: -0.3125, -0.0625, 0.045
+          max: 0.28125, 0.09375, 0.368
+          color: '#383436'
+        - label: rear display case 2
+          min: -0.3125, -0.0625, 0.368
+          max: 0.28125, 0.09375, 0.38
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArtd0cb11bb6e4dc7b31c31
+          surfaceAxis: XY
+          unshaded: true
+        - label: control case rim 0
+          min: -0.3125, -0.1875, 0.045
+          max: 0.28125, -0.0625, 0.288
+          color: '#383436'
+        - label: control case 0
+          min: -0.3125, -0.1875, 0.288
+          max: 0.28125, -0.0625, 0.3
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt7172656960a70679611c
+          surfaceAxis: XY
+          unshaded: true
+        - label: control case rim 1
+          min: -0.28125, -0.21875, 0.045
+          max: 0.28125, -0.1875, 0.288
+          color: '#383436'
+        - label: control case 1
+          min: -0.28125, -0.21875, 0.288
+          max: 0.28125, -0.1875, 0.3
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+          unshaded: true
+        - label: side housing rim 0
+          min: -0.4375, 0.09375, 0.045
+          max: -0.3125, 0.125, 0.198
+          color: '#383436'
+        - label: side housing 0
+          min: -0.4375, 0.09375, 0.198
+          max: -0.3125, 0.125, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+        - label: side housing rim 1
+          min: -0.46875, -0.1875, 0.045
+          max: -0.3125, 0.09375, 0.198
+          color: '#383436'
+        - label: side housing 1
+          min: -0.46875, -0.1875, 0.198
+          max: -0.3125, 0.09375, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt3b27d4e891b5078b8667
+          surfaceAxis: XY
+          unshaded: true
+        - label: side housing rim 2
+          min: -0.4375, -0.21875, 0.045
+          max: -0.3125, -0.1875, 0.198
+          color: '#383436'
+        - label: side housing 2
+          min: -0.4375, -0.21875, 0.198
+          max: -0.3125, -0.1875, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+        - label: shared housing rim 0
+          min: 0.3125, 0.09375, 0.045
+          max: 0.4375, 0.125, 0.168
+          color: '#383436'
+        - label: shared housing 0
+          min: 0.3125, 0.09375, 0.168
+          max: 0.4375, 0.125, 0.18
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+        - label: shared housing rim 1
+          min: 0.28125, -0.1875, 0.045
+          max: 0.46875, 0.09375, 0.168
+          color: '#383436'
+        - label: shared housing 1
+          min: 0.28125, -0.1875, 0.168
+          max: 0.46875, 0.09375, 0.18
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt9b798ee96ddaf10674bf
+          surfaceAxis: XY
+          unshaded: true
+        - label: shared housing rim 2
+          min: 0.3125, -0.21875, 0.045
+          max: 0.4375, -0.1875, 0.168
+          color: '#383436'
+        - label: shared housing 2
+          min: 0.3125, -0.21875, 0.168
+          max: 0.4375, -0.1875, 0.18
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+      - parts:
+        - label: monitor foot
+          min: -0.1875, -0.125, 0
+          max: 0.1875, 0.09375, 0.045
+          color: '#292729'
+        - label: rear display case rim 0
+          min: -0.28125, 0.34375, 0.045
+          max: 0.28125, 0.375, 0.368
+          color: '#383436'
+        - label: rear display case 0
+          min: -0.28125, 0.34375, 0.368
+          max: 0.28125, 0.375, 0.38
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+          unshaded: true
+        - label: rear display case rim 1
+          min: -0.3125, 0.09375, 0.045
+          max: 0.3125, 0.34375, 0.368
+          color: '#383436'
+        - label: rear display case 1
+          min: -0.3125, 0.09375, 0.368
+          max: 0.3125, 0.34375, 0.38
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArte0d93b092e9b6f62c121
+          surfaceAxis: XY
+          unshaded: true
+        - label: rear display case rim 2
+          min: -0.3125, -0.0625, 0.045
+          max: 0.28125, 0.09375, 0.368
+          color: '#383436'
+        - label: rear display case 2
+          min: -0.3125, -0.0625, 0.368
+          max: 0.28125, 0.09375, 0.38
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArtd0cb11bb6e4dc7b31c31
+          surfaceAxis: XY
+          unshaded: true
+        - label: control case rim 0
+          min: -0.3125, -0.1875, 0.045
+          max: 0.28125, -0.0625, 0.288
+          color: '#383436'
+        - label: control case 0
+          min: -0.3125, -0.1875, 0.288
+          max: 0.28125, -0.0625, 0.3
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt7172656960a70679611c
+          surfaceAxis: XY
+          unshaded: true
+        - label: control case rim 1
+          min: -0.28125, -0.21875, 0.045
+          max: 0.28125, -0.1875, 0.288
+          color: '#383436'
+        - label: control case 1
+          min: -0.28125, -0.21875, 0.288
+          max: 0.28125, -0.1875, 0.3
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+          unshaded: true
+        - label: side housing rim 0
+          min: -0.4375, 0.09375, 0.045
+          max: -0.3125, 0.125, 0.198
+          color: '#383436'
+        - label: side housing 0
+          min: -0.4375, 0.09375, 0.198
+          max: -0.3125, 0.125, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+        - label: side housing rim 1
+          min: -0.46875, -0.1875, 0.045
+          max: -0.3125, 0.09375, 0.198
+          color: '#383436'
+        - label: side housing 1
+          min: -0.46875, -0.1875, 0.198
+          max: -0.3125, 0.09375, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt3b27d4e891b5078b8667
+          surfaceAxis: XY
+          unshaded: true
+        - label: side housing rim 2
+          min: -0.4375, -0.21875, 0.045
+          max: -0.3125, -0.1875, 0.198
+          color: '#383436'
+        - label: side housing 2
+          min: -0.4375, -0.21875, 0.198
+          max: -0.3125, -0.1875, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+        - label: shared housing rim 0
+          min: 0.3125, 0.09375, 0.045
+          max: 0.4375, 0.125, 0.168
+          color: '#383436'
+        - label: shared housing 0
+          min: 0.3125, 0.09375, 0.168
+          max: 0.4375, 0.125, 0.18
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+        - label: shared housing rim 1
+          min: 0.28125, -0.1875, 0.045
+          max: 0.46875, 0.09375, 0.168
+          color: '#383436'
+        - label: shared housing 1
+          min: 0.28125, -0.1875, 0.168
+          max: 0.46875, 0.09375, 0.18
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt9b798ee96ddaf10674bf
+          surfaceAxis: XY
+          unshaded: true
+        - label: shared housing rim 2
+          min: 0.3125, -0.21875, 0.045
+          max: 0.4375, -0.1875, 0.168
+          color: '#383436'
+        - label: shared housing 2
+          min: 0.3125, -0.21875, 0.168
+          max: 0.4375, -0.1875, 0.18
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+      - parts:
+        - label: monitor foot
+          min: -0.1875, -0.125, 0
+          max: 0.1875, 0.09375, 0.045
+          color: '#292729'
+        - label: rear display case rim 0
+          min: -0.28125, 0.34375, 0.045
+          max: 0.28125, 0.375, 0.368
+          color: '#383436'
+        - label: rear display case 0
+          min: -0.28125, 0.34375, 0.368
+          max: 0.28125, 0.375, 0.38
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+          unshaded: true
+        - label: rear display case rim 1
+          min: -0.3125, 0.09375, 0.045
+          max: 0.3125, 0.34375, 0.368
+          color: '#383436'
+        - label: rear display case 1
+          min: -0.3125, 0.09375, 0.368
+          max: 0.3125, 0.34375, 0.38
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArte0d93b092e9b6f62c121
+          surfaceAxis: XY
+          unshaded: true
+        - label: rear display case rim 2
+          min: -0.3125, -0.0625, 0.045
+          max: 0.28125, 0.09375, 0.368
+          color: '#383436'
+        - label: rear display case 2
+          min: -0.3125, -0.0625, 0.368
+          max: 0.28125, 0.09375, 0.38
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArtd0cb11bb6e4dc7b31c31
+          surfaceAxis: XY
+          unshaded: true
+        - label: control case rim 0
+          min: -0.3125, -0.1875, 0.045
+          max: 0.28125, -0.0625, 0.288
+          color: '#383436'
+        - label: control case 0
+          min: -0.3125, -0.1875, 0.288
+          max: 0.28125, -0.0625, 0.3
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt7172656960a70679611c
+          surfaceAxis: XY
+          unshaded: true
+        - label: control case rim 1
+          min: -0.28125, -0.21875, 0.045
+          max: 0.28125, -0.1875, 0.288
+          color: '#383436'
+        - label: control case 1
+          min: -0.28125, -0.21875, 0.288
+          max: 0.28125, -0.1875, 0.3
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+          unshaded: true
+        - label: side housing rim 0
+          min: -0.4375, 0.09375, 0.045
+          max: -0.3125, 0.125, 0.198
+          color: '#383436'
+        - label: side housing 0
+          min: -0.4375, 0.09375, 0.198
+          max: -0.3125, 0.125, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+        - label: side housing rim 1
+          min: -0.46875, -0.1875, 0.045
+          max: -0.3125, 0.09375, 0.198
+          color: '#383436'
+        - label: side housing 1
+          min: -0.46875, -0.1875, 0.198
+          max: -0.3125, 0.09375, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt3b27d4e891b5078b8667
+          surfaceAxis: XY
+          unshaded: true
+        - label: side housing rim 2
+          min: -0.4375, -0.21875, 0.045
+          max: -0.3125, -0.1875, 0.198
+          color: '#383436'
+        - label: side housing 2
+          min: -0.4375, -0.21875, 0.198
+          max: -0.3125, -0.1875, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+        - label: shared housing rim 0
+          min: 0.3125, 0.09375, 0.045
+          max: 0.4375, 0.125, 0.168
+          color: '#383436'
+        - label: shared housing 0
+          min: 0.3125, 0.09375, 0.168
+          max: 0.4375, 0.125, 0.18
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+        - label: shared housing rim 1
+          min: 0.28125, -0.1875, 0.045
+          max: 0.46875, 0.09375, 0.168
+          color: '#383436'
+        - label: shared housing 1
+          min: 0.28125, -0.1875, 0.168
+          max: 0.46875, 0.09375, 0.18
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt9b798ee96ddaf10674bf
+          surfaceAxis: XY
+          unshaded: true
+        - label: shared housing rim 2
+          min: 0.3125, -0.21875, 0.045
+          max: 0.4375, -0.1875, 0.168
+          color: '#383436'
+        - label: shared housing 2
+          min: 0.3125, -0.21875, 0.168
+          max: 0.4375, -0.1875, 0.18
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+      - parts:
+        - label: monitor foot
+          min: -0.1875, -0.125, 0
+          max: 0.1875, 0.09375, 0.045
+          color: '#292729'
+        - label: rear display case rim 0
+          min: -0.28125, 0.34375, 0.045
+          max: 0.28125, 0.375, 0.368
+          color: '#383436'
+        - label: rear display case 0
+          min: -0.28125, 0.34375, 0.368
+          max: 0.28125, 0.375, 0.38
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+          unshaded: true
+        - label: rear display case rim 1
+          min: -0.3125, 0.09375, 0.045
+          max: 0.3125, 0.34375, 0.368
+          color: '#383436'
+        - label: rear display case 1
+          min: -0.3125, 0.09375, 0.368
+          max: 0.3125, 0.34375, 0.38
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArte0d93b092e9b6f62c121
+          surfaceAxis: XY
+          unshaded: true
+        - label: rear display case rim 2
+          min: -0.3125, -0.0625, 0.045
+          max: 0.28125, 0.09375, 0.368
+          color: '#383436'
+        - label: rear display case 2
+          min: -0.3125, -0.0625, 0.368
+          max: 0.28125, 0.09375, 0.38
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArtd0cb11bb6e4dc7b31c31
+          surfaceAxis: XY
+          unshaded: true
+        - label: control case rim 0
+          min: -0.3125, -0.1875, 0.045
+          max: 0.28125, -0.0625, 0.288
+          color: '#383436'
+        - label: control case 0
+          min: -0.3125, -0.1875, 0.288
+          max: 0.28125, -0.0625, 0.3
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt7172656960a70679611c
+          surfaceAxis: XY
+          unshaded: true
+        - label: control case rim 1
+          min: -0.28125, -0.21875, 0.045
+          max: 0.28125, -0.1875, 0.288
+          color: '#383436'
+        - label: control case 1
+          min: -0.28125, -0.21875, 0.288
+          max: 0.28125, -0.1875, 0.3
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+          unshaded: true
+        - label: side housing rim 0
+          min: -0.4375, 0.09375, 0.045
+          max: -0.3125, 0.125, 0.198
+          color: '#383436'
+        - label: side housing 0
+          min: -0.4375, 0.09375, 0.198
+          max: -0.3125, 0.125, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+        - label: side housing rim 1
+          min: -0.46875, -0.1875, 0.045
+          max: -0.3125, 0.09375, 0.198
+          color: '#383436'
+        - label: side housing 1
+          min: -0.46875, -0.1875, 0.198
+          max: -0.3125, 0.09375, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt3b27d4e891b5078b8667
+          surfaceAxis: XY
+          unshaded: true
+        - label: side housing rim 2
+          min: -0.4375, -0.21875, 0.045
+          max: -0.3125, -0.1875, 0.198
+          color: '#383436'
+        - label: side housing 2
+          min: -0.4375, -0.21875, 0.198
+          max: -0.3125, -0.1875, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+        - label: shared housing rim 0
+          min: 0.3125, 0.09375, 0.045
+          max: 0.4375, 0.125, 0.168
+          color: '#383436'
+        - label: shared housing 0
+          min: 0.3125, 0.09375, 0.168
+          max: 0.4375, 0.125, 0.18
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+        - label: shared housing rim 1
+          min: 0.28125, -0.1875, 0.045
+          max: 0.46875, 0.09375, 0.168
+          color: '#383436'
+        - label: shared housing 1
+          min: 0.28125, -0.1875, 0.168
+          max: 0.46875, 0.09375, 0.18
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt9b798ee96ddaf10674bf
+          surfaceAxis: XY
+          unshaded: true
+        - label: shared housing rim 2
+          min: 0.3125, -0.21875, 0.045
+          max: 0.4375, -0.1875, 0.168
+          color: '#383436'
+        - label: shared housing 2
+          min: 0.3125, -0.21875, 0.168
+          max: 0.4375, -0.1875, 0.18
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+      - parts:
+        - label: monitor foot
+          min: -0.1875, -0.125, 0
+          max: 0.1875, 0.09375, 0.045
+          color: '#292729'
+        - label: rear display case rim 0
+          min: -0.28125, 0.34375, 0.045
+          max: 0.28125, 0.375, 0.368
+          color: '#383436'
+        - label: rear display case 0
+          min: -0.28125, 0.34375, 0.368
+          max: 0.28125, 0.375, 0.38
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+          unshaded: true
+        - label: rear display case rim 1
+          min: -0.3125, 0.09375, 0.045
+          max: 0.3125, 0.34375, 0.368
+          color: '#383436'
+        - label: rear display case 1
+          min: -0.3125, 0.09375, 0.368
+          max: 0.3125, 0.34375, 0.38
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArte0d93b092e9b6f62c121
+          surfaceAxis: XY
+          unshaded: true
+        - label: rear display case rim 2
+          min: -0.3125, -0.0625, 0.045
+          max: 0.28125, 0.09375, 0.368
+          color: '#383436'
+        - label: rear display case 2
+          min: -0.3125, -0.0625, 0.368
+          max: 0.28125, 0.09375, 0.38
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArtd0cb11bb6e4dc7b31c31
+          surfaceAxis: XY
+          unshaded: true
+        - label: control case rim 0
+          min: -0.3125, -0.1875, 0.045
+          max: 0.28125, -0.0625, 0.288
+          color: '#383436'
+        - label: control case 0
+          min: -0.3125, -0.1875, 0.288
+          max: 0.28125, -0.0625, 0.3
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt7172656960a70679611c
+          surfaceAxis: XY
+          unshaded: true
+        - label: control case rim 1
+          min: -0.28125, -0.21875, 0.045
+          max: 0.28125, -0.1875, 0.288
+          color: '#383436'
+        - label: control case 1
+          min: -0.28125, -0.21875, 0.288
+          max: 0.28125, -0.1875, 0.3
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+          unshaded: true
+        - label: side housing rim 0
+          min: -0.4375, 0.09375, 0.045
+          max: -0.3125, 0.125, 0.198
+          color: '#383436'
+        - label: side housing 0
+          min: -0.4375, 0.09375, 0.198
+          max: -0.3125, 0.125, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+        - label: side housing rim 1
+          min: -0.46875, -0.1875, 0.045
+          max: -0.3125, 0.09375, 0.198
+          color: '#383436'
+        - label: side housing 1
+          min: -0.46875, -0.1875, 0.198
+          max: -0.3125, 0.09375, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt3b27d4e891b5078b8667
+          surfaceAxis: XY
+          unshaded: true
+        - label: side housing rim 2
+          min: -0.4375, -0.21875, 0.045
+          max: -0.3125, -0.1875, 0.198
+          color: '#383436'
+        - label: side housing 2
+          min: -0.4375, -0.21875, 0.198
+          max: -0.3125, -0.1875, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+        - label: shared housing rim 0
+          min: 0.3125, 0.09375, 0.045
+          max: 0.4375, 0.125, 0.168
+          color: '#383436'
+        - label: shared housing 0
+          min: 0.3125, 0.09375, 0.168
+          max: 0.4375, 0.125, 0.18
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+        - label: shared housing rim 1
+          min: 0.28125, -0.1875, 0.045
+          max: 0.46875, 0.09375, 0.168
+          color: '#383436'
+        - label: shared housing 1
+          min: 0.28125, -0.1875, 0.168
+          max: 0.46875, 0.09375, 0.18
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt9b798ee96ddaf10674bf
+          surfaceAxis: XY
+          unshaded: true
+        - label: shared housing rim 2
+          min: 0.3125, -0.21875, 0.045
+          max: 0.4375, -0.1875, 0.168
+          color: '#383436'
+        - label: shared housing 2
+          min: 0.3125, -0.21875, 0.168
+          max: 0.4375, -0.1875, 0.18
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+      - parts:
+        - label: monitor foot
+          min: -0.1875, -0.125, 0
+          max: 0.1875, 0.09375, 0.045
+          color: '#292729'
+        - label: rear display case rim 0
+          min: -0.28125, 0.34375, 0.045
+          max: 0.28125, 0.375, 0.368
+          color: '#383436'
+        - label: rear display case 0
+          min: -0.28125, 0.34375, 0.368
+          max: 0.28125, 0.375, 0.38
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+          unshaded: true
+        - label: rear display case rim 1
+          min: -0.3125, 0.09375, 0.045
+          max: 0.3125, 0.34375, 0.368
+          color: '#383436'
+        - label: rear display case 1
+          min: -0.3125, 0.09375, 0.368
+          max: 0.3125, 0.34375, 0.38
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArte0d93b092e9b6f62c121
+          surfaceAxis: XY
+          unshaded: true
+        - label: rear display case rim 2
+          min: -0.3125, -0.0625, 0.045
+          max: 0.28125, 0.09375, 0.368
+          color: '#383436'
+        - label: rear display case 2
+          min: -0.3125, -0.0625, 0.368
+          max: 0.28125, 0.09375, 0.38
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArtd0cb11bb6e4dc7b31c31
+          surfaceAxis: XY
+          unshaded: true
+        - label: control case rim 0
+          min: -0.3125, -0.1875, 0.045
+          max: 0.28125, -0.0625, 0.288
+          color: '#383436'
+        - label: control case 0
+          min: -0.3125, -0.1875, 0.288
+          max: 0.28125, -0.0625, 0.3
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt7172656960a70679611c
+          surfaceAxis: XY
+          unshaded: true
+        - label: control case rim 1
+          min: -0.28125, -0.21875, 0.045
+          max: 0.28125, -0.1875, 0.288
+          color: '#383436'
+        - label: control case 1
+          min: -0.28125, -0.21875, 0.288
+          max: 0.28125, -0.1875, 0.3
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+          unshaded: true
+        - label: side housing rim 0
+          min: -0.4375, 0.09375, 0.045
+          max: -0.3125, 0.125, 0.198
+          color: '#383436'
+        - label: side housing 0
+          min: -0.4375, 0.09375, 0.198
+          max: -0.3125, 0.125, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+        - label: side housing rim 1
+          min: -0.46875, -0.1875, 0.045
+          max: -0.3125, 0.09375, 0.198
+          color: '#383436'
+        - label: side housing 1
+          min: -0.46875, -0.1875, 0.198
+          max: -0.3125, 0.09375, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt3b27d4e891b5078b8667
+          surfaceAxis: XY
+          unshaded: true
+        - label: side housing rim 2
+          min: -0.4375, -0.21875, 0.045
+          max: -0.3125, -0.1875, 0.198
+          color: '#383436'
+        - label: side housing 2
+          min: -0.4375, -0.21875, 0.198
+          max: -0.3125, -0.1875, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+        - label: shared housing rim 0
+          min: 0.3125, 0.09375, 0.045
+          max: 0.4375, 0.125, 0.168
+          color: '#383436'
+        - label: shared housing 0
+          min: 0.3125, 0.09375, 0.168
+          max: 0.4375, 0.125, 0.18
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+        - label: shared housing rim 1
+          min: 0.28125, -0.1875, 0.045
+          max: 0.46875, 0.09375, 0.168
+          color: '#383436'
+        - label: shared housing 1
+          min: 0.28125, -0.1875, 0.168
+          max: 0.46875, 0.09375, 0.18
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt9b798ee96ddaf10674bf
+          surfaceAxis: XY
+          unshaded: true
+        - label: shared housing rim 2
+          min: 0.3125, -0.21875, 0.045
+          max: 0.4375, -0.1875, 0.168
+          color: '#383436'
+        - label: shared housing 2
+          min: 0.3125, -0.21875, 0.168
+          max: 0.4375, -0.1875, 0.18
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+      delays:
+      - 0.2
+      - 0.2
+      - 0.2
+      - 0.2
+      - 0.2
+      - 0.2
+      - 0.2
+      - 0.2
+      - 0.2
+  description: Saved crew monitor with one joined side housing across the table seam. The enclosed case depth, foot
+    and lid thickness are inferred.
+- type: cmu3DModel
+  id: CMU3DHunterCrewTableLeftShaded
+  label: Hunter crew monitor
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: CMUHunterShipPlacedComputerCrewMonitoringCrewNorthOffset4x1
+  referenceRsi: CMU14/HunterShip/obj/structures/machinery/yautja_machines.rsi
+  referenceState: crew
+  referenceDirection: 1
+  sourceDirections: 4
+  sourcePinnedFacing: true
+  sourceSpriteOffset: 0.125,0.0313
+  groundOffset: 0.125,0.03125
+  placement: surface
+  parts: &id002
+  - label: monitor foot
+    min: -0.1875, -0.125, 0
+    max: 0.1875, 0.09375, 0.045
+    color: '#292729'
+  - label: rear display case rim 0
+    min: -0.28125, 0.34375, 0.045
+    max: 0.28125, 0.375, 0.368
+    color: '#383436'
+  - label: rear display case 0
+    min: -0.28125, 0.34375, 0.368
+    max: 0.28125, 0.375, 0.38
+    color: '#FFFFFF'
+    surface: CMU3DHunterCrewTableArtddfb1ba86be0f65e62cf
+    surfaceAxis: XY
+  - label: rear display case rim 1
+    min: -0.3125, 0.09375, 0.045
+    max: 0.3125, 0.34375, 0.368
+    color: '#383436'
+  - label: rear display case 1
+    min: -0.3125, 0.09375, 0.368
+    max: 0.3125, 0.34375, 0.38
+    color: '#FFFFFF'
+    surface: CMU3DHunterCrewTableArte0d93b092e9b6f62c121
+    surfaceAxis: XY
+  - label: rear display case rim 2
+    min: -0.3125, -0.0625, 0.045
+    max: 0.28125, 0.09375, 0.368
+    color: '#383436'
+  - label: rear display case 2
+    min: -0.3125, -0.0625, 0.368
+    max: 0.28125, 0.09375, 0.38
+    color: '#FFFFFF'
+    surface: CMU3DHunterCrewTableArtd0cb11bb6e4dc7b31c31
+    surfaceAxis: XY
+  - label: control case rim 0
+    min: -0.3125, -0.1875, 0.045
+    max: 0.28125, -0.0625, 0.288
+    color: '#383436'
+  - label: control case 0
+    min: -0.3125, -0.1875, 0.288
+    max: 0.28125, -0.0625, 0.3
+    color: '#FFFFFF'
+    surface: CMU3DHunterCrewTableArt7172656960a70679611c
+    surfaceAxis: XY
+  - label: control case rim 1
+    min: -0.28125, -0.21875, 0.045
+    max: 0.28125, -0.1875, 0.288
+    color: '#383436'
+  - label: control case 1
+    min: -0.28125, -0.21875, 0.288
+    max: 0.28125, -0.1875, 0.3
+    color: '#FFFFFF'
+    surface: CMU3DHunterCrewTableArtddfb1ba86be0f65e62cf
+    surfaceAxis: XY
+  - label: side housing rim 0
+    min: -0.4375, 0.09375, 0.045
+    max: -0.3125, 0.125, 0.198
+    color: '#383436'
+  - label: side housing 0
+    min: -0.4375, 0.09375, 0.198
+    max: -0.3125, 0.125, 0.21
+    color: '#FFFFFF'
+    surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+    surfaceAxis: XY
+  - label: side housing rim 1
+    min: -0.46875, -0.1875, 0.045
+    max: -0.3125, 0.09375, 0.198
+    color: '#383436'
+  - label: side housing 1
+    min: -0.46875, -0.1875, 0.198
+    max: -0.3125, 0.09375, 0.21
+    color: '#FFFFFF'
+    surface: CMU3DHunterCrewTableArt3b27d4e891b5078b8667
+    surfaceAxis: XY
+  - label: side housing rim 2
+    min: -0.4375, -0.21875, 0.045
+    max: -0.3125, -0.1875, 0.198
+    color: '#383436'
+  - label: side housing 2
+    min: -0.4375, -0.21875, 0.198
+    max: -0.3125, -0.1875, 0.21
+    color: '#FFFFFF'
+    surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+    surfaceAxis: XY
+  - label: shared housing rim 0
+    min: 0.3125, 0.09375, 0.045
+    max: 0.4375, 0.125, 0.168
+    color: '#383436'
+  - label: shared housing 0
+    min: 0.3125, 0.09375, 0.168
+    max: 0.4375, 0.125, 0.18
+    color: '#FFFFFF'
+    surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+    surfaceAxis: XY
+  - label: shared housing rim 1
+    min: 0.28125, -0.1875, 0.045
+    max: 0.46875, 0.09375, 0.168
+    color: '#383436'
+  - label: shared housing 1
+    min: 0.28125, -0.1875, 0.168
+    max: 0.46875, 0.09375, 0.18
+    color: '#FFFFFF'
+    surface: CMU3DHunterCrewTableArt9b798ee96ddaf10674bf
+    surfaceAxis: XY
+  - label: shared housing rim 2
+    min: 0.3125, -0.21875, 0.045
+    max: 0.4375, -0.1875, 0.168
+    color: '#383436'
+  - label: shared housing 2
+    min: 0.3125, -0.21875, 0.168
+    max: 0.4375, -0.1875, 0.18
+    color: '#FFFFFF'
+    surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+    surfaceAxis: XY
+  spriteStates:
+    crew:
+      frames:
+      - parts: *id002
+      - parts:
+        - label: monitor foot
+          min: -0.1875, -0.125, 0
+          max: 0.1875, 0.09375, 0.045
+          color: '#292729'
+        - label: rear display case rim 0
+          min: -0.28125, 0.34375, 0.045
+          max: 0.28125, 0.375, 0.368
+          color: '#383436'
+        - label: rear display case 0
+          min: -0.28125, 0.34375, 0.368
+          max: 0.28125, 0.375, 0.38
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+        - label: rear display case rim 1
+          min: -0.3125, 0.09375, 0.045
+          max: 0.3125, 0.34375, 0.368
+          color: '#383436'
+        - label: rear display case 1
+          min: -0.3125, 0.09375, 0.368
+          max: 0.3125, 0.34375, 0.38
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArte0d93b092e9b6f62c121
+          surfaceAxis: XY
+        - label: rear display case rim 2
+          min: -0.3125, -0.0625, 0.045
+          max: 0.28125, 0.09375, 0.368
+          color: '#383436'
+        - label: rear display case 2
+          min: -0.3125, -0.0625, 0.368
+          max: 0.28125, 0.09375, 0.38
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArtd0cb11bb6e4dc7b31c31
+          surfaceAxis: XY
+        - label: control case rim 0
+          min: -0.3125, -0.1875, 0.045
+          max: 0.28125, -0.0625, 0.288
+          color: '#383436'
+        - label: control case 0
+          min: -0.3125, -0.1875, 0.288
+          max: 0.28125, -0.0625, 0.3
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt7172656960a70679611c
+          surfaceAxis: XY
+        - label: control case rim 1
+          min: -0.28125, -0.21875, 0.045
+          max: 0.28125, -0.1875, 0.288
+          color: '#383436'
+        - label: control case 1
+          min: -0.28125, -0.21875, 0.288
+          max: 0.28125, -0.1875, 0.3
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+        - label: side housing rim 0
+          min: -0.4375, 0.09375, 0.045
+          max: -0.3125, 0.125, 0.198
+          color: '#383436'
+        - label: side housing 0
+          min: -0.4375, 0.09375, 0.198
+          max: -0.3125, 0.125, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: side housing rim 1
+          min: -0.46875, -0.1875, 0.045
+          max: -0.3125, 0.09375, 0.198
+          color: '#383436'
+        - label: side housing 1
+          min: -0.46875, -0.1875, 0.198
+          max: -0.3125, 0.09375, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt3b27d4e891b5078b8667
+          surfaceAxis: XY
+        - label: side housing rim 2
+          min: -0.4375, -0.21875, 0.045
+          max: -0.3125, -0.1875, 0.198
+          color: '#383436'
+        - label: side housing 2
+          min: -0.4375, -0.21875, 0.198
+          max: -0.3125, -0.1875, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: shared housing rim 0
+          min: 0.3125, 0.09375, 0.045
+          max: 0.4375, 0.125, 0.168
+          color: '#383436'
+        - label: shared housing 0
+          min: 0.3125, 0.09375, 0.168
+          max: 0.4375, 0.125, 0.18
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: shared housing rim 1
+          min: 0.28125, -0.1875, 0.045
+          max: 0.46875, 0.09375, 0.168
+          color: '#383436'
+        - label: shared housing 1
+          min: 0.28125, -0.1875, 0.168
+          max: 0.46875, 0.09375, 0.18
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt9b798ee96ddaf10674bf
+          surfaceAxis: XY
+        - label: shared housing rim 2
+          min: 0.3125, -0.21875, 0.045
+          max: 0.4375, -0.1875, 0.168
+          color: '#383436'
+        - label: shared housing 2
+          min: 0.3125, -0.21875, 0.168
+          max: 0.4375, -0.1875, 0.18
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+      - parts:
+        - label: monitor foot
+          min: -0.1875, -0.125, 0
+          max: 0.1875, 0.09375, 0.045
+          color: '#292729'
+        - label: rear display case rim 0
+          min: -0.28125, 0.34375, 0.045
+          max: 0.28125, 0.375, 0.368
+          color: '#383436'
+        - label: rear display case 0
+          min: -0.28125, 0.34375, 0.368
+          max: 0.28125, 0.375, 0.38
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+        - label: rear display case rim 1
+          min: -0.3125, 0.09375, 0.045
+          max: 0.3125, 0.34375, 0.368
+          color: '#383436'
+        - label: rear display case 1
+          min: -0.3125, 0.09375, 0.368
+          max: 0.3125, 0.34375, 0.38
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArte0d93b092e9b6f62c121
+          surfaceAxis: XY
+        - label: rear display case rim 2
+          min: -0.3125, -0.0625, 0.045
+          max: 0.28125, 0.09375, 0.368
+          color: '#383436'
+        - label: rear display case 2
+          min: -0.3125, -0.0625, 0.368
+          max: 0.28125, 0.09375, 0.38
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArtd0cb11bb6e4dc7b31c31
+          surfaceAxis: XY
+        - label: control case rim 0
+          min: -0.3125, -0.1875, 0.045
+          max: 0.28125, -0.0625, 0.288
+          color: '#383436'
+        - label: control case 0
+          min: -0.3125, -0.1875, 0.288
+          max: 0.28125, -0.0625, 0.3
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt7172656960a70679611c
+          surfaceAxis: XY
+        - label: control case rim 1
+          min: -0.28125, -0.21875, 0.045
+          max: 0.28125, -0.1875, 0.288
+          color: '#383436'
+        - label: control case 1
+          min: -0.28125, -0.21875, 0.288
+          max: 0.28125, -0.1875, 0.3
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+        - label: side housing rim 0
+          min: -0.4375, 0.09375, 0.045
+          max: -0.3125, 0.125, 0.198
+          color: '#383436'
+        - label: side housing 0
+          min: -0.4375, 0.09375, 0.198
+          max: -0.3125, 0.125, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: side housing rim 1
+          min: -0.46875, -0.1875, 0.045
+          max: -0.3125, 0.09375, 0.198
+          color: '#383436'
+        - label: side housing 1
+          min: -0.46875, -0.1875, 0.198
+          max: -0.3125, 0.09375, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt3b27d4e891b5078b8667
+          surfaceAxis: XY
+        - label: side housing rim 2
+          min: -0.4375, -0.21875, 0.045
+          max: -0.3125, -0.1875, 0.198
+          color: '#383436'
+        - label: side housing 2
+          min: -0.4375, -0.21875, 0.198
+          max: -0.3125, -0.1875, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: shared housing rim 0
+          min: 0.3125, 0.09375, 0.045
+          max: 0.4375, 0.125, 0.168
+          color: '#383436'
+        - label: shared housing 0
+          min: 0.3125, 0.09375, 0.168
+          max: 0.4375, 0.125, 0.18
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: shared housing rim 1
+          min: 0.28125, -0.1875, 0.045
+          max: 0.46875, 0.09375, 0.168
+          color: '#383436'
+        - label: shared housing 1
+          min: 0.28125, -0.1875, 0.168
+          max: 0.46875, 0.09375, 0.18
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt9b798ee96ddaf10674bf
+          surfaceAxis: XY
+        - label: shared housing rim 2
+          min: 0.3125, -0.21875, 0.045
+          max: 0.4375, -0.1875, 0.168
+          color: '#383436'
+        - label: shared housing 2
+          min: 0.3125, -0.21875, 0.168
+          max: 0.4375, -0.1875, 0.18
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+      - parts:
+        - label: monitor foot
+          min: -0.1875, -0.125, 0
+          max: 0.1875, 0.09375, 0.045
+          color: '#292729'
+        - label: rear display case rim 0
+          min: -0.28125, 0.34375, 0.045
+          max: 0.28125, 0.375, 0.368
+          color: '#383436'
+        - label: rear display case 0
+          min: -0.28125, 0.34375, 0.368
+          max: 0.28125, 0.375, 0.38
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+        - label: rear display case rim 1
+          min: -0.3125, 0.09375, 0.045
+          max: 0.3125, 0.34375, 0.368
+          color: '#383436'
+        - label: rear display case 1
+          min: -0.3125, 0.09375, 0.368
+          max: 0.3125, 0.34375, 0.38
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArte0d93b092e9b6f62c121
+          surfaceAxis: XY
+        - label: rear display case rim 2
+          min: -0.3125, -0.0625, 0.045
+          max: 0.28125, 0.09375, 0.368
+          color: '#383436'
+        - label: rear display case 2
+          min: -0.3125, -0.0625, 0.368
+          max: 0.28125, 0.09375, 0.38
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArtd0cb11bb6e4dc7b31c31
+          surfaceAxis: XY
+        - label: control case rim 0
+          min: -0.3125, -0.1875, 0.045
+          max: 0.28125, -0.0625, 0.288
+          color: '#383436'
+        - label: control case 0
+          min: -0.3125, -0.1875, 0.288
+          max: 0.28125, -0.0625, 0.3
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt7172656960a70679611c
+          surfaceAxis: XY
+        - label: control case rim 1
+          min: -0.28125, -0.21875, 0.045
+          max: 0.28125, -0.1875, 0.288
+          color: '#383436'
+        - label: control case 1
+          min: -0.28125, -0.21875, 0.288
+          max: 0.28125, -0.1875, 0.3
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+        - label: side housing rim 0
+          min: -0.4375, 0.09375, 0.045
+          max: -0.3125, 0.125, 0.198
+          color: '#383436'
+        - label: side housing 0
+          min: -0.4375, 0.09375, 0.198
+          max: -0.3125, 0.125, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: side housing rim 1
+          min: -0.46875, -0.1875, 0.045
+          max: -0.3125, 0.09375, 0.198
+          color: '#383436'
+        - label: side housing 1
+          min: -0.46875, -0.1875, 0.198
+          max: -0.3125, 0.09375, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt3b27d4e891b5078b8667
+          surfaceAxis: XY
+        - label: side housing rim 2
+          min: -0.4375, -0.21875, 0.045
+          max: -0.3125, -0.1875, 0.198
+          color: '#383436'
+        - label: side housing 2
+          min: -0.4375, -0.21875, 0.198
+          max: -0.3125, -0.1875, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: shared housing rim 0
+          min: 0.3125, 0.09375, 0.045
+          max: 0.4375, 0.125, 0.168
+          color: '#383436'
+        - label: shared housing 0
+          min: 0.3125, 0.09375, 0.168
+          max: 0.4375, 0.125, 0.18
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: shared housing rim 1
+          min: 0.28125, -0.1875, 0.045
+          max: 0.46875, 0.09375, 0.168
+          color: '#383436'
+        - label: shared housing 1
+          min: 0.28125, -0.1875, 0.168
+          max: 0.46875, 0.09375, 0.18
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt9b798ee96ddaf10674bf
+          surfaceAxis: XY
+        - label: shared housing rim 2
+          min: 0.3125, -0.21875, 0.045
+          max: 0.4375, -0.1875, 0.168
+          color: '#383436'
+        - label: shared housing 2
+          min: 0.3125, -0.21875, 0.168
+          max: 0.4375, -0.1875, 0.18
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+      - parts:
+        - label: monitor foot
+          min: -0.1875, -0.125, 0
+          max: 0.1875, 0.09375, 0.045
+          color: '#292729'
+        - label: rear display case rim 0
+          min: -0.28125, 0.34375, 0.045
+          max: 0.28125, 0.375, 0.368
+          color: '#383436'
+        - label: rear display case 0
+          min: -0.28125, 0.34375, 0.368
+          max: 0.28125, 0.375, 0.38
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+        - label: rear display case rim 1
+          min: -0.3125, 0.09375, 0.045
+          max: 0.3125, 0.34375, 0.368
+          color: '#383436'
+        - label: rear display case 1
+          min: -0.3125, 0.09375, 0.368
+          max: 0.3125, 0.34375, 0.38
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArte0d93b092e9b6f62c121
+          surfaceAxis: XY
+        - label: rear display case rim 2
+          min: -0.3125, -0.0625, 0.045
+          max: 0.28125, 0.09375, 0.368
+          color: '#383436'
+        - label: rear display case 2
+          min: -0.3125, -0.0625, 0.368
+          max: 0.28125, 0.09375, 0.38
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArtd0cb11bb6e4dc7b31c31
+          surfaceAxis: XY
+        - label: control case rim 0
+          min: -0.3125, -0.1875, 0.045
+          max: 0.28125, -0.0625, 0.288
+          color: '#383436'
+        - label: control case 0
+          min: -0.3125, -0.1875, 0.288
+          max: 0.28125, -0.0625, 0.3
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt7172656960a70679611c
+          surfaceAxis: XY
+        - label: control case rim 1
+          min: -0.28125, -0.21875, 0.045
+          max: 0.28125, -0.1875, 0.288
+          color: '#383436'
+        - label: control case 1
+          min: -0.28125, -0.21875, 0.288
+          max: 0.28125, -0.1875, 0.3
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+        - label: side housing rim 0
+          min: -0.4375, 0.09375, 0.045
+          max: -0.3125, 0.125, 0.198
+          color: '#383436'
+        - label: side housing 0
+          min: -0.4375, 0.09375, 0.198
+          max: -0.3125, 0.125, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: side housing rim 1
+          min: -0.46875, -0.1875, 0.045
+          max: -0.3125, 0.09375, 0.198
+          color: '#383436'
+        - label: side housing 1
+          min: -0.46875, -0.1875, 0.198
+          max: -0.3125, 0.09375, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt3b27d4e891b5078b8667
+          surfaceAxis: XY
+        - label: side housing rim 2
+          min: -0.4375, -0.21875, 0.045
+          max: -0.3125, -0.1875, 0.198
+          color: '#383436'
+        - label: side housing 2
+          min: -0.4375, -0.21875, 0.198
+          max: -0.3125, -0.1875, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: shared housing rim 0
+          min: 0.3125, 0.09375, 0.045
+          max: 0.4375, 0.125, 0.168
+          color: '#383436'
+        - label: shared housing 0
+          min: 0.3125, 0.09375, 0.168
+          max: 0.4375, 0.125, 0.18
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: shared housing rim 1
+          min: 0.28125, -0.1875, 0.045
+          max: 0.46875, 0.09375, 0.168
+          color: '#383436'
+        - label: shared housing 1
+          min: 0.28125, -0.1875, 0.168
+          max: 0.46875, 0.09375, 0.18
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt9b798ee96ddaf10674bf
+          surfaceAxis: XY
+        - label: shared housing rim 2
+          min: 0.3125, -0.21875, 0.045
+          max: 0.4375, -0.1875, 0.168
+          color: '#383436'
+        - label: shared housing 2
+          min: 0.3125, -0.21875, 0.168
+          max: 0.4375, -0.1875, 0.18
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+      - parts:
+        - label: monitor foot
+          min: -0.1875, -0.125, 0
+          max: 0.1875, 0.09375, 0.045
+          color: '#292729'
+        - label: rear display case rim 0
+          min: -0.28125, 0.34375, 0.045
+          max: 0.28125, 0.375, 0.368
+          color: '#383436'
+        - label: rear display case 0
+          min: -0.28125, 0.34375, 0.368
+          max: 0.28125, 0.375, 0.38
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+        - label: rear display case rim 1
+          min: -0.3125, 0.09375, 0.045
+          max: 0.3125, 0.34375, 0.368
+          color: '#383436'
+        - label: rear display case 1
+          min: -0.3125, 0.09375, 0.368
+          max: 0.3125, 0.34375, 0.38
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArte0d93b092e9b6f62c121
+          surfaceAxis: XY
+        - label: rear display case rim 2
+          min: -0.3125, -0.0625, 0.045
+          max: 0.28125, 0.09375, 0.368
+          color: '#383436'
+        - label: rear display case 2
+          min: -0.3125, -0.0625, 0.368
+          max: 0.28125, 0.09375, 0.38
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArtd0cb11bb6e4dc7b31c31
+          surfaceAxis: XY
+        - label: control case rim 0
+          min: -0.3125, -0.1875, 0.045
+          max: 0.28125, -0.0625, 0.288
+          color: '#383436'
+        - label: control case 0
+          min: -0.3125, -0.1875, 0.288
+          max: 0.28125, -0.0625, 0.3
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt7172656960a70679611c
+          surfaceAxis: XY
+        - label: control case rim 1
+          min: -0.28125, -0.21875, 0.045
+          max: 0.28125, -0.1875, 0.288
+          color: '#383436'
+        - label: control case 1
+          min: -0.28125, -0.21875, 0.288
+          max: 0.28125, -0.1875, 0.3
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+        - label: side housing rim 0
+          min: -0.4375, 0.09375, 0.045
+          max: -0.3125, 0.125, 0.198
+          color: '#383436'
+        - label: side housing 0
+          min: -0.4375, 0.09375, 0.198
+          max: -0.3125, 0.125, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: side housing rim 1
+          min: -0.46875, -0.1875, 0.045
+          max: -0.3125, 0.09375, 0.198
+          color: '#383436'
+        - label: side housing 1
+          min: -0.46875, -0.1875, 0.198
+          max: -0.3125, 0.09375, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt3b27d4e891b5078b8667
+          surfaceAxis: XY
+        - label: side housing rim 2
+          min: -0.4375, -0.21875, 0.045
+          max: -0.3125, -0.1875, 0.198
+          color: '#383436'
+        - label: side housing 2
+          min: -0.4375, -0.21875, 0.198
+          max: -0.3125, -0.1875, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: shared housing rim 0
+          min: 0.3125, 0.09375, 0.045
+          max: 0.4375, 0.125, 0.168
+          color: '#383436'
+        - label: shared housing 0
+          min: 0.3125, 0.09375, 0.168
+          max: 0.4375, 0.125, 0.18
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: shared housing rim 1
+          min: 0.28125, -0.1875, 0.045
+          max: 0.46875, 0.09375, 0.168
+          color: '#383436'
+        - label: shared housing 1
+          min: 0.28125, -0.1875, 0.168
+          max: 0.46875, 0.09375, 0.18
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt9b798ee96ddaf10674bf
+          surfaceAxis: XY
+        - label: shared housing rim 2
+          min: 0.3125, -0.21875, 0.045
+          max: 0.4375, -0.1875, 0.168
+          color: '#383436'
+        - label: shared housing 2
+          min: 0.3125, -0.21875, 0.168
+          max: 0.4375, -0.1875, 0.18
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+      - parts:
+        - label: monitor foot
+          min: -0.1875, -0.125, 0
+          max: 0.1875, 0.09375, 0.045
+          color: '#292729'
+        - label: rear display case rim 0
+          min: -0.28125, 0.34375, 0.045
+          max: 0.28125, 0.375, 0.368
+          color: '#383436'
+        - label: rear display case 0
+          min: -0.28125, 0.34375, 0.368
+          max: 0.28125, 0.375, 0.38
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+        - label: rear display case rim 1
+          min: -0.3125, 0.09375, 0.045
+          max: 0.3125, 0.34375, 0.368
+          color: '#383436'
+        - label: rear display case 1
+          min: -0.3125, 0.09375, 0.368
+          max: 0.3125, 0.34375, 0.38
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArte0d93b092e9b6f62c121
+          surfaceAxis: XY
+        - label: rear display case rim 2
+          min: -0.3125, -0.0625, 0.045
+          max: 0.28125, 0.09375, 0.368
+          color: '#383436'
+        - label: rear display case 2
+          min: -0.3125, -0.0625, 0.368
+          max: 0.28125, 0.09375, 0.38
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArtd0cb11bb6e4dc7b31c31
+          surfaceAxis: XY
+        - label: control case rim 0
+          min: -0.3125, -0.1875, 0.045
+          max: 0.28125, -0.0625, 0.288
+          color: '#383436'
+        - label: control case 0
+          min: -0.3125, -0.1875, 0.288
+          max: 0.28125, -0.0625, 0.3
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt7172656960a70679611c
+          surfaceAxis: XY
+        - label: control case rim 1
+          min: -0.28125, -0.21875, 0.045
+          max: 0.28125, -0.1875, 0.288
+          color: '#383436'
+        - label: control case 1
+          min: -0.28125, -0.21875, 0.288
+          max: 0.28125, -0.1875, 0.3
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+        - label: side housing rim 0
+          min: -0.4375, 0.09375, 0.045
+          max: -0.3125, 0.125, 0.198
+          color: '#383436'
+        - label: side housing 0
+          min: -0.4375, 0.09375, 0.198
+          max: -0.3125, 0.125, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: side housing rim 1
+          min: -0.46875, -0.1875, 0.045
+          max: -0.3125, 0.09375, 0.198
+          color: '#383436'
+        - label: side housing 1
+          min: -0.46875, -0.1875, 0.198
+          max: -0.3125, 0.09375, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt3b27d4e891b5078b8667
+          surfaceAxis: XY
+        - label: side housing rim 2
+          min: -0.4375, -0.21875, 0.045
+          max: -0.3125, -0.1875, 0.198
+          color: '#383436'
+        - label: side housing 2
+          min: -0.4375, -0.21875, 0.198
+          max: -0.3125, -0.1875, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: shared housing rim 0
+          min: 0.3125, 0.09375, 0.045
+          max: 0.4375, 0.125, 0.168
+          color: '#383436'
+        - label: shared housing 0
+          min: 0.3125, 0.09375, 0.168
+          max: 0.4375, 0.125, 0.18
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: shared housing rim 1
+          min: 0.28125, -0.1875, 0.045
+          max: 0.46875, 0.09375, 0.168
+          color: '#383436'
+        - label: shared housing 1
+          min: 0.28125, -0.1875, 0.168
+          max: 0.46875, 0.09375, 0.18
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt9b798ee96ddaf10674bf
+          surfaceAxis: XY
+        - label: shared housing rim 2
+          min: 0.3125, -0.21875, 0.045
+          max: 0.4375, -0.1875, 0.168
+          color: '#383436'
+        - label: shared housing 2
+          min: 0.3125, -0.21875, 0.168
+          max: 0.4375, -0.1875, 0.18
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+      - parts:
+        - label: monitor foot
+          min: -0.1875, -0.125, 0
+          max: 0.1875, 0.09375, 0.045
+          color: '#292729'
+        - label: rear display case rim 0
+          min: -0.28125, 0.34375, 0.045
+          max: 0.28125, 0.375, 0.368
+          color: '#383436'
+        - label: rear display case 0
+          min: -0.28125, 0.34375, 0.368
+          max: 0.28125, 0.375, 0.38
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+        - label: rear display case rim 1
+          min: -0.3125, 0.09375, 0.045
+          max: 0.3125, 0.34375, 0.368
+          color: '#383436'
+        - label: rear display case 1
+          min: -0.3125, 0.09375, 0.368
+          max: 0.3125, 0.34375, 0.38
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArte0d93b092e9b6f62c121
+          surfaceAxis: XY
+        - label: rear display case rim 2
+          min: -0.3125, -0.0625, 0.045
+          max: 0.28125, 0.09375, 0.368
+          color: '#383436'
+        - label: rear display case 2
+          min: -0.3125, -0.0625, 0.368
+          max: 0.28125, 0.09375, 0.38
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArtd0cb11bb6e4dc7b31c31
+          surfaceAxis: XY
+        - label: control case rim 0
+          min: -0.3125, -0.1875, 0.045
+          max: 0.28125, -0.0625, 0.288
+          color: '#383436'
+        - label: control case 0
+          min: -0.3125, -0.1875, 0.288
+          max: 0.28125, -0.0625, 0.3
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt7172656960a70679611c
+          surfaceAxis: XY
+        - label: control case rim 1
+          min: -0.28125, -0.21875, 0.045
+          max: 0.28125, -0.1875, 0.288
+          color: '#383436'
+        - label: control case 1
+          min: -0.28125, -0.21875, 0.288
+          max: 0.28125, -0.1875, 0.3
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+        - label: side housing rim 0
+          min: -0.4375, 0.09375, 0.045
+          max: -0.3125, 0.125, 0.198
+          color: '#383436'
+        - label: side housing 0
+          min: -0.4375, 0.09375, 0.198
+          max: -0.3125, 0.125, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: side housing rim 1
+          min: -0.46875, -0.1875, 0.045
+          max: -0.3125, 0.09375, 0.198
+          color: '#383436'
+        - label: side housing 1
+          min: -0.46875, -0.1875, 0.198
+          max: -0.3125, 0.09375, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt3b27d4e891b5078b8667
+          surfaceAxis: XY
+        - label: side housing rim 2
+          min: -0.4375, -0.21875, 0.045
+          max: -0.3125, -0.1875, 0.198
+          color: '#383436'
+        - label: side housing 2
+          min: -0.4375, -0.21875, 0.198
+          max: -0.3125, -0.1875, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: shared housing rim 0
+          min: 0.3125, 0.09375, 0.045
+          max: 0.4375, 0.125, 0.168
+          color: '#383436'
+        - label: shared housing 0
+          min: 0.3125, 0.09375, 0.168
+          max: 0.4375, 0.125, 0.18
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: shared housing rim 1
+          min: 0.28125, -0.1875, 0.045
+          max: 0.46875, 0.09375, 0.168
+          color: '#383436'
+        - label: shared housing 1
+          min: 0.28125, -0.1875, 0.168
+          max: 0.46875, 0.09375, 0.18
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt9b798ee96ddaf10674bf
+          surfaceAxis: XY
+        - label: shared housing rim 2
+          min: 0.3125, -0.21875, 0.045
+          max: 0.4375, -0.1875, 0.168
+          color: '#383436'
+        - label: shared housing 2
+          min: 0.3125, -0.21875, 0.168
+          max: 0.4375, -0.1875, 0.18
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+      - parts:
+        - label: monitor foot
+          min: -0.1875, -0.125, 0
+          max: 0.1875, 0.09375, 0.045
+          color: '#292729'
+        - label: rear display case rim 0
+          min: -0.28125, 0.34375, 0.045
+          max: 0.28125, 0.375, 0.368
+          color: '#383436'
+        - label: rear display case 0
+          min: -0.28125, 0.34375, 0.368
+          max: 0.28125, 0.375, 0.38
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+        - label: rear display case rim 1
+          min: -0.3125, 0.09375, 0.045
+          max: 0.3125, 0.34375, 0.368
+          color: '#383436'
+        - label: rear display case 1
+          min: -0.3125, 0.09375, 0.368
+          max: 0.3125, 0.34375, 0.38
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArte0d93b092e9b6f62c121
+          surfaceAxis: XY
+        - label: rear display case rim 2
+          min: -0.3125, -0.0625, 0.045
+          max: 0.28125, 0.09375, 0.368
+          color: '#383436'
+        - label: rear display case 2
+          min: -0.3125, -0.0625, 0.368
+          max: 0.28125, 0.09375, 0.38
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArtd0cb11bb6e4dc7b31c31
+          surfaceAxis: XY
+        - label: control case rim 0
+          min: -0.3125, -0.1875, 0.045
+          max: 0.28125, -0.0625, 0.288
+          color: '#383436'
+        - label: control case 0
+          min: -0.3125, -0.1875, 0.288
+          max: 0.28125, -0.0625, 0.3
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt7172656960a70679611c
+          surfaceAxis: XY
+        - label: control case rim 1
+          min: -0.28125, -0.21875, 0.045
+          max: 0.28125, -0.1875, 0.288
+          color: '#383436'
+        - label: control case 1
+          min: -0.28125, -0.21875, 0.288
+          max: 0.28125, -0.1875, 0.3
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+        - label: side housing rim 0
+          min: -0.4375, 0.09375, 0.045
+          max: -0.3125, 0.125, 0.198
+          color: '#383436'
+        - label: side housing 0
+          min: -0.4375, 0.09375, 0.198
+          max: -0.3125, 0.125, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: side housing rim 1
+          min: -0.46875, -0.1875, 0.045
+          max: -0.3125, 0.09375, 0.198
+          color: '#383436'
+        - label: side housing 1
+          min: -0.46875, -0.1875, 0.198
+          max: -0.3125, 0.09375, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt3b27d4e891b5078b8667
+          surfaceAxis: XY
+        - label: side housing rim 2
+          min: -0.4375, -0.21875, 0.045
+          max: -0.3125, -0.1875, 0.198
+          color: '#383436'
+        - label: side housing 2
+          min: -0.4375, -0.21875, 0.198
+          max: -0.3125, -0.1875, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: shared housing rim 0
+          min: 0.3125, 0.09375, 0.045
+          max: 0.4375, 0.125, 0.168
+          color: '#383436'
+        - label: shared housing 0
+          min: 0.3125, 0.09375, 0.168
+          max: 0.4375, 0.125, 0.18
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: shared housing rim 1
+          min: 0.28125, -0.1875, 0.045
+          max: 0.46875, 0.09375, 0.168
+          color: '#383436'
+        - label: shared housing 1
+          min: 0.28125, -0.1875, 0.168
+          max: 0.46875, 0.09375, 0.18
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt9b798ee96ddaf10674bf
+          surfaceAxis: XY
+        - label: shared housing rim 2
+          min: 0.3125, -0.21875, 0.045
+          max: 0.4375, -0.1875, 0.168
+          color: '#383436'
+        - label: shared housing 2
+          min: 0.3125, -0.21875, 0.168
+          max: 0.4375, -0.1875, 0.18
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+      delays:
+      - 0.2
+      - 0.2
+      - 0.2
+      - 0.2
+      - 0.2
+      - 0.2
+      - 0.2
+      - 0.2
+      - 0.2
+  description: Saved crew monitor with one joined side housing across the table seam. The enclosed case depth, foot
+    and lid thickness are inferred.
+- type: cmu3DModel
+  id: CMU3DHunterCrewTableRight
+  label: Hunter crew monitor
+  status: draft
+  sourcePrototypes:
+  - CMUHunterShipPlacedComputerCrewMonitoringCrewNorthOffset28x1
+  referencePrototype: CMUHunterShipPlacedComputerCrewMonitoringCrewNorthOffset28x1
+  referenceRsi: CMU14/HunterShip/obj/structures/machinery/yautja_machines.rsi
+  referenceState: crew
+  referenceDirection: 1
+  sourceDirections: 4
+  sourcePinnedFacing: true
+  sourceSpriteOffset: 0.875,0.0313
+  groundOffset: 0.875,0.03125
+  placement: surface
+  parts: &id003
+  - label: monitor foot
+    min: -0.1875, -0.125, 0
+    max: 0.1875, 0.09375, 0.045
+    color: '#292729'
+  - label: rear display case rim 0
+    min: -0.28125, 0.34375, 0.045
+    max: 0.28125, 0.375, 0.368
+    color: '#383436'
+  - label: rear display case 0
+    min: -0.28125, 0.34375, 0.368
+    max: 0.28125, 0.375, 0.38
+    color: '#FFFFFF'
+    surface: CMU3DHunterCrewTableArtddfb1ba86be0f65e62cf
+    surfaceAxis: XY
+    unshaded: true
+  - label: rear display case rim 1
+    min: -0.3125, 0.09375, 0.045
+    max: 0.3125, 0.34375, 0.368
+    color: '#383436'
+  - label: rear display case 1
+    min: -0.3125, 0.09375, 0.368
+    max: 0.3125, 0.34375, 0.38
+    color: '#FFFFFF'
+    surface: CMU3DHunterCrewTableArte0d93b092e9b6f62c121
+    surfaceAxis: XY
+    unshaded: true
+  - label: rear display case rim 2
+    min: -0.28125, -0.0625, 0.045
+    max: 0.3125, 0.09375, 0.368
+    color: '#383436'
+  - label: rear display case 2
+    min: -0.28125, -0.0625, 0.368
+    max: 0.3125, 0.09375, 0.38
+    color: '#FFFFFF'
+    surface: CMU3DHunterCrewTableArt5675b9e0d7da02acdb9a
+    surfaceAxis: XY
+    unshaded: true
+  - label: control case rim 0
+    min: -0.28125, -0.1875, 0.045
+    max: 0.3125, -0.0625, 0.288
+    color: '#383436'
+  - label: control case 0
+    min: -0.28125, -0.1875, 0.288
+    max: 0.3125, -0.0625, 0.3
+    color: '#FFFFFF'
+    surface: CMU3DHunterCrewTableArt4f5f8d13b860422de744
+    surfaceAxis: XY
+    unshaded: true
+  - label: control case rim 1
+    min: -0.28125, -0.21875, 0.045
+    max: 0.28125, -0.1875, 0.288
+    color: '#383436'
+  - label: control case 1
+    min: -0.28125, -0.21875, 0.288
+    max: 0.28125, -0.1875, 0.3
+    color: '#FFFFFF'
+    surface: CMU3DHunterCrewTableArtddfb1ba86be0f65e62cf
+    surfaceAxis: XY
+    unshaded: true
+  - label: side housing rim 0
+    min: 0.3125, 0.09375, 0.045
+    max: 0.4375, 0.125, 0.198
+    color: '#383436'
+  - label: side housing 0
+    min: 0.3125, 0.09375, 0.198
+    max: 0.4375, 0.125, 0.21
+    color: '#FFFFFF'
+    surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+    surfaceAxis: XY
+    unshaded: true
+  - label: side housing rim 1
+    min: 0.3125, -0.1875, 0.045
+    max: 0.46875, 0.09375, 0.198
+    color: '#383436'
+  - label: side housing 1
+    min: 0.3125, -0.1875, 0.198
+    max: 0.46875, 0.09375, 0.21
+    color: '#FFFFFF'
+    surface: CMU3DHunterCrewTableArta6a0e631d18d26030e25
+    surfaceAxis: XY
+    unshaded: true
+  - label: side housing rim 2
+    min: 0.3125, -0.21875, 0.045
+    max: 0.4375, -0.1875, 0.198
+    color: '#383436'
+  - label: side housing 2
+    min: 0.3125, -0.21875, 0.198
+    max: 0.4375, -0.1875, 0.21
+    color: '#FFFFFF'
+    surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+    surfaceAxis: XY
+    unshaded: true
+  - label: shared cover rim 0
+    min: -0.4375, 0.09375, 0.18
+    max: -0.3125, 0.125, 0.198
+    color: '#383436'
+  - label: shared cover 0
+    min: -0.4375, 0.09375, 0.198
+    max: -0.3125, 0.125, 0.21
+    color: '#FFFFFF'
+    surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+    surfaceAxis: XY
+    unshaded: true
+  - label: shared cover rim 1
+    min: -0.46875, -0.1875, 0.18
+    max: -0.28125, 0.09375, 0.198
+    color: '#383436'
+  - label: shared cover 1
+    min: -0.46875, -0.1875, 0.198
+    max: -0.28125, 0.09375, 0.21
+    color: '#FFFFFF'
+    surface: CMU3DHunterCrewTableArt9b798ee96ddaf10674bf
+    surfaceAxis: XY
+    unshaded: true
+  - label: shared cover rim 2
+    min: -0.4375, -0.21875, 0.18
+    max: -0.3125, -0.1875, 0.198
+    color: '#383436'
+  - label: shared cover 2
+    min: -0.4375, -0.21875, 0.198
+    max: -0.3125, -0.1875, 0.21
+    color: '#FFFFFF'
+    surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+    surfaceAxis: XY
+    unshaded: true
+  spriteStates:
+    crew:
+      frames:
+      - parts: *id003
+      - parts:
+        - label: monitor foot
+          min: -0.1875, -0.125, 0
+          max: 0.1875, 0.09375, 0.045
+          color: '#292729'
+        - label: rear display case rim 0
+          min: -0.28125, 0.34375, 0.045
+          max: 0.28125, 0.375, 0.368
+          color: '#383436'
+        - label: rear display case 0
+          min: -0.28125, 0.34375, 0.368
+          max: 0.28125, 0.375, 0.38
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+          unshaded: true
+        - label: rear display case rim 1
+          min: -0.3125, 0.09375, 0.045
+          max: 0.3125, 0.34375, 0.368
+          color: '#383436'
+        - label: rear display case 1
+          min: -0.3125, 0.09375, 0.368
+          max: 0.3125, 0.34375, 0.38
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArte0d93b092e9b6f62c121
+          surfaceAxis: XY
+          unshaded: true
+        - label: rear display case rim 2
+          min: -0.28125, -0.0625, 0.045
+          max: 0.3125, 0.09375, 0.368
+          color: '#383436'
+        - label: rear display case 2
+          min: -0.28125, -0.0625, 0.368
+          max: 0.3125, 0.09375, 0.38
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt5675b9e0d7da02acdb9a
+          surfaceAxis: XY
+          unshaded: true
+        - label: control case rim 0
+          min: -0.28125, -0.1875, 0.045
+          max: 0.3125, -0.0625, 0.288
+          color: '#383436'
+        - label: control case 0
+          min: -0.28125, -0.1875, 0.288
+          max: 0.3125, -0.0625, 0.3
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt4f5f8d13b860422de744
+          surfaceAxis: XY
+          unshaded: true
+        - label: control case rim 1
+          min: -0.28125, -0.21875, 0.045
+          max: 0.28125, -0.1875, 0.288
+          color: '#383436'
+        - label: control case 1
+          min: -0.28125, -0.21875, 0.288
+          max: 0.28125, -0.1875, 0.3
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+          unshaded: true
+        - label: side housing rim 0
+          min: 0.3125, 0.09375, 0.045
+          max: 0.4375, 0.125, 0.198
+          color: '#383436'
+        - label: side housing 0
+          min: 0.3125, 0.09375, 0.198
+          max: 0.4375, 0.125, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+        - label: side housing rim 1
+          min: 0.3125, -0.1875, 0.045
+          max: 0.46875, 0.09375, 0.198
+          color: '#383436'
+        - label: side housing 1
+          min: 0.3125, -0.1875, 0.198
+          max: 0.46875, 0.09375, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArta6a0e631d18d26030e25
+          surfaceAxis: XY
+          unshaded: true
+        - label: side housing rim 2
+          min: 0.3125, -0.21875, 0.045
+          max: 0.4375, -0.1875, 0.198
+          color: '#383436'
+        - label: side housing 2
+          min: 0.3125, -0.21875, 0.198
+          max: 0.4375, -0.1875, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+        - label: shared cover rim 0
+          min: -0.4375, 0.09375, 0.18
+          max: -0.3125, 0.125, 0.198
+          color: '#383436'
+        - label: shared cover 0
+          min: -0.4375, 0.09375, 0.198
+          max: -0.3125, 0.125, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+        - label: shared cover rim 1
+          min: -0.46875, -0.1875, 0.18
+          max: -0.28125, 0.09375, 0.198
+          color: '#383436'
+        - label: shared cover 1
+          min: -0.46875, -0.1875, 0.198
+          max: -0.28125, 0.09375, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt9b798ee96ddaf10674bf
+          surfaceAxis: XY
+          unshaded: true
+        - label: shared cover rim 2
+          min: -0.4375, -0.21875, 0.18
+          max: -0.3125, -0.1875, 0.198
+          color: '#383436'
+        - label: shared cover 2
+          min: -0.4375, -0.21875, 0.198
+          max: -0.3125, -0.1875, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+      - parts:
+        - label: monitor foot
+          min: -0.1875, -0.125, 0
+          max: 0.1875, 0.09375, 0.045
+          color: '#292729'
+        - label: rear display case rim 0
+          min: -0.28125, 0.34375, 0.045
+          max: 0.28125, 0.375, 0.368
+          color: '#383436'
+        - label: rear display case 0
+          min: -0.28125, 0.34375, 0.368
+          max: 0.28125, 0.375, 0.38
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+          unshaded: true
+        - label: rear display case rim 1
+          min: -0.3125, 0.09375, 0.045
+          max: 0.3125, 0.34375, 0.368
+          color: '#383436'
+        - label: rear display case 1
+          min: -0.3125, 0.09375, 0.368
+          max: 0.3125, 0.34375, 0.38
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArte0d93b092e9b6f62c121
+          surfaceAxis: XY
+          unshaded: true
+        - label: rear display case rim 2
+          min: -0.28125, -0.0625, 0.045
+          max: 0.3125, 0.09375, 0.368
+          color: '#383436'
+        - label: rear display case 2
+          min: -0.28125, -0.0625, 0.368
+          max: 0.3125, 0.09375, 0.38
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt5675b9e0d7da02acdb9a
+          surfaceAxis: XY
+          unshaded: true
+        - label: control case rim 0
+          min: -0.28125, -0.1875, 0.045
+          max: 0.3125, -0.0625, 0.288
+          color: '#383436'
+        - label: control case 0
+          min: -0.28125, -0.1875, 0.288
+          max: 0.3125, -0.0625, 0.3
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt4f5f8d13b860422de744
+          surfaceAxis: XY
+          unshaded: true
+        - label: control case rim 1
+          min: -0.28125, -0.21875, 0.045
+          max: 0.28125, -0.1875, 0.288
+          color: '#383436'
+        - label: control case 1
+          min: -0.28125, -0.21875, 0.288
+          max: 0.28125, -0.1875, 0.3
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+          unshaded: true
+        - label: side housing rim 0
+          min: 0.3125, 0.09375, 0.045
+          max: 0.4375, 0.125, 0.198
+          color: '#383436'
+        - label: side housing 0
+          min: 0.3125, 0.09375, 0.198
+          max: 0.4375, 0.125, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+        - label: side housing rim 1
+          min: 0.3125, -0.1875, 0.045
+          max: 0.46875, 0.09375, 0.198
+          color: '#383436'
+        - label: side housing 1
+          min: 0.3125, -0.1875, 0.198
+          max: 0.46875, 0.09375, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArta6a0e631d18d26030e25
+          surfaceAxis: XY
+          unshaded: true
+        - label: side housing rim 2
+          min: 0.3125, -0.21875, 0.045
+          max: 0.4375, -0.1875, 0.198
+          color: '#383436'
+        - label: side housing 2
+          min: 0.3125, -0.21875, 0.198
+          max: 0.4375, -0.1875, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+        - label: shared cover rim 0
+          min: -0.4375, 0.09375, 0.18
+          max: -0.3125, 0.125, 0.198
+          color: '#383436'
+        - label: shared cover 0
+          min: -0.4375, 0.09375, 0.198
+          max: -0.3125, 0.125, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+        - label: shared cover rim 1
+          min: -0.46875, -0.1875, 0.18
+          max: -0.28125, 0.09375, 0.198
+          color: '#383436'
+        - label: shared cover 1
+          min: -0.46875, -0.1875, 0.198
+          max: -0.28125, 0.09375, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt9b798ee96ddaf10674bf
+          surfaceAxis: XY
+          unshaded: true
+        - label: shared cover rim 2
+          min: -0.4375, -0.21875, 0.18
+          max: -0.3125, -0.1875, 0.198
+          color: '#383436'
+        - label: shared cover 2
+          min: -0.4375, -0.21875, 0.198
+          max: -0.3125, -0.1875, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+      - parts:
+        - label: monitor foot
+          min: -0.1875, -0.125, 0
+          max: 0.1875, 0.09375, 0.045
+          color: '#292729'
+        - label: rear display case rim 0
+          min: -0.28125, 0.34375, 0.045
+          max: 0.28125, 0.375, 0.368
+          color: '#383436'
+        - label: rear display case 0
+          min: -0.28125, 0.34375, 0.368
+          max: 0.28125, 0.375, 0.38
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+          unshaded: true
+        - label: rear display case rim 1
+          min: -0.3125, 0.09375, 0.045
+          max: 0.3125, 0.34375, 0.368
+          color: '#383436'
+        - label: rear display case 1
+          min: -0.3125, 0.09375, 0.368
+          max: 0.3125, 0.34375, 0.38
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArte0d93b092e9b6f62c121
+          surfaceAxis: XY
+          unshaded: true
+        - label: rear display case rim 2
+          min: -0.28125, -0.0625, 0.045
+          max: 0.3125, 0.09375, 0.368
+          color: '#383436'
+        - label: rear display case 2
+          min: -0.28125, -0.0625, 0.368
+          max: 0.3125, 0.09375, 0.38
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt5675b9e0d7da02acdb9a
+          surfaceAxis: XY
+          unshaded: true
+        - label: control case rim 0
+          min: -0.28125, -0.1875, 0.045
+          max: 0.3125, -0.0625, 0.288
+          color: '#383436'
+        - label: control case 0
+          min: -0.28125, -0.1875, 0.288
+          max: 0.3125, -0.0625, 0.3
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt4f5f8d13b860422de744
+          surfaceAxis: XY
+          unshaded: true
+        - label: control case rim 1
+          min: -0.28125, -0.21875, 0.045
+          max: 0.28125, -0.1875, 0.288
+          color: '#383436'
+        - label: control case 1
+          min: -0.28125, -0.21875, 0.288
+          max: 0.28125, -0.1875, 0.3
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+          unshaded: true
+        - label: side housing rim 0
+          min: 0.3125, 0.09375, 0.045
+          max: 0.4375, 0.125, 0.198
+          color: '#383436'
+        - label: side housing 0
+          min: 0.3125, 0.09375, 0.198
+          max: 0.4375, 0.125, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+        - label: side housing rim 1
+          min: 0.3125, -0.1875, 0.045
+          max: 0.46875, 0.09375, 0.198
+          color: '#383436'
+        - label: side housing 1
+          min: 0.3125, -0.1875, 0.198
+          max: 0.46875, 0.09375, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArta6a0e631d18d26030e25
+          surfaceAxis: XY
+          unshaded: true
+        - label: side housing rim 2
+          min: 0.3125, -0.21875, 0.045
+          max: 0.4375, -0.1875, 0.198
+          color: '#383436'
+        - label: side housing 2
+          min: 0.3125, -0.21875, 0.198
+          max: 0.4375, -0.1875, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+        - label: shared cover rim 0
+          min: -0.4375, 0.09375, 0.18
+          max: -0.3125, 0.125, 0.198
+          color: '#383436'
+        - label: shared cover 0
+          min: -0.4375, 0.09375, 0.198
+          max: -0.3125, 0.125, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+        - label: shared cover rim 1
+          min: -0.46875, -0.1875, 0.18
+          max: -0.28125, 0.09375, 0.198
+          color: '#383436'
+        - label: shared cover 1
+          min: -0.46875, -0.1875, 0.198
+          max: -0.28125, 0.09375, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt9b798ee96ddaf10674bf
+          surfaceAxis: XY
+          unshaded: true
+        - label: shared cover rim 2
+          min: -0.4375, -0.21875, 0.18
+          max: -0.3125, -0.1875, 0.198
+          color: '#383436'
+        - label: shared cover 2
+          min: -0.4375, -0.21875, 0.198
+          max: -0.3125, -0.1875, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+      - parts:
+        - label: monitor foot
+          min: -0.1875, -0.125, 0
+          max: 0.1875, 0.09375, 0.045
+          color: '#292729'
+        - label: rear display case rim 0
+          min: -0.28125, 0.34375, 0.045
+          max: 0.28125, 0.375, 0.368
+          color: '#383436'
+        - label: rear display case 0
+          min: -0.28125, 0.34375, 0.368
+          max: 0.28125, 0.375, 0.38
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+          unshaded: true
+        - label: rear display case rim 1
+          min: -0.3125, 0.09375, 0.045
+          max: 0.3125, 0.34375, 0.368
+          color: '#383436'
+        - label: rear display case 1
+          min: -0.3125, 0.09375, 0.368
+          max: 0.3125, 0.34375, 0.38
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArte0d93b092e9b6f62c121
+          surfaceAxis: XY
+          unshaded: true
+        - label: rear display case rim 2
+          min: -0.28125, -0.0625, 0.045
+          max: 0.3125, 0.09375, 0.368
+          color: '#383436'
+        - label: rear display case 2
+          min: -0.28125, -0.0625, 0.368
+          max: 0.3125, 0.09375, 0.38
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt5675b9e0d7da02acdb9a
+          surfaceAxis: XY
+          unshaded: true
+        - label: control case rim 0
+          min: -0.28125, -0.1875, 0.045
+          max: 0.3125, -0.0625, 0.288
+          color: '#383436'
+        - label: control case 0
+          min: -0.28125, -0.1875, 0.288
+          max: 0.3125, -0.0625, 0.3
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt4f5f8d13b860422de744
+          surfaceAxis: XY
+          unshaded: true
+        - label: control case rim 1
+          min: -0.28125, -0.21875, 0.045
+          max: 0.28125, -0.1875, 0.288
+          color: '#383436'
+        - label: control case 1
+          min: -0.28125, -0.21875, 0.288
+          max: 0.28125, -0.1875, 0.3
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+          unshaded: true
+        - label: side housing rim 0
+          min: 0.3125, 0.09375, 0.045
+          max: 0.4375, 0.125, 0.198
+          color: '#383436'
+        - label: side housing 0
+          min: 0.3125, 0.09375, 0.198
+          max: 0.4375, 0.125, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+        - label: side housing rim 1
+          min: 0.3125, -0.1875, 0.045
+          max: 0.46875, 0.09375, 0.198
+          color: '#383436'
+        - label: side housing 1
+          min: 0.3125, -0.1875, 0.198
+          max: 0.46875, 0.09375, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArta6a0e631d18d26030e25
+          surfaceAxis: XY
+          unshaded: true
+        - label: side housing rim 2
+          min: 0.3125, -0.21875, 0.045
+          max: 0.4375, -0.1875, 0.198
+          color: '#383436'
+        - label: side housing 2
+          min: 0.3125, -0.21875, 0.198
+          max: 0.4375, -0.1875, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+        - label: shared cover rim 0
+          min: -0.4375, 0.09375, 0.18
+          max: -0.3125, 0.125, 0.198
+          color: '#383436'
+        - label: shared cover 0
+          min: -0.4375, 0.09375, 0.198
+          max: -0.3125, 0.125, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+        - label: shared cover rim 1
+          min: -0.46875, -0.1875, 0.18
+          max: -0.28125, 0.09375, 0.198
+          color: '#383436'
+        - label: shared cover 1
+          min: -0.46875, -0.1875, 0.198
+          max: -0.28125, 0.09375, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt9b798ee96ddaf10674bf
+          surfaceAxis: XY
+          unshaded: true
+        - label: shared cover rim 2
+          min: -0.4375, -0.21875, 0.18
+          max: -0.3125, -0.1875, 0.198
+          color: '#383436'
+        - label: shared cover 2
+          min: -0.4375, -0.21875, 0.198
+          max: -0.3125, -0.1875, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+      - parts:
+        - label: monitor foot
+          min: -0.1875, -0.125, 0
+          max: 0.1875, 0.09375, 0.045
+          color: '#292729'
+        - label: rear display case rim 0
+          min: -0.28125, 0.34375, 0.045
+          max: 0.28125, 0.375, 0.368
+          color: '#383436'
+        - label: rear display case 0
+          min: -0.28125, 0.34375, 0.368
+          max: 0.28125, 0.375, 0.38
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+          unshaded: true
+        - label: rear display case rim 1
+          min: -0.3125, 0.09375, 0.045
+          max: 0.3125, 0.34375, 0.368
+          color: '#383436'
+        - label: rear display case 1
+          min: -0.3125, 0.09375, 0.368
+          max: 0.3125, 0.34375, 0.38
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArte0d93b092e9b6f62c121
+          surfaceAxis: XY
+          unshaded: true
+        - label: rear display case rim 2
+          min: -0.28125, -0.0625, 0.045
+          max: 0.3125, 0.09375, 0.368
+          color: '#383436'
+        - label: rear display case 2
+          min: -0.28125, -0.0625, 0.368
+          max: 0.3125, 0.09375, 0.38
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt5675b9e0d7da02acdb9a
+          surfaceAxis: XY
+          unshaded: true
+        - label: control case rim 0
+          min: -0.28125, -0.1875, 0.045
+          max: 0.3125, -0.0625, 0.288
+          color: '#383436'
+        - label: control case 0
+          min: -0.28125, -0.1875, 0.288
+          max: 0.3125, -0.0625, 0.3
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt4f5f8d13b860422de744
+          surfaceAxis: XY
+          unshaded: true
+        - label: control case rim 1
+          min: -0.28125, -0.21875, 0.045
+          max: 0.28125, -0.1875, 0.288
+          color: '#383436'
+        - label: control case 1
+          min: -0.28125, -0.21875, 0.288
+          max: 0.28125, -0.1875, 0.3
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+          unshaded: true
+        - label: side housing rim 0
+          min: 0.3125, 0.09375, 0.045
+          max: 0.4375, 0.125, 0.198
+          color: '#383436'
+        - label: side housing 0
+          min: 0.3125, 0.09375, 0.198
+          max: 0.4375, 0.125, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+        - label: side housing rim 1
+          min: 0.3125, -0.1875, 0.045
+          max: 0.46875, 0.09375, 0.198
+          color: '#383436'
+        - label: side housing 1
+          min: 0.3125, -0.1875, 0.198
+          max: 0.46875, 0.09375, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArta6a0e631d18d26030e25
+          surfaceAxis: XY
+          unshaded: true
+        - label: side housing rim 2
+          min: 0.3125, -0.21875, 0.045
+          max: 0.4375, -0.1875, 0.198
+          color: '#383436'
+        - label: side housing 2
+          min: 0.3125, -0.21875, 0.198
+          max: 0.4375, -0.1875, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+        - label: shared cover rim 0
+          min: -0.4375, 0.09375, 0.18
+          max: -0.3125, 0.125, 0.198
+          color: '#383436'
+        - label: shared cover 0
+          min: -0.4375, 0.09375, 0.198
+          max: -0.3125, 0.125, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+        - label: shared cover rim 1
+          min: -0.46875, -0.1875, 0.18
+          max: -0.28125, 0.09375, 0.198
+          color: '#383436'
+        - label: shared cover 1
+          min: -0.46875, -0.1875, 0.198
+          max: -0.28125, 0.09375, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt9b798ee96ddaf10674bf
+          surfaceAxis: XY
+          unshaded: true
+        - label: shared cover rim 2
+          min: -0.4375, -0.21875, 0.18
+          max: -0.3125, -0.1875, 0.198
+          color: '#383436'
+        - label: shared cover 2
+          min: -0.4375, -0.21875, 0.198
+          max: -0.3125, -0.1875, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+      - parts:
+        - label: monitor foot
+          min: -0.1875, -0.125, 0
+          max: 0.1875, 0.09375, 0.045
+          color: '#292729'
+        - label: rear display case rim 0
+          min: -0.28125, 0.34375, 0.045
+          max: 0.28125, 0.375, 0.368
+          color: '#383436'
+        - label: rear display case 0
+          min: -0.28125, 0.34375, 0.368
+          max: 0.28125, 0.375, 0.38
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+          unshaded: true
+        - label: rear display case rim 1
+          min: -0.3125, 0.09375, 0.045
+          max: 0.3125, 0.34375, 0.368
+          color: '#383436'
+        - label: rear display case 1
+          min: -0.3125, 0.09375, 0.368
+          max: 0.3125, 0.34375, 0.38
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArte0d93b092e9b6f62c121
+          surfaceAxis: XY
+          unshaded: true
+        - label: rear display case rim 2
+          min: -0.28125, -0.0625, 0.045
+          max: 0.3125, 0.09375, 0.368
+          color: '#383436'
+        - label: rear display case 2
+          min: -0.28125, -0.0625, 0.368
+          max: 0.3125, 0.09375, 0.38
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt5675b9e0d7da02acdb9a
+          surfaceAxis: XY
+          unshaded: true
+        - label: control case rim 0
+          min: -0.28125, -0.1875, 0.045
+          max: 0.3125, -0.0625, 0.288
+          color: '#383436'
+        - label: control case 0
+          min: -0.28125, -0.1875, 0.288
+          max: 0.3125, -0.0625, 0.3
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt4f5f8d13b860422de744
+          surfaceAxis: XY
+          unshaded: true
+        - label: control case rim 1
+          min: -0.28125, -0.21875, 0.045
+          max: 0.28125, -0.1875, 0.288
+          color: '#383436'
+        - label: control case 1
+          min: -0.28125, -0.21875, 0.288
+          max: 0.28125, -0.1875, 0.3
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+          unshaded: true
+        - label: side housing rim 0
+          min: 0.3125, 0.09375, 0.045
+          max: 0.4375, 0.125, 0.198
+          color: '#383436'
+        - label: side housing 0
+          min: 0.3125, 0.09375, 0.198
+          max: 0.4375, 0.125, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+        - label: side housing rim 1
+          min: 0.3125, -0.1875, 0.045
+          max: 0.46875, 0.09375, 0.198
+          color: '#383436'
+        - label: side housing 1
+          min: 0.3125, -0.1875, 0.198
+          max: 0.46875, 0.09375, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArta6a0e631d18d26030e25
+          surfaceAxis: XY
+          unshaded: true
+        - label: side housing rim 2
+          min: 0.3125, -0.21875, 0.045
+          max: 0.4375, -0.1875, 0.198
+          color: '#383436'
+        - label: side housing 2
+          min: 0.3125, -0.21875, 0.198
+          max: 0.4375, -0.1875, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+        - label: shared cover rim 0
+          min: -0.4375, 0.09375, 0.18
+          max: -0.3125, 0.125, 0.198
+          color: '#383436'
+        - label: shared cover 0
+          min: -0.4375, 0.09375, 0.198
+          max: -0.3125, 0.125, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+        - label: shared cover rim 1
+          min: -0.46875, -0.1875, 0.18
+          max: -0.28125, 0.09375, 0.198
+          color: '#383436'
+        - label: shared cover 1
+          min: -0.46875, -0.1875, 0.198
+          max: -0.28125, 0.09375, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt9b798ee96ddaf10674bf
+          surfaceAxis: XY
+          unshaded: true
+        - label: shared cover rim 2
+          min: -0.4375, -0.21875, 0.18
+          max: -0.3125, -0.1875, 0.198
+          color: '#383436'
+        - label: shared cover 2
+          min: -0.4375, -0.21875, 0.198
+          max: -0.3125, -0.1875, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+      - parts:
+        - label: monitor foot
+          min: -0.1875, -0.125, 0
+          max: 0.1875, 0.09375, 0.045
+          color: '#292729'
+        - label: rear display case rim 0
+          min: -0.28125, 0.34375, 0.045
+          max: 0.28125, 0.375, 0.368
+          color: '#383436'
+        - label: rear display case 0
+          min: -0.28125, 0.34375, 0.368
+          max: 0.28125, 0.375, 0.38
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+          unshaded: true
+        - label: rear display case rim 1
+          min: -0.3125, 0.09375, 0.045
+          max: 0.3125, 0.34375, 0.368
+          color: '#383436'
+        - label: rear display case 1
+          min: -0.3125, 0.09375, 0.368
+          max: 0.3125, 0.34375, 0.38
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArte0d93b092e9b6f62c121
+          surfaceAxis: XY
+          unshaded: true
+        - label: rear display case rim 2
+          min: -0.28125, -0.0625, 0.045
+          max: 0.3125, 0.09375, 0.368
+          color: '#383436'
+        - label: rear display case 2
+          min: -0.28125, -0.0625, 0.368
+          max: 0.3125, 0.09375, 0.38
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt5675b9e0d7da02acdb9a
+          surfaceAxis: XY
+          unshaded: true
+        - label: control case rim 0
+          min: -0.28125, -0.1875, 0.045
+          max: 0.3125, -0.0625, 0.288
+          color: '#383436'
+        - label: control case 0
+          min: -0.28125, -0.1875, 0.288
+          max: 0.3125, -0.0625, 0.3
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt4f5f8d13b860422de744
+          surfaceAxis: XY
+          unshaded: true
+        - label: control case rim 1
+          min: -0.28125, -0.21875, 0.045
+          max: 0.28125, -0.1875, 0.288
+          color: '#383436'
+        - label: control case 1
+          min: -0.28125, -0.21875, 0.288
+          max: 0.28125, -0.1875, 0.3
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+          unshaded: true
+        - label: side housing rim 0
+          min: 0.3125, 0.09375, 0.045
+          max: 0.4375, 0.125, 0.198
+          color: '#383436'
+        - label: side housing 0
+          min: 0.3125, 0.09375, 0.198
+          max: 0.4375, 0.125, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+        - label: side housing rim 1
+          min: 0.3125, -0.1875, 0.045
+          max: 0.46875, 0.09375, 0.198
+          color: '#383436'
+        - label: side housing 1
+          min: 0.3125, -0.1875, 0.198
+          max: 0.46875, 0.09375, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArta6a0e631d18d26030e25
+          surfaceAxis: XY
+          unshaded: true
+        - label: side housing rim 2
+          min: 0.3125, -0.21875, 0.045
+          max: 0.4375, -0.1875, 0.198
+          color: '#383436'
+        - label: side housing 2
+          min: 0.3125, -0.21875, 0.198
+          max: 0.4375, -0.1875, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+        - label: shared cover rim 0
+          min: -0.4375, 0.09375, 0.18
+          max: -0.3125, 0.125, 0.198
+          color: '#383436'
+        - label: shared cover 0
+          min: -0.4375, 0.09375, 0.198
+          max: -0.3125, 0.125, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+        - label: shared cover rim 1
+          min: -0.46875, -0.1875, 0.18
+          max: -0.28125, 0.09375, 0.198
+          color: '#383436'
+        - label: shared cover 1
+          min: -0.46875, -0.1875, 0.198
+          max: -0.28125, 0.09375, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt9b798ee96ddaf10674bf
+          surfaceAxis: XY
+          unshaded: true
+        - label: shared cover rim 2
+          min: -0.4375, -0.21875, 0.18
+          max: -0.3125, -0.1875, 0.198
+          color: '#383436'
+        - label: shared cover 2
+          min: -0.4375, -0.21875, 0.198
+          max: -0.3125, -0.1875, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+      - parts:
+        - label: monitor foot
+          min: -0.1875, -0.125, 0
+          max: 0.1875, 0.09375, 0.045
+          color: '#292729'
+        - label: rear display case rim 0
+          min: -0.28125, 0.34375, 0.045
+          max: 0.28125, 0.375, 0.368
+          color: '#383436'
+        - label: rear display case 0
+          min: -0.28125, 0.34375, 0.368
+          max: 0.28125, 0.375, 0.38
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+          unshaded: true
+        - label: rear display case rim 1
+          min: -0.3125, 0.09375, 0.045
+          max: 0.3125, 0.34375, 0.368
+          color: '#383436'
+        - label: rear display case 1
+          min: -0.3125, 0.09375, 0.368
+          max: 0.3125, 0.34375, 0.38
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArte0d93b092e9b6f62c121
+          surfaceAxis: XY
+          unshaded: true
+        - label: rear display case rim 2
+          min: -0.28125, -0.0625, 0.045
+          max: 0.3125, 0.09375, 0.368
+          color: '#383436'
+        - label: rear display case 2
+          min: -0.28125, -0.0625, 0.368
+          max: 0.3125, 0.09375, 0.38
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt5675b9e0d7da02acdb9a
+          surfaceAxis: XY
+          unshaded: true
+        - label: control case rim 0
+          min: -0.28125, -0.1875, 0.045
+          max: 0.3125, -0.0625, 0.288
+          color: '#383436'
+        - label: control case 0
+          min: -0.28125, -0.1875, 0.288
+          max: 0.3125, -0.0625, 0.3
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt4f5f8d13b860422de744
+          surfaceAxis: XY
+          unshaded: true
+        - label: control case rim 1
+          min: -0.28125, -0.21875, 0.045
+          max: 0.28125, -0.1875, 0.288
+          color: '#383436'
+        - label: control case 1
+          min: -0.28125, -0.21875, 0.288
+          max: 0.28125, -0.1875, 0.3
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+          unshaded: true
+        - label: side housing rim 0
+          min: 0.3125, 0.09375, 0.045
+          max: 0.4375, 0.125, 0.198
+          color: '#383436'
+        - label: side housing 0
+          min: 0.3125, 0.09375, 0.198
+          max: 0.4375, 0.125, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+        - label: side housing rim 1
+          min: 0.3125, -0.1875, 0.045
+          max: 0.46875, 0.09375, 0.198
+          color: '#383436'
+        - label: side housing 1
+          min: 0.3125, -0.1875, 0.198
+          max: 0.46875, 0.09375, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArta6a0e631d18d26030e25
+          surfaceAxis: XY
+          unshaded: true
+        - label: side housing rim 2
+          min: 0.3125, -0.21875, 0.045
+          max: 0.4375, -0.1875, 0.198
+          color: '#383436'
+        - label: side housing 2
+          min: 0.3125, -0.21875, 0.198
+          max: 0.4375, -0.1875, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+        - label: shared cover rim 0
+          min: -0.4375, 0.09375, 0.18
+          max: -0.3125, 0.125, 0.198
+          color: '#383436'
+        - label: shared cover 0
+          min: -0.4375, 0.09375, 0.198
+          max: -0.3125, 0.125, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+        - label: shared cover rim 1
+          min: -0.46875, -0.1875, 0.18
+          max: -0.28125, 0.09375, 0.198
+          color: '#383436'
+        - label: shared cover 1
+          min: -0.46875, -0.1875, 0.198
+          max: -0.28125, 0.09375, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt9b798ee96ddaf10674bf
+          surfaceAxis: XY
+          unshaded: true
+        - label: shared cover rim 2
+          min: -0.4375, -0.21875, 0.18
+          max: -0.3125, -0.1875, 0.198
+          color: '#383436'
+        - label: shared cover 2
+          min: -0.4375, -0.21875, 0.198
+          max: -0.3125, -0.1875, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+          unshaded: true
+      delays:
+      - 0.2
+      - 0.2
+      - 0.2
+      - 0.2
+      - 0.2
+      - 0.2
+      - 0.2
+      - 0.2
+      - 0.2
+  description: Saved crew monitor with one joined side housing across the table seam. The enclosed case depth, foot
+    and lid thickness are inferred.
+- type: cmu3DModel
+  id: CMU3DHunterCrewTableRightShaded
+  label: Hunter crew monitor
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: CMUHunterShipPlacedComputerCrewMonitoringCrewNorthOffset28x1
+  referenceRsi: CMU14/HunterShip/obj/structures/machinery/yautja_machines.rsi
+  referenceState: crew
+  referenceDirection: 1
+  sourceDirections: 4
+  sourcePinnedFacing: true
+  sourceSpriteOffset: 0.875,0.0313
+  groundOffset: 0.875,0.03125
+  placement: surface
+  parts: &id004
+  - label: monitor foot
+    min: -0.1875, -0.125, 0
+    max: 0.1875, 0.09375, 0.045
+    color: '#292729'
+  - label: rear display case rim 0
+    min: -0.28125, 0.34375, 0.045
+    max: 0.28125, 0.375, 0.368
+    color: '#383436'
+  - label: rear display case 0
+    min: -0.28125, 0.34375, 0.368
+    max: 0.28125, 0.375, 0.38
+    color: '#FFFFFF'
+    surface: CMU3DHunterCrewTableArtddfb1ba86be0f65e62cf
+    surfaceAxis: XY
+  - label: rear display case rim 1
+    min: -0.3125, 0.09375, 0.045
+    max: 0.3125, 0.34375, 0.368
+    color: '#383436'
+  - label: rear display case 1
+    min: -0.3125, 0.09375, 0.368
+    max: 0.3125, 0.34375, 0.38
+    color: '#FFFFFF'
+    surface: CMU3DHunterCrewTableArte0d93b092e9b6f62c121
+    surfaceAxis: XY
+  - label: rear display case rim 2
+    min: -0.28125, -0.0625, 0.045
+    max: 0.3125, 0.09375, 0.368
+    color: '#383436'
+  - label: rear display case 2
+    min: -0.28125, -0.0625, 0.368
+    max: 0.3125, 0.09375, 0.38
+    color: '#FFFFFF'
+    surface: CMU3DHunterCrewTableArt5675b9e0d7da02acdb9a
+    surfaceAxis: XY
+  - label: control case rim 0
+    min: -0.28125, -0.1875, 0.045
+    max: 0.3125, -0.0625, 0.288
+    color: '#383436'
+  - label: control case 0
+    min: -0.28125, -0.1875, 0.288
+    max: 0.3125, -0.0625, 0.3
+    color: '#FFFFFF'
+    surface: CMU3DHunterCrewTableArt4f5f8d13b860422de744
+    surfaceAxis: XY
+  - label: control case rim 1
+    min: -0.28125, -0.21875, 0.045
+    max: 0.28125, -0.1875, 0.288
+    color: '#383436'
+  - label: control case 1
+    min: -0.28125, -0.21875, 0.288
+    max: 0.28125, -0.1875, 0.3
+    color: '#FFFFFF'
+    surface: CMU3DHunterCrewTableArtddfb1ba86be0f65e62cf
+    surfaceAxis: XY
+  - label: side housing rim 0
+    min: 0.3125, 0.09375, 0.045
+    max: 0.4375, 0.125, 0.198
+    color: '#383436'
+  - label: side housing 0
+    min: 0.3125, 0.09375, 0.198
+    max: 0.4375, 0.125, 0.21
+    color: '#FFFFFF'
+    surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+    surfaceAxis: XY
+  - label: side housing rim 1
+    min: 0.3125, -0.1875, 0.045
+    max: 0.46875, 0.09375, 0.198
+    color: '#383436'
+  - label: side housing 1
+    min: 0.3125, -0.1875, 0.198
+    max: 0.46875, 0.09375, 0.21
+    color: '#FFFFFF'
+    surface: CMU3DHunterCrewTableArta6a0e631d18d26030e25
+    surfaceAxis: XY
+  - label: side housing rim 2
+    min: 0.3125, -0.21875, 0.045
+    max: 0.4375, -0.1875, 0.198
+    color: '#383436'
+  - label: side housing 2
+    min: 0.3125, -0.21875, 0.198
+    max: 0.4375, -0.1875, 0.21
+    color: '#FFFFFF'
+    surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+    surfaceAxis: XY
+  - label: shared cover rim 0
+    min: -0.4375, 0.09375, 0.18
+    max: -0.3125, 0.125, 0.198
+    color: '#383436'
+  - label: shared cover 0
+    min: -0.4375, 0.09375, 0.198
+    max: -0.3125, 0.125, 0.21
+    color: '#FFFFFF'
+    surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+    surfaceAxis: XY
+  - label: shared cover rim 1
+    min: -0.46875, -0.1875, 0.18
+    max: -0.28125, 0.09375, 0.198
+    color: '#383436'
+  - label: shared cover 1
+    min: -0.46875, -0.1875, 0.198
+    max: -0.28125, 0.09375, 0.21
+    color: '#FFFFFF'
+    surface: CMU3DHunterCrewTableArt9b798ee96ddaf10674bf
+    surfaceAxis: XY
+  - label: shared cover rim 2
+    min: -0.4375, -0.21875, 0.18
+    max: -0.3125, -0.1875, 0.198
+    color: '#383436'
+  - label: shared cover 2
+    min: -0.4375, -0.21875, 0.198
+    max: -0.3125, -0.1875, 0.21
+    color: '#FFFFFF'
+    surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+    surfaceAxis: XY
+  spriteStates:
+    crew:
+      frames:
+      - parts: *id004
+      - parts:
+        - label: monitor foot
+          min: -0.1875, -0.125, 0
+          max: 0.1875, 0.09375, 0.045
+          color: '#292729'
+        - label: rear display case rim 0
+          min: -0.28125, 0.34375, 0.045
+          max: 0.28125, 0.375, 0.368
+          color: '#383436'
+        - label: rear display case 0
+          min: -0.28125, 0.34375, 0.368
+          max: 0.28125, 0.375, 0.38
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+        - label: rear display case rim 1
+          min: -0.3125, 0.09375, 0.045
+          max: 0.3125, 0.34375, 0.368
+          color: '#383436'
+        - label: rear display case 1
+          min: -0.3125, 0.09375, 0.368
+          max: 0.3125, 0.34375, 0.38
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArte0d93b092e9b6f62c121
+          surfaceAxis: XY
+        - label: rear display case rim 2
+          min: -0.28125, -0.0625, 0.045
+          max: 0.3125, 0.09375, 0.368
+          color: '#383436'
+        - label: rear display case 2
+          min: -0.28125, -0.0625, 0.368
+          max: 0.3125, 0.09375, 0.38
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt5675b9e0d7da02acdb9a
+          surfaceAxis: XY
+        - label: control case rim 0
+          min: -0.28125, -0.1875, 0.045
+          max: 0.3125, -0.0625, 0.288
+          color: '#383436'
+        - label: control case 0
+          min: -0.28125, -0.1875, 0.288
+          max: 0.3125, -0.0625, 0.3
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt4f5f8d13b860422de744
+          surfaceAxis: XY
+        - label: control case rim 1
+          min: -0.28125, -0.21875, 0.045
+          max: 0.28125, -0.1875, 0.288
+          color: '#383436'
+        - label: control case 1
+          min: -0.28125, -0.21875, 0.288
+          max: 0.28125, -0.1875, 0.3
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+        - label: side housing rim 0
+          min: 0.3125, 0.09375, 0.045
+          max: 0.4375, 0.125, 0.198
+          color: '#383436'
+        - label: side housing 0
+          min: 0.3125, 0.09375, 0.198
+          max: 0.4375, 0.125, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: side housing rim 1
+          min: 0.3125, -0.1875, 0.045
+          max: 0.46875, 0.09375, 0.198
+          color: '#383436'
+        - label: side housing 1
+          min: 0.3125, -0.1875, 0.198
+          max: 0.46875, 0.09375, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArta6a0e631d18d26030e25
+          surfaceAxis: XY
+        - label: side housing rim 2
+          min: 0.3125, -0.21875, 0.045
+          max: 0.4375, -0.1875, 0.198
+          color: '#383436'
+        - label: side housing 2
+          min: 0.3125, -0.21875, 0.198
+          max: 0.4375, -0.1875, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: shared cover rim 0
+          min: -0.4375, 0.09375, 0.18
+          max: -0.3125, 0.125, 0.198
+          color: '#383436'
+        - label: shared cover 0
+          min: -0.4375, 0.09375, 0.198
+          max: -0.3125, 0.125, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: shared cover rim 1
+          min: -0.46875, -0.1875, 0.18
+          max: -0.28125, 0.09375, 0.198
+          color: '#383436'
+        - label: shared cover 1
+          min: -0.46875, -0.1875, 0.198
+          max: -0.28125, 0.09375, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt9b798ee96ddaf10674bf
+          surfaceAxis: XY
+        - label: shared cover rim 2
+          min: -0.4375, -0.21875, 0.18
+          max: -0.3125, -0.1875, 0.198
+          color: '#383436'
+        - label: shared cover 2
+          min: -0.4375, -0.21875, 0.198
+          max: -0.3125, -0.1875, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+      - parts:
+        - label: monitor foot
+          min: -0.1875, -0.125, 0
+          max: 0.1875, 0.09375, 0.045
+          color: '#292729'
+        - label: rear display case rim 0
+          min: -0.28125, 0.34375, 0.045
+          max: 0.28125, 0.375, 0.368
+          color: '#383436'
+        - label: rear display case 0
+          min: -0.28125, 0.34375, 0.368
+          max: 0.28125, 0.375, 0.38
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+        - label: rear display case rim 1
+          min: -0.3125, 0.09375, 0.045
+          max: 0.3125, 0.34375, 0.368
+          color: '#383436'
+        - label: rear display case 1
+          min: -0.3125, 0.09375, 0.368
+          max: 0.3125, 0.34375, 0.38
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArte0d93b092e9b6f62c121
+          surfaceAxis: XY
+        - label: rear display case rim 2
+          min: -0.28125, -0.0625, 0.045
+          max: 0.3125, 0.09375, 0.368
+          color: '#383436'
+        - label: rear display case 2
+          min: -0.28125, -0.0625, 0.368
+          max: 0.3125, 0.09375, 0.38
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt5675b9e0d7da02acdb9a
+          surfaceAxis: XY
+        - label: control case rim 0
+          min: -0.28125, -0.1875, 0.045
+          max: 0.3125, -0.0625, 0.288
+          color: '#383436'
+        - label: control case 0
+          min: -0.28125, -0.1875, 0.288
+          max: 0.3125, -0.0625, 0.3
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt4f5f8d13b860422de744
+          surfaceAxis: XY
+        - label: control case rim 1
+          min: -0.28125, -0.21875, 0.045
+          max: 0.28125, -0.1875, 0.288
+          color: '#383436'
+        - label: control case 1
+          min: -0.28125, -0.21875, 0.288
+          max: 0.28125, -0.1875, 0.3
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+        - label: side housing rim 0
+          min: 0.3125, 0.09375, 0.045
+          max: 0.4375, 0.125, 0.198
+          color: '#383436'
+        - label: side housing 0
+          min: 0.3125, 0.09375, 0.198
+          max: 0.4375, 0.125, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: side housing rim 1
+          min: 0.3125, -0.1875, 0.045
+          max: 0.46875, 0.09375, 0.198
+          color: '#383436'
+        - label: side housing 1
+          min: 0.3125, -0.1875, 0.198
+          max: 0.46875, 0.09375, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArta6a0e631d18d26030e25
+          surfaceAxis: XY
+        - label: side housing rim 2
+          min: 0.3125, -0.21875, 0.045
+          max: 0.4375, -0.1875, 0.198
+          color: '#383436'
+        - label: side housing 2
+          min: 0.3125, -0.21875, 0.198
+          max: 0.4375, -0.1875, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: shared cover rim 0
+          min: -0.4375, 0.09375, 0.18
+          max: -0.3125, 0.125, 0.198
+          color: '#383436'
+        - label: shared cover 0
+          min: -0.4375, 0.09375, 0.198
+          max: -0.3125, 0.125, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: shared cover rim 1
+          min: -0.46875, -0.1875, 0.18
+          max: -0.28125, 0.09375, 0.198
+          color: '#383436'
+        - label: shared cover 1
+          min: -0.46875, -0.1875, 0.198
+          max: -0.28125, 0.09375, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt9b798ee96ddaf10674bf
+          surfaceAxis: XY
+        - label: shared cover rim 2
+          min: -0.4375, -0.21875, 0.18
+          max: -0.3125, -0.1875, 0.198
+          color: '#383436'
+        - label: shared cover 2
+          min: -0.4375, -0.21875, 0.198
+          max: -0.3125, -0.1875, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+      - parts:
+        - label: monitor foot
+          min: -0.1875, -0.125, 0
+          max: 0.1875, 0.09375, 0.045
+          color: '#292729'
+        - label: rear display case rim 0
+          min: -0.28125, 0.34375, 0.045
+          max: 0.28125, 0.375, 0.368
+          color: '#383436'
+        - label: rear display case 0
+          min: -0.28125, 0.34375, 0.368
+          max: 0.28125, 0.375, 0.38
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+        - label: rear display case rim 1
+          min: -0.3125, 0.09375, 0.045
+          max: 0.3125, 0.34375, 0.368
+          color: '#383436'
+        - label: rear display case 1
+          min: -0.3125, 0.09375, 0.368
+          max: 0.3125, 0.34375, 0.38
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArte0d93b092e9b6f62c121
+          surfaceAxis: XY
+        - label: rear display case rim 2
+          min: -0.28125, -0.0625, 0.045
+          max: 0.3125, 0.09375, 0.368
+          color: '#383436'
+        - label: rear display case 2
+          min: -0.28125, -0.0625, 0.368
+          max: 0.3125, 0.09375, 0.38
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt5675b9e0d7da02acdb9a
+          surfaceAxis: XY
+        - label: control case rim 0
+          min: -0.28125, -0.1875, 0.045
+          max: 0.3125, -0.0625, 0.288
+          color: '#383436'
+        - label: control case 0
+          min: -0.28125, -0.1875, 0.288
+          max: 0.3125, -0.0625, 0.3
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt4f5f8d13b860422de744
+          surfaceAxis: XY
+        - label: control case rim 1
+          min: -0.28125, -0.21875, 0.045
+          max: 0.28125, -0.1875, 0.288
+          color: '#383436'
+        - label: control case 1
+          min: -0.28125, -0.21875, 0.288
+          max: 0.28125, -0.1875, 0.3
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+        - label: side housing rim 0
+          min: 0.3125, 0.09375, 0.045
+          max: 0.4375, 0.125, 0.198
+          color: '#383436'
+        - label: side housing 0
+          min: 0.3125, 0.09375, 0.198
+          max: 0.4375, 0.125, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: side housing rim 1
+          min: 0.3125, -0.1875, 0.045
+          max: 0.46875, 0.09375, 0.198
+          color: '#383436'
+        - label: side housing 1
+          min: 0.3125, -0.1875, 0.198
+          max: 0.46875, 0.09375, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArta6a0e631d18d26030e25
+          surfaceAxis: XY
+        - label: side housing rim 2
+          min: 0.3125, -0.21875, 0.045
+          max: 0.4375, -0.1875, 0.198
+          color: '#383436'
+        - label: side housing 2
+          min: 0.3125, -0.21875, 0.198
+          max: 0.4375, -0.1875, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: shared cover rim 0
+          min: -0.4375, 0.09375, 0.18
+          max: -0.3125, 0.125, 0.198
+          color: '#383436'
+        - label: shared cover 0
+          min: -0.4375, 0.09375, 0.198
+          max: -0.3125, 0.125, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: shared cover rim 1
+          min: -0.46875, -0.1875, 0.18
+          max: -0.28125, 0.09375, 0.198
+          color: '#383436'
+        - label: shared cover 1
+          min: -0.46875, -0.1875, 0.198
+          max: -0.28125, 0.09375, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt9b798ee96ddaf10674bf
+          surfaceAxis: XY
+        - label: shared cover rim 2
+          min: -0.4375, -0.21875, 0.18
+          max: -0.3125, -0.1875, 0.198
+          color: '#383436'
+        - label: shared cover 2
+          min: -0.4375, -0.21875, 0.198
+          max: -0.3125, -0.1875, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+      - parts:
+        - label: monitor foot
+          min: -0.1875, -0.125, 0
+          max: 0.1875, 0.09375, 0.045
+          color: '#292729'
+        - label: rear display case rim 0
+          min: -0.28125, 0.34375, 0.045
+          max: 0.28125, 0.375, 0.368
+          color: '#383436'
+        - label: rear display case 0
+          min: -0.28125, 0.34375, 0.368
+          max: 0.28125, 0.375, 0.38
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+        - label: rear display case rim 1
+          min: -0.3125, 0.09375, 0.045
+          max: 0.3125, 0.34375, 0.368
+          color: '#383436'
+        - label: rear display case 1
+          min: -0.3125, 0.09375, 0.368
+          max: 0.3125, 0.34375, 0.38
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArte0d93b092e9b6f62c121
+          surfaceAxis: XY
+        - label: rear display case rim 2
+          min: -0.28125, -0.0625, 0.045
+          max: 0.3125, 0.09375, 0.368
+          color: '#383436'
+        - label: rear display case 2
+          min: -0.28125, -0.0625, 0.368
+          max: 0.3125, 0.09375, 0.38
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt5675b9e0d7da02acdb9a
+          surfaceAxis: XY
+        - label: control case rim 0
+          min: -0.28125, -0.1875, 0.045
+          max: 0.3125, -0.0625, 0.288
+          color: '#383436'
+        - label: control case 0
+          min: -0.28125, -0.1875, 0.288
+          max: 0.3125, -0.0625, 0.3
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt4f5f8d13b860422de744
+          surfaceAxis: XY
+        - label: control case rim 1
+          min: -0.28125, -0.21875, 0.045
+          max: 0.28125, -0.1875, 0.288
+          color: '#383436'
+        - label: control case 1
+          min: -0.28125, -0.21875, 0.288
+          max: 0.28125, -0.1875, 0.3
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+        - label: side housing rim 0
+          min: 0.3125, 0.09375, 0.045
+          max: 0.4375, 0.125, 0.198
+          color: '#383436'
+        - label: side housing 0
+          min: 0.3125, 0.09375, 0.198
+          max: 0.4375, 0.125, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: side housing rim 1
+          min: 0.3125, -0.1875, 0.045
+          max: 0.46875, 0.09375, 0.198
+          color: '#383436'
+        - label: side housing 1
+          min: 0.3125, -0.1875, 0.198
+          max: 0.46875, 0.09375, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArta6a0e631d18d26030e25
+          surfaceAxis: XY
+        - label: side housing rim 2
+          min: 0.3125, -0.21875, 0.045
+          max: 0.4375, -0.1875, 0.198
+          color: '#383436'
+        - label: side housing 2
+          min: 0.3125, -0.21875, 0.198
+          max: 0.4375, -0.1875, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: shared cover rim 0
+          min: -0.4375, 0.09375, 0.18
+          max: -0.3125, 0.125, 0.198
+          color: '#383436'
+        - label: shared cover 0
+          min: -0.4375, 0.09375, 0.198
+          max: -0.3125, 0.125, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: shared cover rim 1
+          min: -0.46875, -0.1875, 0.18
+          max: -0.28125, 0.09375, 0.198
+          color: '#383436'
+        - label: shared cover 1
+          min: -0.46875, -0.1875, 0.198
+          max: -0.28125, 0.09375, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt9b798ee96ddaf10674bf
+          surfaceAxis: XY
+        - label: shared cover rim 2
+          min: -0.4375, -0.21875, 0.18
+          max: -0.3125, -0.1875, 0.198
+          color: '#383436'
+        - label: shared cover 2
+          min: -0.4375, -0.21875, 0.198
+          max: -0.3125, -0.1875, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+      - parts:
+        - label: monitor foot
+          min: -0.1875, -0.125, 0
+          max: 0.1875, 0.09375, 0.045
+          color: '#292729'
+        - label: rear display case rim 0
+          min: -0.28125, 0.34375, 0.045
+          max: 0.28125, 0.375, 0.368
+          color: '#383436'
+        - label: rear display case 0
+          min: -0.28125, 0.34375, 0.368
+          max: 0.28125, 0.375, 0.38
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+        - label: rear display case rim 1
+          min: -0.3125, 0.09375, 0.045
+          max: 0.3125, 0.34375, 0.368
+          color: '#383436'
+        - label: rear display case 1
+          min: -0.3125, 0.09375, 0.368
+          max: 0.3125, 0.34375, 0.38
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArte0d93b092e9b6f62c121
+          surfaceAxis: XY
+        - label: rear display case rim 2
+          min: -0.28125, -0.0625, 0.045
+          max: 0.3125, 0.09375, 0.368
+          color: '#383436'
+        - label: rear display case 2
+          min: -0.28125, -0.0625, 0.368
+          max: 0.3125, 0.09375, 0.38
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt5675b9e0d7da02acdb9a
+          surfaceAxis: XY
+        - label: control case rim 0
+          min: -0.28125, -0.1875, 0.045
+          max: 0.3125, -0.0625, 0.288
+          color: '#383436'
+        - label: control case 0
+          min: -0.28125, -0.1875, 0.288
+          max: 0.3125, -0.0625, 0.3
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt4f5f8d13b860422de744
+          surfaceAxis: XY
+        - label: control case rim 1
+          min: -0.28125, -0.21875, 0.045
+          max: 0.28125, -0.1875, 0.288
+          color: '#383436'
+        - label: control case 1
+          min: -0.28125, -0.21875, 0.288
+          max: 0.28125, -0.1875, 0.3
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+        - label: side housing rim 0
+          min: 0.3125, 0.09375, 0.045
+          max: 0.4375, 0.125, 0.198
+          color: '#383436'
+        - label: side housing 0
+          min: 0.3125, 0.09375, 0.198
+          max: 0.4375, 0.125, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: side housing rim 1
+          min: 0.3125, -0.1875, 0.045
+          max: 0.46875, 0.09375, 0.198
+          color: '#383436'
+        - label: side housing 1
+          min: 0.3125, -0.1875, 0.198
+          max: 0.46875, 0.09375, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArta6a0e631d18d26030e25
+          surfaceAxis: XY
+        - label: side housing rim 2
+          min: 0.3125, -0.21875, 0.045
+          max: 0.4375, -0.1875, 0.198
+          color: '#383436'
+        - label: side housing 2
+          min: 0.3125, -0.21875, 0.198
+          max: 0.4375, -0.1875, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: shared cover rim 0
+          min: -0.4375, 0.09375, 0.18
+          max: -0.3125, 0.125, 0.198
+          color: '#383436'
+        - label: shared cover 0
+          min: -0.4375, 0.09375, 0.198
+          max: -0.3125, 0.125, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: shared cover rim 1
+          min: -0.46875, -0.1875, 0.18
+          max: -0.28125, 0.09375, 0.198
+          color: '#383436'
+        - label: shared cover 1
+          min: -0.46875, -0.1875, 0.198
+          max: -0.28125, 0.09375, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt9b798ee96ddaf10674bf
+          surfaceAxis: XY
+        - label: shared cover rim 2
+          min: -0.4375, -0.21875, 0.18
+          max: -0.3125, -0.1875, 0.198
+          color: '#383436'
+        - label: shared cover 2
+          min: -0.4375, -0.21875, 0.198
+          max: -0.3125, -0.1875, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+      - parts:
+        - label: monitor foot
+          min: -0.1875, -0.125, 0
+          max: 0.1875, 0.09375, 0.045
+          color: '#292729'
+        - label: rear display case rim 0
+          min: -0.28125, 0.34375, 0.045
+          max: 0.28125, 0.375, 0.368
+          color: '#383436'
+        - label: rear display case 0
+          min: -0.28125, 0.34375, 0.368
+          max: 0.28125, 0.375, 0.38
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+        - label: rear display case rim 1
+          min: -0.3125, 0.09375, 0.045
+          max: 0.3125, 0.34375, 0.368
+          color: '#383436'
+        - label: rear display case 1
+          min: -0.3125, 0.09375, 0.368
+          max: 0.3125, 0.34375, 0.38
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArte0d93b092e9b6f62c121
+          surfaceAxis: XY
+        - label: rear display case rim 2
+          min: -0.28125, -0.0625, 0.045
+          max: 0.3125, 0.09375, 0.368
+          color: '#383436'
+        - label: rear display case 2
+          min: -0.28125, -0.0625, 0.368
+          max: 0.3125, 0.09375, 0.38
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt5675b9e0d7da02acdb9a
+          surfaceAxis: XY
+        - label: control case rim 0
+          min: -0.28125, -0.1875, 0.045
+          max: 0.3125, -0.0625, 0.288
+          color: '#383436'
+        - label: control case 0
+          min: -0.28125, -0.1875, 0.288
+          max: 0.3125, -0.0625, 0.3
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt4f5f8d13b860422de744
+          surfaceAxis: XY
+        - label: control case rim 1
+          min: -0.28125, -0.21875, 0.045
+          max: 0.28125, -0.1875, 0.288
+          color: '#383436'
+        - label: control case 1
+          min: -0.28125, -0.21875, 0.288
+          max: 0.28125, -0.1875, 0.3
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+        - label: side housing rim 0
+          min: 0.3125, 0.09375, 0.045
+          max: 0.4375, 0.125, 0.198
+          color: '#383436'
+        - label: side housing 0
+          min: 0.3125, 0.09375, 0.198
+          max: 0.4375, 0.125, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: side housing rim 1
+          min: 0.3125, -0.1875, 0.045
+          max: 0.46875, 0.09375, 0.198
+          color: '#383436'
+        - label: side housing 1
+          min: 0.3125, -0.1875, 0.198
+          max: 0.46875, 0.09375, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArta6a0e631d18d26030e25
+          surfaceAxis: XY
+        - label: side housing rim 2
+          min: 0.3125, -0.21875, 0.045
+          max: 0.4375, -0.1875, 0.198
+          color: '#383436'
+        - label: side housing 2
+          min: 0.3125, -0.21875, 0.198
+          max: 0.4375, -0.1875, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: shared cover rim 0
+          min: -0.4375, 0.09375, 0.18
+          max: -0.3125, 0.125, 0.198
+          color: '#383436'
+        - label: shared cover 0
+          min: -0.4375, 0.09375, 0.198
+          max: -0.3125, 0.125, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: shared cover rim 1
+          min: -0.46875, -0.1875, 0.18
+          max: -0.28125, 0.09375, 0.198
+          color: '#383436'
+        - label: shared cover 1
+          min: -0.46875, -0.1875, 0.198
+          max: -0.28125, 0.09375, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt9b798ee96ddaf10674bf
+          surfaceAxis: XY
+        - label: shared cover rim 2
+          min: -0.4375, -0.21875, 0.18
+          max: -0.3125, -0.1875, 0.198
+          color: '#383436'
+        - label: shared cover 2
+          min: -0.4375, -0.21875, 0.198
+          max: -0.3125, -0.1875, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+      - parts:
+        - label: monitor foot
+          min: -0.1875, -0.125, 0
+          max: 0.1875, 0.09375, 0.045
+          color: '#292729'
+        - label: rear display case rim 0
+          min: -0.28125, 0.34375, 0.045
+          max: 0.28125, 0.375, 0.368
+          color: '#383436'
+        - label: rear display case 0
+          min: -0.28125, 0.34375, 0.368
+          max: 0.28125, 0.375, 0.38
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+        - label: rear display case rim 1
+          min: -0.3125, 0.09375, 0.045
+          max: 0.3125, 0.34375, 0.368
+          color: '#383436'
+        - label: rear display case 1
+          min: -0.3125, 0.09375, 0.368
+          max: 0.3125, 0.34375, 0.38
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArte0d93b092e9b6f62c121
+          surfaceAxis: XY
+        - label: rear display case rim 2
+          min: -0.28125, -0.0625, 0.045
+          max: 0.3125, 0.09375, 0.368
+          color: '#383436'
+        - label: rear display case 2
+          min: -0.28125, -0.0625, 0.368
+          max: 0.3125, 0.09375, 0.38
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt5675b9e0d7da02acdb9a
+          surfaceAxis: XY
+        - label: control case rim 0
+          min: -0.28125, -0.1875, 0.045
+          max: 0.3125, -0.0625, 0.288
+          color: '#383436'
+        - label: control case 0
+          min: -0.28125, -0.1875, 0.288
+          max: 0.3125, -0.0625, 0.3
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt4f5f8d13b860422de744
+          surfaceAxis: XY
+        - label: control case rim 1
+          min: -0.28125, -0.21875, 0.045
+          max: 0.28125, -0.1875, 0.288
+          color: '#383436'
+        - label: control case 1
+          min: -0.28125, -0.21875, 0.288
+          max: 0.28125, -0.1875, 0.3
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+        - label: side housing rim 0
+          min: 0.3125, 0.09375, 0.045
+          max: 0.4375, 0.125, 0.198
+          color: '#383436'
+        - label: side housing 0
+          min: 0.3125, 0.09375, 0.198
+          max: 0.4375, 0.125, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: side housing rim 1
+          min: 0.3125, -0.1875, 0.045
+          max: 0.46875, 0.09375, 0.198
+          color: '#383436'
+        - label: side housing 1
+          min: 0.3125, -0.1875, 0.198
+          max: 0.46875, 0.09375, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArta6a0e631d18d26030e25
+          surfaceAxis: XY
+        - label: side housing rim 2
+          min: 0.3125, -0.21875, 0.045
+          max: 0.4375, -0.1875, 0.198
+          color: '#383436'
+        - label: side housing 2
+          min: 0.3125, -0.21875, 0.198
+          max: 0.4375, -0.1875, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: shared cover rim 0
+          min: -0.4375, 0.09375, 0.18
+          max: -0.3125, 0.125, 0.198
+          color: '#383436'
+        - label: shared cover 0
+          min: -0.4375, 0.09375, 0.198
+          max: -0.3125, 0.125, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: shared cover rim 1
+          min: -0.46875, -0.1875, 0.18
+          max: -0.28125, 0.09375, 0.198
+          color: '#383436'
+        - label: shared cover 1
+          min: -0.46875, -0.1875, 0.198
+          max: -0.28125, 0.09375, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt9b798ee96ddaf10674bf
+          surfaceAxis: XY
+        - label: shared cover rim 2
+          min: -0.4375, -0.21875, 0.18
+          max: -0.3125, -0.1875, 0.198
+          color: '#383436'
+        - label: shared cover 2
+          min: -0.4375, -0.21875, 0.198
+          max: -0.3125, -0.1875, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+      - parts:
+        - label: monitor foot
+          min: -0.1875, -0.125, 0
+          max: 0.1875, 0.09375, 0.045
+          color: '#292729'
+        - label: rear display case rim 0
+          min: -0.28125, 0.34375, 0.045
+          max: 0.28125, 0.375, 0.368
+          color: '#383436'
+        - label: rear display case 0
+          min: -0.28125, 0.34375, 0.368
+          max: 0.28125, 0.375, 0.38
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+        - label: rear display case rim 1
+          min: -0.3125, 0.09375, 0.045
+          max: 0.3125, 0.34375, 0.368
+          color: '#383436'
+        - label: rear display case 1
+          min: -0.3125, 0.09375, 0.368
+          max: 0.3125, 0.34375, 0.38
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArte0d93b092e9b6f62c121
+          surfaceAxis: XY
+        - label: rear display case rim 2
+          min: -0.28125, -0.0625, 0.045
+          max: 0.3125, 0.09375, 0.368
+          color: '#383436'
+        - label: rear display case 2
+          min: -0.28125, -0.0625, 0.368
+          max: 0.3125, 0.09375, 0.38
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt5675b9e0d7da02acdb9a
+          surfaceAxis: XY
+        - label: control case rim 0
+          min: -0.28125, -0.1875, 0.045
+          max: 0.3125, -0.0625, 0.288
+          color: '#383436'
+        - label: control case 0
+          min: -0.28125, -0.1875, 0.288
+          max: 0.3125, -0.0625, 0.3
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt4f5f8d13b860422de744
+          surfaceAxis: XY
+        - label: control case rim 1
+          min: -0.28125, -0.21875, 0.045
+          max: 0.28125, -0.1875, 0.288
+          color: '#383436'
+        - label: control case 1
+          min: -0.28125, -0.21875, 0.288
+          max: 0.28125, -0.1875, 0.3
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArtddfb1ba86be0f65e62cf
+          surfaceAxis: XY
+        - label: side housing rim 0
+          min: 0.3125, 0.09375, 0.045
+          max: 0.4375, 0.125, 0.198
+          color: '#383436'
+        - label: side housing 0
+          min: 0.3125, 0.09375, 0.198
+          max: 0.4375, 0.125, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: side housing rim 1
+          min: 0.3125, -0.1875, 0.045
+          max: 0.46875, 0.09375, 0.198
+          color: '#383436'
+        - label: side housing 1
+          min: 0.3125, -0.1875, 0.198
+          max: 0.46875, 0.09375, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArta6a0e631d18d26030e25
+          surfaceAxis: XY
+        - label: side housing rim 2
+          min: 0.3125, -0.21875, 0.045
+          max: 0.4375, -0.1875, 0.198
+          color: '#383436'
+        - label: side housing 2
+          min: 0.3125, -0.21875, 0.198
+          max: 0.4375, -0.1875, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: shared cover rim 0
+          min: -0.4375, 0.09375, 0.18
+          max: -0.3125, 0.125, 0.198
+          color: '#383436'
+        - label: shared cover 0
+          min: -0.4375, 0.09375, 0.198
+          max: -0.3125, 0.125, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+        - label: shared cover rim 1
+          min: -0.46875, -0.1875, 0.18
+          max: -0.28125, 0.09375, 0.198
+          color: '#383436'
+        - label: shared cover 1
+          min: -0.46875, -0.1875, 0.198
+          max: -0.28125, 0.09375, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt9b798ee96ddaf10674bf
+          surfaceAxis: XY
+        - label: shared cover rim 2
+          min: -0.4375, -0.21875, 0.18
+          max: -0.3125, -0.1875, 0.198
+          color: '#383436'
+        - label: shared cover 2
+          min: -0.4375, -0.21875, 0.198
+          max: -0.3125, -0.1875, 0.21
+          color: '#FFFFFF'
+          surface: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+          surfaceAxis: XY
+      delays:
+      - 0.2
+      - 0.2
+      - 0.2
+      - 0.2
+      - 0.2
+      - 0.2
+      - 0.2
+      - 0.2
+      - 0.2
+  description: Saved crew monitor with one joined side housing across the table seam. The enclosed case depth, foot
+    and lid thickness are inferred.
+- type: cmu3DSurface
+  id: CMU3DHunterCrewTableArtddfb1ba86be0f65e62cf
+  atlasIndex: 20832
+  texture: /Textures/CMU14/ThreeD/HunterCrewTables/CMU3DHunterCrewTableArtddfb1ba86be0f65e62cf.png
+- type: cmu3DSurface
+  id: CMU3DHunterCrewTableArte0d93b092e9b6f62c121
+  atlasIndex: 20835
+  texture: /Textures/CMU14/ThreeD/HunterCrewTables/CMU3DHunterCrewTableArte0d93b092e9b6f62c121.png
+- type: cmu3DSurface
+  id: CMU3DHunterCrewTableArtd0cb11bb6e4dc7b31c31
+  atlasIndex: 20846
+  texture: /Textures/CMU14/ThreeD/HunterCrewTables/CMU3DHunterCrewTableArtd0cb11bb6e4dc7b31c31.png
+- type: cmu3DSurface
+  id: CMU3DHunterCrewTableArt7172656960a70679611c
+  atlasIndex: 20847
+  texture: /Textures/CMU14/ThreeD/HunterCrewTables/CMU3DHunterCrewTableArt7172656960a70679611c.png
+- type: cmu3DSurface
+  id: CMU3DHunterCrewTableArt84571591b2fba69d74f1
+  atlasIndex: 20848
+  texture: /Textures/CMU14/ThreeD/HunterCrewTables/CMU3DHunterCrewTableArt84571591b2fba69d74f1.png
+- type: cmu3DSurface
+  id: CMU3DHunterCrewTableArt3b27d4e891b5078b8667
+  atlasIndex: 20849
+  texture: /Textures/CMU14/ThreeD/HunterCrewTables/CMU3DHunterCrewTableArt3b27d4e891b5078b8667.png
+- type: cmu3DSurface
+  id: CMU3DHunterCrewTableArt9b798ee96ddaf10674bf
+  atlasIndex: 20850
+  texture: /Textures/CMU14/ThreeD/HunterCrewTables/CMU3DHunterCrewTableArt9b798ee96ddaf10674bf.png
+- type: cmu3DSurface
+  id: CMU3DHunterCrewTableArt5675b9e0d7da02acdb9a
+  atlasIndex: 20851
+  texture: /Textures/CMU14/ThreeD/HunterCrewTables/CMU3DHunterCrewTableArt5675b9e0d7da02acdb9a.png
+- type: cmu3DSurface
+  id: CMU3DHunterCrewTableArt4f5f8d13b860422de744
+  atlasIndex: 20852
+  texture: /Textures/CMU14/ThreeD/HunterCrewTables/CMU3DHunterCrewTableArt4f5f8d13b860422de744.png
+- type: cmu3DSurface
+  id: CMU3DHunterCrewTableArta6a0e631d18d26030e25
+  atlasIndex: 20853
+  texture: /Textures/CMU14/ThreeD/HunterCrewTables/CMU3DHunterCrewTableArta6a0e631d18d26030e25.png

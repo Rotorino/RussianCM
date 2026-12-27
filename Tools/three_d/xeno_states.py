@@ -50,3 +50,72 @@ def model_document(model, build_document):
     document.setdefault('extras', {}).update(xenoLayerDelays=timings,
         statePlayback='Default scene is the composed object. Other scenes expose individual source-layer frames; native playback uses the existing RSI owner.')
     return document, binary
+
+
+# CMU14 - the resin door stores all its appearances in one layered hive model.
+RESIN_DOOR = 'CMU3DHiveDoorXenoResin'
+RESIN_RSI = '/Textures/_RMC14/Structures/Xenos/xeno_resin_door.rsi'
+RESIN_POSES = {'Open': 'resinopen', 'Opening': 'resinopening', 'Closing': 'resinclosing'}
+
+
+def _resin_data(model, name):
+    states = model.get('xenoStates', {}).get(RESIN_RSI, {})
+    data = states.get(name, {})
+    frames = data.get('frames', [])
+    delays = data.get('delays', [])
+    if (states.get('closed_unlit', {}).get('frames') != [{'parts': []}] or
+            len(frames) != (1 if name == 'resinopen' else 7) or len(delays) != len(frames) or
+            any(not f.get('parts') for f in frames) or
+            any(not isinstance(d, (int, float)) or not 0 < d < float('inf') for d in delays)):
+        return None
+    return data
+
+
+def resin_pose(entity, model, defaults, saved):
+    """Select the initial RSI frame for a saved transition without changing its timer."""
+    if (not isinstance(saved, dict) or not model or entity.get('modelId') != RESIN_DOOR or model.get('id') != RESIN_DOOR or model.get('referenceRsi') != RESIN_RSI or
+            entity['prototype'] != 'DoorXenoResin' or entity.get('matchKind') != 'exact' or
+            set(saved) - {'Door', 'Transform'}):
+        return False
+    sprite = defaults.get('Sprite')
+    layers = [dict(state='resin' if key == 'Base' else 'closed_unlit',
+                   map=['enum.DoorVisualLayers.' + key]) for key in ('Base', 'BaseUnlit', 'BaseBolted')]
+    if sprite != dict(type='Sprite', sprite=RESIN_RSI.removeprefix('/Textures/'), layers=layers):
+        return False
+    override = saved.get('Door', {})
+    if not isinstance(override, dict) or override.get('type') != 'Door' or set(override) - {'type', 'state', 'secondsUntilStateChange'}:
+        return False
+    door = defaults.get('Door', {})
+    state = override.get('state')
+    name = RESIN_POSES.get(state) if isinstance(state, str) else None
+    if not name or door.get(state.lower() + 'SpriteState') != name:
+        return False
+    if not _resin_data(model, name):
+        return False
+    entity.update(doorState=state, referenceState=name, resinFrame=0)
+    return True
+
+
+def resin_key(name):
+    return RESIN_DOOR + ':xeno:' + name + ':0'
+
+
+def _matches_resin_key(entity, name):
+    key = resin_key(name)
+    # Stacked exports namespace both the geometry and its owner with the deck.
+    if 'sceneKey' in entity:
+        level, uid = entity.get('level'), entity.get('id')
+        if type(level) is not int or type(uid) is not int or entity['sceneKey'] != f'{level}:{uid}':
+            return False
+        key = f'{level}:{key}'
+    return entity.get('geometryKey') == key
+
+
+def resin_source(entity, model):
+    name = RESIN_POSES.get(entity.get('doorState'))
+    if (name and entity.get('referenceState') == name and entity.get('resinFrame') == 0 and
+            entity.get('prototype') == 'DoorXenoResin' and entity.get('matchKind') == 'exact' and
+            entity.get('modelId') == RESIN_DOOR and model.get('id') == RESIN_DOOR and model.get('referenceRsi') == RESIN_RSI and
+            _matches_resin_key(entity, name)):
+        return _resin_data(model, name)
+    return None

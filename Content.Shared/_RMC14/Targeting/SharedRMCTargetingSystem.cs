@@ -222,6 +222,10 @@ public abstract partial class SharedRMCTargetingSystem : EntitySystem
         var query = EntityQueryEnumerator<TargetingComponent, TransformComponent>();
         while (query.MoveNext(out var uid, out var targeting, out var xform))
         {
+            // CMU14 A gunpoint warning originates on the person. Its lifetime follows sight and hand state.
+            if (targeting.User == uid)
+                continue;
+
             var targetNumber = 0;
             var checkedTargets = new List<EntityUid>();
             while (targetNumber < targeting.Targets.Count)

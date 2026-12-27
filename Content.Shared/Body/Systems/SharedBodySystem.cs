@@ -157,7 +157,8 @@ public sealed partial class SharedBodySystem : EntitySystem
 
     private void RemoveLeg(Entity<BodyPartComponent> leg, Entity<BodyComponent?> body)
     {
-        if (leg.Comp.PartType != BodyPartType.Leg ||
+        if (_timing.ApplyingState || // RuMC edit
+            leg.Comp.PartType != BodyPartType.Leg ||
             TerminatingOrDeleted(body.Owner) ||
             !Resolve(body, ref body.Comp, false))
             return;

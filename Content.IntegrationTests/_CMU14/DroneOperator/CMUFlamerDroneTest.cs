@@ -38,6 +38,7 @@ public sealed class CMUFlamerDroneTest
         EntityUid user = default, hull = default, assembly = default, tank = default, tablet = default, drone = default;
         NetEntity netDrone = default;
         NetEntity netHull = default;
+        EntityUid mind = default; // CMU14: Track the original operator through the visit.
 
         await server.WaitAssertion(() =>
         {
@@ -45,7 +46,11 @@ public sealed class CMUFlamerDroneTest
             entities.AddComponent<CMUDroneOperatorComponent>(user);
             hull = entities.SpawnEntity("CMUFlamerDroneHull", map.GridCoords.Offset(new Vector2(0.8f, 0)));
             netHull = entities.GetNetEntity(hull);
-            server.PlayerMan.SetAttachedEntity(pair.Player!, user);
+            // CMU14: Use the same session-backed mind for the operator and the drone visit.
+            // server.PlayerMan.SetAttachedEntity(pair.Player!, user);
+            var minds = entities.System<SharedMindSystem>();
+            mind = minds.GetOrCreateMind(pair.Player!.UserId).Owner;
+            minds.TransferTo(mind, user);
             entities.GetComponent<CMUCombatDroneHullComponent>(hull).AssemblyDelay = TimeSpan.FromSeconds(0.1);
             assembly = entities.SpawnEntity("CMUCombatDroneTurretAssembly", map.GridCoords);
             Assert.That(entities.System<SharedHandsSystem>().TryPickupAnyHand(user, assembly, checkActionBlocker: false), Is.True);
@@ -92,10 +97,11 @@ public sealed class CMUFlamerDroneTest
             tablet = entities.SpawnEntity("CMUDroneControlTablet", map.GridCoords);
             Assert.That(entities.System<SharedHandsSystem>().TryPickupAnyHand(user, tablet, checkActionBlocker: false), Is.True);
             Interact(entities, user, tablet, drone);
-            server.PlayerMan.SetAttachedEntity(pair.Player!, null);
-            var minds = entities.System<SharedMindSystem>();
-            var mind = minds.CreateMind(null).Owner;
-            minds.TransferTo(mind, user);
+            // CMU14: The tablet transfers the operator's session through MindSystem.Visit.
+            // server.PlayerMan.SetAttachedEntity(pair.Player!, null);
+            // var minds = entities.System<SharedMindSystem>();
+            // var mind = minds.CreateMind(null).Owner;
+            // minds.TransferTo(mind, user);
             entities.EventBus.RaiseLocalEvent(tablet, new UseInHandEvent(user));
             Assert.That(entities.GetComponent<MindComponent>(mind).VisitingEntity, Is.EqualTo(drone));
 
@@ -111,16 +117,21 @@ public sealed class CMUFlamerDroneTest
             Assert.That(AmmoCount(entities, drone), Is.LessThan(200).And.GreaterThan(0));
             Assert.That(entities.GetComponent<CMUFlamerDroneComponent>(drone).FlameUntil, Is.GreaterThan(TimeSpan.Zero));
             netDrone = entities.GetNetEntity(drone);
-            server.PlayerMan.SetAttachedEntity(pair.Player!, drone);
+            // CMU14: server.PlayerMan.SetAttachedEntity(pair.Player!, drone);
+            Assert.That(pair.Player!.AttachedEntity, Is.EqualTo(drone));
         });
         await pair.RunUntilSynced();
         await pair.Client.WaitAssertion(() =>
         {
             var clientEntities = pair.Client.EntMan;
             var clientDrone = clientEntities.GetEntity(netDrone);
+            // CMU14: Set the on-screen facing after prediction and camera attachment have settled.
+            var transform = clientEntities.System<SharedTransformSystem>();
+            var eyeRotation = pair.Client.ResolveDependency<IEyeManager>().CurrentEye.Rotation;
+            transform.SetWorldRotation(clientDrone, -eyeRotation);
             clientEntities.System<CMUFlamerDroneVisualizerSystem>().FrameUpdate(0);
             var sprites = clientEntities.System<SpriteSystem>();
-            var transform = clientEntities.System<SharedTransformSystem>();
+            // CMU14: var transform = clientEntities.System<SharedTransformSystem>();
             var effects = GetClawEffects(clientEntities, clientDrone);
             Assert.That(effects, Has.Count.EqualTo(2), "A real shot must create a welding effect and glow at each claw tip.");
             var first = effects.Single(uid => EffectOffset(uid).X < 0);
@@ -138,12 +149,18 @@ public sealed class CMUFlamerDroneTest
                 Assert.That(clientEntities.GetComponent<SpriteComponent>(effect).Offset, Is.EqualTo(Vector2.Zero));
             }
             Assert.That(Vector2.Distance(EffectOffset(first), new Vector2(-1, -9) / 32), Is.LessThan(0.0001f));
-            transform.SetWorldRotation(clientDrone, Direction.East.ToAngle());
+            // CMU14: Check both south-facing tips before rotating the sprite east.
+            Assert.That(Vector2.Distance(EffectOffset(second), new Vector2(1, -9) / 32), Is.LessThan(0.0001f));
+            // transform.SetWorldRotation(clientDrone, Direction.East.ToAngle());
+            transform.SetWorldRotation(clientDrone, Direction.East.ToAngle() - eyeRotation);
             clientEntities.System<CMUFlamerDroneVisualizerSystem>().FrameUpdate(0);
             Assert.That(Vector2.Distance(EffectOffset(first), new Vector2(4, 12) / 32), Is.LessThan(0.0001f), "The first effect must follow the upper claw in Side A.");
             Assert.That(Vector2.Distance(EffectOffset(second), new Vector2(4, 5) / 32), Is.LessThan(0.0001f), "The second effect must follow the lower claw in Side A.");
 
-            Vector2 EffectOffset(EntityUid effect) => transform.GetWorldPosition(effect) - transform.GetWorldPosition(clientDrone);
+            // CMU14: The nozzle offsets are defined in screen space.
+            // Vector2 EffectOffset(EntityUid effect) => transform.GetWorldPosition(effect) - transform.GetWorldPosition(clientDrone);
+            Vector2 EffectOffset(EntityUid effect) =>
+                eyeRotation.RotateVec(transform.GetWorldPosition(effect) - transform.GetWorldPosition(clientDrone));
         });
         await server.WaitRunTicks(100);
         await server.WaitAssertion(() =>

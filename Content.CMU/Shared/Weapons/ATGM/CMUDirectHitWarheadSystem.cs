@@ -125,8 +125,8 @@ public sealed partial class CMUDirectHitWarheadSystem : EntitySystem
     ///     critical threshold. On success its damage is topped up to exactly that threshold and it is shielded from
     ///     this warhead's own explosion, which is queued by the same impact: without the shield the blast lands on
     ///     top of the threshold and kills thinly armoured T3s outright. The top-up bypasses armour (the hit already
-    ///     went through it) but not shields or invulnerability. RMC's critical grace still applies, so the xeno
-    ///     drops a moment later. A xeno the hit already took past crit is left to the blast.
+    ///     went through it) but not shields or invulnerability.
+    ///     A xeno the hit already took past crit is left to the blast.
     /// </summary>
     private void TryCritXeno(Entity<CMUDirectHitWarheadComponent> ent, EntityUid target, EntityUid? shooter)
     {

@@ -33,7 +33,7 @@ rmc-job-prefix-spp-mp = ВП
 
 rmc-ghost-role-information-spp-pve-description = Выполняйте любые приказы командования и выполняйте их в меру своих возможностей. Для людей!
 
-rmc-ghost-name-spp-commando-leader = Лидер коммандос СПП (!ОТДЕЛ СМЕРТИ!)
+rmc-ghost-name-spp-commando-leader = Лидер коммандос СПН (!ОТДЕЛ СМЕРТИ!)
 
 rmc-job-name-spp-commando-leader = 1-й коммандос
 
@@ -45,7 +45,7 @@ rmc-job-name-spp-commando-medic = 2-я коммандос
 
 rmc-job-prefix-spp-commando-medic = 2-й Кдо
 
-rmc-ghost-name-spp-commando = Коммандос СПП (!ОТДЕЛ СМЕРТИ!)
+rmc-ghost-name-spp-commando = Коммандос СПН (!ОТДЕЛ СМЕРТИ!)
 
 rmc-job-name-spp-commando = Младший коммандос
 
@@ -55,7 +55,7 @@ rmc-job-name-spp-gunner = Тяжелый стрелок
 
 rmc-job-prefix-spp-gunner = Хви. Господин
 
-rmc-ghost-name-spp-gunner = СПП Тяжелый стрелок
+rmc-ghost-name-spp-gunner = СПН Тяжелый стрелок
 
 rmc-job-description-spp-gunner-pve = Поддержите свой отряд тяжелым вооружением и ведите подавляющий огонь.
 
@@ -63,7 +63,7 @@ rmc-job-name-spp-rifleman-pve = стрелок
 
 rmc-job-prefix-spp-rifleman-pve = РФН
 
-rmc-ghost-name-spp-rifleman-pve = СПП Стрелок
+rmc-ghost-name-spp-rifleman-pve = СПН Стрелок
 
 rmc-job-description-spp-rifleman-pve = Выполняйте приказы командира вашего отряда. Делайте свою работу и стреляйте там, где вам нужно стрелять.
 
@@ -71,7 +71,7 @@ rmc-job-name-spp-corpsman = санитар
 
 rmc-job-prefix-spp-corpsman = HM
 
-rmc-ghost-name-spp-corpsman = Санитар СПП
+rmc-ghost-name-spp-corpsman = Санитар СПН
 
 rmc-job-description-spp-corpsman-pve = Поддерживайте свое подразделение в боевом состоянии или как можно ближе к ним.
 
@@ -79,7 +79,7 @@ rmc-job-name-spp-overwatch = командир взвода
 
 rmc-job-prefix-spp-overwatch = Платформа.
 
-rmc-ghost-name-spp-overwatch = Компания СПП.
+rmc-ghost-name-spp-overwatch = Компания СПН.
 
 rmc-job-description-spp-overwatch = Наблюдайте и возглавьте свой взвод. Выполняйте приказы командования.
 
@@ -87,7 +87,7 @@ rmc-job-name-spp-sectionsergeant = Сержант отделения
 
 rmc-job-prefix-spp-sectionsergeant = Разд. Сержант
 
-rmc-ghost-name-spp-sectionsergeant = Сержант отделения СПП
+rmc-ghost-name-spp-sectionsergeant = Сержант отделения СПН
 
 rmc-job-description-spp-sectionsergeant = Возглавьте одно из отделений взвода. Ставьте задачи своему отделению и отделению и выполняйте приказы командира взвода. Держите свой раздел в целости и сохранности.
 
@@ -95,7 +95,7 @@ rmc-job-name-spp-squadlead = Руководитель отряда
 
 rmc-job-prefix-spp-squadlead = SL
 
-rmc-ghost-name-spp-squadlead = Руководитель отряда СПП
+rmc-ghost-name-spp-squadlead = Руководитель отряда СПН
 
 rmc-job-description-spp-squadlead = Следуйте приказам сержанта отделения и командуйте своим отрядом.
 
@@ -103,22 +103,22 @@ rmc-job-name-spp-so= Штабной офицер
 
 rmc-job-prefix-spp-so = SO
 
-rmc-ghost-name-spp-so= СПП СО
+rmc-ghost-name-spp-so= СПН СО
 
-rmc-job-description-spp-so = Штабной офицер вооруженных сил СПП. Вы отвечаете непосредственно старшему офицеру и командиру.
+rmc-job-description-spp-so = Штабной офицер вооруженных сил СПН. Вы отвечаете непосредственно старшему офицеру и командиру.
 
 rmc-job-name-spp-xo= Исполнительный директор
 
 rmc-job-prefix-spp-xo = XO
 
-rmc-ghost-name-spp-xo= СПП ХО
+rmc-ghost-name-spp-xo= СПН ХО
 
-rmc-job-description-spp-xo = Старший офицер вооруженных сил СПП. Вы отвечаете непосредственно CO.
+rmc-job-description-spp-xo = Старший офицер вооруженных сил СПН. Вы отвечаете непосредственно CO.
 
 rmc-job-name-spp-co= Командир
 
 rmc-job-prefix-spp-co = CO
 
-rmc-ghost-name-spp-co= СПП КО
+rmc-ghost-name-spp-co= СПН КО
 
-rmc-job-description-spp-co = Командир подразделения СПП, вы подчиняетесь непосредственно высшему командованию СПП.
+rmc-job-description-spp-co = Командир подразделения СПН, вы подчиняетесь непосредственно высшему командованию СПН.

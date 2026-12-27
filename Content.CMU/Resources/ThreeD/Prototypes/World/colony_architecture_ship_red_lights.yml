@@ -1,0 +1,445 @@
+- type: cmu3DModel
+  id: CMU3DReliefRedTube
+  label: Relief shuttle Tube
+  status: draft
+  sourcePrototypes:
+  - RMCLightFixtureRedOffset
+  wallMounted: true
+  sourceDirections: 4
+  description: Stock light case in the relief cabin. Five owner-driven poses. Bulb uses the inherited red tint.
+    Tube face follows its untinted source and leaves emission to the light owner. Mount depth inferred against the
+    adjacent hull.
+  referenceRsi: _RMC14/Structures/Wallmounts/LightingOffset/light_tube.rsi
+  referenceState: tube1
+  poweredLightStates:
+    tube1:
+      parts: &id001
+      - label: Narrow wall rail
+        min: -0.3750000,-0.5000000,2.2843750
+        max: 0.3750000,-0.4810000,2.3156250
+        color: '#383737'
+      - label: Left end fitting
+        min: -0.3750000,-0.4880000,2.2687500
+        max: -0.3125000,-0.4120000,2.3312500
+        color: '#625A53'
+      - label: Left end highlight
+        min: -0.3657500,-0.4220000,2.3120000
+        max: -0.3217500,-0.4110000,2.3290000
+        color: '#95897F'
+      - label: Right end fitting
+        min: 0.3125000,-0.4880000,2.2687500
+        max: 0.3750000,-0.4120000,2.3312500
+        color: '#625A53'
+      - label: Right end highlight
+        min: 0.3217500,-0.4220000,2.3120000
+        max: 0.3657500,-0.4110000,2.3290000
+        color: '#95897F'
+      - label: Tube 1 left socket
+        min: -0.3320000,-0.4640000,2.2770000
+        max: -0.3000000,-0.4280000,2.3230000
+        color: '#383737'
+      - label: Tube 1 right socket
+        min: 0.3000000,-0.4640000,2.2770000
+        max: 0.3320000,-0.4280000,2.3230000
+        color: '#383737'
+      - label: Tube 1 glass body
+        min: -0.3060000,-0.4690000,2.2770000
+        max: 0.3060000,-0.4230000,2.3230000
+        color: '#C5A47B'
+        shape: CylinderX
+      - label: Tube 1 glass front
+        min: -0.3000000,-0.4270000,2.2860000
+        max: 0.3000000,-0.4220000,2.3140000
+        color: '#FFE0AA'
+      - label: Tube 1 glass highlight
+        min: -0.2880000,-0.4470000,2.3130000
+        max: 0.2880000,-0.4270000,2.3250000
+        color: '#FFF4D4'
+    tube0:
+      parts:
+      - label: Narrow wall rail
+        min: -0.3750000,-0.5000000,2.2843750
+        max: 0.3750000,-0.4810000,2.3156250
+        color: '#383737'
+      - label: Left end fitting
+        min: -0.3750000,-0.4880000,2.2687500
+        max: -0.3125000,-0.4120000,2.3312500
+        color: '#625A53'
+      - label: Left end highlight
+        min: -0.3657500,-0.4220000,2.3120000
+        max: -0.3217500,-0.4110000,2.3290000
+        color: '#95897F'
+      - label: Right end fitting
+        min: 0.3125000,-0.4880000,2.2687500
+        max: 0.3750000,-0.4120000,2.3312500
+        color: '#625A53'
+      - label: Right end highlight
+        min: 0.3217500,-0.4220000,2.3120000
+        max: 0.3657500,-0.4110000,2.3290000
+        color: '#95897F'
+      - label: Tube 1 left socket
+        min: -0.3320000,-0.4640000,2.2770000
+        max: -0.3000000,-0.4280000,2.3230000
+        color: '#383737'
+      - label: Tube 1 right socket
+        min: 0.3000000,-0.4640000,2.2770000
+        max: 0.3320000,-0.4280000,2.3230000
+        color: '#383737'
+      - label: Tube 1 glass body
+        min: -0.3060000,-0.4690000,2.2770000
+        max: 0.3060000,-0.4230000,2.3230000
+        color: '#6F6B68'
+        shape: CylinderX
+      - label: Tube 1 glass front
+        min: -0.3000000,-0.4270000,2.2860000
+        max: 0.3000000,-0.4220000,2.3140000
+        color: '#8A827B'
+      - label: Tube 1 glass highlight
+        min: -0.2880000,-0.4470000,2.3130000
+        max: 0.2880000,-0.4270000,2.3250000
+        color: '#A49B91'
+    tube-empty:
+      parts:
+      - label: Narrow wall rail
+        min: -0.3750000,-0.5000000,2.2843750
+        max: 0.3750000,-0.4810000,2.3156250
+        color: '#383737'
+      - label: Left end fitting
+        min: -0.3750000,-0.4880000,2.2687500
+        max: -0.3125000,-0.4120000,2.3312500
+        color: '#625A53'
+      - label: Left end highlight
+        min: -0.3657500,-0.4220000,2.3120000
+        max: -0.3217500,-0.4110000,2.3290000
+        color: '#95897F'
+      - label: Right end fitting
+        min: 0.3125000,-0.4880000,2.2687500
+        max: 0.3750000,-0.4120000,2.3312500
+        color: '#625A53'
+      - label: Right end highlight
+        min: 0.3217500,-0.4220000,2.3120000
+        max: 0.3657500,-0.4110000,2.3290000
+        color: '#95897F'
+      - label: Tube 1 left socket
+        min: -0.3320000,-0.4640000,2.2770000
+        max: -0.3000000,-0.4280000,2.3230000
+        color: '#383737'
+      - label: Tube 1 right socket
+        min: 0.3000000,-0.4640000,2.2770000
+        max: 0.3320000,-0.4280000,2.3230000
+        color: '#383737'
+    tube-broken:
+      parts:
+      - label: Narrow wall rail
+        min: -0.3750000,-0.5000000,2.2843750
+        max: 0.3750000,-0.4810000,2.3156250
+        color: '#383737'
+      - label: Left end fitting
+        min: -0.3750000,-0.4880000,2.2687500
+        max: -0.3125000,-0.4120000,2.3312500
+        color: '#625A53'
+      - label: Left end highlight
+        min: -0.3657500,-0.4220000,2.3120000
+        max: -0.3217500,-0.4110000,2.3290000
+        color: '#95897F'
+      - label: Right end fitting
+        min: 0.3125000,-0.4880000,2.2687500
+        max: 0.3750000,-0.4120000,2.3312500
+        color: '#625A53'
+      - label: Right end highlight
+        min: 0.3217500,-0.4220000,2.3120000
+        max: 0.3657500,-0.4110000,2.3290000
+        color: '#95897F'
+      - label: Tube 1 left socket
+        min: -0.3320000,-0.4640000,2.2770000
+        max: -0.3000000,-0.4280000,2.3230000
+        color: '#383737'
+      - label: Tube 1 right socket
+        min: 0.3000000,-0.4640000,2.2770000
+        max: 0.3320000,-0.4280000,2.3230000
+        color: '#383737'
+      - label: Tube 1 left retained glass
+        min: -0.3060000,-0.4690000,2.2770000
+        max: -0.1300000,-0.4230000,2.3230000
+        color: '#A39B93'
+        shape: CylinderX
+      - label: Tube 1 right retained glass
+        min: 0.2220000,-0.4690000,2.2770000
+        max: 0.3060000,-0.4230000,2.3230000
+        color: '#A39B93'
+        shape: CylinderX
+      - label: Tube 1 left jagged glass
+        min: -0.1600000,-0.4410000,2.3050000
+        max: -0.1050000,-0.4250000,2.3200000
+        color: '#C4BEB8'
+      - label: Tube 1 right jagged glass
+        min: 0.1840000,-0.4680000,2.2770000
+        max: 0.2380000,-0.4520000,2.2960000
+        color: '#756E68'
+    tube-burned:
+      parts:
+      - label: Narrow wall rail
+        min: -0.3750000,-0.5000000,2.2843750
+        max: 0.3750000,-0.4810000,2.3156250
+        color: '#383737'
+      - label: Left end fitting
+        min: -0.3750000,-0.4880000,2.2687500
+        max: -0.3125000,-0.4120000,2.3312500
+        color: '#625A53'
+      - label: Left end highlight
+        min: -0.3657500,-0.4220000,2.3120000
+        max: -0.3217500,-0.4110000,2.3290000
+        color: '#95897F'
+      - label: Right end fitting
+        min: 0.3125000,-0.4880000,2.2687500
+        max: 0.3750000,-0.4120000,2.3312500
+        color: '#625A53'
+      - label: Right end highlight
+        min: 0.3217500,-0.4220000,2.3120000
+        max: 0.3657500,-0.4110000,2.3290000
+        color: '#95897F'
+      - label: Tube 1 left socket
+        min: -0.3320000,-0.4640000,2.2770000
+        max: -0.3000000,-0.4280000,2.3230000
+        color: '#383737'
+      - label: Tube 1 right socket
+        min: 0.3000000,-0.4640000,2.2770000
+        max: 0.3320000,-0.4280000,2.3230000
+        color: '#383737'
+      - label: Tube 1 glass body
+        min: -0.3060000,-0.4690000,2.2770000
+        max: 0.3060000,-0.4230000,2.3230000
+        color: '#655E59'
+        shape: CylinderX
+      - label: Tube 1 glass front
+        min: -0.3000000,-0.4270000,2.2860000
+        max: 0.3000000,-0.4220000,2.3140000
+        color: '#837973'
+      - label: Tube 1 glass highlight
+        min: -0.2880000,-0.4470000,2.3130000
+        max: 0.2880000,-0.4270000,2.3250000
+        color: '#B1A69C'
+      - label: Tube 1 charred glass patch 0
+        min: -0.2750000,-0.4705000,2.2755000
+        max: -0.2420000,-0.4215000,2.3245000
+        color: '#3F3B38'
+        shape: CylinderX
+      - label: Tube 1 charred glass patch 1
+        min: -0.1950000,-0.4705000,2.2755000
+        max: -0.1710000,-0.4215000,2.3245000
+        color: '#3F3B38'
+        shape: CylinderX
+      - label: Tube 1 charred glass patch 2
+        min: -0.1000000,-0.4705000,2.2755000
+        max: -0.0650000,-0.4215000,2.3245000
+        color: '#3F3B38'
+        shape: CylinderX
+      - label: Tube 1 charred glass patch 3
+        min: 0.0180000,-0.4705000,2.2755000
+        max: 0.0500000,-0.4215000,2.3245000
+        color: '#3F3B38'
+        shape: CylinderX
+      - label: Tube 1 charred glass patch 4
+        min: 0.1220000,-0.4705000,2.2755000
+        max: 0.1510000,-0.4215000,2.3245000
+        color: '#3F3B38'
+        shape: CylinderX
+      - label: Tube 1 charred glass patch 5
+        min: 0.2200000,-0.4705000,2.2755000
+        max: 0.2500000,-0.4215000,2.3245000
+        color: '#3F3B38'
+        shape: CylinderX
+  parts: *id001
+  referencePrototype: RMCLightFixtureRedOffset
+- type: cmu3DModel
+  id: CMU3DReliefRedBulb
+  label: Relief shuttle Bulb
+  status: draft
+  sourcePrototypes:
+  - RMCLightFixtureSmallRedOffset
+  description: Stock light case in the relief cabin. Five owner-driven poses. Bulb uses the inherited red tint.
+    Tube face follows its untinted source and leaves emission to the light owner. Mount depth inferred against the
+    adjacent hull.
+  wallMounted: true
+  sourceDirections: 4
+  referenceRsi: _RMC14/Structures/Wallmounts/LightingOffset/light_bulb.rsi
+  referenceState: bulb1
+  referenceTint: '#C02526'
+  bakedSpriteTint: '#C02526'
+  poweredLightStates:
+    bulb1:
+      parts: &id002
+      - label: Socket wall foot
+        min: -0.0625000,-0.5000000,2.2531250
+        max: 0.0625000,-0.4750000,2.3468750
+        color: '#1E0606'
+      - label: Socket metal collar
+        min: -0.0625000,-0.4750000,2.2375000
+        max: 0.0625000,-0.4360000,2.3625000
+        color: '#651111'
+        shape: CylinderY
+      - label: Socket black insulator
+        min: -0.0625000,-0.4360000,2.2531250
+        max: 0.0625000,-0.4150000,2.3468750
+        color: '#180505'
+        shape: CylinderY
+      - label: Bulb neck
+        min: -0.0312500,-0.4190000,2.2687500
+        max: 0.0312500,-0.3860000,2.3312500
+        color: '#330A0A'
+        shape: CylinderY
+      - label: Bulb glass body
+        min: -0.0625000,-0.3930000,2.2375000
+        max: 0.0625000,-0.2320000,2.3625000
+        color: '#B61A0E'
+        shape: Ellipsoid
+      - label: Glass midtone
+        min: -0.0380000,-0.3760000,2.3130000
+        max: 0.0380000,-0.2470000,2.3780000
+        color: '#7A0B05'
+        shape: Ellipsoid
+      - label: Glass highlight
+        min: -0.0190000,-0.3640000,2.3600000
+        max: 0.0130000,-0.2570000,2.3880000
+        color: '#B91E16'
+        shape: Ellipsoid
+    bulb0:
+      parts:
+      - label: Socket wall foot
+        min: -0.0625000,-0.5000000,2.2531250
+        max: 0.0625000,-0.4750000,2.3468750
+        color: '#1E0606'
+      - label: Socket metal collar
+        min: -0.0625000,-0.4750000,2.2375000
+        max: 0.0625000,-0.4360000,2.3625000
+        color: '#651111'
+        shape: CylinderY
+      - label: Socket black insulator
+        min: -0.0625000,-0.4360000,2.2531250
+        max: 0.0625000,-0.4150000,2.3468750
+        color: '#180505'
+        shape: CylinderY
+      - label: Bulb neck
+        min: -0.0312500,-0.4190000,2.2687500
+        max: 0.0312500,-0.3860000,2.3312500
+        color: '#330A0A'
+        shape: CylinderY
+      - label: Bulb glass body
+        min: -0.0625000,-0.3930000,2.2375000
+        max: 0.0625000,-0.2320000,2.3625000
+        color: '#651111'
+        shape: Ellipsoid
+      - label: Glass midtone
+        min: -0.0380000,-0.3760000,2.3130000
+        max: 0.0380000,-0.2470000,2.3780000
+        color: '#651111'
+        shape: Ellipsoid
+      - label: Glass highlight
+        min: -0.0190000,-0.3640000,2.3600000
+        max: 0.0130000,-0.2570000,2.3880000
+        color: '#921B1B'
+        shape: Ellipsoid
+    bulb-empty:
+      parts:
+      - label: Socket wall foot
+        min: -0.0625000,-0.5000000,2.2531250
+        max: 0.0625000,-0.4750000,2.3468750
+        color: '#1E0606'
+      - label: Socket metal collar
+        min: -0.0625000,-0.4750000,2.2375000
+        max: 0.0625000,-0.4360000,2.3625000
+        color: '#651111'
+        shape: CylinderY
+      - label: Socket black insulator
+        min: -0.0625000,-0.4360000,2.2531250
+        max: 0.0625000,-0.4150000,2.3468750
+        color: '#180505'
+        shape: CylinderY
+      - label: Empty socket left tab
+        min: -0.0937500,-0.4890000,2.2687500
+        max: -0.0625000,-0.4260000,2.3312500
+        color: '#6F1516'
+      - label: Empty socket right tab
+        min: 0.0625000,-0.4890000,2.2687500
+        max: 0.0937500,-0.4260000,2.3312500
+        color: '#6F1516'
+      - label: Recessed contact
+        min: -0.0160000,-0.4150000,2.2840000
+        max: 0.0160000,-0.4145000,2.3160000
+        color: '#6B110D'
+    bulb-broken:
+      parts:
+      - label: Socket wall foot
+        min: -0.0625000,-0.5000000,2.2531250
+        max: 0.0625000,-0.4750000,2.3468750
+        color: '#1E0606'
+      - label: Socket metal collar
+        min: -0.0625000,-0.4750000,2.2375000
+        max: 0.0625000,-0.4360000,2.3625000
+        color: '#651111'
+        shape: CylinderY
+      - label: Socket black insulator
+        min: -0.0625000,-0.4360000,2.2531250
+        max: 0.0625000,-0.4150000,2.3468750
+        color: '#180505'
+        shape: CylinderY
+      - label: Bulb neck
+        min: -0.0312500,-0.4190000,2.2687500
+        max: 0.0312500,-0.3860000,2.3312500
+        color: '#330A0A'
+        shape: CylinderY
+      - label: Short retained glass
+        min: -0.0490000,-0.3910000,2.2660000
+        max: 0.0450000,-0.3370000,2.3410000
+        color: '#4A0D0D'
+        shape: Ellipsoid
+      - label: Long broken glass edge
+        min: -0.0440000,-0.3640000,2.2790000
+        max: -0.0170000,-0.2230000,2.3250000
+        color: '#921B1B'
+      - label: Broken glass shoulder
+        min: -0.0140000,-0.3660000,2.2710000
+        max: 0.0310000,-0.2950000,2.3290000
+        color: '#651111'
+      - label: Dark jagged tip
+        min: -0.0320000,-0.2470000,2.2860000
+        max: -0.0170000,-0.2150000,2.3120000
+        color: '#350A0A'
+    bulb-burned:
+      parts:
+      - label: Socket wall foot
+        min: -0.0625000,-0.5000000,2.2531250
+        max: 0.0625000,-0.4750000,2.3468750
+        color: '#1E0606'
+      - label: Socket metal collar
+        min: -0.0625000,-0.4750000,2.2375000
+        max: 0.0625000,-0.4360000,2.3625000
+        color: '#651111'
+        shape: CylinderY
+      - label: Socket black insulator
+        min: -0.0625000,-0.4360000,2.2531250
+        max: 0.0625000,-0.4150000,2.3468750
+        color: '#180505'
+        shape: CylinderY
+      - label: Bulb neck
+        min: -0.0312500,-0.4190000,2.2687500
+        max: 0.0312500,-0.3860000,2.3312500
+        color: '#330A0A'
+        shape: CylinderY
+      - label: Bulb glass body
+        min: -0.0625000,-0.3930000,2.2375000
+        max: 0.0625000,-0.2320000,2.3625000
+        color: '#3D0A0A'
+        shape: Ellipsoid
+      - label: Glass midtone
+        min: -0.0380000,-0.3760000,2.3130000
+        max: 0.0380000,-0.2470000,2.3780000
+        color: '#3D0A0A'
+        shape: Ellipsoid
+      - label: Glass highlight
+        min: -0.0190000,-0.3640000,2.3600000
+        max: 0.0130000,-0.2570000,2.3880000
+        color: '#590F0F'
+        shape: Ellipsoid
+  parts: *id002
+  referencePrototype: RMCLightFixtureSmallRedOffset

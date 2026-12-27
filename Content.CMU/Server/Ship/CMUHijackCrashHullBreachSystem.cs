@@ -36,7 +36,7 @@ public sealed partial class CMUHijackCrashHullBreachSystem : EntitySystem
     private void OnHijackLanded(ref DropshipHijackLandedEvent ev)
     {
         // Human hijacks land normally; only the xeno crash breaches the hull.
-        if (ev.IsHumanHijack)
+        if (ev.IsHumanHijack || HasComp<CMUSealedCrashComponent>(ev.Map))
             return;
 
         var decks = new HashSet<EntityUid>(_zLevels.GetAllNetworkMaps(ev.Map));

@@ -4,6 +4,12 @@
   name: M34A2 Longstreet
   description: "An older light tank made for all ground forces of the United Americas, although being phased out due to being outdated by the American Army and the CCAF, the longstreet still remains in service with USCM and LACN detachments in colonial sectors."
   components:
+  - type: CMUCinematicEmitter # CMU14
+    profile: CMUVehicleOptics
+    emissionOffset: 0, -2.3
+    headlightSpread: 0.8 # RuMC edit
+    headlightForward: 0.32, 0.24 # RuMC edit
+  - type: CMUVehicleHatches # CMU14
   - type: TankCookOff # CMU14
   - type: CMUVehicleBlastPenetration # CMU14: AP ordnance replicates inside the crew cabin; grenades and plain mortars can't breach tank armour.
     extraIntensities:
@@ -80,7 +86,7 @@
 
   - type: CMUVehicleEngineSound
     startSound:
-      path: /Audio/_RMC14/Vehicle/crooner__helicopter-turbine_tank_startup.ogg
+      path: /Audio/CMU14/Vehicle/ignition.ogg # CMU14: positional mono
       params:
         maxDistance: 12
         volume: -2
@@ -99,11 +105,11 @@
       params:
         maxDistance: 12
     stallSound:
-      path: /Audio/_RMC14/Vehicle/crooner__helicopter-turbine_tank_shutdown.ogg
+      path: /Audio/CMU14/Vehicle/stop.ogg # CMU14: positional mono
       params:
         maxDistance: 12
     offSound:
-      path: /Audio/_RMC14/Vehicle/crooner__helicopter-turbine_tank_shutdown.ogg
+      path: /Audio/CMU14/Vehicle/stop.ogg # CMU14: positional mono
       params:
         volume : -2
         maxDistance: 12
@@ -571,6 +577,11 @@
   name: Cheetah 2A Light Tank
   description: A light-weight tank made for all ground forces of the UPP.
   components:
+  # RuMC edit start
+  - type: CMUCinematicEmitter
+    headlightSpread: 0.62
+    headlightForward: 0.38, 0.18
+  # RuMC edit end
   - type: CMUTankBlastProfile # CMU14: FLOW-09 per-explosion tank blast damage.
   - type: TankCookOff # CMU14
     turretSprite:
@@ -771,6 +782,12 @@
   name: FV150 Hobelar LCT
   description: The FV150 ‘Hobelar’ Light Cavalry Tank is a 6m long, 6m wide, 8m tall support vehicle for the RMC. Originally procured for the Special Air Service operations as an Airborne tank, this model has been made into a support vehicle for the Royal Marines thanks to a change of symbol and technological design. Entrance at the back.
   components:
+  # RuMC edit start
+  - type: CMUCinematicEmitter
+    emissionOffset: 0, -2.0
+    headlightSpread: 0.7
+    headlightForward: 0.25, 0.1
+  # RuMC edit end
   - type: CMUTankBlastProfile # CMU14: FLOW-09 per-explosion tank blast damage.
   - type: TankCookOff # CMU14
     turretSprite:

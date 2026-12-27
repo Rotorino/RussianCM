@@ -1,0 +1,39 @@
+light_mode unshaded;
+blend_mode multiply;
+
+#include "/Textures/Shaders/CMU14/Cinematic/frame.swsl"
+
+uniform sampler2D material_texture;
+uniform sampler2D blocker_texture;
+uniform bool deck;
+uniform sampler2D body_texture;
+
+void fragment()
+{
+    highp vec2 uv = frameUv(FRAGCOORD.xy);
+    highp vec3 blocker = texture2D(blocker_texture, uv).rgb;
+    // Receiver pixels are shaded once, after native sprite rendering.
+    if (blocker.b <= 0.0 || blocker.r >= 0.08 || dot(texture2D(body_texture, uv).rb, vec2(1.0)) > 0.5 / 255.0)
+        discard;
+    highp float coverage = texture2D(material_texture, uv).a;
+    if (deck)
+    {
+        // Only the grate's opaque bars receive shadows over an opening. A solid
+        // tile beneath the grate already received the fullscreen contribution.
+        if (coverage > 0.0 || texture2D(TEXTURE, UV).a < 0.99)
+            discard;
+        coverage = 1.0;
+    }
+    if (coverage <= 0.0 || visibleAt(frameWorld(uv)) < 0.5)
+        discard;
+    highp vec2 texel = vec2(1.35) / target_size;
+    highp float shadow = blocker.b * 0.40;
+    shadow += texture2D(blocker_texture, uv + texel).b * 0.15;
+    shadow += texture2D(blocker_texture, uv - texel).b * 0.15;
+    shadow += texture2D(blocker_texture, uv + vec2(texel.x, -texel.y)).b * 0.15;
+    shadow += texture2D(blocker_texture, uv + vec2(-texel.x, texel.y)).b * 0.15;
+    shadow = min(0.68, (1.95 * shadow) / (1.0 + 1.10 * shadow)) * coverage;
+    // Clyde multiply uses DstColor and OneMinusSrcAlpha. Black attenuates
+    // the finished surface and its highlights while preserving destination alpha.
+    COLOR = vec4(0.0, 0.0, 0.0, shadow);
+}

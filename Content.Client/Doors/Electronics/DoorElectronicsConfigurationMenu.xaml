@@ -2,6 +2,12 @@
                 xmlns:ui="clr-namespace:Content.Client.UserInterface"
                 xmlns:controls="clr-namespace:Content.Client.UserInterface.Controls"
                 Title="{Loc door-electronics-configuration-title}">
-    <Control Name="AccessLevelControlContainer" />
+    <!-- CMU14 <Control Name="AccessLevelControlContainer" /> -->
+    <BoxContainer Orientation="Vertical" SeparationOverride="6">
+        <LineEdit Name="AccessSearch" PlaceHolder="{Loc cmu-door-access-search}" />
+        <ScrollContainer MaxHeight="460" HScrollEnabled="False">
+            <Control Name="AccessLevelControlContainer" />
+        </ScrollContainer>
+    </BoxContainer>
 
 </controls:FancyWindow>

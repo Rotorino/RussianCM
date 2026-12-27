@@ -104,9 +104,12 @@ public sealed class QualificationRecruitTests : GameTest
         foreach (var action in new[] { QualificationAction.Complete, QualificationAction.Certify, QualificationAction.Note })
         {
             await Task.Delay(250);
+            var service = Server.System<QualificationSystem>().Service; // RuMC edit
+            var committedRevision = service.Revision + 1; // RuMC edit
             await Server.WaitPost(() => eui.HandleMessage(new QualificationEuiRequest(action, new()
             { Target = recruit.UserId, Qualification = "enlisted", Item = "practice", Reason = "Skills checked in person",
                 Revision = Server.System<QualificationSystem>().Service.Snapshot().Revision })));
+            await PoolManager.WaitUntil(Server, () => service.Revision >= committedRevision); // RuMC edit: saved on a background thread
             await Pair.RunTicksSync(10);
             await Server.WaitAssertion(() => Assert.That(((QualificationEuiState) eui.GetNewState()).View.Error, Is.Empty));
         }

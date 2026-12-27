@@ -19,6 +19,12 @@ public sealed partial class MohawkSeatSystem : EntitySystem
     private readonly Dictionary<EntityUid, RiderVisual> _riders = new();
     private readonly List<EntityUid> _removed = new();
 
+    internal Vector2 AppliedSpriteOffset(EntityUid uid, SpriteComponent sprite)
+    {
+        return _riders.TryGetValue(uid, out var visual) && visual.OriginalOffset is { } original
+            ? sprite.Offset - original : Vector2.Zero;
+    }
+
     public override void Initialize()
     {
         SubscribeLocalEvent<MohawkSeatComponent, ComponentStartup>(OnStartup);

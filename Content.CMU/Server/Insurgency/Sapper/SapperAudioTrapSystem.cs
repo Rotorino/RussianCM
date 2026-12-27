@@ -2,6 +2,7 @@ using Content.Server.Administration;
 using Content.Server.Radio.EntitySystems;
 using Content.Shared.CMU14.Insurgency.Sapper;
 using Content.Shared._RMC14.Areas;
+using Content.Shared._RMC14.Language.Systems;
 using Content.Shared.Radio;
 using Robust.Shared.Audio.Systems;
 using Robust.Shared.Player;
@@ -23,6 +24,8 @@ public sealed partial class SapperAudioTrapSystem : EntitySystem
     [Dependency] private RadioSystem _radio = default!;
     [Dependency] private SharedAudioSystem _audio = default!;
     [Dependency] private AreaSystem _areas = default!;
+    [Dependency] private SharedLanguageSystem _languages = default!;
+    [Dependency] private IPrototypeManager _prototypes = default!;
     [Dependency] private IGameTiming _timing = default!;
 
     // The CLF cell channel the alert goes out on. One place to retarget it.
@@ -45,6 +48,22 @@ public sealed partial class SapperAudioTrapSystem : EntitySystem
         if (!TryComp<SapperTrapComponent>(ent, out var trap) || !trap.Deployed)
             return;
 
+        // A trap keeps reporting in its planter's language even after they switch or leave.
+        var language = _languages.GetCurrentLanguage(args.User);
+        if (!_prototypes.Index(language).CanUseRadio)
+        {
+            language = SharedLanguageSystem.CommonLanguage;
+            foreach (var spoken in _languages.GetSpokenLanguages(args.User))
+            {
+                if (!_prototypes.Index(spoken).CanUseRadio)
+                    continue;
+
+                language = spoken;
+                break;
+            }
+        }
+
+        ent.Comp.AlertLanguage = language;
         if (!TryComp(args.User, out ActorComponent? actor))
             return;
 
@@ -84,6 +103,6 @@ public sealed partial class SapperAudioTrapSystem : EntitySystem
 
         var name = ent.Comp.TrapName.Length > 0 ? ent.Comp.TrapName : Loc.GetString("insfor-sapper-audio-default-name");
         var message = Loc.GetString("insfor-sapper-audio-radio-alert", ("name", name), ("location", location));
-        _radio.SendRadioMessage(ent, message, AlertChannel, ent);
+        _radio.SendRadioMessage(ent, message, AlertChannel, ent, ent.Comp.AlertLanguage);
     }
 }

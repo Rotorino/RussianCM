@@ -207,7 +207,7 @@ public static class ThreatVoteSelection
         string? govforId,
         string? opforId,
         int playerCount)
-        => ThreatVoteSelection.IsThreatAllowed(
+        => !threat.ManualOnly && ThreatVoteSelection.IsThreatAllowed(
             threat.BlacklistedGamemodes,
             threat.WhitelistedGamemodes,
             threat.MinPlayers,

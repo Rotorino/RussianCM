@@ -206,8 +206,9 @@ public sealed class VisceralPhysiologyLifecycleTest
         {
             var entities = pair.Server.EntMan;
             (patient, organ) = CreatePatient(entities, kind);
-            ConfigureVomit(entities, organ, kind);
-            DamageToStage(entities, patient, organ, OrganDamageStage.Dead);
+            // CMU14: start delayed organ pressure only after the patient has entered critical.
+            // ConfigureVomit(entities, organ, kind);
+            // DamageToStage(entities, patient, organ, OrganDamageStage.Dead);
             if (critical)
             {
                 Assert.That(entities.System<MobThresholdSystem>().TryGetThresholdForState(patient, MobState.Critical, out var threshold), Is.True);
@@ -216,8 +217,20 @@ public sealed class VisceralPhysiologyLifecycleTest
                 // Cellular damage keeps the intended critical state without regional trauma.
                 entities.System<DamageableSystem>().TryChangeDamage(patient,
                     new DamageSpecifier { DamageDict = { ["Cellular"] = threshold!.Value } }, ignoreResistances: true);
-                Assert.That(entities.GetComponent<MobStateComponent>(patient).CurrentState, Is.EqualTo(MobState.Critical));
+                // CMU14: injury grace delays the transition by a second.
+                // Assert.That(entities.GetComponent<MobStateComponent>(patient).CurrentState, Is.EqualTo(MobState.Critical));
             }
+        });
+        if (critical)
+            await pair.RunTicksSync(pair.SecondsToTicks(1.2f));
+        await pair.Server.WaitAssertion(() =>
+        {
+            var entities = pair.Server.EntMan;
+            if (critical)
+                Assert.That(entities.GetComponent<MobStateComponent>(patient).CurrentState, Is.EqualTo(MobState.Critical));
+            ConfigureVomit(entities, organ, kind);
+            DamageToStage(entities, patient, organ, OrganDamageStage.Dead);
+            // CMU14 end
             DelayService(entities, organ, kind);
         });
         await pair.RunTicksSync(pair.SecondsToTicks(2.3f));

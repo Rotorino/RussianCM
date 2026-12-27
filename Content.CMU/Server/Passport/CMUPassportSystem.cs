@@ -1,7 +1,6 @@
-using System.Linq;
+using System.Globalization;
 using System.Text;
 using Content.Server.Hands.Systems;
-using Content.Shared.Clock;
 using Content.Shared.CMU14.Passport;
 using Content.Shared.Examine;
 using Content.Shared.Humanoid;
@@ -18,7 +17,7 @@ using Robust.Shared.Random;
 namespace Content.Server.CMU14.Passport;
 
 /// <summary>
-/// Issues each spawning character the passport of their origin, with a data page filled in from their character: name, nationality, place of birth, sex, height, weight, issue date,
+/// Issues each spawning character a passport with their nationality, place of birth, sex, height, weight, issue date,
 /// passport number and the machine-readable lines.
 /// </summary>
 public sealed class CMUPassportSystem : EntitySystem
@@ -47,9 +46,15 @@ public sealed class CMUPassportSystem : EntitySystem
             ("state", Loc.GetString(ent.Comp.IssuingState))));
     }
 
-    /// <summary>The passport for this character's origin, or null if their origin issues none.</summary>
+    /// <summary>Existing characters without a citizenship selection keep their origin's passport.</summary>
     public EntProtoId? GetPassportFor(HumanoidCharacterProfile profile)
     {
+        foreach (var trait in profile.TraitPreferences)
+        {
+            if (_prototypes.TryIndex(trait, out var prototype) && prototype.CMUPassport is { } passport)
+                return passport;
+        }
+
         if (profile.Origin is not { } originId || !_prototypes.TryIndex(originId, out var origin))
             return null;
 
@@ -152,13 +157,14 @@ public sealed class CMUPassportSystem : EntitySystem
         Dirty(passport);
     }
 
-    private DateTime GetWorldDate()
+    private static DateTime GetWorldDate()
     {
-        // The same in-world date the calendars show.
-        return EntityQuery<GlobalTimeManagerComponent>().FirstOrDefault()?.DateOffset ?? DateTime.Today.AddYears(215);
+        // The colony's hiring records use 2182. The generic station clock is a different setting.
+        var today = DateTime.Today;
+        return today.AddYears(2182 - today.Year);
     }
 
-    private static string FormatDate(DateTime date) => date.ToString("dd MMM yyyy").ToUpperInvariant();
+    private static string FormatDate(DateTime date) => date.ToString("dd MMM yyyy", CultureInfo.InvariantCulture).ToUpperInvariant();
 
     private static void SplitName(string name, out string surname, out string given)
     {

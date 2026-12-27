@@ -23,11 +23,14 @@ public sealed partial class DoorElectronicsConfigurationMenu : FancyWindow
     {
         RobustXamlLoader.Load(this);
         AccessLevelControlContainer.AddChild(_buttonsList);
+        // CMU14 Keep filtered access buttons in the selection sent to the server.
+        AccessSearch.OnTextChanged += _ => FilterAccessByJob();
     }
 
     public void Reset(IPrototypeManager protoManager, List<ProtoId<AccessLevelPrototype>> accessLevels)
     {
         _buttonsList.Populate(accessLevels, protoManager);
+        IndexJobAccess(protoManager); // CMU14
 
         foreach (var button in _buttonsList.ButtonsList.Values)
         {

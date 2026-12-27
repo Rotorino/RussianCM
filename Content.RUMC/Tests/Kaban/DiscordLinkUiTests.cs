@@ -38,6 +38,33 @@ public sealed class DiscordLinkUiTests : GameTest
     [OneTimeTearDown]
     public static void RestoreLobby() => PoolManager.Instance.DefaultCvars.RemoveAt(_ttsOverrideIndex);
 
+    // CMU14: Old server configs must not lock unlinked players out of the round.
+    [Test]
+    public async Task UnlinkedPlayerCanReadyWithLegacyRequirementEnabled()
+    {
+        var player = ServerSession!;
+        var users = Server.ResolveDependency<UserDbDataManager>();
+        await PoolManager.WaitUntil(Server, () => users.IsLoadComplete(player));
+        await Server.WaitAssertion(() =>
+        {
+            var links = Server.ResolveDependency<Content.Server._RMC14.LinkAccount.LinkAccountManager>();
+            Assert.That(links.GetConnectedPatron(player)?.Linked, Is.Not.True);
+            Server.CfgMan.SetCVar(Content.Server._RuCM.Discord.DiscordLinkingCVars.Required, true);
+
+            var ticker = Server.System<Content.Server.GameTicking.GameTicker>();
+            ticker.ToggleReady(player, true);
+            Assert.That(ticker.ReadyPlayerCount(), Is.EqualTo(1));
+            ticker.ToggleReady(player, false);
+        });
+
+        await Pair.RunTicksSync(5);
+        await Client.WaitAssertion(() =>
+        {
+            var ui = Client.ResolveDependency<IUserInterfaceManager>();
+            Assert.That(Descendants(ui.WindowRoot).OfType<LinkAccountWindow>(), Is.Empty);
+        });
+    }
+
     [Test]
     public async Task SettingsOpenLinkingAndPersonalizationOwnsAccountActionsWhileLobbyRemainsClear()
     {

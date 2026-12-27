@@ -169,19 +169,18 @@ public sealed partial class SquadLeaderTrackerSystem
         foreach (var other in squad.Members)
         {
             if (!_squadLeaderTrackerQuery.TryComp(other, out var tracker) ||
-                (tracker.ManualMode && tracker.Mode != FireteamLeader) ||
-                !_fireteamMemberQuery.TryComp(other, out var otherFireteam) ||
-                otherFireteam.Fireteam < 0 ||
-                otherFireteam.Fireteam >= maxFireteams)
-            {
+                (tracker.ManualMode && tracker.Mode != FireteamLeader))
                 continue;
-            }
 
-            var leader = leaders[otherFireteam.Fireteam];
+            var index = CMUGetFireteam(other) ?? -1;
+            var assigned = index >= 0 && index < maxFireteams;
+            var leader = assigned ? leaders[index] : null;
             if (leader == null || leader == other)
             {
                 // A fireteam leader's own tracker goes back to the squad leader.
-                if (tracker.Mode == FireteamLeader)
+                if (squad.Group == "CLF" && tracker.Mode == FireteamLeader)
+                    RuMCResetCellTarget((other, tracker));
+                else if (assigned && tracker.Mode == FireteamLeader)
                     SetMode((other, tracker), SquadLeaderMode);
 
                 continue;

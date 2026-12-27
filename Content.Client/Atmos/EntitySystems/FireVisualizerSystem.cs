@@ -131,7 +131,14 @@ public sealed partial class FireVisualizerSystem : VisualizerSystem<FireVisualsC
             return;
         // RMC14 end
 
-        component.LightEntity ??= Spawn(null, new EntityCoordinates(uid, default));
+        // CMU14: attach the effect to the transient flame, never the burning
+        // entity itself. Extinguishing it also removes this emitter.
+        if (component.LightEntity == null)
+        {
+            component.LightEntity = Spawn(null, new EntityCoordinates(uid, default));
+            EnsureComp<Content.Shared.CMU14.Lighting.CMUCinematicEmitterComponent>(component.LightEntity.Value)
+                .Profile = "CMUBurningEntity";
+        }
         var light = EnsureComp<PointLightComponent>(component.LightEntity.Value);
 
         // RMC14 start

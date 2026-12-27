@@ -7,6 +7,10 @@ namespace Content.Shared.Traits;
 
 public sealed partial class TraitPrototype
 {
+    /// <summary>Optional citizenship choice, independent of birthplace.</summary>
+    [DataField("cmuPassport")]
+    public EntProtoId? CMUPassport { get; private set; }
+
     /// <summary>
     ///     Traits that cannot be taken together with this one. Only needs listing on one side.
     /// </summary>

@@ -1,0 +1,41 @@
+light_mode unshaded;
+blend_mode none;
+
+#include "/Textures/Shaders/CMU14/Cinematic/composite-base.swsl"
+
+uniform sampler2D body_texture;
+uniform sampler2D emission_texture;
+uniform sampler2D atmosphere_texture;
+uniform bool shade_bodies;
+uniform bool atmospheric_effects;
+uniform highp float atmosphere_gain;
+uniform highp float local_exposure;
+uniform bool glow_enabled;
+
+void fragment()
+{
+    highp vec2 uv = frameUv(FRAGCOORD.xy);
+    highp vec4 scene = texture2D(scene_texture, uv);
+    highp float object_visible = visibleAt(frameWorld(uv)) * step(0.001, scene.a);
+    highp float visible = object_visible * texture2D(surface_texture, uv).a;
+    highp vec3 core = texture2D(emission_texture, uv).rgb;
+    highp vec3 compact = texture2D(bloom_compact, uv).rgb;
+    highp vec3 medium = texture2D(bloom_medium, uv).rgb;
+    highp vec3 wide = texture2D(bloom_wide, uv).rgb;
+    highp vec3 atmosphere = vec3(0.0);
+    if (atmospheric_effects)
+        atmosphere = texture2D(atmosphere_texture, uv).rgb;
+    highp vec3 receiver = texture2D(blocker_texture, uv).rgb;
+    highp vec3 body = texture2D(body_texture, uv).rgb;
+    if (shade_bodies)
+        scene.rgb *= 1.0 - receivedShadow(body, receiver, object_visible);
+    highp float air = 1.0 - receiver.r * (1.0 - clamp(receiver.g, 0.0, 1.0));
+    highp vec3 radiance = glow_enabled
+        ? core * 0.8 + (compact * 0.95 + medium * 0.25 + wide * 0.75) * air : vec3(0.0);
+    radiance += atmosphere * air * 0.24 * atmosphere_gain;
+    // Visibility comes from native FOV and geometry, never from the brightness of the old frame.
+    radiance *= local_exposure * visible;
+    highp float peak = max(max(radiance.r, radiance.g), radiance.b);
+    highp vec3 response = radiance / (1.0 + peak);
+    COLOR = vec4(scene.rgb + max(vec3(0.0), vec3(1.0) - scene.rgb) * response, scene.a);
+}

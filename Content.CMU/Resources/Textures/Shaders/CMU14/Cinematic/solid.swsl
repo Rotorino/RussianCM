@@ -1,0 +1,227 @@
+preset raw;
+light_mode unshaded;
+blend_mode add;
+
+#include "/Textures/Shaders/CMU14/Cinematic/source.swsl"
+
+uniform sampler2D body_texture;
+uniform highp float owner_id;
+uniform highp float lamp_id;
+uniform highp vec2 contact_origin;
+uniform bool batched_solid;
+uniform highp vec2 uniform_axis;
+varying highp vec2 shadow_axis;
+varying highp vec4 solid_data;
+varying highp vec2 solid_origin;
+uniform highp vec2 solid_axis;
+uniform highp float uniform_slope;
+varying highp float shadow_slope;
+uniform highp float shadow_reach;
+uniform highp float uniform_penumbra;
+varying highp float shadow_penumbra;
+uniform highp float solid_height;
+uniform highp float contact_strength;
+uniform highp int part_count;
+uniform bool round_body;
+uniform highp vec3 part_min0;
+uniform highp vec3 part_max0;
+uniform highp vec3 part_min1;
+uniform highp vec3 part_max1;
+uniform highp vec3 part_min2;
+uniform highp vec3 part_max2;
+uniform highp vec3 part_min3;
+uniform highp vec3 part_max3;
+uniform highp vec3 part_min4;
+uniform highp vec3 part_max4;
+uniform highp vec3 part_min5;
+uniform highp vec3 part_max5;
+uniform highp vec3 part_min6;
+uniform highp vec3 part_max6;
+uniform highp vec3 part_min7;
+uniform highp vec3 part_max7;
+// Turret pivot and local right axis in the hull frame, half extents and
+// bottom/top elevation, then the pivot-to-muzzle length and barrel radius.
+uniform highp vec4 turret_pose;
+uniform highp vec4 turret_shape;
+uniform highp vec2 barrel_size;
+
+void vertex()
+{
+    if (batched_solid)
+    {
+        solid_origin = UV2;
+        solid_data = modulate;
+        shadow_slope = length(UV);
+        shadow_axis = shadow_slope > 0.0 ? UV / shadow_slope : vec2(1.0, 0.0);
+        shadow_penumbra = modulate.a;
+    }
+    else
+    {
+        solid_origin = contact_origin;
+        solid_data = vec4(owner_id, contact_strength, shadow_reach, uniform_penumbra);
+        shadow_slope = uniform_slope;
+        shadow_axis = uniform_axis;
+        shadow_penumbra = uniform_penumbra;
+    }
+    VERTEX = apply_mvp(VERTEX);
+}
+
+// Short contact occlusion belongs to the supports alone. A raised seat or
+// tabletop must leave the floor between its legs open.
+highp float supportShadow(highp float edge, highp float elevation)
+{
+    highp float contact = 1.0 - smoothstep(0.0, 0.10, elevation);
+    return contact * (1.0 - smoothstep(0.0, 0.075, edge));
+}
+
+// Receiver XY is relative to the model pivot, Z is the surface height, W is
+// half a screen pixel in world units. Only material above that surface casts.
+highp float boxShadow(highp vec4 receiver, highp vec2 ray, highp vec3 lo, highp vec3 hi)
+{
+    highp float top = hi.z - receiver.z;
+    if (top <= 0.0)
+        return 0.0;
+    highp float base = max(lo.z - receiver.z, 0.0);
+    highp vec2 extent = (hi.xy - lo.xy) * 0.5;
+    highp vec2 p = receiver.xy - (lo.xy + hi.xy) * 0.5;
+    if (shadow_slope == 0.0)
+    {
+        if (base >= 0.10)
+            return 0.0;
+        highp vec2 outside = max(abs(p) - extent, vec2(0.0));
+        return supportShadow(length(outside), base);
+    }
+
+    highp float travel = (top - base) * 0.5 * shadow_slope;
+    p -= ray * ((base + top) * 0.5 * shadow_slope);
+
+    // A swept rectangle is the intersection of three strips. The last strip
+    // clips both diagonal corners, including when the ray parallels a box edge.
+    highp vec2 side = vec2(-ray.y, ray.x);
+    highp vec2 gap = abs(p) - extent - abs(ray) * travel;
+    highp float lateral = abs(dot(p, side)) - dot(extent, abs(side));
+    highp float edge = max(max(gap.x, gap.y), lateral);
+    // The height fraction cannot exceed one. Away from this outermost
+    // penumbra the exact coverage is already known, even on a raised receiver.
+    highp float widest = receiver.w + shadow_penumbra;
+    if (edge >= widest)
+        return 0.0;
+    if (edge <= -widest)
+        return 1.0;
+    highp float span = max(travel + dot(extent, abs(ray)), 0.0001);
+    highp float t = clamp(0.5 + 0.5 * dot(p, ray) / span, 0.0, 1.0);
+    highp float width = receiver.w + shadow_penumbra * mix(base, top, t) / max(solid_height, 0.001);
+    return 1.0 - smoothstep(-width, width, edge);
+}
+
+highp float cylinderShadow(highp vec4 receiver)
+{
+    highp float top = part_max0.z - receiver.z;
+    if (top <= 0.0)
+        return 0.0;
+    highp float base = max(part_min0.z - receiver.z, 0.0);
+    highp vec2 radius = max((part_max0.xy - part_min0.xy) * 0.5, vec2(0.001));
+    // Transform the ellipse to the unit circle. Its exact swept silhouette
+    // is a capsule. Recover distances in world units along its local normal.
+    highp vec2 p = receiver.xy - (part_min0.xy + part_max0.xy) * 0.5;
+    highp vec2 start = (p - shadow_axis * (base * shadow_slope)) / radius;
+    highp vec2 sweep = shadow_axis * ((top - base) * shadow_slope) / radius;
+    highp float t = clamp(dot(start, sweep) / max(dot(sweep, sweep), 0.000001), 0.0, 1.0);
+    highp vec2 d = start - sweep * t;
+    highp float dist = length(d);
+    highp float scale = dist > 0.0001 ? dist / max(length(d / radius), 0.0001) : min(radius.x, radius.y);
+    if (shadow_slope == 0.0)
+        return supportShadow((dist - 1.0) * scale, base);
+    highp float width = receiver.w + shadow_penumbra * mix(base, top, t) / max(solid_height, 0.001);
+    return 1.0 - smoothstep(-width, width, (dist - 1.0) * scale);
+}
+
+void fragment()
+{
+    highp vec2 uv = frameUv(FRAGCOORD.xy);
+    highp vec2 world = frameWorld(uv);
+    highp vec2 offset = world - solid_origin;
+    highp vec2 delta = vec2(dot(offset, solid_axis), dot(offset, vec2(-solid_axis.y, solid_axis.x)));
+    highp float along = dot(delta, shadow_axis);
+    bool contact_only = shadow_slope == 0.0;
+    if (part_count < 1 || solid_data.g <= 0.0)
+        discard;
+    if (!contact_only && (solid_data.b <= 0.0 || along >= solid_data.b))
+        discard;
+
+    // Nearest-filtered low and high bytes of the global receiver ID.
+    // A zero low byte alone does not mean floor on later atlas pages.
+    highp vec3 body = texture2D(body_texture, uv).rgb;
+    highp float receiver_id = dot(floor(body.rb * 255.0 + 0.5), vec2(1.0, 256.0));
+    highp float height = 0.0;
+    if (receiver_id > 0.0)
+    {
+        if (contact_only || abs(receiver_id - solid_data.r) < 0.5
+            || (lamp_id > 0.0 && abs(receiver_id - lamp_id) < 0.5))
+            discard;
+        // Bias by half a height code so quantization never puts a coplanar
+        // surface below the top of its neighbour.
+        height = body.g * 4.0 + 2.0 / 255.0;
+    }
+    if (!contact_only && height >= solid_height)
+        discard;
+
+    highp float pixel = max(length(world_x) / target_size.x, length(world_y) / target_size.y);
+    highp vec4 receiver = vec4(delta, height, max(0.5 * pixel, 0.0001));
+    highp float coverage;
+    if (round_body)
+        coverage = cylinderShadow(receiver);
+    else
+    {
+        // One union per lamp. Overlapping legs, seat and back never stack opacity.
+        coverage = boxShadow(receiver, shadow_axis, part_min0, part_max0);
+        if (part_count > 1 && coverage < 1.0)
+            coverage = max(coverage, boxShadow(receiver, shadow_axis, part_min1, part_max1));
+        if (part_count > 2 && coverage < 1.0)
+            coverage = max(coverage, boxShadow(receiver, shadow_axis, part_min2, part_max2));
+        if (part_count > 3 && coverage < 1.0)
+            coverage = max(coverage, boxShadow(receiver, shadow_axis, part_min3, part_max3));
+        if (part_count > 4 && coverage < 1.0)
+            coverage = max(coverage, boxShadow(receiver, shadow_axis, part_min4, part_max4));
+        if (part_count > 5 && coverage < 1.0)
+            coverage = max(coverage, boxShadow(receiver, shadow_axis, part_min5, part_max5));
+        if (part_count > 6 && coverage < 1.0)
+            coverage = max(coverage, boxShadow(receiver, shadow_axis, part_min6, part_max6));
+        if (part_count > 7 && coverage < 1.0)
+            coverage = max(coverage, boxShadow(receiver, shadow_axis, part_min7, part_max7));
+    }
+
+    // Rotate both the receiver and the projected ray around the drawn pivot.
+    // A single union keeps the barrel from darkening the hull shadow twice.
+    if (!contact_only && turret_shape.w > height && coverage < 1.0)
+    {
+        highp vec2 right = turret_pose.zw;
+        highp vec2 up = vec2(-right.y, right.x);
+        highp vec2 local_delta = delta - turret_pose.xy;
+        highp vec4 local_receiver = vec4(dot(local_delta, right), dot(local_delta, up), receiver.zw);
+        highp vec2 local_ray = vec2(dot(shadow_axis, right), dot(shadow_axis, up));
+        coverage = max(coverage, boxShadow(local_receiver, local_ray,
+            vec3(-turret_shape.xy, turret_shape.z), vec3(turret_shape.xy, turret_shape.w)));
+        if (barrel_size.x > turret_shape.y && coverage < 1.0)
+        {
+            highp float center = mix(turret_shape.z, turret_shape.w, 0.55);
+            highp float r = barrel_size.y;
+            coverage = max(coverage, boxShadow(local_receiver, local_ray,
+                vec3(-r, -barrel_size.x, center - r), vec3(r, 0.0, center + r)));
+        }
+    }
+
+    if (coverage <= 0.0 || visibleAt(solid_origin) < 0.5 || visibleAt(world) < 0.5)
+        discard;
+    highp float shadow = coverage * solid_data.g;
+    if (!contact_only)
+    {
+        if (visibleAt(source_position) < 0.5)
+            discard;
+        shadow *= sourceMask(solid_origin, 1.0);
+        shadow *= smoothstep(0.0, receiver.w * 2.0, solid_data.b - along);
+    }
+    if (shadow < 0.001)
+        discard;
+    COLOR = vec4(0.0, 0.0, shadow, 1.0);
+}

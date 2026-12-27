@@ -3,6 +3,7 @@ using Content.Shared._RMC14.Actions;
 using Content.Shared._RMC14.Projectiles;
 using Content.Shared._RMC14.Xenonids.Hive;
 using Content.Shared._RMC14.Xenonids.Despoiler;
+using Content.Shared._RuMC14.ZLevels.Shot; // RuMC edit
 using Content.Shared.ActionBlocker;
 using Content.Shared.Actions;
 using Content.Shared.Actions.Components;
@@ -31,6 +32,7 @@ public sealed partial class XenoDespoilerAcidBarrageSystem : EntitySystem
     [Dependency] private SharedXenoHiveSystem _hive = default!;
     [Dependency] private XenoDespoilerCatalyzeFlagSystem _catalyze = default!;
     [Dependency] private CMUZLevelShootingSystem _zLevelShooting = default!; // CMU14
+    [Dependency] private RuMCZShotSystem _zShot = default!; // RuMC edit
 
     private EntityQuery<XenoDespoilerComponent> _despoilerQuery;
     private EntityQuery<XenoDespoilerArmedBarrageComponent> _armedQuery;
@@ -72,6 +74,12 @@ public sealed partial class XenoDespoilerAcidBarrageSystem : EntitySystem
         if (args.SenderSession.AttachedEntity is not { } uid)
             return;
 
+        StartCharge(uid, msg.Target); // CMU14
+    }
+
+    // CMU14: shared entry point for player input and server-controlled castes.
+    public void StartCharge(EntityUid uid, NetCoordinates target)
+    {
         if (!_despoilerQuery.HasComp(uid) || !_armedQuery.HasComp(uid) || _chargingQuery.HasComp(uid))
             return;
 
@@ -85,7 +93,8 @@ public sealed partial class XenoDespoilerAcidBarrageSystem : EntitySystem
         charging.StartedAt = _timing.CurTime;
         charging.ExpiresAt = _timing.CurTime + TimeSpan.FromSeconds(action.MaxChargeSeconds);
         charging.Empowered = _catalyze.IsEmpowered(uid, Comp<XenoDespoilerComponent>(uid));
-        charging.Target = msg.Target;
+        // CMU14: charging.Target = msg.Target;
+        charging.Target = target; // CMU14
         charging.SpeedMultiplier = action.ChargingSpeedMultiplier;
         Dirty(uid, charging);
 
@@ -98,6 +107,12 @@ public sealed partial class XenoDespoilerAcidBarrageSystem : EntitySystem
         if (args.SenderSession.AttachedEntity is not { } uid)
             return;
 
+        ReleaseCharge(uid, msg.Target); // CMU14
+    }
+
+    // CMU14: use the same native volley and cooldown for a server-controlled release.
+    public void ReleaseCharge(EntityUid uid, NetCoordinates target)
+    {
         if (!TryComp<XenoDespoilerComponent>(uid, out var comp))
             return;
 
@@ -110,7 +125,8 @@ public sealed partial class XenoDespoilerAcidBarrageSystem : EntitySystem
             return;
         }
 
-        var coords = GetCoordinates(msg.Target);
+        // CMU14: var coords = GetCoordinates(msg.Target);
+        var coords = GetCoordinates(target); // CMU14
         if (!coords.IsValid(EntityManager))
             coords = GetCoordinates(charge.Target);
 
@@ -261,6 +277,7 @@ public sealed partial class XenoDespoilerAcidBarrageSystem : EntitySystem
             _rmcProjectile.SetMaxRange(proj, rangeTiles);
             _gun.ShootProjectile(proj, unit * rangeTiles, Vector2.Zero, uid, uid, speed: action.ProjectileSpeed);
             _zLevelShooting.ApplyProjectileVisualOffset(proj, visualOffset);
+            _zShot.Apply(proj, visualOffset, spawnCoords, spawnCoords.Offset(unit * rangeTiles)); // RuMC edit
         }
 
         if (action.FireSound is { } sound)

@@ -7,6 +7,18 @@ namespace Content.Server.CMU14.Expeditions;
 
 public sealed partial class CMUExpeditionAgentSystem
 {
+    private static bool NeedsWithdrawalScreen(CMUExpeditionAgentComponent agent, float damage, TimeSpan now)
+    {
+        if (agent.HoldPosition || agent.Entrench || agent.ContactFromRadio || agent.RushTarget != null ||
+            agent.MeleeThreats.Count > 0 || agent.LastContactWasMelee)
+            return false;
+
+        var underFire = now < agent.IncomingFireUntil || now < agent.SuppressedUntil || agent.RecentShooters.Count > 0;
+        return agent.Crossfire && (underFire || agent.Stress >= 0.6f) ||
+            underFire && (damage >= agent.HealDamage || agent.RepeatedPeekHits >= 2 &&
+                now - agent.LastPeekHit < TimeSpan.FromSeconds(10));
+    }
+
     private bool FindSmokeWithdrawal(EntityUid uid, CMUExpeditionAgentComponent agent,
         EntityCoordinates? landing, EntityCoordinates? threat, out EntityCoordinates destination)
     {

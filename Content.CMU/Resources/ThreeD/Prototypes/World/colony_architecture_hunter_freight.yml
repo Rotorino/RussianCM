@@ -1,0 +1,5043 @@
+- type: cmu3DModel
+  id: CMU3DHunterFreightClosedBasic
+  label: Hunter freight closed_basic
+  status: draft
+  sourcePrototypes:
+  - CMUHunterShipObjStructureClosetCrateClosedBasicSouth
+  referencePrototype: CMUHunterShipObjStructureClosetCrateClosedBasicSouth
+  referenceRsi: CMU14/HunterShip/obj/structures/crates.rsi
+  referenceState: closed_basic
+  referenceDirection: 0
+  sourceDirections: 1
+  sourcePinnedFacing: true
+  referenceTint: '#6b675e'
+  sourceSpriteOffset: 0,0
+  parts: &id001
+  - label: steel lid
+    min: -0.4375, -0.4, 0.64
+    max: 0.4375, 0.4, 0.68
+    color: '#4C4B4E'
+  - label: upper edge
+    min: -0.4375, -0.404, 0.64
+    max: 0.4375, -0.4, 0.68
+    color: '#6b675e'
+    surface: CMU3DHunterFreightArt49e3c54c59e2232cb77e
+    surfaceAxis: XZ
+  - label: corner rail
+    min: -0.4375, -0.419, 0
+    max: -0.28125, 0.4, 0.64
+    color: '#6b675e'
+    surface: CMU3DHunterFreightArt6e16fe76f7aadd6e839d
+    surfaceAxis: XZ
+  - label: corner rail
+    min: 0.28125, -0.419, 0
+    max: 0.4375, 0.4, 0.64
+    color: '#6b675e'
+    surface: CMU3DHunterFreightArtd8167a7c199a329a3f75
+    surfaceAxis: XZ
+  - label: latch
+    min: -0.28125, -0.413, 0.28
+    max: 0.28125, 0.4, 0.32
+    color: '#6b675e'
+    surface: CMU3DHunterFreightArt1866b397096e86af2e40
+    surfaceAxis: XZ
+  - label: case
+    min: -0.28125, -0.401, 0.32
+    max: 0.28125, 0.4, 0.64
+    color: '#6b675e'
+    surface: CMU3DHunterFreightArtea04e42a583b33ccffa3
+    surfaceAxis: XZ
+  - label: case
+    min: -0.28125, -0.401, 0
+    max: 0.28125, 0.4, 0.28
+    color: '#6b675e'
+    surface: CMU3DHunterFreightArt8bcceef13016124a9e65
+    surfaceAxis: XZ
+  spriteStates:
+    closed_basic:
+      delays:
+      - 1
+      frames:
+      - parts: *id001
+  description: Saved static case or independent display item. Depth, relief, lid height and prop scale are inferred
+    from the saved display.
+  supportSurfaces:
+  - steel lid
+- type: cmu3DModel
+  id: CMU3DHunterFreightSecureLockedBasic
+  label: Hunter freight secure_locked_basic
+  status: draft
+  sourcePrototypes:
+  - CMUHunterShipObjStructureClosetCrateSecureSecureLockedBasicSouth
+  referencePrototype: CMUHunterShipObjStructureClosetCrateSecureSecureLockedBasicSouth
+  referenceRsi: CMU14/HunterShip/obj/structures/crates.rsi
+  referenceState: secure_locked_basic
+  referenceDirection: 0
+  sourceDirections: 1
+  sourcePinnedFacing: true
+  referenceTint: '#6b675e'
+  sourceSpriteOffset: 0,0
+  parts: &id002
+  - label: steel lid
+    min: -0.4375, -0.4, 0.64
+    max: 0.4375, 0.4, 0.68
+    color: '#4C4B4E'
+  - label: upper edge
+    min: -0.4375, -0.404, 0.64
+    max: 0.4375, -0.4, 0.68
+    color: '#6b675e'
+    surface: CMU3DHunterFreightArt49e3c54c59e2232cb77e
+    surfaceAxis: XZ
+  - label: corner rail
+    min: -0.4375, -0.419, 0
+    max: -0.28125, 0.4, 0.64
+    color: '#6b675e'
+    surface: CMU3DHunterFreightArt66469ae02a21fa6e291c
+    surfaceAxis: XZ
+  - label: corner rail
+    min: 0.28125, -0.419, 0
+    max: 0.4375, 0.4, 0.64
+    color: '#6b675e'
+    surface: CMU3DHunterFreightArtd8167a7c199a329a3f75
+    surfaceAxis: XZ
+  - label: latch
+    min: -0.28125, -0.413, 0.28
+    max: 0.28125, 0.4, 0.32
+    color: '#6b675e'
+    surface: CMU3DHunterFreightArt1866b397096e86af2e40
+    surfaceAxis: XZ
+  - label: case
+    min: -0.28125, -0.401, 0.32
+    max: 0.28125, 0.4, 0.64
+    color: '#6b675e'
+    surface: CMU3DHunterFreightArtc85f7a9552df673c8889
+    surfaceAxis: XZ
+  - label: case
+    min: -0.28125, -0.401, 0
+    max: 0.28125, 0.4, 0.28
+    color: '#6b675e'
+    surface: CMU3DHunterFreightArt00bae2ddb8459e9a4e67
+    surfaceAxis: XZ
+  spriteStates:
+    secure_locked_basic:
+      delays:
+      - 1
+      frames:
+      - parts: *id002
+  description: Saved static case or independent display item. Depth, relief, lid height and prop scale are inferred
+    from the saved display.
+  supportSurfaces:
+  - steel lid
+- type: cmu3DModel
+  id: CMU3DHunterFreightDensecrate
+  label: Hunter freight densecrate
+  status: draft
+  sourcePrototypes:
+  - CMUHunterShipPlacedBaseStructureDensecrateSouth
+  - CMUHunterShipPlacedBaseStructureDensecrateSouthVariant02
+  - CMUHunterShipPlacedBaseStructureDensecrateSouthVariant03
+  - CMUHunterShipPlacedBaseStructureDensecrateSouthVariant04
+  - CMUHunterShipPlacedBaseStructureDensecrateSouthVariant05
+  - CMUHunterShipPlacedBaseStructureDensecrateSouthVariant06
+  - CMUHunterShipPlacedBaseStructureDensecrateSouthVariant07
+  - CMUHunterShipPlacedBaseStructureDensecrateSouthVariant08
+  - CMUHunterShipPlacedBaseStructureDensecrateSouthVariant09
+  - CMUHunterShipPlacedBaseStructureDensecrateSouthVariant10
+  - CMUHunterShipPlacedBaseStructureDensecrateSouthVariant11
+  referencePrototype: CMUHunterShipPlacedBaseStructureDensecrateSouth
+  referenceRsi: CMU14/HunterShip/obj/structures/crates.rsi
+  referenceState: densecrate
+  referenceDirection: 0
+  sourceDirections: 1
+  sourcePinnedFacing: true
+  referenceTint: '#FFFFFF'
+  sourceSpriteOffset: 0,0
+  parts: &id003
+  - label: corner posts
+    min: -0.375, -0.363, 0
+    max: -0.28125, 0.34, 0.864
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArt3b8f27a406a6fbae93cf
+    surfaceAxis: XZ
+  - label: corner posts
+    min: 0.3125, -0.363, 0
+    max: 0.40625, 0.34, 0.864
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArt837ad9be4343bd3f228c
+    surfaceAxis: XZ
+  - label: frame rails
+    min: -0.28125, -0.354, 0.768
+    max: 0.3125, 0.34, 0.864
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArt8bcd895c625d0740975e
+    surfaceAxis: XZ
+  - label: frame rails
+    min: -0.28125, -0.354, 0.416
+    max: 0.3125, 0.34, 0.544
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArtd5fa99dbeed55fbf31d8
+    surfaceAxis: XZ
+  - label: frame rails
+    min: -0.28125, -0.354, 0
+    max: 0.3125, 0.34, 0.128
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArt411f731afcbd4a74b892
+    surfaceAxis: XZ
+  - label: inset boards
+    min: -0.28125, -0.341, 0.544
+    max: 0.3125, 0.34, 0.768
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArt61266b6fe5f3631165a7
+    surfaceAxis: XZ
+  - label: inset boards
+    min: -0.28125, -0.341, 0.128
+    max: 0.3125, 0.34, 0.416
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArt9f8765dc218e6ecf140f
+    surfaceAxis: XZ
+  spriteStates:
+    densecrate:
+      delays:
+      - 1
+      frames:
+      - parts: *id003
+  description: Saved static case or independent display item. Depth, relief, lid height and prop scale are inferred
+    from the saved display.
+- type: cmu3DModel
+  id: CMU3DHunterFreightSecureCrateStrapped
+  label: Hunter freight secure_crate_strapped
+  status: draft
+  sourcePrototypes:
+  - CMUHunterShipPlacedBaseStructureSecureCrateStrappedSouth
+  referencePrototype: CMUHunterShipPlacedBaseStructureSecureCrateStrappedSouth
+  referenceRsi: CMU14/HunterShip/obj/structures/crates.rsi
+  referenceState: secure_crate_strapped
+  referenceDirection: 0
+  sourceDirections: 1
+  sourcePinnedFacing: true
+  referenceTint: '#FFFFFF'
+  sourceSpriteOffset: 0,0
+  parts: &id004
+  - label: binding
+    min: -0.09375, -0.362, 0.576
+    max: 0, 0.34, 0.896
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArtdc58edaa36efe9c21482
+    surfaceAxis: XZ
+  - label: binding
+    min: -0.375, -0.362, 0.48
+    max: 0.375, 0.34, 0.576
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArtbe048cbd3a82df01d822
+    surfaceAxis: XZ
+  - label: binding
+    min: -0.09375, -0.362, 0
+    max: 0, 0.34, 0.48
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArt5961f487d52fc75aff34
+    surfaceAxis: XZ
+  - label: end plates
+    min: -0.34375, -0.351, 0.864
+    max: -0.09375, 0.34, 0.896
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArtf58897e8cc7efbaf79d7
+    surfaceAxis: XZ
+  - label: end plates
+    min: 0, -0.351, 0.864
+    max: 0.34375, 0.34, 0.896
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArtcd520e9e5da418dbf373
+    surfaceAxis: XZ
+  - label: end plates
+    min: -0.375, -0.351, 0.736
+    max: -0.09375, 0.34, 0.864
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArtf2a583befc5550f23def
+    surfaceAxis: XZ
+  - label: end plates
+    min: 0, -0.351, 0.736
+    max: 0.375, 0.34, 0.864
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArt958c6db11562beb4d227
+    surfaceAxis: XZ
+  - label: end plates
+    min: -0.375, -0.351, 0
+    max: -0.09375, 0.34, 0.192
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArt4bca7996d2cf3d342aea
+    surfaceAxis: XZ
+  - label: end plates
+    min: 0, -0.351, 0
+    max: 0.375, 0.34, 0.192
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArtd125888689ebdff9a92b
+    surfaceAxis: XZ
+  - label: panels
+    min: -0.375, -0.341, 0.576
+    max: -0.09375, 0.34, 0.736
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArt4c781c9ad0e5dbf3a825
+    surfaceAxis: XZ
+  - label: panels
+    min: 0, -0.341, 0.576
+    max: 0.375, 0.34, 0.736
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArte5e97c49f2ecfc512a8d
+    surfaceAxis: XZ
+  - label: panels
+    min: -0.375, -0.341, 0.192
+    max: -0.09375, 0.34, 0.48
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArt1f8b67a772ad9577bf8f
+    surfaceAxis: XZ
+  - label: panels
+    min: 0, -0.341, 0.192
+    max: 0.375, 0.34, 0.48
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArtd68ff39df7d9f4d33f95
+    surfaceAxis: XZ
+  spriteStates:
+    secure_crate_strapped:
+      delays:
+      - 1
+      frames:
+      - parts: *id004
+  description: Shared recycler crate. The rack version uses the same inferred .702 depth and follows the top shelf.
+    The separate floor unit retains its saved pivot.
+  placement: surface
+- type: cmu3DModel
+  id: CMU3DHunterFreightWhip9x0
+  label: Hunter freight whip
+  status: draft
+  sourcePrototypes:
+  - CMUHunterShipPlacedCMUYautjaChainwhipWhipSouthOffset9x0
+  referencePrototype: CMUHunterShipPlacedCMUYautjaChainwhipWhipSouthOffset9x0
+  referenceRsi: CMU14/HunterShip/obj/items/hunter/pred_gear.rsi
+  referenceState: whip
+  referenceDirection: 0
+  sourceDirections: 1
+  sourcePinnedFacing: true
+  referenceTint: '#ffd65c'
+  sourceSpriteOffset: 0.2813,0
+  parts: &id005
+  - label: display relief
+    min: -0.02625, 0.11375, 0
+    max: -0.00875, 0.1225, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt01f2b62e45712755a6a6
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.00875, 0.11375, 0
+    max: 0.02625, 0.1225, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt01f2b62e45712755a6a6
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.0525, 0.105, 0
+    max: -0.035, 0.11375, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt363ad32399e76c84d973
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.02625, 0.105, 0
+    max: 0.035, 0.11375, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt10e1b205f9c8c74d7cc6
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.0525, 0.105, 0
+    max: 0.07, 0.11375, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtc2a44adb1240729ef52d
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.0525, 0.09625, 0
+    max: 0.0875, 0.105, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtcecd58dc143535d9562d
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.07875, 0.0875, 0
+    max: 0.0875, 0.09625, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtd4a49b4e079ad63af549
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.0175, 0.07875, 0
+    max: 0, 0.0875, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt363ad32399e76c84d973
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.00875, 0.07875, 0
+    max: 0.02625, 0.0875, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt363ad32399e76c84d973
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.035, 0.07875, 0
+    max: 0.07875, 0.0875, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt8a59a39e9b5b61c42d73
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.07875, 0.07, 0
+    max: -0.02625, 0.0875, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt5c04f9aba418569f60f3
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.035, 0.07, 0
+    max: 0.0875, 0.07875, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtee08f9a86c0f78009b39
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.0875, 0.06125, 0
+    max: -0.04375, 0.07, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt823030073573f0c5be23
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.0525, 0.06125, 0
+    max: 0.0875, 0.07, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt31e91b5834ceb642c451
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.0875, 0.0525, 0
+    max: -0.0525, 0.06125, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArte96a9caedf1476ec91c7
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.07, 0.0525, 0
+    max: 0.105, 0.06125, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArta0424477a4617e024f1d
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.105, 0.04375, 0
+    max: -0.06125, 0.0525, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt7831b8bad996b1c63b83
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.06125, 0.04375, 0
+    max: 0.105, 0.0525, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtab66754bd7008961d29d
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.105, 0.035, 0
+    max: -0.0525, 0.04375, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt94a60ccb7d23be512bb1
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.06125, 0.035, 0
+    max: 0.09625, 0.04375, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArta7b8ebf2d6e0a25fb993
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.09625, 0.02625, 0
+    max: -0.0525, 0.035, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt437e58b171f565b69bf3
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.07875, 0.02625, 0
+    max: 0.09625, 0.035, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArta8b4ddb0fa7df665ee87
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.09625, 0.0175, 0
+    max: -0.07, 0.02625, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtea356aa523e15458423b
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.04375, 0.00875, 0
+    max: 0.06125, 0.0175, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt4b0fb9b3dad8009b0050
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.07, 0.00875, 0
+    max: 0.105, 0.02625, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt3a7d7a43fcbd5022f53a
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.105, 0, 0
+    max: -0.0525, 0.0175, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt9a9b5cf2960a76356032
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.04375, 0, 0
+    max: 0.105, 0.00875, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt3e3fb30e055c4a58e250
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.0875, -0.0175, 0
+    max: -0.035, 0, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtdab8446738140bec6d2f
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.02625, -0.0175, 0
+    max: -0.00875, -0.00875, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtc2a44adb1240729ef52d
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.07875, -0.02625, 0
+    max: -0.00875, -0.0175, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtc7b9ab7385098ba25e6e
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.0525, -0.02625, 0
+    max: 0.09625, 0, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArteb28b302d685658395f9
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.07, -0.035, 0
+    max: -0.00875, -0.02625, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtfbbb9235f112ca23b667
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.07, -0.04375, 0
+    max: -0.0525, -0.035, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt363ad32399e76c84d973
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.06125, -0.04375, 0
+    max: 0.0875, -0.02625, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt3aca63559578951cc864
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.04375, -0.0525, 0
+    max: 0, -0.035, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtfdd9bacce676c7a2eaf5
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.0525, -0.0525, 0
+    max: 0.0875, -0.04375, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt38985e359d7ac16ae92d
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.0525, -0.06125, 0
+    max: 0.07875, -0.0525, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArta6d69ac38e9dbe7a695d
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.105, -0.07, 0
+    max: -0.09625, -0.0525, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArta836817b5bcdf8102d65
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.02625, -0.07, 0
+    max: 0.00875, -0.0525, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArte561670c22201592ee12
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.0175, -0.07875, 0
+    max: 0, -0.07, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArta8b4ddb0fa7df665ee87
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.04375, -0.07875, 0
+    max: 0.07875, -0.06125, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtc6100202e867c03fbf9b
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.105, -0.0875, 0
+    max: -0.0875, -0.07, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt4ec83721bd7bdc2c1994
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.02625, -0.0875, 0
+    max: 0, -0.07875, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt499a464a265a195a4d01
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.09625, -0.09625, 0
+    max: -0.07875, -0.0875, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt363ad32399e76c84d973
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.035, -0.09625, 0
+    max: -0.00875, -0.0875, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtaef88cbcc264f2ec1738
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.035, -0.09625, 0
+    max: 0.07, -0.07875, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtd4f2f1b9761be7808b01
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.09625, -0.105, 0
+    max: 0, -0.09625, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt36b562722eb0fcde30b0
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.035, -0.105, 0
+    max: 0.0875, -0.09625, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt847876fbe754dcafc697
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.0875, -0.11375, 0
+    max: 0, -0.105, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtca5f9ba62400ac78f46d
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.035, -0.11375, 0
+    max: 0.07875, -0.105, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt7ccd3508e64f7fa8fc6e
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.07875, -0.1225, 0
+    max: -0.06125, -0.11375, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt151441610cd72a0f6e97
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.0525, -0.1225, 0
+    max: -0.0175, -0.11375, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArte0ff33c7479c8a2605dc
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.04375, -0.1225, 0
+    max: 0.0875, -0.11375, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt7cba7caf1d310674b1d8
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.06125, -0.13125, 0
+    max: 0.0875, -0.1225, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt0ae57737bc4452ae60ca
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.0175, 0.105, 0.01
+    max: -0.00875, 0.11375, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtb8ad6311b54ddd2734e7
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.00875, 0.105, 0.01
+    max: 0.02625, 0.11375, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtb0183768939949e6bde5
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.04375, 0.09625, 0.01
+    max: -0.035, 0.105, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt8c219fdb896702ba8f56
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.02625, 0.09625, 0.01
+    max: 0.035, 0.105, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt720f7b1c6a3a9160be13
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.0525, 0.09625, 0.01
+    max: 0.07, 0.105, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtc9a86dcab4944d3bb567
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.0525, 0.0875, 0.01
+    max: -0.02625, 0.09625, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt513e2c2f92befcef2152
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.0175, 0.0875, 0.01
+    max: 0, 0.09625, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArted075e4227ac46ffcfb1
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.00875, 0.0875, 0.01
+    max: 0.02625, 0.09625, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArted075e4227ac46ffcfb1
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.035, 0.0875, 0.01
+    max: 0.07875, 0.09625, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt774fdd1ab90705e993d4
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.07, 0.07875, 0.01
+    max: -0.035, 0.0875, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt154d42b26989976dbbe0
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.04375, 0.07875, 0.01
+    max: 0.07, 0.0875, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt6ae8980868318a348379
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.07, 0.07, 0.01
+    max: -0.04375, 0.07875, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt3295f3f2c3684f26910e
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.0525, 0.07, 0.01
+    max: 0.07875, 0.07875, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt228198495ef2b4753923
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.07875, 0.06125, 0.01
+    max: -0.0525, 0.07, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtcddb24eecd9aa8a3a5d4
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.07, 0.06125, 0.01
+    max: 0.07875, 0.07, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt4724fb67b9a488064a0e
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.07875, 0.0525, 0.01
+    max: -0.06125, 0.06125, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArte4ae409746e5a97190ac
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.07875, 0.0525, 0.01
+    max: 0.0875, 0.06125, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtb8ad6311b54ddd2734e7
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.0875, 0.04375, 0.01
+    max: -0.07, 0.0525, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtc2a44adb1240729ef52d
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.07, 0.04375, 0.01
+    max: 0.09625, 0.0525, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtc6adf0fe0a3c2410cd0c
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.09625, 0.035, 0.01
+    max: -0.06125, 0.04375, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtf7aaa88bd72b533d60a2
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.07875, 0.035, 0.01
+    max: 0.0875, 0.04375, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt4724fb67b9a488064a0e
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.0875, 0.02625, 0.01
+    max: -0.07, 0.035, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtbc3b3ce016a02cdd666d
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.0875, 0.0175, 0.01
+    max: -0.07875, 0.02625, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt4724fb67b9a488064a0e
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.09625, 0.00875, 0.01
+    max: -0.07, 0.0175, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt499a464a265a195a4d01
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.07875, 0.00875, 0.01
+    max: 0.09625, 0.02625, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt2acf7e6b2aedef90fe9b
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.0875, 0, 0.01
+    max: -0.06125, 0.00875, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt228198495ef2b4753923
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.0525, 0, 0.01
+    max: 0.06125, 0.00875, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtaa8475559f09bf4db524
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.07, 0, 0.01
+    max: 0.09625, 0.00875, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt8dc457a2b01169898a27
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.07875, -0.00875, 0.01
+    max: -0.0525, 0, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt47f44654aab5e31882b4
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.07875, -0.0175, 0.01
+    max: -0.04375, -0.00875, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtafae6c5c3a8cc468d52b
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.07, -0.02625, 0.01
+    max: -0.035, -0.0175, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt44241ec041cab5adb6f4
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.02625, -0.02625, 0.01
+    max: -0.0175, -0.0175, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt4724fb67b9a488064a0e
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.06125, -0.02625, 0.01
+    max: 0.0875, 0, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtba1834d9d0044730d5f6
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.06125, -0.035, 0.01
+    max: -0.0525, -0.02625, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt4724fb67b9a488064a0e
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.04375, -0.035, 0.01
+    max: -0.0175, -0.02625, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtf0d514394f6f5ad4cdb4
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.035, -0.04375, 0.01
+    max: -0.00875, -0.035, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt499a464a265a195a4d01
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.07, -0.04375, 0.01
+    max: 0.07875, -0.02625, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtcdd5648eee75cd677b1e
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.02625, -0.0525, 0.01
+    max: -0.00875, -0.04375, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt151441610cd72a0f6e97
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.06125, -0.0525, 0.01
+    max: 0.07875, -0.04375, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt1293842b176ef1c767d1
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.06125, -0.06125, 0.01
+    max: 0.07, -0.0525, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtaa8475559f09bf4db524
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.0175, -0.07, 0.01
+    max: 0, -0.0525, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt06108ca7ea2d8e312231
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.0525, -0.07875, 0.01
+    max: 0.07, -0.06125, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArta5cfff3f5e1a24060497
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.0175, -0.0875, 0.01
+    max: -0.00875, -0.07875, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtb8ad6311b54ddd2734e7
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.02625, -0.09625, 0.01
+    max: -0.0175, -0.0875, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt253aebd1b72fb7127299
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.04375, -0.09625, 0.01
+    max: 0.06125, -0.07875, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt76dc2e8972a1f6d94998
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.0875, -0.105, 0.01
+    max: -0.07875, -0.09625, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtb8ad6311b54ddd2734e7
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.035, -0.105, 0.01
+    max: -0.00875, -0.09625, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt009ee67a921767fd0ae1
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.07875, -0.11375, 0.01
+    max: -0.06125, -0.105, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtbc3b3ce016a02cdd666d
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.0525, -0.11375, 0.01
+    max: -0.0175, -0.105, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt0dd849bfc9dd927e909f
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.04375, -0.11375, 0.01
+    max: 0.07, -0.09625, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt7bafe8befbdcf94bfcf6
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.06125, -0.1225, 0.01
+    max: 0.07875, -0.11375, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtaff36767778136196014
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.0175, 0.09625, 0.016719
+    max: -0.00875, 0.105, 0.023438
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt253aebd1b72fb7127299
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.00875, 0.09625, 0.016719
+    max: 0.02625, 0.105, 0.023438
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtcc08f082218f2208b549
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.04375, 0.0875, 0.016719
+    max: -0.035, 0.09625, 0.023438
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtb8ad6311b54ddd2734e7
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.0525, 0.0875, 0.016719
+    max: 0.07, 0.09625, 0.023438
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt2c772d8356563eb8080e
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.0525, 0.07875, 0.016719
+    max: -0.04375, 0.0875, 0.023438
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt4724fb67b9a488064a0e
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.0525, 0.07875, 0.016719
+    max: 0.06125, 0.0875, 0.023438
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt8c219fdb896702ba8f56
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.06125, 0.07, 0.016719
+    max: -0.0525, 0.07875, 0.023438
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt8c219fdb896702ba8f56
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.07, 0.06125, 0.016719
+    max: -0.06125, 0.07, 0.023438
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt69efe96d819adf0e19b4
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.07875, 0.04375, 0.016719
+    max: 0.0875, 0.0525, 0.023438
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtb8ad6311b54ddd2734e7
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.0875, 0.035, 0.016719
+    max: -0.07, 0.04375, 0.023438
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArta8a3254be02c7d0a18fa
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.0875, 0.00875, 0.016719
+    max: -0.07875, 0.0175, 0.023438
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtb8ad6311b54ddd2734e7
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.07875, 0, 0.016719
+    max: -0.07, 0.00875, 0.023438
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt69efe96d819adf0e19b4
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.07875, 0, 0.016719
+    max: 0.0875, 0.00875, 0.023438
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtaa8475559f09bf4db524
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.07, -0.00875, 0.016719
+    max: -0.06125, 0, 0.023438
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt69efe96d819adf0e19b4
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.07, -0.0175, 0.016719
+    max: -0.0525, -0.00875, 0.023438
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtcc08f082218f2208b549
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.06125, -0.02625, 0.016719
+    max: -0.0525, -0.0175, 0.023438
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt4724fb67b9a488064a0e
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.07, -0.02625, 0.016719
+    max: 0.07875, 0, 0.023438
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt27aca51c9c59206c7630
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.02625, -0.04375, 0.016719
+    max: -0.0175, -0.035, 0.023438
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtb8ad6311b54ddd2734e7
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.02625, -0.105, 0.016719
+    max: -0.0175, -0.09625, 0.023438
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt8c219fdb896702ba8f56
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.0525, -0.105, 0.016719
+    max: 0.06125, -0.09625, 0.023438
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtaa8475559f09bf4db524
+    surfaceAxis: XY
+  spriteStates:
+    whip:
+      delays:
+      - 1
+      frames:
+      - parts: *id005
+  description: Saved static case or independent display item. Depth, relief, lid height and prop scale are inferred
+    from the saved display.
+  placement: surface
+  groundOffset: 0.28125,0.0
+- type: cmu3DModel
+  id: CMU3DHunterFreightClansword0x9
+  label: Hunter freight clansword
+  status: draft
+  sourcePrototypes:
+  - CMUHunterShipPlacedCMUYautjaClanSwordClanswordSouthOffset0x9
+  referencePrototype: CMUHunterShipPlacedCMUYautjaClanSwordClanswordSouthOffset0x9
+  referenceRsi: CMU14/HunterShip/obj/items/hunter/pred_gear.rsi
+  referenceState: clansword
+  referenceDirection: 0
+  sourceDirections: 1
+  sourcePinnedFacing: true
+  referenceTint: '#FFFFFF'
+  sourceSpriteOffset: 0,0.2813
+  parts: &id006
+  - label: display relief
+    min: 0.0875, 0.1225, 0
+    max: 0.14, 0.13125, 0.01
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArt7c22d0da11900c289a51
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.07875, 0.11375, 0
+    max: 0.13125, 0.1225, 0.01
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArt65464c5867daaf1900ed
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.07, 0.105, 0
+    max: 0.11375, 0.11375, 0.01
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArt1911d8edca9fd7ef3670
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.06125, 0.09625, 0
+    max: 0.11375, 0.105, 0.01
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArt4eba7af45cde9104b8f6
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.0525, 0.0875, 0
+    max: 0.105, 0.09625, 0.01
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArt2074a176f90df79cbc4b
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.04375, 0.07875, 0
+    max: 0.09625, 0.0875, 0.01
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArt938ba2dc6d09c861570a
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.035, 0.07, 0
+    max: 0.0875, 0.07875, 0.01
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArtb30f41a79f3c614bf7a6
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.02625, 0.06125, 0
+    max: 0.07875, 0.07, 0.01
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArt938ba2dc6d09c861570a
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.0175, 0.0525, 0
+    max: 0.07, 0.06125, 0.01
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArt23fd5169eaccec96b187
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.00875, 0.04375, 0
+    max: 0.06125, 0.0525, 0.01
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArt7df5e79a3a48dcd74f56
+    surfaceAxis: XY
+  - label: display relief
+    min: 0, 0.035, 0
+    max: 0.0525, 0.04375, 0.01
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArt23fd5169eaccec96b187
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.00875, 0.02625, 0
+    max: 0.04375, 0.035, 0.01
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArtbe9aff4aa16807895f36
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.0175, 0.0175, 0
+    max: 0.035, 0.02625, 0.01
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArtbe9aff4aa16807895f36
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.02625, 0.00875, 0
+    max: 0.02625, 0.0175, 0.01
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArt19f7cf4a94c44eb7f13b
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.035, 0, 0
+    max: 0.0175, 0.00875, 0.01
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArta925c440a6763fc482ee
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.07875, -0.00875, 0
+    max: 0.00875, 0, 0.01
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArtd524bef09e0f718f4e78
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.07, -0.0175, 0
+    max: 0, -0.00875, 0.01
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArtfd9806cdc3ee97db2e0c
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.06125, -0.035, 0
+    max: -0.00875, -0.0175, 0.01
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArt3bb264f948246aac2fba
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.07, -0.04375, 0
+    max: -0.0175, -0.035, 0.01
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArtaee740408b1ab5dc5f7d
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.07875, -0.0525, 0
+    max: -0.02625, -0.04375, 0.01
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArt80db98506ea02f0689d9
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.0875, -0.06125, 0
+    max: -0.0525, -0.0525, 0.01
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArt2b628dcee365475ded19
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.09625, -0.07, 0
+    max: -0.06125, -0.06125, 0.01
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArta3b3919130b8b0a01108
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.105, -0.07875, 0
+    max: -0.06125, -0.07, 0.01
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArta8b72110fce858aa7918
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.11375, -0.0875, 0
+    max: -0.07, -0.07875, 0.01
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArta52e8af3d02290ef511b
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.1225, -0.09625, 0
+    max: -0.0875, -0.0875, 0.01
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArta9e26e1e792848d6d883
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.07875, -0.09625, 0
+    max: -0.07, -0.0875, 0.01
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArt0cff8b65c21e3714ec9c
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.13125, -0.105, 0
+    max: -0.09625, -0.09625, 0.01
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArt5e58ab7ab3c282d49353
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.13125, -0.11375, 0
+    max: -0.105, -0.105, 0.01
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArt94bdedf72a300882f222
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.13125, -0.1225, 0
+    max: -0.09625, -0.11375, 0.01
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArt5a720dc15815270b0ded
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.0875, 0.11375, 0.01
+    max: 0.11375, 0.1225, 0.016719
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArtda1e4781744a1536b136
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.07875, 0.105, 0.01
+    max: 0.105, 0.11375, 0.016719
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArt499a464a265a195a4d01
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.07, 0.09625, 0.01
+    max: 0.105, 0.105, 0.016719
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArt3fe487f184d470aab1a9
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.06125, 0.0875, 0.01
+    max: 0.09625, 0.09625, 0.016719
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArt154d42b26989976dbbe0
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.0525, 0.07875, 0.01
+    max: 0.0875, 0.0875, 0.016719
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArt56e6d62abcd33572a17a
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.04375, 0.07, 0.01
+    max: 0.07875, 0.07875, 0.016719
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArt338d4b5f0b5d6e613a09
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.035, 0.06125, 0.01
+    max: 0.07, 0.07, 0.016719
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArt56e6d62abcd33572a17a
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.02625, 0.0525, 0.01
+    max: 0.06125, 0.06125, 0.016719
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArt56e6d62abcd33572a17a
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.0175, 0.04375, 0.01
+    max: 0.0525, 0.0525, 0.016719
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArt154d42b26989976dbbe0
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.00875, 0.035, 0.01
+    max: 0.04375, 0.04375, 0.016719
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArt56e6d62abcd33572a17a
+    surfaceAxis: XY
+  - label: display relief
+    min: 0, 0.02625, 0.01
+    max: 0.035, 0.035, 0.016719
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArt3fe487f184d470aab1a9
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.00875, 0.0175, 0.01
+    max: 0.02625, 0.02625, 0.016719
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArt3fe487f184d470aab1a9
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.0175, 0.00875, 0.01
+    max: 0.0175, 0.0175, 0.016719
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArt8f13300fba4c3ec51ea3
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.02625, 0, 0.01
+    max: 0.00875, 0.00875, 0.016719
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArtbdd7fc2b8b5af1d57cc8
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.035, -0.00875, 0.01
+    max: 0, 0, 0.016719
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArtf7aaa88bd72b533d60a2
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.06125, -0.0175, 0.01
+    max: -0.00875, -0.00875, 0.016719
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArte0710768c5f19224d60a
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.0525, -0.035, 0.01
+    max: -0.0175, -0.0175, 0.016719
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArt607ce9eed5565d6ca99b
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.06125, -0.04375, 0.01
+    max: -0.02625, -0.035, 0.016719
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArta5f8badf5ac7b7a97fcc
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.07, -0.0525, 0.01
+    max: -0.0525, -0.04375, 0.016719
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArt318388ae95e7185f4bdf
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.07875, -0.06125, 0.01
+    max: -0.06125, -0.0525, 0.016719
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArtd383fa6e7e83c21b64d0
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.0875, -0.07, 0.01
+    max: -0.07, -0.06125, 0.016719
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArt8972f8cefc1e325cdbbf
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.09625, -0.07875, 0.01
+    max: -0.07, -0.07, 0.016719
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArt2f1f15a9d4f5612994d7
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.105, -0.0875, 0.01
+    max: -0.0875, -0.07875, 0.016719
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArt318388ae95e7185f4bdf
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.11375, -0.09625, 0.01
+    max: -0.09625, -0.0875, 0.016719
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArt8d0b5aec449973a455c8
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.1225, -0.105, 0.01
+    max: -0.105, -0.09625, 0.016719
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArta8b4ddb0fa7df665ee87
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.1225, -0.11375, 0.01
+    max: -0.11375, -0.105, 0.016719
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArtcd61d7a57c798bd3c1a3
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.0875, 0.105, 0.016719
+    max: 0.09625, 0.11375, 0.023438
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArtb8ad6311b54ddd2734e7
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.07875, 0.09625, 0.016719
+    max: 0.09625, 0.105, 0.023438
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArtb0183768939949e6bde5
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.07, 0.0875, 0.016719
+    max: 0.0875, 0.09625, 0.023438
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArtb0183768939949e6bde5
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.06125, 0.07875, 0.016719
+    max: 0.07875, 0.0875, 0.023438
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArt745e46b9e479bec64020
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.0525, 0.07, 0.016719
+    max: 0.07, 0.07875, 0.023438
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArt745e46b9e479bec64020
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.04375, 0.06125, 0.016719
+    max: 0.06125, 0.07, 0.023438
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArt745e46b9e479bec64020
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.035, 0.0525, 0.016719
+    max: 0.0525, 0.06125, 0.023438
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArt745e46b9e479bec64020
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.02625, 0.04375, 0.016719
+    max: 0.04375, 0.0525, 0.023438
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArtb0183768939949e6bde5
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.0175, 0.035, 0.016719
+    max: 0.035, 0.04375, 0.023438
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArt745e46b9e479bec64020
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.00875, 0.02625, 0.016719
+    max: 0.02625, 0.035, 0.023438
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArtb0183768939949e6bde5
+    surfaceAxis: XY
+  - label: display relief
+    min: 0, 0.0175, 0.016719
+    max: 0.0175, 0.02625, 0.023438
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArtb0183768939949e6bde5
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.00875, 0.00875, 0.016719
+    max: 0.00875, 0.0175, 0.023438
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArta8b4ddb0fa7df665ee87
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.0175, 0, 0.016719
+    max: 0, 0.00875, 0.023438
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArt151441610cd72a0f6e97
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.02625, -0.00875, 0.016719
+    max: -0.00875, 0, 0.023438
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArta8a3254be02c7d0a18fa
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.035, -0.0175, 0.016719
+    max: -0.0175, -0.00875, 0.023438
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArtc2a44adb1240729ef52d
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.04375, -0.035, 0.016719
+    max: -0.02625, -0.0175, 0.023438
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArt44b4c529f68ab29ee211
+    surfaceAxis: XY
+  spriteStates:
+    clansword:
+      delays:
+      - 1
+      frames:
+      - parts: *id006
+  description: Saved static case or independent display item. Depth, relief, lid height and prop scale are inferred
+    from the saved display.
+  placement: surface
+  groundOffset: 0.0,0.28125
+- type: cmu3DModel
+  id: CMU3DHunterFreightCombistickNeg9x9
+  label: Hunter freight combistick
+  status: draft
+  sourcePrototypes:
+  - CMUHunterShipPlacedCMUYautjaCombistickCombistickSouthOffsetNeg9x9
+  referencePrototype: CMUHunterShipPlacedCMUYautjaCombistickCombistickSouthOffsetNeg9x9
+  referenceRsi: CMU14/HunterShip/obj/items/hunter/pred_gear.rsi
+  referenceState: combistick
+  referenceDirection: 0
+  sourceDirections: 1
+  sourcePinnedFacing: true
+  referenceTint: '#ffd65c'
+  sourceSpriteOffset: -0.2813,0.2813
+  parts: &id007
+  - label: display relief
+    min: 0.105, 0.13125, 0
+    max: 0.13125, 0.14, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt1519e1356dc3446b7010
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.09625, 0.11375, 0
+    max: 0.13125, 0.13125, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt6380559cb1518954198e
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.0875, 0.105, 0
+    max: 0.1225, 0.11375, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt56e6d62abcd33572a17a
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.07, 0.09625, 0
+    max: 0.105, 0.105, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt5bfedcbb94fa00fd5a97
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.07, 0.0875, 0
+    max: 0.09625, 0.09625, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt5ac2dfde5c3b1f129bdf
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.06125, 0.07875, 0
+    max: 0.09625, 0.0875, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt1a7ad2cd053c3f8b9f82
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.0525, 0.07, 0
+    max: 0.0875, 0.07875, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtf507a92e878185b4f218
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.04375, 0.06125, 0
+    max: 0.07875, 0.07, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt67b9109fb68af84e5186
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.02625, 0.0525, 0
+    max: 0.07, 0.06125, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt937a2cc1bc0ff81082a3
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.0175, 0.04375, 0
+    max: 0.06125, 0.0525, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt14e04ba998a7f0ad1875
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.00875, 0.035, 0
+    max: 0.09625, 0.04375, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtf0b32724b0ab3cdddaa6
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.00875, 0.02625, 0
+    max: 0.07875, 0.035, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtfcdddef83c41a136b041
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.0175, 0.0175, 0
+    max: 0.06125, 0.02625, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtc2b4484f7138f5fdaa6b
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.0175, 0.00875, 0
+    max: 0.04375, 0.0175, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt9fd5f53e2c4b29ddcaa3
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.02625, 0, 0
+    max: 0.02625, 0.00875, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt53599f68fe26257e9ce4
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.035, -0.00875, 0
+    max: 0.0175, 0, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtb5c766932adc1e18e477
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.04375, -0.0175, 0
+    max: 0.00875, -0.00875, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt52504e062f247c3d7092
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.0525, -0.02625, 0
+    max: 0, -0.0175, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtfafbb447bdd05ed7165a
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.06125, -0.035, 0
+    max: -0.00875, -0.02625, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt83f91c5ebe0877c0cab9
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.07, -0.04375, 0
+    max: -0.0175, -0.035, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtb18f9c4dbef79ce2ed96
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.07, -0.0525, 0
+    max: -0.02625, -0.04375, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt9808f4f903d89529bf71
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.07875, -0.06125, 0
+    max: -0.035, -0.0525, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt7fe022d565ab4e00c5ef
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.0875, -0.07, 0
+    max: -0.0525, -0.06125, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt1a928505a7e0cbb34a3e
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.105, -0.07875, 0
+    max: -0.06125, -0.07, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt6a025f61e427acb0c921
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.105, -0.0875, 0
+    max: -0.07875, -0.07875, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt5ac2dfde5c3b1f129bdf
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.11375, -0.09625, 0
+    max: -0.07875, -0.0875, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt1fbe3a2c405cbb8a799b
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.1225, -0.105, 0
+    max: -0.09625, -0.09625, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt9885b870cb5ce7ab1cdd
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.14, -0.11375, 0
+    max: -0.105, -0.105, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt945a704556fbdda7ff46
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.14, -0.1225, 0
+    max: -0.13125, -0.11375, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt4724fb67b9a488064a0e
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.1225, -0.1225, 0
+    max: -0.11375, -0.11375, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt69efe96d819adf0e19b4
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.13125, -0.13125, 0
+    max: -0.11375, -0.1225, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt03d7441ec56060cbd7cc
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.105, 0.11375, 0.01
+    max: 0.1225, 0.13125, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt57bbb47792a5189a7c9f
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.09625, 0.105, 0.01
+    max: 0.105, 0.11375, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt253aebd1b72fb7127299
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.0875, 0.09625, 0.01
+    max: 0.09625, 0.105, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt69efe96d819adf0e19b4
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.07875, 0.0875, 0.01
+    max: 0.0875, 0.09625, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtebf9a0ce98b1dc491930
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.07, 0.07875, 0.01
+    max: 0.0875, 0.0875, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtc2a44adb1240729ef52d
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.06125, 0.07, 0.01
+    max: 0.07875, 0.07875, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtb0183768939949e6bde5
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.0525, 0.06125, 0.01
+    max: 0.07, 0.07, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt745e46b9e479bec64020
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.04375, 0.0525, 0.01
+    max: 0.06125, 0.06125, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtbc3b3ce016a02cdd666d
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.02625, 0.04375, 0.01
+    max: 0.0525, 0.0525, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtc7fa758c913d9467d0dc
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.0175, 0.035, 0.01
+    max: 0.06125, 0.04375, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt4b99a81ce0330aaebac3
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.00875, 0.02625, 0.01
+    max: 0.06125, 0.035, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt3e7a6194dcb21b66e882
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.00875, 0.0175, 0.01
+    max: 0.04375, 0.02625, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtb4fd86ac5c77eb077224
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.00875, 0.00875, 0.01
+    max: 0.02625, 0.0175, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt20cd3d6c022a79366ebf
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.0175, 0, 0.01
+    max: 0.0175, 0.00875, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt693567ec5adcf0577579
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.02625, -0.00875, 0.01
+    max: 0.00875, 0, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt612d492cd6aedb89feb9
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.035, -0.0175, 0.01
+    max: 0, -0.00875, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtcb32ef8400a061d81287
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.04375, -0.02625, 0.01
+    max: -0.00875, -0.0175, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt5d2744142b9994d72282
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.0525, -0.035, 0.01
+    max: -0.0175, -0.02625, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt6516f4d004a74d80f50e
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.06125, -0.04375, 0.01
+    max: -0.02625, -0.035, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArta93971049976231e5967
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.06125, -0.0525, 0.01
+    max: -0.035, -0.04375, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt2c70dbfd61b6020efe77
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.07, -0.06125, 0.01
+    max: -0.0525, -0.0525, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtaba64e584cff25b6d5ed
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.07875, -0.07, 0.01
+    max: -0.06125, -0.06125, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt2c772d8356563eb8080e
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.0875, -0.07875, 0.01
+    max: -0.07875, -0.07, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt69efe96d819adf0e19b4
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.09625, -0.0875, 0.01
+    max: -0.0875, -0.07875, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtebf9a0ce98b1dc491930
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.105, -0.09625, 0.01
+    max: -0.09625, -0.0875, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt69efe96d819adf0e19b4
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.11375, -0.105, 0.01
+    max: -0.105, -0.09625, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt253aebd1b72fb7127299
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.1225, -0.11375, 0.01
+    max: -0.11375, -0.105, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtb8ad6311b54ddd2734e7
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.02625, 0.035, 0.016719
+    max: 0.0525, 0.04375, 0.023438
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtcffd00f3a0aeed0cc1a3
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.0175, 0.02625, 0.016719
+    max: 0.04375, 0.035, 0.023438
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt8699c30a34dbbe76df35
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.00875, 0.0175, 0.016719
+    max: 0.02625, 0.02625, 0.023438
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt8b2c5a4ac3114c6384f8
+    surfaceAxis: XY
+  - label: display relief
+    min: 0, 0.00875, 0.016719
+    max: 0.0175, 0.0175, 0.023438
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt5b6c5fb8745cf8082d67
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.00875, 0, 0.016719
+    max: 0.00875, 0.00875, 0.023438
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArta8f2055f8567a4de9da3
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.0175, -0.00875, 0.016719
+    max: 0, 0, 0.023438
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtabaee1da21baf7270ce5
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.02625, -0.0175, 0.016719
+    max: -0.00875, -0.00875, 0.023438
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt5b6c5fb8745cf8082d67
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.035, -0.02625, 0.016719
+    max: -0.0175, -0.0175, 0.023438
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt5b6c5fb8745cf8082d67
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.04375, -0.035, 0.016719
+    max: -0.02625, -0.02625, 0.023438
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt09889054ef65a6cb730f
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.0525, -0.04375, 0.016719
+    max: -0.035, -0.035, 0.023438
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArte4ae409746e5a97190ac
+    surfaceAxis: XY
+  spriteStates:
+    combistick:
+      delays:
+      - 1
+      frames:
+      - parts: *id007
+  description: Saved static case or independent display item. Depth, relief, lid height and prop scale are inferred
+    from the saved display.
+  placement: surface
+  groundOffset: -0.28125,0.28125
+- type: cmu3DModel
+  id: CMU3DHunterFreightPredscythe0xNeg9
+  label: Hunter freight predscythe
+  status: draft
+  sourcePrototypes:
+  - CMUHunterShipPlacedCMUYautjaDualWarScythePredscytheSouthOffset0xNeg9
+  referencePrototype: CMUHunterShipPlacedCMUYautjaDualWarScythePredscytheSouthOffset0xNeg9
+  referenceRsi: CMU14/HunterShip/obj/items/hunter/pred_gear.rsi
+  referenceState: predscythe
+  referenceDirection: 0
+  sourceDirections: 1
+  sourcePinnedFacing: true
+  referenceTint: '#ffd65c'
+  sourceSpriteOffset: 0,-0.2813
+  parts: &id008
+  - label: display relief
+    min: -0.0175, 0.105, 0
+    max: 0.0525, 0.11375, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt8c8ada9f5a641e1fefb0
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.0175, 0.09625, 0
+    max: 0.07, 0.105, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt535ce75c5925c79f361e
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.0175, 0.0875, 0
+    max: 0, 0.09625, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtdef5f4ac0a6c2dabcd5d
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.0175, 0.0875, 0
+    max: 0.0875, 0.09625, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt7b197a9fbc1babfaa361
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.035, 0.07875, 0
+    max: 0.09625, 0.0875, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt6f43e03c23f3b6bf7734
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.02625, 0.07, 0
+    max: 0.105, 0.07875, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt2ce7f87eafb31640dc28
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.0175, 0.06125, 0
+    max: 0.11375, 0.07, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtf6f56f5a70b97a2b6663
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.00875, 0.0525, 0
+    max: 0.04375, 0.06125, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt99b3c932152de8c194ee
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.02625, 0.04375, 0
+    max: -0.00875, 0.0525, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtdef5f4ac0a6c2dabcd5d
+    surfaceAxis: XY
+  - label: display relief
+    min: 0, 0.04375, 0
+    max: 0.035, 0.0525, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtc766e775c5d734009049
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.0525, 0.04375, 0
+    max: 0.1225, 0.06125, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtb09dbf4dfaad2ac9a18d
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.02625, 0.035, 0
+    max: 0.035, 0.04375, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt516d60375d7f53165001
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.07, 0.035, 0
+    max: 0.13125, 0.04375, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt5c0cdf2688838d3d5fe2
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.02625, 0.02625, 0
+    max: 0.035, 0.035, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt0cff8b65c21e3714ec9c
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.0875, 0.02625, 0
+    max: 0.13125, 0.035, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt6aecb312349239fd4006
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.02625, 0.0175, 0
+    max: 0.0175, 0.035, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt90fb1ab80afd755a786c
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.09625, 0.0175, 0
+    max: 0.13125, 0.02625, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArte1da1cd4d487cfb3ff88
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.035, 0.00875, 0
+    max: 0.0175, 0.0175, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtf483e7d398aa07cdb954
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.04375, 0, 0
+    max: 0, 0.00875, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt444c1b6d91d8efae20f8
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.105, 0, 0
+    max: 0.14, 0.0175, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt545b97a072780b7310f3
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.0525, -0.00875, 0
+    max: 0, 0, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt69995ecdcc49178aceb2
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.06125, -0.0175, 0
+    max: -0.02625, -0.00875, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtb814d194029eb267cfc3
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.11375, -0.0175, 0
+    max: 0.14, 0, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt9ca6176b0cbfc23f2aac
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.07, -0.02625, 0
+    max: -0.035, -0.0175, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt372f51e8ff967e6267ed
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.0175, -0.02625, 0
+    max: -0.00875, -0.00875, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt6f4dbe7f510a945e1f7a
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.07875, -0.035, 0
+    max: -0.04375, -0.02625, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtcdd2d271d775890dda45
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.1225, -0.035, 0
+    max: 0.14, -0.0175, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt3e0ca4199d98588bf84f
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.0875, -0.04375, 0
+    max: -0.0525, -0.035, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtcdd2d271d775890dda45
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.09625, -0.0525, 0
+    max: -0.06125, -0.04375, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtcdd2d271d775890dda45
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.105, -0.06125, 0
+    max: -0.07, -0.0525, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtcdd2d271d775890dda45
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.13125, -0.06125, 0
+    max: 0.14, -0.035, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtff423126c6e08476655a
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.13125, -0.07, 0
+    max: -0.07875, -0.06125, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtf0622d4fe5aedbf80aad
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.13125, -0.07875, 0
+    max: -0.0875, -0.07, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt4e48486c7a337cfcc8cc
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.14, -0.0875, 0
+    max: -0.09625, -0.07875, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtb62506edc54ff0867883
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.14, -0.09625, 0
+    max: -0.105, -0.0875, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt1d314ab19f9d0384e153
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.14, -0.105, 0
+    max: -0.11375, -0.09625, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt63f9bcec878208cef024
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.00875, 0.09625, 0.01
+    max: 0, 0.105, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtaa8475559f09bf4db524
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.0175, 0.09625, 0.01
+    max: 0.0525, 0.105, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt3f1f144ba9abd67f8b13
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.035, 0.0875, 0.01
+    max: 0.07, 0.09625, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt2c67d27795ce0ef2fdff
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.04375, 0.07875, 0.01
+    max: 0.0875, 0.0875, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt77b7c6226994b6606932
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.035, 0.07, 0.01
+    max: 0.09625, 0.07875, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtfb5b9e1141cbcdfd8821
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.02625, 0.06125, 0.01
+    max: 0.04375, 0.07, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt1721cb45ab1c95cffcf7
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.0525, 0.06125, 0.01
+    max: 0.105, 0.07, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtbae2e97c968ff6494631
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.0175, 0.0525, 0.01
+    max: 0.035, 0.06125, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt8938634239080217de29
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.06125, 0.0525, 0.01
+    max: 0.11375, 0.06125, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtc122e6b16cb2a42adee6
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.00875, 0.04375, 0.01
+    max: 0.02625, 0.0525, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtf5c4f5e78cbb280cfe5a
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.07, 0.04375, 0.01
+    max: 0.11375, 0.0525, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtf53f63d9d6158987b875
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.0175, 0.035, 0.01
+    max: -0.00875, 0.04375, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtaa8475559f09bf4db524
+    surfaceAxis: XY
+  - label: display relief
+    min: 0, 0.035, 0.01
+    max: 0.0175, 0.04375, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt1293842b176ef1c767d1
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.0875, 0.035, 0.01
+    max: 0.1225, 0.04375, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt489e7c38178aec7d4ec3
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.09625, 0.02625, 0.01
+    max: 0.1225, 0.035, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtdb314fd02d7074f1a532
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.0175, 0.0175, 0.01
+    max: 0.00875, 0.035, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt260506c21ed39d2c8e27
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.105, 0.0175, 0.01
+    max: 0.1225, 0.02625, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt338dc8e282fcd495fdaf
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.02625, 0.00875, 0.01
+    max: 0, 0.0175, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt2f1f15a9d4f5612994d7
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.035, 0, 0.01
+    max: -0.00875, 0.00875, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtf1a61bff7aef18fc4ac9
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.11375, 0, 0.01
+    max: 0.13125, 0.0175, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt9b4f3483207ad053202b
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.04375, -0.00875, 0.01
+    max: -0.02625, 0, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtd383fa6e7e83c21b64d0
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.0175, -0.00875, 0.01
+    max: -0.00875, 0, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt0cff8b65c21e3714ec9c
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.0525, -0.0175, 0.01
+    max: -0.035, -0.00875, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt318388ae95e7185f4bdf
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.1225, -0.0175, 0.01
+    max: 0.13125, 0, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt14fb4ea02c955bf26152
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.06125, -0.02625, 0.01
+    max: -0.04375, -0.0175, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt57911f2f3f5789c2cafe
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.07, -0.035, 0.01
+    max: -0.0525, -0.02625, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt57911f2f3f5789c2cafe
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.07875, -0.04375, 0.01
+    max: -0.06125, -0.035, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt57911f2f3f5789c2cafe
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.0875, -0.0525, 0.01
+    max: -0.07, -0.04375, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt57911f2f3f5789c2cafe
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.09625, -0.06125, 0.01
+    max: -0.07875, -0.0525, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt57911f2f3f5789c2cafe
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.105, -0.07, 0.01
+    max: -0.0875, -0.06125, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt57911f2f3f5789c2cafe
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.1225, -0.07875, 0.01
+    max: -0.09625, -0.07, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArta6d69ac38e9dbe7a695d
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.13125, -0.0875, 0.01
+    max: -0.105, -0.07875, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt4e988fce81758bfe004f
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.13125, -0.09625, 0.01
+    max: -0.11375, -0.0875, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt4b0fb9b3dad8009b0050
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.04375, 0.0875, 0.016719
+    max: 0.0525, 0.09625, 0.023438
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtda6e8b3d4c84f883175a
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.0525, 0.07875, 0.016719
+    max: 0.07, 0.0875, 0.023438
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt57911f2f3f5789c2cafe
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.0525, 0.07, 0.016719
+    max: 0.0875, 0.07875, 0.023438
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtc110df2c28496b250bae
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.06125, 0.06125, 0.016719
+    max: 0.09625, 0.07, 0.023438
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt7f458ecbabedcd28c44a
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.07, 0.0525, 0.016719
+    max: 0.105, 0.06125, 0.023438
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtb65f14744d626be755ca
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.0875, 0.04375, 0.016719
+    max: 0.105, 0.0525, 0.023438
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt8b2c5a4ac3114c6384f8
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.09625, 0.035, 0.016719
+    max: 0.11375, 0.04375, 0.023438
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt3aa954e9341f8c34be85
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.105, 0.02625, 0.016719
+    max: 0.11375, 0.035, 0.023438
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt253aebd1b72fb7127299
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.00875, 0.0175, 0.016719
+    max: 0, 0.02625, 0.023438
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt7a6fe00d0963e3fe55cd
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.0175, 0.00875, 0.016719
+    max: -0.00875, 0.0175, 0.023438
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt7a6fe00d0963e3fe55cd
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.1225, -0.0875, 0.016719
+    max: -0.11375, -0.07875, 0.023438
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtda6e8b3d4c84f883175a
+    surfaceAxis: XY
+  spriteStates:
+    predscythe:
+      delays:
+      - 1
+      frames:
+      - parts: *id008
+  description: Saved static case or independent display item. Depth, relief, lid height and prop scale are inferred
+    from the saved display.
+  placement: surface
+  groundOffset: 0.0,-0.28125
+- type: cmu3DModel
+  id: CMU3DHunterFreightFalconDrone0x9
+  label: Hunter freight falcon_drone
+  status: draft
+  sourcePrototypes:
+  - CMUHunterShipPlacedCMUYautjaFalconDroneFalconDroneSouthOffset0x9
+  referencePrototype: CMUHunterShipPlacedCMUYautjaFalconDroneFalconDroneSouthOffset0x9
+  referenceRsi: CMU14/HunterShip/obj/items/hunter/pred_gear.rsi
+  referenceState: falcon_drone
+  referenceDirection: 0
+  sourceDirections: 1
+  sourcePinnedFacing: true
+  referenceTint: '#FFFFFF'
+  sourceSpriteOffset: 0,0.2813
+  parts: &id009
+  - label: display relief
+    min: -0.029062, 0.106563, 0
+    max: -0.019375, 0.11625, 0.026562
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArte257502a1264e31f860d
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.019375, 0.106563, 0
+    max: 0.029062, 0.11625, 0.026562
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArte257502a1264e31f860d
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.03875, 0.087188, 0
+    max: -0.019375, 0.106563, 0.026562
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArt2bd0855a3685e1b15009
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.009687, 0.087188, 0
+    max: 0.009687, 0.125938, 0.026562
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArt509b2fd2b7468f28e2b1
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.019375, 0.087188, 0
+    max: 0.03875, 0.106563, 0.026562
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArt2bd0855a3685e1b15009
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.048438, 0.0775, 0
+    max: 0.048438, 0.087188, 0.026562
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArtf9ad777c256ec2fc9085
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.058125, 0, 0
+    max: 0.058125, 0.0775, 0.026562
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArtfa4ac4f72be50d4cb483
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.048438, -0.009687, 0
+    max: 0.048438, 0, 0.026562
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArt94c41a84090710320ce6
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.03875, -0.0775, 0
+    max: 0.03875, -0.009687, 0.026562
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArt7f531f86e70d43a56601
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.029062, -0.096875, 0
+    max: 0.029062, -0.0775, 0.026562
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArt13537d5fcef735145e66
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.019375, -0.106563, 0
+    max: 0.019375, -0.096875, 0.026562
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArt688d03233b4bd03a3843
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.03875, 0.0775, 0.026562
+    max: -0.019375, 0.087188, 0.044531
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArt2128c03ef54bf576d4cb
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.009687, 0.0775, 0.026562
+    max: 0.009687, 0.087188, 0.044531
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArt0a558594ac3c41f0f86a
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.019375, 0.0775, 0.026562
+    max: 0.03875, 0.087188, 0.044531
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArtb4a9728c588df032a5e5
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.048438, 0, 0.026562
+    max: 0.048438, 0.0775, 0.044531
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArt503156792adf0a691c1c
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.03875, -0.009687, 0.026562
+    max: 0.03875, 0, 0.044531
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArte0ac905c80943b740406
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.029062, -0.0775, 0.026562
+    max: 0.029062, -0.009687, 0.044531
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArt96613aa2c25df54222c8
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.019375, -0.096875, 0.026562
+    max: 0.019375, -0.0775, 0.044531
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArt3a6a109def099814ba9d
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.03875, 0.067812, 0.044531
+    max: -0.019375, 0.0775, 0.0625
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArtd0fd79092a3d20d5cb73
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.009687, 0.067812, 0.044531
+    max: 0.009687, 0.0775, 0.0625
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArt086dfdc8ed433f82248c
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.019375, 0.067812, 0.044531
+    max: 0.03875, 0.0775, 0.0625
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArtbb523e2d5baca1d87d1c
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.03875, 0, 0.044531
+    max: 0.03875, 0.067812, 0.0625
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArtb30f3c6de970180b77f5
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.029062, -0.009687, 0.044531
+    max: 0.029062, 0, 0.0625
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArt1c6b02f05926e282c013
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.019375, -0.0775, 0.044531
+    max: 0.019375, -0.009687, 0.0625
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArt652e3840237a5464386c
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.009687, -0.087188, 0.044531
+    max: 0.009687, -0.0775, 0.0625
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArt36fc4bd70cf31008b80d
+    surfaceAxis: XY
+  spriteStates:
+    falcon_drone:
+      delays:
+      - 1
+      frames:
+      - parts: *id009
+  description: Saved static case or independent display item. Depth, relief, lid height and prop scale are inferred
+    from the saved display.
+  placement: surface
+  groundOffset: 0.0,0.28125
+- type: cmu3DModel
+  id: CMU3DHunterFreightFalconDrone9x0
+  label: Hunter freight falcon_drone
+  status: draft
+  sourcePrototypes:
+  - CMUHunterShipPlacedCMUYautjaFalconDroneFalconDroneSouthOffset9x0
+  referencePrototype: CMUHunterShipPlacedCMUYautjaFalconDroneFalconDroneSouthOffset9x0
+  referenceRsi: CMU14/HunterShip/obj/items/hunter/pred_gear.rsi
+  referenceState: falcon_drone
+  referenceDirection: 0
+  sourceDirections: 1
+  sourcePinnedFacing: true
+  referenceTint: '#FFFFFF'
+  sourceSpriteOffset: 0.2813,0
+  parts: &id010
+  - label: display relief
+    min: -0.029062, 0.106563, 0
+    max: -0.019375, 0.11625, 0.026562
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArte257502a1264e31f860d
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.019375, 0.106563, 0
+    max: 0.029062, 0.11625, 0.026562
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArte257502a1264e31f860d
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.03875, 0.087188, 0
+    max: -0.019375, 0.106563, 0.026562
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArt2bd0855a3685e1b15009
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.009687, 0.087188, 0
+    max: 0.009687, 0.125938, 0.026562
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArt509b2fd2b7468f28e2b1
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.019375, 0.087188, 0
+    max: 0.03875, 0.106563, 0.026562
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArt2bd0855a3685e1b15009
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.048438, 0.0775, 0
+    max: 0.048438, 0.087188, 0.026562
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArtf9ad777c256ec2fc9085
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.058125, 0, 0
+    max: 0.058125, 0.0775, 0.026562
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArtfa4ac4f72be50d4cb483
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.048438, -0.009687, 0
+    max: 0.048438, 0, 0.026562
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArt94c41a84090710320ce6
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.03875, -0.0775, 0
+    max: 0.03875, -0.009687, 0.026562
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArt7f531f86e70d43a56601
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.029062, -0.096875, 0
+    max: 0.029062, -0.0775, 0.026562
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArt13537d5fcef735145e66
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.019375, -0.106563, 0
+    max: 0.019375, -0.096875, 0.026562
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArt688d03233b4bd03a3843
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.03875, 0.0775, 0.026562
+    max: -0.019375, 0.087188, 0.044531
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArt2128c03ef54bf576d4cb
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.009687, 0.0775, 0.026562
+    max: 0.009687, 0.087188, 0.044531
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArt0a558594ac3c41f0f86a
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.019375, 0.0775, 0.026562
+    max: 0.03875, 0.087188, 0.044531
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArtb4a9728c588df032a5e5
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.048438, 0, 0.026562
+    max: 0.048438, 0.0775, 0.044531
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArt503156792adf0a691c1c
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.03875, -0.009687, 0.026562
+    max: 0.03875, 0, 0.044531
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArte0ac905c80943b740406
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.029062, -0.0775, 0.026562
+    max: 0.029062, -0.009687, 0.044531
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArt96613aa2c25df54222c8
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.019375, -0.096875, 0.026562
+    max: 0.019375, -0.0775, 0.044531
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArt3a6a109def099814ba9d
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.03875, 0.067812, 0.044531
+    max: -0.019375, 0.0775, 0.0625
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArtd0fd79092a3d20d5cb73
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.009687, 0.067812, 0.044531
+    max: 0.009687, 0.0775, 0.0625
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArt086dfdc8ed433f82248c
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.019375, 0.067812, 0.044531
+    max: 0.03875, 0.0775, 0.0625
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArtbb523e2d5baca1d87d1c
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.03875, 0, 0.044531
+    max: 0.03875, 0.067812, 0.0625
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArtb30f3c6de970180b77f5
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.029062, -0.009687, 0.044531
+    max: 0.029062, 0, 0.0625
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArt1c6b02f05926e282c013
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.019375, -0.0775, 0.044531
+    max: 0.019375, -0.009687, 0.0625
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArt652e3840237a5464386c
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.009687, -0.087188, 0.044531
+    max: 0.009687, -0.0775, 0.0625
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArt36fc4bd70cf31008b80d
+    surfaceAxis: XY
+  spriteStates:
+    falcon_drone:
+      delays:
+      - 1
+      frames:
+      - parts: *id010
+  description: Saved static case or independent display item. Depth, relief, lid height and prop scale are inferred
+    from the saved display.
+  placement: surface
+  groundOffset: 0.28125,0.0
+- type: cmu3DModel
+  id: CMU3DHunterFreightFalconDroneNeg9x0
+  label: Hunter freight falcon_drone
+  status: draft
+  sourcePrototypes:
+  - CMUHunterShipPlacedCMUYautjaFalconDroneFalconDroneSouthOffsetNeg9x0
+  referencePrototype: CMUHunterShipPlacedCMUYautjaFalconDroneFalconDroneSouthOffsetNeg9x0
+  referenceRsi: CMU14/HunterShip/obj/items/hunter/pred_gear.rsi
+  referenceState: falcon_drone
+  referenceDirection: 0
+  sourceDirections: 1
+  sourcePinnedFacing: true
+  referenceTint: '#FFFFFF'
+  sourceSpriteOffset: -0.2813,0
+  parts: &id011
+  - label: display relief
+    min: -0.029062, 0.106563, 0
+    max: -0.019375, 0.11625, 0.026562
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArte257502a1264e31f860d
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.019375, 0.106563, 0
+    max: 0.029062, 0.11625, 0.026562
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArte257502a1264e31f860d
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.03875, 0.087188, 0
+    max: -0.019375, 0.106563, 0.026562
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArt2bd0855a3685e1b15009
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.009687, 0.087188, 0
+    max: 0.009687, 0.125938, 0.026562
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArt509b2fd2b7468f28e2b1
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.019375, 0.087188, 0
+    max: 0.03875, 0.106563, 0.026562
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArt2bd0855a3685e1b15009
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.048438, 0.0775, 0
+    max: 0.048438, 0.087188, 0.026562
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArtf9ad777c256ec2fc9085
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.058125, 0, 0
+    max: 0.058125, 0.0775, 0.026562
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArtfa4ac4f72be50d4cb483
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.048438, -0.009687, 0
+    max: 0.048438, 0, 0.026562
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArt94c41a84090710320ce6
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.03875, -0.0775, 0
+    max: 0.03875, -0.009687, 0.026562
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArt7f531f86e70d43a56601
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.029062, -0.096875, 0
+    max: 0.029062, -0.0775, 0.026562
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArt13537d5fcef735145e66
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.019375, -0.106563, 0
+    max: 0.019375, -0.096875, 0.026562
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArt688d03233b4bd03a3843
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.03875, 0.0775, 0.026562
+    max: -0.019375, 0.087188, 0.044531
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArt2128c03ef54bf576d4cb
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.009687, 0.0775, 0.026562
+    max: 0.009687, 0.087188, 0.044531
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArt0a558594ac3c41f0f86a
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.019375, 0.0775, 0.026562
+    max: 0.03875, 0.087188, 0.044531
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArtb4a9728c588df032a5e5
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.048438, 0, 0.026562
+    max: 0.048438, 0.0775, 0.044531
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArt503156792adf0a691c1c
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.03875, -0.009687, 0.026562
+    max: 0.03875, 0, 0.044531
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArte0ac905c80943b740406
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.029062, -0.0775, 0.026562
+    max: 0.029062, -0.009687, 0.044531
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArt96613aa2c25df54222c8
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.019375, -0.096875, 0.026562
+    max: 0.019375, -0.0775, 0.044531
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArt3a6a109def099814ba9d
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.03875, 0.067812, 0.044531
+    max: -0.019375, 0.0775, 0.0625
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArtd0fd79092a3d20d5cb73
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.009687, 0.067812, 0.044531
+    max: 0.009687, 0.0775, 0.0625
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArt086dfdc8ed433f82248c
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.019375, 0.067812, 0.044531
+    max: 0.03875, 0.0775, 0.0625
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArtbb523e2d5baca1d87d1c
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.03875, 0, 0.044531
+    max: 0.03875, 0.067812, 0.0625
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArtb30f3c6de970180b77f5
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.029062, -0.009687, 0.044531
+    max: 0.029062, 0, 0.0625
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArt1c6b02f05926e282c013
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.019375, -0.0775, 0.044531
+    max: 0.019375, -0.009687, 0.0625
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArt652e3840237a5464386c
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.009687, -0.087188, 0.044531
+    max: 0.009687, -0.0775, 0.0625
+    color: '#FFFFFF'
+    surface: CMU3DHunterFreightArt36fc4bd70cf31008b80d
+    surfaceAxis: XY
+  spriteStates:
+    falcon_drone:
+      delays:
+      - 1
+      frames:
+      - parts: *id011
+  description: Saved static case or independent display item. Depth, relief, lid height and prop scale are inferred
+    from the saved display.
+  placement: surface
+  groundOffset: -0.28125,0.0
+- type: cmu3DModel
+  id: CMU3DHunterFreightGlaiveNeg9x0
+  label: Hunter freight glaive
+  status: draft
+  sourcePrototypes:
+  - CMUHunterShipPlacedCMUYautjaWarGlaiveGlaiveSouthOffsetNeg9x0
+  referencePrototype: CMUHunterShipPlacedCMUYautjaWarGlaiveGlaiveSouthOffsetNeg9x0
+  referenceRsi: CMU14/HunterShip/obj/items/hunter/pred_gear.rsi
+  referenceState: glaive
+  referenceDirection: 0
+  sourceDirections: 1
+  sourcePinnedFacing: true
+  referenceTint: '#ffd65c'
+  sourceSpriteOffset: -0.2813,0
+  parts: &id012
+  - label: display relief
+    min: 0.0175, 0.1225, 0
+    max: 0.04375, 0.13125, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt54bfdeadfad036a19e01
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.00875, 0.11375, 0
+    max: 0.04375, 0.1225, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt22d5eb9fe2e803ac25e3
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.0525, 0.11375, 0
+    max: 0.0875, 0.13125, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt5b81bfc8b07a1afe82a4
+    surfaceAxis: XY
+  - label: display relief
+    min: 0, 0.105, 0
+    max: 0.035, 0.11375, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt7457193528886f275e8c
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.04375, 0.105, 0
+    max: 0.07875, 0.11375, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt8af566ab063fc43b696b
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.00875, 0.09625, 0
+    max: 0.07, 0.105, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt0ab3d869f2e570d6ca21
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.07875, 0.09625, 0
+    max: 0.0875, 0.105, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtcd61d7a57c798bd3c1a3
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.0175, 0.0875, 0
+    max: 0.06125, 0.09625, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtb7b1286baf83ba72d0de
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.07, 0.0875, 0
+    max: 0.0875, 0.09625, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt6ebe4c8e9598cb16afbd
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.02625, 0.07875, 0
+    max: 0.0875, 0.0875, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt447031894200493ec7d9
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.035, 0.07, 0
+    max: 0.09625, 0.07875, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt5f9fd3c565ed572d73bf
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.04375, 0.06125, 0
+    max: 0.105, 0.07, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtef8a062bbb623bd404b9
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.04375, 0.0525, 0
+    max: -0.02625, 0.06125, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt6ebe4c8e9598cb16afbd
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.00875, 0.0525, 0
+    max: 0.11375, 0.06125, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArta38c6925b4cd93d60b25
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.0175, 0.04375, 0
+    max: 0.1225, 0.0525, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtc3dff1dc9e839832d517
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.02625, 0.035, 0
+    max: 0.13125, 0.04375, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArte482fc7a531ab7561237
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.035, 0.02625, 0
+    max: 0.14, 0.035, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt53530d8c44a9562db07b
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.04375, 0.0175, 0
+    max: 0.07, 0.02625, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt0d57419e7106a512c270
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.1225, 0.0175, 0
+    max: 0.14, 0.02625, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt363ad32399e76c84d973
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.07875, 0.00875, 0
+    max: -0.06125, 0.0175, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt151441610cd72a0f6e97
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.0525, 0.00875, 0
+    max: 0.0525, 0.0175, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtacbf391c2eeb4842281b
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.13125, 0.00875, 0
+    max: 0.14, 0.0175, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt4724fb67b9a488064a0e
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.07875, 0, 0
+    max: 0.04375, 0.00875, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArta99717852edc14937995
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.07, -0.00875, 0
+    max: 0.035, 0, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt716ee146aac4aebdd914
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.07875, -0.0175, 0
+    max: 0.035, -0.00875, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt8599e374f5b46390db0e
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.0875, -0.02625, 0
+    max: 0.02625, -0.0175, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt6e595b86ab86f15a8ffe
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.09625, -0.035, 0
+    max: 0.02625, -0.02625, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt33b5f1795dda777158fc
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.105, -0.04375, 0
+    max: -0.07, -0.035, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt2b628dcee365475ded19
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.035, -0.04375, 0
+    max: 0.02625, -0.035, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt931ca7c3c4e2104b31db
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.11375, -0.0525, 0
+    max: -0.07875, -0.04375, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt2b628dcee365475ded19
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.06125, -0.0525, 0
+    max: -0.04375, -0.035, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt4cdb9adc5f13898fd6db
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.02625, -0.0525, 0
+    max: 0.02625, -0.04375, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt1cad6f5253d9936f2072
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.1225, -0.06125, 0
+    max: -0.07875, -0.0525, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtb70d99038251eb31290e
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.0175, -0.06125, 0
+    max: 0.00875, -0.0525, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt85b26a5022e43c07d1c5
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.13125, -0.07, 0
+    max: -0.09625, -0.06125, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt8af566ab063fc43b696b
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.0875, -0.07, 0
+    max: -0.07875, -0.06125, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt0cff8b65c21e3714ec9c
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.00875, -0.07, 0
+    max: 0.0175, -0.06125, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtadc4e0f2092e280603c9
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.14, -0.07875, 0
+    max: -0.105, -0.07, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt38985e359d7ac16ae92d
+    surfaceAxis: XY
+  - label: display relief
+    min: 0, -0.07875, 0
+    max: 0.02625, -0.07, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt4f71aa515309b69e0846
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.14, -0.0875, 0
+    max: -0.11375, -0.07875, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt0ae57737bc4452ae60ca
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.06125, -0.0875, 0
+    max: -0.0525, -0.0525, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt56ecafd273f552fd629c
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.14, -0.09625, 0
+    max: -0.1225, -0.0875, 0.01
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt5d54edc3572bdaafe4d4
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.0175, 0.11375, 0.01
+    max: 0.035, 0.1225, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtb0183768939949e6bde5
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.06125, 0.11375, 0.01
+    max: 0.07875, 0.1225, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt1293842b176ef1c767d1
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.00875, 0.105, 0.01
+    max: 0.02625, 0.11375, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt745e46b9e479bec64020
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.0525, 0.105, 0.01
+    max: 0.07, 0.11375, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt57911f2f3f5789c2cafe
+    surfaceAxis: XY
+  - label: display relief
+    min: 0, 0.09625, 0.01
+    max: 0.035, 0.105, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt7e30b9d397cd3fc10762
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.04375, 0.09625, 0.01
+    max: 0.06125, 0.105, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt1293842b176ef1c767d1
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.00875, 0.0875, 0.01
+    max: 0.0525, 0.09625, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt53944806eb223de87e6f
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.0175, 0.07875, 0.01
+    max: 0.06125, 0.0875, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtb2ede17f83638c3c3594
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.07, 0.07875, 0.01
+    max: 0.07875, 0.0875, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt69efe96d819adf0e19b4
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.02625, 0.07, 0.01
+    max: 0.0875, 0.07875, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt4d5df9874a1cf6750df0
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.035, 0.06125, 0.01
+    max: -0.02625, 0.07, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt69efe96d819adf0e19b4
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.00875, 0.06125, 0.01
+    max: 0.09625, 0.07, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArta627bcbf0dd54035cc30
+    surfaceAxis: XY
+  - label: display relief
+    min: 0, 0.0525, 0.01
+    max: 0.105, 0.06125, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtf8ddbce89b7d47ed5e82
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.00875, 0.04375, 0.01
+    max: 0.11375, 0.0525, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtc398124f101745cbfaf4
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.0175, 0.035, 0.01
+    max: 0.1225, 0.04375, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArte6b23ae41fe46b652078
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.02625, 0.02625, 0.01
+    max: 0.07, 0.035, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt3c629c8c28b4242457f1
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.1225, 0.02625, 0.01
+    max: 0.13125, 0.035, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt8c219fdb896702ba8f56
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.035, 0.0175, 0.01
+    max: 0.0525, 0.02625, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt402fe8ff1e1487177366
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.04375, 0.00875, 0.01
+    max: 0.04375, 0.0175, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt464905bc42e88272c54a
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.07, 0, 0.01
+    max: -0.06125, 0.00875, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtb8ad6311b54ddd2734e7
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.0525, 0, 0.01
+    max: 0.035, 0.00875, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt3c1d4893c50d618ee4c5
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.06125, -0.00875, 0.01
+    max: 0.02625, 0, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt05a573b2846a2b6ef86b
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.07, -0.0175, 0.01
+    max: 0.02625, -0.00875, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt3a87da776b7287abc4f2
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.07875, -0.02625, 0.01
+    max: 0.0175, -0.0175, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt77417708849a7b4a4a9a
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.0875, -0.035, 0.01
+    max: -0.07, -0.02625, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt8972f8cefc1e325cdbbf
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.06125, -0.035, 0.01
+    max: -0.04375, -0.02625, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt3d84236b32f5ba9013de
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.035, -0.035, 0.01
+    max: 0.0175, -0.02625, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt00d22525b22409d7db38
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.09625, -0.04375, 0.01
+    max: -0.07875, -0.035, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtd383fa6e7e83c21b64d0
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.02625, -0.04375, 0.01
+    max: 0.0175, -0.035, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt20bf009f99ec6fce9fc5
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.105, -0.0525, 0.01
+    max: -0.0875, -0.04375, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtd383fa6e7e83c21b64d0
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.0175, -0.0525, 0.01
+    max: 0.00875, -0.04375, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt7605605a9bea1d9738f9
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.11375, -0.06125, 0.01
+    max: -0.09625, -0.0525, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtbaccce585e1c4b4a0beb
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.00875, -0.06125, 0.01
+    max: 0, -0.0525, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtcd61d7a57c798bd3c1a3
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.1225, -0.07, 0.01
+    max: -0.105, -0.06125, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt57911f2f3f5789c2cafe
+    surfaceAxis: XY
+  - label: display relief
+    min: 0, -0.07, 0.01
+    max: 0.00875, -0.06125, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt4724fb67b9a488064a0e
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.13125, -0.07875, 0.01
+    max: -0.11375, -0.07, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt1293842b176ef1c767d1
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.13125, -0.0875, 0.01
+    max: -0.1225, -0.07875, 0.016719
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt7a6fe00d0963e3fe55cd
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.00875, 0.09625, 0.016719
+    max: 0.02625, 0.105, 0.023438
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt1f8161e956d02e586e8a
+    surfaceAxis: XY
+  - label: display relief
+    min: 0, 0.0875, 0.016719
+    max: 0.035, 0.09625, 0.023438
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt9de5a6ae47b126ba26ea
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.00875, 0.07875, 0.016719
+    max: 0.0525, 0.0875, 0.023438
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtafbff3e4dcbfa4a19011
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.00875, 0.07, 0.016719
+    max: 0.06125, 0.07875, 0.023438
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtd42f702d928797892d43
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.07, 0.07, 0.016719
+    max: 0.07875, 0.07875, 0.023438
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtb8ad6311b54ddd2734e7
+    surfaceAxis: XY
+  - label: display relief
+    min: 0, 0.06125, 0.016719
+    max: 0.0875, 0.07, 0.023438
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtf6c62e5b1cfee8d68f94
+    surfaceAxis: XY
+  - label: display relief
+    min: 0.00875, 0.0525, 0.016719
+    max: 0.09625, 0.06125, 0.023438
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtd1bb66ad04ed472dfa30
+    surfaceAxis: XY
+  - label: display relief
+    min: 0, 0.04375, 0.016719
+    max: 0.105, 0.0525, 0.023438
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt3ff0d8ea6d6298e556f4
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.00875, 0.035, 0.016719
+    max: 0.07, 0.04375, 0.023438
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtee21ec27c8b372f1f295
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.0175, 0.02625, 0.016719
+    max: 0.0525, 0.035, 0.023438
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt5aa0081aa3bfbf4d5284
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.02625, 0.0175, 0.016719
+    max: 0.04375, 0.02625, 0.023438
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArtdac22ff14c86c122a832
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.035, 0.00875, 0.016719
+    max: 0.035, 0.0175, 0.023438
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt9c302c056817e6f636d1
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.04375, 0, 0.016719
+    max: 0.02625, 0.00875, 0.023438
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt2af01096b4efe527d009
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.0525, -0.00875, 0.016719
+    max: 0.0175, 0, 0.023438
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt62beb3e68b0adaf2ca6e
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.06125, -0.0175, 0.016719
+    max: 0.0175, -0.00875, 0.023438
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt1cb35556da7cb024e13e
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.06125, -0.02625, 0.016719
+    max: -0.04375, -0.0175, 0.023438
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt9d07fe923fae08ccf6fa
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.035, -0.02625, 0.016719
+    max: 0.00875, -0.0175, 0.023438
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt8f3c20104f696baff92c
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.02625, -0.035, 0.016719
+    max: 0.00875, -0.02625, 0.023438
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt400dcedf1af4f4c97270
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.0175, -0.04375, 0.016719
+    max: 0.00875, -0.035, 0.023438
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt6e6a907ddf04ae49b92d
+    surfaceAxis: XY
+  - label: display relief
+    min: -0.00875, -0.0525, 0.016719
+    max: 0, -0.04375, 0.023438
+    color: '#ffd65c'
+    surface: CMU3DHunterFreightArt69efe96d819adf0e19b4
+    surfaceAxis: XY
+  spriteStates:
+    glaive:
+      delays:
+      - 1
+      frames:
+      - parts: *id012
+  description: Saved static case or independent display item. Depth, relief, lid height and prop scale are inferred
+    from the saved display.
+  placement: surface
+  groundOffset: -0.28125,0.0
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt49e3c54c59e2232cb77e
+  atlasIndex: 22329
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt49e3c54c59e2232cb77e.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt6e16fe76f7aadd6e839d
+  atlasIndex: 22330
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt6e16fe76f7aadd6e839d.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArtd8167a7c199a329a3f75
+  atlasIndex: 22331
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArtd8167a7c199a329a3f75.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt1866b397096e86af2e40
+  atlasIndex: 22332
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt1866b397096e86af2e40.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArtea04e42a583b33ccffa3
+  atlasIndex: 22333
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArtea04e42a583b33ccffa3.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt8bcceef13016124a9e65
+  atlasIndex: 22334
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt8bcceef13016124a9e65.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt66469ae02a21fa6e291c
+  atlasIndex: 22335
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt66469ae02a21fa6e291c.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArtc85f7a9552df673c8889
+  atlasIndex: 22336
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArtc85f7a9552df673c8889.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt00bae2ddb8459e9a4e67
+  atlasIndex: 22337
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt00bae2ddb8459e9a4e67.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt3b8f27a406a6fbae93cf
+  atlasIndex: 22338
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt3b8f27a406a6fbae93cf.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt837ad9be4343bd3f228c
+  atlasIndex: 22339
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt837ad9be4343bd3f228c.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt8bcd895c625d0740975e
+  atlasIndex: 22340
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt8bcd895c625d0740975e.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArtd5fa99dbeed55fbf31d8
+  atlasIndex: 22341
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArtd5fa99dbeed55fbf31d8.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt411f731afcbd4a74b892
+  atlasIndex: 22342
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt411f731afcbd4a74b892.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt61266b6fe5f3631165a7
+  atlasIndex: 22343
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt61266b6fe5f3631165a7.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt9f8765dc218e6ecf140f
+  atlasIndex: 22344
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt9f8765dc218e6ecf140f.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArtdc58edaa36efe9c21482
+  atlasIndex: 22345
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArtdc58edaa36efe9c21482.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArtbe048cbd3a82df01d822
+  atlasIndex: 22346
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArtbe048cbd3a82df01d822.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt5961f487d52fc75aff34
+  atlasIndex: 22347
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt5961f487d52fc75aff34.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArtf58897e8cc7efbaf79d7
+  atlasIndex: 22348
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArtf58897e8cc7efbaf79d7.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArtcd520e9e5da418dbf373
+  atlasIndex: 22349
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArtcd520e9e5da418dbf373.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArtf2a583befc5550f23def
+  atlasIndex: 22350
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArtf2a583befc5550f23def.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt958c6db11562beb4d227
+  atlasIndex: 22351
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt958c6db11562beb4d227.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt4bca7996d2cf3d342aea
+  atlasIndex: 22352
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt4bca7996d2cf3d342aea.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArtd125888689ebdff9a92b
+  atlasIndex: 22353
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArtd125888689ebdff9a92b.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt4c781c9ad0e5dbf3a825
+  atlasIndex: 22354
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt4c781c9ad0e5dbf3a825.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArte5e97c49f2ecfc512a8d
+  atlasIndex: 22355
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArte5e97c49f2ecfc512a8d.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt1f8b67a772ad9577bf8f
+  atlasIndex: 22356
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt1f8b67a772ad9577bf8f.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArtd68ff39df7d9f4d33f95
+  atlasIndex: 22357
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArtd68ff39df7d9f4d33f95.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt01f2b62e45712755a6a6
+  atlasIndex: 22358
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt01f2b62e45712755a6a6.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt363ad32399e76c84d973
+  atlasIndex: 22359
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt363ad32399e76c84d973.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt10e1b205f9c8c74d7cc6
+  atlasIndex: 22360
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt10e1b205f9c8c74d7cc6.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArtc2a44adb1240729ef52d
+  atlasIndex: 22361
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArtc2a44adb1240729ef52d.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArtcecd58dc143535d9562d
+  atlasIndex: 22362
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArtcecd58dc143535d9562d.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArtd4a49b4e079ad63af549
+  atlasIndex: 22363
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArtd4a49b4e079ad63af549.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt8a59a39e9b5b61c42d73
+  atlasIndex: 22364
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt8a59a39e9b5b61c42d73.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt5c04f9aba418569f60f3
+  atlasIndex: 22365
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt5c04f9aba418569f60f3.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArtee08f9a86c0f78009b39
+  atlasIndex: 22366
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArtee08f9a86c0f78009b39.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt823030073573f0c5be23
+  atlasIndex: 22367
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt823030073573f0c5be23.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt31e91b5834ceb642c451
+  atlasIndex: 22368
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt31e91b5834ceb642c451.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArte96a9caedf1476ec91c7
+  atlasIndex: 22369
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArte96a9caedf1476ec91c7.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArta0424477a4617e024f1d
+  atlasIndex: 22370
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArta0424477a4617e024f1d.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt7831b8bad996b1c63b83
+  atlasIndex: 22371
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt7831b8bad996b1c63b83.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArtab66754bd7008961d29d
+  atlasIndex: 22372
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArtab66754bd7008961d29d.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt94a60ccb7d23be512bb1
+  atlasIndex: 22373
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt94a60ccb7d23be512bb1.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArta7b8ebf2d6e0a25fb993
+  atlasIndex: 22374
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArta7b8ebf2d6e0a25fb993.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt437e58b171f565b69bf3
+  atlasIndex: 22375
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt437e58b171f565b69bf3.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArta8b4ddb0fa7df665ee87
+  atlasIndex: 22376
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArta8b4ddb0fa7df665ee87.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArtea356aa523e15458423b
+  atlasIndex: 22377
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArtea356aa523e15458423b.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt4b0fb9b3dad8009b0050
+  atlasIndex: 22378
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt4b0fb9b3dad8009b0050.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt3a7d7a43fcbd5022f53a
+  atlasIndex: 22379
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt3a7d7a43fcbd5022f53a.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt9a9b5cf2960a76356032
+  atlasIndex: 22380
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt9a9b5cf2960a76356032.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt3e3fb30e055c4a58e250
+  atlasIndex: 22381
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt3e3fb30e055c4a58e250.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArtdab8446738140bec6d2f
+  atlasIndex: 22382
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArtdab8446738140bec6d2f.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArtc7b9ab7385098ba25e6e
+  atlasIndex: 22383
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArtc7b9ab7385098ba25e6e.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArteb28b302d685658395f9
+  atlasIndex: 22384
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArteb28b302d685658395f9.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArtfbbb9235f112ca23b667
+  atlasIndex: 22385
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArtfbbb9235f112ca23b667.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt3aca63559578951cc864
+  atlasIndex: 22386
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt3aca63559578951cc864.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArtfdd9bacce676c7a2eaf5
+  atlasIndex: 22387
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArtfdd9bacce676c7a2eaf5.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt38985e359d7ac16ae92d
+  atlasIndex: 22388
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt38985e359d7ac16ae92d.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArta6d69ac38e9dbe7a695d
+  atlasIndex: 22389
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArta6d69ac38e9dbe7a695d.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArta836817b5bcdf8102d65
+  atlasIndex: 22390
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArta836817b5bcdf8102d65.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArte561670c22201592ee12
+  atlasIndex: 22391
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArte561670c22201592ee12.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArtc6100202e867c03fbf9b
+  atlasIndex: 22392
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArtc6100202e867c03fbf9b.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt4ec83721bd7bdc2c1994
+  atlasIndex: 22393
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt4ec83721bd7bdc2c1994.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt499a464a265a195a4d01
+  atlasIndex: 22394
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt499a464a265a195a4d01.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArtaef88cbcc264f2ec1738
+  atlasIndex: 22395
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArtaef88cbcc264f2ec1738.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArtd4f2f1b9761be7808b01
+  atlasIndex: 22396
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArtd4f2f1b9761be7808b01.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt36b562722eb0fcde30b0
+  atlasIndex: 22397
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt36b562722eb0fcde30b0.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt847876fbe754dcafc697
+  atlasIndex: 22398
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt847876fbe754dcafc697.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArtca5f9ba62400ac78f46d
+  atlasIndex: 22399
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArtca5f9ba62400ac78f46d.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt7ccd3508e64f7fa8fc6e
+  atlasIndex: 22611
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt7ccd3508e64f7fa8fc6e.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt151441610cd72a0f6e97
+  atlasIndex: 22612
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt151441610cd72a0f6e97.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArte0ff33c7479c8a2605dc
+  atlasIndex: 22613
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArte0ff33c7479c8a2605dc.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt7cba7caf1d310674b1d8
+  atlasIndex: 22614
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt7cba7caf1d310674b1d8.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt0ae57737bc4452ae60ca
+  atlasIndex: 22615
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt0ae57737bc4452ae60ca.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArtb8ad6311b54ddd2734e7
+  atlasIndex: 22616
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArtb8ad6311b54ddd2734e7.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArtb0183768939949e6bde5
+  atlasIndex: 22617
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArtb0183768939949e6bde5.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt8c219fdb896702ba8f56
+  atlasIndex: 22618
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt8c219fdb896702ba8f56.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt720f7b1c6a3a9160be13
+  atlasIndex: 22619
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt720f7b1c6a3a9160be13.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArtc9a86dcab4944d3bb567
+  atlasIndex: 22620
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArtc9a86dcab4944d3bb567.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt513e2c2f92befcef2152
+  atlasIndex: 22621
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt513e2c2f92befcef2152.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArted075e4227ac46ffcfb1
+  atlasIndex: 22622
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArted075e4227ac46ffcfb1.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt774fdd1ab90705e993d4
+  atlasIndex: 22623
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt774fdd1ab90705e993d4.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt154d42b26989976dbbe0
+  atlasIndex: 22624
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt154d42b26989976dbbe0.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt6ae8980868318a348379
+  atlasIndex: 22625
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt6ae8980868318a348379.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt3295f3f2c3684f26910e
+  atlasIndex: 22626
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt3295f3f2c3684f26910e.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt228198495ef2b4753923
+  atlasIndex: 22627
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt228198495ef2b4753923.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArtcddb24eecd9aa8a3a5d4
+  atlasIndex: 22628
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArtcddb24eecd9aa8a3a5d4.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt4724fb67b9a488064a0e
+  atlasIndex: 22629
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt4724fb67b9a488064a0e.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArte4ae409746e5a97190ac
+  atlasIndex: 22630
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArte4ae409746e5a97190ac.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArtc6adf0fe0a3c2410cd0c
+  atlasIndex: 22631
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArtc6adf0fe0a3c2410cd0c.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArtf7aaa88bd72b533d60a2
+  atlasIndex: 22632
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArtf7aaa88bd72b533d60a2.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArtbc3b3ce016a02cdd666d
+  atlasIndex: 22633
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArtbc3b3ce016a02cdd666d.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt2acf7e6b2aedef90fe9b
+  atlasIndex: 22634
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt2acf7e6b2aedef90fe9b.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArtaa8475559f09bf4db524
+  atlasIndex: 22635
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArtaa8475559f09bf4db524.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt8dc457a2b01169898a27
+  atlasIndex: 22636
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt8dc457a2b01169898a27.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt47f44654aab5e31882b4
+  atlasIndex: 22637
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt47f44654aab5e31882b4.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArtafae6c5c3a8cc468d52b
+  atlasIndex: 22638
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArtafae6c5c3a8cc468d52b.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt44241ec041cab5adb6f4
+  atlasIndex: 22639
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt44241ec041cab5adb6f4.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArtba1834d9d0044730d5f6
+  atlasIndex: 22640
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArtba1834d9d0044730d5f6.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArtf0d514394f6f5ad4cdb4
+  atlasIndex: 22641
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArtf0d514394f6f5ad4cdb4.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArtcdd5648eee75cd677b1e
+  atlasIndex: 22642
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArtcdd5648eee75cd677b1e.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt1293842b176ef1c767d1
+  atlasIndex: 22643
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt1293842b176ef1c767d1.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt06108ca7ea2d8e312231
+  atlasIndex: 22644
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt06108ca7ea2d8e312231.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArta5cfff3f5e1a24060497
+  atlasIndex: 22645
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArta5cfff3f5e1a24060497.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt253aebd1b72fb7127299
+  atlasIndex: 22646
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt253aebd1b72fb7127299.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt76dc2e8972a1f6d94998
+  atlasIndex: 22647
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt76dc2e8972a1f6d94998.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt009ee67a921767fd0ae1
+  atlasIndex: 22648
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt009ee67a921767fd0ae1.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt0dd849bfc9dd927e909f
+  atlasIndex: 22649
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt0dd849bfc9dd927e909f.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt7bafe8befbdcf94bfcf6
+  atlasIndex: 22650
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt7bafe8befbdcf94bfcf6.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArtaff36767778136196014
+  atlasIndex: 22651
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArtaff36767778136196014.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArtcc08f082218f2208b549
+  atlasIndex: 22652
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArtcc08f082218f2208b549.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt2c772d8356563eb8080e
+  atlasIndex: 22653
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt2c772d8356563eb8080e.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt69efe96d819adf0e19b4
+  atlasIndex: 22654
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt69efe96d819adf0e19b4.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArta8a3254be02c7d0a18fa
+  atlasIndex: 22655
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArta8a3254be02c7d0a18fa.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt27aca51c9c59206c7630
+  atlasIndex: 22656
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt27aca51c9c59206c7630.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt7c22d0da11900c289a51
+  atlasIndex: 22657
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt7c22d0da11900c289a51.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt65464c5867daaf1900ed
+  atlasIndex: 22658
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt65464c5867daaf1900ed.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt1911d8edca9fd7ef3670
+  atlasIndex: 22659
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt1911d8edca9fd7ef3670.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt4eba7af45cde9104b8f6
+  atlasIndex: 22660
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt4eba7af45cde9104b8f6.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt2074a176f90df79cbc4b
+  atlasIndex: 22661
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt2074a176f90df79cbc4b.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt938ba2dc6d09c861570a
+  atlasIndex: 22662
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt938ba2dc6d09c861570a.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArtb30f41a79f3c614bf7a6
+  atlasIndex: 22663
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArtb30f41a79f3c614bf7a6.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt23fd5169eaccec96b187
+  atlasIndex: 22664
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt23fd5169eaccec96b187.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt7df5e79a3a48dcd74f56
+  atlasIndex: 22665
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt7df5e79a3a48dcd74f56.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArtbe9aff4aa16807895f36
+  atlasIndex: 22666
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArtbe9aff4aa16807895f36.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt19f7cf4a94c44eb7f13b
+  atlasIndex: 22667
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt19f7cf4a94c44eb7f13b.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArta925c440a6763fc482ee
+  atlasIndex: 22668
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArta925c440a6763fc482ee.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArtd524bef09e0f718f4e78
+  atlasIndex: 22669
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArtd524bef09e0f718f4e78.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArtfd9806cdc3ee97db2e0c
+  atlasIndex: 22670
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArtfd9806cdc3ee97db2e0c.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt3bb264f948246aac2fba
+  atlasIndex: 22671
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt3bb264f948246aac2fba.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArtaee740408b1ab5dc5f7d
+  atlasIndex: 22672
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArtaee740408b1ab5dc5f7d.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt80db98506ea02f0689d9
+  atlasIndex: 22673
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt80db98506ea02f0689d9.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt2b628dcee365475ded19
+  atlasIndex: 22674
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt2b628dcee365475ded19.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArta3b3919130b8b0a01108
+  atlasIndex: 22675
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArta3b3919130b8b0a01108.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArta8b72110fce858aa7918
+  atlasIndex: 22676
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArta8b72110fce858aa7918.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArta52e8af3d02290ef511b
+  atlasIndex: 22677
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArta52e8af3d02290ef511b.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArta9e26e1e792848d6d883
+  atlasIndex: 22678
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArta9e26e1e792848d6d883.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt0cff8b65c21e3714ec9c
+  atlasIndex: 22679
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt0cff8b65c21e3714ec9c.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt5e58ab7ab3c282d49353
+  atlasIndex: 22680
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt5e58ab7ab3c282d49353.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt94bdedf72a300882f222
+  atlasIndex: 22681
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt94bdedf72a300882f222.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt5a720dc15815270b0ded
+  atlasIndex: 22682
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt5a720dc15815270b0ded.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArtda1e4781744a1536b136
+  atlasIndex: 22683
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArtda1e4781744a1536b136.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt3fe487f184d470aab1a9
+  atlasIndex: 22684
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt3fe487f184d470aab1a9.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt56e6d62abcd33572a17a
+  atlasIndex: 22685
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt56e6d62abcd33572a17a.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt338d4b5f0b5d6e613a09
+  atlasIndex: 22686
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt338d4b5f0b5d6e613a09.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt8f13300fba4c3ec51ea3
+  atlasIndex: 22687
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt8f13300fba4c3ec51ea3.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArtbdd7fc2b8b5af1d57cc8
+  atlasIndex: 22688
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArtbdd7fc2b8b5af1d57cc8.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArte0710768c5f19224d60a
+  atlasIndex: 22689
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArte0710768c5f19224d60a.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt607ce9eed5565d6ca99b
+  atlasIndex: 22690
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt607ce9eed5565d6ca99b.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArta5f8badf5ac7b7a97fcc
+  atlasIndex: 22691
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArta5f8badf5ac7b7a97fcc.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt318388ae95e7185f4bdf
+  atlasIndex: 22692
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt318388ae95e7185f4bdf.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArtd383fa6e7e83c21b64d0
+  atlasIndex: 22693
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArtd383fa6e7e83c21b64d0.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt8972f8cefc1e325cdbbf
+  atlasIndex: 22694
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt8972f8cefc1e325cdbbf.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt2f1f15a9d4f5612994d7
+  atlasIndex: 22695
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt2f1f15a9d4f5612994d7.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt8d0b5aec449973a455c8
+  atlasIndex: 22696
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt8d0b5aec449973a455c8.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArtcd61d7a57c798bd3c1a3
+  atlasIndex: 22697
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArtcd61d7a57c798bd3c1a3.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt745e46b9e479bec64020
+  atlasIndex: 22698
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt745e46b9e479bec64020.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt44b4c529f68ab29ee211
+  atlasIndex: 22699
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt44b4c529f68ab29ee211.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt1519e1356dc3446b7010
+  atlasIndex: 22700
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt1519e1356dc3446b7010.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt6380559cb1518954198e
+  atlasIndex: 22701
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt6380559cb1518954198e.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt5bfedcbb94fa00fd5a97
+  atlasIndex: 22702
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt5bfedcbb94fa00fd5a97.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt5ac2dfde5c3b1f129bdf
+  atlasIndex: 22703
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt5ac2dfde5c3b1f129bdf.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt1a7ad2cd053c3f8b9f82
+  atlasIndex: 22704
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt1a7ad2cd053c3f8b9f82.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArtf507a92e878185b4f218
+  atlasIndex: 22705
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArtf507a92e878185b4f218.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt67b9109fb68af84e5186
+  atlasIndex: 22706
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt67b9109fb68af84e5186.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt937a2cc1bc0ff81082a3
+  atlasIndex: 22707
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt937a2cc1bc0ff81082a3.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt14e04ba998a7f0ad1875
+  atlasIndex: 22708
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt14e04ba998a7f0ad1875.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArtf0b32724b0ab3cdddaa6
+  atlasIndex: 22709
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArtf0b32724b0ab3cdddaa6.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArtfcdddef83c41a136b041
+  atlasIndex: 22710
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArtfcdddef83c41a136b041.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArtc2b4484f7138f5fdaa6b
+  atlasIndex: 22711
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArtc2b4484f7138f5fdaa6b.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt9fd5f53e2c4b29ddcaa3
+  atlasIndex: 22712
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt9fd5f53e2c4b29ddcaa3.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt53599f68fe26257e9ce4
+  atlasIndex: 22713
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt53599f68fe26257e9ce4.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArtb5c766932adc1e18e477
+  atlasIndex: 22714
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArtb5c766932adc1e18e477.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt52504e062f247c3d7092
+  atlasIndex: 22715
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt52504e062f247c3d7092.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArtfafbb447bdd05ed7165a
+  atlasIndex: 22716
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArtfafbb447bdd05ed7165a.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt83f91c5ebe0877c0cab9
+  atlasIndex: 22717
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt83f91c5ebe0877c0cab9.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArtb18f9c4dbef79ce2ed96
+  atlasIndex: 22718
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArtb18f9c4dbef79ce2ed96.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt9808f4f903d89529bf71
+  atlasIndex: 22719
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt9808f4f903d89529bf71.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt7fe022d565ab4e00c5ef
+  atlasIndex: 22720
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt7fe022d565ab4e00c5ef.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt1a928505a7e0cbb34a3e
+  atlasIndex: 22721
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt1a928505a7e0cbb34a3e.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt6a025f61e427acb0c921
+  atlasIndex: 22722
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt6a025f61e427acb0c921.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt1fbe3a2c405cbb8a799b
+  atlasIndex: 22723
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt1fbe3a2c405cbb8a799b.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt9885b870cb5ce7ab1cdd
+  atlasIndex: 22724
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt9885b870cb5ce7ab1cdd.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt945a704556fbdda7ff46
+  atlasIndex: 22725
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt945a704556fbdda7ff46.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt03d7441ec56060cbd7cc
+  atlasIndex: 22726
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt03d7441ec56060cbd7cc.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt57bbb47792a5189a7c9f
+  atlasIndex: 22727
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt57bbb47792a5189a7c9f.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArtebf9a0ce98b1dc491930
+  atlasIndex: 22728
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArtebf9a0ce98b1dc491930.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArtc7fa758c913d9467d0dc
+  atlasIndex: 22729
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArtc7fa758c913d9467d0dc.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt4b99a81ce0330aaebac3
+  atlasIndex: 22730
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt4b99a81ce0330aaebac3.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt3e7a6194dcb21b66e882
+  atlasIndex: 22731
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt3e7a6194dcb21b66e882.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArtb4fd86ac5c77eb077224
+  atlasIndex: 22732
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArtb4fd86ac5c77eb077224.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt20cd3d6c022a79366ebf
+  atlasIndex: 22733
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt20cd3d6c022a79366ebf.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt693567ec5adcf0577579
+  atlasIndex: 22734
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt693567ec5adcf0577579.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt612d492cd6aedb89feb9
+  atlasIndex: 22735
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt612d492cd6aedb89feb9.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArtcb32ef8400a061d81287
+  atlasIndex: 22736
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArtcb32ef8400a061d81287.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt5d2744142b9994d72282
+  atlasIndex: 22737
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt5d2744142b9994d72282.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt6516f4d004a74d80f50e
+  atlasIndex: 22738
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt6516f4d004a74d80f50e.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArta93971049976231e5967
+  atlasIndex: 22739
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArta93971049976231e5967.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt2c70dbfd61b6020efe77
+  atlasIndex: 22740
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt2c70dbfd61b6020efe77.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArtaba64e584cff25b6d5ed
+  atlasIndex: 22741
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArtaba64e584cff25b6d5ed.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArtcffd00f3a0aeed0cc1a3
+  atlasIndex: 22742
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArtcffd00f3a0aeed0cc1a3.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt8699c30a34dbbe76df35
+  atlasIndex: 22743
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt8699c30a34dbbe76df35.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt8b2c5a4ac3114c6384f8
+  atlasIndex: 22744
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt8b2c5a4ac3114c6384f8.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt5b6c5fb8745cf8082d67
+  atlasIndex: 22745
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt5b6c5fb8745cf8082d67.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArta8f2055f8567a4de9da3
+  atlasIndex: 22746
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArta8f2055f8567a4de9da3.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArtabaee1da21baf7270ce5
+  atlasIndex: 22747
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArtabaee1da21baf7270ce5.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt09889054ef65a6cb730f
+  atlasIndex: 22748
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt09889054ef65a6cb730f.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt8c8ada9f5a641e1fefb0
+  atlasIndex: 22749
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt8c8ada9f5a641e1fefb0.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt535ce75c5925c79f361e
+  atlasIndex: 22750
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt535ce75c5925c79f361e.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArtdef5f4ac0a6c2dabcd5d
+  atlasIndex: 22751
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArtdef5f4ac0a6c2dabcd5d.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt7b197a9fbc1babfaa361
+  atlasIndex: 22752
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt7b197a9fbc1babfaa361.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt6f43e03c23f3b6bf7734
+  atlasIndex: 22753
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt6f43e03c23f3b6bf7734.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt2ce7f87eafb31640dc28
+  atlasIndex: 22754
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt2ce7f87eafb31640dc28.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArtf6f56f5a70b97a2b6663
+  atlasIndex: 22755
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArtf6f56f5a70b97a2b6663.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt99b3c932152de8c194ee
+  atlasIndex: 22756
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt99b3c932152de8c194ee.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArtc766e775c5d734009049
+  atlasIndex: 22757
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArtc766e775c5d734009049.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArtb09dbf4dfaad2ac9a18d
+  atlasIndex: 22758
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArtb09dbf4dfaad2ac9a18d.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt516d60375d7f53165001
+  atlasIndex: 22759
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt516d60375d7f53165001.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt5c0cdf2688838d3d5fe2
+  atlasIndex: 22760
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt5c0cdf2688838d3d5fe2.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt6aecb312349239fd4006
+  atlasIndex: 22761
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt6aecb312349239fd4006.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt90fb1ab80afd755a786c
+  atlasIndex: 22762
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt90fb1ab80afd755a786c.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArte1da1cd4d487cfb3ff88
+  atlasIndex: 22763
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArte1da1cd4d487cfb3ff88.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArtf483e7d398aa07cdb954
+  atlasIndex: 22764
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArtf483e7d398aa07cdb954.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt444c1b6d91d8efae20f8
+  atlasIndex: 22765
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt444c1b6d91d8efae20f8.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt545b97a072780b7310f3
+  atlasIndex: 22766
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt545b97a072780b7310f3.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt69995ecdcc49178aceb2
+  atlasIndex: 22767
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt69995ecdcc49178aceb2.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArtb814d194029eb267cfc3
+  atlasIndex: 22768
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArtb814d194029eb267cfc3.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt9ca6176b0cbfc23f2aac
+  atlasIndex: 22769
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt9ca6176b0cbfc23f2aac.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt372f51e8ff967e6267ed
+  atlasIndex: 22770
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt372f51e8ff967e6267ed.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt6f4dbe7f510a945e1f7a
+  atlasIndex: 22771
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt6f4dbe7f510a945e1f7a.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArtcdd2d271d775890dda45
+  atlasIndex: 22772
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArtcdd2d271d775890dda45.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt3e0ca4199d98588bf84f
+  atlasIndex: 22773
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt3e0ca4199d98588bf84f.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArtff423126c6e08476655a
+  atlasIndex: 22774
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArtff423126c6e08476655a.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArtf0622d4fe5aedbf80aad
+  atlasIndex: 22775
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArtf0622d4fe5aedbf80aad.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt4e48486c7a337cfcc8cc
+  atlasIndex: 22776
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt4e48486c7a337cfcc8cc.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArtb62506edc54ff0867883
+  atlasIndex: 22777
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArtb62506edc54ff0867883.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt1d314ab19f9d0384e153
+  atlasIndex: 22778
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt1d314ab19f9d0384e153.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt63f9bcec878208cef024
+  atlasIndex: 22779
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt63f9bcec878208cef024.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt3f1f144ba9abd67f8b13
+  atlasIndex: 22780
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt3f1f144ba9abd67f8b13.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt2c67d27795ce0ef2fdff
+  atlasIndex: 22781
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt2c67d27795ce0ef2fdff.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt77b7c6226994b6606932
+  atlasIndex: 22782
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt77b7c6226994b6606932.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArtfb5b9e1141cbcdfd8821
+  atlasIndex: 22783
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArtfb5b9e1141cbcdfd8821.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt1721cb45ab1c95cffcf7
+  atlasIndex: 22784
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt1721cb45ab1c95cffcf7.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArtbae2e97c968ff6494631
+  atlasIndex: 22785
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArtbae2e97c968ff6494631.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt8938634239080217de29
+  atlasIndex: 22786
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt8938634239080217de29.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArtc122e6b16cb2a42adee6
+  atlasIndex: 22787
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArtc122e6b16cb2a42adee6.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArtf5c4f5e78cbb280cfe5a
+  atlasIndex: 22788
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArtf5c4f5e78cbb280cfe5a.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArtf53f63d9d6158987b875
+  atlasIndex: 22789
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArtf53f63d9d6158987b875.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt489e7c38178aec7d4ec3
+  atlasIndex: 22790
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt489e7c38178aec7d4ec3.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArtdb314fd02d7074f1a532
+  atlasIndex: 22791
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArtdb314fd02d7074f1a532.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt260506c21ed39d2c8e27
+  atlasIndex: 22792
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt260506c21ed39d2c8e27.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt338dc8e282fcd495fdaf
+  atlasIndex: 22793
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt338dc8e282fcd495fdaf.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArtf1a61bff7aef18fc4ac9
+  atlasIndex: 22794
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArtf1a61bff7aef18fc4ac9.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt9b4f3483207ad053202b
+  atlasIndex: 22795
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt9b4f3483207ad053202b.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt14fb4ea02c955bf26152
+  atlasIndex: 22796
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt14fb4ea02c955bf26152.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt57911f2f3f5789c2cafe
+  atlasIndex: 22797
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt57911f2f3f5789c2cafe.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt4e988fce81758bfe004f
+  atlasIndex: 22798
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt4e988fce81758bfe004f.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArtda6e8b3d4c84f883175a
+  atlasIndex: 22799
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArtda6e8b3d4c84f883175a.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArtc110df2c28496b250bae
+  atlasIndex: 22800
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArtc110df2c28496b250bae.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt7f458ecbabedcd28c44a
+  atlasIndex: 22801
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt7f458ecbabedcd28c44a.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArtb65f14744d626be755ca
+  atlasIndex: 22802
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArtb65f14744d626be755ca.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt3aa954e9341f8c34be85
+  atlasIndex: 22803
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt3aa954e9341f8c34be85.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt7a6fe00d0963e3fe55cd
+  atlasIndex: 22804
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt7a6fe00d0963e3fe55cd.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArte257502a1264e31f860d
+  atlasIndex: 22805
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArte257502a1264e31f860d.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt2bd0855a3685e1b15009
+  atlasIndex: 22806
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt2bd0855a3685e1b15009.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt509b2fd2b7468f28e2b1
+  atlasIndex: 22807
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt509b2fd2b7468f28e2b1.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArtf9ad777c256ec2fc9085
+  atlasIndex: 22808
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArtf9ad777c256ec2fc9085.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArtfa4ac4f72be50d4cb483
+  atlasIndex: 22809
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArtfa4ac4f72be50d4cb483.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt94c41a84090710320ce6
+  atlasIndex: 22810
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt94c41a84090710320ce6.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt7f531f86e70d43a56601
+  atlasIndex: 22811
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt7f531f86e70d43a56601.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt13537d5fcef735145e66
+  atlasIndex: 22812
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt13537d5fcef735145e66.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt688d03233b4bd03a3843
+  atlasIndex: 22813
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt688d03233b4bd03a3843.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt2128c03ef54bf576d4cb
+  atlasIndex: 22814
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt2128c03ef54bf576d4cb.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt0a558594ac3c41f0f86a
+  atlasIndex: 22815
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt0a558594ac3c41f0f86a.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArtb4a9728c588df032a5e5
+  atlasIndex: 22816
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArtb4a9728c588df032a5e5.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt503156792adf0a691c1c
+  atlasIndex: 22817
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt503156792adf0a691c1c.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArte0ac905c80943b740406
+  atlasIndex: 22818
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArte0ac905c80943b740406.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt96613aa2c25df54222c8
+  atlasIndex: 22819
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt96613aa2c25df54222c8.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt3a6a109def099814ba9d
+  atlasIndex: 22820
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt3a6a109def099814ba9d.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArtd0fd79092a3d20d5cb73
+  atlasIndex: 22821
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArtd0fd79092a3d20d5cb73.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt086dfdc8ed433f82248c
+  atlasIndex: 22822
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt086dfdc8ed433f82248c.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArtbb523e2d5baca1d87d1c
+  atlasIndex: 22823
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArtbb523e2d5baca1d87d1c.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArtb30f3c6de970180b77f5
+  atlasIndex: 22824
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArtb30f3c6de970180b77f5.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt1c6b02f05926e282c013
+  atlasIndex: 22825
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt1c6b02f05926e282c013.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt652e3840237a5464386c
+  atlasIndex: 22826
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt652e3840237a5464386c.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt36fc4bd70cf31008b80d
+  atlasIndex: 22827
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt36fc4bd70cf31008b80d.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt54bfdeadfad036a19e01
+  atlasIndex: 22828
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt54bfdeadfad036a19e01.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt22d5eb9fe2e803ac25e3
+  atlasIndex: 22829
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt22d5eb9fe2e803ac25e3.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt5b81bfc8b07a1afe82a4
+  atlasIndex: 22830
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt5b81bfc8b07a1afe82a4.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt7457193528886f275e8c
+  atlasIndex: 22831
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt7457193528886f275e8c.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt8af566ab063fc43b696b
+  atlasIndex: 22832
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt8af566ab063fc43b696b.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt0ab3d869f2e570d6ca21
+  atlasIndex: 22833
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt0ab3d869f2e570d6ca21.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArtb7b1286baf83ba72d0de
+  atlasIndex: 22834
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArtb7b1286baf83ba72d0de.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt6ebe4c8e9598cb16afbd
+  atlasIndex: 22835
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt6ebe4c8e9598cb16afbd.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt447031894200493ec7d9
+  atlasIndex: 22836
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt447031894200493ec7d9.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt5f9fd3c565ed572d73bf
+  atlasIndex: 22837
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt5f9fd3c565ed572d73bf.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArtef8a062bbb623bd404b9
+  atlasIndex: 22838
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArtef8a062bbb623bd404b9.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArta38c6925b4cd93d60b25
+  atlasIndex: 22839
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArta38c6925b4cd93d60b25.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArtc3dff1dc9e839832d517
+  atlasIndex: 22840
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArtc3dff1dc9e839832d517.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArte482fc7a531ab7561237
+  atlasIndex: 22841
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArte482fc7a531ab7561237.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt53530d8c44a9562db07b
+  atlasIndex: 22842
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt53530d8c44a9562db07b.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt0d57419e7106a512c270
+  atlasIndex: 22843
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt0d57419e7106a512c270.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArtacbf391c2eeb4842281b
+  atlasIndex: 22844
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArtacbf391c2eeb4842281b.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArta99717852edc14937995
+  atlasIndex: 22845
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArta99717852edc14937995.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt716ee146aac4aebdd914
+  atlasIndex: 22846
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt716ee146aac4aebdd914.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt8599e374f5b46390db0e
+  atlasIndex: 22847
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt8599e374f5b46390db0e.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt6e595b86ab86f15a8ffe
+  atlasIndex: 22848
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt6e595b86ab86f15a8ffe.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt33b5f1795dda777158fc
+  atlasIndex: 22849
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt33b5f1795dda777158fc.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt931ca7c3c4e2104b31db
+  atlasIndex: 22850
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt931ca7c3c4e2104b31db.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt4cdb9adc5f13898fd6db
+  atlasIndex: 22851
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt4cdb9adc5f13898fd6db.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt1cad6f5253d9936f2072
+  atlasIndex: 22852
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt1cad6f5253d9936f2072.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArtb70d99038251eb31290e
+  atlasIndex: 22853
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArtb70d99038251eb31290e.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt85b26a5022e43c07d1c5
+  atlasIndex: 22854
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt85b26a5022e43c07d1c5.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArtadc4e0f2092e280603c9
+  atlasIndex: 22855
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArtadc4e0f2092e280603c9.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt4f71aa515309b69e0846
+  atlasIndex: 22856
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt4f71aa515309b69e0846.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt56ecafd273f552fd629c
+  atlasIndex: 22857
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt56ecafd273f552fd629c.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt5d54edc3572bdaafe4d4
+  atlasIndex: 22858
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt5d54edc3572bdaafe4d4.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt7e30b9d397cd3fc10762
+  atlasIndex: 22859
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt7e30b9d397cd3fc10762.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt53944806eb223de87e6f
+  atlasIndex: 22860
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt53944806eb223de87e6f.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArtb2ede17f83638c3c3594
+  atlasIndex: 22861
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArtb2ede17f83638c3c3594.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt4d5df9874a1cf6750df0
+  atlasIndex: 22862
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt4d5df9874a1cf6750df0.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArta627bcbf0dd54035cc30
+  atlasIndex: 22863
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArta627bcbf0dd54035cc30.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArtf8ddbce89b7d47ed5e82
+  atlasIndex: 22864
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArtf8ddbce89b7d47ed5e82.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArtc398124f101745cbfaf4
+  atlasIndex: 22865
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArtc398124f101745cbfaf4.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArte6b23ae41fe46b652078
+  atlasIndex: 22866
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArte6b23ae41fe46b652078.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt3c629c8c28b4242457f1
+  atlasIndex: 22867
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt3c629c8c28b4242457f1.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt402fe8ff1e1487177366
+  atlasIndex: 22868
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt402fe8ff1e1487177366.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt464905bc42e88272c54a
+  atlasIndex: 22869
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt464905bc42e88272c54a.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt3c1d4893c50d618ee4c5
+  atlasIndex: 22870
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt3c1d4893c50d618ee4c5.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt05a573b2846a2b6ef86b
+  atlasIndex: 22871
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt05a573b2846a2b6ef86b.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt3a87da776b7287abc4f2
+  atlasIndex: 22872
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt3a87da776b7287abc4f2.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt77417708849a7b4a4a9a
+  atlasIndex: 22873
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt77417708849a7b4a4a9a.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt3d84236b32f5ba9013de
+  atlasIndex: 22874
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt3d84236b32f5ba9013de.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt00d22525b22409d7db38
+  atlasIndex: 22875
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt00d22525b22409d7db38.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt20bf009f99ec6fce9fc5
+  atlasIndex: 22876
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt20bf009f99ec6fce9fc5.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt7605605a9bea1d9738f9
+  atlasIndex: 22877
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt7605605a9bea1d9738f9.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArtbaccce585e1c4b4a0beb
+  atlasIndex: 22878
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArtbaccce585e1c4b4a0beb.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt1f8161e956d02e586e8a
+  atlasIndex: 22879
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt1f8161e956d02e586e8a.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt9de5a6ae47b126ba26ea
+  atlasIndex: 22880
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt9de5a6ae47b126ba26ea.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArtafbff3e4dcbfa4a19011
+  atlasIndex: 22881
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArtafbff3e4dcbfa4a19011.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArtd42f702d928797892d43
+  atlasIndex: 22882
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArtd42f702d928797892d43.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArtf6c62e5b1cfee8d68f94
+  atlasIndex: 22883
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArtf6c62e5b1cfee8d68f94.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArtd1bb66ad04ed472dfa30
+  atlasIndex: 22884
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArtd1bb66ad04ed472dfa30.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt3ff0d8ea6d6298e556f4
+  atlasIndex: 22885
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt3ff0d8ea6d6298e556f4.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArtee21ec27c8b372f1f295
+  atlasIndex: 22886
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArtee21ec27c8b372f1f295.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt5aa0081aa3bfbf4d5284
+  atlasIndex: 22887
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt5aa0081aa3bfbf4d5284.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArtdac22ff14c86c122a832
+  atlasIndex: 22888
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArtdac22ff14c86c122a832.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt9c302c056817e6f636d1
+  atlasIndex: 22889
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt9c302c056817e6f636d1.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt2af01096b4efe527d009
+  atlasIndex: 22890
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt2af01096b4efe527d009.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt62beb3e68b0adaf2ca6e
+  atlasIndex: 22891
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt62beb3e68b0adaf2ca6e.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt1cb35556da7cb024e13e
+  atlasIndex: 22892
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt1cb35556da7cb024e13e.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt9d07fe923fae08ccf6fa
+  atlasIndex: 22893
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt9d07fe923fae08ccf6fa.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt8f3c20104f696baff92c
+  atlasIndex: 22894
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt8f3c20104f696baff92c.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt400dcedf1af4f4c97270
+  atlasIndex: 22895
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt400dcedf1af4f4c97270.png
+- type: cmu3DSurface
+  id: CMU3DHunterFreightArt6e6a907ddf04ae49b92d
+  atlasIndex: 22896
+  texture: /Textures/CMU14/ThreeD/HunterFreight/CMU3DHunterFreightArt6e6a907ddf04ae49b92d.png

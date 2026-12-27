@@ -1,0 +1,926 @@
+- type: cmu3DModel
+  id: CMU3DHunterMainPowerCabinet3x1
+  label: Hunter power storage cabinet
+  status: draft
+  sourcePrototypes:
+  - CMUHunterShipPlacedCMSMESBasicSmesSouthOffset3x1
+  referencePrototype: CMUHunterShipPlacedCMSMESBasicSmesSouthOffset3x1
+  referenceRsi: CMU14/HunterShip/obj/structures/machinery/yautja_machines.rsi
+  referenceState: smes
+  referenceDirection: 0
+  sourceDirections: 1
+  sourcePinnedFacing: true
+  sourceSpriteOffset: 0.0938,0.0313
+  groundOffset: 0.09375,0.03125
+  parts: &id001
+  - label: outer case
+    min: -0.40625, -0.175, 1.45
+    max: 0.40625, 0.225, 1.55
+    color: '#302828'
+  - label: outer case paint
+    min: -0.40625, -0.176, 1.45
+    max: 0.40625, -0.175, 1.55
+    color: '#FFFFFF'
+    surface: CMU3DHunterPowerBayArt06e83e8f798bf32d3477
+    surfaceAxis: XZ
+  - label: outer case
+    min: -0.40625, -0.175, 0.15
+    max: -0.3125, 0.225, 1.45
+    color: '#302828'
+  - label: outer case paint
+    min: -0.40625, -0.176, 0.15
+    max: -0.3125, -0.175, 1.45
+    color: '#FFFFFF'
+    surface: CMU3DHunterPowerBayArt18c17a80b0ba66498568
+    surfaceAxis: XZ
+  - label: outer case
+    min: 0.3125, -0.175, 0.15
+    max: 0.40625, 0.225, 1.45
+    color: '#302828'
+  - label: outer case paint
+    min: 0.3125, -0.176, 0.15
+    max: 0.40625, -0.175, 1.45
+    color: '#FFFFFF'
+    surface: CMU3DHunterPowerBayArt388bf964481b6e8c202d
+    surfaceAxis: XZ
+  - label: floor bearings
+    min: -0.40625, -0.175, 0.05
+    max: -0.3125, 0.225, 0.15
+    color: '#302828'
+  - label: floor bearings paint
+    min: -0.40625, -0.176, 0.05
+    max: -0.3125, -0.175, 0.15
+    color: '#FFFFFF'
+    surface: CMU3DHunterPowerBayArtb46d46756e7b68203d8f
+    surfaceAxis: XZ
+  - label: floor bearings
+    min: 0.3125, -0.175, 0.05
+    max: 0.40625, 0.225, 0.15
+    color: '#302828'
+  - label: floor bearings paint
+    min: 0.3125, -0.176, 0.05
+    max: 0.40625, -0.175, 0.15
+    color: '#FFFFFF'
+    surface: CMU3DHunterPowerBayArtd0c304b582aa31905225
+    surfaceAxis: XZ
+  - label: floor bearings
+    min: -0.375, -0.175, 0
+    max: -0.3125, 0.225, 0.05
+    color: '#302828'
+  - label: floor bearings paint
+    min: -0.375, -0.176, 0
+    max: -0.3125, -0.175, 0.05
+    color: '#FFFFFF'
+    surface: CMU3DHunterPowerBayArt8b6b58486d94c679e23e
+    surfaceAxis: XZ
+  - label: floor bearings
+    min: 0.3125, -0.175, 0
+    max: 0.375, 0.225, 0.05
+    color: '#302828'
+  - label: floor bearings paint
+    min: 0.3125, -0.176, 0
+    max: 0.375, -0.175, 0.05
+    color: '#FFFFFF'
+    surface: CMU3DHunterPowerBayArt8b6b58486d94c679e23e
+    surfaceAxis: XZ
+  - label: top readout
+    min: -0.0625, -0.17, 1.05
+    max: 0.25, -0.08, 1.4
+    color: '#302828'
+  - label: top readout paint
+    min: -0.0625, -0.171, 1.05
+    max: 0.25, -0.17, 1.4
+    color: '#FFFFFF'
+    surface: CMU3DHunterPowerBayArtea0db0d5af483502a9f2
+    surfaceAxis: XZ
+  - label: cell faces
+    min: -0.3125, -0.182, 0.15
+    max: -0.125, -0.08, 0.9
+    color: '#302828'
+  - label: cell faces paint
+    min: -0.3125, -0.183, 0.15
+    max: -0.125, -0.182, 0.9
+    color: '#FFFFFF'
+    surface: CMU3DHunterPowerBayArtf3d94ce4398beec8a4a4
+    surfaceAxis: XZ
+  - label: cell faces
+    min: -0.09375, -0.182, 0.15
+    max: 0.09375, -0.08, 0.9
+    color: '#302828'
+  - label: cell faces paint
+    min: -0.09375, -0.183, 0.15
+    max: 0.09375, -0.182, 0.9
+    color: '#FFFFFF'
+    surface: CMU3DHunterPowerBayArt4ee78e0975c674b44336
+    surfaceAxis: XZ
+  - label: cell faces
+    min: 0.125, -0.182, 0.15
+    max: 0.3125, -0.08, 0.9
+    color: '#302828'
+  - label: cell faces paint
+    min: 0.125, -0.183, 0.15
+    max: 0.3125, -0.182, 0.9
+    color: '#FFFFFF'
+    surface: CMU3DHunterPowerBayArted8c31d990f7fb745fa0
+    surfaceAxis: XZ
+  - label: front plate
+    min: -0.3125, -0.19, 1.4
+    max: 0.3125, -0.08, 1.45
+    color: '#302828'
+  - label: front plate paint
+    min: -0.3125, -0.191, 1.4
+    max: 0.3125, -0.19, 1.45
+    color: '#FFFFFF'
+    surface: CMU3DHunterPowerBayArt82c79d609895d8c14640
+    surfaceAxis: XZ
+  - label: front plate
+    min: -0.3125, -0.19, 1.05
+    max: -0.0625, -0.08, 1.4
+    color: '#302828'
+  - label: front plate paint
+    min: -0.3125, -0.191, 1.05
+    max: -0.0625, -0.19, 1.4
+    color: '#FFFFFF'
+    surface: CMU3DHunterPowerBayArt8c47977e4a11f883c1f3
+    surfaceAxis: XZ
+  - label: front plate
+    min: 0.25, -0.19, 1.05
+    max: 0.3125, -0.08, 1.4
+    color: '#302828'
+  - label: front plate paint
+    min: 0.25, -0.191, 1.05
+    max: 0.3125, -0.19, 1.4
+    color: '#FFFFFF'
+    surface: CMU3DHunterPowerBayArt15d91e8b2a039c460645
+    surfaceAxis: XZ
+  - label: front plate
+    min: -0.3125, -0.19, 0.9
+    max: 0.3125, -0.08, 1.05
+    color: '#302828'
+  - label: front plate paint
+    min: -0.3125, -0.191, 0.9
+    max: 0.3125, -0.19, 1.05
+    color: '#FFFFFF'
+    surface: CMU3DHunterPowerBayArt85263c4aba3362b7e992
+    surfaceAxis: XZ
+  - label: front plate
+    min: -0.125, -0.19, 0.15
+    max: -0.09375, -0.08, 0.9
+    color: '#302828'
+  - label: front plate paint
+    min: -0.125, -0.191, 0.15
+    max: -0.09375, -0.19, 0.9
+    color: '#FFFFFF'
+    surface: CMU3DHunterPowerBayArt83f28c6c39ffad73db1a
+    surfaceAxis: XZ
+  - label: front plate
+    min: 0.09375, -0.19, 0.15
+    max: 0.125, -0.08, 0.9
+    color: '#302828'
+  - label: front plate paint
+    min: 0.09375, -0.191, 0.15
+    max: 0.125, -0.19, 0.9
+    color: '#FFFFFF'
+    surface: CMU3DHunterPowerBayArt83f28c6c39ffad73db1a
+    surfaceAxis: XZ
+  - label: lower inlet lip
+    min: -0.3125, -0.19, 0.057
+    max: 0.3125, -0.08, 0.15
+    color: '#302828'
+  - label: lower inlet lip paint
+    min: -0.3125, -0.191, 0.057
+    max: 0.3125, -0.19, 0.15
+    color: '#FFFFFF'
+    surface: CMU3DHunterPowerBayArt6229ae947ae17400845c
+    surfaceAxis: XZ
+  - label: rear cover
+    min: -0.3125, 0.2, 0.065
+    max: 0.3125, 0.225, 1.45
+    color: '#393030'
+  spriteStates:
+    smes:
+      delays:
+      - 1
+      frames:
+      - parts: *id001
+  description: Saved stationary power case with a recessed bottom inlet. Height, cabinet depth, internal cell relief
+    and terminal clearance are inferred.
+- type: cmu3DModel
+  id: CMU3DHunterMainPowerCabinetNeg3x1
+  label: Hunter power storage cabinet
+  status: draft
+  sourcePrototypes:
+  - CMUHunterShipPlacedCMSMESBasicSmesSouthOffsetNeg3x1
+  referencePrototype: CMUHunterShipPlacedCMSMESBasicSmesSouthOffsetNeg3x1
+  referenceRsi: CMU14/HunterShip/obj/structures/machinery/yautja_machines.rsi
+  referenceState: smes
+  referenceDirection: 0
+  sourceDirections: 1
+  sourcePinnedFacing: true
+  sourceSpriteOffset: -0.0938,0.0313
+  groundOffset: -0.09375,0.03125
+  parts: &id002
+  - label: outer case
+    min: -0.40625, -0.175, 1.45
+    max: 0.40625, 0.225, 1.55
+    color: '#302828'
+  - label: outer case paint
+    min: -0.40625, -0.176, 1.45
+    max: 0.40625, -0.175, 1.55
+    color: '#FFFFFF'
+    surface: CMU3DHunterPowerBayArt06e83e8f798bf32d3477
+    surfaceAxis: XZ
+  - label: outer case
+    min: -0.40625, -0.175, 0.15
+    max: -0.3125, 0.225, 1.45
+    color: '#302828'
+  - label: outer case paint
+    min: -0.40625, -0.176, 0.15
+    max: -0.3125, -0.175, 1.45
+    color: '#FFFFFF'
+    surface: CMU3DHunterPowerBayArt18c17a80b0ba66498568
+    surfaceAxis: XZ
+  - label: outer case
+    min: 0.3125, -0.175, 0.15
+    max: 0.40625, 0.225, 1.45
+    color: '#302828'
+  - label: outer case paint
+    min: 0.3125, -0.176, 0.15
+    max: 0.40625, -0.175, 1.45
+    color: '#FFFFFF'
+    surface: CMU3DHunterPowerBayArt388bf964481b6e8c202d
+    surfaceAxis: XZ
+  - label: floor bearings
+    min: -0.40625, -0.175, 0.05
+    max: -0.3125, 0.225, 0.15
+    color: '#302828'
+  - label: floor bearings paint
+    min: -0.40625, -0.176, 0.05
+    max: -0.3125, -0.175, 0.15
+    color: '#FFFFFF'
+    surface: CMU3DHunterPowerBayArtb46d46756e7b68203d8f
+    surfaceAxis: XZ
+  - label: floor bearings
+    min: 0.3125, -0.175, 0.05
+    max: 0.40625, 0.225, 0.15
+    color: '#302828'
+  - label: floor bearings paint
+    min: 0.3125, -0.176, 0.05
+    max: 0.40625, -0.175, 0.15
+    color: '#FFFFFF'
+    surface: CMU3DHunterPowerBayArtd0c304b582aa31905225
+    surfaceAxis: XZ
+  - label: floor bearings
+    min: -0.375, -0.175, 0
+    max: -0.3125, 0.225, 0.05
+    color: '#302828'
+  - label: floor bearings paint
+    min: -0.375, -0.176, 0
+    max: -0.3125, -0.175, 0.05
+    color: '#FFFFFF'
+    surface: CMU3DHunterPowerBayArt8b6b58486d94c679e23e
+    surfaceAxis: XZ
+  - label: floor bearings
+    min: 0.3125, -0.175, 0
+    max: 0.375, 0.225, 0.05
+    color: '#302828'
+  - label: floor bearings paint
+    min: 0.3125, -0.176, 0
+    max: 0.375, -0.175, 0.05
+    color: '#FFFFFF'
+    surface: CMU3DHunterPowerBayArt8b6b58486d94c679e23e
+    surfaceAxis: XZ
+  - label: top readout
+    min: -0.0625, -0.17, 1.05
+    max: 0.25, -0.08, 1.4
+    color: '#302828'
+  - label: top readout paint
+    min: -0.0625, -0.171, 1.05
+    max: 0.25, -0.17, 1.4
+    color: '#FFFFFF'
+    surface: CMU3DHunterPowerBayArtea0db0d5af483502a9f2
+    surfaceAxis: XZ
+  - label: cell faces
+    min: -0.3125, -0.182, 0.15
+    max: -0.125, -0.08, 0.9
+    color: '#302828'
+  - label: cell faces paint
+    min: -0.3125, -0.183, 0.15
+    max: -0.125, -0.182, 0.9
+    color: '#FFFFFF'
+    surface: CMU3DHunterPowerBayArtf3d94ce4398beec8a4a4
+    surfaceAxis: XZ
+  - label: cell faces
+    min: -0.09375, -0.182, 0.15
+    max: 0.09375, -0.08, 0.9
+    color: '#302828'
+  - label: cell faces paint
+    min: -0.09375, -0.183, 0.15
+    max: 0.09375, -0.182, 0.9
+    color: '#FFFFFF'
+    surface: CMU3DHunterPowerBayArt4ee78e0975c674b44336
+    surfaceAxis: XZ
+  - label: cell faces
+    min: 0.125, -0.182, 0.15
+    max: 0.3125, -0.08, 0.9
+    color: '#302828'
+  - label: cell faces paint
+    min: 0.125, -0.183, 0.15
+    max: 0.3125, -0.182, 0.9
+    color: '#FFFFFF'
+    surface: CMU3DHunterPowerBayArted8c31d990f7fb745fa0
+    surfaceAxis: XZ
+  - label: front plate
+    min: -0.3125, -0.19, 1.4
+    max: 0.3125, -0.08, 1.45
+    color: '#302828'
+  - label: front plate paint
+    min: -0.3125, -0.191, 1.4
+    max: 0.3125, -0.19, 1.45
+    color: '#FFFFFF'
+    surface: CMU3DHunterPowerBayArt82c79d609895d8c14640
+    surfaceAxis: XZ
+  - label: front plate
+    min: -0.3125, -0.19, 1.05
+    max: -0.0625, -0.08, 1.4
+    color: '#302828'
+  - label: front plate paint
+    min: -0.3125, -0.191, 1.05
+    max: -0.0625, -0.19, 1.4
+    color: '#FFFFFF'
+    surface: CMU3DHunterPowerBayArt8c47977e4a11f883c1f3
+    surfaceAxis: XZ
+  - label: front plate
+    min: 0.25, -0.19, 1.05
+    max: 0.3125, -0.08, 1.4
+    color: '#302828'
+  - label: front plate paint
+    min: 0.25, -0.191, 1.05
+    max: 0.3125, -0.19, 1.4
+    color: '#FFFFFF'
+    surface: CMU3DHunterPowerBayArt15d91e8b2a039c460645
+    surfaceAxis: XZ
+  - label: front plate
+    min: -0.3125, -0.19, 0.9
+    max: 0.3125, -0.08, 1.05
+    color: '#302828'
+  - label: front plate paint
+    min: -0.3125, -0.191, 0.9
+    max: 0.3125, -0.19, 1.05
+    color: '#FFFFFF'
+    surface: CMU3DHunterPowerBayArt85263c4aba3362b7e992
+    surfaceAxis: XZ
+  - label: front plate
+    min: -0.125, -0.19, 0.15
+    max: -0.09375, -0.08, 0.9
+    color: '#302828'
+  - label: front plate paint
+    min: -0.125, -0.191, 0.15
+    max: -0.09375, -0.19, 0.9
+    color: '#FFFFFF'
+    surface: CMU3DHunterPowerBayArt83f28c6c39ffad73db1a
+    surfaceAxis: XZ
+  - label: front plate
+    min: 0.09375, -0.19, 0.15
+    max: 0.125, -0.08, 0.9
+    color: '#302828'
+  - label: front plate paint
+    min: 0.09375, -0.191, 0.15
+    max: 0.125, -0.19, 0.9
+    color: '#FFFFFF'
+    surface: CMU3DHunterPowerBayArt83f28c6c39ffad73db1a
+    surfaceAxis: XZ
+  - label: lower inlet lip
+    min: -0.3125, -0.19, 0.057
+    max: 0.3125, -0.08, 0.15
+    color: '#302828'
+  - label: lower inlet lip paint
+    min: -0.3125, -0.191, 0.057
+    max: 0.3125, -0.19, 0.15
+    color: '#FFFFFF'
+    surface: CMU3DHunterPowerBayArt6229ae947ae17400845c
+    surfaceAxis: XZ
+  - label: rear cover
+    min: -0.3125, 0.2, 0.065
+    max: 0.3125, 0.225, 1.45
+    color: '#393030'
+  spriteStates:
+    smes:
+      delays:
+      - 1
+      frames:
+      - parts: *id002
+  description: Saved stationary power case with a recessed bottom inlet. Height, cabinet depth, internal cell relief
+    and terminal clearance are inferred.
+- type: cmu3DModel
+  id: CMU3DHunterCableNorthOffset3x0
+  label: Hunter cable terminal
+  status: draft
+  sourcePrototypes:
+  - CMUHunterShipPlacedCableTerminalTermNorthOffset3x0
+  referencePrototype: CMUHunterShipPlacedCableTerminalTermNorthOffset3x0
+  referenceRsi: CMU14/HunterShip/obj/structures/machinery/power.rsi
+  referenceState: term
+  sourceDirections: 4
+  referenceDirection: 1
+  sourcePinnedFacing: true
+  sourceSpriteOffset: 0.0938,0
+  groundOffset: 0.09375,0.0
+  parts: &id003
+  - label: floor cable rim 0
+    min: -0.125, 0.1875, 0
+    max: -0.0625, 0.5, 0.006
+    color: '#403936'
+  - label: floor cable 0
+    min: -0.125, 0.1875, 0.006
+    max: -0.0625, 0.5, 0.018
+    color: '#FFFFFF'
+    surface: CMU3DHunterPowerBayArt748b1f624500a1c0d5e3
+    surfaceAxis: XY
+  - label: floor cable rim 1
+    min: -0.03125, 0.1875, 0
+    max: 0.03125, 0.5, 0.006
+    color: '#403936'
+  - label: floor cable 1
+    min: -0.03125, 0.1875, 0.006
+    max: 0.03125, 0.5, 0.018
+    color: '#FFFFFF'
+    surface: CMU3DHunterPowerBayArt748b1f624500a1c0d5e3
+    surfaceAxis: XY
+  - label: floor cable rim 2
+    min: 0.0625, 0.1875, 0
+    max: 0.125, 0.5, 0.006
+    color: '#403936'
+  - label: floor cable 2
+    min: 0.0625, 0.1875, 0.006
+    max: 0.125, 0.5, 0.018
+    color: '#FFFFFF'
+    surface: CMU3DHunterPowerBayArt748b1f624500a1c0d5e3
+    surfaceAxis: XY
+  - label: socket insert rim 0
+    min: -0.125, -0.125, 0
+    max: 0.125, 0.125, 0.032
+    color: '#403936'
+  - label: socket insert 0
+    min: -0.125, -0.125, 0.032
+    max: 0.125, 0.125, 0.044
+    color: '#FFFFFF'
+    surface: CMU3DHunterPowerBayArtbd6961345cad71d1864c
+    surfaceAxis: XY
+  - label: socket case rim 0
+    min: -0.1875, 0.125, 0
+    max: 0.1875, 0.1875, 0.04
+    color: '#403936'
+  - label: socket case 0
+    min: -0.1875, 0.125, 0.04
+    max: 0.1875, 0.1875, 0.052
+    color: '#FFFFFF'
+    surface: CMU3DHunterPowerBayArt866778d686a1b2c78ee8
+    surfaceAxis: XY
+  - label: socket case rim 1
+    min: -0.1875, -0.125, 0
+    max: -0.125, 0.125, 0.04
+    color: '#403936'
+  - label: socket case 1
+    min: -0.1875, -0.125, 0.04
+    max: -0.125, 0.125, 0.052
+    color: '#FFFFFF'
+    surface: CMU3DHunterPowerBayArtd0f6027093195599339e
+    surfaceAxis: XY
+  - label: socket case rim 2
+    min: 0.125, -0.125, 0
+    max: 0.1875, 0.125, 0.04
+    color: '#403936'
+  - label: socket case 2
+    min: 0.125, -0.125, 0.04
+    max: 0.1875, 0.125, 0.052
+    color: '#FFFFFF'
+    surface: CMU3DHunterPowerBayArt55f6ba1bfb3b67edfb80
+    surfaceAxis: XY
+  - label: socket case rim 3
+    min: -0.1875, -0.1875, 0
+    max: 0.1875, -0.125, 0.04
+    color: '#403936'
+  - label: socket case 3
+    min: -0.1875, -0.1875, 0.04
+    max: 0.1875, -0.125, 0.052
+    color: '#FFFFFF'
+    surface: CMU3DHunterPowerBayArt2084def15273a06e4ecc
+    surfaceAxis: XY
+  spriteStates:
+    term:
+      delays:
+      - 1
+      frames:
+      - parts: *id003
+  description: Source floor cable, plug head and recessed socket. Wire thickness and socket depth are inferred.
+- type: cmu3DModel
+  id: CMU3DHunterCableNorthOffsetNeg3x0
+  label: Hunter cable terminal
+  status: draft
+  sourcePrototypes:
+  - CMUHunterShipPlacedCableTerminalTermNorthOffsetNeg3x0
+  referencePrototype: CMUHunterShipPlacedCableTerminalTermNorthOffsetNeg3x0
+  referenceRsi: CMU14/HunterShip/obj/structures/machinery/power.rsi
+  referenceState: term
+  sourceDirections: 4
+  referenceDirection: 1
+  sourcePinnedFacing: true
+  sourceSpriteOffset: -0.0938,0
+  groundOffset: -0.09375,0.0
+  parts: &id004
+  - label: floor cable rim 0
+    min: -0.125, 0.1875, 0
+    max: -0.0625, 0.5, 0.006
+    color: '#403936'
+  - label: floor cable 0
+    min: -0.125, 0.1875, 0.006
+    max: -0.0625, 0.5, 0.018
+    color: '#FFFFFF'
+    surface: CMU3DHunterPowerBayArt748b1f624500a1c0d5e3
+    surfaceAxis: XY
+  - label: floor cable rim 1
+    min: -0.03125, 0.1875, 0
+    max: 0.03125, 0.5, 0.006
+    color: '#403936'
+  - label: floor cable 1
+    min: -0.03125, 0.1875, 0.006
+    max: 0.03125, 0.5, 0.018
+    color: '#FFFFFF'
+    surface: CMU3DHunterPowerBayArt748b1f624500a1c0d5e3
+    surfaceAxis: XY
+  - label: floor cable rim 2
+    min: 0.0625, 0.1875, 0
+    max: 0.125, 0.5, 0.006
+    color: '#403936'
+  - label: floor cable 2
+    min: 0.0625, 0.1875, 0.006
+    max: 0.125, 0.5, 0.018
+    color: '#FFFFFF'
+    surface: CMU3DHunterPowerBayArt748b1f624500a1c0d5e3
+    surfaceAxis: XY
+  - label: socket insert rim 0
+    min: -0.125, -0.125, 0
+    max: 0.125, 0.125, 0.032
+    color: '#403936'
+  - label: socket insert 0
+    min: -0.125, -0.125, 0.032
+    max: 0.125, 0.125, 0.044
+    color: '#FFFFFF'
+    surface: CMU3DHunterPowerBayArtbd6961345cad71d1864c
+    surfaceAxis: XY
+  - label: socket case rim 0
+    min: -0.1875, 0.125, 0
+    max: 0.1875, 0.1875, 0.04
+    color: '#403936'
+  - label: socket case 0
+    min: -0.1875, 0.125, 0.04
+    max: 0.1875, 0.1875, 0.052
+    color: '#FFFFFF'
+    surface: CMU3DHunterPowerBayArt866778d686a1b2c78ee8
+    surfaceAxis: XY
+  - label: socket case rim 1
+    min: -0.1875, -0.125, 0
+    max: -0.125, 0.125, 0.04
+    color: '#403936'
+  - label: socket case 1
+    min: -0.1875, -0.125, 0.04
+    max: -0.125, 0.125, 0.052
+    color: '#FFFFFF'
+    surface: CMU3DHunterPowerBayArtd0f6027093195599339e
+    surfaceAxis: XY
+  - label: socket case rim 2
+    min: 0.125, -0.125, 0
+    max: 0.1875, 0.125, 0.04
+    color: '#403936'
+  - label: socket case 2
+    min: 0.125, -0.125, 0.04
+    max: 0.1875, 0.125, 0.052
+    color: '#FFFFFF'
+    surface: CMU3DHunterPowerBayArt55f6ba1bfb3b67edfb80
+    surfaceAxis: XY
+  - label: socket case rim 3
+    min: -0.1875, -0.1875, 0
+    max: 0.1875, -0.125, 0.04
+    color: '#403936'
+  - label: socket case 3
+    min: -0.1875, -0.1875, 0.04
+    max: 0.1875, -0.125, 0.052
+    color: '#FFFFFF'
+    surface: CMU3DHunterPowerBayArt2084def15273a06e4ecc
+    surfaceAxis: XY
+  spriteStates:
+    term:
+      delays:
+      - 1
+      frames:
+      - parts: *id004
+  description: Source floor cable, plug head and recessed socket. Wire thickness and socket depth are inferred.
+- type: cmu3DModel
+  id: CMU3DHunterCableSouthOffset3x0
+  label: Hunter cable terminal
+  status: draft
+  sourcePrototypes:
+  - CMUHunterShipPlacedCableTerminalTermSouthOffset3x0
+  referencePrototype: CMUHunterShipPlacedCableTerminalTermSouthOffset3x0
+  referenceRsi: CMU14/HunterShip/obj/structures/machinery/power.rsi
+  referenceState: term
+  sourceDirections: 4
+  referenceDirection: 0
+  sourcePinnedFacing: true
+  sourceSpriteOffset: 0.0938,0
+  groundOffset: 0.09375,0.0
+  parts: &id005
+  - label: floor cable rim 0
+    min: -0.125, -0.5, 0
+    max: -0.0625, -0.1875, 0.006
+    color: '#403936'
+  - label: floor cable 0
+    min: -0.125, -0.5, 0.006
+    max: -0.0625, -0.1875, 0.018
+    color: '#FFFFFF'
+    surface: CMU3DHunterPowerBayArte3091bacd3b4f75c811f
+    surfaceAxis: XY
+  - label: floor cable rim 1
+    min: -0.03125, -0.5, 0
+    max: 0.03125, -0.1875, 0.006
+    color: '#403936'
+  - label: floor cable 1
+    min: -0.03125, -0.5, 0.006
+    max: 0.03125, -0.1875, 0.018
+    color: '#FFFFFF'
+    surface: CMU3DHunterPowerBayArte3091bacd3b4f75c811f
+    surfaceAxis: XY
+  - label: floor cable rim 2
+    min: 0.0625, -0.5, 0
+    max: 0.125, -0.1875, 0.006
+    color: '#403936'
+  - label: floor cable 2
+    min: 0.0625, -0.5, 0.006
+    max: 0.125, -0.1875, 0.018
+    color: '#FFFFFF'
+    surface: CMU3DHunterPowerBayArte3091bacd3b4f75c811f
+    surfaceAxis: XY
+  - label: socket insert rim 0
+    min: -0.125, -0.125, 0
+    max: 0.125, 0.125, 0.032
+    color: '#403936'
+  - label: socket insert 0
+    min: -0.125, -0.125, 0.032
+    max: 0.125, 0.125, 0.044
+    color: '#FFFFFF'
+    surface: CMU3DHunterPowerBayArtb07d745f89de7c4d2db2
+    surfaceAxis: XY
+  - label: socket case rim 0
+    min: -0.1875, 0.125, 0
+    max: 0.1875, 0.1875, 0.04
+    color: '#403936'
+  - label: socket case 0
+    min: -0.1875, 0.125, 0.04
+    max: 0.1875, 0.1875, 0.052
+    color: '#FFFFFF'
+    surface: CMU3DHunterPowerBayArt3beddce2f6eb9debd6ea
+    surfaceAxis: XY
+  - label: socket case rim 1
+    min: -0.1875, -0.125, 0
+    max: -0.125, 0.125, 0.04
+    color: '#403936'
+  - label: socket case 1
+    min: -0.1875, -0.125, 0.04
+    max: -0.125, 0.125, 0.052
+    color: '#FFFFFF'
+    surface: CMU3DHunterPowerBayArtd0f6027093195599339e
+    surfaceAxis: XY
+  - label: socket case rim 2
+    min: 0.125, -0.125, 0
+    max: 0.1875, 0.125, 0.04
+    color: '#403936'
+  - label: socket case 2
+    min: 0.125, -0.125, 0.04
+    max: 0.1875, 0.125, 0.052
+    color: '#FFFFFF'
+    surface: CMU3DHunterPowerBayArt55f6ba1bfb3b67edfb80
+    surfaceAxis: XY
+  - label: socket case rim 3
+    min: -0.1875, -0.1875, 0
+    max: 0.1875, -0.125, 0.04
+    color: '#403936'
+  - label: socket case 3
+    min: -0.1875, -0.1875, 0.04
+    max: 0.1875, -0.125, 0.052
+    color: '#FFFFFF'
+    surface: CMU3DHunterPowerBayArt70dfc00cfa3c384a49bf
+    surfaceAxis: XY
+  spriteStates:
+    term:
+      delays:
+      - 1
+      frames:
+      - parts: *id005
+  description: Source floor cable, plug head and recessed socket. Wire thickness and socket depth are inferred.
+- type: cmu3DModel
+  id: CMU3DHunterCableSouthOffsetNeg3x0
+  label: Hunter cable terminal
+  status: draft
+  sourcePrototypes:
+  - CMUHunterShipPlacedCableTerminalTermSouthOffsetNeg3x0
+  referencePrototype: CMUHunterShipPlacedCableTerminalTermSouthOffsetNeg3x0
+  referenceRsi: CMU14/HunterShip/obj/structures/machinery/power.rsi
+  referenceState: term
+  sourceDirections: 4
+  referenceDirection: 0
+  sourcePinnedFacing: true
+  sourceSpriteOffset: -0.0938,0
+  groundOffset: -0.09375,0.0
+  parts: &id006
+  - label: floor cable rim 0
+    min: -0.125, -0.5, 0
+    max: -0.0625, -0.1875, 0.006
+    color: '#403936'
+  - label: floor cable 0
+    min: -0.125, -0.5, 0.006
+    max: -0.0625, -0.1875, 0.018
+    color: '#FFFFFF'
+    surface: CMU3DHunterPowerBayArte3091bacd3b4f75c811f
+    surfaceAxis: XY
+  - label: floor cable rim 1
+    min: -0.03125, -0.5, 0
+    max: 0.03125, -0.1875, 0.006
+    color: '#403936'
+  - label: floor cable 1
+    min: -0.03125, -0.5, 0.006
+    max: 0.03125, -0.1875, 0.018
+    color: '#FFFFFF'
+    surface: CMU3DHunterPowerBayArte3091bacd3b4f75c811f
+    surfaceAxis: XY
+  - label: floor cable rim 2
+    min: 0.0625, -0.5, 0
+    max: 0.125, -0.1875, 0.006
+    color: '#403936'
+  - label: floor cable 2
+    min: 0.0625, -0.5, 0.006
+    max: 0.125, -0.1875, 0.018
+    color: '#FFFFFF'
+    surface: CMU3DHunterPowerBayArte3091bacd3b4f75c811f
+    surfaceAxis: XY
+  - label: socket insert rim 0
+    min: -0.125, -0.125, 0
+    max: 0.125, 0.125, 0.032
+    color: '#403936'
+  - label: socket insert 0
+    min: -0.125, -0.125, 0.032
+    max: 0.125, 0.125, 0.044
+    color: '#FFFFFF'
+    surface: CMU3DHunterPowerBayArtb07d745f89de7c4d2db2
+    surfaceAxis: XY
+  - label: socket case rim 0
+    min: -0.1875, 0.125, 0
+    max: 0.1875, 0.1875, 0.04
+    color: '#403936'
+  - label: socket case 0
+    min: -0.1875, 0.125, 0.04
+    max: 0.1875, 0.1875, 0.052
+    color: '#FFFFFF'
+    surface: CMU3DHunterPowerBayArt3beddce2f6eb9debd6ea
+    surfaceAxis: XY
+  - label: socket case rim 1
+    min: -0.1875, -0.125, 0
+    max: -0.125, 0.125, 0.04
+    color: '#403936'
+  - label: socket case 1
+    min: -0.1875, -0.125, 0.04
+    max: -0.125, 0.125, 0.052
+    color: '#FFFFFF'
+    surface: CMU3DHunterPowerBayArtd0f6027093195599339e
+    surfaceAxis: XY
+  - label: socket case rim 2
+    min: 0.125, -0.125, 0
+    max: 0.1875, 0.125, 0.04
+    color: '#403936'
+  - label: socket case 2
+    min: 0.125, -0.125, 0.04
+    max: 0.1875, 0.125, 0.052
+    color: '#FFFFFF'
+    surface: CMU3DHunterPowerBayArt55f6ba1bfb3b67edfb80
+    surfaceAxis: XY
+  - label: socket case rim 3
+    min: -0.1875, -0.1875, 0
+    max: 0.1875, -0.125, 0.04
+    color: '#403936'
+  - label: socket case 3
+    min: -0.1875, -0.1875, 0.04
+    max: 0.1875, -0.125, 0.052
+    color: '#FFFFFF'
+    surface: CMU3DHunterPowerBayArt70dfc00cfa3c384a49bf
+    surfaceAxis: XY
+  spriteStates:
+    term:
+      delays:
+      - 1
+      frames:
+      - parts: *id006
+  description: Source floor cable, plug head and recessed socket. Wire thickness and socket depth are inferred.
+- type: cmu3DSurface
+  id: CMU3DHunterPowerBayArt06e83e8f798bf32d3477
+  atlasIndex: 20936
+  texture: /Textures/CMU14/ThreeD/HunterPowerBays/CMU3DHunterPowerBayArt06e83e8f798bf32d3477.png
+- type: cmu3DSurface
+  id: CMU3DHunterPowerBayArt18c17a80b0ba66498568
+  atlasIndex: 20937
+  texture: /Textures/CMU14/ThreeD/HunterPowerBays/CMU3DHunterPowerBayArt18c17a80b0ba66498568.png
+- type: cmu3DSurface
+  id: CMU3DHunterPowerBayArt388bf964481b6e8c202d
+  atlasIndex: 20954
+  texture: /Textures/CMU14/ThreeD/HunterPowerBays/CMU3DHunterPowerBayArt388bf964481b6e8c202d.png
+- type: cmu3DSurface
+  id: CMU3DHunterPowerBayArtb46d46756e7b68203d8f
+  atlasIndex: 20955
+  texture: /Textures/CMU14/ThreeD/HunterPowerBays/CMU3DHunterPowerBayArtb46d46756e7b68203d8f.png
+- type: cmu3DSurface
+  id: CMU3DHunterPowerBayArtd0c304b582aa31905225
+  atlasIndex: 20956
+  texture: /Textures/CMU14/ThreeD/HunterPowerBays/CMU3DHunterPowerBayArtd0c304b582aa31905225.png
+- type: cmu3DSurface
+  id: CMU3DHunterPowerBayArt8b6b58486d94c679e23e
+  atlasIndex: 20957
+  texture: /Textures/CMU14/ThreeD/HunterPowerBays/CMU3DHunterPowerBayArt8b6b58486d94c679e23e.png
+- type: cmu3DSurface
+  id: CMU3DHunterPowerBayArtea0db0d5af483502a9f2
+  atlasIndex: 20958
+  texture: /Textures/CMU14/ThreeD/HunterPowerBays/CMU3DHunterPowerBayArtea0db0d5af483502a9f2.png
+- type: cmu3DSurface
+  id: CMU3DHunterPowerBayArtf3d94ce4398beec8a4a4
+  atlasIndex: 20959
+  texture: /Textures/CMU14/ThreeD/HunterPowerBays/CMU3DHunterPowerBayArtf3d94ce4398beec8a4a4.png
+- type: cmu3DSurface
+  id: CMU3DHunterPowerBayArt4ee78e0975c674b44336
+  atlasIndex: 20960
+  texture: /Textures/CMU14/ThreeD/HunterPowerBays/CMU3DHunterPowerBayArt4ee78e0975c674b44336.png
+- type: cmu3DSurface
+  id: CMU3DHunterPowerBayArted8c31d990f7fb745fa0
+  atlasIndex: 20961
+  texture: /Textures/CMU14/ThreeD/HunterPowerBays/CMU3DHunterPowerBayArted8c31d990f7fb745fa0.png
+- type: cmu3DSurface
+  id: CMU3DHunterPowerBayArt82c79d609895d8c14640
+  atlasIndex: 20962
+  texture: /Textures/CMU14/ThreeD/HunterPowerBays/CMU3DHunterPowerBayArt82c79d609895d8c14640.png
+- type: cmu3DSurface
+  id: CMU3DHunterPowerBayArt8c47977e4a11f883c1f3
+  atlasIndex: 20963
+  texture: /Textures/CMU14/ThreeD/HunterPowerBays/CMU3DHunterPowerBayArt8c47977e4a11f883c1f3.png
+- type: cmu3DSurface
+  id: CMU3DHunterPowerBayArt15d91e8b2a039c460645
+  atlasIndex: 20964
+  texture: /Textures/CMU14/ThreeD/HunterPowerBays/CMU3DHunterPowerBayArt15d91e8b2a039c460645.png
+- type: cmu3DSurface
+  id: CMU3DHunterPowerBayArt85263c4aba3362b7e992
+  atlasIndex: 20965
+  texture: /Textures/CMU14/ThreeD/HunterPowerBays/CMU3DHunterPowerBayArt85263c4aba3362b7e992.png
+- type: cmu3DSurface
+  id: CMU3DHunterPowerBayArt83f28c6c39ffad73db1a
+  atlasIndex: 20966
+  texture: /Textures/CMU14/ThreeD/HunterPowerBays/CMU3DHunterPowerBayArt83f28c6c39ffad73db1a.png
+- type: cmu3DSurface
+  id: CMU3DHunterPowerBayArt6229ae947ae17400845c
+  atlasIndex: 20967
+  texture: /Textures/CMU14/ThreeD/HunterPowerBays/CMU3DHunterPowerBayArt6229ae947ae17400845c.png
+- type: cmu3DSurface
+  id: CMU3DHunterPowerBayArt748b1f624500a1c0d5e3
+  atlasIndex: 20968
+  texture: /Textures/CMU14/ThreeD/HunterPowerBays/CMU3DHunterPowerBayArt748b1f624500a1c0d5e3.png
+- type: cmu3DSurface
+  id: CMU3DHunterPowerBayArtbd6961345cad71d1864c
+  atlasIndex: 20969
+  texture: /Textures/CMU14/ThreeD/HunterPowerBays/CMU3DHunterPowerBayArtbd6961345cad71d1864c.png
+- type: cmu3DSurface
+  id: CMU3DHunterPowerBayArt866778d686a1b2c78ee8
+  atlasIndex: 20970
+  texture: /Textures/CMU14/ThreeD/HunterPowerBays/CMU3DHunterPowerBayArt866778d686a1b2c78ee8.png
+- type: cmu3DSurface
+  id: CMU3DHunterPowerBayArtd0f6027093195599339e
+  atlasIndex: 20971
+  texture: /Textures/CMU14/ThreeD/HunterPowerBays/CMU3DHunterPowerBayArtd0f6027093195599339e.png
+- type: cmu3DSurface
+  id: CMU3DHunterPowerBayArt55f6ba1bfb3b67edfb80
+  atlasIndex: 20972
+  texture: /Textures/CMU14/ThreeD/HunterPowerBays/CMU3DHunterPowerBayArt55f6ba1bfb3b67edfb80.png
+- type: cmu3DSurface
+  id: CMU3DHunterPowerBayArt2084def15273a06e4ecc
+  atlasIndex: 20973
+  texture: /Textures/CMU14/ThreeD/HunterPowerBays/CMU3DHunterPowerBayArt2084def15273a06e4ecc.png
+- type: cmu3DSurface
+  id: CMU3DHunterPowerBayArte3091bacd3b4f75c811f
+  atlasIndex: 20974
+  texture: /Textures/CMU14/ThreeD/HunterPowerBays/CMU3DHunterPowerBayArte3091bacd3b4f75c811f.png
+- type: cmu3DSurface
+  id: CMU3DHunterPowerBayArtb07d745f89de7c4d2db2
+  atlasIndex: 20975
+  texture: /Textures/CMU14/ThreeD/HunterPowerBays/CMU3DHunterPowerBayArtb07d745f89de7c4d2db2.png
+- type: cmu3DSurface
+  id: CMU3DHunterPowerBayArt3beddce2f6eb9debd6ea
+  atlasIndex: 20976
+  texture: /Textures/CMU14/ThreeD/HunterPowerBays/CMU3DHunterPowerBayArt3beddce2f6eb9debd6ea.png
+- type: cmu3DSurface
+  id: CMU3DHunterPowerBayArt70dfc00cfa3c384a49bf
+  atlasIndex: 20977
+  texture: /Textures/CMU14/ThreeD/HunterPowerBays/CMU3DHunterPowerBayArt70dfc00cfa3c384a49bf.png

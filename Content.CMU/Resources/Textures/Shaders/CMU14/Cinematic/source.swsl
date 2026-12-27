@@ -1,0 +1,89 @@
+#include "/Textures/Shaders/CMU14/Cinematic/frame.swsl"
+
+uniform highp vec2 source_position;
+uniform highp vec2 emission_position;
+uniform highp vec3 source_color;
+uniform highp float source_radius;
+uniform highp float source_energy;
+uniform highp float source_rotation;
+uniform bool has_light_mask;
+uniform sampler2D light_mask;
+// XY follows the main jet (backwards for rockets). Z identifies launchers.
+uniform highp vec3 muzzle_axis;
+uniform highp vec2 headlight_axis;
+uniform highp float headlight_spread; // RuMC edit
+uniform highp vec2 headlight_forward; // RuMC edit
+
+// Fold the two lenses onto one local half-plane. Visibility still comes from
+// the native source polygon and the camera, even when the vehicle turns.
+highp vec2 headlightLocal(highp vec2 world)
+{
+    highp vec2 d = world - emission_position;
+    highp vec2 lateral = vec2(-headlight_axis.y, headlight_axis.x);
+    // The side sprite projects both lenses onto the leading edge of the
+    // bumper. Its centreline sits 2 px below the pivot, with 24 px separation.
+    highp float side = dot(headlight_axis, normalize(world_x));
+    if (abs(side) > 0.70710678)
+        return vec2(dot(d, headlight_axis) - 11.0 / 32.0,
+                    abs(dot(d, lateral) + sign(side) * (2.0 / 32.0)) - headlight_spread * 0.75); // RuMC edit
+    // RuMC edit start
+    bool faces_up = dot(headlight_axis, vec2(-world_x.y, world_x.x)) > 0.0;
+    highp float forward = faces_up ? headlight_forward.x : headlight_forward.y;
+    return vec2(dot(d, headlight_axis) - forward, abs(dot(d, lateral)) - headlight_spread);
+    // RuMC edit end
+}
+
+highp vec2 muzzleLocal(highp vec2 delta)
+{
+    return vec2(dot(delta, muzzle_axis.xy), dot(delta, vec2(-muzzle_axis.y, muzzle_axis.x)));
+}
+
+// The exhaust and the front spark share the native visibility polygon.
+// Occluding the rear nozzle must not extinguish the visible barrel tip.
+highp float flashFootprint(highp vec2 world)
+{
+    bool launcher = muzzle_axis.z > 0.5;
+    highp vec2 local = muzzleLocal(world - emission_position);
+    highp float width = launcher ? 0.2 + max(local.x, 0.0) * 0.56
+                                 : 0.13 + max(local.x, 0.0) * 0.33;
+    highp float flank = local.y / width;
+    highp float beam = smoothstep(-0.18, 0.18, local.x) * exp(-flank * flank);
+    if (!launcher)
+        return beam;
+
+    highp vec2 tip = muzzleLocal(source_position - world);
+    highp float spark = smoothstep(-0.08, 0.10, tip.x)
+        * (1.0 - smoothstep(0.14, 0.62, tip.x)) * exp(-tip.y * tip.y * 42.0);
+    return max(beam * visibleAt(emission_position), 0.28 * spark);
+}
+
+highp float sourceMaskRadius(highp vec2 position, highp float width, highp float radius)
+{
+    if (!has_light_mask)
+        return 1.0;
+    highp vec2 delta = position - source_position;
+    highp float c = cos(source_rotation);
+    highp float s = sin(source_rotation);
+    highp vec2 local = vec2(c * delta.x + s * delta.y, -s * delta.x + c * delta.y);
+    local.x /= width;
+    highp vec2 uv = local / (2.0 * max(radius, 0.001)) + 0.5;
+    return texture2D(light_mask, clamp(uv, 0.0, 1.0)).r;
+}
+
+highp float sourceMask(highp vec2 position, highp float width)
+{
+    if (dot(headlight_axis, headlight_axis) > 0.5)
+    {
+        highp vec2 lens = headlightLocal(position);
+        highp float spread = (0.23 + 0.38 * max(lens.x, 0.0)) * width;
+        return smoothstep(-0.16, 0.22, lens.x) * exp(-lens.y * lens.y / (spread * spread));
+    }
+    return sourceMaskRadius(position, width, source_radius);
+}
+
+highp float sourceAttenuation(highp vec2 position)
+{
+    highp float distance = length(position - source_position);
+    highp float fade = max(1.0 - distance / source_radius, 0.0);
+    return fade * fade / (1.0 + distance * 0.6);
+}

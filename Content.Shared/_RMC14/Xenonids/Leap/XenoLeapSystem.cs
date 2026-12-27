@@ -64,6 +64,7 @@ public sealed partial class XenoLeapSystem : EntitySystem
     [Dependency] private MobStateSystem _mobState = default!;
     [Dependency] private SharedXenoHiveSystem _hive = default!;
     [Dependency] private INetManager _net = default!;
+    [Dependency] private ISharedPlayerManager _leapPlayers = default!; // CMU14
     [Dependency] private SharedPhysicsSystem _physics = default!;
     [Dependency] private SharedPopupSystem _popup = default!;
     [Dependency] private SharedRMCLagCompensationSystem _rmcLagCompensation = default!;
@@ -556,6 +557,11 @@ public sealed partial class XenoLeapSystem : EntitySystem
 
     private bool ApplyLeapingHitEffects(Entity<XenoLeapingComponent> xeno, EntityUid target)
     {
+        // CMU14: a predicted hit belongs to the sender's attached leaper.
+        // Observers must not change contacts while replaying a remote leap.
+        if (_net.IsClient && (_timing.ApplyingState || _leapPlayers.LocalEntity != xeno.Owner))
+            return false;
+
         if (!IsValidLeapHit(xeno, target))
             return false;
 

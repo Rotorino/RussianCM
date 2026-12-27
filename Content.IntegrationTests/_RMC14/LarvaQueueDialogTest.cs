@@ -499,7 +499,13 @@ public sealed class LarvaQueueJoinXenoUiTest
     [TestCase(true)]
     [TestCase(null)]
     [TestCase(null, false, TestName = "BurstLarvaGoesToQueueWhenInfectorClosedPrompt")] // CMU14: BUG-1059
-    public async Task BurstLarvaRespectsInfectorPriority(bool? wantsLarva, bool promptOpen = true) // CMU14: queue must not offer a reserved larva
+    // CMU14: a ready queue follows the same infector claim rules for small hosts.
+    // public async Task BurstLarvaRespectsInfectorPriority(bool? wantsLarva, bool promptOpen = true)
+    [TestCase(true, true, "CMMobSmallHostMonkey")]
+    [TestCase(null, true, "CMMobSmallHostMonkey")]
+    [TestCase(false, true, "CMMobSmallHostMonkey")]
+    [TestCase(null, false, "CMMobSmallHostMonkey")]
+    public async Task BurstLarvaRespectsInfectorPriority(bool? wantsLarva, bool promptOpen = true, string host = "CMMobHuman")
     {
         await using var pair = await PoolManager.GetServerClient(new PoolSettings
         {
@@ -562,7 +568,8 @@ public sealed class LarvaQueueJoinXenoUiTest
 
         await server.WaitAssertion(() =>
         {
-            victim = entMan.SpawnEntity("CMMobHuman", map.GridCoords.Offset(new Vector2(2, 0)));
+            // CMU14: victim = entMan.SpawnEntity("CMMobHuman", map.GridCoords.Offset(new Vector2(2, 0)));
+            victim = entMan.SpawnEntity(host, map.GridCoords.Offset(new Vector2(2, 0)));
             var infected = entMan.EnsureComponent<VictimInfectedComponent>(victim);
 #pragma warning disable RA0002
             infected.InfectorUser = infector.UserId;

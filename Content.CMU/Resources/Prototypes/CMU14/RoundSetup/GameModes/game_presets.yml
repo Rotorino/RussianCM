@@ -5,7 +5,7 @@
   - colonyfall
   name: cmu-gamemode-colonyfall-name
   showInVote: true
-  maxPlayers: 65
+  maxPlayers: 60
   description: cmu-gamemode-colonyfall-desc
   burrowedLarvaEnabled: false
   thirdPartyAutoSpawn: true
@@ -35,6 +35,7 @@
   rules:
   - AuVoteRule
   - ColonyRotation
+  - RuCMGreenShiftGarrison # RuCM changes — CFB-11: three peacetime positions on the colony station.
 
 - type: gamePreset
   id: DistressSignal
@@ -53,26 +54,7 @@
   # CMU14: dropshipFabricatorStartingPoints: 18000
   dropshipFabricatorStartingPoints: 12000
   supportedPlanets:
-# - CMUPlanetStableGarrisonRedux # Govfor can hunker-down in Garrison; can be rushed by threats
-# - CMUPlanetStableGarrisonDistress # govfor spawns planetside
-# - AUPlanetShepherdsPride # lot of forests/chokes
-# - CMUPlanetHopesRetreat # temporarily removed
-  - AUPlanetBosenmoriBasho
-# - AUPlanetLV759 # Hybrisa Metro # missing threat spawns, scenario fails
-  - AUPlanetLV327 # Port Nereid
-  - AUPlanetSorokyne
-# - AUPlanetCorsatStation # temporarily removed
-  - CMUPlanetSolarisRidge
-  - CMUPlanetFortMcNeil
-  - AUPlanetTrijent
-# - AuPlanetKutjevo # temporarily removed
-  - AuPlanetShivasSnowball
-# - AuPlanetChances # temporarily removed
-  - CMUPlanetLV624
-  - CMUPlanetVaradero
-  - CMUPlanetCharonsCrucible # LV-376 Charon's Crucible
-  - CMUPlanetHybrisaProspera
-  - CMUPlanetBanerjeesCanal
+  - CMUDistressPlanetPool
   rules:
   - AuVoteRule
   - PlatoonSpawn
@@ -100,6 +82,7 @@
   anprcDirectionFinding: false
   supportedPlanets:
   - SharedPlanetPool
+  - RUMCArgon2
   rules:
   - AuVoteRule
   - PlatoonSpawn

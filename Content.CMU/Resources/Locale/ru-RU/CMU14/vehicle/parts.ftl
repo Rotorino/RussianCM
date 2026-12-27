@@ -20,10 +20,10 @@ ent-CMUCrateVehiclePartAutoTWE = 45-мм автоматическая пушка
     .desc = Ствол 45-мм автоматической пушки L26A2 с комплектом вспомогательных компонентов для имперского FV150.
 
 ent-CMUCrateVehiclePartMinigunUPP = многоствольная пушка П-17702
-    .desc = Танковый модуль многоствольной пушки СПП.
+    .desc = Танковый модуль многоствольной пушки СПН.
 
-ent-CMUCrateVehiclePartRailgunUPP = рельсотрон СПП
-    .desc = Модуль рельсотрона для танковых башен СПП.
+ent-CMUCrateVehiclePartRailgunUPP = рельсотрон СПН
+    .desc = Модуль рельсотрона для танковых башен СПН.
 
 ent-CMUCrateVehiclePartAuxFlamer = танковый огнемёт
     .desc = Модуль танкового огнемёта.
@@ -44,10 +44,10 @@ ent-CMUCrateVehiclePartAuxL98 = корпусной единый пулемёт L
     .desc = Имперский корпусной пулемёт в башенке с механическим приводом.
 
 ent-CMUCrateVehiclePartAuxHJ35T = пусковая установка HJ35T
-    .desc = Противотанковая пусковая установка СПП для танковых башен.
+    .desc = Противотанковая пусковая установка СПН для танковых башен.
 
 ent-CMUCrateVehiclePartAuxT60P3M = турель T60P3M
-    .desc = Оружие командирской башенки для бронетехники СПП.
+    .desc = Оружие командирской башенки для бронетехники СПН.
 
 ent-CMUCrateVehiclePartHumveeARCCannon = пушка ARC для «Хамви»
     .desc = Пушка с отсечкой очереди для турели «Хамви» ARC.
@@ -85,8 +85,8 @@ ent-CMUCrateVehiclePartWheelHumvee = колесо «Хамви»
 ent-CMUCrateVehiclePartWheelAPC = колесо БТР
     .desc = Усиленное колесо БТР.
 
-ent-CMUCrateVehiclePartWheelAPCUPP = колесо БТР СПП
-    .desc = Усиленное колесо БТР, изготовленное для техники СПП.
+ent-CMUCrateVehiclePartWheelAPCUPP = колесо БТР СПН
+    .desc = Усиленное колесо БТР, изготовленное для техники СПН.
 
 ent-CMUCrateVehiclePartSupportSensor = встроенный комплекс оружейных датчиков
     .desc = Встроенный комплекс датчиков, повышающий точность и скорострельность бортового вооружения.
@@ -121,20 +121,20 @@ ent-CMUCrateVehiclePartSupportArtilleryTWE = артиллерийский мод
 ent-CMUCrateVehiclePartSupportSnowPlowTWE = танковый снегоотвал
     .desc = Усиленный снегоотвал для танка.
 
-ent-CMUCrateVehiclePartSupportSmokeUPP = дымовая пусковая установка СПП
-    .desc = Вспомогательная дымовая пусковая установка для танка СПП.
+ent-CMUCrateVehiclePartSupportSmokeUPP = дымовая пусковая установка СПН
+    .desc = Вспомогательная дымовая пусковая установка для танка СПН.
 
-ent-CMUCrateVehiclePartSupportFlareUPP = модуль осветительных ракет СПП
-    .desc = Вспомогательный модуль запуска осветительных ракет для танка СПП.
+ent-CMUCrateVehiclePartSupportFlareUPP = модуль осветительных ракет СПН
+    .desc = Вспомогательный модуль запуска осветительных ракет для танка СПН.
 
-ent-CMUCrateVehiclePartSupportWarningArrayUPP = комплекс предупреждения СПП
-    .desc = Встроенный комплекс оружейных датчиков для вспомогательных слотов танка СПП.
+ent-CMUCrateVehiclePartSupportWarningArrayUPP = комплекс предупреждения СПН
+    .desc = Встроенный комплекс оружейных датчиков для вспомогательных слотов танка СПН.
 
-ent-CMUCrateVehiclePartSupportOverdriveUPP = модуль форсирования СПП
-    .desc = Вспомогательный модуль форсирования для танка СПП.
+ent-CMUCrateVehiclePartSupportOverdriveUPP = модуль форсирования СПН
+    .desc = Вспомогательный модуль форсирования для танка СПН.
 
-ent-CMUCrateVehiclePartSupportArtilleryUPP = артиллерийский модуль СПП
-    .desc = Модуль артиллерийской поддержки для танка СПП.
+ent-CMUCrateVehiclePartSupportArtilleryUPP = артиллерийский модуль СПН
+    .desc = Модуль артиллерийской поддержки для танка СПН.
 
 ent-CMUCrateVehiclePartSupportSnowPlowHumvee = снегоотвал «Хамви»
     .desc = Усиленный отвал для «Хамви».
@@ -164,7 +164,7 @@ ent-CMUCrateVehiclePartArmorPaladin = броня «Паладин»
     .desc = Танковая броня «Паладин».
 
 ent-CMUCrateVehiclePartArmorReactiveUPP = динамическая защита
-    .desc = Динамическая защита для танка СПП.
+    .desc = Динамическая защита для танка СПН.
 
 ent-CMUCrateVehiclePartBlackfootThrusters = ящик с двигателями «Черноступа»
     .desc = Ящик с усиленными двигателями для AD-71E «Черноступ».

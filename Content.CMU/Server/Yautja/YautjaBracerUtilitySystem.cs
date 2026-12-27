@@ -113,6 +113,7 @@ public sealed partial class YautjaBracerUtilitySystem : EntitySystem
         SubscribeLocalEvent<YautjaBracerComponent, MapInitEvent>(OnMapInit);
         SubscribeLocalEvent<YautjaBracerComponent, BeingUnequippedAttemptEvent>(OnBeingUnequippedAttempt);
         SubscribeLocalEvent<YautjaBracerComponent, InventoryRelayedEvent<GetVerbsEvent<EquipmentVerb>>>(OnGetEquipmentVerbs);
+        SubscribeLocalEvent<YautjaBracerComponent, GetVerbsEvent<Verb>>(OnRopeVerb);
         SubscribeLocalEvent<YautjaBracerComponent, YautjaToggleBracerLockActionEvent>(OnToggleLock);
         SubscribeLocalEvent<YautjaBracerComponent, YautjaBracerConfirmDeadHunterLockEvent>(OnConfirmDeadHunterLock);
         SubscribeLocalEvent<YautjaBracerComponent, YautjaTranslatorActionEvent>(OnTranslator);
@@ -157,6 +158,24 @@ public sealed partial class YautjaBracerUtilitySystem : EntitySystem
         // and the deliberate route (the unlock verb) keeps its own feedback.
         args.Cancel();
         args.Reason = "cmu-yautja-bracer-locked";
+    }
+
+    private void OnRopeVerb(Entity<YautjaBracerComponent> ent, ref GetVerbsEvent<Verb> args)
+    {
+        var user = args.User;
+        if (!args.CanInteract || !args.CanAccess || !HasComp<YautjaComponent>(user) || !IsBracerWornBy(ent, user))
+            return;
+
+        args.Verbs.Add(new Verb
+        {
+            Text = Loc.GetString("cmu-yautja-fabricate-rope"),
+            Act = () =>
+            {
+                if (IsBracerWornBy(ent, user) && HasComp<YautjaComponent>(user))
+                    TryCreateItem(ent, user, "CMUYautjaRope", ent.Comp.HuntingTrapCost,
+                        ent.Comp.HuntingTrapCooldown, ref ent.Comp.NextHuntingTrap);
+            },
+        });
     }
 
     private void OnGetEquipmentVerbs(Entity<YautjaBracerComponent> ent, ref InventoryRelayedEvent<GetVerbsEvent<EquipmentVerb>> args)

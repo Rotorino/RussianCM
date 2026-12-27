@@ -24,7 +24,7 @@ export function appendTile(vertices, tile, rect, tint, allowRotationMirror = fal
             ...(rect ? [rect[0] + sampled[0]*rect[2], rect[1] + sampled[1]*rect[3]] : [-1, -1]), ...tint.slice(0, 3));
     }
     }
-    if (tile.solid || (tile.foundationDepth || .07) > .071 || ramp) {
+    if (!tile.edgeOnly && (tile.solid || (tile.foundationDepth || .07) > .071 || ramp)) {
         const bottom = (tile.z || 0) + (tile.elevation || 0) - .005 - (tile.foundationDepth || .07);
         // Close exposed rises, including the sides of clipped floor fragments.
         for (const [x0,y0,x1,y1] of tile.floorFragments ?? [[0,0,1,1]]) {
@@ -45,6 +45,26 @@ export function appendTile(vertices, tile, rect, tint, allowRotationMirror = fal
     }
 }
 
+const toLinear = value => value <= 0.04045 ? value / 12.92 : ((value + 0.055) / 1.055) ** 2.4;
+const toSrgb = value => value <= 0.0031308 ? 12.92 * value : 1.055 * value ** (1/2.4) - 0.055;
+const glowColor = [207, 245, 147].map(c => toLinear(c / 255));
+
+function lightTerrainFrame(ctx, x, y, light) {
+    const bytes = atob(light.samples);
+    const channels = light.channels ?? 1;
+    const frame = ctx.getImageData(x, y, 32, 32);
+    for (let pixel = 0; pixel < 1024; pixel++) {
+        for (let ch = 0; ch < 3; ch++) {
+            const i = 2 * (channels === 3 ? 3*pixel + ch : pixel);
+            const dose = (bytes.charCodeAt(i) + 256*bytes.charCodeAt(i+1)) * light.peak / 65535;
+            const offset = 4*pixel + ch;
+            const color = frame.data[offset] / 255;
+            frame.data[offset] = 255 * toSrgb(toLinear(color*.91) + toLinear(color) * (channels === 3 ? 1 : glowColor[ch]) * dose);
+        }
+    }
+    ctx.putImageData(frame, x, y);
+}
+
 export class Terrain {
     constructor(gl) {
         this.gl = gl;
@@ -60,12 +80,17 @@ export class Terrain {
         const fragment = `#version 300 es
             precision highp float;
             in vec2 texcoord; in vec3 fallback;
-            uniform sampler2D atlas; uniform bool picking;
+            uniform sampler2D atlas; uniform bool picking; uniform int firstLit;
             out vec4 outputColor;
             void main(){
                 vec4 source=texcoord.x<0.0?vec4(fallback,1.0):texture(atlas,texcoord);
-                if(source.a<0.05) discard;
-                outputColor=picking?vec4(0,0,0,1):vec4(source.rgb*0.91,1);
+                const float coverage[16] = float[](0.,8.,2.,10.,12.,4.,14.,6.,3.,11.,1.,9.,15.,7.,13.,5.);
+                ivec2 sampleCell = ivec2(gl_FragCoord.xy) % 4;
+                if(source.a < (coverage[sampleCell.y*4+sampleCell.x]+.5)/16.) discard;
+                ivec2 size=textureSize(atlas,0);
+                ivec2 cell=ivec2(texcoord*vec2(size))/32;
+                bool lit=texcoord.x>=0. && cell.y*(size.x/32)+cell.x>=firstLit;
+                outputColor=picking?vec4(0,0,0,1):vec4(source.rgb*(lit?1.:0.91),1);
             }`;
         this.program = gl.createProgram();
         for (const [type, code] of [[gl.VERTEX_SHADER, vertex], [gl.FRAGMENT_SHADER, fragment]]) {
@@ -78,6 +103,7 @@ export class Terrain {
         this.matrix = gl.getUniformLocation(this.program, 'matrix');
         this.picking = gl.getUniformLocation(this.program, 'picking');
         this.atlasUniform = gl.getUniformLocation(this.program, 'atlas');
+        this.firstLitUniform = gl.getUniformLocation(this.program, 'firstLit');
         this.vao = gl.createVertexArray(); gl.bindVertexArray(this.vao);
         this.buffer = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, this.buffer);
         for (const [index, width, offset] of [[0,3,0],[1,2,3],[2,3,5]]) {
@@ -86,30 +112,57 @@ export class Terrain {
         this.texture = gl.createTexture();
     }
     async load(palette) {
-        const entries = Object.entries(palette).filter(([, value]) => value.textureUrl);
-        const frames = entries.reduce((count, [, value]) => count + (value.variants || 1), 0);
-        const canvas = document.createElement('canvas'); canvas.width = 1024;
-        canvas.height = Math.max(32, Math.ceil(frames / 32) * 32);
+        this.rects.clear();
+        const entries = Object.entries(palette).filter(([, value]) => value.textureUrl)
+            .sort(([, a], [, b]) => Number(!!a.glowshroomLight) - Number(!!b.glowshroomLight));
+        this.firstLit = 2147483647;
+        const frames = entries.reduce((count, [, value]) => count + (value.glowshroomLight ? 1 : (value.variants || 1)), 0);
+        const canvas = document.createElement('canvas');
+        const columns = Math.min(Math.floor(this.gl.getParameter(this.gl.MAX_TEXTURE_SIZE)/32),Math.max(32,Math.ceil(Math.sqrt(frames))));
+        canvas.width = columns * 32;
+        canvas.height = Math.max(32, Math.ceil(frames / columns) * 32);
         if (canvas.height > this.gl.getParameter(this.gl.MAX_TEXTURE_SIZE)) throw new Error('Tile atlas exceeds the graphics limit.');
-        const ctx = canvas.getContext('2d'); ctx.imageSmoothingEnabled = false;
+        const ctx = canvas.getContext('2d', {willReadFrequently:true}); ctx.imageSmoothingEnabled = false;
         let index = 0;
         const cache = new Map();
+        const borders = [];
         for (const [id, value] of entries) {
             if (!cache.has(value.textureUrl)) cache.set(value.textureUrl, new Promise(resolve => {
                 const image = new Image(); image.onload = () => resolve(image); image.onerror = () => resolve(null); image.src = value.textureUrl;
             }));
             const image = await cache.get(value.textureUrl);
             if (!image || image.height !== 32 || image.width !== 32*(value.variants || 1)) continue;
-            for (let variant = 0; variant < (value.variants || 1); variant++, index++) {
-                const x = index % 32 * 32, y = Math.floor(index / 32) * 32;
+            const light = value.glowshroomLight;
+            if (light) this.firstLit = Math.min(this.firstLit, index);
+            const start = light?.variant ?? 0, end = light ? start+1 : value.variants || 1;
+            for (let variant = start; variant < end; variant++, index++) {
+                const x = index % columns * 32, y = Math.floor(index / columns) * 32;
                 ctx.drawImage(image,variant*32,0,32,32,x,y,32,32);
-                // Half-texel inset avoids sampling the neighboring tile at exact edges.
-                this.rects.set(`${id}:${variant}`,[(x+.5)/canvas.width,(y+.5)/canvas.height,31/canvas.width,31/canvas.height]);
+                if (!light && value.edgeComposition && !value.edgeComposition.sprite &&
+                    value.textureUrl.startsWith('data:image/png;base64,'))
+                    borders.push({x, y, url:value.textureUrl});
+                if (light) lightTerrainFrame(ctx, x, y, light);
+                // Leave a quarter texel at the atlas seam. A half texel puts the outer
+                // sample centers too close to the next texel on large atlases.
+                this.rects.set(`${id}:${variant}`,[(x+.25)/canvas.width,(y+.25)/canvas.height,31.5/canvas.width,31.5/canvas.height]);
             }
         }
         const gl = this.gl; gl.bindTexture(gl.TEXTURE_2D,this.texture);
         gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL,false);
         gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,canvas);
+        // A 2D canvas rounds RGB to premultiplied bytes. Keep the original
+        // straight RGB for fractional borders painted over empty space.
+        for (const {x,y,url} of borders) {
+            const bytes = Uint8Array.from(atob(url.slice(url.indexOf(',')+1)), c => c.charCodeAt(0));
+            const frame = await createImageBitmap(new Blob([bytes], {type:'image/png'}),
+                {premultiplyAlpha:'none', colorSpaceConversion:'none'});
+            try {
+                gl.bindTexture(gl.TEXTURE_2D,this.texture);
+                gl.texSubImage2D(gl.TEXTURE_2D,0,x,y,gl.RGBA,gl.UNSIGNED_BYTE,frame);
+            } finally {
+                frame.close();
+            }
+        }
         gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.NEAREST);
         gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MAG_FILTER,gl.NEAREST);
         gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE);
@@ -124,6 +177,7 @@ export class Terrain {
         const gl=this.gl;
         gl.useProgram(this.program); gl.bindVertexArray(this.vao);
         gl.activeTexture(gl.TEXTURE0); gl.bindTexture(gl.TEXTURE_2D,this.texture);
+        gl.uniform1i(this.firstLitUniform, this.firstLit ?? 2147483647);
         gl.uniform1i(this.atlasUniform,0); gl.uniform1i(this.picking,picking);
         gl.uniformMatrix4fv(this.matrix,false,matrix);
         gl.drawArrays(gl.TRIANGLES,0,this.count);

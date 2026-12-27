@@ -1,0 +1,1142 @@
+- type: cmu3DModel
+  id: CMU3DColonySeatNavy
+  label: CMUChairComfyBlueDark
+  status: draft
+  sourcePrototypes:
+  - CMUChairComfyBlueDark
+  referenceRsi: CMU14/Structures/CM13/chairs.rsi
+  referenceState: comfychair_bdark
+  sourceDirections: 4
+  description: Upholstery and hardware sampled from the source. Depth and heights inferred.
+  parts:
+  - label: Foot
+    min: -0.16, -0.16, 0
+    max: 0.16, 0.16, 0.055
+    color: '#5D646F'
+    shape: CylinderZ
+  - label: Spindle
+    min: -0.049, -0.049, 0.055
+    max: 0.049, 0.049, 0.398
+    color: '#111313'
+    shape: CylinderZ
+  - label: Seat frame
+    min: -0.203125, -0.27, 0.398
+    max: 0.203125, 0.27, 0.465
+    color: '#111313'
+    shape: Box
+  - label: Cushion
+    min: -0.166563, -0.25, 0.465
+    max: 0.166563, 0.136, 0.54
+    color: '#293841'
+    shape: Box
+  - label: Seat finish
+    min: -0.166563, -0.25, 0.54
+    max: 0.166563, 0.136, 0.543
+    color: '#FFFFFF'
+    shape: Box
+    surface: CMU3DSeatFinishf089a7eacb821d800d5c
+    surfaceAxis: XY
+  - label: Back shell
+    min: -0.184844, 0.194, 0.465
+    max: 0.184844, 0.267, 1.09
+    color: '#394D59'
+    shape: Box
+  - label: Side bolster
+    min: -0.203125, -0.25, 0.465
+    max: -0.166563, 0.136, 0.609
+    color: '#111313'
+    shape: Box
+  - label: Side bolster
+    min: 0.166563, -0.25, 0.465
+    max: 0.203125, 0.136, 0.609
+    color: '#111313'
+    shape: Box
+  - label: Back cushion
+    min: -0.164531, 0.14, 0.49
+    max: 0.164531, 0.194, 0.676
+    color: '#293841'
+    shape: Box
+  - label: Upholstery
+    min: -0.164531, 0.137, 0.49
+    max: 0.164531, 0.14, 0.676
+    color: '#FFFFFF'
+    shape: Box
+    surface: CMU3DSeatFinish16ac57f93b313683ffc5
+    surfaceAxis: XZ
+  - label: Back cushion
+    min: -0.164531, 0.14, 0.685
+    max: 0.164531, 0.194, 0.871
+    color: '#293841'
+    shape: Box
+  - label: Upholstery
+    min: -0.164531, 0.137, 0.685
+    max: 0.164531, 0.14, 0.871
+    color: '#FFFFFF'
+    shape: Box
+    surface: CMU3DSeatFinish407745ef0641f8d583da
+    surfaceAxis: XZ
+  - label: Back cushion
+    min: -0.164531, 0.14, 0.88
+    max: 0.164531, 0.194, 1.066
+    color: '#394D59'
+    shape: Box
+  - label: Upholstery
+    min: -0.164531, 0.137, 0.88
+    max: 0.164531, 0.14, 1.066
+    color: '#FFFFFF'
+    shape: Box
+    surface: CMU3DSeatFinish8ad68f3b0c1025904737
+    surfaceAxis: XZ
+- type: cmu3DModel
+  id: CMU3DColonySeatRed
+  label: RMCStoolRed
+  status: draft
+  sourcePrototypes:
+  - RMCStoolRed
+  referenceRsi: _RMC14/Structures/Furniture/chairs.rsi
+  referenceState: stool_red
+  sourceDirections: 1
+  description: Upholstery and hardware sampled from the source. Depth and heights inferred.
+  parts:
+  - label: Leg
+    min: -0.20075, -0.178875, 0
+    max: -0.15575, -0.133875, 0.365
+    color: '#202020'
+    shape: Box
+  - label: Leg
+    min: -0.20075, 0.133875, 0
+    max: -0.15575, 0.178875, 0.365
+    color: '#202020'
+    shape: Box
+  - label: Leg
+    min: 0.15575, -0.178875, 0
+    max: 0.20075, -0.133875, 0.365
+    color: '#202020'
+    shape: Box
+  - label: Leg
+    min: 0.15575, 0.133875, 0
+    max: 0.20075, 0.178875, 0.365
+    color: '#202020'
+    shape: Box
+  - label: Frame
+    min: -0.21875, -0.196875, 0.365
+    max: 0.21875, 0.196875, 0.411
+    color: '#202020'
+    shape: Box
+  - label: Binding
+    min: -0.21875, -0.196875, 0.411
+    max: 0.21875, 0.196875, 0.431
+    color: '#D3272C'
+    shape: Box
+  - label: Pad
+    min: -0.20675, -0.184875, 0.431
+    max: 0.20675, 0.184875, 0.485
+    color: '#5E1113'
+    shape: Box
+- type: cmu3DModel
+  id: CMU3DColonySeatSquare
+  label: Stool
+  status: draft
+  sourcePrototypes:
+  - Stool
+  referenceRsi: Structures/Furniture/chairs.rsi
+  referenceState: stool
+  sourceDirections: 4
+  description: Upholstery and hardware sampled from the source. Depth and heights inferred.
+  parts:
+  - label: Leg
+    min: -0.26325, -0.235125, 0
+    max: -0.21825, -0.190125, 0.365
+    color: '#25262D'
+    shape: Box
+  - label: Leg
+    min: -0.26325, 0.190125, 0
+    max: -0.21825, 0.235125, 0.365
+    color: '#25262D'
+    shape: Box
+  - label: Leg
+    min: 0.21825, -0.235125, 0
+    max: 0.26325, -0.190125, 0.365
+    color: '#25262D'
+    shape: Box
+  - label: Leg
+    min: 0.21825, 0.190125, 0
+    max: 0.26325, 0.235125, 0.365
+    color: '#25262D'
+    shape: Box
+  - label: Frame
+    min: -0.28125, -0.253125, 0.365
+    max: 0.28125, 0.253125, 0.411
+    color: '#25262D'
+    shape: Box
+  - label: Binding
+    min: -0.28125, -0.253125, 0.411
+    max: 0.28125, 0.253125, 0.431
+    color: '#CD4C3E'
+    shape: Box
+  - label: Pad
+    min: -0.26925, -0.241125, 0.431
+    max: 0.26925, 0.241125, 0.485
+    color: '#B33223'
+    shape: Box
+- type: cmu3DModel
+  id: CMU3DColonySeatCabin
+  label: CMUVehicleSeatComfy
+  status: draft
+  sourcePrototypes:
+  - CMUVehicleSeatComfy
+  - CMUVehicleSeatDriver
+  referenceRsi: CMU14/Vehicles/RT01/seats.rsi
+  referenceState: vehicle_seat
+  sourceDirections: 4
+  description: Upholstery and hardware sampled from the source. Depth and heights inferred.
+  parts:
+  - label: Plinth
+    min: -0.265625, -0.27, 0
+    max: 0.265625, 0.27, 0.09
+    color: '#363738'
+    shape: Box
+  - label: Base
+    min: -0.239063, -0.235, 0.09
+    max: 0.239063, 0.25, 0.398
+    color: '#444749'
+    shape: Box
+  - label: Seat frame
+    min: -0.265625, -0.27, 0.398
+    max: 0.265625, 0.27, 0.465
+    color: '#282B2D'
+    shape: Box
+  - label: Cushion
+    min: -0.217812, -0.25, 0.465
+    max: 0.217812, 0.136, 0.54
+    color: '#34383A'
+    shape: Box
+  - label: Seat finish
+    min: -0.217812, -0.25, 0.54
+    max: 0.217812, 0.136, 0.543
+    color: '#FFFFFF'
+    shape: Box
+    surface: CMU3DSeatFinish5ed45b15bce137fdcef0
+    surfaceAxis: XY
+  - label: Back shell
+    min: -0.241719, 0.194, 0.465
+    max: 0.241719, 0.267, 1.09
+    color: '#1D1D1D'
+    shape: Box
+  - label: Side bolster
+    min: -0.265625, -0.25, 0.465
+    max: -0.217812, 0.136, 0.609
+    color: '#282B2D'
+    shape: Box
+  - label: Side bolster
+    min: 0.217812, -0.25, 0.465
+    max: 0.265625, 0.136, 0.609
+    color: '#282B2D'
+    shape: Box
+  - label: Back cushion
+    min: -0.215156, 0.14, 0.49
+    max: 0.215156, 0.194, 0.676
+    color: '#34383A'
+    shape: Box
+  - label: Upholstery
+    min: -0.215156, 0.137, 0.49
+    max: 0.215156, 0.14, 0.676
+    color: '#FFFFFF'
+    shape: Box
+    surface: CMU3DSeatFinish10173884b043be5f64fa
+    surfaceAxis: XZ
+  - label: Back cushion
+    min: -0.215156, 0.14, 0.685
+    max: 0.215156, 0.194, 0.871
+    color: '#1D1D1D'
+    shape: Box
+  - label: Upholstery
+    min: -0.215156, 0.137, 0.685
+    max: 0.215156, 0.14, 0.871
+    color: '#FFFFFF'
+    shape: Box
+    surface: CMU3DSeatFinish71fd7d349cd5d76e087e
+    surfaceAxis: XZ
+  - label: Back cushion
+    min: -0.215156, 0.14, 0.88
+    max: 0.215156, 0.194, 1.066
+    color: '#34383A'
+    shape: Box
+  - label: Upholstery
+    min: -0.215156, 0.137, 0.88
+    max: 0.215156, 0.14, 1.066
+    color: '#FFFFFF'
+    shape: Box
+    surface: CMU3DSeatFinish08bafcd2918e09223b9c
+    surfaceAxis: XZ
+- type: cmu3DModel
+  id: CMU3DColonySeatCabinAlt
+  label: CMUVehicleSeatComfyAlt
+  status: draft
+  sourcePrototypes:
+  - CMUVehicleSeatComfyAlt
+  - CMUVehicleSeatDriverAlt
+  referenceRsi: CMU14/Vehicles/RT01/seats.rsi
+  referenceState: alt_vehicle_seat
+  sourceDirections: 4
+  description: Upholstery and hardware sampled from the source. Depth and heights inferred.
+  parts:
+  - label: Plinth
+    min: -0.265625, -0.27, 0
+    max: 0.265625, 0.27, 0.09
+    color: '#363738'
+    shape: Box
+  - label: Base
+    min: -0.239063, -0.235, 0.09
+    max: 0.239063, 0.25, 0.398
+    color: '#444749'
+    shape: Box
+  - label: Seat frame
+    min: -0.265625, -0.27, 0.398
+    max: 0.265625, 0.27, 0.465
+    color: '#282B2D'
+    shape: Box
+  - label: Cushion
+    min: -0.217812, -0.25, 0.465
+    max: 0.217812, 0.136, 0.54
+    color: '#34383A'
+    shape: Box
+  - label: Seat finish
+    min: -0.217812, -0.25, 0.54
+    max: 0.217812, 0.136, 0.543
+    color: '#FFFFFF'
+    shape: Box
+    surface: CMU3DSeatFinish5ed45b15bce137fdcef0
+    surfaceAxis: XY
+  - label: Back shell
+    min: -0.241719, 0.194, 0.465
+    max: 0.241719, 0.267, 1.09
+    color: '#1D1D1D'
+    shape: Box
+  - label: Side bolster
+    min: -0.265625, -0.25, 0.465
+    max: -0.217812, 0.136, 0.609
+    color: '#282B2D'
+    shape: Box
+  - label: Side bolster
+    min: 0.217812, -0.25, 0.465
+    max: 0.265625, 0.136, 0.609
+    color: '#282B2D'
+    shape: Box
+  - label: Back cushion
+    min: -0.215156, 0.14, 0.49
+    max: 0.215156, 0.194, 0.676
+    color: '#34383A'
+    shape: Box
+  - label: Upholstery
+    min: -0.215156, 0.137, 0.49
+    max: 0.215156, 0.14, 0.676
+    color: '#FFFFFF'
+    shape: Box
+    surface: CMU3DSeatFinish10173884b043be5f64fa
+    surfaceAxis: XZ
+  - label: Back cushion
+    min: -0.215156, 0.14, 0.685
+    max: 0.215156, 0.194, 0.871
+    color: '#1D1D1D'
+    shape: Box
+  - label: Upholstery
+    min: -0.215156, 0.137, 0.685
+    max: 0.215156, 0.14, 0.871
+    color: '#FFFFFF'
+    shape: Box
+    surface: CMU3DSeatFinish89dab552cdbe9844ca05
+    surfaceAxis: XZ
+  - label: Back cushion
+    min: -0.215156, 0.14, 0.88
+    max: 0.215156, 0.194, 1.066
+    color: '#6F4F22'
+    shape: Box
+  - label: Upholstery
+    min: -0.215156, 0.137, 0.88
+    max: 0.215156, 0.14, 1.066
+    color: '#FFFFFF'
+    shape: Box
+    surface: CMU3DSeatFinishf1c18cedb9003c35a108
+    surfaceAxis: XZ
+- type: cmu3DModel
+  id: CMU3DColonySeatCabinAlt2
+  label: CMUVehicleSeatComfyAlt2
+  status: draft
+  sourcePrototypes:
+  - CMUVehicleSeatComfyAlt2
+  - CMUVehicleSeatDriverAlt2
+  referenceRsi: CMU14/Vehicles/RT01/seats.rsi
+  referenceState: alt2_vehicle_seat
+  sourceDirections: 4
+  description: Upholstery and hardware sampled from the source. Depth and heights inferred.
+  parts:
+  - label: Plinth
+    min: -0.265625, -0.27, 0
+    max: 0.265625, 0.27, 0.09
+    color: '#363738'
+    shape: Box
+  - label: Base
+    min: -0.239063, -0.235, 0.09
+    max: 0.239063, 0.25, 0.398
+    color: '#444749'
+    shape: Box
+  - label: Seat frame
+    min: -0.265625, -0.27, 0.398
+    max: 0.265625, 0.27, 0.465
+    color: '#3B372C'
+    shape: Box
+  - label: Cushion
+    min: -0.217812, -0.25, 0.465
+    max: 0.217812, 0.136, 0.54
+    color: '#504C3E'
+    shape: Box
+  - label: Seat finish
+    min: -0.217812, -0.25, 0.54
+    max: 0.217812, 0.136, 0.543
+    color: '#FFFFFF'
+    shape: Box
+    surface: CMU3DSeatFinish4655177f05b45d3453aa
+    surfaceAxis: XY
+  - label: Back shell
+    min: -0.241719, 0.194, 0.465
+    max: 0.241719, 0.267, 1.09
+    color: '#221F16'
+    shape: Box
+  - label: Side bolster
+    min: -0.265625, -0.25, 0.465
+    max: -0.217812, 0.136, 0.609
+    color: '#3B372C'
+    shape: Box
+  - label: Side bolster
+    min: 0.217812, -0.25, 0.465
+    max: 0.265625, 0.136, 0.609
+    color: '#3B372C'
+    shape: Box
+  - label: Back cushion
+    min: -0.215156, 0.14, 0.49
+    max: 0.215156, 0.194, 0.676
+    color: '#504C3E'
+    shape: Box
+  - label: Upholstery
+    min: -0.215156, 0.137, 0.49
+    max: 0.215156, 0.14, 0.676
+    color: '#FFFFFF'
+    shape: Box
+    surface: CMU3DSeatFinish60a5d24a85dd2129dd8c
+    surfaceAxis: XZ
+  - label: Back cushion
+    min: -0.215156, 0.14, 0.685
+    max: 0.215156, 0.194, 0.871
+    color: '#221F16'
+    shape: Box
+  - label: Upholstery
+    min: -0.215156, 0.137, 0.685
+    max: 0.215156, 0.14, 0.871
+    color: '#FFFFFF'
+    shape: Box
+    surface: CMU3DSeatFinish401cc7395c9e0e95240d
+    surfaceAxis: XZ
+  - label: Back cushion
+    min: -0.215156, 0.14, 0.88
+    max: 0.215156, 0.194, 1.066
+    color: '#504C3E'
+    shape: Box
+  - label: Upholstery
+    min: -0.215156, 0.137, 0.88
+    max: 0.215156, 0.14, 1.066
+    color: '#FFFFFF'
+    shape: Box
+    surface: CMU3DSeatFinish04cc68de019d0b9aecb2
+    surfaceAxis: XZ
+- type: cmu3DModel
+  id: CMU3DColonySeatCabinAlt3
+  label: CMUVehicleSeatComfyAlt3
+  status: draft
+  sourcePrototypes:
+  - CMUVehicleSeatComfyAlt3
+  - CMUVehicleSeatDriverAlt3
+  referenceRsi: CMU14/Vehicles/RT01/seats.rsi
+  referenceState: alt3_vehicle_seat
+  sourceDirections: 4
+  description: Upholstery and hardware sampled from the source. Depth and heights inferred.
+  parts:
+  - label: Plinth
+    min: -0.265625, -0.27, 0
+    max: 0.265625, 0.27, 0.09
+    color: '#363738'
+    shape: Box
+  - label: Base
+    min: -0.239063, -0.235, 0.09
+    max: 0.239063, 0.25, 0.398
+    color: '#444749'
+    shape: Box
+  - label: Seat frame
+    min: -0.265625, -0.27, 0.398
+    max: 0.265625, 0.27, 0.465
+    color: '#363A37'
+    shape: Box
+  - label: Cushion
+    min: -0.217812, -0.25, 0.465
+    max: 0.217812, 0.136, 0.54
+    color: '#4A504C'
+    shape: Box
+  - label: Seat finish
+    min: -0.217812, -0.25, 0.54
+    max: 0.217812, 0.136, 0.543
+    color: '#FFFFFF'
+    shape: Box
+    surface: CMU3DSeatFinish41a4ec56e51d9989aab0
+    surfaceAxis: XY
+  - label: Back shell
+    min: -0.241719, 0.194, 0.465
+    max: 0.241719, 0.267, 1.09
+    color: '#1F201F'
+    shape: Box
+  - label: Side bolster
+    min: -0.265625, -0.25, 0.465
+    max: -0.217812, 0.136, 0.609
+    color: '#363A37'
+    shape: Box
+  - label: Side bolster
+    min: 0.217812, -0.25, 0.465
+    max: 0.265625, 0.136, 0.609
+    color: '#363A37'
+    shape: Box
+  - label: Back cushion
+    min: -0.215156, 0.14, 0.49
+    max: 0.215156, 0.194, 0.676
+    color: '#4A504C'
+    shape: Box
+  - label: Upholstery
+    min: -0.215156, 0.137, 0.49
+    max: 0.215156, 0.14, 0.676
+    color: '#FFFFFF'
+    shape: Box
+    surface: CMU3DSeatFinish92dfcf0029c477443c32
+    surfaceAxis: XZ
+  - label: Back cushion
+    min: -0.215156, 0.14, 0.685
+    max: 0.215156, 0.194, 0.871
+    color: '#1F201F'
+    shape: Box
+  - label: Upholstery
+    min: -0.215156, 0.137, 0.685
+    max: 0.215156, 0.14, 0.871
+    color: '#FFFFFF'
+    shape: Box
+    surface: CMU3DSeatFinishca73d05310b5f1d97946
+    surfaceAxis: XZ
+  - label: Back cushion
+    min: -0.215156, 0.14, 0.88
+    max: 0.215156, 0.194, 1.066
+    color: '#4A504C'
+    shape: Box
+  - label: Upholstery
+    min: -0.215156, 0.137, 0.88
+    max: 0.215156, 0.14, 1.066
+    color: '#FFFFFF'
+    shape: Box
+    surface: CMU3DSeatFinish0ee167b679afb8ded963
+    surfaceAxis: XZ
+- type: cmu3DModel
+  id: CMU3DColonyDinerSouth
+  label: Diner stool South
+  status: draft
+  sourcePrototypes:
+  - CMUChairComfyStool
+  referencePrototype: CMUChairComfyStool
+  referenceRsi: CMU14/Structures/CM13/chairs.rsi
+  referenceState: stool_diner
+  referenceDirection: 0
+  sourceDirections: 8
+  directionalModels:
+  - CMU3DColonyDinerSouth
+  - CMU3DColonyDinerNorth
+  - CMU3DColonyDinerEast
+  - CMU3DColonyDinerWest
+  - CMU3DColonyDinerSouthEast
+  - CMU3DColonyDinerSouthWest
+  - CMU3DColonyDinerNorthEast
+  - CMU3DColonyDinerNorthWest
+  description: Cylindrical pedestal with the selected directional seat fabric.
+  parts:
+  - label: Foot
+    min: -0.17, -0.17, 0
+    max: 0.17, 0.17, 0.035
+    color: '#393B47'
+    shape: CylinderZ
+  - label: Foot fillet
+    min: -0.145, -0.145, 0.035
+    max: 0.145, 0.145, 0.063
+    color: '#8C8E9C'
+    shape: CylinderZ
+  - label: Collar
+    min: -0.078, -0.078, 0.063
+    max: 0.078, 0.078, 0.096
+    color: '#1E2222'
+    shape: CylinderZ
+  - label: Post
+    min: -0.05, -0.05, 0.096
+    max: 0.05, 0.05, 0.45
+    color: '#0F1818'
+    shape: CylinderZ
+  - label: Bell
+    min: -0.11, -0.11, 0.45
+    max: 0.11, 0.11, 0.49
+    color: '#0F1818'
+    shape: CylinderZ
+  - label: Trim
+    min: -0.19, -0.19, 0.49
+    max: 0.19, 0.19, 0.515
+    color: '#8C8E9C'
+    shape: CylinderZ
+  - label: Skirt
+    min: -0.2, -0.2, 0.515
+    max: 0.2, 0.2, 0.57
+    color: '#7E263A'
+    shape: CylinderZ
+  - label: Piping
+    min: -0.2, -0.2, 0.57
+    max: 0.2, 0.2, 0.585
+    color: '#C85054'
+    shape: CylinderZ
+  - label: Seat
+    min: -0.1875, -0.1875, 0.585
+    max: 0.1875, 0.1875, 0.625
+    color: '#923539'
+    shape: CylinderZ
+- type: cmu3DModel
+  id: CMU3DColonyDinerNorth
+  label: Diner stool North
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: CMUChairComfyStool
+  referenceRsi: CMU14/Structures/CM13/chairs.rsi
+  referenceState: stool_diner
+  referenceDirection: 1
+  sourceDirections: 8
+  directionalModels:
+  - CMU3DColonyDinerSouth
+  - CMU3DColonyDinerNorth
+  - CMU3DColonyDinerEast
+  - CMU3DColonyDinerWest
+  - CMU3DColonyDinerSouthEast
+  - CMU3DColonyDinerSouthWest
+  - CMU3DColonyDinerNorthEast
+  - CMU3DColonyDinerNorthWest
+  description: Cylindrical pedestal with the selected directional seat fabric.
+  parts:
+  - label: Foot
+    min: -0.17, -0.17, 0
+    max: 0.17, 0.17, 0.035
+    color: '#393B47'
+    shape: CylinderZ
+  - label: Foot fillet
+    min: -0.145, -0.145, 0.035
+    max: 0.145, 0.145, 0.063
+    color: '#8C8E9C'
+    shape: CylinderZ
+  - label: Collar
+    min: -0.078, -0.078, 0.063
+    max: 0.078, 0.078, 0.096
+    color: '#1E2222'
+    shape: CylinderZ
+  - label: Post
+    min: -0.05, -0.05, 0.096
+    max: 0.05, 0.05, 0.45
+    color: '#0F1818'
+    shape: CylinderZ
+  - label: Bell
+    min: -0.11, -0.11, 0.45
+    max: 0.11, 0.11, 0.49
+    color: '#0F1818'
+    shape: CylinderZ
+  - label: Trim
+    min: -0.19, -0.19, 0.49
+    max: 0.19, 0.19, 0.515
+    color: '#8C8E9C'
+    shape: CylinderZ
+  - label: Skirt
+    min: -0.2, -0.2, 0.515
+    max: 0.2, 0.2, 0.57
+    color: '#3B4A49'
+    shape: CylinderZ
+  - label: Piping
+    min: -0.2, -0.2, 0.57
+    max: 0.2, 0.2, 0.585
+    color: '#4B8287'
+    shape: CylinderZ
+  - label: Seat
+    min: -0.1875, -0.1875, 0.585
+    max: 0.1875, 0.1875, 0.625
+    color: '#415A5C'
+    shape: CylinderZ
+- type: cmu3DModel
+  id: CMU3DColonyDinerEast
+  label: Diner stool East
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: CMUChairComfyStool
+  referenceRsi: CMU14/Structures/CM13/chairs.rsi
+  referenceState: stool_diner
+  referenceDirection: 2
+  sourceDirections: 8
+  directionalModels:
+  - CMU3DColonyDinerSouth
+  - CMU3DColonyDinerNorth
+  - CMU3DColonyDinerEast
+  - CMU3DColonyDinerWest
+  - CMU3DColonyDinerSouthEast
+  - CMU3DColonyDinerSouthWest
+  - CMU3DColonyDinerNorthEast
+  - CMU3DColonyDinerNorthWest
+  description: Cylindrical pedestal with the selected directional seat fabric.
+  parts:
+  - label: Foot
+    min: -0.17, -0.17, 0
+    max: 0.17, 0.17, 0.035
+    color: '#393B47'
+    shape: CylinderZ
+  - label: Foot fillet
+    min: -0.145, -0.145, 0.035
+    max: 0.145, 0.145, 0.063
+    color: '#8C8E9C'
+    shape: CylinderZ
+  - label: Collar
+    min: -0.078, -0.078, 0.063
+    max: 0.078, 0.078, 0.096
+    color: '#1E2222'
+    shape: CylinderZ
+  - label: Post
+    min: -0.05, -0.05, 0.096
+    max: 0.05, 0.05, 0.45
+    color: '#0F1818'
+    shape: CylinderZ
+  - label: Bell
+    min: -0.11, -0.11, 0.45
+    max: 0.11, 0.11, 0.49
+    color: '#0F1818'
+    shape: CylinderZ
+  - label: Trim
+    min: -0.19, -0.19, 0.49
+    max: 0.19, 0.19, 0.515
+    color: '#8C8E9C'
+    shape: CylinderZ
+  - label: Skirt
+    min: -0.2, -0.2, 0.515
+    max: 0.2, 0.2, 0.57
+    color: '#3F5065'
+    shape: CylinderZ
+  - label: Piping
+    min: -0.2, -0.2, 0.57
+    max: 0.2, 0.2, 0.585
+    color: '#7380A5'
+    shape: CylinderZ
+  - label: Seat
+    min: -0.1875, -0.1875, 0.585
+    max: 0.1875, 0.1875, 0.625
+    color: '#505B77'
+    shape: CylinderZ
+- type: cmu3DModel
+  id: CMU3DColonyDinerWest
+  label: Diner stool West
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: CMUChairComfyStool
+  referenceRsi: CMU14/Structures/CM13/chairs.rsi
+  referenceState: stool_diner
+  referenceDirection: 3
+  sourceDirections: 8
+  directionalModels:
+  - CMU3DColonyDinerSouth
+  - CMU3DColonyDinerNorth
+  - CMU3DColonyDinerEast
+  - CMU3DColonyDinerWest
+  - CMU3DColonyDinerSouthEast
+  - CMU3DColonyDinerSouthWest
+  - CMU3DColonyDinerNorthEast
+  - CMU3DColonyDinerNorthWest
+  description: Cylindrical pedestal with the selected directional seat fabric.
+  parts:
+  - label: Foot
+    min: -0.17, -0.17, 0
+    max: 0.17, 0.17, 0.035
+    color: '#393B47'
+    shape: CylinderZ
+  - label: Foot fillet
+    min: -0.145, -0.145, 0.035
+    max: 0.145, 0.145, 0.063
+    color: '#8C8E9C'
+    shape: CylinderZ
+  - label: Collar
+    min: -0.078, -0.078, 0.063
+    max: 0.078, 0.078, 0.096
+    color: '#1E2222'
+    shape: CylinderZ
+  - label: Post
+    min: -0.05, -0.05, 0.096
+    max: 0.05, 0.05, 0.45
+    color: '#0F1818'
+    shape: CylinderZ
+  - label: Bell
+    min: -0.11, -0.11, 0.45
+    max: 0.11, 0.11, 0.49
+    color: '#0F1818'
+    shape: CylinderZ
+  - label: Trim
+    min: -0.19, -0.19, 0.49
+    max: 0.19, 0.19, 0.515
+    color: '#8C8E9C'
+    shape: CylinderZ
+  - label: Skirt
+    min: -0.2, -0.2, 0.515
+    max: 0.2, 0.2, 0.57
+    color: '#65483F'
+    shape: CylinderZ
+  - label: Piping
+    min: -0.2, -0.2, 0.57
+    max: 0.2, 0.2, 0.585
+    color: '#A58873'
+    shape: CylinderZ
+  - label: Seat
+    min: -0.1875, -0.1875, 0.585
+    max: 0.1875, 0.1875, 0.625
+    color: '#776050'
+    shape: CylinderZ
+- type: cmu3DModel
+  id: CMU3DColonyDinerSouthEast
+  label: Diner stool SouthEast
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: CMUChairComfyStool
+  referenceRsi: CMU14/Structures/CM13/chairs.rsi
+  referenceState: stool_diner
+  referenceDirection: 4
+  sourceDirections: 8
+  directionalModels:
+  - CMU3DColonyDinerSouth
+  - CMU3DColonyDinerNorth
+  - CMU3DColonyDinerEast
+  - CMU3DColonyDinerWest
+  - CMU3DColonyDinerSouthEast
+  - CMU3DColonyDinerSouthWest
+  - CMU3DColonyDinerNorthEast
+  - CMU3DColonyDinerNorthWest
+  description: Cylindrical pedestal with the selected directional seat fabric.
+  parts:
+  - label: Foot
+    min: -0.17, -0.17, 0
+    max: 0.17, 0.17, 0.035
+    color: '#393B47'
+    shape: CylinderZ
+  - label: Foot fillet
+    min: -0.145, -0.145, 0.035
+    max: 0.145, 0.145, 0.063
+    color: '#8C8E9C'
+    shape: CylinderZ
+  - label: Collar
+    min: -0.078, -0.078, 0.063
+    max: 0.078, 0.078, 0.096
+    color: '#1E2222'
+    shape: CylinderZ
+  - label: Post
+    min: -0.05, -0.05, 0.096
+    max: 0.05, 0.05, 0.45
+    color: '#0F1818'
+    shape: CylinderZ
+  - label: Bell
+    min: -0.11, -0.11, 0.45
+    max: 0.11, 0.11, 0.49
+    color: '#0F1818'
+    shape: CylinderZ
+  - label: Trim
+    min: -0.19, -0.19, 0.49
+    max: 0.19, 0.19, 0.515
+    color: '#8C8E9C'
+    shape: CylinderZ
+  - label: Skirt
+    min: -0.2, -0.2, 0.515
+    max: 0.2, 0.2, 0.57
+    color: '#53653F'
+    shape: CylinderZ
+  - label: Piping
+    min: -0.2, -0.2, 0.57
+    max: 0.2, 0.2, 0.585
+    color: '#84A573'
+    shape: CylinderZ
+  - label: Seat
+    min: -0.1875, -0.1875, 0.585
+    max: 0.1875, 0.1875, 0.625
+    color: '#5E7750'
+    shape: CylinderZ
+- type: cmu3DModel
+  id: CMU3DColonyDinerSouthWest
+  label: Diner stool SouthWest
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: CMUChairComfyStool
+  referenceRsi: CMU14/Structures/CM13/chairs.rsi
+  referenceState: stool_diner
+  referenceDirection: 5
+  sourceDirections: 8
+  directionalModels:
+  - CMU3DColonyDinerSouth
+  - CMU3DColonyDinerNorth
+  - CMU3DColonyDinerEast
+  - CMU3DColonyDinerWest
+  - CMU3DColonyDinerSouthEast
+  - CMU3DColonyDinerSouthWest
+  - CMU3DColonyDinerNorthEast
+  - CMU3DColonyDinerNorthWest
+  description: Cylindrical pedestal with the selected directional seat fabric.
+  parts:
+  - label: Foot
+    min: -0.17, -0.17, 0
+    max: 0.17, 0.17, 0.035
+    color: '#393B47'
+    shape: CylinderZ
+  - label: Foot fillet
+    min: -0.145, -0.145, 0.035
+    max: 0.145, 0.145, 0.063
+    color: '#8C8E9C'
+    shape: CylinderZ
+  - label: Collar
+    min: -0.078, -0.078, 0.063
+    max: 0.078, 0.078, 0.096
+    color: '#1E2222'
+    shape: CylinderZ
+  - label: Post
+    min: -0.05, -0.05, 0.096
+    max: 0.05, 0.05, 0.45
+    color: '#0F1818'
+    shape: CylinderZ
+  - label: Bell
+    min: -0.11, -0.11, 0.45
+    max: 0.11, 0.11, 0.49
+    color: '#0F1818'
+    shape: CylinderZ
+  - label: Trim
+    min: -0.19, -0.19, 0.49
+    max: 0.19, 0.19, 0.515
+    color: '#8C8E9C'
+    shape: CylinderZ
+  - label: Skirt
+    min: -0.2, -0.2, 0.515
+    max: 0.2, 0.2, 0.57
+    color: '#513F65'
+    shape: CylinderZ
+  - label: Piping
+    min: -0.2, -0.2, 0.57
+    max: 0.2, 0.2, 0.585
+    color: '#9473A5'
+    shape: CylinderZ
+  - label: Seat
+    min: -0.1875, -0.1875, 0.585
+    max: 0.1875, 0.1875, 0.625
+    color: '#695077'
+    shape: CylinderZ
+- type: cmu3DModel
+  id: CMU3DColonyDinerNorthEast
+  label: Diner stool NorthEast
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: CMUChairComfyStool
+  referenceRsi: CMU14/Structures/CM13/chairs.rsi
+  referenceState: stool_diner
+  referenceDirection: 6
+  sourceDirections: 8
+  directionalModels:
+  - CMU3DColonyDinerSouth
+  - CMU3DColonyDinerNorth
+  - CMU3DColonyDinerEast
+  - CMU3DColonyDinerWest
+  - CMU3DColonyDinerSouthEast
+  - CMU3DColonyDinerSouthWest
+  - CMU3DColonyDinerNorthEast
+  - CMU3DColonyDinerNorthWest
+  description: Cylindrical pedestal with the selected directional seat fabric.
+  parts:
+  - label: Foot
+    min: -0.17, -0.17, 0
+    max: 0.17, 0.17, 0.035
+    color: '#393B47'
+    shape: CylinderZ
+  - label: Foot fillet
+    min: -0.145, -0.145, 0.035
+    max: 0.145, 0.145, 0.063
+    color: '#8C8E9C'
+    shape: CylinderZ
+  - label: Collar
+    min: -0.078, -0.078, 0.063
+    max: 0.078, 0.078, 0.096
+    color: '#1E2222'
+    shape: CylinderZ
+  - label: Post
+    min: -0.05, -0.05, 0.096
+    max: 0.05, 0.05, 0.45
+    color: '#0F1818'
+    shape: CylinderZ
+  - label: Bell
+    min: -0.11, -0.11, 0.45
+    max: 0.11, 0.11, 0.49
+    color: '#0F1818'
+    shape: CylinderZ
+  - label: Trim
+    min: -0.19, -0.19, 0.49
+    max: 0.19, 0.19, 0.515
+    color: '#8C8E9C'
+    shape: CylinderZ
+  - label: Skirt
+    min: -0.2, -0.2, 0.515
+    max: 0.2, 0.2, 0.57
+    color: '#655B3F'
+    shape: CylinderZ
+  - label: Piping
+    min: -0.2, -0.2, 0.57
+    max: 0.2, 0.2, 0.585
+    color: '#A5A173'
+    shape: CylinderZ
+  - label: Seat
+    min: -0.1875, -0.1875, 0.585
+    max: 0.1875, 0.1875, 0.625
+    color: '#777350'
+    shape: CylinderZ
+- type: cmu3DModel
+  id: CMU3DColonyDinerNorthWest
+  label: Diner stool NorthWest
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: CMUChairComfyStool
+  referenceRsi: CMU14/Structures/CM13/chairs.rsi
+  referenceState: stool_diner
+  referenceDirection: 7
+  sourceDirections: 8
+  directionalModels:
+  - CMU3DColonyDinerSouth
+  - CMU3DColonyDinerNorth
+  - CMU3DColonyDinerEast
+  - CMU3DColonyDinerWest
+  - CMU3DColonyDinerSouthEast
+  - CMU3DColonyDinerSouthWest
+  - CMU3DColonyDinerNorthEast
+  - CMU3DColonyDinerNorthWest
+  description: Cylindrical pedestal with the selected directional seat fabric.
+  parts:
+  - label: Foot
+    min: -0.17, -0.17, 0
+    max: 0.17, 0.17, 0.035
+    color: '#494B5A'
+    shape: CylinderZ
+  - label: Foot fillet
+    min: -0.145, -0.145, 0.035
+    max: 0.145, 0.145, 0.063
+    color: '#AEB0C1'
+    shape: CylinderZ
+  - label: Collar
+    min: -0.078, -0.078, 0.063
+    max: 0.078, 0.078, 0.096
+    color: '#2A2F2F'
+    shape: CylinderZ
+  - label: Post
+    min: -0.05, -0.05, 0.096
+    max: 0.05, 0.05, 0.45
+    color: '#1B2424'
+    shape: CylinderZ
+  - label: Bell
+    min: -0.11, -0.11, 0.45
+    max: 0.11, 0.11, 0.49
+    color: '#1B2424'
+    shape: CylinderZ
+  - label: Trim
+    min: -0.19, -0.19, 0.49
+    max: 0.19, 0.19, 0.515
+    color: '#AEB0C1'
+    shape: CylinderZ
+  - label: Skirt
+    min: -0.2, -0.2, 0.515
+    max: 0.2, 0.2, 0.57
+    color: '#9D1F3C'
+    shape: CylinderZ
+  - label: Piping
+    min: -0.2, -0.2, 0.57
+    max: 0.2, 0.2, 0.585
+    color: '#DE6266'
+    shape: CylinderZ
+  - label: Seat
+    min: -0.1875, -0.1875, 0.585
+    max: 0.1875, 0.1875, 0.625
+    color: '#B42F35'
+    shape: CylinderZ
+- type: cmu3DSurface
+  id: CMU3DSeatFinishf089a7eacb821d800d5c
+  atlasIndex: 53683
+  texture: /Textures/CMU14/ThreeD/ColonySeatFinishes/CMU3DSeatFinishf089a7eacb821d800d5c.png
+- type: cmu3DSurface
+  id: CMU3DSeatFinish16ac57f93b313683ffc5
+  atlasIndex: 53684
+  texture: /Textures/CMU14/ThreeD/ColonySeatFinishes/CMU3DSeatFinish16ac57f93b313683ffc5.png
+- type: cmu3DSurface
+  id: CMU3DSeatFinish407745ef0641f8d583da
+  atlasIndex: 53685
+  texture: /Textures/CMU14/ThreeD/ColonySeatFinishes/CMU3DSeatFinish407745ef0641f8d583da.png
+- type: cmu3DSurface
+  id: CMU3DSeatFinish8ad68f3b0c1025904737
+  atlasIndex: 53686
+  texture: /Textures/CMU14/ThreeD/ColonySeatFinishes/CMU3DSeatFinish8ad68f3b0c1025904737.png
+- type: cmu3DSurface
+  id: CMU3DSeatFinish5ed45b15bce137fdcef0
+  atlasIndex: 53687
+  texture: /Textures/CMU14/ThreeD/ColonySeatFinishes/CMU3DSeatFinish5ed45b15bce137fdcef0.png
+- type: cmu3DSurface
+  id: CMU3DSeatFinish10173884b043be5f64fa
+  atlasIndex: 53688
+  texture: /Textures/CMU14/ThreeD/ColonySeatFinishes/CMU3DSeatFinish10173884b043be5f64fa.png
+- type: cmu3DSurface
+  id: CMU3DSeatFinish71fd7d349cd5d76e087e
+  atlasIndex: 53689
+  texture: /Textures/CMU14/ThreeD/ColonySeatFinishes/CMU3DSeatFinish71fd7d349cd5d76e087e.png
+- type: cmu3DSurface
+  id: CMU3DSeatFinish08bafcd2918e09223b9c
+  atlasIndex: 53690
+  texture: /Textures/CMU14/ThreeD/ColonySeatFinishes/CMU3DSeatFinish08bafcd2918e09223b9c.png
+- type: cmu3DSurface
+  id: CMU3DSeatFinish89dab552cdbe9844ca05
+  atlasIndex: 53691
+  texture: /Textures/CMU14/ThreeD/ColonySeatFinishes/CMU3DSeatFinish89dab552cdbe9844ca05.png
+- type: cmu3DSurface
+  id: CMU3DSeatFinishf1c18cedb9003c35a108
+  atlasIndex: 53692
+  texture: /Textures/CMU14/ThreeD/ColonySeatFinishes/CMU3DSeatFinishf1c18cedb9003c35a108.png
+- type: cmu3DSurface
+  id: CMU3DSeatFinish4655177f05b45d3453aa
+  atlasIndex: 53693
+  texture: /Textures/CMU14/ThreeD/ColonySeatFinishes/CMU3DSeatFinish4655177f05b45d3453aa.png
+- type: cmu3DSurface
+  id: CMU3DSeatFinish60a5d24a85dd2129dd8c
+  atlasIndex: 53694
+  texture: /Textures/CMU14/ThreeD/ColonySeatFinishes/CMU3DSeatFinish60a5d24a85dd2129dd8c.png
+- type: cmu3DSurface
+  id: CMU3DSeatFinish401cc7395c9e0e95240d
+  atlasIndex: 53695
+  texture: /Textures/CMU14/ThreeD/ColonySeatFinishes/CMU3DSeatFinish401cc7395c9e0e95240d.png
+- type: cmu3DSurface
+  id: CMU3DSeatFinish04cc68de019d0b9aecb2
+  atlasIndex: 53696
+  texture: /Textures/CMU14/ThreeD/ColonySeatFinishes/CMU3DSeatFinish04cc68de019d0b9aecb2.png
+- type: cmu3DSurface
+  id: CMU3DSeatFinish41a4ec56e51d9989aab0
+  atlasIndex: 53697
+  texture: /Textures/CMU14/ThreeD/ColonySeatFinishes/CMU3DSeatFinish41a4ec56e51d9989aab0.png
+- type: cmu3DSurface
+  id: CMU3DSeatFinish92dfcf0029c477443c32
+  atlasIndex: 53698
+  texture: /Textures/CMU14/ThreeD/ColonySeatFinishes/CMU3DSeatFinish92dfcf0029c477443c32.png
+- type: cmu3DSurface
+  id: CMU3DSeatFinishca73d05310b5f1d97946
+  atlasIndex: 53699
+  texture: /Textures/CMU14/ThreeD/ColonySeatFinishes/CMU3DSeatFinishca73d05310b5f1d97946.png
+- type: cmu3DSurface
+  id: CMU3DSeatFinish0ee167b679afb8ded963
+  atlasIndex: 53700
+  texture: /Textures/CMU14/ThreeD/ColonySeatFinishes/CMU3DSeatFinish0ee167b679afb8ded963.png

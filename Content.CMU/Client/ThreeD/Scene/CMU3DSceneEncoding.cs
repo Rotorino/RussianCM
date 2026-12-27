@@ -143,6 +143,8 @@ public sealed class CMU3DSceneEncoding
         var decoded = _decoded;
         var footprints = _footprints;
         var acceptedFootprints = _acceptedFootprints;
+        var edgedFloors = new List<int>();
+        var crowns = 0;
         acceptedFootprints.Clear();
         var examined = 0;
         foreach (var first in _groupStarts)
@@ -215,6 +217,13 @@ public sealed class CMU3DSceneEncoding
                 var box = decoded[i];
                 var id = _boxes.Count;
                 _boxes.Add(box);
+                if (box.FloorEdges is { Length: > 0 and <= 8 })
+                    edgedFloors.Add(id);
+                else if (box.GeologicalCrown != null)
+                {
+                    edgedFloors.Add(id);
+                    ++crowns;
+                }
                 // Re-encoding the decoded angle would round cosine/sine twice and
                 // make CPU picking differ from the shader. Encode the original once.
                 WriteBox(id, boxes[originalIndex]);
@@ -261,12 +270,38 @@ public sealed class CMU3DSceneEncoding
             }
         }
         var descriptors = _cellCounts.Length * CellDescriptorTexels;
-        var texels = descriptors + GridReferences;
+        var edgeStart = descriptors + GridReferences;
+        var texels = edgeStart + 5 * (edgedFloors.Count - crowns) + 4 * crowns;
         var length = GridPixels.Length;
         while (length < texels)
             length *= 2;
         if (length != GridPixels.Length)
             GridPixels = new Rgba32[length];
+        // Keep the six-texel box format. Edged floors point to five grid texels after the cell references.
+        foreach (var id in edgedFloors)
+        {
+            var box = _boxes[id];
+            var edges = box.GeologicalCrown?.Corners ?? box.FloorEdges!;
+            var boxOffset = id * BoxTexels;
+            var paint = BoxPixels[boxOffset + 4];
+            BoxPixels[boxOffset + 4] = new Rgba32((byte) edgeStart, (byte) (edgeStart >> 8), (byte) (edgeStart >> 16), paint.A);
+            BoxPixels[boxOffset + 5].A |= 128;
+            // CMU14 - preserve the tinted RSI sides and top independently of the solid underside.
+            if (box.GeologicalCrown is { Tint: var tint })
+            {
+                GridPixels[edgeStart] = new Rgba32(Channel(tint.R), Channel(tint.G), Channel(tint.B), (byte) edges[4]);
+                GridPixels[edgeStart + 3] = paint;
+                GridPixels[edgeStart + 1] = Pair(edges[0], edges[1]);
+                GridPixels[edgeStart + 2] = Pair(edges[2], edges[3]);
+                edgeStart += 4;
+                continue;
+            }
+            GridPixels[edgeStart] = new Rgba32(paint.R, paint.G, paint.B,
+                (byte) (edges.Length + box.EdgeRotation * 16 + box.ExtraEdgePasses * 64));
+            for (var i = 0; i < edges.Length; i += 2)
+                GridPixels[edgeStart + 1 + i / 2] = Pair(edges[i], i + 1 < edges.Length ? edges[i + 1] : (ushort) 0);
+            edgeStart += 5;
+        }
         for (var cell = 0; cell < _cellCounts.Length; cell++)
         {
             if (cell % 4096 == 0 && shouldYield?.Invoke() == true) yield return true;
@@ -340,6 +375,11 @@ public sealed class CMU3DSceneEncoding
                     candidate < start - .001f || candidate > cellEnd + .001f)
                     continue;
                 var point = origin + direction * candidate;
+                if (candidate == best && bestIndex >= 0 && direction.Z < 0 &&
+                    box.HunterGlowThreshold is { } current && _boxes[bestIndex].HunterGlowThreshold is { } previous &&
+                    current < previous && MathF.Abs(point.Z - box.Center.Z - box.HalfSize.Z) < .001f &&
+                    MathF.Abs(point.Z - _boxes[bestIndex].Center.Z - _boxes[bestIndex].HalfSize.Z) < .001f)
+                    continue;
                 if (point.X < SpatialMin || point.Y < SpatialMin || point.X > SpatialMin + SpatialSize || point.Y > SpatialMin + SpatialSize)
                     continue;
                 best = candidate;
@@ -518,13 +558,87 @@ public sealed class CMU3DSceneEncoding
 
     private void WriteBox(int index, CMU3DSceneBox box) => WriteBox(BoxPixels, index, box);
 
+    internal int SetFrameSurface(int index, ushort surface)
+    {
+        _boxes[index] = _boxes[index] with { SurfaceIndex = surface };
+        var offset = index * BoxTexels + 5;
+        ref var packed = ref BoxPixels[offset];
+        // Leave the shape, projection, UV flip and auxiliary flags in the existing texel.
+        packed.R = (byte)((packed.R & 15) | (surface >> 12 << 4));
+        packed.G = (byte)((packed.G & 135) | ((surface >> 8 & 15) << 3));
+        packed.B = (byte)surface;
+        return offset / TextureWidth;
+    }
+
+    // CMU14 - CPU picking retains the quantized box while WriteBox encodes the
+    // original. Keep the same sprite row in both paths when its center snaps.
+    private static float? SourceLightOffset(CMU3DSceneBox box, Vector3 center, out int tag)
+    {
+        tag = 0;
+        if (box.SpriteLightOffset is not { } local)
+            return null;
+
+        var delta = box.Center - center;
+        var correction = local - delta.Z / box.SpriteLightRise;
+        if (box.Yaw == 0)
+            return local + delta.Y - delta.Z / box.SpriteLightRise;
+
+        // Tags -1, -2 and -3 store light along rotated local Y. Only mark
+        // exact cardinal directions after the ordinary signed yaw quantization.
+        var sine = Signed(MathF.Sin(box.Yaw), RotationScale);
+        var cosine = Signed(MathF.Cos(box.Yaw), RotationScale);
+        if (cosine == 32768)
+            tag = sine > 32768 ? -1 : -2;
+        else if (sine == 32768 && cosine < 32768)
+            tag = -3;
+        else
+            return null;
+
+        return correction + (tag == -1 ? -delta.X : tag == -2 ? delta.X : -delta.Y);
+    }
+
+    // CMU14 - odd crown thickness puts a grounded shell center halfway between
+    // two signed Z steps. The thickness low bit restores this fraction on both paths.
+    private static float ShellSubstep(CMU3DSceneBox box) => (box.GeologicalCrownSteps & 1) / HalfSizeScale;
+
     public static void WriteBox(Span<Rgba32> pixels, int index, CMU3DSceneBox box)
     {
         var offset = index * BoxTexels;
-        pixels[offset] = Pair(Signed(box.Center.X, CoordinateScale), Signed(box.Center.Y, CoordinateScale));
-        pixels[offset + 1] = Pair(Signed(box.Center.Z, CoordinateScale), Unsigned(box.HalfSize.X, HalfSizeScale));
-        pixels[offset + 2] = Pair(Unsigned(box.HalfSize.Y, HalfSizeScale), Unsigned(box.HalfSize.Z, HalfSizeScale));
-        pixels[offset + 3] = Pair(Signed(MathF.Cos(box.Yaw), RotationScale), Signed(MathF.Sin(box.Yaw), RotationScale));
+        var y = Signed(box.Center.Y, CoordinateScale);
+        var z = Signed(box.Center.Z - ShellSubstep(box), CoordinateScale);
+        var x = Signed(box.Center.X, CoordinateScale);
+        pixels[offset] = Pair(x, y);
+        pixels[offset + 1] = Pair(z, EncodeHalfSize(box.HalfSize.X));
+        pixels[offset + 2] = Pair(EncodeHalfSize(PackedHalfY(box)), EncodeHalfSize(box.HalfSize.Z));
+        // CMU14 - intersections normalize this vector, so an upright box can
+        // carry a signed source offset in its length without changing its yaw.
+        // Scale 10240 preserves the .3 sprite offset and the 1/1024 model lattice.
+        // Ordinary unit vectors with zero sine always have magnitude near 32767.
+        var tag = 0;
+        var lightOffset = box.SpriteLightOffset == null ? null :
+            SourceLightOffset(box, new Vector3(DecodeSigned(x, CoordinateScale), DecodeSigned(y, CoordinateScale),
+                DecodeSigned(z, CoordinateScale)), out tag);
+        if (tag != 0 && box.SpriteLightRise == 1f && lightOffset is >= -3f and <= 3f)
+            pixels[offset + 3] = Pair(Signed(lightOffset.Value, 10240), (ushort) (32768 + tag));
+        // CMU14 - for a rise of 13/20 or 49/50, multiply by the numerator
+        // times CoordinateScale. A one-step center shift then encodes exactly.
+        else if (box.Yaw == 0 && box.SpriteLightRise == .65f && lightOffset is >= -2f and <= 2f)
+            pixels[offset + 3] = Pair(Signed(lightOffset.Value, 13 * CoordinateScale), 32770);
+        else if (box.Yaw == 0 && box.SpriteLightRise == .98f && lightOffset is >= -.6f and <= .6f)
+            pixels[offset + 3] = Pair(Signed(lightOffset.Value, 49 * CoordinateScale), 32771);
+        // CMU14 - the largest packed vector here has length below 16000.
+        // Unit rotation vectors have length near 32767, and existing tags use Y=-3..3.
+        else if (box.Yaw == 0 && box.SpriteLightShiftX != 0 && MathF.Abs(box.SpriteLightShiftX) <= .5f &&
+                 lightOffset is >= -1f and <= 1f)
+            pixels[offset + 3] = Pair(Signed(lightOffset.Value, 10240), Signed(1f + box.SpriteLightShiftX, 8192));
+        else if (box.Yaw == 0 && lightOffset is >= -1f and <= 1f)
+            pixels[offset + 3] = Pair(Signed(2f + lightOffset.Value, 10240), 32768);
+        // CMU14 - sine code 1 leaves the full precision of the short band available
+        // for taller crowns. A unit yaw with sine code 1 has |cosine| near 32767.
+        else if (box.Yaw == 0 && lightOffset is > 1f and <= 7f)
+            pixels[offset + 3] = Pair(Signed(lightOffset.Value - 4f, 10240), 32769);
+        else
+            pixels[offset + 3] = Pair(Signed(MathF.Cos(box.Yaw), RotationScale), Signed(MathF.Sin(box.Yaw), RotationScale));
         pixels[offset + 4] = new Rgba32(Channel(box.Color.R), Channel(box.Color.G), Channel(box.Color.B), Channel(box.Color.A));
         // G bit 7 distinguishes untextured tilt from the existing atlas metadata.
         if (box.Pitch != 0)
@@ -533,38 +647,78 @@ public sealed class CMU3DSceneEncoding
             pixels[offset + 5] = new Rgba32((byte) box.Shape, (byte) (128 + (pitch >> 8)), 0, (byte) (pitch & 255));
             return;
         }
-        // G: projection (bits 0..1), U flip (bit 2), surface high nibble (bits 3..6).
-        // B: surface low byte. Existing slots retain their original packed representation.
-        pixels[offset + 5] = new Rgba32((byte) box.Shape,
-            box.SurfaceIndex == 0 ? (byte) 0 : (byte) ((byte) box.SurfaceAxis + (box.SurfaceFlipU ? 4 : 0) + (box.SurfaceIndex >> 8) * 8),
-            (byte) (box.SurfaceIndex & 255), box.SurfaceIndex == 0 ? (byte) 0 : Channel(box.SurfaceVScale));
+        // The surface ID occupies B, G bits 3..6 and R bits 4..7, from least to most significant.
+        // R bits 0..3 retain the shape. G bits 0..2 encode the projection and U flip.
+        // Shape code 12 uses box intersections and retains unshaded source color.
+        // Codes 13 and 14 identify source-decal receivers. Code 14 with alpha byte 1
+        // identifies a timber top. Treads use 255 for textured tops and 0 for solid wood/stone.
+        // Code 15 stores the Hunter deck's glow ordering threshold in the spare XY alpha byte.
+        pixels[offset + 5] = new Rgba32((byte) ((box.Unshaded ? 12 : box.WallCrown ? 13 : (box.StairTread || box.CaveBoardTop) ? 14 : box.HunterGlowThreshold.HasValue ? 15 : (byte) box.Shape) | ((box.SurfaceIndex >> 12) << 4)),
+            box.SurfaceIndex == 0 ? (byte) 0 : (byte) ((byte) box.SurfaceAxis + (box.SurfaceFlipU ? 4 : 0) + ((box.SurfaceIndex >> 8) & 15) * 8),
+            (byte) (box.SurfaceIndex & 255), box.CaveBoardTop ? (byte) 1 : box.SurfaceIndex == 0 ? (byte) 0 :
+            box.GeologicalCrownSteps != 0 ? box.GeologicalCrownSteps :
+            box.SurfaceAxis == CMU3DSurfaceAxis.Floor ? box.TileRotationMirroring : box.StairTread ? (byte) 255 : box.HunterGlowThreshold ?? Channel(box.SurfaceVScale));
+    }
+
+    private static float PackedHalfY(CMU3DSceneBox box)
+    {
+        if (!box.StairTread)
+            return box.HalfSize.Y;
+        // Quantizing rotated centers independently can separate adjacent treads
+        // along their common edge. Cover the original edge after that displacement.
+        var dx = DecodeSigned(Signed(box.Center.X, CoordinateScale), CoordinateScale) - box.Center.X;
+        var dy = DecodeSigned(Signed(box.Center.Y, CoordinateScale), CoordinateScale) - box.Center.Y;
+        var shift = MathF.Abs(dy * MathF.Cos(box.Yaw) - dx * MathF.Sin(box.Yaw));
+        return MathF.Ceiling((box.HalfSize.Y + shift) * HalfSizeScale) / HalfSizeScale;
     }
 
     public static CMU3DSceneBox Quantize(CMU3DSceneBox box)
     {
         var center = new Vector3(DecodeSigned(Signed(box.Center.X, CoordinateScale), CoordinateScale),
-            DecodeSigned(Signed(box.Center.Y, CoordinateScale), CoordinateScale), DecodeSigned(Signed(box.Center.Z, CoordinateScale), CoordinateScale));
-        var half = new Vector3(Unsigned(box.HalfSize.X, HalfSizeScale) / HalfSizeScale,
-            Unsigned(box.HalfSize.Y, HalfSizeScale) / HalfSizeScale, Unsigned(box.HalfSize.Z, HalfSizeScale) / HalfSizeScale);
+            DecodeSigned(Signed(box.Center.Y, CoordinateScale), CoordinateScale), DecodeSigned(Signed(box.Center.Z - ShellSubstep(box), CoordinateScale), CoordinateScale) + ShellSubstep(box));
+        var half = new Vector3(EncodeHalfSize(box.HalfSize.X) / HalfSizeScale,
+            EncodeHalfSize(PackedHalfY(box)) / HalfSizeScale, EncodeHalfSize(box.HalfSize.Z) / HalfSizeScale);
         var c = DecodeSigned(Signed(MathF.Cos(box.Yaw), RotationScale), RotationScale);
         var s = DecodeSigned(Signed(MathF.Sin(box.Yaw), RotationScale), RotationScale);
+        // CMU14 - keep the original source row when the box center snaps to the scene grid.
         return box with { Center = center, HalfSize = half, Yaw = MathF.Atan2(s, c),
+            SpriteLightOffset = SourceLightOffset(box, center, out _),
             Pitch = DecodePitch(EncodePitch(box.Pitch)), SurfaceVScale = Channel(box.SurfaceVScale) / 255f };
     }
 
-    private static bool Valid(CMU3DSceneBox box) => (byte) box.Shape <= (byte) CMU3DPartShape.Foliage &&
+    // CMU14 - a tree centered on the farthest sample row can span the last
+    // grid cell. Keep its whole source when every center fits the signed field.
+    private bool InsideHorizontalRange(float center) => SpatialSize == GridSize
+        ? MathF.Abs(center) <= 31
+        : center >= -32768 / CoordinateScale && center <= 32767 / CoordinateScale;
+
+    // CMU14 prior: private static bool Valid(CMU3DSceneBox box) =>
+    private bool Valid(CMU3DSceneBox box) => (byte) box.Shape <= (byte) CMU3DPartShape.Foliage &&
+        // CMU14 - planar codes 0..7 are tile transforms and 128+ carry edge references.
+        (box.GeologicalCrown == null || box.GeologicalCrownSteps != 0 &&
+            box.GeologicalCrown.Corners is [> 0, > 0, > 0, > 0, 16 or 26]) &&
+        (box.GeologicalCrownSteps == 0 || box.GeologicalCrownSteps is >= 8 and < 128 &&
+            box.SurfaceAxis == CMU3DSurfaceAxis.Floor && box.SurfaceIndex != 0 && box.FloorEdges == null &&
+            box.Shape == CMU3DPartShape.Box && box.HalfSize.X == .5f && box.HalfSize.Y == .5f &&
+            box.HalfSize.Z * 2048 > box.GeologicalCrownSteps) &&
+        (!box.Unshaded || box.Shape == CMU3DPartShape.Box && box.SurfaceIndex != 0 && box.Pitch == 0) &&
         float.IsFinite(box.Pitch) && MathF.Abs(box.Pitch) <= MathF.PI / 2 && (box.Pitch == 0 || box.SurfaceIndex == 0) &&
-        box.SurfaceIndex <= CMU3DSurfacePrototype.MaximumAtlasIndex &&
-        (box.SurfaceIndex == 0 || box.Shape is CMU3DPartShape.Box or CMU3DPartShape.WedgeY or CMU3DPartShape.WedgeYReverse && box.SurfaceAxis is CMU3DSurfaceAxis.XZ or CMU3DSurfaceAxis.XY or CMU3DSurfaceAxis.YZ) &&
+        (box.SurfaceIndex == 0 || box.Shape is CMU3DPartShape.Box or CMU3DPartShape.WedgeY or CMU3DPartShape.WedgeYReverse &&
+            (box.SurfaceAxis is CMU3DSurfaceAxis.XZ or CMU3DSurfaceAxis.XY or CMU3DSurfaceAxis.YZ ||
+             box.SurfaceAxis == CMU3DSurfaceAxis.Floor && box.TileRotationMirroring < 8)) &&
         float.IsFinite(box.SurfaceVScale) && box.SurfaceVScale is >= 0 and <= 1 && Finite(box.Center) && Finite(box.HalfSize) &&
-        MathF.Abs(box.Center.X) <= 31 && MathF.Abs(box.Center.Y) <= 31 && MathF.Abs(box.Center.Z) <= 31 &&
+        // CMU14 prior: MathF.Abs(box.Center.X) <= 31 && MathF.Abs(box.Center.Y) <= 31 && MathF.Abs(box.Center.Z) <= 31 &&
+        InsideHorizontalRange(box.Center.X) && InsideHorizontalRange(box.Center.Y) && MathF.Abs(box.Center.Z) <= 31 &&
         box.HalfSize.X is > 0 and <= 31 && box.HalfSize.Y is > 0 and <= 31 && box.HalfSize.Z is > 0 and <= 31 &&
         float.IsFinite(box.Yaw) && float.IsFinite(box.Color.R) && float.IsFinite(box.Color.G) && float.IsFinite(box.Color.B) && float.IsFinite(box.Color.A);
     private static bool Finite(Vector3 v) => float.IsFinite(v.X) && float.IsFinite(v.Y) && float.IsFinite(v.Z);
     private static ushort EncodePitch(float value) => (ushort) Math.Clamp((int) MathF.Round(value * (32768 / MathF.PI) + 16384), 0, 32767);
     private static float DecodePitch(ushort value) => (value - 16384) * (MathF.PI / 32768);
     private static ushort Signed(float value, float scale) => (ushort) Math.Clamp((int) MathF.Round(value * scale + 32768), 0, 65535);
-    private static ushort Unsigned(float value, float scale) => (ushort) Math.Clamp((int) MathF.Round(value * scale), 0, 65535);
+    // A positive detail thinner than one packed unit must not discard its entire source.
+    // Use the same minimum for the shader texture, grid bounds and CPU picking.
+    private static ushort EncodeHalfSize(float value) =>
+        (ushort) Math.Clamp((int) MathF.Round(value * HalfSizeScale), value > 0 ? 1 : 0, 65535);
     private static float DecodeSigned(ushort value, float scale) => (value - 32768) / scale;
     private static byte Channel(float value) => (byte) Math.Clamp((int) MathF.Round(value * 255), 0, 255);
     private static Rgba32 Pair(ushort a, ushort b) => new((byte) a, (byte) (a >> 8), (byte) b, (byte) (b >> 8));

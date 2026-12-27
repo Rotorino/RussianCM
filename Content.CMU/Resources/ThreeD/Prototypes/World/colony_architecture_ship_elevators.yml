@@ -1,0 +1,1902 @@
+- type: cmu3DModel
+  id: CMU3DShipCargoElevator
+  label: Requisitions cargo elevator
+  status: draft
+  referencePrototype: CMCargoElevator
+  sourcePrototypes:
+  - CMCargoElevator
+  sourceDirections: 1
+  referenceRsi: _RMC14/Effects/elevator.rsi
+  referenceState: supply_elevator_lowered
+  sourceSpriteOffset: 0,0
+  sourceSpriteRotates: true
+  useEntityRotation: true
+  placement: floor
+  spriteStates:
+    supply_elevator_lowered:
+      delays:
+      - 1
+      frames:
+      - parts: &id001
+        - label: North lip
+          min: -2.5, 2.375, -1.12
+          max: 2.5, 2.5, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt064a9d15afa25c08350a
+          surfaceAxis: XY
+        - label: South lip
+          min: -2.5, -2.5, -1.12
+          max: 2.5, -2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt33c27b3946f1564ba43a
+          surfaceAxis: XY
+        - label: West guide
+          min: -2.5, -2.375, -1.12
+          max: -2.375, 2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt2ad70a50c3e1fc5b808f
+          surfaceAxis: XY
+        - label: East guide
+          min: 2.375, -2.375, -1.12
+          max: 2.5, 2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt247cbc0e4eaf6012d59d
+          surfaceAxis: XY
+        - label: Platform
+          min: -2.375, -2.375, -1.07
+          max: 2.375, 2.375, -0.92
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt462d75c845dc71153986
+          surfaceAxis: XY
+        - label: Well base
+          min: -2.375, -2.375, -1.12
+          max: 2.375, 2.375, -1.07
+          color: '#232323'
+    supply_elevator_raising:
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      frames:
+      - parts:
+        - label: North lip
+          min: -2.5, 2.375, -1.12
+          max: 2.5, 2.5, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt064a9d15afa25c08350a
+          surfaceAxis: XY
+        - label: South lip
+          min: -2.5, -2.5, -1.12
+          max: 2.5, -2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt1464fb39f08148a55c44
+          surfaceAxis: XY
+        - label: West guide
+          min: -2.5, -2.375, -1.12
+          max: -2.375, 2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt2ad70a50c3e1fc5b808f
+          surfaceAxis: XY
+        - label: East guide
+          min: 2.375, -2.375, -1.12
+          max: 2.5, 2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt6e81b2ba791c34f9e66f
+          surfaceAxis: XY
+        - label: Platform
+          min: -2.375, -2.375, -1.02619
+          max: 2.375, 2.375, -0.87619
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt462d75c845dc71153986
+          surfaceAxis: XY
+        - label: Well base
+          min: -2.375, -2.375, -1.12
+          max: 2.375, 2.375, -1.07
+          color: '#232323'
+      - parts:
+        - label: North lip
+          min: -2.5, 2.375, -1.12
+          max: 2.5, 2.5, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt064a9d15afa25c08350a
+          surfaceAxis: XY
+        - label: South lip
+          min: -2.5, -2.5, -1.12
+          max: 2.5, -2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt024ed1eeafb0e7094c9b
+          surfaceAxis: XY
+        - label: West guide
+          min: -2.5, -2.375, -1.12
+          max: -2.375, 2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt2ad70a50c3e1fc5b808f
+          surfaceAxis: XY
+        - label: East guide
+          min: 2.375, -2.375, -1.12
+          max: 2.5, 2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArtb1e7182510907e7b5e70
+          surfaceAxis: XY
+        - label: Platform
+          min: -2.375, -2.375, -0.982381
+          max: 2.375, 2.375, -0.832381
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt814a69e10008cfdf6f87
+          surfaceAxis: XY
+        - label: Well base
+          min: -2.375, -2.375, -1.12
+          max: 2.375, 2.375, -1.07
+          color: '#232323'
+      - parts:
+        - label: North lip
+          min: -2.5, 2.375, -1.12
+          max: 2.5, 2.5, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt064a9d15afa25c08350a
+          surfaceAxis: XY
+        - label: South lip
+          min: -2.5, -2.5, -1.12
+          max: 2.5, -2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArtb9292e75f68adb55dc88
+          surfaceAxis: XY
+        - label: West guide
+          min: -2.5, -2.375, -1.12
+          max: -2.375, 2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt2ad70a50c3e1fc5b808f
+          surfaceAxis: XY
+        - label: East guide
+          min: 2.375, -2.375, -1.12
+          max: 2.5, 2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt6ad23c2ac4ecad3c63dd
+          surfaceAxis: XY
+        - label: Platform
+          min: -2.375, -2.375, -0.938571
+          max: 2.375, 2.375, -0.788571
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArtd2d4a34a018abd90c125
+          surfaceAxis: XY
+        - label: Well base
+          min: -2.375, -2.375, -1.12
+          max: 2.375, 2.375, -1.07
+          color: '#232323'
+      - parts:
+        - label: North lip
+          min: -2.5, 2.375, -1.12
+          max: 2.5, 2.5, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt064a9d15afa25c08350a
+          surfaceAxis: XY
+        - label: South lip
+          min: -2.5, -2.5, -1.12
+          max: 2.5, -2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt87bf7e3d95d52da51bbe
+          surfaceAxis: XY
+        - label: West guide
+          min: -2.5, -2.375, -1.12
+          max: -2.375, 2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt2ad70a50c3e1fc5b808f
+          surfaceAxis: XY
+        - label: East guide
+          min: 2.375, -2.375, -1.12
+          max: 2.5, 2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt6ccf2090f6854ab87882
+          surfaceAxis: XY
+        - label: Platform
+          min: -2.375, -2.375, -0.894762
+          max: 2.375, 2.375, -0.744762
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt449ce6920c9142e52ead
+          surfaceAxis: XY
+        - label: Well base
+          min: -2.375, -2.375, -1.12
+          max: 2.375, 2.375, -1.07
+          color: '#232323'
+      - parts:
+        - label: North lip
+          min: -2.5, 2.375, -1.12
+          max: 2.5, 2.5, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt064a9d15afa25c08350a
+          surfaceAxis: XY
+        - label: South lip
+          min: -2.5, -2.5, -1.12
+          max: 2.5, -2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArteedf6e9789c811c0739a
+          surfaceAxis: XY
+        - label: West guide
+          min: -2.5, -2.375, -1.12
+          max: -2.375, 2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt2ad70a50c3e1fc5b808f
+          surfaceAxis: XY
+        - label: East guide
+          min: 2.375, -2.375, -1.12
+          max: 2.5, 2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt3f6dea910111507ddbe7
+          surfaceAxis: XY
+        - label: Platform
+          min: -2.375, -2.375, -0.850952
+          max: 2.375, 2.375, -0.700952
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt0f9fefa3e6d671e08a5d
+          surfaceAxis: XY
+        - label: Well base
+          min: -2.375, -2.375, -1.12
+          max: 2.375, 2.375, -1.07
+          color: '#232323'
+      - parts:
+        - label: North lip
+          min: -2.5, 2.375, -1.12
+          max: 2.5, 2.5, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt064a9d15afa25c08350a
+          surfaceAxis: XY
+        - label: South lip
+          min: -2.5, -2.5, -1.12
+          max: 2.5, -2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt19c771b0d036b6715db9
+          surfaceAxis: XY
+        - label: West guide
+          min: -2.5, -2.375, -1.12
+          max: -2.375, 2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt2ad70a50c3e1fc5b808f
+          surfaceAxis: XY
+        - label: East guide
+          min: 2.375, -2.375, -1.12
+          max: 2.5, 2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt80f06bb69f0e723e0d46
+          surfaceAxis: XY
+        - label: Platform
+          min: -2.375, -2.375, -0.807143
+          max: 2.375, 2.375, -0.657143
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArte460a3c5fb39f28631b5
+          surfaceAxis: XY
+        - label: Well base
+          min: -2.375, -2.375, -1.12
+          max: 2.375, 2.375, -1.07
+          color: '#232323'
+      - parts:
+        - label: North lip
+          min: -2.5, 2.375, -1.12
+          max: 2.5, 2.5, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt064a9d15afa25c08350a
+          surfaceAxis: XY
+        - label: South lip
+          min: -2.5, -2.5, -1.12
+          max: 2.5, -2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt33af1a6b572c0d178a0f
+          surfaceAxis: XY
+        - label: West guide
+          min: -2.5, -2.375, -1.12
+          max: -2.375, 2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt2ad70a50c3e1fc5b808f
+          surfaceAxis: XY
+        - label: East guide
+          min: 2.375, -2.375, -1.12
+          max: 2.5, 2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArtdf9c123bf4d709e76d78
+          surfaceAxis: XY
+        - label: Platform
+          min: -2.375, -2.375, -0.763333
+          max: 2.375, 2.375, -0.613333
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt6f594a59a6c41b2c2891
+          surfaceAxis: XY
+        - label: Well base
+          min: -2.375, -2.375, -1.12
+          max: 2.375, 2.375, -1.07
+          color: '#232323'
+      - parts:
+        - label: North lip
+          min: -2.5, 2.375, -1.12
+          max: 2.5, 2.5, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt064a9d15afa25c08350a
+          surfaceAxis: XY
+        - label: South lip
+          min: -2.5, -2.5, -1.12
+          max: 2.5, -2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt82cfd24abb8841e92d3b
+          surfaceAxis: XY
+        - label: West guide
+          min: -2.5, -2.375, -1.12
+          max: -2.375, 2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt2ad70a50c3e1fc5b808f
+          surfaceAxis: XY
+        - label: East guide
+          min: 2.375, -2.375, -1.12
+          max: 2.5, 2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArtb17e24ec6ef6f1cf6878
+          surfaceAxis: XY
+        - label: Platform
+          min: -2.375, -2.375, -0.719524
+          max: 2.375, 2.375, -0.569524
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArtca80d19f8ddcfe069eeb
+          surfaceAxis: XY
+        - label: Well base
+          min: -2.375, -2.375, -1.12
+          max: 2.375, 2.375, -1.07
+          color: '#232323'
+      - parts:
+        - label: North lip
+          min: -2.5, 2.375, -1.12
+          max: 2.5, 2.5, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt064a9d15afa25c08350a
+          surfaceAxis: XY
+        - label: South lip
+          min: -2.5, -2.5, -1.12
+          max: 2.5, -2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArtd6af2dd9a97b5cb1e8a1
+          surfaceAxis: XY
+        - label: West guide
+          min: -2.5, -2.375, -1.12
+          max: -2.375, 2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt2ad70a50c3e1fc5b808f
+          surfaceAxis: XY
+        - label: East guide
+          min: 2.375, -2.375, -1.12
+          max: 2.5, 2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt12235139705d4283c9e5
+          surfaceAxis: XY
+        - label: Platform
+          min: -2.375, -2.375, -0.675714
+          max: 2.375, 2.375, -0.525714
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt71bf2f39972087299ef7
+          surfaceAxis: XY
+        - label: Well base
+          min: -2.375, -2.375, -1.12
+          max: 2.375, 2.375, -1.07
+          color: '#232323'
+      - parts:
+        - label: North lip
+          min: -2.5, 2.375, -1.12
+          max: 2.5, 2.5, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt064a9d15afa25c08350a
+          surfaceAxis: XY
+        - label: South lip
+          min: -2.5, -2.5, -1.12
+          max: 2.5, -2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArtc076221feb5e928c067f
+          surfaceAxis: XY
+        - label: West guide
+          min: -2.5, -2.375, -1.12
+          max: -2.375, 2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt2ad70a50c3e1fc5b808f
+          surfaceAxis: XY
+        - label: East guide
+          min: 2.375, -2.375, -1.12
+          max: 2.5, 2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt11e749eeeee8c9fda888
+          surfaceAxis: XY
+        - label: Platform
+          min: -2.375, -2.375, -0.631905
+          max: 2.375, 2.375, -0.481905
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt766aa68b6a683ffa68ce
+          surfaceAxis: XY
+        - label: Well base
+          min: -2.375, -2.375, -1.12
+          max: 2.375, 2.375, -1.07
+          color: '#232323'
+      - parts:
+        - label: North lip
+          min: -2.5, 2.375, -1.12
+          max: 2.5, 2.5, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt064a9d15afa25c08350a
+          surfaceAxis: XY
+        - label: South lip
+          min: -2.5, -2.5, -1.12
+          max: 2.5, -2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt2e972230c65e6a6f2367
+          surfaceAxis: XY
+        - label: West guide
+          min: -2.5, -2.375, -1.12
+          max: -2.375, 2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt2ad70a50c3e1fc5b808f
+          surfaceAxis: XY
+        - label: East guide
+          min: 2.375, -2.375, -1.12
+          max: 2.5, 2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArtd00cde76e7111d58c87c
+          surfaceAxis: XY
+        - label: Platform
+          min: -2.375, -2.375, -0.588095
+          max: 2.375, 2.375, -0.438095
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt2154798b23e34b7e4e0a
+          surfaceAxis: XY
+        - label: Well base
+          min: -2.375, -2.375, -1.12
+          max: 2.375, 2.375, -1.07
+          color: '#232323'
+      - parts:
+        - label: North lip
+          min: -2.5, 2.375, -1.12
+          max: 2.5, 2.5, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt064a9d15afa25c08350a
+          surfaceAxis: XY
+        - label: South lip
+          min: -2.5, -2.5, -1.12
+          max: 2.5, -2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt5d263ef864777db8f7c9
+          surfaceAxis: XY
+        - label: West guide
+          min: -2.5, -2.375, -1.12
+          max: -2.375, 2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt2ad70a50c3e1fc5b808f
+          surfaceAxis: XY
+        - label: East guide
+          min: 2.375, -2.375, -1.12
+          max: 2.5, 2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt2d6c86c291f8b426dc39
+          surfaceAxis: XY
+        - label: Platform
+          min: -2.375, -2.375, -0.544286
+          max: 2.375, 2.375, -0.394286
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArtf901e4c10c4c29337cc5
+          surfaceAxis: XY
+        - label: Well base
+          min: -2.375, -2.375, -1.12
+          max: 2.375, 2.375, -1.07
+          color: '#232323'
+      - parts:
+        - label: North lip
+          min: -2.5, 2.375, -1.12
+          max: 2.5, 2.5, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt064a9d15afa25c08350a
+          surfaceAxis: XY
+        - label: South lip
+          min: -2.5, -2.5, -1.12
+          max: 2.5, -2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArtd648e6f8bdc0cfe5c6d4
+          surfaceAxis: XY
+        - label: West guide
+          min: -2.5, -2.375, -1.12
+          max: -2.375, 2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt2ad70a50c3e1fc5b808f
+          surfaceAxis: XY
+        - label: East guide
+          min: 2.375, -2.375, -1.12
+          max: 2.5, 2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArtf3dfba5d906f35794c8f
+          surfaceAxis: XY
+        - label: Platform
+          min: -2.375, -2.375, -0.500476
+          max: 2.375, 2.375, -0.350476
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt210db83a79b3d8e654f3
+          surfaceAxis: XY
+        - label: Well base
+          min: -2.375, -2.375, -1.12
+          max: 2.375, 2.375, -1.07
+          color: '#232323'
+      - parts:
+        - label: North lip
+          min: -2.5, 2.375, -1.12
+          max: 2.5, 2.5, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt064a9d15afa25c08350a
+          surfaceAxis: XY
+        - label: South lip
+          min: -2.5, -2.5, -1.12
+          max: 2.5, -2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArtd714940cf3cf01b1df8f
+          surfaceAxis: XY
+        - label: West guide
+          min: -2.5, -2.375, -1.12
+          max: -2.375, 2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt2ad70a50c3e1fc5b808f
+          surfaceAxis: XY
+        - label: East guide
+          min: 2.375, -2.375, -1.12
+          max: 2.5, 2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt27e4586f53d9284d1cb5
+          surfaceAxis: XY
+        - label: Platform
+          min: -2.375, -2.375, -0.456667
+          max: 2.375, 2.375, -0.306667
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt61f81a2b85b9c899dc2e
+          surfaceAxis: XY
+        - label: Well base
+          min: -2.375, -2.375, -1.12
+          max: 2.375, 2.375, -1.07
+          color: '#232323'
+      - parts:
+        - label: North lip
+          min: -2.5, 2.375, -1.12
+          max: 2.5, 2.5, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt064a9d15afa25c08350a
+          surfaceAxis: XY
+        - label: South lip
+          min: -2.5, -2.5, -1.12
+          max: 2.5, -2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt18fcfbdbbabc52ba28fb
+          surfaceAxis: XY
+        - label: West guide
+          min: -2.5, -2.375, -1.12
+          max: -2.375, 2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt2ad70a50c3e1fc5b808f
+          surfaceAxis: XY
+        - label: East guide
+          min: 2.375, -2.375, -1.12
+          max: 2.5, 2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt370a0200cf26a746b57f
+          surfaceAxis: XY
+        - label: Platform
+          min: -2.375, -2.375, -0.412857
+          max: 2.375, 2.375, -0.262857
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt00adce3e8da9c2a97fa9
+          surfaceAxis: XY
+        - label: Well base
+          min: -2.375, -2.375, -1.12
+          max: 2.375, 2.375, -1.07
+          color: '#232323'
+      - parts:
+        - label: North lip
+          min: -2.5, 2.375, -1.12
+          max: 2.5, 2.5, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt064a9d15afa25c08350a
+          surfaceAxis: XY
+        - label: South lip
+          min: -2.5, -2.5, -1.12
+          max: 2.5, -2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArtc1dbc79900f158b2bcde
+          surfaceAxis: XY
+        - label: West guide
+          min: -2.5, -2.375, -1.12
+          max: -2.375, 2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt2ad70a50c3e1fc5b808f
+          surfaceAxis: XY
+        - label: East guide
+          min: 2.375, -2.375, -1.12
+          max: 2.5, 2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt44633b2817b79822a125
+          surfaceAxis: XY
+        - label: Platform
+          min: -2.375, -2.375, -0.369048
+          max: 2.375, 2.375, -0.219048
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt7dc47ee626c1988480cf
+          surfaceAxis: XY
+        - label: Well base
+          min: -2.375, -2.375, -1.12
+          max: 2.375, 2.375, -1.07
+          color: '#232323'
+      - parts:
+        - label: North lip
+          min: -2.5, 2.375, -1.12
+          max: 2.5, 2.5, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt064a9d15afa25c08350a
+          surfaceAxis: XY
+        - label: South lip
+          min: -2.5, -2.5, -1.12
+          max: 2.5, -2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt70785d109c473c6496e0
+          surfaceAxis: XY
+        - label: West guide
+          min: -2.5, -2.375, -1.12
+          max: -2.375, 2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt2ad70a50c3e1fc5b808f
+          surfaceAxis: XY
+        - label: East guide
+          min: 2.375, -2.375, -1.12
+          max: 2.5, 2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArtad6b0e5b9f3c67f522ee
+          surfaceAxis: XY
+        - label: Platform
+          min: -2.375, -2.375, -0.325238
+          max: 2.375, 2.375, -0.175238
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt4c36ce26b2a713bce481
+          surfaceAxis: XY
+        - label: Well base
+          min: -2.375, -2.375, -1.12
+          max: 2.375, 2.375, -1.07
+          color: '#232323'
+      - parts:
+        - label: North lip
+          min: -2.5, 2.375, -1.12
+          max: 2.5, 2.5, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt064a9d15afa25c08350a
+          surfaceAxis: XY
+        - label: South lip
+          min: -2.5, -2.5, -1.12
+          max: 2.5, -2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt630954464c1eae3cbe8b
+          surfaceAxis: XY
+        - label: West guide
+          min: -2.5, -2.375, -1.12
+          max: -2.375, 2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt2ad70a50c3e1fc5b808f
+          surfaceAxis: XY
+        - label: East guide
+          min: 2.375, -2.375, -1.12
+          max: 2.5, 2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArtfff1932c48de94a9ca53
+          surfaceAxis: XY
+        - label: Platform
+          min: -2.375, -2.375, -0.281429
+          max: 2.375, 2.375, -0.131429
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt4dbedf79d06bf77e83b4
+          surfaceAxis: XY
+        - label: Well base
+          min: -2.375, -2.375, -1.12
+          max: 2.375, 2.375, -1.07
+          color: '#232323'
+      - parts:
+        - label: North lip
+          min: -2.5, 2.375, -1.12
+          max: 2.5, 2.5, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt8eb2ce4bb1c54668c603
+          surfaceAxis: XY
+        - label: South lip
+          min: -2.5, -2.5, -1.12
+          max: 2.5, -2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt8eed049b9c1603d9038f
+          surfaceAxis: XY
+        - label: West guide
+          min: -2.5, -2.375, -1.12
+          max: -2.375, 2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt2ad70a50c3e1fc5b808f
+          surfaceAxis: XY
+        - label: East guide
+          min: 2.375, -2.375, -1.12
+          max: 2.5, 2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArte856e1c1c73fb8a9833e
+          surfaceAxis: XY
+        - label: Platform
+          min: -2.375, -2.375, -0.237619
+          max: 2.375, 2.375, -0.087619
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArtd6a56a67a9f96545b9b7
+          surfaceAxis: XY
+        - label: Well base
+          min: -2.375, -2.375, -1.12
+          max: 2.375, 2.375, -1.07
+          color: '#232323'
+      - parts:
+        - label: North lip
+          min: -2.5, 2.375, -1.12
+          max: 2.5, 2.5, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt170c69bc66aaec1bd205
+          surfaceAxis: XY
+        - label: South lip
+          min: -2.5, -2.5, -1.12
+          max: 2.5, -2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt7c4750edd2fa38fc4080
+          surfaceAxis: XY
+        - label: West guide
+          min: -2.5, -2.375, -1.12
+          max: -2.375, 2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt75b43e173db4d57a9c2d
+          surfaceAxis: XY
+        - label: East guide
+          min: 2.375, -2.375, -1.12
+          max: 2.5, 2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt27ee158c42ddba8fff9e
+          surfaceAxis: XY
+        - label: Platform
+          min: -2.375, -2.375, -0.19381
+          max: 2.375, 2.375, -0.04381
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArtb71ab86d513bfe5ee181
+          surfaceAxis: XY
+        - label: Well base
+          min: -2.375, -2.375, -1.12
+          max: 2.375, 2.375, -1.07
+          color: '#232323'
+      - parts:
+        - label: North lip
+          min: -2.5, 2.375, -1.12
+          max: 2.5, 2.5, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt19e00210970a1eb2f9ef
+          surfaceAxis: XY
+        - label: South lip
+          min: -2.5, -2.5, -1.12
+          max: 2.5, -2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt9dbc542716ee5aa7aa90
+          surfaceAxis: XY
+        - label: West guide
+          min: -2.5, -2.375, -1.12
+          max: -2.375, 2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArta7a7fba0d99abefb6db4
+          surfaceAxis: XY
+        - label: East guide
+          min: 2.375, -2.375, -1.12
+          max: 2.5, 2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt6331e1bfad5b1a686867
+          surfaceAxis: XY
+        - label: Platform
+          min: -2.375, -2.375, -0.15
+          max: 2.375, 2.375, -0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArtc3a71efdabc743cb11d4
+          surfaceAxis: XY
+        - label: Well base
+          min: -2.375, -2.375, -1.12
+          max: 2.375, 2.375, -1.07
+          color: '#232323'
+    supply_elevator_raised:
+      delays:
+      - 1
+      frames:
+      - parts:
+        - label: North lip
+          min: -2.5, 2.375, -1.12
+          max: 2.5, 2.5, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt19e00210970a1eb2f9ef
+          surfaceAxis: XY
+        - label: South lip
+          min: -2.5, -2.5, -1.12
+          max: 2.5, -2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt9dbc542716ee5aa7aa90
+          surfaceAxis: XY
+        - label: West guide
+          min: -2.5, -2.375, -1.12
+          max: -2.375, 2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArta7a7fba0d99abefb6db4
+          surfaceAxis: XY
+        - label: East guide
+          min: 2.375, -2.375, -1.12
+          max: 2.5, 2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt6331e1bfad5b1a686867
+          surfaceAxis: XY
+        - label: Platform
+          min: -2.375, -2.375, -0.15
+          max: 2.375, 2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArtc3a71efdabc743cb11d4
+          surfaceAxis: XY
+        - label: Well base
+          min: -2.375, -2.375, -1.12
+          max: 2.375, 2.375, -1.07
+          color: '#232323'
+    supply_elevator_lowering:
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      - 0.1
+      frames:
+      - parts:
+        - label: North lip
+          min: -2.5, 2.375, -1.12
+          max: 2.5, 2.5, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt19e00210970a1eb2f9ef
+          surfaceAxis: XY
+        - label: South lip
+          min: -2.5, -2.5, -1.12
+          max: 2.5, -2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt9dbc542716ee5aa7aa90
+          surfaceAxis: XY
+        - label: West guide
+          min: -2.5, -2.375, -1.12
+          max: -2.375, 2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArta7a7fba0d99abefb6db4
+          surfaceAxis: XY
+        - label: East guide
+          min: 2.375, -2.375, -1.12
+          max: 2.5, 2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt6331e1bfad5b1a686867
+          surfaceAxis: XY
+        - label: Platform
+          min: -2.375, -2.375, -0.15
+          max: 2.375, 2.375, -0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArtc3a71efdabc743cb11d4
+          surfaceAxis: XY
+        - label: Well base
+          min: -2.375, -2.375, -1.12
+          max: 2.375, 2.375, -1.07
+          color: '#232323'
+      - parts:
+        - label: North lip
+          min: -2.5, 2.375, -1.12
+          max: 2.5, 2.5, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt170c69bc66aaec1bd205
+          surfaceAxis: XY
+        - label: South lip
+          min: -2.5, -2.5, -1.12
+          max: 2.5, -2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt7c4750edd2fa38fc4080
+          surfaceAxis: XY
+        - label: West guide
+          min: -2.5, -2.375, -1.12
+          max: -2.375, 2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt75b43e173db4d57a9c2d
+          surfaceAxis: XY
+        - label: East guide
+          min: 2.375, -2.375, -1.12
+          max: 2.5, 2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt27ee158c42ddba8fff9e
+          surfaceAxis: XY
+        - label: Platform
+          min: -2.375, -2.375, -0.19381
+          max: 2.375, 2.375, -0.04381
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArtb71ab86d513bfe5ee181
+          surfaceAxis: XY
+        - label: Well base
+          min: -2.375, -2.375, -1.12
+          max: 2.375, 2.375, -1.07
+          color: '#232323'
+      - parts:
+        - label: North lip
+          min: -2.5, 2.375, -1.12
+          max: 2.5, 2.5, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt8eb2ce4bb1c54668c603
+          surfaceAxis: XY
+        - label: South lip
+          min: -2.5, -2.5, -1.12
+          max: 2.5, -2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt8eed049b9c1603d9038f
+          surfaceAxis: XY
+        - label: West guide
+          min: -2.5, -2.375, -1.12
+          max: -2.375, 2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt2ad70a50c3e1fc5b808f
+          surfaceAxis: XY
+        - label: East guide
+          min: 2.375, -2.375, -1.12
+          max: 2.5, 2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArte856e1c1c73fb8a9833e
+          surfaceAxis: XY
+        - label: Platform
+          min: -2.375, -2.375, -0.237619
+          max: 2.375, 2.375, -0.087619
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArtd6a56a67a9f96545b9b7
+          surfaceAxis: XY
+        - label: Well base
+          min: -2.375, -2.375, -1.12
+          max: 2.375, 2.375, -1.07
+          color: '#232323'
+      - parts:
+        - label: North lip
+          min: -2.5, 2.375, -1.12
+          max: 2.5, 2.5, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt064a9d15afa25c08350a
+          surfaceAxis: XY
+        - label: South lip
+          min: -2.5, -2.5, -1.12
+          max: 2.5, -2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt630954464c1eae3cbe8b
+          surfaceAxis: XY
+        - label: West guide
+          min: -2.5, -2.375, -1.12
+          max: -2.375, 2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt2ad70a50c3e1fc5b808f
+          surfaceAxis: XY
+        - label: East guide
+          min: 2.375, -2.375, -1.12
+          max: 2.5, 2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArtfff1932c48de94a9ca53
+          surfaceAxis: XY
+        - label: Platform
+          min: -2.375, -2.375, -0.281429
+          max: 2.375, 2.375, -0.131429
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt4dbedf79d06bf77e83b4
+          surfaceAxis: XY
+        - label: Well base
+          min: -2.375, -2.375, -1.12
+          max: 2.375, 2.375, -1.07
+          color: '#232323'
+      - parts:
+        - label: North lip
+          min: -2.5, 2.375, -1.12
+          max: 2.5, 2.5, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt064a9d15afa25c08350a
+          surfaceAxis: XY
+        - label: South lip
+          min: -2.5, -2.5, -1.12
+          max: 2.5, -2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt70785d109c473c6496e0
+          surfaceAxis: XY
+        - label: West guide
+          min: -2.5, -2.375, -1.12
+          max: -2.375, 2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt2ad70a50c3e1fc5b808f
+          surfaceAxis: XY
+        - label: East guide
+          min: 2.375, -2.375, -1.12
+          max: 2.5, 2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArtad6b0e5b9f3c67f522ee
+          surfaceAxis: XY
+        - label: Platform
+          min: -2.375, -2.375, -0.325238
+          max: 2.375, 2.375, -0.175238
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt4c36ce26b2a713bce481
+          surfaceAxis: XY
+        - label: Well base
+          min: -2.375, -2.375, -1.12
+          max: 2.375, 2.375, -1.07
+          color: '#232323'
+      - parts:
+        - label: North lip
+          min: -2.5, 2.375, -1.12
+          max: 2.5, 2.5, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt064a9d15afa25c08350a
+          surfaceAxis: XY
+        - label: South lip
+          min: -2.5, -2.5, -1.12
+          max: 2.5, -2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArtc1dbc79900f158b2bcde
+          surfaceAxis: XY
+        - label: West guide
+          min: -2.5, -2.375, -1.12
+          max: -2.375, 2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt2ad70a50c3e1fc5b808f
+          surfaceAxis: XY
+        - label: East guide
+          min: 2.375, -2.375, -1.12
+          max: 2.5, 2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt44633b2817b79822a125
+          surfaceAxis: XY
+        - label: Platform
+          min: -2.375, -2.375, -0.369048
+          max: 2.375, 2.375, -0.219048
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt7dc47ee626c1988480cf
+          surfaceAxis: XY
+        - label: Well base
+          min: -2.375, -2.375, -1.12
+          max: 2.375, 2.375, -1.07
+          color: '#232323'
+      - parts:
+        - label: North lip
+          min: -2.5, 2.375, -1.12
+          max: 2.5, 2.5, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt064a9d15afa25c08350a
+          surfaceAxis: XY
+        - label: South lip
+          min: -2.5, -2.5, -1.12
+          max: 2.5, -2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt18fcfbdbbabc52ba28fb
+          surfaceAxis: XY
+        - label: West guide
+          min: -2.5, -2.375, -1.12
+          max: -2.375, 2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt2ad70a50c3e1fc5b808f
+          surfaceAxis: XY
+        - label: East guide
+          min: 2.375, -2.375, -1.12
+          max: 2.5, 2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt370a0200cf26a746b57f
+          surfaceAxis: XY
+        - label: Platform
+          min: -2.375, -2.375, -0.412857
+          max: 2.375, 2.375, -0.262857
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt00adce3e8da9c2a97fa9
+          surfaceAxis: XY
+        - label: Well base
+          min: -2.375, -2.375, -1.12
+          max: 2.375, 2.375, -1.07
+          color: '#232323'
+      - parts:
+        - label: North lip
+          min: -2.5, 2.375, -1.12
+          max: 2.5, 2.5, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt064a9d15afa25c08350a
+          surfaceAxis: XY
+        - label: South lip
+          min: -2.5, -2.5, -1.12
+          max: 2.5, -2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArtd714940cf3cf01b1df8f
+          surfaceAxis: XY
+        - label: West guide
+          min: -2.5, -2.375, -1.12
+          max: -2.375, 2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt2ad70a50c3e1fc5b808f
+          surfaceAxis: XY
+        - label: East guide
+          min: 2.375, -2.375, -1.12
+          max: 2.5, 2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt27e4586f53d9284d1cb5
+          surfaceAxis: XY
+        - label: Platform
+          min: -2.375, -2.375, -0.456667
+          max: 2.375, 2.375, -0.306667
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt61f81a2b85b9c899dc2e
+          surfaceAxis: XY
+        - label: Well base
+          min: -2.375, -2.375, -1.12
+          max: 2.375, 2.375, -1.07
+          color: '#232323'
+      - parts:
+        - label: North lip
+          min: -2.5, 2.375, -1.12
+          max: 2.5, 2.5, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt064a9d15afa25c08350a
+          surfaceAxis: XY
+        - label: South lip
+          min: -2.5, -2.5, -1.12
+          max: 2.5, -2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArtd648e6f8bdc0cfe5c6d4
+          surfaceAxis: XY
+        - label: West guide
+          min: -2.5, -2.375, -1.12
+          max: -2.375, 2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt2ad70a50c3e1fc5b808f
+          surfaceAxis: XY
+        - label: East guide
+          min: 2.375, -2.375, -1.12
+          max: 2.5, 2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArtf3dfba5d906f35794c8f
+          surfaceAxis: XY
+        - label: Platform
+          min: -2.375, -2.375, -0.500476
+          max: 2.375, 2.375, -0.350476
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt210db83a79b3d8e654f3
+          surfaceAxis: XY
+        - label: Well base
+          min: -2.375, -2.375, -1.12
+          max: 2.375, 2.375, -1.07
+          color: '#232323'
+      - parts:
+        - label: North lip
+          min: -2.5, 2.375, -1.12
+          max: 2.5, 2.5, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt064a9d15afa25c08350a
+          surfaceAxis: XY
+        - label: South lip
+          min: -2.5, -2.5, -1.12
+          max: 2.5, -2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt5d263ef864777db8f7c9
+          surfaceAxis: XY
+        - label: West guide
+          min: -2.5, -2.375, -1.12
+          max: -2.375, 2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt2ad70a50c3e1fc5b808f
+          surfaceAxis: XY
+        - label: East guide
+          min: 2.375, -2.375, -1.12
+          max: 2.5, 2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt2d6c86c291f8b426dc39
+          surfaceAxis: XY
+        - label: Platform
+          min: -2.375, -2.375, -0.544286
+          max: 2.375, 2.375, -0.394286
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArtf901e4c10c4c29337cc5
+          surfaceAxis: XY
+        - label: Well base
+          min: -2.375, -2.375, -1.12
+          max: 2.375, 2.375, -1.07
+          color: '#232323'
+      - parts:
+        - label: North lip
+          min: -2.5, 2.375, -1.12
+          max: 2.5, 2.5, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt064a9d15afa25c08350a
+          surfaceAxis: XY
+        - label: South lip
+          min: -2.5, -2.5, -1.12
+          max: 2.5, -2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt2e972230c65e6a6f2367
+          surfaceAxis: XY
+        - label: West guide
+          min: -2.5, -2.375, -1.12
+          max: -2.375, 2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt2ad70a50c3e1fc5b808f
+          surfaceAxis: XY
+        - label: East guide
+          min: 2.375, -2.375, -1.12
+          max: 2.5, 2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArtd00cde76e7111d58c87c
+          surfaceAxis: XY
+        - label: Platform
+          min: -2.375, -2.375, -0.588095
+          max: 2.375, 2.375, -0.438095
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt2154798b23e34b7e4e0a
+          surfaceAxis: XY
+        - label: Well base
+          min: -2.375, -2.375, -1.12
+          max: 2.375, 2.375, -1.07
+          color: '#232323'
+      - parts:
+        - label: North lip
+          min: -2.5, 2.375, -1.12
+          max: 2.5, 2.5, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt064a9d15afa25c08350a
+          surfaceAxis: XY
+        - label: South lip
+          min: -2.5, -2.5, -1.12
+          max: 2.5, -2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArtc076221feb5e928c067f
+          surfaceAxis: XY
+        - label: West guide
+          min: -2.5, -2.375, -1.12
+          max: -2.375, 2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt2ad70a50c3e1fc5b808f
+          surfaceAxis: XY
+        - label: East guide
+          min: 2.375, -2.375, -1.12
+          max: 2.5, 2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt11e749eeeee8c9fda888
+          surfaceAxis: XY
+        - label: Platform
+          min: -2.375, -2.375, -0.631905
+          max: 2.375, 2.375, -0.481905
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt766aa68b6a683ffa68ce
+          surfaceAxis: XY
+        - label: Well base
+          min: -2.375, -2.375, -1.12
+          max: 2.375, 2.375, -1.07
+          color: '#232323'
+      - parts:
+        - label: North lip
+          min: -2.5, 2.375, -1.12
+          max: 2.5, 2.5, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt064a9d15afa25c08350a
+          surfaceAxis: XY
+        - label: South lip
+          min: -2.5, -2.5, -1.12
+          max: 2.5, -2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArtd6af2dd9a97b5cb1e8a1
+          surfaceAxis: XY
+        - label: West guide
+          min: -2.5, -2.375, -1.12
+          max: -2.375, 2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt2ad70a50c3e1fc5b808f
+          surfaceAxis: XY
+        - label: East guide
+          min: 2.375, -2.375, -1.12
+          max: 2.5, 2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt12235139705d4283c9e5
+          surfaceAxis: XY
+        - label: Platform
+          min: -2.375, -2.375, -0.675714
+          max: 2.375, 2.375, -0.525714
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt71bf2f39972087299ef7
+          surfaceAxis: XY
+        - label: Well base
+          min: -2.375, -2.375, -1.12
+          max: 2.375, 2.375, -1.07
+          color: '#232323'
+      - parts:
+        - label: North lip
+          min: -2.5, 2.375, -1.12
+          max: 2.5, 2.5, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt064a9d15afa25c08350a
+          surfaceAxis: XY
+        - label: South lip
+          min: -2.5, -2.5, -1.12
+          max: 2.5, -2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt82cfd24abb8841e92d3b
+          surfaceAxis: XY
+        - label: West guide
+          min: -2.5, -2.375, -1.12
+          max: -2.375, 2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt2ad70a50c3e1fc5b808f
+          surfaceAxis: XY
+        - label: East guide
+          min: 2.375, -2.375, -1.12
+          max: 2.5, 2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArtb17e24ec6ef6f1cf6878
+          surfaceAxis: XY
+        - label: Platform
+          min: -2.375, -2.375, -0.719524
+          max: 2.375, 2.375, -0.569524
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArtca80d19f8ddcfe069eeb
+          surfaceAxis: XY
+        - label: Well base
+          min: -2.375, -2.375, -1.12
+          max: 2.375, 2.375, -1.07
+          color: '#232323'
+      - parts:
+        - label: North lip
+          min: -2.5, 2.375, -1.12
+          max: 2.5, 2.5, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt064a9d15afa25c08350a
+          surfaceAxis: XY
+        - label: South lip
+          min: -2.5, -2.5, -1.12
+          max: 2.5, -2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt33af1a6b572c0d178a0f
+          surfaceAxis: XY
+        - label: West guide
+          min: -2.5, -2.375, -1.12
+          max: -2.375, 2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt2ad70a50c3e1fc5b808f
+          surfaceAxis: XY
+        - label: East guide
+          min: 2.375, -2.375, -1.12
+          max: 2.5, 2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArtdf9c123bf4d709e76d78
+          surfaceAxis: XY
+        - label: Platform
+          min: -2.375, -2.375, -0.763333
+          max: 2.375, 2.375, -0.613333
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt6f594a59a6c41b2c2891
+          surfaceAxis: XY
+        - label: Well base
+          min: -2.375, -2.375, -1.12
+          max: 2.375, 2.375, -1.07
+          color: '#232323'
+      - parts:
+        - label: North lip
+          min: -2.5, 2.375, -1.12
+          max: 2.5, 2.5, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt064a9d15afa25c08350a
+          surfaceAxis: XY
+        - label: South lip
+          min: -2.5, -2.5, -1.12
+          max: 2.5, -2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt19c771b0d036b6715db9
+          surfaceAxis: XY
+        - label: West guide
+          min: -2.5, -2.375, -1.12
+          max: -2.375, 2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt2ad70a50c3e1fc5b808f
+          surfaceAxis: XY
+        - label: East guide
+          min: 2.375, -2.375, -1.12
+          max: 2.5, 2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt80f06bb69f0e723e0d46
+          surfaceAxis: XY
+        - label: Platform
+          min: -2.375, -2.375, -0.807143
+          max: 2.375, 2.375, -0.657143
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArte460a3c5fb39f28631b5
+          surfaceAxis: XY
+        - label: Well base
+          min: -2.375, -2.375, -1.12
+          max: 2.375, 2.375, -1.07
+          color: '#232323'
+      - parts:
+        - label: North lip
+          min: -2.5, 2.375, -1.12
+          max: 2.5, 2.5, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt064a9d15afa25c08350a
+          surfaceAxis: XY
+        - label: South lip
+          min: -2.5, -2.5, -1.12
+          max: 2.5, -2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArteedf6e9789c811c0739a
+          surfaceAxis: XY
+        - label: West guide
+          min: -2.5, -2.375, -1.12
+          max: -2.375, 2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt2ad70a50c3e1fc5b808f
+          surfaceAxis: XY
+        - label: East guide
+          min: 2.375, -2.375, -1.12
+          max: 2.5, 2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt3f6dea910111507ddbe7
+          surfaceAxis: XY
+        - label: Platform
+          min: -2.375, -2.375, -0.850952
+          max: 2.375, 2.375, -0.700952
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt0f9fefa3e6d671e08a5d
+          surfaceAxis: XY
+        - label: Well base
+          min: -2.375, -2.375, -1.12
+          max: 2.375, 2.375, -1.07
+          color: '#232323'
+      - parts:
+        - label: North lip
+          min: -2.5, 2.375, -1.12
+          max: 2.5, 2.5, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt064a9d15afa25c08350a
+          surfaceAxis: XY
+        - label: South lip
+          min: -2.5, -2.5, -1.12
+          max: 2.5, -2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt87bf7e3d95d52da51bbe
+          surfaceAxis: XY
+        - label: West guide
+          min: -2.5, -2.375, -1.12
+          max: -2.375, 2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt2ad70a50c3e1fc5b808f
+          surfaceAxis: XY
+        - label: East guide
+          min: 2.375, -2.375, -1.12
+          max: 2.5, 2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt6ccf2090f6854ab87882
+          surfaceAxis: XY
+        - label: Platform
+          min: -2.375, -2.375, -0.894762
+          max: 2.375, 2.375, -0.744762
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt449ce6920c9142e52ead
+          surfaceAxis: XY
+        - label: Well base
+          min: -2.375, -2.375, -1.12
+          max: 2.375, 2.375, -1.07
+          color: '#232323'
+      - parts:
+        - label: North lip
+          min: -2.5, 2.375, -1.12
+          max: 2.5, 2.5, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt064a9d15afa25c08350a
+          surfaceAxis: XY
+        - label: South lip
+          min: -2.5, -2.5, -1.12
+          max: 2.5, -2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArtb9292e75f68adb55dc88
+          surfaceAxis: XY
+        - label: West guide
+          min: -2.5, -2.375, -1.12
+          max: -2.375, 2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt2ad70a50c3e1fc5b808f
+          surfaceAxis: XY
+        - label: East guide
+          min: 2.375, -2.375, -1.12
+          max: 2.5, 2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt6ad23c2ac4ecad3c63dd
+          surfaceAxis: XY
+        - label: Platform
+          min: -2.375, -2.375, -0.938571
+          max: 2.375, 2.375, -0.788571
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArtd2d4a34a018abd90c125
+          surfaceAxis: XY
+        - label: Well base
+          min: -2.375, -2.375, -1.12
+          max: 2.375, 2.375, -1.07
+          color: '#232323'
+      - parts:
+        - label: North lip
+          min: -2.5, 2.375, -1.12
+          max: 2.5, 2.5, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt064a9d15afa25c08350a
+          surfaceAxis: XY
+        - label: South lip
+          min: -2.5, -2.5, -1.12
+          max: 2.5, -2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt024ed1eeafb0e7094c9b
+          surfaceAxis: XY
+        - label: West guide
+          min: -2.5, -2.375, -1.12
+          max: -2.375, 2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt2ad70a50c3e1fc5b808f
+          surfaceAxis: XY
+        - label: East guide
+          min: 2.375, -2.375, -1.12
+          max: 2.5, 2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArtb1e7182510907e7b5e70
+          surfaceAxis: XY
+        - label: Platform
+          min: -2.375, -2.375, -0.982381
+          max: 2.375, 2.375, -0.832381
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt814a69e10008cfdf6f87
+          surfaceAxis: XY
+        - label: Well base
+          min: -2.375, -2.375, -1.12
+          max: 2.375, 2.375, -1.07
+          color: '#232323'
+      - parts:
+        - label: North lip
+          min: -2.5, 2.375, -1.12
+          max: 2.5, 2.5, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt064a9d15afa25c08350a
+          surfaceAxis: XY
+        - label: South lip
+          min: -2.5, -2.5, -1.12
+          max: 2.5, -2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt1464fb39f08148a55c44
+          surfaceAxis: XY
+        - label: West guide
+          min: -2.5, -2.375, -1.12
+          max: -2.375, 2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt2ad70a50c3e1fc5b808f
+          surfaceAxis: XY
+        - label: East guide
+          min: 2.375, -2.375, -1.12
+          max: 2.5, 2.375, 0
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt6e81b2ba791c34f9e66f
+          surfaceAxis: XY
+        - label: Platform
+          min: -2.375, -2.375, -1.02619
+          max: 2.375, 2.375, -0.87619
+          color: '#FFFFFF'
+          surface: CMU3DShipElevatorArt462d75c845dc71153986
+          surfaceAxis: XY
+        - label: Well base
+          min: -2.375, -2.375, -1.12
+          max: 2.375, 2.375, -1.07
+          color: '#232323'
+  parts: *id001
+  description: Five-tile painted footprint. Inferred .125 tile guides and .15 thick deck traveling .92 tile within
+    the story. Stock 21-frame motion in each direction. Only the visible floor slab opens.
+- type: cmu3DSurface
+  id: CMU3DShipElevatorArt064a9d15afa25c08350a
+  atlasIndex: 47550
+  texture: /Textures/CMU14/ThreeD/ShipElevators/CMU3DShipElevatorArt064a9d15afa25c08350a.png
+- type: cmu3DSurface
+  id: CMU3DShipElevatorArt33c27b3946f1564ba43a
+  atlasIndex: 47551
+  texture: /Textures/CMU14/ThreeD/ShipElevators/CMU3DShipElevatorArt33c27b3946f1564ba43a.png
+- type: cmu3DSurface
+  id: CMU3DShipElevatorArt2ad70a50c3e1fc5b808f
+  atlasIndex: 47552
+  texture: /Textures/CMU14/ThreeD/ShipElevators/CMU3DShipElevatorArt2ad70a50c3e1fc5b808f.png
+- type: cmu3DSurface
+  id: CMU3DShipElevatorArt247cbc0e4eaf6012d59d
+  atlasIndex: 47553
+  texture: /Textures/CMU14/ThreeD/ShipElevators/CMU3DShipElevatorArt247cbc0e4eaf6012d59d.png
+- type: cmu3DSurface
+  id: CMU3DShipElevatorArt462d75c845dc71153986
+  atlasIndex: 47554
+  texture: /Textures/CMU14/ThreeD/ShipElevators/CMU3DShipElevatorArt462d75c845dc71153986.png
+- type: cmu3DSurface
+  id: CMU3DShipElevatorArt1464fb39f08148a55c44
+  atlasIndex: 47555
+  texture: /Textures/CMU14/ThreeD/ShipElevators/CMU3DShipElevatorArt1464fb39f08148a55c44.png
+- type: cmu3DSurface
+  id: CMU3DShipElevatorArt6e81b2ba791c34f9e66f
+  atlasIndex: 47556
+  texture: /Textures/CMU14/ThreeD/ShipElevators/CMU3DShipElevatorArt6e81b2ba791c34f9e66f.png
+- type: cmu3DSurface
+  id: CMU3DShipElevatorArt024ed1eeafb0e7094c9b
+  atlasIndex: 47557
+  texture: /Textures/CMU14/ThreeD/ShipElevators/CMU3DShipElevatorArt024ed1eeafb0e7094c9b.png
+- type: cmu3DSurface
+  id: CMU3DShipElevatorArtb1e7182510907e7b5e70
+  atlasIndex: 47558
+  texture: /Textures/CMU14/ThreeD/ShipElevators/CMU3DShipElevatorArtb1e7182510907e7b5e70.png
+- type: cmu3DSurface
+  id: CMU3DShipElevatorArt814a69e10008cfdf6f87
+  atlasIndex: 47559
+  texture: /Textures/CMU14/ThreeD/ShipElevators/CMU3DShipElevatorArt814a69e10008cfdf6f87.png
+- type: cmu3DSurface
+  id: CMU3DShipElevatorArtb9292e75f68adb55dc88
+  atlasIndex: 47560
+  texture: /Textures/CMU14/ThreeD/ShipElevators/CMU3DShipElevatorArtb9292e75f68adb55dc88.png
+- type: cmu3DSurface
+  id: CMU3DShipElevatorArt6ad23c2ac4ecad3c63dd
+  atlasIndex: 47561
+  texture: /Textures/CMU14/ThreeD/ShipElevators/CMU3DShipElevatorArt6ad23c2ac4ecad3c63dd.png
+- type: cmu3DSurface
+  id: CMU3DShipElevatorArtd2d4a34a018abd90c125
+  atlasIndex: 47562
+  texture: /Textures/CMU14/ThreeD/ShipElevators/CMU3DShipElevatorArtd2d4a34a018abd90c125.png
+- type: cmu3DSurface
+  id: CMU3DShipElevatorArt87bf7e3d95d52da51bbe
+  atlasIndex: 47563
+  texture: /Textures/CMU14/ThreeD/ShipElevators/CMU3DShipElevatorArt87bf7e3d95d52da51bbe.png
+- type: cmu3DSurface
+  id: CMU3DShipElevatorArt6ccf2090f6854ab87882
+  atlasIndex: 47564
+  texture: /Textures/CMU14/ThreeD/ShipElevators/CMU3DShipElevatorArt6ccf2090f6854ab87882.png
+- type: cmu3DSurface
+  id: CMU3DShipElevatorArt449ce6920c9142e52ead
+  atlasIndex: 47565
+  texture: /Textures/CMU14/ThreeD/ShipElevators/CMU3DShipElevatorArt449ce6920c9142e52ead.png
+- type: cmu3DSurface
+  id: CMU3DShipElevatorArteedf6e9789c811c0739a
+  atlasIndex: 47566
+  texture: /Textures/CMU14/ThreeD/ShipElevators/CMU3DShipElevatorArteedf6e9789c811c0739a.png
+- type: cmu3DSurface
+  id: CMU3DShipElevatorArt3f6dea910111507ddbe7
+  atlasIndex: 47567
+  texture: /Textures/CMU14/ThreeD/ShipElevators/CMU3DShipElevatorArt3f6dea910111507ddbe7.png
+- type: cmu3DSurface
+  id: CMU3DShipElevatorArt0f9fefa3e6d671e08a5d
+  atlasIndex: 47568
+  texture: /Textures/CMU14/ThreeD/ShipElevators/CMU3DShipElevatorArt0f9fefa3e6d671e08a5d.png
+- type: cmu3DSurface
+  id: CMU3DShipElevatorArt19c771b0d036b6715db9
+  atlasIndex: 47569
+  texture: /Textures/CMU14/ThreeD/ShipElevators/CMU3DShipElevatorArt19c771b0d036b6715db9.png
+- type: cmu3DSurface
+  id: CMU3DShipElevatorArt80f06bb69f0e723e0d46
+  atlasIndex: 47570
+  texture: /Textures/CMU14/ThreeD/ShipElevators/CMU3DShipElevatorArt80f06bb69f0e723e0d46.png
+- type: cmu3DSurface
+  id: CMU3DShipElevatorArte460a3c5fb39f28631b5
+  atlasIndex: 47571
+  texture: /Textures/CMU14/ThreeD/ShipElevators/CMU3DShipElevatorArte460a3c5fb39f28631b5.png
+- type: cmu3DSurface
+  id: CMU3DShipElevatorArt33af1a6b572c0d178a0f
+  atlasIndex: 47572
+  texture: /Textures/CMU14/ThreeD/ShipElevators/CMU3DShipElevatorArt33af1a6b572c0d178a0f.png
+- type: cmu3DSurface
+  id: CMU3DShipElevatorArtdf9c123bf4d709e76d78
+  atlasIndex: 47573
+  texture: /Textures/CMU14/ThreeD/ShipElevators/CMU3DShipElevatorArtdf9c123bf4d709e76d78.png
+- type: cmu3DSurface
+  id: CMU3DShipElevatorArt6f594a59a6c41b2c2891
+  atlasIndex: 47574
+  texture: /Textures/CMU14/ThreeD/ShipElevators/CMU3DShipElevatorArt6f594a59a6c41b2c2891.png
+- type: cmu3DSurface
+  id: CMU3DShipElevatorArt82cfd24abb8841e92d3b
+  atlasIndex: 47575
+  texture: /Textures/CMU14/ThreeD/ShipElevators/CMU3DShipElevatorArt82cfd24abb8841e92d3b.png
+- type: cmu3DSurface
+  id: CMU3DShipElevatorArtb17e24ec6ef6f1cf6878
+  atlasIndex: 47576
+  texture: /Textures/CMU14/ThreeD/ShipElevators/CMU3DShipElevatorArtb17e24ec6ef6f1cf6878.png
+- type: cmu3DSurface
+  id: CMU3DShipElevatorArtca80d19f8ddcfe069eeb
+  atlasIndex: 47577
+  texture: /Textures/CMU14/ThreeD/ShipElevators/CMU3DShipElevatorArtca80d19f8ddcfe069eeb.png
+- type: cmu3DSurface
+  id: CMU3DShipElevatorArtd6af2dd9a97b5cb1e8a1
+  atlasIndex: 47578
+  texture: /Textures/CMU14/ThreeD/ShipElevators/CMU3DShipElevatorArtd6af2dd9a97b5cb1e8a1.png
+- type: cmu3DSurface
+  id: CMU3DShipElevatorArt12235139705d4283c9e5
+  atlasIndex: 47579
+  texture: /Textures/CMU14/ThreeD/ShipElevators/CMU3DShipElevatorArt12235139705d4283c9e5.png
+- type: cmu3DSurface
+  id: CMU3DShipElevatorArt71bf2f39972087299ef7
+  atlasIndex: 47580
+  texture: /Textures/CMU14/ThreeD/ShipElevators/CMU3DShipElevatorArt71bf2f39972087299ef7.png
+- type: cmu3DSurface
+  id: CMU3DShipElevatorArtc076221feb5e928c067f
+  atlasIndex: 47581
+  texture: /Textures/CMU14/ThreeD/ShipElevators/CMU3DShipElevatorArtc076221feb5e928c067f.png
+- type: cmu3DSurface
+  id: CMU3DShipElevatorArt11e749eeeee8c9fda888
+  atlasIndex: 47582
+  texture: /Textures/CMU14/ThreeD/ShipElevators/CMU3DShipElevatorArt11e749eeeee8c9fda888.png
+- type: cmu3DSurface
+  id: CMU3DShipElevatorArt766aa68b6a683ffa68ce
+  atlasIndex: 47583
+  texture: /Textures/CMU14/ThreeD/ShipElevators/CMU3DShipElevatorArt766aa68b6a683ffa68ce.png
+- type: cmu3DSurface
+  id: CMU3DShipElevatorArt2e972230c65e6a6f2367
+  atlasIndex: 47584
+  texture: /Textures/CMU14/ThreeD/ShipElevators/CMU3DShipElevatorArt2e972230c65e6a6f2367.png
+- type: cmu3DSurface
+  id: CMU3DShipElevatorArtd00cde76e7111d58c87c
+  atlasIndex: 47585
+  texture: /Textures/CMU14/ThreeD/ShipElevators/CMU3DShipElevatorArtd00cde76e7111d58c87c.png
+- type: cmu3DSurface
+  id: CMU3DShipElevatorArt2154798b23e34b7e4e0a
+  atlasIndex: 47586
+  texture: /Textures/CMU14/ThreeD/ShipElevators/CMU3DShipElevatorArt2154798b23e34b7e4e0a.png
+- type: cmu3DSurface
+  id: CMU3DShipElevatorArt5d263ef864777db8f7c9
+  atlasIndex: 47587
+  texture: /Textures/CMU14/ThreeD/ShipElevators/CMU3DShipElevatorArt5d263ef864777db8f7c9.png
+- type: cmu3DSurface
+  id: CMU3DShipElevatorArt2d6c86c291f8b426dc39
+  atlasIndex: 47588
+  texture: /Textures/CMU14/ThreeD/ShipElevators/CMU3DShipElevatorArt2d6c86c291f8b426dc39.png
+- type: cmu3DSurface
+  id: CMU3DShipElevatorArtf901e4c10c4c29337cc5
+  atlasIndex: 47589
+  texture: /Textures/CMU14/ThreeD/ShipElevators/CMU3DShipElevatorArtf901e4c10c4c29337cc5.png
+- type: cmu3DSurface
+  id: CMU3DShipElevatorArtd648e6f8bdc0cfe5c6d4
+  atlasIndex: 47590
+  texture: /Textures/CMU14/ThreeD/ShipElevators/CMU3DShipElevatorArtd648e6f8bdc0cfe5c6d4.png
+- type: cmu3DSurface
+  id: CMU3DShipElevatorArtf3dfba5d906f35794c8f
+  atlasIndex: 47591
+  texture: /Textures/CMU14/ThreeD/ShipElevators/CMU3DShipElevatorArtf3dfba5d906f35794c8f.png
+- type: cmu3DSurface
+  id: CMU3DShipElevatorArt210db83a79b3d8e654f3
+  atlasIndex: 47592
+  texture: /Textures/CMU14/ThreeD/ShipElevators/CMU3DShipElevatorArt210db83a79b3d8e654f3.png
+- type: cmu3DSurface
+  id: CMU3DShipElevatorArtd714940cf3cf01b1df8f
+  atlasIndex: 47593
+  texture: /Textures/CMU14/ThreeD/ShipElevators/CMU3DShipElevatorArtd714940cf3cf01b1df8f.png
+- type: cmu3DSurface
+  id: CMU3DShipElevatorArt27e4586f53d9284d1cb5
+  atlasIndex: 47594
+  texture: /Textures/CMU14/ThreeD/ShipElevators/CMU3DShipElevatorArt27e4586f53d9284d1cb5.png
+- type: cmu3DSurface
+  id: CMU3DShipElevatorArt61f81a2b85b9c899dc2e
+  atlasIndex: 47595
+  texture: /Textures/CMU14/ThreeD/ShipElevators/CMU3DShipElevatorArt61f81a2b85b9c899dc2e.png
+- type: cmu3DSurface
+  id: CMU3DShipElevatorArt18fcfbdbbabc52ba28fb
+  atlasIndex: 47596
+  texture: /Textures/CMU14/ThreeD/ShipElevators/CMU3DShipElevatorArt18fcfbdbbabc52ba28fb.png
+- type: cmu3DSurface
+  id: CMU3DShipElevatorArt370a0200cf26a746b57f
+  atlasIndex: 47597
+  texture: /Textures/CMU14/ThreeD/ShipElevators/CMU3DShipElevatorArt370a0200cf26a746b57f.png
+- type: cmu3DSurface
+  id: CMU3DShipElevatorArt00adce3e8da9c2a97fa9
+  atlasIndex: 47598
+  texture: /Textures/CMU14/ThreeD/ShipElevators/CMU3DShipElevatorArt00adce3e8da9c2a97fa9.png
+- type: cmu3DSurface
+  id: CMU3DShipElevatorArtc1dbc79900f158b2bcde
+  atlasIndex: 47599
+  texture: /Textures/CMU14/ThreeD/ShipElevators/CMU3DShipElevatorArtc1dbc79900f158b2bcde.png
+- type: cmu3DSurface
+  id: CMU3DShipElevatorArt44633b2817b79822a125
+  atlasIndex: 47600
+  texture: /Textures/CMU14/ThreeD/ShipElevators/CMU3DShipElevatorArt44633b2817b79822a125.png
+- type: cmu3DSurface
+  id: CMU3DShipElevatorArt7dc47ee626c1988480cf
+  atlasIndex: 47601
+  texture: /Textures/CMU14/ThreeD/ShipElevators/CMU3DShipElevatorArt7dc47ee626c1988480cf.png
+- type: cmu3DSurface
+  id: CMU3DShipElevatorArt70785d109c473c6496e0
+  atlasIndex: 47602
+  texture: /Textures/CMU14/ThreeD/ShipElevators/CMU3DShipElevatorArt70785d109c473c6496e0.png
+- type: cmu3DSurface
+  id: CMU3DShipElevatorArtad6b0e5b9f3c67f522ee
+  atlasIndex: 47603
+  texture: /Textures/CMU14/ThreeD/ShipElevators/CMU3DShipElevatorArtad6b0e5b9f3c67f522ee.png
+- type: cmu3DSurface
+  id: CMU3DShipElevatorArt4c36ce26b2a713bce481
+  atlasIndex: 47604
+  texture: /Textures/CMU14/ThreeD/ShipElevators/CMU3DShipElevatorArt4c36ce26b2a713bce481.png
+- type: cmu3DSurface
+  id: CMU3DShipElevatorArt630954464c1eae3cbe8b
+  atlasIndex: 47605
+  texture: /Textures/CMU14/ThreeD/ShipElevators/CMU3DShipElevatorArt630954464c1eae3cbe8b.png
+- type: cmu3DSurface
+  id: CMU3DShipElevatorArtfff1932c48de94a9ca53
+  atlasIndex: 47606
+  texture: /Textures/CMU14/ThreeD/ShipElevators/CMU3DShipElevatorArtfff1932c48de94a9ca53.png
+- type: cmu3DSurface
+  id: CMU3DShipElevatorArt4dbedf79d06bf77e83b4
+  atlasIndex: 47607
+  texture: /Textures/CMU14/ThreeD/ShipElevators/CMU3DShipElevatorArt4dbedf79d06bf77e83b4.png
+- type: cmu3DSurface
+  id: CMU3DShipElevatorArt8eb2ce4bb1c54668c603
+  atlasIndex: 47608
+  texture: /Textures/CMU14/ThreeD/ShipElevators/CMU3DShipElevatorArt8eb2ce4bb1c54668c603.png
+- type: cmu3DSurface
+  id: CMU3DShipElevatorArt8eed049b9c1603d9038f
+  atlasIndex: 47609
+  texture: /Textures/CMU14/ThreeD/ShipElevators/CMU3DShipElevatorArt8eed049b9c1603d9038f.png
+- type: cmu3DSurface
+  id: CMU3DShipElevatorArte856e1c1c73fb8a9833e
+  atlasIndex: 47610
+  texture: /Textures/CMU14/ThreeD/ShipElevators/CMU3DShipElevatorArte856e1c1c73fb8a9833e.png
+- type: cmu3DSurface
+  id: CMU3DShipElevatorArtd6a56a67a9f96545b9b7
+  atlasIndex: 47611
+  texture: /Textures/CMU14/ThreeD/ShipElevators/CMU3DShipElevatorArtd6a56a67a9f96545b9b7.png
+- type: cmu3DSurface
+  id: CMU3DShipElevatorArt170c69bc66aaec1bd205
+  atlasIndex: 47612
+  texture: /Textures/CMU14/ThreeD/ShipElevators/CMU3DShipElevatorArt170c69bc66aaec1bd205.png
+- type: cmu3DSurface
+  id: CMU3DShipElevatorArt7c4750edd2fa38fc4080
+  atlasIndex: 47613
+  texture: /Textures/CMU14/ThreeD/ShipElevators/CMU3DShipElevatorArt7c4750edd2fa38fc4080.png
+- type: cmu3DSurface
+  id: CMU3DShipElevatorArt75b43e173db4d57a9c2d
+  atlasIndex: 47614
+  texture: /Textures/CMU14/ThreeD/ShipElevators/CMU3DShipElevatorArt75b43e173db4d57a9c2d.png
+- type: cmu3DSurface
+  id: CMU3DShipElevatorArt27ee158c42ddba8fff9e
+  atlasIndex: 47615
+  texture: /Textures/CMU14/ThreeD/ShipElevators/CMU3DShipElevatorArt27ee158c42ddba8fff9e.png
+- type: cmu3DSurface
+  id: CMU3DShipElevatorArtb71ab86d513bfe5ee181
+  atlasIndex: 47616
+  texture: /Textures/CMU14/ThreeD/ShipElevators/CMU3DShipElevatorArtb71ab86d513bfe5ee181.png
+- type: cmu3DSurface
+  id: CMU3DShipElevatorArt19e00210970a1eb2f9ef
+  atlasIndex: 47617
+  texture: /Textures/CMU14/ThreeD/ShipElevators/CMU3DShipElevatorArt19e00210970a1eb2f9ef.png
+- type: cmu3DSurface
+  id: CMU3DShipElevatorArt9dbc542716ee5aa7aa90
+  atlasIndex: 47618
+  texture: /Textures/CMU14/ThreeD/ShipElevators/CMU3DShipElevatorArt9dbc542716ee5aa7aa90.png
+- type: cmu3DSurface
+  id: CMU3DShipElevatorArta7a7fba0d99abefb6db4
+  atlasIndex: 47619
+  texture: /Textures/CMU14/ThreeD/ShipElevators/CMU3DShipElevatorArta7a7fba0d99abefb6db4.png
+- type: cmu3DSurface
+  id: CMU3DShipElevatorArt6331e1bfad5b1a686867
+  atlasIndex: 47620
+  texture: /Textures/CMU14/ThreeD/ShipElevators/CMU3DShipElevatorArt6331e1bfad5b1a686867.png
+- type: cmu3DSurface
+  id: CMU3DShipElevatorArtc3a71efdabc743cb11d4
+  atlasIndex: 47621
+  texture: /Textures/CMU14/ThreeD/ShipElevators/CMU3DShipElevatorArtc3a71efdabc743cb11d4.png

@@ -41,7 +41,7 @@ public abstract partial class SharedMycotoxinSystem : EntitySystem
 
     private void OnStartCollide(Entity<MycotoxinInjectorComponent> ent, ref StartCollideEvent args)
     {
-        if (!CanExposeTarget(args.OtherEntity))
+        if (!CanExposeTarget(ent, args.OtherEntity))
             return;
         ent.Comp.ContactedEntities.Add(args.OtherEntity);
     }
@@ -51,7 +51,7 @@ public abstract partial class SharedMycotoxinSystem : EntitySystem
         ent.Comp.ContactedEntities.Remove(args.OtherEntity);
     }
 
-    private bool CanExposeTarget(EntityUid target)
+    private bool CanExposeTarget(Entity<MycotoxinInjectorComponent> source, EntityUid target)
     {
         if (!HasComp<Content.Shared.Mobs.Components.MobStateComponent>(target))
             return false;
@@ -62,6 +62,9 @@ public abstract partial class SharedMycotoxinSystem : EntitySystem
         if (!HasComp<InfectableComponent>(target))
             return false;
         if (HasComp<VictimInfectedComponent>(target))
+            return false;
+        if (_hive.IsAllyOfHive(target, _hive.GetHive(source.Owner)) ||
+            source.Comp.Sporecaster is { } caster && _hive.IsAllyOfHive(target, _hive.GetHive(caster)))
             return false;
         return true;
     }
@@ -124,7 +127,7 @@ public abstract partial class SharedMycotoxinSystem : EntitySystem
             {
                 if (!injector.AffectsDead && _mobState.IsDead(victim))
                     continue;
-                if (!CanExposeTarget(victim))
+                if (!CanExposeTarget((uid, injector), victim))
                     continue;
 
                 if (injector.Sporecaster is { } caster && IsOnCasterTile(victim, caster))
@@ -192,6 +195,12 @@ public abstract partial class SharedMycotoxinSystem : EntitySystem
     {
         if (exposure.Infected)
             return;
+
+        if (_hive.IsAllyOfHive(victim, exposure.SourceHive))
+        {
+            RemCompDeferred<MycotoxinExposureComponent>(victim);
+            return;
+        }
 
         exposure.Exposure -= exposure.DepletionPerTick;
 

@@ -1,6 +1,6 @@
 import {OrbitCamera, clamp, color} from './math.js';
 import {Renderer} from './renderer.js';
-import {buildEntityGeometry, structural} from './region-geometry.js';
+import {buildEntityGeometry, entityParts, structural} from './region-geometry.js';
 import {FloatBuffer} from './float-buffer.js';
 import {appendTile} from './terrain.js';
 import {referenceFrame, barricadeReference} from './reference.js';
@@ -78,12 +78,15 @@ function rebuild() {
             color(tileColor(tile)), palette.allowRotationMirror === true);
         tileCount++;
     }
-    const geometry = buildEntityGeometry(inRegion(state.entityIndex, center, radius + 2, state.floor),
+    // CMU14 prior: const geometry = buildEntityGeometry(inRegion(state.entityIndex, center, radius + 2, state.floor),
+    const geometry = buildEntityGeometry(inRegion(state.entityIndex, center, radius + state.decalReach, state.floor),
         state.models, state.scene.geometryVariants, state.renderer.surfaces, {
             center, radius, showKinds: new Set(['exact', 'inherited', 'unmapped'].filter(showKind)),
             cutaway: $('cutaway').checked, maxHeight: Number($('wall-height').value), focusLevel: state.floor,
         });
     const {values, rounded, cylinders, wedges, reverseWedges, slanted, foliage, exact, inherited, unmapped, solidCount} = geometry;
+    state.renderer.outdoor = geometry.outdoor;
+    state.outdoorAnimated = geometry.outdoor.some(({entity,model}) => model.liquidCornerFrames || entity.outdoorPresentation === 'source atmosphere');
     state.renderer.setGeometry(values, rounded, cylinders, wedges, reverseWedges, slanted, foliage);
     state.renderer.terrain.setGeometry(terrain.finish());
     state.needsDraw = true;
@@ -158,17 +161,40 @@ function chooseEntity(entity) {
     if (!entity) { state.referenceToken++; return; }
     const model = state.models.get(entity.modelId);
     const kind = entity._kind;
-    $('selection-status').textContent = kind === 'exact' ? `${model?.status || 'draft'} / authored` : kind === 'inherited' ? 'DRAFT / INHERITED CANDIDATE' : entity.unsupportedState ? 'UNRESOLVED APPEARANCE' : 'MISSING ART';
+    $('selection-status').textContent = entity.matchKind === 'scenery-preview' ? 'SEEDED SCENERY PREVIEW' :
+        kind === 'exact' ? `${model?.status || 'draft'} / authored` : kind === 'inherited' ? 'DRAFT / INHERITED CANDIDATE' : entity.unsupportedState ? 'UNRESOLVED APPEARANCE' : 'MISSING ART';
     $('selection-title').textContent = entity.zStair ? 'Inter-floor stairs' : model?.label || (entity.unsupportedState ? 'Unresolved object state' : 'Unmodeled object');
     $('selection-prototype').textContent = entity.prototype;
-    $('selection-id').textContent = `${entity.id} · level ${entityLevel(entity)}`;
+    const identity = entity.decalIndex
+        ? `Decal ${entity.decalIndex[2]} · chunk ${entity.decalIndex.slice(0,2).join(', ')}`
+        : entity.id;
+    $('selection-id').textContent = `${identity} · level ${entityLevel(entity)}`;
     $('selection-position').textContent = entity.position.map(value => Number(value).toFixed(2)).join(', ');
     $('selection-model').textContent = model?.id || entity.modelId || (entity.unsupportedState ? 'No model selected for this state' : 'No authored model');
-    $('selection-parts').textContent = model ? String((state.scene.geometryVariants?.[entity.geometryKey] || model.parts)?.length || 0) : 'Placeholder only';
+    const parts = entityParts(entity, model, state.scene.geometryVariants, state.entities);
+    $('selection-parts').textContent = model ? String(parts?.length || 0) : 'Placeholder only';
     let note = kind === 'exact' ? 'Draft geometry linked to this prototype. Silhouette, dimensions, and gameplay states still need review.' :
         kind === 'inherited' ? 'Model selected through prototype inheritance. This is a candidate, not a verified visual match.' :
             'The muted marker locates an object with no assigned model. Its shape and size do not represent the source sprite.';
-    if ((entity.spriteOverride && !entity.spriteState && !entity.reagentTankPose) || (entity.unappliedStateComponents ?? entity.stateOverrideComponents)?.length)
+    if (entity.sharedUtilityGrille != null && parts?.length === 0)
+        note = `This vent shares the grille on utility mount #${entity.sharedUtilityGrille}.`;
+    if (entity.outdoorPresentation === 'source atmosphere')
+        note = 'The live smoke sprite supplies the animation and opacity. The region preview shows its four source frames on a camera-facing plane.';
+    if (entity.outdoorPresentation === 'saved sprite layer')
+        note = 'This saved web displays the spiderling layer from effects.rsi on the floor.';
+    if (entity.outdoorPresentation === 'saved puddle sprite')
+        note = 'The saved layers show the puddle before simulation. During a round its solution controls volume, color, and smoothing.';
+    if (entity.outdoorPresentation === 'saved garden flamingo')
+        note = 'This planter instance stores a directional garden flamingo sprite and its own offset.';
+    if (entity.outdoorPresentation === 'unshaded mushroom caps')
+        note = 'The source layer is unshaded. The live point light supplies the surrounding green illumination.';
+    if (entity.outdoorPresentation === 'mapped floor decal')
+        note = 'The map prototype selects this floor layer’s state, direction, tint, and offset.';
+    if (entity.outdoorPresentation === 'saved flora decal' || entity.outdoorPresentation === 'saved grid decal')
+        note = 'The grid stores this decal’s position, rotation and tint.';
+    if (model?.liquidCornerFrames)
+        note = model.animatedCornerBase ? 'The four wall corners use their connected RSI states and frame delays.' : 'Four connected source corners animate on the floor using the RSI frame delays.';
+    if ((entity.spriteOverride && !entity.spriteState && !entity.reagentTankPose && !entity.outdoorPresentation) || (entity.unappliedStateComponents ?? entity.stateOverrideComponents)?.length)
         note += ' Saved sprite or state overrides are present and are not applied to this model.';
     if (entity.zStair) note = 'Continuous stair flight fitted between the two landings. The camera preserves the game’s stair crossing and jump height.';
     if (entity.spriteState) note += ` Source state: ${entity.spriteState}; saved study frame ${(entity.spriteFrame ?? 0) + 1}.`;
@@ -176,7 +202,9 @@ function chooseEntity(entity) {
     if (entity.floorCladding) note += ` Wheels rest on floor grate ${entity.floorCladding.entity} at ${entity.floorCladding.height.toFixed(3)} tiles.`;
     if (entity.doorState) note += ` Door pose: ${entity.doorState}.`;
     if (typeof entity.folded === 'boolean') note += ` Fold pose: ${entity.folded ? 'folded' : 'unfolded'}.`;
-    if (entity.randomSpriteState) note += ` Selected random sprite: ${entity.randomSpriteState}.`;
+    if (entity.matchKind === 'scenery-preview')
+        note = `Preview seed ${entity.sceneryPreviewSeed} selected ${entity.randomSpriteState}. The game chooses the appearance at runtime.`;
+    else if (entity.randomSpriteState) note += ` Selected random sprite: ${entity.randomSpriteState}.`;
     if (entity.unsupportedState) note += ` ${entity.unsupportedState}. An amber marker shows its saved position.`;
     if (entity.support)
         note += ` Rests on support entity ${entity.support.entity} at ${entity.support.height.toFixed(2)} tiles.`;
@@ -376,10 +404,14 @@ async function loadScene() {
             models = (await modelResponse.json()).models;
         }
         const entries = Array.isArray(models) ? models : Object.entries(models || {}).map(([id, model]) => ({id, ...model}));
-        state.models = new Map(entries.map(model => [model.id, model]));
+        const {decalModels} = await import('./grid-decals.js');
+        state.models = new Map([...entries.map(model => [model.id, model]), ...decalModels(scene.sourceDecals || {})]);
+        // CMU14 - index cells contain decal centers. Include the longest half-diagonal.
+        state.decalReach = Object.values(scene.sourceDecals || {}).reduce(
+            (reach, art) => Math.max(reach, Math.hypot(...art.size)/64), 2);
         state.entities = scene.instances.filter(entity => Array.isArray(entity.position) && entity.position.length === 3 && entity.position.every(Number.isFinite))
             .map((entity, index) => ({...entity, _pickId: index + 1,
-                _kind: state.models.has(entity.modelId) ? (entity.matchKind === 'exact' ? 'exact' : 'inherited') : 'unmapped'}));
+                _kind: state.models.has(entity.modelId) ? (['exact', 'scenery-preview'].includes(entity.matchKind) ? 'exact' : 'inherited') : 'unmapped'}));
         if (state.entities.length >= 16777215) throw new Error('The scene exceeds the entity picking capacity. Export a smaller region.');
         $('loading-detail').textContent = `Indexing ${number(state.entities.length)} objects and ${number(scene.tiles.length)} terrain tiles…`;
         await new Promise(resolve => requestAnimationFrame(resolve));
@@ -408,7 +440,8 @@ async function loadScene() {
         state.renderer = new Renderer(canvas);
         $('loading-detail').textContent = 'Loading original floor materials…';
         await state.renderer.terrain.load(scene.tilePalette || {});
-        await state.renderer.loadSurfaces();
+        // CMU14 prior: await state.renderer.loadSurfaces(undefined, scene.sourceDecals, state.entities, state.models);
+        await state.renderer.loadSurfaces(undefined, scene.sourceDecals, state.entities, state.models, scene.geometryVariants);
         for (const model of state.models.values()) for (const part of model.parts) {
             if (part.surface && !state.renderer.surfaces.has(part.surface))
                 throw new Error(`Missing source artwork ${part.surface}; regenerate the model and surface exports.`);
@@ -494,7 +527,7 @@ $('clear-selection').addEventListener('click', () => chooseEntity(null));
 $('focus-selection').addEventListener('click', () => {
     if (!state.selected) return;
     const entity = state.selected, model = state.models.get(entity.modelId);
-    const parts = state.scene.geometryVariants?.[entity.geometryKey] || model?.parts;
+    const parts = entityParts(entity, model, state.scene.geometryVariants, state.entities);
     const height = $('cutaway').checked && (structural(entity) || model?.wallMounted) ? Number($('wall-height').value) : undefined;
     focusAt(entity.position, false, entityFocusPoint(entity, parts, height), entityLevel(entity));
     camera.distance = 7; state.needsDraw = true;
@@ -534,7 +567,11 @@ canvas.addEventListener('webglcontextlost', event => {
 canvas.addEventListener('webglcontextrestored', () => location.reload());
 window.addEventListener('pagehide', () => state.renderer?.dispose());
 
-function frame() {
+function frame(now) {
+    if (state.outdoorAnimated && Math.floor(now / 50) !== state.outdoorTick) {
+        state.outdoorTick = Math.floor(now / 50);
+        state.needsDraw = true;
+    }
     if (state.renderer && state.needsDraw && !state.renderer.gl.isContextLost()) {
         state.needsDraw = false;
         try { state.renderer.draw(camera); } catch (error) { $('error').hidden = false; $('error-message').textContent = error.message; }

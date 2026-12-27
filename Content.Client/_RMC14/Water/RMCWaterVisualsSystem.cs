@@ -16,6 +16,8 @@ using Robust.Shared.Physics.Events;
 using Robust.Shared.Prototypes;
 using Robust.Shared.Timing;
 using Robust.Shared.Utility;
+using Content.Shared.Buckle.Components; // CMU14
+using Content.Shared.CMU14.Boats; // CMU14
 
 namespace Content.Client._RMC14.Water;
 
@@ -100,7 +102,9 @@ public sealed partial class RMCWaterVisualsSystem : EntitySystem
         }
 
         visual.Water = water;
-        visual.TargetDepth = found && !covered && _water.CanSubmerge(uid) ? Math.Clamp(depth, 0, 32) : 0;
+        // CMU14: nobody sitting in a boat is sunk into the water.
+        var inBoat = TryComp<BuckleComponent>(uid, out var buckle) && HasComp<BoatSeatComponent>(buckle.BuckledTo);
+        visual.TargetDepth = found && !covered && !inBoat && _water.CanSubmerge(uid) ? Math.Clamp(depth, 0, 32) : 0;
         visual.NextSurfaceCheck = _timing.CurTime + TimeSpan.FromSeconds(0.1);
         return found;
     }

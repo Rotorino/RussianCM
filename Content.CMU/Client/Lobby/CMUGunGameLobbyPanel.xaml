@@ -1,0 +1,70 @@
+<lobby:CMUGunGameLobbyPanel xmlns="https://spacestation14.io"
+                            xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                            xmlns:lobby="clr-namespace:Content.Client.CMU14.Lobby"
+                            StyleClasses="CrtPanelTicked" HorizontalAlignment="Center" VerticalAlignment="Top">
+    <ScrollContainer HScrollEnabled="False" ReturnMeasure="True">
+        <BoxContainer Orientation="Vertical" SeparationOverride="10" Margin="14">
+            <BoxContainer Orientation="Horizontal" SeparationOverride="6">
+                <Label Text="{Loc 'cmu-gun-game-style-title'}" StyleClasses="LabelHeading"
+                       FontColorOverride="#A1E8E0" HorizontalExpand="True" ClipText="True" />
+                <Button Name="Music" Text="{Loc 'cmu-gun-game-music'}" />
+                <Button Name="Shuffle" Text="{Loc 'cmu-gun-game-style-shuffle'}" />
+                <Button Name="Reset" Text="{Loc 'cmu-gun-game-style-reset'}" />
+            </BoxContainer>
+            <BoxContainer Name="Body" Orientation="Horizontal" SeparationOverride="12">
+                <BoxContainer Name="Previews" Orientation="Vertical" SeparationOverride="8">
+                    <PanelContainer Name="HumanBay" VerticalExpand="True">
+                        <BoxContainer Orientation="Vertical" Margin="8" SeparationOverride="6">
+                            <Control VerticalExpand="True" RectClipContent="True">
+                                <lobby:CMUGunGamePreviewGrid />
+                                <SpriteView Name="Marine" Stretch="Fill" OverrideDirection="South" MouseFilter="Ignore" />
+                            </Control>
+                            <BoxContainer Orientation="Horizontal" SeparationOverride="4">
+                                <Button Name="TurnLeft" Text="&lt;" MinWidth="32" ToolTip="{Loc 'cmu-gun-game-style-left'}" />
+                                <Button Name="Spin" HorizontalExpand="True" />
+                                <Button Name="TurnRight" Text="&gt;" MinWidth="32" ToolTip="{Loc 'cmu-gun-game-style-right'}" />
+                            </BoxContainer>
+                        </BoxContainer>
+                    </PanelContainer>
+                    <PanelContainer Name="XenoBay">
+                        <TextureRect Name="Runner" Stretch="KeepAspectCentered" />
+                    </PanelContainer>
+                </BoxContainer>
+                <BoxContainer Name="Equipment" Orientation="Vertical" SeparationOverride="10">
+                    <BoxContainer Name="Gear" Orientation="Horizontal" SeparationOverride="5" />
+                    <PanelContainer StyleClasses="CrtDivider" />
+                    <BoxContainer Orientation="Horizontal" SeparationOverride="6">
+                        <Label Name="Selection" HorizontalExpand="True" FontColorOverride="#8BDED3" ClipText="True" />
+                        <Button Name="PreviousPage" Text="&lt;" MinWidth="32" ToolTip="{Loc 'cmu-gun-game-previous-page'}" />
+                        <Label Name="PageNumber" MinWidth="44" Align="Center" />
+                        <Button Name="NextPage" Text="&gt;" MinWidth="32" ToolTip="{Loc 'cmu-gun-game-next-page'}" />
+                    </BoxContainer>
+                    <GridContainer Name="Catalog" Columns="7" HSeparationOverride="5" VSeparationOverride="5" />
+                </BoxContainer>
+                <PanelContainer Name="PaintBay">
+                    <BoxContainer Orientation="Vertical" SeparationOverride="7" Margin="8">
+                        <BoxContainer Orientation="Horizontal" SeparationOverride="4">
+                            <Button Name="GearColor" Text="{Loc 'cmu-gun-game-gear-tint'}" HorizontalExpand="True" />
+                            <Button Name="XenoColor" Text="{Loc 'cmu-gun-game-look-xeno'}" HorizontalExpand="True" />
+                        </BoxContainer>
+                        <lobby:CMUGunGameColorWheel Name="Wheel" />
+                        <BoxContainer Orientation="Horizontal" SeparationOverride="6">
+                            <PanelContainer Name="Sample" SetWidth="30" />
+                            <LineEdit Name="Hex" HorizontalExpand="True" SelectAllOnFocus="True" />
+                        </BoxContainer>
+                        <GridContainer Name="Dyes" Columns="7" HSeparationOverride="3" VSeparationOverride="3" HorizontalAlignment="Center" />
+                    </BoxContainer>
+                </PanelContainer>
+            </BoxContainer>
+            <PanelContainer StyleClasses="CrtDivider" />
+            <GridContainer Name="Saved" Columns="6" HSeparationOverride="6" VSeparationOverride="6" HorizontalAlignment="Center" />
+            <BoxContainer Name="Editor" Orientation="Horizontal" Visible="False" SeparationOverride="6">
+                <LineEdit Name="OutfitName" HorizontalExpand="True" SelectAllOnFocus="True" PlaceHolder="{Loc 'cmu-gun-game-outfit-name'}" />
+                <Button Name="SaveOutfit" Text="{Loc 'cmu-gun-game-save'}" />
+                <Button Name="DeleteOutfit" Text="{Loc 'cmu-gun-game-delete'}" />
+                <Button Name="CancelEdit" Text="{Loc 'cmu-gun-game-cancel'}" />
+            </BoxContainer>
+            <Label Name="SaveError" Visible="False" Text="{Loc 'cmu-gun-game-save-error'}" FontColorOverride="#FF937E" />
+        </BoxContainer>
+    </ScrollContainer>
+</lobby:CMUGunGameLobbyPanel>

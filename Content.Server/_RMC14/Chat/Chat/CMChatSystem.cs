@@ -140,6 +140,7 @@ public sealed partial class CMChatSystem : SharedCMChatSystem
             ? XenoChatSanitize
             : MarineChatSanitize;
         msg = _wordreplacement.ApplyReplacements(msg, factionSanitize);
+        msg = ReplaceCMUGovfor(msg); // CMU14
 
         return msg;
     }

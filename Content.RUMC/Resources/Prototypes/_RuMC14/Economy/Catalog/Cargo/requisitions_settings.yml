@@ -1,0 +1,219 @@
+# ASRS settings of a faction or platoon. Platoon settings have priority over faction ones. Time: 30m, 2h.
+#
+# id           - faction (govfor, opfor, colony, corporate) or platoon
+# exclude      - items not sold in the Faction Requisitions category
+# splitCrates  - crates sold one item at a time, at the unit price. Only for crates with one item type
+# entries      - settings of an item or crate, override rules. All fields are optional:
+#   cost                  - price
+#   maxStock              - stock, 0 = unlimited. Shared by all consoles for items, per console for crates
+#   startingStock         - stock at round start, full by default
+#   stockReplenishDelay   - restock time
+#   stockReplenishAmount  - restock amount, full by default for items
+#   roundLimit            - purchases per round, no restock
+# rules        - item limits shared by all consoles, stock = the largest bundle with the item.
+#                The first rule matching any of its fields wins:
+#   delay      - restock time
+#   items      - exact ID
+#   prefixes   - ID beginning
+#   contains   - ID part
+#   categories - catalog category name
+- type: rumcRequisitions
+  id: govfor
+  splitCrates:
+  - AU14CrateM5A1SLAW
+  - RMCCrateM85A1
+  - RuMCCrateRPG_36
+  - RuMCCrateRPG_36_T
+  - RuMCCrateRPO_Pchela
+  entries:
+    RMCWeaponLauncherDisposableFolded:
+      maxStock: 0
+    RuMCWeaponLauncherDisposableFolded:
+      maxStock: 0
+    RuMCWeaponLauncherDisposableTermobaricFolded:
+      maxStock: 0
+    RuMCWeaponLauncherDisposableFoldedIncen:
+      maxStock: 0
+    CMUCrateVehicleAmmoCupolaMixed:
+      stockReplenishDelay: 120m
+    CMUCrateVehicleAmmoCupolaMixed_UPP:
+      stockReplenishDelay: 120m
+    CMUCrateVehicleAmmoCupolaTracer:
+      stockReplenishDelay: 120m
+    CMUCrateVehicleAmmoCupolaTracer_UPP:
+      stockReplenishDelay: 120m
+    CMUCrateVehicleAmmoGrenadeLauncherMixed:
+      stockReplenishDelay: 120m
+    RMCCrateVehicleAmmoRotaryCannon:
+      stockReplenishDelay: 120m
+    RMCCrateWoodenPlanks:
+      cost: 350
+  rules:
+  - delay: 120m
+    items:
+    - AU14Mk86Case
+    - RMCM2CCase
+  - delay: 60m
+    items:
+    - AU14BackpackMortarFilled
+    - AU14MagazineMk86Frag
+    - AU14MagazineMk86Hornet
+    - AU14MagazineMk86Smoke
+    - AU14MortarEquipmentCaseRMC
+    - CMUATGMCase
+    - CMUBackpackManpadFilled
+    - CMUFighterManpad
+    - CMULACNAttachmentUnderbarrelGrenadeLauncher
+    - RMCM85A1Case
+    - RMCMagazineM2C
+    - RMCMortarEquipmentCase
+    prefixes:
+    - AU14WeaponLauncher
+    - CMUWeaponLauncher
+    - RMCWeaponLauncher
+    - RuMCWeaponLauncher
+  - delay: 30m
+    categories:
+    - Explosives
+    - Mortar
+    items:
+    - AU14Bangalore
+    - AU14BoxClaymoreMineIncendiaryFilled
+    - AU14BoxHEDPUPP
+    - AU14BoxHIDPUPP
+    - CMUATGMMissileBagFilled
+    - CMUExplosiveAntitankMineM19
+    - RMCBoxClaymoreMineFilled
+    - RMCBoxShotgunHDSG
+    - RMCExplosiveBreachingCharge
+    - RMCExplosivePlastic
+    prefixes:
+    - CMUBoxGrenade
+    - CMURocket
+    - RMCBoxAGM
+    - RMCRocket
+    - RuMCRocket
+    contains:
+    - Packet20MMGrenade
+    - PacketGrenade
+
+- type: rumcRequisitions
+  id: opfor
+  splitCrates:
+  - AU14CrateM5A1SLAW
+  - RMCCrateM85A1
+  - RuMCCrateRPG_36
+  - RuMCCrateRPG_36_T
+  - RuMCCrateRPO_Pchela
+  entries:
+    RMCWeaponLauncherDisposableFolded:
+      maxStock: 0
+    RuMCWeaponLauncherDisposableFolded:
+      maxStock: 0
+    RuMCWeaponLauncherDisposableTermobaricFolded:
+      maxStock: 0
+    RuMCWeaponLauncherDisposableFoldedIncen:
+      maxStock: 0
+    CMUCrateVehicleAmmoCupolaMixed:
+      stockReplenishDelay: 120m
+    CMUCrateVehicleAmmoCupolaMixed_UPP:
+      stockReplenishDelay: 120m
+    CMUCrateVehicleAmmoCupolaTracer:
+      stockReplenishDelay: 120m
+    CMUCrateVehicleAmmoCupolaTracer_UPP:
+      stockReplenishDelay: 120m
+    CMUCrateVehicleAmmoGrenadeLauncherMixed:
+      stockReplenishDelay: 120m
+    RMCCrateVehicleAmmoRotaryCannon:
+      stockReplenishDelay: 120m
+    RMCCrateWoodenPlanks:
+      cost: 350
+  rules:
+  - delay: 120m
+    items:
+    - AU14Mk86Case
+    - RMCM2CCase
+  - delay: 60m
+    items:
+    - AU14BackpackMortarFilled
+    - AU14MagazineMk86Frag
+    - AU14MagazineMk86Hornet
+    - AU14MagazineMk86Smoke
+    - AU14MortarEquipmentCaseRMC
+    - CMUATGMCase
+    - CMUBackpackManpadFilled
+    - CMUFighterManpad
+    - CMULACNAttachmentUnderbarrelGrenadeLauncher
+    - RMCM85A1Case
+    - RMCMagazineM2C
+    - RMCMortarEquipmentCase
+    prefixes:
+    - AU14WeaponLauncher
+    - CMUWeaponLauncher
+    - RMCWeaponLauncher
+    - RuMCWeaponLauncher
+  - delay: 30m
+    categories:
+    - Explosives
+    - Mortar
+    items:
+    - AU14Bangalore
+    - AU14BoxClaymoreMineIncendiaryFilled
+    - AU14BoxHEDPUPP
+    - AU14BoxHIDPUPP
+    - CMUATGMMissileBagFilled
+    - CMUExplosiveAntitankMineM19
+    - RMCBoxClaymoreMineFilled
+    - RMCBoxShotgunHDSG
+    - RMCExplosiveBreachingCharge
+    - RMCExplosivePlastic
+    prefixes:
+    - CMUBoxGrenade
+    - CMURocket
+    - RMCBoxAGM
+    - RMCRocket
+    - RuMCRocket
+    contains:
+    - Packet20MMGrenade
+    - PacketGrenade
+
+- type: rumcRequisitions
+  id: colony
+  entries:
+    RMCCrateGlassSheets:
+      cost: 450
+    RMCCrateMetalSheets:
+      cost: 700
+    RMCCrateResearchPlastic:
+      cost: 450
+
+- type: rumcRequisitions
+  id: corporate
+  entries:
+    RMCCrateGlassSheets:
+      cost: 450
+    RMCCrateMetalSheets:
+      cost: 700
+    RMCCrateResearchPlastic:
+      cost: 450
+
+- type: rumcRequisitions
+  id: BEAR
+  exclude:
+  - RuMCRifleVAL
+
+- type: rumcRequisitions
+  id: ProdigySF
+  exclude:
+  - CMUWeaponProdigyG3DMR
+
+- type: rumcRequisitions
+  id: UPP
+  exclude:
+  - RMCType88SniperRifle
+
+- type: rumcRequisitions
+  id: USCM
+  exclude:
+  - AU14KitWeaponM41AE2Gunner
+  - WeaponRifleM4SPR
