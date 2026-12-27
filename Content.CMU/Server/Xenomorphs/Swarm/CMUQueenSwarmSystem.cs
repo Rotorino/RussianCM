@@ -334,7 +334,8 @@ public sealed partial class CMUQueenSwarmSystem : EntitySystem
                         ClearTraversal(member, traversal);
                     controller.AssignedTargets[hostile] = controller.AssignedTargets.GetValueOrDefault(hostile) + 1;
                     var target = BlockingBarricade(member, hostile) ?? hostile;
-                    MoveTo(member, new EntityCoordinates(target, Vector2.Zero), target == hostile ? 0.2f : 0.6f);
+                    MoveTo(member, new EntityCoordinates(target, Vector2.Zero), target == hostile ? 0.2f : 0.6f,
+                        keepSpacing: true);
                     EnsureComp<NPCMeleeCombatComponent>(member).Target = target;
                     continue;
                 }

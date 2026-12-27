@@ -4,7 +4,6 @@ using Content.Server.CMU14.Xenomorphs.Lurker;
 using Content.Shared._RMC14.Xenonids.Flurry;
 using Content.Shared._RMC14.Tackle;
 using Content.Shared._RMC14.Atmos;
-using Content.Shared._RMC14.Xenonids.Crest;
 using Content.Shared._RMC14.Xenonids.Heatshield;
 using Content.Shared._RMC14.Xenonids.Energy;
 using Content.Shared._RMC14.Xenonids.Hedgehog;
@@ -26,9 +25,6 @@ public sealed partial class CMURunnerCombatSystem
     private bool PrepareHeatshield(EntityUid uid, CMURunnerCombatComponent brain, EntityUid target,
         TimeSpan now, bool clear, bool aligned, bool screened, float gap, float fraction)
     {
-        var braced = TryComp<XenoCrestComponent>(uid, out var crest) && crest.Lowered;
-        if (braced && TryCasteAction(uid, brain, uid, "ActionXenoToggleCrest"))
-            braced = false;
         if (_flames.IsOnFire((uid, null)))
         {
             // After ignition the starting plasma covers only one follow-up.
@@ -71,9 +67,11 @@ public sealed partial class CMURunnerCombatSystem
             clear && (gap < 8 || !safeToLight || brain.IncomingDps > 0)) ||
             ReadyAction(uid, "ActionXenoSelfImmolate") == null)
             return false;
+        // Heatshields lower their crest through Absorb, which blocks self-immolation.
+        if (Comp<XenoHeatshieldComponent>(uid).Absorbing &&
+            !TryCasteAction(uid, brain, uid, "CMUActionXenoAbsorb"))
+            return false;
         StartAttackManeuver(uid, brain, RunnerDecision.Preparing);
-        if (!braced)
-            TryCasteAction(uid, brain, uid, "ActionXenoToggleCrest");
         if (!TryCasteAction(uid, brain, uid, "ActionXenoSelfImmolate"))
             return false;
         brain.Exchange = ExchangeDecision.Continue;

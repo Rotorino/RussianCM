@@ -10,6 +10,7 @@ using Content.Shared._RMC14.Xenonids.Burrow;
 using Content.Shared._RMC14.Xenonids.Collision;
 using Content.Shared._RMC14.Xenonids.Construction.DeployedTraps;
 using Content.Shared._RMC14.Xenonids.Energy;
+using Content.Shared._RMC14.Xenonids.Heatshield;
 using Content.Shared._RMC14.Xenonids.Hedgehog;
 using Content.Shared._RMC14.Xenonids.Hive;
 using Content.Shared._RMC14.Xenonids.Melee;
@@ -732,7 +733,11 @@ public sealed class CMUCasteCombatTest : GameTest
                 Assert.That(brain.SupportingMarine.HasValue, Is.EqualTo(!partnerDown));
                 Assert.That(brain.AbilityUses.GetValueOrDefault("ActionXenoSelfImmolate"), Is.EqualTo(ignite ? 1 : 0),
                     $"{brain.Decision} {brain.PlanReason} with {brain.LandedSlashes} swipes");
-                Assert.That(brain.AbilityUses.GetValueOrDefault("ActionXenoToggleCrest"), Is.EqualTo(ignite ? 1 : 0));
+                if (ignite)
+                {
+                    Assert.That(SEntMan.GetComponent<XenoHeatshieldComponent>(xeno).Absorbing, Is.False);
+                    Assert.That(SEntMan.HasComponent<ActiveDoAfterComponent>(xeno), Is.True);
+                }
             });
         }
         finally

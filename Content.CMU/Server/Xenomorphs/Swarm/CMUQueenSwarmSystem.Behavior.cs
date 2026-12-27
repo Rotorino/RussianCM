@@ -202,9 +202,11 @@ public sealed partial class CMUQueenSwarmSystem
     private bool Reached(EntityUid member, EntityCoordinates destination, float range) =>
         Transform(member).Coordinates.TryDistance(EntityManager, _transform, destination, out var distance) && distance <= range;
 
-    private void MoveTo(EntityUid member, EntityCoordinates destination, float range, bool group = false)
+    private void MoveTo(EntityUid member, EntityCoordinates destination, float range, bool group = false,
+        bool keepSpacing = false)
     {
-        if (Reached(member, destination, range))
+        // Attacking lessers still need steering to separate when they reach the same target.
+        if (!keepSpacing && Reached(member, destination, range))
         {
             _steering.Unregister(member);
             return;
