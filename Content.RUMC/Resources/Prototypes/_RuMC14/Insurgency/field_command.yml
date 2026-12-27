@@ -1,0 +1,15 @@
+- type: entity
+  parent: BaseAction
+  id: CMUActionFieldCommand
+  name: Fireteam management
+  description: Announce to your side, assign members and appoint fireteam leaders.
+  components:
+  - type: Action
+    itemIconStyle: NoItem
+  - type: Sprite
+    layers:
+    - sprite: _RMC14/Objects/Devices/command_tablet.rsi
+      state: cotablet
+      map: ["enum.ActionVisuals.Icon"]
+  - type: InstantAction
+    event: !type:RuMCFieldCommandActionEvent

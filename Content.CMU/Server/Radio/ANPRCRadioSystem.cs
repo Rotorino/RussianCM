@@ -181,7 +181,10 @@ public sealed partial class ANPRCRadioSystem : EntitySystem
         if (!radio.Enabled || (!radio.IsEquipped && !radio.Planted))
             return;
 
-        TryQueueRetrans(ent, ref args);
+        // RuMC: never bridge private traffic to an open net or store it on a capturable set.
+        var cell = AU14CommsToggleSystem.IsClf(args.Channel);
+        if (!cell)
+            TryQueueRetrans(ent, ref args);
 
         var wearer = Transform(ent.Owner).ParentUid;
 
@@ -243,14 +246,17 @@ public sealed partial class ANPRCRadioSystem : EntitySystem
                                   radio.OperatorFaction,
                                   StringComparison.OrdinalIgnoreCase);
 
-            AppendNetLog(
-                radio,
-                _timing.CurTime.TotalSeconds,
-                GetSenderDisplayName(args.MessageSource, args.Channel),
-                FormatLogChannel(radio, args.Channel),
-                heard,
-                intercepted,
-                args.Language);
+            if (!cell) // RuMC
+            {
+                AppendNetLog(
+                    radio,
+                    _timing.CurTime.TotalSeconds,
+                    GetSenderDisplayName(args.MessageSource, args.Channel),
+                    FormatLogChannel(radio, args.Channel),
+                    heard,
+                    intercepted,
+                    args.Language);
+            }
 
             radio.LastReceive = _timing.CurTime;
 

@@ -26,7 +26,7 @@ au14-job-prefix-clfmachinegunner = CIV
 AU14JobCLFMachineGunner = CLF Machine Gunner
 
 au14-job-name-clfradiooperator = CLF Radio Operator
-au14-job-description-clfradiooperator = Carry the cell's AN/PRC-117G, keep the net alive and relay word between the Cell Leader and the fighters in the field.
+au14-job-description-clfradiooperator = Use the AN/PRC-117G to monitor enemy traffic and report to the cell leader on the command channel. The cell net works without a relay.
 au14-job-prefix-clfradiooperator = CIV
 AU14JobCLFRadioOperator = CLF Radio Operator
 

@@ -206,7 +206,8 @@ public sealed partial class ANPRCRadioSystem
     // every radio prefix in the game reads the whole frequency plan back off the panel
     private void LogHeadsetTraffic(Entity<WearingANPRCComponent> ent, ref EntitySpokeEvent args)
     {
-        if (args.Channel == null || args.Channel.Frequency == RadioFrequency.Off)
+        if (args.Channel == null || args.Channel.Frequency == RadioFrequency.Off
+            || AU14CommsToggleSystem.IsClf(args.Channel)) // RuMC
             return;
 
         if (!TryComp(ent.Comp.Radio, out ANPRCRadioComponent? logRadio) || !logRadio.Enabled)
@@ -381,12 +382,15 @@ public sealed partial class ANPRCRadioSystem
         if (!radioWasExempt)
             RemCompDeferred<TelecomExemptComponent>(pack.Owner);
 
-        AppendNetLog(
-            radio,
-            _timing.CurTime.TotalSeconds,
-            senderName,
-            FormatLogChannel(radio, channel),
-            outMessage);
+        if (!AU14CommsToggleSystem.IsClf(channel)) // RuMC: keep cell traffic off captured radios.
+        {
+            AppendNetLog(
+                radio,
+                _timing.CurTime.TotalSeconds,
+                senderName,
+                FormatLogChannel(radio, channel),
+                outMessage);
+        }
 
         radio.LastTransmit = _timing.CurTime;
 
@@ -407,6 +411,9 @@ public sealed partial class ANPRCRadioSystem
             _anprcChat.Notice(Loc.GetString("anprc-no-active-slot"), args.Actor, ANPRCNotice.Warn);
             return;
         }
+
+        if (!CanTune(args.Actor, channelId)) // RuMC
+            return;
 
         _powerCell.TryUseCharge(ent.Owner, GetTransmitCost(radio));
 
