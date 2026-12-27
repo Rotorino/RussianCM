@@ -80,7 +80,7 @@ public sealed partial class ANPRCRangeSystem : EntitySystem
 
     private void OnSendAttempt(ref RadioSendAttemptEvent args)
     {
-        // A captured earpiece or handset does not make its user a cell member.
+        // RuMC: a captured earpiece or handset does not make its user a cell member.
         // Automated sources (e.g. sapper alarms) still transmit.
         if (AU14CommsToggleSystem.IsClf(args.Channel) && HasComp<ActorComponent>(args.MessageSource)
             && !HasComp<CLFMemberComponent>(args.MessageSource))
@@ -185,7 +185,7 @@ public sealed partial class ANPRCRangeSystem : EntitySystem
 
     private void OnReceiveAttempt(ref RadioReceiveAttemptEvent args)
     {
-        // Check the actual listener before any range or comms-toggle exemptions.
+        // RuMC: check the actual listener before any range or comms-toggle exemptions.
         if (AU14CommsToggleSystem.IsClf(args.Channel) && !HasComp<GhostHearingComponent>(args.RadioReceiver))
         {
             var listener = HasComp<IntrinsicRadioReceiverComponent>(args.RadioReceiver)

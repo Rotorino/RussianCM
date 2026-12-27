@@ -96,6 +96,7 @@ public sealed class InsurgencyComsecTest
         await pair.CleanReturnAsync();
     }
 
+    // RuMC: capture and manual tuning must not bypass cell membership.
     [Test]
     public async Task PrivateNetsRejectCapturedEquipmentAndGuessedFrequencies()
     {

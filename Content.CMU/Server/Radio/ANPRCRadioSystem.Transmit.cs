@@ -207,7 +207,7 @@ public sealed partial class ANPRCRadioSystem
     private void LogHeadsetTraffic(Entity<WearingANPRCComponent> ent, ref EntitySpokeEvent args)
     {
         if (args.Channel == null || args.Channel.Frequency == RadioFrequency.Off
-            || AU14CommsToggleSystem.IsClf(args.Channel))
+            || AU14CommsToggleSystem.IsClf(args.Channel)) // RuMC
             return;
 
         if (!TryComp(ent.Comp.Radio, out ANPRCRadioComponent? logRadio) || !logRadio.Enabled)
@@ -382,7 +382,7 @@ public sealed partial class ANPRCRadioSystem
         if (!radioWasExempt)
             RemCompDeferred<TelecomExemptComponent>(pack.Owner);
 
-        if (!AU14CommsToggleSystem.IsClf(channel))
+        if (!AU14CommsToggleSystem.IsClf(channel)) // RuMC: keep cell traffic off captured radios.
         {
             AppendNetLog(
                 radio,
@@ -412,7 +412,7 @@ public sealed partial class ANPRCRadioSystem
             return;
         }
 
-        if (!CanTune(args.Actor, channelId))
+        if (!CanTune(args.Actor, channelId)) // RuMC
             return;
 
         _powerCell.TryUseCharge(ent.Owner, GetTransmitCost(radio));

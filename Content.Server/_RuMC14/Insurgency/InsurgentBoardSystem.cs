@@ -1,7 +1,6 @@
 using System.Linq;
 using Content.Server.Administration;
 using Content.Server.GameTicking;
-using Content.Server.Roles.Jobs;
 using Content.Shared._RMC14.Chat;
 using Content.Shared._RuMC14.Insurgency;
 using Content.Shared.ActionBlocker;
@@ -23,7 +22,6 @@ public sealed partial class InsurgentBoardSystem : EntitySystem
     public static readonly EntProtoId BoardPrototype = "RuCMInsurgentBoard";
 
     [Dependency] private GameTicker _ticker = default!;
-    [Dependency] private JobSystem _jobs = default!;
     [Dependency] private SharedMindSystem _minds = default!;
     [Dependency] private SharedInteractionSystem _interaction = default!;
     [Dependency] private SharedMapSystem _maps = default!;
@@ -81,15 +79,15 @@ public sealed partial class InsurgentBoardSystem : EntitySystem
         return CanRead(board, user) && IsLeader(user);
     }
 
-    // CMU14: the interim kit holder can also deploy and manage the board.
-    internal EntityUid? ActingLeader;
+    // RuMC: the board and the portable panel share one commander.
+    internal EntityUid? Commander;
 
     internal bool IsLeader(EntityUid user)
     {
-        return Active && HasComp<CLFMemberComponent>(user) && _minds.TryGetMind(user, out var mind, out _) &&
-            (ActingLeader == user || _jobs.MindHasJobWithId(mind, "AU14JobCLFCellLeader"));
+        return Active && Commander == user && HasComp<CLFMemberComponent>(user)
+            && HasComp<ActorComponent>(user) && _minds.TryGetMind(user, out _, out _);
     }
-    // CMU14 end
+    // RuMC end
 
     private void OnOpenAttempt(Entity<InsurgentBoardComponent> board, ref ActivatableUIOpenAttemptEvent args)
     {
@@ -158,7 +156,7 @@ public sealed partial class InsurgentBoardSystem : EntitySystem
 
     private static bool Valid(string value, int maximum) => value.Length > 0 && value.Length <= maximum && !value.Any(char.IsControl);
 
-    // CMU14: both interfaces use the same roster.
+    // RuMC: both interfaces use the same roster.
     internal IEnumerable<string> TeamNames => _squads.Keys;
 
     internal (string? Team, bool Leader) Assignment(EntityUid member)
@@ -178,7 +176,7 @@ public sealed partial class InsurgentBoardSystem : EntitySystem
     }
 
     internal bool Remove(string name) => _squads.Remove(name);
-    // CMU14 end
+    // RuMC end
 
     private bool Rename(string name, string replacement)
     {
@@ -210,7 +208,7 @@ public sealed partial class InsurgentBoardSystem : EntitySystem
         if (member is not {} target)
             return false;
 
-        // CMU14: the portable panel identifies members by entity, even for duplicate names.
+        // RuMC: the portable panel identifies members by entity, even for duplicate names.
         return MoveMember(target, squad.Name, commander || squad.Leader == target);
     }
 
@@ -240,7 +238,7 @@ public sealed partial class InsurgentBoardSystem : EntitySystem
             squad.Leader = null;
         return true;
     }
-    // CMU14 end
+    // RuMC end
 
     private bool IssueOrders(string squadName, string orders)
     {

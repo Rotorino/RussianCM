@@ -181,7 +181,7 @@ public sealed partial class ANPRCRadioSystem : EntitySystem
         if (!radio.Enabled || (!radio.IsEquipped && !radio.Planted))
             return;
 
-        // Never bridge private traffic to an open net or store it on a capturable set.
+        // RuMC: never bridge private traffic to an open net or store it on a capturable set.
         var cell = AU14CommsToggleSystem.IsClf(args.Channel);
         if (!cell)
             TryQueueRetrans(ent, ref args);
@@ -246,7 +246,7 @@ public sealed partial class ANPRCRadioSystem : EntitySystem
                                   radio.OperatorFaction,
                                   StringComparison.OrdinalIgnoreCase);
 
-            if (!cell)
+            if (!cell) // RuMC
             {
                 AppendNetLog(
                     radio,

@@ -1,8 +1,8 @@
 - type: entity
   parent: BaseAction
   id: CMUActionFieldCommand
-  name: cmu-field-title
-  description: cmu-field-description
+  name: Fireteam management
+  description: Announce to your side, assign members and appoint fireteam leaders.
   components:
   - type: Action
     itemIconStyle: NoItem
@@ -12,4 +12,4 @@
       state: cotablet
       map: ["enum.ActionVisuals.Icon"]
   - type: InstantAction
-    event: !type:CMUFieldCommandActionEvent
+    event: !type:RuMCFieldCommandActionEvent

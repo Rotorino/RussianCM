@@ -175,6 +175,7 @@ public sealed partial class ANPRCRadioSystem
         // the picker only ever offers nets this set is entitled to, but the message is
         // client-sent: without the same check here a hand-rolled one tunes the pack
         // straight onto an enemy net nobody ever fixed
+        // RuMC: knowing a preset does not grant access to the cell.
         if (!KnowsFrequency(ent.Comp, channelProto)
             || (AU14CommsToggleSystem.IsClf(channelProto) && !HasComp<CLFMemberComponent>(args.Actor)))
             return;
@@ -189,6 +190,7 @@ public sealed partial class ANPRCRadioSystem
         UpdateBuiState(ent);
     }
 
+    // RuMC: apply the same restriction to manual tuning and intercepted contacts.
     private bool CanTune(EntityUid user, ProtoId<RadioChannelPrototype> channel)
         => !_prototype.TryIndex(channel, out var proto) || !AU14CommsToggleSystem.IsClf(proto)
             || HasComp<CLFMemberComponent>(user);
@@ -206,7 +208,7 @@ public sealed partial class ANPRCRadioSystem
         }
 
         var onNet = _freqPlan.TryGetChannelByFrequency(frequency, out var channel);
-        if (onNet && !CanTune(args.Actor, channel))
+        if (onNet && !CanTune(args.Actor, channel)) // RuMC
         {
             _anprcChat.Notice(Loc.GetString("anprc-frequency-invalid"), args.Actor, ANPRCNotice.Warn);
             return;
@@ -366,7 +368,7 @@ public sealed partial class ANPRCRadioSystem
             return;
 
         var onNet = _freqPlan.TryGetChannelByFrequency(args.Frequency, out var channel);
-        if (onNet && !CanTune(args.Actor, channel))
+        if (onNet && !CanTune(args.Actor, channel)) // RuMC
             return;
 
         if (onNet)

@@ -29,7 +29,6 @@ public sealed partial class InsurgencyCellKitSystem : EntitySystem
     public override void Initialize()
     {
         base.Initialize();
-        InitializeIssue();
 
         Subs.BuiEvents<InsurgencyCellKitComponent>(InsurgencyCellKitUiKey.Key, subs =>
         {

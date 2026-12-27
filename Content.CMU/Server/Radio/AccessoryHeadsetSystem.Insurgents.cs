@@ -12,7 +12,7 @@ public sealed partial class AccessoryHeadsetSystem
     [Dependency] private SharedHandsSystem _hands = default!;
     [Dependency] private SharedUniformAccessorySystem _accessories = default!;
     private static readonly EntProtoId CellEarpiece = "AU14CLFHeadset";
-    private static readonly EntProtoId CommandEarpiece = "CMUInsurgentCommandEarpiece";
+    private static readonly EntProtoId CommandEarpiece = "RuMCInsurgentCommandEarpiece"; // RuMC
     private static readonly EntProtoId MedicalEarpiece = "CMUInsurgentMedicalEarpiece";
 
     private void InitializeInsurgentIssue()
@@ -26,6 +26,7 @@ public sealed partial class AccessoryHeadsetSystem
         if (args.Job.RoundForce != "CLF")
             return;
 
+        // RuMC: issue the command earpiece directly to both roles.
         var prototype = args.Job.RoundRole switch
         {
             "CLFPhysician" or "CLFSurvSurgeon" => MedicalEarpiece,

@@ -5,6 +5,7 @@ using Content.Server.EUI;
 using Content.Shared._RMC14.Chat;
 using Content.Shared._RMC14.Marines.Squads;
 using Content.Shared._RMC14.Tracker.SquadLeader;
+using Content.Shared._RuMC14.Squads;
 using Content.Shared.ActionBlocker;
 using Content.Shared.Administration.Logs;
 using Content.Shared.Chat;
@@ -24,17 +25,17 @@ using Robust.Shared.Prototypes;
 using Robust.Shared.Timing;
 using Robust.Shared.Utility;
 
-namespace Content.Server.CMU14.Squads;
+namespace Content.Server._RuMC14.Squads;
 
 [RegisterComponent]
-public sealed partial class CMUFieldCommandComponent : Component
+public sealed partial class RuMCFieldCommandComponent : Component
 {
     public EntityUid? Action;
     public TimeSpan NextAnnouncement;
-    public CMUFieldCommandEui? Panel;
+    public RuMCFieldCommandEui? Panel;
 }
 
-public sealed partial class CMUFieldCommandSystem : EntitySystem
+public sealed partial class RuMCFieldCommandSystem : EntitySystem
 {
     private static readonly EntProtoId CommandAction = "CMUActionFieldCommand";
     [Dependency] private ActionsSystem _actions = default!;
@@ -52,10 +53,10 @@ public sealed partial class CMUFieldCommandSystem : EntitySystem
     public override void Initialize()
     {
         SubscribeLocalEvent<PlayerSpawnCompleteEvent>(OnSpawn);
-        SubscribeLocalEvent<CMUFieldCommandComponent, ComponentStartup>(OnStartup);
-        SubscribeLocalEvent<CMUFieldCommandComponent, ComponentShutdown>(OnShutdown);
-        SubscribeLocalEvent<CMUFieldCommandComponent, PlayerDetachedEvent>(OnDetached);
-        SubscribeLocalEvent<CMUFieldCommandComponent, CMUFieldCommandActionEvent>(OnOpen);
+        SubscribeLocalEvent<RuMCFieldCommandComponent, ComponentStartup>(OnStartup);
+        SubscribeLocalEvent<RuMCFieldCommandComponent, ComponentShutdown>(OnShutdown);
+        SubscribeLocalEvent<RuMCFieldCommandComponent, PlayerDetachedEvent>(OnDetached);
+        SubscribeLocalEvent<RuMCFieldCommandComponent, RuMCFieldCommandActionEvent>(OnOpen);
     }
 
     private JobPrototype? Job(EntityUid user)
@@ -67,27 +68,27 @@ public sealed partial class CMUFieldCommandSystem : EntitySystem
     private void OnSpawn(PlayerSpawnCompleteEvent ev)
     {
         if (IsCommander(ev.Mob))
-            EnsureComp<CMUFieldCommandComponent>(ev.Mob);
+            EnsureComp<RuMCFieldCommandComponent>(ev.Mob);
     }
 
-    private void OnStartup(Entity<CMUFieldCommandComponent> ent, ref ComponentStartup args)
+    private void OnStartup(Entity<RuMCFieldCommandComponent> ent, ref ComponentStartup args)
         => _actions.AddAction(ent, ref ent.Comp.Action, CommandAction);
 
-    private void OnShutdown(Entity<CMUFieldCommandComponent> ent, ref ComponentShutdown args)
+    private void OnShutdown(Entity<RuMCFieldCommandComponent> ent, ref ComponentShutdown args)
     {
         ent.Comp.Panel?.Close();
         _actions.RemoveAction(ent.Owner, ent.Comp.Action);
     }
 
-    private void OnDetached(Entity<CMUFieldCommandComponent> ent, ref PlayerDetachedEvent args)
+    private void OnDetached(Entity<RuMCFieldCommandComponent> ent, ref PlayerDetachedEvent args)
         => ent.Comp.Panel?.Close();
 
     internal bool Authorized(EntityUid user, ICommonSession session, bool cell)
-        => session.AttachedEntity == user && !TerminatingOrDeleted(user) && HasComp<CMUFieldCommandComponent>(user)
+        => session.AttachedEntity == user && !TerminatingOrDeleted(user) && HasComp<RuMCFieldCommandComponent>(user)
             && _mobs.IsAlive(user) && _blocker.CanInteract(user, user)
             && (cell ? _board.IsLeader(user) : IsCommander(user));
 
-    private void OnOpen(Entity<CMUFieldCommandComponent> ent, ref CMUFieldCommandActionEvent args)
+    private void OnOpen(Entity<RuMCFieldCommandComponent> ent, ref RuMCFieldCommandActionEvent args)
     {
         var cell = _board.IsLeader(ent);
         if (args.Handled || args.Performer != ent.Owner || !TryComp(ent, out ActorComponent? actor)
@@ -101,7 +102,7 @@ public sealed partial class CMUFieldCommandSystem : EntitySystem
             return;
         }
 
-        ent.Comp.Panel = new CMUFieldCommandEui(this, ent, cell);
+        ent.Comp.Panel = new RuMCFieldCommandEui(this, ent, cell);
         _eui.OpenEui(ent.Comp.Panel, actor.PlayerSession);
     }
 
@@ -143,9 +144,9 @@ public sealed partial class CMUFieldCommandSystem : EntitySystem
             Loc.GetString("cmu-overwatch-roster-group-fireteam", ("number", i + 1))
             + (string.IsNullOrWhiteSpace(team?.Nickname) ? "" : $" · {team.Nickname}")).ToArray();
 
-    internal CMUFieldCommandState Snapshot(bool cell, string feedback)
+    internal RuMCFieldCommandState Snapshot(bool cell, string feedback)
     {
-        var state = new CMUFieldCommandState { Cell = cell, Feedback = feedback };
+        var state = new RuMCFieldCommandState { Cell = cell, Feedback = feedback };
         if (cell)
             state.CellTeams = _board.TeamNames.Order().ToArray();
 
@@ -168,38 +169,39 @@ public sealed partial class CMUFieldCommandSystem : EntitySystem
         return state;
     }
 
-    internal string Apply(Entity<CMUFieldCommandComponent> user, bool cell, CMUFieldCommandMessage msg)
+    internal string Apply(Entity<RuMCFieldCommandComponent> user, bool cell, RuMCFieldCommandMessage msg)
     {
-        if (msg.Operation == CMUFieldOperation.Refresh)
+        if (msg.Operation == RuMCFieldOperation.Refresh)
             return "";
 
         if (msg.Text == null || msg.Text.Length > 240 || msg.Text.Any(char.IsControl))
-            return Loc.GetString("rumc-insfor-invalid");
+            return Loc.GetString(msg.Operation == RuMCFieldOperation.Announce
+                ? "rumc-field-invalid-text" : "rumc-insfor-invalid");
 
         var text = msg.Text.Trim();
-        if (msg.Operation == CMUFieldOperation.Announce)
+        if (msg.Operation == RuMCFieldOperation.Announce)
         {
             if (_timing.CurTime < user.Comp.NextAnnouncement)
-                return Loc.GetString("cmu-field-cooldown");
+                return Loc.GetString("rumc-field-cooldown");
 
             if (text.Length == 0 || !_blocker.CanSpeak(user))
-                return Loc.GetString("cmu-field-invalid");
+                return Loc.GetString("rumc-field-invalid");
 
             user.Comp.NextAnnouncement = _timing.CurTime + TimeSpan.FromSeconds(8);
-            var message = Loc.GetString(cell ? "cmu-field-cell-message" : "cmu-field-gov-message",
+            var message = Loc.GetString(cell ? "rumc-field-cell-message" : "rumc-field-gov-message",
                 ("name", FormattedMessage.EscapeText(Name(user))), ("text", FormattedMessage.EscapeText(text)));
             foreach (var member in Members(cell))
                 _chat.ChatMessageToOne(message, member, ChatChannel.Radio, colorOverride: Color.Gold);
 
             _logs.Add(LogType.Chat, $"{ToPrettyString(user)} announced to {(cell ? "CLF" : "GOVFOR")}: {text}");
-            return Loc.GetString("cmu-field-sent");
+            return Loc.GetString("rumc-field-sent");
         }
 
         var saved = msg.Operation switch
         {
-            CMUFieldOperation.Create => cell && !text.Contains('[') && _board.Create(text),
-            CMUFieldOperation.Disband => cell && _board.Remove(text),
-            CMUFieldOperation.Assign or CMUFieldOperation.Promote or CMUFieldOperation.Demote =>
+            RuMCFieldOperation.Create => cell && !text.Contains('[') && _board.Create(text),
+            RuMCFieldOperation.Disband => cell && _board.Remove(text),
+            RuMCFieldOperation.Assign or RuMCFieldOperation.Promote or RuMCFieldOperation.Demote =>
                 TryGetEntity(msg.Member, out var target) && IsMember(target.Value, cell)
                 && ChangeTeam(user, target.Value, cell, msg.Operation, text),
             _ => false,
@@ -207,10 +209,10 @@ public sealed partial class CMUFieldCommandSystem : EntitySystem
         return Loc.GetString(saved ? "rumc-insfor-saved" : "rumc-insfor-invalid");
     }
 
-    private bool ChangeTeam(EntityUid user, EntityUid target, bool cell, CMUFieldOperation operation, string text)
+    private bool ChangeTeam(EntityUid user, EntityUid target, bool cell, RuMCFieldOperation operation, string text)
     {
-        var promote = operation == CMUFieldOperation.Promote;
-        var assign = operation == CMUFieldOperation.Assign;
+        var promote = operation == RuMCFieldOperation.Promote;
+        var assign = operation == RuMCFieldOperation.Assign;
         if (cell)
         {
             var (current, leader) = _board.Assignment(target);
@@ -247,14 +249,14 @@ public sealed partial class CMUFieldCommandSystem : EntitySystem
             }
         }
 
-        var key = assign ? text.Length == 0 ? "cmu-field-removed" : "cmu-field-assigned"
-            : promote ? "cmu-field-promoted" : "cmu-field-demoted";
+        var key = assign ? text.Length == 0 ? "rumc-field-removed" : "rumc-field-assigned"
+            : promote ? "rumc-field-promoted" : "rumc-field-demoted";
         _chat.ChatMessageToOne(Loc.GetString(key, ("team", FormattedMessage.EscapeText(text))), target);
         return true;
     }
 }
 
-public sealed class CMUFieldCommandEui(CMUFieldCommandSystem system, Entity<CMUFieldCommandComponent> user, bool cell)
+public sealed class RuMCFieldCommandEui(RuMCFieldCommandSystem system, Entity<RuMCFieldCommandComponent> user, bool cell)
     : BaseEui
 {
     private string _feedback = "";
@@ -264,12 +266,12 @@ public sealed class CMUFieldCommandEui(CMUFieldCommandSystem system, Entity<CMUF
     public override void Closed() => user.Comp.Panel = null;
 
     public override EuiStateBase GetNewState()
-        => system.Authorized(user, Player, cell) ? system.Snapshot(cell, _feedback) : new CMUFieldCommandState();
+        => system.Authorized(user, Player, cell) ? system.Snapshot(cell, _feedback) : new RuMCFieldCommandState();
 
     public override void HandleMessage(EuiMessageBase msg)
     {
         base.HandleMessage(msg);
-        if (msg is not CMUFieldCommandMessage command)
+        if (msg is not RuMCFieldCommandMessage command)
             return;
         if (!system.Authorized(user, Player, cell))
         {
