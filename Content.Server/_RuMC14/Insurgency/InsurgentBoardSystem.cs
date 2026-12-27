@@ -2,6 +2,8 @@ using System.Linq;
 using Content.Server.Administration;
 using Content.Server.GameTicking;
 using Content.Shared._RMC14.Chat;
+using Content.Shared._RMC14.Marines.Squads;
+using Content.Shared._RMC14.Tracker.SquadLeader;
 using Content.Shared._RuMC14.Insurgency;
 using Content.Shared.ActionBlocker;
 using Content.Shared.CMU14.Threats.Mobs.CLF;
@@ -30,15 +32,8 @@ public sealed partial class InsurgentBoardSystem : EntitySystem
     [Dependency] private QuickDialogSystem _dialogs = default!;
     [Dependency] private SharedCMChatSystem _chat = default!;
 
-    private readonly Dictionary<string, Squad> _squads = new(StringComparer.OrdinalIgnoreCase);
-
-    private sealed class Squad
-    {
-        public required string Name;
-        public readonly HashSet<EntityUid> Members = new();
-        public EntityUid? Leader;
-        public string Orders = string.Empty;
-    }
+    [Dependency] private SquadSystem _squads = default!;
+    private readonly Dictionary<int, string> _orders = new();
 
     public bool Active => (_ticker.CurrentPreset ?? _ticker.Preset)?.ID == "Insurgency";
 
@@ -47,7 +42,7 @@ public sealed partial class InsurgentBoardSystem : EntitySystem
         SubscribeLocalEvent<InsurgentBoardComponent, ExaminedEvent>(OnExamined);
         SubscribeLocalEvent<InsurgentBoardComponent, ActivatableUIOpenAttemptEvent>(OnOpenAttempt);
         SubscribeLocalEvent<InsurgentBoardComponent, GetVerbsEvent<Verb>>(OnVerbs);
-        SubscribeLocalEvent<RoundRestartCleanupEvent>(_ => _squads.Clear());
+        SubscribeLocalEvent<RoundRestartCleanupEvent>(_ => _orders.Clear());
     }
 
     public bool CanDeploy(EntityUid user)
@@ -79,7 +74,7 @@ public sealed partial class InsurgentBoardSystem : EntitySystem
         return CanRead(board, user) && IsLeader(user);
     }
 
-    // RuMC: the board and the portable panel share one commander.
+    // RuMC: the board and the command tablet share one commander.
     internal EntityUid? Commander;
 
     internal bool IsLeader(EntityUid user)
@@ -104,18 +99,33 @@ public sealed partial class InsurgentBoardSystem : EntitySystem
             args.PushText(line);
     }
 
-    public IEnumerable<string> DescribeSquads()
+    // The compass owns the roster. The board only stores orders by fireteam slot.
+    private IEnumerable<(int Index, string Name, SquadLeaderTrackerFireteam Team)> Fireteams()
     {
-        foreach (var squad in _squads.Values.OrderBy(squad => squad.Name, StringComparer.CurrentCulture))
+        if (!_squads.TryGetSquad(RuMCCellCommandSystem.CellSquad, out var squad))
+            yield break;
+
+        var teams = squad.Comp.Fireteams.Fireteams;
+        for (var i = 0; i < teams.Length; i++)
         {
-            var leader = squad.Leader is {} commander && IsMember(commander) ? Name(commander) : "-";
-            var members = string.Join(", ", squad.Members.Where(IsMember).Select(uid => Name(uid)).Order());
-            yield return Loc.GetString("rumc-insfor-roster", ("squad", squad.Name), ("leader", leader),
-                ("members", members), ("orders", squad.Orders));
+            if (teams[i] is not { Members.Count: > 0 } team)
+                continue;
+            var name = Loc.GetString("cmu-overwatch-roster-group-fireteam", ("number", i + 1));
+            if (!string.IsNullOrWhiteSpace(team.Nickname))
+                name += $" · {team.Nickname}";
+            yield return (i, name, team);
         }
     }
 
-    private bool IsMember(EntityUid uid) => !TerminatingOrDeleted(uid) && HasComp<CLFMemberComponent>(uid);
+    public IEnumerable<string> DescribeSquads()
+    {
+        foreach (var (index, name, team) in Fireteams())
+        {
+            var members = string.Join(", ", team.Members!.Values.Select(m => m.Name).Order());
+            yield return Loc.GetString("rumc-insfor-roster", ("squad", name), ("leader", team.Leader?.Name ?? "-"),
+                ("members", members), ("orders", _orders.GetValueOrDefault(index, "")));
+        }
+    }
 
     private void OnVerbs(Entity<InsurgentBoardComponent> board, ref GetVerbsEvent<Verb> args)
     {
@@ -124,130 +134,43 @@ public sealed partial class InsurgentBoardSystem : EntitySystem
             !_players.TryGetSessionByEntity(user, out var session))
             return;
 
-        args.Verbs.Add(new Verb { Text = Loc.GetString("rumc-insfor-create"), Act = () => OpenOne("rumc-insfor-create", Create) });
-        args.Verbs.Add(new Verb { Text = Loc.GetString("rumc-insfor-disband"), Act = () => OpenOne("rumc-insfor-disband", Remove) });
-        args.Verbs.Add(new Verb { Text = Loc.GetString("rumc-insfor-rename"), Act = () => OpenTwo("rumc-insfor-rename", "rumc-insfor-squad", Rename) });
-        args.Verbs.Add(new Verb { Text = Loc.GetString("rumc-insfor-assign"), Act = () => OpenTwo("rumc-insfor-assign", "rumc-insfor-person", (squad, person) => Assign(squad, person, false)) });
-        args.Verbs.Add(new Verb { Text = Loc.GetString("rumc-insfor-appoint"), Act = () => OpenTwo("rumc-insfor-appoint", "rumc-insfor-person", (squad, person) => Assign(squad, person, true)) });
-        args.Verbs.Add(new Verb { Text = Loc.GetString("rumc-insfor-orders"), Act = () => OpenTwo("rumc-insfor-orders", "rumc-insfor-orders-input", IssueOrders) });
-
-        void OpenOne(string label, Func<string, bool> operation)
+        foreach (var (index, name, _) in Fireteams())
         {
-            _dialogs.OpenDialog<string>(session, Loc.GetString(label), Loc.GetString("rumc-insfor-squad"), input =>
+            var label = Loc.GetString("rumc-cell-order", ("team", name));
+            args.Verbs.Add(new Verb
             {
-                if (Authorized())
-                    Report(operation(input.Trim()));
+                Text = label,
+                Act = () => _dialogs.OpenDialog<string>(session, label, Loc.GetString("rumc-insfor-orders-input"), input =>
+                {
+                    if (session.AttachedEntity != user || TerminatingOrDeleted(board) || !CanWrite(board, user))
+                        return;
+
+                    var saved = IssueOrders(index, input.Trim());
+                    _chat.ChatMessageToOne(Loc.GetString(saved ? "rumc-insfor-saved" : "rumc-cell-invalid-order"), user);
+                }),
             });
         }
-
-        void OpenTwo(string label, string secondField, Func<string, string, bool> operation)
-        {
-            _dialogs.OpenDialog<string, string>(session, Loc.GetString(label), Loc.GetString("rumc-insfor-squad"), Loc.GetString(secondField),
-                (first, second) =>
-                {
-                    if (Authorized())
-                        Report(operation(first.Trim(), second.Trim()));
-                });
-        }
-
-        bool Authorized() => session.AttachedEntity == user && !TerminatingOrDeleted(board) && CanWrite(board, user);
-        void Report(bool saved) => _chat.ChatMessageToOne(Loc.GetString(saved ? "rumc-insfor-saved" : "rumc-insfor-invalid"), user);
     }
 
-    private static bool Valid(string value, int maximum) => value.Length > 0 && value.Length <= maximum && !value.Any(char.IsControl);
-
-    // RuMC: both interfaces use the same roster.
-    internal IEnumerable<string> TeamNames => _squads.Keys;
-
-    internal (string? Team, bool Leader) Assignment(EntityUid member)
+    private bool IssueOrders(int index, string orders)
     {
-        foreach (var team in _squads.Values)
-        {
-            if (team.Members.Contains(member))
-                return (team.Name, team.Leader == member);
-        }
-
-        return (null, false);
-    }
-
-    internal bool Create(string name)
-    {
-        return _squads.Count < 8 && Valid(name, 30) && _squads.TryAdd(name, new Squad { Name = name });
-    }
-
-    internal bool Remove(string name) => _squads.Remove(name);
-    // RuMC end
-
-    private bool Rename(string name, string replacement)
-    {
-        if (!Valid(replacement, 30) || !_squads.TryGetValue(name, out var squad) || _squads.ContainsKey(replacement))
+        if (orders.Length is 0 or > 240 || orders.Any(char.IsControl))
             return false;
 
-        _squads.Remove(name);
-        squad.Name = replacement;
-        _squads.Add(replacement, squad);
-        return true;
-    }
-
-    private bool Assign(string squadName, string person, bool commander)
-    {
-        if (!_squads.TryGetValue(squadName, out var squad) || !Valid(person, 100))
-            return false;
-
-        EntityUid? member = null;
-        var query = EntityQueryEnumerator<CLFMemberComponent>();
-        while (query.MoveNext(out var uid, out _))
+        foreach (var (slot, name, team) in Fireteams())
         {
-            if (!IsMember(uid) || !string.Equals(Name(uid), person, StringComparison.CurrentCultureIgnoreCase))
-                continue;
-            if (member != null)
-                return false;
-            member = uid;
-        }
-
-        if (member is not {} target)
-            return false;
-
-        // RuMC: the portable panel identifies members by entity, even for duplicate names.
-        return MoveMember(target, squad.Name, commander || squad.Leader == target);
-    }
-
-    internal bool MoveMember(EntityUid target, string? team, bool commander)
-    {
-        if (!IsMember(target) || (team != null && !_squads.ContainsKey(team)))
-            return false;
-
-        var squad = team == null ? null : _squads[team];
-        foreach (var old in _squads.Values)
-        {
-            if (old == squad)
+            if (slot != index)
                 continue;
 
-            old.Members.Remove(target);
-            if (old.Leader == target)
-                old.Leader = null;
-        }
-
-        if (squad == null)
+            _orders[index] = orders;
+            foreach (var id in team.Members!.Keys)
+            {
+                if (TryGetEntity(id, out var member) && HasComp<CLFMemberComponent>(member))
+                    _chat.ChatMessageToOne(Loc.GetString("rumc-insfor-orders-received", ("squad", name), ("orders", orders)), member.Value);
+            }
             return true;
+        }
 
-        squad.Members.Add(target);
-        if (commander)
-            squad.Leader = target;
-        else if (squad.Leader == target)
-            squad.Leader = null;
-        return true;
-    }
-    // RuMC end
-
-    private bool IssueOrders(string squadName, string orders)
-    {
-        if (!_squads.TryGetValue(squadName, out var squad) || !Valid(orders, 240))
-            return false;
-
-        squad.Orders = orders;
-        foreach (var member in squad.Members.Where(IsMember))
-            _chat.ChatMessageToOne(Loc.GetString("rumc-insfor-orders-received", ("squad", squad.Name), ("orders", orders)), member);
-        return true;
+        return false;
     }
 }
