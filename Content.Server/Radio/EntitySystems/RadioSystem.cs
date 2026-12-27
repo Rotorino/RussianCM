@@ -38,7 +38,7 @@ namespace Content.Server.Radio.EntitySystems;
 /// <inheritdoc/>
 public sealed partial class RadioSystem : SharedRadioSystem
 {
-    [Dependency] private Content.Server.CMU14.Callsigns.AU14CallsignSystem _callsigns = default!; // CMU14
+    [Dependency] private ANPRCRadioSystem _anprc = default!; // CMU14
     [Dependency] private INetManager _netMan = default!;
     [Dependency] private IReplayRecordingManager _replay = default!;
     [Dependency] private IAdminLogManager _adminLogger = default!;
@@ -169,7 +169,7 @@ public sealed partial class RadioSystem : SharedRadioSystem
         var evt = new TransformSpeakerNameEvent(messageSource, MetaData(messageSource).EntityName);
         RaiseLocalEvent(messageSource, evt);
 
-        var name = GetRadioSpeakerName(messageSource, channel, evt.VoiceName);
+        var name = GetRadioSpeakerName(messageSource, channel, evt.VoiceName, out var hasCallsign); // CMU14
 
         SpeechVerbPrototype speech;
         if (evt.SpeechVerb != null && ProtoMan.Resolve(evt.SpeechVerb, out var evntProto))
@@ -196,11 +196,15 @@ public sealed partial class RadioSystem : SharedRadioSystem
         }
 
         var verb = Loc.GetString(speech.SpeechVerbStrings[_random.Next(speech.SpeechVerbStrings.Count)]);
+        // CMU14: only an on-air callsign may identify a speaker in ordinary radio chat.
+        var wrap = hasCallsign
+            ? (speech.Bold ? "cmu-chat-radio-callsign-wrap-bold" : "cmu-chat-radio-callsign-wrap")
+            : (speech.Bold ? "chat-radio-message-wrap-bold" : "chat-radio-message-wrap");
         // cmu edit start: radio emotes
         var cmuEmote = CMURadioEmote.TryGetBody(message, out var cmuEmoteBody);
         var wrappedMessage = cmuEmote
             ? CMUWrapRadioEmote(channel, radioFontId ?? speech.FontId, radioFontSize, name, cmuEmoteBody, escapeMarkup)
-            : Loc.GetString(speech.Bold ? "chat-radio-message-wrap-bold" : "chat-radio-message-wrap",
+            : Loc.GetString(wrap,
             // cmu edit end
             ("color", channel.Color),
             // RMC14
@@ -281,9 +285,12 @@ public sealed partial class RadioSystem : SharedRadioSystem
                   && !_language.CanUnderstand(listenerEntity.Value, currentLanguage))
                     || unmaskName)) // CMU14
             {
-                actualName = _chat.GetSpeakerNameForListener(messageSource, listenerEntity, name);
+                // CMU14: translating speech must not replace a callsign with a listener-specific identity.
+                if (!hasCallsign)
+                    actualName = _chat.GetSpeakerNameForListener(messageSource, listenerEntity, name);
                 actualMessage = _language.ObfuscateMessageForListener(listenerEntity.Value, message, currentLanguage, messageSource);
 
+                var escapedName = hasCallsign ? name : FormattedMessage.EscapeText(actualName); // CMU14
                 // cmu edit start: radio emotes keep the action readable and only scramble the quoted speech
                 if (cmuEmote)
                 {
@@ -297,20 +304,20 @@ public sealed partial class RadioSystem : SharedRadioSystem
                         channel,
                         radioFontId ?? speech.FontId,
                         radioFontSize,
-                        FormattedMessage.EscapeText(actualName),
+                        escapedName,
                         heardBody,
                         escapeMarkup);
                 }
                 else
                 // cmu edit end
                 actualWrappedMessage = Loc.GetString(
-                    speech.Bold ? "chat-radio-message-wrap-bold" : "chat-radio-message-wrap",
+                    wrap, // CMU14
                     ("color", channel.Color),
                     ("fontType", radioFontId ?? speech.FontId),
                     ("fontSize", radioFontSize),
                     ("verb", verb),
                     ("channel", $"\\[{channel.LocalizedName}\\]"),
-                    ("name", FormattedMessage.EscapeText(actualName)),
+                    ("name", escapedName), // CMU14
                     ("message", escapeMarkup ? _chat.ResolveBoldSentinels(FormattedMessage.EscapeText(actualMessage)) : actualMessage));
             }
 
@@ -417,15 +424,19 @@ public sealed partial class RadioSystem : SharedRadioSystem
         };
     }
 
-    private string GetRadioSpeakerName(EntityUid messageSource, RadioChannelPrototype channel, string voiceName)
+    private string GetRadioSpeakerName(EntityUid messageSource, RadioChannelPrototype channel, string voiceName, out bool hasCallsign)
     {
+        hasCallsign = false; // CMU14
         // CMU14 (RuMC): keep cell callsigns, jobs and fireteam prefixes off public nets.
         if (HasComp<CLFMemberComponent>(messageSource) && !AU14CommsToggleSystem.IsClf(channel))
             return FormattedMessage.EscapeText(voiceName);
 
         // CMU14: a callsign replaces the entire label, including job and fireteam prefixes.
-        if (_callsigns.GetRadioCallsign(messageSource, channel) is { } callsign)
+        if (_anprc.GetSenderCallsign(messageSource, channel) is { } callsign)
+        {
+            hasCallsign = true;
             return FormattedMessage.EscapeText(callsign);
+        }
 
         var name = FormattedMessage.EscapeText(voiceName);
         // CMU14: squad, job and fireteam prefixes would disclose the officer's cover.
@@ -514,7 +525,7 @@ public sealed partial class RadioSystem : SharedRadioSystem
         if (!HasComp<YautjaComponent>(listener))
             return false;
 
-        name = GetRadioSpeakerName(messageSource, channel, MetaData(messageSource).EntityName);
+        name = GetRadioSpeakerName(messageSource, channel, MetaData(messageSource).EntityName, out _); // CMU14
         return name != defaultName;
     }
 
