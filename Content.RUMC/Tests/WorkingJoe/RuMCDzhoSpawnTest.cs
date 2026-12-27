@@ -12,6 +12,37 @@ namespace Content.IntegrationTests._RuMC14.WorkingJoe;
 [TestFixture]
 public sealed class RuMCDzhoSpawnTest : GameTest
 {
+    [TestCase("RuMCMobDzhoAutomaton", "gloves", "RMCHandsVeteran")]
+    [TestCase("RuMCMobDzhoAutomatonOPFOR", "shoes", "CMBootsBlackFilled")]
+    public async Task JoeCanReequipIssuedGearButNotOtherArmor(string body, string slot, string otherArmor)
+    {
+        var map = await Pair.CreateTestMap();
+        EntityUid joe = default;
+        EntityUid other = default;
+        EntityUid? issued = null;
+        try
+        {
+            await Server.WaitAssertion(() =>
+            {
+                joe = SEntMan.SpawnAtPosition(body, map.GridCoords);
+                other = SEntMan.SpawnAtPosition(otherArmor, map.GridCoords);
+                var inventory = Server.System<InventorySystem>();
+                Assert.That(inventory.TryUnequip(joe, slot, out issued, silent: true), Is.True);
+                Assert.That(inventory.TryEquip(joe, other, slot, silent: true), Is.False);
+                Assert.That(inventory.TryEquip(joe, issued!.Value, slot, silent: true), Is.True);
+            });
+        }
+        finally
+        {
+            if (joe != default)
+                await Pair.DeleteEntityTreeLeafFirst(joe);
+            if (issued is { } item && SEntMan.EntityExists(item))
+                await Pair.DeleteEntityTreeLeafFirst(item);
+            if (other != default && SEntMan.EntityExists(other))
+                await Pair.DeleteEntityTreeLeafFirst(other);
+        }
+    }
+
     [TestCase("UPP", "WEYU", true, "RuMCMobDzhoAutomaton")]
     [TestCase("BEAR", "USCM", true, "RuMCMobDzhoAutomaton")]
     [TestCase("USCM", "UPP", false, "RuMCMobDzhoAutomatonOPFOR")]
