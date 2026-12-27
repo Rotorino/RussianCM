@@ -5,6 +5,7 @@ using Content.Server.Chat.Systems;
 using Content.Server.CMU14.Radio; // cmu edit
 using Content.Server.Power.Components;
 using Content.Shared.CMU14.Intel; // CMU14
+using Content.Shared.CMU14.Threats.Mobs.CLF; // CMU14 (RuMC)
 using Content.Shared.CMU14.Yautja;
 using Content.Server._RMC14.Language.Systems;
 using Content.Shared._RMC14.Chat;
@@ -418,6 +419,10 @@ public sealed partial class RadioSystem : SharedRadioSystem
 
     private string GetRadioSpeakerName(EntityUid messageSource, RadioChannelPrototype channel, string voiceName)
     {
+        // CMU14 (RuMC): keep cell callsigns, jobs and fireteam prefixes off public nets.
+        if (HasComp<CLFMemberComponent>(messageSource) && !AU14CommsToggleSystem.IsClf(channel))
+            return FormattedMessage.EscapeText(voiceName);
+
         // CMU14: a callsign replaces the entire label, including job and fireteam prefixes.
         if (_callsigns.GetRadioCallsign(messageSource, channel) is { } callsign)
             return FormattedMessage.EscapeText(callsign);
