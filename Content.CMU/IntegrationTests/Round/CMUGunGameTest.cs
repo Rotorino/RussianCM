@@ -59,7 +59,8 @@ public sealed class CMUGunGameTestLateJoin : GameTest
         var preset = Server.ResolveDependency<ISerializationManager>()
             .CreateCopy(ticker.FindGamePreset("CMUGunGame")!, notNullableOverride: true);
         preset.SupportedPlanets = ["CMUPlanetFortMcNeil"];
-        ticker.SetGamePreset(preset);
+        // Limit Gun Game to this round so the recycled pair returns to the normal lobby.
+        ticker.SetGamePreset(preset, resetDelay: 1);
     }
 
     [TestCase(false), TestCase(true), CancelAfter(300000)]
