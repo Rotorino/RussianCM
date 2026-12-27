@@ -47,8 +47,8 @@ public sealed partial class RuMCCellCommandSystem : EntitySystem
         SubscribeLocalEvent<PlayerSpawnCompleteEvent>(OnSpawn);
         SubscribeLocalEvent<CLFMemberComponent, PlayerAttachedEvent>(OnRosterChanged);
         SubscribeLocalEvent<CLFMemberComponent, PlayerDetachedEvent>(OnRosterChanged);
-        SubscribeLocalEvent<CLFMemberComponent, ComponentStartup>(OnRosterChanged);
-        SubscribeLocalEvent<CLFMemberComponent, ComponentShutdown>(OnRosterChanged);
+        SubscribeLocalEvent<CLFMemberComponent, ComponentAdd>(OnRosterChanged);
+        SubscribeLocalEvent<CLFMemberComponent, ComponentRemove>(OnRosterChanged);
         SubscribeLocalEvent<CLFMemberComponent, EnteredCryostorageEvent>(OnRosterChanged);
         SubscribeLocalEvent<CLFMemberComponent, LeftCryostorageEvent>(OnRosterChanged);
         SubscribeLocalEvent<CLFMemberComponent, MobStateChangedEvent>(OnMobStateChanged);
