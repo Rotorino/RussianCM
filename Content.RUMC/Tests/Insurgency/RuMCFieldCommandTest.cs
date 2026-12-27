@@ -156,7 +156,8 @@ public sealed class RuMCFieldCommandTest : GameTest
             ui.RaiseUiMessage(tablet, MarineCommunicationsComputerUI.Key,
                 new MarineCommunicationsOpenMapMsg { Actor = user });
             Assert.That(ui.IsUiOpen(tablet, TacticalMapComputerUi.Key, user), Is.True);
-            CheckCellMap(tablet, user, fighter, outsider);
+            var surface = SEntMan.SpawnAtPosition(InsurgentBoardSystem.BoardPrototype, map.GridCoords);
+            CheckCellMap(tablet, surface, user, fighter, outsider);
             ui.RaiseUiMessage(tablet, MarineCommunicationsComputerUI.Key,
                 new MarineCommunicationsComputerMsg("Hold position") { Actor = user });
             Assert.That(ui.IsUiOpen(tablet, MarineCommunicationsComputerUI.Key), Is.False);
@@ -241,11 +242,13 @@ public sealed class RuMCFieldCommandTest : GameTest
             command.Update(0);
             Assert.That(board.Commander, Is.Null);
             Assert.That(SEntMan.GetComponent<TacticalMapUserComponent>(user).Clf, Is.False);
+            Assert.That(SEntMan.GetComponent<TacticalMapUserComponent>(user).HasSquad, Is.False);
             Assert.That(SEntMan.GetComponent<TacticalMapLinesComponent>(user).ClfLines, Is.Empty);
             Assert.That(SEntMan.GetComponent<TacticalMapLabelsComponent>(user).ClfLabels, Is.Empty);
             SEntMan.EnsureComponent<CLFMemberComponent>(user);
             command.Update(0);
             Assert.That(SEntMan.GetComponent<TacticalMapUserComponent>(user).Clf, Is.True);
+            Assert.That(SEntMan.GetComponent<TacticalMapLinesComponent>(user).ClfLines, Is.Not.Empty);
             Assert.That(board.IsLeader(user), Is.True);
             Assert.That(SEntMan.EntityQuery<InsurgencyCellKitComponent>().Count(), Is.EqualTo(1));
             Assert.That(board.DescribeSquads().Single(), Does.Contain("North"));
@@ -260,7 +263,7 @@ public sealed class RuMCFieldCommandTest : GameTest
         await Pair.RunUntilSynced();
     }
 
-    private void CheckCellMap(EntityUid tablet, EntityUid commander, EntityUid fighter, EntityUid outsider)
+    private void CheckCellMap(EntityUid tablet, EntityUid surface, EntityUid commander, EntityUid fighter, EntityUid outsider)
     {
         var ui = Server.System<SharedUserInterfaceSystem>();
         var point = new Vector2i(3, 6);
@@ -269,6 +272,15 @@ public sealed class RuMCFieldCommandTest : GameTest
         Assert.That(board.CanWriteMap(tablet, commander), Is.True);
         Assert.That(board.CanWriteMap(tablet, fighter), Is.False);
         Assert.That(board.CanReadMap(tablet, outsider), Is.False);
+
+        // A reader on the board must not consume the commander's publication cooldown.
+        Assert.That(board.CanReadMap(surface, fighter), Is.True);
+        Assert.That(ui.TryOpenUi(surface, TacticalMapComputerUi.Key, fighter), Is.True);
+        var computer = SEntMan.GetComponent<TacticalMapComputerComponent>(tablet);
+        var next = computer.NextAnnounceAt;
+        ui.RaiseUiMessage(surface, TacticalMapComputerUi.Key,
+            new TacticalMapUpdateCanvasMsg([], new()) { Actor = fighter });
+        Assert.That(computer.NextAnnounceAt, Is.EqualTo(next));
 
         // The fighter already has the map open. The commander opens their personal copy afterwards.
         SEntMan.EventBus.RaiseLocalEvent(fighter, new OpenTacticalMapActionEvent { Performer = fighter });

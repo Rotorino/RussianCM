@@ -125,7 +125,6 @@ public sealed partial class RuMCCellCommandSystem : EntitySystem
 
     private void JoinCell(EntityUid member, Entity<SquadTeamComponent> squad)
     {
-        EntityManager.System<TacticalMapSystem>().SyncCellMap(member);
         EnsureComp<CMUAnnouncementGroupMemberComponent>(member).Groups.Add(AnnouncementGroup);
         if (!_squads.TryGetMemberSquad(member, out var current) || current.Owner != squad.Owner)
         {
@@ -134,6 +133,9 @@ public sealed partial class RuMCCellCommandSystem : EntitySystem
         }
         else if (_tracker.CMUTryGrantSquadVisorTracker(member))
             _tracker.RuMCRefreshCell(squad);
+
+        // The map snapshots both faction and squad data, so update it after the roster.
+        EntityManager.System<TacticalMapSystem>().SyncCellMap(member);
     }
 
     private void LeaveCell(EntityUid member)
@@ -141,17 +143,18 @@ public sealed partial class RuMCCellCommandSystem : EntitySystem
         if (TerminatingOrDeleted(member) || HasComp<CLFMemberComponent>(member))
             return;
 
-        EntityManager.System<TacticalMapSystem>().SyncCellMap(member);
         if (TryComp(member, out CMUAnnouncementGroupMemberComponent? group))
             group.Groups.Remove(AnnouncementGroup);
 
-        if (!_squads.TryGetMemberSquad(member, out var current) || Prototype(current)?.ID != CellSquad.Id)
-            return;
+        if (_squads.TryGetMemberSquad(member, out var current) && Prototype(current)?.ID == CellSquad.Id)
+        {
+            _ui.CloseUi(member, SquadLeaderTrackerUI.Key);
+            RemComp<FireteamLeaderComponent>(member);
+            _squads.RemoveSquad(member, null);
+            _tracker.RuMCRemoveCellTracker(member);
+        }
 
-        _ui.CloseUi(member, SquadLeaderTrackerUI.Key);
-        RemComp<FireteamLeaderComponent>(member);
-        _squads.RemoveSquad(member, null);
-        _tracker.RuMCRemoveCellTracker(member);
+        EntityManager.System<TacticalMapSystem>().SyncCellMap(member);
     }
 
     private void SelectCommander()

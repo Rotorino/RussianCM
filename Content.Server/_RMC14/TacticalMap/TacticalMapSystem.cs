@@ -462,6 +462,10 @@ public sealed partial class TacticalMapSystem : SharedTacticalMapSystem
                 ent.Comp.OpforBlips = new();
                 ent.Comp.GovforBlips = new();
                 ent.Comp.ClfBlips = new();
+                ent.Comp.HasSquad = false;
+                ent.Comp.SquadBlips = new();
+                ent.Comp.SquadLines = _emptyLines;
+                ent.Comp.SquadLabels = _emptyLabels;
             }
             ent.Comp.Marines = marines;
             ent.Comp.Opfor = opfor;
@@ -807,20 +811,6 @@ public sealed partial class TacticalMapSystem : SharedTacticalMapSystem
         if (time < ent.Comp.NextAnnounceAt)
             return;
 
-        var nextAnnounce = time + _announceCooldown;
-        ent.Comp.LastAnnounceAt = time;
-        ent.Comp.NextAnnounceAt = nextAnnounce;
-        Dirty(ent);
-
-        // Mirror the old behavior: update other computers' announce timestamps as well
-        var computers = EntityQueryEnumerator<TacticalMapComputerComponent>();
-        while (computers.MoveNext(out var uid, out var computer))
-        {
-            computer.LastAnnounceAt = time;
-            computer.NextAnnounceAt = nextAnnounce;
-            Dirty(uid, computer);
-        }
-
         // Overwatch consoles route their canvas to the assigned squad's tacmap only
         if (TryComp<OverwatchConsoleComponent>(ent.Owner, out var overwatch) &&
             overwatch.Squad is { } overwatchSquadNet)
@@ -829,6 +819,7 @@ public sealed partial class TacticalMapSystem : SharedTacticalMapSystem
             if (!TerminatingOrDeleted(overwatchSquadUid) &&
                 _squadTeamQuery.TryComp(overwatchSquadUid, out var overwatchSquadTeam))
             {
+                StartComputerCanvasCooldown(time); // CMU14 (RuMC)
                 overwatchSquadTeam.TacMapLines = new List<TacticalMapLine>(lines);
                 overwatchSquadTeam.TacMapLabels = new Dictionary<Vector2i, string>(labels);
 
@@ -859,7 +850,21 @@ public sealed partial class TacticalMapSystem : SharedTacticalMapSystem
         if (!wantsMarines && !wantsXenos && !wantsOpfor && !wantsGovfor && !wantsClf)
             return;
 
+        StartComputerCanvasCooldown(time); // CMU14 (RuMC)
         UpdateCanvas(lines, labels, wantsMarines, wantsXenos, wantsOpfor, wantsGovfor, wantsClf, user);
+    }
+
+    // CMU14 (RuMC): a rejected submission from a read-only board must not lock every console.
+    private void StartComputerCanvasCooldown(TimeSpan time)
+    {
+        var nextAnnounce = time + _announceCooldown;
+        var computers = EntityQueryEnumerator<TacticalMapComputerComponent>();
+        while (computers.MoveNext(out var uid, out var computer))
+        {
+            computer.LastAnnounceAt = time;
+            computer.NextAnnounceAt = nextAnnounce;
+            Dirty(uid, computer);
+        }
     }
 
     // Resolves which faction's canvas a drawing/label from a TacticalMapComputer should be written to.
