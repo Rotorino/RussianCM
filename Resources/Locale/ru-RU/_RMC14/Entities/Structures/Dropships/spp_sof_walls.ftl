@@ -1,237 +1,237 @@
-ent-RMCBaseSPPSOFDropshipWall = СПП-ДС-3 Стенка "Ворон"
+ent-RMCBaseSPPSOFDropshipWall = СПН-ДС-3 Стенка "Ворон"
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWall1 = СПП-ДС-3 Стенка "Ворон"
+ent-RMCSPPSOFDropshipWall1 = СПН-ДС-3 Стенка "Ворон"
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWall2 = СПП-ДС-3 Стенка "Ворон"
+ent-RMCSPPSOFDropshipWall2 = СПН-ДС-3 Стенка "Ворон"
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWall3 = СПП-ДС-3 Стенка "Ворон"
+ent-RMCSPPSOFDropshipWall3 = СПН-ДС-3 Стенка "Ворон"
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWall4 = СПП-ДС-3 Стенка "Ворон"
+ent-RMCSPPSOFDropshipWall4 = СПН-ДС-3 Стенка "Ворон"
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWall5 = СПП-ДС-3 Стенка "Ворон"
+ent-RMCSPPSOFDropshipWall5 = СПН-ДС-3 Стенка "Ворон"
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWall6 = СПП-ДС-3 Стенка "Ворон"
+ent-RMCSPPSOFDropshipWall6 = СПН-ДС-3 Стенка "Ворон"
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWall7 = СПП-ДС-3 Стенка "Ворон"
+ent-RMCSPPSOFDropshipWall7 = СПН-ДС-3 Стенка "Ворон"
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWall8 = СПП-ДС-3 Стенка "Ворон"
+ent-RMCSPPSOFDropshipWall8 = СПН-ДС-3 Стенка "Ворон"
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWall9 = СПП-ДС-3 Стенка "Ворон"
+ent-RMCSPPSOFDropshipWall9 = СПН-ДС-3 Стенка "Ворон"
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWall10 = СПП-ДС-3 Стенка "Ворон"
+ent-RMCSPPSOFDropshipWall10 = СПН-ДС-3 Стенка "Ворон"
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWall11 = СПП-ДС-3 Стенка "Ворон"
+ent-RMCSPPSOFDropshipWall11 = СПН-ДС-3 Стенка "Ворон"
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWall12 = СПП-ДС-3 Стенка "Ворон"
+ent-RMCSPPSOFDropshipWall12 = СПН-ДС-3 Стенка "Ворон"
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWall13 = СПП-ДС-3 Стенка "Ворон"
+ent-RMCSPPSOFDropshipWall13 = СПН-ДС-3 Стенка "Ворон"
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWall14 = СПП-ДС-3 Стенка "Ворон"
+ent-RMCSPPSOFDropshipWall14 = СПН-ДС-3 Стенка "Ворон"
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWall15 = СПП-ДС-3 Стенка "Ворон"
+ent-RMCSPPSOFDropshipWall15 = СПН-ДС-3 Стенка "Ворон"
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWall16 = СПП-ДС-3 Стенка "Ворон"
+ent-RMCSPPSOFDropshipWall16 = СПН-ДС-3 Стенка "Ворон"
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWall17 = СПП-ДС-3 Стенка "Ворон"
+ent-RMCSPPSOFDropshipWall17 = СПН-ДС-3 Стенка "Ворон"
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWall18 = СПП-ДС-3 Стенка "Ворон"
+ent-RMCSPPSOFDropshipWall18 = СПН-ДС-3 Стенка "Ворон"
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWall19 = СПП-ДС-3 Стенка "Ворон"
+ent-RMCSPPSOFDropshipWall19 = СПН-ДС-3 Стенка "Ворон"
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWall20 = СПП-ДС-3 Стенка "Ворон"
+ent-RMCSPPSOFDropshipWall20 = СПН-ДС-3 Стенка "Ворон"
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWall21 = СПП-ДС-3 Стенка "Ворон"
+ent-RMCSPPSOFDropshipWall21 = СПН-ДС-3 Стенка "Ворон"
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWall22 = СПП-ДС-3 Стенка "Ворон"
+ent-RMCSPPSOFDropshipWall22 = СПН-ДС-3 Стенка "Ворон"
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWall23 = СПП-ДС-3 Стенка "Ворон"
+ent-RMCSPPSOFDropshipWall23 = СПН-ДС-3 Стенка "Ворон"
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWall24 = СПП-ДС-3 Стенка "Ворон"
+ent-RMCSPPSOFDropshipWall24 = СПН-ДС-3 Стенка "Ворон"
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWall25 = СПП-ДС-3 Стенка "Ворон"
+ent-RMCSPPSOFDropshipWall25 = СПН-ДС-3 Стенка "Ворон"
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWall26 = СПП-ДС-3 Стенка "Ворон"
+ent-RMCSPPSOFDropshipWall26 = СПН-ДС-3 Стенка "Ворон"
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWall27 = СПП-ДС-3 Стенка "Ворон"
+ent-RMCSPPSOFDropshipWall27 = СПН-ДС-3 Стенка "Ворон"
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWall28 = СПП-ДС-3 Стенка "Ворон"
+ent-RMCSPPSOFDropshipWall28 = СПН-ДС-3 Стенка "Ворон"
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWall29 = СПП-ДС-3 Стенка "Ворон"
+ent-RMCSPPSOFDropshipWall29 = СПН-ДС-3 Стенка "Ворон"
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWall30 = СПП-ДС-3 Стенка "Ворон"
+ent-RMCSPPSOFDropshipWall30 = СПН-ДС-3 Стенка "Ворон"
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWall31 = СПП-ДС-3 Стенка "Ворон"
+ent-RMCSPPSOFDropshipWall31 = СПН-ДС-3 Стенка "Ворон"
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWall32 = СПП-ДС-3 Стенка "Ворон"
+ent-RMCSPPSOFDropshipWall32 = СПН-ДС-3 Стенка "Ворон"
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWall33 = СПП-ДС-3 Стенка "Ворон"
+ent-RMCSPPSOFDropshipWall33 = СПН-ДС-3 Стенка "Ворон"
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWall34 = СПП-ДС-3 Стенка "Ворон"
+ent-RMCSPPSOFDropshipWall34 = СПН-ДС-3 Стенка "Ворон"
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWall35 = СПП-ДС-3 Стенка "Ворон"
+ent-RMCSPPSOFDropshipWall35 = СПН-ДС-3 Стенка "Ворон"
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWall36 = СПП-ДС-3 Стенка "Ворон"
+ent-RMCSPPSOFDropshipWall36 = СПН-ДС-3 Стенка "Ворон"
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWall37 = СПП-ДС-3 Стенка "Ворон"
+ent-RMCSPPSOFDropshipWall37 = СПН-ДС-3 Стенка "Ворон"
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWall38 = СПП-ДС-3 Стенка "Ворон"
+ent-RMCSPPSOFDropshipWall38 = СПН-ДС-3 Стенка "Ворон"
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWall39 = СПП-ДС-3 Стенка "Ворон"
+ent-RMCSPPSOFDropshipWall39 = СПН-ДС-3 Стенка "Ворон"
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWall40 = СПП-ДС-3 Стенка "Ворон"
+ent-RMCSPPSOFDropshipWall40 = СПН-ДС-3 Стенка "Ворон"
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWall41 = СПП-ДС-3 Стенка "Ворон"
+ent-RMCSPPSOFDropshipWall41 = СПН-ДС-3 Стенка "Ворон"
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWall42 = СПП-ДС-3 Стенка "Ворон"
+ent-RMCSPPSOFDropshipWall42 = СПН-ДС-3 Стенка "Ворон"
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWall43 = СПП-ДС-3 Стенка "Ворон"
+ent-RMCSPPSOFDropshipWall43 = СПН-ДС-3 Стенка "Ворон"
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWall44 = СПП-ДС-3 Стенка "Ворон"
+ent-RMCSPPSOFDropshipWall44 = СПН-ДС-3 Стенка "Ворон"
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWall45 = СПП-ДС-3 Стенка "Ворон"
+ent-RMCSPPSOFDropshipWall45 = СПН-ДС-3 Стенка "Ворон"
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWall46 = СПП-ДС-3 Стенка "Ворон"
+ent-RMCSPPSOFDropshipWall46 = СПН-ДС-3 Стенка "Ворон"
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWall47 = СПП-ДС-3 Стенка "Ворон"
+ent-RMCSPPSOFDropshipWall47 = СПН-ДС-3 Стенка "Ворон"
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWall48 = СПП-ДС-3 Стенка "Ворон"
+ent-RMCSPPSOFDropshipWall48 = СПН-ДС-3 Стенка "Ворон"
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWall49 = СПП-ДС-3 Стенка "Ворон"
+ent-RMCSPPSOFDropshipWall49 = СПН-ДС-3 Стенка "Ворон"
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWall50 = СПП-ДС-3 Стенка "Ворон"
+ent-RMCSPPSOFDropshipWall50 = СПН-ДС-3 Стенка "Ворон"
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWall51 = СПП-ДС-3 Стенка "Ворон"
+ent-RMCSPPSOFDropshipWall51 = СПН-ДС-3 Стенка "Ворон"
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWall52 = СПП-ДС-3 Стенка "Ворон"
+ent-RMCSPPSOFDropshipWall52 = СПН-ДС-3 Стенка "Ворон"
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWall53 = СПП-ДС-3 Стенка "Ворон"
+ent-RMCSPPSOFDropshipWall53 = СПН-ДС-3 Стенка "Ворон"
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWall54 = СПП-ДС-3 Стенка "Ворон"
+ent-RMCSPPSOFDropshipWall54 = СПН-ДС-3 Стенка "Ворон"
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWall55 = СПП-ДС-3 Стенка "Ворон"
+ent-RMCSPPSOFDropshipWall55 = СПН-ДС-3 Стенка "Ворон"
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWall56 = СПП-ДС-3 Стенка "Ворон"
+ent-RMCSPPSOFDropshipWall56 = СПН-ДС-3 Стенка "Ворон"
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWall57 = СПП-ДС-3 Стенка "Ворон"
+ent-RMCSPPSOFDropshipWall57 = СПН-ДС-3 Стенка "Ворон"
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWall58 = СПП-ДС-3 Стенка "Ворон"
+ent-RMCSPPSOFDropshipWall58 = СПН-ДС-3 Стенка "Ворон"
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWall59 = СПП-ДС-3 Стенка "Ворон"
+ent-RMCSPPSOFDropshipWall59 = СПН-ДС-3 Стенка "Ворон"
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWall60 = СПП-ДС-3 Стенка "Ворон"
+ent-RMCSPPSOFDropshipWall60 = СПН-ДС-3 Стенка "Ворон"
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWall61 = СПП-ДС-3 Стенка "Ворон"
+ent-RMCSPPSOFDropshipWall61 = СПН-ДС-3 Стенка "Ворон"
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWall62 = СПП-ДС-3 Стенка "Ворон"
+ent-RMCSPPSOFDropshipWall62 = СПН-ДС-3 Стенка "Ворон"
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWall63 = СПП-ДС-3 Стенка "Ворон"
+ent-RMCSPPSOFDropshipWall63 = СПН-ДС-3 Стенка "Ворон"
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWall64 = СПП-ДС-3 Стенка "Ворон"
+ent-RMCSPPSOFDropshipWall64 = СПН-ДС-3 Стенка "Ворон"
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWall65 = СПП-ДС-3 Стенка "Ворон"
+ent-RMCSPPSOFDropshipWall65 = СПН-ДС-3 Стенка "Ворон"
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWall66 = СПП-ДС-3 Стенка "Ворон"
+ent-RMCSPPSOFDropshipWall66 = СПН-ДС-3 Стенка "Ворон"
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWall67 = СПП-ДС-3 Стенка "Ворон"
+ent-RMCSPPSOFDropshipWall67 = СПН-ДС-3 Стенка "Ворон"
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWall68 = СПП-ДС-3 Стенка "Ворон"
+ent-RMCSPPSOFDropshipWall68 = СПН-ДС-3 Стенка "Ворон"
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWall69 = СПП-ДС-3 Стенка "Ворон"
+ent-RMCSPPSOFDropshipWall69 = СПН-ДС-3 Стенка "Ворон"
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWall70 = СПП-ДС-3 Стенка "Ворон"
+ent-RMCSPPSOFDropshipWall70 = СПН-ДС-3 Стенка "Ворон"
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWall71 = СПП-ДС-3 Стенка "Ворон"
+ent-RMCSPPSOFDropshipWall71 = СПН-ДС-3 Стенка "Ворон"
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWall72 = СПП-ДС-3 Стенка "Ворон"
+ent-RMCSPPSOFDropshipWall72 = СПН-ДС-3 Стенка "Ворон"
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWall73 = СПП-ДС-3 Стенка "Ворон"
+ent-RMCSPPSOFDropshipWall73 = СПН-ДС-3 Стенка "Ворон"
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWall74 = СПП-ДС-3 Стенка "Ворон"
+ent-RMCSPPSOFDropshipWall74 = СПН-ДС-3 Стенка "Ворон"
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWall75 = СПП-ДС-3 Стенка "Ворон"
+ent-RMCSPPSOFDropshipWall75 = СПН-ДС-3 Стенка "Ворон"
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWall76 = СПП-ДС-3 Стенка "Ворон"
+ent-RMCSPPSOFDropshipWall76 = СПН-ДС-3 Стенка "Ворон"
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWall77 = СПП-ДС-3 Стенка "Ворон"
+ent-RMCSPPSOFDropshipWall77 = СПН-ДС-3 Стенка "Ворон"
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWall78 = СПП-ДС-3 Стенка "Ворон"
+ent-RMCSPPSOFDropshipWall78 = СПН-ДС-3 Стенка "Ворон"
   .desc = Огромный кусок металла, используемый для разделения комнат.
 

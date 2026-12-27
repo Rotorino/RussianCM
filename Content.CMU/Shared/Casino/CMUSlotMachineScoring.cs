@@ -82,7 +82,11 @@ public static class CMUSlotMachineScoring
                 result.Best = hand;
         }
 
-        result.Payout = machine.ScoreDivisor > 0 ? result.Chips * result.Mult / machine.ScoreDivisor : 0;
+        // RuMC edit start
+        result.Payout = machine.ScoreDivisor > 0 && machine.RuMCPayoutScale > 0
+            ? (int) ((long) result.Chips * result.Mult * machine.SpinPrice / ((long) machine.ScoreDivisor * machine.RuMCPayoutScale))
+            : 0;
+        // RuMC edit end
 
         result.Jackpot = true;
         for (var reel = 0; reel < Reels; reel++)

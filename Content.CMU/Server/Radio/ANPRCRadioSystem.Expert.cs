@@ -274,7 +274,7 @@ public sealed partial class ANPRCRadioSystem
             return;
 
         var relayed = Loc.GetString("anprc-retrans-relayed",
-            ("speaker", GetSenderDisplayName(args.MessageSource)),
+            ("speaker", GetSenderDisplayName(args.MessageSource, args.Channel)),
             ("message", args.Message));
 
         _retransQueue.Add((ent.Owner, target, relayed, args.Language));

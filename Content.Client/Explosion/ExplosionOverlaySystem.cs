@@ -1,9 +1,15 @@
+// CMU14 Begin
+using Content.Client.Light.Components;
+using Content.Shared.CCVar;
+using Robust.Shared.Configuration;
+// CMU14 End
 using Content.Shared.Explosion;
 using Content.Shared.Explosion.Components;
 using Robust.Client.Graphics;
 using Robust.Client.ResourceManagement;
 using Robust.Shared.GameStates;
 using Robust.Shared.Graphics.RSI;
+using Robust.Shared.Spawners; // CMU14
 
 namespace Content.Client.Explosion;
 
@@ -13,6 +19,7 @@ namespace Content.Client.Explosion;
 /// </summary>
 public sealed partial class ExplosionOverlaySystem : EntitySystem
 {
+    [Dependency] private IConfigurationManager _cfg = default!; // CMU14
     [Dependency] private IResourceCache _resCache = default!;
     [Dependency] private IOverlayManager _overlayMan = default!;
     [Dependency] private SharedPointLightSystem _lights = default!;
@@ -47,6 +54,7 @@ public sealed partial class ExplosionOverlaySystem : EntitySystem
         component.ExplosionType = state.ExplosionType;
         component.SpaceMatrix = state.SpaceMatrix;
         component.SpaceTileSize = state.SpaceTileSize;
+        CMUHandleState(component, state); // CMU14: particle explosions
     }
 
     private void OnCompRemove(EntityUid uid, ExplosionVisualsComponent component, ComponentRemove args)
@@ -66,7 +74,7 @@ public sealed partial class ExplosionOverlaySystem : EntitySystem
         }
 
         // Map may have been deleted.
-        if (_mapSystem.MapExists(component.Epicenter.MapId))
+        if (_mapSystem.MapExists(component.Epicenter.MapId) && !_cfg.GetCVar(CCVars.DisableFlashEffect)) // CMU14
         {
             // spawn in a client-side light source at the epicenter
             var lightEntity = Spawn("ExplosionLight", component.Epicenter);
@@ -76,16 +84,24 @@ public sealed partial class ExplosionOverlaySystem : EntitySystem
             _lights.SetEnergy(lightEntity, component.Intensity.Count, light);
             _lights.SetColor(lightEntity, type.LightColor, light);
             textures.LightEntity = lightEntity;
+
+            // CMU14 Begin - only legacy lights need an animation. Powered blasts own their fade.
+            const float flashSeconds = CMU14.Explosion.CMUExplosionLightSystem.FlashLifetime;
+            AddComp(lightEntity, new TimedDespawnComponent { Lifetime = flashSeconds });
+            if (type.PowerPerIntensity <= 0)
+                AddComp(lightEntity, new LightFadeComponent { Duration = flashSeconds });
+            // CMU14 End
         }
 
 
         textures.FireColor = type.FireColor;
         textures.IntensityPerState = type.IntensityPerState;
+        CMUInitTextures(uid, textures, type); // CMU14: particle explosions
 
         var fireRsi = _resCache.GetResource<RSIResource>(type.TexturePath).RSI;
         foreach (var state in fireRsi)
         {
-            textures.FireFrames.Add(state.GetFrames(RsiDirection.South));
+            textures.FireFrames.Add(CMUFireFrames(type, fireRsi, state)); // CMU14: smooth frames for particle explosions
             if (textures.FireFrames.Count == type.FireStates)
                 break;
         }

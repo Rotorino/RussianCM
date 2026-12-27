@@ -5,6 +5,7 @@ using Content.Shared._RMC14.Projectiles;
 using Content.Shared._RMC14.Xenonids.GasToggle;
 using Content.Shared._RMC14.Xenonids.Hive;
 using Content.Shared._RMC14.Xenonids.Plasma;
+using Content.Shared._RuMC14.ZLevels.Shot; // RuMC edit
 using Content.Shared.Actions.Components;
 using Content.Shared.DoAfter;
 using Content.Shared.Popups;
@@ -29,6 +30,7 @@ public sealed partial class XenoBombardSystem : EntitySystem
     [Dependency] private SharedTransformSystem _transform = default!;
     [Dependency] private XenoPlasmaSystem _xenoPlasma = default!;
     [Dependency] private CMUZLevelShootingSystem _zLevelShooting = default!;
+    [Dependency] private RuMCZShotSystem _zShot = default!; // RuMC edit
 
     public override void Initialize()
     {
@@ -125,6 +127,7 @@ public sealed partial class XenoBombardSystem : EntitySystem
 
         _gun.ShootProjectile(projectile, direction, Vector2.Zero, ent, ent, speed: 7.5f);
         _zLevelShooting.ApplyProjectileVisualOffset(projectile, args.ProjectileVisualOffset);
+        _zShot.Apply(projectile, args.ProjectileVisualOffset, source, args.Coordinates); // RuMC edit
         _audio.PlayEntity(ent.Comp.ShootSound, ent, ent);
 
         _rmcActions.ActivateSharedCooldown(action, ent);

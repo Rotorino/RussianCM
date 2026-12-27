@@ -43,6 +43,9 @@ public sealed partial class GunIFFSystem : EntitySystem
 
     private void OnInventoryIFFGetFaction(Entity<InventoryComponent> ent, ref GetIFFFactionEvent args)
     {
+        // CMU14: an inked recruit's old ID cannot restore the previous IFF.
+        if (CompOrNull<Content.Shared.CMU14.Threats.Mobs.CLF.CLFMemberComponent>(ent)?.Tattooed == true)
+            return;
         if (HasComp<CMUIFFRemovedComponent>(ent)) // CMU14
             return;
         _inventory.RelayEvent(ent, ref args);
@@ -50,6 +53,9 @@ public sealed partial class GunIFFSystem : EntitySystem
 
     private void OnHandsIFFGetFaction(Entity<HandsComponent> ent, ref GetIFFFactionEvent args)
     {
+        // CMU14: ignore held IFF credentials too.
+        if (CompOrNull<Content.Shared.CMU14.Threats.Mobs.CLF.CLFMemberComponent>(ent)?.Tattooed == true)
+            return;
         if (HasComp<CMUIFFRemovedComponent>(ent)) // CMU14
             return;
         foreach (var held in _hands.EnumerateHeld((ent, ent)))

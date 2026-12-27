@@ -8,7 +8,8 @@
              nothing else on this screen has a frame any more. -->
         <!-- Title, then a hairline to the right edge. The rule is what stops a section heading
              reading as one more line of body text; it divides nothing, so it is not a border. -->
-        <BoxContainer Orientation="Horizontal" HorizontalExpand="True" SeparationOverride="8">
+        <!-- CMU14: give the chat more room on short desktop layouts. -->
+        <BoxContainer Name="CharacterHeading" Orientation="Horizontal" HorizontalExpand="True" SeparationOverride="8">
             <Label Name="Header" Text="{Loc 'lobby-character-preview-panel-header'}"
                    StyleClasses="CrtSectionTitle" VerticalAlignment="Center" />
             <PanelContainer StyleClasses="CrtSectionRule" HorizontalExpand="True"
@@ -25,7 +26,8 @@
                       Visible="False">
             <PanelContainer Name="CharacterBacking" Access="Public" HorizontalExpand="True"
                             RectClipContent="True">
-                <BoxContainer Orientation="Vertical" SeparationOverride="10" Margin="12 10">
+                <!-- CMU14: compact padding at large UI scales. -->
+                <BoxContainer Name="CharacterBody" Orientation="Vertical" SeparationOverride="10" Margin="12 10">
                     <!-- Prev/next sit either side of the sprite as its own controls, then the summary
                          takes the remaining width. Keeping the arrows adjacent to the thing they
                          change is what stops them reading as loose chrome. -->

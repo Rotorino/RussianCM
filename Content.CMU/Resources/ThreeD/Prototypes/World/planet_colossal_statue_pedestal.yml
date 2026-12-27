@@ -1,0 +1,119 @@
+- type: cmu3DModel
+  id: CMU3DPlanetColossalStatuePedestal
+  label: Colossal statue base
+  status: draft
+  sourcePrototypes:
+  - CMUHunterShipPlacedObjStructurePropHunterAncientTempleGiantStatueBaseColorableStatueBaseBOffset16x16
+  referencePrototype: CMUHunterShipPlacedObjStructurePropHunterAncientTempleGiantStatueBaseColorableStatueBaseBOffset16x16
+  referenceRsi: CMU14/HunterShip/obj/structures/props/hunter/ancientsatuebase.rsi
+  referenceState: statue_base_big_colorable
+  sourceDirections: 1
+  referenceDirection: 0
+  sourcePinnedFacing: true
+  sourceSpriteOffset: 0.5,0.5
+  groundOffset: 0.5,0.5
+  referenceTint: '#756e6a'
+  supportSurface: Central cap
+  parts:
+  - label: Stone course
+    min: -1, -0.999, 0
+    max: -0.96875, 0.53125, 0.4365
+    color: '#1A1817'
+  - label: Rune-carved front
+    min: -1, -1, 0
+    max: -0.96875, -0.999, 0.4375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetStatuePedestalSurface35220
+    surfaceAxis: XZ
+  - label: Beveled cap
+    min: -1, -1, 0.4365
+    max: -0.96875, 0.53125, 0.4375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetStatuePedestalSurface35221
+    surfaceAxis: XY
+  - label: Stone course
+    min: -0.96875, -0.999, 0
+    max: 0.96875, 0.5625, 0.4365
+    color: '#4E4A47'
+  - label: Rune-carved front
+    min: -0.96875, -1, 0
+    max: 0.96875, -0.999, 0.4375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetStatuePedestalSurface35222
+    surfaceAxis: XZ
+  - label: Central cap
+    min: -0.96875, -1, 0.4365
+    max: 0.96875, 0.5625, 0.4375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetStatuePedestalSurface35223
+    surfaceAxis: XY
+  - label: Stone course
+    min: 0.96875, -0.999, 0
+    max: 1, 0.53125, 0.4365
+    color: '#1A1817'
+  - label: Rune-carved front
+    min: 0.96875, -1, 0
+    max: 1, -0.999, 0.4375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetStatuePedestalSurface35224
+    surfaceAxis: XZ
+  - label: Beveled cap
+    min: 0.96875, -1, 0.4365
+    max: 1, 0.53125, 0.4375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetStatuePedestalSurface35225
+    surfaceAxis: XY
+  spriteStates:
+    statue_base_big_colorable:
+      frames:
+      - parts:
+        - label: Stone course
+          min: -1, -0.999, 0
+          max: -0.96875, 0.53125, 0.4365
+          color: '#1A1817'
+        - label: Rune-carved front
+          min: -1, -1, 0
+          max: -0.96875, -0.999, 0.4375
+          color: '#FFFFFF'
+          surface: CMU3DPlanetStatuePedestalSurface35220
+          surfaceAxis: XZ
+        - label: Beveled cap
+          min: -1, -1, 0.4365
+          max: -0.96875, 0.53125, 0.4375
+          color: '#FFFFFF'
+          surface: CMU3DPlanetStatuePedestalSurface35221
+          surfaceAxis: XY
+        - label: Stone course
+          min: -0.96875, -0.999, 0
+          max: 0.96875, 0.5625, 0.4365
+          color: '#4E4A47'
+        - label: Rune-carved front
+          min: -0.96875, -1, 0
+          max: 0.96875, -0.999, 0.4375
+          color: '#FFFFFF'
+          surface: CMU3DPlanetStatuePedestalSurface35222
+          surfaceAxis: XZ
+        - label: Central cap
+          min: -0.96875, -1, 0.4365
+          max: 0.96875, 0.5625, 0.4375
+          color: '#FFFFFF'
+          surface: CMU3DPlanetStatuePedestalSurface35223
+          surfaceAxis: XY
+        - label: Stone course
+          min: 0.96875, -0.999, 0
+          max: 1, 0.53125, 0.4365
+          color: '#1A1817'
+        - label: Rune-carved front
+          min: 0.96875, -1, 0
+          max: 1, -0.999, 0.4375
+          color: '#FFFFFF'
+          surface: CMU3DPlanetStatuePedestalSurface35224
+          surfaceAxis: XZ
+        - label: Beveled cap
+          min: 0.96875, -1, 0.4365
+          max: 1, 0.53125, 0.4375
+          color: '#FFFFFF'
+          surface: CMU3DPlanetStatuePedestalSurface35225
+          surfaceAxis: XY
+      delays:
+      - 1.0

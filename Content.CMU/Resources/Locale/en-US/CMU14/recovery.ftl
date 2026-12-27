@@ -1,0 +1,9 @@
+cmu-recovery-request = Call faction's only recovery shuttle
+cmu-recovery-outside = Move to open sky on the colony before calling for extraction.
+cmu-recovery-busy = No landing zone is available. Try again later. Your call is still available.
+cmu-recovery-dispatched = Recovery shuttle inbound to {$zone}. Proceed to the landing zone.
+cmu-recovery-arrived = Recovery shuttle at {$zone}. Right-click a shuttle door to board alone within seven minutes.
+cmu-recovery-departing = Boarding complete. The shuttle will depart as soon as its engines are ready.
+cmu-recovery-board = Board and leave the colony permanently
+cmu-recovery-alone = The recovery shuttle cannot carry another passenger.
+cmu-recovery-safe = Extraction complete. You have left the colony.

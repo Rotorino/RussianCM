@@ -22,10 +22,10 @@ ent-RMCERTShuttleWallTSEEngineLeft = Двигатель челнока TSE
 ent-RMCERTShuttleWallTSE = Стена-челнок TSE
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCERTShuttleWallSPPEngineRight = Двигатель челнока СПП
+ent-RMCERTShuttleWallSPPEngineRight = Двигатель челнока СПН
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCERTShuttleWallSPPEngineLeft = Двигатель челнока СПП
+ent-RMCERTShuttleWallSPPEngineLeft = Двигатель челнока СПН
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
 ent-RMCERTShuttleWallSPP = СЭС Челночная Стена

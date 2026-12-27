@@ -1,0 +1,131 @@
+light_mode unshaded;
+blend_mode add;
+
+#include "/Textures/Shaders/CMU14/Cinematic/source.swsl"
+
+uniform highp vec2 contact_origin;
+uniform highp vec2 contact_center;
+uniform highp vec2 contact_axis;
+uniform highp vec2 contact_size;
+uniform highp float contact_strength;
+uniform highp float shadow_reach;
+uniform highp float shadow_penumbra;
+uniform bool grounded;
+uniform sampler2D silhouette_texture;
+uniform sampler2D body_texture;
+uniform highp float owner_id;
+uniform highp float lamp_id;
+uniform highp float physical_height;
+uniform highp vec4 silhouette_mapping;
+uniform highp vec4 silhouette_cell;
+
+highp vec3 sectionAt(highp vec2 uv)
+{
+    return texture2D(silhouette_texture, clamp(uv, silhouette_cell.xy, silhouette_cell.zw)).rgb;
+}
+
+#include "/Textures/Shaders/CMU14/Cinematic/volume.swsl"
+
+highp float footprint(highp vec2 delta, highp float travel_scale)
+{
+    highp vec2 right = normalize(world_x);
+    highp vec2 up = normalize(world_y);
+    highp vec2 axis = vec2(dot(contact_axis, right), dot(contact_axis, up));
+    highp vec2 uv = silhouette_mapping.xy + vec2(dot(delta, right), dot(delta, up)) * silhouette_mapping.zw;
+    highp vec2 travel = axis * (shadow_reach * travel_scale) * silhouette_mapping.zw;
+    highp vec2 side = vec2(-axis.y, axis.x) * (0.009 + 0.75 * shadow_penumbra * travel_scale) * silhouette_mapping.zw;
+    return castVolume(uv, travel, side, travel_scale);
+}
+
+// A depth sample counts only if the opaque part at the ray intersection
+// is thick enough to reach it. G and R share the same bilinear coverage.
+highp float sectionEdge(highp vec2 uv, highp float relative_offset)
+{
+    highp vec3 section = sectionAt(uv);
+    return clamp((section.g - 4.0 * relative_offset * section.r) * 8.0, 0.0, section.r);
+}
+
+void fragment()
+{
+    highp vec2 frame_uv = frameUv(FRAGCOORD.xy);
+    highp vec2 world = frameWorld(frame_uv);
+    highp vec3 body = texture2D(body_texture, frame_uv).rgb;
+    highp float receiver_id = dot(floor(body.rb * 255.0 + 0.5), vec2(1.0, 256.0));
+    highp float elevation = 0.0;
+    if (receiver_id > 0.5)
+    {
+        if (shadow_reach <= 0.0 || abs(receiver_id - owner_id) < 0.5
+            || (lamp_id > 0.0 && abs(receiver_id - lamp_id) < 0.5))
+            discard;
+        elevation = (body.g * 4.0 + 2.0 / 255.0) / max(0.001, physical_height);
+        if (elevation >= 1.0)
+            discard;
+    }
+    if (visibleAt(contact_origin) < 0.5 || visibleAt(world) < 0.5)
+        discard;
+    highp vec2 delta = world - contact_center;
+    highp vec2 normal = vec2(-contact_axis.y, contact_axis.x);
+    highp float shadow = contact_strength;
+    if (shadow_reach > 0.0)
+    {
+        if (visibleAt(source_position) < 0.5)
+            discard;
+        shadow *= sourceMask(contact_origin, 1.0);
+        if (grounded)
+        {
+            shadow *= footprint(delta, 1.0 - elevation);
+        }
+        else
+        {
+            highp float along = dot(delta, contact_axis);
+            if (along < -0.04 || along > shadow_reach)
+                discard;
+            highp float depth = max(along / contact_size.x, 0.0);
+            // An elevated surface intercepts the upper part of the silhouette.
+            // Translate the sample up the body, keeping its feet on the floor.
+            highp float sample_height = depth + elevation;
+            if (sample_height > 1.0)
+                discard;
+            highp vec2 point = vec2(dot(delta, normal), sample_height * contact_size.y);
+            highp vec2 uv = silhouette_mapping.xy + point * silhouette_mapping.zw;
+            // The emitter's projected half-angle sets the width in world units.
+            // Undo the longitudinal stretch when sampling the original upright sprite.
+            highp float across = depth * shadow_penumbra;
+            highp float lengthwise = min(0.12, across * contact_size.y / max(0.01, contact_size.x));
+            highp vec2 offset = silhouette_mapping.zw * (vec2(0.009) + 0.75 * vec2(across, lengthwise));
+            highp vec2 opposite = vec2(offset.x, -offset.y);
+            highp float coverage = silhouette(uv) * 0.25;
+            coverage += (silhouette(uv + offset) + silhouette(uv - offset)
+                + silhouette(uv + opposite) + silhouette(uv - opposite)) * 0.0625;
+            coverage += (silhouette(uv + vec2(offset.x, 0.0)) + silhouette(uv - vec2(offset.x, 0.0))
+                + silhouette(uv + vec2(0.0, offset.y)) + silhouette(uv - vec2(0.0, offset.y))) * 0.125;
+            // Probe the core and outer part of each section along the ray.
+            // Use the height above this receiver, even on raised furniture.
+            highp float slope = physical_height / max(contact_size.x, 0.01);
+            highp vec2 step_uv = vec2(0.0, contact_size.y * silhouette_mapping.w);
+            highp float dz = min(0.08, 0.036 * slope);
+            highp float near_edge = sectionEdge(uv - step_uv * min(depth, dz), 0.036);
+            highp float far_edge = sectionEdge(uv + step_uv * min(1.0 - sample_height, dz), 0.036);
+            highp float outer = min(0.15, 0.084 * slope);
+            near_edge += sectionEdge(uv - step_uv * min(depth, outer), 0.084);
+            far_edge += sectionEdge(uv + step_uv * min(1.0 - sample_height, outer), 0.084);
+            coverage = max(coverage, 0.22 * (near_edge + far_edge));
+            shadow *= coverage * (1.0 - 0.42 * depth * depth)
+                * (1.0 - smoothstep(0.91, 1.0, max(sample_height, along / shadow_reach)));
+        }
+    }
+    else if (grounded)
+    {
+        // Ambient contact hugs actual alpha, including gaps between rail legs.
+        highp vec2 p = vec2(dot(delta, normalize(world_x)), dot(delta, normalize(world_y)));
+        shadow *= contactVolume(silhouette_mapping.xy + p * silhouette_mapping.zw, silhouette_mapping.zw);
+    }
+    else
+    {
+        highp vec2 local = vec2(dot(delta, contact_axis), dot(delta, normal)) / (contact_size * 0.5);
+        shadow *= 1.0 - smoothstep(0.1, 1.5, length(local));
+    }
+    if (shadow < 0.001)
+        discard;
+    COLOR = vec4(0.0, 0.0, shadow, 1.0);
+}

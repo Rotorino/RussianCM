@@ -1,0 +1,49 @@
+- type: job
+  parent: AU14JobCivilianCMBDeputy
+  id: CMUJobCMBWarden
+  roundRole: CMBWarden
+  name: cmu-job-cmb-warden
+  description: cmu-job-cmb-warden-description
+  spawnMenuRoleName: CMB Warden (CMU)
+  startingGear: CMUGearCMBWarden
+  supervisors: cmu-cmb-custody-sop
+
+- type: startingGear
+  parent: AU14GearCivilianCMBDeputy
+  id: CMUGearCMBWarden
+  equipment:
+    id: CMUIDCardCMBWarden
+    belt: AU14BeltBrowneFilled
+
+- type: entity
+  parent: AU14IDCardColonyCMBDeputy
+  id: CMUIDCardCMBWarden
+  name: CMB warden ID card
+  components:
+  - type: PresetIdCard
+    job: CMUJobCMBWarden
+
+- type: job
+  parent: AU14JobCivilianCMBDeputy
+  id: CMUJobCMBGuard
+  roundRole: CMBGuard
+  name: cmu-job-cmb-guard
+  description: cmu-job-cmb-guard-description
+  spawnMenuRoleName: CMB Guard (CMU)
+  startingGear: CMUGearCMBGuard
+  supervisors: cmu-cmb-custody-sop
+
+- type: startingGear
+  parent: AU14GearCivilianCMBDeputy
+  id: CMUGearCMBGuard
+  equipment:
+    id: CMUIDCardCMBGuard
+    belt: AU14BeltBrowneFilled
+
+- type: entity
+  parent: AU14IDCardColonyCMBDeputy
+  id: CMUIDCardCMBGuard
+  name: CMB guard ID card
+  components:
+  - type: PresetIdCard
+    job: CMUJobCMBGuard

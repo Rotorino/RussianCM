@@ -3,12 +3,45 @@ using Content.Client.Eui;
 using Content.Shared.CMU14.Lobby;
 using Content.Shared.Eui;
 using Robust.Shared.Utility;
+using Robust.Client.UserInterface.CustomControls;
 
 namespace Content.Client.CMU14.Lobby;
 
 public sealed class CMUEventSetupEui : BaseEui
 {
+    private readonly DefaultWindow _host = new() { Title = Loc.GetString("cmu-event-setup-title"), MinSize = new(760, 560) };
+    private readonly CMUEventSetupControls _controls;
+
+    public CMUEventSetupEui()
+    {
+        _controls = new CMUEventSetupControls(SendMessage);
+        _host.Contents.AddChild(_controls.Panel);
+        _host.OnClose += OnClose;
+    }
+
+    public override void Opened() => _host.OpenCentered();
+
+    public override void Closed()
+    {
+        _host.OnClose -= OnClose;
+        _host.Close();
+        base.Closed();
+    }
+
+    public override void HandleState(EuiStateBase state)
+    {
+        if (state is CMUEventSetupState snapshot)
+            _controls.Update(snapshot);
+    }
+
+    private void OnClose() => SendMessage(new CloseEuiMessage());
+}
+
+// Keep both tabs on one server snapshot when switching between codes and slots.
+internal sealed class CMUEventSetupControls
+{
     private readonly CMUEventSetupWindow _window = new();
+    public CMUEventSetupWindow Panel => _window;
     private readonly HashSet<string> _accessJobs = new();
     private CMUEventSetupState? _state;
     private string _side = "govfor";
@@ -16,22 +49,25 @@ public sealed class CMUEventSetupEui : BaseEui
     private string? _slotJob;
     private bool _applying;
 
-    public CMUEventSetupEui()
+    public CMUEventSetupControls(Action<EuiMessageBase> send)
     {
-        _window.OnClose += OnClose;
         _window.EnabledToggle.OnToggled += args =>
         {
             if (!_applying)
-                SendMessage(new CMUEventSetupMessage(args.Pressed
+                send(new CMUEventSetupMessage(args.Pressed
                     ? CMUEventSetupAction.Enable : CMUEventSetupAction.Disable));
         };
-        _window.RefreshButton.OnPressed += _ => SendMessage(new CMUEventSetupMessage(CMUEventSetupAction.Refresh));
+        _window.RefreshButton.OnPressed += _ => send(new CMUEventSetupMessage(CMUEventSetupAction.Refresh));
         _window.SidePicker.OnItemSelected += args =>
         {
             if (_applying || _state == null)
                 return;
             _window.SidePicker.SelectId(args.Id);
             _side = _state.Sides[args.Id].Id;
+            _group = null;
+            _window.GroupPicker.SelectId(0);
+            _window.GroupName.Text = _window.Code.Text = "";
+            _window.RemoveGroup.Disabled = true;
             _accessJobs.Clear();
             _slotJob = null;
             RenderRoles();
@@ -73,14 +109,14 @@ public sealed class CMUEventSetupEui : BaseEui
         _window.SaveGroup.OnPressed += _ =>
         {
             _group = _window.GroupName.Text;
-            SendMessage(new CMUEventSetupMessage(CMUEventSetupAction.SaveGroup, _group, _window.Code.Text, _side,
+            send(new CMUEventSetupMessage(CMUEventSetupAction.SaveGroup, _group, _window.Code.Text, _side,
                 _window.WholeSide.Pressed ? new List<string> { "all" } : _accessJobs.ToList()));
             _window.Code.Text = string.Empty;
         };
         _window.RemoveGroup.OnPressed += _ =>
         {
             if (_group != null)
-                SendMessage(new CMUEventSetupMessage(CMUEventSetupAction.RemoveGroup, group: _group));
+                send(new CMUEventSetupMessage(CMUEventSetupAction.RemoveGroup, group: _group));
         };
         _window.SlotOperation.AddItem(Loc.GetString("cmu-event-setup-add-slots"), 0);
         _window.SlotOperation.AddItem(Loc.GetString("cmu-event-setup-set-slots"), 1);
@@ -89,29 +125,17 @@ public sealed class CMUEventSetupEui : BaseEui
         _window.ApplySlots.OnPressed += _ =>
         {
             if (_slotJob != null)
-                SendMessage(new CMUEventSetupMessage(_window.SlotOperation.SelectedId == 0
+                send(new CMUEventSetupMessage(_window.SlotOperation.SelectedId == 0
                     ? CMUEventSetupAction.AddSlots : CMUEventSetupAction.SetSlots,
                     side: _side, roles: new List<string> { _slotJob }, amount: _window.Amount.Value));
         };
-        _window.ClearPending.OnPressed += _ => SendMessage(new CMUEventSetupMessage(CMUEventSetupAction.ClearPending));
+        _window.ClearPending.OnPressed += _ => send(new CMUEventSetupMessage(CMUEventSetupAction.ClearPending));
         _window.GroupName.IsValid = text => text.Length <= CMUEventCodeRequestEvent.MaxCodeLength;
         _window.Code.IsValid = text => text.Length <= CMUEventCodeRequestEvent.MaxCodeLength;
     }
 
-    public override void Opened() => _window.OpenCentered();
-
-    public override void Closed()
+    public void Update(CMUEventSetupState snapshot)
     {
-        _window.OnClose -= OnClose;
-        _window.Close();
-        base.Closed();
-    }
-
-    public override void HandleState(EuiStateBase state)
-    {
-        if (state is not CMUEventSetupState snapshot)
-            return;
-
         _state = snapshot;
         _applying = true;
         _window.EnabledToggle.Pressed = snapshot.Enabled;
@@ -205,7 +229,7 @@ public sealed class CMUEventSetupEui : BaseEui
         }
         if (!slotVisible)
             _slotJob = null;
-        _window.AccessSearch.Editable = !_window.WholeSide.Pressed;
+        _window.AccessSearch.Visible = _window.AccessRoles.Visible = !_window.WholeSide.Pressed;
         _applying = false;
         RenderSelectionCount();
         UpdateSlotButtons();
@@ -228,6 +252,4 @@ public sealed class CMUEventSetupEui : BaseEui
     }
 
     private void UpdateSlotButtons() => _window.ApplySlots.Disabled = _state?.Enabled != true || _slotJob == null;
-
-    private void OnClose() => SendMessage(new CloseEuiMessage());
 }

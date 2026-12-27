@@ -1,3 +1,4 @@
+using Content.Server.CMU14.Threats.Mobs.WorkingJoe;
 using Content.Server.CMU14.Insurgency;
 using Content.Server.CMU14.Language;
 using Content.Server.Administration.Logs;
@@ -15,7 +16,6 @@ using Content.Shared.Interaction;
 using Content.Shared.Mind;
 using Content.Shared.Mobs.Systems;
 using Content.Shared.NPC.Systems;
-using Content.Shared.Roles;
 using Content.Shared.Roles.Jobs;
 using Content.Shared.Storage;
 using Robust.Shared.Containers;
@@ -30,6 +30,8 @@ namespace Content.Server.CMU14.Threats.Mobs.CLF;
 
 public sealed partial class CLFTattooSystem : EntitySystem
 {
+    [Dependency] private WorkingJoeConversionSystem _joeConversion = default!;
+
     [Dependency] private IAdminLogManager _adminLog = default!;
     [Dependency] private AntagSelectionSystem _antag = default!;
     [Dependency] private InsurgencyFactionApplySystem _insforApply = default!;
@@ -58,32 +60,22 @@ public sealed partial class CLFTattooSystem : EntitySystem
 
     private bool IsDeadOrCrit(EntityUid target) => _mobState.IsDead(target) || _mobState.IsCritical(target);
 
-    /// <summary>
-    ///     Returns true if the target entity belongs to any of the blocked departments on the tattoo gun.
-    /// </summary>
-    private bool IsInBlockedDepartment(EntityUid target, TattooGunComponent comp)
+    private bool IsBlocked(EntityUid target, TattooGunComponent gun)
     {
-        if (comp.BlockedDepartments.Count == 0)
+        if (_joeConversion.IsProtected(target))
+            return true;
+
+        // Use the assigned job, even if the recruit has removed or swapped their ID.
+        if (!_mind.TryGetMind(target, out var mind, out _) || !_jobs.MindTryGetJob(mind, out var job))
             return false;
 
-        if (!_mind.TryGetMind(target, out EntityUid mindId, out _))
-            return false;
+        if (job.RoundRole is { } role && gun.BlockedRoundRoles.Contains(role))
+            return true;
 
-        if (!_jobs.MindTryGetJob(mindId, out JobPrototype? job))
-            return false;
-
-        // Use the same proven pattern as BuyerDepartmentCondition:
-        // enumerate all departments and check if the job is in any blocked one.
-        foreach (DepartmentPrototype department in _protoManager.EnumeratePrototypes<DepartmentPrototype>())
+        foreach (var id in gun.BlockedDepartments)
         {
-            if (department.Roles.Contains(job.ID))
-            {
-                foreach (ProtoId<DepartmentPrototype> blocked in comp.BlockedDepartments)
-                {
-                    if (blocked.Id == department.ID)
-                        return true;
-                }
-            }
+            if (_protoManager.TryIndex(id, out var department) && department.Roles.Contains(job.ID))
+                return true;
         }
 
         return false;
@@ -137,8 +129,7 @@ public sealed partial class CLFTattooSystem : EntitySystem
             return;
         }
 
-        // Check if target's job is in a blocked department
-        if (IsInBlockedDepartment(target, comp))
+        if (IsBlocked(target, comp))
         {
             _popup.PopupEntity(Loc.GetString("clf-tattoo-target-blocked"), user, user);
             args.Handled = true;
@@ -181,6 +172,12 @@ public sealed partial class CLFTattooSystem : EntitySystem
         if (!TryComp(tattooGun, out TattooGunComponent? gunComp))
             return;
 
+        if (IsBlocked(target, gunComp))
+        {
+            _popup.PopupEntity(Loc.GetString("clf-tattoo-target-blocked"), user, user);
+            return;
+        }
+
         // Re-check ink
         if (!TryComp(tattooGun, out StorageComponent? storage) || storage.Container.ContainedEntities.Count == 0)
         {
@@ -222,12 +219,15 @@ public sealed partial class CLFTattooSystem : EntitySystem
 
         args.Handled = true;
 
-        // Final safety checks
-        if (HasComp<CLFMemberComponent>(target))
+        if (Deleted(target) || HasComp<CLFMemberComponent>(target) || IsDeadOrCrit(target))
             return;
 
-        if (IsDeadOrCrit(target))
+        // A job can change during the timed interaction. Check before spending ink or changing IFF.
+        if (IsBlocked(target, comp))
+        {
+            _popup.PopupEntity(Loc.GetString("clf-tattoo-target-blocked"), args.User, args.User);
             return;
+        }
 
         // Consume one ink cartridge
         if (!TryComp(uid, out StorageComponent? storage) ||
@@ -244,10 +244,13 @@ public sealed partial class CLFTattooSystem : EntitySystem
 
         // Add CLF faction
         _npcFaction.AddFaction(target, comp.Faction);
-        _gunIFF.AddUserFaction(target, comp.IFF);
+        _gunIFF.SetUserFaction(target, comp.IFF);
 
         // Add CLF member component
         var memberComp = EnsureComp<CLFMemberComponent>(target);
+        memberComp.Tattooed = true;
+        memberComp.IFF = comp.IFF;
+        Dirty(target, memberComp);
         _factionLanguage.ApplyFactionLanguageToNewMember(target, "CLF"); // for the lang system
 
         // Give the recruit the active faction's membership icon (recruit-fallback, else the faction icon).

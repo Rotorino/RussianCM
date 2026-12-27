@@ -63,6 +63,17 @@ public sealed partial class CMU3DModelPrototype : IPrototype
     [DataField]
     public Dictionary<string, CMU3DDoorSpriteState> DoorSpriteStates = [];
 
+    /// <summary>Airlock layers sample independent state and frame clocks from the source sprite.</summary>
+    [DataField] public Dictionary<string, CMU3DDoorSpriteState> AirlockLayers = [];
+    [DataField] public bool PinnedAirlock;
+    [DataField] public bool FixedAirlockFacing;
+    [DataField] public bool PerLayerAirlockFacing;
+    [DataField] public bool DockingAirlockClamp;
+    [DataField] public string? AirlockOverlayRsi;
+    [DataField] public bool EmptyHullMount;
+    [DataField] public Dictionary<string, CMU3DDoorSpriteState> GrilleLayers = [];
+    [DataField] public Dictionary<string, CMU3DDoorSpriteState> FoldingBarricadeLayers = [];
+
     /// <summary>Source DoorSystem flick durations for portable export. Live playback uses the source sprite owner.</summary>
     [DataField]
     public Dictionary<string, float> DoorAnimationDurations = [];
@@ -134,6 +145,10 @@ public sealed partial class CMU3DModelPrototype : IPrototype
     [DataField]
     public ProtoId<CMU3DModelPrototype>? AlternateFoldModel;
 
+    /// <summary>Pressure pulse composited over the inserted-tank artwork when the lamp draws last.</summary>
+    [DataField]
+    public ProtoId<CMU3DModelPrototype>? InsertedTankIndicator;
+
     /// <summary>Surface props rest on an explicitly authored support under their pivot; otherwise stay at ground level.</summary>
     [DataField]
     public string Placement = "floor";
@@ -141,6 +156,10 @@ public sealed partial class CMU3DModelPrototype : IPrototype
     /// <summary>Authored horizontal pivot correction in map axes, independent of model facing. Never copies screen-height offsets.</summary>
     [DataField]
     public Vector2 GroundOffset;
+
+    /// <summary>Rotate a sprite-local ground pivot by the source entity world rotation.</summary>
+    [DataField]
+    public bool RotateGroundOffset;
 
     /// <summary>Unique part label whose top face is a usable tabletop or counter.</summary>
     [DataField]
@@ -189,6 +208,21 @@ public sealed partial class CMU3DModelPrototype : IPrototype
     /// <summary>Eight CornerFill states in RSI S/N/E/W order, applied to the first four SE/NE/NW/SW surface patches. Remaining geometry is retained.</summary>
     [DataField]
     public ProtoId<CMU3DSurfacePrototype>[] CornerSurfaces = [];
+
+    /// <summary>Additional offline frames of the eight four-direction liquid corner states.
+    /// The first-person view draws the live IconSmooth layers on the floor.</summary>
+    [DataField] public List<ProtoId<CMU3DSurfacePrototype>[]> LiquidCornerFrames = [];
+    [DataField] public float[] LiquidFrameDelays = [];
+    /// <summary>State prefix for four live IconSmooth layers that select their own crown textures.</summary>
+    [DataField] public string? AnimatedCornerBase;
+    /// <summary>Preserve the Hunter floor light's live layer, facing and native PointLight owner.</summary>
+    [DataField] public bool HunterDeckLight;
+
+    [DataField] public Dictionary<string, List<CMU3DModelPart>> HunterWindowStates = new();
+
+    /// <summary>Tile-local support rectangles keyed by the artwork selected for each smoothed tabletop corner.</summary>
+    [DataField]
+    public Dictionary<ProtoId<CMU3DSurfacePrototype>, Box2[]> CornerSupportRects = [];
 
     /// <summary>Physical fixture attached to a wall face; follows the wall cutaway.</summary>
     [DataField]
@@ -348,6 +382,9 @@ public sealed partial class CMU3DModelPart
 
     [DataField]
     public Color Color = Color.White;
+    [DataField] public bool Unshaded;
+    /// <summary>Export the front-facing surface of a translucent solid. The native ray renderer samples its entry face.</summary>
+    [DataField] public bool SingleSided;
 
     [DataField]
     public ProtoId<CMU3DSurfacePrototype>? Surface;
@@ -366,6 +403,7 @@ public sealed partial class CMU3DModelPart
         float.IsFinite(Yaw) && MathF.Abs(Yaw) <= 360 &&
         float.IsFinite(Pitch) && MathF.Abs(Pitch) <= 90 && (Pitch == 0 || Surface == null) &&
         OmitWhenConnected is >= 0 and <= 15 &&
+        (!SingleSided || Color.A < 1) &&
         (byte) Shape <= (byte) CMU3DPartShape.Foliage &&
         (Surface == null || Shape is CMU3DPartShape.Box or CMU3DPartShape.WedgeY or CMU3DPartShape.WedgeYReverse && SurfaceAxis is CMU3DSurfaceAxis.XZ or CMU3DSurfaceAxis.XY or CMU3DSurfaceAxis.YZ) &&
         float.IsFinite(Min.X) && float.IsFinite(Min.Y) && float.IsFinite(Min.Z) &&

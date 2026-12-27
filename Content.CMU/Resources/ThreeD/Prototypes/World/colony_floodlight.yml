@@ -1,0 +1,805 @@
+- type: cmu3DModel
+  id: CMU3DColonyFloodlight
+  label: Colony floodlight
+  status: draft
+  sourcePrototypes:
+  - CMUColonyFloodlight
+  referencePrototype: CMUColonyFloodlight
+  referenceRsi: CMU14/Structures/CM13/colony_floodlight.rsi
+  referenceState: 'off'
+  sourceDirections: 1
+  sourceSpriteOffset: 0,0.5
+  groundOffset: 0,0.0625
+  useEntityRotation: false
+  spriteStates:
+    'off':
+      delays:
+      - 1
+      frames:
+      - parts:
+        - label: Top shield
+          min: -0.25, -0.149, 1.3125
+          max: 0.21875, 0.137, 1.40625
+          color: '#FFFFFF'
+          surface: CMU3DFloodlighta1b74087a5a81dfbc8
+          surfaceAxis: XZ
+        - label: Rear housing
+          min: -0.25, -0.118, 1.15625
+          max: 0.21875, 0.195, 1.3125
+          color: '#FFFFFF'
+          surface: CMU3DFloodlight7354aa67987fade55d
+          surfaceAxis: XZ
+        - label: Reflector lip
+          min: -0.25, -0.177, 1.09375
+          max: 0.21875, 0.126, 1.15625
+          color: '#FFFFFF'
+          surface: CMU3DFloodlight4b48070d375f4e3732
+          surfaceAxis: XZ
+        - label: Lens rim
+          min: -0.25, -0.156, 1.0625
+          max: 0.21875, 0.124, 1.09375
+          color: '#FFFFFF'
+          surface: CMU3DFloodlight095472703e0cfe4330
+          surfaceAxis: XZ
+        - label: Lower rim
+          min: -0.25, -0.156, 0.90625
+          max: 0.21875, 0.124, 0.9375
+          color: '#FFFFFF'
+          surface: CMU3DFloodlight095472703e0cfe4330
+          surfaceAxis: XZ
+        - label: Bracket
+          min: -0.21875, -0.089, 0.875
+          max: 0.1875, 0.114, 0.90625
+          color: '#FFFFFF'
+          surface: CMU3DFloodlight56126180ddb1a9f804
+          surfaceAxis: XZ
+        - label: Lamp divider
+          min: -0.25, -0.156, 0.9375
+          max: -0.1875, 0.124, 1.0625
+          color: '#FFFFFF'
+          surface: CMU3DFloodlightc1f8b658939f0bc9ff
+          surfaceAxis: XZ
+        - label: Lamp divider
+          min: -0.03125, -0.156, 0.9375
+          max: 0.0, 0.124, 1.0625
+          color: '#FFFFFF'
+          surface: CMU3DFloodlight86ee4af677b9c71eb7
+          surfaceAxis: XZ
+        - label: Lamp divider
+          min: 0.15625, -0.156, 0.9375
+          max: 0.21875, 0.124, 1.0625
+          color: '#FFFFFF'
+          surface: CMU3DFloodlight4d06dfee43c96d8829
+          surfaceAxis: XZ
+        - label: Flood lens
+          min: -0.1875, -0.142, 0.9375
+          max: -0.03125, 0.103, 1.0625
+          color: '#FFFFFF'
+          surface: CMU3DFloodlight60cb2896c8dcfc4fd1
+          surfaceAxis: XZ
+        - label: Flood lens
+          min: 0.0, -0.142, 0.9375
+          max: 0.15625, 0.103, 1.0625
+          color: '#FFFFFF'
+          surface: CMU3DFloodlight60cb2896c8dcfc4fd1
+          surfaceAxis: XZ
+        - label: Side housing
+          min: -0.375, -0.093, 1.09375
+          max: -0.25, 0.092, 1.34375
+          color: '#FFFFFF'
+          surface: CMU3DFloodlight1128511a8cff88c8cc
+          surfaceAxis: XZ
+        - label: Hinge
+          min: -0.375, -0.125, 1.0
+          max: -0.25, 0.119, 1.09375
+          color: '#FFFFFF'
+          surface: CMU3DFloodlight604e0e951b75d65fe7
+          surfaceAxis: XZ
+        - label: Side housing
+          min: 0.21875, -0.093, 1.09375
+          max: 0.34375, 0.092, 1.34375
+          color: '#FFFFFF'
+          surface: CMU3DFloodlighte3231322d53b8e3eb4
+          surfaceAxis: XZ
+        - label: Hinge
+          min: 0.21875, -0.125, 1.0
+          max: 0.34375, 0.119, 1.09375
+          color: '#FFFFFF'
+          surface: CMU3DFloodlightc730fa5fd25c74018c
+          surfaceAxis: XZ
+        - label: Curved hinge
+          min: -0.34375, -0.094, 0.9375
+          max: -0.25, 0.095, 1.0
+          color: '#FFFFFF'
+          surface: CMU3DFloodlight4939760160768cc39a
+          surfaceAxis: XZ
+        - label: Curved hinge
+          min: 0.21875, -0.094, 0.9375
+          max: 0.3125, 0.095, 1.0
+          color: '#FFFFFF'
+          surface: CMU3DFloodlightd0419f53a1f93fc739
+          surfaceAxis: XZ
+        - label: Hinge return
+          min: -0.3125, -0.057, 0.90625
+          max: -0.25, 0.062, 0.9375
+          color: '#FFFFFF'
+          surface: CMU3DFloodlight9e92334939823a755a
+          surfaceAxis: XZ
+        - label: Hinge return
+          min: 0.21875, -0.057, 0.90625
+          max: 0.28125, 0.062, 0.9375
+          color: '#FFFFFF'
+          surface: CMU3DFloodlight9e92334939823a755a
+          surfaceAxis: XZ
+        - label: Upper post
+          min: -0.09375, -0.046, 0.59375
+          max: -0.0625, 0.046, 0.875
+          color: '#FFFFFF'
+          surface: CMU3DFloodlight03fb775c264f2e8425
+          surfaceAxis: XZ
+        - label: Upper post
+          min: -0.0625, -0.078, 0.59375
+          max: 0.03125, 0.078, 0.875
+          color: '#FFFFFF'
+          surface: CMU3DFloodlight4f26737dfaf8b78836
+          surfaceAxis: XZ
+        - label: Upper post
+          min: 0.03125, -0.046, 0.59375
+          max: 0.0625, 0.046, 0.875
+          color: '#FFFFFF'
+          surface: CMU3DFloodlight03fb775c264f2e8425
+          surfaceAxis: XZ
+        - label: Post collar
+          min: -0.125, -0.105, 0.5625
+          max: 0.09375, 0.105, 0.59375
+          color: '#FFFFFF'
+          surface: CMU3DFloodlight0fdf3ebdd9b87b7a23
+          surfaceAxis: XZ
+        - label: Swivel joint
+          min: -0.15625, -0.165, 0.34375
+          max: 0.125, 0.154, 0.5625
+          color: '#FFFFFF'
+          surface: CMU3DFloodlight76ce16c5dd40a78f32
+          surfaceAxis: XZ
+        - label: End cap
+          min: -0.4375, -0.122, 0.3125
+          max: -0.375, 0.113, 0.53125
+          color: '#FFFFFF'
+          surface: CMU3DFloodlighte3d7a145ed051a3e7c
+          surfaceAxis: XZ
+        - label: End cap
+          min: 0.34375, -0.122, 0.3125
+          max: 0.40625, 0.113, 0.53125
+          color: '#FFFFFF'
+          surface: CMU3DFloodlight1a040c96b5b51180f8
+          surfaceAxis: XZ
+        - label: Cross brace
+          min: -0.375, -0.081, 0.3125
+          max: -0.1875, 0.081, 0.53125
+          color: '#FFFFFF'
+          surface: CMU3DFloodlightce63a048ec1868708e
+          surfaceAxis: XZ
+        - label: Cross brace
+          min: 0.15625, -0.081, 0.3125
+          max: 0.34375, 0.081, 0.53125
+          color: '#FFFFFF'
+          surface: CMU3DFloodlight402feb7b1a7f375eff
+          surfaceAxis: XZ
+        - label: Brace clamp
+          min: -0.1875, -0.114, 0.34375
+          max: -0.15625, 0.115, 0.53125
+          color: '#FFFFFF'
+          surface: CMU3DFloodlight690a25510047977e1f
+          surfaceAxis: XZ
+        - label: Brace clamp
+          min: 0.125, -0.114, 0.34375
+          max: 0.15625, 0.115, 0.53125
+          color: '#FFFFFF'
+          surface: CMU3DFloodlight690a25510047977e1f
+          surfaceAxis: XZ
+        - label: Joint return
+          min: -0.125, -0.117, 0.3125
+          max: 0.09375, 0.117, 0.34375
+          color: '#FFFFFF'
+          surface: CMU3DFloodlight539f14a753876866c1
+          surfaceAxis: XZ
+        - label: Lower neck
+          min: -0.09375, -0.08, 0.28125
+          max: 0.0625, 0.08, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DFloodlight170ddeb157b092558e
+          surfaceAxis: XZ
+        - label: Lower post
+          min: -0.125, -0.11, 0.15625
+          max: 0.09375, 0.11, 0.28125
+          color: '#FFFFFF'
+          surface: CMU3DFloodlightb10509f600bfd508c2
+          surfaceAxis: XZ
+        - label: Foot collar
+          min: -0.125, -0.135, 0.09375
+          max: 0.09375, 0.135, 0.15625
+          color: '#FFFFFF'
+          surface: CMU3DFloodlight4629538564580bbf04
+          surfaceAxis: XZ
+        - label: Pedestal
+          min: -0.125, -0.16, 0.0
+          max: 0.09375, 0.16, 0.09375
+          color: '#FFFFFF'
+          surface: CMU3DFloodlight3e982738cc9d51aebe
+          surfaceAxis: XZ
+    'on':
+      delays:
+      - 1
+      frames:
+      - parts:
+        - label: Top shield
+          min: -0.25, -0.149, 1.3125
+          max: 0.21875, 0.137, 1.40625
+          color: '#FFFFFF'
+          surface: CMU3DFloodlightbde3c9ef1005ad8df1
+          surfaceAxis: XZ
+        - label: Rear housing
+          min: -0.25, -0.118, 1.15625
+          max: 0.21875, 0.195, 1.3125
+          color: '#FFFFFF'
+          surface: CMU3DFloodlight7354aa67987fade55d
+          surfaceAxis: XZ
+        - label: Reflector lip
+          min: -0.25, -0.177, 1.09375
+          max: 0.21875, 0.126, 1.15625
+          color: '#FFFFFF'
+          surface: CMU3DFloodlight4b48070d375f4e3732
+          surfaceAxis: XZ
+        - label: Lens rim
+          min: -0.25, -0.156, 1.0625
+          max: 0.21875, 0.124, 1.09375
+          color: '#FFFFFF'
+          surface: CMU3DFloodlight095472703e0cfe4330
+          surfaceAxis: XZ
+        - label: Lower rim
+          min: -0.25, -0.156, 0.90625
+          max: 0.21875, 0.124, 0.9375
+          color: '#FFFFFF'
+          surface: CMU3DFloodlight095472703e0cfe4330
+          surfaceAxis: XZ
+        - label: Bracket
+          min: -0.21875, -0.089, 0.875
+          max: 0.1875, 0.114, 0.90625
+          color: '#FFFFFF'
+          surface: CMU3DFloodlight56126180ddb1a9f804
+          surfaceAxis: XZ
+        - label: Lamp divider
+          min: -0.25, -0.156, 0.9375
+          max: -0.1875, 0.124, 1.0625
+          color: '#FFFFFF'
+          surface: CMU3DFloodlightc1f8b658939f0bc9ff
+          surfaceAxis: XZ
+        - label: Lamp divider
+          min: -0.03125, -0.156, 0.9375
+          max: 0.0, 0.124, 1.0625
+          color: '#FFFFFF'
+          surface: CMU3DFloodlight86ee4af677b9c71eb7
+          surfaceAxis: XZ
+        - label: Lamp divider
+          min: 0.15625, -0.156, 0.9375
+          max: 0.21875, 0.124, 1.0625
+          color: '#FFFFFF'
+          surface: CMU3DFloodlight4d06dfee43c96d8829
+          surfaceAxis: XZ
+        - label: Flood lens
+          min: -0.1875, -0.142, 0.9375
+          max: -0.03125, 0.103, 1.0625
+          color: '#FFFFFF'
+          surface: CMU3DFloodlight7ffefcb72603235fd9
+          surfaceAxis: XZ
+        - label: Flood lens
+          min: 0.0, -0.142, 0.9375
+          max: 0.15625, 0.103, 1.0625
+          color: '#FFFFFF'
+          surface: CMU3DFloodlight7ffefcb72603235fd9
+          surfaceAxis: XZ
+        - label: Side housing
+          min: -0.375, -0.093, 1.09375
+          max: -0.25, 0.092, 1.34375
+          color: '#FFFFFF'
+          surface: CMU3DFloodlight1128511a8cff88c8cc
+          surfaceAxis: XZ
+        - label: Hinge
+          min: -0.375, -0.125, 1.0
+          max: -0.25, 0.119, 1.09375
+          color: '#FFFFFF'
+          surface: CMU3DFloodlight1188e54e237af59bcd
+          surfaceAxis: XZ
+        - label: Side housing
+          min: 0.21875, -0.093, 1.09375
+          max: 0.34375, 0.092, 1.34375
+          color: '#FFFFFF'
+          surface: CMU3DFloodlighte3231322d53b8e3eb4
+          surfaceAxis: XZ
+        - label: Hinge
+          min: 0.21875, -0.125, 1.0
+          max: 0.34375, 0.119, 1.09375
+          color: '#FFFFFF'
+          surface: CMU3DFloodlightf13afdab4f1cfb84f3
+          surfaceAxis: XZ
+        - label: Curved hinge
+          min: -0.34375, -0.094, 0.9375
+          max: -0.25, 0.095, 1.0
+          color: '#FFFFFF'
+          surface: CMU3DFloodlight8071db1ff0adf3492f
+          surfaceAxis: XZ
+        - label: Curved hinge
+          min: 0.21875, -0.094, 0.9375
+          max: 0.3125, 0.095, 1.0
+          color: '#FFFFFF'
+          surface: CMU3DFloodlight3ba6bc5e1d26cfc9ea
+          surfaceAxis: XZ
+        - label: Hinge return
+          min: -0.3125, -0.057, 0.90625
+          max: -0.25, 0.062, 0.9375
+          color: '#FFFFFF'
+          surface: CMU3DFloodlight9e92334939823a755a
+          surfaceAxis: XZ
+        - label: Hinge return
+          min: 0.21875, -0.057, 0.90625
+          max: 0.28125, 0.062, 0.9375
+          color: '#FFFFFF'
+          surface: CMU3DFloodlight9e92334939823a755a
+          surfaceAxis: XZ
+        - label: Upper post
+          min: -0.09375, -0.046, 0.59375
+          max: -0.0625, 0.046, 0.875
+          color: '#FFFFFF'
+          surface: CMU3DFloodlight03fb775c264f2e8425
+          surfaceAxis: XZ
+        - label: Upper post
+          min: -0.0625, -0.078, 0.59375
+          max: 0.03125, 0.078, 0.875
+          color: '#FFFFFF'
+          surface: CMU3DFloodlightd240fecd6088573bab
+          surfaceAxis: XZ
+        - label: Upper post
+          min: 0.03125, -0.046, 0.59375
+          max: 0.0625, 0.046, 0.875
+          color: '#FFFFFF'
+          surface: CMU3DFloodlight03fb775c264f2e8425
+          surfaceAxis: XZ
+        - label: Post collar
+          min: -0.125, -0.105, 0.5625
+          max: 0.09375, 0.105, 0.59375
+          color: '#FFFFFF'
+          surface: CMU3DFloodlight0fdf3ebdd9b87b7a23
+          surfaceAxis: XZ
+        - label: Swivel joint
+          min: -0.15625, -0.165, 0.34375
+          max: 0.125, 0.154, 0.5625
+          color: '#FFFFFF'
+          surface: CMU3DFloodlight76ce16c5dd40a78f32
+          surfaceAxis: XZ
+        - label: End cap
+          min: -0.4375, -0.122, 0.3125
+          max: -0.375, 0.113, 0.53125
+          color: '#FFFFFF'
+          surface: CMU3DFloodlighte3d7a145ed051a3e7c
+          surfaceAxis: XZ
+        - label: End cap
+          min: 0.34375, -0.122, 0.3125
+          max: 0.40625, 0.113, 0.53125
+          color: '#FFFFFF'
+          surface: CMU3DFloodlight1a040c96b5b51180f8
+          surfaceAxis: XZ
+        - label: Cross brace
+          min: -0.375, -0.081, 0.3125
+          max: -0.1875, 0.081, 0.53125
+          color: '#FFFFFF'
+          surface: CMU3DFloodlightce63a048ec1868708e
+          surfaceAxis: XZ
+        - label: Cross brace
+          min: 0.15625, -0.081, 0.3125
+          max: 0.34375, 0.081, 0.53125
+          color: '#FFFFFF'
+          surface: CMU3DFloodlight402feb7b1a7f375eff
+          surfaceAxis: XZ
+        - label: Brace clamp
+          min: -0.1875, -0.114, 0.34375
+          max: -0.15625, 0.115, 0.53125
+          color: '#FFFFFF'
+          surface: CMU3DFloodlight690a25510047977e1f
+          surfaceAxis: XZ
+        - label: Brace clamp
+          min: 0.125, -0.114, 0.34375
+          max: 0.15625, 0.115, 0.53125
+          color: '#FFFFFF'
+          surface: CMU3DFloodlight690a25510047977e1f
+          surfaceAxis: XZ
+        - label: Joint return
+          min: -0.125, -0.117, 0.3125
+          max: 0.09375, 0.117, 0.34375
+          color: '#FFFFFF'
+          surface: CMU3DFloodlight539f14a753876866c1
+          surfaceAxis: XZ
+        - label: Lower neck
+          min: -0.09375, -0.08, 0.28125
+          max: 0.0625, 0.08, 0.3125
+          color: '#FFFFFF'
+          surface: CMU3DFloodlight170ddeb157b092558e
+          surfaceAxis: XZ
+        - label: Lower post
+          min: -0.125, -0.11, 0.15625
+          max: 0.09375, 0.11, 0.28125
+          color: '#FFFFFF'
+          surface: CMU3DFloodlightb10509f600bfd508c2
+          surfaceAxis: XZ
+        - label: Foot collar
+          min: -0.125, -0.135, 0.09375
+          max: 0.09375, 0.135, 0.15625
+          color: '#FFFFFF'
+          surface: CMU3DFloodlight4629538564580bbf04
+          surfaceAxis: XZ
+        - label: Pedestal
+          min: -0.125, -0.16, 0.0
+          max: 0.09375, 0.16, 0.09375
+          color: '#FFFFFF'
+          surface: CMU3DFloodlight3e982738cc9d51aebe
+          surfaceAxis: XZ
+  parts:
+  - label: Top shield
+    min: -0.25, -0.149, 1.3125
+    max: 0.21875, 0.137, 1.40625
+    color: '#FFFFFF'
+    surface: CMU3DFloodlighta1b74087a5a81dfbc8
+    surfaceAxis: XZ
+  - label: Rear housing
+    min: -0.25, -0.118, 1.15625
+    max: 0.21875, 0.195, 1.3125
+    color: '#FFFFFF'
+    surface: CMU3DFloodlight7354aa67987fade55d
+    surfaceAxis: XZ
+  - label: Reflector lip
+    min: -0.25, -0.177, 1.09375
+    max: 0.21875, 0.126, 1.15625
+    color: '#FFFFFF'
+    surface: CMU3DFloodlight4b48070d375f4e3732
+    surfaceAxis: XZ
+  - label: Lens rim
+    min: -0.25, -0.156, 1.0625
+    max: 0.21875, 0.124, 1.09375
+    color: '#FFFFFF'
+    surface: CMU3DFloodlight095472703e0cfe4330
+    surfaceAxis: XZ
+  - label: Lower rim
+    min: -0.25, -0.156, 0.90625
+    max: 0.21875, 0.124, 0.9375
+    color: '#FFFFFF'
+    surface: CMU3DFloodlight095472703e0cfe4330
+    surfaceAxis: XZ
+  - label: Bracket
+    min: -0.21875, -0.089, 0.875
+    max: 0.1875, 0.114, 0.90625
+    color: '#FFFFFF'
+    surface: CMU3DFloodlight56126180ddb1a9f804
+    surfaceAxis: XZ
+  - label: Lamp divider
+    min: -0.25, -0.156, 0.9375
+    max: -0.1875, 0.124, 1.0625
+    color: '#FFFFFF'
+    surface: CMU3DFloodlightc1f8b658939f0bc9ff
+    surfaceAxis: XZ
+  - label: Lamp divider
+    min: -0.03125, -0.156, 0.9375
+    max: 0.0, 0.124, 1.0625
+    color: '#FFFFFF'
+    surface: CMU3DFloodlight86ee4af677b9c71eb7
+    surfaceAxis: XZ
+  - label: Lamp divider
+    min: 0.15625, -0.156, 0.9375
+    max: 0.21875, 0.124, 1.0625
+    color: '#FFFFFF'
+    surface: CMU3DFloodlight4d06dfee43c96d8829
+    surfaceAxis: XZ
+  - label: Flood lens
+    min: -0.1875, -0.142, 0.9375
+    max: -0.03125, 0.103, 1.0625
+    color: '#FFFFFF'
+    surface: CMU3DFloodlight60cb2896c8dcfc4fd1
+    surfaceAxis: XZ
+  - label: Flood lens
+    min: 0.0, -0.142, 0.9375
+    max: 0.15625, 0.103, 1.0625
+    color: '#FFFFFF'
+    surface: CMU3DFloodlight60cb2896c8dcfc4fd1
+    surfaceAxis: XZ
+  - label: Side housing
+    min: -0.375, -0.093, 1.09375
+    max: -0.25, 0.092, 1.34375
+    color: '#FFFFFF'
+    surface: CMU3DFloodlight1128511a8cff88c8cc
+    surfaceAxis: XZ
+  - label: Hinge
+    min: -0.375, -0.125, 1.0
+    max: -0.25, 0.119, 1.09375
+    color: '#FFFFFF'
+    surface: CMU3DFloodlight604e0e951b75d65fe7
+    surfaceAxis: XZ
+  - label: Side housing
+    min: 0.21875, -0.093, 1.09375
+    max: 0.34375, 0.092, 1.34375
+    color: '#FFFFFF'
+    surface: CMU3DFloodlighte3231322d53b8e3eb4
+    surfaceAxis: XZ
+  - label: Hinge
+    min: 0.21875, -0.125, 1.0
+    max: 0.34375, 0.119, 1.09375
+    color: '#FFFFFF'
+    surface: CMU3DFloodlightc730fa5fd25c74018c
+    surfaceAxis: XZ
+  - label: Curved hinge
+    min: -0.34375, -0.094, 0.9375
+    max: -0.25, 0.095, 1.0
+    color: '#FFFFFF'
+    surface: CMU3DFloodlight4939760160768cc39a
+    surfaceAxis: XZ
+  - label: Curved hinge
+    min: 0.21875, -0.094, 0.9375
+    max: 0.3125, 0.095, 1.0
+    color: '#FFFFFF'
+    surface: CMU3DFloodlightd0419f53a1f93fc739
+    surfaceAxis: XZ
+  - label: Hinge return
+    min: -0.3125, -0.057, 0.90625
+    max: -0.25, 0.062, 0.9375
+    color: '#FFFFFF'
+    surface: CMU3DFloodlight9e92334939823a755a
+    surfaceAxis: XZ
+  - label: Hinge return
+    min: 0.21875, -0.057, 0.90625
+    max: 0.28125, 0.062, 0.9375
+    color: '#FFFFFF'
+    surface: CMU3DFloodlight9e92334939823a755a
+    surfaceAxis: XZ
+  - label: Upper post
+    min: -0.09375, -0.046, 0.59375
+    max: -0.0625, 0.046, 0.875
+    color: '#FFFFFF'
+    surface: CMU3DFloodlight03fb775c264f2e8425
+    surfaceAxis: XZ
+  - label: Upper post
+    min: -0.0625, -0.078, 0.59375
+    max: 0.03125, 0.078, 0.875
+    color: '#FFFFFF'
+    surface: CMU3DFloodlight4f26737dfaf8b78836
+    surfaceAxis: XZ
+  - label: Upper post
+    min: 0.03125, -0.046, 0.59375
+    max: 0.0625, 0.046, 0.875
+    color: '#FFFFFF'
+    surface: CMU3DFloodlight03fb775c264f2e8425
+    surfaceAxis: XZ
+  - label: Post collar
+    min: -0.125, -0.105, 0.5625
+    max: 0.09375, 0.105, 0.59375
+    color: '#FFFFFF'
+    surface: CMU3DFloodlight0fdf3ebdd9b87b7a23
+    surfaceAxis: XZ
+  - label: Swivel joint
+    min: -0.15625, -0.165, 0.34375
+    max: 0.125, 0.154, 0.5625
+    color: '#FFFFFF'
+    surface: CMU3DFloodlight76ce16c5dd40a78f32
+    surfaceAxis: XZ
+  - label: End cap
+    min: -0.4375, -0.122, 0.3125
+    max: -0.375, 0.113, 0.53125
+    color: '#FFFFFF'
+    surface: CMU3DFloodlighte3d7a145ed051a3e7c
+    surfaceAxis: XZ
+  - label: End cap
+    min: 0.34375, -0.122, 0.3125
+    max: 0.40625, 0.113, 0.53125
+    color: '#FFFFFF'
+    surface: CMU3DFloodlight1a040c96b5b51180f8
+    surfaceAxis: XZ
+  - label: Cross brace
+    min: -0.375, -0.081, 0.3125
+    max: -0.1875, 0.081, 0.53125
+    color: '#FFFFFF'
+    surface: CMU3DFloodlightce63a048ec1868708e
+    surfaceAxis: XZ
+  - label: Cross brace
+    min: 0.15625, -0.081, 0.3125
+    max: 0.34375, 0.081, 0.53125
+    color: '#FFFFFF'
+    surface: CMU3DFloodlight402feb7b1a7f375eff
+    surfaceAxis: XZ
+  - label: Brace clamp
+    min: -0.1875, -0.114, 0.34375
+    max: -0.15625, 0.115, 0.53125
+    color: '#FFFFFF'
+    surface: CMU3DFloodlight690a25510047977e1f
+    surfaceAxis: XZ
+  - label: Brace clamp
+    min: 0.125, -0.114, 0.34375
+    max: 0.15625, 0.115, 0.53125
+    color: '#FFFFFF'
+    surface: CMU3DFloodlight690a25510047977e1f
+    surfaceAxis: XZ
+  - label: Joint return
+    min: -0.125, -0.117, 0.3125
+    max: 0.09375, 0.117, 0.34375
+    color: '#FFFFFF'
+    surface: CMU3DFloodlight539f14a753876866c1
+    surfaceAxis: XZ
+  - label: Lower neck
+    min: -0.09375, -0.08, 0.28125
+    max: 0.0625, 0.08, 0.3125
+    color: '#FFFFFF'
+    surface: CMU3DFloodlight170ddeb157b092558e
+    surfaceAxis: XZ
+  - label: Lower post
+    min: -0.125, -0.11, 0.15625
+    max: 0.09375, 0.11, 0.28125
+    color: '#FFFFFF'
+    surface: CMU3DFloodlightb10509f600bfd508c2
+    surfaceAxis: XZ
+  - label: Foot collar
+    min: -0.125, -0.135, 0.09375
+    max: 0.09375, 0.135, 0.15625
+    color: '#FFFFFF'
+    surface: CMU3DFloodlight4629538564580bbf04
+    surfaceAxis: XZ
+  - label: Pedestal
+    min: -0.125, -0.16, 0.0
+    max: 0.09375, 0.16, 0.09375
+    color: '#FFFFFF'
+    surface: CMU3DFloodlight3e982738cc9d51aebe
+    surfaceAxis: XZ
+  description: Source light and breaker artwork. The housing depths and backs are inferred. The existing light component
+    controls illumination.
+- type: cmu3DSurface
+  id: CMU3DFloodlighta1b74087a5a81dfbc8
+  atlasIndex: 31781
+  texture: /Textures/CMU14/ThreeD/ColonyFloodlight/CMU3DFloodlighta1b74087a5a81dfbc8.png
+- type: cmu3DSurface
+  id: CMU3DFloodlight7354aa67987fade55d
+  atlasIndex: 31782
+  texture: /Textures/CMU14/ThreeD/ColonyFloodlight/CMU3DFloodlight7354aa67987fade55d.png
+- type: cmu3DSurface
+  id: CMU3DFloodlight4b48070d375f4e3732
+  atlasIndex: 31783
+  texture: /Textures/CMU14/ThreeD/ColonyFloodlight/CMU3DFloodlight4b48070d375f4e3732.png
+- type: cmu3DSurface
+  id: CMU3DFloodlight095472703e0cfe4330
+  atlasIndex: 31784
+  texture: /Textures/CMU14/ThreeD/ColonyFloodlight/CMU3DFloodlight095472703e0cfe4330.png
+- type: cmu3DSurface
+  id: CMU3DFloodlight56126180ddb1a9f804
+  atlasIndex: 31785
+  texture: /Textures/CMU14/ThreeD/ColonyFloodlight/CMU3DFloodlight56126180ddb1a9f804.png
+- type: cmu3DSurface
+  id: CMU3DFloodlightc1f8b658939f0bc9ff
+  atlasIndex: 31786
+  texture: /Textures/CMU14/ThreeD/ColonyFloodlight/CMU3DFloodlightc1f8b658939f0bc9ff.png
+- type: cmu3DSurface
+  id: CMU3DFloodlight86ee4af677b9c71eb7
+  atlasIndex: 31787
+  texture: /Textures/CMU14/ThreeD/ColonyFloodlight/CMU3DFloodlight86ee4af677b9c71eb7.png
+- type: cmu3DSurface
+  id: CMU3DFloodlight4d06dfee43c96d8829
+  atlasIndex: 31788
+  texture: /Textures/CMU14/ThreeD/ColonyFloodlight/CMU3DFloodlight4d06dfee43c96d8829.png
+- type: cmu3DSurface
+  id: CMU3DFloodlight60cb2896c8dcfc4fd1
+  atlasIndex: 31789
+  texture: /Textures/CMU14/ThreeD/ColonyFloodlight/CMU3DFloodlight60cb2896c8dcfc4fd1.png
+- type: cmu3DSurface
+  id: CMU3DFloodlight1128511a8cff88c8cc
+  atlasIndex: 31790
+  texture: /Textures/CMU14/ThreeD/ColonyFloodlight/CMU3DFloodlight1128511a8cff88c8cc.png
+- type: cmu3DSurface
+  id: CMU3DFloodlight604e0e951b75d65fe7
+  atlasIndex: 31791
+  texture: /Textures/CMU14/ThreeD/ColonyFloodlight/CMU3DFloodlight604e0e951b75d65fe7.png
+- type: cmu3DSurface
+  id: CMU3DFloodlighte3231322d53b8e3eb4
+  atlasIndex: 31792
+  texture: /Textures/CMU14/ThreeD/ColonyFloodlight/CMU3DFloodlighte3231322d53b8e3eb4.png
+- type: cmu3DSurface
+  id: CMU3DFloodlightc730fa5fd25c74018c
+  atlasIndex: 31793
+  texture: /Textures/CMU14/ThreeD/ColonyFloodlight/CMU3DFloodlightc730fa5fd25c74018c.png
+- type: cmu3DSurface
+  id: CMU3DFloodlight4939760160768cc39a
+  atlasIndex: 31794
+  texture: /Textures/CMU14/ThreeD/ColonyFloodlight/CMU3DFloodlight4939760160768cc39a.png
+- type: cmu3DSurface
+  id: CMU3DFloodlightd0419f53a1f93fc739
+  atlasIndex: 31795
+  texture: /Textures/CMU14/ThreeD/ColonyFloodlight/CMU3DFloodlightd0419f53a1f93fc739.png
+- type: cmu3DSurface
+  id: CMU3DFloodlight9e92334939823a755a
+  atlasIndex: 31796
+  texture: /Textures/CMU14/ThreeD/ColonyFloodlight/CMU3DFloodlight9e92334939823a755a.png
+- type: cmu3DSurface
+  id: CMU3DFloodlight03fb775c264f2e8425
+  atlasIndex: 31797
+  texture: /Textures/CMU14/ThreeD/ColonyFloodlight/CMU3DFloodlight03fb775c264f2e8425.png
+- type: cmu3DSurface
+  id: CMU3DFloodlight4f26737dfaf8b78836
+  atlasIndex: 31798
+  texture: /Textures/CMU14/ThreeD/ColonyFloodlight/CMU3DFloodlight4f26737dfaf8b78836.png
+- type: cmu3DSurface
+  id: CMU3DFloodlight0fdf3ebdd9b87b7a23
+  atlasIndex: 31799
+  texture: /Textures/CMU14/ThreeD/ColonyFloodlight/CMU3DFloodlight0fdf3ebdd9b87b7a23.png
+- type: cmu3DSurface
+  id: CMU3DFloodlight76ce16c5dd40a78f32
+  atlasIndex: 31800
+  texture: /Textures/CMU14/ThreeD/ColonyFloodlight/CMU3DFloodlight76ce16c5dd40a78f32.png
+- type: cmu3DSurface
+  id: CMU3DFloodlighte3d7a145ed051a3e7c
+  atlasIndex: 31801
+  texture: /Textures/CMU14/ThreeD/ColonyFloodlight/CMU3DFloodlighte3d7a145ed051a3e7c.png
+- type: cmu3DSurface
+  id: CMU3DFloodlight1a040c96b5b51180f8
+  atlasIndex: 31802
+  texture: /Textures/CMU14/ThreeD/ColonyFloodlight/CMU3DFloodlight1a040c96b5b51180f8.png
+- type: cmu3DSurface
+  id: CMU3DFloodlightce63a048ec1868708e
+  atlasIndex: 31803
+  texture: /Textures/CMU14/ThreeD/ColonyFloodlight/CMU3DFloodlightce63a048ec1868708e.png
+- type: cmu3DSurface
+  id: CMU3DFloodlight402feb7b1a7f375eff
+  atlasIndex: 31804
+  texture: /Textures/CMU14/ThreeD/ColonyFloodlight/CMU3DFloodlight402feb7b1a7f375eff.png
+- type: cmu3DSurface
+  id: CMU3DFloodlight690a25510047977e1f
+  atlasIndex: 31805
+  texture: /Textures/CMU14/ThreeD/ColonyFloodlight/CMU3DFloodlight690a25510047977e1f.png
+- type: cmu3DSurface
+  id: CMU3DFloodlight539f14a753876866c1
+  atlasIndex: 31806
+  texture: /Textures/CMU14/ThreeD/ColonyFloodlight/CMU3DFloodlight539f14a753876866c1.png
+- type: cmu3DSurface
+  id: CMU3DFloodlight170ddeb157b092558e
+  atlasIndex: 31807
+  texture: /Textures/CMU14/ThreeD/ColonyFloodlight/CMU3DFloodlight170ddeb157b092558e.png
+- type: cmu3DSurface
+  id: CMU3DFloodlightb10509f600bfd508c2
+  atlasIndex: 31808
+  texture: /Textures/CMU14/ThreeD/ColonyFloodlight/CMU3DFloodlightb10509f600bfd508c2.png
+- type: cmu3DSurface
+  id: CMU3DFloodlight4629538564580bbf04
+  atlasIndex: 31809
+  texture: /Textures/CMU14/ThreeD/ColonyFloodlight/CMU3DFloodlight4629538564580bbf04.png
+- type: cmu3DSurface
+  id: CMU3DFloodlight3e982738cc9d51aebe
+  atlasIndex: 31810
+  texture: /Textures/CMU14/ThreeD/ColonyFloodlight/CMU3DFloodlight3e982738cc9d51aebe.png
+- type: cmu3DSurface
+  id: CMU3DFloodlightbde3c9ef1005ad8df1
+  atlasIndex: 31811
+  texture: /Textures/CMU14/ThreeD/ColonyFloodlight/CMU3DFloodlightbde3c9ef1005ad8df1.png
+- type: cmu3DSurface
+  id: CMU3DFloodlight7ffefcb72603235fd9
+  atlasIndex: 31812
+  texture: /Textures/CMU14/ThreeD/ColonyFloodlight/CMU3DFloodlight7ffefcb72603235fd9.png
+- type: cmu3DSurface
+  id: CMU3DFloodlight1188e54e237af59bcd
+  atlasIndex: 31813
+  texture: /Textures/CMU14/ThreeD/ColonyFloodlight/CMU3DFloodlight1188e54e237af59bcd.png
+- type: cmu3DSurface
+  id: CMU3DFloodlightf13afdab4f1cfb84f3
+  atlasIndex: 31814
+  texture: /Textures/CMU14/ThreeD/ColonyFloodlight/CMU3DFloodlightf13afdab4f1cfb84f3.png
+- type: cmu3DSurface
+  id: CMU3DFloodlight8071db1ff0adf3492f
+  atlasIndex: 31815
+  texture: /Textures/CMU14/ThreeD/ColonyFloodlight/CMU3DFloodlight8071db1ff0adf3492f.png
+- type: cmu3DSurface
+  id: CMU3DFloodlight3ba6bc5e1d26cfc9ea
+  atlasIndex: 31816
+  texture: /Textures/CMU14/ThreeD/ColonyFloodlight/CMU3DFloodlight3ba6bc5e1d26cfc9ea.png
+- type: cmu3DSurface
+  id: CMU3DFloodlightd240fecd6088573bab
+  atlasIndex: 31817
+  texture: /Textures/CMU14/ThreeD/ColonyFloodlight/CMU3DFloodlightd240fecd6088573bab.png

@@ -1,237 +1,237 @@
-ent-RMCBaseSPPSOFDropshipWallAlt = СПП-ДС-3 "Волк" стенка
+ent-RMCBaseSPPSOFDropshipWallAlt = СПН-ДС-3 "Волк" стенка
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWallAlt1 = СПП-ДС-3 "Волк" стенка
+ent-RMCSPPSOFDropshipWallAlt1 = СПН-ДС-3 "Волк" стенка
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWallAlt2 = СПП-ДС-3 "Волк" стенка
+ent-RMCSPPSOFDropshipWallAlt2 = СПН-ДС-3 "Волк" стенка
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWallAlt3 = СПП-ДС-3 "Волк" стенка
+ent-RMCSPPSOFDropshipWallAlt3 = СПН-ДС-3 "Волк" стенка
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWallAlt4 = СПП-ДС-3 "Волк" стенка
+ent-RMCSPPSOFDropshipWallAlt4 = СПН-ДС-3 "Волк" стенка
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWallAlt5 = СПП-ДС-3 "Волк" стенка
+ent-RMCSPPSOFDropshipWallAlt5 = СПН-ДС-3 "Волк" стенка
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWallAlt6 = СПП-ДС-3 "Волк" стенка
+ent-RMCSPPSOFDropshipWallAlt6 = СПН-ДС-3 "Волк" стенка
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWallAlt7 = СПП-ДС-3 "Волк" стенка
+ent-RMCSPPSOFDropshipWallAlt7 = СПН-ДС-3 "Волк" стенка
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWallAlt8 = СПП-ДС-3 "Волк" стенка
+ent-RMCSPPSOFDropshipWallAlt8 = СПН-ДС-3 "Волк" стенка
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWallAlt9 = СПП-ДС-3 "Волк" стенка
+ent-RMCSPPSOFDropshipWallAlt9 = СПН-ДС-3 "Волк" стенка
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWallAlt10 = СПП-ДС-3 "Волк" стенка
+ent-RMCSPPSOFDropshipWallAlt10 = СПН-ДС-3 "Волк" стенка
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWallAlt11 = СПП-ДС-3 "Волк" стенка
+ent-RMCSPPSOFDropshipWallAlt11 = СПН-ДС-3 "Волк" стенка
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWallAlt12 = СПП-ДС-3 "Волк" стенка
+ent-RMCSPPSOFDropshipWallAlt12 = СПН-ДС-3 "Волк" стенка
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWallAlt13 = СПП-ДС-3 "Волк" стенка
+ent-RMCSPPSOFDropshipWallAlt13 = СПН-ДС-3 "Волк" стенка
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWallAlt14 = СПП-ДС-3 "Волк" стенка
+ent-RMCSPPSOFDropshipWallAlt14 = СПН-ДС-3 "Волк" стенка
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWallAlt15 = СПП-ДС-3 "Волк" стенка
+ent-RMCSPPSOFDropshipWallAlt15 = СПН-ДС-3 "Волк" стенка
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWallAlt16 = СПП-ДС-3 "Волк" стенка
+ent-RMCSPPSOFDropshipWallAlt16 = СПН-ДС-3 "Волк" стенка
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWallAlt17 = СПП-ДС-3 "Волк" стенка
+ent-RMCSPPSOFDropshipWallAlt17 = СПН-ДС-3 "Волк" стенка
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWallAlt18 = СПП-ДС-3 "Волк" стенка
+ent-RMCSPPSOFDropshipWallAlt18 = СПН-ДС-3 "Волк" стенка
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWallAlt19 = СПП-ДС-3 "Волк" стенка
+ent-RMCSPPSOFDropshipWallAlt19 = СПН-ДС-3 "Волк" стенка
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWallAlt20 = СПП-ДС-3 "Волк" стенка
+ent-RMCSPPSOFDropshipWallAlt20 = СПН-ДС-3 "Волк" стенка
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWallAlt21 = СПП-ДС-3 "Волк" стенка
+ent-RMCSPPSOFDropshipWallAlt21 = СПН-ДС-3 "Волк" стенка
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWallAlt22 = СПП-ДС-3 "Волк" стенка
+ent-RMCSPPSOFDropshipWallAlt22 = СПН-ДС-3 "Волк" стенка
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWallAlt23 = СПП-ДС-3 "Волк" стенка
+ent-RMCSPPSOFDropshipWallAlt23 = СПН-ДС-3 "Волк" стенка
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWallAlt24 = СПП-ДС-3 "Волк" стенка
+ent-RMCSPPSOFDropshipWallAlt24 = СПН-ДС-3 "Волк" стенка
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWallAlt25 = СПП-ДС-3 "Волк" стенка
+ent-RMCSPPSOFDropshipWallAlt25 = СПН-ДС-3 "Волк" стенка
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWallAlt26 = СПП-ДС-3 "Волк" стенка
+ent-RMCSPPSOFDropshipWallAlt26 = СПН-ДС-3 "Волк" стенка
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWallAlt27 = СПП-ДС-3 "Волк" стенка
+ent-RMCSPPSOFDropshipWallAlt27 = СПН-ДС-3 "Волк" стенка
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWallAlt28 = СПП-ДС-3 "Волк" стенка
+ent-RMCSPPSOFDropshipWallAlt28 = СПН-ДС-3 "Волк" стенка
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWallAlt29 = СПП-ДС-3 "Волк" стенка
+ent-RMCSPPSOFDropshipWallAlt29 = СПН-ДС-3 "Волк" стенка
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWallAlt30 = СПП-ДС-3 "Волк" стенка
+ent-RMCSPPSOFDropshipWallAlt30 = СПН-ДС-3 "Волк" стенка
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWallAlt31 = СПП-ДС-3 "Волк" стенка
+ent-RMCSPPSOFDropshipWallAlt31 = СПН-ДС-3 "Волк" стенка
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWallAlt32 = СПП-ДС-3 "Волк" стенка
+ent-RMCSPPSOFDropshipWallAlt32 = СПН-ДС-3 "Волк" стенка
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWallAlt33 = СПП-ДС-3 "Волк" стенка
+ent-RMCSPPSOFDropshipWallAlt33 = СПН-ДС-3 "Волк" стенка
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWallAlt34 = СПП-ДС-3 "Волк" стенка
+ent-RMCSPPSOFDropshipWallAlt34 = СПН-ДС-3 "Волк" стенка
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWallAlt35 = СПП-ДС-3 "Волк" стенка
+ent-RMCSPPSOFDropshipWallAlt35 = СПН-ДС-3 "Волк" стенка
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWallAlt36 = СПП-ДС-3 "Волк" стенка
+ent-RMCSPPSOFDropshipWallAlt36 = СПН-ДС-3 "Волк" стенка
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWallAlt37 = СПП-ДС-3 "Волк" стенка
+ent-RMCSPPSOFDropshipWallAlt37 = СПН-ДС-3 "Волк" стенка
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWallAlt38 = СПП-ДС-3 "Волк" стенка
+ent-RMCSPPSOFDropshipWallAlt38 = СПН-ДС-3 "Волк" стенка
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWallAlt39 = СПП-ДС-3 "Волк" стенка
+ent-RMCSPPSOFDropshipWallAlt39 = СПН-ДС-3 "Волк" стенка
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWallAlt40 = СПП-ДС-3 "Волк" стенка
+ent-RMCSPPSOFDropshipWallAlt40 = СПН-ДС-3 "Волк" стенка
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWallAlt41 = СПП-ДС-3 "Волк" стенка
+ent-RMCSPPSOFDropshipWallAlt41 = СПН-ДС-3 "Волк" стенка
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWallAlt42 = СПП-ДС-3 "Волк" стенка
+ent-RMCSPPSOFDropshipWallAlt42 = СПН-ДС-3 "Волк" стенка
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWallAlt43 = СПП-ДС-3 "Волк" стенка
+ent-RMCSPPSOFDropshipWallAlt43 = СПН-ДС-3 "Волк" стенка
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWallAlt44 = СПП-ДС-3 "Волк" стенка
+ent-RMCSPPSOFDropshipWallAlt44 = СПН-ДС-3 "Волк" стенка
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWallAlt45 = СПП-ДС-3 "Волк" стенка
+ent-RMCSPPSOFDropshipWallAlt45 = СПН-ДС-3 "Волк" стенка
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWallAlt46 = СПП-ДС-3 "Волк" стенка
+ent-RMCSPPSOFDropshipWallAlt46 = СПН-ДС-3 "Волк" стенка
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWallAlt47 = СПП-ДС-3 "Волк" стенка
+ent-RMCSPPSOFDropshipWallAlt47 = СПН-ДС-3 "Волк" стенка
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWallAlt48 = СПП-ДС-3 "Волк" стенка
+ent-RMCSPPSOFDropshipWallAlt48 = СПН-ДС-3 "Волк" стенка
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWallAlt49 = СПП-ДС-3 "Волк" стенка
+ent-RMCSPPSOFDropshipWallAlt49 = СПН-ДС-3 "Волк" стенка
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWallAlt50 = СПП-ДС-3 "Волк" стенка
+ent-RMCSPPSOFDropshipWallAlt50 = СПН-ДС-3 "Волк" стенка
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWallAlt51 = СПП-ДС-3 "Волк" стенка
+ent-RMCSPPSOFDropshipWallAlt51 = СПН-ДС-3 "Волк" стенка
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWallAlt52 = СПП-ДС-3 "Волк" стенка
+ent-RMCSPPSOFDropshipWallAlt52 = СПН-ДС-3 "Волк" стенка
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWallAlt53 = СПП-ДС-3 "Волк" стенка
+ent-RMCSPPSOFDropshipWallAlt53 = СПН-ДС-3 "Волк" стенка
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWallAlt54 = СПП-ДС-3 "Волк" стенка
+ent-RMCSPPSOFDropshipWallAlt54 = СПН-ДС-3 "Волк" стенка
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWallAlt55 = СПП-ДС-3 "Волк" стенка
+ent-RMCSPPSOFDropshipWallAlt55 = СПН-ДС-3 "Волк" стенка
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWallAlt56 = СПП-ДС-3 "Волк" стенка
+ent-RMCSPPSOFDropshipWallAlt56 = СПН-ДС-3 "Волк" стенка
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWallAlt57 = СПП-ДС-3 "Волк" стенка
+ent-RMCSPPSOFDropshipWallAlt57 = СПН-ДС-3 "Волк" стенка
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWallAlt58 = СПП-ДС-3 "Волк" стенка
+ent-RMCSPPSOFDropshipWallAlt58 = СПН-ДС-3 "Волк" стенка
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWallAlt59 = СПП-ДС-3 "Волк" стенка
+ent-RMCSPPSOFDropshipWallAlt59 = СПН-ДС-3 "Волк" стенка
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWallAlt60 = СПП-ДС-3 "Волк" стенка
+ent-RMCSPPSOFDropshipWallAlt60 = СПН-ДС-3 "Волк" стенка
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWallAlt61 = СПП-ДС-3 "Волк" стенка
+ent-RMCSPPSOFDropshipWallAlt61 = СПН-ДС-3 "Волк" стенка
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWallAlt62 = СПП-ДС-3 "Волк" стенка
+ent-RMCSPPSOFDropshipWallAlt62 = СПН-ДС-3 "Волк" стенка
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWallAlt63 = СПП-ДС-3 "Волк" стенка
+ent-RMCSPPSOFDropshipWallAlt63 = СПН-ДС-3 "Волк" стенка
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWallAlt64 = СПП-ДС-3 "Волк" стенка
+ent-RMCSPPSOFDropshipWallAlt64 = СПН-ДС-3 "Волк" стенка
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWallAlt65 = СПП-ДС-3 "Волк" стенка
+ent-RMCSPPSOFDropshipWallAlt65 = СПН-ДС-3 "Волк" стенка
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWallAlt66 = СПП-ДС-3 "Волк" стенка
+ent-RMCSPPSOFDropshipWallAlt66 = СПН-ДС-3 "Волк" стенка
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWallAlt67 = СПП-ДС-3 "Волк" стенка
+ent-RMCSPPSOFDropshipWallAlt67 = СПН-ДС-3 "Волк" стенка
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWallAlt68 = СПП-ДС-3 "Волк" стенка
+ent-RMCSPPSOFDropshipWallAlt68 = СПН-ДС-3 "Волк" стенка
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWallAlt69 = СПП-ДС-3 "Волк" стенка
+ent-RMCSPPSOFDropshipWallAlt69 = СПН-ДС-3 "Волк" стенка
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWallAlt70 = СПП-ДС-3 "Волк" стенка
+ent-RMCSPPSOFDropshipWallAlt70 = СПН-ДС-3 "Волк" стенка
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWallAlt71 = СПП-ДС-3 "Волк" стенка
+ent-RMCSPPSOFDropshipWallAlt71 = СПН-ДС-3 "Волк" стенка
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWallAlt72 = СПП-ДС-3 "Волк" стенка
+ent-RMCSPPSOFDropshipWallAlt72 = СПН-ДС-3 "Волк" стенка
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWallAlt73 = СПП-ДС-3 "Волк" стенка
+ent-RMCSPPSOFDropshipWallAlt73 = СПН-ДС-3 "Волк" стенка
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWallAlt74 = СПП-ДС-3 "Волк" стенка
+ent-RMCSPPSOFDropshipWallAlt74 = СПН-ДС-3 "Волк" стенка
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWallAlt75 = СПП-ДС-3 "Волк" стенка
+ent-RMCSPPSOFDropshipWallAlt75 = СПН-ДС-3 "Волк" стенка
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWallAlt76 = СПП-ДС-3 "Волк" стенка
+ent-RMCSPPSOFDropshipWallAlt76 = СПН-ДС-3 "Волк" стенка
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWallAlt77 = СПП-ДС-3 "Волк" стенка
+ent-RMCSPPSOFDropshipWallAlt77 = СПН-ДС-3 "Волк" стенка
   .desc = Огромный кусок металла, используемый для разделения комнат.
 
-ent-RMCSPPSOFDropshipWallAlt78 = СПП-ДС-3 "Волк" стенка
+ent-RMCSPPSOFDropshipWallAlt78 = СПН-ДС-3 "Волк" стенка
   .desc = Огромный кусок металла, используемый для разделения комнат.
 

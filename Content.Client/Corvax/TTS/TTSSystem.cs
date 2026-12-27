@@ -1,11 +1,11 @@
 using Content.Shared.Corvax.TTS;
 using Content.Shared.Corvax.CCCVars;
 using Robust.Client.Audio;
-using Robust.Client.ResourceManagement;
+using Robust.Client;
+using Robust.Shared.Network;
+using System.IO;
 using Robust.Shared.Audio;
 using Robust.Shared.Audio.Systems;
-using Robust.Shared.ContentPack;
-using Robust.Shared.Utility;
 using Robust.Shared.Configuration;
 using Content.Shared.Chat;
 using System.Linq;
@@ -19,17 +19,23 @@ namespace Content.Client.Corvax.TTS;
 // CMU14 class: TTS voice selection, ordered delivery and playback.
 public sealed partial class TTSSystem : EntitySystem
 {
-    [Dependency] private readonly IResourceManager _res = default!;
+    [Dependency] private readonly IAudioManager _audioManager = default!;
     [Dependency] private readonly AudioSystem _audio = default!;
+    [Dependency] private readonly IBaseClient _client = default!;
+    [Dependency] private readonly IClientNetManager _net = default!;
     [Dependency] private readonly IConfigurationManager _cfg = default!;
     [Dependency] private readonly IGameTiming _timing = default!;
 
-    private static readonly MemoryContentRoot ContentRoot = new();
-    private static readonly ResPath Prefix = ResPath.Root / "TTS";
+    // CMU14 Begin - avoid static span literals rejected by the client IL verifier.
+    private static readonly byte[] OggSignature = System.Text.Encoding.ASCII.GetBytes("OggS");
+    private static readonly byte[] RiffSignature = System.Text.Encoding.ASCII.GetBytes("RIFF");
+    private static readonly byte[] WaveSignature = System.Text.Encoding.ASCII.GetBytes("WAVE");
+    // CMU14 End
 
-    private static bool _contentRootAdded;
-    private int _fileIndex;
     private readonly Dictionary<EntityUid, PlayingSound> _playing = new();
+    // Stop queues deletion. Keep the WAV alive until AudioSystem has disposed the source
+    // in ComponentShutdown, even if the lane has already started another clip.
+    private readonly Dictionary<EntityUid, AudioStream> _streams = new();
     private readonly Dictionary<PlaybackLane, EntityUid> _activeLanes = new();
     private readonly List<EntityUid> _finished = new();
     private readonly List<PlaybackLane> _queuedLanes = new();
@@ -37,31 +43,28 @@ public sealed partial class TTSSystem : EntitySystem
 
     private enum PlaybackChannel : byte { Local, Radio, Announcement, Preview }
     private readonly record struct PlaybackLane(NetEntity? Speaker, PlaybackChannel Channel);
-    private sealed record PlayingSound(AudioStream Stream, bool Whisper, PlaybackLane Lane, uint PlaybackId, NetEntity? Source);
+    private sealed record PlayingSound(bool Whisper, PlaybackLane Lane, uint PlaybackId, NetEntity? Source);
 
     public override void Initialize()
     {
         base.Initialize();
         _queue = new CMUTTSPlaybackQueue<PlaybackLane, PlayTTSEvent>(() => _timing.RealTime);
 
-        if (!_contentRootAdded)
-        {
-            _contentRootAdded = true;
-            _res.AddRoot(Prefix, ContentRoot);
-        }
-
+        SubscribeLocalEvent<AudioComponent, ComponentRemove>(OnAudioRemoved);
         SubscribeNetworkEvent<PlayTTSEvent>(OnPlayTTS);
         SubscribeNetworkEvent<AddReferenceVoiceResponse>(OnReferenceVoiceResult);
         SubscribeNetworkEvent<ReferenceVoiceCatalogResponse>(OnReferenceVoiceCatalog);
         SubscribeNetworkEvent<ReferenceVoiceAccessResponse>(OnReferenceVoiceAccess);
         SubscribeNetworkEvent<DeleteReferenceVoiceResponse>(OnReferenceVoiceDeleteResult);
         SubscribeNetworkEvent<RoundRestartCleanupEvent>(_ => StopTTS());
+        _client.RunLevelChanged += OnRunLevelChanged;
         _cfg.OnValueChanged(CCCVars.TTSVolume, OnVolumeChanged);
         _cfg.OnValueChanged(CCCVars.TTSEnabled, OnEnabledChanged);
     }
 
     public override void Shutdown()
     {
+        _client.RunLevelChanged -= OnRunLevelChanged;
         _cfg.UnsubValueChanged(CCCVars.TTSVolume, OnVolumeChanged);
         _cfg.UnsubValueChanged(CCCVars.TTSEnabled, OnEnabledChanged);
         StopTTS();
@@ -97,6 +100,12 @@ public sealed partial class TTSSystem : EntitySystem
         CleanupRadioEffect();
     }
 
+    private void OnRunLevelChanged(object? sender, RunLevelChangedEventArgs args)
+    {
+        if (args.NewLevel == ClientRunLevel.Initialize)
+            StopTTS();
+    }
+
     private void OnEnabledChanged(bool enabled)
     {
         if (!enabled)
@@ -108,10 +117,15 @@ public sealed partial class TTSSystem : EntitySystem
         if (!_playing.Remove(uid, out var sound))
             return;
         _audio.Stop(uid);
-        sound.Stream.Dispose();
         _activeLanes.Remove(sound.Lane);
-        if (sound.PlaybackId != 0)
+        if (sound.PlaybackId != 0 && _net.IsConnected)
             RaiseNetworkEvent(new TTSPlaybackFinishedEvent(sound.PlaybackId, sound.Source, played));
+    }
+
+    private void OnAudioRemoved(EntityUid uid, AudioComponent component, ComponentRemove args)
+    {
+        if (_streams.Remove(uid, out var stream))
+            stream.Dispose();
     }
 
     private void OnVolumeChanged(float volume)
@@ -175,21 +189,17 @@ public sealed partial class TTSSystem : EntitySystem
             (!TryGetEntity(netSource, out source) || TerminatingOrDeleted(source)))
             return false;
 
-        var filePath = new ResPath($"{_fileIndex++}.wav");
-
-        ContentRoot.AddOrUpdateFile(filePath, ev.Data);
         AudioStream? stream = null;
 
         try
         {
-            var audioResource = new AudioResource();
-            audioResource.Load(
-                IoCManager.Instance!,
-                Prefix / filePath);
-            stream = audioResource.AudioStream;
-
-            var soundSpecifier =
-                new ResolvedPathSpecifier(Prefix / filePath);
+            using var data = new MemoryStream(ev.Data, writable: false);
+            if (ev.Data.AsSpan(0, 4).SequenceEqual(OggSignature))
+                stream = _audioManager.LoadAudioOggVorbis(data);
+            else if (ev.Data.AsSpan(0, 4).SequenceEqual(RiffSignature) && ev.Data.AsSpan(8, 4).SequenceEqual(WaveSignature))
+                stream = _audioManager.LoadAudioWav(data);
+            else
+                return false;
 
             var audioParams = AudioParams.Default
                 .WithVolume(SharedAudioSystem.GainToVolume(volume) - (ev.IsWhisper ? 6f : 0f))
@@ -198,9 +208,9 @@ public sealed partial class TTSSystem : EntitySystem
             if (source is { } sourceUid)
             {
                 var playback = _audio.PlayEntity(
-                    audioResource.AudioStream,
+                    stream,
                     sourceUid,
-                    soundSpecifier,
+                    null,
                     audioParams);
 
                 if (playback is { } played)
@@ -214,19 +224,19 @@ public sealed partial class TTSSystem : EntitySystem
             }
 
             var globalPlayback = _audio.PlayGlobal(
-                audioResource.AudioStream,
-                soundSpecifier,
+                stream,
+                null,
                 ev.IsRadio
                     ? audioParams.WithPitchScale(0.99f)
                     : audioParams);
 
             if (globalPlayback is { } global)
             {
+                TrackPlayback(global.Entity, stream, ev, lane);
+                stream = null;
                 if (ev.IsRadio)
                     ApplyRadioEffect(global);
 
-                TrackPlayback(global.Entity, stream, ev, lane);
-                stream = null;
                 return true;
             }
         }
@@ -237,14 +247,14 @@ public sealed partial class TTSSystem : EntitySystem
         finally
         {
             stream?.Dispose();
-            ContentRoot.RemoveFile(filePath);
         }
         return false;
     }
 
     private void TrackPlayback(EntityUid uid, AudioStream stream, PlayTTSEvent ev, PlaybackLane lane)
     {
-        _playing.Add(uid, new PlayingSound(stream, ev.IsWhisper, lane, ev.PlaybackId, ev.SourceUid));
+        _streams.Add(uid, stream);
+        _playing.Add(uid, new PlayingSound(ev.IsWhisper, lane, ev.PlaybackId, ev.SourceUid));
         _activeLanes.Add(lane, uid);
     }
 }

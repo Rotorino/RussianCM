@@ -1,3 +1,4 @@
+using Content.Client._RuMC14.ZLevels.LookDepth; // RuMC edit
 using Content.Client.CMU14.Dropship.TacticalLand;
 using Robust.Client.UserInterface;
 
@@ -13,5 +14,9 @@ public sealed partial class ScalingViewport
         if (_entityManager.EntitySysManager.GetEntitySystemOrNull<GunshipPilotInputSystem>() is { } gunship
             && gunship.TryAdjustThrustFromMouseWheel(args.Delta.Y))
             args.Handle();
+        // RuMC edit start
+        else if (_entityManager.System<RuMCZLevelLookDepthClientSystem>().TryScroll(this, args.Delta.Y))
+            args.Handle();
+        // RuMC edit end
     }
 }

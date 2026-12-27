@@ -68,6 +68,7 @@ public sealed partial class ChannelFilterPopup : Popup
         FiltersPageButton.ToggleMode = true;
         TabsPageButton.ToggleMode = true;
         StylesPageButton.ToggleMode = true;
+        InitializeRadioKeys(); // CMU14
         DisplayPageButton.ToggleMode = true;
         FiltersPageButton.HorizontalExpand = true;
         TabsPageButton.HorizontalExpand = true;
@@ -607,6 +608,8 @@ public sealed partial class ChannelFilterPopup : Popup
         FiltersPage.Visible = page == FiltersPage;
         TabsPage.Visible = page == TabsPage;
         StylesPage.Visible = page == StylesPage;
+        RadioKeysPage.Visible = page == RadioKeysPage; // CMU14
+        RadioKeysButton.Pressed = page == RadioKeysPage;
         DisplayPage.Visible = page == DisplayPage;
 
         FiltersPageButton.Pressed = page == FiltersPage;

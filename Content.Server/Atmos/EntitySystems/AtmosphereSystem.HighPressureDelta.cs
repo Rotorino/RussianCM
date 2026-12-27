@@ -206,6 +206,10 @@ public sealed partial class AtmosphereSystem
         TransformComponent? xform = null,
         PhysicsComponent? physics = null)
     {
+        // CMU14: direct calls must also leave velocity and mob collision state alone.
+        if (!SpaceWind)
+            return;
+
         var (uid, component) = ent;
         if (!Resolve(uid, ref physics, false))
             return;

@@ -1,6 +1,8 @@
 - type: entity
   id: CMUCargoCarrier
   components:
+  - type: CMUCinematicEmitter # CMU14
+    profile: CMUVehicleOptics
   - type: ContainerContainer
     containers:
       cmu-cargo-crate: !type:ContainerSlot

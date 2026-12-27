@@ -24,6 +24,29 @@ def validate(model, validate_model):
     return {**model, 'poweredLightStates': checked}
 
 
+def resolve_housing(instance, model, defaults, record):
+    """Empty slots are visible even when the prototype base layer starts with a tube."""
+    from sprite_states import vector2
+    sprite = defaults.get('Sprite', {})
+    states = defaults.get('PoweredLightVisuals', {}).get('spriteStateMap', {})
+    owner = defaults.get('PoweredLight', {})
+    saved = set(record.get('componentTypes', ())) | set(record.get('components', {}))
+    prefix = model['referenceState'].removesuffix('-empty').removesuffix('1')
+    lamp = owner.get('hasLampOnSpawn')
+    state = states.get('On' if lamp else 'Empty')
+    if (instance.get('matchKind') != 'exact' or instance['prototype'] not in model['sourcePrototypes'] or
+            owner.get('bulb') != 'Tube' or lamp not in (None, 'RMCLightTubeRed') or
+            state != model['referenceState'] or set(states.values()) != set(model['poweredLightStates']) or
+            sprite.get('sprite') != model['referenceRsi'] or vector2(sprite.get('offset', '0,0')) != (0,1) or
+            sprite.get('layers') != [{'state':prefix+'1','map':['enum.PoweredLightLayers.Base']}] or
+            set(sprite)-{'type','sprite','state','layers','drawdepth','offset'} or record.get('missingComponents') or
+            saved.intersection({'Sprite','PoweredLight','Appearance','PoweredLightVisuals','ContainerContainer'})):
+        instance.update(baseModelId=model['id'], modelId=None, modelStatus=None, matchKind='unmapped',
+                        unsupportedState='Tube housing needs the stock lamp slot and mapped power visualizer')
+        return
+    instance['poweredLightState'] = state
+
+
 def model_document(model, build_document):
     parts, scenes = [], []
     for key, frame in model['poweredLightStates'].items():

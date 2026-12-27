@@ -37,6 +37,13 @@ public sealed partial class CMU3DSceneCatalog
                     _ambiguousRandomReferences.Add(key);
             }
         }
+        RegisterSalvageLitter("SalvageSpawnerBookpile", "DecorFloorBookPile", "bookpile_");
+        RegisterSalvageLitter("SalvageSpawnerFoodstuff", "DecorFloorFood", "foodstuff_");
+        RegisterSalvageLitter("SalvageSpawnerGlassBottles", "DecorFloorGlass", "glass_");
+        RegisterSalvageLitter("SalvageSpawnerTrashbags", "DecorFloorTrashbags", "trashbags_");
+        RegisterFixedSalvage("SalvageSpawnerRubble", "DecorFloorBrickrubble", "brickrubble");
+        RegisterFixedSalvage("SalvageSpawnerCardboard", "DecorFloorCardboard", "cardboard");
+        RegisterFixedSalvage("SalvageSpawnerScrapwood", "DecorFloorScrapwood", "woodscrap");
         foreach (var model in _models.Values)
         {
             if (!CMU3DTerrainCutout.Valid(model))
@@ -61,7 +68,38 @@ public sealed partial class CMU3DSceneCatalog
         }
     }
 
+    private void RegisterFixedSalvage(string prototype, string source, string state)
+    {
+        if (_references.TryGetValue(source, out var model) && model.ReferencePrototype == source &&
+            model.ReferenceState == state && CMU3DSourceReference.Matches(model.ReferenceRsi, "CMU14/N14content/world.rsi"))
+            _references.TryAdd(prototype, model);
+    }
+
+    private void RegisterSalvageLitter(string prototype, string sourcePrefix, string statePrefix)
+    {
+        _randomPrototypes.Add(prototype);
+        for (var index = 1; index <= 6; index++)
+        {
+            var source = sourcePrefix + index;
+            var state = statePrefix + index;
+            if (!_references.TryGetValue(source, out var model) || model.ReferencePrototype != source ||
+                model.ReferenceState != state || !CMU3DSourceReference.Matches(model.ReferenceRsi, "CMU14/N14content/world.rsi"))
+                continue;
+            var key = (prototype, "body", state);
+            if (!_randomReferences.TryAdd(key, model) && _randomReferences[key] != model)
+                _ambiguousRandomReferences.Add(key);
+        }
+    }
+
     public bool HasRandomSpriteVariants(string prototype) => _randomPrototypes.Contains(prototype);
+
+    public CMU3DSceneMatch? WithMetalWire(CMU3DSceneMatch match) =>
+        match.Exact && match.Model.ReferencePrototype == "CMBarricadeMetal" && _models.TryGetValue("CMU3DWiredMetalClosedSouth", out var wired)
+            ? match with { Model = wired } : null;
+
+    public CMU3DSceneMatch? WithBunkerGate(CMU3DSceneMatch match) =>
+        match.Exact && match.Model.ReferencePrototype == "BlastDoor" && _models.TryGetValue("CMU3DBosenmoriBlastGateWest", out var gate)
+            ? match with { Model = gate } : null;
 
     /// <summary>Only a known, single white source layer can use these static assemblies; no default-state guess or ancestor fallback.</summary>
     public CMU3DSceneMatch? ResolveRandomSprite(string prototype,
@@ -85,6 +123,8 @@ public sealed partial class CMU3DSceneCatalog
     {
         if (match is { } xeno && xeno.Model.XenoStates.Count > 0 && CMU3DDoorAppearance.SupportedState(state))
             return xeno;
+        if (match is { } layered && layered.Model.AirlockLayers.Count > 0)
+            return layered;
         if (match is { } animated && animated.Model.DoorSpriteStates.Count > 0 && CMU3DDoorAppearance.SupportedState(state))
             return animated;
         if (match is not { } value || state is not (DoorState.Closed or DoorState.Open))
@@ -101,6 +141,13 @@ public sealed partial class CMU3DSceneCatalog
     {
         if (match is not { } value)
             return null;
+        // Both dropped coat or cap states live in one model. TrySpriteParts selects the live layer.
+        if (value.Exact && value.Model.ID is ("CMU3DMapHeadwearClothingHeadHatBluesoft" or
+            "CMU3DMapHeadwearClothingHeadHatBluesoftFlipped" or "CMU3DMapOuterwearCMCoatCOBomber" or
+            "CMU3DMapOuterwearRMCJacketWindbreakerGrey" or
+            "CMU3DMapOuterwearRMCLabcoat" or "CMU3DMapOuterwearRMCLabcoatCMO" or
+            "CMU3DMapOuterwearRMCLabcoatScienceOpened"))
+            return value;
         if (value.Model.Folded == folded)
             return value;
         if (value.Model.AlternateFoldModel is { } alternate &&

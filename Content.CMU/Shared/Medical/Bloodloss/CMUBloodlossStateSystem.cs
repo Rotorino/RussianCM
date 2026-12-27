@@ -1,4 +1,5 @@
 using Content.Shared._RMC14.Synth;
+using Content.Shared._RMC14.Xenonids.CriticalGrace;
 using Content.Shared.Body.Components;
 using Content.Shared.Body.Systems;
 using Content.Shared.CMU14.CrawlState;
@@ -40,7 +41,8 @@ public sealed partial class CMUBloodlossStateSystem : EntitySystem
     public override void Initialize()
     {
         SubscribeLocalEvent<CMUBloodlossUnconsciousComponent, UpdateMobStateEvent>(OnUpdateMobState,
-            after: new[] { typeof(MobThresholdSystem) });
+            // Low blood forces unconsciousness even if a recent injury would still permit walking.
+            after: new[] { typeof(MobThresholdSystem), typeof(CriticalGraceSystem) });
     }
 
     private void OnUpdateMobState(Entity<CMUBloodlossUnconsciousComponent> ent, ref UpdateMobStateEvent args)

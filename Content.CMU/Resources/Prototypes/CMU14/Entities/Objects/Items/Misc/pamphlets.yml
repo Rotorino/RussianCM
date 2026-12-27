@@ -7,8 +7,10 @@
   description: A pamphlet used to quickly impart vital knowledge. This one covers AN/PRC-117G manpack operation, net procedure and COMSEC handling.
   components:
   - type: SkillPamphlet
-    addComps:
-    - type: ANPRCRadioUser
+    addSkills:
+      CMUSkillRadio: 1
+    skillCap:
+      CMUSkillRadio: 1
 
 # grants FOGO-ATGM crew training; ships two per kit so both crew can read one after another pamphlet
 - type: entity
@@ -24,6 +26,19 @@
       CMUSkillATGM: 1
     skillCap:
       CMUSkillATGM: 1
+    bypassLimit: true
+
+# adds unique skills
+- type: entity
+  parent: CMPamphlet
+  id: CM14PamphletLMGGunner
+  name: Support Machine Gunner Pamphlet
+  description: A pamphlet used to quickly impart vital knowledge. This one teaches how to fire weapons more effectively and how to withstand attacks.
+  components:
+  - type: SkillPamphlet
+    addSkills:
+      RMCSkillEndurance: 2
+      RMCSkillFirearms: 2
     bypassLimit: true
 
 # ├──[ Languages ]───────────────────────────────────────────────────┤

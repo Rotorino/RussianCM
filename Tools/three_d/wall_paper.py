@@ -63,9 +63,18 @@ def valid_meta(model, meta):
 
 @cache
 def draw_depths():
-    text = (ROOT / 'Content.Shared/DrawDepth/DrawDepth.cs').read_text()
+    definition = ROOT / 'Content.Shared/DrawDepth/DrawDepth.cs'
+    try:
+        text = definition.read_text(encoding='utf-8-sig')
+    except OSError as error:
+        raise RuntimeError(f'Cannot read the game draw-depth definitions for wall-mounted artwork: {definition}') from error
     return {name: (int(n) * (-1 if op == '-' else 1) if n else 0)
             for name, op, n in re.findall(r'(\w+)\s*=\s*DrawDepthTag.Default(?:\s*([+-])\s*(\d+))?', text)}
+
+
+def calendar(model):
+    return (model.get('referenceRsi') == '_RMC14/Structures/Wallmounts/calendar.rsi' and
+            model['id'] in ('CMU3DMapRMCCalendarWeYa', 'CMU3DMapRMCCalendarSPP', 'CMU3DMapRMCCalendarUNMC'))
 
 
 def source_supported(model, sprite):
@@ -82,7 +91,8 @@ def source_supported(model, sprite):
             return False
         layer = layers[0]
         tint = normalize_tint(sprite.get('color', '#FFFFFF'))
-        return (sprite.get('visible', True) and not sprite.get('noRot', False) and sprite.get('snapCardinals', False) and
+        return (sprite.get('visible', True) and not sprite.get('noRot', False) and
+                (sprite.get('snapCardinals', False) or calendar(model)) and
                 vector(sprite.get('offset', [0, 0])) == [0, 0] and vector(sprite.get('scale', [1, 1])) == [1, 1] and
                 radians(sprite.get('rotation', 0)) == 0 and not sprite.get('granularLayersRendering') and
                 not sprite.get('postShaders') and not transparent(tint) and
@@ -133,6 +143,52 @@ def offsets(papers):
     return {p['id']: [d*math.sin(p['frontYaw']), -d*math.cos(p['frontYaw']), 0] for p, d in zip(ordered, distances)}
 
 
+# The sprite offset points to the next cell. Respect the displacement along
+# that wall and the height above its normal hanging position. Only the
+# audited static paper, offset and backing combinations are supported.
+PAPER_ANCHORS = {
+    ('CMPosterSafetyGuidance', 6, 36): 'CMWallSolaris',
+    **{('CMPosterSafetyGuidance', x, y): 'CMWallSolarisReinforced'
+       for x, y in [(0,38),(13,33),(-11,36),(-5,42)]},
+    ('CMPosterRememberIo',14,32): 'CMWallSolarisReinforced',
+    ('CMPosterPresident',10,30): 'CMWallSolarisReinforced',
+    ('CMPosterMissJanuary',-8,34): 'CMWallSolarisReinforced',
+    ('CMPosterMissJanuary',-30,0): 'CMWallSolarisReinforced',
+    ('CMPostEat',30,0): 'CMWallSolarisReinforced',
+    ('CMPosterSuspicious',-4,32): 'CMWallSolarisReinforced',
+    ('CMPosterMrUniverse1',-10,34): 'WallWood',
+    ('CMPosterMissJanuary',5,42): 'WallWood',
+    ('CMPosterRocker1',-22,5): 'WallWood',
+    ('CMPosterSuspicious',-25,12): 'WallWood',
+}
+
+
+def displaced_paper(model, sprite, rotation, grid_yaw):
+    if model.get('referenceRsi') != '_RMC14/Structures/Wallmounts/posters.rsi':
+        return None
+    try:
+        u,v = vector(sprite.get('offset',[0,0]))
+    except (ValueError, TypeError):
+        return None
+    backing = PAPER_ANCHORS.get((model['referencePrototype'],u*32,v*32))
+    if not backing or abs(math.remainder(rotation-grid_yaw,math.tau)) > .00001:
+        return None
+    dx,dy = round(u),round(v)
+    lateral = u if dy else v
+    if backing == 'WallWood':
+        # Keep both prints inside the wood corner on perpendicular faces.
+        lateral = max(-.25,min(.25,lateral))
+    lift = v-dy if dy else 0
+    if backing == 'WallWood' and dy:
+        lift = min(lift,3/32)  # Clear the small blue light below the trim.
+    # Front of the panel is 0.478 from its center, upper trim starts
+    # at z=2.3 and is 0.5 from center. Paper backing ends at 0.501.
+    recess = .022 if 2.11875+lift <= 2.3 else 0
+    x,y = (lateral,dy+recess) if dy else (dx*(1+recess),lateral)
+    c,s = math.cos(grid_yaw),math.sin(grid_yaw)
+    return backing,(dx,dy),[c*x-s*y,s*x+c*y,lift],grid_yaw-dx*math.pi/2
+
+
 def resolve_layout(instances, models, records, defaults, transforms, core, excluded=()):
     """Include exact source neighbors beyond crop, then layer only proven mounts on the same grid face."""
     from collections import Counter
@@ -170,10 +226,12 @@ def resolve_layout(instances, models, records, defaults, transforms, core, exclu
             e = dict(id=uid, prototype=record['prototype'], modelId=model['id'], position=[x,y,0], yaw=yaw, matchKind='exact')
             work.append(e)
         e.pop('wallPaperOffset', None)
-        if (e.get('modelId') != model['id'] or not source_supported(model, sprite) or grid_uid is None or
-                not component(uid, 'Transform').get('anchored', False)):
+        displaced = displaced_paper(model, sprite, yaw, transforms.resolve(grid_uid)[2]) if grid_uid else None
+        test_sprite = dict(sprite, offset=[0,0]) if displaced else sprite
+        if (e.get('modelId') != model['id'] or not source_supported(model, test_sprite) or grid_uid is None or
+                not (component(uid, 'Transform').get('anchored', False) or calendar(model))):
             unsupported.add(uid)
-        contexts[uid] = dict(model=model, sprite=sprite, grid=grid_uid, sourcePosition=[x,y])
+        contexts[uid] = dict(displaced=displaced, model=model, sprite=sprite, grid=grid_uid, sourcePosition=[x,y])
         paper_entities[uid] = e
     variants, stats = core(work, models, records, defaults, transforms, excluded_terrain_sources=excluded)
     poses = {}
@@ -183,6 +241,19 @@ def resolve_layout(instances, models, records, defaults, transforms, core, exclu
         if uid in unsupported:
             continue
         grid_yaw = transforms.resolve(data['grid'])[2]
+        if data['displaced']:
+            backing,(dx,dy),shift,yaw = data['displaced']
+            c,s = math.cos(grid_yaw),math.sin(grid_yaw)
+            x,y = data['sourcePosition']
+            targets = [other for other,r in records.items() if r['prototype']==backing and
+                       grid(other)==data['grid'] and component(other,'Transform').get('anchored',False) and
+                       math.dist(transforms.resolve(other)[:2],(x+dx*c-dy*s,y+dx*s+dy*c)) < .0001]
+            if len(targets)!=1:
+                unsupported.add(uid)
+                continue
+            e.pop('geometryKey',None)
+            e.update(renderYaw=yaw,layoutOffset=shift,backWallMount=targets[0],
+                     layoutAlignment='poster on adjacent wall',_wallPaperAttached=True)
         if abs(math.sin(2*(yaw-grid_yaw))) > 1e-5 or not e.pop('_wallPaperAttached', False):
             unsupported.add(uid)
             continue
@@ -191,6 +262,9 @@ def resolve_layout(instances, models, records, defaults, transforms, core, exclu
         depth = depth if type(depth) is int else draw_depths()[depth]
         poses[uid] = pose(uid, model, data['sourcePosition'], [e['position'][i]+offset[i] for i in range(2)], yaw,
                           e.get('geometryKey') == model['id']+':inside-wall', depth, int(sprite.get('renderOrder', 0)), data['grid'])
+        if data['displaced']:
+            for index in (1,3):
+                poses[uid]['face'][index] += offset[2]
     done, changed = set(), Counter()
     for uid in poses:
         if uid in done: continue

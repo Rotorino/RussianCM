@@ -1,10 +1,12 @@
 <lobby:LobbyLineupPanel xmlns="https://spacestation14.io"
                        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
                        xmlns:lobby="clr-namespace:Content.Client.CMU14.Lobby" Visible="False">
+    <lobby:CMUGunGameLobbyPanel Name="GunGame" Visible="False" />
     <PanelContainer Name="Backing">
         <BoxContainer Orientation="Vertical" Margin="12" SeparationOverride="6">
             <BoxContainer Orientation="Horizontal">
                 <Label Name="Title" Text="{Loc 'cmu-lobby-lineup-title'}" StyleClasses="LabelHeading" HorizontalExpand="True" ClipText="True" />
+                <Button Name="ShowOrbit" Access="Public" Text="{Loc 'cmu-os-orbit'}" StyleClasses="CrtCommandCell" Visible="False" Margin="0 0 8 0" />
                 <Label Name="ReadyCount" FontColorOverride="#A7C7AE" />
             </BoxContainer>
             <Label Text="{Loc 'cmu-lobby-lineup-preferences'}" ClipText="True" FontColorOverride="#80989E"

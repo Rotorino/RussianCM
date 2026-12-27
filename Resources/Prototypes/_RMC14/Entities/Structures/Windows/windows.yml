@@ -7,6 +7,8 @@
     snap:
     - Wall
   components:
+  - type: CMUCinematicMaterial # CMU14
+    material: CMUGlass
   - type: Transform
     anchored: true
   - type: Sprite
@@ -54,6 +56,7 @@
     snap:
     - Wall
   components:
+  - type: CMULightObstacle # CMU14
   - type: VehicleSmashable
     deleteOnHit: false
     damageOnHit: 100

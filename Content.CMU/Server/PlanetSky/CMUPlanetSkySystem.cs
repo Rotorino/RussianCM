@@ -6,6 +6,7 @@ using Content.Shared.CMU14.PlanetSky;
 using Content.Shared.CMU14.ZLevels.Core.EntitySystems;
 using Content.Shared.Parallax;
 using Robust.Shared.Prototypes;
+using Robust.Shared.Audio;
 
 namespace Content.Server.CMU14.PlanetSky;
 
@@ -19,14 +20,19 @@ public sealed partial class CMUPlanetSkySystem : EntitySystem
     [Dependency] private CMUSharedZLevelsSystem _zLevels = default!;
     [Dependency] private IPrototypeManager _prototypes = default!;
 
+    private static readonly SoundSpecifier Wind = new SoundPathSpecifier("/Audio/CMU14/Colony/Soundscapes/wind.ogg",
+        AudioParams.Default.WithVolume(-19));
+
     private readonly HashSet<EntityUid> _pendingShips = new();
     private readonly HashSet<EntityUid> _pendingPlanets = new();
+    private readonly HashSet<EntityUid> _pendingOrbitMaps = new();
 
     public override void Initialize()
     {
         base.Initialize();
         SubscribeLocalEvent<ShipFactionComponent, ComponentStartup>(OnShipStartup);
         SubscribeLocalEvent<RMCPlanetComponent, ComponentStartup>(OnPlanetStartup);
+        SubscribeLocalEvent<CMUOrbitParallaxComponent, ComponentStartup>(OnOrbitParallaxStartup);
     }
 
     private bool TryGetSky(out CMUPlanetSkyComponent sky)
@@ -49,10 +55,16 @@ public sealed partial class CMUPlanetSkySystem : EntitySystem
         _pendingPlanets.Add(ent);
     }
 
+    private void OnOrbitParallaxStartup(Entity<CMUOrbitParallaxComponent> ent, ref ComponentStartup args)
+    {
+        _pendingOrbitMaps.Add(ent);
+    }
+
     public override void Update(float frameTime)
     {
         base.Update(frameTime);
         UpdatePlanets();
+        UpdateOrbitMaps();
         if (_pendingShips.Count == 0)
             return;
 
@@ -68,6 +80,10 @@ public sealed partial class CMUPlanetSkySystem : EntitySystem
 
             foreach (var level in _zLevels.GetAllNetworkMaps(map))
             {
+                // a ship with its own orbit backdrops picks one itself (UpdateOrbitMaps)
+                if (HasComp<CMUOrbitParallaxComponent>(level))
+                    continue;
+
                 var comp = EnsureComp<ParallaxComponent>(level);
                 if (comp.Parallax == parallax)
                     continue;
@@ -78,6 +94,38 @@ public sealed partial class CMUPlanetSkySystem : EntitySystem
         }
     }
 
+    /// <summary>
+    ///     Maps with <see cref="CMUOrbitParallaxComponent"/> take the backdrop listed for the round planet's orbit, and
+    ///     keep their own map-file parallax around any other planet.
+    /// </summary>
+    private void UpdateOrbitMaps()
+    {
+        if (_pendingOrbitMaps.Count == 0)
+            return;
+
+        var maps = new List<EntityUid>(_pendingOrbitMaps);
+        _pendingOrbitMaps.Clear();
+        if (!TryGetSky(out var sky) || sky.OrbitParallax is not { } orbit)
+            return;
+
+        foreach (var map in maps)
+        {
+            if (TerminatingOrDeleted(map) ||
+                !TryComp(map, out CMUOrbitParallaxComponent? orbitParallax) ||
+                !orbitParallax.Orbits.TryGetValue(orbit, out var parallax))
+            {
+                continue;
+            }
+
+            var comp = EnsureComp<ParallaxComponent>(map);
+            if (comp.Parallax == parallax)
+                continue;
+
+            comp.Parallax = parallax;
+            Dirty(map, comp);
+        }
+    }
+
     private void UpdatePlanets()
     {
         if (_pendingPlanets.Count == 0)
@@ -85,8 +133,12 @@ public sealed partial class CMUPlanetSkySystem : EntitySystem
 
         var planets = new List<EntityUid>(_pendingPlanets);
         _pendingPlanets.Clear();
-        if (!TryGetSky(out var sky) || sky.AmbienceSound == null && sky.OutdoorSound == null)
+        if (_auRound.GetSelectedPlanetId() is not { } id ||
+            !_prototypes.TryIndex<EntityPrototype>(id, out var proto) ||
+            !proto.TryComp(out RMCPlanetMapPrototypeComponent? planetInfo, EntityManager.ComponentFactory))
             return;
+
+        proto.TryComp(out CMUPlanetSkyComponent? sky, EntityManager.ComponentFactory);
 
         foreach (var planet in planets)
         {
@@ -97,8 +149,11 @@ public sealed partial class CMUPlanetSkySystem : EntitySystem
             foreach (var level in _zLevels.GetAllNetworkMaps(planet))
             {
                 var ambience = EnsureComp<CMUMapAmbienceComponent>(level);
-                ambience.Ambience = sky.AmbienceSound;
-                ambience.Outdoor = sky.OutdoorSound;
+                ambience.ColonyMapId = planetInfo.MapId;
+                ambience.Ambience = sky?.AmbienceSound;
+                ambience.Outdoor = sky == null ? Wind : sky.OutdoorSound;
+                ambience.TerrainSounds = sky?.TerrainSounds ?? true;
+                ambience.DayCycle = planetInfo.DaycycleEnabled;
                 Dirty(level, ambience);
             }
         }

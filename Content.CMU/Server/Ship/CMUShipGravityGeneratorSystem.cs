@@ -109,7 +109,8 @@ public sealed class CMUShipGravityGeneratorSystem : EntitySystem
         var changed = false;
         foreach (var deck in GetDecks(generator))
         {
-            if (TerminatingOrDeleted(deck) ||
+            if (HasComp<CMUCatastrophicCrashComponent>(deck) || HasComp<CMUSealedCrashComponent>(deck) ||
+                TerminatingOrDeleted(deck) ||
                 !TryComp(deck, out GravityComponent? gravity) ||
                 gravity.Enabled == enabled && !gravity.Inherent)
             {

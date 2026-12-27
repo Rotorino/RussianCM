@@ -1,4 +1,5 @@
 using Content.Shared.CMU14.Intel; // CMU14
+using Content.Shared.CMU14.Threats.Mobs.CLF; // CMU14 (RuMC)
 using System.Collections.Immutable;
 using System.Linq;
 using Content.Shared._RMC14.Admin;
@@ -36,6 +37,7 @@ using Content.Shared.Whitelist;
 using Robust.Shared.Network;
 using Robust.Shared.Player;
 using Robust.Shared.Prototypes;
+using Robust.Shared.Timing;
 using Robust.Shared.Utility;
 using Content.Shared.CMU14.Squads; // cmu edit
 
@@ -47,6 +49,7 @@ public sealed partial class SquadSystem : EntitySystem
     [Dependency] private IComponentFactory _compFactory = default!;
     [Dependency] private INetManager _net = default!;
     [Dependency] private EncryptionKeySystem _encryptionKey = default!;
+    [Dependency] private Content.Shared.CMU14.Chat.CommandSpeech.CommandSpeechSystem _commandSpeech = default!; // CMU14
     [Dependency] private EntityWhitelistSystem _entityWhitelist = default!;
     [Dependency] private SharedIdCardSystem _id = default!;
     [Dependency] private SharedCMInventorySystem _cmInventory = default!;
@@ -63,6 +66,7 @@ public sealed partial class SquadSystem : EntitySystem
     [Dependency] private SharedAwardRecommendationSystem _awardRecommendation = default!;
     [Dependency] private SharedRMCBanSystem _rmcBan = default!;
     [Dependency] private SharedCMChatSystem _rmcChat = default!;
+    [Dependency] private IGameTiming _timing = default!; // RMC14
 
     private static readonly ProtoId<JobPrototype> SquadLeaderJob = "CMSquadLeader";
     private static readonly ProtoId<JobPrototype> IntelOfficerJob = "CMIntelOfficer";
@@ -267,6 +271,7 @@ public sealed partial class SquadSystem : EntitySystem
     {
         // Disable recommendation ability when squad leader is demoted
         _awardRecommendation.SetCanRecommend(ent, false);
+        _commandSpeech.OnSquadLeaderRemoved(ent); // CMU14: RMC-14/RMC-14#10523
     }
 
     private void OnSquadLeaderTerminating(Entity<SquadLeaderComponent> ent, ref EntityTerminatingEvent args)
@@ -558,16 +563,20 @@ public sealed partial class SquadSystem : EntitySystem
         member.BlacklistedSquadArmor = team.Comp.BlacklistedSquadArmor;
         Dirty(marine, member);
 
-        var grant = EnsureComp<SquadGrantAccessComponent>(marine);
-        grant.AccessLevels = team.Comp.AccessLevels;
+        // RuMC: joining the cell must not expose an insurgent on their civilian ID.
+        if (team.Comp.Group != "CLF")
+        {
+            var grant = EnsureComp<SquadGrantAccessComponent>(marine);
+            grant.AccessLevels = team.Comp.AccessLevels;
 
-        if (_prototypes.TryIndex(job, out var jobProto))
-            grant.RoleName = $"{Name(team)} {jobProto.LocalizedName}";
-        else if (_mind.TryGetMind(marine, out var mindId, out _)
-            && _job.MindTryGetJobName(mindId, out var name))
-            MarineSetTitle(marine, $"{Name(team)} {name}");
+            if (_prototypes.TryIndex(job, out var jobProto))
+                grant.RoleName = $"{Name(team)} {jobProto.LocalizedName}";
+            else if (_mind.TryGetMind(marine, out var mindId, out _)
+                && _job.MindTryGetJobName(mindId, out var name))
+                MarineSetTitle(marine, $"{Name(team)} {name}");
 
-        Dirty(marine, grant);
+            Dirty(marine, grant);
+        }
 
         team.Comp.Members.Add(marine);
         if (role != null)
@@ -590,6 +599,9 @@ public sealed partial class SquadSystem : EntitySystem
 
         if (Prototype(team)?.ID is { } squadProto)
             _appearance.SetData(marine, SquadVisuals.Squad, squadProto);
+
+        if (team.Comp.Group == "CLF") // RuMC: keep civilian gear, keys and credentials.
+            return;
 
         UpdateSquadTitle(marine);
 
@@ -723,6 +735,10 @@ public sealed partial class SquadSystem : EntitySystem
 
     public void MarineSetTitle(EntityUid marine, string title)
     {
+        // RuMC: vendors and skill pamphlets can refresh the title long after joining the cell.
+        if (TryGetMemberSquad(marine, out var squad) && squad.Comp.Group == "CLF")
+            return;
+
         foreach (var item in _inventory.GetHandOrInventoryEntities(marine))
         {
             if (TryComp(item, out IdCardComponent? idCard))
@@ -775,6 +791,20 @@ public sealed partial class SquadSystem : EntitySystem
         return member.Comp.Squad is { } memberSquad && memberSquad == squad;
     }
 
+    public bool TryStartAnnouncementCooldown(Entity<SquadTeamComponent> squad, out TimeSpan remaining)
+    {
+        var time = _timing.CurTime;
+        if (time < squad.Comp.NextAnnouncement)
+        {
+            remaining = squad.Comp.NextAnnouncement - time;
+            return false;
+        }
+
+        squad.Comp.NextAnnouncement = time + squad.Comp.AnnouncementCooldown;
+        remaining = TimeSpan.Zero;
+        return true;
+    }
+
     public void PromoteSquadLeader(Entity<SquadMemberComponent?> toPromote, EntityUid user, SpriteSpecifier.Rsi icon)
     {
         if (HasComp<SquadLeaderComponent>(toPromote))
@@ -801,6 +831,8 @@ public sealed partial class SquadSystem : EntitySystem
         {
             EnsureComp<CMUKeepJobIconComponent>(toPromote);
         }
+
+        CMUApplyLeaderIcon(toPromote, newLeader); // the squad's own leader icon, or the leader's job icon
         // cmu edit end
         EnsureComp<RMCTrackableComponent>(toPromote);
         EnsureComp<RMCPointingComponent>(toPromote);
@@ -898,7 +930,10 @@ public sealed partial class SquadSystem : EntitySystem
             !TryComp<SquadTeamComponent>(squad, out var squadTeam))
             return;
 
-        headsetComp.Channels = LeaderChannels.GetValueOrDefault(squadTeam.Group ?? "", DefaultLeaderChannels);
+        // CMU14: a squad can name its leaders' channels (the HIG get only HIG ones)
+        headsetComp.Channels = squadTeam.CMULeaderChannels is { } cmuChannels
+            ? new HashSet<ProtoId<RadioChannelPrototype>>(cmuChannels)
+            : LeaderChannels.GetValueOrDefault(squadTeam.Group ?? "", DefaultLeaderChannels);
         Dirty(headset, headsetComp);
     }
 
@@ -1006,7 +1041,8 @@ public sealed partial class SquadSystem : EntitySystem
     {
         color = default;
 
-        if (EntityManager.IsUndercover(entity)) // CMU14: hide squad colors in speech
+        // CMU14 / RuMC: both local speech bubbles and chat names must preserve civilian cover.
+        if (EntityManager.IsUndercover(entity) || HasComp<CLFMemberComponent>(entity))
             return false;
 
         if (!TryComp(entity, out SquadMemberComponent? comp))

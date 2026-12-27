@@ -33,6 +33,11 @@ public sealed partial class CMUExpeditionAgentSystem
 
     private bool CanFireWhileMoving(EntityUid uid, CMUExpeditionAgentComponent agent)
     {
+        // Short strafes use the same volley and recovery clock as the firing stance.
+        // Swapping clocks at every start/stop would grant extra rounds between bursts.
+        if (agent.ExposedStepUntil != TimeSpan.Zero && agent.State is CMUExpeditionAgentState.Aim
+            or CMUExpeditionAgentState.Engage or CMUExpeditionAgentState.HoldAngle or CMUExpeditionAgentState.Recover)
+            return false;
         var utilityFire = CanFireDuringUtility(uid, agent);
         var retrieving = agent.ScavengeTarget == null || agent.RifleLoweredUntil == TimeSpan.Zero;
         return agent.FireRescueTarget == null && (agent.FlareItem == null || utilityFire) &&

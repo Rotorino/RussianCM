@@ -1,0 +1,68 @@
+preset raw;
+light_mode unshaded;
+blend_mode add;
+
+#include "/Textures/Shaders/CMU14/Cinematic/source.swsl"
+
+uniform sampler2D body_texture;
+uniform highp vec4 atlas_layout;
+uniform highp float lamp_id;
+varying highp vec4 volume_data;
+varying highp vec2 atlas_center;
+
+void vertex()
+{
+    volume_data = modulate;
+    highp float slot = mod(floor(modulate.r + 0.5), atlas_layout.z);
+    highp vec2 cell = vec2(mod(slot, atlas_layout.x), floor(slot / atlas_layout.x));
+    atlas_center = (cell + vec2(0.5)) * atlas_layout.y * TEXTURE_PIXEL_SIZE;
+    atlas_center.y = 1.0 - atlas_center.y;
+    VERTEX = apply_mvp(VERTEX);
+}
+
+highp vec3 sectionAt(highp vec2 uv)
+{
+    highp vec2 half_cell = (atlas_layout.y * 0.5 - 0.5) * TEXTURE_PIXEL_SIZE;
+    return texture2D(TEXTURE, clamp(uv, atlas_center - half_cell, atlas_center + half_cell)).rgb;
+}
+
+#include "/Textures/Shaders/CMU14/Cinematic/volume.swsl"
+
+void fragment()
+{
+    highp vec2 screen = frameUv(FRAGCOORD.xy);
+    highp vec3 body = texture2D(body_texture, screen).rgb;
+    highp float receiver = dot(floor(body.rb * 255.0 + 0.5), vec2(1.0, 256.0));
+    highp float travel = length(UV);
+    highp float fraction = 1.0;
+    if (receiver > 0.5)
+    {
+        highp float owner = mod(floor(volume_data.r + 0.5), 65535.0) + 1.0;
+        if (travel <= 0.0 || abs(receiver - owner) < 0.5 || abs(receiver - lamp_id) < 0.5)
+            discard;
+        fraction -= (body.g * 4.0 + 2.0 / 255.0) / max(volume_data.g, 0.001);
+        if (fraction <= 0.0)
+            discard;
+    }
+    highp vec2 world = frameWorld(screen);
+    highp vec2 right = normalize(world_x);
+    highp vec2 up = normalize(world_y);
+    highp vec2 relative = world - UV2;
+    highp vec2 texel = atlas_layout.w * TEXTURE_PIXEL_SIZE;
+    highp vec2 uv = atlas_center + vec2(dot(relative, right), dot(relative, up)) * texel;
+    highp float shadow = volume_data.b;
+    if (travel > 0.0)
+    {
+        highp vec2 sweep = vec2(dot(UV, right), dot(UV, up));
+        highp vec2 side = vec2(-sweep.y, sweep.x) / travel * (0.009 + 0.75 * volume_data.a * fraction);
+        shadow *= castVolume(uv, sweep * fraction * texel, side * texel, fraction);
+        if (shadow < 0.001 || visibleAt(source_position) < 0.5)
+            discard;
+        shadow *= sourceMask(UV2, 1.0);
+    }
+    else
+        shadow *= contactVolume(uv, texel);
+    if (shadow < 0.001 || visibleAt(UV2) < 0.5 || visibleAt(world) < 0.5)
+        discard;
+    COLOR = vec4(0.0, 0.0, shadow, 1.0);
+}

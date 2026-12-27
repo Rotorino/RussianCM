@@ -1,3 +1,4 @@
+using Content.Shared._RMC14.Language.Prototypes;
 using Content.Shared.DoAfter;
 using Content.Shared.Tools;
 using Robust.Shared.Audio;
@@ -234,6 +235,9 @@ public sealed partial class SapperAudioTrapComponent : Component
     /// <summary>The name the sapper gave this trap when planting it, used in the radio report.</summary>
     [DataField]
     public string TrapName = "";
+
+    [DataField]
+    public ProtoId<LanguagePrototype>? AlertLanguage;
 
     [ViewVariables]
     public TimeSpan NextAlert = TimeSpan.Zero;

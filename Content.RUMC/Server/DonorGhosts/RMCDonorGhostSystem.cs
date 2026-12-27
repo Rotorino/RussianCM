@@ -15,6 +15,7 @@ namespace Content.Server._RMC14.DonorGhosts;
 /// </summary>
 public sealed class RMCDonorGhostSystem : EntitySystem
 {
+    [Dependency] private Content.Server.Administration.Managers.IAdminManager _admins = default!; // CMU14: verify staff access
     [Dependency] private LinkAccountManager _linkAccount = default!;
     [Dependency] private INetConfigurationManager _netConfig = default!;
     [Dependency] private IPlayerManager _player = default!;
@@ -38,7 +39,8 @@ public sealed class RMCDonorGhostSystem : EntitySystem
         if (string.IsNullOrWhiteSpace(id) || !_prototypes.TryIndex(id, out skin))
             return false;
 
-        if (skin.HasAccess(_linkAccount.GetConnectedPatron(userId)?.Tier))
+        // CMU14: never trust a skin ID supplied by the client.
+        if (skin.HasAccess(_linkAccount.GetConnectedPatron(userId)?.Tier, _admins.GetAdminData(session)))
             return true;
 
         skin = null;

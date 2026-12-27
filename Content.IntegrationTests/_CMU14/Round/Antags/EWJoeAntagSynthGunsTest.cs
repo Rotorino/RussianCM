@@ -14,8 +14,7 @@ using Robust.Shared.Map;
 namespace Content.IntegrationTests._CMU14.Round.Antags;
 
 /// <summary>
-/// Any synthetic labelled an antagonist may fire guns, however it got the label (here the INSFOR
-/// subversion key), and loses that again when a reset key takes the label away. The Early Warning Joe
+/// Any synthetic labelled an antagonist may fire guns, except INSFOR recruits (RuMC edit). The Early Warning Joe
 /// never fires guns, even when it holds another antagonist role or its role came first.
 /// </summary>
 [TestFixture]
@@ -24,10 +23,10 @@ public sealed class EWJoeAntagSynthGunsTest
     private const string ColonyJoe = "AU14MobWorkingJoeColony";
     private const string SubversionKey = "CMUCLFSynthSubversionKey";
     private const string ResetKey = "RMCSynthResetKeySMART";
-    private const string SubversionRole = "MindRoleCLFSubvertedSynth";
+    private const string AntagRole = "MindRoleCMULasalleHIG"; // RuMC edit
 
     [Test]
-    public async Task SubvertedSynthsFireGunsUntilResetAndTheJoeNever()
+    public async Task SubvertedSynthsAndTheJoeNeverFireGuns() // RuMC edit
     {
         await using var pair = await PoolManager.GetServerClient();
         var map = await pair.CreateTestMap();
@@ -46,8 +45,8 @@ public sealed class EWJoeAntagSynthGunsTest
             Assert.That(entities.GetComponent<SynthComponent>(patient).CanUseGuns, Is.False, "a loyal synth cannot fire");
 
             Zap(entities, Key(entities, coordinates, user, SubversionKey), patient, user);
-            Assert.That(entities.GetComponent<SynthComponent>(patient).CanUseGuns, Is.True, "the subverted synth can");
-            Assert.That(entities.HasComponent<SynthAntagGunsGrantedComponent>(patient));
+            Assert.That(entities.GetComponent<SynthComponent>(patient).CanUseGuns, Is.False, "nor can the subverted synth"); // RuMC edit
+            Assert.That(entities.HasComponent<SynthAntagGunsGrantedComponent>(patient), Is.False); // RuMC edit
         });
 
         await pair.RunTicksSync(2);
@@ -71,7 +70,7 @@ public sealed class EWJoeAntagSynthGunsTest
             var joe = entities.SpawnEntity(ColonyJoe, map.GridCoords);
             var mind = minds.CreateMind(null, "Early Warning Joe");
             minds.TransferTo(mind, joe);
-            roles.MindAddRole(mind, SubversionRole, silent: true);
+            roles.MindAddRole(mind, AntagRole, silent: true); // RuMC edit
             Assert.That(entities.GetComponent<SynthComponent>(joe).CanUseGuns, Is.True, "an antagonist Working Joe can fire");
 
             entities.EnsureComponent<EWJoeComponent>(joe);
@@ -102,7 +101,7 @@ public sealed class EWJoeAntagSynthGunsTest
             var synth = entities.SpawnEntity(ColonyJoe, map.GridCoords);
             var early = minds.CreateMind(null, "Subverted");
             minds.TransferTo(early, entities.SpawnEntity("CMMobHuman", map.GridCoords));
-            roles.MindAddRole(early, SubversionRole, silent: true);
+            roles.MindAddRole(early, AntagRole, silent: true); // RuMC edit
             Assert.That(entities.GetComponent<SynthComponent>(synth).CanUseGuns, Is.False);
             minds.TransferTo(early, synth);
             Assert.That(entities.GetComponent<SynthComponent>(synth).CanUseGuns, Is.True, "the role came with the mind");
@@ -112,7 +111,7 @@ public sealed class EWJoeAntagSynthGunsTest
             var mind = minds.CreateMind(null, "Early Warning Joe");
             minds.TransferTo(mind, joe);
             roles.MindAddRole(mind, "MindRoleEWJoe", silent: true);
-            roles.MindAddRole(mind, SubversionRole, silent: true);
+            roles.MindAddRole(mind, AntagRole, silent: true); // RuMC edit
             Assert.That(entities.GetComponent<SynthComponent>(joe).CanUseGuns, Is.False, "an Early Warning mind, no component yet");
 
             entities.EnsureComponent<EWJoeComponent>(joe);

@@ -21,6 +21,27 @@ public readonly record struct CMU3DSceneBox(
 {
     /// <summary>Local tilt in radians, lifting +X toward +Z before yaw.</summary>
     public float Pitch { get; init; }
+    public bool Unshaded { get; init; }
+    public byte? HunterGlowThreshold { get; init; }
+    public bool CaveBoardTop { get; init; }
+    public bool StairTread { get; init; }
+    public bool WallCrown { get; init; }
+    // CMU14 - vertical source-plane light coordinate relative to this band's center.
+    public float? SpriteLightOffset { get; init; }
+    // CMU14 - horizontal light correction for locally seated upright sprites.
+    public float SpriteLightShiftX { get; init; }
+    public float SpriteLightRise { get; init; } = 1f;
+
+    /// <summary>Stock tile UV rotation and mirror flags for a textured floor slab.</summary>
+    public byte TileRotationMirroring { get; init; }
+    // CMU14 - packed height of a distant geological cap, in 1/1024 tile steps.
+    public byte GeologicalCrownSteps { get; init; }
+    // CMU14 - SW, SE, NW, NE atlas indices followed by the south band height in pixels.
+    public sealed record Crown(ushort[] Corners, Color Tint);
+    public Crown? GeologicalCrown { get; init; }
+    public ushort[]? FloorEdges { get; init; }
+    public byte EdgeRotation { get; init; }
+    public byte ExtraEdgePasses { get; init; }
 
     public Vector3 AxisAlignedHalfSize
     {

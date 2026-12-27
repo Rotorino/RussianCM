@@ -9,522 +9,324 @@
   referenceRsi: /Textures/Decals/Flora/flora_bushes.rsi
   referenceState: bushg3
   sourceDirections: 1
-  description: Source exposed branching silhouette rebuilt with fourteen connected round branches, twenty-seven positioned
-    leaf sprays and twenty-seven depth leaves. Source translucent ground shadow is excluded from geometry. No canopy
-    sphere or full-sprite surface is used. Physical unseen depth and material finish remain inferred. All art is draft;
-    no native, live-map fit or fidelity certification.
+  description: Source-coloured solid runs and separate ground shadow. Hidden depth and stone facets inferred.
   parts:
-  - label: continuous forked wood branch 01
-    min: -0.108119, -0.0415, 0.04625
-    max: 0.017494, 0.0535, 0.14125
-    color: '#4D4035'
-    shape: CylinderX
-    yaw: 75.40342
-    pitch: 84.33469
-  - label: continuous forked wood branch 02
-    min: -0.122271, -0.0345, 0.154
-    max: -0.030854, 0.0325, 0.221
-    color: '#584F3E'
-    shape: CylinderX
-    yaw: 169.63754
-    pitch: 43.13248
-  - label: continuous forked wood branch 03
-    min: -0.164644, -0.027, 0.231688
-    max: -0.085356, 0.019, 0.277688
+  - label: Ground shadow
+    min: -0.5, -0.5, 0.007
+    max: 0.5, 0.5, 0.01
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35710
+    surfaceAxis: XY
+  - label: bushg3 20 7
+    min: 0.125, -0.021, 0.5625
+    max: 0.15625, 0.057, 0.59375
+    color: '#5C8648'
+  - label: bushg3 10 8
+    min: -0.1875, -0.032, 0.53125
+    max: -0.125, 0.068, 0.5625
+    color: '#619350'
+  - label: bushg3 19 8
+    min: 0.09375, -0.05, 0.53125
+    max: 0.15625, 0.05, 0.5625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35711
+    surfaceAxis: XZ
+  - label: bushg3 7 9
+    min: -0.28125, -0.039, 0.5
+    max: -0.25, 0.039, 0.53125
+    color: '#587942'
+  - label: bushg3 10 9
+    min: -0.1875, -0.054, 0.5
+    max: -0.0625, 0.09, 0.53125
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35712
+    surfaceAxis: XZ
+  - label: bushg3 16 9
+    min: 0, -0.039, 0.5
+    max: 0.03125, 0.039, 0.53125
+    color: '#5C8648'
+  - label: bushg3 19 9
+    min: 0.09375, -0.061, 0.5
+    max: 0.1875, 0.061, 0.53125
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35713
+    surfaceAxis: XZ
+  - label: bushg3 7 10
+    min: -0.28125, -0.039, 0.46875
+    max: -0.25, 0.039, 0.5
+    color: '#80AA61'
+  - label: bushg3 11 10
+    min: -0.15625, -0.032, 0.46875
+    max: -0.09375, 0.068, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35714
+    surfaceAxis: XZ
+  - label: bushg3 15 10
+    min: -0.03125, -0.09, 0.46875
+    max: 0.09375, 0.054, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35715
+    surfaceAxis: XZ
+  - label: bushg3 20 10
+    min: 0.125, -0.021, 0.46875
+    max: 0.15625, 0.057, 0.5
+    color: '#426436'
+  - label: bushg3 6 11
+    min: -0.3125, -0.061, 0.4375
+    max: -0.21875, 0.061, 0.46875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35716
+    surfaceAxis: XZ
+  - label: bushg3 10 11
+    min: -0.1875, -0.043, 0.4375
+    max: -0.09375, 0.079, 0.46875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35717
+    surfaceAxis: XZ
+  - label: bushg3 15 11
+    min: -0.03125, -0.112, 0.4375
+    max: 0.15625, 0.076, 0.46875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35718
+    surfaceAxis: XZ
+  - label: bushg3 5 12
+    min: -0.34375, -0.105, 0.40625
+    max: -0.125, 0.105, 0.4375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35719
+    surfaceAxis: XZ
+  - label: bushg3 15 12
+    min: -0.03125, -0.079, 0.40625
+    max: 0.0625, 0.043, 0.4375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35720
+    surfaceAxis: XZ
+  - label: bushg3 19 12
+    min: 0.09375, -0.05, 0.40625
+    max: 0.15625, 0.05, 0.4375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35721
+    surfaceAxis: XZ
+  - label: bushg3 22 12
+    min: 0.1875, -0.021, 0.40625
+    max: 0.21875, 0.057, 0.4375
+    color: '#5C8648'
+  - label: bushg3 5 13
+    min: -0.34375, -0.072, 0.375
+    max: -0.21875, 0.072, 0.40625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35722
+    surfaceAxis: XZ
+  - label: bushg3 10 13
+    min: -0.1875, -0.032, 0.375
+    max: -0.125, 0.068, 0.40625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35723
+    surfaceAxis: XZ
+  - label: bushg3 13 13
+    min: -0.09375, -0.057, 0.375
+    max: -0.0625, 0.021, 0.40625
+    color: '#426436'
+  - label: bushg3 16 13
+    min: 0, -0.05, 0.375
+    max: 0.0625, 0.05, 0.40625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35724
+    surfaceAxis: XZ
+  - label: bushg3 19 13
+    min: 0.09375, -0.072, 0.375
+    max: 0.21875, 0.072, 0.40625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35725
+    surfaceAxis: XZ
+  - label: bushg3 6 14
+    min: -0.3125, -0.05, 0.34375
+    max: -0.25, 0.05, 0.375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35726
+    surfaceAxis: XZ
+  - label: bushg3 9 14
+    min: -0.21875, -0.087, 0.34375
+    max: 0, 0.123, 0.375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35727
+    surfaceAxis: XZ
+  - label: bushg3 17 14
+    min: 0.03125, -0.094, 0.34375
+    max: 0.21875, 0.094, 0.375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35728
+    surfaceAxis: XZ
+  - label: bushg3 6 15
+    min: -0.3125, -0.039, 0.3125
+    max: -0.28125, 0.039, 0.34375
+    color: '#426436'
+  - label: bushg3 8 15
+    min: -0.25, -0.021, 0.3125
+    max: -0.21875, 0.057, 0.34375
+    color: '#3E522F'
+  - label: bushg3 10 15
+    min: -0.1875, -0.021, 0.3125
+    max: -0.15625, 0.057, 0.34375
+    color: '#4C4B33'
+  - label: bushg3 13 15
+    min: -0.09375, -0.156, 0.3125
+    max: 0.21875, 0.12, 0.34375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35729
+    surfaceAxis: XZ
+  - label: bushg3 9 16
+    min: -0.21875, -0.043, 0.28125
+    max: -0.125, 0.079, 0.3125
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35730
+    surfaceAxis: XZ
+  - label: bushg3 14 16
+    min: -0.0625, -0.112, 0.28125
+    max: 0.125, 0.076, 0.3125
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35731
+    surfaceAxis: XZ
+  - label: bushg3 21 16
+    min: 0.15625, -0.065, 0.28125
+    max: 0.3125, 0.101, 0.3125
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35732
+    surfaceAxis: XZ
+  - label: bushg3 9 17
+    min: -0.21875, -0.043, 0.25
+    max: -0.125, 0.079, 0.28125
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35733
+    surfaceAxis: XZ
+  - label: bushg3 13 17
+    min: -0.09375, -0.057, 0.25
+    max: -0.0625, 0.021, 0.28125
     color: '#665C4A'
-    shape: CylinderX
-    yaw: 158.99321
-    pitch: 65.02689
-  - label: continuous forked wood branch 04
-    min: -0.237866, -0.0245, 0.332937
-    max: -0.105884, 0.0065, 0.363938
-    color: '#4D4035'
-    shape: CylinderX
-    yaw: 169.13147
-    pitch: 61.17101
-  - label: continuous forked wood branch 05
-    min: -0.310682, -0.0265, 0.32925
-    max: -0.117443, 0.0025, 0.35825
+  - label: bushg3 16 17
+    min: 0, -0.039, 0.25
+    max: 0.03125, 0.039, 0.28125
+    color: '#4D6F3C'
+  - label: bushg3 18 17
+    min: 0.0625, -0.039, 0.25
+    max: 0.09375, 0.039, 0.28125
+    color: '#58543B'
+  - label: bushg3 22 17
+    min: 0.1875, -0.021, 0.25
+    max: 0.21875, 0.057, 0.28125
+    color: '#426436'
+  - label: bushg3 24 17
+    min: 0.25, -0.057, 0.25
+    max: 0.28125, 0.021, 0.28125
     color: '#584F3E'
-    shape: CylinderX
-    yaw: 175.32919
-    pitch: 40.30586
-  - label: continuous forked wood branch 06
-    min: -0.224312, -0.027, 0.189125
-    max: -0.106938, 0.001, 0.217125
-    color: '#665C4A'
-    shape: CylinderX
-    yaw: 173.91147
-    pitch: -15.44073
-  - label: continuous forked wood branch 07
-    min: -0.050757, -0.0165, 0.155
-    max: 0.100757, 0.0485, 0.22
-    color: '#4D4035'
-    shape: CylinderX
-    yaw: 4.98772
-    pitch: 24.36217
-  - label: continuous forked wood branch 08
-    min: 0.013817, 0.0, 0.274875
-    max: 0.170558, 0.044, 0.318875
-    color: '#584F3E'
-    shape: CylinderX
-    yaw: 104.59658
-    pitch: 85.46243
-  - label: continuous forked wood branch 09
-    min: 0.030404, 0.0085, 0.43975
-    max: 0.200846, 0.0415, 0.47275
-    color: '#665C4A'
-    shape: CylinderX
-    yaw: 13.49573
-    pitch: 72.44108
-  - label: continuous forked wood branch 10
-    min: -0.041065, -0.025, 0.354312
-    max: 0.091065, 0.007, 0.386313
-    color: '#4D4035'
-    shape: CylinderX
-    yaw: 174.77605
-    pitch: -4.0687
-  - label: continuous forked wood branch 11
-    min: -0.144653, -0.0295, 0.404687
-    max: -0.014722, -0.0045, 0.429688
-    color: '#584F3E'
-    shape: CylinderX
-    yaw: 171.26762
-    pitch: 52.53126
-  - label: continuous forked wood branch 12
-    min: 0.09658, -0.024, 0.233
-    max: 0.219045, 0.01, 0.267
-    color: '#665C4A'
-    shape: CylinderX
-    yaw: 5.62331
-  - label: continuous forked wood branch 13
-    min: 0.209776, -0.0165, 0.260937
-    max: 0.283974, 0.0085, 0.285938
-    color: '#4D4035'
-    shape: CylinderX
-    yaw: 12.04258
-    pitch: 39.17983
-  - label: continuous forked wood branch 14
-    min: 0.098316, -0.0095, 0.375
-    max: 0.214184, 0.0155, 0.4
-    color: '#584F3E'
-    shape: CylinderX
-    yaw: 6.08853
-    pitch: 12.46035
-  - label: source-position leaf spray 01
-    min: -0.342375, -0.089, 0.391375
-    max: -0.276375, -0.027, 0.477375
+  - label: bushg3 8 18
+    min: -0.25, -0.021, 0.21875
+    max: -0.21875, 0.057, 0.25
     color: '#426436'
-    shape: SlantedXReverse
-    yaw: -35
-    pitch: 16
-  - label: branch-depth paired leaf 01
-    min: -0.316375, -0.1615, 0.395875
-    max: -0.264375, -0.0725, 0.450875
-    color: '#405D33'
-    shape: SlantedY
-    yaw: 40
-  - label: leaf joining petiole 1
-    min: -0.359553, -0.0645, 0.410375
-    max: -0.240197, -0.0525, 0.422375
-    color: '#4D6F3C'
-    shape: CylinderX
-    yaw: -80.77608
-    pitch: 6.73605
-  - label: source-position leaf spray 02
-    min: -0.335375, 0.002, 0.3255
-    max: -0.258375, 0.064, 0.4245
-    color: '#517C42'
-    shape: SlantedX
-    yaw: 15
-    pitch: -16
-  - label: branch-depth paired leaf 02
-    min: -0.303875, 0.0475, 0.3365
-    max: -0.251875, 0.1365, 0.3915
+  - label: bushg3 11 18
+    min: -0.15625, -0.043, 0.21875
+    max: -0.0625, 0.079, 0.25
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35734
+    surfaceAxis: XZ
+  - label: bushg3 15 18
+    min: -0.03125, -0.09, 0.21875
+    max: 0.09375, 0.054, 0.25
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35735
+    surfaceAxis: XZ
+  - label: bushg3 21 18
+    min: 0.15625, -0.054, 0.21875
+    max: 0.28125, 0.09, 0.25
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35736
+    surfaceAxis: XZ
+  - label: bushg3 7 19
+    min: -0.28125, -0.061, 0.1875
+    max: -0.1875, 0.061, 0.21875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35737
+    surfaceAxis: XZ
+  - label: bushg3 11 19
+    min: -0.15625, -0.032, 0.1875
+    max: -0.09375, 0.068, 0.21875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35738
+    surfaceAxis: XZ
+  - label: bushg3 17 19
+    min: 0.03125, -0.127, 0.1875
+    max: 0.3125, 0.127, 0.21875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35739
+    surfaceAxis: XZ
+  - label: bushg3 7 20
+    min: -0.28125, -0.072, 0.15625
+    max: -0.15625, 0.072, 0.1875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35740
+    surfaceAxis: XZ
+  - label: bushg3 12 20
+    min: -0.125, -0.068, 0.15625
+    max: -0.0625, 0.032, 0.1875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35741
+    surfaceAxis: XZ
+  - label: bushg3 17 20
+    min: 0.03125, -0.094, 0.15625
+    max: 0.21875, 0.094, 0.1875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35742
+    surfaceAxis: XZ
+  - label: bushg3 9 21
+    min: -0.21875, -0.076, 0.125
+    max: -0.03125, 0.112, 0.15625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35743
+    surfaceAxis: XZ
+  - label: bushg3 16 21
+    min: 0, -0.05, 0.125
+    max: 0.0625, 0.05, 0.15625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35738
+    surfaceAxis: XZ
+  - label: bushg3 19 21
+    min: 0.09375, -0.061, 0.125
+    max: 0.1875, 0.061, 0.15625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35744
+    surfaceAxis: XZ
+  - label: bushg3 10 22
+    min: -0.1875, -0.021, 0.09375
+    max: -0.15625, 0.057, 0.125
     color: '#426436'
-    shape: SlantedY
-    yaw: 90
-  - label: source-position leaf spray 03
-    min: -0.30025, -0.037, 0.419
-    max: -0.21225, 0.025, 0.531
-    color: '#619350'
-    shape: SlantedXReverse
-    yaw: 60
-    pitch: 16
-  - label: branch-depth paired leaf 03
-    min: -0.26325, -0.1095, 0.4365
-    max: -0.21125, -0.0205, 0.4915
-    color: '#4D6F3C'
-    shape: SlantedY
-    yaw: 135
-  - label: source-position leaf spray 04
-    min: -0.261125, 0.041, 0.36875
-    max: -0.195125, 0.103, 0.49375
-    color: '#5C8648'
-    shape: SlantedX
-    yaw: -20
-    pitch: -16
-  - label: branch-depth paired leaf 04
-    min: -0.235125, 0.0865, 0.39275
-    max: -0.183125, 0.1755, 0.44775
-    color: '#405D33'
-    shape: SlantedY
-    yaw: 55
-  - label: leaf joining petiole 4
-    min: -0.285179, 0.0595, 0.40725
-    max: -0.152071, 0.0715, 0.41925
-    color: '#4D6F3C'
-    shape: CylinderX
-    yaw: 81.74747
-    pitch: 6.03736
-  - label: source-position leaf spray 05
-    min: -0.191625, -0.119, 0.4945
-    max: -0.114625, -0.057, 0.5805
+  - label: bushg3 13 22
+    min: -0.09375, -0.101, 0.09375
+    max: 0.0625, 0.065, 0.125
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35745
+    surfaceAxis: XZ
+  - label: bushg3 19 22
+    min: 0.09375, -0.039, 0.09375
+    max: 0.125, 0.039, 0.125
     color: '#426436'
-    shape: SlantedXReverse
-    yaw: 20
-    pitch: 16
-  - label: branch-depth paired leaf 05
-    min: -0.160125, -0.1915, 0.499
-    max: -0.108125, -0.1025, 0.554
-    color: '#426436'
-    shape: SlantedY
-    yaw: 95
-  - label: source-position leaf spray 06
-    min: -0.159625, -0.089, 0.4505
-    max: -0.071625, -0.027, 0.5495
-    color: '#517C42'
-    shape: SlantedX
-    yaw: -30
-    pitch: -16
-  - label: branch-depth paired leaf 06
-    min: -0.122625, -0.0435, 0.4615
-    max: -0.070625, 0.0455, 0.5165
-    color: '#4D6F3C'
-    shape: SlantedY
-    yaw: 45
-  - label: source-position leaf spray 07
-    min: -0.161125, 0.002, 0.36275
-    max: -0.095125, 0.064, 0.47475
-    color: '#619350'
-    shape: SlantedXReverse
-    yaw: 40
-    pitch: 16
-  - label: branch-depth paired leaf 07
-    min: -0.135125, -0.0705, 0.38025
-    max: -0.083125, 0.0185, 0.43525
-    color: '#405D33'
-    shape: SlantedY
-    yaw: 115
-  - label: leaf joining petiole 7
-    min: -0.136182, -0.019, 0.39475
-    max: -0.101068, -0.007, 0.40675
-    color: '#4D6F3C'
-    shape: CylinderX
-    yaw: -53.84181
-    pitch: 23.49695
-  - label: source-position leaf spray 08
-    min: -0.18225, -0.037, 0.3
-    max: -0.10525, 0.025, 0.425
-    color: '#5C8648'
-    shape: SlantedX
-    yaw: -30
-    pitch: -16
-  - label: branch-depth paired leaf 08
-    min: -0.15075, 0.0085, 0.324
-    max: -0.09875, 0.0975, 0.379
-    color: '#426436'
-    shape: SlantedY
-    yaw: 45
-  - label: source-position leaf spray 09
-    min: -0.259625, 0.041, 0.207
-    max: -0.171625, 0.103, 0.293
-    color: '#426436'
-    shape: SlantedXReverse
-    yaw: 50
-    pitch: 16
-  - label: branch-depth paired leaf 09
-    min: -0.222625, -0.0315, 0.2115
-    max: -0.170625, 0.0575, 0.2665
-    color: '#4D6F3C'
-    shape: SlantedY
-    yaw: 125
-  - label: source-position leaf spray 10
-    min: -0.26425, -0.119, 0.138
-    max: -0.19825, -0.057, 0.237
-    color: '#517C42'
-    shape: SlantedX
-    yaw: -40
-    pitch: -16
-  - label: branch-depth paired leaf 10
-    min: -0.23825, -0.0735, 0.149
-    max: -0.18625, 0.0155, 0.204
-    color: '#405D33'
-    shape: SlantedY
-    yaw: 35
-  - label: leaf joining petiole 10
-    min: -0.240445, -0.0205, 0.1635
-    max: -0.203055, -0.0085, 0.1755
-    color: '#4D6F3C'
-    shape: CylinderX
-    yaw: -56.76829
-    pitch: 21.98929
-  - label: source-position leaf spray 11
-    min: -0.1885, -0.089, 0.1065
-    max: -0.1115, -0.027, 0.2185
-    color: '#619350'
-    shape: SlantedXReverse
-    yaw: -25
-    pitch: 16
-  - label: branch-depth paired leaf 11
-    min: -0.157, -0.1615, 0.124
-    max: -0.105, -0.0725, 0.179
-    color: '#426436'
-    shape: SlantedY
-    yaw: 50
-  - label: source-position leaf spray 12
-    min: -0.134625, 0.002, 0.303125
-    max: -0.046625, 0.064, 0.428125
-    color: '#5C8648'
-    shape: SlantedX
-    yaw: 70
-    pitch: -16
-  - label: branch-depth paired leaf 12
-    min: -0.097625, 0.0475, 0.327125
-    max: -0.045625, 0.1365, 0.382125
-    color: '#4D6F3C'
-    shape: SlantedY
-    yaw: 145
-  - label: source-position leaf spray 13
-    min: -0.054875, -0.037, 0.307
-    max: 0.011125, 0.025, 0.393
-    color: '#426436'
-    shape: SlantedXReverse
-    yaw: 65
-    pitch: 16
-  - label: branch-depth paired leaf 13
-    min: -0.028875, -0.1095, 0.3115
-    max: 0.023125, -0.0205, 0.3665
-    color: '#405D33'
-    shape: SlantedY
-    yaw: 140
-  - label: leaf joining petiole 13
-    min: -0.046951, -0.0385, 0.326
-    max: 0.022201, -0.0265, 0.338
-    color: '#4D6F3C'
-    shape: CylinderX
-    yaw: -73.70595
-    pitch: 11.68041
-  - label: source-position leaf spray 14
-    min: -0.022875, 0.041, 0.26925
-    max: 0.054125, 0.103, 0.36825
-    color: '#517C42'
-    shape: SlantedX
-    yaw: -20
-    pitch: -16
-  - label: branch-depth paired leaf 14
-    min: 0.008625, 0.0865, 0.28025
-    max: 0.060625, 0.1755, 0.33525
-    color: '#426436'
-    shape: SlantedY
-    yaw: 55
-  - label: source-position leaf spray 15
-    min: -0.01275, -0.119, 0.18775
-    max: 0.07525, -0.057, 0.29975
-    color: '#619350'
-    shape: SlantedXReverse
-    yaw: 30
-    pitch: 16
-  - label: branch-depth paired leaf 15
-    min: 0.02425, -0.1915, 0.20525
-    max: 0.07625, -0.1025, 0.26025
-    color: '#4D6F3C'
-    shape: SlantedY
-    yaw: 105
-  - label: source-position leaf spray 16
-    min: 0.001375, -0.089, 0.40625
-    max: 0.067375, -0.027, 0.53125
-    color: '#5C8648'
-    shape: SlantedX
-    yaw: -25
-    pitch: -16
-  - label: branch-depth paired leaf 16
-    min: 0.027375, -0.0435, 0.43025
-    max: 0.079375, 0.0455, 0.48525
-    color: '#405D33'
-    shape: SlantedY
-    yaw: 50
-  - label: leaf joining petiole 16
-    min: 0.032064, -0.0055, 0.44475
-    max: 0.055686, 0.0065, 0.45675
-    color: '#4D6F3C'
-    shape: CylinderX
-    yaw: 3.01279
-    pitch: 36.34651
-  - label: source-position leaf spray 17
-    min: 0.033375, 0.002, 0.391375
-    max: 0.110375, 0.064, 0.477375
-    color: '#426436'
-    shape: SlantedXReverse
-    yaw: 35
-    pitch: 16
-  - label: branch-depth paired leaf 17
-    min: 0.064875, -0.0705, 0.395875
-    max: 0.116875, 0.0185, 0.450875
-    color: '#426436'
-    shape: SlantedY
-    yaw: 110
-  - label: source-position leaf spray 18
-    min: 0.084125, -0.037, 0.513
-    max: 0.172125, 0.025, 0.612
-    color: '#517C42'
-    shape: SlantedX
-    yaw: -15
-    pitch: -16
-  - label: branch-depth paired leaf 18
-    min: 0.121125, 0.0085, 0.524
-    max: 0.173125, 0.0975, 0.579
-    color: '#4D6F3C'
-    shape: SlantedY
-    yaw: 60
-  - label: source-position leaf spray 19
-    min: 0.120125, 0.041, 0.4315
-    max: 0.186125, 0.103, 0.5435
-    color: '#619350'
-    shape: SlantedXReverse
-    yaw: 25
-    pitch: 16
-  - label: branch-depth paired leaf 19
-    min: 0.146125, -0.0315, 0.449
-    max: 0.198125, 0.0575, 0.504
-    color: '#405D33'
-    shape: SlantedY
-    yaw: 100
-  - label: leaf joining petiole 19
-    min: 0.149153, 0.0005, 0.4635
-    max: 0.176097, 0.0125, 0.4755
-    color: '#4D6F3C'
-    shape: CylinderX
-    yaw: 34.38034
-    pitch: 31.30467
-  - label: source-position leaf spray 20
-    min: 0.108375, -0.119, 0.35625
-    max: 0.185375, -0.057, 0.48125
-    color: '#5C8648'
-    shape: SlantedX
-    yaw: -35
-    pitch: -16
-  - label: branch-depth paired leaf 20
-    min: 0.139875, -0.0735, 0.38025
-    max: 0.191875, 0.0155, 0.43525
-    color: '#426436'
-    shape: SlantedY
-    yaw: 40
-  - label: source-position leaf spray 21
-    min: 0.140375, -0.089, 0.328875
-    max: 0.228375, -0.027, 0.414875
-    color: '#426436'
-    shape: SlantedXReverse
-    yaw: 45
-    pitch: 16
-  - label: branch-depth paired leaf 21
-    min: 0.177375, -0.1615, 0.333375
-    max: 0.229375, -0.0725, 0.388375
-    color: '#4D6F3C'
-    shape: SlantedY
-    yaw: 120
-  - label: source-position leaf spray 22
-    min: 0.195125, 0.002, 0.35675
-    max: 0.261125, 0.064, 0.45575
-    color: '#517C42'
-    shape: SlantedX
-    yaw: 20
-    pitch: -16
-  - label: branch-depth paired leaf 22
-    min: 0.221125, 0.0475, 0.36775
-    max: 0.273125, 0.1365, 0.42275
-    color: '#405D33'
-    shape: SlantedY
-    yaw: 95
-  - label: leaf joining petiole 22
-    min: 0.190136, 0.04, 0.38225
-    max: 0.285114, 0.052, 0.39425
-    color: '#4D6F3C'
-    shape: CylinderX
-    yaw: 78.33123
-    pitch: 8.47635
-  - label: source-position leaf spray 23
-    min: 0.164625, -0.037, 0.2565
-    max: 0.241625, 0.025, 0.3685
-    color: '#619350'
-    shape: SlantedXReverse
-    yaw: -50
-    pitch: 16
-  - label: branch-depth paired leaf 23
-    min: 0.196125, -0.1095, 0.274
-    max: 0.248125, -0.0205, 0.329
-    color: '#426436'
-    shape: SlantedY
-    yaw: 25
-  - label: source-position leaf spray 24
-    min: 0.209125, 0.041, 0.2375
-    max: 0.297125, 0.103, 0.3625
-    color: '#5C8648'
-    shape: SlantedX
-    yaw: 40
-    pitch: -16
-  - label: branch-depth paired leaf 24
-    min: 0.246125, 0.0865, 0.2615
-    max: 0.298125, 0.1755, 0.3165
-    color: '#4D6F3C'
-    shape: SlantedY
-    yaw: 115
-  - label: source-position leaf spray 25
-    min: 0.242, -0.119, 0.182
-    max: 0.308, -0.057, 0.268
-    color: '#426436'
-    shape: SlantedXReverse
-    yaw: -40
-    pitch: 16
-  - label: branch-depth paired leaf 25
-    min: 0.268, -0.1915, 0.1865
-    max: 0.32, -0.1025, 0.2415
-    color: '#405D33'
-    shape: SlantedY
-    yaw: 35
-  - label: leaf joining petiole 25
-    min: 0.210059, -0.0795, 0.201
-    max: 0.358941, -0.0675, 0.213
-    color: '#4D6F3C'
-    shape: CylinderX
-    yaw: -82.63525
-    pitch: 5.39572
-  - label: source-position leaf spray 26
-    min: 0.164625, -0.089, 0.15675
-    max: 0.241625, -0.027, 0.25575
-    color: '#517C42'
-    shape: SlantedX
-    yaw: 25
-    pitch: -16
-  - label: branch-depth paired leaf 26
-    min: 0.196125, -0.0435, 0.16775
-    max: 0.248125, 0.0455, 0.22275
-    color: '#426436'
-    shape: SlantedY
-    yaw: 100
-  - label: source-position leaf spray 27
-    min: 0.11225, 0.002, 0.119
-    max: 0.20025, 0.064, 0.231
-    color: '#619350'
-    shape: SlantedXReverse
-    yaw: -25
-    pitch: 16
-  - label: branch-depth paired leaf 27
-    min: 0.14925, -0.0705, 0.1365
-    max: 0.20125, 0.0185, 0.1915
-    color: '#4D6F3C'
-    shape: SlantedY
-    yaw: 50
+  - label: bushg3 14 23
+    min: -0.0625, -0.079, 0.0625
+    max: 0.03125, 0.043, 0.09375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35746
+    surfaceAxis: XZ
+  - label: bushg3 14 24
+    min: -0.0625, -0.079, 0.03125
+    max: 0.03125, 0.043, 0.0625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35747
+    surfaceAxis: XZ
+  - label: bushg3 14 25
+    min: -0.0625, -0.068, 0
+    max: 0, 0.032, 0.03125
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35748
+    surfaceAxis: XZ
 - type: cmu3DModel
   id: CMU3DRMCRock06NaturalFinalCloud
   label: Six separate gray rock06 fragments
@@ -535,173 +337,469 @@
   referenceRsi: /Textures/Decals/Flora/flora_rocks.rsi
   referenceState: rock06
   sourceDirections: 1
-  description: 'Six independent source stones: three small chips, one back-right slender shard, a tall front-left
-    fracture and a low front-right rock. Separate sloped solid wedges and exposed fracture planes preserve gaps and
-    gray palette. Alpha-50 source shadows are excluded. Physical unseen depth and material finish remain inferred.
-    All art is draft; no native, live-map fit or fidelity certification.'
+  description: Source-coloured solid runs and separate ground shadow. Hidden depth and stone facets inferred.
   parts:
-  - label: upper left chip irregular low stone foot
-    min: -0.414375, 0.47544, 0.0
-    max: -0.304375, 0.56944, 0.042
+  - label: Ground shadow
+    min: -0.5, -0.5, 0.007
+    max: 0.5, 0.5, 0.01
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35749
+    surfaceAxis: XY
+  - label: rock06 3 3 base
+    min: -0.40625, 0.375, 0
+    max: -0.34375, 0.40625, 0.0418394
     color: '#3A3A3A'
-    shape: Ellipsoid
-    yaw: -35
-  - label: upper left chip angular chipped body
-    min: -0.399325, 0.47459, 0.000445
-    max: -0.319425, 0.57029, 0.070755
-    color: '#555555'
-    shape: WedgeY
-    yaw: 55
-  - label: upper left chip exposed broken end
-    min: -0.398975, 0.48484, 0.010235
-    max: -0.346175, 0.56004, 0.066305
-    color: '#454545'
-    shape: Ellipsoid
-    yaw: -35
-  - label: upper left chip small pale face
-    min: -0.394575, 0.49048, 0.05518
-    max: -0.361575, 0.5356, 0.07298
-    color: '#6F6F6F'
-    shape: SlantedX
-    yaw: -35
-  - label: upper middle chip irregular low stone foot
-    min: -0.14425, 0.479298, 0.0
-    max: -0.04325, 0.579298, 0.042
+  - label: rock06 3 3 fracture
+    min: -0.40625, 0.375, 0.0418394
+    max: -0.34375, 0.40625, 0.0615286
     color: '#3A3A3A'
-    shape: Ellipsoid
-    yaw: 18
-  - label: upper middle chip angular chipped body
-    min: -0.13625, 0.485363, 0.000395
-    max: -0.05125, 0.573233, 0.062805
-    color: '#555555'
-    shape: WedgeY
-    yaw: 108
-  - label: upper middle chip exposed broken end
-    min: -0.13011, 0.489298, 0.009085
-    max: -0.08163, 0.569298, 0.058855
-    color: '#454545'
-    shape: Ellipsoid
-    yaw: 18
-  - label: upper middle chip small pale face
-    min: -0.12607, 0.495298, 0.04898
-    max: -0.09577, 0.543298, 0.06478
-    color: '#6F6F6F'
-    shape: SlantedX
-    yaw: 18
-  - label: middle left chip irregular low stone foot
-    min: -0.369125, 0.267608, 0.0
-    max: -0.237125, 0.376608, 0.042
+    shape: WedgeYReverse
+  - label: rock06 14 3 base
+    min: -0.0625, 0.375, 0
+    max: 0, 0.40625, 0.0372543
     color: '#3A3A3A'
-    shape: Ellipsoid
-    yaw: -12
-  - label: middle left chip angular chipped body
-    min: -0.34945, 0.264688, 0.00032
-    max: -0.2568, 0.379528, 0.05088
-    color: '#555555'
-    shape: WedgeY
-    yaw: 78
-  - label: middle left chip exposed broken end
-    min: -0.350645, 0.278508, 0.00736
-    max: -0.287285, 0.365708, 0.04768
-    color: '#454545'
-    shape: Ellipsoid
-    yaw: -12
-  - label: middle left chip small pale face
-    min: -0.345365, 0.285048, 0.03968
-    max: -0.305765, 0.337368, 0.05248
-    color: '#6F6F6F'
-    shape: SlantedX
-    yaw: -12
-  - label: back right long shard irregular low stone foot
-    min: 0.0075, 0.025033, 0.0
-    max: 0.3175, 0.176033, 0.042
+  - label: rock06 14 3 fracture
+    min: -0.0625, 0.375, 0.0372543
+    max: 0, 0.40625, 0.0547857
     color: '#3A3A3A'
-    shape: Ellipsoid
-    yaw: 27
-  - label: back right long shard dominant sloping fracture
-    min: 0.1021, -0.045167, 0.0
-    max: 0.2229, 0.246233, 0.186
-    color: '#555555'
+    shape: WedgeYReverse
+  - label: rock06 3 4 base
+    min: -0.40625, 0.34375, 0
+    max: -0.3125, 0.375, 0.0450897
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35750
+    surfaceAxis: XY
+  - label: rock06 3 4 fracture
+    min: -0.40625, 0.34375, 0.0450897
+    max: -0.3125, 0.375, 0.0663083
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35750
+    surfaceAxis: XY
+    shape: WedgeYReverse
+  - label: rock06 13 4 base
+    min: -0.09375, 0.34375, 0
+    max: 0, 0.375, 0.0401483
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35750
+    surfaceAxis: XY
+  - label: rock06 13 4 fracture
+    min: -0.09375, 0.34375, 0.0401483
+    max: 0, 0.375, 0.0590417
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35750
+    surfaceAxis: XY
+    shape: WedgeYReverse
+  - label: rock06 4 5 base
+    min: -0.375, 0.3125, 0
+    max: -0.28125, 0.34375, 0.04964
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35751
+    surfaceAxis: XY
+  - label: rock06 4 5 fracture
+    min: -0.375, 0.3125, 0.04964
+    max: -0.28125, 0.34375, 0.073
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35751
+    surfaceAxis: XY
     shape: WedgeY
-    yaw: -63
-  - label: back right long shard narrower fractured side
-    min: 0.15334, -0.068887, 0.00093
-    max: 0.20166, 0.188413, 0.14787
-    color: '#454545'
+  - label: rock06 12 5 base
+    min: -0.125, 0.3125, 0
+    max: 0, 0.34375, 0.0442
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35752
+    surfaceAxis: XY
+  - label: rock06 12 5 fracture
+    min: -0.125, 0.3125, 0.0442
+    max: 0, 0.34375, 0.065
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35752
+    surfaceAxis: XY
     shape: WedgeY
-    yaw: -63
-  - label: back right long shard pale sloping crest
-    min: 0.16497, 0.047433, 0.09021
-    max: 0.23443, 0.177633, 0.15531
-    color: '#6F6F6F'
-    shape: WedgeY
-    yaw: -63
-  - label: back right long shard low split toe
-    min: 0.018915, 0.037103, 0.0
-    max: 0.120085, 0.154903, 0.05208
-    color: '#454545'
-    shape: WedgeY
-    yaw: -63
-  - label: front left rising shard irregular low stone foot
-    min: -0.41275, -0.54942, 0.0
-    max: 0.02525, -0.32442, 0.042
+  - label: rock06 4 6 base
+    min: -0.375, 0.28125, 0
+    max: -0.28125, 0.3125, 0.0450897
     color: '#3A3A3A'
-    shape: Ellipsoid
-    yaw: -12
-  - label: front left rising shard dominant sloping fracture
-    min: -0.28375, -0.64278, 0.0
-    max: -0.10375, -0.23106, 0.32
-    color: '#555555'
-    shape: WedgeY
-    yaw: 78
-  - label: front left rising shard narrower fractured side
-    min: -0.21475, -0.67944, 0.0016
-    max: -0.14275, -0.3159, 0.2544
-    color: '#454545'
-    shape: WedgeY
-    yaw: 78
-  - label: front left rising shard pale sloping crest
-    min: -0.29806, -0.5169, 0.1552
-    max: -0.19456, -0.33294, 0.2672
-    color: '#6F6F6F'
-    shape: WedgeY
-    yaw: 78
-  - label: front left rising shard low split toe
-    min: -0.137725, -0.52689, 0.0
-    max: 0.013025, -0.36045, 0.0896
-    color: '#454545'
-    shape: WedgeY
-    yaw: 78
-  - label: front right low shard irregular low stone foot
-    min: 0.10725, -0.550838, 0.0
-    max: 0.48025, -0.347838, 0.042
+  - label: rock06 4 6 fracture
+    min: -0.375, 0.28125, 0.0450897
+    max: -0.28125, 0.3125, 0.0663083
     color: '#3A3A3A'
-    shape: Ellipsoid
-    yaw: 16
-  - label: front right low shard dominant sloping fracture
-    min: 0.21255, -0.624648, 0.0
-    max: 0.37495, -0.274028, 0.137
-    color: '#555555'
     shape: WedgeY
-    yaw: -74
-  - label: front right low shard narrower fractured side
-    min: 0.27627, -0.658943, 0.000685
-    max: 0.34123, -0.349353, 0.108915
-    color: '#454545'
+  - label: rock06 12 6 base
+    min: -0.125, 0.28125, 0
+    max: -0.03125, 0.3125, 0.0401483
+    color: '#3A3A3A'
+  - label: rock06 12 6 fracture
+    min: -0.125, 0.28125, 0.0401483
+    max: -0.03125, 0.3125, 0.0590417
+    color: '#3A3A3A'
     shape: WedgeY
-    yaw: -74
-  - label: front right low shard pale sloping crest
-    min: 0.29182, -0.515668, 0.066445
-    max: 0.3852, -0.359008, 0.114395
-    color: '#6F6F6F'
+  - label: rock06 24 6 base
+    min: 0.25, 0.28125, 0
+    max: 0.3125, 0.3125, 0.091698
+    color: '#3A3A3A'
+  - label: rock06 24 6 fracture
+    min: 0.25, 0.28125, 0.091698
+    max: 0.3125, 0.3125, 0.13485
+    color: '#3A3A3A'
+    shape: WedgeYReverse
+  - label: rock06 23 7 base
+    min: 0.21875, 0.25, 0
+    max: 0.3125, 0.28125, 0.0955627
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35750
+    surfaceAxis: XY
+  - label: rock06 23 7 fracture
+    min: 0.21875, 0.25, 0.0955627
+    max: 0.3125, 0.28125, 0.140533
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35750
+    surfaceAxis: XY
+    shape: WedgeYReverse
+  - label: rock06 6 8 base
+    min: -0.3125, 0.21875, 0
+    max: -0.25, 0.25, 0.0321187
+    color: '#3A3A3A'
+  - label: rock06 6 8 fracture
+    min: -0.3125, 0.21875, 0.0321187
+    max: -0.25, 0.25, 0.0472333
+    color: '#3A3A3A'
+    shape: WedgeYReverse
+  - label: rock06 22 8 base
+    min: 0.1875, 0.21875, 0
+    max: 0.28125, 0.25, 0.100393
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35750
+    surfaceAxis: XY
+  - label: rock06 22 8 fracture
+    min: 0.1875, 0.21875, 0.100393
+    max: 0.28125, 0.25, 0.147637
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35750
+    surfaceAxis: XY
+    shape: WedgeYReverse
+  - label: rock06 5 9 base
+    min: -0.34375, 0.1875, 0
+    max: -0.21875, 0.21875, 0.03536
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35753
+    surfaceAxis: XY
+  - label: rock06 5 9 fracture
+    min: -0.34375, 0.1875, 0.03536
+    max: -0.21875, 0.21875, 0.052
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35753
+    surfaceAxis: XY
     shape: WedgeY
-    yaw: -74
-  - label: front right low shard low split toe
-    min: 0.113845, -0.526298, 0.0
-    max: 0.249855, -0.384558, 0.03836
-    color: '#454545'
+  - label: rock06 21 9 base
+    min: 0.15625, 0.1875, 0
+    max: 0.25, 0.21875, 0.106605
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35750
+    surfaceAxis: XY
+  - label: rock06 21 9 fracture
+    min: 0.15625, 0.1875, 0.106605
+    max: 0.25, 0.21875, 0.156771
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35750
+    surfaceAxis: XY
+    shape: WedgeYReverse
+  - label: rock06 6 10 base
+    min: -0.3125, 0.15625, 0
+    max: -0.25, 0.1875, 0.0321187
+    color: '#3A3A3A'
+  - label: rock06 6 10 fracture
+    min: -0.3125, 0.15625, 0.0321187
+    max: -0.25, 0.1875, 0.0472333
+    color: '#3A3A3A'
     shape: WedgeY
-    yaw: -74
+  - label: rock06 19 10 base
+    min: 0.09375, 0.15625, 0
+    max: 0.28125, 0.1875, 0.114886
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35754
+    surfaceAxis: XY
+  - label: rock06 19 10 fracture
+    min: 0.09375, 0.15625, 0.114886
+    max: 0.28125, 0.1875, 0.16895
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35754
+    surfaceAxis: XY
+    shape: WedgeYReverse
+  - label: rock06 18 11 base
+    min: 0.0625, 0.125, 0
+    max: 0.25, 0.15625, 0.12648
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35755
+    surfaceAxis: XY
+  - label: rock06 18 11 fracture
+    min: 0.0625, 0.125, 0.12648
+    max: 0.25, 0.15625, 0.186
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35755
+    surfaceAxis: XY
+    shape: WedgeY
+  - label: rock06 3 12 base
+    min: -0.40625, 0.09375, 0
+    max: -0.3125, 0.125, 0.143951
+    color: '#3A3A3A'
+  - label: rock06 3 12 fracture
+    min: -0.40625, 0.09375, 0.143951
+    max: -0.3125, 0.125, 0.211692
+    color: '#3A3A3A'
+    shape: WedgeYReverse
+  - label: rock06 17 12 base
+    min: 0.03125, 0.09375, 0
+    max: 0.28125, 0.125, 0.114886
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35756
+    surfaceAxis: XY
+  - label: rock06 17 12 fracture
+    min: 0.03125, 0.09375, 0.114886
+    max: 0.28125, 0.125, 0.16895
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35756
+    surfaceAxis: XY
+    shape: WedgeY
+  - label: rock06 3 13 base
+    min: -0.40625, 0.0625, 0
+    max: -0.28125, 0.09375, 0.147787
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35757
+    surfaceAxis: XY
+  - label: rock06 3 13 fracture
+    min: -0.40625, 0.0625, 0.147787
+    max: -0.28125, 0.09375, 0.217333
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35757
+    surfaceAxis: XY
+    shape: WedgeYReverse
+  - label: rock06 8 13 base
+    min: -0.25, 0.0625, 0
+    max: -0.21875, 0.09375, 0.147787
+    color: '#3A3A3A'
+  - label: rock06 8 13 fracture
+    min: -0.25, 0.0625, 0.147787
+    max: -0.21875, 0.09375, 0.217333
+    color: '#3A3A3A'
+    shape: WedgeYReverse
+  - label: rock06 18 13 base
+    min: 0.0625, 0.0625, 0
+    max: 0.28125, 0.09375, 0.106605
+    color: '#3A3A3A'
+  - label: rock06 18 13 fracture
+    min: 0.0625, 0.0625, 0.106605
+    max: 0.28125, 0.09375, 0.156771
+    color: '#3A3A3A'
+    shape: WedgeY
+  - label: rock06 3 14 base
+    min: -0.40625, 0.03125, 0
+    max: -0.1875, 0.0625, 0.15232
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35758
+    surfaceAxis: XY
+  - label: rock06 3 14 fracture
+    min: -0.40625, 0.03125, 0.15232
+    max: -0.1875, 0.0625, 0.224
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35758
+    surfaceAxis: XY
+    shape: WedgeYReverse
+  - label: rock06 3 15 base
+    min: -0.40625, 0, 0
+    max: -0.15625, 0.03125, 0.15776
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35759
+    surfaceAxis: XY
+  - label: rock06 3 15 fracture
+    min: -0.40625, 0, 0.15776
+    max: -0.15625, 0.03125, 0.232
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35759
+    surfaceAxis: XY
+    shape: WedgeYReverse
+  - label: rock06 4 16 base
+    min: -0.375, -0.03125, 0
+    max: -0.125, 0, 0.164409
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35760
+    surfaceAxis: XY
+  - label: rock06 4 16 fracture
+    min: -0.375, -0.03125, 0.164409
+    max: -0.125, 0, 0.241778
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35760
+    surfaceAxis: XY
+    shape: WedgeYReverse
+  - label: rock06 5 17 base
+    min: -0.34375, -0.0625, 0
+    max: -0.09375, -0.03125, 0.17272
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35761
+    surfaceAxis: XY
+  - label: rock06 5 17 fracture
+    min: -0.34375, -0.0625, 0.17272
+    max: -0.09375, -0.03125, 0.254
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35761
+    surfaceAxis: XY
+    shape: WedgeYReverse
+  - label: rock06 5 18 base
+    min: -0.34375, -0.09375, 0
+    max: -0.0625, -0.0625, 0.183406
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35762
+    surfaceAxis: XY
+  - label: rock06 5 18 fracture
+    min: -0.34375, -0.09375, 0.183406
+    max: -0.0625, -0.0625, 0.269714
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35762
+    surfaceAxis: XY
+    shape: WedgeYReverse
+  - label: rock06 6 19 base
+    min: -0.3125, -0.125, 0
+    max: -0.03125, -0.09375, 0.197653
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35763
+    surfaceAxis: XY
+  - label: rock06 6 19 fracture
+    min: -0.3125, -0.125, 0.197653
+    max: -0.03125, -0.09375, 0.290667
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35763
+    surfaceAxis: XY
+    shape: WedgeYReverse
+  - label: rock06 26 19 base
+    min: 0.3125, -0.125, 0
+    max: 0.375, -0.09375, 0.0739458
+    color: '#3A3A3A'
+  - label: rock06 26 19 fracture
+    min: 0.3125, -0.125, 0.0739458
+    max: 0.375, -0.09375, 0.108744
+    color: '#3A3A3A'
+    shape: WedgeYReverse
+  - label: rock06 6 20 base
+    min: -0.3125, -0.15625, 0
+    max: 0, -0.125, 0.2176
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35764
+    surfaceAxis: XY
+  - label: rock06 6 20 fracture
+    min: -0.3125, -0.15625, 0.2176
+    max: 0, -0.125, 0.32
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35764
+    surfaceAxis: XY
+    shape: WedgeY
+  - label: rock06 23 20 base
+    min: 0.21875, -0.15625, 0
+    max: 0.40625, -0.125, 0.0785206
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35765
+    surfaceAxis: XY
+  - label: rock06 23 20 fracture
+    min: 0.21875, -0.15625, 0.0785206
+    max: 0.40625, -0.125, 0.115471
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35765
+    surfaceAxis: XY
+    shape: WedgeYReverse
+  - label: rock06 5 21 base
+    min: -0.34375, -0.1875, 0
+    max: 0, -0.15625, 0.197653
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35766
+    surfaceAxis: XY
+  - label: rock06 5 21 fracture
+    min: -0.34375, -0.1875, 0.197653
+    max: 0, -0.15625, 0.290667
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35766
+    surfaceAxis: XY
+    shape: WedgeY
+  - label: rock06 21 21 base
+    min: 0.15625, -0.1875, 0
+    max: 0.4375, -0.15625, 0.0846203
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35767
+    surfaceAxis: XY
+  - label: rock06 21 21 fracture
+    min: 0.15625, -0.1875, 0.0846203
+    max: 0.4375, -0.15625, 0.124442
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35767
+    surfaceAxis: XY
+    shape: WedgeYReverse
+  - label: rock06 4 22 base
+    min: -0.375, -0.21875, 0
+    max: 0.03125, -0.1875, 0.183406
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35768
+    surfaceAxis: XY
+  - label: rock06 4 22 fracture
+    min: -0.375, -0.21875, 0.183406
+    max: 0.03125, -0.1875, 0.269714
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35768
+    surfaceAxis: XY
+    shape: WedgeY
+  - label: rock06 20 22 base
+    min: 0.125, -0.21875, 0
+    max: 0.4375, -0.1875, 0.09316
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35769
+    surfaceAxis: XY
+  - label: rock06 20 22 fracture
+    min: 0.125, -0.21875, 0.09316
+    max: 0.4375, -0.1875, 0.137
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35769
+    surfaceAxis: XY
+    shape: WedgeY
+  - label: rock06 5 23 base
+    min: -0.34375, -0.25, 0
+    max: 0.03125, -0.21875, 0.17272
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35770
+    surfaceAxis: XY
+  - label: rock06 5 23 fracture
+    min: -0.34375, -0.25, 0.17272
+    max: 0.03125, -0.21875, 0.254
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35770
+    surfaceAxis: XY
+    shape: WedgeY
+  - label: rock06 19 23 base
+    min: 0.09375, -0.25, 0
+    max: 0.46875, -0.21875, 0.0846203
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35771
+    surfaceAxis: XY
+  - label: rock06 19 23 fracture
+    min: 0.09375, -0.25, 0.0846203
+    max: 0.46875, -0.21875, 0.124442
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35771
+    surfaceAxis: XY
+    shape: WedgeY
+  - label: rock06 9 24 base
+    min: -0.21875, -0.28125, 0
+    max: 0, -0.25, 0.164409
+    color: '#3A3A3A'
+  - label: rock06 9 24 fracture
+    min: -0.21875, -0.28125, 0.164409
+    max: 0, -0.25, 0.241778
+    color: '#3A3A3A'
+    shape: WedgeY
+  - label: rock06 19 24 base
+    min: 0.09375, -0.28125, 0
+    max: 0.4375, -0.25, 0.0785206
+    color: '#3A3A3A'
+  - label: rock06 19 24 fracture
+    min: 0.09375, -0.28125, 0.0785206
+    max: 0.4375, -0.25, 0.115471
+    color: '#3A3A3A'
+    shape: WedgeY
 - type: cmu3DModel
   id: CMU3DRMCStump1NaturalFinalCloud
   label: Low dark broken stump
@@ -712,177 +810,99 @@
   referenceRsi: /Textures/Objects/Decoration/Flora/flora_treessnow.rsi
   referenceState: treestump
   sourceDirections: 1
-  description: 'Inspected 64px tree frame: the opaque stump occupies only a small central footprint; broad alpha-28/53
-    ground shadow is not geometry. Short irregular bark trunk, dark flared roots, exposed ochre scars and two tiny
-    untouched lichen/bark crops. Sprite offset (0,0.7) is projected artwork padding, not an arbitrary world XY shift.
-    Physical unseen depth and material finish remain inferred. All art is draft; no native, live-map fit or fidelity
-    certification.'
+  description: Source-coloured solid runs and separate ground shadow. Hidden depth and stone facets inferred.
   parts:
-  - label: irregular bark trunk core
-    min: -0.1175, -0.103, 0.0
-    max: 0.1175, 0.103, 0.42
-    color: '#312622'
-    shape: CylinderZ
-  - label: cut top plane
-    min: -0.1115, -0.101, 0.4095
-    max: 0.1115, 0.101, 0.4365
+  - label: Ground shadow
+    min: -1, -0.3, 0.007
+    max: 1, 1.7, 0.01
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35772
+    surfaceAxis: XY
+  - label: treestump 28 47
+    min: -0.125, -0.119, 0.40625
+    max: 0.0625, 0.119, 0.4375
     color: '#4B4949'
-    shape: CylinderZ
-  - label: long split bark flute 1
-    min: 0.0765, -0.02, 0.013
-    max: 0.1235, 0.02, 0.411
-    color: '#312622'
-    shape: CylinderZ
-  - label: flared root 1
-    min: 0.065692, -0.0235, 0.0405
-    max: 0.186308, 0.0235, 0.0875
-    color: '#1D1618'
-    shape: CylinderX
-    pitch: -40.29215
-  - label: long split bark flute 2
-    min: 0.062256, 0.042305, 0.013
-    max: 0.109256, 0.082305, 0.411
-    color: '#4A4028'
-    shape: CylinderZ
-    yaw: 36
-  - label: flared root 2
-    min: 0.046981, 0.051889, 0.0405
-    max: 0.169123, 0.098889, 0.0875
-    color: '#312622'
-    shape: CylinderX
-    yaw: 32.9259
-    pitch: -39.68754
-  - label: long split bark flute 3
-    min: 0.01111, 0.086518, 0.013
-    max: 0.05811, 0.126518, 0.411
-    color: '#524F3B'
-    shape: CylinderZ
-    yaw: 72
-  - label: flared root 3
-    min: -0.017069, 0.105387, 0.0405
-    max: 0.104286, 0.152387, 0.0875
-    color: '#4A4028'
-    shape: CylinderX
-    yaw: 69.97097
-    pitch: -39.99666
-  - label: long split bark flute 4
-    min: -0.054402, 0.075106, 0.013
-    max: -0.007402, 0.115106, 0.411
-    color: '#251C1C'
-    shape: CylinderZ
-    yaw: 108
-  - label: flared root 4
-    min: -0.095888, 0.091578, 0.0405
-    max: 0.018016, 0.138578, 0.0875
-    color: '#1D1618'
-    shape: CylinderX
-    yaw: 110.02903
-    pitch: -43.2188
-  - label: long split bark flute 5
-    min: -0.109256, 0.042305, 0.013
-    max: -0.062256, 0.082305, 0.411
-    color: '#312622'
-    shape: CylinderZ
-    yaw: 144
-  - label: flared root 5
-    min: -0.169123, 0.051889, 0.0405
-    max: -0.046981, 0.098889, 0.0875
-    color: '#312622'
-    shape: CylinderX
-    yaw: 147.0741
-    pitch: -39.68754
-  - label: long split bark flute 6
-    min: -0.1355, -0.02, 0.013
-    max: -0.0885, 0.02, 0.411
-    color: '#4A4028'
-    shape: CylinderZ
-    yaw: -180
-  - label: flared root 6
-    min: -0.205737, -0.0235, 0.0405
-    max: -0.076503, 0.0235, 0.0875
-    color: '#4A4028'
-    shape: CylinderX
-    yaw: -180.0
-    pitch: -37.12527
-  - label: long split bark flute 7
-    min: -0.104402, -0.078779, 0.013
-    max: -0.057402, -0.038779, 0.411
-    color: '#524F3B'
-    shape: CylinderZ
-    yaw: -144
-  - label: flared root 7
-    min: -0.160985, -0.094622, 0.0405
-    max: -0.042888, -0.047622, 0.0875
-    color: '#1D1618'
-    shape: CylinderX
-    yaw: -147.0741
-    pitch: -41.33614
-  - label: long split bark flute 8
-    min: -0.056256, -0.120812, 0.013
-    max: -0.009256, -0.080812, 0.411
-    color: '#251C1C'
-    shape: CylinderZ
-    yaw: -108
-  - label: flared root 8
-    min: -0.100064, -0.145483, 0.0405
-    max: 0.017519, -0.098483, 0.0875
-    color: '#312622'
-    shape: CylinderX
-    yaw: -110.02903
-    pitch: -41.55669
-  - label: long split bark flute 9
-    min: 0.01111, -0.126518, 0.013
-    max: 0.05811, -0.086518, 0.411
-    color: '#312622'
-    shape: CylinderZ
-    yaw: -72
-  - label: flared root 9
-    min: -0.017069, -0.152387, 0.0405
-    max: 0.104286, -0.105387, 0.0875
-    color: '#4A4028'
-    shape: CylinderX
-    yaw: -69.97097
-    pitch: -39.99666
-  - label: long split bark flute 10
-    min: 0.057402, -0.078779, 0.013
-    max: 0.104402, -0.038779, 0.411
-    color: '#4A4028'
-    shape: CylinderZ
-    yaw: -36
-  - label: flared root 10
-    min: 0.042888, -0.094622, 0.0405
-    max: 0.160985, -0.047622, 0.0875
-    color: '#1D1618'
-    shape: CylinderX
-    yaw: -32.9259
-    pitch: -41.33614
-  - label: ochre vertical exposed wood scar 1
-    min: -0.0815, -0.1105, 0.269
-    max: -0.0505, -0.0955, 0.389
-    color: '#4A4028'
-  - label: ochre vertical exposed wood scar 2
-    min: -0.035, -0.1175, 0.1335
-    max: 0.001, -0.1025, 0.3005
-    color: '#4A4028'
-  - label: ochre vertical exposed wood scar 3
-    min: 0.0395, -0.0945, 0.102
-    max: 0.0745, -0.0795, 0.242
-    color: '#4A4028'
-  - label: ochre vertical exposed wood scar 4
-    min: 0.0745, -0.0505, 0.247
-    max: 0.1155, -0.0355, 0.333
-    color: '#4A4028'
-  - label: original tiny gray bark lichen
-    min: 0.02075, -0.119, 0.18275
-    max: 0.08325, -0.113, 0.24525
+  - label: treestump 28 48
+    min: -0.125, -0.119, 0.375
+    max: 0.0625, 0.119, 0.40625
     color: '#FFFFFF'
-    surface: CMU3DNaturalFinalCloudArt00
+    surface: CMU3DPlanetGroundcoverSurface35773
     surfaceAxis: XZ
-  - label: original top bark scar
-    min: -0.00425, -0.11, 0.32475
-    max: 0.05825, -0.104, 0.38725
+  - label: treestump 28 49
+    min: -0.125, -0.119, 0.34375
+    max: 0.0625, 0.119, 0.375
     color: '#FFFFFF'
-    surface: CMU3DNaturalFinalCloudArt01
+    surface: CMU3DPlanetGroundcoverSurface35774
+    surfaceAxis: XZ
+  - label: treestump 28 50
+    min: -0.125, -0.119, 0.3125
+    max: 0.0625, 0.119, 0.34375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35775
+    surfaceAxis: XZ
+  - label: treestump 29 51
+    min: -0.09375, -0.11, 0.28125
+    max: 0.0625, 0.11, 0.3125
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35776
+    surfaceAxis: XZ
+  - label: treestump 28 52
+    min: -0.125, -0.119, 0.25
+    max: 0.0625, 0.119, 0.28125
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35777
+    surfaceAxis: XZ
+  - label: treestump 28 53
+    min: -0.125, -0.128, 0.21875
+    max: 0.09375, 0.128, 0.25
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35778
+    surfaceAxis: XZ
+  - label: treestump 28 54
+    min: -0.125, -0.137, 0.1875
+    max: 0.125, 0.137, 0.21875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35779
+    surfaceAxis: XZ
+  - label: treestump 28 55
+    min: -0.125, -0.137, 0.15625
+    max: 0.125, 0.137, 0.1875
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35780
+    surfaceAxis: XZ
+  - label: treestump 27 56
+    min: -0.15625, -0.146, 0.125
+    max: 0.125, 0.146, 0.15625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35781
+    surfaceAxis: XZ
+  - label: treestump 26 57
+    min: -0.1875, -0.164, 0.09375
+    max: 0.15625, 0.164, 0.125
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35782
+    surfaceAxis: XZ
+  - label: treestump 25 58
+    min: -0.21875, -0.165, 0.0625
+    max: 0.15625, 0.165, 0.09375
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35783
+    surfaceAxis: XZ
+  - label: treestump 25 59
+    min: -0.21875, -0.164, 0.03125
+    max: 0.125, 0.164, 0.0625
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35784
+    surfaceAxis: XZ
+  - label: treestump 26 60
+    min: -0.1875, -0.074, 0
+    max: -0.15625, 0.074, 0.03125
+    color: '#1D1618'
+  - label: treestump 33 60
+    min: 0.03125, -0.092, 0
+    max: 0.125, 0.092, 0.03125
+    color: '#FFFFFF'
+    surface: CMU3DPlanetGroundcoverSurface35785
     surfaceAxis: XZ
 - type: cmu3DModel
   id: CMU3DFishBassNaturalFinalCloud

@@ -21,6 +21,7 @@ using Content.Shared.CMU14.Marines; // CMU14
 using Content.Shared.CMU14.ZLevels.Core.EntitySystems;
 using Content.Shared.CMU14.Dropship.TacticalLand;
 using Content.Shared._RMC14.AlertLevel;
+using Content.Shared._RMC14.Announce;
 using Content.Shared._RMC14.Areas;
 using Content.Shared._RMC14.Atmos;
 using Content.Shared._RMC14.CCVar;
@@ -67,6 +68,7 @@ using ThirdPartyDropshipAutoReturnComponent = Content.Server.CMU14.Ops.ThirdPart
 using ThirdPartyDropshipDeactivatedConsoleComponent = Content.Server.CMU14.Ops.ThirdParty.ThirdPartyDropshipDeactivatedConsoleComponent;
 using ThirdPartyDropshipReturnDestinationComponent = Content.Server.CMU14.Ops.ThirdParty.ThirdPartyDropshipReturnDestinationComponent;
 using ThirdPartyDropshipReturnedComponent = Content.Server.CMU14.Ops.ThirdParty.ThirdPartyDropshipReturnedComponent;
+using Content.Shared.CMU14.Announce.Overlay; // CMU14
 
 namespace Content.Server._RMC14.Dropship;
 
@@ -174,7 +176,7 @@ public sealed partial class DropshipSystem : SharedDropshipSystem
             map = _multiDeck.GetGroundMap(ent, fromMap);
         if (map != null && IsShipMap(map.Value))
         {
-            var ev = new DropshipLaunchedFromWarshipEvent(ent);
+            var ev = new DropshipLaunchedFromWarshipEvent(ent, map.Value); // RMC14: warship for the first deployment card
             RaiseLocalEvent(ent, ref ev, true);
         }
 
@@ -258,6 +260,7 @@ public sealed partial class DropshipSystem : SharedDropshipSystem
                 // Xeno hijack: dropship crash-landed on the victim's ship.
                 // The arrival map IS the ship map — no need for IsShipMap check.
                 Log.Info($"Raising DropshipHijackLandedEvent for xeno hijack on map {map}");
+                CMUApplyCrash(ent.Owner, map); // CMU14
                 var ev = new DropshipHijackLandedEvent(map, ent.Comp.HijackerFaction, ent.Comp.VictimFaction, false);
                 RaiseLocalEvent(ref ev);
             }
@@ -590,6 +593,21 @@ public sealed partial class DropshipSystem : SharedDropshipSystem
             return false;
         }
 
+        // CMU14: a recall-only home pad takes a dropship only when the ship recalls it, never from its own pilots
+        if (!hijack && user is { } recallPilot && IsRecallOnlyDestination(destination))
+        {
+            _popup.PopupEntity(Loc.GetString("cmu-dropship-recall-only-destination"), computer, recallPilot, PopupType.MediumCaution);
+            return false;
+        }
+
+        // CMU14: an own-pads-only dropship (the LBV Vigilance's Remedy) flies only to its faction's pads
+        if (!hijack && user is { } ownPilot && TryComp(destination, out DropshipDestinationComponent? ownDestination) &&
+            IsForeignDestination(computer, ownDestination))
+        {
+            _popup.PopupEntity(Loc.GetString("cmu-fof-dropship-wrong-faction"), computer, ownPilot, PopupType.MediumCaution);
+            return false;
+        }
+
         // cmu edit start: summoned third parties are held to their faction's ship pad
         var summonedRule = hijack || Transform(computer.Owner).GridUid is not { } summonedGrid
             ? null
@@ -801,6 +819,10 @@ public sealed partial class DropshipSystem : SharedDropshipSystem
                 }
 
                 hyperspaceTime += _config.GetCVar(CCVars.FTLArrivalTime);
+
+                // CMU14: a console with a fixed flight time (the Remedy) flies exactly that long, arrival included.
+                if (!flyBy && computer.Comp.FlightTime is { } fixedFlight)
+                    hyperspaceTime = (float) fixedFlight.TotalSeconds;
             }
         }
 
@@ -912,24 +934,29 @@ public sealed partial class DropshipSystem : SharedDropshipSystem
 
                 dropship.VictimFaction = victimFaction;
 
+                // CMU14: Select once after the flight is accepted, before any alarm.
+                var variant = CMUChooseCrash(dropshipId.Value, user.Value, isHumanHijacker || forceOnForce);
                 // CMU14: Force on Force roles, hijacking, announcements and identification.
                 if (isHumanHijacker || forceOnForce)
                 {
                     // Human faction hijack announcements
                     var marineText = Loc.GetString("rmc-announcement-dropship-hijack-human");
-                    _marineAnnounce.AnnounceARESStaging(dropshipId.Value, marineText, dropship.MarineHijackSound, new LocId("rmc-announcement-dropship-message"), victimFaction);
-                    _marineAnnounce.AnnounceAlertLevel(RMCAlertLevels.Red, marineText);
+                    _marineAnnounce.AnnounceARESStaging(dropshipId.Value, marineText, dropship.MarineHijackSound, new LocId("rmc-announcement-dropship-message"), victimFaction,
+                        overlay: new CMUAnnouncementOverlay(_alertLevelSystem.GetOverlay(RMCAlertLevels.Red), marineText)); // RMC14
                 }
                 else
                 {
                     // Xeno hijack announcements
                     var xenoText = Loc.GetString("rmc-announcement-dropship-hijack-hive");
                     _xenoAnnounce.AnnounceSameHive(user.Value, xenoText);
-                    Audio.PlayPvs(dropship.LocalHijackSound, dropshipId.Value);
+                    if (variant != CMUCrashVariant.Silent) // CMU14
+                    {
+                        Audio.PlayPvs(dropship.LocalHijackSound, dropshipId.Value);
 
-                    var marineText = Loc.GetString("rmc-announcement-dropship-hijack");
-                    _marineAnnounce.AnnounceARESStaging(dropshipId.Value, marineText, dropship.MarineHijackSound, new LocId("rmc-announcement-dropship-message"), victimFaction);
-                    _marineAnnounce.AnnounceAlertLevel(RMCAlertLevels.Red, marineText);
+                        var marineText = Loc.GetString("rmc-announcement-dropship-hijack");
+                        _marineAnnounce.AnnounceARESStaging(dropshipId.Value, marineText, dropship.MarineHijackSound, new LocId("rmc-announcement-dropship-message"), victimFaction,
+                            overlay: new CMUAnnouncementOverlay(_alertLevelSystem.GetOverlay(RMCAlertLevels.Red), marineText)); // RMC14
+                    } // CMU14
                 }
 
                 var generalQuartersText = Loc.GetString("rmc-announcement-general-quarters");
@@ -939,6 +966,9 @@ public sealed partial class DropshipSystem : SharedDropshipSystem
                 {
                     // CMU14: timers outlive the round, a restart inside these 10s leaves a deleted ship and map here
                     if (TerminatingOrDeleted(dropshipId.Value) || gqMap is { } gq && TerminatingOrDeleted(gq))
+                        return;
+
+                    if (variant == CMUCrashVariant.Silent) // CMU14
                         return;
 
                     _alertLevelSystem.Set(RMCAlertLevels.Red, dropshipId.Value, false, false, gqMap); // CMU14
@@ -1020,6 +1050,9 @@ public sealed partial class DropshipSystem : SharedDropshipSystem
                     continue;
 
                 if (HasComp<Content.Shared.CMU14.Dropship.TacticalLand.EphemeralDropshipDestinationComponent>(uid))
+                    continue;
+
+                if (IsRecallOnlyDestination(uid) || IsForeignDestination(computer, comp)) // CMU14: only the ship can call its dropship home; own-pads-only dropships list only their pads
                     continue;
 
                 if (TryComp(uid, out ThirdPartyDropshipReturnDestinationComponent? returnDestination) &&
@@ -1630,7 +1663,12 @@ public sealed partial class DropshipSystem : SharedDropshipSystem
             var destinationEntityCoords = _transform.GetMoverCoordinates(destination, destinationTransform);
             var destinationFilter = Filter.BroadcastMap(destinationCoords.MapId);
 
-            if (dropship.HijackLandAt - dropship.AnnounceCrashTime <= time && !dropship.AnnouncedCrash)
+            // CMU14: Silent gives a single warning two minutes before touchdown.
+            // if (dropship.HijackLandAt - dropship.AnnounceCrashTime <= time && !dropship.AnnouncedCrash)
+            var silent = CMUVariant(uid) == CMUCrashVariant.Silent;
+            if (!dropship.AnnouncedCrash && (silent
+                    ? SilentWarningDue(ftl, time, _shuttle.DefaultArrivalTime)
+                    : dropship.HijackLandAt - dropship.AnnounceCrashTime <= time))
             {
                 dropship.AnnouncedCrash = true;
                 Dirty(uid, dropship);
@@ -1649,9 +1687,13 @@ public sealed partial class DropshipSystem : SharedDropshipSystem
                     }
                 }
 
-                var crashAnnouncement = Loc.GetString("rmc-announcement-emergency-dropship-crash");
-                _marineAnnounce.AnnounceToMarines(crashAnnouncement, dropship.CrashWarningSound, faction: crashFaction);
-                _marineAnnounce.AnnounceAlertLevel(RMCAlertLevels.Delta, crashAnnouncement);
+                // CMU14: use the recorded victim if the navigation console is gone.
+                // var crashAnnouncement = Loc.GetString("rmc-announcement-emergency-dropship-crash");
+                if (silent)
+                    crashFaction ??= dropship.VictimFaction;
+                var crashAnnouncement = Loc.GetString(silent ? "cmu-crash-silent-warning" : "rmc-announcement-emergency-dropship-crash");
+                _marineAnnounce.AnnounceToMarines(crashAnnouncement, dropship.CrashWarningSound, faction: crashFaction,
+                    overlay: new CMUAnnouncementOverlay(_alertLevelSystem.GetOverlay(RMCAlertLevels.Delta), crashAnnouncement)); // RMC14
                 continue;
             }
 
@@ -1660,7 +1702,8 @@ public sealed partial class DropshipSystem : SharedDropshipSystem
                 dropship.DidIncomingSound = true;
                 Dirty(uid, dropship);
 
-                Audio.PlayGlobal(dropship.IncomingSound, destinationFilter, true);
+                if (CMUVariant(uid) != CMUCrashVariant.Silent) // CMU14
+                    Audio.PlayGlobal(dropship.IncomingSound, destinationFilter, true);
                 continue;
             }
 
@@ -1670,6 +1713,9 @@ public sealed partial class DropshipSystem : SharedDropshipSystem
                 Dirty(uid, dropship);
 
                 Audio.PlayGlobal(dropship.CrashSound, destinationFilter, true);
+                if (CMUVariant(uid) == CMUCrashVariant.Sealed) // CMU14
+                    continue;
+
                 _rmcFlammable.SpawnFireDiamond(
                     dropship.FireId,
                     destinationEntityCoords,

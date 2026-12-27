@@ -19,7 +19,7 @@ public sealed partial class EntryPoint
             _entitySystemManager.GetEntitySystem<RuMCDynamicCassetteSystem>().OnTrackData(message));
         _ruMCCassetteNet.RegisterNetMessage<RuMCCassetteTrackReadyMsg>();
         _ruMCCassetteNet.RegisterNetMessage<RuMCCassetteTrackCacheRequestMsg>(message =>
-            _entitySystemManager.GetEntitySystem<RuMCDynamicCassetteSystem>().OnTrackCacheRequest(message));
+            _ruMCCassetteNet.ClientSendMessage(RuMCDynamicCassetteSystem.TrackCacheReply(_entitySystemManager, message)));
         _ruMCCassetteNet.RegisterNetMessage<RuMCCassetteTrackCacheMsg>();
         _ruMCCassetteNet.RegisterNetMessage<RuMCCassetteUploadResultMsg>(message =>
             _entitySystemManager.GetEntitySystem<RuMCDynamicCassetteSystem>().OnUploadResult(message));

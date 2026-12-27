@@ -1,4 +1,3 @@
-using Robust.Shared.Audio.Systems;
 using Content.Shared.GameTicking;
 using Content.Shared.Hands;
 using Content.Shared.Hands.EntitySystems;
@@ -9,6 +8,7 @@ using Content.Server._RMC14.Cassette;
 using Robust.Server.Player;
 using Robust.Shared.Audio;
 using Robust.Shared.Audio.Components;
+using Robust.Shared.Audio.Systems;
 using Robust.Shared.Containers;
 using Robust.Shared.ContentPack;
 using Robust.Shared.Enums;
@@ -44,8 +44,7 @@ public sealed class RuMCDynamicCassetteSystem : EntitySystem
     private readonly HashSet<NetUserId> _clientTrackCachesReceived = new();
     private readonly Dictionary<NetUserId, CacheRequest> _cacheRequests = new();
     private readonly Queue<TrackDelivery> _trackDeliveries = new();
-    private readonly HashSet<TrackDelivery> _pendingTrackDeliveries = new();
-    private readonly Dictionary<TrackDelivery, TimeSpan> _trackDeliveryDeadlines = new();
+    private readonly Dictionary<TrackDelivery, TimeSpan> _pendingTrackDeliveries = new();
     private readonly Dictionary<EntityUid, DynamicPlayback> _playbacks = new();
     private readonly Dictionary<PlaybackListener, ListenerStream> _listenerStreams = new();
     private readonly List<EntityUid> _playbacksToStop = new();
@@ -58,6 +57,8 @@ public sealed class RuMCDynamicCassetteSystem : EntitySystem
     private TimeSpan _nextTrackScan;
 
     private const int MaxPendingTrackDeliveries = 256;
+    private const float AudibleRangeMargin = 2f;
+    private static readonly TimeSpan TrackDeliveryTimeout = TimeSpan.FromSeconds(30);
 
     public override void Initialize()
     {
@@ -260,7 +261,7 @@ public sealed class RuMCDynamicCassetteSystem : EntitySystem
         _cassette.AppendSong((upload.Cassette, tape), new SoundPathSpecifier(RuMCDynamicCassetteLimits.FullPath(trackId)));
         Dirty(upload.Cassette, dynamicCassette);
 
-        ExpectTrackReady(new TrackDelivery(session.UserId, trackId));
+        TryAddPendingDelivery(new TrackDelivery(session.UserId, trackId));
         Reply(channel, RuMCCassetteUploadStatus.Success, trackId);
     }
 
@@ -271,7 +272,7 @@ public sealed class RuMCDynamicCassetteSystem : EntitySystem
             _clientTracks.Remove(args.Session.UserId);
             _clientTrackCachesReceived.Remove(args.Session.UserId);
             _cacheRequests.Remove(args.Session.UserId);
-            StopPlayback(userId: args.Session.UserId);
+            StopMatchingListenerStreams(userId: args.Session.UserId);
             RemovePendingDeliveries(args.Session.UserId);
             RemoveUploads(args.Session.UserId);
             if (_activePermits.Remove(args.Session.UserId, out var permit))
@@ -385,7 +386,8 @@ public sealed class RuMCDynamicCassetteSystem : EntitySystem
 
     private void ClearTracks()
     {
-        StopPlayback();
+        _playbacks.Clear();
+        StopMatchingListenerStreams();
         _tracks.Clear();
         _permits.Clear();
         _uploads.Clear();
@@ -397,7 +399,6 @@ public sealed class RuMCDynamicCassetteSystem : EntitySystem
         _cacheRequests.Clear();
         _trackDeliveries.Clear();
         _pendingTrackDeliveries.Clear();
-        _trackDeliveryDeadlines.Clear();
         _content.Clear();
         _storedBytes = 0;
         _pendingUploadBytes = 0;
@@ -445,7 +446,7 @@ public sealed class RuMCDynamicCassetteSystem : EntitySystem
         }
 
         _deliveryRemovalScratch.Clear();
-        foreach (var (delivery, deadline) in _trackDeliveryDeadlines)
+        foreach (var (delivery, deadline) in _pendingTrackDeliveries)
         {
             if (deadline < _timing.CurTime)
                 _deliveryRemovalScratch.Add(delivery);
@@ -466,18 +467,6 @@ public sealed class RuMCDynamicCassetteSystem : EntitySystem
         _clientTracks[userId] = tracks;
         return tracks;
     }
-
-    private readonly record struct UploadPermit(NetUserId UserId, EntityUid Cassette, TimeSpan ExpiresAt);
-    private sealed record PendingUpload(NetUserId UserId,
-        EntityUid Cassette,
-        string Title,
-        byte[] Data,
-        TimeSpan ExpiresAt)
-    {
-        public int ReceivedBytes;
-    }
-    private readonly record struct CacheRequest(Guid Id, TimeSpan ExpiresAt);
-    private readonly record struct TrackDelivery(NetUserId UserId, Guid TrackId);
 
     private void OnPublicPlayback(Entity<CassettePlayerComponent> player, ref RuMCPublicCassettePlaybackEvent args)
     {
@@ -505,8 +494,8 @@ public sealed class RuMCDynamicCassetteSystem : EntitySystem
         GetClientTracks(session.UserId).Add(message.TrackId);
     }
 
-    private static float GetTrackDeliveryRange(CassettePlayerComponent player) =>
-        player.AudioParams.MaxDistance + 2f;
+    private static float GetAudibleRange(CassettePlayerComponent player) =>
+        player.AudioParams.MaxDistance + AudibleRangeMargin;
 
     private void QueueTracksInRangeRuMC()
     {
@@ -518,7 +507,7 @@ public sealed class RuMCDynamicCassetteSystem : EntitySystem
             if (!TryGetPlaybackPlayer(speaker, playback, out var player))
                 continue;
 
-            var deliveryRange = GetTrackDeliveryRange(player);
+            var deliveryRange = GetAudibleRange(player);
             foreach (var userId in _clientTrackCachesReceived)
             {
                 if (!_players.TryGetSessionById(userId, out var session) ||
@@ -539,7 +528,7 @@ public sealed class RuMCDynamicCassetteSystem : EntitySystem
                 var delivery = new TrackDelivery(userId, playback.TrackId);
                 if (!_tracks.ContainsKey(playback.TrackId) ||
                     _pendingTrackDeliveries.Count >= MaxPendingTrackDeliveries ||
-                    !ExpectTrackReady(delivery))
+                    !TryAddPendingDelivery(delivery))
                 {
                     continue;
                 }
@@ -553,7 +542,7 @@ public sealed class RuMCDynamicCassetteSystem : EntitySystem
     {
         while (_trackDeliveries.TryDequeue(out var delivery))
         {
-            if (!_pendingTrackDeliveries.Contains(delivery))
+            if (!_pendingTrackDeliveries.ContainsKey(delivery))
                 continue;
 
             if (!_clientTrackCachesReceived.Contains(delivery.UserId) ||
@@ -584,7 +573,7 @@ public sealed class RuMCDynamicCassetteSystem : EntitySystem
                 !TryGetPlaybackPlayer(speaker, playback, out var player))
                 continue;
 
-            if (_transform.InRange(user, speaker, GetTrackDeliveryRange(player)))
+            if (_transform.InRange(user, speaker, GetAudibleRange(player)))
                 return true;
         }
 
@@ -627,7 +616,7 @@ public sealed class RuMCDynamicCassetteSystem : EntitySystem
                 !_players.TryGetSessionById(listener.UserId, out var session) ||
                 session.AttachedEntity is not { } user ||
                 !TryGetPlaybackPlayer(listener.Speaker, playback, out var player) ||
-                !_transform.InRange(user, listener.Speaker, GetTrackDeliveryRange(player)))
+                !_transform.InRange(user, listener.Speaker, GetAudibleRange(player)))
             {
                 _listenerStreamsToStop.Add(listener);
             }
@@ -698,18 +687,19 @@ public sealed class RuMCDynamicCassetteSystem : EntitySystem
         _listenerStreams[listener] = new ListenerStream(playback.TrackId, audio.Entity);
     }
 
-    private void StopPlayback(EntityUid? speaker = null, NetUserId? userId = null)
+    private void StopPlayback(EntityUid speaker)
     {
-        if (speaker is { } targetSpeaker)
-            _playbacks.Remove(targetSpeaker);
-        else if (userId is null)
-            _playbacks.Clear();
+        _playbacks.Remove(speaker);
+        StopMatchingListenerStreams(speaker);
+    }
 
+    private void StopMatchingListenerStreams(EntityUid? speaker = null, NetUserId? userId = null)
+    {
         _listenerRemovalScratch.Clear();
         foreach (var listener in _listenerStreams.Keys)
         {
-            if (speaker is { } selectedSpeaker && listener.Speaker != selectedSpeaker ||
-                userId is { } selectedUserId && listener.UserId != selectedUserId)
+            if ((speaker is { } selectedSpeaker && listener.Speaker != selectedSpeaker) ||
+                (userId is { } selectedUserId && listener.UserId != selectedUserId))
                 continue;
 
             _listenerRemovalScratch.Add(listener);
@@ -733,7 +723,7 @@ public sealed class RuMCDynamicCassetteSystem : EntitySystem
     private void RemovePendingDeliveries(NetUserId userId)
     {
         _deliveryRemovalScratch.Clear();
-        foreach (var delivery in _pendingTrackDeliveries)
+        foreach (var delivery in _pendingTrackDeliveries.Keys)
         {
             if (delivery.UserId == userId)
                 _deliveryRemovalScratch.Add(delivery);
@@ -745,20 +735,23 @@ public sealed class RuMCDynamicCassetteSystem : EntitySystem
         }
     }
 
-    private bool ExpectTrackReady(TrackDelivery delivery)
-    {
-        if (!_pendingTrackDeliveries.Add(delivery))
-            return false;
+    private bool TryAddPendingDelivery(TrackDelivery delivery) =>
+        _pendingTrackDeliveries.TryAdd(delivery, _timing.CurTime + TrackDeliveryTimeout);
 
-        _trackDeliveryDeadlines[delivery] = _timing.CurTime + TimeSpan.FromSeconds(30);
-        return true;
-    }
+    private bool RemovePendingDelivery(TrackDelivery delivery) =>
+        _pendingTrackDeliveries.Remove(delivery);
 
-    private bool RemovePendingDelivery(TrackDelivery delivery)
+    private readonly record struct UploadPermit(NetUserId UserId, EntityUid Cassette, TimeSpan ExpiresAt);
+    private sealed record PendingUpload(NetUserId UserId,
+        EntityUid Cassette,
+        string Title,
+        byte[] Data,
+        TimeSpan ExpiresAt)
     {
-        _trackDeliveryDeadlines.Remove(delivery);
-        return _pendingTrackDeliveries.Remove(delivery);
+        public int ReceivedBytes;
     }
+    private readonly record struct CacheRequest(Guid Id, TimeSpan ExpiresAt);
+    private readonly record struct TrackDelivery(NetUserId UserId, Guid TrackId);
 
     private readonly record struct PlaybackListener(EntityUid Speaker, NetUserId UserId);
     private readonly record struct ListenerStream(Guid TrackId, EntityUid Audio);

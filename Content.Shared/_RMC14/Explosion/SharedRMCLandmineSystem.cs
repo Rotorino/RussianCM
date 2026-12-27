@@ -143,6 +143,11 @@ public abstract partial class SharedRMCLandmineSystem : EntitySystem
 
     private void OnPreventCollide(Entity<RMCLandmineComponent> ent, ref PreventCollideEvent args)
     {
+        // CMU14: let vehicle pressure plates detect hulls without MobState.
+        if (HasComp<Content.Shared.CMU14.Explosion.BuryableMine.CMUBuryableMineComponent>(ent) &&
+            (HasComp<Content.Shared.Vehicle.Components.GridVehicleMoverComponent>(args.OtherEntity) || HasComp<Content.Shared.Vehicle.Components.VehicleComponent>(args.OtherEntity)))
+            return;
+
         if (ent.Comp.Armed &&
             !CanProjectileTrigger(ent, args.OtherEntity) &&
             !HasComp<MobStateComponent>(args.OtherEntity))

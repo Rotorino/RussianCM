@@ -2,6 +2,7 @@
 
 using System.Collections.Generic;
 using System.Linq;
+using Content.IntegrationTests.Pair;
 using Content.Server.CMU14.Threats;
 using Content.Server.GameTicking;
 using Content.Shared.CMU14.Threats;
@@ -57,6 +58,8 @@ public sealed class ThreatBodyOptionsTest
     {
         await using var pair = await PoolManager.GetServerClient(new PoolSettings
         {
+            // Exercise the real round start without carrying over a previous test's ticker or deployment state.
+            Fresh = true,
             Connected = true,
             Dirty = true,
             DummyTicker = false,
@@ -64,7 +67,8 @@ public sealed class ThreatBodyOptionsTest
 
         var server = pair.Server;
         var map = await pair.CreateTestMap();
-        var player = server.PlayerMan.Sessions.Single();
+        var player = (await server.AddDummySessions(1)).Single();
+        await pair.RunUntilSynced();
 
         await server.WaitAssertion(() =>
         {
@@ -95,6 +99,9 @@ public sealed class ThreatBodyOptionsTest
             var mind = entMan.GetComponent<MindComponent>(mindId!.Value);
             Assert.That(mind.OwnedEntity, Is.Not.Null, "the voter must be seated in the threat body");
             var body = mind.OwnedEntity!.Value;
+            var expectedBody = skipped ? "CMUTestThreatOptionsBody" : "CMUTestThreatPlainBody";
+            Assert.That(entMan.GetComponent<MetaDataComponent>(body).EntityPrototype?.ID, Is.EqualTo(expectedBody),
+                "Check the assigned threat body, since an observer also has no threat components.");
 
             var hasThreatFaction = entMan.TryGetComponent(body, out NpcFactionMemberComponent? factions)
                 && factions.Factions.Contains("THREAT");

@@ -57,9 +57,9 @@ public sealed partial class CMUPathogenSporeSacSystem : EntitySystem
         if (!HasComp<Content.Shared.Mobs.Components.MobStateComponent>(crosser))
             return false;
 
-        // Don't trigger on members of the same hive as whoever placed the sac.
-        if (_hive.FromSameHive(sac.Owner, crosser) ||
-            sac.Comp.Placer is { } placer && _hive.FromSameHive(placer, crosser))
+        // Don't trigger on members or allies of the hive that owns the sac.
+        if (_hive.IsAllyOfHive(crosser, _hive.GetHive(sac.Owner)) ||
+            sac.Comp.Placer is { } placer && _hive.IsAllyOfHive(crosser, _hive.GetHive(placer)))
             return false;
 
         // TODO: predator (yautja) exclusion, matching isyautja() in DM.

@@ -47,6 +47,14 @@ public sealed partial class PlayerListControl : BoxContainer
         BackgroundPanel.PanelOverride = new Content.Client.CMU14.Interface.Hud.CmuHudLegacyPanelStyleBox(new Color(32, 32, 40)); // CMU14: live CRT palette.
     }
 
+    // CMU14 method: a list refreshed while detached loses its queued layout pass.
+    // Arrange its panel on re-entry so the visible rows rebuild even at the same size.
+    protected override void EnteredTree()
+    {
+        base.EnteredTree();
+        BackgroundPanel.InvalidateArrange();
+    }
+
     public IReadOnlyList<PlayerInfo> PlayerInfo => _playerList;
 
     public event Action<PlayerInfo?>? OnSelectionChanged;

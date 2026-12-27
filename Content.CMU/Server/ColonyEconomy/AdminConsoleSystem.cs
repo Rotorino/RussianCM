@@ -198,6 +198,9 @@ public sealed partial class AdminConsoleSystem : EntitySystem
 
     private void OnCallThirdParty(EntityUid uid, AdminConsoleComponent comp, AdminConsoleCallThirdPartyBuiMsg msg)
     {
+        if (_thirdParty.ReinforcementsBlocked(msg.Actor))
+            return;
+
         // RuMC edit start
         if (!TryGetThirdPartyCall(comp, msg.ThirdPartyId, out _, out _, out _))
             return;
@@ -211,7 +214,8 @@ public sealed partial class AdminConsoleSystem : EntitySystem
 
     private void CallThirdParty(EntityUid uid, EntityUid actor, string thirdPartyId, RuMCReinforcementCall call)
     {
-        if (!TryComp(uid, out AdminConsoleComponent? comp) ||
+        if (_thirdParty.ReinforcementsBlocked(actor) ||
+            !TryComp(uid, out AdminConsoleComponent? comp) ||
             !TryGetThirdPartyCall(comp, thirdPartyId, out var cost, out var partyProto, out var spawnProto))
             return;
         // RuMC edit end

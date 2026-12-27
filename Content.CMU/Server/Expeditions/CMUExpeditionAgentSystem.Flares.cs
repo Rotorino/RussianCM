@@ -104,7 +104,8 @@ public sealed partial class CMUExpeditionAgentSystem
                 agent.PendingWeapon != null || agent.ScavengeTarget != null || agent.WorkItem != null || agent.PreparingWork ||
                 agent.FlareDestination is not { } point ||
                 !_transform.InRange(Transform(uid).Coordinates, point, 7) || !GroundSafe(point) ||
-                FlareAreaCovered(uid, point) || !ClearLane(uid, Transform(uid).Coordinates, point, 0.3f))
+                FlareAreaCovered(uid, point) || !ClearLane(uid, Transform(uid).Coordinates, point, 0.3f) ||
+                SmokeOccludes(Transform(uid).Coordinates, point))
             {
                 CancelFlare(uid, agent);
                 agent.NextFlare = now + TimeSpan.FromSeconds(5);
@@ -146,12 +147,18 @@ public sealed partial class CMUExpeditionAgentSystem
         if (now < agent.NextFlare || agent.UtilityCleanupItem != null || agent.Action != null || agent.PendingWeapon != null || agent.Treatment != null ||
             agent.WorkItem != null || agent.PreparingWork || agent.ScavengeTarget != null || agent.RushTarget != null ||
             agent.LastDamage >= agent.RetreatDamage || now - agent.LastHit < TimeSpan.FromSeconds(0.75) ||
-            GrenadeDanger(Transform(uid).Coordinates) || HasCoverCommitment(uid, agent, now))
+            GrenadeDanger(Transform(uid).Coordinates) || HasCoverCommitment(uid, agent, now) ||
+            agent.ActiveBipod != null || NeedsWithdrawalScreen(agent, agent.LastDamage, now))
             return false;
         agent.NextFlare = now + TimeSpan.FromSeconds(2);
+        // The noisy, frozen hearing estimate can guide illumination only. A shot behind
+        // a wall or across smoke should not waste a flare on this side of the obstacle.
         var interest = agent.LastSeen is { } contact && now < agent.ForgetAt ? contact :
+            agent.HeardKind == "gunfire" && agent.HeardPoint is { } heard && Exists(heard.EntityId) &&
+            now < agent.HeardUntil && now - agent.HeardAt < TimeSpan.FromSeconds(4) && SightLine(uid, heard, 12) ? heard :
             agent.OrderRoute.TryPeek(out var waypoint) ? waypoint : agent.OrderedDestination ?? agent.GuardAnchor;
-        if (interest is not { } area || Illumination(area) >= agent.MinimumSightLight)
+        if (interest is not { } area || !Exists(area.EntityId) || Transform(area.EntityId).MapID != Transform(uid).MapID ||
+            Illumination(area) >= agent.MinimumSightLight)
             return false;
         var flare = CarriedFlares(uid).FirstOrDefault();
         if (flare == default)

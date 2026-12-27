@@ -40,8 +40,13 @@ public abstract partial class SharedGodmodeSystem : EntitySystem
 
     private void OnBeforeStatusEffect(EntityUid uid, GodmodeComponent component, ref BeforeStatusEffectAddedEvent args)
     {
-        if (ProtoMan.Index(args.Effect).HasComp<RejuvenateRemovedStatusEffectComponent>(Factory))
+        // CMU14 Begin
+        // RMC also sends legacy status keys (e.g. Unconscious) through this event.
+        // Apply the same immunity as OnBeforeOldStatusEffect when no entity prototype exists.
+        if (!ProtoMan.TryIndex(args.Effect, out var effect)
+            || effect.HasComp<RejuvenateRemovedStatusEffectComponent>(Factory))
             args.Cancelled = true;
+        // CMU14 End
     }
 
     private void OnBeforeOldStatusEffect(Entity<GodmodeComponent> ent, ref BeforeOldStatusEffectAddedEvent args)

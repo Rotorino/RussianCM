@@ -145,6 +145,14 @@ namespace Content.Server.GameTicking
 
         private void OnTickerJoinLobbyEvent(Content.Shared.GameTicking.TickerJoinLobbyEvent ev, EntitySessionEventArgs args)
         {
+            // CMU14: the ghost toolbar also offers entry to an active Gun Game.
+            if (CurrentPreset?.ID == "CMUGunGame")
+            {
+                EntityManager.System<Content.Server.CMU14.Round.GunGame.CMUGunGameRuleSystem>()
+                    .JoinFromGhost(args.SenderSession);
+                return;
+            }
+
             var presetId = CurrentPreset?.ID?.ToLowerInvariant();
             if (presetId != "forceonforce")
             {

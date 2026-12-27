@@ -18,12 +18,12 @@ public sealed partial class CMU3DLiveSceneSystem
     private static readonly string[] FoamLayerKeys = ["enum.FoamVisualLayers.Base",
         "enum.EdgeLayer.South", "enum.EdgeLayer.East", "enum.EdgeLayer.North", "enum.EdgeLayer.West"];
 
-    private bool TryFoamParts(EntityUid uid, SpriteComponent sprite, CMU3DModelPrototype model,
+    internal bool TryFoamParts(EntityUid uid, SpriteComponent sprite, CMU3DModelPrototype model,
         out IReadOnlyList<CMU3DModelPart> parts, out string key)
     {
         parts = [];
         key = string.Empty;
-        if (!TryComp(uid, out MetaDataComponent? metadata) || metadata.EntityPrototype?.ID != CMU3DFoamAppearance.Prototype ||
+        if (!TryComp(uid, out MetaDataComponent? metadata) || metadata.EntityPrototype?.ID != model.ReferencePrototype ||
             !HasComp<SmoothEdgeComponent>(uid) || !TryComp(uid, out IconSmoothComponent? smooth) ||
             !smooth.Enabled || smooth.SmoothKey != "walls" || smooth.Mode != IconSmoothingMode.NoSprite ||
             smooth.AdditionalKeys.Count != 0 || TryComp(uid, out CMIconSmoothComponent? cmSmooth) && cmSmooth.Smooth ||

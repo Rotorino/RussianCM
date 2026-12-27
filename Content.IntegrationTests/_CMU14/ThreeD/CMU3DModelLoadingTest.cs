@@ -4,7 +4,11 @@ using Content.IntegrationTests.Fixtures;
 using Content.Shared.CMU14.ThreeD;
 using Robust.Shared.Prototypes;
 using Robust.Client.ResourceManagement;
+using Robust.Shared.Utility;
 using Serilog.Events;
+using SixLabors.ImageSharp;
+using SixLabors.ImageSharp.PixelFormats;
+using System.Numerics;
 
 namespace Content.IntegrationTests.CMU14.ThreeD;
 
@@ -24,6 +28,55 @@ public sealed class CMU3DModelLoadingTest : GameTest
             var library = Client.ResolveDependency<CMU3DModelLibrary>();
             using var lease = library.AcquireWorld();
             Validate(CProtoMan);
+            var table = CProtoMan.Index<CMU3DModelPrototype>("CMU3DMapCMTableWooden");
+            bool Supports(int mask, float x, float y)
+            {
+                var patches = new List<CMU3DSceneSurface>();
+                CMU3DScenePlacement.CollectSurfaces(table, new EntityUid(1), Vector2.Zero, 0, patches,
+                    CMU3DSceneLayout.CornerParts(table, mask));
+                return patches.Any(patch => x >= patch.Min.X && x <= patch.Max.X && y >= patch.Min.Y &&
+                    y <= patch.Max.Y && Math.Abs(patch.Max.Z - .86f) < .0001f);
+            }
+            Assert.That(Supports(0, .23401f, .356678f), Is.True, "Hybrisa coffee on an isolated wooden table");
+            Assert.That(Supports(8, -.440056f, .084246f), Is.True, "Lament pen on a joined western edge");
+            Assert.That(Supports(0, -.440056f, .084246f), Is.False, "Removing the western neighbor exposes the gap");
+            var resources = Client.ResolveDependency<IResourceCache>();
+            var surfaces = CMU3DSceneSurfaces.Load(CProtoMan, resources);
+            // A floor and a model can share a packed ID without sharing pixels.
+            var modelsBySlot = CProtoMan.EnumeratePrototypes<CMU3DSurfacePrototype>()
+                .ToDictionary(surface => surface.AtlasIndex);
+            Assert.That(surfaces.SampleTile(surfaces.EmptyFloor, Vector2.Zero).A, Is.Zero);
+            // Aliases share the underlying art even when no average-color material was authored.
+            var shale = CProtoMan.Index<Content.Shared.Maps.ContentTileDefinition>("CMUPlanetShaleLament");
+            for (byte variant = 0; variant < shale.Variants; variant++)
+                Assert.That(surfaces.FloorFrame(shale.Sprite!.Value, variant), Is.Not.Zero, $"Shale variant {variant}");
+            var sharedSlotChecked = false;
+            var arrowSlots = new HashSet<ushort>();
+            foreach (var direction in new[] { "east", "north", "south", "west" })
+            {
+                var sprite = new ResPath($"/Textures/_RMC14/Tiles/corsat/arrow_{direction}.png");
+                var frame = surfaces.FloorFrame(sprite, 0);
+                Assert.That(frame, Is.Not.Zero, direction);
+                Assert.That(arrowSlots.Add(frame), Is.True, direction);
+                if (modelsBySlot.TryGetValue(frame, out var modelSurface))
+                {
+                    using var modelStream = resources.ContentFileRead(modelSurface.Texture);
+                    using var modelImage = Image.Load<Rgba32>(modelStream);
+                    var center = new Vector2(.5f, .5f);
+                    Assert.That(surfaces.Sample(frame, center),
+                        Is.EqualTo(modelImage[modelImage.Width / 2, modelImage.Height / 2]));
+                    sharedSlotChecked = true;
+                }
+                using var stream = resources.ContentFileRead(sprite);
+                using var image = Image.Load<Rgba32>(stream);
+                for (var y = 0; y < image.Height; y++)
+                for (var x = 0; x < image.Width; x++)
+                {
+                    var uv = new Vector2((x + .5f) / image.Width, (y + .5f) / image.Height);
+                    Assert.That(surfaces.SampleTile(frame, uv), Is.EqualTo(image[x, y]), $"{direction} ({x}, {y})");
+                }
+            }
+            Assert.That(sharedSlotChecked, Is.True, "Exercise simultaneous model and floor lookups for one ID.");
             Assert.That(CProtoMan.EnumeratePrototypes<CMU3DEquipmentPosePrototype>(), Is.Empty,
                 "The live renderer uses mob sprites and does not need attachment definitions.");
             var model = CProtoMan.EnumeratePrototypes<CMU3DModelPrototype>().First();
@@ -126,8 +179,11 @@ public sealed class CMU3DModelLoadingTest : GameTest
             }
             foreach (var source in model.SourcePrototypes)
                 Assert.That(prototypes.HasIndex<EntityPrototype>(source), Is.True, $"{model.ID}: missing source {source}");
+            // A state can borrow artwork from an abstract parent such as BaseCargoPallet.
+            // Exact spawnable bindings above still require an indexed entity prototype.
             if (model.ReferencePrototype is { } reference)
-                Assert.That(prototypes.HasIndex<EntityPrototype>(reference), Is.True, $"{model.ID}: missing state art reference");
+                Assert.That(prototypes.HasMapping<EntityPrototype>(reference), Is.True,
+                    $"{model.ID}: missing state art reference {reference}");
             if (model.AlternateDoorModel is { } alternateId)
             {
                 Assert.That(prototypes.TryIndex(alternateId, out var alternate), Is.True, $"{model.ID}: missing alternate pose");

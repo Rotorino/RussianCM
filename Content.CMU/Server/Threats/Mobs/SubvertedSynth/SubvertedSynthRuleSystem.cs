@@ -1,3 +1,4 @@
+using Content.Server.CMU14.Threats.Mobs.WorkingJoe;
 using Content.Server.Administration.Logs;
 using Content.Server.Antag;
 using Content.Server.GameTicking.Rules;
@@ -28,6 +29,8 @@ namespace Content.Server.CMU14.Threats.Mobs.SubvertedSynth;
 
 public sealed partial class SubvertedSynthRuleSystem : GameRuleSystem<SubvertedSynthRuleComponent>
 {
+    [Dependency] private WorkingJoeConversionSystem _joeConversion = default!;
+
     [Dependency] private IAdminLogManager _adminLogManager = default!;
     [Dependency] private AntagSelectionSystem _antag = default!;
     [Dependency] private DamageableSystem _damageable = default!;
@@ -48,6 +51,7 @@ public sealed partial class SubvertedSynthRuleSystem : GameRuleSystem<SubvertedS
     {
         base.Initialize();
 
+        SubscribeLocalEvent<SynthRepairerComponent, CMULiveSynthResetEvent>(OnLiveReset);
         SubscribeLocalEvent<SynthSubverterComponent, RMCDefibrillatorRevivedEvent>(OnSynthRevive);
         SubscribeLocalEvent<SynthSubverterComponent, RMCDefibrillatorDamageModifyEvent>(OnValidateSubversion,
             after: [typeof(RMCDefibrillatorSystem)]);
@@ -56,12 +60,32 @@ public sealed partial class SubvertedSynthRuleSystem : GameRuleSystem<SubvertedS
             after: [typeof(RMCDefibrillatorSystem)]);
     }
 
+    private void OnLiveReset(Entity<SynthRepairerComponent> ent, ref CMULiveSynthResetEvent args)
+    {
+        if (_changingSubversion.Contains(args.Target))
+            return;
+
+        var reset = new RMCDefibrillatorRevivedEvent(args.Target);
+        if (TryComp(ent, out SynthSubverterComponent? key))
+        {
+            if (_joeConversion.IsProtected(args.Target) || !IsSubversionRole(key.Role))
+                return;
+            OnSynthRevive(ent, key, ref reset);
+            args.Success = HasComp<SubvertedSynthComponent>(args.Target);
+        }
+        else
+        {
+            OnSynthRepair(ent, ent.Comp, ref reset);
+            args.Success = !HasComp<SubvertedSynthComponent>(args.Target);
+        }
+    }
+
     private void OnValidateSubversion(EntityUid uid, SynthSubverterComponent comp,
         ref RMCDefibrillatorDamageModifyEvent args)
     {
         // Reject an invalid configuration before shock trauma or revival commits.
         // Reset-key inheritance must not turn an invalid subversion into a reset.
-        if (_changingSubversion.Contains(args.Target) || !IsSubversionRole(comp.Role))
+        if (_joeConversion.IsProtected(args.Target) || _changingSubversion.Contains(args.Target) || !IsSubversionRole(comp.Role))
             args.Cancelled = true;
     }
 
@@ -71,7 +95,7 @@ public sealed partial class SubvertedSynthRuleSystem : GameRuleSystem<SubvertedS
 
     private void OnSynthRevive(EntityUid uid, SynthSubverterComponent comp, ref RMCDefibrillatorRevivedEvent args)
     {
-        if (!_changingSubversion.Add(args.Target))
+        if (_joeConversion.IsProtected(args.Target) || !_changingSubversion.Add(args.Target))
             return;
 
         try

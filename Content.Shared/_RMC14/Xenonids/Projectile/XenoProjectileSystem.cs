@@ -11,6 +11,7 @@ using Content.Shared._RMC14.Xenonids.Construction;
 using Content.Shared._RMC14.Xenonids.Devour; // CMU14
 using Content.Shared._RMC14.Xenonids.Hive;
 using Content.Shared._RMC14.Xenonids.Plasma;
+using Content.Shared._RuMC14.ZLevels.Shot; // RuMC edit
 using Content.Shared.FixedPoint;
 using Content.Shared.GameTicking;
 using Content.Shared.Mobs.Components;
@@ -52,6 +53,7 @@ public sealed partial class XenoProjectileSystem : EntitySystem
     [Dependency] private XenoSystem _xeno = default!;
     [Dependency] private XenoPlasmaSystem _xenoPlasma = default!;
     [Dependency] private CMUZLevelShootingSystem _zLevelShooting = default!;
+    [Dependency] private RuMCZShotSystem _zShot = default!; // RuMC edit
 
     private EntityQuery<ProjectileComponent> _projectileQuery;
     private EntityQuery<PreventAttackLightOffComponent> _preventAttackLightOffQuery;
@@ -486,6 +488,7 @@ public sealed partial class XenoProjectileSystem : EntitySystem
 
             _gun.ShootProjectile(projectile, diff, Vector2.Zero, xeno, xeno, speed);
             _zLevelShooting.ApplyProjectileVisualOffset(projectile, projectileVisualOffset);
+            _zShot.Apply(projectile, projectileVisualOffset, origin, projTarget); // RuMC edit
 
             var ev = new Content.Shared._RMC14.Projectiles.ProjectileShotEvent(xeno, predicted);
             RaiseLocalEvent(projectile, ref ev);

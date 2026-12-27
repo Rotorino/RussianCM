@@ -546,6 +546,8 @@ public sealed partial class AmbassadorConsoleSystem : EntitySystem
             case MotherOfferGroup.Pmc:
             case MotherOfferGroup.Workers:
             case MotherOfferGroup.Support:
+                if (_thirdParty.ReinforcementsBlocked(msg.Actor))
+                    return;
                 // A party that is the same for all but belongs to whoever calls it has one for each faction.
                 var calledParty = offer.Parties.TryGetValue(comp.FactionName, out var byFaction) ? byFaction : offer.Party;
                 if (calledParty is not { } partyId || !_proto.TryIndex(partyId, out var party) || !_proto.TryIndex(party.PartySpawn, out var spawn))
@@ -755,6 +757,9 @@ public sealed partial class AmbassadorConsoleSystem : EntitySystem
 
     private void OnCallThirdParty(EntityUid uid, AmbassadorConsoleComponent comp, AmbassadorCallThirdPartyBuiMsg msg)
     {
+        if (_thirdParty.ReinforcementsBlocked(msg.Actor))
+            return;
+
         // RuMC edit start
         if (!TryGetThirdPartyCall(comp, msg.ThirdPartyId, out _, out _, out _))
             return;
@@ -800,7 +805,8 @@ public sealed partial class AmbassadorConsoleSystem : EntitySystem
 
     private void CallThirdParty(EntityUid uid, EntityUid actor, string thirdPartyId, RuMCReinforcementCall call)
     {
-        if (!TryComp(uid, out AmbassadorConsoleComponent? comp) ||
+        if (_thirdParty.ReinforcementsBlocked(actor) ||
+            !TryComp(uid, out AmbassadorConsoleComponent? comp) ||
             !TryGetThirdPartyCall(comp, thirdPartyId, out var cost, out var partyProto, out var spawnProto))
             return;
         // RuMC edit end

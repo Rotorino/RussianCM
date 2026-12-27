@@ -1,0 +1,22 @@
+preset raw;
+light_mode unshaded;
+blend_mode add;
+
+#include "/Textures/Shaders/CMU14/Cinematic/frame.swsl"
+
+varying highp float layer_opacity;
+
+void vertex()
+{
+    layer_opacity = modulate.a;
+    VERTEX = apply_mvp(VERTEX);
+}
+
+void fragment()
+{
+    highp float coverage = texture2D(TEXTURE, UV).a * layer_opacity;
+    if (coverage <= 0.001 || visibleAt(frameWorld(frameUv(FRAGCOORD.xy))) < 0.5)
+        discard;
+    // Overlapping sprites add optical depth, independent of draw order.
+    COLOR = vec4(coverage, 0.0, 0.0, 1.0);
+}

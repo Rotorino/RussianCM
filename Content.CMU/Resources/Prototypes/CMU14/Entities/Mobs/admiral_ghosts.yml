@@ -1,0 +1,79 @@
+- type: entity
+  parent: MobObserver
+  id: CMUAdmiralIvoryObserver
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Sprite
+    sprite: CMU14/Admiralty/ivory.rsi
+    layers:
+    - state: animated
+      shader: unshaded
+  - type: RMCDonorGhostSkin
+
+- type: rmcDonorGhost
+  id: CMUAdmiralIvory
+  name: cmu-admiral-ivory
+  entity: CMUAdmiralIvoryObserver
+  icon: { sprite: CMU14/Admiralty/ivory.rsi, state: animated }
+  number: 8
+  adminOnly: true
+
+- type: entity
+  parent: MobObserver
+  id: CMUAdmiralFlagshipObserver
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Sprite
+    sprite: CMU14/Admiralty/flagship.rsi
+    layers:
+    - state: animated
+      shader: unshaded
+  - type: RMCDonorGhostSkin
+
+- type: rmcDonorGhost
+  id: CMUAdmiralFlagship
+  name: cmu-admiral-flagship
+  entity: CMUAdmiralFlagshipObserver
+  icon: { sprite: CMU14/Admiralty/flagship.rsi, state: animated }
+  number: 9
+  adminOnly: true
+
+- type: entity
+  parent: MobObserver
+  id: CMUAdmiralPolarObserver
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Sprite
+    sprite: CMU14/Admiralty/polar.rsi
+    layers:
+    - state: animated
+      shader: unshaded
+  - type: RMCDonorGhostSkin
+
+- type: rmcDonorGhost
+  id: CMUAdmiralPolar
+  name: cmu-admiral-polar
+  entity: CMUAdmiralPolarObserver
+  icon: { sprite: CMU14/Admiralty/polar.rsi, state: animated }
+  number: 10
+  adminOnly: true
+
+- type: entity
+  parent: MobObserver
+  id: CMUAdmiralVictoryObserver
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Sprite
+    sprite: CMU14/Admiralty/victory.rsi
+    layers:
+    - state: animated
+      shader: unshaded
+  - type: RMCDonorGhostSkin
+
+- type: rmcDonorGhost
+  id: CMUAdmiralVictory
+  name: cmu-admiral-victory
+  entity: CMUAdmiralVictoryObserver
+  icon: { sprite: CMU14/Admiralty/victory.rsi, state: animated }
+  number: 11
+  adminOnly: true

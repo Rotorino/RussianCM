@@ -7,6 +7,7 @@ using Content.Shared._RMC14.Xenonids.Energy;
 using Content.Shared._RMC14.Xenonids.Evolution;
 using Content.Shared._RMC14.Xenonids.Hive;
 using Content.Shared.CMU14.Medical.Anatomy.BodyParts;
+using Content.Shared.CMU14.ZLevels.Core.EntitySystems; // CMU14
 using Content.Shared.Body.Systems;
 using Content.Shared.Chat;
 using Content.Shared.Damage;
@@ -54,6 +55,7 @@ public abstract partial class SharedXenoForTheHiveSystem : EntitySystem
     [Dependency] private SharedMapSystem _map = default!;
     [Dependency] private MovementSpeedModifierSystem _movement = default!;
     [Dependency] private SharedHitLocationSystem _hitLocation = default!;
+    [Dependency] private CMUSharedZLevelsSystem _zLevels = default!; // CMU14
 
     public override void Initialize()
     {
@@ -156,10 +158,9 @@ public abstract partial class SharedXenoForTheHiveSystem : EntitySystem
                 {
                     var volume = -3f + (float)(active.MaxVolume * (1.0 - (active.TimeLeft.TotalSeconds / active.Duration.TotalSeconds)));
 
-                    if (active.UseWindUpSound)
-                        _audio.PlayPvs(active.WindingUpSound, xeno, AudioParams.Default.WithVolume(volume));
-                    else
-                        _audio.PlayPvs(active.WindingDownSound, xeno, AudioParams.Default.WithVolume(volume));
+                    var windupSound = active.UseWindUpSound ? active.WindingUpSound : active.WindingDownSound;
+                    var windupAudio = _audio.PlayPvs(windupSound, xeno, AudioParams.Default.WithVolume(volume));
+                    _zLevels.ProjectOrdnanceAudioAcrossZ(windupAudio); // CMU14: acid runner windup is audible across z-levels
 
                     active.UseWindUpSound = !active.UseWindUpSound;
 
@@ -255,7 +256,8 @@ public abstract partial class SharedXenoForTheHiveSystem : EntitySystem
                     else
                         ForTheHiveRespawn(xeno, active.CorpseSpawnTime, true, origin);
 
-                    _audio.PlayStatic(active.KaboomSound, Filter.PvsExcept(xeno), origin, true);
+                    var kaboomAudio = _audio.PlayStatic(active.KaboomSound, Filter.PvsExcept(xeno), origin, true);
+                    _zLevels.ProjectOrdnanceAudioAcrossZ(kaboomAudio); // CMU14: acid runner explosion is audible across z-levels
                     _body.GibBody(xeno);
                     RemCompDeferred<ActiveForTheHiveComponent>(xeno);
                 }

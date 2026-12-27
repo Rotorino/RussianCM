@@ -3,7 +3,7 @@ using Robust.Shared.Serialization.TypeSerializers.Implementations.Custom;
 
 namespace Content.Shared._RMC14.Mobs.Animals;
 
-[RegisterComponent]
+[RegisterComponent, EntityCategory("Spawner")] // CMU14: spawned animals outlive the marker.
 public sealed partial class RMCAnimalSpawnerComponent : Component
 {
     [DataField(required: true)]

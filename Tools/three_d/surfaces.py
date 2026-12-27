@@ -8,6 +8,7 @@ from functools import lru_cache
 from io import BytesIO
 from pathlib import Path
 import json
+import math
 import re
 
 from PIL import Image
@@ -16,8 +17,7 @@ import yaml
 ROOT = Path(__file__).resolve().parents[2]
 SOURCE = ROOT / 'Content.CMU/Resources/ThreeD/Prototypes/World'
 CELL = 256
-COLUMNS = 64
-MAX_SURFACES = 4095
+MAX_SURFACES = 65535
 AXES = {'XZ': 1, 'XY': 2, 'YZ': 3}
 
 
@@ -45,7 +45,7 @@ def texture_path(value):
 @lru_cache(maxsize=1)
 def load_surfaces():
     result, used = {}, set()
-    for path in sorted(SOURCE.glob('*.yml')):
+    for path in sorted(SOURCE.rglob('*.yml')):
         for entry in yaml.load(path.read_text(encoding='utf-8'), Loader=getattr(yaml, 'CSafeLoader', yaml.SafeLoader)) or []:
             if entry.get('type') != 'cmu3DSurface':
                 continue
@@ -76,18 +76,23 @@ def png_bytes(image):
 
 def viewer_outputs():
     surfaces = load_surfaces()
-    largest = max((max(s['image'].size) for s in surfaces.values()), default=1)
-    cell = 1 << (largest - 1).bit_length()
-    rows = max(1, (max((s['atlasIndex'] for s in surfaces.values()), default=1) + COLUMNS - 1) // COLUMNS)
-    atlas = Image.new('RGBA', (cell * COLUMNS, cell * rows))
+    # Match the native height-sorted shelves. Each entry carries its exact pixel rectangle.
+    area = sum(s['image'].width * s['image'].height for s in surfaces.values())
+    target = max(math.ceil(math.sqrt(area)), max((s['image'].width for s in surfaces.values()), default=1))
+    width = 1 << (target - 1).bit_length()
     entries = {}
-    for uid, surface in sorted(surfaces.items()):
-        index, image = surface['atlasIndex'] - 1, surface['image']
-        x, y = index % COLUMNS * cell, index // COLUMNS * cell
-        atlas.paste(image, (x, y))  # Preserve source alpha and pixel values exactly.
-        entries[uid] = {'index': index + 1, 'rect': [x, y, image.width, image.height],
+    x = y = row_height = 0
+    for uid, surface in sorted(surfaces.items(), key=lambda item: (-item[1]['image'].height, item[1]['atlasIndex'])):
+        image = surface['image']
+        if x + image.width > width:
+            x, y, row_height = 0, y + row_height, 0
+        entries[uid] = {'index': surface['atlasIndex'], 'rect': [x, y, image.width, image.height],
                         'texture': surface['texture']}
-    document = {'cellSize': cell, 'columns': COLUMNS, 'size': list(atlas.size),
-                'imageUrl': '../generated/surface-atlas.png', 'surfaces': entries}
+        row_height = max(row_height, image.height)
+        x += image.width
+    atlas = Image.new('RGBA', (width, max(1, y + row_height)))
+    for uid, entry in entries.items():
+        atlas.paste(surfaces[uid]['image'], tuple(entry['rect'][:2]))
+    document = {'size': list(atlas.size), 'imageUrl': '../generated/surface-atlas.png', 'surfaces': entries}
     return {'surface-atlas.png': png_bytes(atlas),
             'surfaces.json': (json.dumps(document, indent=2) + '\n').encode('utf-8')}

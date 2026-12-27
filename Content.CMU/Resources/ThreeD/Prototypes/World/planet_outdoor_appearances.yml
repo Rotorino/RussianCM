@@ -1,0 +1,950 @@
+- type: cmu3DModel
+  id: CMU3DPlanetFloorLavaEntity
+  label: FloorLavaEntity
+  status: draft
+  sourcePrototypes:
+  - FloorLavaEntity
+  referencePrototype: FloorLavaEntity
+  referenceRsi: Tiles/TileEntities/liquid-lava.rsi
+  referenceState: water0
+  parts:
+  - label: lava corner 0
+    min: 0, -0.5, 0.01
+    max: 0.5, 0, 0.011
+    color: '#FFFFFF'
+    surface: CMU3DPlanetOutdoorSurface33100
+    surfaceAxis: XY
+  - label: lava corner 2
+    min: 0, 0, 0.01
+    max: 0.5, 0.5, 0.011
+    color: '#FFFFFF'
+    surface: CMU3DPlanetOutdoorSurface33108
+    surfaceAxis: XY
+  - label: lava corner 1
+    min: -0.5, 0, 0.01
+    max: 0, 0.5, 0.011
+    color: '#FFFFFF'
+    surface: CMU3DPlanetOutdoorSurface33104
+    surfaceAxis: XY
+  - label: lava corner 3
+    min: -0.5, -0.5, 0.01
+    max: 0, 0, 0.011
+    color: '#FFFFFF'
+    surface: CMU3DPlanetOutdoorSurface33112
+    surfaceAxis: XY
+  cornerSurfaces:
+  - CMU3DPlanetOutdoorSurface33100
+  - CMU3DPlanetOutdoorSurface33104
+  - CMU3DPlanetOutdoorSurface33108
+  - CMU3DPlanetOutdoorSurface33112
+  - CMU3DPlanetOutdoorSurface33115
+  - CMU3DPlanetOutdoorSurface33119
+  - CMU3DPlanetOutdoorSurface33123
+  - CMU3DPlanetOutdoorSurface33127
+  - CMU3DPlanetOutdoorSurface33131
+  - CMU3DPlanetOutdoorSurface33104
+  - CMU3DPlanetOutdoorSurface33135
+  - CMU3DPlanetOutdoorSurface33112
+  - CMU3DPlanetOutdoorSurface33139
+  - CMU3DPlanetOutdoorSurface33143
+  - CMU3DPlanetOutdoorSurface33147
+  - CMU3DPlanetOutdoorSurface33151
+  - CMU3DPlanetOutdoorSurface33155
+  - CMU3DPlanetOutdoorSurface33159
+  - CMU3DPlanetOutdoorSurface33163
+  - CMU3DPlanetOutdoorSurface33167
+  - CMU3DPlanetOutdoorSurface33171
+  - CMU3DPlanetOutdoorSurface33175
+  - CMU3DPlanetOutdoorSurface33179
+  - CMU3DPlanetOutdoorSurface33183
+  - CMU3DPlanetOutdoorSurface33187
+  - CMU3DPlanetOutdoorSurface33191
+  - CMU3DPlanetOutdoorSurface33195
+  - CMU3DPlanetOutdoorSurface33199
+  - CMU3DPlanetOutdoorSurface33203
+  - CMU3DPlanetOutdoorSurface33207
+  - CMU3DPlanetOutdoorSurface33211
+  - CMU3DPlanetOutdoorSurface33215
+  liquidCornerFrames:
+  - - CMU3DPlanetOutdoorSurface33101
+    - CMU3DPlanetOutdoorSurface33105
+    - CMU3DPlanetOutdoorSurface33109
+    - CMU3DPlanetOutdoorSurface33113
+    - CMU3DPlanetOutdoorSurface33116
+    - CMU3DPlanetOutdoorSurface33120
+    - CMU3DPlanetOutdoorSurface33124
+    - CMU3DPlanetOutdoorSurface33128
+    - CMU3DPlanetOutdoorSurface33132
+    - CMU3DPlanetOutdoorSurface33105
+    - CMU3DPlanetOutdoorSurface33136
+    - CMU3DPlanetOutdoorSurface33113
+    - CMU3DPlanetOutdoorSurface33140
+    - CMU3DPlanetOutdoorSurface33144
+    - CMU3DPlanetOutdoorSurface33148
+    - CMU3DPlanetOutdoorSurface33152
+    - CMU3DPlanetOutdoorSurface33156
+    - CMU3DPlanetOutdoorSurface33160
+    - CMU3DPlanetOutdoorSurface33164
+    - CMU3DPlanetOutdoorSurface33168
+    - CMU3DPlanetOutdoorSurface33172
+    - CMU3DPlanetOutdoorSurface33176
+    - CMU3DPlanetOutdoorSurface33180
+    - CMU3DPlanetOutdoorSurface33184
+    - CMU3DPlanetOutdoorSurface33188
+    - CMU3DPlanetOutdoorSurface33192
+    - CMU3DPlanetOutdoorSurface33196
+    - CMU3DPlanetOutdoorSurface33200
+    - CMU3DPlanetOutdoorSurface33204
+    - CMU3DPlanetOutdoorSurface33208
+    - CMU3DPlanetOutdoorSurface33212
+    - CMU3DPlanetOutdoorSurface33216
+  - - CMU3DPlanetOutdoorSurface33102
+    - CMU3DPlanetOutdoorSurface33106
+    - CMU3DPlanetOutdoorSurface33110
+    - CMU3DPlanetOutdoorSurface33114
+    - CMU3DPlanetOutdoorSurface33117
+    - CMU3DPlanetOutdoorSurface33121
+    - CMU3DPlanetOutdoorSurface33125
+    - CMU3DPlanetOutdoorSurface33129
+    - CMU3DPlanetOutdoorSurface33133
+    - CMU3DPlanetOutdoorSurface33106
+    - CMU3DPlanetOutdoorSurface33137
+    - CMU3DPlanetOutdoorSurface33114
+    - CMU3DPlanetOutdoorSurface33141
+    - CMU3DPlanetOutdoorSurface33145
+    - CMU3DPlanetOutdoorSurface33149
+    - CMU3DPlanetOutdoorSurface33153
+    - CMU3DPlanetOutdoorSurface33157
+    - CMU3DPlanetOutdoorSurface33161
+    - CMU3DPlanetOutdoorSurface33165
+    - CMU3DPlanetOutdoorSurface33169
+    - CMU3DPlanetOutdoorSurface33173
+    - CMU3DPlanetOutdoorSurface33177
+    - CMU3DPlanetOutdoorSurface33181
+    - CMU3DPlanetOutdoorSurface33185
+    - CMU3DPlanetOutdoorSurface33189
+    - CMU3DPlanetOutdoorSurface33193
+    - CMU3DPlanetOutdoorSurface33197
+    - CMU3DPlanetOutdoorSurface33201
+    - CMU3DPlanetOutdoorSurface33205
+    - CMU3DPlanetOutdoorSurface33209
+    - CMU3DPlanetOutdoorSurface33213
+    - CMU3DPlanetOutdoorSurface33217
+  - - CMU3DPlanetOutdoorSurface33103
+    - CMU3DPlanetOutdoorSurface33107
+    - CMU3DPlanetOutdoorSurface33111
+    - CMU3DPlanetOutdoorSurface33113
+    - CMU3DPlanetOutdoorSurface33118
+    - CMU3DPlanetOutdoorSurface33122
+    - CMU3DPlanetOutdoorSurface33126
+    - CMU3DPlanetOutdoorSurface33130
+    - CMU3DPlanetOutdoorSurface33134
+    - CMU3DPlanetOutdoorSurface33107
+    - CMU3DPlanetOutdoorSurface33138
+    - CMU3DPlanetOutdoorSurface33113
+    - CMU3DPlanetOutdoorSurface33142
+    - CMU3DPlanetOutdoorSurface33146
+    - CMU3DPlanetOutdoorSurface33150
+    - CMU3DPlanetOutdoorSurface33154
+    - CMU3DPlanetOutdoorSurface33158
+    - CMU3DPlanetOutdoorSurface33162
+    - CMU3DPlanetOutdoorSurface33166
+    - CMU3DPlanetOutdoorSurface33170
+    - CMU3DPlanetOutdoorSurface33174
+    - CMU3DPlanetOutdoorSurface33178
+    - CMU3DPlanetOutdoorSurface33182
+    - CMU3DPlanetOutdoorSurface33186
+    - CMU3DPlanetOutdoorSurface33190
+    - CMU3DPlanetOutdoorSurface33194
+    - CMU3DPlanetOutdoorSurface33198
+    - CMU3DPlanetOutdoorSurface33202
+    - CMU3DPlanetOutdoorSurface33206
+    - CMU3DPlanetOutdoorSurface33210
+    - CMU3DPlanetOutdoorSurface33214
+    - CMU3DPlanetOutdoorSurface33218
+  liquidFrameDelays:
+  - 0.35
+  - 0.35
+  - 0.35
+  - 0.35
+- type: cmu3DModel
+  id: CMU3DPlanetFloorWaterEntity
+  label: FloorWaterEntity
+  status: draft
+  sourcePrototypes:
+  - FloorWaterEntity
+  referencePrototype: FloorWaterEntity
+  referenceRsi: Tiles/TileEntities/liquid-water.rsi
+  referenceState: water0
+  parts:
+  - label: water corner 0
+    min: 0, -0.5, 0.01
+    max: 0.5, 0, 0.011
+    color: '#FFFFFF'
+    surface: CMU3DPlanetOutdoorSurface33219
+    surfaceAxis: XY
+  - label: water corner 2
+    min: 0, 0, 0.01
+    max: 0.5, 0.5, 0.011
+    color: '#FFFFFF'
+    surface: CMU3DPlanetOutdoorSurface33227
+    surfaceAxis: XY
+  - label: water corner 1
+    min: -0.5, 0, 0.01
+    max: 0, 0.5, 0.011
+    color: '#FFFFFF'
+    surface: CMU3DPlanetOutdoorSurface33223
+    surfaceAxis: XY
+  - label: water corner 3
+    min: -0.5, -0.5, 0.01
+    max: 0, 0, 0.011
+    color: '#FFFFFF'
+    surface: CMU3DPlanetOutdoorSurface33231
+    surfaceAxis: XY
+  cornerSurfaces:
+  - CMU3DPlanetOutdoorSurface33219
+  - CMU3DPlanetOutdoorSurface33223
+  - CMU3DPlanetOutdoorSurface33227
+  - CMU3DPlanetOutdoorSurface33231
+  - CMU3DPlanetOutdoorSurface33234
+  - CMU3DPlanetOutdoorSurface33238
+  - CMU3DPlanetOutdoorSurface33242
+  - CMU3DPlanetOutdoorSurface33246
+  - CMU3DPlanetOutdoorSurface33250
+  - CMU3DPlanetOutdoorSurface33223
+  - CMU3DPlanetOutdoorSurface33254
+  - CMU3DPlanetOutdoorSurface33258
+  - CMU3DPlanetOutdoorSurface33261
+  - CMU3DPlanetOutdoorSurface33265
+  - CMU3DPlanetOutdoorSurface33269
+  - CMU3DPlanetOutdoorSurface33273
+  - CMU3DPlanetOutdoorSurface33277
+  - CMU3DPlanetOutdoorSurface33281
+  - CMU3DPlanetOutdoorSurface33285
+  - CMU3DPlanetOutdoorSurface33289
+  - CMU3DPlanetOutdoorSurface33293
+  - CMU3DPlanetOutdoorSurface33297
+  - CMU3DPlanetOutdoorSurface33301
+  - CMU3DPlanetOutdoorSurface33305
+  - CMU3DPlanetOutdoorSurface33309
+  - CMU3DPlanetOutdoorSurface33313
+  - CMU3DPlanetOutdoorSurface33317
+  - CMU3DPlanetOutdoorSurface33321
+  - CMU3DPlanetOutdoorSurface33325
+  - CMU3DPlanetOutdoorSurface33329
+  - CMU3DPlanetOutdoorSurface33333
+  - CMU3DPlanetOutdoorSurface33337
+  liquidCornerFrames:
+  - - CMU3DPlanetOutdoorSurface33220
+    - CMU3DPlanetOutdoorSurface33224
+    - CMU3DPlanetOutdoorSurface33228
+    - CMU3DPlanetOutdoorSurface33232
+    - CMU3DPlanetOutdoorSurface33235
+    - CMU3DPlanetOutdoorSurface33239
+    - CMU3DPlanetOutdoorSurface33243
+    - CMU3DPlanetOutdoorSurface33247
+    - CMU3DPlanetOutdoorSurface33251
+    - CMU3DPlanetOutdoorSurface33224
+    - CMU3DPlanetOutdoorSurface33255
+    - CMU3DPlanetOutdoorSurface33259
+    - CMU3DPlanetOutdoorSurface33262
+    - CMU3DPlanetOutdoorSurface33266
+    - CMU3DPlanetOutdoorSurface33270
+    - CMU3DPlanetOutdoorSurface33274
+    - CMU3DPlanetOutdoorSurface33278
+    - CMU3DPlanetOutdoorSurface33282
+    - CMU3DPlanetOutdoorSurface33286
+    - CMU3DPlanetOutdoorSurface33290
+    - CMU3DPlanetOutdoorSurface33294
+    - CMU3DPlanetOutdoorSurface33298
+    - CMU3DPlanetOutdoorSurface33302
+    - CMU3DPlanetOutdoorSurface33306
+    - CMU3DPlanetOutdoorSurface33310
+    - CMU3DPlanetOutdoorSurface33314
+    - CMU3DPlanetOutdoorSurface33318
+    - CMU3DPlanetOutdoorSurface33322
+    - CMU3DPlanetOutdoorSurface33326
+    - CMU3DPlanetOutdoorSurface33330
+    - CMU3DPlanetOutdoorSurface33334
+    - CMU3DPlanetOutdoorSurface33338
+  - - CMU3DPlanetOutdoorSurface33221
+    - CMU3DPlanetOutdoorSurface33225
+    - CMU3DPlanetOutdoorSurface33229
+    - CMU3DPlanetOutdoorSurface33233
+    - CMU3DPlanetOutdoorSurface33236
+    - CMU3DPlanetOutdoorSurface33240
+    - CMU3DPlanetOutdoorSurface33244
+    - CMU3DPlanetOutdoorSurface33248
+    - CMU3DPlanetOutdoorSurface33252
+    - CMU3DPlanetOutdoorSurface33225
+    - CMU3DPlanetOutdoorSurface33256
+    - CMU3DPlanetOutdoorSurface33260
+    - CMU3DPlanetOutdoorSurface33263
+    - CMU3DPlanetOutdoorSurface33267
+    - CMU3DPlanetOutdoorSurface33271
+    - CMU3DPlanetOutdoorSurface33275
+    - CMU3DPlanetOutdoorSurface33279
+    - CMU3DPlanetOutdoorSurface33283
+    - CMU3DPlanetOutdoorSurface33287
+    - CMU3DPlanetOutdoorSurface33291
+    - CMU3DPlanetOutdoorSurface33295
+    - CMU3DPlanetOutdoorSurface33299
+    - CMU3DPlanetOutdoorSurface33303
+    - CMU3DPlanetOutdoorSurface33307
+    - CMU3DPlanetOutdoorSurface33311
+    - CMU3DPlanetOutdoorSurface33315
+    - CMU3DPlanetOutdoorSurface33319
+    - CMU3DPlanetOutdoorSurface33323
+    - CMU3DPlanetOutdoorSurface33327
+    - CMU3DPlanetOutdoorSurface33331
+    - CMU3DPlanetOutdoorSurface33335
+    - CMU3DPlanetOutdoorSurface33339
+  - - CMU3DPlanetOutdoorSurface33222
+    - CMU3DPlanetOutdoorSurface33226
+    - CMU3DPlanetOutdoorSurface33230
+    - CMU3DPlanetOutdoorSurface33232
+    - CMU3DPlanetOutdoorSurface33237
+    - CMU3DPlanetOutdoorSurface33241
+    - CMU3DPlanetOutdoorSurface33245
+    - CMU3DPlanetOutdoorSurface33249
+    - CMU3DPlanetOutdoorSurface33253
+    - CMU3DPlanetOutdoorSurface33226
+    - CMU3DPlanetOutdoorSurface33257
+    - CMU3DPlanetOutdoorSurface33259
+    - CMU3DPlanetOutdoorSurface33264
+    - CMU3DPlanetOutdoorSurface33268
+    - CMU3DPlanetOutdoorSurface33272
+    - CMU3DPlanetOutdoorSurface33276
+    - CMU3DPlanetOutdoorSurface33280
+    - CMU3DPlanetOutdoorSurface33284
+    - CMU3DPlanetOutdoorSurface33288
+    - CMU3DPlanetOutdoorSurface33292
+    - CMU3DPlanetOutdoorSurface33296
+    - CMU3DPlanetOutdoorSurface33300
+    - CMU3DPlanetOutdoorSurface33304
+    - CMU3DPlanetOutdoorSurface33308
+    - CMU3DPlanetOutdoorSurface33312
+    - CMU3DPlanetOutdoorSurface33316
+    - CMU3DPlanetOutdoorSurface33320
+    - CMU3DPlanetOutdoorSurface33324
+    - CMU3DPlanetOutdoorSurface33328
+    - CMU3DPlanetOutdoorSurface33332
+    - CMU3DPlanetOutdoorSurface33336
+    - CMU3DPlanetOutdoorSurface33340
+  liquidFrameDelays:
+  - 0.35
+  - 0.35
+  - 0.35
+  - 0.35
+- type: cmu3DModel
+  id: CMU3DPlanetSmokeSouth
+  label: Smoke source 0
+  status: draft
+  referencePrototype: RMCFogWallPermanent
+  sourcePrototypes: []
+  referenceRsi: _RMC14/Effects/fog.rsi
+  referenceState: smoke
+  referenceDirection: 0
+  sourceDirections: 4
+  sourceSpriteOffset: 0,0
+  sourceSpriteRotates: true
+  directionalModels: &id001
+  - CMU3DPlanetSmokeSouth
+  - CMU3DPlanetSmokeNorth
+  - CMU3DPlanetSmokeEast
+  - CMU3DPlanetSmokeWest
+  parts:
+  - label: smoke reference plane
+    min: -0.5, -0.001, 0
+    max: 0.5, 0.001, 1
+    color: '#FFFFFF'
+    surface: CMU3DPlanetOutdoorSurface33341
+    surfaceAxis: XZ
+  spriteStates:
+    smoke:
+      frames:
+      - parts:
+        - label: smoke reference plane
+          min: -0.5, -0.001, 0
+          max: 0.5, 0.001, 1
+          color: '#FFFFFF'
+          surface: CMU3DPlanetOutdoorSurface33341
+          surfaceAxis: XZ
+      - parts:
+        - label: smoke reference plane
+          min: -0.5, -0.001, 0
+          max: 0.5, 0.001, 1
+          color: '#FFFFFF'
+          surface: CMU3DPlanetOutdoorSurface33342
+          surfaceAxis: XZ
+      - parts:
+        - label: smoke reference plane
+          min: -0.5, -0.001, 0
+          max: 0.5, 0.001, 1
+          color: '#FFFFFF'
+          surface: CMU3DPlanetOutdoorSurface33343
+          surfaceAxis: XZ
+      - parts:
+        - label: smoke reference plane
+          min: -0.5, -0.001, 0
+          max: 0.5, 0.001, 1
+          color: '#FFFFFF'
+          surface: CMU3DPlanetOutdoorSurface33342
+          surfaceAxis: XZ
+      delays:
+      - 0.3
+      - 0.3
+      - 0.3
+      - 0.3
+- type: cmu3DModel
+  id: CMU3DPlanetSmokeNorth
+  label: Smoke source 1
+  status: draft
+  referencePrototype: RMCFogWallPermanent
+  sourcePrototypes: []
+  referenceRsi: _RMC14/Effects/fog.rsi
+  referenceState: smoke
+  referenceDirection: 1
+  sourceDirections: 4
+  sourceSpriteOffset: 0,0
+  sourceSpriteRotates: true
+  directionalModels: *id001
+  parts:
+  - label: smoke reference plane
+    min: -0.5, -0.001, 0
+    max: 0.5, 0.001, 1
+    color: '#FFFFFF'
+    surface: CMU3DPlanetOutdoorSurface33344
+    surfaceAxis: XZ
+  spriteStates:
+    smoke:
+      frames:
+      - parts:
+        - label: smoke reference plane
+          min: -0.5, -0.001, 0
+          max: 0.5, 0.001, 1
+          color: '#FFFFFF'
+          surface: CMU3DPlanetOutdoorSurface33344
+          surfaceAxis: XZ
+      - parts:
+        - label: smoke reference plane
+          min: -0.5, -0.001, 0
+          max: 0.5, 0.001, 1
+          color: '#FFFFFF'
+          surface: CMU3DPlanetOutdoorSurface33345
+          surfaceAxis: XZ
+      - parts:
+        - label: smoke reference plane
+          min: -0.5, -0.001, 0
+          max: 0.5, 0.001, 1
+          color: '#FFFFFF'
+          surface: CMU3DPlanetOutdoorSurface33346
+          surfaceAxis: XZ
+      - parts:
+        - label: smoke reference plane
+          min: -0.5, -0.001, 0
+          max: 0.5, 0.001, 1
+          color: '#FFFFFF'
+          surface: CMU3DPlanetOutdoorSurface33345
+          surfaceAxis: XZ
+      delays:
+      - 0.3
+      - 0.3
+      - 0.3
+      - 0.3
+- type: cmu3DModel
+  id: CMU3DPlanetSmokeEast
+  label: Smoke source 2
+  status: draft
+  referencePrototype: RMCFogWallPermanent
+  sourcePrototypes: []
+  referenceRsi: _RMC14/Effects/fog.rsi
+  referenceState: smoke
+  referenceDirection: 2
+  sourceDirections: 4
+  sourceSpriteOffset: 0,0
+  sourceSpriteRotates: true
+  directionalModels: *id001
+  parts:
+  - label: smoke reference plane
+    min: -0.5, -0.001, 0
+    max: 0.5, 0.001, 1
+    color: '#FFFFFF'
+    surface: CMU3DPlanetOutdoorSurface33347
+    surfaceAxis: XZ
+  spriteStates:
+    smoke:
+      frames:
+      - parts:
+        - label: smoke reference plane
+          min: -0.5, -0.001, 0
+          max: 0.5, 0.001, 1
+          color: '#FFFFFF'
+          surface: CMU3DPlanetOutdoorSurface33347
+          surfaceAxis: XZ
+      - parts:
+        - label: smoke reference plane
+          min: -0.5, -0.001, 0
+          max: 0.5, 0.001, 1
+          color: '#FFFFFF'
+          surface: CMU3DPlanetOutdoorSurface33348
+          surfaceAxis: XZ
+      - parts:
+        - label: smoke reference plane
+          min: -0.5, -0.001, 0
+          max: 0.5, 0.001, 1
+          color: '#FFFFFF'
+          surface: CMU3DPlanetOutdoorSurface33349
+          surfaceAxis: XZ
+      - parts:
+        - label: smoke reference plane
+          min: -0.5, -0.001, 0
+          max: 0.5, 0.001, 1
+          color: '#FFFFFF'
+          surface: CMU3DPlanetOutdoorSurface33348
+          surfaceAxis: XZ
+      delays:
+      - 0.3
+      - 0.3
+      - 0.3
+      - 0.3
+- type: cmu3DModel
+  id: CMU3DPlanetSmokeWest
+  label: Smoke source 3
+  status: draft
+  referencePrototype: RMCFogWallPermanent
+  sourcePrototypes: []
+  referenceRsi: _RMC14/Effects/fog.rsi
+  referenceState: smoke
+  referenceDirection: 3
+  sourceDirections: 4
+  sourceSpriteOffset: 0,0
+  sourceSpriteRotates: true
+  directionalModels: *id001
+  parts:
+  - label: smoke reference plane
+    min: -0.5, -0.001, 0
+    max: 0.5, 0.001, 1
+    color: '#FFFFFF'
+    surface: CMU3DPlanetOutdoorSurface33350
+    surfaceAxis: XZ
+  spriteStates:
+    smoke:
+      frames:
+      - parts:
+        - label: smoke reference plane
+          min: -0.5, -0.001, 0
+          max: 0.5, 0.001, 1
+          color: '#FFFFFF'
+          surface: CMU3DPlanetOutdoorSurface33350
+          surfaceAxis: XZ
+      - parts:
+        - label: smoke reference plane
+          min: -0.5, -0.001, 0
+          max: 0.5, 0.001, 1
+          color: '#FFFFFF'
+          surface: CMU3DPlanetOutdoorSurface33351
+          surfaceAxis: XZ
+      - parts:
+        - label: smoke reference plane
+          min: -0.5, -0.001, 0
+          max: 0.5, 0.001, 1
+          color: '#FFFFFF'
+          surface: CMU3DPlanetOutdoorSurface33352
+          surfaceAxis: XZ
+      - parts:
+        - label: smoke reference plane
+          min: -0.5, -0.001, 0
+          max: 0.5, 0.001, 1
+          color: '#FFFFFF'
+          surface: CMU3DPlanetOutdoorSurface33351
+          surfaceAxis: XZ
+      delays:
+      - 0.3
+      - 0.3
+      - 0.3
+      - 0.3
+- type: cmu3DModel
+  id: CMU3DPlanetSavedSpiderling
+  label: Saved spiderling
+  status: draft
+  referencePrototype: SpiderWeb
+  sourcePrototypes: []
+  referenceRsi: _RMC14/Effects/effects.rsi
+  referenceState: spiderling
+  referenceTint: '#FFFFFFDD'
+  bakedSpriteTint: '#FFFFFFDD'
+  parts:
+  - label: spiderling footprint
+    min: -0.5, -0.5, 0.012
+    max: 0.5, 0.5, 0.013
+    color: '#FFFFFFDD'
+    surface: CMU3DPlanetOutdoorSurface33353
+    surfaceAxis: XY
+- type: cmu3DModel
+  id: CMU3DPlanetChasm
+  label: Source chasm rim
+  status: draft
+  sourcePrototypes:
+  - FloorChasmEntity
+  referencePrototype: FloorChasmEntity
+  referenceRsi: Tiles/TileEntities/chasm.rsi
+  referenceState: full
+  parts:
+  - label: chasm rim 0
+    min: 0, -0.5, 0.01
+    max: 0.5, 0, 0.011
+    color: '#FFFFFF'
+    surface: CMU3DPlanetOutdoorSurface33354
+    surfaceAxis: XY
+  - label: chasm rim 2
+    min: 0, 0, 0.01
+    max: 0.5, 0.5, 0.011
+    color: '#FFFFFF'
+    surface: CMU3DPlanetOutdoorSurface33356
+    surfaceAxis: XY
+  - label: chasm rim 1
+    min: -0.5, 0, 0.01
+    max: 0, 0.5, 0.011
+    color: '#FFFFFF'
+    surface: CMU3DPlanetOutdoorSurface33355
+    surfaceAxis: XY
+  - label: chasm rim 3
+    min: -0.5, -0.5, 0.01
+    max: 0, 0, 0.011
+    color: '#FFFFFF'
+    surface: CMU3DPlanetOutdoorSurface33357
+    surfaceAxis: XY
+  cornerSurfaces:
+  - CMU3DPlanetOutdoorSurface33354
+  - CMU3DPlanetOutdoorSurface33355
+  - CMU3DPlanetOutdoorSurface33356
+  - CMU3DPlanetOutdoorSurface33357
+  - CMU3DPlanetOutdoorSurface33358
+  - CMU3DPlanetOutdoorSurface33359
+  - CMU3DPlanetOutdoorSurface33360
+  - CMU3DPlanetOutdoorSurface33361
+  - CMU3DPlanetOutdoorSurface33354
+  - CMU3DPlanetOutdoorSurface33355
+  - CMU3DPlanetOutdoorSurface33356
+  - CMU3DPlanetOutdoorSurface33357
+  - CMU3DPlanetOutdoorSurface33362
+  - CMU3DPlanetOutdoorSurface33363
+  - CMU3DPlanetOutdoorSurface33364
+  - CMU3DPlanetOutdoorSurface33365
+  - CMU3DPlanetOutdoorSurface33366
+  - CMU3DPlanetOutdoorSurface33367
+  - CMU3DPlanetOutdoorSurface33368
+  - CMU3DPlanetOutdoorSurface33369
+  - CMU3DPlanetOutdoorSurface33370
+  - CMU3DPlanetOutdoorSurface33371
+  - CMU3DPlanetOutdoorSurface33372
+  - CMU3DPlanetOutdoorSurface33370
+  - CMU3DPlanetOutdoorSurface33373
+  - CMU3DPlanetOutdoorSurface33374
+  - CMU3DPlanetOutdoorSurface33375
+  - CMU3DPlanetOutdoorSurface33376
+  - CMU3DPlanetOutdoorSurface33370
+  - CMU3DPlanetOutdoorSurface33370
+  - CMU3DPlanetOutdoorSurface33370
+  - CMU3DPlanetOutdoorSurface33370
+- type: cmu3DModel
+  id: CMU3DPlanetDecalFlowersbr1
+  label: Flowersbr1
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: DecalSpawnerFlowers
+  referenceRsi: Decals/Flora/flora_flowers.rsi
+  referenceState: flowersbr1
+  parts:
+  - label: flora decal
+    min: -0.5, -0.5, 0.015
+    max: 0.5, 0.5, 0.016
+    color: '#FFFFFF'
+    surface: CMU3DPlanetOutdoorSurface33377
+    surfaceAxis: XY
+- type: cmu3DModel
+  id: CMU3DPlanetDecalFlowersbr2
+  label: Flowersbr2
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: DecalSpawnerFlowers
+  referenceRsi: Decals/Flora/flora_flowers.rsi
+  referenceState: flowersbr2
+  parts:
+  - label: flora decal
+    min: -0.5, -0.5, 0.015
+    max: 0.5, 0.5, 0.016
+    color: '#FFFFFF'
+    surface: CMU3DPlanetOutdoorSurface33378
+    surfaceAxis: XY
+- type: cmu3DModel
+  id: CMU3DPlanetDecalFlowersbr3
+  label: Flowersbr3
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: DecalSpawnerFlowers
+  referenceRsi: Decals/Flora/flora_flowers.rsi
+  referenceState: flowersbr3
+  parts:
+  - label: flora decal
+    min: -0.5, -0.5, 0.015
+    max: 0.5, 0.5, 0.016
+    color: '#FFFFFF'
+    surface: CMU3DPlanetOutdoorSurface33379
+    surfaceAxis: XY
+- type: cmu3DModel
+  id: CMU3DPlanetDecalFlowerspv1
+  label: Flowerspv1
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: DecalSpawnerFlowers
+  referenceRsi: Decals/Flora/flora_flowers.rsi
+  referenceState: flowerspv1
+  parts:
+  - label: flora decal
+    min: -0.5, -0.5, 0.015
+    max: 0.5, 0.5, 0.016
+    color: '#FFFFFF'
+    surface: CMU3DPlanetOutdoorSurface33380
+    surfaceAxis: XY
+- type: cmu3DModel
+  id: CMU3DPlanetDecalFlowerspv2
+  label: Flowerspv2
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: DecalSpawnerFlowers
+  referenceRsi: Decals/Flora/flora_flowers.rsi
+  referenceState: flowerspv2
+  parts:
+  - label: flora decal
+    min: -0.5, -0.5, 0.015
+    max: 0.5, 0.5, 0.016
+    color: '#FFFFFF'
+    surface: CMU3DPlanetOutdoorSurface33381
+    surfaceAxis: XY
+- type: cmu3DModel
+  id: CMU3DPlanetDecalFlowerspv3
+  label: Flowerspv3
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: DecalSpawnerFlowers
+  referenceRsi: Decals/Flora/flora_flowers.rsi
+  referenceState: flowerspv3
+  parts:
+  - label: flora decal
+    min: -0.5, -0.5, 0.015
+    max: 0.5, 0.5, 0.016
+    color: '#FFFFFF'
+    surface: CMU3DPlanetOutdoorSurface33382
+    surfaceAxis: XY
+- type: cmu3DModel
+  id: CMU3DPlanetDecalFlowersy1
+  label: Flowersy1
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: DecalSpawnerFlowers
+  referenceRsi: Decals/Flora/flora_flowers.rsi
+  referenceState: flowersy1
+  parts:
+  - label: flora decal
+    min: -0.5, -0.5, 0.015
+    max: 0.5, 0.5, 0.016
+    color: '#FFFFFF'
+    surface: CMU3DPlanetOutdoorSurface33383
+    surfaceAxis: XY
+- type: cmu3DModel
+  id: CMU3DPlanetDecalFlowersy2
+  label: Flowersy2
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: DecalSpawnerFlowers
+  referenceRsi: Decals/Flora/flora_flowers.rsi
+  referenceState: flowersy2
+  parts:
+  - label: flora decal
+    min: -0.5, -0.5, 0.015
+    max: 0.5, 0.5, 0.016
+    color: '#FFFFFF'
+    surface: CMU3DPlanetOutdoorSurface33384
+    surfaceAxis: XY
+- type: cmu3DModel
+  id: CMU3DPlanetDecalFlowersy3
+  label: Flowersy3
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: DecalSpawnerFlowers
+  referenceRsi: Decals/Flora/flora_flowers.rsi
+  referenceState: flowersy3
+  parts:
+  - label: flora decal
+    min: -0.5, -0.5, 0.015
+    max: 0.5, 0.5, 0.016
+    color: '#FFFFFF'
+    surface: CMU3DPlanetOutdoorSurface33385
+    surfaceAxis: XY
+- type: cmu3DModel
+  id: CMU3DPlanetDecalFlowersy4
+  label: Flowersy4
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: DecalSpawnerFlowers
+  referenceRsi: Decals/Flora/flora_flowers.rsi
+  referenceState: flowersy4
+  parts:
+  - label: flora decal
+    min: -0.5, -0.5, 0.015
+    max: 0.5, 0.5, 0.016
+    color: '#FFFFFF'
+    surface: CMU3DPlanetOutdoorSurface33386
+    surfaceAxis: XY
+- type: cmu3DModel
+  id: CMU3DPlanetDecalGrassa1
+  label: Grassa1
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: DecalSpawnerGrassAB
+  referenceRsi: Decals/Flora/flora_grass.rsi
+  referenceState: grassa1
+  parts:
+  - label: flora decal
+    min: -0.5, -0.5, 0.015
+    max: 0.5, 0.5, 0.016
+    color: '#FFFFFF'
+    surface: CMU3DPlanetOutdoorSurface33387
+    surfaceAxis: XY
+- type: cmu3DModel
+  id: CMU3DPlanetDecalGrassa2
+  label: Grassa2
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: DecalSpawnerGrassAB
+  referenceRsi: Decals/Flora/flora_grass.rsi
+  referenceState: grassa2
+  parts:
+  - label: flora decal
+    min: -0.5, -0.5, 0.015
+    max: 0.5, 0.5, 0.016
+    color: '#FFFFFF'
+    surface: CMU3DPlanetOutdoorSurface33388
+    surfaceAxis: XY
+- type: cmu3DModel
+  id: CMU3DPlanetDecalGrassa3
+  label: Grassa3
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: DecalSpawnerGrassAB
+  referenceRsi: Decals/Flora/flora_grass.rsi
+  referenceState: grassa3
+  parts:
+  - label: flora decal
+    min: -0.5, -0.5, 0.015
+    max: 0.5, 0.5, 0.016
+    color: '#FFFFFF'
+    surface: CMU3DPlanetOutdoorSurface33389
+    surfaceAxis: XY
+- type: cmu3DModel
+  id: CMU3DPlanetDecalGrassa4
+  label: Grassa4
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: DecalSpawnerGrassAB
+  referenceRsi: Decals/Flora/flora_grass.rsi
+  referenceState: grassa4
+  parts:
+  - label: flora decal
+    min: -0.5, -0.5, 0.015
+    max: 0.5, 0.5, 0.016
+    color: '#FFFFFF'
+    surface: CMU3DPlanetOutdoorSurface33390
+    surfaceAxis: XY
+- type: cmu3DModel
+  id: CMU3DPlanetDecalGrassa5
+  label: Grassa5
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: DecalSpawnerGrassAB
+  referenceRsi: Decals/Flora/flora_grass.rsi
+  referenceState: grassa5
+  parts:
+  - label: flora decal
+    min: -0.5, -0.5, 0.015
+    max: 0.5, 0.5, 0.016
+    color: '#FFFFFF'
+    surface: CMU3DPlanetOutdoorSurface33391
+    surfaceAxis: XY
+- type: cmu3DModel
+  id: CMU3DPlanetDecalGrassb1
+  label: Grassb1
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: DecalSpawnerGrassAB
+  referenceRsi: Decals/Flora/flora_grass.rsi
+  referenceState: grassb1
+  parts:
+  - label: flora decal
+    min: -0.5, -0.5, 0.015
+    max: 0.5, 0.5, 0.016
+    color: '#FFFFFF'
+    surface: CMU3DPlanetOutdoorSurface33392
+    surfaceAxis: XY
+- type: cmu3DModel
+  id: CMU3DPlanetDecalGrassb2
+  label: Grassb2
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: DecalSpawnerGrassAB
+  referenceRsi: Decals/Flora/flora_grass.rsi
+  referenceState: grassb2
+  parts:
+  - label: flora decal
+    min: -0.5, -0.5, 0.015
+    max: 0.5, 0.5, 0.016
+    color: '#FFFFFF'
+    surface: CMU3DPlanetOutdoorSurface33393
+    surfaceAxis: XY
+- type: cmu3DModel
+  id: CMU3DPlanetDecalGrassb3
+  label: Grassb3
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: DecalSpawnerGrassAB
+  referenceRsi: Decals/Flora/flora_grass.rsi
+  referenceState: grassb3
+  parts:
+  - label: flora decal
+    min: -0.5, -0.5, 0.015
+    max: 0.5, 0.5, 0.016
+    color: '#FFFFFF'
+    surface: CMU3DPlanetOutdoorSurface33394
+    surfaceAxis: XY
+- type: cmu3DModel
+  id: CMU3DPlanetDecalGrassb4
+  label: Grassb4
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: DecalSpawnerGrassAB
+  referenceRsi: Decals/Flora/flora_grass.rsi
+  referenceState: grassb4
+  parts:
+  - label: flora decal
+    min: -0.5, -0.5, 0.015
+    max: 0.5, 0.5, 0.016
+    color: '#FFFFFF'
+    surface: CMU3DPlanetOutdoorSurface33395
+    surfaceAxis: XY
+- type: cmu3DModel
+  id: CMU3DPlanetDecalGrassb5
+  label: Grassb5
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: DecalSpawnerGrassAB
+  referenceRsi: Decals/Flora/flora_grass.rsi
+  referenceState: grassb5
+  parts:
+  - label: flora decal
+    min: -0.5, -0.5, 0.015
+    max: 0.5, 0.5, 0.016
+    color: '#FFFFFF'
+    surface: CMU3DPlanetOutdoorSurface33396
+    surfaceAxis: XY

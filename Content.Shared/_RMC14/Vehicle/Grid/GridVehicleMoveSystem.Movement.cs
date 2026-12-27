@@ -1,3 +1,4 @@
+using Content.Shared.CMU14.Boats; // CMU14
 using Content.Shared._RMC14.Xenonids.Weeds;
 using System;
 using System.Collections.Generic;
@@ -256,7 +257,9 @@ public sealed partial class GridVehicleMoverSystem : EntitySystem
 
         var profile = GetDriveProfile(uid, mover); // CMU14
         var waterCoords = Transform(uid).Coordinates;
-        if (_rmcMap.HasAnchoredEntityEnumerator<VehicleWaterSlowTileComponent>(waterCoords, out var waterTile) &&
+        // CMU14: boats ignore the land vehicles' water drag.
+        if (!HasComp<BoatComponent>(uid) &&
+            _rmcMap.HasAnchoredEntityEnumerator<VehicleWaterSlowTileComponent>(waterCoords, out var waterTile) &&
             _rmcWater.IsActiveWater(waterTile.Owner, uid) &&
             waterTile.Comp.SpeedFactors.TryGetValue(mover.WeightClass, out var waterFactor) &&
             waterFactor < 1f)
@@ -1385,6 +1388,7 @@ public sealed partial class GridVehicleMoverSystem : EntitySystem
         if (TryComp<VehicleMovementSpeedGearComponent>(uid, out var gear_speed_mod))
             maxSpeed *= gear_speed_mod.GearSpeedMultiplier;
 
+        maxSpeed *= BoatSpeedMultiplier(uid); // CMU14
         maxSpeed *= GetBlackfootAirSpeedMultiplier(uid);
         if (TryGetBlackfootTowTaxiMultiplier(uid, out var taxiMultiplier))
             maxSpeed *= taxiMultiplier.Speed;
@@ -1410,6 +1414,7 @@ public sealed partial class GridVehicleMoverSystem : EntitySystem
         if (TryComp<VehicleMovementSpeedGearComponent>(uid, out var gear_speed_mod))
             maxSpeed *= gear_speed_mod.GearSpeedMultiplier;
 
+        maxSpeed *= BoatSpeedMultiplier(uid); // CMU14
         maxSpeed *= GetBlackfootAirSpeedMultiplier(uid);
         if (TryGetBlackfootTowTaxiMultiplier(uid, out var taxiMultiplier))
             maxSpeed *= taxiMultiplier.Speed;

@@ -1,0 +1,277 @@
+- type: cmu3DModel
+  id: CMU3DPlanetOverlayWater
+  label: Surface water overlay
+  status: draft
+  sourcePrototypes:
+  - CMUOverlayWater
+  referencePrototype: CMUOverlayWater
+  referenceRsi: _RMC14/Tiles/planet/desert_water.rsi
+  referenceState: deep
+  referenceTint: '#FFFFFF33'
+  sourceDirections: 1
+  sourceSpriteOffset: 0,0
+  sourceSpriteRotates: true
+  useEntityRotation: true
+  parts:
+  - label: water surface
+    min: -0.5, -0.5, 0.014
+    max: 0.5, 0.5, 0.018
+    color: '#FFFFFF'
+    surface: CMU3DWaterArtRMCEntityDesertWaterDeep
+    surfaceAxis: XY
+  spriteStates:
+    deep:
+      frames:
+      - parts:
+        - label: water surface
+          min: -0.5, -0.5, 0.014
+          max: 0.5, 0.5, 0.018
+          color: '#FFFFFF'
+          surface: CMU3DWaterArtRMCEntityDesertWaterDeep
+          surfaceAxis: XY
+      - parts:
+        - label: water surface
+          min: -0.5, -0.5, 0.014
+          max: 0.5, 0.5, 0.018
+          color: '#FFFFFF'
+          surface: CMU3DPlanetDeepWaterFrame2
+          surfaceAxis: XY
+      - parts:
+        - label: water surface
+          min: -0.5, -0.5, 0.014
+          max: 0.5, 0.5, 0.018
+          color: '#FFFFFF'
+          surface: CMU3DPlanetDeepWaterFrame3
+          surfaceAxis: XY
+      delays: &id001
+      - 0.3
+      - 0.3
+      - 0.3
+  description: Three original wave frames on a shallow horizontal surface. The source sprite owns the current frame,
+    rotation and tint. Heights are inferred.
+- type: cmu3DModel
+  id: CMU3DPlanetEntityShepDesertWaterDeep
+  label: Shepherd deep river
+  status: draft
+  sourcePrototypes:
+  - CMUEntityShepDesertWaterDeep
+  referencePrototype: CMUEntityShepDesertWaterDeep
+  referenceRsi: _RMC14/Tiles/planet/desert_water.rsi
+  referenceState: deep
+  referenceTint: '#FFFFFF33'
+  sourceDirections: 1
+  sourceSpriteOffset: 0,0
+  sourceSpriteRotates: true
+  useEntityRotation: true
+  parts:
+  - label: water surface
+    min: -0.5, -0.5, 0.008
+    max: 0.5, 0.5, 0.012
+    color: '#FFFFFF'
+    surface: CMU3DWaterArtRMCEntityDesertWaterDeep
+    surfaceAxis: XY
+  spriteStates:
+    deep:
+      frames:
+      - parts:
+        - label: water surface
+          min: -0.5, -0.5, 0.008
+          max: 0.5, 0.5, 0.012
+          color: '#FFFFFF'
+          surface: CMU3DWaterArtRMCEntityDesertWaterDeep
+          surfaceAxis: XY
+      - parts:
+        - label: water surface
+          min: -0.5, -0.5, 0.008
+          max: 0.5, 0.5, 0.012
+          color: '#FFFFFF'
+          surface: CMU3DPlanetDeepWaterFrame2
+          surfaceAxis: XY
+      - parts:
+        - label: water surface
+          min: -0.5, -0.5, 0.008
+          max: 0.5, 0.5, 0.012
+          color: '#FFFFFF'
+          surface: CMU3DPlanetDeepWaterFrame3
+          surfaceAxis: XY
+      delays: *id001
+  description: Three original wave frames on a shallow horizontal surface. The source sprite owns the current frame,
+    rotation and tint. Heights are inferred.
+- type: cmu3DModel
+  id: CMU3DPlanetRMCRiverSorokyne
+  label: Sorokyne river
+  status: draft
+  sourcePrototypes:
+  - RMCRiverSorokyne
+  referencePrototype: RMCRiverSorokyne
+  referenceRsi: _RMC14/Tiles/planet/sorokyne/sorokyne_water.rsi
+  referenceState: seashallow
+  referenceTint: '#FFFFFF'
+  sourceDirections: 1
+  sourceSpriteOffset: 0,0
+  sourceSpriteRotates: true
+  useEntityRotation: true
+  parts:
+  - label: water surface
+    min: -0.5, -0.5, 0.008
+    max: 0.5, 0.5, 0.012
+    color: '#FFFFFF'
+    surface: CMU3DPlanetRiverFrame4086
+    surfaceAxis: XY
+  spriteStates:
+    seashallow:
+      frames:
+      - parts:
+        - label: water surface
+          min: -0.5, -0.5, 0.008
+          max: 0.5, 0.5, 0.012
+          color: '#FFFFFF'
+          surface: CMU3DPlanetRiverFrame4086
+          surfaceAxis: XY
+      - parts:
+        - label: water surface
+          min: -0.5, -0.5, 0.008
+          max: 0.5, 0.5, 0.012
+          color: '#FFFFFF'
+          surface: CMU3DPlanetRiverFrame4087
+          surfaceAxis: XY
+      - parts:
+        - label: water surface
+          min: -0.5, -0.5, 0.008
+          max: 0.5, 0.5, 0.012
+          color: '#FFFFFF'
+          surface: CMU3DPlanetRiverFrame4088
+          surfaceAxis: XY
+      delays:
+      - 0.3
+      - 0.3
+      - 0.3
+  description: Three original wave frames on a shallow horizontal surface. The source sprite owns the current frame,
+    rotation and tint. Heights are inferred.
+- type: cmu3DModel
+  id: CMU3DPlanetRMCFloorShallowWaterEntityRed
+  label: Red shallow water
+  status: draft
+  sourcePrototypes:
+  - RMCFloorShallowWaterEntityRed
+  referencePrototype: RMCFloorShallowWaterEntityRed
+  referenceRsi: _RMC14/Tiles/planet/water.rsi
+  referenceState: seashallow
+  referenceTint: '#995555'
+  sourceDirections: 1
+  sourceSpriteOffset: 0,0
+  sourceSpriteRotates: true
+  useEntityRotation: true
+  parts:
+  - label: water surface
+    min: -0.5, -0.5, 0.008
+    max: 0.5, 0.5, 0.012
+    color: '#FFFFFF'
+    surface: CMU3DWaterArtCMFloorShallowWaterEntity
+    surfaceAxis: XY
+  spriteStates:
+    seashallow:
+      frames:
+      - parts:
+        - label: water surface
+          min: -0.5, -0.5, 0.008
+          max: 0.5, 0.5, 0.012
+          color: '#FFFFFF'
+          surface: CMU3DWaterArtCMFloorShallowWaterEntity
+          surfaceAxis: XY
+      - parts:
+        - label: water surface
+          min: -0.5, -0.5, 0.008
+          max: 0.5, 0.5, 0.012
+          color: '#FFFFFF'
+          surface: CMU3DPlanetRiverFrame4089
+          surfaceAxis: XY
+      - parts:
+        - label: water surface
+          min: -0.5, -0.5, 0.008
+          max: 0.5, 0.5, 0.012
+          color: '#FFFFFF'
+          surface: CMU3DPlanetRiverFrame4090
+          surfaceAxis: XY
+      delays: &id002
+      - 0.3
+      - 0.3
+      - 0.3
+  description: Three original wave frames on a shallow horizontal surface. The source sprite owns the current frame,
+    rotation and tint. Heights are inferred.
+- type: cmu3DModel
+  id: CMU3DPlanetRMCFloorShallowWaterEntityDarkRed
+  label: Dark red shallow water
+  status: draft
+  sourcePrototypes:
+  - RMCFloorShallowWaterEntityDarkRed
+  referencePrototype: RMCFloorShallowWaterEntityDarkRed
+  referenceRsi: _RMC14/Tiles/planet/water.rsi
+  referenceState: seashallow
+  referenceTint: '#990000'
+  sourceDirections: 1
+  sourceSpriteOffset: 0,0
+  sourceSpriteRotates: true
+  useEntityRotation: true
+  parts:
+  - label: water surface
+    min: -0.5, -0.5, 0.008
+    max: 0.5, 0.5, 0.012
+    color: '#FFFFFF'
+    surface: CMU3DWaterArtCMFloorShallowWaterEntity
+    surfaceAxis: XY
+  spriteStates:
+    seashallow:
+      frames:
+      - parts:
+        - label: water surface
+          min: -0.5, -0.5, 0.008
+          max: 0.5, 0.5, 0.012
+          color: '#FFFFFF'
+          surface: CMU3DWaterArtCMFloorShallowWaterEntity
+          surfaceAxis: XY
+      - parts:
+        - label: water surface
+          min: -0.5, -0.5, 0.008
+          max: 0.5, 0.5, 0.012
+          color: '#FFFFFF'
+          surface: CMU3DPlanetRiverFrame4089
+          surfaceAxis: XY
+      - parts:
+        - label: water surface
+          min: -0.5, -0.5, 0.008
+          max: 0.5, 0.5, 0.012
+          color: '#FFFFFF'
+          surface: CMU3DPlanetRiverFrame4090
+          surfaceAxis: XY
+      delays: *id002
+  description: Three original wave frames on a shallow horizontal surface. The source sprite owns the current frame,
+    rotation and tint. Heights are inferred.
+- type: cmu3DSurface
+  id: CMU3DPlanetDeepWaterFrame2
+  atlasIndex: 4094
+  texture: /Textures/CMU14/ThreeD/PlanetDeepWater/CMU3DPlanetDeepWaterFrame2.png
+- type: cmu3DSurface
+  id: CMU3DPlanetDeepWaterFrame3
+  atlasIndex: 4095
+  texture: /Textures/CMU14/ThreeD/PlanetDeepWater/CMU3DPlanetDeepWaterFrame3.png
+- type: cmu3DSurface
+  id: CMU3DPlanetRiverFrame4086
+  atlasIndex: 4086
+  texture: /Textures/CMU14/ThreeD/PlanetDeepWater/CMU3DPlanetRiverFrame4086.png
+- type: cmu3DSurface
+  id: CMU3DPlanetRiverFrame4087
+  atlasIndex: 4087
+  texture: /Textures/CMU14/ThreeD/PlanetDeepWater/CMU3DPlanetRiverFrame4087.png
+- type: cmu3DSurface
+  id: CMU3DPlanetRiverFrame4088
+  atlasIndex: 4088
+  texture: /Textures/CMU14/ThreeD/PlanetDeepWater/CMU3DPlanetRiverFrame4088.png
+- type: cmu3DSurface
+  id: CMU3DPlanetRiverFrame4089
+  atlasIndex: 4089
+  texture: /Textures/CMU14/ThreeD/PlanetDeepWater/CMU3DPlanetRiverFrame4089.png
+- type: cmu3DSurface
+  id: CMU3DPlanetRiverFrame4090
+  atlasIndex: 4090
+  texture: /Textures/CMU14/ThreeD/PlanetDeepWater/CMU3DPlanetRiverFrame4090.png

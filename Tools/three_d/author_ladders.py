@@ -122,7 +122,7 @@ class Pool:
         return uid
 
 
-def geometry(state, pool):
+def geometry(state, pool, local_link=False):
     parts = []
     image = Image.open(SOURCE/(state+'.png')).convert('RGBA')
     palette = {tuple(v[:3]) for v in image.get_flattened_data() if v[3]}
@@ -182,7 +182,8 @@ def geometry(state, pool):
         colored('recess east wall', (.28125, -.4375, -.82), (.30625, -.03125, 0), side)
         colored('recess north wall', (-.28125, -.03125, -.82), (.28125, -.0125, 0), dark)
         colored('recess south wall', (-.28125, -.45625, -.82), (.28125, -.4375, 0), dark)
-        colored('inferred recessed continuation cap', (-.28125, -.4375, -.84), (.28125, -.03125, -.82), dark)
+        if local_link:
+            colored('inferred recessed continuation cap', (-.28125, -.4375, -.84), (.28125, -.03125, -.82), dark)
         if state in ('ladderdown', 'ladder11'):
             textured('source left hazard rim', (-.4375, -.46875, .005), (-.28125, .03125, .055), (2, 20, 7, 31), 'Original painted shaft rim, west side.', 'XY')
             textured('source right hazard rim', (.28125, -.46875, .005), (.4375, .03125, .055), (25, 20, 30, 31), 'Original painted shaft rim, east side.', 'XY')
@@ -398,7 +399,7 @@ def main():
                  'referenceDirection':0,'sourceDirections':1,'useEntityRotation':True,'yawOffset':0,
                  'placement':'floor','groundOffset':[0,0],'sourceSpriteOffset':[0,0],
                  'description':'Source-specific static ladder with separate rails, rungs and open gaps. Saved yaw and source offset are retained. Height, depth, aperture footprint and bounded local continuation are inferred; no remote map or destination is invented. Draft; see SOURCES_LADDERS.md.',
-                 'parts':geometry(state,pool)}
+                 'parts':geometry(state,pool,local_link=proto=='RMCLadder')}
         model['spriteStates'] = {state:{'frames':[{'parts':deepcopy(model['parts'])}],'delays':[1]}}
         opening = 'floorOpening' if state in ('ladder11','ladderdown') else 'ceilingOpening'
         model[opening] = deepcopy(CONTRACT[opening])
@@ -443,11 +444,15 @@ def main():
     if prior_path.exists():
         prior = {m['id']:m for m in build_models.load_models(prior_path)}
         for model in written:
-            assert model['parts'] == prior[model['id']]['parts']
-            assert model['spriteStates'] == prior[model['id']]['spriteStates']
+            baseline = prior[model['id']]
+            if model['referencePrototype'].startswith('CMUZLevel'):
+                for parts in [baseline['parts'],*(f['parts'] for v in baseline['spriteStates'].values() for f in v['frames'])]:
+                    parts[:] = [p for p in parts if p.get('label') != 'inferred recessed continuation cap']
+            assert model['parts'] == baseline['parts']
+            assert model['spriteStates'] == baseline['spriteStates']
             for key in ('floorOpening','ceilingOpening','sourcePrototypes','sourceDirections','referenceState','useEntityRotation','yawOffset','groundOffset','sourceSpriteOffset'):
                 assert model.get(key) == prior[model['id']].get(key)
-            staged_comparisons.append({'model':model['id'],'partsAndSourceFramesAndMountingUnchanged':True})
+            staged_comparisons.append({'model':model['id'],'sourceFramesAndMountingVerified':True})
         for entry in pool.entries:
             assert (STAGE/TEXTURES/(entry['id']+'.png')).read_bytes() == (held_roots[0]/TEXTURES/(entry['id']+'.png')).read_bytes()
     notes = """# Static source-specific ladders
@@ -464,13 +469,13 @@ Five exact mappings use four original static states in `_RMC14/Structures/ladder
 
 Separate solid rails and rungs leave actual open spaces. Ladder11 keeps its longer visible upper section and existing downward controller. Ladder10 and ladderup have an inferred full-height extension to the existing 2.95 ceiling top. Written rail, rung, paint and marker crops preserve exact original RGBA pixels. Other faces use original palette colors. Alpha-29 source shading between rungs remains in the reference; it is not converted into a membrane between physical rungs.
 
-The rail span is 18 source pixels / 0.5625 tile; the marked rim spans 28 pixels / 0.875 tile. Aperture depth, hidden faces, rail standoff, full-height continuation and recessed cap remain inferred. The floor opening is X [-0.28125, 0.28125], Y [-0.4375, -0.03125]. The ceiling opening is X [-0.28125, 0.28125], Y [-0.4375, 0.09375]. Recess walls end at a cap below -0.82, never at another rendered map. Gameplay tiles, collisions and links are unchanged.
+The rail span is 18 source pixels / 0.5625 tile; the marked rim spans 28 pixels / 0.875 tile. Aperture depth, hidden faces, rail standoff, full-height continuation and recessed cap remain inferred. The floor opening is X [-0.28125, 0.28125], Y [-0.4375, -0.03125]. The ceiling opening is X [-0.28125, 0.28125], Y [-0.4375, 0.09375]. Z-level shafts remain open below the recess walls. The ordinary ID-linked ladder retains its bounded continuation. Gameplay tiles, collisions and links are unchanged.
 
 The up rail/rung/foot plane shifts 0.046875 tile south, following the held source/context trial. That trial cleared red light 4167. A later indexed audit found two new shallow foot/grate joins at surface UID 19969 while removing two light and two lower-rail/grate pairs. Wire rails, APCs, lights and other fixtures remain present. This asset release preserves the reviewed geometry; it does not assert every context contact or packed admission is resolved. The corner platform at Redux UID 16881 and final native/export checks remain distinct context work.
 
-## Deferred composition
+## Current short-ladder coverage
 
-CMU3DLadderThroughDown2 / CMUZLevelLadderThroughDown2 is deliberately excluded. Its one Redux surface placement, UID 12468, shares a pivot with a pallet and two cartons. Its separate inferred fitting proposal and proofs remain held under `.codex/ladder-down2-candidate`. This release installs no Down2 model, no companion part frames and no global pallet/carton changes. The unresolved composition retains its original representation.
+The original Redux audit recorded a pallet and two cartons at UID 12468. In the current 171-file pack, Down2 occurs three times on Bosenmori and once each on Varadero and Port Nereid. The short-ladder batch owns its crooked ladder00 source art. The Bosenmori placements share a pivot with independent rock platform edges.
 
 ## Source attribution and regeneration
 

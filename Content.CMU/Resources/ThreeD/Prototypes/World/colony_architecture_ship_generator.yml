@@ -1,0 +1,901 @@
+- type: cmu3DModel
+  id: CMU3DShipPortableGenerator
+  label: Portable generator
+  status: draft
+  sourcePrototypes:
+  - PortableGeneratorJrPacman
+  referencePrototype: PortableGeneratorJrPacman
+  referenceRsi: Structures/Power/Generation/portable_generator.rsi
+  referenceState: portgen3
+  sourceDirections: 1
+  sourceSpriteOffset: 0,0
+  parts: &id001
+  - label: Left rail
+    min: -0.315789, -0.295, 0.25
+    max: -0.236842, 0.3, 0.714286
+    color: '#FFFFFF'
+    surface: CMU3DShipGenArte55c74f25b3b13f00928
+    surfaceAxis: XZ
+  - label: Left rail
+    min: -0.289474, -0.295, 0.214286
+    max: -0.236842, 0.3, 0.25
+    color: '#FFFFFF'
+    surface: CMU3DShipGenArt689e15ffa1fd9947e2a1
+    surfaceAxis: XZ
+  - label: Top
+    min: -0.236842, -0.248, 0.428571
+    max: 0.157895, 0.3, 0.678571
+    color: '#FFFFFF'
+    surface: CMU3DShipGenArt0998a694342c42f38b18
+    surfaceAxis: XZ
+  - label: Right rail
+    min: 0.157895, -0.295, 0.678571
+    max: 0.236842, 0.3, 0.714286
+    color: '#FFFFFF'
+    surface: CMU3DShipGenArte309a5ccd6e9c0559394
+    surfaceAxis: XZ
+  - label: Right rail
+    min: 0.157895, -0.295, 0.642857
+    max: 0.263158, 0.3, 0.678571
+    color: '#FFFFFF'
+    surface: CMU3DShipGenArtbbac627285bc4ada543d
+    surfaceAxis: XZ
+  - label: Right rail
+    min: 0.157895, -0.295, 0.214286
+    max: 0.289474, 0.3, 0.642857
+    color: '#FFFFFF'
+    surface: CMU3DShipGenArtd32d48eb99fce96fe407
+    surfaceAxis: XZ
+  - label: Engine
+    min: -0.236842, -0.28, 0.357143
+    max: 0, 0.3, 0.428571
+    color: '#FFFFFF'
+    surface: CMU3DShipGenArt82092bce86880efd8ebf
+    surfaceAxis: XZ
+  - label: Panel
+    min: 0, -0.288, 0.357143
+    max: 0.078947, 0.3, 0.428571
+    color: '#FFFFFF'
+    surface: CMU3DShipGenArt765c7c65947609ff78cd
+    surfaceAxis: XZ
+  - label: Vents
+    min: 0.078947, -0.269, 0.357143
+    max: 0.157895, 0.3, 0.428571
+    color: '#FFFFFF'
+    surface: CMU3DShipGenArt5410acf8467ce039ee1f
+    surfaceAxis: XZ
+  - label: Chassis
+    min: -0.236842, -0.295, 0.214286
+    max: 0.157895, 0.3, 0.357143
+    color: '#FFFFFF'
+    surface: CMU3DShipGenArt2a113d64a4acb0abade0
+    surfaceAxis: XZ
+  - label: Foot
+    min: -0.289474, -0.19, 0.107143
+    max: -0.078947, 0.3, 0.214286
+    color: '#FFFFFF'
+    surface: CMU3DShipGenArt3c40e591fc0c4e5da78e
+    surfaceAxis: XZ
+  - label: Foot
+    min: -0.289474, -0.19, 0.071429
+    max: -0.105263, 0.3, 0.107143
+    color: '#FFFFFF'
+    surface: CMU3DShipGenArt3c021b1d38e866f083c2
+    surfaceAxis: XZ
+  - label: Foot
+    min: -0.236842, -0.19, 0.035714
+    max: -0.131579, 0.3, 0.071429
+    color: '#FFFFFF'
+    surface: CMU3DShipGenArte624865f84afc67e1b8f
+    surfaceAxis: XZ
+  - label: Foot
+    min: -0.210526, -0.19, 0
+    max: -0.157895, 0.3, 0.035714
+    color: '#FFFFFF'
+    surface: CMU3DShipGenArt18b6b0eabb66e6b7156a
+    surfaceAxis: XZ
+  - label: Lower unit
+    min: -0.078947, -0.272, 0.107143
+    max: 0.289474, 0.3, 0.214286
+    color: '#FFFFFF'
+    surface: CMU3DShipGenArtc465e0b948d7e4f4f075
+    surfaceAxis: XZ
+  - label: Lower unit
+    min: -0.078947, -0.272, 0.071429
+    max: 0.263158, 0.3, 0.107143
+    color: '#FFFFFF'
+    surface: CMU3DShipGenArt9e1d5efbf491bb62d73c
+    surfaceAxis: XZ
+  - label: Lower unit
+    min: -0.078947, -0.272, 0.035714
+    max: 0.210526, 0.3, 0.071429
+    color: '#FFFFFF'
+    surface: CMU3DShipGenArtc4e308cfe1d969f6b80b
+    surfaceAxis: XZ
+  - label: Lower unit
+    min: -0.052632, -0.272, 0
+    max: 0.210526, 0.3, 0.035714
+    color: '#FFFFFF'
+    surface: CMU3DShipGenArtefdc37a45b66d9efb834
+    surfaceAxis: XZ
+  spriteStates:
+    portgen3:
+      delays:
+      - 1
+      frames:
+      - parts: *id001
+    portgen3on:
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+      frames:
+      - parts:
+        - label: Left rail
+          min: -0.315789, -0.295, 0.25
+          max: -0.236842, 0.3, 0.714286
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArte55c74f25b3b13f00928
+          surfaceAxis: XZ
+        - label: Left rail
+          min: -0.289474, -0.295, 0.214286
+          max: -0.236842, 0.3, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArt689e15ffa1fd9947e2a1
+          surfaceAxis: XZ
+        - label: Top
+          min: -0.236842, -0.248, 0.428571
+          max: 0.157895, 0.3, 0.678571
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArt0998a694342c42f38b18
+          surfaceAxis: XZ
+        - label: Right rail
+          min: 0.157895, -0.295, 0.678571
+          max: 0.236842, 0.3, 0.714286
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArte309a5ccd6e9c0559394
+          surfaceAxis: XZ
+        - label: Right rail
+          min: 0.157895, -0.295, 0.642857
+          max: 0.263158, 0.3, 0.678571
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArtbbac627285bc4ada543d
+          surfaceAxis: XZ
+        - label: Right rail
+          min: 0.157895, -0.295, 0.214286
+          max: 0.289474, 0.3, 0.642857
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArtd32d48eb99fce96fe407
+          surfaceAxis: XZ
+        - label: Engine
+          min: -0.236842, -0.28, 0.357143
+          max: 0, 0.3, 0.428571
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArt82092bce86880efd8ebf
+          surfaceAxis: XZ
+        - label: Panel
+          min: 0, -0.288, 0.357143
+          max: 0.078947, 0.3, 0.428571
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArt765c7c65947609ff78cd
+          surfaceAxis: XZ
+        - label: Vents
+          min: 0.078947, -0.269, 0.357143
+          max: 0.157895, 0.3, 0.428571
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArt5410acf8467ce039ee1f
+          surfaceAxis: XZ
+        - label: Chassis
+          min: -0.236842, -0.295, 0.214286
+          max: 0.157895, 0.3, 0.357143
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArt2a113d64a4acb0abade0
+          surfaceAxis: XZ
+        - label: Foot
+          min: -0.289474, -0.19, 0.107143
+          max: -0.078947, 0.3, 0.214286
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArt3c40e591fc0c4e5da78e
+          surfaceAxis: XZ
+        - label: Foot
+          min: -0.289474, -0.19, 0.071429
+          max: -0.105263, 0.3, 0.107143
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArt3c021b1d38e866f083c2
+          surfaceAxis: XZ
+        - label: Foot
+          min: -0.236842, -0.19, 0.035714
+          max: -0.131579, 0.3, 0.071429
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArte624865f84afc67e1b8f
+          surfaceAxis: XZ
+        - label: Foot
+          min: -0.210526, -0.19, 0
+          max: -0.157895, 0.3, 0.035714
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArt18b6b0eabb66e6b7156a
+          surfaceAxis: XZ
+        - label: Lower unit
+          min: -0.078947, -0.272, 0.107143
+          max: 0.289474, 0.3, 0.214286
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArtb123c8975569ef780c19
+          surfaceAxis: XZ
+        - label: Lower unit
+          min: -0.078947, -0.272, 0.071429
+          max: 0.263158, 0.3, 0.107143
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArt9e1d5efbf491bb62d73c
+          surfaceAxis: XZ
+        - label: Lower unit
+          min: -0.078947, -0.272, 0.035714
+          max: 0.210526, 0.3, 0.071429
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArtc4e308cfe1d969f6b80b
+          surfaceAxis: XZ
+        - label: Lower unit
+          min: -0.052632, -0.272, 0
+          max: 0.210526, 0.3, 0.035714
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArtefdc37a45b66d9efb834
+          surfaceAxis: XZ
+      - parts:
+        - label: Left rail
+          min: -0.315789, -0.295, 0.25
+          max: -0.236842, 0.3, 0.714286
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArte55c74f25b3b13f00928
+          surfaceAxis: XZ
+        - label: Left rail
+          min: -0.289474, -0.295, 0.214286
+          max: -0.236842, 0.3, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArt689e15ffa1fd9947e2a1
+          surfaceAxis: XZ
+        - label: Top
+          min: -0.236842, -0.248, 0.428571
+          max: 0.157895, 0.3, 0.678571
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArt0998a694342c42f38b18
+          surfaceAxis: XZ
+        - label: Right rail
+          min: 0.157895, -0.295, 0.678571
+          max: 0.236842, 0.3, 0.714286
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArte309a5ccd6e9c0559394
+          surfaceAxis: XZ
+        - label: Right rail
+          min: 0.157895, -0.295, 0.642857
+          max: 0.263158, 0.3, 0.678571
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArtbbac627285bc4ada543d
+          surfaceAxis: XZ
+        - label: Right rail
+          min: 0.157895, -0.295, 0.214286
+          max: 0.289474, 0.3, 0.642857
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArtd32d48eb99fce96fe407
+          surfaceAxis: XZ
+        - label: Engine
+          min: -0.236842, -0.28, 0.357143
+          max: 0, 0.3, 0.428571
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArt82092bce86880efd8ebf
+          surfaceAxis: XZ
+        - label: Panel
+          min: 0, -0.288, 0.357143
+          max: 0.078947, 0.3, 0.428571
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArt765c7c65947609ff78cd
+          surfaceAxis: XZ
+        - label: Vents
+          min: 0.078947, -0.269, 0.357143
+          max: 0.157895, 0.3, 0.428571
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArt5410acf8467ce039ee1f
+          surfaceAxis: XZ
+        - label: Chassis
+          min: -0.236842, -0.295, 0.214286
+          max: 0.157895, 0.3, 0.357143
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArt2a113d64a4acb0abade0
+          surfaceAxis: XZ
+        - label: Foot
+          min: -0.289474, -0.19, 0.107143
+          max: -0.078947, 0.3, 0.214286
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArt3c40e591fc0c4e5da78e
+          surfaceAxis: XZ
+        - label: Foot
+          min: -0.289474, -0.19, 0.071429
+          max: -0.105263, 0.3, 0.107143
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArt3c021b1d38e866f083c2
+          surfaceAxis: XZ
+        - label: Foot
+          min: -0.236842, -0.19, 0.035714
+          max: -0.131579, 0.3, 0.071429
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArte624865f84afc67e1b8f
+          surfaceAxis: XZ
+        - label: Foot
+          min: -0.210526, -0.19, 0
+          max: -0.157895, 0.3, 0.035714
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArt18b6b0eabb66e6b7156a
+          surfaceAxis: XZ
+        - label: Lower unit
+          min: -0.078947, -0.272, 0.107143
+          max: 0.289474, 0.3, 0.214286
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArtb706f2d7f6b410cd2fa9
+          surfaceAxis: XZ
+        - label: Lower unit
+          min: -0.078947, -0.272, 0.071429
+          max: 0.263158, 0.3, 0.107143
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArt9e1d5efbf491bb62d73c
+          surfaceAxis: XZ
+        - label: Lower unit
+          min: -0.078947, -0.272, 0.035714
+          max: 0.210526, 0.3, 0.071429
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArtc4e308cfe1d969f6b80b
+          surfaceAxis: XZ
+        - label: Lower unit
+          min: -0.052632, -0.272, 0
+          max: 0.210526, 0.3, 0.035714
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArtefdc37a45b66d9efb834
+          surfaceAxis: XZ
+      - parts:
+        - label: Left rail
+          min: -0.315789, -0.295, 0.25
+          max: -0.236842, 0.3, 0.714286
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArte55c74f25b3b13f00928
+          surfaceAxis: XZ
+        - label: Left rail
+          min: -0.289474, -0.295, 0.214286
+          max: -0.236842, 0.3, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArt689e15ffa1fd9947e2a1
+          surfaceAxis: XZ
+        - label: Top
+          min: -0.236842, -0.248, 0.428571
+          max: 0.157895, 0.3, 0.678571
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArt0998a694342c42f38b18
+          surfaceAxis: XZ
+        - label: Right rail
+          min: 0.157895, -0.295, 0.678571
+          max: 0.236842, 0.3, 0.714286
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArte309a5ccd6e9c0559394
+          surfaceAxis: XZ
+        - label: Right rail
+          min: 0.157895, -0.295, 0.642857
+          max: 0.263158, 0.3, 0.678571
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArtbbac627285bc4ada543d
+          surfaceAxis: XZ
+        - label: Right rail
+          min: 0.157895, -0.295, 0.214286
+          max: 0.289474, 0.3, 0.642857
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArtd32d48eb99fce96fe407
+          surfaceAxis: XZ
+        - label: Engine
+          min: -0.236842, -0.28, 0.357143
+          max: 0, 0.3, 0.428571
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArt82092bce86880efd8ebf
+          surfaceAxis: XZ
+        - label: Panel
+          min: 0, -0.288, 0.357143
+          max: 0.078947, 0.3, 0.428571
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArt765c7c65947609ff78cd
+          surfaceAxis: XZ
+        - label: Vents
+          min: 0.078947, -0.269, 0.357143
+          max: 0.157895, 0.3, 0.428571
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArt5410acf8467ce039ee1f
+          surfaceAxis: XZ
+        - label: Chassis
+          min: -0.236842, -0.295, 0.214286
+          max: 0.157895, 0.3, 0.357143
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArt2a113d64a4acb0abade0
+          surfaceAxis: XZ
+        - label: Foot
+          min: -0.289474, -0.19, 0.107143
+          max: -0.078947, 0.3, 0.214286
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArt3c40e591fc0c4e5da78e
+          surfaceAxis: XZ
+        - label: Foot
+          min: -0.289474, -0.19, 0.071429
+          max: -0.105263, 0.3, 0.107143
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArt3c021b1d38e866f083c2
+          surfaceAxis: XZ
+        - label: Foot
+          min: -0.236842, -0.19, 0.035714
+          max: -0.131579, 0.3, 0.071429
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArte624865f84afc67e1b8f
+          surfaceAxis: XZ
+        - label: Foot
+          min: -0.210526, -0.19, 0
+          max: -0.157895, 0.3, 0.035714
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArt18b6b0eabb66e6b7156a
+          surfaceAxis: XZ
+        - label: Lower unit
+          min: -0.078947, -0.272, 0.107143
+          max: 0.289474, 0.3, 0.214286
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArtac28a75c95a9dcafd07d
+          surfaceAxis: XZ
+        - label: Lower unit
+          min: -0.078947, -0.272, 0.071429
+          max: 0.263158, 0.3, 0.107143
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArt9e1d5efbf491bb62d73c
+          surfaceAxis: XZ
+        - label: Lower unit
+          min: -0.078947, -0.272, 0.035714
+          max: 0.210526, 0.3, 0.071429
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArtc4e308cfe1d969f6b80b
+          surfaceAxis: XZ
+        - label: Lower unit
+          min: -0.052632, -0.272, 0
+          max: 0.210526, 0.3, 0.035714
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArtefdc37a45b66d9efb834
+          surfaceAxis: XZ
+    portgen3on_unlit:
+      delays:
+      - 0.1
+      - 0.1
+      - 0.1
+      frames:
+      - parts:
+        - label: Left rail
+          min: -0.315789, -0.295, 0.25
+          max: -0.236842, 0.3, 0.714286
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArte55c74f25b3b13f00928
+          surfaceAxis: XZ
+        - label: Left rail
+          min: -0.289474, -0.295, 0.214286
+          max: -0.236842, 0.3, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArt689e15ffa1fd9947e2a1
+          surfaceAxis: XZ
+        - label: Top
+          min: -0.236842, -0.248, 0.428571
+          max: 0.157895, 0.3, 0.678571
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArt0998a694342c42f38b18
+          surfaceAxis: XZ
+        - label: Right rail
+          min: 0.157895, -0.295, 0.678571
+          max: 0.236842, 0.3, 0.714286
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArte309a5ccd6e9c0559394
+          surfaceAxis: XZ
+        - label: Right rail
+          min: 0.157895, -0.295, 0.642857
+          max: 0.263158, 0.3, 0.678571
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArtbbac627285bc4ada543d
+          surfaceAxis: XZ
+        - label: Right rail
+          min: 0.157895, -0.295, 0.214286
+          max: 0.289474, 0.3, 0.642857
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArtd32d48eb99fce96fe407
+          surfaceAxis: XZ
+        - label: Engine
+          min: -0.236842, -0.28, 0.357143
+          max: 0, 0.3, 0.428571
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArt82092bce86880efd8ebf
+          surfaceAxis: XZ
+        - label: Panel
+          min: 0, -0.288, 0.357143
+          max: 0.078947, 0.3, 0.428571
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArt765c7c65947609ff78cd
+          surfaceAxis: XZ
+        - label: Vents
+          min: 0.078947, -0.269, 0.357143
+          max: 0.157895, 0.3, 0.428571
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArt5410acf8467ce039ee1f
+          surfaceAxis: XZ
+        - label: Chassis
+          min: -0.236842, -0.295, 0.214286
+          max: 0.157895, 0.3, 0.357143
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArt2a113d64a4acb0abade0
+          surfaceAxis: XZ
+        - label: Foot
+          min: -0.289474, -0.19, 0.107143
+          max: -0.078947, 0.3, 0.214286
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArt3c40e591fc0c4e5da78e
+          surfaceAxis: XZ
+        - label: Foot
+          min: -0.289474, -0.19, 0.071429
+          max: -0.105263, 0.3, 0.107143
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArt3c021b1d38e866f083c2
+          surfaceAxis: XZ
+        - label: Foot
+          min: -0.236842, -0.19, 0.035714
+          max: -0.131579, 0.3, 0.071429
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArte624865f84afc67e1b8f
+          surfaceAxis: XZ
+        - label: Foot
+          min: -0.210526, -0.19, 0
+          max: -0.157895, 0.3, 0.035714
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArt18b6b0eabb66e6b7156a
+          surfaceAxis: XZ
+        - label: Lower unit
+          min: -0.078947, -0.272, 0.107143
+          max: 0.289474, 0.3, 0.214286
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArtb123c8975569ef780c19
+          surfaceAxis: XZ
+        - label: Lower unit
+          min: -0.078947, -0.272, 0.071429
+          max: 0.263158, 0.3, 0.107143
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArt9e1d5efbf491bb62d73c
+          surfaceAxis: XZ
+        - label: Lower unit
+          min: -0.078947, -0.272, 0.035714
+          max: 0.210526, 0.3, 0.071429
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArtc4e308cfe1d969f6b80b
+          surfaceAxis: XZ
+        - label: Lower unit
+          min: -0.052632, -0.272, 0
+          max: 0.210526, 0.3, 0.035714
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArtefdc37a45b66d9efb834
+          surfaceAxis: XZ
+      - parts:
+        - label: Left rail
+          min: -0.315789, -0.295, 0.25
+          max: -0.236842, 0.3, 0.714286
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArte55c74f25b3b13f00928
+          surfaceAxis: XZ
+        - label: Left rail
+          min: -0.289474, -0.295, 0.214286
+          max: -0.236842, 0.3, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArt689e15ffa1fd9947e2a1
+          surfaceAxis: XZ
+        - label: Top
+          min: -0.236842, -0.248, 0.428571
+          max: 0.157895, 0.3, 0.678571
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArt0998a694342c42f38b18
+          surfaceAxis: XZ
+        - label: Right rail
+          min: 0.157895, -0.295, 0.678571
+          max: 0.236842, 0.3, 0.714286
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArte309a5ccd6e9c0559394
+          surfaceAxis: XZ
+        - label: Right rail
+          min: 0.157895, -0.295, 0.642857
+          max: 0.263158, 0.3, 0.678571
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArtbbac627285bc4ada543d
+          surfaceAxis: XZ
+        - label: Right rail
+          min: 0.157895, -0.295, 0.214286
+          max: 0.289474, 0.3, 0.642857
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArtd32d48eb99fce96fe407
+          surfaceAxis: XZ
+        - label: Engine
+          min: -0.236842, -0.28, 0.357143
+          max: 0, 0.3, 0.428571
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArt82092bce86880efd8ebf
+          surfaceAxis: XZ
+        - label: Panel
+          min: 0, -0.288, 0.357143
+          max: 0.078947, 0.3, 0.428571
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArt765c7c65947609ff78cd
+          surfaceAxis: XZ
+        - label: Vents
+          min: 0.078947, -0.269, 0.357143
+          max: 0.157895, 0.3, 0.428571
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArt5410acf8467ce039ee1f
+          surfaceAxis: XZ
+        - label: Chassis
+          min: -0.236842, -0.295, 0.214286
+          max: 0.157895, 0.3, 0.357143
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArt2a113d64a4acb0abade0
+          surfaceAxis: XZ
+        - label: Foot
+          min: -0.289474, -0.19, 0.107143
+          max: -0.078947, 0.3, 0.214286
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArt3c40e591fc0c4e5da78e
+          surfaceAxis: XZ
+        - label: Foot
+          min: -0.289474, -0.19, 0.071429
+          max: -0.105263, 0.3, 0.107143
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArt3c021b1d38e866f083c2
+          surfaceAxis: XZ
+        - label: Foot
+          min: -0.236842, -0.19, 0.035714
+          max: -0.131579, 0.3, 0.071429
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArte624865f84afc67e1b8f
+          surfaceAxis: XZ
+        - label: Foot
+          min: -0.210526, -0.19, 0
+          max: -0.157895, 0.3, 0.035714
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArt18b6b0eabb66e6b7156a
+          surfaceAxis: XZ
+        - label: Lower unit
+          min: -0.078947, -0.272, 0.107143
+          max: 0.289474, 0.3, 0.214286
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArtb706f2d7f6b410cd2fa9
+          surfaceAxis: XZ
+        - label: Lower unit
+          min: -0.078947, -0.272, 0.071429
+          max: 0.263158, 0.3, 0.107143
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArt9e1d5efbf491bb62d73c
+          surfaceAxis: XZ
+        - label: Lower unit
+          min: -0.078947, -0.272, 0.035714
+          max: 0.210526, 0.3, 0.071429
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArtc4e308cfe1d969f6b80b
+          surfaceAxis: XZ
+        - label: Lower unit
+          min: -0.052632, -0.272, 0
+          max: 0.210526, 0.3, 0.035714
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArtefdc37a45b66d9efb834
+          surfaceAxis: XZ
+        - label: Lamp
+          min: 0, -0.29, 0.357143
+          max: 0.078947, -0.289, 0.428571
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArt9b84a7bc105d9ab06305
+          surfaceAxis: XZ
+          unshaded: true
+      - parts:
+        - label: Left rail
+          min: -0.315789, -0.295, 0.25
+          max: -0.236842, 0.3, 0.714286
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArte55c74f25b3b13f00928
+          surfaceAxis: XZ
+        - label: Left rail
+          min: -0.289474, -0.295, 0.214286
+          max: -0.236842, 0.3, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArt689e15ffa1fd9947e2a1
+          surfaceAxis: XZ
+        - label: Top
+          min: -0.236842, -0.248, 0.428571
+          max: 0.157895, 0.3, 0.678571
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArt0998a694342c42f38b18
+          surfaceAxis: XZ
+        - label: Right rail
+          min: 0.157895, -0.295, 0.678571
+          max: 0.236842, 0.3, 0.714286
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArte309a5ccd6e9c0559394
+          surfaceAxis: XZ
+        - label: Right rail
+          min: 0.157895, -0.295, 0.642857
+          max: 0.263158, 0.3, 0.678571
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArtbbac627285bc4ada543d
+          surfaceAxis: XZ
+        - label: Right rail
+          min: 0.157895, -0.295, 0.214286
+          max: 0.289474, 0.3, 0.642857
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArtd32d48eb99fce96fe407
+          surfaceAxis: XZ
+        - label: Engine
+          min: -0.236842, -0.28, 0.357143
+          max: 0, 0.3, 0.428571
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArt82092bce86880efd8ebf
+          surfaceAxis: XZ
+        - label: Panel
+          min: 0, -0.288, 0.357143
+          max: 0.078947, 0.3, 0.428571
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArt765c7c65947609ff78cd
+          surfaceAxis: XZ
+        - label: Vents
+          min: 0.078947, -0.269, 0.357143
+          max: 0.157895, 0.3, 0.428571
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArt5410acf8467ce039ee1f
+          surfaceAxis: XZ
+        - label: Chassis
+          min: -0.236842, -0.295, 0.214286
+          max: 0.157895, 0.3, 0.357143
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArt2a113d64a4acb0abade0
+          surfaceAxis: XZ
+        - label: Foot
+          min: -0.289474, -0.19, 0.107143
+          max: -0.078947, 0.3, 0.214286
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArt3c40e591fc0c4e5da78e
+          surfaceAxis: XZ
+        - label: Foot
+          min: -0.289474, -0.19, 0.071429
+          max: -0.105263, 0.3, 0.107143
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArt3c021b1d38e866f083c2
+          surfaceAxis: XZ
+        - label: Foot
+          min: -0.236842, -0.19, 0.035714
+          max: -0.131579, 0.3, 0.071429
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArte624865f84afc67e1b8f
+          surfaceAxis: XZ
+        - label: Foot
+          min: -0.210526, -0.19, 0
+          max: -0.157895, 0.3, 0.035714
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArt18b6b0eabb66e6b7156a
+          surfaceAxis: XZ
+        - label: Lower unit
+          min: -0.078947, -0.272, 0.107143
+          max: 0.289474, 0.3, 0.214286
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArtac28a75c95a9dcafd07d
+          surfaceAxis: XZ
+        - label: Lower unit
+          min: -0.078947, -0.272, 0.071429
+          max: 0.263158, 0.3, 0.107143
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArt9e1d5efbf491bb62d73c
+          surfaceAxis: XZ
+        - label: Lower unit
+          min: -0.078947, -0.272, 0.035714
+          max: 0.210526, 0.3, 0.071429
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArtc4e308cfe1d969f6b80b
+          surfaceAxis: XZ
+        - label: Lower unit
+          min: -0.052632, -0.272, 0
+          max: 0.210526, 0.3, 0.035714
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArtefdc37a45b66d9efb834
+          surfaceAxis: XZ
+        - label: Lamp
+          min: 0, -0.29, 0.357143
+          max: 0.078947, -0.289, 0.428571
+          color: '#FFFFFF'
+          surface: CMU3DShipGenArtc6975a52276972edc485
+          surfaceAxis: XZ
+          unshaded: true
+  placement: floor
+  description: Fixture depth .6 with inferred .714 height. Stock three-frame motor and lamp clocks sampled separately
+    by the live client.
+- type: cmu3DSurface
+  id: CMU3DShipGenArte55c74f25b3b13f00928
+  atlasIndex: 31056
+  texture: /Textures/CMU14/ThreeD/ShipPortableGenerator/CMU3DShipGenArte55c74f25b3b13f00928.png
+- type: cmu3DSurface
+  id: CMU3DShipGenArt689e15ffa1fd9947e2a1
+  atlasIndex: 31057
+  texture: /Textures/CMU14/ThreeD/ShipPortableGenerator/CMU3DShipGenArt689e15ffa1fd9947e2a1.png
+- type: cmu3DSurface
+  id: CMU3DShipGenArt0998a694342c42f38b18
+  atlasIndex: 31058
+  texture: /Textures/CMU14/ThreeD/ShipPortableGenerator/CMU3DShipGenArt0998a694342c42f38b18.png
+- type: cmu3DSurface
+  id: CMU3DShipGenArte309a5ccd6e9c0559394
+  atlasIndex: 31059
+  texture: /Textures/CMU14/ThreeD/ShipPortableGenerator/CMU3DShipGenArte309a5ccd6e9c0559394.png
+- type: cmu3DSurface
+  id: CMU3DShipGenArtbbac627285bc4ada543d
+  atlasIndex: 31060
+  texture: /Textures/CMU14/ThreeD/ShipPortableGenerator/CMU3DShipGenArtbbac627285bc4ada543d.png
+- type: cmu3DSurface
+  id: CMU3DShipGenArtd32d48eb99fce96fe407
+  atlasIndex: 31061
+  texture: /Textures/CMU14/ThreeD/ShipPortableGenerator/CMU3DShipGenArtd32d48eb99fce96fe407.png
+- type: cmu3DSurface
+  id: CMU3DShipGenArt82092bce86880efd8ebf
+  atlasIndex: 31062
+  texture: /Textures/CMU14/ThreeD/ShipPortableGenerator/CMU3DShipGenArt82092bce86880efd8ebf.png
+- type: cmu3DSurface
+  id: CMU3DShipGenArt765c7c65947609ff78cd
+  atlasIndex: 31063
+  texture: /Textures/CMU14/ThreeD/ShipPortableGenerator/CMU3DShipGenArt765c7c65947609ff78cd.png
+- type: cmu3DSurface
+  id: CMU3DShipGenArt5410acf8467ce039ee1f
+  atlasIndex: 31064
+  texture: /Textures/CMU14/ThreeD/ShipPortableGenerator/CMU3DShipGenArt5410acf8467ce039ee1f.png
+- type: cmu3DSurface
+  id: CMU3DShipGenArt2a113d64a4acb0abade0
+  atlasIndex: 31065
+  texture: /Textures/CMU14/ThreeD/ShipPortableGenerator/CMU3DShipGenArt2a113d64a4acb0abade0.png
+- type: cmu3DSurface
+  id: CMU3DShipGenArt3c40e591fc0c4e5da78e
+  atlasIndex: 31066
+  texture: /Textures/CMU14/ThreeD/ShipPortableGenerator/CMU3DShipGenArt3c40e591fc0c4e5da78e.png
+- type: cmu3DSurface
+  id: CMU3DShipGenArt3c021b1d38e866f083c2
+  atlasIndex: 31067
+  texture: /Textures/CMU14/ThreeD/ShipPortableGenerator/CMU3DShipGenArt3c021b1d38e866f083c2.png
+- type: cmu3DSurface
+  id: CMU3DShipGenArte624865f84afc67e1b8f
+  atlasIndex: 31068
+  texture: /Textures/CMU14/ThreeD/ShipPortableGenerator/CMU3DShipGenArte624865f84afc67e1b8f.png
+- type: cmu3DSurface
+  id: CMU3DShipGenArt18b6b0eabb66e6b7156a
+  atlasIndex: 31069
+  texture: /Textures/CMU14/ThreeD/ShipPortableGenerator/CMU3DShipGenArt18b6b0eabb66e6b7156a.png
+- type: cmu3DSurface
+  id: CMU3DShipGenArtc465e0b948d7e4f4f075
+  atlasIndex: 31070
+  texture: /Textures/CMU14/ThreeD/ShipPortableGenerator/CMU3DShipGenArtc465e0b948d7e4f4f075.png
+- type: cmu3DSurface
+  id: CMU3DShipGenArt9e1d5efbf491bb62d73c
+  atlasIndex: 31071
+  texture: /Textures/CMU14/ThreeD/ShipPortableGenerator/CMU3DShipGenArt9e1d5efbf491bb62d73c.png
+- type: cmu3DSurface
+  id: CMU3DShipGenArtc4e308cfe1d969f6b80b
+  atlasIndex: 31072
+  texture: /Textures/CMU14/ThreeD/ShipPortableGenerator/CMU3DShipGenArtc4e308cfe1d969f6b80b.png
+- type: cmu3DSurface
+  id: CMU3DShipGenArtefdc37a45b66d9efb834
+  atlasIndex: 31073
+  texture: /Textures/CMU14/ThreeD/ShipPortableGenerator/CMU3DShipGenArtefdc37a45b66d9efb834.png
+- type: cmu3DSurface
+  id: CMU3DShipGenArtb123c8975569ef780c19
+  atlasIndex: 31074
+  texture: /Textures/CMU14/ThreeD/ShipPortableGenerator/CMU3DShipGenArtb123c8975569ef780c19.png
+- type: cmu3DSurface
+  id: CMU3DShipGenArtb706f2d7f6b410cd2fa9
+  atlasIndex: 31075
+  texture: /Textures/CMU14/ThreeD/ShipPortableGenerator/CMU3DShipGenArtb706f2d7f6b410cd2fa9.png
+- type: cmu3DSurface
+  id: CMU3DShipGenArtac28a75c95a9dcafd07d
+  atlasIndex: 31076
+  texture: /Textures/CMU14/ThreeD/ShipPortableGenerator/CMU3DShipGenArtac28a75c95a9dcafd07d.png
+- type: cmu3DSurface
+  id: CMU3DShipGenArt9b84a7bc105d9ab06305
+  atlasIndex: 31077
+  texture: /Textures/CMU14/ThreeD/ShipPortableGenerator/CMU3DShipGenArt9b84a7bc105d9ab06305.png
+- type: cmu3DSurface
+  id: CMU3DShipGenArtc6975a52276972edc485
+  atlasIndex: 31078
+  texture: /Textures/CMU14/ThreeD/ShipPortableGenerator/CMU3DShipGenArtc6975a52276972edc485.png

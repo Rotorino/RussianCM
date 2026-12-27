@@ -218,7 +218,7 @@ public sealed partial class CmuPanelPreviewSystem : EntitySystem
 
         // Everything about the look comes from the shared helper - the text, the classes and the
         // label colour. Nothing here duplicates it, which is the whole point.
-        CmuReadyToggle.Apply(button, ready);
+        CmuReadyToggle.ApplyLobby(button, true);
 
         return button;
     }

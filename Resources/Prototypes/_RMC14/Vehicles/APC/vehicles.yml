@@ -4,6 +4,12 @@
   name: armored personnel carrier
   description: A rugged armored personnel carrier outfitted for battlefield support.
   components:
+  - type: CMUCinematicEmitter # CMU14
+    profile: CMUVehicleOptics
+    emissionOffset: 0, -2.5 # RuMC edit
+    headlightSpread: 0.9 # RuMC edit
+    headlightForward: 0.3, 0.25 # RuMC edit
+  - type: CMUVehicleHatches # CMU14
   - type: RMCNightVisionVisible # CMU14
     priority: -2
   - type: CMUVehicleBlastPenetration # CMU14: heavy ordnance replicates inside the cabin; grenades can't breach the armour.
@@ -436,6 +442,11 @@
   name: UPP armored personnel carrier
   description: An armored personnel carrier configured for UPP forces.
   components:
+  # RuMC edit start
+  - type: CMUCinematicEmitter
+    headlightSpread: 0.7
+    headlightForward: 0.5, 0.5
+  # RuMC edit end
   - type: HardpointState
   - type: ContainerContainer
     containers:

@@ -3,6 +3,8 @@
   parent: BaseItem
   id: RMCFlashlightBase
   components:
+  - type: CMUCinematicEmitter # CMU14
+    profile: CMUFlashlight
   - type: MeleeWeapon
     wideAnimationRotation: 90
     damage:
@@ -160,6 +162,8 @@
   name: desk lamp
   description: A desk lamp with an adjustable mount.
   components:
+  - type: CMUCinematicEmitter # CMU14
+    profile: CMUDeskLamp
   - type: HandheldLight
     addPrefix: false
   - type: Sprite
@@ -177,7 +181,10 @@
   id: RMCLampGreen
   description: A classic green-shaded desk lamp.
   components:
+  - type: CMUCinematicEmitter # CMU14
+    profile: CMUGreenDeskLamp
   - type: Sprite
+    noRot: true # CMU14: keep the base below the shade on the floor.
     sprite: _RMC14/Objects/Tools/Light/green_lamp.rsi
     layers:
       - state: lampgreen

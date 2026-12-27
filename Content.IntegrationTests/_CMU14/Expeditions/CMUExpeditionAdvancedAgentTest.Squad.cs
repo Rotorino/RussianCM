@@ -4,6 +4,7 @@ using Content.Server.Weapons.Ranged.Systems;
 using Content.Shared.CMU14.Expeditions;
 using Content.Shared.Damage.Components;
 using Content.Shared.Hands.EntitySystems;
+using Content.Shared.Movement.Systems;
 using Robust.Shared.GameObjects;
 
 namespace Content.IntegrationTests._CMU14.Expeditions;
@@ -48,6 +49,9 @@ public sealed partial class CMUExpeditionAdvancedAgentTest
                 // Stray friendly rounds must not turn this coordination scenario into
                 // an injury/medical interruption test. Native lane checks still apply.
                 SEntMan.EnsureComponent<GodmodeComponent>(guards[i]);
+                // Keep the squad at a common running pace even when aiming switches it to walking.
+                // The covering reservation expires after ten seconds, including route detours.
+                Server.System<MovementSpeedModifierSystem>().ChangeBaseSpeed(guards[i], 4.5f, 4.5f, 20);
                 SEntMan.GetComponent<CMUExpeditionAgentComponent>(guards[i]).Squad = twoSquads && i >= 3 ? 2 : 1;
                 Assert.That(Server.System<GunSystem>().TryGetGun(guards[i], out var gun), Is.True);
                 weapons.Add(Stored(guards[i]).Where(SEntMan.HasComponent<Content.Shared.Weapons.Ranged.Components.GunComponent>)

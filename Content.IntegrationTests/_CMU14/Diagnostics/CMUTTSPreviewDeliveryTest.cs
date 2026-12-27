@@ -68,7 +68,7 @@ public sealed class CMUTTSPreviewDeliveryTest : GameTest
         });
         await Client.WaitPost(() =>
         {
-            // Audio decoding is outside this server/network regression's scope.
+            // Capture the event first so both previews can be started in the same tick.
             Client.ResolveDependency<IConfigurationManager>().SetCVar(CCCVars.TTSVolume, 0f);
             Client.System<CMUTTSPreviewProbeSystem>().Events.Clear();
             Client.System<ClientTTSSystem>().RequestPreviewTTS("PUCHKOW");
@@ -81,6 +81,30 @@ public sealed class CMUTTSPreviewDeliveryTest : GameTest
             Assert.That(events, Has.Count.EqualTo(1));
             Assert.That(events[0].Data, Is.EqualTo(audio));
             Assert.That(events[0].SourceUid, Is.Null);
+
+            var cfg = Client.ResolveDependency<IConfigurationManager>();
+            cfg.SetCVar(CCCVars.TTSVolume, 1f);
+            var tts = Client.System<ClientTTSSystem>();
+            const BindingFlags flags = BindingFlags.Instance | BindingFlags.NonPublic;
+            var play = typeof(ClientTTSSystem).GetMethod("OnPlayTTS", flags)!;
+            var streams = (System.Collections.IDictionary) typeof(ClientTTSSystem)
+                .GetField("_streams", flags)!.GetValue(tts)!;
+
+            play.Invoke(tts, new object[] { events[0] });
+            Assert.That(streams.Count, Is.EqualTo(1));
+            play.Invoke(tts, new object[] { events[0] });
+            Assert.That(streams.Count, Is.EqualTo(2), "The replaced preview still owns its buffer until deletion.");
+            // Simulate the replicated change before queued deletions run.
+            typeof(ClientTTSSystem).GetMethod("OnEnabledChanged", flags)!.Invoke(tts, new object[] { false });
+            Assert.That(streams.Count, Is.EqualTo(2), "Disabling TTS must also wait for source disposal.");
+        });
+        await Pair.RunTicksSync(3);
+        await Client.WaitAssertion(() =>
+        {
+            var streams = (System.Collections.IDictionary) typeof(ClientTTSSystem)
+                .GetField("_streams", BindingFlags.Instance | BindingFlags.NonPublic)!
+                .GetValue(Client.System<ClientTTSSystem>())!;
+            Assert.That(streams.Count, Is.Zero);
         });
     }
 }

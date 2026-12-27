@@ -11,10 +11,15 @@ function render(){
     const state=model.referenceState.replace(/(?:1|0|-empty|-broken|-burned)$/,'')+suffix;
     const direction=Number($('facing').value),yaw=[0,Math.PI,Math.PI/2,-Math.PI/2][direction];
     const inside=$('mount').value==='inside',parts=model.poweredLightStates[state].parts;
+    const recessed=inside && direction!==0 && !(direction===2 && state==='ptube1') &&
+        model.referenceRsi?.endsWith('/LightingOffset/light_tube.rsi');
+    const depth=Math.max(...parts.map(p=>-.5-p.min[1]));
+    const relief=recessed && depth>0 ? Math.min(1,1/(512*depth)) : 1;
     const boxes=[],rounded=[],cylinders=[[],[],[]];
     for(const p of parts){
         const low=[...p.min],high=[...p.max];
-        if(inside){low[1]=-1-p.max[1];high[1]=-1-p.min[1];}
+        if(inside){low[1]=-.5-(p.max[1]+.5)*relief;high[1]=-.5-(p.min[1]+.5)*relief;}
+        if(recessed)low[1]=Math.min(low[1],high[1]-1/1024);
         const target=p.shape?.startsWith('Cylinder')?cylinders['XYZ'.indexOf(p.shape.at(-1))]:p.shape==='Ellipsoid'?rounded:boxes;
         appendBox(target,low,high,p.color,[0,0,0],yaw,0);
     }

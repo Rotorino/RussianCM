@@ -104,6 +104,17 @@ public sealed partial class AGhostCommand : LocalizedCommands
 
         var ghost = _entities.SpawnEntity(GameTicker.AdminObserverPrototypeName, coordinates.Value);
 
+        // CMU14 Begin: retain the exact admin observer prototype for mapping and admin tools.
+        var skins = _entities.System<Content.Server._RMC14.DonorGhosts.RMCDonorGhostSystem>();
+        if (skins.TryGetSkin(player.UserId, out var skin) && skin.AdminOnly)
+        {
+            _entities.EnsureComponent<Content.Shared._RMC14.DonorGhosts.RMCDonorGhostSkinComponent>(ghost);
+            var uniform = _entities.EnsureComponent<Content.Shared.CMU14.Ghost.CMUAdminGhostSkinComponent>(ghost);
+            uniform.Skin = skin.ID;
+            _entities.Dirty(ghost, uniform);
+        }
+        // CMU14 End
+
         if (canReturn)
         {
             // TODO: Remove duplication between all this and "GamePreset.OnGhostAttempt()"...

@@ -260,6 +260,15 @@ public abstract partial class SharedXenoParasiteSystem : EntitySystem
 
     private void OnParasiteAttachDoAfterAttempt(Entity<XenoParasiteComponent> ent, ref DoAfterAttemptEvent<AttachParasiteDoAfterEvent> args)
     {
+        // CMU14: a parasite picked up mid-action can't finish self-attaching from the drone's hands.
+        if (args.DoAfter.Args.User == ent.Owner &&
+            _container.TryGetContainingContainer(ent.Owner, out var holder) &&
+            TryComp(holder.Owner, out XenoComponent? xeno) && xeno.Role == LesserDroneRole)
+        {
+            args.Cancel();
+            return;
+        }
+
         if (args.DoAfter.Args.Target is not { } target)
         {
             args.Cancel();
@@ -275,7 +284,9 @@ public abstract partial class SharedXenoParasiteSystem : EntitySystem
         if (args.Cancelled || args.Handled || args.Target == null)
             return;
 
-        if (Infect(ent, args.Target.Value))
+        // CMU14: only a completed manual attachment can give the handler priority.
+        // if (Infect(ent, args.Target.Value))
+        if (Infect(ent, args.Target.Value, attacher: args.User))
             args.Handled = true;
     }
 
@@ -333,6 +344,13 @@ public abstract partial class SharedXenoParasiteSystem : EntitySystem
 
     private void OnParasiteTryPickup(Entity<XenoParasiteComponent> ent, ref GettingPickedUpAttemptEvent args)
     {
+        // CMU14: picking up a parasite must never interrupt a successful latch.
+        if (ent.Comp.InfectedVictim != null && !ent.Comp.FellOff)
+        {
+            args.Cancel();
+            return;
+        }
+
         if (HasComp<OnFireComponent>(args.User))
         {
             _popup.PopupEntity("Touching the parasite while you're on fire would burn it!", ent, args.User, PopupType.MediumCaution);
@@ -538,6 +556,10 @@ public abstract partial class SharedXenoParasiteSystem : EntitySystem
 
     private void OnVictimInfectedRemoved(Entity<VictimInfectedComponent> victim, ref ComponentRemove args)
     {
+        // CMU14: Teardown and replicated state already remove the victim's status components.
+        if (TerminatingOrDeleted(victim.Owner) || _timing.ApplyingState)
+            return;
+
         if (_status.HasStatusEffect(victim, "Unconscious", null))
         {
             _status.TryRemoveStatusEffect(victim, "Unconscious");
@@ -670,7 +692,8 @@ public abstract partial class SharedXenoParasiteSystem : EntitySystem
         return true;
     }
 
-    public bool Infect(Entity<XenoParasiteComponent> parasite, EntityUid victim, bool popup = true, bool force = false)
+    // CMU14: public bool Infect(Entity<XenoParasiteComponent> parasite, EntityUid victim, bool popup = true, bool force = false)
+    public bool Infect(Entity<XenoParasiteComponent> parasite, EntityUid victim, bool popup = true, bool force = false, EntityUid? attacher = null)
     {
         if (!CanInfectPopup(parasite, victim, parasite, popup, force))
             return false;
@@ -725,6 +748,7 @@ public abstract partial class SharedXenoParasiteSystem : EntitySystem
                 : null;
             parasite.Comp.InfectorWantsLarva = false;
             parasite.Comp.InfectorLarvaClaimPending = false;
+            CMUSetDroneInfector(parasite, attacher); // CMU14
         }
 
         parasite.Comp.InfectedVictim = victim;
@@ -833,6 +857,7 @@ public abstract partial class SharedXenoParasiteSystem : EntitySystem
                 var victimComp = EnsureComp<VictimInfectedComponent>(infectedVictim);
                 RefreshIncubationMultipliers((infectedVictim, victimComp)); // CMU14: apply the nest bonus to newly completed infections.
                 victimComp.InfectorUser = para.InfectorUser;
+                victimComp.CMUInfectorDrone = para.CMUInfectorDrone; // CMU14
                 victimComp.InfectorParasite = GetNetEntity(uid); // CMU14: a late dialog reply must survive parasite cleanup.
                 victimComp.InfectorWantsLarva = para.InfectorWantsLarva;
                 victimComp.InfectorLarvaClaimPending = para.InfectorLarvaClaimPending;
@@ -1126,6 +1151,12 @@ public abstract partial class SharedXenoParasiteSystem : EntitySystem
             var larvae = container.ContainedEntities.ToArray();
             foreach (var larva in larvae)
             {
+                // CMU14: the host still bursts normally if its larva is banked.
+                var bank = new CMULarvaBurstEvent();
+                RaiseLocalEvent(larva, ref bank);
+                if (bank.Burrowed)
+                    continue;
+
                 RemCompDeferred<BursterComponent>(larva);
 
                 if (!HasComp<BloodyLarvaComponent>(larva))
@@ -1155,7 +1186,9 @@ public abstract partial class SharedXenoParasiteSystem : EntitySystem
 
             foreach (var larva in larvae)
             {
-                if (!IsIntersectingWall(larva))
+                // CMU14: banked larvae are being removed.
+                // if (!IsIntersectingWall(larva))
+                if (EntityManager.IsQueuedForDeletion(larva) || !IsIntersectingWall(larva))
                     continue;
 
                 var larvaCoords = _transform.GetMoverCoordinates(larva);
@@ -1370,6 +1403,7 @@ public abstract partial class SharedXenoParasiteSystem : EntitySystem
     protected void ClearInfectorUser(Entity<VictimInfectedComponent> victim)
     {
         victim.Comp.InfectorUser = null;
+        victim.Comp.CMUInfectorDrone = null; // CMU14
         victim.Comp.InfectorParasite = null; // CMU14
         victim.Comp.InfectorWantsLarva = false;
         victim.Comp.InfectorLarvaClaimPending = false;

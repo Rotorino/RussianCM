@@ -1,0 +1,222 @@
+- type: cmu3DModel
+  id: CMU3DEdgeCMWindowStrongReinforcedDirectional
+  label: CMWindowStrongReinforcedDirectional edge pane
+  status: draft
+  sourcePrototypes:
+  - CMWindowStrongReinforcedDirectional
+  referencePrototype: CMWindowStrongReinforcedDirectional
+  referenceRsi: _RMC14/Structures/Windows/directional.rsi
+  referenceState: rwindow
+  sourceDirections: 4
+  referenceTint: '#FFFFFF'
+  bakedSpriteTint: '#FFFFFF'
+  useEntityRotation: true
+  parts:
+  - label: source glazing
+    min: -0.5, -0.463, 0.22
+    max: 0.5, -0.407, 2.42
+    color: '#FFFFFFA0'
+    surface: CMU3DEdgePane48ef187e21a226581285
+    surfaceAxis: XZ
+  - label: sill
+    min: -0.5, -0.49, 0
+    max: 0.5, -0.38, 0.22
+    color: '#FFFFFF'
+    surface: CMU3DEdgePanedb14b1314e5829176d9b
+    surfaceAxis: XZ
+  description: Thin pane and sill follow the mounted edge. The original south face
+    or cap supplies the material. Height, frontal opacity and hidden surfaces are
+    inferred.
+- type: cmu3DModel
+  id: CMU3DEdgeWindowReinforcedDirectional
+  label: WindowReinforcedDirectional edge pane
+  status: draft
+  sourcePrototypes:
+  - WindowReinforcedDirectional
+  referencePrototype: WindowReinforcedDirectional
+  referenceRsi: Structures/Windows/directional.rsi
+  referenceState: reinforced_window
+  sourceDirections: 1
+  referenceTint: '#FFFFFF'
+  bakedSpriteTint: '#FFFFFF'
+  useEntityRotation: true
+  parts:
+  - label: source sill
+    min: -0.5, -0.5, 0
+    max: 0.5, -0.28125, 0.15
+    color: '#FFFFFF'
+    surface: CMU3DEdgePanefbdfbcae2f8e6c611816
+    surfaceAxis: XY
+  - label: glass sheet
+    min: -0.49, -0.407625, 0.15
+    max: 0.49, -0.373625, 2.25
+    color: '#649EC270'
+  - label: upper channel
+    min: -0.5, -0.5, 2.25
+    max: 0.5, -0.28125, 2.31
+    color: '#FFFFFF'
+    surface: CMU3DEdgePanefbdfbcae2f8e6c611816
+    surfaceAxis: XY
+  description: Thin pane and sill follow the mounted edge. The original south face
+    or cap supplies the material. Height, frontal opacity and hidden surfaces are
+    inferred.
+- type: cmu3DModel
+  id: CMU3DEdgePlasmaReinforcedWindowDirectional
+  label: PlasmaReinforcedWindowDirectional edge pane
+  status: draft
+  sourcePrototypes:
+  - PlasmaReinforcedWindowDirectional
+  referencePrototype: PlasmaReinforcedWindowDirectional
+  referenceRsi: Structures/Windows/directional.rsi
+  referenceState: plasma_reinforced_window
+  sourceDirections: 1
+  referenceTint: '#FFFFFF'
+  bakedSpriteTint: '#FFFFFF'
+  useEntityRotation: true
+  parts:
+  - label: source sill
+    min: -0.5, -0.5, 0
+    max: 0.5, -0.28125, 0.15
+    color: '#FFFFFF'
+    surface: CMU3DEdgePane088b8f387ea708274632
+    surfaceAxis: XY
+  - label: glass sheet
+    min: -0.49, -0.407625, 0.15
+    max: 0.49, -0.373625, 2.25
+    color: '#CB5AE170'
+  - label: upper channel
+    min: -0.5, -0.5, 2.25
+    max: 0.5, -0.28125, 2.31
+    color: '#FFFFFF'
+    surface: CMU3DEdgePane088b8f387ea708274632
+    surfaceAxis: XY
+  description: Thin pane and sill follow the mounted edge. The original south face
+    or cap supplies the material. Height, frontal opacity and hidden surfaces are
+    inferred.
+- type: cmu3DModel
+  id: CMU3DEdgeCMUWindowUltraDirectionalBlue
+  label: CMUWindowUltraDirectionalBlue edge pane
+  status: draft
+  sourcePrototypes:
+  - CMUWindowUltraDirectionalBlue
+  referencePrototype: CMUWindowUltraDirectionalBlue
+  referenceRsi: _RMC14/Structures/Windows/directional.rsi
+  referenceState: window
+  sourceDirections: 4
+  referenceTint: '#969696'
+  bakedSpriteTint: '#969696'
+  useEntityRotation: true
+  parts:
+  - label: source glazing
+    min: -0.5, -0.463, 0.22
+    max: 0.5, -0.407, 2.42
+    color: '#969696A0'
+    surface: CMU3DEdgePane63137e191fde31ac264b
+    surfaceAxis: XZ
+  - label: sill
+    min: -0.5, -0.49, 0
+    max: 0.5, -0.38, 0.22
+    color: '#969696'
+    surface: CMU3DEdgePane31e0cfe129ce4e68f6dd
+    surfaceAxis: XZ
+  description: Thin pane and sill follow the mounted edge. The original south face
+    or cap supplies the material. Height, frontal opacity and hidden surfaces are
+    inferred.
+- type: cmu3DModel
+  id: CMU3DEdgeWindowFrostedDirectional
+  label: WindowFrostedDirectional edge pane
+  status: draft
+  sourcePrototypes:
+  - WindowFrostedDirectional
+  referencePrototype: WindowFrostedDirectional
+  referenceRsi: Structures/Windows/directional.rsi
+  referenceState: frosted_window
+  sourceDirections: 1
+  referenceTint: '#FFFFFF'
+  bakedSpriteTint: '#FFFFFF'
+  useEntityRotation: true
+  parts:
+  - label: source sill
+    min: -0.5, -0.5, 0
+    max: 0.5, -0.28125, 0.15
+    color: '#FFFFFF'
+    surface: CMU3DEdgePane3e2aad2baba099a5ad0a
+    surfaceAxis: XY
+  - label: glass sheet
+    min: -0.49, -0.407625, 0.15
+    max: 0.49, -0.373625, 2.25
+    color: '#2B313770'
+  - label: upper channel
+    min: -0.5, -0.5, 2.25
+    max: 0.5, -0.28125, 2.31
+    color: '#FFFFFF'
+    surface: CMU3DEdgePane3e2aad2baba099a5ad0a
+    surfaceAxis: XY
+  description: Thin pane and sill follow the mounted edge. The original south face
+    or cap supplies the material. Height, frontal opacity and hidden surfaces are
+    inferred.
+- type: cmu3DModel
+  id: CMU3DEdgeUraniumReinforcedWindowDirectional
+  label: UraniumReinforcedWindowDirectional edge pane
+  status: draft
+  sourcePrototypes:
+  - UraniumReinforcedWindowDirectional
+  referencePrototype: UraniumReinforcedWindowDirectional
+  referenceRsi: Structures/Windows/directional.rsi
+  referenceState: uranium_reinforced_window
+  sourceDirections: 1
+  referenceTint: '#FFFFFF'
+  bakedSpriteTint: '#FFFFFF'
+  useEntityRotation: true
+  parts:
+  - label: source sill
+    min: -0.5, -0.5, 0
+    max: 0.5, -0.28125, 0.15
+    color: '#FFFFFF'
+    surface: CMU3DEdgePane4849b6734af3303f0956
+    surfaceAxis: XY
+  - label: glass sheet
+    min: -0.49, -0.407625, 0.15
+    max: 0.49, -0.373625, 2.25
+    color: '#0FFF2070'
+  - label: upper channel
+    min: -0.5, -0.5, 2.25
+    max: 0.5, -0.28125, 2.31
+    color: '#FFFFFF'
+    surface: CMU3DEdgePane4849b6734af3303f0956
+    surfaceAxis: XY
+  description: Thin pane and sill follow the mounted edge. The original south face
+    or cap supplies the material. Height, frontal opacity and hidden surfaces are
+    inferred.
+- type: cmu3DSurface
+  id: CMU3DEdgePane48ef187e21a226581285
+  atlasIndex: 19700
+  texture: /Textures/CMU14/ThreeD/EdgeWindows/CMU3DEdgePane48ef187e21a226581285.png
+- type: cmu3DSurface
+  id: CMU3DEdgePanedb14b1314e5829176d9b
+  atlasIndex: 19701
+  texture: /Textures/CMU14/ThreeD/EdgeWindows/CMU3DEdgePanedb14b1314e5829176d9b.png
+- type: cmu3DSurface
+  id: CMU3DEdgePanefbdfbcae2f8e6c611816
+  atlasIndex: 19702
+  texture: /Textures/CMU14/ThreeD/EdgeWindows/CMU3DEdgePanefbdfbcae2f8e6c611816.png
+- type: cmu3DSurface
+  id: CMU3DEdgePane088b8f387ea708274632
+  atlasIndex: 19703
+  texture: /Textures/CMU14/ThreeD/EdgeWindows/CMU3DEdgePane088b8f387ea708274632.png
+- type: cmu3DSurface
+  id: CMU3DEdgePane63137e191fde31ac264b
+  atlasIndex: 19704
+  texture: /Textures/CMU14/ThreeD/EdgeWindows/CMU3DEdgePane63137e191fde31ac264b.png
+- type: cmu3DSurface
+  id: CMU3DEdgePane31e0cfe129ce4e68f6dd
+  atlasIndex: 19705
+  texture: /Textures/CMU14/ThreeD/EdgeWindows/CMU3DEdgePane31e0cfe129ce4e68f6dd.png
+- type: cmu3DSurface
+  id: CMU3DEdgePane3e2aad2baba099a5ad0a
+  atlasIndex: 19706
+  texture: /Textures/CMU14/ThreeD/EdgeWindows/CMU3DEdgePane3e2aad2baba099a5ad0a.png
+- type: cmu3DSurface
+  id: CMU3DEdgePane4849b6734af3303f0956
+  atlasIndex: 19707
+  texture: /Textures/CMU14/ThreeD/EdgeWindows/CMU3DEdgePane4849b6734af3303f0956.png

@@ -224,6 +224,15 @@ namespace Content.Client.Examine
             }
 
             AddVerbsToTooltip(totalVerbs);
+
+            // CMU14 Begin: a server reply can replace the rich text after the popup was laid out.
+            // Measure through the panel so wrapping accounts for its padding before placement.
+            vBox.InvalidateMeasure();
+            vBox.Parent!.InvalidateMeasure();
+            _examineTooltipOpen!.InvalidateMeasure();
+            _examineTooltipOpen.Measure(_userInterfaceManager.ModalRoot.Size);
+            _userInterfaceManager.ModalRoot.InvalidateArrange();
+            // CMU14 End
         }
 
         // CMU14: keep the button layout, but bind each refresh to its freshly generated verbs.

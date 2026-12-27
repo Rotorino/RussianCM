@@ -295,15 +295,6 @@ public sealed partial class CMUShipWeaponsSystem : EntitySystem
             return;
         }
 
-        if (!_planet.TryPlanetToCoordinates(ent.Comp.OrbitalCoordinates, out var selected) ||
-            !TryResolveImpact(selected, out var impact) ||
-            !TryGetGroundCoordinates(impact, out var impactCoordinates))
-        {
-            Reject(args.User, "cmu-ship-weapons-invalid-target");
-            return;
-        }
-
-        var profile = _prototypes.Index(weapon);
         Entity<CMUShipWeaponGunComponent> firingGun = default;
         if (_requireGuns && !TryGetFiringGun(ship, weapon, out firingGun))
         {
@@ -311,7 +302,14 @@ public sealed partial class CMUShipWeaponsSystem : EntitySystem
             return;
         }
 
-        StartStrike(selected, weapon, ent.Comp.CMUShipWeaponBearing, false);
+        if (!_planet.TryPlanetToCoordinates(ent.Comp.OrbitalCoordinates, out var selected) ||
+            !StartStrike(selected, weapon, ent.Comp.CMUShipWeaponBearing, false))
+        {
+            Reject(args.User, "cmu-ship-weapons-invalid-target");
+            return;
+        }
+
+        var profile = _prototypes.Index(weapon);
         state.RemainingUses--;
         state.NextLaunch = _timing.CurTime + state.Cooldown;
         if (_requireGuns)
@@ -338,7 +336,8 @@ public sealed partial class CMUShipWeaponsSystem : EntitySystem
     public bool StartStrike(MapCoordinates target, ProtoId<CMUShipWeaponPrototype> weapon, CMUShipWeaponBearing bearing,
         bool instant)
     {
-        if (!TryResolveImpact(target, out var impact) || !TryGetGroundCoordinates(impact, out var impactCoordinates))
+        if (!TryResolveImpact(target, _prototypes.Index(weapon), out var impact) ||
+            !TryGetGroundCoordinates(impact, out var impactCoordinates))
             return false;
 
         var strike = Spawn("CMUShipWeaponStrike", _transform.ToCoordinates(target));
@@ -360,17 +359,25 @@ public sealed partial class CMUShipWeaponsSystem : EntitySystem
         return true;
     }
 
-    private bool TryResolveImpact(MapCoordinates selected, out MapCoordinates impact)
+    private bool TryResolveImpact(MapCoordinates selected, CMUShipWeaponPrototype profile, out MapCoordinates impact)
     {
         impact = default;
         if (!TryGetGroundCoordinates(selected, out _) ||
             !_ordnance.TryResolveImpactColumn(selected, CMUTopDownOrdnanceKind.OrbitalBombardment, out var column) ||
-            column.TerminalImpact is not { } terminal)
+            column.FirstImpact is not { } first)
         {
             return false;
         }
 
-        impact = terminal.Coordinates;
+        // The column is ordered from the sky down. Only a roof breacher can pass a
+        // blocking tile, and only when the impact will actually remove that roof.
+        impact = first.Coordinates;
+        if (profile.BreachesCaveRoofs)
+        {
+            for (var i = 1; i < column.Surfaces.Count && TryGetBreachableRoof(impact, out _); i++)
+                impact = column.Surfaces[i].Coordinates;
+        }
+
         return true;
     }
 
@@ -409,12 +416,13 @@ public sealed partial class CMUShipWeaponsSystem : EntitySystem
         var strikes = EntityQueryEnumerator<CMUShipWeaponStrikeComponent>();
         while (strikes.MoveNext(out var uid, out var strike))
         {
+            var profile = _prototypes.Index(strike.Weapon);
             if (!strike.DirectionalWarned && _timing.CurTime >= strike.DirectionalWarningAt)
             {
                 strike.DirectionalWarned = true;
-                if (TryResolveImpact(_transform.GetMapCoordinates(uid), out var warning))
+                if (TryResolveImpact(_transform.GetMapCoordinates(uid), profile, out var warning))
                 {
-                    _mortar.PopupWarning(warning, Math.Max(30, _prototypes.Index(strike.Weapon).FootprintRadius),
+                    _mortar.PopupWarning(warning, Math.Max(30, profile.FootprintRadius),
                         "cmu-ship-weapons-directional", "cmu-ship-weapons-directional-above", true);
                 }
             }
@@ -423,7 +431,7 @@ public sealed partial class CMUShipWeaponsSystem : EntitySystem
             if (!strike.TravelPlayed && strike.Shot == 0 && _timing.CurTime >= strike.NextShot - TravelSoundLength)
             {
                 strike.TravelPlayed = true;
-                if (TryResolveImpact(_transform.GetMapCoordinates(uid), out var travel))
+                if (TryResolveImpact(_transform.GetMapCoordinates(uid), profile, out var travel))
                 {
                     _audio.PlayPvs(TravelSound, _transform.ToCoordinates(travel), AudioParams.Default.WithMaxDistance(75));
                 }
@@ -432,20 +440,19 @@ public sealed partial class CMUShipWeaponsSystem : EntitySystem
             if (!strike.Warned && _timing.CurTime >= strike.NextShot - TimeSpan.FromSeconds(4))
             {
                 strike.Warned = true;
-                if (TryResolveImpact(_transform.GetMapCoordinates(uid), out var warning))
+                if (TryResolveImpact(_transform.GetMapCoordinates(uid), profile, out var warning))
                     _mortar.PopupWarning(warning, 20, "rmc-ob-warning-three", "rmc-ob-warning-above-three", true);
             }
 
             if (_timing.CurTime < strike.NextShot)
                 continue;
 
-            var profile = _prototypes.Index(strike.Weapon);
             var offset = WalkingOffset(profile, strike.Shot, strike.Bearing);
             if (profile.Spread > 0)
                 offset += _random.NextVector2(profile.Spread);
 
             var target = _transform.GetMapCoordinates(uid).Offset(offset);
-            if (TryResolveImpact(target, out var impact))
+            if (TryResolveImpact(target, profile, out var impact))
                 Impact(uid, profile, impact);
             else
                 Log.Info($"Ship weapon {strike.Weapon} shell {strike.Shot + 1} intercepted or out of bounds at {target}.");

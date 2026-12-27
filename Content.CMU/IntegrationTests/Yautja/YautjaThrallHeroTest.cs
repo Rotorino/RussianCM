@@ -300,8 +300,9 @@ public sealed class YautjaThrallHeroTest
         await pair.CleanReturnAsync();
     }
 
-    [Test]
-    public async Task YautjaHangsACorpseAndAKnifeCutsItDown()
+    [TestCase(false)]
+    [TestCase(true)]
+    public async Task YautjaHangsACorpseAndAKnifeCutsItDown(bool fullyFlayed)
     {
         await using var pair = await PoolManager.GetServerClient();
         var server = pair.Server;
@@ -318,6 +319,13 @@ public sealed class YautjaThrallHeroTest
             // the test grid is one tile, off it there's no ceiling to hang from
             victim = entMan.SpawnEntity("CMMobHuman", map.GridCoords);
             entMan.System<MobStateSystem>().ChangeMobState(victim, MobState.Dead);
+
+            if (fullyFlayed)
+            {
+                var flayed = entMan.EnsureComponent<YautjaFlayedComponent>(victim);
+                flayed.Stage = 3;
+                flayed.NextStage = YautjaFlayingStage.Complete;
+            }
 
             var marineRope = entMan.SpawnEntity("CMUYautjaRope", map.GridCoords);
             Assert.That(hands.TryPickup(marine, marineRope), Is.True);

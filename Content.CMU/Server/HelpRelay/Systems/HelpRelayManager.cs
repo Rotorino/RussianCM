@@ -433,14 +433,17 @@ public sealed class HelpRelayManager : IPostInjectInit
             while (_pending.TryDequeue(out var item))
             {
                 var gen = Volatile.Read(ref _roundGen);
-                var sent = await PostWebhook((item.Url, item.PayloadJson, item.AttachmentJson, item.ThreadId, item.Attempts));
+                var (sent, delay) = await PostWebhook((item.Url, item.PayloadJson, item.AttachmentJson, item.ThreadId, item.Attempts));
 
                 if (!sent && gen == Volatile.Read(ref _roundGen) && item.Attempts < MaxRetries)
                 {
                     _sawmill.Warning($"Help relay post failed, retry {item.Attempts + 1}/{MaxRetries}");
-                    await Task.Delay(RetryDelay);
-                    _pending.Enqueue((item.Source, item.Url, item.PayloadJson, item.AttachmentJson, item.ThreadId, item.Attempts + 1));
-                    continue;
+                    await Task.Delay(delay);
+                    if (gen == Volatile.Read(ref _roundGen))
+                    {
+                        _pending.Enqueue((item.Source, item.Url, item.PayloadJson, item.AttachmentJson, item.ThreadId, item.Attempts + 1));
+                        continue;
+                    }
                 }
 
                 if (!sent)
@@ -459,7 +462,32 @@ public sealed class HelpRelayManager : IPostInjectInit
         }
     }
 
-    private async Task<bool> PostWebhook((string Url, string PayloadJson, string? AttachmentJson, string? ThreadId, int Attempts) item)
+    // A short webhook rate limit should not freeze the entire help queue for 15 seconds.
+    internal static TimeSpan RateLimitDelay(TimeSpan? header, string body)
+    {
+        var seconds = header?.TotalSeconds;
+        if (seconds == null)
+        {
+            try
+            {
+                using var json = JsonDocument.Parse(body);
+                if (json.RootElement.ValueKind == JsonValueKind.Object &&
+                    json.RootElement.TryGetProperty("retry_after", out var field) &&
+                    field.ValueKind == JsonValueKind.Number && field.TryGetDouble(out var value))
+                    seconds = value;
+            }
+            catch (JsonException)
+            {
+                return RetryDelay;
+            }
+        }
+
+        return seconds is >= 0 and <= 86400
+            ? TimeSpan.FromSeconds(Math.Max(PostSpacing.TotalSeconds, seconds.Value))
+            : RetryDelay;
+    }
+
+    private async Task<(bool Sent, TimeSpan Delay)> PostWebhook((string Url, string PayloadJson, string? AttachmentJson, string? ThreadId, int Attempts) item)
     {
         try
         {
@@ -472,15 +500,21 @@ public sealed class HelpRelayManager : IPostInjectInit
             if (!response.IsSuccessStatusCode)
             {
                 var body = await response.Content.ReadAsStringAsync();
+                if (response.StatusCode == HttpStatusCode.TooManyRequests)
+                {
+                    var retry = response.Headers.RetryAfter;
+                    return (false, RateLimitDelay(retry?.Delta ?? (retry?.Date - DateTimeOffset.UtcNow), body));
+                }
+
                 _sawmill.Error($"Help relay webhook failed: {(int) response.StatusCode} {response.StatusCode}\n{body}");
             }
 
-            return response.IsSuccessStatusCode;
+            return (response.IsSuccessStatusCode, RetryDelay);
         }
         catch (Exception e)
         {
             _sawmill.Error($"Help relay webhook error: {e}");
-            return false;
+            return (false, RetryDelay);
         }
     }
 

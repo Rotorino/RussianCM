@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using System.IO;
 using Content.Shared.Administration;
 using Content.Shared.Chat;
-using Content.Shared._RuMC14.Cassette; // RuCM edit
+using Content.Shared._RuMC14.Cassette; // RuMC edit
 using Content.Shared.Eui;
 using Content.Shared.Mapping;
 using Content.Shared.Players;
@@ -50,7 +50,7 @@ public sealed class CMUNetworkMessageBoundsTest
         yield return Case(new MentorMessagesReceivedMsg(), fixedLength: true);
         yield return Case(new RMCExcludedTimersMsg());
         yield return Case(new MappingMapDataMessage(), prefix: b => b.WriteVariableInt32(1));
-        // RuCM edit Start: cassette network messages
+        // RuMC edit Start: cassette network messages
         yield return Case(new RuMCCassetteUploadStartMsg(), prefix: b => b.Write(Guid.Empty.ToByteArray()), suffix: "Title");
         yield return Case(new RuMCCassetteUploadChunkMsg(), prefix: b =>
         {
@@ -63,7 +63,7 @@ public sealed class CMUNetworkMessageBoundsTest
             b.Write(Guid.Empty.ToByteArray());
             b.Write(byte.MaxValue);
         });
-        // RuCM edit End
+        // RuMC edit End
     }
 
     [TestCaseSource(nameof(TruncatedMessages))]
@@ -118,7 +118,7 @@ public sealed class CMUNetworkMessageBoundsTest
         Assert.That(receivedMentors.Messages, Is.EqualTo(mentors.Messages));
         Assert.That(receivedMentors.IsHistory, Is.True);
 
-        // RuCM edit Start: cassette cache round-trip
+        // RuMC edit Start: cassette cache round-trip
         var cache = new RuMCCassetteTrackCacheMsg
         {
             RequestId = Guid.Parse("f5bb8042-a3b2-491e-8161-315c31ab1343"),
@@ -134,10 +134,10 @@ public sealed class CMUNetworkMessageBoundsTest
             Assert.That(receivedCache.RequestId, Is.EqualTo(cache.RequestId));
             Assert.That(receivedCache.TrackIds, Is.EqualTo(cache.TrackIds));
         });
-        // RuCM edit End
+        // RuMC edit End
     }
 
-    // RuCM edit Start: cassette transfer coverage
+    // RuMC edit Start: cassette transfer coverage
     [Test]
     public void CassetteTransferMessagesUseBoundedOrderedUploads()
     {
@@ -179,7 +179,7 @@ public sealed class CMUNetworkMessageBoundsTest
             Assert.That(receivedReady.TrackId, Is.EqualTo(trackId));
         });
     }
-    // RuCM edit End
+    // RuMC edit End
 
     [Test]
     public void ExactLengthPayloadReachesDeserializer()

@@ -12,7 +12,7 @@ def validate(model, validate_model):
             model.get('referenceState') not in ('closed', 'open') or not model.get('referenceRsi') or
             model.get('sourceDirections') != 4 or model.get('placement', 'floor') != 'floor' or
             any(model.get(k) for k in ('doorButtonStates', 'frameAnimations', 'poweredLightStates',
-                                      'barricadeDamageStates', 'directionalModels', 'wallMounted',
+                                      'barricadeDamageStates', 'wallMounted',
                                       'connectToNeighbours', 'cornerSurfaces', 'faceAwayFromWall'))):
         raise ValueError('Door sprite frames require four known states and independent four-direction geometry')
     template = {k: v for k, v in model.items() if k not in FIELDS}
@@ -24,9 +24,8 @@ def validate(model, validate_model):
         frames, delays = definition['frames'], definition['delays']
         if (not isinstance(frames, list) or not 1 <= len(frames) <= 32 or
                 not isinstance(delays, list) or len(delays) != len(frames) or
-                any(type(d) not in (int, float) or not math.isfinite(d) or d <= 0 for d in delays) or
-                state in ('closed', 'open') and len(frames) != 1):
-            raise ValueError('Door frames need matching finite positive delays; stable states have one frame')
+                any(type(d) not in (int, float) or not math.isfinite(d) or d <= 0 for d in delays)):
+            raise ValueError('Door frames need matching finite positive delays')
         parts = []
         for frame in frames:
             if not isinstance(frame, dict) or set(frame) != {'parts'}:
@@ -35,8 +34,8 @@ def validate(model, validate_model):
         checked[state] = {'frames': parts, 'delays': delays}
         if state in durations:
             duration = durations[state]
-            if type(duration) not in (int, float) or not math.isfinite(duration) or duration < sum(delays) - 1e-7:
-                raise ValueError('Door animation duration must include its complete source strip')
+            if type(duration) not in (int, float) or not math.isfinite(duration) or duration <= 0:
+                raise ValueError('Door animation duration must be finite and positive')
     if checked[model['referenceState']]['frames'][0]['parts'] != model['parts']:
         raise ValueError('Default door geometry must match its stable reference frame')
     # Frame-dependent mounting must not move a shutter through its glazing.
@@ -50,11 +49,14 @@ def validate(model, validate_model):
 def timeline(model, state):
     definition = model['doorSpriteStates'][state]
     changes, time = [], 0
+    duration = model['doorAnimationDurations'].get(state, sum(definition['delays']))
     for index, delay in enumerate(definition['delays']):
+        if time >= duration - 1e-7:
+            break
         changes.append({'time': round(time, 7), 'frame': f'{state}:{index}'})
         time += delay
-    changes.append({'time': model['doorAnimationDurations'][state],
-                    'frame': ('open' if state == 'opening' else 'closed') + ':0'})
+    end = {'opening':'open', 'closing':'closed'}.get(state, state)
+    changes.append({'time': duration, 'frame': end + ':0'})
     return changes
 
 
@@ -68,6 +70,8 @@ def model_document(model, build_document):
     clips = [dict(name=state.capitalize(), changes=timeline(model, state),
                   trigger='DoorSystem Base sprite flick, clamped through animation completion',
                   status='draft source-frame geometry; native interaction unverified') for state in ('opening', 'closing')]
+    clips.extend(dict(name=state.title(), changes=timeline(model, state), trigger='Stable Base RSI animation loop')
+                 for state in ('closed','open') if len(model['doorSpriteStates'][state]['frames']) > 1)
     document, binary = build_document({**model, 'parts': parts})
     default = model['referenceState'] + ':0'
     binary = add_clips(document, binary, groups, clips, default)

@@ -102,6 +102,9 @@ public sealed partial class GhostRoleSystem
 
     private bool IsReservedCallIn(ICommonSession player, uint id, bool explicitRequest)
     {
+        if (_ghostRoles.TryGetValue(id, out var role) && ForceCommitments.BlocksRole(player.UserId, role.Owner))
+            return true;
+
         if (_callInChoices.Count == 0)
             return false;
         // Keep the original draw's members for a redraw if its winner disconnects.

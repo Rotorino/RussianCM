@@ -593,6 +593,10 @@ namespace Content.Server.Database.Migrations.Sqlite
                         .HasColumnType("TEXT")
                         .HasColumnName("banning_admin");
 
+                    b.Property<string>("CMUAdminNickname") // CMU14
+                        .HasColumnType("TEXT")
+                        .HasColumnName("cmu_admin_nickname");
+
                     b.Property<int>("ExemptFlags")
                         .HasColumnType("INTEGER")
                         .HasColumnName("exempt_flags");
@@ -1044,6 +1048,187 @@ namespace Content.Server.Database.Migrations.Sqlite
                         .HasDatabaseName("IX_cmu_round_outcomes_selected_threat_id");
 
                     b.ToTable("cmu_round_outcomes", (string)null);
+                });
+
+            modelBuilder.Entity("Content.Server.Database.CommunityPoll", b =>
+                {
+                    b.Property<Guid>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("TEXT")
+                        .HasColumnName("id");
+
+                    b.Property<Guid?>("CreatorId")
+                        .HasColumnType("TEXT")
+                        .HasColumnName("creator_id");
+
+                    b.Property<Guid?>("OperationId")
+                        .HasColumnType("TEXT")
+                        .HasColumnName("operation_id");
+
+                    b.Property<DateTime>("CreatedAt")
+                        .HasColumnType("TEXT")
+                        .HasColumnName("created_at");
+
+                    b.Property<DateTime>("EndsAt")
+                        .HasColumnType("TEXT")
+                        .HasColumnName("ends_at");
+
+                    b.Property<string>("Title")
+                        .IsRequired()
+                        .HasColumnType("TEXT")
+                        .HasColumnName("question");
+
+                    b.HasKey("Id")
+                        .HasName("PK_rumc_community_poll");
+
+                    b.HasIndex("EndsAt");
+
+                    b.HasIndex("CreatorId", "OperationId")
+                        .IsUnique()
+                        .HasDatabaseName("IX_poll_publication");
+
+                    b.ToTable("rumc_community_poll", null, t =>
+                        {
+                            t.HasCheckConstraint("CommunityPollTimes", "ends_at > created_at");
+                        });
+                });
+
+            modelBuilder.Entity("Content.Server.Database.CommunityPollOption", b =>
+                {
+                    b.Property<Guid>("PollId")
+                        .HasColumnType("TEXT")
+                        .HasColumnName("poll_id");
+
+                    b.Property<int>("QuestionId")
+                        .HasColumnType("INTEGER")
+                        .HasColumnName("question_id");
+
+                    b.Property<int>("OptionId")
+                        .HasColumnType("INTEGER")
+                        .HasColumnName("option_id");
+
+                    b.Property<string>("Text")
+                        .IsRequired()
+                        .HasColumnType("TEXT")
+                        .HasColumnName("text");
+
+                    b.HasKey("PollId", "QuestionId", "OptionId")
+                        .HasName("PK_rumc_poll_option");
+
+                    b.ToTable("rumc_poll_option", (string)null);
+                });
+
+            modelBuilder.Entity("Content.Server.Database.CommunityPollQuestion", b =>
+                {
+                    b.Property<Guid>("PollId")
+                        .HasColumnType("TEXT")
+                        .HasColumnName("poll_id");
+
+                    b.Property<int>("QuestionId")
+                        .HasColumnType("INTEGER")
+                        .HasColumnName("question_id");
+
+                    b.Property<bool>("IsRequired")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("INTEGER")
+                        .HasDefaultValue(true)
+                        .HasColumnName("is_required");
+
+                    b.Property<int>("Kind")
+                        .HasColumnType("INTEGER")
+                        .HasColumnName("kind");
+
+                    b.Property<string>("Prompt")
+                        .IsRequired()
+                        .HasColumnType("TEXT")
+                        .HasColumnName("prompt");
+
+                    b.HasKey("PollId", "QuestionId")
+                        .HasName("PK_rumc_poll_question");
+
+                    b.ToTable("rumc_poll_question", (string)null);
+                });
+
+            modelBuilder.Entity("Content.Server.Database.CommunityPollSelection", b =>
+                {
+                    b.Property<Guid>("PollId")
+                        .HasColumnType("TEXT")
+                        .HasColumnName("poll_id");
+
+                    b.Property<Guid>("UserId")
+                        .HasColumnType("TEXT")
+                        .HasColumnName("user_id");
+
+                    b.Property<int>("QuestionId")
+                        .HasColumnType("INTEGER")
+                        .HasColumnName("question_id");
+
+                    b.Property<int>("OptionId")
+                        .HasColumnType("INTEGER")
+                        .HasColumnName("option_id");
+
+                    b.HasKey("PollId", "UserId", "QuestionId", "OptionId")
+                        .HasName("PK_rumc_poll_selection");
+
+                    b.HasIndex("PollId", "QuestionId", "OptionId");
+
+                    b.ToTable("rumc_poll_selection", (string)null);
+                });
+
+            modelBuilder.Entity("Content.Server.Database.CommunityPollText", b =>
+                {
+                    b.Property<Guid>("SortKey")
+                        .HasColumnType("TEXT")
+                        .HasColumnName("sort_key");
+
+                    b.Property<Guid>("PollId")
+                        .HasColumnType("TEXT")
+                        .HasColumnName("poll_id");
+
+                    b.Property<Guid>("UserId")
+                        .HasColumnType("TEXT")
+                        .HasColumnName("user_id");
+
+                    b.Property<int>("QuestionId")
+                        .HasColumnType("INTEGER")
+                        .HasColumnName("question_id");
+
+                    b.Property<string>("Text")
+                        .IsRequired()
+                        .HasColumnType("TEXT")
+                        .HasColumnName("text");
+
+                    b.HasKey("PollId", "UserId", "QuestionId")
+                        .HasName("PK_rumc_poll_text");
+
+                    b.HasIndex("PollId", "QuestionId");
+
+                    b.HasIndex("PollId", "QuestionId", "SortKey")
+                        .HasDatabaseName("IX_poll_text_order");
+
+                    b.ToTable("rumc_poll_text", (string)null);
+                });
+
+            modelBuilder.Entity("Content.Server.Database.CommunityPollVote", b =>
+                {
+                    b.Property<Guid>("PollId")
+                        .HasColumnType("TEXT")
+                        .HasColumnName("poll_id");
+
+                    b.Property<Guid>("UserId")
+                        .HasColumnType("TEXT")
+                        .HasColumnName("user_id");
+
+                    b.Property<DateTime>("VotedAt")
+                        .HasColumnType("TEXT")
+                        .HasColumnName("voted_at");
+
+                    b.HasKey("PollId", "UserId")
+                        .HasName("PK_rumc_poll_ballot");
+
+                    b.HasIndex("UserId");
+
+                    b.ToTable("rumc_poll_ballot", (string)null);
                 });
 
             modelBuilder.Entity("Content.Server.Database.ConnectionLog", b =>
@@ -2434,6 +2619,14 @@ namespace Content.Server.Database.Migrations.Sqlite
                         .HasColumnType("TEXT")
                         .HasColumnName("banning_admin_id");
 
+                    b.Property<string>("CMUUnbanAdminNickname") // CMU14
+                        .HasColumnType("TEXT")
+                        .HasColumnName("cmu_unban_admin_nickname");
+
+                    b.Property<string>("CMUUnbanReason")
+                        .HasColumnType("TEXT")
+                        .HasColumnName("cmu_unban_reason");
+
                     b.Property<DateTime?>("ExpiresAt")
                         .HasColumnType("TEXT")
                         .HasColumnName("expires_at");
@@ -2464,6 +2657,7 @@ namespace Content.Server.Database.Migrations.Sqlite
                         .HasColumnName("type");
 
                     b.Property<DateTime?>("UnbannedAt")
+                        .IsConcurrencyToken() // CMU14
                         .HasColumnType("TEXT")
                         .HasColumnName("unbanned_at");
 
@@ -3029,6 +3223,14 @@ namespace Content.Server.Database.Migrations.Sqlite
                     b.Property<int>("BanId")
                         .HasColumnType("INTEGER")
                         .HasColumnName("ban_id");
+
+                    b.Property<string>("CMUUnbanAdminNickname") // CMU14
+                        .HasColumnType("TEXT")
+                        .HasColumnName("cmu_unban_admin_nickname");
+
+                    b.Property<string>("CMUUnbanReason")
+                        .HasColumnType("TEXT")
+                        .HasColumnName("cmu_unban_reason");
 
                     b.Property<DateTime>("UnbanTime")
                         .HasColumnType("TEXT")
@@ -3657,6 +3859,78 @@ namespace Content.Server.Database.Migrations.Sqlite
                         .HasConstraintName("FK_cmu_round_outcomes_round_round_id");
 
                     b.Navigation("Round");
+                });
+
+            modelBuilder.Entity("Content.Server.Database.CommunityPollOption", b =>
+                {
+                    b.HasOne("Content.Server.Database.CommunityPollQuestion", null)
+                        .WithMany("Options")
+                        .HasForeignKey("PollId", "QuestionId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired()
+                        .HasConstraintName("FK_rumc_poll_option_rumc_poll_question_community_poll_question_temp_id");
+                });
+
+            modelBuilder.Entity("Content.Server.Database.CommunityPollQuestion", b =>
+                {
+                    b.HasOne("Content.Server.Database.CommunityPoll", null)
+                        .WithMany("Questions")
+                        .HasForeignKey("PollId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired()
+                        .HasConstraintName("FK_rumc_poll_question_rumc_community_poll_community_poll_id");
+                });
+
+            modelBuilder.Entity("Content.Server.Database.CommunityPollSelection", b =>
+                {
+                    b.HasOne("Content.Server.Database.CommunityPollVote", null)
+                        .WithMany()
+                        .HasForeignKey("PollId", "UserId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired()
+                        .HasConstraintName("FK_rumc_poll_selection_rumc_poll_ballot_poll_id_user_id");
+
+                    b.HasOne("Content.Server.Database.CommunityPollOption", null)
+                        .WithMany()
+                        .HasForeignKey("PollId", "QuestionId", "OptionId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired()
+                        .HasConstraintName("FK_rumc_poll_selection_rumc_poll_option_poll_id_question_id_option_id");
+                });
+
+            modelBuilder.Entity("Content.Server.Database.CommunityPollText", b =>
+                {
+                    b.HasOne("Content.Server.Database.CommunityPollQuestion", null)
+                        .WithMany()
+                        .HasForeignKey("PollId", "QuestionId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired()
+                        .HasConstraintName("FK_rumc_poll_text_rumc_poll_question_poll_id_question_id");
+
+                    b.HasOne("Content.Server.Database.CommunityPollVote", null)
+                        .WithMany()
+                        .HasForeignKey("PollId", "UserId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired()
+                        .HasConstraintName("FK_rumc_poll_text_rumc_poll_ballot_poll_id_user_id");
+                });
+
+            modelBuilder.Entity("Content.Server.Database.CommunityPollVote", b =>
+                {
+                    b.HasOne("Content.Server.Database.CommunityPoll", null)
+                        .WithMany()
+                        .HasForeignKey("PollId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired()
+                        .HasConstraintName("FK_rumc_poll_ballot_rumc_community_poll_community_poll_id");
+
+                    b.HasOne("Content.Server.Database.Player", null)
+                        .WithMany()
+                        .HasForeignKey("UserId")
+                        .HasPrincipalKey("UserId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired()
+                        .HasConstraintName("FK_rumc_poll_ballot_player_player_id");
                 });
 
             modelBuilder.Entity("Content.Server.Database.ConnectionLog", b =>
@@ -4339,6 +4613,16 @@ namespace Content.Server.Database.Migrations.Sqlite
             modelBuilder.Entity("Content.Server.Database.CMUBalanceRatingPoll", b =>
                 {
                     b.Navigation("Responses");
+                });
+
+            modelBuilder.Entity("Content.Server.Database.CommunityPoll", b =>
+                {
+                    b.Navigation("Questions");
+                });
+
+            modelBuilder.Entity("Content.Server.Database.CommunityPollQuestion", b =>
+                {
+                    b.Navigation("Options");
                 });
 
             modelBuilder.Entity("Content.Server.Database.ConnectionLog", b =>

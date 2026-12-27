@@ -14,10 +14,45 @@ public sealed partial class CMUExpeditionAgentSystem
     // Inventory slot IDs are case-sensitive; this matches the human inventory template.
     private const string SuitStorageSlot = "suitstorage";
 
+    private const float OrdinaryFireRange = 9;
+
+    private float ApproachRange(EntityUid uid, CMUExpeditionAgentComponent agent)
+    {
+        var range = Math.Max(1, WeaponFireRange(uid, agent) - 1.5f);
+        if (_guns.TryGetGun(uid, out var gun))
+            range = Math.Min(range, PreferredGunRange(uid, agent, gun));
+        return agent.LastContactWasMelee ? Math.Max(agent.MeleeStandoffRange, range) : range;
+    }
+
     private float WeaponFireRange(EntityUid uid, CMUExpeditionAgentComponent agent) =>
-        _guns.TryGetGun(uid, out var gun) && TryComp<CMUExpeditionWeaponRoleComponent>(gun, out var role)
-            ? role.Rocket && VehicleAimBody(uid) != null ? agent.FireRange : Math.Min(agent.FireRange, role.MaximumRange)
-            : agent.FireRange;
+        _guns.TryGetGun(uid, out var gun) ? EngagementRange(uid, agent, gun) : Math.Min(OrdinaryFireRange, agent.FireRange);
+
+    private float EngagementRange(EntityUid uid, CMUExpeditionAgentComponent agent, EntityUid weapon)
+    {
+        TryComp<CMUExpeditionWeaponRoleComponent>(weapon, out var role);
+        var range = Math.Min(agent.FireRange, role?.MaximumRange ?? agent.FireRange);
+        if (role?.Rocket == true)
+            return VehicleAimBody(uid) != null ? agent.FireRange : range;
+        if (range <= OrdinaryFireRange || agent.CombatRole == CMUExpeditionCombatRole.Marksman
+            && role != null && !_tags.HasTag(weapon, SmgTag))
+            return range;
+        return HasIssuedScope(weapon) ? Math.Min(range, 12) : Math.Min(range, OrdinaryFireRange);
+    }
+
+    private float PreferredGunRange(EntityUid uid, CMUExpeditionAgentComponent agent, Entity<GunComponent> gun)
+    {
+        var maximum = EngagementRange(uid, agent, gun);
+        var preferred = Math.Min(agent.PreferredFireRange, maximum - 0.75f);
+        // Plan with the early burst cone, not the changing recoil of each shot. Aim for
+        // roughly a body-width grouping. An SMG remains a close weapon even with a stock.
+        var angle = Math.Min(gun.Comp.MaxAngleModified.Theta,
+            gun.Comp.MinAngleModified.Theta + gun.Comp.AngleIncreaseModified.Theta);
+        if (angle > 0)
+            preferred = Math.Min(preferred, (float) (0.45 / Math.Tan(Math.Min(angle, Math.PI / 2) / 2)));
+        if (_tags.HasTag(gun, SmgTag))
+            preferred = Math.Min(4.5f, preferred);
+        return Math.Min(maximum, Math.Max(3.5f, preferred));
+    }
 
     private int WeaponAmmo(EntityUid weapon)
     {

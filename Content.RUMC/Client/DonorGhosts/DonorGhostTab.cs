@@ -17,6 +17,9 @@ namespace Content.Client._RMC14.DonorGhosts;
 /// </summary>
 public sealed class DonorGhostTab : BoxContainer
 {
+    // CMU14: the profile editor may outlive an admin status change.
+    private readonly Content.Client.Administration.Managers.IClientAdminManager _admins =
+        IoCManager.Resolve<Content.Client.Administration.Managers.IClientAdminManager>();
     private readonly IConfigurationManager _config;
     private readonly LinkAccountManager _linkAccount;
     private readonly SpriteSystem _sprite;
@@ -52,6 +55,7 @@ public sealed class DonorGhostTab : BoxContainer
 
         var ghosts = prototypes.EnumeratePrototypes<RMCDonorGhostPrototype>()
             .OrderByDescending(g => g.Free)
+            .ThenBy(g => g.AdminOnly) // CMU14: keep staff uniforms together after sponsor skins
             .ThenByDescending(g => g.RequiredPriority)
             .ThenBy(g => g.Number);
         foreach (var ghost in ghosts)
@@ -59,6 +63,7 @@ public sealed class DonorGhostTab : BoxContainer
             var button = BuildButton(
                 Loc.GetString(ghost.Name),
                 ghost,
+                ghost.AdminOnly ? Loc.GetString("cmu-admiral-access") : // CMU14: no tier requirement
                 ghost.Free
                     ? Loc.GetString("rmc-donor-ghosts-free")
                     : Loc.GetString("rmc-donor-ghosts-required", ("tier", TierName(ghost.RequiredPriority))));
@@ -72,6 +77,7 @@ public sealed class DonorGhostTab : BoxContainer
     protected override void EnteredTree()
     {
         base.EnteredTree();
+        _admins.AdminStatusUpdated += Refresh; // CMU14: react to re-admin
         _linkAccount.Updated += Refresh;
         _config.OnValueChanged(RMCDonorGhostCVars.Enabled, OnEnabledChanged, true);
         Refresh();
@@ -79,6 +85,7 @@ public sealed class DonorGhostTab : BoxContainer
 
     protected override void ExitedTree()
     {
+        _admins.AdminStatusUpdated -= Refresh; // CMU14: release the orphaned editor
         _linkAccount.Updated -= Refresh;
         _config.UnsubValueChanged(RMCDonorGhostCVars.Enabled, OnEnabledChanged);
         base.ExitedTree();
@@ -155,7 +162,10 @@ public sealed class DonorGhostTab : BoxContainer
         var anySelected = false;
         foreach (var (ghost, button) in _buttons)
         {
-            var access = ghost.HasAccess(tier);
+            // CMU14 Begin: keep staff-only entries out of the sponsor catalogue.
+            var access = ghost.HasAccess(tier, _admins.GetAdminData());
+            button.Visible = !ghost.AdminOnly || access;
+            // CMU14 End
             button.Disabled = !access;
             button.Pressed = access && ghost.ID == selected;
             anySelected |= button.Pressed;

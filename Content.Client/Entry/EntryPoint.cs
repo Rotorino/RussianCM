@@ -98,7 +98,10 @@ namespace Content.Client.Entry
         {
             Dependencies.BuildGraph();
             Dependencies.InjectDependencies(this);
-            InitializeRuMCDynamicCassetteNetwork(); // RuCM edit
+            // RuMC edit Start
+            InitializeRuMCDynamicCassetteNetwork();
+            InitializeCommunityPollNetwork(_ruMCCassetteNet);
+            // RuMC edit End
 
             _contentLoc.Initialize();
             _componentFactory.DoAutoRegistrations();

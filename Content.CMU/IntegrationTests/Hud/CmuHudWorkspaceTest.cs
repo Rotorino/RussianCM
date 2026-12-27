@@ -162,6 +162,11 @@ public sealed class CmuHudWorkspaceTest : GameTest
                 wheelInput(new MouseWheelEventArgs(new Vector2(0, 1), point));
                 Settle();
                 Assert.That(bar.Value, Is.LessThan(before - 40));
+                var scrolled = bar.Value;
+                log.InvalidateMeasure();
+                Settle();
+                Assert.That(bar.Value, Is.EqualTo(scrolled).Within(0.1f),
+                    "A later arrange must not reapply an anchor from before the wheel step.");
             }
             finally
             {
@@ -308,6 +313,8 @@ public sealed class CmuHudWorkspaceTest : GameTest
                 loader.LoadScreen();
                 var menu = ui.GetActiveUIWidget<GameTopMenuBar>();
                 var grid = menu.FindControl<GridContainer>("MenuGrid");
+                Assert.That(grid.Parent, Is.TypeOf<CmuHudPanel>());
+                Assert.That(((CmuHudPanel) grid.Parent!).RasterEnabled, Is.True);
                 Assert.That(grid.ChildCount, Is.EqualTo(10), "The runtime language button must join all nine stock menu buttons.");
                 Assert.That(grid.Children.OfType<MenuButton>().Count(), Is.EqualTo(10));
                 Assert.That(menu.ChildCount, Is.EqualTo(1), "Dynamic menu controls must use the adaptive grid.");
@@ -357,8 +364,12 @@ public sealed class CmuHudWorkspaceTest : GameTest
             cfg.SetCVar(Content.Shared.CCVar.CCVars.CMUHudLayout, "");
             if (separated) ui.LoadScreen<SeparatedChatGameScreen>();
             else ui.LoadScreen<DefaultGameScreen>();
+            // A pooled screen can have action buttons over the menu's test destination.
+            var actions = ((InGameScreen) ui.ActiveScreen!).GetWidget<ActionsBar>()!;
+            var actionsVisible = actions.Visible;
             try
             {
+                actions.Visible = false;
                 var screen = (InGameScreen) ui.ActiveScreen!;
                 var controller = ui.GetUIController<CmuHudLayoutController>();
                 var size = new Vector2(1280, 900);
@@ -392,6 +403,7 @@ public sealed class CmuHudWorkspaceTest : GameTest
             }
             finally
             {
+                actions.Visible = actionsVisible;
                 cfg.SetCVar(Content.Shared.CCVar.CCVars.CMUHudLayout, previous);
                 ui.UnloadScreen();
             }

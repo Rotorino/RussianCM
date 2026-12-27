@@ -15,6 +15,8 @@
                     <Button Name="FiltersPageButton" Text="{Loc 'hud-chatbox-settings-filters'}"/>
                     <Button Name="TabsPageButton" Text="{Loc 'hud-chatbox-settings-tabs'}"/>
                     <Button Name="StylesPageButton" Text="{Loc 'hud-chatbox-settings-fonts'}"/>
+                    <!-- CMU14 -->
+                    <Button Name="RadioKeysButton" Text="{Loc cmu-radio-keys}"/>
                     <Button Name="DisplayPageButton" Text="{Loc 'hud-chatbox-settings-display'}"/>
                 </BoxContainer>
             </PanelContainer>
@@ -23,6 +25,10 @@
                  which is Tabs - its scroll list is capped at 220 but it carries three rows of
                  controls underneath, where Fonts is one 310px list. Raise these if a page grows. -->
             <Control Name="SettingsPages" MinSize="650 370">
+            <!-- CMU14 -->
+            <ScrollContainer Name="RadioKeysPage" Visible="False" HScrollEnabled="False" MaxHeight="370">
+                <BoxContainer Name="RadioKeysList" Orientation="Vertical" SeparationOverride="5"/>
+            </ScrollContainer>
             <BoxContainer Name="FiltersPage" Orientation="Horizontal" SeparationOverride="10">
                 <BoxContainer Orientation="Vertical" SeparationOverride="6">
                     <Label Text="{Loc 'hud-chatbox-filter-channels'}"/>

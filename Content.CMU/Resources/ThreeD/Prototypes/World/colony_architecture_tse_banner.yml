@@ -1,0 +1,42 @@
+- type: cmu3DModel
+  id: CMU3DPrintedRMCBannerTSE
+  label: RMCBannerTSE
+  status: draft
+  sourcePrototypes:
+  - RMCBannerTSE
+  referencePrototype: RMCBannerTSE
+  referenceRsi: _RMC14/Structures/Wallmounts/banners.rsi
+  referenceState: tseflag
+  sourceDirections: 1
+  useEntityRotation: true
+  parts:
+  - label: printed cloth
+    min: -1.125, -0.551, 1.4275
+    max: -0.125, -0.537, 2.24
+    color: '#FFFFFF'
+    surface: CMU3DTSEBannerArt3f35eb535c2bcd0325a7
+    surfaceAxis: XZ
+  - label: printed cloth
+    min: -0.125, -0.551, 1.4275
+    max: 0.125, -0.537, 2.24
+    color: '#FFFFFF'
+    surface: CMU3DTSEBannerArt4786705b3a0a2b9cbec6
+    surfaceAxis: XZ
+  - label: hidden upper clasp
+    min: -1.125, -0.537, 2.20875
+    max: -1.09375, -0.496, 2.24
+    color: '#505052'
+  - label: hidden upper clasp
+    min: 0.09375, -0.537, 2.115
+    max: 0.125, -0.496, 2.14625
+    color: '#505052'
+  description: Original printed artwork and horizontal pivot. The mounted height and thickness are inferred.
+  wallMounted: true
+- type: cmu3DSurface
+  id: CMU3DTSEBannerArt3f35eb535c2bcd0325a7
+  atlasIndex: 9248
+  texture: /Textures/CMU14/ThreeD/TSEWallBanner/CMU3DTSEBannerArt3f35eb535c2bcd0325a7.png
+- type: cmu3DSurface
+  id: CMU3DTSEBannerArt4786705b3a0a2b9cbec6
+  atlasIndex: 9249
+  texture: /Textures/CMU14/ThreeD/TSEWallBanner/CMU3DTSEBannerArt4786705b3a0a2b9cbec6.png

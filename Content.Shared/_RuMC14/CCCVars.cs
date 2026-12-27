@@ -112,5 +112,16 @@ public sealed class CCCVars : CVars
     public static readonly CVarDef<string> PlaytimeApiAllowedIP =
         CVarDef.Create("playtime.allowed_ip", "", CVar.SERVERONLY | CVar.CONFIDENTIAL);
 
+    /// <summary>
+    /// Caps volunteers a reinforcement force waits for. 0 keeps the normal 60 percent rule.
+    /// Debug builds default to 1 for local testing, integration tests reset it to 0.
+    /// </summary>
+    public static readonly CVarDef<int> ForceInterestRequiredCap =
+#if DEBUG
+        CVarDef.Create("rumc.force_interest_required_cap", 1, CVar.SERVERONLY);
+#else
+        CVarDef.Create("rumc.force_interest_required_cap", 0, CVar.SERVERONLY);
+#endif
+
 #endregion
 }

@@ -69,6 +69,12 @@ public sealed partial class GhostUIController : UIController, IOnSystemChanged<G
         }
 
         Gui.Visible = _system?.IsGhost ?? false;
+        // CMU14: the existing respawn action joins Gun Game directly.
+        var ticker = EntityManager.System<Content.Client.GameTicking.Managers.ClientGameTicker>();
+        Gui.FindControl<Robust.Client.UserInterface.Controls.Button>("LateJoinButton").Text =
+            ticker.CurrentGamemodeTitle == Loc.GetString("cmu-gun-game-name")
+                ? Loc.GetString("cmu-gun-game-join")
+                : "Respawn";
         Gui.Update(_system?.AvailableGhostRoleCount, _system?.Player?.CanReturnToBody);
     }
 

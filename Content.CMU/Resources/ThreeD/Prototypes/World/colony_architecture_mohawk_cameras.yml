@@ -1,0 +1,5824 @@
+- type: cmu3DModel
+  id: CMU3DMapShipCameraSweepMohawkHalfSouth
+  label: Ship camera Sweep South
+  status: draft
+  sourcePrototypes:
+  - CMUMohawkMidwayDropshipMidway1ed63c452c
+  - CMUMohawkMidwayDropshipMidway4692a3f612
+  - CMUMohawkMidwayDropshipMidway8f46dd790a
+  - CMUMohawkMidwayNavyDropshipMidway1ed63c452c
+  - CMUMohawkMidwayNavyDropshipMidway4692a3f612
+  - CMUMohawkMidwayNavyDropshipMidway8f46dd790a
+  - CMUMohawkOmahaDropshipOmaha5856d33933
+  - CMUMohawkOmahaDropshipOmaha71577ed921
+  - CMUMohawkOmahaDropshipOmahac543afc4e9
+  - CMUMohawkOmahaNavyDropshipOmaha5856d33933
+  - CMUMohawkOmahaNavyDropshipOmaha71577ed921
+  - CMUMohawkOmahaNavyDropshipOmahac543afc4e9
+  referencePrototype: CMUMohawkMidwayDropshipMidway1ed63c452c
+  referenceRsi: _RMC14/Structures/Wallmounts/camera.rsi
+  referenceState: camera
+  sourceDirections: 4
+  referenceDirection: 0
+  directionalModels:
+  - CMU3DMapShipCameraSweepMohawkHalfSouth
+  - CMU3DMapShipCameraSweepMohawkHalfNorth
+  - CMU3DMapShipCameraSweepMohawkHalfEast
+  - CMU3DMapShipCameraSweepMohawkHalfWest
+  sourceSpriteRotates: true
+  sourceSpriteOffset: 0, 0.5
+  useEntityRotation: true
+  yawOffset: 0
+  parts: &id001
+  - label: Lens hood
+    min: -0.375, -0.0625, 2.04
+    max: -0.3125, 0.15625, 2.195
+    color: '#188118'
+  - label: Lens hood
+    min: -0.40625, -0.03125, 2.04
+    max: -0.375, 0.125, 2.195
+    color: '#188118'
+  - label: Lens hood
+    min: -0.3125, -0.09375, 2.04
+    max: -0.28125, 0.125, 2.195
+    color: '#188118'
+  - label: Lens hood
+    min: -0.34375, -0.09375, 2.04
+    max: -0.3125, -0.0625, 2.195
+    color: '#188118'
+  - label: Lens hood finish
+    min: -0.40625, -0.09375, 2.195
+    max: -0.28125, 0.15625, 2.196
+    color: '#FFFFFF'
+    surface: CMU3DMapShipCamerasSweepSouth0Region1
+    surfaceAxis: XY
+  - label: Housing flange
+    min: -0.3125, 0.125, 2.04
+    max: 0, 0.15625, 2.186
+    color: '#141414'
+  - label: Housing flange
+    min: -0.03125, -0.0625, 2.04
+    max: 0, 0.03125, 2.186
+    color: '#141414'
+  - label: Housing flange
+    min: -0.28125, -0.09375, 2.04
+    max: -0.03125, -0.0625, 2.186
+    color: '#141414'
+  - label: Housing flange finish
+    min: -0.3125, -0.09375, 2.186
+    max: 0, 0.15625, 2.187
+    color: '#FFFFFF'
+    surface: CMU3DMapShipCamerasSweepSouth0Region2
+    surfaceAxis: XY
+  - label: Upper shell
+    min: -0.28125, 0.03125, 2.04
+    max: 0, 0.125, 2.213
+    color: '#5E5754'
+  - label: Upper shell
+    min: -0.28125, -0.0625, 2.04
+    max: -0.03125, 0.03125, 2.213
+    color: '#5E5754'
+  - label: Upper shell finish
+    min: -0.28125, -0.0625, 2.213
+    max: 0, 0.125, 2.214
+    color: '#FFFFFF'
+    surface: CMU3DMapShipCamerasSweepSouth0Region3
+    surfaceAxis: XY
+  - label: Mount plate
+    min: -0.0390625, 0.376, 1.92
+    max: 0.0390625, 0.4, 2.075
+    color: '#404447'
+    shape: Box
+    yaw: 0.0
+  - label: Support arm
+    min: 0, 0.0625, 1.953
+    max: 0.03125, 0.4, 1.997
+    color: '#535B61'
+    shape: Box
+    yaw: 0.0
+  - label: Pan spindle
+    min: -0.0395, 0.023, 1.994
+    max: 0.0395, 0.102, 2.052
+    color: '#41464A'
+    shape: Box
+    yaw: 0.0
+  spriteStates:
+    camera:
+      frames:
+      - parts: *id001
+      - parts:
+        - label: Lens hood
+          min: -0.3125, -0.15625, 2.04
+          max: -0.25, 0, 2.195
+          color: '#187618'
+        - label: Lens hood
+          min: -0.34375, -0.0625, 2.04
+          max: -0.3125, -0.03125, 2.195
+          color: '#187618'
+        - label: Lens hood
+          min: -0.25, -0.1875, 2.04
+          max: -0.21875, -0.03125, 2.195
+          color: '#187618'
+        - label: Lens hood
+          min: -0.21875, -0.1875, 2.04
+          max: -0.1875, -0.09375, 2.195
+          color: '#187618'
+        - label: Lens hood
+          min: -0.1875, -0.1875, 2.04
+          max: -0.15625, -0.125, 2.195
+          color: '#187618'
+        - label: Lens hood
+          min: -0.28125, -0.1875, 2.04
+          max: -0.25, -0.15625, 2.195
+          color: '#187618'
+        - label: Lens hood
+          min: -0.15625, -0.1875, 2.04
+          max: -0.125, -0.15625, 2.195
+          color: '#187618'
+        - label: Lens hood finish
+          min: -0.34375, -0.1875, 2.195
+          max: -0.125, 0, 2.196
+          color: '#FFFFFF'
+          surface: CMU3DMapShipCamerasSweepSouth1Region1
+          surfaceAxis: XY
+        - label: Housing flange
+          min: -0.0625, 0.09375, 2.04
+          max: 0, 0.125, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: -0.125, 0.0625, 2.04
+          max: -0.0625, 0.09375, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: -0.1875, 0.03125, 2.04
+          max: -0.125, 0.0625, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: -0.25, 0, 2.04
+          max: -0.1875, 0.03125, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: -0.1875, -0.09375, 2.04
+          max: -0.15625, -0.0625, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: 0, -0.09375, 2.04
+          max: 0.0625, -0.0625, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: -0.0625, -0.125, 2.04
+          max: 0, -0.09375, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: -0.125, -0.15625, 2.04
+          max: -0.0625, -0.125, 2.186
+          color: '#141414'
+        - label: Housing flange finish
+          min: -0.25, -0.15625, 2.186
+          max: 0.0625, 0.125, 2.187
+          color: '#FFFFFF'
+          surface: CMU3DMapShipCamerasSweepSouth1Region2
+          surfaceAxis: XY
+        - label: Upper shell
+          min: -0.0625, -0.09375, 2.04
+          max: 0, 0.09375, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: -0.125, -0.125, 2.04
+          max: -0.0625, 0.0625, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: 0, -0.0625, 2.04
+          max: 0.0625, 0.0625, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: -0.1875, -0.0625, 2.04
+          max: -0.125, 0.03125, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: -0.25, -0.03125, 2.04
+          max: -0.1875, 0, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: -0.21875, -0.09375, 2.04
+          max: -0.1875, -0.03125, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: -0.15625, -0.15625, 2.04
+          max: -0.125, -0.0625, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: -0.1875, -0.125, 2.04
+          max: -0.15625, -0.09375, 2.213
+          color: '#5E5754'
+        - label: Upper shell finish
+          min: -0.25, -0.15625, 2.213
+          max: 0.0625, 0.09375, 2.214
+          color: '#FFFFFF'
+          surface: CMU3DMapShipCamerasSweepSouth1Region3
+          surfaceAxis: XY
+        - label: Mount plate
+          min: -0.0390625, 0.376, 1.92
+          max: 0.0390625, 0.4, 2.075
+          color: '#404447'
+          shape: Box
+          yaw: 0.0
+        - label: Support arm
+          min: 0, 0.0625, 1.953
+          max: 0.03125, 0.4, 1.997
+          color: '#535B61'
+          shape: Box
+          yaw: 0.0
+        - label: Pan spindle
+          min: -0.0395, 0.023, 1.994
+          max: 0.0395, 0.102, 2.052
+          color: '#41464A'
+          shape: Box
+          yaw: 0.0
+      - parts:
+        - label: Lens hood
+          min: -0.125, -0.25, 2.04
+          max: -0.03125, -0.15625, 2.195
+          color: '#383838'
+        - label: Lens hood
+          min: -0.03125, -0.25, 2.04
+          max: 0.09375, -0.1875, 2.195
+          color: '#383838'
+        - label: Lens hood
+          min: -0.09375, -0.28125, 2.04
+          max: 0.0625, -0.25, 2.195
+          color: '#383838'
+        - label: Lens hood finish
+          min: -0.125, -0.28125, 2.195
+          max: 0.09375, -0.15625, 2.196
+          color: '#FFFFFF'
+          surface: CMU3DMapShipCamerasSweepSouth2Region1
+          surfaceAxis: XY
+        - label: Housing flange
+          min: -0.09375, 0.0625, 2.04
+          max: -0.0625, 0.09375, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: 0.03125, 0.0625, 2.04
+          max: 0.0625, 0.09375, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: -0.125, -0.15625, 2.04
+          max: -0.09375, 0.0625, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: 0.0625, -0.1875, 2.04
+          max: 0.09375, 0.0625, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: 0, -0.1875, 2.04
+          max: 0.03125, -0.15625, 2.186
+          color: '#141414'
+        - label: Housing flange finish
+          min: -0.125, -0.1875, 2.186
+          max: 0.09375, 0.09375, 2.187
+          color: '#FFFFFF'
+          surface: CMU3DMapShipCamerasSweepSouth2Region2
+          surfaceAxis: XY
+        - label: Upper shell
+          min: -0.0625, -0.15625, 2.04
+          max: 0.03125, 0.09375, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: -0.09375, -0.15625, 2.04
+          max: -0.0625, 0.0625, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: 0.03125, -0.1875, 2.04
+          max: 0.0625, 0.0625, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: -0.03125, -0.1875, 2.04
+          max: 0, -0.15625, 2.213
+          color: '#5E5754'
+        - label: Upper shell finish
+          min: -0.09375, -0.1875, 2.213
+          max: 0.0625, 0.09375, 2.214
+          color: '#FFFFFF'
+          surface: CMU3DMapShipCamerasSweepSouth2Region3
+          surfaceAxis: XY
+        - label: Mount plate
+          min: -0.0390625, 0.376, 1.92
+          max: 0.0390625, 0.4, 2.075
+          color: '#404447'
+          shape: Box
+          yaw: 0.0
+        - label: Support arm
+          min: 0, 0.0625, 1.953
+          max: 0.03125, 0.4, 1.997
+          color: '#535B61'
+          shape: Box
+          yaw: 0.0
+        - label: Pan spindle
+          min: -0.0395, 0.023, 1.994
+          max: 0.0395, 0.102, 2.052
+          color: '#41464A'
+          shape: Box
+          yaw: 0.0
+      - parts:
+        - label: Lens hood
+          min: 0.25, -0.15625, 2.04
+          max: 0.3125, 0, 2.195
+          color: '#187618'
+        - label: Lens hood
+          min: 0.21875, -0.1875, 2.04
+          max: 0.25, -0.03125, 2.195
+          color: '#187618'
+        - label: Lens hood
+          min: 0.3125, -0.0625, 2.04
+          max: 0.34375, -0.03125, 2.195
+          color: '#187618'
+        - label: Lens hood
+          min: 0.1875, -0.1875, 2.04
+          max: 0.21875, -0.09375, 2.195
+          color: '#187618'
+        - label: Lens hood
+          min: 0.15625, -0.1875, 2.04
+          max: 0.1875, -0.125, 2.195
+          color: '#187618'
+        - label: Lens hood
+          min: 0.125, -0.1875, 2.04
+          max: 0.15625, -0.15625, 2.195
+          color: '#187618'
+        - label: Lens hood
+          min: 0.25, -0.1875, 2.04
+          max: 0.28125, -0.15625, 2.195
+          color: '#187618'
+        - label: Lens hood finish
+          min: 0.125, -0.1875, 2.195
+          max: 0.34375, 0, 2.196
+          color: '#FFFFFF'
+          surface: CMU3DMapShipCamerasSweepSouth3Region1
+          surfaceAxis: XY
+        - label: Housing flange
+          min: 0, 0.09375, 2.04
+          max: 0.0625, 0.125, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: 0.0625, 0.0625, 2.04
+          max: 0.125, 0.09375, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: 0.125, 0.03125, 2.04
+          max: 0.1875, 0.0625, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: 0.1875, 0, 2.04
+          max: 0.25, 0.03125, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: -0.0625, -0.09375, 2.04
+          max: 0, -0.0625, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: 0.15625, -0.09375, 2.04
+          max: 0.1875, -0.0625, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: 0, -0.125, 2.04
+          max: 0.0625, -0.09375, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: 0.0625, -0.15625, 2.04
+          max: 0.125, -0.125, 2.186
+          color: '#141414'
+        - label: Housing flange finish
+          min: -0.0625, -0.15625, 2.186
+          max: 0.25, 0.125, 2.187
+          color: '#FFFFFF'
+          surface: CMU3DMapShipCamerasSweepSouth3Region2
+          surfaceAxis: XY
+        - label: Upper shell
+          min: 0, -0.09375, 2.04
+          max: 0.0625, 0.09375, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: -0.0625, -0.0625, 2.04
+          max: 0, 0.0625, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: 0.0625, -0.125, 2.04
+          max: 0.125, 0.0625, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: 0.125, -0.0625, 2.04
+          max: 0.1875, 0.03125, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: 0.1875, -0.03125, 2.04
+          max: 0.25, 0, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: 0.1875, -0.09375, 2.04
+          max: 0.21875, -0.03125, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: 0.125, -0.15625, 2.04
+          max: 0.15625, -0.0625, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: 0.15625, -0.125, 2.04
+          max: 0.1875, -0.09375, 2.213
+          color: '#5E5754'
+        - label: Upper shell finish
+          min: -0.0625, -0.15625, 2.213
+          max: 0.25, 0.09375, 2.214
+          color: '#FFFFFF'
+          surface: CMU3DMapShipCamerasSweepSouth3Region3
+          surfaceAxis: XY
+        - label: Mount plate
+          min: -0.0390625, 0.376, 1.92
+          max: 0.0390625, 0.4, 2.075
+          color: '#404447'
+          shape: Box
+          yaw: 0.0
+        - label: Support arm
+          min: 0, 0.0625, 1.953
+          max: 0.03125, 0.4, 1.997
+          color: '#535B61'
+          shape: Box
+          yaw: 0.0
+        - label: Pan spindle
+          min: -0.0395, 0.023, 1.994
+          max: 0.0395, 0.102, 2.052
+          color: '#41464A'
+          shape: Box
+          yaw: 0.0
+      - parts:
+        - label: Lens hood
+          min: 0.3125, -0.0625, 2.04
+          max: 0.375, 0.15625, 2.195
+          color: '#188118'
+        - label: Lens hood
+          min: 0.28125, -0.09375, 2.04
+          max: 0.3125, 0.125, 2.195
+          color: '#188118'
+        - label: Lens hood
+          min: 0.375, -0.03125, 2.04
+          max: 0.40625, 0.125, 2.195
+          color: '#188118'
+        - label: Lens hood
+          min: 0.3125, -0.09375, 2.04
+          max: 0.34375, -0.0625, 2.195
+          color: '#188118'
+        - label: Lens hood finish
+          min: 0.28125, -0.09375, 2.195
+          max: 0.40625, 0.15625, 2.196
+          color: '#FFFFFF'
+          surface: CMU3DMapShipCamerasSweepSouth4Region1
+          surfaceAxis: XY
+        - label: Housing flange
+          min: 0, 0.125, 2.04
+          max: 0.3125, 0.15625, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: 0, -0.0625, 2.04
+          max: 0.03125, 0.03125, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: 0.03125, -0.09375, 2.04
+          max: 0.28125, -0.0625, 2.186
+          color: '#141414'
+        - label: Housing flange finish
+          min: 0, -0.09375, 2.186
+          max: 0.3125, 0.15625, 2.187
+          color: '#FFFFFF'
+          surface: CMU3DMapShipCamerasSweepSouth4Region2
+          surfaceAxis: XY
+        - label: Upper shell
+          min: 0, 0.03125, 2.04
+          max: 0.28125, 0.125, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: 0.03125, -0.0625, 2.04
+          max: 0.28125, 0.03125, 2.213
+          color: '#5E5754'
+        - label: Upper shell finish
+          min: 0, -0.0625, 2.213
+          max: 0.28125, 0.125, 2.214
+          color: '#FFFFFF'
+          surface: CMU3DMapShipCamerasSweepSouth4Region3
+          surfaceAxis: XY
+        - label: Mount plate
+          min: -0.0390625, 0.376, 1.92
+          max: 0.0390625, 0.4, 2.075
+          color: '#404447'
+          shape: Box
+          yaw: 0.0
+        - label: Support arm
+          min: 0, 0.0625, 1.953
+          max: 0.03125, 0.4, 1.997
+          color: '#535B61'
+          shape: Box
+          yaw: 0.0
+        - label: Pan spindle
+          min: -0.0395, 0.023, 1.994
+          max: 0.0395, 0.102, 2.052
+          color: '#41464A'
+          shape: Box
+          yaw: 0.0
+      delays:
+      - 1
+      - 0.8
+      - 0.6
+      - 0.8
+      - 1
+  description: Stock sweeping and viewer-controlled heads at the saved pivot. The inferred one-pixel-wide arm connects
+    the spindle to a 2.5-pixel-wide hull plate.
+  groundOffset: 0, 0.1
+  rotateGroundOffset: true
+- type: cmu3DModel
+  id: CMU3DMapShipCameraSweepMohawkHalfNorth
+  label: Ship camera Sweep North
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: CMUMohawkMidwayDropshipMidway1ed63c452c
+  referenceRsi: _RMC14/Structures/Wallmounts/camera.rsi
+  referenceState: camera
+  sourceDirections: 4
+  referenceDirection: 1
+  directionalModels:
+  - CMU3DMapShipCameraSweepMohawkHalfSouth
+  - CMU3DMapShipCameraSweepMohawkHalfNorth
+  - CMU3DMapShipCameraSweepMohawkHalfEast
+  - CMU3DMapShipCameraSweepMohawkHalfWest
+  sourceSpriteRotates: true
+  sourceSpriteOffset: 0, 0.5
+  useEntityRotation: true
+  yawOffset: -180
+  parts: &id002
+  - label: Lens hood
+    min: -0.375, -0.0625, 2.04
+    max: -0.3125, 0.15625, 2.195
+    color: '#188118'
+  - label: Lens hood
+    min: -0.40625, -0.03125, 2.04
+    max: -0.375, 0.125, 2.195
+    color: '#188118'
+  - label: Lens hood
+    min: -0.3125, -0.09375, 2.04
+    max: -0.28125, 0.125, 2.195
+    color: '#188118'
+  - label: Lens hood
+    min: -0.34375, -0.09375, 2.04
+    max: -0.3125, -0.0625, 2.195
+    color: '#188118'
+  - label: Lens hood finish
+    min: -0.40625, -0.09375, 2.195
+    max: -0.28125, 0.15625, 2.196
+    color: '#FFFFFF'
+    surface: CMU3DMapShipCamerasSweepNorth0Region1
+    surfaceAxis: XY
+  - label: Housing flange
+    min: -0.3125, 0.125, 2.04
+    max: 0, 0.15625, 2.186
+    color: '#141414'
+  - label: Housing flange
+    min: -0.03125, -0.0625, 2.04
+    max: 0, 0.03125, 2.186
+    color: '#141414'
+  - label: Housing flange
+    min: -0.28125, -0.09375, 2.04
+    max: -0.03125, -0.0625, 2.186
+    color: '#141414'
+  - label: Housing flange finish
+    min: -0.3125, -0.09375, 2.186
+    max: 0, 0.15625, 2.187
+    color: '#FFFFFF'
+    surface: CMU3DMapShipCamerasSweepNorth0Region2
+    surfaceAxis: XY
+  - label: Upper shell
+    min: -0.28125, 0.03125, 2.04
+    max: 0, 0.125, 2.213
+    color: '#5E5754'
+  - label: Upper shell
+    min: -0.28125, -0.0625, 2.04
+    max: -0.03125, 0.03125, 2.213
+    color: '#5E5754'
+  - label: Upper shell finish
+    min: -0.28125, -0.0625, 2.213
+    max: 0, 0.125, 2.214
+    color: '#FFFFFF'
+    surface: CMU3DMapShipCamerasSweepNorth0Region3
+    surfaceAxis: XY
+  - label: Mount plate
+    min: -0.0390625, -0.4, 1.92
+    max: 0.0390625, -0.376, 2.075
+    color: '#404447'
+    shape: Box
+    yaw: 180.0
+  - label: Support arm
+    min: -0.03125, -0.4, 1.953
+    max: 0, 0.0625, 1.997
+    color: '#535B61'
+    shape: Box
+    yaw: 180.0
+  - label: Pan spindle
+    min: -0.0395, 0.023, 1.994
+    max: 0.0395, 0.102, 2.052
+    color: '#41464A'
+    shape: Box
+    yaw: 180.0
+  spriteStates:
+    camera:
+      frames:
+      - parts: *id002
+      - parts:
+        - label: Lens hood
+          min: -0.28125, 0.21875, 2.04
+          max: -0.21875, 0.34375, 2.195
+          color: '#5E5754'
+        - label: Lens hood
+          min: -0.34375, 0.125, 2.04
+          max: -0.28125, 0.3125, 2.195
+          color: '#5E5754'
+        - label: Lens hood
+          min: -0.21875, 0.25, 2.04
+          max: -0.1875, 0.3125, 2.195
+          color: '#5E5754'
+        - label: Lens hood
+          min: -0.375, 0.25, 2.04
+          max: -0.34375, 0.28125, 2.195
+          color: '#5E5754'
+        - label: Lens hood
+          min: -0.28125, 0.15625, 2.04
+          max: -0.25, 0.21875, 2.195
+          color: '#5E5754'
+        - label: Lens hood finish
+          min: -0.375, 0.125, 2.195
+          max: -0.1875, 0.34375, 2.196
+          color: '#FFFFFF'
+          surface: CMU3DMapShipCamerasSweepNorth1Region1
+          surfaceAxis: XY
+        - label: Housing flange
+          min: -0.1875, 0.28125, 2.04
+          max: -0.15625, 0.3125, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: -0.15625, 0.25, 2.04
+          max: -0.09375, 0.28125, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: -0.09375, 0.21875, 2.04
+          max: -0.03125, 0.25, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: -0.03125, 0.1875, 2.04
+          max: 0.03125, 0.21875, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: 0.03125, 0.0625, 2.04
+          max: 0.0625, 0.1875, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: -0.28125, 0.09375, 2.04
+          max: -0.21875, 0.125, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: -0.21875, 0.0625, 2.04
+          max: -0.15625, 0.09375, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: -0.15625, 0.03125, 2.04
+          max: -0.09375, 0.0625, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: -0.03125, 0.03125, 2.04
+          max: 0.03125, 0.0625, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: -0.09375, 0, 2.04
+          max: -0.03125, 0.03125, 2.186
+          color: '#141414'
+        - label: Housing flange finish
+          min: -0.28125, 0, 2.186
+          max: 0.0625, 0.3125, 2.187
+          color: '#FFFFFF'
+          surface: CMU3DMapShipCamerasSweepNorth1Region2
+          surfaceAxis: XY
+        - label: Upper shell
+          min: -0.1875, 0.09375, 2.04
+          max: -0.15625, 0.28125, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: -0.21875, 0.09375, 2.04
+          max: -0.1875, 0.25, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: -0.15625, 0.0625, 2.04
+          max: -0.09375, 0.25, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: -0.25, 0.125, 2.04
+          max: -0.21875, 0.21875, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: -0.09375, 0.03125, 2.04
+          max: -0.03125, 0.21875, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: -0.03125, 0.0625, 2.04
+          max: 0.03125, 0.1875, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: -0.28125, 0.125, 2.04
+          max: -0.25, 0.15625, 2.213
+          color: '#5E5754'
+        - label: Upper shell finish
+          min: -0.28125, 0.03125, 2.213
+          max: 0.03125, 0.28125, 2.214
+          color: '#FFFFFF'
+          surface: CMU3DMapShipCamerasSweepNorth1Region3
+          surfaceAxis: XY
+        - label: Mount plate
+          min: -0.0390625, -0.4, 1.92
+          max: 0.0390625, -0.376, 2.075
+          color: '#404447'
+          shape: Box
+          yaw: 180.0
+        - label: Support arm
+          min: -0.03125, -0.4, 1.953
+          max: 0, 0.0625, 1.997
+          color: '#535B61'
+          shape: Box
+          yaw: 180.0
+        - label: Pan spindle
+          min: -0.0395, 0.023, 1.994
+          max: 0.0395, 0.102, 2.052
+          color: '#41464A'
+          shape: Box
+          yaw: 180.0
+      - parts:
+        - label: Lens hood
+          min: -0.09375, 0.34375, 2.04
+          max: 0.0625, 0.4375, 2.195
+          color: '#5E5754'
+        - label: Lens hood
+          min: -0.125, 0.3125, 2.04
+          max: -0.09375, 0.40625, 2.195
+          color: '#5E5754'
+        - label: Lens hood
+          min: 0.0625, 0.34375, 2.04
+          max: 0.09375, 0.40625, 2.195
+          color: '#5E5754'
+        - label: Lens hood
+          min: -0.09375, 0.3125, 2.04
+          max: 0.03125, 0.34375, 2.195
+          color: '#5E5754'
+        - label: Lens hood finish
+          min: -0.125, 0.3125, 2.195
+          max: 0.09375, 0.4375, 2.196
+          color: '#FFFFFF'
+          surface: CMU3DMapShipCamerasSweepNorth2Region1
+          surfaceAxis: XY
+        - label: Housing flange
+          min: 0.0625, 0.0625, 2.04
+          max: 0.09375, 0.34375, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: -0.125, 0.0625, 2.04
+          max: -0.09375, 0.3125, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: -0.09375, 0.03125, 2.04
+          max: 0.0625, 0.0625, 2.186
+          color: '#141414'
+        - label: Housing flange finish
+          min: -0.125, 0.03125, 2.186
+          max: 0.09375, 0.34375, 2.187
+          color: '#FFFFFF'
+          surface: CMU3DMapShipCamerasSweepNorth2Region2
+          surfaceAxis: XY
+        - label: Upper shell
+          min: 0.03125, 0.0625, 2.04
+          max: 0.0625, 0.34375, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: -0.09375, 0.0625, 2.04
+          max: 0.03125, 0.3125, 2.213
+          color: '#5E5754'
+        - label: Upper shell finish
+          min: -0.09375, 0.0625, 2.213
+          max: 0.0625, 0.34375, 2.214
+          color: '#FFFFFF'
+          surface: CMU3DMapShipCamerasSweepNorth2Region3
+          surfaceAxis: XY
+        - label: Mount plate
+          min: -0.0390625, -0.4, 1.92
+          max: 0.0390625, -0.376, 2.075
+          color: '#404447'
+          shape: Box
+          yaw: 180.0
+        - label: Support arm
+          min: -0.03125, -0.4, 1.953
+          max: 0, 0.0625, 1.997
+          color: '#535B61'
+          shape: Box
+          yaw: 180.0
+        - label: Pan spindle
+          min: -0.0395, 0.023, 1.994
+          max: 0.0395, 0.102, 2.052
+          color: '#41464A'
+          shape: Box
+          yaw: 180.0
+      - parts:
+        - label: Lens hood
+          min: 0.21875, 0.21875, 2.04
+          max: 0.28125, 0.34375, 2.195
+          color: '#5E5754'
+        - label: Lens hood
+          min: 0.1875, 0.25, 2.04
+          max: 0.21875, 0.3125, 2.195
+          color: '#5E5754'
+        - label: Lens hood
+          min: 0.28125, 0.125, 2.04
+          max: 0.34375, 0.3125, 2.195
+          color: '#5E5754'
+        - label: Lens hood
+          min: 0.34375, 0.25, 2.04
+          max: 0.375, 0.28125, 2.195
+          color: '#5E5754'
+        - label: Lens hood
+          min: 0.25, 0.15625, 2.04
+          max: 0.28125, 0.21875, 2.195
+          color: '#5E5754'
+        - label: Lens hood finish
+          min: 0.1875, 0.125, 2.195
+          max: 0.375, 0.34375, 2.196
+          color: '#FFFFFF'
+          surface: CMU3DMapShipCamerasSweepNorth3Region1
+          surfaceAxis: XY
+        - label: Housing flange
+          min: 0.15625, 0.28125, 2.04
+          max: 0.1875, 0.3125, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: 0.09375, 0.25, 2.04
+          max: 0.15625, 0.28125, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: 0.03125, 0.21875, 2.04
+          max: 0.09375, 0.25, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: -0.03125, 0.1875, 2.04
+          max: 0.03125, 0.21875, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: -0.0625, 0.0625, 2.04
+          max: -0.03125, 0.1875, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: 0.21875, 0.09375, 2.04
+          max: 0.28125, 0.125, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: 0.15625, 0.0625, 2.04
+          max: 0.21875, 0.09375, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: -0.03125, 0.03125, 2.04
+          max: 0.03125, 0.0625, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: 0.09375, 0.03125, 2.04
+          max: 0.15625, 0.0625, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: 0.03125, 0, 2.04
+          max: 0.09375, 0.03125, 2.186
+          color: '#141414'
+        - label: Housing flange finish
+          min: -0.0625, 0, 2.186
+          max: 0.28125, 0.3125, 2.187
+          color: '#FFFFFF'
+          surface: CMU3DMapShipCamerasSweepNorth3Region2
+          surfaceAxis: XY
+        - label: Upper shell
+          min: 0.15625, 0.09375, 2.04
+          max: 0.1875, 0.28125, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: 0.09375, 0.0625, 2.04
+          max: 0.15625, 0.25, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: 0.1875, 0.09375, 2.04
+          max: 0.21875, 0.25, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: 0.03125, 0.03125, 2.04
+          max: 0.09375, 0.21875, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: 0.21875, 0.125, 2.04
+          max: 0.25, 0.21875, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: -0.03125, 0.0625, 2.04
+          max: 0.03125, 0.1875, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: 0.25, 0.125, 2.04
+          max: 0.28125, 0.15625, 2.213
+          color: '#5E5754'
+        - label: Upper shell finish
+          min: -0.03125, 0.03125, 2.213
+          max: 0.28125, 0.28125, 2.214
+          color: '#FFFFFF'
+          surface: CMU3DMapShipCamerasSweepNorth3Region3
+          surfaceAxis: XY
+        - label: Mount plate
+          min: -0.0390625, -0.4, 1.92
+          max: 0.0390625, -0.376, 2.075
+          color: '#404447'
+          shape: Box
+          yaw: 180.0
+        - label: Support arm
+          min: -0.03125, -0.4, 1.953
+          max: 0, 0.0625, 1.997
+          color: '#535B61'
+          shape: Box
+          yaw: 180.0
+        - label: Pan spindle
+          min: -0.0395, 0.023, 1.994
+          max: 0.0395, 0.102, 2.052
+          color: '#41464A'
+          shape: Box
+          yaw: 180.0
+      - parts:
+        - label: Lens hood
+          min: 0.3125, -0.0625, 2.04
+          max: 0.375, 0.15625, 2.195
+          color: '#188118'
+        - label: Lens hood
+          min: 0.28125, -0.09375, 2.04
+          max: 0.3125, 0.125, 2.195
+          color: '#188118'
+        - label: Lens hood
+          min: 0.375, -0.03125, 2.04
+          max: 0.40625, 0.125, 2.195
+          color: '#188118'
+        - label: Lens hood
+          min: 0.3125, -0.09375, 2.04
+          max: 0.34375, -0.0625, 2.195
+          color: '#188118'
+        - label: Lens hood finish
+          min: 0.28125, -0.09375, 2.195
+          max: 0.40625, 0.15625, 2.196
+          color: '#FFFFFF'
+          surface: CMU3DMapShipCamerasSweepNorth4Region1
+          surfaceAxis: XY
+        - label: Housing flange
+          min: 0, 0.125, 2.04
+          max: 0.3125, 0.15625, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: 0, -0.0625, 2.04
+          max: 0.03125, 0.03125, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: 0.03125, -0.09375, 2.04
+          max: 0.28125, -0.0625, 2.186
+          color: '#141414'
+        - label: Housing flange finish
+          min: 0, -0.09375, 2.186
+          max: 0.3125, 0.15625, 2.187
+          color: '#FFFFFF'
+          surface: CMU3DMapShipCamerasSweepNorth4Region2
+          surfaceAxis: XY
+        - label: Upper shell
+          min: 0, 0.03125, 2.04
+          max: 0.28125, 0.125, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: 0.03125, -0.0625, 2.04
+          max: 0.28125, 0.03125, 2.213
+          color: '#5E5754'
+        - label: Upper shell finish
+          min: 0, -0.0625, 2.213
+          max: 0.28125, 0.125, 2.214
+          color: '#FFFFFF'
+          surface: CMU3DMapShipCamerasSweepNorth4Region3
+          surfaceAxis: XY
+        - label: Mount plate
+          min: -0.0390625, -0.4, 1.92
+          max: 0.0390625, -0.376, 2.075
+          color: '#404447'
+          shape: Box
+          yaw: 180.0
+        - label: Support arm
+          min: -0.03125, -0.4, 1.953
+          max: 0, 0.0625, 1.997
+          color: '#535B61'
+          shape: Box
+          yaw: 180.0
+        - label: Pan spindle
+          min: -0.0395, 0.023, 1.994
+          max: 0.0395, 0.102, 2.052
+          color: '#41464A'
+          shape: Box
+          yaw: 180.0
+      delays:
+      - 1
+      - 0.8
+      - 0.6
+      - 0.8
+      - 1
+  description: Stock sweeping and viewer-controlled heads at the saved pivot. The inferred one-pixel-wide arm connects
+    the spindle to a 2.5-pixel-wide hull plate.
+  groundOffset: 0, 0.1
+  rotateGroundOffset: true
+- type: cmu3DModel
+  id: CMU3DMapShipCameraSweepMohawkHalfEast
+  label: Ship camera Sweep East
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: CMUMohawkMidwayDropshipMidway1ed63c452c
+  referenceRsi: _RMC14/Structures/Wallmounts/camera.rsi
+  referenceState: camera
+  sourceDirections: 4
+  referenceDirection: 2
+  directionalModels:
+  - CMU3DMapShipCameraSweepMohawkHalfSouth
+  - CMU3DMapShipCameraSweepMohawkHalfNorth
+  - CMU3DMapShipCameraSweepMohawkHalfEast
+  - CMU3DMapShipCameraSweepMohawkHalfWest
+  sourceSpriteRotates: true
+  sourceSpriteOffset: 0, 0.5
+  useEntityRotation: true
+  yawOffset: -90
+  parts: &id003
+  - label: Lens hood
+    min: -0.125, -0.25, 2.04
+    max: -0.03125, -0.15625, 2.195
+    color: '#383838'
+  - label: Lens hood
+    min: -0.03125, -0.25, 2.04
+    max: 0.09375, -0.1875, 2.195
+    color: '#383838'
+  - label: Lens hood
+    min: -0.09375, -0.28125, 2.04
+    max: 0.0625, -0.25, 2.195
+    color: '#383838'
+  - label: Lens hood finish
+    min: -0.125, -0.28125, 2.195
+    max: 0.09375, -0.15625, 2.196
+    color: '#FFFFFF'
+    surface: CMU3DMapShipCamerasSweepEast0Region1
+    surfaceAxis: XY
+  - label: Housing flange
+    min: -0.09375, 0.0625, 2.04
+    max: -0.0625, 0.09375, 2.186
+    color: '#141414'
+  - label: Housing flange
+    min: 0.03125, 0.0625, 2.04
+    max: 0.0625, 0.09375, 2.186
+    color: '#141414'
+  - label: Housing flange
+    min: -0.125, -0.15625, 2.04
+    max: -0.09375, 0.0625, 2.186
+    color: '#141414'
+  - label: Housing flange
+    min: 0.0625, -0.1875, 2.04
+    max: 0.09375, 0.0625, 2.186
+    color: '#141414'
+  - label: Housing flange
+    min: 0, -0.1875, 2.04
+    max: 0.03125, -0.15625, 2.186
+    color: '#141414'
+  - label: Housing flange finish
+    min: -0.125, -0.1875, 2.186
+    max: 0.09375, 0.09375, 2.187
+    color: '#FFFFFF'
+    surface: CMU3DMapShipCamerasSweepEast0Region2
+    surfaceAxis: XY
+  - label: Upper shell
+    min: -0.0625, -0.15625, 2.04
+    max: 0.03125, 0.09375, 2.213
+    color: '#5E5754'
+  - label: Upper shell
+    min: -0.09375, -0.15625, 2.04
+    max: -0.0625, 0.0625, 2.213
+    color: '#5E5754'
+  - label: Upper shell
+    min: 0.03125, -0.1875, 2.04
+    max: 0.0625, 0.0625, 2.213
+    color: '#5E5754'
+  - label: Upper shell
+    min: -0.03125, -0.1875, 2.04
+    max: 0, -0.15625, 2.213
+    color: '#5E5754'
+  - label: Upper shell finish
+    min: -0.09375, -0.1875, 2.213
+    max: 0.0625, 0.09375, 2.214
+    color: '#FFFFFF'
+    surface: CMU3DMapShipCamerasSweepEast0Region3
+    surfaceAxis: XY
+  - label: Mount plate
+    min: -0.4270625, 0.0505, 1.92
+    max: -0.3489375, 0.0745, 2.075
+    color: '#404447'
+    shape: Box
+    yaw: 90.0
+  - label: Support arm
+    min: -0.215625, -0.121875, 1.953
+    max: -0.184375, 0.278125, 1.997
+    color: '#535B61'
+    shape: Box
+    yaw: 90.0
+  - label: Pan spindle
+    min: -0.0395, 0.023, 1.994
+    max: 0.0395, 0.102, 2.052
+    color: '#41464A'
+    shape: Box
+    yaw: 90.0
+  spriteStates:
+    camera:
+      frames:
+      - parts: *id003
+      - parts:
+        - label: Lens hood
+          min: 0.25, -0.15625, 2.04
+          max: 0.3125, 0, 2.195
+          color: '#187618'
+        - label: Lens hood
+          min: 0.21875, -0.1875, 2.04
+          max: 0.25, -0.03125, 2.195
+          color: '#187618'
+        - label: Lens hood
+          min: 0.3125, -0.0625, 2.04
+          max: 0.34375, -0.03125, 2.195
+          color: '#187618'
+        - label: Lens hood
+          min: 0.1875, -0.1875, 2.04
+          max: 0.21875, -0.09375, 2.195
+          color: '#187618'
+        - label: Lens hood
+          min: 0.15625, -0.1875, 2.04
+          max: 0.1875, -0.125, 2.195
+          color: '#187618'
+        - label: Lens hood
+          min: 0.125, -0.1875, 2.04
+          max: 0.15625, -0.15625, 2.195
+          color: '#187618'
+        - label: Lens hood
+          min: 0.25, -0.1875, 2.04
+          max: 0.28125, -0.15625, 2.195
+          color: '#187618'
+        - label: Lens hood finish
+          min: 0.125, -0.1875, 2.195
+          max: 0.34375, 0, 2.196
+          color: '#FFFFFF'
+          surface: CMU3DMapShipCamerasSweepEast1Region1
+          surfaceAxis: XY
+        - label: Housing flange
+          min: 0, 0.09375, 2.04
+          max: 0.0625, 0.125, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: 0.0625, 0.0625, 2.04
+          max: 0.125, 0.09375, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: 0.125, 0.03125, 2.04
+          max: 0.1875, 0.0625, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: 0.1875, 0, 2.04
+          max: 0.25, 0.03125, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: -0.0625, -0.09375, 2.04
+          max: 0, -0.0625, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: 0.15625, -0.09375, 2.04
+          max: 0.1875, -0.0625, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: 0, -0.125, 2.04
+          max: 0.0625, -0.09375, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: 0.0625, -0.15625, 2.04
+          max: 0.125, -0.125, 2.186
+          color: '#141414'
+        - label: Housing flange finish
+          min: -0.0625, -0.15625, 2.186
+          max: 0.25, 0.125, 2.187
+          color: '#FFFFFF'
+          surface: CMU3DMapShipCamerasSweepEast1Region2
+          surfaceAxis: XY
+        - label: Upper shell
+          min: 0, -0.09375, 2.04
+          max: 0.0625, 0.09375, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: -0.0625, -0.0625, 2.04
+          max: 0, 0.0625, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: 0.0625, -0.125, 2.04
+          max: 0.125, 0.0625, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: 0.125, -0.0625, 2.04
+          max: 0.1875, 0.03125, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: 0.1875, -0.03125, 2.04
+          max: 0.25, 0, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: 0.1875, -0.09375, 2.04
+          max: 0.21875, -0.03125, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: 0.125, -0.15625, 2.04
+          max: 0.15625, -0.0625, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: 0.15625, -0.125, 2.04
+          max: 0.1875, -0.09375, 2.213
+          color: '#5E5754'
+        - label: Upper shell finish
+          min: -0.0625, -0.15625, 2.213
+          max: 0.25, 0.09375, 2.214
+          color: '#FFFFFF'
+          surface: CMU3DMapShipCamerasSweepEast1Region3
+          surfaceAxis: XY
+        - label: Mount plate
+          min: -0.4270625, 0.0505, 1.92
+          max: -0.3489375, 0.0745, 2.075
+          color: '#404447'
+          shape: Box
+          yaw: 90.0
+        - label: Support arm
+          min: -0.215625, -0.121875, 1.953
+          max: -0.184375, 0.278125, 1.997
+          color: '#535B61'
+          shape: Box
+          yaw: 90.0
+        - label: Pan spindle
+          min: -0.0395, 0.023, 1.994
+          max: 0.0395, 0.102, 2.052
+          color: '#41464A'
+          shape: Box
+          yaw: 90.0
+      - parts:
+        - label: Lens hood
+          min: 0.3125, -0.0625, 2.04
+          max: 0.375, 0.15625, 2.195
+          color: '#188118'
+        - label: Lens hood
+          min: 0.28125, -0.09375, 2.04
+          max: 0.3125, 0.125, 2.195
+          color: '#188118'
+        - label: Lens hood
+          min: 0.375, -0.03125, 2.04
+          max: 0.40625, 0.125, 2.195
+          color: '#188118'
+        - label: Lens hood
+          min: 0.3125, -0.09375, 2.04
+          max: 0.34375, -0.0625, 2.195
+          color: '#188118'
+        - label: Lens hood finish
+          min: 0.28125, -0.09375, 2.195
+          max: 0.40625, 0.15625, 2.196
+          color: '#FFFFFF'
+          surface: CMU3DMapShipCamerasSweepEast2Region1
+          surfaceAxis: XY
+        - label: Housing flange
+          min: 0, 0.125, 2.04
+          max: 0.3125, 0.15625, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: 0, -0.0625, 2.04
+          max: 0.03125, 0.03125, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: 0.03125, -0.09375, 2.04
+          max: 0.28125, -0.0625, 2.186
+          color: '#141414'
+        - label: Housing flange finish
+          min: 0, -0.09375, 2.186
+          max: 0.3125, 0.15625, 2.187
+          color: '#FFFFFF'
+          surface: CMU3DMapShipCamerasSweepEast2Region2
+          surfaceAxis: XY
+        - label: Upper shell
+          min: 0, 0.03125, 2.04
+          max: 0.28125, 0.125, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: 0.03125, -0.0625, 2.04
+          max: 0.28125, 0.03125, 2.213
+          color: '#5E5754'
+        - label: Upper shell finish
+          min: 0, -0.0625, 2.213
+          max: 0.28125, 0.125, 2.214
+          color: '#FFFFFF'
+          surface: CMU3DMapShipCamerasSweepEast2Region3
+          surfaceAxis: XY
+        - label: Mount plate
+          min: -0.4270625, 0.0505, 1.92
+          max: -0.3489375, 0.0745, 2.075
+          color: '#404447'
+          shape: Box
+          yaw: 90.0
+        - label: Support arm
+          min: -0.215625, -0.121875, 1.953
+          max: -0.184375, 0.278125, 1.997
+          color: '#535B61'
+          shape: Box
+          yaw: 90.0
+        - label: Pan spindle
+          min: -0.0395, 0.023, 1.994
+          max: 0.0395, 0.102, 2.052
+          color: '#41464A'
+          shape: Box
+          yaw: 90.0
+      - parts:
+        - label: Lens hood
+          min: 0.21875, 0.21875, 2.04
+          max: 0.28125, 0.34375, 2.195
+          color: '#5E5754'
+        - label: Lens hood
+          min: 0.1875, 0.25, 2.04
+          max: 0.21875, 0.3125, 2.195
+          color: '#5E5754'
+        - label: Lens hood
+          min: 0.28125, 0.125, 2.04
+          max: 0.34375, 0.3125, 2.195
+          color: '#5E5754'
+        - label: Lens hood
+          min: 0.34375, 0.25, 2.04
+          max: 0.375, 0.28125, 2.195
+          color: '#5E5754'
+        - label: Lens hood
+          min: 0.25, 0.15625, 2.04
+          max: 0.28125, 0.21875, 2.195
+          color: '#5E5754'
+        - label: Lens hood finish
+          min: 0.1875, 0.125, 2.195
+          max: 0.375, 0.34375, 2.196
+          color: '#FFFFFF'
+          surface: CMU3DMapShipCamerasSweepEast3Region1
+          surfaceAxis: XY
+        - label: Housing flange
+          min: 0.15625, 0.28125, 2.04
+          max: 0.1875, 0.3125, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: 0.09375, 0.25, 2.04
+          max: 0.15625, 0.28125, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: 0.03125, 0.21875, 2.04
+          max: 0.09375, 0.25, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: -0.03125, 0.1875, 2.04
+          max: 0.03125, 0.21875, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: -0.0625, 0.0625, 2.04
+          max: -0.03125, 0.1875, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: 0.21875, 0.09375, 2.04
+          max: 0.28125, 0.125, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: 0.15625, 0.0625, 2.04
+          max: 0.21875, 0.09375, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: -0.03125, 0.03125, 2.04
+          max: 0.03125, 0.0625, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: 0.09375, 0.03125, 2.04
+          max: 0.15625, 0.0625, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: 0.03125, 0, 2.04
+          max: 0.09375, 0.03125, 2.186
+          color: '#141414'
+        - label: Housing flange finish
+          min: -0.0625, 0, 2.186
+          max: 0.28125, 0.3125, 2.187
+          color: '#FFFFFF'
+          surface: CMU3DMapShipCamerasSweepEast3Region2
+          surfaceAxis: XY
+        - label: Upper shell
+          min: 0.15625, 0.09375, 2.04
+          max: 0.1875, 0.28125, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: 0.09375, 0.0625, 2.04
+          max: 0.15625, 0.25, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: 0.1875, 0.09375, 2.04
+          max: 0.21875, 0.25, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: 0.03125, 0.03125, 2.04
+          max: 0.09375, 0.21875, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: 0.21875, 0.125, 2.04
+          max: 0.25, 0.21875, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: -0.03125, 0.0625, 2.04
+          max: 0.03125, 0.1875, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: 0.25, 0.125, 2.04
+          max: 0.28125, 0.15625, 2.213
+          color: '#5E5754'
+        - label: Upper shell finish
+          min: -0.03125, 0.03125, 2.213
+          max: 0.28125, 0.28125, 2.214
+          color: '#FFFFFF'
+          surface: CMU3DMapShipCamerasSweepEast3Region3
+          surfaceAxis: XY
+        - label: Mount plate
+          min: -0.4270625, 0.0505, 1.92
+          max: -0.3489375, 0.0745, 2.075
+          color: '#404447'
+          shape: Box
+          yaw: 90.0
+        - label: Support arm
+          min: -0.215625, -0.121875, 1.953
+          max: -0.184375, 0.278125, 1.997
+          color: '#535B61'
+          shape: Box
+          yaw: 90.0
+        - label: Pan spindle
+          min: -0.0395, 0.023, 1.994
+          max: 0.0395, 0.102, 2.052
+          color: '#41464A'
+          shape: Box
+          yaw: 90.0
+      - parts:
+        - label: Lens hood
+          min: -0.09375, 0.34375, 2.04
+          max: 0.0625, 0.4375, 2.195
+          color: '#5E5754'
+        - label: Lens hood
+          min: -0.125, 0.3125, 2.04
+          max: -0.09375, 0.40625, 2.195
+          color: '#5E5754'
+        - label: Lens hood
+          min: 0.0625, 0.34375, 2.04
+          max: 0.09375, 0.40625, 2.195
+          color: '#5E5754'
+        - label: Lens hood
+          min: -0.09375, 0.3125, 2.04
+          max: 0.03125, 0.34375, 2.195
+          color: '#5E5754'
+        - label: Lens hood finish
+          min: -0.125, 0.3125, 2.195
+          max: 0.09375, 0.4375, 2.196
+          color: '#FFFFFF'
+          surface: CMU3DMapShipCamerasSweepEast4Region1
+          surfaceAxis: XY
+        - label: Housing flange
+          min: 0.0625, 0.0625, 2.04
+          max: 0.09375, 0.34375, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: -0.125, 0.0625, 2.04
+          max: -0.09375, 0.3125, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: -0.09375, 0.03125, 2.04
+          max: 0.0625, 0.0625, 2.186
+          color: '#141414'
+        - label: Housing flange finish
+          min: -0.125, 0.03125, 2.186
+          max: 0.09375, 0.34375, 2.187
+          color: '#FFFFFF'
+          surface: CMU3DMapShipCamerasSweepEast4Region2
+          surfaceAxis: XY
+        - label: Upper shell
+          min: 0.03125, 0.0625, 2.04
+          max: 0.0625, 0.34375, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: -0.09375, 0.0625, 2.04
+          max: 0.03125, 0.3125, 2.213
+          color: '#5E5754'
+        - label: Upper shell finish
+          min: -0.09375, 0.0625, 2.213
+          max: 0.0625, 0.34375, 2.214
+          color: '#FFFFFF'
+          surface: CMU3DMapShipCamerasSweepEast4Region3
+          surfaceAxis: XY
+        - label: Mount plate
+          min: -0.4270625, 0.0505, 1.92
+          max: -0.3489375, 0.0745, 2.075
+          color: '#404447'
+          shape: Box
+          yaw: 90.0
+        - label: Support arm
+          min: -0.215625, -0.121875, 1.953
+          max: -0.184375, 0.278125, 1.997
+          color: '#535B61'
+          shape: Box
+          yaw: 90.0
+        - label: Pan spindle
+          min: -0.0395, 0.023, 1.994
+          max: 0.0395, 0.102, 2.052
+          color: '#41464A'
+          shape: Box
+          yaw: 90.0
+      delays:
+      - 1
+      - 0.8
+      - 0.6
+      - 0.8
+      - 1
+  description: Stock sweeping and viewer-controlled heads at the saved pivot. The inferred one-pixel-wide arm connects
+    the spindle to a 2.5-pixel-wide hull plate.
+  groundOffset: 0, 0.1
+  rotateGroundOffset: true
+- type: cmu3DModel
+  id: CMU3DMapShipCameraSweepMohawkHalfWest
+  label: Ship camera Sweep West
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: CMUMohawkMidwayDropshipMidway1ed63c452c
+  referenceRsi: _RMC14/Structures/Wallmounts/camera.rsi
+  referenceState: camera
+  sourceDirections: 4
+  referenceDirection: 3
+  directionalModels:
+  - CMU3DMapShipCameraSweepMohawkHalfSouth
+  - CMU3DMapShipCameraSweepMohawkHalfNorth
+  - CMU3DMapShipCameraSweepMohawkHalfEast
+  - CMU3DMapShipCameraSweepMohawkHalfWest
+  sourceSpriteRotates: true
+  sourceSpriteOffset: 0, 0.5
+  useEntityRotation: true
+  yawOffset: 90
+  parts: &id004
+  - label: Lens hood
+    min: -0.125, -0.25, 2.04
+    max: -0.03125, -0.15625, 2.195
+    color: '#383838'
+  - label: Lens hood
+    min: -0.03125, -0.25, 2.04
+    max: 0.09375, -0.1875, 2.195
+    color: '#383838'
+  - label: Lens hood
+    min: -0.09375, -0.28125, 2.04
+    max: 0.0625, -0.25, 2.195
+    color: '#383838'
+  - label: Lens hood finish
+    min: -0.125, -0.28125, 2.195
+    max: 0.09375, -0.15625, 2.196
+    color: '#FFFFFF'
+    surface: CMU3DMapShipCamerasSweepWest0Region1
+    surfaceAxis: XY
+  - label: Housing flange
+    min: -0.09375, 0.0625, 2.04
+    max: -0.0625, 0.09375, 2.186
+    color: '#141414'
+  - label: Housing flange
+    min: 0.03125, 0.0625, 2.04
+    max: 0.0625, 0.09375, 2.186
+    color: '#141414'
+  - label: Housing flange
+    min: -0.125, -0.15625, 2.04
+    max: -0.09375, 0.0625, 2.186
+    color: '#141414'
+  - label: Housing flange
+    min: 0.0625, -0.1875, 2.04
+    max: 0.09375, 0.0625, 2.186
+    color: '#141414'
+  - label: Housing flange
+    min: 0, -0.1875, 2.04
+    max: 0.03125, -0.15625, 2.186
+    color: '#141414'
+  - label: Housing flange finish
+    min: -0.125, -0.1875, 2.186
+    max: 0.09375, 0.09375, 2.187
+    color: '#FFFFFF'
+    surface: CMU3DMapShipCamerasSweepWest0Region2
+    surfaceAxis: XY
+  - label: Upper shell
+    min: -0.0625, -0.15625, 2.04
+    max: 0.03125, 0.09375, 2.213
+    color: '#5E5754'
+  - label: Upper shell
+    min: -0.09375, -0.15625, 2.04
+    max: -0.0625, 0.0625, 2.213
+    color: '#5E5754'
+  - label: Upper shell
+    min: 0.03125, -0.1875, 2.04
+    max: 0.0625, 0.0625, 2.213
+    color: '#5E5754'
+  - label: Upper shell
+    min: -0.03125, -0.1875, 2.04
+    max: 0, -0.15625, 2.213
+    color: '#5E5754'
+  - label: Upper shell finish
+    min: -0.09375, -0.1875, 2.213
+    max: 0.0625, 0.09375, 2.214
+    color: '#FFFFFF'
+    surface: CMU3DMapShipCamerasSweepWest0Region3
+    surfaceAxis: XY
+  - label: Mount plate
+    min: 0.3489375, 0.0505, 1.92
+    max: 0.4270625, 0.0745, 2.075
+    color: '#404447'
+    shape: Box
+    yaw: -90.0
+  - label: Support arm
+    min: 0.184375, -0.153125, 1.953
+    max: 0.215625, 0.246875, 1.997
+    color: '#535B61'
+    shape: Box
+    yaw: -90.0
+  - label: Pan spindle
+    min: -0.0395, 0.023, 1.994
+    max: 0.0395, 0.102, 2.052
+    color: '#41464A'
+    shape: Box
+    yaw: -90.0
+  spriteStates:
+    camera:
+      frames:
+      - parts: *id004
+      - parts:
+        - label: Lens hood
+          min: -0.3125, -0.15625, 2.04
+          max: -0.25, 0, 2.195
+          color: '#187618'
+        - label: Lens hood
+          min: -0.34375, -0.0625, 2.04
+          max: -0.3125, -0.03125, 2.195
+          color: '#187618'
+        - label: Lens hood
+          min: -0.25, -0.1875, 2.04
+          max: -0.21875, -0.03125, 2.195
+          color: '#187618'
+        - label: Lens hood
+          min: -0.21875, -0.1875, 2.04
+          max: -0.1875, -0.09375, 2.195
+          color: '#187618'
+        - label: Lens hood
+          min: -0.1875, -0.1875, 2.04
+          max: -0.15625, -0.125, 2.195
+          color: '#187618'
+        - label: Lens hood
+          min: -0.28125, -0.1875, 2.04
+          max: -0.25, -0.15625, 2.195
+          color: '#187618'
+        - label: Lens hood
+          min: -0.15625, -0.1875, 2.04
+          max: -0.125, -0.15625, 2.195
+          color: '#187618'
+        - label: Lens hood finish
+          min: -0.34375, -0.1875, 2.195
+          max: -0.125, 0, 2.196
+          color: '#FFFFFF'
+          surface: CMU3DMapShipCamerasSweepWest1Region1
+          surfaceAxis: XY
+        - label: Housing flange
+          min: -0.0625, 0.09375, 2.04
+          max: 0, 0.125, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: -0.125, 0.0625, 2.04
+          max: -0.0625, 0.09375, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: -0.1875, 0.03125, 2.04
+          max: -0.125, 0.0625, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: -0.25, 0, 2.04
+          max: -0.1875, 0.03125, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: -0.1875, -0.09375, 2.04
+          max: -0.15625, -0.0625, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: 0, -0.09375, 2.04
+          max: 0.0625, -0.0625, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: -0.0625, -0.125, 2.04
+          max: 0, -0.09375, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: -0.125, -0.15625, 2.04
+          max: -0.0625, -0.125, 2.186
+          color: '#141414'
+        - label: Housing flange finish
+          min: -0.25, -0.15625, 2.186
+          max: 0.0625, 0.125, 2.187
+          color: '#FFFFFF'
+          surface: CMU3DMapShipCamerasSweepWest1Region2
+          surfaceAxis: XY
+        - label: Upper shell
+          min: -0.0625, -0.09375, 2.04
+          max: 0, 0.09375, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: -0.125, -0.125, 2.04
+          max: -0.0625, 0.0625, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: 0, -0.0625, 2.04
+          max: 0.0625, 0.0625, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: -0.1875, -0.0625, 2.04
+          max: -0.125, 0.03125, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: -0.25, -0.03125, 2.04
+          max: -0.1875, 0, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: -0.21875, -0.09375, 2.04
+          max: -0.1875, -0.03125, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: -0.15625, -0.15625, 2.04
+          max: -0.125, -0.0625, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: -0.1875, -0.125, 2.04
+          max: -0.15625, -0.09375, 2.213
+          color: '#5E5754'
+        - label: Upper shell finish
+          min: -0.25, -0.15625, 2.213
+          max: 0.0625, 0.09375, 2.214
+          color: '#FFFFFF'
+          surface: CMU3DMapShipCamerasSweepWest1Region3
+          surfaceAxis: XY
+        - label: Mount plate
+          min: 0.3489375, 0.0505, 1.92
+          max: 0.4270625, 0.0745, 2.075
+          color: '#404447'
+          shape: Box
+          yaw: -90.0
+        - label: Support arm
+          min: 0.184375, -0.153125, 1.953
+          max: 0.215625, 0.246875, 1.997
+          color: '#535B61'
+          shape: Box
+          yaw: -90.0
+        - label: Pan spindle
+          min: -0.0395, 0.023, 1.994
+          max: 0.0395, 0.102, 2.052
+          color: '#41464A'
+          shape: Box
+          yaw: -90.0
+      - parts:
+        - label: Lens hood
+          min: -0.375, -0.0625, 2.04
+          max: -0.3125, 0.15625, 2.195
+          color: '#188118'
+        - label: Lens hood
+          min: -0.40625, -0.03125, 2.04
+          max: -0.375, 0.125, 2.195
+          color: '#188118'
+        - label: Lens hood
+          min: -0.3125, -0.09375, 2.04
+          max: -0.28125, 0.125, 2.195
+          color: '#188118'
+        - label: Lens hood
+          min: -0.34375, -0.09375, 2.04
+          max: -0.3125, -0.0625, 2.195
+          color: '#188118'
+        - label: Lens hood finish
+          min: -0.40625, -0.09375, 2.195
+          max: -0.28125, 0.15625, 2.196
+          color: '#FFFFFF'
+          surface: CMU3DMapShipCamerasSweepWest2Region1
+          surfaceAxis: XY
+        - label: Housing flange
+          min: -0.3125, 0.125, 2.04
+          max: 0, 0.15625, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: -0.03125, -0.0625, 2.04
+          max: 0, 0.03125, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: -0.28125, -0.09375, 2.04
+          max: -0.03125, -0.0625, 2.186
+          color: '#141414'
+        - label: Housing flange finish
+          min: -0.3125, -0.09375, 2.186
+          max: 0, 0.15625, 2.187
+          color: '#FFFFFF'
+          surface: CMU3DMapShipCamerasSweepWest2Region2
+          surfaceAxis: XY
+        - label: Upper shell
+          min: -0.28125, 0.03125, 2.04
+          max: 0, 0.125, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: -0.28125, -0.0625, 2.04
+          max: -0.03125, 0.03125, 2.213
+          color: '#5E5754'
+        - label: Upper shell finish
+          min: -0.28125, -0.0625, 2.213
+          max: 0, 0.125, 2.214
+          color: '#FFFFFF'
+          surface: CMU3DMapShipCamerasSweepWest2Region3
+          surfaceAxis: XY
+        - label: Mount plate
+          min: 0.3489375, 0.0505, 1.92
+          max: 0.4270625, 0.0745, 2.075
+          color: '#404447'
+          shape: Box
+          yaw: -90.0
+        - label: Support arm
+          min: 0.184375, -0.153125, 1.953
+          max: 0.215625, 0.246875, 1.997
+          color: '#535B61'
+          shape: Box
+          yaw: -90.0
+        - label: Pan spindle
+          min: -0.0395, 0.023, 1.994
+          max: 0.0395, 0.102, 2.052
+          color: '#41464A'
+          shape: Box
+          yaw: -90.0
+      - parts:
+        - label: Lens hood
+          min: -0.28125, 0.21875, 2.04
+          max: -0.21875, 0.34375, 2.195
+          color: '#5E5754'
+        - label: Lens hood
+          min: -0.34375, 0.125, 2.04
+          max: -0.28125, 0.3125, 2.195
+          color: '#5E5754'
+        - label: Lens hood
+          min: -0.21875, 0.25, 2.04
+          max: -0.1875, 0.3125, 2.195
+          color: '#5E5754'
+        - label: Lens hood
+          min: -0.375, 0.25, 2.04
+          max: -0.34375, 0.28125, 2.195
+          color: '#5E5754'
+        - label: Lens hood
+          min: -0.28125, 0.15625, 2.04
+          max: -0.25, 0.21875, 2.195
+          color: '#5E5754'
+        - label: Lens hood finish
+          min: -0.375, 0.125, 2.195
+          max: -0.1875, 0.34375, 2.196
+          color: '#FFFFFF'
+          surface: CMU3DMapShipCamerasSweepWest3Region1
+          surfaceAxis: XY
+        - label: Housing flange
+          min: -0.1875, 0.28125, 2.04
+          max: -0.15625, 0.3125, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: -0.15625, 0.25, 2.04
+          max: -0.09375, 0.28125, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: -0.09375, 0.21875, 2.04
+          max: -0.03125, 0.25, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: -0.03125, 0.1875, 2.04
+          max: 0.03125, 0.21875, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: 0.03125, 0.0625, 2.04
+          max: 0.0625, 0.1875, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: -0.28125, 0.09375, 2.04
+          max: -0.21875, 0.125, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: -0.21875, 0.0625, 2.04
+          max: -0.15625, 0.09375, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: -0.15625, 0.03125, 2.04
+          max: -0.09375, 0.0625, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: -0.03125, 0.03125, 2.04
+          max: 0.03125, 0.0625, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: -0.09375, 0, 2.04
+          max: -0.03125, 0.03125, 2.186
+          color: '#141414'
+        - label: Housing flange finish
+          min: -0.28125, 0, 2.186
+          max: 0.0625, 0.3125, 2.187
+          color: '#FFFFFF'
+          surface: CMU3DMapShipCamerasSweepWest3Region2
+          surfaceAxis: XY
+        - label: Upper shell
+          min: -0.1875, 0.09375, 2.04
+          max: -0.15625, 0.28125, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: -0.21875, 0.09375, 2.04
+          max: -0.1875, 0.25, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: -0.15625, 0.0625, 2.04
+          max: -0.09375, 0.25, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: -0.25, 0.125, 2.04
+          max: -0.21875, 0.21875, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: -0.09375, 0.03125, 2.04
+          max: -0.03125, 0.21875, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: -0.03125, 0.0625, 2.04
+          max: 0.03125, 0.1875, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: -0.28125, 0.125, 2.04
+          max: -0.25, 0.15625, 2.213
+          color: '#5E5754'
+        - label: Upper shell finish
+          min: -0.28125, 0.03125, 2.213
+          max: 0.03125, 0.28125, 2.214
+          color: '#FFFFFF'
+          surface: CMU3DMapShipCamerasSweepWest3Region3
+          surfaceAxis: XY
+        - label: Mount plate
+          min: 0.3489375, 0.0505, 1.92
+          max: 0.4270625, 0.0745, 2.075
+          color: '#404447'
+          shape: Box
+          yaw: -90.0
+        - label: Support arm
+          min: 0.184375, -0.153125, 1.953
+          max: 0.215625, 0.246875, 1.997
+          color: '#535B61'
+          shape: Box
+          yaw: -90.0
+        - label: Pan spindle
+          min: -0.0395, 0.023, 1.994
+          max: 0.0395, 0.102, 2.052
+          color: '#41464A'
+          shape: Box
+          yaw: -90.0
+      - parts:
+        - label: Lens hood
+          min: -0.0625, 0.34375, 2.04
+          max: 0.09375, 0.4375, 2.195
+          color: '#5E5754'
+        - label: Lens hood
+          min: -0.09375, 0.34375, 2.04
+          max: -0.0625, 0.40625, 2.195
+          color: '#5E5754'
+        - label: Lens hood
+          min: 0.09375, 0.3125, 2.04
+          max: 0.125, 0.40625, 2.195
+          color: '#5E5754'
+        - label: Lens hood
+          min: -0.03125, 0.3125, 2.04
+          max: 0.09375, 0.34375, 2.195
+          color: '#5E5754'
+        - label: Lens hood finish
+          min: -0.09375, 0.3125, 2.195
+          max: 0.125, 0.4375, 2.196
+          color: '#FFFFFF'
+          surface: CMU3DMapShipCamerasSweepWest4Region1
+          surfaceAxis: XY
+        - label: Housing flange
+          min: -0.09375, 0.0625, 2.04
+          max: -0.0625, 0.34375, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: 0.09375, 0.0625, 2.04
+          max: 0.125, 0.3125, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: -0.0625, 0.03125, 2.04
+          max: 0.09375, 0.0625, 2.186
+          color: '#141414'
+        - label: Housing flange finish
+          min: -0.09375, 0.03125, 2.186
+          max: 0.125, 0.34375, 2.187
+          color: '#FFFFFF'
+          surface: CMU3DMapShipCamerasSweepWest4Region2
+          surfaceAxis: XY
+        - label: Upper shell
+          min: -0.0625, 0.0625, 2.04
+          max: -0.03125, 0.34375, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: -0.03125, 0.0625, 2.04
+          max: 0.09375, 0.3125, 2.213
+          color: '#5E5754'
+        - label: Upper shell finish
+          min: -0.0625, 0.0625, 2.213
+          max: 0.09375, 0.34375, 2.214
+          color: '#FFFFFF'
+          surface: CMU3DMapShipCamerasSweepWest4Region3
+          surfaceAxis: XY
+        - label: Mount plate
+          min: 0.3489375, 0.0505, 1.92
+          max: 0.4270625, 0.0745, 2.075
+          color: '#404447'
+          shape: Box
+          yaw: -90.0
+        - label: Support arm
+          min: 0.184375, -0.153125, 1.953
+          max: 0.215625, 0.246875, 1.997
+          color: '#535B61'
+          shape: Box
+          yaw: -90.0
+        - label: Pan spindle
+          min: -0.0395, 0.023, 1.994
+          max: 0.0395, 0.102, 2.052
+          color: '#41464A'
+          shape: Box
+          yaw: -90.0
+      delays:
+      - 1
+      - 0.8
+      - 0.6
+      - 0.8
+      - 1
+  description: Stock sweeping and viewer-controlled heads at the saved pivot. The inferred one-pixel-wide arm connects
+    the spindle to a 2.5-pixel-wide hull plate.
+  groundOffset: 0, 0.1
+  rotateGroundOffset: true
+- type: cmu3DModel
+  id: CMU3DMapShipCameraFixedMohawkHalfSouth
+  label: Ship camera Fixed South
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: CMUMohawkMidwayDropshipMidway1ed63c452c
+  referenceRsi: _RMC14/Structures/Wallmounts/camera.rsi
+  referenceState: camera1
+  sourceDirections: 8
+  referenceDirection: 0
+  directionalModels:
+  - CMU3DMapShipCameraFixedMohawkHalfSouth
+  - CMU3DMapShipCameraFixedMohawkHalfNorth
+  - CMU3DMapShipCameraFixedMohawkHalfEast
+  - CMU3DMapShipCameraFixedMohawkHalfWest
+  - CMU3DMapShipCameraFixedMohawkHalfSouthEast
+  - CMU3DMapShipCameraFixedMohawkHalfSouthWest
+  - CMU3DMapShipCameraFixedMohawkHalfNorthEast
+  - CMU3DMapShipCameraFixedMohawkHalfNorthWest
+  sourceSpriteRotates: true
+  sourceSpriteOffset: 0, 0.5
+  useEntityRotation: true
+  yawOffset: 0
+  parts: &id005
+  - label: Lens hood
+    min: -0.125, -0.25, 2.04
+    max: 0.09375, -0.15625, 2.195
+    color: '#383838'
+  - label: Lens hood
+    min: -0.09375, -0.28125, 2.04
+    max: 0.0625, -0.25, 2.195
+    color: '#383838'
+  - label: Lens hood finish
+    min: -0.125, -0.28125, 2.195
+    max: 0.09375, -0.15625, 2.196
+    color: '#FFFFFF'
+    surface: CMU3DMapShipCamerasFixedSouth0Region1
+    surfaceAxis: XY
+  - label: Housing flange
+    min: -0.09375, 0.0625, 2.04
+    max: -0.0625, 0.09375, 2.186
+    color: '#141414'
+  - label: Housing flange
+    min: 0.03125, 0.0625, 2.04
+    max: 0.0625, 0.09375, 2.186
+    color: '#141414'
+  - label: Housing flange
+    min: -0.125, -0.15625, 2.04
+    max: -0.09375, 0.0625, 2.186
+    color: '#141414'
+  - label: Housing flange
+    min: 0.0625, -0.15625, 2.04
+    max: 0.09375, 0.0625, 2.186
+    color: '#141414'
+  - label: Housing flange finish
+    min: -0.125, -0.15625, 2.186
+    max: 0.09375, 0.09375, 2.187
+    color: '#FFFFFF'
+    surface: CMU3DMapShipCamerasFixedSouth0Region2
+    surfaceAxis: XY
+  - label: Upper shell
+    min: -0.0625, -0.15625, 2.04
+    max: 0.03125, 0.09375, 2.213
+    color: '#5E5754'
+  - label: Upper shell
+    min: -0.09375, -0.15625, 2.04
+    max: -0.0625, 0.0625, 2.213
+    color: '#5E5754'
+  - label: Upper shell
+    min: 0.03125, -0.15625, 2.04
+    max: 0.0625, 0.0625, 2.213
+    color: '#5E5754'
+  - label: Upper shell finish
+    min: -0.09375, -0.15625, 2.213
+    max: 0.0625, 0.09375, 2.214
+    color: '#FFFFFF'
+    surface: CMU3DMapShipCamerasFixedSouth0Region3
+    surfaceAxis: XY
+  - label: Mount plate
+    min: -0.0546875, 0.376, 1.92
+    max: 0.0234375, 0.4, 2.075
+    color: '#404447'
+    shape: Box
+    yaw: 0.0
+  - label: Support arm
+    min: -0.015625, -0.078125, 1.953
+    max: 0.015625, 0.4, 1.997
+    color: '#535B61'
+    shape: Box
+    yaw: 0.0
+  - label: Pan spindle
+    min: -0.055125, -0.117625, 1.994
+    max: 0.023875, -0.038625, 2.052
+    color: '#41464A'
+    shape: Box
+    yaw: 0.0
+  spriteStates:
+    camera1:
+      frames:
+      - parts: *id005
+      delays:
+      - 1
+  description: Stock sweeping and viewer-controlled heads at the saved pivot. The inferred one-pixel-wide arm connects
+    the spindle to a 2.5-pixel-wide hull plate.
+  groundOffset: 0, 0.1
+  rotateGroundOffset: true
+- type: cmu3DModel
+  id: CMU3DMapShipCameraFixedMohawkHalfNorth
+  label: Ship camera Fixed North
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: CMUMohawkMidwayDropshipMidway1ed63c452c
+  referenceRsi: _RMC14/Structures/Wallmounts/camera.rsi
+  referenceState: camera1
+  sourceDirections: 8
+  referenceDirection: 1
+  directionalModels:
+  - CMU3DMapShipCameraFixedMohawkHalfSouth
+  - CMU3DMapShipCameraFixedMohawkHalfNorth
+  - CMU3DMapShipCameraFixedMohawkHalfEast
+  - CMU3DMapShipCameraFixedMohawkHalfWest
+  - CMU3DMapShipCameraFixedMohawkHalfSouthEast
+  - CMU3DMapShipCameraFixedMohawkHalfSouthWest
+  - CMU3DMapShipCameraFixedMohawkHalfNorthEast
+  - CMU3DMapShipCameraFixedMohawkHalfNorthWest
+  sourceSpriteRotates: true
+  sourceSpriteOffset: 0, 0.5
+  useEntityRotation: true
+  yawOffset: -180
+  parts: &id006
+  - label: Lens hood
+    min: -0.0625, 0.3125, 2.04
+    max: 0.09375, 0.4375, 2.195
+    color: '#5E5754'
+  - label: Lens hood
+    min: -0.09375, 0.3125, 2.04
+    max: -0.0625, 0.40625, 2.195
+    color: '#5E5754'
+  - label: Lens hood
+    min: 0.09375, 0.3125, 2.04
+    max: 0.125, 0.40625, 2.195
+    color: '#5E5754'
+  - label: Lens hood finish
+    min: -0.09375, 0.3125, 2.195
+    max: 0.125, 0.4375, 2.196
+    color: '#FFFFFF'
+    surface: CMU3DMapShipCamerasFixedNorth0Region1
+    surfaceAxis: XY
+  - label: Housing flange
+    min: -0.09375, 0.0625, 2.04
+    max: -0.0625, 0.3125, 2.186
+    color: '#141414'
+  - label: Housing flange
+    min: 0.09375, 0.0625, 2.04
+    max: 0.125, 0.3125, 2.186
+    color: '#141414'
+  - label: Housing flange
+    min: -0.0625, 0.03125, 2.04
+    max: 0.09375, 0.0625, 2.186
+    color: '#141414'
+  - label: Housing flange finish
+    min: -0.09375, 0.03125, 2.186
+    max: 0.125, 0.3125, 2.187
+    color: '#FFFFFF'
+    surface: CMU3DMapShipCamerasFixedNorth0Region2
+    surfaceAxis: XY
+  - label: Upper shell
+    min: -0.0625, 0.0625, 2.04
+    max: 0.09375, 0.3125, 2.213
+    color: '#5E5754'
+  - label: Upper shell finish
+    min: -0.0625, 0.0625, 2.213
+    max: 0.09375, 0.3125, 2.214
+    color: '#FFFFFF'
+    surface: CMU3DMapShipCamerasFixedNorth0Region3
+    surfaceAxis: XY
+  - label: Mount plate
+    min: -0.0234375, -0.4, 1.92
+    max: 0.0546875, -0.376, 2.075
+    color: '#404447'
+    shape: Box
+    yaw: 180.0
+  - label: Support arm
+    min: -0.015625, -0.4, 1.953
+    max: 0.015625, 0.234375, 1.997
+    color: '#535B61'
+    shape: Box
+    yaw: 180.0
+  - label: Pan spindle
+    min: -0.023875, 0.194875, 1.994
+    max: 0.055125, 0.273875, 2.052
+    color: '#41464A'
+    shape: Box
+    yaw: 180.0
+  spriteStates:
+    camera1:
+      frames:
+      - parts: *id006
+      delays:
+      - 1
+  description: Stock sweeping and viewer-controlled heads at the saved pivot. The inferred one-pixel-wide arm connects
+    the spindle to a 2.5-pixel-wide hull plate.
+  groundOffset: 0, 0.1
+  rotateGroundOffset: true
+- type: cmu3DModel
+  id: CMU3DMapShipCameraFixedMohawkHalfEast
+  label: Ship camera Fixed East
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: CMUMohawkMidwayDropshipMidway1ed63c452c
+  referenceRsi: _RMC14/Structures/Wallmounts/camera.rsi
+  referenceState: camera1
+  sourceDirections: 8
+  referenceDirection: 2
+  directionalModels:
+  - CMU3DMapShipCameraFixedMohawkHalfSouth
+  - CMU3DMapShipCameraFixedMohawkHalfNorth
+  - CMU3DMapShipCameraFixedMohawkHalfEast
+  - CMU3DMapShipCameraFixedMohawkHalfWest
+  - CMU3DMapShipCameraFixedMohawkHalfSouthEast
+  - CMU3DMapShipCameraFixedMohawkHalfSouthWest
+  - CMU3DMapShipCameraFixedMohawkHalfNorthEast
+  - CMU3DMapShipCameraFixedMohawkHalfNorthWest
+  sourceSpriteRotates: true
+  sourceSpriteOffset: 0, 0.5
+  useEntityRotation: true
+  yawOffset: -90
+  parts: &id007
+  - label: Lens hood
+    min: 0.28125, -0.0625, 2.04
+    max: 0.375, 0.15625, 2.195
+    color: '#188118'
+  - label: Lens hood
+    min: 0.375, -0.03125, 2.04
+    max: 0.40625, 0.125, 2.195
+    color: '#188118'
+  - label: Lens hood
+    min: 0.28125, -0.09375, 2.04
+    max: 0.34375, -0.0625, 2.195
+    color: '#188118'
+  - label: Lens hood finish
+    min: 0.28125, -0.09375, 2.195
+    max: 0.40625, 0.15625, 2.196
+    color: '#FFFFFF'
+    surface: CMU3DMapShipCamerasFixedEast0Region1
+    surfaceAxis: XY
+  - label: Housing flange
+    min: 0, 0.125, 2.04
+    max: 0.28125, 0.15625, 2.186
+    color: '#141414'
+  - label: Housing flange
+    min: 0, -0.0625, 2.04
+    max: 0.03125, 0.03125, 2.186
+    color: '#141414'
+  - label: Housing flange
+    min: 0.03125, -0.09375, 2.04
+    max: 0.28125, -0.0625, 2.186
+    color: '#141414'
+  - label: Housing flange finish
+    min: 0, -0.09375, 2.186
+    max: 0.28125, 0.15625, 2.187
+    color: '#FFFFFF'
+    surface: CMU3DMapShipCamerasFixedEast0Region2
+    surfaceAxis: XY
+  - label: Upper shell
+    min: 0, 0.03125, 2.04
+    max: 0.28125, 0.125, 2.213
+    color: '#5E5754'
+  - label: Upper shell
+    min: 0.03125, -0.0625, 2.04
+    max: 0.28125, 0.03125, 2.213
+    color: '#5E5754'
+  - label: Upper shell finish
+    min: 0, -0.0625, 2.213
+    max: 0.28125, 0.125, 2.214
+    color: '#FFFFFF'
+    surface: CMU3DMapShipCamerasFixedEast0Region3
+    surfaceAxis: XY
+  - label: Mount plate
+    min: -0.4270625, 0.034875, 1.92
+    max: -0.3489375, 0.058875, 2.075
+    color: '#404447'
+    shape: Box
+    yaw: 90.0
+  - label: Support arm
+    min: -0.114063, -0.239063, 1.953
+    max: -0.082813, 0.364063, 1.997
+    color: '#535B61'
+    shape: Box
+    yaw: 90.0
+  - label: Pan spindle
+    min: 0.163625, 0.007375, 1.994
+    max: 0.242625, 0.086375, 2.052
+    color: '#41464A'
+    shape: Box
+    yaw: 90.0
+  spriteStates:
+    camera1:
+      frames:
+      - parts: *id007
+      delays:
+      - 1
+  description: Stock sweeping and viewer-controlled heads at the saved pivot. The inferred one-pixel-wide arm connects
+    the spindle to a 2.5-pixel-wide hull plate.
+  groundOffset: 0, 0.1
+  rotateGroundOffset: true
+- type: cmu3DModel
+  id: CMU3DMapShipCameraFixedMohawkHalfWest
+  label: Ship camera Fixed West
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: CMUMohawkMidwayDropshipMidway1ed63c452c
+  referenceRsi: _RMC14/Structures/Wallmounts/camera.rsi
+  referenceState: camera1
+  sourceDirections: 8
+  referenceDirection: 3
+  directionalModels:
+  - CMU3DMapShipCameraFixedMohawkHalfSouth
+  - CMU3DMapShipCameraFixedMohawkHalfNorth
+  - CMU3DMapShipCameraFixedMohawkHalfEast
+  - CMU3DMapShipCameraFixedMohawkHalfWest
+  - CMU3DMapShipCameraFixedMohawkHalfSouthEast
+  - CMU3DMapShipCameraFixedMohawkHalfSouthWest
+  - CMU3DMapShipCameraFixedMohawkHalfNorthEast
+  - CMU3DMapShipCameraFixedMohawkHalfNorthWest
+  sourceSpriteRotates: true
+  sourceSpriteOffset: 0, 0.5
+  useEntityRotation: true
+  yawOffset: 90
+  parts: &id008
+  - label: Lens hood
+    min: -0.375, -0.0625, 2.04
+    max: -0.28125, 0.15625, 2.195
+    color: '#188118'
+  - label: Lens hood
+    min: -0.40625, -0.03125, 2.04
+    max: -0.375, 0.125, 2.195
+    color: '#188118'
+  - label: Lens hood
+    min: -0.34375, -0.09375, 2.04
+    max: -0.28125, -0.0625, 2.195
+    color: '#188118'
+  - label: Lens hood finish
+    min: -0.40625, -0.09375, 2.195
+    max: -0.28125, 0.15625, 2.196
+    color: '#FFFFFF'
+    surface: CMU3DMapShipCamerasFixedWest0Region1
+    surfaceAxis: XY
+  - label: Housing flange
+    min: -0.28125, 0.125, 2.04
+    max: 0, 0.15625, 2.186
+    color: '#141414'
+  - label: Housing flange
+    min: -0.03125, -0.0625, 2.04
+    max: 0, 0.03125, 2.186
+    color: '#141414'
+  - label: Housing flange
+    min: -0.28125, -0.09375, 2.04
+    max: -0.03125, -0.0625, 2.186
+    color: '#141414'
+  - label: Housing flange finish
+    min: -0.28125, -0.09375, 2.186
+    max: 0, 0.15625, 2.187
+    color: '#FFFFFF'
+    surface: CMU3DMapShipCamerasFixedWest0Region2
+    surfaceAxis: XY
+  - label: Upper shell
+    min: -0.28125, 0.03125, 2.04
+    max: 0, 0.125, 2.213
+    color: '#5E5754'
+  - label: Upper shell
+    min: -0.28125, -0.0625, 2.04
+    max: -0.03125, 0.03125, 2.213
+    color: '#5E5754'
+  - label: Upper shell finish
+    min: -0.28125, -0.0625, 2.213
+    max: 0, 0.125, 2.214
+    color: '#FFFFFF'
+    surface: CMU3DMapShipCamerasFixedWest0Region3
+    surfaceAxis: XY
+  - label: Mount plate
+    min: 0.3489375, 0.034875, 1.92
+    max: 0.4270625, 0.058875, 2.075
+    color: '#404447'
+    shape: Box
+    yaw: -90.0
+  - label: Support arm
+    min: 0.082813, -0.270313, 1.953
+    max: 0.114063, 0.332813, 1.997
+    color: '#535B61'
+    shape: Box
+    yaw: -90.0
+  - label: Pan spindle
+    min: -0.242625, 0.007375, 1.994
+    max: -0.163625, 0.086375, 2.052
+    color: '#41464A'
+    shape: Box
+    yaw: -90.0
+  spriteStates:
+    camera1:
+      frames:
+      - parts: *id008
+      delays:
+      - 1
+  description: Stock sweeping and viewer-controlled heads at the saved pivot. The inferred one-pixel-wide arm connects
+    the spindle to a 2.5-pixel-wide hull plate.
+  groundOffset: 0, 0.1
+  rotateGroundOffset: true
+- type: cmu3DModel
+  id: CMU3DMapShipCameraFixedMohawkHalfSouthEast
+  label: Ship camera Fixed SouthEast
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: CMUMohawkMidwayDropshipMidway1ed63c452c
+  referenceRsi: _RMC14/Structures/Wallmounts/camera.rsi
+  referenceState: camera1
+  sourceDirections: 8
+  referenceDirection: 4
+  directionalModels:
+  - CMU3DMapShipCameraFixedMohawkHalfSouth
+  - CMU3DMapShipCameraFixedMohawkHalfNorth
+  - CMU3DMapShipCameraFixedMohawkHalfEast
+  - CMU3DMapShipCameraFixedMohawkHalfWest
+  - CMU3DMapShipCameraFixedMohawkHalfSouthEast
+  - CMU3DMapShipCameraFixedMohawkHalfSouthWest
+  - CMU3DMapShipCameraFixedMohawkHalfNorthEast
+  - CMU3DMapShipCameraFixedMohawkHalfNorthWest
+  sourceSpriteRotates: true
+  sourceSpriteOffset: 0, 0.5
+  useEntityRotation: true
+  yawOffset: -45
+  parts: &id009
+  - label: Lens hood
+    min: 0.34375, 0.15625, 2.04
+    max: 0.40625, 0.28125, 2.195
+    color: '#545454'
+  - label: Lens hood
+    min: 0.3125, 0.125, 2.04
+    max: 0.34375, 0.25, 2.195
+    color: '#545454'
+  - label: Lens hood
+    min: 0.28125, 0.15625, 2.04
+    max: 0.3125, 0.21875, 2.195
+    color: '#545454'
+  - label: Lens hood
+    min: 0.34375, 0.125, 2.04
+    max: 0.375, 0.15625, 2.195
+    color: '#545454'
+  - label: Lens hood finish
+    min: 0.28125, 0.125, 2.195
+    max: 0.40625, 0.28125, 2.196
+    color: '#FFFFFF'
+    surface: CMU3DMapShipCamerasFixedSouthEast0Region1
+    surfaceAxis: XY
+  - label: Upper shell
+    min: 0.25, 0.4375, 2.04
+    max: 0.46875, 0.5, 2.213
+    color: '#545454'
+  - label: Upper shell
+    min: 0.28125, 0.40625, 2.04
+    max: 0.4375, 0.4375, 2.213
+    color: '#545454'
+  - label: Upper shell
+    min: 0.3125, 0.34375, 2.04
+    max: 0.40625, 0.40625, 2.213
+    color: '#545454'
+  - label: Upper shell
+    min: 0.28125, 0.28125, 2.04
+    max: 0.375, 0.34375, 2.213
+    color: '#545454'
+  - label: Upper shell
+    min: 0.25, 0.25, 2.04
+    max: 0.34375, 0.28125, 2.213
+    color: '#545454'
+  - label: Upper shell
+    min: 0.25, 0.21875, 2.04
+    max: 0.3125, 0.25, 2.213
+    color: '#545454'
+  - label: Upper shell finish
+    min: 0.25, 0.21875, 2.213
+    max: 0.46875, 0.5, 2.214
+    color: '#FFFFFF'
+    surface: CMU3DMapShipCamerasFixedSouthEast0Region3
+    surfaceAxis: XY
+  - label: Mount plate
+    min: 0.0303305, 0.606107, 1.92
+    max: 0.1084555, 0.630107, 2.075
+    color: '#404447'
+    shape: Box
+    yaw: 45.0
+  - label: Support arm
+    min: 0.20556454, 0.27735854, 1.953
+    max: 0.23681454, 0.69945554, 1.997
+    color: '#535B61'
+    shape: Box
+    yaw: 45.0
+  - label: Pan spindle
+    min: 0.319875, 0.288625, 1.994
+    max: 0.398875, 0.367625, 2.052
+    color: '#41464A'
+    shape: Box
+    yaw: 45.0
+  spriteStates:
+    camera1:
+      frames:
+      - parts: *id009
+      delays:
+      - 1
+  description: Stock sweeping and viewer-controlled heads at the saved pivot. The inferred one-pixel-wide arm connects
+    the spindle to a 2.5-pixel-wide hull plate.
+  groundOffset: 0, 0.1
+  rotateGroundOffset: true
+- type: cmu3DModel
+  id: CMU3DMapShipCameraFixedMohawkHalfSouthWest
+  label: Ship camera Fixed SouthWest
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: CMUMohawkMidwayDropshipMidway1ed63c452c
+  referenceRsi: _RMC14/Structures/Wallmounts/camera.rsi
+  referenceState: camera1
+  sourceDirections: 8
+  referenceDirection: 5
+  directionalModels:
+  - CMU3DMapShipCameraFixedMohawkHalfSouth
+  - CMU3DMapShipCameraFixedMohawkHalfNorth
+  - CMU3DMapShipCameraFixedMohawkHalfEast
+  - CMU3DMapShipCameraFixedMohawkHalfWest
+  - CMU3DMapShipCameraFixedMohawkHalfSouthEast
+  - CMU3DMapShipCameraFixedMohawkHalfSouthWest
+  - CMU3DMapShipCameraFixedMohawkHalfNorthEast
+  - CMU3DMapShipCameraFixedMohawkHalfNorthWest
+  sourceSpriteRotates: true
+  sourceSpriteOffset: 0, 0.5
+  useEntityRotation: true
+  yawOffset: 45
+  parts: &id010
+  - label: Lens hood
+    min: 0.28125, -0.5, 2.04
+    max: 0.375, -0.40625, 2.195
+    color: '#545454'
+  - label: Lens hood
+    min: 0.25, -0.5, 2.04
+    max: 0.28125, -0.4375, 2.195
+    color: '#545454'
+  - label: Lens hood
+    min: 0.375, -0.5, 2.04
+    max: 0.40625, -0.4375, 2.195
+    color: '#545454'
+  - label: Lens hood
+    min: 0.40625, -0.5, 2.04
+    max: 0.4375, -0.46875, 2.195
+    color: '#545454'
+  - label: Lens hood finish
+    min: 0.25, -0.5, 2.195
+    max: 0.4375, -0.40625, 2.196
+    color: '#FFFFFF'
+    surface: CMU3DMapShipCamerasFixedSouthWest0Region1
+    surfaceAxis: XY
+  - label: Upper shell
+    min: 0.3125, -0.40625, 2.04
+    max: 0.375, -0.125, 2.213
+    color: '#545454'
+  - label: Upper shell
+    min: 0.28125, -0.34375, 2.04
+    max: 0.3125, -0.15625, 2.213
+    color: '#545454'
+  - label: Upper shell
+    min: 0.375, -0.28125, 2.04
+    max: 0.40625, -0.15625, 2.213
+    color: '#545454'
+  - label: Upper shell
+    min: 0.25, -0.28125, 2.04
+    max: 0.28125, -0.21875, 2.213
+    color: '#545454'
+  - label: Upper shell
+    min: 0.375, -0.4375, 2.04
+    max: 0.40625, -0.34375, 2.213
+    color: '#545454'
+  - label: Upper shell
+    min: 0.40625, -0.46875, 2.04
+    max: 0.4375, -0.40625, 2.213
+    color: '#545454'
+  - label: Upper shell
+    min: 0.4375, -0.5, 2.04
+    max: 0.46875, -0.4375, 2.213
+    color: '#545454'
+  - label: Upper shell finish
+    min: 0.25, -0.5, 2.213
+    max: 0.46875, -0.125, 2.214
+    color: '#FFFFFF'
+    surface: CMU3DMapShipCamerasFixedSouthWest0Region3
+    surfaceAxis: XY
+  - label: Mount plate
+    min: 0.5790445, -0.081393, 1.92
+    max: 0.6571695, -0.057393, 2.075
+    color: '#404447'
+    shape: Box
+    yaw: -45.0
+  - label: Support arm
+    min: 0.48840754, -0.39451654, 1.953
+    max: 0.51965754, -0.01661354, 1.997
+    color: '#535B61'
+    shape: Box
+    yaw: -45.0
+  - label: Pan spindle
+    min: 0.319875, -0.367625, 1.994
+    max: 0.398875, -0.288625, 2.052
+    color: '#41464A'
+    shape: Box
+    yaw: -45.0
+  spriteStates:
+    camera1:
+      frames:
+      - parts: *id010
+      delays:
+      - 1
+  description: Stock sweeping and viewer-controlled heads at the saved pivot. The inferred one-pixel-wide arm connects
+    the spindle to a 2.5-pixel-wide hull plate.
+  groundOffset: 0, 0.1
+  rotateGroundOffset: true
+- type: cmu3DModel
+  id: CMU3DMapShipCameraFixedMohawkHalfNorthEast
+  label: Ship camera Fixed NorthEast
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: CMUMohawkMidwayDropshipMidway1ed63c452c
+  referenceRsi: _RMC14/Structures/Wallmounts/camera.rsi
+  referenceState: camera1
+  sourceDirections: 8
+  referenceDirection: 6
+  directionalModels:
+  - CMU3DMapShipCameraFixedMohawkHalfSouth
+  - CMU3DMapShipCameraFixedMohawkHalfNorth
+  - CMU3DMapShipCameraFixedMohawkHalfEast
+  - CMU3DMapShipCameraFixedMohawkHalfWest
+  - CMU3DMapShipCameraFixedMohawkHalfSouthEast
+  - CMU3DMapShipCameraFixedMohawkHalfSouthWest
+  - CMU3DMapShipCameraFixedMohawkHalfNorthEast
+  - CMU3DMapShipCameraFixedMohawkHalfNorthWest
+  sourceSpriteRotates: true
+  sourceSpriteOffset: 0, 0.5
+  useEntityRotation: true
+  yawOffset: -135
+  parts: &id011
+  - label: Lens hood
+    min: -0.28125, -0.3125, 2.04
+    max: -0.21875, -0.25, 2.195
+    color: '#545454'
+  - label: Lens hood
+    min: -0.21875, -0.375, 2.04
+    max: -0.15625, -0.28125, 2.195
+    color: '#545454'
+  - label: Lens hood
+    min: -0.25, -0.34375, 2.04
+    max: -0.21875, -0.3125, 2.195
+    color: '#545454'
+  - label: Lens hood
+    min: -0.15625, -0.375, 2.04
+    max: -0.125, -0.3125, 2.195
+    color: '#545454'
+  - label: Lens hood
+    min: -0.1875, -0.40625, 2.04
+    max: -0.15625, -0.375, 2.195
+    color: '#545454'
+  - label: Lens hood finish
+    min: -0.28125, -0.40625, 2.195
+    max: -0.125, -0.25, 2.196
+    color: '#FFFFFF'
+    surface: CMU3DMapShipCamerasFixedNorthEast0Region1
+    surfaceAxis: XY
+  - label: Upper shell
+    min: -0.5, -0.46875, 2.04
+    max: -0.4375, -0.25, 2.213
+    color: '#545454'
+  - label: Upper shell
+    min: -0.4375, -0.4375, 2.04
+    max: -0.40625, -0.28125, 2.213
+    color: '#545454'
+  - label: Upper shell
+    min: -0.34375, -0.375, 2.04
+    max: -0.28125, -0.28125, 2.213
+    color: '#545454'
+  - label: Upper shell
+    min: -0.40625, -0.40625, 2.04
+    max: -0.34375, -0.3125, 2.213
+    color: '#545454'
+  - label: Upper shell
+    min: -0.28125, -0.40625, 2.04
+    max: -0.25, -0.3125, 2.213
+    color: '#545454'
+  - label: Upper shell
+    min: -0.25, -0.40625, 2.04
+    max: -0.21875, -0.34375, 2.213
+    color: '#545454'
+  - label: Upper shell
+    min: -0.21875, -0.40625, 2.04
+    max: -0.1875, -0.375, 2.213
+    color: '#545454'
+  - label: Upper shell finish
+    min: -0.5, -0.46875, 2.213
+    max: -0.1875, -0.25, 2.214
+    color: '#FFFFFF'
+    surface: CMU3DMapShipCamerasFixedNorthEast0Region3
+    surfaceAxis: XY
+  - label: Mount plate
+    min: -0.5452825, -0.54947, 1.92
+    max: -0.4671575, -0.52547, 2.075
+    color: '#404447'
+    shape: Box
+    yaw: 135.0
+  - label: Support arm
+    min: -0.44808854, -0.57354846, 1.953
+    max: -0.41683854, -0.30968446, 1.997
+    color: '#535B61'
+    shape: Box
+    yaw: 135.0
+  - label: Pan spindle
+    min: -0.367625, -0.398875, 1.994
+    max: -0.288625, -0.319875, 2.052
+    color: '#41464A'
+    shape: Box
+    yaw: 135.0
+  spriteStates:
+    camera1:
+      frames:
+      - parts: *id011
+      delays:
+      - 1
+  description: Stock sweeping and viewer-controlled heads at the saved pivot. The inferred one-pixel-wide arm connects
+    the spindle to a 2.5-pixel-wide hull plate.
+  groundOffset: 0, 0.1
+  rotateGroundOffset: true
+- type: cmu3DModel
+  id: CMU3DMapShipCameraFixedMohawkHalfNorthWest
+  label: Ship camera Fixed NorthWest
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: CMUMohawkMidwayDropshipMidway1ed63c452c
+  referenceRsi: _RMC14/Structures/Wallmounts/camera.rsi
+  referenceState: camera1
+  sourceDirections: 8
+  referenceDirection: 7
+  directionalModels:
+  - CMU3DMapShipCameraFixedMohawkHalfSouth
+  - CMU3DMapShipCameraFixedMohawkHalfNorth
+  - CMU3DMapShipCameraFixedMohawkHalfEast
+  - CMU3DMapShipCameraFixedMohawkHalfWest
+  - CMU3DMapShipCameraFixedMohawkHalfSouthEast
+  - CMU3DMapShipCameraFixedMohawkHalfSouthWest
+  - CMU3DMapShipCameraFixedMohawkHalfNorthEast
+  - CMU3DMapShipCameraFixedMohawkHalfNorthWest
+  sourceSpriteRotates: true
+  sourceSpriteOffset: 0, 0.5
+  useEntityRotation: true
+  yawOffset: 135
+  parts: &id012
+  - label: Lens hood
+    min: 0.21875, -0.3125, 2.04
+    max: 0.28125, -0.25, 2.195
+    color: '#545454'
+  - label: Lens hood
+    min: 0.15625, -0.375, 2.04
+    max: 0.21875, -0.28125, 2.195
+    color: '#545454'
+  - label: Lens hood
+    min: 0.125, -0.375, 2.04
+    max: 0.15625, -0.3125, 2.195
+    color: '#545454'
+  - label: Lens hood
+    min: 0.21875, -0.34375, 2.04
+    max: 0.25, -0.3125, 2.195
+    color: '#545454'
+  - label: Lens hood
+    min: 0.15625, -0.40625, 2.04
+    max: 0.1875, -0.375, 2.195
+    color: '#545454'
+  - label: Lens hood finish
+    min: 0.125, -0.40625, 2.195
+    max: 0.28125, -0.25, 2.196
+    color: '#FFFFFF'
+    surface: CMU3DMapShipCamerasFixedNorthWest0Region1
+    surfaceAxis: XY
+  - label: Upper shell
+    min: 0.4375, -0.46875, 2.04
+    max: 0.5, -0.25, 2.213
+    color: '#545454'
+  - label: Upper shell
+    min: 0.28125, -0.375, 2.04
+    max: 0.34375, -0.28125, 2.213
+    color: '#545454'
+  - label: Upper shell
+    min: 0.40625, -0.4375, 2.04
+    max: 0.4375, -0.28125, 2.213
+    color: '#545454'
+  - label: Upper shell
+    min: 0.25, -0.40625, 2.04
+    max: 0.28125, -0.3125, 2.213
+    color: '#545454'
+  - label: Upper shell
+    min: 0.34375, -0.40625, 2.04
+    max: 0.40625, -0.3125, 2.213
+    color: '#545454'
+  - label: Upper shell
+    min: 0.21875, -0.40625, 2.04
+    max: 0.25, -0.34375, 2.213
+    color: '#545454'
+  - label: Upper shell
+    min: 0.1875, -0.40625, 2.04
+    max: 0.21875, -0.375, 2.213
+    color: '#545454'
+  - label: Upper shell finish
+    min: 0.1875, -0.46875, 2.213
+    max: 0.5, -0.25, 2.214
+    color: '#FFFFFF'
+    surface: CMU3DMapShipCamerasFixedNorthWest0Region3
+    surfaceAxis: XY
+  - label: Mount plate
+    min: 0.4671575, -0.54947, 1.92
+    max: 0.5452825, -0.52547, 2.075
+    color: '#404447'
+    shape: Box
+    yaw: -135.0
+  - label: Support arm
+    min: 0.39474146, -0.59564554, 1.953
+    max: 0.42599146, -0.33178154, 1.997
+    color: '#535B61'
+    shape: Box
+    yaw: -135.0
+  - label: Pan spindle
+    min: 0.288625, -0.398875, 1.994
+    max: 0.367625, -0.319875, 2.052
+    color: '#41464A'
+    shape: Box
+    yaw: -135.0
+  spriteStates:
+    camera1:
+      frames:
+      - parts: *id012
+      delays:
+      - 1
+  description: Stock sweeping and viewer-controlled heads at the saved pivot. The inferred one-pixel-wide arm connects
+    the spindle to a 2.5-pixel-wide hull plate.
+  groundOffset: 0, 0.1
+  rotateGroundOffset: true
+- type: cmu3DModel
+  id: CMU3DMapShipCameraSweepMohawkFullSouth
+  label: Ship camera Sweep South
+  status: draft
+  sourcePrototypes:
+  - CMUMohawkMidwayDropshipMidway695cc2bf5d
+  - CMUMohawkMidwayNavyDropshipMidway695cc2bf5d
+  - CMUMohawkOmahaDropshipOmaha78b9d5179f
+  - CMUMohawkOmahaNavyDropshipOmaha78b9d5179f
+  referencePrototype: CMUMohawkMidwayDropshipMidway695cc2bf5d
+  referenceRsi: _RMC14/Structures/Wallmounts/camera.rsi
+  referenceState: camera
+  sourceDirections: 4
+  referenceDirection: 0
+  directionalModels:
+  - CMU3DMapShipCameraSweepMohawkFullSouth
+  - CMU3DMapShipCameraSweepMohawkFullNorth
+  - CMU3DMapShipCameraSweepMohawkFullEast
+  - CMU3DMapShipCameraSweepMohawkFullWest
+  sourceSpriteRotates: true
+  sourceSpriteOffset: 0, 1
+  useEntityRotation: true
+  yawOffset: 0
+  parts: &id013
+  - label: Lens hood
+    min: -0.375, -0.0625, 2.04
+    max: -0.3125, 0.15625, 2.195
+    color: '#188118'
+  - label: Lens hood
+    min: -0.40625, -0.03125, 2.04
+    max: -0.375, 0.125, 2.195
+    color: '#188118'
+  - label: Lens hood
+    min: -0.3125, -0.09375, 2.04
+    max: -0.28125, 0.125, 2.195
+    color: '#188118'
+  - label: Lens hood
+    min: -0.34375, -0.09375, 2.04
+    max: -0.3125, -0.0625, 2.195
+    color: '#188118'
+  - label: Lens hood finish
+    min: -0.40625, -0.09375, 2.195
+    max: -0.28125, 0.15625, 2.196
+    color: '#FFFFFF'
+    surface: CMU3DMapShipCamerasSweepSouth0Region1
+    surfaceAxis: XY
+  - label: Housing flange
+    min: -0.3125, 0.125, 2.04
+    max: 0, 0.15625, 2.186
+    color: '#141414'
+  - label: Housing flange
+    min: -0.03125, -0.0625, 2.04
+    max: 0, 0.03125, 2.186
+    color: '#141414'
+  - label: Housing flange
+    min: -0.28125, -0.09375, 2.04
+    max: -0.03125, -0.0625, 2.186
+    color: '#141414'
+  - label: Housing flange finish
+    min: -0.3125, -0.09375, 2.186
+    max: 0, 0.15625, 2.187
+    color: '#FFFFFF'
+    surface: CMU3DMapShipCamerasSweepSouth0Region2
+    surfaceAxis: XY
+  - label: Upper shell
+    min: -0.28125, 0.03125, 2.04
+    max: 0, 0.125, 2.213
+    color: '#5E5754'
+  - label: Upper shell
+    min: -0.28125, -0.0625, 2.04
+    max: -0.03125, 0.03125, 2.213
+    color: '#5E5754'
+  - label: Upper shell finish
+    min: -0.28125, -0.0625, 2.213
+    max: 0, 0.125, 2.214
+    color: '#FFFFFF'
+    surface: CMU3DMapShipCamerasSweepSouth0Region3
+    surfaceAxis: XY
+  - label: Mount plate
+    min: -0.0390625, 0.376, 1.92
+    max: 0.0390625, 0.4, 2.075
+    color: '#404447'
+    shape: Box
+    yaw: 0.0
+  - label: Support arm
+    min: 0, 0.0625, 1.953
+    max: 0.03125, 0.4, 1.997
+    color: '#535B61'
+    shape: Box
+    yaw: 0.0
+  - label: Pan spindle
+    min: -0.0395, 0.023, 1.994
+    max: 0.0395, 0.102, 2.052
+    color: '#41464A'
+    shape: Box
+    yaw: 0.0
+  spriteStates:
+    camera:
+      frames:
+      - parts: *id013
+      - parts:
+        - label: Lens hood
+          min: -0.3125, -0.15625, 2.04
+          max: -0.25, 0, 2.195
+          color: '#187618'
+        - label: Lens hood
+          min: -0.34375, -0.0625, 2.04
+          max: -0.3125, -0.03125, 2.195
+          color: '#187618'
+        - label: Lens hood
+          min: -0.25, -0.1875, 2.04
+          max: -0.21875, -0.03125, 2.195
+          color: '#187618'
+        - label: Lens hood
+          min: -0.21875, -0.1875, 2.04
+          max: -0.1875, -0.09375, 2.195
+          color: '#187618'
+        - label: Lens hood
+          min: -0.1875, -0.1875, 2.04
+          max: -0.15625, -0.125, 2.195
+          color: '#187618'
+        - label: Lens hood
+          min: -0.28125, -0.1875, 2.04
+          max: -0.25, -0.15625, 2.195
+          color: '#187618'
+        - label: Lens hood
+          min: -0.15625, -0.1875, 2.04
+          max: -0.125, -0.15625, 2.195
+          color: '#187618'
+        - label: Lens hood finish
+          min: -0.34375, -0.1875, 2.195
+          max: -0.125, 0, 2.196
+          color: '#FFFFFF'
+          surface: CMU3DMapShipCamerasSweepSouth1Region1
+          surfaceAxis: XY
+        - label: Housing flange
+          min: -0.0625, 0.09375, 2.04
+          max: 0, 0.125, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: -0.125, 0.0625, 2.04
+          max: -0.0625, 0.09375, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: -0.1875, 0.03125, 2.04
+          max: -0.125, 0.0625, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: -0.25, 0, 2.04
+          max: -0.1875, 0.03125, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: -0.1875, -0.09375, 2.04
+          max: -0.15625, -0.0625, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: 0, -0.09375, 2.04
+          max: 0.0625, -0.0625, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: -0.0625, -0.125, 2.04
+          max: 0, -0.09375, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: -0.125, -0.15625, 2.04
+          max: -0.0625, -0.125, 2.186
+          color: '#141414'
+        - label: Housing flange finish
+          min: -0.25, -0.15625, 2.186
+          max: 0.0625, 0.125, 2.187
+          color: '#FFFFFF'
+          surface: CMU3DMapShipCamerasSweepSouth1Region2
+          surfaceAxis: XY
+        - label: Upper shell
+          min: -0.0625, -0.09375, 2.04
+          max: 0, 0.09375, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: -0.125, -0.125, 2.04
+          max: -0.0625, 0.0625, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: 0, -0.0625, 2.04
+          max: 0.0625, 0.0625, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: -0.1875, -0.0625, 2.04
+          max: -0.125, 0.03125, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: -0.25, -0.03125, 2.04
+          max: -0.1875, 0, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: -0.21875, -0.09375, 2.04
+          max: -0.1875, -0.03125, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: -0.15625, -0.15625, 2.04
+          max: -0.125, -0.0625, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: -0.1875, -0.125, 2.04
+          max: -0.15625, -0.09375, 2.213
+          color: '#5E5754'
+        - label: Upper shell finish
+          min: -0.25, -0.15625, 2.213
+          max: 0.0625, 0.09375, 2.214
+          color: '#FFFFFF'
+          surface: CMU3DMapShipCamerasSweepSouth1Region3
+          surfaceAxis: XY
+        - label: Mount plate
+          min: -0.0390625, 0.376, 1.92
+          max: 0.0390625, 0.4, 2.075
+          color: '#404447'
+          shape: Box
+          yaw: 0.0
+        - label: Support arm
+          min: 0, 0.0625, 1.953
+          max: 0.03125, 0.4, 1.997
+          color: '#535B61'
+          shape: Box
+          yaw: 0.0
+        - label: Pan spindle
+          min: -0.0395, 0.023, 1.994
+          max: 0.0395, 0.102, 2.052
+          color: '#41464A'
+          shape: Box
+          yaw: 0.0
+      - parts:
+        - label: Lens hood
+          min: -0.125, -0.25, 2.04
+          max: -0.03125, -0.15625, 2.195
+          color: '#383838'
+        - label: Lens hood
+          min: -0.03125, -0.25, 2.04
+          max: 0.09375, -0.1875, 2.195
+          color: '#383838'
+        - label: Lens hood
+          min: -0.09375, -0.28125, 2.04
+          max: 0.0625, -0.25, 2.195
+          color: '#383838'
+        - label: Lens hood finish
+          min: -0.125, -0.28125, 2.195
+          max: 0.09375, -0.15625, 2.196
+          color: '#FFFFFF'
+          surface: CMU3DMapShipCamerasSweepSouth2Region1
+          surfaceAxis: XY
+        - label: Housing flange
+          min: -0.09375, 0.0625, 2.04
+          max: -0.0625, 0.09375, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: 0.03125, 0.0625, 2.04
+          max: 0.0625, 0.09375, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: -0.125, -0.15625, 2.04
+          max: -0.09375, 0.0625, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: 0.0625, -0.1875, 2.04
+          max: 0.09375, 0.0625, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: 0, -0.1875, 2.04
+          max: 0.03125, -0.15625, 2.186
+          color: '#141414'
+        - label: Housing flange finish
+          min: -0.125, -0.1875, 2.186
+          max: 0.09375, 0.09375, 2.187
+          color: '#FFFFFF'
+          surface: CMU3DMapShipCamerasSweepSouth2Region2
+          surfaceAxis: XY
+        - label: Upper shell
+          min: -0.0625, -0.15625, 2.04
+          max: 0.03125, 0.09375, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: -0.09375, -0.15625, 2.04
+          max: -0.0625, 0.0625, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: 0.03125, -0.1875, 2.04
+          max: 0.0625, 0.0625, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: -0.03125, -0.1875, 2.04
+          max: 0, -0.15625, 2.213
+          color: '#5E5754'
+        - label: Upper shell finish
+          min: -0.09375, -0.1875, 2.213
+          max: 0.0625, 0.09375, 2.214
+          color: '#FFFFFF'
+          surface: CMU3DMapShipCamerasSweepSouth2Region3
+          surfaceAxis: XY
+        - label: Mount plate
+          min: -0.0390625, 0.376, 1.92
+          max: 0.0390625, 0.4, 2.075
+          color: '#404447'
+          shape: Box
+          yaw: 0.0
+        - label: Support arm
+          min: 0, 0.0625, 1.953
+          max: 0.03125, 0.4, 1.997
+          color: '#535B61'
+          shape: Box
+          yaw: 0.0
+        - label: Pan spindle
+          min: -0.0395, 0.023, 1.994
+          max: 0.0395, 0.102, 2.052
+          color: '#41464A'
+          shape: Box
+          yaw: 0.0
+      - parts:
+        - label: Lens hood
+          min: 0.25, -0.15625, 2.04
+          max: 0.3125, 0, 2.195
+          color: '#187618'
+        - label: Lens hood
+          min: 0.21875, -0.1875, 2.04
+          max: 0.25, -0.03125, 2.195
+          color: '#187618'
+        - label: Lens hood
+          min: 0.3125, -0.0625, 2.04
+          max: 0.34375, -0.03125, 2.195
+          color: '#187618'
+        - label: Lens hood
+          min: 0.1875, -0.1875, 2.04
+          max: 0.21875, -0.09375, 2.195
+          color: '#187618'
+        - label: Lens hood
+          min: 0.15625, -0.1875, 2.04
+          max: 0.1875, -0.125, 2.195
+          color: '#187618'
+        - label: Lens hood
+          min: 0.125, -0.1875, 2.04
+          max: 0.15625, -0.15625, 2.195
+          color: '#187618'
+        - label: Lens hood
+          min: 0.25, -0.1875, 2.04
+          max: 0.28125, -0.15625, 2.195
+          color: '#187618'
+        - label: Lens hood finish
+          min: 0.125, -0.1875, 2.195
+          max: 0.34375, 0, 2.196
+          color: '#FFFFFF'
+          surface: CMU3DMapShipCamerasSweepSouth3Region1
+          surfaceAxis: XY
+        - label: Housing flange
+          min: 0, 0.09375, 2.04
+          max: 0.0625, 0.125, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: 0.0625, 0.0625, 2.04
+          max: 0.125, 0.09375, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: 0.125, 0.03125, 2.04
+          max: 0.1875, 0.0625, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: 0.1875, 0, 2.04
+          max: 0.25, 0.03125, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: -0.0625, -0.09375, 2.04
+          max: 0, -0.0625, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: 0.15625, -0.09375, 2.04
+          max: 0.1875, -0.0625, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: 0, -0.125, 2.04
+          max: 0.0625, -0.09375, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: 0.0625, -0.15625, 2.04
+          max: 0.125, -0.125, 2.186
+          color: '#141414'
+        - label: Housing flange finish
+          min: -0.0625, -0.15625, 2.186
+          max: 0.25, 0.125, 2.187
+          color: '#FFFFFF'
+          surface: CMU3DMapShipCamerasSweepSouth3Region2
+          surfaceAxis: XY
+        - label: Upper shell
+          min: 0, -0.09375, 2.04
+          max: 0.0625, 0.09375, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: -0.0625, -0.0625, 2.04
+          max: 0, 0.0625, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: 0.0625, -0.125, 2.04
+          max: 0.125, 0.0625, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: 0.125, -0.0625, 2.04
+          max: 0.1875, 0.03125, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: 0.1875, -0.03125, 2.04
+          max: 0.25, 0, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: 0.1875, -0.09375, 2.04
+          max: 0.21875, -0.03125, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: 0.125, -0.15625, 2.04
+          max: 0.15625, -0.0625, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: 0.15625, -0.125, 2.04
+          max: 0.1875, -0.09375, 2.213
+          color: '#5E5754'
+        - label: Upper shell finish
+          min: -0.0625, -0.15625, 2.213
+          max: 0.25, 0.09375, 2.214
+          color: '#FFFFFF'
+          surface: CMU3DMapShipCamerasSweepSouth3Region3
+          surfaceAxis: XY
+        - label: Mount plate
+          min: -0.0390625, 0.376, 1.92
+          max: 0.0390625, 0.4, 2.075
+          color: '#404447'
+          shape: Box
+          yaw: 0.0
+        - label: Support arm
+          min: 0, 0.0625, 1.953
+          max: 0.03125, 0.4, 1.997
+          color: '#535B61'
+          shape: Box
+          yaw: 0.0
+        - label: Pan spindle
+          min: -0.0395, 0.023, 1.994
+          max: 0.0395, 0.102, 2.052
+          color: '#41464A'
+          shape: Box
+          yaw: 0.0
+      - parts:
+        - label: Lens hood
+          min: 0.3125, -0.0625, 2.04
+          max: 0.375, 0.15625, 2.195
+          color: '#188118'
+        - label: Lens hood
+          min: 0.28125, -0.09375, 2.04
+          max: 0.3125, 0.125, 2.195
+          color: '#188118'
+        - label: Lens hood
+          min: 0.375, -0.03125, 2.04
+          max: 0.40625, 0.125, 2.195
+          color: '#188118'
+        - label: Lens hood
+          min: 0.3125, -0.09375, 2.04
+          max: 0.34375, -0.0625, 2.195
+          color: '#188118'
+        - label: Lens hood finish
+          min: 0.28125, -0.09375, 2.195
+          max: 0.40625, 0.15625, 2.196
+          color: '#FFFFFF'
+          surface: CMU3DMapShipCamerasSweepSouth4Region1
+          surfaceAxis: XY
+        - label: Housing flange
+          min: 0, 0.125, 2.04
+          max: 0.3125, 0.15625, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: 0, -0.0625, 2.04
+          max: 0.03125, 0.03125, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: 0.03125, -0.09375, 2.04
+          max: 0.28125, -0.0625, 2.186
+          color: '#141414'
+        - label: Housing flange finish
+          min: 0, -0.09375, 2.186
+          max: 0.3125, 0.15625, 2.187
+          color: '#FFFFFF'
+          surface: CMU3DMapShipCamerasSweepSouth4Region2
+          surfaceAxis: XY
+        - label: Upper shell
+          min: 0, 0.03125, 2.04
+          max: 0.28125, 0.125, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: 0.03125, -0.0625, 2.04
+          max: 0.28125, 0.03125, 2.213
+          color: '#5E5754'
+        - label: Upper shell finish
+          min: 0, -0.0625, 2.213
+          max: 0.28125, 0.125, 2.214
+          color: '#FFFFFF'
+          surface: CMU3DMapShipCamerasSweepSouth4Region3
+          surfaceAxis: XY
+        - label: Mount plate
+          min: -0.0390625, 0.376, 1.92
+          max: 0.0390625, 0.4, 2.075
+          color: '#404447'
+          shape: Box
+          yaw: 0.0
+        - label: Support arm
+          min: 0, 0.0625, 1.953
+          max: 0.03125, 0.4, 1.997
+          color: '#535B61'
+          shape: Box
+          yaw: 0.0
+        - label: Pan spindle
+          min: -0.0395, 0.023, 1.994
+          max: 0.0395, 0.102, 2.052
+          color: '#41464A'
+          shape: Box
+          yaw: 0.0
+      delays:
+      - 1
+      - 0.8
+      - 0.6
+      - 0.8
+      - 1
+  description: Stock sweeping and viewer-controlled heads at the saved pivot. The inferred one-pixel-wide arm connects
+    the spindle to a 2.5-pixel-wide hull plate.
+  groundOffset: 0, 0.1
+  rotateGroundOffset: true
+- type: cmu3DModel
+  id: CMU3DMapShipCameraSweepMohawkFullNorth
+  label: Ship camera Sweep North
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: CMUMohawkMidwayDropshipMidway695cc2bf5d
+  referenceRsi: _RMC14/Structures/Wallmounts/camera.rsi
+  referenceState: camera
+  sourceDirections: 4
+  referenceDirection: 1
+  directionalModels:
+  - CMU3DMapShipCameraSweepMohawkFullSouth
+  - CMU3DMapShipCameraSweepMohawkFullNorth
+  - CMU3DMapShipCameraSweepMohawkFullEast
+  - CMU3DMapShipCameraSweepMohawkFullWest
+  sourceSpriteRotates: true
+  sourceSpriteOffset: 0, 1
+  useEntityRotation: true
+  yawOffset: -180
+  parts: &id014
+  - label: Lens hood
+    min: -0.375, -0.0625, 2.04
+    max: -0.3125, 0.15625, 2.195
+    color: '#188118'
+  - label: Lens hood
+    min: -0.40625, -0.03125, 2.04
+    max: -0.375, 0.125, 2.195
+    color: '#188118'
+  - label: Lens hood
+    min: -0.3125, -0.09375, 2.04
+    max: -0.28125, 0.125, 2.195
+    color: '#188118'
+  - label: Lens hood
+    min: -0.34375, -0.09375, 2.04
+    max: -0.3125, -0.0625, 2.195
+    color: '#188118'
+  - label: Lens hood finish
+    min: -0.40625, -0.09375, 2.195
+    max: -0.28125, 0.15625, 2.196
+    color: '#FFFFFF'
+    surface: CMU3DMapShipCamerasSweepNorth0Region1
+    surfaceAxis: XY
+  - label: Housing flange
+    min: -0.3125, 0.125, 2.04
+    max: 0, 0.15625, 2.186
+    color: '#141414'
+  - label: Housing flange
+    min: -0.03125, -0.0625, 2.04
+    max: 0, 0.03125, 2.186
+    color: '#141414'
+  - label: Housing flange
+    min: -0.28125, -0.09375, 2.04
+    max: -0.03125, -0.0625, 2.186
+    color: '#141414'
+  - label: Housing flange finish
+    min: -0.3125, -0.09375, 2.186
+    max: 0, 0.15625, 2.187
+    color: '#FFFFFF'
+    surface: CMU3DMapShipCamerasSweepNorth0Region2
+    surfaceAxis: XY
+  - label: Upper shell
+    min: -0.28125, 0.03125, 2.04
+    max: 0, 0.125, 2.213
+    color: '#5E5754'
+  - label: Upper shell
+    min: -0.28125, -0.0625, 2.04
+    max: -0.03125, 0.03125, 2.213
+    color: '#5E5754'
+  - label: Upper shell finish
+    min: -0.28125, -0.0625, 2.213
+    max: 0, 0.125, 2.214
+    color: '#FFFFFF'
+    surface: CMU3DMapShipCamerasSweepNorth0Region3
+    surfaceAxis: XY
+  - label: Mount plate
+    min: -0.0390625, -0.4, 1.92
+    max: 0.0390625, -0.376, 2.075
+    color: '#404447'
+    shape: Box
+    yaw: 180.0
+  - label: Support arm
+    min: -0.03125, -0.4, 1.953
+    max: 0, 0.0625, 1.997
+    color: '#535B61'
+    shape: Box
+    yaw: 180.0
+  - label: Pan spindle
+    min: -0.0395, 0.023, 1.994
+    max: 0.0395, 0.102, 2.052
+    color: '#41464A'
+    shape: Box
+    yaw: 180.0
+  spriteStates:
+    camera:
+      frames:
+      - parts: *id014
+      - parts:
+        - label: Lens hood
+          min: -0.28125, 0.21875, 2.04
+          max: -0.21875, 0.34375, 2.195
+          color: '#5E5754'
+        - label: Lens hood
+          min: -0.34375, 0.125, 2.04
+          max: -0.28125, 0.3125, 2.195
+          color: '#5E5754'
+        - label: Lens hood
+          min: -0.21875, 0.25, 2.04
+          max: -0.1875, 0.3125, 2.195
+          color: '#5E5754'
+        - label: Lens hood
+          min: -0.375, 0.25, 2.04
+          max: -0.34375, 0.28125, 2.195
+          color: '#5E5754'
+        - label: Lens hood
+          min: -0.28125, 0.15625, 2.04
+          max: -0.25, 0.21875, 2.195
+          color: '#5E5754'
+        - label: Lens hood finish
+          min: -0.375, 0.125, 2.195
+          max: -0.1875, 0.34375, 2.196
+          color: '#FFFFFF'
+          surface: CMU3DMapShipCamerasSweepNorth1Region1
+          surfaceAxis: XY
+        - label: Housing flange
+          min: -0.1875, 0.28125, 2.04
+          max: -0.15625, 0.3125, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: -0.15625, 0.25, 2.04
+          max: -0.09375, 0.28125, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: -0.09375, 0.21875, 2.04
+          max: -0.03125, 0.25, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: -0.03125, 0.1875, 2.04
+          max: 0.03125, 0.21875, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: 0.03125, 0.0625, 2.04
+          max: 0.0625, 0.1875, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: -0.28125, 0.09375, 2.04
+          max: -0.21875, 0.125, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: -0.21875, 0.0625, 2.04
+          max: -0.15625, 0.09375, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: -0.15625, 0.03125, 2.04
+          max: -0.09375, 0.0625, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: -0.03125, 0.03125, 2.04
+          max: 0.03125, 0.0625, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: -0.09375, 0, 2.04
+          max: -0.03125, 0.03125, 2.186
+          color: '#141414'
+        - label: Housing flange finish
+          min: -0.28125, 0, 2.186
+          max: 0.0625, 0.3125, 2.187
+          color: '#FFFFFF'
+          surface: CMU3DMapShipCamerasSweepNorth1Region2
+          surfaceAxis: XY
+        - label: Upper shell
+          min: -0.1875, 0.09375, 2.04
+          max: -0.15625, 0.28125, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: -0.21875, 0.09375, 2.04
+          max: -0.1875, 0.25, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: -0.15625, 0.0625, 2.04
+          max: -0.09375, 0.25, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: -0.25, 0.125, 2.04
+          max: -0.21875, 0.21875, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: -0.09375, 0.03125, 2.04
+          max: -0.03125, 0.21875, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: -0.03125, 0.0625, 2.04
+          max: 0.03125, 0.1875, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: -0.28125, 0.125, 2.04
+          max: -0.25, 0.15625, 2.213
+          color: '#5E5754'
+        - label: Upper shell finish
+          min: -0.28125, 0.03125, 2.213
+          max: 0.03125, 0.28125, 2.214
+          color: '#FFFFFF'
+          surface: CMU3DMapShipCamerasSweepNorth1Region3
+          surfaceAxis: XY
+        - label: Mount plate
+          min: -0.0390625, -0.4, 1.92
+          max: 0.0390625, -0.376, 2.075
+          color: '#404447'
+          shape: Box
+          yaw: 180.0
+        - label: Support arm
+          min: -0.03125, -0.4, 1.953
+          max: 0, 0.0625, 1.997
+          color: '#535B61'
+          shape: Box
+          yaw: 180.0
+        - label: Pan spindle
+          min: -0.0395, 0.023, 1.994
+          max: 0.0395, 0.102, 2.052
+          color: '#41464A'
+          shape: Box
+          yaw: 180.0
+      - parts:
+        - label: Lens hood
+          min: -0.09375, 0.34375, 2.04
+          max: 0.0625, 0.4375, 2.195
+          color: '#5E5754'
+        - label: Lens hood
+          min: -0.125, 0.3125, 2.04
+          max: -0.09375, 0.40625, 2.195
+          color: '#5E5754'
+        - label: Lens hood
+          min: 0.0625, 0.34375, 2.04
+          max: 0.09375, 0.40625, 2.195
+          color: '#5E5754'
+        - label: Lens hood
+          min: -0.09375, 0.3125, 2.04
+          max: 0.03125, 0.34375, 2.195
+          color: '#5E5754'
+        - label: Lens hood finish
+          min: -0.125, 0.3125, 2.195
+          max: 0.09375, 0.4375, 2.196
+          color: '#FFFFFF'
+          surface: CMU3DMapShipCamerasSweepNorth2Region1
+          surfaceAxis: XY
+        - label: Housing flange
+          min: 0.0625, 0.0625, 2.04
+          max: 0.09375, 0.34375, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: -0.125, 0.0625, 2.04
+          max: -0.09375, 0.3125, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: -0.09375, 0.03125, 2.04
+          max: 0.0625, 0.0625, 2.186
+          color: '#141414'
+        - label: Housing flange finish
+          min: -0.125, 0.03125, 2.186
+          max: 0.09375, 0.34375, 2.187
+          color: '#FFFFFF'
+          surface: CMU3DMapShipCamerasSweepNorth2Region2
+          surfaceAxis: XY
+        - label: Upper shell
+          min: 0.03125, 0.0625, 2.04
+          max: 0.0625, 0.34375, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: -0.09375, 0.0625, 2.04
+          max: 0.03125, 0.3125, 2.213
+          color: '#5E5754'
+        - label: Upper shell finish
+          min: -0.09375, 0.0625, 2.213
+          max: 0.0625, 0.34375, 2.214
+          color: '#FFFFFF'
+          surface: CMU3DMapShipCamerasSweepNorth2Region3
+          surfaceAxis: XY
+        - label: Mount plate
+          min: -0.0390625, -0.4, 1.92
+          max: 0.0390625, -0.376, 2.075
+          color: '#404447'
+          shape: Box
+          yaw: 180.0
+        - label: Support arm
+          min: -0.03125, -0.4, 1.953
+          max: 0, 0.0625, 1.997
+          color: '#535B61'
+          shape: Box
+          yaw: 180.0
+        - label: Pan spindle
+          min: -0.0395, 0.023, 1.994
+          max: 0.0395, 0.102, 2.052
+          color: '#41464A'
+          shape: Box
+          yaw: 180.0
+      - parts:
+        - label: Lens hood
+          min: 0.21875, 0.21875, 2.04
+          max: 0.28125, 0.34375, 2.195
+          color: '#5E5754'
+        - label: Lens hood
+          min: 0.1875, 0.25, 2.04
+          max: 0.21875, 0.3125, 2.195
+          color: '#5E5754'
+        - label: Lens hood
+          min: 0.28125, 0.125, 2.04
+          max: 0.34375, 0.3125, 2.195
+          color: '#5E5754'
+        - label: Lens hood
+          min: 0.34375, 0.25, 2.04
+          max: 0.375, 0.28125, 2.195
+          color: '#5E5754'
+        - label: Lens hood
+          min: 0.25, 0.15625, 2.04
+          max: 0.28125, 0.21875, 2.195
+          color: '#5E5754'
+        - label: Lens hood finish
+          min: 0.1875, 0.125, 2.195
+          max: 0.375, 0.34375, 2.196
+          color: '#FFFFFF'
+          surface: CMU3DMapShipCamerasSweepNorth3Region1
+          surfaceAxis: XY
+        - label: Housing flange
+          min: 0.15625, 0.28125, 2.04
+          max: 0.1875, 0.3125, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: 0.09375, 0.25, 2.04
+          max: 0.15625, 0.28125, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: 0.03125, 0.21875, 2.04
+          max: 0.09375, 0.25, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: -0.03125, 0.1875, 2.04
+          max: 0.03125, 0.21875, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: -0.0625, 0.0625, 2.04
+          max: -0.03125, 0.1875, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: 0.21875, 0.09375, 2.04
+          max: 0.28125, 0.125, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: 0.15625, 0.0625, 2.04
+          max: 0.21875, 0.09375, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: -0.03125, 0.03125, 2.04
+          max: 0.03125, 0.0625, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: 0.09375, 0.03125, 2.04
+          max: 0.15625, 0.0625, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: 0.03125, 0, 2.04
+          max: 0.09375, 0.03125, 2.186
+          color: '#141414'
+        - label: Housing flange finish
+          min: -0.0625, 0, 2.186
+          max: 0.28125, 0.3125, 2.187
+          color: '#FFFFFF'
+          surface: CMU3DMapShipCamerasSweepNorth3Region2
+          surfaceAxis: XY
+        - label: Upper shell
+          min: 0.15625, 0.09375, 2.04
+          max: 0.1875, 0.28125, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: 0.09375, 0.0625, 2.04
+          max: 0.15625, 0.25, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: 0.1875, 0.09375, 2.04
+          max: 0.21875, 0.25, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: 0.03125, 0.03125, 2.04
+          max: 0.09375, 0.21875, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: 0.21875, 0.125, 2.04
+          max: 0.25, 0.21875, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: -0.03125, 0.0625, 2.04
+          max: 0.03125, 0.1875, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: 0.25, 0.125, 2.04
+          max: 0.28125, 0.15625, 2.213
+          color: '#5E5754'
+        - label: Upper shell finish
+          min: -0.03125, 0.03125, 2.213
+          max: 0.28125, 0.28125, 2.214
+          color: '#FFFFFF'
+          surface: CMU3DMapShipCamerasSweepNorth3Region3
+          surfaceAxis: XY
+        - label: Mount plate
+          min: -0.0390625, -0.4, 1.92
+          max: 0.0390625, -0.376, 2.075
+          color: '#404447'
+          shape: Box
+          yaw: 180.0
+        - label: Support arm
+          min: -0.03125, -0.4, 1.953
+          max: 0, 0.0625, 1.997
+          color: '#535B61'
+          shape: Box
+          yaw: 180.0
+        - label: Pan spindle
+          min: -0.0395, 0.023, 1.994
+          max: 0.0395, 0.102, 2.052
+          color: '#41464A'
+          shape: Box
+          yaw: 180.0
+      - parts:
+        - label: Lens hood
+          min: 0.3125, -0.0625, 2.04
+          max: 0.375, 0.15625, 2.195
+          color: '#188118'
+        - label: Lens hood
+          min: 0.28125, -0.09375, 2.04
+          max: 0.3125, 0.125, 2.195
+          color: '#188118'
+        - label: Lens hood
+          min: 0.375, -0.03125, 2.04
+          max: 0.40625, 0.125, 2.195
+          color: '#188118'
+        - label: Lens hood
+          min: 0.3125, -0.09375, 2.04
+          max: 0.34375, -0.0625, 2.195
+          color: '#188118'
+        - label: Lens hood finish
+          min: 0.28125, -0.09375, 2.195
+          max: 0.40625, 0.15625, 2.196
+          color: '#FFFFFF'
+          surface: CMU3DMapShipCamerasSweepNorth4Region1
+          surfaceAxis: XY
+        - label: Housing flange
+          min: 0, 0.125, 2.04
+          max: 0.3125, 0.15625, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: 0, -0.0625, 2.04
+          max: 0.03125, 0.03125, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: 0.03125, -0.09375, 2.04
+          max: 0.28125, -0.0625, 2.186
+          color: '#141414'
+        - label: Housing flange finish
+          min: 0, -0.09375, 2.186
+          max: 0.3125, 0.15625, 2.187
+          color: '#FFFFFF'
+          surface: CMU3DMapShipCamerasSweepNorth4Region2
+          surfaceAxis: XY
+        - label: Upper shell
+          min: 0, 0.03125, 2.04
+          max: 0.28125, 0.125, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: 0.03125, -0.0625, 2.04
+          max: 0.28125, 0.03125, 2.213
+          color: '#5E5754'
+        - label: Upper shell finish
+          min: 0, -0.0625, 2.213
+          max: 0.28125, 0.125, 2.214
+          color: '#FFFFFF'
+          surface: CMU3DMapShipCamerasSweepNorth4Region3
+          surfaceAxis: XY
+        - label: Mount plate
+          min: -0.0390625, -0.4, 1.92
+          max: 0.0390625, -0.376, 2.075
+          color: '#404447'
+          shape: Box
+          yaw: 180.0
+        - label: Support arm
+          min: -0.03125, -0.4, 1.953
+          max: 0, 0.0625, 1.997
+          color: '#535B61'
+          shape: Box
+          yaw: 180.0
+        - label: Pan spindle
+          min: -0.0395, 0.023, 1.994
+          max: 0.0395, 0.102, 2.052
+          color: '#41464A'
+          shape: Box
+          yaw: 180.0
+      delays:
+      - 1
+      - 0.8
+      - 0.6
+      - 0.8
+      - 1
+  description: Stock sweeping and viewer-controlled heads at the saved pivot. The inferred one-pixel-wide arm connects
+    the spindle to a 2.5-pixel-wide hull plate.
+  groundOffset: 0, 0.1
+  rotateGroundOffset: true
+- type: cmu3DModel
+  id: CMU3DMapShipCameraSweepMohawkFullEast
+  label: Ship camera Sweep East
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: CMUMohawkMidwayDropshipMidway695cc2bf5d
+  referenceRsi: _RMC14/Structures/Wallmounts/camera.rsi
+  referenceState: camera
+  sourceDirections: 4
+  referenceDirection: 2
+  directionalModels:
+  - CMU3DMapShipCameraSweepMohawkFullSouth
+  - CMU3DMapShipCameraSweepMohawkFullNorth
+  - CMU3DMapShipCameraSweepMohawkFullEast
+  - CMU3DMapShipCameraSweepMohawkFullWest
+  sourceSpriteRotates: true
+  sourceSpriteOffset: 0, 1
+  useEntityRotation: true
+  yawOffset: -90
+  parts: &id015
+  - label: Lens hood
+    min: -0.125, -0.25, 2.04
+    max: -0.03125, -0.15625, 2.195
+    color: '#383838'
+  - label: Lens hood
+    min: -0.03125, -0.25, 2.04
+    max: 0.09375, -0.1875, 2.195
+    color: '#383838'
+  - label: Lens hood
+    min: -0.09375, -0.28125, 2.04
+    max: 0.0625, -0.25, 2.195
+    color: '#383838'
+  - label: Lens hood finish
+    min: -0.125, -0.28125, 2.195
+    max: 0.09375, -0.15625, 2.196
+    color: '#FFFFFF'
+    surface: CMU3DMapShipCamerasSweepEast0Region1
+    surfaceAxis: XY
+  - label: Housing flange
+    min: -0.09375, 0.0625, 2.04
+    max: -0.0625, 0.09375, 2.186
+    color: '#141414'
+  - label: Housing flange
+    min: 0.03125, 0.0625, 2.04
+    max: 0.0625, 0.09375, 2.186
+    color: '#141414'
+  - label: Housing flange
+    min: -0.125, -0.15625, 2.04
+    max: -0.09375, 0.0625, 2.186
+    color: '#141414'
+  - label: Housing flange
+    min: 0.0625, -0.1875, 2.04
+    max: 0.09375, 0.0625, 2.186
+    color: '#141414'
+  - label: Housing flange
+    min: 0, -0.1875, 2.04
+    max: 0.03125, -0.15625, 2.186
+    color: '#141414'
+  - label: Housing flange finish
+    min: -0.125, -0.1875, 2.186
+    max: 0.09375, 0.09375, 2.187
+    color: '#FFFFFF'
+    surface: CMU3DMapShipCamerasSweepEast0Region2
+    surfaceAxis: XY
+  - label: Upper shell
+    min: -0.0625, -0.15625, 2.04
+    max: 0.03125, 0.09375, 2.213
+    color: '#5E5754'
+  - label: Upper shell
+    min: -0.09375, -0.15625, 2.04
+    max: -0.0625, 0.0625, 2.213
+    color: '#5E5754'
+  - label: Upper shell
+    min: 0.03125, -0.1875, 2.04
+    max: 0.0625, 0.0625, 2.213
+    color: '#5E5754'
+  - label: Upper shell
+    min: -0.03125, -0.1875, 2.04
+    max: 0, -0.15625, 2.213
+    color: '#5E5754'
+  - label: Upper shell finish
+    min: -0.09375, -0.1875, 2.213
+    max: 0.0625, 0.09375, 2.214
+    color: '#FFFFFF'
+    surface: CMU3DMapShipCamerasSweepEast0Region3
+    surfaceAxis: XY
+  - label: Mount plate
+    min: -0.4270625, 0.0505, 1.92
+    max: -0.3489375, 0.0745, 2.075
+    color: '#404447'
+    shape: Box
+    yaw: 90.0
+  - label: Support arm
+    min: -0.215625, -0.121875, 1.953
+    max: -0.184375, 0.278125, 1.997
+    color: '#535B61'
+    shape: Box
+    yaw: 90.0
+  - label: Pan spindle
+    min: -0.0395, 0.023, 1.994
+    max: 0.0395, 0.102, 2.052
+    color: '#41464A'
+    shape: Box
+    yaw: 90.0
+  spriteStates:
+    camera:
+      frames:
+      - parts: *id015
+      - parts:
+        - label: Lens hood
+          min: 0.25, -0.15625, 2.04
+          max: 0.3125, 0, 2.195
+          color: '#187618'
+        - label: Lens hood
+          min: 0.21875, -0.1875, 2.04
+          max: 0.25, -0.03125, 2.195
+          color: '#187618'
+        - label: Lens hood
+          min: 0.3125, -0.0625, 2.04
+          max: 0.34375, -0.03125, 2.195
+          color: '#187618'
+        - label: Lens hood
+          min: 0.1875, -0.1875, 2.04
+          max: 0.21875, -0.09375, 2.195
+          color: '#187618'
+        - label: Lens hood
+          min: 0.15625, -0.1875, 2.04
+          max: 0.1875, -0.125, 2.195
+          color: '#187618'
+        - label: Lens hood
+          min: 0.125, -0.1875, 2.04
+          max: 0.15625, -0.15625, 2.195
+          color: '#187618'
+        - label: Lens hood
+          min: 0.25, -0.1875, 2.04
+          max: 0.28125, -0.15625, 2.195
+          color: '#187618'
+        - label: Lens hood finish
+          min: 0.125, -0.1875, 2.195
+          max: 0.34375, 0, 2.196
+          color: '#FFFFFF'
+          surface: CMU3DMapShipCamerasSweepEast1Region1
+          surfaceAxis: XY
+        - label: Housing flange
+          min: 0, 0.09375, 2.04
+          max: 0.0625, 0.125, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: 0.0625, 0.0625, 2.04
+          max: 0.125, 0.09375, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: 0.125, 0.03125, 2.04
+          max: 0.1875, 0.0625, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: 0.1875, 0, 2.04
+          max: 0.25, 0.03125, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: -0.0625, -0.09375, 2.04
+          max: 0, -0.0625, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: 0.15625, -0.09375, 2.04
+          max: 0.1875, -0.0625, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: 0, -0.125, 2.04
+          max: 0.0625, -0.09375, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: 0.0625, -0.15625, 2.04
+          max: 0.125, -0.125, 2.186
+          color: '#141414'
+        - label: Housing flange finish
+          min: -0.0625, -0.15625, 2.186
+          max: 0.25, 0.125, 2.187
+          color: '#FFFFFF'
+          surface: CMU3DMapShipCamerasSweepEast1Region2
+          surfaceAxis: XY
+        - label: Upper shell
+          min: 0, -0.09375, 2.04
+          max: 0.0625, 0.09375, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: -0.0625, -0.0625, 2.04
+          max: 0, 0.0625, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: 0.0625, -0.125, 2.04
+          max: 0.125, 0.0625, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: 0.125, -0.0625, 2.04
+          max: 0.1875, 0.03125, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: 0.1875, -0.03125, 2.04
+          max: 0.25, 0, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: 0.1875, -0.09375, 2.04
+          max: 0.21875, -0.03125, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: 0.125, -0.15625, 2.04
+          max: 0.15625, -0.0625, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: 0.15625, -0.125, 2.04
+          max: 0.1875, -0.09375, 2.213
+          color: '#5E5754'
+        - label: Upper shell finish
+          min: -0.0625, -0.15625, 2.213
+          max: 0.25, 0.09375, 2.214
+          color: '#FFFFFF'
+          surface: CMU3DMapShipCamerasSweepEast1Region3
+          surfaceAxis: XY
+        - label: Mount plate
+          min: -0.4270625, 0.0505, 1.92
+          max: -0.3489375, 0.0745, 2.075
+          color: '#404447'
+          shape: Box
+          yaw: 90.0
+        - label: Support arm
+          min: -0.215625, -0.121875, 1.953
+          max: -0.184375, 0.278125, 1.997
+          color: '#535B61'
+          shape: Box
+          yaw: 90.0
+        - label: Pan spindle
+          min: -0.0395, 0.023, 1.994
+          max: 0.0395, 0.102, 2.052
+          color: '#41464A'
+          shape: Box
+          yaw: 90.0
+      - parts:
+        - label: Lens hood
+          min: 0.3125, -0.0625, 2.04
+          max: 0.375, 0.15625, 2.195
+          color: '#188118'
+        - label: Lens hood
+          min: 0.28125, -0.09375, 2.04
+          max: 0.3125, 0.125, 2.195
+          color: '#188118'
+        - label: Lens hood
+          min: 0.375, -0.03125, 2.04
+          max: 0.40625, 0.125, 2.195
+          color: '#188118'
+        - label: Lens hood
+          min: 0.3125, -0.09375, 2.04
+          max: 0.34375, -0.0625, 2.195
+          color: '#188118'
+        - label: Lens hood finish
+          min: 0.28125, -0.09375, 2.195
+          max: 0.40625, 0.15625, 2.196
+          color: '#FFFFFF'
+          surface: CMU3DMapShipCamerasSweepEast2Region1
+          surfaceAxis: XY
+        - label: Housing flange
+          min: 0, 0.125, 2.04
+          max: 0.3125, 0.15625, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: 0, -0.0625, 2.04
+          max: 0.03125, 0.03125, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: 0.03125, -0.09375, 2.04
+          max: 0.28125, -0.0625, 2.186
+          color: '#141414'
+        - label: Housing flange finish
+          min: 0, -0.09375, 2.186
+          max: 0.3125, 0.15625, 2.187
+          color: '#FFFFFF'
+          surface: CMU3DMapShipCamerasSweepEast2Region2
+          surfaceAxis: XY
+        - label: Upper shell
+          min: 0, 0.03125, 2.04
+          max: 0.28125, 0.125, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: 0.03125, -0.0625, 2.04
+          max: 0.28125, 0.03125, 2.213
+          color: '#5E5754'
+        - label: Upper shell finish
+          min: 0, -0.0625, 2.213
+          max: 0.28125, 0.125, 2.214
+          color: '#FFFFFF'
+          surface: CMU3DMapShipCamerasSweepEast2Region3
+          surfaceAxis: XY
+        - label: Mount plate
+          min: -0.4270625, 0.0505, 1.92
+          max: -0.3489375, 0.0745, 2.075
+          color: '#404447'
+          shape: Box
+          yaw: 90.0
+        - label: Support arm
+          min: -0.215625, -0.121875, 1.953
+          max: -0.184375, 0.278125, 1.997
+          color: '#535B61'
+          shape: Box
+          yaw: 90.0
+        - label: Pan spindle
+          min: -0.0395, 0.023, 1.994
+          max: 0.0395, 0.102, 2.052
+          color: '#41464A'
+          shape: Box
+          yaw: 90.0
+      - parts:
+        - label: Lens hood
+          min: 0.21875, 0.21875, 2.04
+          max: 0.28125, 0.34375, 2.195
+          color: '#5E5754'
+        - label: Lens hood
+          min: 0.1875, 0.25, 2.04
+          max: 0.21875, 0.3125, 2.195
+          color: '#5E5754'
+        - label: Lens hood
+          min: 0.28125, 0.125, 2.04
+          max: 0.34375, 0.3125, 2.195
+          color: '#5E5754'
+        - label: Lens hood
+          min: 0.34375, 0.25, 2.04
+          max: 0.375, 0.28125, 2.195
+          color: '#5E5754'
+        - label: Lens hood
+          min: 0.25, 0.15625, 2.04
+          max: 0.28125, 0.21875, 2.195
+          color: '#5E5754'
+        - label: Lens hood finish
+          min: 0.1875, 0.125, 2.195
+          max: 0.375, 0.34375, 2.196
+          color: '#FFFFFF'
+          surface: CMU3DMapShipCamerasSweepEast3Region1
+          surfaceAxis: XY
+        - label: Housing flange
+          min: 0.15625, 0.28125, 2.04
+          max: 0.1875, 0.3125, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: 0.09375, 0.25, 2.04
+          max: 0.15625, 0.28125, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: 0.03125, 0.21875, 2.04
+          max: 0.09375, 0.25, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: -0.03125, 0.1875, 2.04
+          max: 0.03125, 0.21875, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: -0.0625, 0.0625, 2.04
+          max: -0.03125, 0.1875, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: 0.21875, 0.09375, 2.04
+          max: 0.28125, 0.125, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: 0.15625, 0.0625, 2.04
+          max: 0.21875, 0.09375, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: -0.03125, 0.03125, 2.04
+          max: 0.03125, 0.0625, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: 0.09375, 0.03125, 2.04
+          max: 0.15625, 0.0625, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: 0.03125, 0, 2.04
+          max: 0.09375, 0.03125, 2.186
+          color: '#141414'
+        - label: Housing flange finish
+          min: -0.0625, 0, 2.186
+          max: 0.28125, 0.3125, 2.187
+          color: '#FFFFFF'
+          surface: CMU3DMapShipCamerasSweepEast3Region2
+          surfaceAxis: XY
+        - label: Upper shell
+          min: 0.15625, 0.09375, 2.04
+          max: 0.1875, 0.28125, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: 0.09375, 0.0625, 2.04
+          max: 0.15625, 0.25, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: 0.1875, 0.09375, 2.04
+          max: 0.21875, 0.25, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: 0.03125, 0.03125, 2.04
+          max: 0.09375, 0.21875, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: 0.21875, 0.125, 2.04
+          max: 0.25, 0.21875, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: -0.03125, 0.0625, 2.04
+          max: 0.03125, 0.1875, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: 0.25, 0.125, 2.04
+          max: 0.28125, 0.15625, 2.213
+          color: '#5E5754'
+        - label: Upper shell finish
+          min: -0.03125, 0.03125, 2.213
+          max: 0.28125, 0.28125, 2.214
+          color: '#FFFFFF'
+          surface: CMU3DMapShipCamerasSweepEast3Region3
+          surfaceAxis: XY
+        - label: Mount plate
+          min: -0.4270625, 0.0505, 1.92
+          max: -0.3489375, 0.0745, 2.075
+          color: '#404447'
+          shape: Box
+          yaw: 90.0
+        - label: Support arm
+          min: -0.215625, -0.121875, 1.953
+          max: -0.184375, 0.278125, 1.997
+          color: '#535B61'
+          shape: Box
+          yaw: 90.0
+        - label: Pan spindle
+          min: -0.0395, 0.023, 1.994
+          max: 0.0395, 0.102, 2.052
+          color: '#41464A'
+          shape: Box
+          yaw: 90.0
+      - parts:
+        - label: Lens hood
+          min: -0.09375, 0.34375, 2.04
+          max: 0.0625, 0.4375, 2.195
+          color: '#5E5754'
+        - label: Lens hood
+          min: -0.125, 0.3125, 2.04
+          max: -0.09375, 0.40625, 2.195
+          color: '#5E5754'
+        - label: Lens hood
+          min: 0.0625, 0.34375, 2.04
+          max: 0.09375, 0.40625, 2.195
+          color: '#5E5754'
+        - label: Lens hood
+          min: -0.09375, 0.3125, 2.04
+          max: 0.03125, 0.34375, 2.195
+          color: '#5E5754'
+        - label: Lens hood finish
+          min: -0.125, 0.3125, 2.195
+          max: 0.09375, 0.4375, 2.196
+          color: '#FFFFFF'
+          surface: CMU3DMapShipCamerasSweepEast4Region1
+          surfaceAxis: XY
+        - label: Housing flange
+          min: 0.0625, 0.0625, 2.04
+          max: 0.09375, 0.34375, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: -0.125, 0.0625, 2.04
+          max: -0.09375, 0.3125, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: -0.09375, 0.03125, 2.04
+          max: 0.0625, 0.0625, 2.186
+          color: '#141414'
+        - label: Housing flange finish
+          min: -0.125, 0.03125, 2.186
+          max: 0.09375, 0.34375, 2.187
+          color: '#FFFFFF'
+          surface: CMU3DMapShipCamerasSweepEast4Region2
+          surfaceAxis: XY
+        - label: Upper shell
+          min: 0.03125, 0.0625, 2.04
+          max: 0.0625, 0.34375, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: -0.09375, 0.0625, 2.04
+          max: 0.03125, 0.3125, 2.213
+          color: '#5E5754'
+        - label: Upper shell finish
+          min: -0.09375, 0.0625, 2.213
+          max: 0.0625, 0.34375, 2.214
+          color: '#FFFFFF'
+          surface: CMU3DMapShipCamerasSweepEast4Region3
+          surfaceAxis: XY
+        - label: Mount plate
+          min: -0.4270625, 0.0505, 1.92
+          max: -0.3489375, 0.0745, 2.075
+          color: '#404447'
+          shape: Box
+          yaw: 90.0
+        - label: Support arm
+          min: -0.215625, -0.121875, 1.953
+          max: -0.184375, 0.278125, 1.997
+          color: '#535B61'
+          shape: Box
+          yaw: 90.0
+        - label: Pan spindle
+          min: -0.0395, 0.023, 1.994
+          max: 0.0395, 0.102, 2.052
+          color: '#41464A'
+          shape: Box
+          yaw: 90.0
+      delays:
+      - 1
+      - 0.8
+      - 0.6
+      - 0.8
+      - 1
+  description: Stock sweeping and viewer-controlled heads at the saved pivot. The inferred one-pixel-wide arm connects
+    the spindle to a 2.5-pixel-wide hull plate.
+  groundOffset: 0, 0.1
+  rotateGroundOffset: true
+- type: cmu3DModel
+  id: CMU3DMapShipCameraSweepMohawkFullWest
+  label: Ship camera Sweep West
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: CMUMohawkMidwayDropshipMidway695cc2bf5d
+  referenceRsi: _RMC14/Structures/Wallmounts/camera.rsi
+  referenceState: camera
+  sourceDirections: 4
+  referenceDirection: 3
+  directionalModels:
+  - CMU3DMapShipCameraSweepMohawkFullSouth
+  - CMU3DMapShipCameraSweepMohawkFullNorth
+  - CMU3DMapShipCameraSweepMohawkFullEast
+  - CMU3DMapShipCameraSweepMohawkFullWest
+  sourceSpriteRotates: true
+  sourceSpriteOffset: 0, 1
+  useEntityRotation: true
+  yawOffset: 90
+  parts: &id016
+  - label: Lens hood
+    min: -0.125, -0.25, 2.04
+    max: -0.03125, -0.15625, 2.195
+    color: '#383838'
+  - label: Lens hood
+    min: -0.03125, -0.25, 2.04
+    max: 0.09375, -0.1875, 2.195
+    color: '#383838'
+  - label: Lens hood
+    min: -0.09375, -0.28125, 2.04
+    max: 0.0625, -0.25, 2.195
+    color: '#383838'
+  - label: Lens hood finish
+    min: -0.125, -0.28125, 2.195
+    max: 0.09375, -0.15625, 2.196
+    color: '#FFFFFF'
+    surface: CMU3DMapShipCamerasSweepWest0Region1
+    surfaceAxis: XY
+  - label: Housing flange
+    min: -0.09375, 0.0625, 2.04
+    max: -0.0625, 0.09375, 2.186
+    color: '#141414'
+  - label: Housing flange
+    min: 0.03125, 0.0625, 2.04
+    max: 0.0625, 0.09375, 2.186
+    color: '#141414'
+  - label: Housing flange
+    min: -0.125, -0.15625, 2.04
+    max: -0.09375, 0.0625, 2.186
+    color: '#141414'
+  - label: Housing flange
+    min: 0.0625, -0.1875, 2.04
+    max: 0.09375, 0.0625, 2.186
+    color: '#141414'
+  - label: Housing flange
+    min: 0, -0.1875, 2.04
+    max: 0.03125, -0.15625, 2.186
+    color: '#141414'
+  - label: Housing flange finish
+    min: -0.125, -0.1875, 2.186
+    max: 0.09375, 0.09375, 2.187
+    color: '#FFFFFF'
+    surface: CMU3DMapShipCamerasSweepWest0Region2
+    surfaceAxis: XY
+  - label: Upper shell
+    min: -0.0625, -0.15625, 2.04
+    max: 0.03125, 0.09375, 2.213
+    color: '#5E5754'
+  - label: Upper shell
+    min: -0.09375, -0.15625, 2.04
+    max: -0.0625, 0.0625, 2.213
+    color: '#5E5754'
+  - label: Upper shell
+    min: 0.03125, -0.1875, 2.04
+    max: 0.0625, 0.0625, 2.213
+    color: '#5E5754'
+  - label: Upper shell
+    min: -0.03125, -0.1875, 2.04
+    max: 0, -0.15625, 2.213
+    color: '#5E5754'
+  - label: Upper shell finish
+    min: -0.09375, -0.1875, 2.213
+    max: 0.0625, 0.09375, 2.214
+    color: '#FFFFFF'
+    surface: CMU3DMapShipCamerasSweepWest0Region3
+    surfaceAxis: XY
+  - label: Mount plate
+    min: 0.3489375, 0.0505, 1.92
+    max: 0.4270625, 0.0745, 2.075
+    color: '#404447'
+    shape: Box
+    yaw: -90.0
+  - label: Support arm
+    min: 0.184375, -0.153125, 1.953
+    max: 0.215625, 0.246875, 1.997
+    color: '#535B61'
+    shape: Box
+    yaw: -90.0
+  - label: Pan spindle
+    min: -0.0395, 0.023, 1.994
+    max: 0.0395, 0.102, 2.052
+    color: '#41464A'
+    shape: Box
+    yaw: -90.0
+  spriteStates:
+    camera:
+      frames:
+      - parts: *id016
+      - parts:
+        - label: Lens hood
+          min: -0.3125, -0.15625, 2.04
+          max: -0.25, 0, 2.195
+          color: '#187618'
+        - label: Lens hood
+          min: -0.34375, -0.0625, 2.04
+          max: -0.3125, -0.03125, 2.195
+          color: '#187618'
+        - label: Lens hood
+          min: -0.25, -0.1875, 2.04
+          max: -0.21875, -0.03125, 2.195
+          color: '#187618'
+        - label: Lens hood
+          min: -0.21875, -0.1875, 2.04
+          max: -0.1875, -0.09375, 2.195
+          color: '#187618'
+        - label: Lens hood
+          min: -0.1875, -0.1875, 2.04
+          max: -0.15625, -0.125, 2.195
+          color: '#187618'
+        - label: Lens hood
+          min: -0.28125, -0.1875, 2.04
+          max: -0.25, -0.15625, 2.195
+          color: '#187618'
+        - label: Lens hood
+          min: -0.15625, -0.1875, 2.04
+          max: -0.125, -0.15625, 2.195
+          color: '#187618'
+        - label: Lens hood finish
+          min: -0.34375, -0.1875, 2.195
+          max: -0.125, 0, 2.196
+          color: '#FFFFFF'
+          surface: CMU3DMapShipCamerasSweepWest1Region1
+          surfaceAxis: XY
+        - label: Housing flange
+          min: -0.0625, 0.09375, 2.04
+          max: 0, 0.125, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: -0.125, 0.0625, 2.04
+          max: -0.0625, 0.09375, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: -0.1875, 0.03125, 2.04
+          max: -0.125, 0.0625, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: -0.25, 0, 2.04
+          max: -0.1875, 0.03125, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: -0.1875, -0.09375, 2.04
+          max: -0.15625, -0.0625, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: 0, -0.09375, 2.04
+          max: 0.0625, -0.0625, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: -0.0625, -0.125, 2.04
+          max: 0, -0.09375, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: -0.125, -0.15625, 2.04
+          max: -0.0625, -0.125, 2.186
+          color: '#141414'
+        - label: Housing flange finish
+          min: -0.25, -0.15625, 2.186
+          max: 0.0625, 0.125, 2.187
+          color: '#FFFFFF'
+          surface: CMU3DMapShipCamerasSweepWest1Region2
+          surfaceAxis: XY
+        - label: Upper shell
+          min: -0.0625, -0.09375, 2.04
+          max: 0, 0.09375, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: -0.125, -0.125, 2.04
+          max: -0.0625, 0.0625, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: 0, -0.0625, 2.04
+          max: 0.0625, 0.0625, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: -0.1875, -0.0625, 2.04
+          max: -0.125, 0.03125, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: -0.25, -0.03125, 2.04
+          max: -0.1875, 0, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: -0.21875, -0.09375, 2.04
+          max: -0.1875, -0.03125, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: -0.15625, -0.15625, 2.04
+          max: -0.125, -0.0625, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: -0.1875, -0.125, 2.04
+          max: -0.15625, -0.09375, 2.213
+          color: '#5E5754'
+        - label: Upper shell finish
+          min: -0.25, -0.15625, 2.213
+          max: 0.0625, 0.09375, 2.214
+          color: '#FFFFFF'
+          surface: CMU3DMapShipCamerasSweepWest1Region3
+          surfaceAxis: XY
+        - label: Mount plate
+          min: 0.3489375, 0.0505, 1.92
+          max: 0.4270625, 0.0745, 2.075
+          color: '#404447'
+          shape: Box
+          yaw: -90.0
+        - label: Support arm
+          min: 0.184375, -0.153125, 1.953
+          max: 0.215625, 0.246875, 1.997
+          color: '#535B61'
+          shape: Box
+          yaw: -90.0
+        - label: Pan spindle
+          min: -0.0395, 0.023, 1.994
+          max: 0.0395, 0.102, 2.052
+          color: '#41464A'
+          shape: Box
+          yaw: -90.0
+      - parts:
+        - label: Lens hood
+          min: -0.375, -0.0625, 2.04
+          max: -0.3125, 0.15625, 2.195
+          color: '#188118'
+        - label: Lens hood
+          min: -0.40625, -0.03125, 2.04
+          max: -0.375, 0.125, 2.195
+          color: '#188118'
+        - label: Lens hood
+          min: -0.3125, -0.09375, 2.04
+          max: -0.28125, 0.125, 2.195
+          color: '#188118'
+        - label: Lens hood
+          min: -0.34375, -0.09375, 2.04
+          max: -0.3125, -0.0625, 2.195
+          color: '#188118'
+        - label: Lens hood finish
+          min: -0.40625, -0.09375, 2.195
+          max: -0.28125, 0.15625, 2.196
+          color: '#FFFFFF'
+          surface: CMU3DMapShipCamerasSweepWest2Region1
+          surfaceAxis: XY
+        - label: Housing flange
+          min: -0.3125, 0.125, 2.04
+          max: 0, 0.15625, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: -0.03125, -0.0625, 2.04
+          max: 0, 0.03125, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: -0.28125, -0.09375, 2.04
+          max: -0.03125, -0.0625, 2.186
+          color: '#141414'
+        - label: Housing flange finish
+          min: -0.3125, -0.09375, 2.186
+          max: 0, 0.15625, 2.187
+          color: '#FFFFFF'
+          surface: CMU3DMapShipCamerasSweepWest2Region2
+          surfaceAxis: XY
+        - label: Upper shell
+          min: -0.28125, 0.03125, 2.04
+          max: 0, 0.125, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: -0.28125, -0.0625, 2.04
+          max: -0.03125, 0.03125, 2.213
+          color: '#5E5754'
+        - label: Upper shell finish
+          min: -0.28125, -0.0625, 2.213
+          max: 0, 0.125, 2.214
+          color: '#FFFFFF'
+          surface: CMU3DMapShipCamerasSweepWest2Region3
+          surfaceAxis: XY
+        - label: Mount plate
+          min: 0.3489375, 0.0505, 1.92
+          max: 0.4270625, 0.0745, 2.075
+          color: '#404447'
+          shape: Box
+          yaw: -90.0
+        - label: Support arm
+          min: 0.184375, -0.153125, 1.953
+          max: 0.215625, 0.246875, 1.997
+          color: '#535B61'
+          shape: Box
+          yaw: -90.0
+        - label: Pan spindle
+          min: -0.0395, 0.023, 1.994
+          max: 0.0395, 0.102, 2.052
+          color: '#41464A'
+          shape: Box
+          yaw: -90.0
+      - parts:
+        - label: Lens hood
+          min: -0.28125, 0.21875, 2.04
+          max: -0.21875, 0.34375, 2.195
+          color: '#5E5754'
+        - label: Lens hood
+          min: -0.34375, 0.125, 2.04
+          max: -0.28125, 0.3125, 2.195
+          color: '#5E5754'
+        - label: Lens hood
+          min: -0.21875, 0.25, 2.04
+          max: -0.1875, 0.3125, 2.195
+          color: '#5E5754'
+        - label: Lens hood
+          min: -0.375, 0.25, 2.04
+          max: -0.34375, 0.28125, 2.195
+          color: '#5E5754'
+        - label: Lens hood
+          min: -0.28125, 0.15625, 2.04
+          max: -0.25, 0.21875, 2.195
+          color: '#5E5754'
+        - label: Lens hood finish
+          min: -0.375, 0.125, 2.195
+          max: -0.1875, 0.34375, 2.196
+          color: '#FFFFFF'
+          surface: CMU3DMapShipCamerasSweepWest3Region1
+          surfaceAxis: XY
+        - label: Housing flange
+          min: -0.1875, 0.28125, 2.04
+          max: -0.15625, 0.3125, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: -0.15625, 0.25, 2.04
+          max: -0.09375, 0.28125, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: -0.09375, 0.21875, 2.04
+          max: -0.03125, 0.25, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: -0.03125, 0.1875, 2.04
+          max: 0.03125, 0.21875, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: 0.03125, 0.0625, 2.04
+          max: 0.0625, 0.1875, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: -0.28125, 0.09375, 2.04
+          max: -0.21875, 0.125, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: -0.21875, 0.0625, 2.04
+          max: -0.15625, 0.09375, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: -0.15625, 0.03125, 2.04
+          max: -0.09375, 0.0625, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: -0.03125, 0.03125, 2.04
+          max: 0.03125, 0.0625, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: -0.09375, 0, 2.04
+          max: -0.03125, 0.03125, 2.186
+          color: '#141414'
+        - label: Housing flange finish
+          min: -0.28125, 0, 2.186
+          max: 0.0625, 0.3125, 2.187
+          color: '#FFFFFF'
+          surface: CMU3DMapShipCamerasSweepWest3Region2
+          surfaceAxis: XY
+        - label: Upper shell
+          min: -0.1875, 0.09375, 2.04
+          max: -0.15625, 0.28125, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: -0.21875, 0.09375, 2.04
+          max: -0.1875, 0.25, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: -0.15625, 0.0625, 2.04
+          max: -0.09375, 0.25, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: -0.25, 0.125, 2.04
+          max: -0.21875, 0.21875, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: -0.09375, 0.03125, 2.04
+          max: -0.03125, 0.21875, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: -0.03125, 0.0625, 2.04
+          max: 0.03125, 0.1875, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: -0.28125, 0.125, 2.04
+          max: -0.25, 0.15625, 2.213
+          color: '#5E5754'
+        - label: Upper shell finish
+          min: -0.28125, 0.03125, 2.213
+          max: 0.03125, 0.28125, 2.214
+          color: '#FFFFFF'
+          surface: CMU3DMapShipCamerasSweepWest3Region3
+          surfaceAxis: XY
+        - label: Mount plate
+          min: 0.3489375, 0.0505, 1.92
+          max: 0.4270625, 0.0745, 2.075
+          color: '#404447'
+          shape: Box
+          yaw: -90.0
+        - label: Support arm
+          min: 0.184375, -0.153125, 1.953
+          max: 0.215625, 0.246875, 1.997
+          color: '#535B61'
+          shape: Box
+          yaw: -90.0
+        - label: Pan spindle
+          min: -0.0395, 0.023, 1.994
+          max: 0.0395, 0.102, 2.052
+          color: '#41464A'
+          shape: Box
+          yaw: -90.0
+      - parts:
+        - label: Lens hood
+          min: -0.0625, 0.34375, 2.04
+          max: 0.09375, 0.4375, 2.195
+          color: '#5E5754'
+        - label: Lens hood
+          min: -0.09375, 0.34375, 2.04
+          max: -0.0625, 0.40625, 2.195
+          color: '#5E5754'
+        - label: Lens hood
+          min: 0.09375, 0.3125, 2.04
+          max: 0.125, 0.40625, 2.195
+          color: '#5E5754'
+        - label: Lens hood
+          min: -0.03125, 0.3125, 2.04
+          max: 0.09375, 0.34375, 2.195
+          color: '#5E5754'
+        - label: Lens hood finish
+          min: -0.09375, 0.3125, 2.195
+          max: 0.125, 0.4375, 2.196
+          color: '#FFFFFF'
+          surface: CMU3DMapShipCamerasSweepWest4Region1
+          surfaceAxis: XY
+        - label: Housing flange
+          min: -0.09375, 0.0625, 2.04
+          max: -0.0625, 0.34375, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: 0.09375, 0.0625, 2.04
+          max: 0.125, 0.3125, 2.186
+          color: '#141414'
+        - label: Housing flange
+          min: -0.0625, 0.03125, 2.04
+          max: 0.09375, 0.0625, 2.186
+          color: '#141414'
+        - label: Housing flange finish
+          min: -0.09375, 0.03125, 2.186
+          max: 0.125, 0.34375, 2.187
+          color: '#FFFFFF'
+          surface: CMU3DMapShipCamerasSweepWest4Region2
+          surfaceAxis: XY
+        - label: Upper shell
+          min: -0.0625, 0.0625, 2.04
+          max: -0.03125, 0.34375, 2.213
+          color: '#5E5754'
+        - label: Upper shell
+          min: -0.03125, 0.0625, 2.04
+          max: 0.09375, 0.3125, 2.213
+          color: '#5E5754'
+        - label: Upper shell finish
+          min: -0.0625, 0.0625, 2.213
+          max: 0.09375, 0.34375, 2.214
+          color: '#FFFFFF'
+          surface: CMU3DMapShipCamerasSweepWest4Region3
+          surfaceAxis: XY
+        - label: Mount plate
+          min: 0.3489375, 0.0505, 1.92
+          max: 0.4270625, 0.0745, 2.075
+          color: '#404447'
+          shape: Box
+          yaw: -90.0
+        - label: Support arm
+          min: 0.184375, -0.153125, 1.953
+          max: 0.215625, 0.246875, 1.997
+          color: '#535B61'
+          shape: Box
+          yaw: -90.0
+        - label: Pan spindle
+          min: -0.0395, 0.023, 1.994
+          max: 0.0395, 0.102, 2.052
+          color: '#41464A'
+          shape: Box
+          yaw: -90.0
+      delays:
+      - 1
+      - 0.8
+      - 0.6
+      - 0.8
+      - 1
+  description: Stock sweeping and viewer-controlled heads at the saved pivot. The inferred one-pixel-wide arm connects
+    the spindle to a 2.5-pixel-wide hull plate.
+  groundOffset: 0, 0.1
+  rotateGroundOffset: true
+- type: cmu3DModel
+  id: CMU3DMapShipCameraFixedMohawkFullSouth
+  label: Ship camera Fixed South
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: CMUMohawkMidwayDropshipMidway695cc2bf5d
+  referenceRsi: _RMC14/Structures/Wallmounts/camera.rsi
+  referenceState: camera1
+  sourceDirections: 8
+  referenceDirection: 0
+  directionalModels:
+  - CMU3DMapShipCameraFixedMohawkFullSouth
+  - CMU3DMapShipCameraFixedMohawkFullNorth
+  - CMU3DMapShipCameraFixedMohawkFullEast
+  - CMU3DMapShipCameraFixedMohawkFullWest
+  - CMU3DMapShipCameraFixedMohawkFullSouthEast
+  - CMU3DMapShipCameraFixedMohawkFullSouthWest
+  - CMU3DMapShipCameraFixedMohawkFullNorthEast
+  - CMU3DMapShipCameraFixedMohawkFullNorthWest
+  sourceSpriteRotates: true
+  sourceSpriteOffset: 0, 1
+  useEntityRotation: true
+  yawOffset: 0
+  parts: &id017
+  - label: Lens hood
+    min: -0.125, -0.25, 2.04
+    max: 0.09375, -0.15625, 2.195
+    color: '#383838'
+  - label: Lens hood
+    min: -0.09375, -0.28125, 2.04
+    max: 0.0625, -0.25, 2.195
+    color: '#383838'
+  - label: Lens hood finish
+    min: -0.125, -0.28125, 2.195
+    max: 0.09375, -0.15625, 2.196
+    color: '#FFFFFF'
+    surface: CMU3DMapShipCamerasFixedSouth0Region1
+    surfaceAxis: XY
+  - label: Housing flange
+    min: -0.09375, 0.0625, 2.04
+    max: -0.0625, 0.09375, 2.186
+    color: '#141414'
+  - label: Housing flange
+    min: 0.03125, 0.0625, 2.04
+    max: 0.0625, 0.09375, 2.186
+    color: '#141414'
+  - label: Housing flange
+    min: -0.125, -0.15625, 2.04
+    max: -0.09375, 0.0625, 2.186
+    color: '#141414'
+  - label: Housing flange
+    min: 0.0625, -0.15625, 2.04
+    max: 0.09375, 0.0625, 2.186
+    color: '#141414'
+  - label: Housing flange finish
+    min: -0.125, -0.15625, 2.186
+    max: 0.09375, 0.09375, 2.187
+    color: '#FFFFFF'
+    surface: CMU3DMapShipCamerasFixedSouth0Region2
+    surfaceAxis: XY
+  - label: Upper shell
+    min: -0.0625, -0.15625, 2.04
+    max: 0.03125, 0.09375, 2.213
+    color: '#5E5754'
+  - label: Upper shell
+    min: -0.09375, -0.15625, 2.04
+    max: -0.0625, 0.0625, 2.213
+    color: '#5E5754'
+  - label: Upper shell
+    min: 0.03125, -0.15625, 2.04
+    max: 0.0625, 0.0625, 2.213
+    color: '#5E5754'
+  - label: Upper shell finish
+    min: -0.09375, -0.15625, 2.213
+    max: 0.0625, 0.09375, 2.214
+    color: '#FFFFFF'
+    surface: CMU3DMapShipCamerasFixedSouth0Region3
+    surfaceAxis: XY
+  - label: Mount plate
+    min: -0.0546875, 0.376, 1.92
+    max: 0.0234375, 0.4, 2.075
+    color: '#404447'
+    shape: Box
+    yaw: 0.0
+  - label: Support arm
+    min: -0.015625, -0.078125, 1.953
+    max: 0.015625, 0.4, 1.997
+    color: '#535B61'
+    shape: Box
+    yaw: 0.0
+  - label: Pan spindle
+    min: -0.055125, -0.117625, 1.994
+    max: 0.023875, -0.038625, 2.052
+    color: '#41464A'
+    shape: Box
+    yaw: 0.0
+  spriteStates:
+    camera1:
+      frames:
+      - parts: *id017
+      delays:
+      - 1
+  description: Stock sweeping and viewer-controlled heads at the saved pivot. The inferred one-pixel-wide arm connects
+    the spindle to a 2.5-pixel-wide hull plate.
+  groundOffset: 0, 0.1
+  rotateGroundOffset: true
+- type: cmu3DModel
+  id: CMU3DMapShipCameraFixedMohawkFullNorth
+  label: Ship camera Fixed North
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: CMUMohawkMidwayDropshipMidway695cc2bf5d
+  referenceRsi: _RMC14/Structures/Wallmounts/camera.rsi
+  referenceState: camera1
+  sourceDirections: 8
+  referenceDirection: 1
+  directionalModels:
+  - CMU3DMapShipCameraFixedMohawkFullSouth
+  - CMU3DMapShipCameraFixedMohawkFullNorth
+  - CMU3DMapShipCameraFixedMohawkFullEast
+  - CMU3DMapShipCameraFixedMohawkFullWest
+  - CMU3DMapShipCameraFixedMohawkFullSouthEast
+  - CMU3DMapShipCameraFixedMohawkFullSouthWest
+  - CMU3DMapShipCameraFixedMohawkFullNorthEast
+  - CMU3DMapShipCameraFixedMohawkFullNorthWest
+  sourceSpriteRotates: true
+  sourceSpriteOffset: 0, 1
+  useEntityRotation: true
+  yawOffset: -180
+  parts: &id018
+  - label: Lens hood
+    min: -0.0625, 0.3125, 2.04
+    max: 0.09375, 0.4375, 2.195
+    color: '#5E5754'
+  - label: Lens hood
+    min: -0.09375, 0.3125, 2.04
+    max: -0.0625, 0.40625, 2.195
+    color: '#5E5754'
+  - label: Lens hood
+    min: 0.09375, 0.3125, 2.04
+    max: 0.125, 0.40625, 2.195
+    color: '#5E5754'
+  - label: Lens hood finish
+    min: -0.09375, 0.3125, 2.195
+    max: 0.125, 0.4375, 2.196
+    color: '#FFFFFF'
+    surface: CMU3DMapShipCamerasFixedNorth0Region1
+    surfaceAxis: XY
+  - label: Housing flange
+    min: -0.09375, 0.0625, 2.04
+    max: -0.0625, 0.3125, 2.186
+    color: '#141414'
+  - label: Housing flange
+    min: 0.09375, 0.0625, 2.04
+    max: 0.125, 0.3125, 2.186
+    color: '#141414'
+  - label: Housing flange
+    min: -0.0625, 0.03125, 2.04
+    max: 0.09375, 0.0625, 2.186
+    color: '#141414'
+  - label: Housing flange finish
+    min: -0.09375, 0.03125, 2.186
+    max: 0.125, 0.3125, 2.187
+    color: '#FFFFFF'
+    surface: CMU3DMapShipCamerasFixedNorth0Region2
+    surfaceAxis: XY
+  - label: Upper shell
+    min: -0.0625, 0.0625, 2.04
+    max: 0.09375, 0.3125, 2.213
+    color: '#5E5754'
+  - label: Upper shell finish
+    min: -0.0625, 0.0625, 2.213
+    max: 0.09375, 0.3125, 2.214
+    color: '#FFFFFF'
+    surface: CMU3DMapShipCamerasFixedNorth0Region3
+    surfaceAxis: XY
+  - label: Mount plate
+    min: -0.0234375, -0.4, 1.92
+    max: 0.0546875, -0.376, 2.075
+    color: '#404447'
+    shape: Box
+    yaw: 180.0
+  - label: Support arm
+    min: -0.015625, -0.4, 1.953
+    max: 0.015625, 0.234375, 1.997
+    color: '#535B61'
+    shape: Box
+    yaw: 180.0
+  - label: Pan spindle
+    min: -0.023875, 0.194875, 1.994
+    max: 0.055125, 0.273875, 2.052
+    color: '#41464A'
+    shape: Box
+    yaw: 180.0
+  spriteStates:
+    camera1:
+      frames:
+      - parts: *id018
+      delays:
+      - 1
+  description: Stock sweeping and viewer-controlled heads at the saved pivot. The inferred one-pixel-wide arm connects
+    the spindle to a 2.5-pixel-wide hull plate.
+  groundOffset: 0, 0.1
+  rotateGroundOffset: true
+- type: cmu3DModel
+  id: CMU3DMapShipCameraFixedMohawkFullEast
+  label: Ship camera Fixed East
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: CMUMohawkMidwayDropshipMidway695cc2bf5d
+  referenceRsi: _RMC14/Structures/Wallmounts/camera.rsi
+  referenceState: camera1
+  sourceDirections: 8
+  referenceDirection: 2
+  directionalModels:
+  - CMU3DMapShipCameraFixedMohawkFullSouth
+  - CMU3DMapShipCameraFixedMohawkFullNorth
+  - CMU3DMapShipCameraFixedMohawkFullEast
+  - CMU3DMapShipCameraFixedMohawkFullWest
+  - CMU3DMapShipCameraFixedMohawkFullSouthEast
+  - CMU3DMapShipCameraFixedMohawkFullSouthWest
+  - CMU3DMapShipCameraFixedMohawkFullNorthEast
+  - CMU3DMapShipCameraFixedMohawkFullNorthWest
+  sourceSpriteRotates: true
+  sourceSpriteOffset: 0, 1
+  useEntityRotation: true
+  yawOffset: -90
+  parts: &id019
+  - label: Lens hood
+    min: 0.28125, -0.0625, 2.04
+    max: 0.375, 0.15625, 2.195
+    color: '#188118'
+  - label: Lens hood
+    min: 0.375, -0.03125, 2.04
+    max: 0.40625, 0.125, 2.195
+    color: '#188118'
+  - label: Lens hood
+    min: 0.28125, -0.09375, 2.04
+    max: 0.34375, -0.0625, 2.195
+    color: '#188118'
+  - label: Lens hood finish
+    min: 0.28125, -0.09375, 2.195
+    max: 0.40625, 0.15625, 2.196
+    color: '#FFFFFF'
+    surface: CMU3DMapShipCamerasFixedEast0Region1
+    surfaceAxis: XY
+  - label: Housing flange
+    min: 0, 0.125, 2.04
+    max: 0.28125, 0.15625, 2.186
+    color: '#141414'
+  - label: Housing flange
+    min: 0, -0.0625, 2.04
+    max: 0.03125, 0.03125, 2.186
+    color: '#141414'
+  - label: Housing flange
+    min: 0.03125, -0.09375, 2.04
+    max: 0.28125, -0.0625, 2.186
+    color: '#141414'
+  - label: Housing flange finish
+    min: 0, -0.09375, 2.186
+    max: 0.28125, 0.15625, 2.187
+    color: '#FFFFFF'
+    surface: CMU3DMapShipCamerasFixedEast0Region2
+    surfaceAxis: XY
+  - label: Upper shell
+    min: 0, 0.03125, 2.04
+    max: 0.28125, 0.125, 2.213
+    color: '#5E5754'
+  - label: Upper shell
+    min: 0.03125, -0.0625, 2.04
+    max: 0.28125, 0.03125, 2.213
+    color: '#5E5754'
+  - label: Upper shell finish
+    min: 0, -0.0625, 2.213
+    max: 0.28125, 0.125, 2.214
+    color: '#FFFFFF'
+    surface: CMU3DMapShipCamerasFixedEast0Region3
+    surfaceAxis: XY
+  - label: Mount plate
+    min: -0.4270625, 0.034875, 1.92
+    max: -0.3489375, 0.058875, 2.075
+    color: '#404447'
+    shape: Box
+    yaw: 90.0
+  - label: Support arm
+    min: -0.114063, -0.239063, 1.953
+    max: -0.082813, 0.364063, 1.997
+    color: '#535B61'
+    shape: Box
+    yaw: 90.0
+  - label: Pan spindle
+    min: 0.163625, 0.007375, 1.994
+    max: 0.242625, 0.086375, 2.052
+    color: '#41464A'
+    shape: Box
+    yaw: 90.0
+  spriteStates:
+    camera1:
+      frames:
+      - parts: *id019
+      delays:
+      - 1
+  description: Stock sweeping and viewer-controlled heads at the saved pivot. The inferred one-pixel-wide arm connects
+    the spindle to a 2.5-pixel-wide hull plate.
+  groundOffset: 0, 0.1
+  rotateGroundOffset: true
+- type: cmu3DModel
+  id: CMU3DMapShipCameraFixedMohawkFullWest
+  label: Ship camera Fixed West
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: CMUMohawkMidwayDropshipMidway695cc2bf5d
+  referenceRsi: _RMC14/Structures/Wallmounts/camera.rsi
+  referenceState: camera1
+  sourceDirections: 8
+  referenceDirection: 3
+  directionalModels:
+  - CMU3DMapShipCameraFixedMohawkFullSouth
+  - CMU3DMapShipCameraFixedMohawkFullNorth
+  - CMU3DMapShipCameraFixedMohawkFullEast
+  - CMU3DMapShipCameraFixedMohawkFullWest
+  - CMU3DMapShipCameraFixedMohawkFullSouthEast
+  - CMU3DMapShipCameraFixedMohawkFullSouthWest
+  - CMU3DMapShipCameraFixedMohawkFullNorthEast
+  - CMU3DMapShipCameraFixedMohawkFullNorthWest
+  sourceSpriteRotates: true
+  sourceSpriteOffset: 0, 1
+  useEntityRotation: true
+  yawOffset: 90
+  parts: &id020
+  - label: Lens hood
+    min: -0.375, -0.0625, 2.04
+    max: -0.28125, 0.15625, 2.195
+    color: '#188118'
+  - label: Lens hood
+    min: -0.40625, -0.03125, 2.04
+    max: -0.375, 0.125, 2.195
+    color: '#188118'
+  - label: Lens hood
+    min: -0.34375, -0.09375, 2.04
+    max: -0.28125, -0.0625, 2.195
+    color: '#188118'
+  - label: Lens hood finish
+    min: -0.40625, -0.09375, 2.195
+    max: -0.28125, 0.15625, 2.196
+    color: '#FFFFFF'
+    surface: CMU3DMapShipCamerasFixedWest0Region1
+    surfaceAxis: XY
+  - label: Housing flange
+    min: -0.28125, 0.125, 2.04
+    max: 0, 0.15625, 2.186
+    color: '#141414'
+  - label: Housing flange
+    min: -0.03125, -0.0625, 2.04
+    max: 0, 0.03125, 2.186
+    color: '#141414'
+  - label: Housing flange
+    min: -0.28125, -0.09375, 2.04
+    max: -0.03125, -0.0625, 2.186
+    color: '#141414'
+  - label: Housing flange finish
+    min: -0.28125, -0.09375, 2.186
+    max: 0, 0.15625, 2.187
+    color: '#FFFFFF'
+    surface: CMU3DMapShipCamerasFixedWest0Region2
+    surfaceAxis: XY
+  - label: Upper shell
+    min: -0.28125, 0.03125, 2.04
+    max: 0, 0.125, 2.213
+    color: '#5E5754'
+  - label: Upper shell
+    min: -0.28125, -0.0625, 2.04
+    max: -0.03125, 0.03125, 2.213
+    color: '#5E5754'
+  - label: Upper shell finish
+    min: -0.28125, -0.0625, 2.213
+    max: 0, 0.125, 2.214
+    color: '#FFFFFF'
+    surface: CMU3DMapShipCamerasFixedWest0Region3
+    surfaceAxis: XY
+  - label: Mount plate
+    min: 0.3489375, 0.034875, 1.92
+    max: 0.4270625, 0.058875, 2.075
+    color: '#404447'
+    shape: Box
+    yaw: -90.0
+  - label: Support arm
+    min: 0.082813, -0.270313, 1.953
+    max: 0.114063, 0.332813, 1.997
+    color: '#535B61'
+    shape: Box
+    yaw: -90.0
+  - label: Pan spindle
+    min: -0.242625, 0.007375, 1.994
+    max: -0.163625, 0.086375, 2.052
+    color: '#41464A'
+    shape: Box
+    yaw: -90.0
+  spriteStates:
+    camera1:
+      frames:
+      - parts: *id020
+      delays:
+      - 1
+  description: Stock sweeping and viewer-controlled heads at the saved pivot. The inferred one-pixel-wide arm connects
+    the spindle to a 2.5-pixel-wide hull plate.
+  groundOffset: 0, 0.1
+  rotateGroundOffset: true
+- type: cmu3DModel
+  id: CMU3DMapShipCameraFixedMohawkFullSouthEast
+  label: Ship camera Fixed SouthEast
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: CMUMohawkMidwayDropshipMidway695cc2bf5d
+  referenceRsi: _RMC14/Structures/Wallmounts/camera.rsi
+  referenceState: camera1
+  sourceDirections: 8
+  referenceDirection: 4
+  directionalModels:
+  - CMU3DMapShipCameraFixedMohawkFullSouth
+  - CMU3DMapShipCameraFixedMohawkFullNorth
+  - CMU3DMapShipCameraFixedMohawkFullEast
+  - CMU3DMapShipCameraFixedMohawkFullWest
+  - CMU3DMapShipCameraFixedMohawkFullSouthEast
+  - CMU3DMapShipCameraFixedMohawkFullSouthWest
+  - CMU3DMapShipCameraFixedMohawkFullNorthEast
+  - CMU3DMapShipCameraFixedMohawkFullNorthWest
+  sourceSpriteRotates: true
+  sourceSpriteOffset: 0, 1
+  useEntityRotation: true
+  yawOffset: -45
+  parts: &id021
+  - label: Lens hood
+    min: 0.34375, 0.15625, 2.04
+    max: 0.40625, 0.28125, 2.195
+    color: '#545454'
+  - label: Lens hood
+    min: 0.3125, 0.125, 2.04
+    max: 0.34375, 0.25, 2.195
+    color: '#545454'
+  - label: Lens hood
+    min: 0.28125, 0.15625, 2.04
+    max: 0.3125, 0.21875, 2.195
+    color: '#545454'
+  - label: Lens hood
+    min: 0.34375, 0.125, 2.04
+    max: 0.375, 0.15625, 2.195
+    color: '#545454'
+  - label: Lens hood finish
+    min: 0.28125, 0.125, 2.195
+    max: 0.40625, 0.28125, 2.196
+    color: '#FFFFFF'
+    surface: CMU3DMapShipCamerasFixedSouthEast0Region1
+    surfaceAxis: XY
+  - label: Upper shell
+    min: 0.25, 0.4375, 2.04
+    max: 0.46875, 0.5, 2.213
+    color: '#545454'
+  - label: Upper shell
+    min: 0.28125, 0.40625, 2.04
+    max: 0.4375, 0.4375, 2.213
+    color: '#545454'
+  - label: Upper shell
+    min: 0.3125, 0.34375, 2.04
+    max: 0.40625, 0.40625, 2.213
+    color: '#545454'
+  - label: Upper shell
+    min: 0.28125, 0.28125, 2.04
+    max: 0.375, 0.34375, 2.213
+    color: '#545454'
+  - label: Upper shell
+    min: 0.25, 0.25, 2.04
+    max: 0.34375, 0.28125, 2.213
+    color: '#545454'
+  - label: Upper shell
+    min: 0.25, 0.21875, 2.04
+    max: 0.3125, 0.25, 2.213
+    color: '#545454'
+  - label: Upper shell finish
+    min: 0.25, 0.21875, 2.213
+    max: 0.46875, 0.5, 2.214
+    color: '#FFFFFF'
+    surface: CMU3DMapShipCamerasFixedSouthEast0Region3
+    surfaceAxis: XY
+  - label: Mount plate
+    min: 0.0303305, 0.606107, 1.92
+    max: 0.1084555, 0.630107, 2.075
+    color: '#404447'
+    shape: Box
+    yaw: 45.0
+  - label: Support arm
+    min: 0.20556454, 0.27735854, 1.953
+    max: 0.23681454, 0.69945554, 1.997
+    color: '#535B61'
+    shape: Box
+    yaw: 45.0
+  - label: Pan spindle
+    min: 0.319875, 0.288625, 1.994
+    max: 0.398875, 0.367625, 2.052
+    color: '#41464A'
+    shape: Box
+    yaw: 45.0
+  spriteStates:
+    camera1:
+      frames:
+      - parts: *id021
+      delays:
+      - 1
+  description: Stock sweeping and viewer-controlled heads at the saved pivot. The inferred one-pixel-wide arm connects
+    the spindle to a 2.5-pixel-wide hull plate.
+  groundOffset: 0, 0.1
+  rotateGroundOffset: true
+- type: cmu3DModel
+  id: CMU3DMapShipCameraFixedMohawkFullSouthWest
+  label: Ship camera Fixed SouthWest
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: CMUMohawkMidwayDropshipMidway695cc2bf5d
+  referenceRsi: _RMC14/Structures/Wallmounts/camera.rsi
+  referenceState: camera1
+  sourceDirections: 8
+  referenceDirection: 5
+  directionalModels:
+  - CMU3DMapShipCameraFixedMohawkFullSouth
+  - CMU3DMapShipCameraFixedMohawkFullNorth
+  - CMU3DMapShipCameraFixedMohawkFullEast
+  - CMU3DMapShipCameraFixedMohawkFullWest
+  - CMU3DMapShipCameraFixedMohawkFullSouthEast
+  - CMU3DMapShipCameraFixedMohawkFullSouthWest
+  - CMU3DMapShipCameraFixedMohawkFullNorthEast
+  - CMU3DMapShipCameraFixedMohawkFullNorthWest
+  sourceSpriteRotates: true
+  sourceSpriteOffset: 0, 1
+  useEntityRotation: true
+  yawOffset: 45
+  parts: &id022
+  - label: Lens hood
+    min: 0.28125, -0.5, 2.04
+    max: 0.375, -0.40625, 2.195
+    color: '#545454'
+  - label: Lens hood
+    min: 0.25, -0.5, 2.04
+    max: 0.28125, -0.4375, 2.195
+    color: '#545454'
+  - label: Lens hood
+    min: 0.375, -0.5, 2.04
+    max: 0.40625, -0.4375, 2.195
+    color: '#545454'
+  - label: Lens hood
+    min: 0.40625, -0.5, 2.04
+    max: 0.4375, -0.46875, 2.195
+    color: '#545454'
+  - label: Lens hood finish
+    min: 0.25, -0.5, 2.195
+    max: 0.4375, -0.40625, 2.196
+    color: '#FFFFFF'
+    surface: CMU3DMapShipCamerasFixedSouthWest0Region1
+    surfaceAxis: XY
+  - label: Upper shell
+    min: 0.3125, -0.40625, 2.04
+    max: 0.375, -0.125, 2.213
+    color: '#545454'
+  - label: Upper shell
+    min: 0.28125, -0.34375, 2.04
+    max: 0.3125, -0.15625, 2.213
+    color: '#545454'
+  - label: Upper shell
+    min: 0.375, -0.28125, 2.04
+    max: 0.40625, -0.15625, 2.213
+    color: '#545454'
+  - label: Upper shell
+    min: 0.25, -0.28125, 2.04
+    max: 0.28125, -0.21875, 2.213
+    color: '#545454'
+  - label: Upper shell
+    min: 0.375, -0.4375, 2.04
+    max: 0.40625, -0.34375, 2.213
+    color: '#545454'
+  - label: Upper shell
+    min: 0.40625, -0.46875, 2.04
+    max: 0.4375, -0.40625, 2.213
+    color: '#545454'
+  - label: Upper shell
+    min: 0.4375, -0.5, 2.04
+    max: 0.46875, -0.4375, 2.213
+    color: '#545454'
+  - label: Upper shell finish
+    min: 0.25, -0.5, 2.213
+    max: 0.46875, -0.125, 2.214
+    color: '#FFFFFF'
+    surface: CMU3DMapShipCamerasFixedSouthWest0Region3
+    surfaceAxis: XY
+  - label: Mount plate
+    min: 0.5790445, -0.081393, 1.92
+    max: 0.6571695, -0.057393, 2.075
+    color: '#404447'
+    shape: Box
+    yaw: -45.0
+  - label: Support arm
+    min: 0.48840754, -0.39451654, 1.953
+    max: 0.51965754, -0.01661354, 1.997
+    color: '#535B61'
+    shape: Box
+    yaw: -45.0
+  - label: Pan spindle
+    min: 0.319875, -0.367625, 1.994
+    max: 0.398875, -0.288625, 2.052
+    color: '#41464A'
+    shape: Box
+    yaw: -45.0
+  spriteStates:
+    camera1:
+      frames:
+      - parts: *id022
+      delays:
+      - 1
+  description: Stock sweeping and viewer-controlled heads at the saved pivot. The inferred one-pixel-wide arm connects
+    the spindle to a 2.5-pixel-wide hull plate.
+  groundOffset: 0, 0.1
+  rotateGroundOffset: true
+- type: cmu3DModel
+  id: CMU3DMapShipCameraFixedMohawkFullNorthEast
+  label: Ship camera Fixed NorthEast
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: CMUMohawkMidwayDropshipMidway695cc2bf5d
+  referenceRsi: _RMC14/Structures/Wallmounts/camera.rsi
+  referenceState: camera1
+  sourceDirections: 8
+  referenceDirection: 6
+  directionalModels:
+  - CMU3DMapShipCameraFixedMohawkFullSouth
+  - CMU3DMapShipCameraFixedMohawkFullNorth
+  - CMU3DMapShipCameraFixedMohawkFullEast
+  - CMU3DMapShipCameraFixedMohawkFullWest
+  - CMU3DMapShipCameraFixedMohawkFullSouthEast
+  - CMU3DMapShipCameraFixedMohawkFullSouthWest
+  - CMU3DMapShipCameraFixedMohawkFullNorthEast
+  - CMU3DMapShipCameraFixedMohawkFullNorthWest
+  sourceSpriteRotates: true
+  sourceSpriteOffset: 0, 1
+  useEntityRotation: true
+  yawOffset: -135
+  parts: &id023
+  - label: Lens hood
+    min: -0.28125, -0.3125, 2.04
+    max: -0.21875, -0.25, 2.195
+    color: '#545454'
+  - label: Lens hood
+    min: -0.21875, -0.375, 2.04
+    max: -0.15625, -0.28125, 2.195
+    color: '#545454'
+  - label: Lens hood
+    min: -0.25, -0.34375, 2.04
+    max: -0.21875, -0.3125, 2.195
+    color: '#545454'
+  - label: Lens hood
+    min: -0.15625, -0.375, 2.04
+    max: -0.125, -0.3125, 2.195
+    color: '#545454'
+  - label: Lens hood
+    min: -0.1875, -0.40625, 2.04
+    max: -0.15625, -0.375, 2.195
+    color: '#545454'
+  - label: Lens hood finish
+    min: -0.28125, -0.40625, 2.195
+    max: -0.125, -0.25, 2.196
+    color: '#FFFFFF'
+    surface: CMU3DMapShipCamerasFixedNorthEast0Region1
+    surfaceAxis: XY
+  - label: Upper shell
+    min: -0.5, -0.46875, 2.04
+    max: -0.4375, -0.25, 2.213
+    color: '#545454'
+  - label: Upper shell
+    min: -0.4375, -0.4375, 2.04
+    max: -0.40625, -0.28125, 2.213
+    color: '#545454'
+  - label: Upper shell
+    min: -0.34375, -0.375, 2.04
+    max: -0.28125, -0.28125, 2.213
+    color: '#545454'
+  - label: Upper shell
+    min: -0.40625, -0.40625, 2.04
+    max: -0.34375, -0.3125, 2.213
+    color: '#545454'
+  - label: Upper shell
+    min: -0.28125, -0.40625, 2.04
+    max: -0.25, -0.3125, 2.213
+    color: '#545454'
+  - label: Upper shell
+    min: -0.25, -0.40625, 2.04
+    max: -0.21875, -0.34375, 2.213
+    color: '#545454'
+  - label: Upper shell
+    min: -0.21875, -0.40625, 2.04
+    max: -0.1875, -0.375, 2.213
+    color: '#545454'
+  - label: Upper shell finish
+    min: -0.5, -0.46875, 2.213
+    max: -0.1875, -0.25, 2.214
+    color: '#FFFFFF'
+    surface: CMU3DMapShipCamerasFixedNorthEast0Region3
+    surfaceAxis: XY
+  - label: Mount plate
+    min: -0.5452825, -0.54947, 1.92
+    max: -0.4671575, -0.52547, 2.075
+    color: '#404447'
+    shape: Box
+    yaw: 135.0
+  - label: Support arm
+    min: -0.44808854, -0.57354846, 1.953
+    max: -0.41683854, -0.30968446, 1.997
+    color: '#535B61'
+    shape: Box
+    yaw: 135.0
+  - label: Pan spindle
+    min: -0.367625, -0.398875, 1.994
+    max: -0.288625, -0.319875, 2.052
+    color: '#41464A'
+    shape: Box
+    yaw: 135.0
+  spriteStates:
+    camera1:
+      frames:
+      - parts: *id023
+      delays:
+      - 1
+  description: Stock sweeping and viewer-controlled heads at the saved pivot. The inferred one-pixel-wide arm connects
+    the spindle to a 2.5-pixel-wide hull plate.
+  groundOffset: 0, 0.1
+  rotateGroundOffset: true
+- type: cmu3DModel
+  id: CMU3DMapShipCameraFixedMohawkFullNorthWest
+  label: Ship camera Fixed NorthWest
+  status: draft
+  sourcePrototypes: []
+  referencePrototype: CMUMohawkMidwayDropshipMidway695cc2bf5d
+  referenceRsi: _RMC14/Structures/Wallmounts/camera.rsi
+  referenceState: camera1
+  sourceDirections: 8
+  referenceDirection: 7
+  directionalModels:
+  - CMU3DMapShipCameraFixedMohawkFullSouth
+  - CMU3DMapShipCameraFixedMohawkFullNorth
+  - CMU3DMapShipCameraFixedMohawkFullEast
+  - CMU3DMapShipCameraFixedMohawkFullWest
+  - CMU3DMapShipCameraFixedMohawkFullSouthEast
+  - CMU3DMapShipCameraFixedMohawkFullSouthWest
+  - CMU3DMapShipCameraFixedMohawkFullNorthEast
+  - CMU3DMapShipCameraFixedMohawkFullNorthWest
+  sourceSpriteRotates: true
+  sourceSpriteOffset: 0, 1
+  useEntityRotation: true
+  yawOffset: 135
+  parts: &id024
+  - label: Lens hood
+    min: 0.21875, -0.3125, 2.04
+    max: 0.28125, -0.25, 2.195
+    color: '#545454'
+  - label: Lens hood
+    min: 0.15625, -0.375, 2.04
+    max: 0.21875, -0.28125, 2.195
+    color: '#545454'
+  - label: Lens hood
+    min: 0.125, -0.375, 2.04
+    max: 0.15625, -0.3125, 2.195
+    color: '#545454'
+  - label: Lens hood
+    min: 0.21875, -0.34375, 2.04
+    max: 0.25, -0.3125, 2.195
+    color: '#545454'
+  - label: Lens hood
+    min: 0.15625, -0.40625, 2.04
+    max: 0.1875, -0.375, 2.195
+    color: '#545454'
+  - label: Lens hood finish
+    min: 0.125, -0.40625, 2.195
+    max: 0.28125, -0.25, 2.196
+    color: '#FFFFFF'
+    surface: CMU3DMapShipCamerasFixedNorthWest0Region1
+    surfaceAxis: XY
+  - label: Upper shell
+    min: 0.4375, -0.46875, 2.04
+    max: 0.5, -0.25, 2.213
+    color: '#545454'
+  - label: Upper shell
+    min: 0.28125, -0.375, 2.04
+    max: 0.34375, -0.28125, 2.213
+    color: '#545454'
+  - label: Upper shell
+    min: 0.40625, -0.4375, 2.04
+    max: 0.4375, -0.28125, 2.213
+    color: '#545454'
+  - label: Upper shell
+    min: 0.25, -0.40625, 2.04
+    max: 0.28125, -0.3125, 2.213
+    color: '#545454'
+  - label: Upper shell
+    min: 0.34375, -0.40625, 2.04
+    max: 0.40625, -0.3125, 2.213
+    color: '#545454'
+  - label: Upper shell
+    min: 0.21875, -0.40625, 2.04
+    max: 0.25, -0.34375, 2.213
+    color: '#545454'
+  - label: Upper shell
+    min: 0.1875, -0.40625, 2.04
+    max: 0.21875, -0.375, 2.213
+    color: '#545454'
+  - label: Upper shell finish
+    min: 0.1875, -0.46875, 2.213
+    max: 0.5, -0.25, 2.214
+    color: '#FFFFFF'
+    surface: CMU3DMapShipCamerasFixedNorthWest0Region3
+    surfaceAxis: XY
+  - label: Mount plate
+    min: 0.4671575, -0.54947, 1.92
+    max: 0.5452825, -0.52547, 2.075
+    color: '#404447'
+    shape: Box
+    yaw: -135.0
+  - label: Support arm
+    min: 0.39474146, -0.59564554, 1.953
+    max: 0.42599146, -0.33178154, 1.997
+    color: '#535B61'
+    shape: Box
+    yaw: -135.0
+  - label: Pan spindle
+    min: 0.288625, -0.398875, 1.994
+    max: 0.367625, -0.319875, 2.052
+    color: '#41464A'
+    shape: Box
+    yaw: -135.0
+  spriteStates:
+    camera1:
+      frames:
+      - parts: *id024
+      delays:
+      - 1
+  description: Stock sweeping and viewer-controlled heads at the saved pivot. The inferred one-pixel-wide arm connects
+    the spindle to a 2.5-pixel-wide hull plate.
+  groundOffset: 0, 0.1
+  rotateGroundOffset: true

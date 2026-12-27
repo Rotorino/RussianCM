@@ -139,6 +139,9 @@ public sealed partial class InventoryUIController : UIController, IOnStateEntere
 
     private void UpdateInventoryHotbar(InventorySlotsComponent? clientInv)
     {
+        if (_inventoryHotbar is { Disposed: true }) // RuMC edit
+            _inventoryHotbar = null;
+
         if (clientInv == null)
         {
             _inventoryHotbar?.ClearButtons();
@@ -151,7 +154,7 @@ public sealed partial class InventoryUIController : UIController, IOnStateEntere
 
         foreach (var (_, data) in clientInv.SlotData)
         {
-            if (!data.ShowInWindow || !_slotGroups.TryGetValue(data.SlotGroup, out var container))
+            if (!data.ShowInWindow || !_slotGroups.TryGetValue(data.SlotGroup, out var container) || container.Disposed) // RuMC edit
                 continue;
 
             if (!container.TryGetButton(data.SlotName, out var button))
@@ -383,6 +386,14 @@ public sealed partial class InventoryUIController : UIController, IOnStateEntere
         if (!_slotGroups.TryGetValue(data.SlotGroup, out var slotGroup))
             return;
 
+        // RuMC edit start: stale group
+        if (slotGroup.Disposed)
+        {
+            _slotGroups.Remove(data.SlotGroup);
+            return;
+        }
+        // RuMC edit end
+
         var button = CreateSlotButton(data);
         slotGroup.TryAddButton(button);
     }
@@ -425,6 +436,8 @@ public sealed partial class InventoryUIController : UIController, IOnStateEntere
         _playerInventory = null;
         foreach (var slotGroup in _slotGroups.Values)
         {
+            if (slotGroup.Disposed) // RuMC edit
+                continue;
             slotGroup.ClearButtons();
         }
 
@@ -459,6 +472,10 @@ public sealed partial class InventoryUIController : UIController, IOnStateEntere
 
     public bool RegisterSlotGroupContainer(ItemSlotButtonContainer slotContainer)
     {
+        // RuMC edit start: replace disposed group
+        if (_slotGroups.TryGetValue(slotContainer.SlotGroup, out var existing) && existing.Disposed)
+            _slotGroups.Remove(slotContainer.SlotGroup);
+        // RuMC edit end
         if (_slotGroups.TryAdd(slotContainer.SlotGroup, slotContainer))
             return true;
 

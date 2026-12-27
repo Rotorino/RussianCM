@@ -60,6 +60,9 @@ public sealed class CMUTTSVoiceSelectionTest
                 Is.EqualTo(CMUTTSVoiceSelection.DefaultYautjaVoice));
             Assert.That(CMUTTSVoiceSelection.SanitizeYautjaVoice(null),
                 Is.EqualTo(CMUTTSVoiceSelection.DefaultYautjaVoice));
+            Assert.That(CMUTTSVoiceSelection.IsYautjaSelectable(Voice("ULFRIC", Sex.Male)), Is.True);
+            Assert.That(CMUTTSVoiceSelection.IsYautjaSelectable(Voice("LEGION_COMMANDER_DOTA_2", Sex.Female)), Is.True);
+            Assert.That(CMUTTSVoiceSelection.IsYautjaSelectable(Voice("SIRONA_RYAN", Sex.Female)), Is.True);
             Assert.That(CMUTTSVoiceSelection.IsYautjaSelectable(Voice("GARROSH", Sex.Male)), Is.True);
             Assert.That(CMUTTSVoiceSelection.IsYautjaSelectable(Voice("GARROSH", Sex.Female)), Is.False);
             Assert.That(CMUTTSVoiceSelection.IsYautjaSelectable(Voice("GARROSH", Sex.Male, sponsor: true)), Is.False);

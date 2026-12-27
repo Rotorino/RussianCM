@@ -9,6 +9,8 @@
   placement:
     mode: SnapgridCenter
   components:
+  - type: CMUCinematicEmitter
+    profile: CMUFloodlight
   - type: VehicleSmashable
     selfDamageMultiplier: 0.25
   - type: Transform
@@ -169,6 +171,8 @@
   name: colony streetlight
   suffix: AU14
   components:
+  - type: CMUCinematicEmitter
+    profile: CMUStreetlight
   - type: Fixtures
     fixtures:
       fix1:

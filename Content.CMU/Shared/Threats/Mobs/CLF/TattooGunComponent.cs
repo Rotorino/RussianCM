@@ -25,6 +25,25 @@ public sealed partial class TattooGunComponent : Component
     };
 
     /// <summary>
+    ///     Round roles shared by the equivalent GOVFOR, OPFOR and faction-specific jobs.
+    /// </summary>
+    [DataField]
+    public HashSet<string> BlockedRoundRoles = new()
+    {
+        "PlatoonCommander",
+        "ExecutiveOfficer",
+        "JuniorOfficer", // Platoon Operator (Staff Officer)
+        "Advisor",
+        "IntelOfficer",
+        "LogisticsOfficer",
+        "CMO",
+        "ChiefMP",
+        "EngineeringOfficer",
+        "AuxSupportSynth",
+        "CivilianColonySynthetic",
+    };
+
+    /// <summary>
     ///     Briefing message shown to the recruit.
     /// </summary>
     [DataField]

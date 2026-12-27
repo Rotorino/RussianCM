@@ -83,6 +83,10 @@ public sealed partial class PlayTimeTrackingManager : ISharedPlaytimeManager, IP
         ["AU14JobOpforRadioTelephoneOoperator"] = "AU14JobGOVFORRadioTelephoneOperator",
         ["AU14JobGOVFORRadioTelephoneOoperator"] = "AU14JobGOVFORRadioTelephoneOperator",
 
+        // Radio operator IDs used before the original names were restored.
+        ["AU14JobGOVFORRadioTrafficOperator"] = "AU14JobGOVFORRadioTelephoneOperator",
+        ["AU14JobOPFORRadioTrafficOperator"] = "AU14JobOPFORRadioTelephoneOperator",
+
         // Casing
         ["AU14Jobmobboss"] = "AU14JobMobBoss",
         ["AU14Jobmobgoon"] = "AU14JobMobGoon",
@@ -191,6 +195,10 @@ public sealed partial class PlayTimeTrackingManager : ISharedPlaytimeManager, IP
         Save();
 
         _task.BlockWaitOnTask(Task.WhenAll(_pendingSaveTasks));
+        // CMU14 Begin
+        if (_pendingCredits.Count > 0)
+            _sawmill.Error($"Shutdown with {_pendingCredits.Count} unsaved playtime batches after database retries.");
+        // CMU14 End
     }
 
     public void Update()
@@ -251,6 +259,10 @@ public sealed partial class PlayTimeTrackingManager : ISharedPlaytimeManager, IP
         try
         {
             CalcTrackers?.Invoke(dirty, data.ActiveTrackers);
+            // CMU14 Begin: aliases and their current name share one interval and one DB lock.
+            if (data.Journal != null)
+                CanonicalizeTrackers(data.ActiveTrackers);
+            // CMU14 End
         }
         catch (Exception e)
         {
@@ -289,7 +301,15 @@ public sealed partial class PlayTimeTrackingManager : ISharedPlaytimeManager, IP
     private static void FlushSingleTracker(PlayTimeData data, TimeSpan time)
     {
         var delta = time - data.LastUpdate;
+        // CMU14 Begin: keep eligible intervals separate from explicit admin corrections.
+        if (data.Journal is { } journal && delta > TimeSpan.Zero)
+        {
+            foreach (var active in data.ActiveTrackers)
+                journal.For(active).Record(journal.Timestamp(data.LastUpdate), journal.Timestamp(time));
+        }
+        // CMU14 End
         data.LastUpdate = time;
+        AccumulateNexusTime(data, delta); // RuCM changes — CFB-18: measure actual Overall intervals only.
 
         // Flush active trackers into semi-permanent storage.
         foreach (var active in data.ActiveTrackers)
@@ -325,6 +345,7 @@ public sealed partial class PlayTimeTrackingManager : ISharedPlaytimeManager, IP
 
         _lastSave = _timing.RealTime;
 
+        SaveNexusTime(); // RuCM changes — CFB-18: flush daily totals independently of the normal DB snapshot.
         TrackPending(DoSaveAsync());
     }
 
@@ -336,6 +357,7 @@ public sealed partial class PlayTimeTrackingManager : ISharedPlaytimeManager, IP
         // This causes all trackers to refresh, ah well.
         FlushAllTrackers();
 
+        SaveNexusTime(session); // RuCM changes — CFB-18: include disconnected players before session cleanup.
         TrackPending(DoSaveSessionAsync(session));
     }
 
@@ -358,6 +380,14 @@ public sealed partial class PlayTimeTrackingManager : ISharedPlaytimeManager, IP
 
     private async Task DoSaveAsync()
     {
+        // CMU14 Begin: PostgreSQL sessions never replace lifetime totals with cached values.
+        if (_db.UsesSharedPlaytime)
+        {
+            await SaveCredits();
+            return;
+        }
+        // CMU14 End
+
         var log = new List<PlayTimeUpdate>();
 
         foreach (var (player, data) in _playTimeData)
@@ -373,9 +403,7 @@ public sealed partial class PlayTimeTrackingManager : ISharedPlaytimeManager, IP
         if (log.Count == 0)
             return;
 
-        // NOTE: we do replace updates here, not incremental additions.
-        // This means that if you're playing on two servers at the same time, they'll step on each other's feet.
-        // This is considered fine.
+        // CMU14: standalone SQLite retains the original snapshot path.
         await _db.UpdatePlayTimes(log);
 
         _sawmill.Debug($"Saved {log.Count} trackers");
@@ -383,6 +411,14 @@ public sealed partial class PlayTimeTrackingManager : ISharedPlaytimeManager, IP
 
     private async Task DoSaveSessionAsync(ICommonSession session)
     {
+        // CMU14 Begin: PostgreSQL sessions never replace lifetime totals with cached values.
+        if (_db.UsesSharedPlaytime)
+        {
+            await SaveCredits(session);
+            return;
+        }
+        // CMU14 End
+
         var log = new List<PlayTimeUpdate>();
 
         var data = _playTimeData[session];
@@ -394,9 +430,7 @@ public sealed partial class PlayTimeTrackingManager : ISharedPlaytimeManager, IP
 
         data.DbTrackersDirty.Clear();
 
-        // NOTE: we do replace updates here, not incremental additions.
-        // This means that if you're playing on two servers at the same time, they'll step on each other's feet.
-        // This is considered fine.
+        // CMU14: standalone SQLite retains the original snapshot path.
         await _db.UpdatePlayTimes(log);
 
         _sawmill.Debug($"Saved {log.Count} trackers for {session.Name}");
@@ -405,6 +439,10 @@ public sealed partial class PlayTimeTrackingManager : ISharedPlaytimeManager, IP
     public async Task LoadData(ICommonSession session, CancellationToken cancel)
     {
         var data = new PlayTimeData();
+        // CMU14 Begin
+        if (_db.UsesSharedPlaytime)
+            data.Journal = new Journal(session.UserId.UserId, (DateTime.UtcNow - DateTime.UnixEpoch - _timing.RealTime).Ticks);
+        // CMU14 End
         _playTimeData.Add(session, data);
 
         var playTimes = await _db.GetPlayTimes(session.UserId, cancel);
@@ -420,6 +458,7 @@ public sealed partial class PlayTimeTrackingManager : ISharedPlaytimeManager, IP
             if (tracker == timer.Tracker || timer.TimeSpent == TimeSpan.Zero)
                 continue;
 
+            data.Journal?.For(tracker).Aliases.Add(timer.Tracker); // CMU14
             data.TrackerTimes[timer.Tracker] = TimeSpan.Zero;
             data.DbTrackersDirty.Add(timer.Tracker);
             data.DbTrackersDirty.Add(tracker);
@@ -444,6 +483,10 @@ public sealed partial class PlayTimeTrackingManager : ISharedPlaytimeManager, IP
             throw new InvalidOperationException("Play time info is not yet loaded for this player!");
 
         tracker = GetCanonicalTracker(tracker);
+        // CMU14 Begin
+        if (data.Journal is { } journal)
+            journal.For(tracker).Adjustment += time.Ticks / TimeSpan.TicksPerMicrosecond;
+        // CMU14 End
         AddTimeToTracker(data, tracker, time);
     }
 
@@ -580,6 +623,7 @@ public sealed partial class PlayTimeTrackingManager : ISharedPlaytimeManager, IP
         /// </summary>
         public bool Initialized;
 
+        public Journal? Journal; // CMU14
         public readonly Dictionary<string, TimeSpan> TrackerTimes = new();
 
         /// <summary>

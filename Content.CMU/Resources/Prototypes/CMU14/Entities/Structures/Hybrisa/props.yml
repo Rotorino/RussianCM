@@ -56,6 +56,9 @@
   # HE grenade, the biohazard a gold ingot, and a diamond was added. The seven (index 5) is still the jackpot.
   # The owner can rename, re-value and reskin each symbol from symbolLibrary.
   - type: CMUSlotMachine
+    hackMatchChance: 0.003 # RuMC edit 0.3 -> 0.003
+    spinPrice: 10 # RuMC edit 5 -> 10
+    minSpinPrice: 10 # RuMC edit 1 -> 10
     symbolLibrary:
     - RUMCPlasteelIngot
     - IngotGold
@@ -128,7 +131,7 @@
     - name: cmu-slot-symbol-diamond
       sprite: { entity: RUMCGemDiamondItem }
       chips: 35
-      weight: 1
+      weight: 2 # RuMC edit 1 -> 2
       suit: white
   - type: Damageable
   - type: Injurable

@@ -67,7 +67,7 @@ public sealed partial class ExamineSystem
 
         if (!reuse)
         {
-            _examineTooltipOpen = new Popup { MaxWidth = 400 };
+            _examineTooltipOpen = new Popup { MaxWidth = 400, RectClipContent = true };
             _userInterfaceManager.ModalRoot.AddChild(_examineTooltipOpen);
             var panel = new CmuCrtDisplayPanel
             {
@@ -130,7 +130,6 @@ public sealed partial class ExamineSystem
             _cmuNameLabel!.SetMessage(name);
         }
 
-        _cmuBodyLabel!.Visible = false;
         CMUClearButtons();
         if (reuse)
         {
@@ -148,15 +147,16 @@ public sealed partial class ExamineSystem
     {
         if (_cmuBodyLabel == null)
             return;
-        _cmuBodyLabel.Visible = false;
         foreach (var node in message.Nodes)
         {
             if (node.Name != null || string.IsNullOrWhiteSpace(node.Value.StringValue))
                 continue;
-            _cmuBodyLabel.SetMessage(message);
             _cmuBodyLabel.Visible = true;
-            break;
+            _cmuBodyLabel.SetMessage(message);
+            return;
         }
+
+        _cmuBodyLabel.Visible = false;
     }
 
     private void CMUClearButtons()

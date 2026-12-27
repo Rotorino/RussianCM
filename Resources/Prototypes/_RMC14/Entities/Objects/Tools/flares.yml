@@ -4,6 +4,8 @@
   id: CMFlare
   description: A red Marine issued flare. There are instructions on the side, it reads 'pull cord, make light'.
   components:
+  - type: CMUCinematicEmitter # CMU14
+    profile: CMUFlareLight
   - type: Fixtures
     fixtures:
       fix1:
@@ -460,6 +462,8 @@
   name: flare projectile
   categories: [ HideSpawnMenu ]
   components:
+  - type: CMUCinematicEmitter # CMU14
+    profile: CMUFlareLight
   - type: Sprite
     sprite: _RMC14/Objects/Weapons/Guns/Ammunition/Projectiles/airburst_projectiles.rsi
     layers:
@@ -528,6 +532,8 @@
   name: air flare
   categories: [ HideSpawnMenu ]
   components:
+  - type: CMUCinematicEmitter # CMU14
+    profile: CMUFlareLight
   - type: ExpendableLight
     startsActivated: true
     glowDuration: 5

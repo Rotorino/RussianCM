@@ -38,6 +38,18 @@ highp vec4 gridData(highp float index) {
 highp vec2 unpackPair(highp vec4 data) {
     return vec2(data.r + data.g * 256.0, data.b + data.a * 256.0);
 }
+// CMU14 - the short vector range cannot occur on the quantized unit circle.
+bool isSpriteLightBand(highp vec2 direction) {
+    // CMU14 - seated sprite light coordinates use an interior upright vector.
+    return (direction.y >= 4096.0 && direction.y <= 12288.0 && abs(direction.x) <= 10240.0) ||
+        (direction.y == 0.0 && direction.x >= 10240.0 && direction.x <= 30720.0) ||
+        (abs(direction.y) >= 1.0 && abs(direction.y) <= 3.0 && abs(direction.x) <= 30720.0);
+}
+highp vec2 lightBandRotation(highp float code) {
+    if (code == -1.0) return vec2(0.0, 1.0);
+    if (code == -2.0) return vec2(0.0, -1.0);
+    return vec2(code == -3.0 ? -1.0 : 1.0, 0.0);
+}
 highp vec2 slab(highp vec3 origin, highp vec3 ray, highp vec3 low, highp vec3 high) {
     if ((abs(ray.x) < 0.000001 && (origin.x < low.x || origin.x > high.x)) ||
         (abs(ray.y) < 0.000001 && (origin.y < low.y || origin.y > high.y)) ||
@@ -54,22 +66,106 @@ highp vec2 slab(highp vec3 origin, highp vec3 ray, highp vec3 low, highp vec3 hi
     return vec2(max(max(near.x, near.y), near.z), min(min(far.x, far.y), far.z));
 }
 // Source pixels are unfiltered sRGB, uploaded with the same row convention as box data.
-highp vec4 sampleSurface(highp vec4 metadata, highp vec3 local) {
-    if (metadata.g >= 128.0) return vec4(1.0);
-    highp float index = metadata.b + floor(metadata.g / 8.0) * 256.0;
-    if (index < 0.5) return vec4(1.0);
-    highp vec4 info = floor(texture2D(sceneSurfaceInfo, vec2((index - 0.5) / 4096.0, 0.5)) * 255.0 + 0.5);
+highp vec4 surfacePixel(highp float index, highp vec2 uv, out highp float sourceAlpha) {
+    highp vec2 infoUV = vec2((mod(index - 1.0, 4096.0) + 0.5) / 4096.0,
+                             1.0 - (floor((index - 1.0) / 4096.0) + 0.5) / 64.0);
+    highp vec4 info = floor(texture2D(sceneSurfaceInfo, infoUV) * 255.0 + 0.5);
+    sourceAlpha = info.b;
     if (info.a < 0.5) return vec4(0.0);
+    highp vec2 dimensions = info.rg + 1.0;
+    highp vec2 pixel = clamp(floor(uv * dimensions), vec2(0.0), dimensions - 1.0);
+    highp vec4 originBytes = floor(texture2D(sceneSurfaceInfo, infoUV - vec2(0.0, 0.5)) * 255.0 + 0.5);
+    highp vec2 cell = originBytes.rb + originBytes.ga * 256.0;
+    highp vec2 atlasUV = (cell + pixel + 0.5) / surfaceAtlasSize;
+    return texture2D(sceneSurfaces, vec2(atlasUV.x, 1.0 - atlasUV.y));
+}
+highp vec4 sampleSurface(highp vec4 metadata, highp vec3 local, highp vec3 baseColor, out highp float sourceAlpha) {
+    sourceAlpha = 0.0;
+    if (metadata.g >= 128.0) return vec4(baseColor, 1.0);
+    highp float index = metadata.b + floor(metadata.g / 8.0) * 256.0 + floor(metadata.r / 16.0) * 4096.0;
+    if (index < 0.5) return vec4(baseColor, 1.0);
     highp float axis = mod(metadata.g, 4.0);
     highp vec2 uv = vec2(local.x + 0.5, 1.0 - (local.z + 0.5) * metadata.a / 255.0);
+    if (axis < 0.5) {
+        // CMU14 - tile frames occupy the second bank of the surface info texture.
+        index += 65536.0;
+        uv = vec2(local.x + 0.5, 0.5 - local.y);
+        if (metadata.a >= 4.0) uv.x = 1.0 - uv.x;
+        highp float turn = mod(metadata.a, 4.0);
+        if (turn == 1.0) uv = vec2(1.0 - uv.y, uv.x);
+        else if (turn == 2.0) uv = vec2(1.0) - uv;
+        else if (turn == 3.0) uv = vec2(uv.y, 1.0 - uv.x);
+    }
     if (axis > 1.5 && axis < 2.5) uv = vec2(local.x + 0.5, 0.5 - local.y);
     if (axis > 2.5) uv.x = 0.5 - local.y;
     if (mod(metadata.g, 8.0) > 3.5) uv.x = 1.0 - uv.x;
-    highp vec2 dimensions = info.rg + 1.0;
-    highp vec2 pixel = clamp(floor(uv * dimensions), vec2(0.0), dimensions - 1.0);
-    highp vec2 cell = vec2(mod(index - 1.0, 64.0), floor((index - 1.0) / 64.0)) * (surfaceAtlasSize.x / 64.0);
-    highp vec2 atlasUV = (cell + pixel + 0.5) / surfaceAtlasSize;
-    return texture2D(sceneSurfaces, vec2(atlasUV.x, 1.0 - atlasUV.y));
+    highp vec4 texel = surfacePixel(index, uv, sourceAlpha);
+    if (axis < 0.5) {
+        highp float shape = mod(metadata.r, 16.0);
+        highp float top = shape == 5.0 ? local.y : shape == 6.0 ? -local.y : 0.5;
+        if (local.z < top - 0.0001) return vec4(baseColor, texel.a);
+        return texel;
+    }
+    return vec4(texel.rgb * baseColor, texel.a);
+}
+// Edges use unmirrored grid coordinates even when the receiving tile rotates its base art.
+highp vec4 sampleWithEdges(highp vec4 metadata, highp vec3 local, highp float height, highp vec3 paint, out highp float sourceAlpha) {
+    // CMU14 - retain the packed close-wall strip height and cap on a single distant box.
+    if (metadata.g < 128.0 && mod(metadata.g, 4.0) == 0.0 && mod(metadata.a, 128.0) >= 8.0) {
+        highp float body = height - mod(metadata.a, 128.0) / 1024.0;
+        highp float z = (local.z + 0.5) * height;
+        sourceAlpha = 0.0;
+        highp float anchor = dot(floor(paint * 255.0 + 0.5), vec3(1.0, 256.0, 65536.0));
+        highp vec4 cap = metadata.a >= 128.0 ? gridData(anchor) : vec4(255.0);
+        if (z >= body || local.z <= -0.49999) {
+            if (metadata.a < 128.0) return vec4(paint, 1.0);
+            if (local.z <= -0.49999) return vec4(gridData(anchor + 3.0).rgb / 255.0, 1.0);
+            highp float split = cap.a / 32.0;
+            highp float y = local.y + 0.5;
+            bool north = y >= split;
+            highp vec2 ids = unpackPair(gridData(anchor + (north ? 2.0 : 1.0)));
+            highp float corner = local.x < 0.0 ? ids.x : ids.y;
+            highp float u = local.x * 2.0 + (local.x < 0.0 ? 1.0 : 0.0);
+            highp float v = north ? (1.0 - y) / (1.0 - split) : 1.0 - y / split;
+            return surfacePixel(corner, vec2(u, v), sourceAlpha) * vec4(cap.rgb / 255.0, 1.0);
+        }
+        highp float index = metadata.b + floor(metadata.g / 8.0) * 256.0 + floor(metadata.r / 16.0) * 4096.0;
+        highp float u = abs(local.x) > abs(local.y) ? -local.y : local.x / 0.98828125;
+        return surfacePixel(index, vec2(0.5 + u, 1.0 - z / body), sourceAlpha) * vec4(cap.rgb / 255.0, 1.0);
+    }
+    if (metadata.g >= 128.0 || mod(metadata.g, 4.0) != 0.0 || metadata.a < 128.0)
+        return sampleSurface(metadata, local, paint, sourceAlpha);
+    metadata.a -= 128.0;
+    highp vec3 bytes = floor(paint * 255.0 + 0.5);
+    highp float address = dot(bytes, vec3(1.0, 256.0, 65536.0));
+    highp vec4 description = gridData(address);
+    highp vec4 base = sampleSurface(metadata, local, description.rgb / 255.0, sourceAlpha);
+    highp float shape = mod(metadata.r, 16.0);
+    highp float top = shape == 5.0 ? local.y : shape == 6.0 ? -local.y : 0.5;
+    if (local.z < top - 0.0001) return base;
+    highp vec2 uv = vec2(local.x + 0.5, 0.5 - local.y);
+    highp float turn = mod(floor(description.a / 16.0), 4.0);
+    if (turn == 1.0) uv = vec2(1.0 - uv.y, uv.x);
+    else if (turn == 2.0) uv = vec2(1.0) - uv;
+    else if (turn == 3.0) uv = vec2(uv.y, 1.0 - uv.x);
+    highp float count = mod(description.a, 16.0);
+    base.rgb *= base.a;
+    highp vec2 pair = vec2(0.0);
+    for (int i = 0; i < 8; i++) {
+        if (float(i) >= count) break;
+        if (mod(float(i), 2.0) == 0.0) pair = unpackPair(gridData(address + 1.0 + floor(float(i) / 2.0)));
+        highp float unusedAlpha;
+        highp vec4 edge = surfacePixel(65536.0 + (mod(float(i), 2.0) == 0.0 ? pair.x : pair.y), uv, unusedAlpha);
+        base = vec4(edge.rgb * edge.a, edge.a) + base * (1.0 - edge.a);
+    }
+    // Only absent chunks repeat. Their base is transparent, so the full
+    // premultiplied stack can be reused without additional atlas reads.
+    if (description.a >= 64.0) {
+        highp vec4 stack = base;
+        base = stack + base * (1.0 - stack.a);
+        if (description.a >= 128.0) base = stack + base * (1.0 - stack.a);
+    }
+    return vec4(base.rgb / max(base.a, 0.000001), base.a);
 }
 // The same 4x4 screen-door coverage as the browser and comparison renderer.
 // Sampling retained fractional source alpha keeps shoreline shadows translucent.
@@ -202,20 +298,27 @@ void foliageTransform(highp float index, out highp vec3 center, out highp vec3 a
 // END GENERATED FOLIAGE TRANSFORMS
 
 highp float intersectBox(highp float id, highp vec3 origin, highp vec3 ray, highp float threshold, highp vec2 segment,
-    out highp vec3 normal, out highp vec3 albedo) {
+    out highp vec3 normal, out highp vec3 albedo, out highp vec4 deckPaint, out highp vec2 deckHit) {
     normal = vec3(0.0, 0.0, 1.0);
     albedo = vec3(0.0);
+    deckPaint = vec4(0.0);
+    deckHit = vec2(1000000.0, 0.0);
     highp vec2 a = unpackPair(boxData(id, 0.0));
     highp vec2 b = unpackPair(boxData(id, 1.0));
     highp vec2 c = unpackPair(boxData(id, 2.0));
     highp vec3 center = (vec3(a, b.x) - 32768.0) / 1024.0;
     highp vec3 halfSize = vec3(b.y, c) / 2048.0;
     highp vec4 metadata = boxData(id, 5.0);
+    // CMU14 - geological crown thickness carries the half-step of a grounded box.
+    if (metadata.g < 128.0 && mod(metadata.g, 4.0) == 0.0 && mod(metadata.a, 128.0) >= 8.0)
+        center.z += mod(metadata.a, 2.0) / 2048.0;
     // Reject other floors before rotation/shape work. Tilted solids need their full local bounds.
     highp vec2 segmentZ = origin.z + ray.z * segment;
     if (metadata.g < 128.0 && (max(segmentZ.x, segmentZ.y) < center.z - halfSize.z - 0.002 ||
         min(segmentZ.x, segmentZ.y) > center.z + halfSize.z + 0.002)) return 1000000.0;
-    highp vec2 rotation = normalize((unpackPair(boxData(id, 3.0)) - 32768.0) / 32767.0);
+    // CMU14 - use the exact original zero-yaw direction for source-lit bands.
+    highp vec2 packedDirection = unpackPair(boxData(id, 3.0)) - 32768.0;
+    highp vec2 rotation = isSpriteLightBand(packedDirection) ? lightBandRotation(packedDirection.y) : normalize(packedDirection / 32767.0);
     highp vec3 relative = origin - center;
     highp vec3 localOrigin = vec3(rotation.x * relative.x + rotation.y * relative.y,
         -rotation.y * relative.x + rotation.x * relative.y, relative.z);
@@ -228,7 +331,7 @@ highp float intersectBox(highp float id, highp vec3 origin, highp vec3 ray, high
     highp vec2 bounds = slab(localOrigin, localRay, -halfSize, halfSize);
     if (bounds.y < max(max(bounds.x, 0.0001), segment.x - 0.001) || bounds.x > segment.y + 0.001) return 1000000.0;
     highp float distance = bounds.x >= 0.0001 ? bounds.x : bounds.y;
-    highp float shape = metadata.r;
+    highp float shape = mod(metadata.r, 16.0);
     highp vec3 cylinderAxis = shape < 2.5 ? vec3(1.0, 0.0, 0.0) : shape < 3.5 ? vec3(0.0, 1.0, 0.0) : vec3(0.0, 0.0, 1.0);
     highp float leafShear = mod(shape - 7.0, 2.0) > 0.5 ? -0.85 : 0.85;
     highp float leafScale = sqrt(1.0 - 0.85 * 0.85);
@@ -309,12 +412,22 @@ highp float intersectBox(highp float id, highp vec3 origin, highp vec3 ray, high
     }
     highp vec3 point = localOrigin + localRay * distance;
     highp vec4 paint = boxData(id, 4.0) / 255.0;
-    highp vec4 surfaceColor = sampleSurface(metadata, point / (halfSize * 2.0));
-    if (surfaceColor.a < 0.5 || paint.a * surfaceColor.a < threshold) {
+    // Floor PNGs include low-opacity roof and trim pixels. Sample their full alpha range.
+    highp float cutoff = shape == 12.0 || metadata.g < 128.0 && mod(metadata.g, 4.0) == 0.0 ? 0.0 : 0.5;
+    highp float sourceAlpha;
+    highp vec4 surfaceColor = sampleWithEdges(metadata, point / (halfSize * 2.0), halfSize.z * 2.0, paint.rgb, sourceAlpha);
+    // Both intersections sample the same atlas surface. Preserve the Hunter deck threshold.
+    if (sourceAlpha > 0.5 && shape != 15.0) cutoff = 0.0;
+    if (shape == 15.0 && surfaceColor.a > 0.0 && surfaceColor.a < 0.5 && localRay.z < 0.0 &&
+        abs(point.z - halfSize.z) < 0.00001 && distance >= segment.x - 0.001 && distance <= segment.y + 0.001) {
+        deckPaint = surfaceColor;
+        deckHit = vec2(distance, metadata.a);
+    }
+    if (surfaceColor.a < cutoff || paint.a * surfaceColor.a < threshold) {
         distance = bounds.y;
         point = localOrigin + localRay * distance;
-        surfaceColor = sampleSurface(metadata, point / (halfSize * 2.0));
-        if (surfaceColor.a < 0.5 || paint.a * surfaceColor.a < threshold) return 1000000.0;
+        surfaceColor = sampleWithEdges(metadata, point / (halfSize * 2.0), halfSize.z * 2.0, paint.rgb, sourceAlpha);
+        if (surfaceColor.a < cutoff || paint.a * surfaceColor.a < threshold) return 1000000.0;
     }
     highp vec3 edge = abs(abs(point) - halfSize);
     highp vec3 localNormal = vec3(0.0, 0.0, sign(point.z));
@@ -345,15 +458,17 @@ highp float intersectBox(highp float id, highp vec3 origin, highp vec3 ray, high
     localNormal = vec3(tilt.x * localNormal.x - tilt.y * localNormal.z, localNormal.y, tilt.y * localNormal.x + tilt.x * localNormal.z);
     normal = vec3(rotation.x * localNormal.x - rotation.y * localNormal.y,
         rotation.y * localNormal.x + rotation.x * localNormal.y, localNormal.z);
-    albedo = paint.rgb * surfaceColor.rgb;
+    albedo = surfaceColor.rgb;
     return distance;
 }
 
 highp float traceScene(highp vec3 origin, highp vec3 ray, highp float threshold, out highp vec3 normal,
-    out highp vec3 albedo, out highp float picked) {
+    out highp vec3 albedo, out highp float picked, out highp vec4 deckPaint, out highp vec2 deckHit) {
     normal = vec3(0.0, 0.0, 1.0);
     albedo = vec3(0.0);
     picked = 0.0;
+    deckPaint = vec4(0.0);
+    deckHit = vec2(1000000.0, 0.0);
     highp vec2 volume = slab(origin, ray, vec3(sceneView.xy - vec2(sceneView.z), sceneZ.x - 0.002), vec3(sceneView.xy + vec2(sceneView.z), sceneZ.y + 0.002));
     highp float distance = max(0.0, volume.x);
     if (volume.y < max(distance, 0.0001)) return -1.0;
@@ -390,8 +505,19 @@ highp float traceScene(highp vec3 origin, highp vec3 ray, highp float threshold,
             highp float id = entry.r + entry.g * 256.0 + floor(entry.b / 128.0) * 65536.0;
             highp vec3 candidateNormal;
             highp vec3 candidateAlbedo;
-            highp float hit = intersectBox(id, origin, ray, threshold, vec2(distance, min(cellEnd, best)), candidateNormal, candidateAlbedo);
+            highp vec4 candidatePaint;
+            highp vec2 candidateHit;
+            highp float hit = intersectBox(id, origin, ray, threshold, vec2(distance, min(cellEnd, best)), candidateNormal, candidateAlbedo, candidatePaint, candidateHit);
+            if (candidateHit.x < deckHit.x || (candidateHit.x == deckHit.x && candidateHit.y > deckHit.y)) {
+                deckHit = candidateHit;
+                deckPaint = candidatePaint;
+            }
             if (hit < distance - 0.001 || hit > cellEnd + 0.001 || hit > best) continue;
+            if (hit == best && bestId > 0.0 && candidateNormal.z > 0.99 && bestNormal.z > 0.99) {
+                highp vec4 a = boxData(id, 5.0);
+                highp vec4 b = boxData(bestId, 5.0);
+                if (mod(a.r, 16.0) == 15.0 && mod(b.r, 16.0) == 15.0 && a.a < b.a) continue;
+            }
             best = hit;
             bestId = id;
             bestNormal = candidateNormal;
@@ -414,36 +540,77 @@ highp vec2 billboardPair(highp float index) {
     highp vec4 data = floor(texture2D(billboardData, vec2((index + 0.5) / billboardLayout.y, 0.5)) * 255.0 + 0.5);
     return (unpackPair(data) - 32768.0) / 1024.0;
 }
-highp float traceBillboards(highp vec3 ray, highp float nearest, highp float threshold, out highp vec3 spriteColor, out highp vec3 spriteNormal, out highp float emissive) {
+highp float traceBillboards(highp vec3 ray, highp float nearest, highp float receiver, highp float threshold,
+    highp vec4 deckPaint, highp vec2 deckHit, out highp vec3 spriteColor, out highp vec3 spriteNormal, out highp float emissive, out highp vec4 atmosphere) {
+    atmosphere = vec4(0.0);
     spriteColor = vec3(0.0);
     spriteNormal = vec3(0.0);
     emissive = 0.0;
     highp float best = nearest < 0.0 ? 1000000.0 : nearest;
     highp float result = -1.0;
-    // Keep the loop bound in sync with CMU3DSceneControl.BillboardLimit.
-    for (int i = 0; i < 256; i++) {
+    // Match CMU3DSceneControl.MaxAtlasSlots. Stop at the live count on smaller atlases.
+    for (int i = 0; i < 1024; i++) {
         if (float(i) >= billboardCount) break;
         highp vec2 xy = billboardPair(float(i) * 4.0);
         highp vec2 zw = billboardPair(float(i) * 4.0 + 1.0);
         highp vec2 heightYaw = billboardPair(float(i) * 4.0 + 2.0);
         highp vec2 tiltLight = billboardPair(float(i) * 4.0 + 3.0);
         if (zw.y <= 0.0 || heightYaw.x <= 0.0) continue;
+        // The normalized ray must pass within half a diagonal of the plane center.
+        // Exempt crown projections, which sample at a separate receiver height.
+        highp vec3 miss = cross(vec3(xy, zw.x) - cameraOrigin, ray);
+        highp float radiusSquared = 0.25 * (zw.y * zw.y + heightYaw.x * heightYaw.x);
+        if (tiltLight.y > -1.25 && dot(miss, miss) > radiusSquared * 1.001 + 0.0001) continue;
         highp vec3 right = vec3(cos(heightYaw.y), sin(heightYaw.y), 0.0);
         highp vec3 up = vec3(right.y * sin(tiltLight.x), -right.x * sin(tiltLight.x), cos(tiltLight.x));
+        bool gridPage = tiltLight.y == -0.75;
+        bool hunterGlow = tiltLight.y <= -3.0 && tiltLight.y > -4.0;
+        if (gridPage || tiltLight.y == -1.25 || tiltLight.y == -1.375 || tiltLight.y == -1.4375 || hunterGlow) up = vec3(-right.y, right.x, 0.0);
         highp vec3 normal = cross(up, right);
         highp float denominator = dot(ray, normal);
-        if (abs(denominator) < 0.00001) continue;
         highp vec3 center = vec3(xy, zw.x);
-        highp float t = dot(center - cameraOrigin, normal) / denominator;
-        if (t < 0.01 || t >= best) continue;
+        highp float crownHeight = cameraOrigin.z + ray.z * nearest - zw.x;
+        bool projectGlow = hunterGlow && receiver >= 15.0 && (-3.0 - tiltLight.y) * 256.0 >= receiver - 15.0;
+        bool projectCrown = ((tiltLight.y == -1.25 && receiver == 13.0) || (tiltLight.y == -1.375 && receiver == 14.0) || (tiltLight.y == -1.4375 && receiver == -14.0) || projectGlow) && crownHeight > 0.0 && crownHeight < 3.0;
+        if (!projectCrown && abs(denominator) < 0.00001) continue;
+        highp float t = projectCrown ? nearest : dot(center - cameraOrigin, normal) / denominator;
+        if (t < 0.01 || (projectCrown ? t > best : t >= best)) continue;
         highp vec3 world = cameraOrigin + ray * t;
         if (abs(world.x - sceneView.x) > sceneView.z || abs(world.y - sceneView.y) > sceneView.z) continue;
         highp vec3 local = world - center;
         highp vec2 uv = vec2(dot(local, right) / zw.y, dot(local, up) / heightYaw.x) + 0.5;
         if (uv.x < 0.0 || uv.y < 0.0 || uv.x > 1.0 || uv.y > 1.0) continue;
-        highp vec2 atlasUv = (vec2(mod(float(i), billboardLayout.x), floor(float(i) / billboardLayout.x)) + vec2(uv.x, 1.0 - uv.y)) / billboardLayout.x;
+        if (gridPage && (uv.x >= 1.0 || uv.y >= 1.0)) continue;
+        highp vec2 atlasCells = vec2(billboardLayout.x, billboardLayout.y / (4.0 * billboardLayout.x));
+        // Sample within the first/last texel centers of each 128-pixel native atlas cell.
+        highp vec2 localUv = clamp(vec2(uv.x, 1.0 - uv.y), vec2(0.5 / 128.0), vec2(1.0 - 0.5 / 128.0));
+        highp vec2 atlasUv = (vec2(mod(float(i), billboardLayout.x), floor(float(i) / billboardLayout.x)) + localUv) / atlasCells;
         atlasUv.y = 1.0 - atlasUv.y;
         highp vec4 paint = texture2D(spriteAtlas, atlasUv);
+        if (tiltLight.y < -0.5) {
+            // DrawEntity blended into a transparent render target. RGB already contains coverage.
+            highp vec3 fogLight = vec3(1.0);
+            if (useLiveLight > 0.5 && tiltLight.y > -1.5) {
+                highp vec2 fogUv = world.xy / (sceneRadius * 2.0) + 0.5;
+                fogLight = texture2D(liveLight, clamp(fogUv, vec2(0.001), vec2(0.999))).rgb * brightness;
+            }
+            atmosphere = vec4(paint.rgb * fogLight, paint.a) + atmosphere * (1.0 - paint.a);
+            // A partially transparent later deck decoration still transmits glow.
+            // Its source color uses the same lighting as the horizontal cap.
+            if (hunterGlow && paint.a > 0.0 && deckPaint.a > 0.0 && deckHit.x <= min(t,best) &&
+                (-3.0 - tiltLight.y) * 256.0 < deckHit.y) {
+                highp vec3 capPosition = cameraOrigin + ray * deckHit.x;
+                if (abs(capPosition.z - zw.x) < 1.0) {
+                    highp vec3 light = vec3(1.0);
+                    if (useLiveLight > 0.5) light = texture2D(liveLight, clamp(capPosition.xy / (sceneRadius * 2.0) + 0.5, vec2(0.001), vec2(0.999))).rgb * brightness;
+                    highp vec3 lit = linearColor(deckPaint.rgb) * (0.72 + 0.28 * normalize(vec3(-0.4,-0.6,1.0)).z) * light;
+                    lit = mix(lit,vec3(0.016,0.026,0.032),smoothstep(24.0,65.0,deckHit.x)*0.25);
+                    atmosphere = vec4(lit * deckPaint.a, deckPaint.a) + atmosphere * (1.0 - deckPaint.a);
+                    deckPaint.a = 0.0;
+                }
+            }
+            continue;
+        }
         if (paint.a <= threshold) continue;
         spriteColor = paint.rgb;
         spriteNormal = denominator < 0.0 ? normal : -normal;
@@ -459,11 +626,22 @@ void fragment() {
     highp vec3 normal;
     highp vec3 albedo;
     highp float picked;
-    highp float distance = traceScene(cameraOrigin, ray, coverageThreshold(gl_FragCoord.xy), normal, albedo, picked);
+    highp vec4 deckPaint;
+    highp vec2 deckHit;
+    highp float distance = traceScene(cameraOrigin, ray, coverageThreshold(gl_FragCoord.xy), normal, albedo, picked, deckPaint, deckHit);
+    bool unshadedBox = picked > 0.0 && mod(boxData(picked, 5.0).r, 16.0) == 12.0;
     highp vec3 spriteColor;
     highp vec3 spriteNormal;
     highp float spriteEmissive;
-    highp float spriteDistance = traceBillboards(ray, distance, coverageThreshold(gl_FragCoord.xy), spriteColor, spriteNormal, spriteEmissive);
+    highp vec4 atmosphere;
+    highp float receiver = 0.0;
+    if (picked > 0.0 && normal.z > 0.99) {
+        highp vec4 metadata = boxData(picked, 5.0);
+        receiver = mod(metadata.r, 16.0);
+        if (receiver == 14.0 && metadata.a == 1.0) receiver = -14.0;
+        if (receiver == 15.0) receiver += metadata.a;
+    }
+    highp float spriteDistance = traceBillboards(ray, distance, receiver, coverageThreshold(gl_FragCoord.xy), deckPaint, deckHit, spriteColor, spriteNormal, spriteEmissive, atmosphere);
     if (spriteDistance >= 0.0) {
         distance = spriteDistance;
         albedo = spriteColor;
@@ -475,13 +653,46 @@ void fragment() {
         highp float diffuse = max(0.0, dot(normal, normalize(vec3(-0.4, -0.6, 1.0))));
         highp vec3 light = vec3(1.0);
         if (useLiveLight > 0.5) {
-            highp vec2 lightUv = (cameraOrigin.xy + ray.xy * distance + normal.xy * 0.04) / (sceneRadius * 2.0) + 0.5;
+            // CMU14 - upright source-lit bands preserve their original sprite XY
+            // as the camera moves. Keep the usual normal bias for physical surfaces.
+            highp vec3 hit = cameraOrigin + ray * distance;
+            highp vec2 lightPoint = hit.xy + normal.xy * 0.04;
+            if (picked > 0.0) {
+                highp vec2 packedYaw = unpackPair(boxData(picked, 3.0)) - 32768.0;
+                if (isSpriteLightBand(packedYaw)) {
+                    highp float centerY = (unpackPair(boxData(picked, 0.0)).y - 32768.0) / 1024.0;
+                    highp float centerZ = (unpackPair(boxData(picked, 1.0)).x - 32768.0) / 1024.0;
+                    if (packedYaw.y < 0.0) {
+                        highp float delta = hit.z + (packedYaw.x / 10240.0 - centerZ);
+                        if (packedYaw.y == -3.0) {
+                            lightPoint = vec2(hit.x, centerY - delta);
+                        } else {
+                            highp float centerX = (unpackPair(boxData(picked, 0.0)).x - 32768.0) / 1024.0;
+                            lightPoint = vec2(centerX + (packedYaw.y == -1.0 ? -delta : delta), hit.y);
+                        }
+                    } else if (packedYaw.y >= 4096.0) {
+                        lightPoint = vec2(hit.x + (packedYaw.y / 8192.0 - 1.0),
+                            hit.z + (centerY - centerZ + packedYaw.x / 10240.0));
+                    } else if (packedYaw.y >= 2.0) {
+                        // CMU14 - undo the mineral model's rise without changing intersection depth.
+                        highp float numerator = packedYaw.y == 2.0 ? 13.0 : 49.0;
+                        highp float denominator = packedYaw.y == 2.0 ? 20.0 : 50.0;
+                        highp float base = (packedYaw.x / 1024.0 - centerZ * denominator) / numerator;
+                        lightPoint = vec2(hit.x, centerY + base + hit.z * denominator / numerator);
+                    } else {
+                        highp float sourceOffset = packedYaw.x / 10240.0 + (packedYaw.y == 1.0 ? 4.0 : -2.0);
+                        lightPoint = vec2(hit.x, hit.z + (centerY - centerZ + sourceOffset));
+                    }
+                }
+            }
+            highp vec2 lightUv = lightPoint / (sceneRadius * 2.0) + 0.5;
             light = texture2D(liveLight, clamp(lightUv, vec2(0.001), vec2(0.999))).rgb * brightness;
         }
         color = (spriteDistance >= 0.0 ? albedo : linearColor(albedo)) * (0.72 + diffuse * 0.28) * light;
+        if (spriteDistance < 0.0 && unshadedBox) color = linearColor(albedo);
         if (spriteDistance >= 0.0 && spriteEmissive > 0.5) color = albedo;
         if (selectedBox > 0.0 && abs(selectedBox - picked) < 0.5) color = mix(color, vec3(0.95, 0.42, 0.08), 0.42);
         color = mix(color, vec3(0.016, 0.026, 0.032), smoothstep(24.0, 65.0, distance) * 0.25);
     }
-    COLOR = vec4(color, 1.0);
+    COLOR = vec4(atmosphere.rgb + color * (1.0 - atmosphere.a), 1.0);
 }

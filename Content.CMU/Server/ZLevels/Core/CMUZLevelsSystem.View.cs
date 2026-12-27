@@ -1,5 +1,6 @@
 using System.Numerics;
 using Content.Server.CMU14.ThreeD;
+using Content.Shared._RuMC14.ZLevels.LookDepth; // RuMC edit
 using Content.Shared.Timing;
 using Microsoft.Extensions.ObjectPool;
 using System.Linq;
@@ -31,6 +32,7 @@ public sealed partial class CMUZLevelsSystem
     [Dependency] private IConfigurationManager _config = default!;
     [Dependency] private ExamineSystemShared _examine = default!;
     [Dependency] private SharedContainerSystem _containers = default!;
+    [Dependency] private RuMCZLevelLookDepthSystem _lookDepth = default!; // RuMC edit
 
     private readonly EntProtoId _zEyeProto = "CMUZLevelEye";
     private const int ZProbeOpeningTileRadius = 24;
@@ -47,6 +49,7 @@ public sealed partial class CMUZLevelsSystem
     private readonly Dictionary<EntityUid, (EntityUid Viewer, int Depth)> _probeEyeIndex = new();
     private readonly Dictionary<EntityUid, Dictionary<ICommonSession, int>> _extraViewerProbeSubscribers = new();
     private readonly HashSet<EntityUid> _movedViewerProbeEyes = new();
+    private readonly HashSet<EntityUid> _movedProbeViewers = new();
     private readonly HashSet<EntityUid> _viewSubscriptionViewers = new();
     private readonly Dictionary<(EntityUid View, ICommonSession Session), EntityUid?> _viewProbeSubscriptions = new();
     private readonly CMUZLevelOpeningCache _zOpeningCache = new();
@@ -62,7 +65,7 @@ public sealed partial class CMUZLevelsSystem
     private readonly List<int> _wantedProbeDepths = new();
     private readonly List<int> _probeDepthsToRemove = new();
     private readonly List<(Vector2 Center, float Distance)> _probeOpeningCandidates = new();
-    private readonly List<Entity<MapGridComponent>> _probeOpeningGrids = new();
+    private List<Entity<MapGridComponent>> _probeOpeningGrids = new();
     private readonly List<Vector2> _stairPreviewPositions = new(CMUZLevelViewerComponent.MaxStairPreviewPositions);
     private List<Entity<MapGridComponent>> _stairPreviewGrids = new();
     private int _profilePvsSkippedViewers;
@@ -108,6 +111,7 @@ public sealed partial class CMUZLevelsSystem
         SubscribeLocalEvent<CMUZLevelViewerComponent, MetaFlagRemoveAttemptEvent>(OnViewerMetaFlagRemoveAttempt);
         SubscribeLocalEvent<CMUZLevelViewerComponent, MapUidChangedEvent>(OnViewerMapUidChanged);
         SubscribeLocalEvent<CMUZLevelViewerComponent, EntParentChangedMessage>(OnViewerParentChange);
+        SubscribeLocalEvent<CMUZLevelViewerComponent, RuMCZLevelLookDepthChangedEvent>(OnLookDepthChanged); // RuMC edit
         SubscribeLocalEvent<EyeComponent, EntityTerminatingEvent>(OnEyeTerminating);
         SubscribeLocalEvent<CMUZPhysicsComponent, CMUZLevelFallEvent>(OnZLevelFall);
         SubscribeLocalEvent<GridRemovalEvent>(OnGridShutdown);
@@ -136,6 +140,11 @@ public sealed partial class CMUZLevelsSystem
         {
             _nextZLevelViewerUpdate = _gameTiming.CurTime + _zLevelViewerUpdateRate;
             ReconcileViewSubscriptions();
+            // Approach to a stair or aperture gets first place in the new batch. Append
+            // behind any unfinished batch so stationary viewers cannot be starved.
+            foreach (var moved in _movedProbeViewers)
+                QueueProbeRefresh(moved);
+            _movedProbeViewers.Clear();
             var query = EntityQueryEnumerator<CMUZLevelViewerComponent, TransformComponent>();
             while (query.MoveNext(out var uid, out _, out _))
                 QueueProbeRefresh(uid);
@@ -171,6 +180,30 @@ public sealed partial class CMUZLevelsSystem
         Prof.WriteValue("CMU Z PVS Queued Viewers", _pendingProbeViewers.Count);
         WritePvsProfileCounters();
     }
+
+    // RuMC edit start
+    private void OnLookDepthChanged(Entity<CMUZLevelViewerComponent> ent, ref RuMCZLevelLookDepthChangedEvent args)
+    {
+        QueueProbeRefresh(ent);
+    }
+
+    // a hull loads the deepest look up of its crew
+    private int GetProbeLookUpDepth(Entity<CMUZLevelViewerComponent> ent)
+    {
+        var depth = ent.Comp.LookUp ? _lookDepth.GetLookUpDepth(ent) : 0;
+        if (_extraViewerProbeSubscribers.TryGetValue(ent, out var subscribers))
+        {
+            foreach (var session in subscribers.Keys)
+            {
+                if (session.AttachedEntity is { } user)
+                    depth = Math.Max(depth, _lookDepth.GetCrewLookUpDepth(user, ent));
+            }
+        }
+
+        // next level preloaded
+        return depth > 0 ? depth + 1 : 0;
+    }
+    // RuMC edit end
 
     private void QueueProbeRefresh(EntityUid uid)
     {
@@ -316,6 +349,9 @@ public sealed partial class CMUZLevelsSystem
     protected override void OnViewerMove(Entity<CMUZLevelViewerComponent> ent, ref MoveEvent args)
     {
         base.OnViewerMove(ent, ref args);
+
+        if (_zLevelsEnabled)
+            _movedProbeViewers.Add(ent.Owner);
 
         if (_viewerProbeEyes.ContainsKey(ent))
             _movedViewerProbeEyes.Add(ent);
@@ -467,7 +503,7 @@ public sealed partial class CMUZLevelsSystem
         var stairPreviewUp = CanPreviewUpperZFromStair((ent.Owner, ent.Comp), xform, map.Value, globalPos,
             _stairPreviewPositions, out var previewGrid);
         SetStairPreviewUp(ent, stairPreviewUp, _stairPreviewPositions, previewGrid);
-        BuildWantedProbeDepths(map.Value, probeGlobalPos, _wantedProbeDepths, stairPreviewUp);
+        BuildWantedProbeDepths(map.Value, probeGlobalPos, _wantedProbeDepths, stairPreviewUp, GetProbeLookUpDepth(ent)); // RuMC edit
 
         if (!_viewerProbeEyes.TryGetValue(ent.Owner, out var probes))
         {
@@ -805,26 +841,35 @@ public sealed partial class CMUZLevelsSystem
             viewer.Eyes.Remove(ent.Owner);
     }
 
-    private void BuildWantedProbeDepths(EntityUid map, Vector2 globalPos, List<int> depths, bool forceUpperPreview)
+    private void BuildWantedProbeDepths(EntityUid map, Vector2 globalPos, List<int> depths, bool forceUpperPreview, int lookUpDepth) // RuMC edit
     {
         if (!Prof.IsEnabled)
         {
-            BuildWantedProbeDepthsCore(map, globalPos, depths, forceUpperPreview);
+            BuildWantedProbeDepthsCore(map, globalPos, depths, forceUpperPreview, lookUpDepth); // RuMC edit
             return;
         }
 
         using var profile = Prof.Group("CMU Z PVS BuildWantedDepths");
-        BuildWantedProbeDepthsCore(map, globalPos, depths, forceUpperPreview);
+        BuildWantedProbeDepthsCore(map, globalPos, depths, forceUpperPreview, lookUpDepth); // RuMC edit
     }
 
-    private void BuildWantedProbeDepthsCore(EntityUid map, Vector2 globalPos, List<int> depths, bool forceUpperPreview)
+    private void BuildWantedProbeDepthsCore(EntityUid map, Vector2 globalPos, List<int> depths, bool forceUpperPreview, int lookUpDepth) // RuMC edit
     {
         depths.Clear();
 
         var remainingProbes = _maxViewProbesPerPlayer;
         var upperPreviewReserved = false;
 
-        if (forceUpperPreview &&
+        if (lookUpDepth > 0) // RuMC edit
+        { // RuCM changes
+            var upperDepth = GetOpenUpperShotViewDepth(map, globalPos, Math.Min(Math.Min(remainingProbes, Math.Max(1, _maxRenderDepth)), lookUpDepth)); // RuMC edit
+            for (var depth = 1; depth <= upperDepth; depth++) // RuCM changes
+                depths.Add(depth); // RuCM changes
+
+            remainingProbes -= upperDepth; // RuCM changes
+            upperPreviewReserved = upperDepth > 0; // RuCM changes
+        } // RuCM changes
+        else if (forceUpperPreview && // RuCM changes
             remainingProbes > 0 &&
             TryMapUp(map, out _))
         {
@@ -1160,30 +1205,10 @@ public sealed partial class CMUZLevelsSystem
         if (Prof.IsEnabled)
         {
             using var profile = Prof.Group("CMU Z PVS FindOpeningCenters");
-            _zOpeningCache.FindOpeningCentersNear(
-                mapId,
-                globalPos,
-                ZProbeOpeningTileRadius * grid.TileSize,
-                _probeOpeningCandidates,
-                _probeOpeningGrids,
-                _map,
-                _transform,
-                TilDefMan,
-                maxOpenings: MaxProbeOpeningLosChecks + 1);
+            FindProbeOpenings((map, grid), mapId, globalPos);
         }
         else
-        {
-            _zOpeningCache.FindOpeningCentersNear(
-                mapId,
-                globalPos,
-                ZProbeOpeningTileRadius * grid.TileSize,
-                _probeOpeningCandidates,
-                _probeOpeningGrids,
-                _map,
-                _transform,
-                TilDefMan,
-                maxOpenings: MaxProbeOpeningLosChecks + 1);
-        }
+            FindProbeOpenings((map, grid), mapId, globalPos);
 
         if (Prof.IsEnabled)
             _profilePvsVisibleOpeningCandidates += _probeOpeningCandidates.Count;
@@ -1241,8 +1266,6 @@ public sealed partial class CMUZLevelsSystem
 
         var mapCoordinates = new MapCoordinates(globalPos, mapId);
         var center = _map.TileIndicesFor(map, grid, mapCoordinates);
-        var start = center - new Vector2i(ZProbeOpeningTileRadius, ZProbeOpeningTileRadius);
-        var end = center + new Vector2i(ZProbeOpeningTileRadius, ZProbeOpeningTileRadius);
         var gridEnt = new Entity<MapGridComponent>(map, grid);
 
         if (Prof.IsEnabled)
@@ -1250,10 +1273,10 @@ public sealed partial class CMUZLevelsSystem
             _profilePvsOpeningNearChecks++;
             using var profile = Prof.Group("CMU Z PVS OpeningTileBounds");
             _profilePvsOpeningNearTileBoundsChecks++;
-            return _zOpeningCache.HasOpeningInTileBounds(gridEnt, start, end, _map, TilDefMan);
+            return CachedProbeWindow(gridEnt, center);
         }
 
-        return _zOpeningCache.HasOpeningInTileBounds(gridEnt, start, end, _map, TilDefMan);
+        return CachedProbeWindow(gridEnt, center);
     }
 
     private void OnZLevelsEnabledChanged(bool enabled)
@@ -1263,7 +1286,10 @@ public sealed partial class CMUZLevelsSystem
         if (!enabled)
         {
             _zOpeningCache.Clear();
+            _probeCells.Clear();
+            _probeWindows.Clear();
             _pendingProbeViewers.Clear();
+            _movedProbeViewers.Clear();
             _queuedProbeViewers.Clear();
             _invalidatedProbeViewers.Clear();
         }
@@ -1275,6 +1301,8 @@ public sealed partial class CMUZLevelsSystem
     {
         InvalidateSharedOpeningCache(args.EntityUid);
         _zOpeningCache.RemoveGrid(args.EntityUid);
+        _probeCells.Clear();
+        _probeWindows.Clear();
     }
 
     private void OnTileChanged(ref TileChangedEvent args)

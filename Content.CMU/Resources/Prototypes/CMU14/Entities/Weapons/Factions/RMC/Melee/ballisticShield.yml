@@ -34,6 +34,7 @@
     - type: StaticPrice
       price: 90
     - type: Blocking
+      ruMCBlockArc: 120 # RuMC edit
       passiveBlockModifier:
         coefficients:
           Blunt: 0.7
@@ -41,9 +42,9 @@
           Piercing: 0.7
       activeBlockModifier:
         coefficients:
-          Blunt: 0.6
-          Slash: 0.6
-          Piercing: 0.6
+          Blunt: 0.3 # RuMC edit 0.6 -> 0.3
+          Slash: 0.3 # RuMC edit 0.6 -> 0.3
+          Piercing: 0.3 # RuMC edit 0.6 -> 0.3
         flatReductions:
           Blunt: 1
           Slash: 1

@@ -1,5 +1,6 @@
 using System.Linq;
 using Content.Client.Chat.Managers;
+using Content.Client.CMU14.Round.GunGame;
 using Content.Client.GameTicking.Managers;
 using Content.Client.UserInterface.Systems.Chat;
 using Content.Shared.Chat;
@@ -106,6 +107,7 @@ public sealed partial class LobbyLineupPanel : Control
         _social = _entities.System<LobbyLineupSystem>();
         _chatUi = UserInterfaceManager.GetUIController<ChatUIController>();
         _ticker.InfoBlobUpdated += Refresh;
+        _ticker.RoundStatusUpdated += Refresh;
         _ticker.LobbyStatusUpdated += Refresh;
         _social.EmoteReceived += OnEmote;
         _social.ShowReceived += OnShow;
@@ -120,11 +122,14 @@ public sealed partial class LobbyLineupPanel : Control
     protected override void ExitedTree()
     {
         _configuration.UnsubValueChanged(CCVars.LobbyPartyTime, OnPartyTimeChanged);
+        GunGame.SetActive(false);
+        Backing.Visible = true;
         _configuration.UnsubValueChanged(CCVars.LobbyPartyTimeFlyby, OnShowSettingsChanged);
         _configuration.UnsubValueChanged(CCVars.LobbyPartyTimeParade, OnShowSettingsChanged);
         if (_ticker != null)
         {
             _ticker.InfoBlobUpdated -= Refresh;
+            _ticker.RoundStatusUpdated -= Refresh;
             _ticker.LobbyStatusUpdated -= Refresh;
             _ticker = null;
         }
@@ -144,10 +149,26 @@ public sealed partial class LobbyLineupPanel : Control
         base.ExitedTree();
     }
 
+    internal bool IsGunGame => _ticker?.CurrentGamemodeTitle == Loc.GetString("cmu-gun-game-name");
+
+    internal void JoinGunGame() => _entities.System<CMUGunGameLookSystem>().Join(GunGame.Look);
+
     private void Refresh()
     {
         if (_ticker == null)
             return;
+        var customize = IsGunGame;
+        if (customize != GunGame.Visible)
+        {
+            Clear();
+            Backing.Visible = !customize;
+            GunGame.SetActive(customize);
+        }
+        if (customize)
+        {
+            Visible = true;
+            return;
+        }
         if (_ticker.IsGameStarted)
         {
             Visible = false;
@@ -160,7 +181,7 @@ public sealed partial class LobbyLineupPanel : Control
             if (_departing)
                 return;
             _arrivalPending = false;
-            if (Visible && _cards.Count > 0)
+            if (VisibleInTree && _cards.Count > 0)
             {
                 _departing = true;
                 BeginStageMotion(true);
@@ -471,7 +492,7 @@ public sealed partial class LobbyLineupPanel : Control
     protected override void FrameUpdate(FrameEventArgs args)
     {
         base.FrameUpdate(args);
-        if (!VisibleInTree)
+        if (!VisibleInTree || GunGame.Visible)
             return;
         AdvanceShowCooldown(args.DeltaSeconds);
         if (_arrivalPending && _cards.Count > 0 && _cards.Values.All(card => card.StageBounds.Height > 0))

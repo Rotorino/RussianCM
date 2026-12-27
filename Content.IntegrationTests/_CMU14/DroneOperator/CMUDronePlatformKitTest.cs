@@ -5,17 +5,19 @@ using Content.Shared.Hands.EntitySystems;
 using Content.Shared.Interaction.Events;
 using Content.Shared.Inventory;
 using Content.Shared.Storage;
+using Content.Shared.Storage.Components;
 using Robust.Shared.GameObjects;
+using Robust.Shared.Prototypes;
 
 namespace Content.IntegrationTests.CMU14.DroneOperator;
 
 [TestFixture]
 public sealed class CMUDronePlatformKitTest
 {
-    [TestCase(CMUDronePlatform.Humanoid, "CMUDroneBodyFrame", 13)]
-    [TestCase(CMUDronePlatform.Tracked, "CMUCombatDroneHull", 7)]
-    [TestCase(CMUDronePlatform.Flamer, "CMUFlamerDroneHull", 7)]
-    public async Task InGameChoiceUnpacksOneKitThroughTheUi(CMUDronePlatform platform, string hullId, int itemCount)
+    [TestCase(CMUDronePlatform.Humanoid, "CMUDroneBodyFrame", "CMUDroneOperatorPackFilled")]
+    [TestCase(CMUDronePlatform.Tracked, "CMUCombatDroneHull", "CMUCombatDroneOperatorPackFilled")]
+    [TestCase(CMUDronePlatform.Flamer, "CMUFlamerDroneHull", "CMUFlamerDroneOperatorPackFilled")]
+    public async Task InGameChoiceUnpacksOneKitThroughTheUi(CMUDronePlatform platform, string hullId, string packId)
     {
         await using var pair = await PoolManager.GetServerClient(new PoolSettings { Connected = true, Dirty = true });
         var map = await pair.CreateTestMap();
@@ -52,11 +54,23 @@ public sealed class CMUDronePlatformKitTest
         await server.WaitAssertion(() =>
         {
             Assert.That(entities.EntityExists(kit), Is.False);
-            var contents = entities.GetComponent<StorageComponent>(pack).Container.ContainedEntities;
-            Assert.That(contents, Has.Count.EqualTo(itemCount));
-            Assert.That(contents.Select(uid => entities.GetComponent<MetaDataComponent>(uid).EntityPrototype!.ID), Does.Contain(hullId));
-            Assert.That(entities.System<CMUDronePlatformKitSystem>().TrySelectPlatform((kit, kitComponent), user, platform), Is.False);
-            Assert.That(contents, Has.Count.EqualTo(itemCount), "A second redemption must not duplicate the supplies.");
+            var prototype = server.ProtoMan.Index<EntityPrototype>(packId);
+            Assert.That(prototype.TryComp<StorageFillComponent>(out var fill, entities.ComponentFactory), Is.True);
+            var expected = fill!.Contents.SelectMany(entry =>
+                Enumerable.Repeat(entry.PrototypeId!.Value.Id, entry.Amount));
+            var container = entities.GetComponent<StorageComponent>(pack).Container;
+            var contents = container.ContainedEntities.ToArray();
+            var actual = contents.Select(uid => entities.GetComponent<MetaDataComponent>(uid).EntityPrototype!.ID)
+                .ToArray();
+            Assert.That(actual, Has.Exactly(1).EqualTo(hullId));
+            Assert.That(actual, Is.EquivalentTo(expected));
+            if (platform == CMUDronePlatform.Humanoid)
+                Assert.That(actual, Has.Exactly(1).EqualTo("CMUDroneModuleMelee"));
+
+            var system = entities.System<CMUDronePlatformKitSystem>();
+            Assert.That(system.TrySelectPlatform((kit, kitComponent), user, platform), Is.False);
+            Assert.That(container.ContainedEntities, Is.EquivalentTo(contents),
+                "A second redemption must leave the original supplies untouched.");
         });
         await pair.CleanReturnAsync();
     }

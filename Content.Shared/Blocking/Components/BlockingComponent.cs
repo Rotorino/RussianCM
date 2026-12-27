@@ -1,3 +1,4 @@
+using System; // RuMC edit
 using Content.Shared.Damage;
 using Robust.Shared.Audio;
 using Robust.Shared.GameStates;
@@ -77,4 +78,18 @@ public sealed partial class BlockingComponent : Component
     /// </summary>
     [DataField]
     public float ActiveBlockFraction = 1.0f;
+
+    // RuMC edit start
+    /// <summary>
+    /// Width in degrees of the covered arc, centered on the holder's facing.
+    /// </summary>
+    [DataField]
+    public float RuMCBlockArc = 120f;
+
+    /// <summary>
+    /// Time to raise or lower the shield with the action, instant when zero.
+    /// </summary>
+    [DataField]
+    public TimeSpan RuMCToggleDelay = TimeSpan.FromSeconds(1);
+    // RuMC edit end
 }

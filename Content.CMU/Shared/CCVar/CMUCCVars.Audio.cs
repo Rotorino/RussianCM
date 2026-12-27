@@ -6,6 +6,18 @@ namespace Content.Shared.CCVar;
 
 public sealed partial class CCVars
 {
+    public static readonly CVarDef<bool> CMUGunGameMusic =
+        CVarDef.Create("cmu.gun_game_music", false, CVar.CLIENTONLY | CVar.ARCHIVE);
+    public static readonly CVarDef<bool> CMUGunGameShuffle =
+        CVarDef.Create("cmu.gun_game_shuffle", true, CVar.CLIENTONLY | CVar.ARCHIVE);
+    public static readonly CVarDef<float> CMUGunGameVolume =
+        CVarDef.Create("cmu.gun_game_volume", 0.35f, CVar.CLIENTONLY | CVar.ARCHIVE);
+    public static readonly CVarDef<string> CMUGunGamePlaylist =
+        CVarDef.Create("cmu.gun_game_playlist", "*", CVar.CLIENTONLY | CVar.ARCHIVE);
+
+    public static readonly CVarDef<string> CMURadioShortcuts =
+        CVarDef.Create("cmu.radio_shortcuts", "", CVar.CLIENTONLY | CVar.ARCHIVE);
+
     /// <summary>
     /// How loud jukeboxes play for this client, as a gain multiplier.
     /// </summary>

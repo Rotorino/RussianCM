@@ -54,11 +54,15 @@ public sealed partial class CMUPathogenSporeCloudSystem : EntitySystem
         if (HasComp<CMUPathogenWalkerComponent>(target))
             return false;
 
-        if (!HasComp<MobStateComponent>(target))
+        if (!HasComp<MobStateComponent>(target) || !HasComp<InfectableComponent>(target))
             return false;
 
         // Check for protection via masks/helmets (SPOREPROOF or BLOCKGASEFFECT).
         if (_net.IsClient)
+            return false;
+
+        var cloudHive = _hive.GetHive(cloud.Owner);
+        if (_hive.IsAllyOfHive(target, cloudHive))
             return false;
 
         if (_protection.IsProtected(target, out var filterItem, out var filter))
@@ -69,7 +73,6 @@ public sealed partial class CMUPathogenSporeCloudSystem : EntitySystem
         }
 
         // Check for existing embryos from the same hive.
-        var cloudHive = _hive.GetHive(cloud.Owner);
         if (HasExistingEmbryo(target, cloudHive?.Owner))
             return false;
 

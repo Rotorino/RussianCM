@@ -1,0 +1,1064 @@
+#Full protection
+- type: entity
+  parent: RMCAreaBase
+  id: RUMCAreaArgonOOB
+  name: Argon
+  abstract: true
+  components:
+  - type: Sprite
+    sprite: _RMC14/Areas/areas_deyneka.rsi
+    state: oob
+  - type: Area
+    buildSpecial: true
+    powerNet: ground
+    minimapColor: '#97A0A6CC'
+
+- type: entity
+  parent: RUMCAreaArgonOOB
+  id: RUMCAreaArgonFullProtection
+  name: Argon - Safe Zone
+  abstract: true
+  components:
+  - type: Area
+    CAS: false
+    fulton: false
+    mortarPlacement: false
+    mortarFire: false
+    lasing: false
+    medevac: false
+    paradropping: false
+    OB: false
+    supplyDrop: false
+    weatherEnabled: false
+
+- type: entity
+  parent: RUMCAreaArgonFullProtection
+  id: RUMCAreaArgonOutofBounds
+  name: Out of Bounds-OOB
+  components:
+  - type: Sprite
+    state: oob
+  - type: Area
+    minimapColor: '#573e19'
+
+- type: entity
+  parent: RUMCAreaArgonFullProtection
+  id: RUMCAreaArgonRecruitBunker
+  name: Recruit-bunker
+  components:
+  - type: Sprite
+    state: oob
+  - type: Area
+    minimapColor: '#573e19'
+
+- type: entity
+  parent: RUMCAreaArgonFullProtection
+  id: RUMCAreaArgonApolloCore
+  name: APOLLO-Core
+  components:
+  - type: Sprite
+    state: aicore
+  - type: Area
+    minimapColor: '#573e19'
+
+##Зоны колонии (colony zones)
+
+- type: entity
+  parent: RMCAreaBase
+  id: RUMCAreaArgon
+  name: Argon
+  abstract: true
+  components:
+  - type: Sprite
+    sprite: _RMC14/Areas/areas_strata.rsi
+    state: base_ico
+  - type: Area
+    buildSpecial: true
+    powerNet: ground
+    minimapColor: '#97A0A6CC'
+
+- type: entity
+  parent: RUMCAreaArgon
+  id: RUMCAreaArgonOutdoors
+  name: Argon - Outdoors
+  abstract: true
+  components:
+  - type: Area
+    CAS: false
+    fulton: false
+    mortarPlacement: false
+    mortarFire: false
+    lasing: false
+    medevac: false
+    paradropping: false
+    OB: false
+    supplyDrop: false
+    weatherEnabled: false
+
+- type: entity
+  parent: RUMCAreaArgon
+  id: RUMCAreaArgonIndoorsColony
+  name: Argon - Indoors Colony
+  abstract: true
+  components:
+  - type: Area
+    CAS: false
+    fulton: false
+    mortarPlacement: false
+    mortarFire: false
+    lasing: false
+    medevac: false
+    paradropping: false
+    OB: true
+    supplyDrop: false
+    weatherEnabled: false
+
+- type: entity
+  parent: RUMCAreaArgon
+  id: RUMCAreaArgonIndoors
+  name: Argon - Indoors
+  abstract: true
+  components:
+  - type: Area
+    CAS: true
+    fulton: false
+    mortarPlacement: false
+    mortarFire: true
+    lasing: false
+    medevac: false
+    paradropping: false
+    OB: true
+    supplyDrop: false
+    weatherEnabled: false
+
+- type: entity
+  parent: RUMCAreaArgon
+  id: RUMCAreaArgonCaves
+  name: Argon - Caves
+  abstract: true
+  components:
+  - type: Area
+    CAS: false
+    fulton: false
+    mortarPlacement: false
+    mortarFire: false
+    lasing: false
+    medevac: false
+    paradropping: false
+    OB: true
+    supplyDrop: false
+    weatherEnabled: false
+
+
+#Indoors colony
+
+#CMB
+- type: entity
+  parent: RUMCAreaArgonIndoors
+  id: RUMCAreaArgonCMBParking
+  name: ArgonColony - CMB Parking
+  components:
+  - type: Sprite
+    state: sewers4
+  - type: Area
+    minimapColor: '#016f6f'
+
+- type: entity
+  parent: RUMCAreaArgonIndoors
+  id: RUMCAreaArgonCMBfloor1
+  name: ArgonColony - CMB level-1
+  components:
+  - type: Sprite
+    state: outpost_sec_0
+  - type: Area
+    minimapColor: '#016f6f'
+
+- type: entity
+  parent: RUMCAreaArgonIndoors
+  id: RUMCAreaArgonCMBfloor2
+  name: ArgonColony - CMB level-2
+  components:
+  - type: Sprite
+    state: outpost_sec_1
+  - type: Area
+    minimapColor: '#016f6f'
+
+- type: entity
+  parent: RUMCAreaArgonIndoors
+  id: RUMCAreaArgonCMBArmory
+  name: ArgonColony - CMB Armory
+  components:
+  - type: Sprite
+    state: rdecks_sec
+  - type: Area
+    minimapColor: '#016f6f'
+
+- type: entity
+  parent: RUMCAreaArgonIndoors
+  id: RUMCAreaArgonCMBPerma
+  name: ArgonColony - CMB Perma
+  components:
+  - type: Sprite
+    state: rdecks
+  - type: Area
+    minimapColor: '#016f6f'
+
+- type: entity
+  parent: RUMCAreaArgonIndoors
+  id: RUMCAreaArgonCMBMarshal
+  name: ArgonColony - CMB Marshal
+  components:
+  - type: Sprite
+    state: security_station
+  - type: Area
+    minimapColor: '#016f6f'
+
+- type: entity
+  parent: RUMCAreaArgonIndoors
+  id: RUMCAreaArgonCMBDetective
+  name: ArgonColony - CMB Detective
+  components:
+  - type: Sprite
+    state: security_station
+  - type: Area
+    minimapColor: '#016f6f'
+
+- type: entity
+  parent: RUMCAreaArgonIndoors
+  id: RUMCAreaArgonCMBRoad
+  name: ArgonColony - CMB Road
+  components:
+  - type: Sprite
+    state: sewers2
+  - type: Area
+    minimapColor: '#016f6f'
+
+
+#civ
+
+- type: entity
+  parent: RUMCAreaArgonIndoorsColony
+  id: RUMCAreaArgon1dorms
+  name: ArgonColony - Level-1-dorms
+  components:
+  - type: Sprite
+    state: dorms_0
+  - type: Area
+    minimapColor: '#016f6f'
+
+- type: entity
+  parent: RUMCAreaArgonIndoorsColony
+  id: RUMCAreaArgonNightClub
+  name: ArgonColony - Night Club
+  components:
+  - type: Sprite
+    state: dorms_0
+  - type: Area
+    minimapColor: '#016f6f'
+
+- type: entity
+  parent: RUMCAreaArgonIndoorsColony
+  id: RUMCAreaArgon2dorms
+  name: ArgonColony - Level-2-dorms
+  components:
+  - type: Sprite
+    state: dorms_1
+  - type: Area
+    minimapColor: '#016f6f'
+
+- type: entity
+  parent: RUMCAreaArgonIndoorsColony
+  id: RUMCAreaArgon0dorms
+  name: ArgonColony - Lobby-colony
+  components:
+  - type: Sprite
+    state: dorms_lobby
+  - type: Area
+    minimapColor: '#016f6f'
+
+- type: entity
+  parent: RUMCAreaArgonIndoorsColony
+  id: RUMCAreaArgonAdmin
+  name: ArgonColony - Administration
+  components:
+  - type: Sprite
+    state: offices
+  - type: Area
+    minimapColor: '#016f6f'
+
+- type: entity
+  parent: RUMCAreaArgonIndoorsColony
+  id: RUMCAreaArgonEngenier1
+  name: ArgonColony - level-1-Engenier
+  components:
+  - type: Sprite
+    state: outpost_engi_0
+  - type: Area
+    minimapColor: '#016f6f'
+
+- type: entity
+  parent: RUMCAreaArgonIndoorsColony
+  id: RUMCAreaArgonEngenier2
+  name: ArgonColony - level-2-Engenier
+  components:
+  - type: Sprite
+    state: outpost_engi_1
+  - type: Area
+    minimapColor: '#016f6f'
+
+- type: entity
+  parent: RUMCAreaArgonIndoorsColony
+  id: RUMCAreaArgonEngenierHead
+  name: ArgonColony - Head of Engeniering
+  components:
+  - type: Sprite
+    state: ug_jung_mine_4
+  - type: Area
+    minimapColor: '#016f6f'
+
+- type: entity
+  parent: RUMCAreaArgonIndoorsColony
+  id: RUMCAreaArgonEmbassyUPP
+  name: ArgonColony - Embassy UPP
+  components:
+  - type: Sprite
+    state: outpost_admin_4
+  - type: Area
+    minimapColor: '#016f6f'
+
+- type: entity
+  parent: RUMCAreaArgonIndoorsColony
+  id: RUMCAreaArgonEmbassyUPPb
+  name: ArgonColony - Embassy UPP brifing
+  components:
+  - type: Sprite
+    state: outpost_admin_4
+  - type: Area
+    minimapColor: '#016f6f'
+
+- type: entity
+  parent: RUMCAreaArgonIndoorsColony
+  id: RUMCAreaArgonEmbassyUA
+  name: ArgonColony - Embassy UA
+  components:
+  - type: Sprite
+    state: outpost_admin_1
+  - type: Area
+    minimapColor: '#016f6f'
+
+- type: entity
+  parent: RUMCAreaArgonIndoorsColony
+  id: RUMCAreaArgonEmbassyUARecr
+  name: ArgonColony - Embassy UA Recruiting
+  components:
+  - type: Sprite
+    state: outpost_admin_1
+  - type: Area
+    minimapColor: '#016f6f'
+
+- type: entity
+  parent: RUMCAreaArgonIndoorsColony
+  id: RUMCAreaArgonEmbassyTWE
+  name: ArgonColony - Embassy TWE
+  components:
+  - type: Sprite
+    state: outpost_admin_2
+  - type: Area
+    minimapColor: '#016f6f'
+
+- type: entity
+  parent: RUMCAreaArgonIndoorsColony
+  id: RUMCAreaArgonEmbassyTWEb
+  name: ArgonColony - Embassy TWE brifing
+  components:
+  - type: Sprite
+    state: outpost_admin_2
+  - type: Area
+    minimapColor: '#016f6f'
+
+- type: entity
+  parent: RUMCAreaArgonIndoorsColony
+  id: RUMCAreaArgonEmbassyAfr
+  name: ArgonColony - Embassy Africa
+  components:
+  - type: Sprite
+    state: ug_jung_0
+  - type: Area
+    minimapColor: '#016f6f'
+
+- type: entity
+  parent: RUMCAreaArgonIndoorsColony
+  id: RUMCAreaArgonCoffe
+  name: ArgonColony - Coffe
+  components:
+  - type: Sprite
+    state: dorms_canteen
+  - type: Area
+    minimapColor: '#016f6f'
+
+- type: entity
+  parent: RUMCAreaArgonIndoorsColony
+  id: RUMCAreaArgonPizzeria
+  name: ArgonColony - Pizzeria
+  components:
+  - type: Sprite
+    state: dorms_beno
+  - type: Area
+    minimapColor: '#016f6f'
+
+- type: entity
+  parent: RUMCAreaArgonIndoorsColony
+  id: RUMCAreaArgonMaintance
+  name: ArgonColony - Maintance
+  components:
+  - type: Sprite
+    state: sewers2
+  - type: Area
+    minimapColor: '#016f6f'
+
+- type: entity
+  parent: RUMCAreaArgonIndoorsColony
+  id: RUMCAreaArgonAICore
+  name: ArgonColony - AICore
+  components:
+  - type: Sprite
+    state: base_ico
+  - type: Area
+    minimapColor: '#016f6f'
+
+- type: entity
+  parent: RUMCAreaArgonIndoorsColony
+  id: RUMCAreaArgonERO
+  name: ArgonColony - ERO Office
+  components:
+  - type: Sprite
+    state: outpost_med_recovery
+  - type: Area
+    minimapColor: '#016f6f'
+
+- type: entity
+  parent: RUMCAreaArgonIndoorsColony
+  id: RUMCAreaArgonPharmacy
+  name: ArgonColony - Pharmacy
+  components:
+  - type: Sprite
+    state: outpost_med_recovery
+  - type: Area
+    minimapColor: '#016f6f'
+
+- type: entity
+  parent: RUMCAreaArgonIndoorsColony
+  id: RUMCAreaArgonLogistics
+  name: ArgonColony - Logistics
+  components:
+  - type: Sprite
+    state: sewers3
+  - type: Area
+    minimapColor: '#016f6f'
+
+- type: entity
+  parent: RUMCAreaArgonIndoorsColony
+  id: RUMCAreaArgonLZ-1
+  name: ArgonColony - Logistics LZ-1
+  components:
+  - type: Sprite
+    state: nearlz1
+  - type: Area
+    minimapColor: '#016f6f'
+
+- type: entity
+  parent: RUMCAreaArgonIndoorsColony
+  id: RUMCAreaArgonLZ-2
+  name: ArgonColony - We-Yu LZ-2
+  components:
+  - type: Sprite
+    state: nearlz1
+  - type: Area
+    minimapColor: '#016f6f'
+
+- type: entity
+  parent: RUMCAreaArgonIndoorsColony
+  id: RUMCAreaArgonAdminMining
+  name: ArgonColony - Admin Mining
+  components:
+  - type: Sprite
+    state: ug_jung_mine_1
+  - type: Area
+    minimapColor: '#016f6f'
+
+- type: entity
+  parent: RUMCAreaArgonIndoorsColony
+  id: RUMCAreaArgonConstruction
+  name: ArgonColony - Under Construction
+  components:
+  - type: Sprite
+    state: sewers3
+  - type: Area
+    minimapColor: '#016f6f'
+
+- type: entity
+  parent: RUMCAreaArgonIndoorsColony
+  id: RUMCAreaArgonHydroelectric
+  name: ArgonColony - Hydroelectric
+  components:
+  - type: Sprite
+    state: outpost_maint
+  - type: Area
+    minimapColor: '#016f6f'
+
+- type: entity
+  parent: RUMCAreaArgonIndoors
+  id: RUMCAreaArgonMedcenter
+  name: ArgonColony - Medical Center
+  components:
+  - type: Sprite
+    state: outpost_med_closet
+  - type: Area
+    minimapColor: '#016f6f'
+
+- type: entity
+  parent: RUMCAreaArgonIndoorsColony
+  id: RUMCAreaArgonMedVirology
+  name: ArgonColony - Medical Center Virology
+  components:
+  - type: Sprite
+    state: outpost_med_chem
+  - type: Area
+    minimapColor: '#016f6f'
+
+- type: entity
+  parent: RUMCAreaArgonIndoorsColony
+  id: RUMCAreaArgonGunshop
+  name: ArgonColony - Gunshop "Gun Broker"
+  components:
+  - type: Sprite
+    state: sewers4
+  - type: Area
+    minimapColor: '#016f6f'
+
+- type: entity
+  parent: RUMCAreaArgonIndoorsColony
+  id: RUMCAreaArgonWeYuMart
+  name: ArgonColony - WeYuMart
+  components:
+  - type: Sprite
+    state: dorms_canteen
+  - type: Area
+    minimapColor: '#016f6f'
+
+#Out of colony
+
+- type: entity
+  parent: RUMCAreaArgonIndoors
+  id: RUMCAreaArgonLogging
+  name: ArgonColony - Logging
+  components:
+  - type: Sprite
+    state: cabin
+  - type: Area
+    minimapColor: '#016f6f'
+
+- type: entity
+  parent: RUMCAreaArgonOutdoors
+  id: RUMCAreaArgonLoggingOut
+  name: ArgonColony - Logging Out
+  components:
+  - type: Sprite
+    state: cabin2
+  - type: Area
+    minimapColor: '#016f6f'
+
+- type: entity
+  parent: RUMCAreaArgonOutdoors
+  id: RUMCAreaArgonTelecom1
+  name: ArgonColony - Telecom-1
+  components:
+  - type: Sprite
+    state: tcomms1
+  - type: Area
+    minimapColor: '#016f6f'
+
+- type: entity
+  parent: RUMCAreaArgonOutdoors
+  id: RUMCAreaArgonTelecom2
+  name: ArgonColony - Telecom-2
+  components:
+  - type: Sprite
+    state: tcomms2
+  - type: Area
+    minimapColor: '#016f6f'
+
+- type: entity
+  parent: RUMCAreaArgonOutdoors
+  id: RUMCAreaArgonTelecom3
+  name: ArgonColony - Telecom-3
+  components:
+  - type: Sprite
+    state: tcomms3
+  - type: Area
+    minimapColor: '#016f6f'
+
+- type: entity
+  parent: RUMCAreaArgonOutdoors
+  id: RUMCAreaArgonTelecom4
+  name: ArgonColony - Telecom-4
+  components:
+  - type: Sprite
+    state: tcomms4
+  - type: Area
+    minimapColor: '#016f6f'
+
+- type: entity
+  parent: RUMCAreaArgonIndoors
+  id: RUMCAreaArgonCWPS
+  name: ArgonColony - CWPS Station
+  components:
+  - type: Sprite
+    state: outpost_gen_1
+  - type: Area
+    minimapColor: '#016f6f'
+
+- type: entity
+  parent: RUMCAreaArgonIndoors
+  id: RUMCAreaArgonOldCabin
+  name: ArgonColony - Old Cabin
+  components:
+  - type: Sprite
+    state: shed_x_ag
+  - type: Area
+    minimapColor: '#016f6f'
+
+- type: entity
+  parent: RUMCAreaArgonIndoors
+  id: RUMCAreaArgonFirewatch
+  name: ArgonColony - Old Firewatch tower
+  components:
+  - type: Sprite
+    state: shed_1_ag
+  - type: Area
+    minimapColor: '#016f6f'
+
+- type: entity
+  parent: RUMCAreaArgonIndoors
+  id: RUMCAreaArgonForestChekpoint
+  name: ArgonColony - Old Forest Chekpoint
+  components:
+  - type: Sprite
+    state: outpost_gen_4
+  - type: Area
+    minimapColor: '#016f6f'
+
+- type: entity
+  parent: RUMCAreaArgonOutdoors
+  id: RUMCAreaArgonForestChekpointOut
+  name: ArgonColony - Old Forest Chekpoint Out
+  components:
+  - type: Sprite
+    state: outpost_gen_0
+  - type: Area
+    minimapColor: '#016f6f'
+
+#Forest & Caves
+
+- type: entity
+  parent: RUMCAreaArgonOutdoors
+  id: RUMCAreaArgonForestCentral
+  name: ArgonForest - Central
+  components:
+  - type: Sprite
+    state: ug_jung_0
+  - type: Area
+    minimapColor: '#016f6f'
+
+- type: entity
+  parent: RUMCAreaArgonOutdoors
+  id: RUMCAreaArgonmainroad
+  name: ArgonForest - Main Road
+  components:
+  - type: Sprite
+    state: ug_jung_3
+  - type: Area
+    minimapColor: '#016f6f'
+
+- type: entity
+  parent: RUMCAreaArgonOutdoors
+  id: RUMCAreaArgonWestForest
+  name: ArgonForest - West
+  components:
+  - type: Sprite
+    state: ug_jung_1
+  - type: Area
+    minimapColor: '#016f6f'
+
+- type: entity
+  parent: RUMCAreaArgonOutdoors
+  id: RUMCAreaArgonEastForest
+  name: ArgonForest - East
+  components:
+  - type: Sprite
+    state: ug_jung_2
+  - type: Area
+    minimapColor: '#016f6f'
+
+- type: entity
+  parent: RUMCAreaArgonCaves
+  id: RUMCAreaArgonCentralCave
+  name: ArgonCave - Central
+  components:
+  - type: Sprite
+    state: ug_jung_mine_5
+  - type: Area
+    minimapColor: '#016f6f'
+
+- type: entity
+  parent: RUMCAreaArgonCaves
+  id: RUMCAreaArgonUPPCave
+  name: ArgonCave - UPP
+  components:
+  - type: Sprite
+    state: sewers3
+  - type: Area
+    minimapColor: '#016f6f'
+
+- type: entity
+  parent: RUMCAreaArgonCaves
+  id: RUMCAreaArgonSWCave
+  name: ArgonCave - Southwest
+  components:
+  - type: Sprite
+    state: ug_jung_mine_4
+  - type: Area
+    minimapColor: '#016f6f'
+
+- type: entity
+  parent: RUMCAreaArgonCaves
+  id: RUMCAreaArgonSECave
+  name: ArgonCave - Southeast
+  components:
+  - type: Sprite
+    state: ug_jung_mine_3
+  - type: Area
+    minimapColor: '#016f6f'
+
+- type: entity
+  parent: RUMCAreaArgonCaves
+  id: RUMCAreaArgonUPPBunker
+  name: ArgonCave - UPPBunker
+  components:
+  - type: Sprite
+    state: outpost_engi_1
+  - type: Area
+    minimapColor: '#016f6f'
+
+- type: entity
+  parent: RUMCAreaArgonCaves
+  id: RUMCAreaArgonMining
+  name: ArgonCave - Mining
+  components:
+  - type: Sprite
+    state: ug_e
+  - type: Area
+    minimapColor: '#016f6f'
+
+#We-Yu
+
+- type: entity
+  parent: RUMCAreaArgonCaves
+  id: RUMCAreaArgonWeYuChecpoint
+  name: ArgonWeYu - Chekpoint
+  components:
+  - type: Sprite
+    state: outpost_engi_0
+  - type: Area
+    minimapColor: '#016f6f'
+
+- type: entity
+  parent: RUMCAreaArgonCaves
+  id: RUMCAreaArgonWeYuLogistic
+  name: ArgonWeYu - Logistics
+  components:
+  - type: Sprite
+    state: sewers2
+  - type: Area
+    minimapColor: '#016f6f'
+
+- type: entity
+  parent: RUMCAreaArgonCaves
+  id: RUMCAreaArgonWeYuYard
+  name: ArgonWeYu - Yard
+  components:
+  - type: Sprite
+    state: ug_jung_7
+  - type: Area
+    minimapColor: '#016f6f'
+
+- type: entity
+  parent: RUMCAreaArgonCaves
+  id: RUMCAreaArgonWeYuSecurity
+  name: ArgonWeYu - Security
+  components:
+  - type: Sprite
+    state: outpost_sec_0
+  - type: Area
+    minimapColor: '#016f6f'
+
+- type: entity
+  parent: RUMCAreaArgonCaves
+  id: RUMCAreaArgonWeYuMedical
+  name: ArgonWeYu - Medical
+  components:
+  - type: Sprite
+    state: outpost_med_or
+  - type: Area
+    minimapColor: '#016f6f'
+
+- type: entity
+  parent: RUMCAreaArgonCaves
+  id: RUMCAreaArgonWeYuDorms
+  name: ArgonWeYu - Dorms
+  components:
+  - type: Sprite
+    state: dorms_lobby
+  - type: Area
+    minimapColor: '#016f6f'
+
+- type: entity
+  parent: RUMCAreaArgonCaves
+  id: RUMCAreaArgonWeYuMain
+  name: ArgonWeYu - Main
+  components:
+  - type: Sprite
+    state: hive_0
+  - type: Area
+    minimapColor: '#016f6f'
+
+- type: entity
+  parent: RUMCAreaArgonCaves
+  id: RUMCAreaArgonWeYuStairs
+  name: ArgonWeYu - Stairs
+  components:
+  - type: Sprite
+    state: hive_1
+  - type: Area
+    minimapColor: '#016f6f'
+
+- type: entity
+  parent: RUMCAreaArgonCaves
+  id: RUMCAreaArgonWeYuLabAux
+  name: ArgonWeYu - Lab Aux
+  components:
+  - type: Sprite
+    state: marshcenter
+  - type: Area
+    minimapColor: '#016f6f'
+
+- type: entity
+  parent: RUMCAreaArgonCaves
+  id: RUMCAreaArgonWeYu
+  name: ArgonWeYu - Lab Main
+  components:
+  - type: Sprite
+    state: marshwater
+  - type: Area
+    minimapColor: '#016f6f'
+
+- type: entity
+  parent: RUMCAreaArgonCaves
+  id: RUMCAreaArgonWeYuGas
+  name: ArgonWeYu - Gas
+  components:
+  - type: Sprite
+    state: garage
+  - type: Area
+    minimapColor: '#016f6f'
+
+- type: entity
+  parent: RUMCAreaArgonCaves
+  id: RUMCAreaArgonWeYuOffice
+  name: ArgonWeYu - Office
+  components:
+  - type: Sprite
+    state: disposal
+  - type: Area
+    minimapColor: '#016f6f'
+
+- type: entity
+  parent: RUMCAreaArgonCaves
+  id: RUMCAreaArgonWeYuObservation
+  name: ArgonWeYu - Observation Point
+  components:
+  - type: Sprite
+    state: outpost_sec_4
+  - type: Area
+    minimapColor: '#016f6f'
+
+- type: entity
+  parent: RUMCAreaArgonCaves
+  id: RUMCAreaArgonWeYuAIRetranslator
+  name: ArgonWeYu - AI Retranslator
+  components:
+  - type: Sprite
+    state: base_ico
+  - type: Area
+    minimapColor: '#016f6f'
+- type: entity
+  parent: RUMCAreaArgonCaves
+  id: RUMCAreaArgonWeYuIEmbassyCSC
+  name: ArgonWeYu - Embassy ICSC
+  components:
+  - type: Sprite
+    state: outpost_admin_3
+  - type: Area
+    minimapColor: '#016f6f'
+
+#Govfor
+
+- type: entity
+  parent: RUMCAreaArgonIndoors
+  id: RUMCAreaArgonGovforMChekpoint
+  name: ArgonGovfor - Main Chekpoint
+  components:
+  - type: Sprite
+    state: outpost_sec_3
+  - type: Area
+    minimapColor: '#016f6f'
+
+- type: entity
+  parent: RUMCAreaArgonIndoors
+  id: RUMCAreaArgonGovforAChekpoint
+  name: ArgonGovfor - Aux Chekpoint
+  components:
+  - type: Sprite
+    state: outpost_sec_4
+  - type: Area
+    minimapColor: '#016f6f'
+
+- type: entity
+  parent: RUMCAreaArgonIndoors
+  id: RUMCAreaArgonGovforLogistics
+  name: ArgonGovfor - Logistics
+  components:
+  - type: Sprite
+    state: sewers2
+  - type: Area
+    minimapColor: '#016f6f'
+
+- type: entity
+  parent: RUMCAreaArgonIndoors
+  id: RUMCAreaArgonGovforKitchen
+  name: ArgonGovfor - Kitchen
+  components:
+  - type: Sprite
+    state: ug_jung_dorm
+  - type: Area
+    minimapColor: '#016f6f'
+
+- type: entity
+  parent: RUMCAreaArgonIndoors
+  id: RUMCAreaArgonGovforDining
+  name: ArgonGovfor - Dining
+  components:
+  - type: Sprite
+    state: dorms_canteen
+  - type: Area
+    minimapColor: '#016f6f'
+
+- type: entity
+  parent: RUMCAreaArgonIndoors
+  id: RUMCAreaArgonGovforBarracks
+  name: ArgonGovfor - Barracks
+  components:
+  - type: Sprite
+    state: dorms_2
+  - type: Area
+    minimapColor: '#016f6f'
+
+- type: entity
+  parent: RUMCAreaArgonIndoors
+  id: RUMCAreaArgonGovforArmory
+  name: ArgonGovfor - Armory
+  components:
+  - type: Sprite
+    state: outpost_sec_3
+  - type: Area
+    minimapColor: '#016f6f'
+
+- type: entity
+  parent: RUMCAreaArgonIndoors
+  id: RUMCAreaArgonGovforEngenier
+  name: ArgonGovfor - Engenier
+  components:
+  - type: Sprite
+    state: outpost_maint
+  - type: Area
+    minimapColor: '#016f6f'
+
+- type: entity
+  parent: RUMCAreaArgonOutdoors
+  id: RUMCAreaArgonGovforOutdoors
+  name: ArgonGovfor - Outdoors
+  components:
+  - type: Sprite
+    state: path
+  - type: Area
+    minimapColor: '#016f6f'
+
+- type: entity
+  parent: RUMCAreaArgonIndoors
+  id: RUMCAreaArgonGovforHospital
+  name: ArgonGovfor - Hospital
+  components:
+  - type: Sprite
+    state: outpost_med_recovery
+  - type: Area
+    minimapColor: '#016f6f'
+
+- type: entity
+  parent: RUMCAreaArgonIndoors
+  id: RUMCAreaArgonGovforMorgue
+  name: ArgonGovfor - Morgue
+  components:
+  - type: Sprite
+    state: outpost_med_or
+  - type: Area
+    minimapColor: '#016f6f'
+
+- type: entity
+  parent: RUMCAreaArgonIndoors
+  id: RUMCAreaArgonGovforHeadquarters
+  name: ArgonGovfor - Headquarters
+  components:
+  - type: Sprite
+    state: outpost_canteen_4
+  - type: Area
+    minimapColor: '#016f6f'
+
+- type: entity
+  parent: RUMCAreaArgonIndoors
+  id: RUMCAreaArgonGovforMilitaryPolice
+  name: ArgonGovfor - MilitaryPolice
+  components:
+  - type: Sprite
+    state: security_station
+  - type: Area
+    minimapColor: '#016f6f'
+
+- type: entity
+  parent: RUMCAreaArgonIndoors
+  id: RUMCAreaArgonGovforBoxes
+  name: ArgonGovfor - Boxes
+  components:
+  - type: Sprite
+    state: sewers4
+  - type: Area
+    minimapColor: '#016f6f'
+
+- type: entity
+  parent: RUMCAreaArgonIndoors
+  id: RUMCAreaArgonGovforCombatCorr
+  name: ArgonGovfor - CombatCorr
+  components:
+  - type: Sprite
+    state: dorms_beno
+  - type: Area
+    minimapColor: '#016f6f'

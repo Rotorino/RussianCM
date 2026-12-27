@@ -1,0 +1,12 @@
+cmu-trait-category-citizenship = Citizenship
+cmu-citizenship-description = Choose who issues your passport. Leave this blank to use your birthplace. Your place of birth stays the same.
+cmu-citizenship-uanorthamerica = United Americas (North America)
+cmu-citizenship-uasouthamerica = United Americas (South America)
+cmu-citizenship-uacaribbean = United Americas (Caribbean)
+cmu-citizenship-ualunaroffworld = United Americas (Lunar and Offworld)
+cmu-citizenship-twe = Three World Empire
+cmu-citizenship-upp = Union of Progressive Peoples
+cmu-citizenship-cca = CCA
+cmu-citizenship-icsc = ICSC
+cmu-citizenship-prodigy = Prodigy
+cmu-citizenship-other = Other

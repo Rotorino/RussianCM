@@ -57,6 +57,7 @@ public sealed partial class WorkingJoesShipmentRuleSystem : GameRuleSystem<CMUWo
             if (rule.ThreatId.Id != args.Threat.ID)
                 continue;
 
+            EntityManager.System<Content.Server.CMU14.Ops.ThirdParty.ThirdPartySystem>().BeginJoeBlackout();
             Deploy(rule, args.Leaders, args.Members);
             return;
         }
@@ -67,6 +68,9 @@ public sealed partial class WorkingJoesShipmentRuleSystem : GameRuleSystem<CMUWo
     /// </summary>
     public void Deploy(CMUWorkingJoesShipmentRuleComponent rule, IReadOnlyList<EntityUid> leaders, IReadOnlyList<EntityUid> members)
     {
+        if (!_earlyWarning.AllowsAutomaticAssignment)
+            return;
+
         var rolled = CountRolledJoes();
         var total = Math.Max(1, rule.EWJoeTarget - rolled);
         var promoted = new HashSet<EntityUid>();

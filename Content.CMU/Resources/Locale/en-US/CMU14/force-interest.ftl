@@ -1,9 +1,10 @@
 cmu-force-interest-counts = Roles: {$roles} | Interested: {$interested} / {$required} required
 cmu-force-interest-waiting = Called — waiting for enough interest
 cmu-force-interest-scheduled = Scheduled — collecting interest before arrival
-cmu-force-interest-join = Show interest
-cmu-force-interest-withdraw = Withdraw interest
-cmu-force-interest-help = Once enough eligible players show interest and the force is due, its roles become available here. Claim a role within 240 seconds; unclaimed roles despawn. You can withdraw interest at any time before deployment.
+cmu-force-interest-join = Confirm and lock in
+cmu-force-interest-locked = Locked in
+cmu-force-interest-help = Confirming locks you to this deployment. Once roles open, you have one minute to choose. Otherwise you enter one random eligible raffle for this deployment. Assignment, cancellation or losing the draw releases you.
+cmu-force-interest-auto-entered = Your minute to choose has elapsed. You entered the raffle for { $role }.
 cmu-force-interest-complete-help = Admin: deploy this force now with its current interest, skipping the wait.
 cmu-ghost-call-button = Amplify the Distress Signal
 cmu-ghost-call-status-available = Enough of the round's players are dead.

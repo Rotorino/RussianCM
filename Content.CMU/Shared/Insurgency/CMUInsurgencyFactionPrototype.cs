@@ -15,6 +15,11 @@ public sealed partial class CMUInsurgencyFactionPrototype : IPrototype
     [DataField]
     public bool OpposesAll;
 
+    // RuMC edit start
+    [DataField]
+    public bool RuMCBallot = true; // false hides from cell ballot
+    // RuMC edit end
+
     [DataField(required: true)]
     public FactionDefinition Definition = default!;
 }

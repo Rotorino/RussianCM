@@ -1,0 +1,3767 @@
+- type: cmu3DModel
+  id: CMU3DArchRMCLadderUp
+  label: RMCLadderUp
+  status: draft
+  sourcePrototypes:
+  - RMCLadderUp
+  referencePrototype: RMCLadderUp
+  referenceRsi: _RMC14/Structures/ladder.rsi
+  referenceState: ladderup
+  referenceDirection: 0
+  sourceDirections: 1
+  useEntityRotation: true
+  yawOffset: 0
+  placement: floor
+  groundOffset: 0.0000000, 0.0000000
+  sourceSpriteOffset: 0.0000000, 0.0000000
+  description: Source-specific static ladder with separate rails, rungs and open gaps. Saved yaw and source offset
+    are retained. Height, depth, aperture footprint and bounded local continuation are inferred; no remote map or
+    destination is invented. Draft; see SOURCES_LADDERS.md.
+  parts:
+  - label: left rail segment 1
+    min: -0.2812500, -0.1406250, 0.0200000
+    max: -0.1875000, -0.0781250, 0.2863636
+    color: '#FFFFFF'
+    surface: CMU3DLadderSurface1488
+    surfaceAxis: XZ
+  - label: left rail segment 2
+    min: -0.2812500, -0.1406250, 0.2863636
+    max: -0.1875000, -0.0781250, 0.5527273
+    color: '#FFFFFF'
+    surface: CMU3DLadderSurface1488
+    surfaceAxis: XZ
+  - label: left rail segment 3
+    min: -0.2812500, -0.1406250, 0.5527273
+    max: -0.1875000, -0.0781250, 0.8190909
+    color: '#FFFFFF'
+    surface: CMU3DLadderSurface1488
+    surfaceAxis: XZ
+  - label: left rail segment 4
+    min: -0.2812500, -0.1406250, 0.8190909
+    max: -0.1875000, -0.0781250, 1.0854545
+    color: '#FFFFFF'
+    surface: CMU3DLadderSurface1488
+    surfaceAxis: XZ
+  - label: left rail segment 5
+    min: -0.2812500, -0.1406250, 1.0854545
+    max: -0.1875000, -0.0781250, 1.3518182
+    color: '#FFFFFF'
+    surface: CMU3DLadderSurface1488
+    surfaceAxis: XZ
+  - label: left rail segment 6
+    min: -0.2812500, -0.1406250, 1.3518182
+    max: -0.1875000, -0.0781250, 1.6181818
+    color: '#FFFFFF'
+    surface: CMU3DLadderSurface1488
+    surfaceAxis: XZ
+  - label: left rail segment 7
+    min: -0.2812500, -0.1406250, 1.6181818
+    max: -0.1875000, -0.0781250, 1.8845455
+    color: '#FFFFFF'
+    surface: CMU3DLadderSurface1488
+    surfaceAxis: XZ
+  - label: left rail segment 8
+    min: -0.2812500, -0.1406250, 1.8845455
+    max: -0.1875000, -0.0781250, 2.1509091
+    color: '#FFFFFF'
+    surface: CMU3DLadderSurface1488
+    surfaceAxis: XZ
+  - label: left rail segment 9
+    min: -0.2812500, -0.1406250, 2.1509091
+    max: -0.1875000, -0.0781250, 2.4172727
+    color: '#FFFFFF'
+    surface: CMU3DLadderSurface1488
+    surfaceAxis: XZ
+  - label: left rail segment 10
+    min: -0.2812500, -0.1406250, 2.4172727
+    max: -0.1875000, -0.0781250, 2.6836364
+    color: '#FFFFFF'
+    surface: CMU3DLadderSurface1488
+    surfaceAxis: XZ
+  - label: left rail segment 11
+    min: -0.2812500, -0.1406250, 2.6836364
+    max: -0.1875000, -0.0781250, 2.9500000
+    color: '#FFFFFF'
+    surface: CMU3DLadderSurface1488
+    surfaceAxis: XZ
+  - label: right rail segment 1
+    min: 0.1875000, -0.1406250, 0.0200000
+    max: 0.2812500, -0.0781250, 0.2863636
+    color: '#FFFFFF'
+    surface: CMU3DLadderSurface1489
+    surfaceAxis: XZ
+  - label: right rail segment 2
+    min: 0.1875000, -0.1406250, 0.2863636
+    max: 0.2812500, -0.0781250, 0.5527273
+    color: '#FFFFFF'
+    surface: CMU3DLadderSurface1489
+    surfaceAxis: XZ
+  - label: right rail segment 3
+    min: 0.1875000, -0.1406250, 0.5527273
+    max: 0.2812500, -0.0781250, 0.8190909
+    color: '#FFFFFF'
+    surface: CMU3DLadderSurface1489
+    surfaceAxis: XZ
+  - label: right rail segment 4
+    min: 0.1875000, -0.1406250, 0.8190909
+    max: 0.2812500, -0.0781250, 1.0854545
+    color: '#FFFFFF'
+    surface: CMU3DLadderSurface1489
+    surfaceAxis: XZ
+  - label: right rail segment 5
+    min: 0.1875000, -0.1406250, 1.0854545
+    max: 0.2812500, -0.0781250, 1.3518182
+    color: '#FFFFFF'
+    surface: CMU3DLadderSurface1489
+    surfaceAxis: XZ
+  - label: right rail segment 6
+    min: 0.1875000, -0.1406250, 1.3518182
+    max: 0.2812500, -0.0781250, 1.6181818
+    color: '#FFFFFF'
+    surface: CMU3DLadderSurface1489
+    surfaceAxis: XZ
+  - label: right rail segment 7
+    min: 0.1875000, -0.1406250, 1.6181818
+    max: 0.2812500, -0.0781250, 1.8845455
+    color: '#FFFFFF'
+    surface: CMU3DLadderSurface1489
+    surfaceAxis: XZ
+  - label: right rail segment 8
+    min: 0.1875000, -0.1406250, 1.8845455
+    max: 0.2812500, -0.0781250, 2.1509091
+    color: '#FFFFFF'
+    surface: CMU3DLadderSurface1489
+    surfaceAxis: XZ
+  - label: right rail segment 9
+    min: 0.1875000, -0.1406250, 2.1509091
+    max: 0.2812500, -0.0781250, 2.4172727
+    color: '#FFFFFF'
+    surface: CMU3DLadderSurface1489
+    surfaceAxis: XZ
+  - label: right rail segment 10
+    min: 0.1875000, -0.1406250, 2.4172727
+    max: 0.2812500, -0.0781250, 2.6836364
+    color: '#FFFFFF'
+    surface: CMU3DLadderSurface1489
+    surfaceAxis: XZ
+  - label: right rail segment 11
+    min: 0.1875000, -0.1406250, 2.6836364
+    max: 0.2812500, -0.0781250, 2.9500000
+    color: '#FFFFFF'
+    surface: CMU3DLadderSurface1489
+    surfaceAxis: XZ
+  - label: physical rung 1
+    min: -0.1875000, -0.1562500, 0.1600000
+    max: 0.1875000, -0.0781250, 0.2500000
+    color: '#FFFFFF'
+    surface: CMU3DLadderSurface1482
+    surfaceAxis: XZ
+  - label: physical rung 2
+    min: -0.1875000, -0.1562500, 0.4300000
+    max: 0.1875000, -0.0781250, 0.5200000
+    color: '#FFFFFF'
+    surface: CMU3DLadderSurface1482
+    surfaceAxis: XZ
+  - label: physical rung 3
+    min: -0.1875000, -0.1562500, 0.7000000
+    max: 0.1875000, -0.0781250, 0.7900000
+    color: '#FFFFFF'
+    surface: CMU3DLadderSurface1482
+    surfaceAxis: XZ
+  - label: physical rung 4
+    min: -0.1875000, -0.1562500, 0.9700000
+    max: 0.1875000, -0.0781250, 1.0600000
+    color: '#FFFFFF'
+    surface: CMU3DLadderSurface1482
+    surfaceAxis: XZ
+  - label: physical rung 5
+    min: -0.1875000, -0.1562500, 1.2400000
+    max: 0.1875000, -0.0781250, 1.3300000
+    color: '#FFFFFF'
+    surface: CMU3DLadderSurface1482
+    surfaceAxis: XZ
+  - label: physical rung 6
+    min: -0.1875000, -0.1562500, 1.5100000
+    max: 0.1875000, -0.0781250, 1.6000000
+    color: '#FFFFFF'
+    surface: CMU3DLadderSurface1482
+    surfaceAxis: XZ
+  - label: physical rung 7
+    min: -0.1875000, -0.1562500, 1.7800000
+    max: 0.1875000, -0.0781250, 1.8700000
+    color: '#FFFFFF'
+    surface: CMU3DLadderSurface1482
+    surfaceAxis: XZ
+  - label: physical rung 8
+    min: -0.1875000, -0.1562500, 2.0500000
+    max: 0.1875000, -0.0781250, 2.1400000
+    color: '#FFFFFF'
+    surface: CMU3DLadderSurface1482
+    surfaceAxis: XZ
+  - label: physical rung 9
+    min: -0.1875000, -0.1562500, 2.3200000
+    max: 0.1875000, -0.0781250, 2.4100000
+    color: '#FFFFFF'
+    surface: CMU3DLadderSurface1482
+    surfaceAxis: XZ
+  - label: physical rung 10
+    min: -0.1875000, -0.1562500, 2.5900000
+    max: 0.1875000, -0.0781250, 2.6800000
+    color: '#FFFFFF'
+    surface: CMU3DLadderSurface1482
+    surfaceAxis: XZ
+  - label: physical rung 11
+    min: -0.1875000, -0.1562500, 2.8600000
+    max: 0.1875000, -0.0781250, 2.9500000
+    color: '#FFFFFF'
+    surface: CMU3DLadderSurface1482
+    surfaceAxis: XZ
+  - label: left foot collar
+    min: -0.2968750, -0.1718750, 0.0020000
+    max: -0.1718750, -0.0468750, 0.0550000
+    color: '#404046'
+  - label: right foot collar
+    min: 0.1718750, -0.1718750, 0.0020000
+    max: 0.2968750, -0.0468750, 0.0550000
+    color: '#404046'
+  - label: original direction marker
+    min: -0.0937500, -0.3437500, 0.0570000
+    max: 0.0937500, -0.2500000, 0.0600000
+    color: '#FFFFFF'
+    surface: CMU3DLadderSurface1490
+    surfaceAxis: XY
+  spriteStates:
+    ladderup:
+      frames:
+      - parts:
+        - label: left rail segment 1
+          min: -0.2812500, -0.1406250, 0.0200000
+          max: -0.1875000, -0.0781250, 0.2863636
+          color: '#FFFFFF'
+          surface: CMU3DLadderSurface1488
+          surfaceAxis: XZ
+        - label: left rail segment 2
+          min: -0.2812500, -0.1406250, 0.2863636
+          max: -0.1875000, -0.0781250, 0.5527273
+          color: '#FFFFFF'
+          surface: CMU3DLadderSurface1488
+          surfaceAxis: XZ
+        - label: left rail segment 3
+          min: -0.2812500, -0.1406250, 0.5527273
+          max: -0.1875000, -0.0781250, 0.8190909
+          color: '#FFFFFF'
+          surface: CMU3DLadderSurface1488
+          surfaceAxis: XZ
+        - label: left rail segment 4
+          min: -0.2812500, -0.1406250, 0.8190909
+          max: -0.1875000, -0.0781250, 1.0854545
+          color: '#FFFFFF'
+          surface: CMU3DLadderSurface1488
+          surfaceAxis: XZ
+        - label: left rail segment 5
+          min: -0.2812500, -0.1406250, 1.0854545
+          max: -0.1875000, -0.0781250, 1.3518182
+          color: '#FFFFFF'
+          surface: CMU3DLadderSurface1488
+          surfaceAxis: XZ
+        - label: left rail segment 6
+          min: -0.2812500, -0.1406250, 1.3518182
+          max: -0.1875000, -0.0781250, 1.6181818
+          color: '#FFFFFF'
+          surface: CMU3DLadderSurface1488
+          surfaceAxis: XZ
+        - label: left rail segment 7
+          min: -0.2812500, -0.1406250, 1.6181818
+          max: -0.1875000, -0.0781250, 1.8845455
+          color: '#FFFFFF'
+          surface: CMU3DLadderSurface1488
+          surfaceAxis: XZ
+        - label: left rail segment 8
+          min: -0.2812500, -0.1406250, 1.8845455
+          max: -0.1875000, -0.0781250, 2.1509091
+          color: '#FFFFFF'
+          surface: CMU3DLadderSurface1488
+          surfaceAxis: XZ
+        - label: left rail segment 9
+          min: -0.2812500, -0.1406250, 2.1509091
+          max: -0.1875000, -0.0781250, 2.4172727
+          color: '#FFFFFF'
+          surface: CMU3DLadderSurface1488
+          surfaceAxis: XZ
+        - label: left rail segment 10
+          min: -0.2812500, -0.1406250, 2.4172727
+          max: -0.1875000, -0.0781250, 2.6836364
+          color: '#FFFFFF'
+          surface: CMU3DLadderSurface1488
+          surfaceAxis: XZ
+        - label: left rail segment 11
+          min: -0.2812500, -0.1406250, 2.6836364
+          max: -0.1875000, -0.0781250, 2.9500000
+          color: '#FFFFFF'
+          surface: CMU3DLadderSurface1488
+          surfaceAxis: XZ
+        - label: right rail segment 1
+          min: 0.1875000, -0.1406250, 0.0200000
+          max: 0.2812500, -0.0781250, 0.2863636
+          color: '#FFFFFF'
+          surface: CMU3DLadderSurface1489
+          surfaceAxis: XZ
+        - label: right rail segment 2
+          min: 0.1875000, -0.1406250, 0.2863636
+          max: 0.2812500, -0.0781250, 0.5527273
+          color: '#FFFFFF'
+          surface: CMU3DLadderSurface1489
+          surfaceAxis: XZ
+        - label: right rail segment 3
+          min: 0.1875000, -0.1406250, 0.5527273
+          max: 0.2812500, -0.0781250, 0.8190909
+          color: '#FFFFFF'
+          surface: CMU3DLadderSurface1489
+          surfaceAxis: XZ
+        - label: right rail segment 4
+          min: 0.1875000, -0.1406250, 0.8190909
+          max: 0.2812500, -0.0781250, 1.0854545
+          color: '#FFFFFF'
+          surface: CMU3DLadderSurface1489
+          surfaceAxis: XZ
+        - label: right rail segment 5
+          min: 0.1875000, -0.1406250, 1.0854545
+          max: 0.2812500, -0.0781250, 1.3518182
+          color: '#FFFFFF'
+          surface: CMU3DLadderSurface1489
+          surfaceAxis: XZ
+        - label: right rail segment 6
+          min: 0.1875000, -0.1406250, 1.3518182
+          max: 0.2812500, -0.0781250, 1.6181818
+          color: '#FFFFFF'
+          surface: CMU3DLadderSurface1489
+          surfaceAxis: XZ
+        - label: right rail segment 7
+          min: 0.1875000, -0.1406250, 1.6181818
+          max: 0.2812500, -0.0781250, 1.8845455
+          color: '#FFFFFF'
+          surface: CMU3DLadderSurface1489
+          surfaceAxis: XZ
+        - label: right rail segment 8
+          min: 0.1875000, -0.1406250, 1.8845455
+          max: 0.2812500, -0.0781250, 2.1509091
+          color: '#FFFFFF'
+          surface: CMU3DLadderSurface1489
+          surfaceAxis: XZ
+        - label: right rail segment 9
+          min: 0.1875000, -0.1406250, 2.1509091
+          max: 0.2812500, -0.0781250, 2.4172727
+          color: '#FFFFFF'
+          surface: CMU3DLadderSurface1489
+          surfaceAxis: XZ
+        - label: right rail segment 10
+          min: 0.1875000, -0.1406250, 2.4172727
+          max: 0.2812500, -0.0781250, 2.6836364
+          color: '#FFFFFF'
+          surface: CMU3DLadderSurface1489
+          surfaceAxis: XZ
+        - label: right rail segment 11
+          min: 0.1875000, -0.1406250, 2.6836364
+          max: 0.2812500, -0.0781250, 2.9500000
+          color: '#FFFFFF'
+          surface: CMU3DLadderSurface1489
+          surfaceAxis: XZ
+        - label: physical rung 1
+          min: -0.1875000, -0.1562500, 0.1600000
+          max: 0.1875000, -0.0781250, 0.2500000
+          color: '#FFFFFF'
+          surface: CMU3DLadderSurface1482
+          surfaceAxis: XZ
+        - label: physical rung 2
+          min: -0.1875000, -0.1562500, 0.4300000
+          max: 0.1875000, -0.0781250, 0.5200000
+          color: '#FFFFFF'
+          surface: CMU3DLadderSurface1482
+          surfaceAxis: XZ
+        - label: physical rung 3
+          min: -0.1875000, -0.1562500, 0.7000000
+          max: 0.1875000, -0.0781250, 0.7900000
+          color: '#FFFFFF'
+          surface: CMU3DLadderSurface1482
+          surfaceAxis: XZ
+        - label: physical rung 4
+          min: -0.1875000, -0.1562500, 0.9700000
+          max: 0.1875000, -0.0781250, 1.0600000
+          color: '#FFFFFF'
+          surface: CMU3DLadderSurface1482
+          surfaceAxis: XZ
+        - label: physical rung 5
+          min: -0.1875000, -0.1562500, 1.2400000
+          max: 0.1875000, -0.0781250, 1.3300000
+          color: '#FFFFFF'
+          surface: CMU3DLadderSurface1482
+          surfaceAxis: XZ
+        - label: physical rung 6
+          min: -0.1875000, -0.1562500, 1.5100000
+          max: 0.1875000, -0.0781250, 1.6000000
+          color: '#FFFFFF'
+          surface: CMU3DLadderSurface1482
+          surfaceAxis: XZ
+        - label: physical rung 7
+          min: -0.1875000, -0.1562500, 1.7800000
+          max: 0.1875000, -0.0781250, 1.8700000
+          color: '#FFFFFF'
+          surface: CMU3DLadderSurface1482
+          surfaceAxis: XZ
+        - label: physical rung 8
+          min: -0.1875000, -0.1562500, 2.0500000
+          max: 0.1875000, -0.0781250, 2.1400000
+          color: '#FFFFFF'
+          surface: CMU3DLadderSurface1482
+          surfaceAxis: XZ
+        - label: physical rung 9
+          min: -0.1875000, -0.1562500, 2.3200000
+          max: 0.1875000, -0.0781250, 2.4100000
+          color: '#FFFFFF'
+          surface: CMU3DLadderSurface1482
+          surfaceAxis: XZ
+        - label: physical rung 10
+          min: -0.1875000, -0.1562500, 2.5900000
+          max: 0.1875000, -0.0781250, 2.6800000
+          color: '#FFFFFF'
+          surface: CMU3DLadderSurface1482
+          surfaceAxis: XZ
+        - label: physical rung 11
+          min: -0.1875000, -0.1562500, 2.8600000
+          max: 0.1875000, -0.0781250, 2.9500000
+          color: '#FFFFFF'
+          surface: CMU3DLadderSurface1482
+          surfaceAxis: XZ
+        - label: left foot collar
+          min: -0.2968750, -0.1718750, 0.0020000
+          max: -0.1718750, -0.0468750, 0.0550000
+          color: '#404046'
+        - label: right foot collar
+          min: 0.1718750, -0.1718750, 0.0020000
+          max: 0.2968750, -0.0468750, 0.0550000
+          color: '#404046'
+        - label: original direction marker
+          min: -0.0937500, -0.3437500, 0.0570000
+          max: 0.0937500, -0.2500000, 0.0600000
+          color: '#FFFFFF'
+          surface: CMU3DLadderSurface1490
+          surfaceAxis: XY
+      delays:
+      - 1
+  ceilingOpening:
+    min: -0.2812500, -0.4375000
+    max: 0.2812500, 0.0937500
+- type: cmu3DModel
+  id: CMU3DArchRMCLadderThrough
+  label: RMCLadderThrough
+  status: draft
+  sourcePrototypes:
+  - RMCLadderThrough
+  referencePrototype: RMCLadderThrough
+  referenceRsi: _RMC14/Structures/ladder.rsi
+  referenceState: ladder11
+  referenceDirection: 0
+  sourceDirections: 1
+  useEntityRotation: true
+  yawOffset: 0
+  placement: floor
+  groundOffset: 0.0000000, 0.0000000
+  sourceSpriteOffset: 0.0000000, 0.0000000
+  description: Source-specific static ladder with separate rails, rungs and open gaps. Saved yaw and source offset
+    are retained. Height, depth, aperture footprint and bounded local continuation are inferred; no remote map or
+    destination is invented. Draft; see SOURCES_LADDERS.md.
+  parts:
+  - label: left rail segment 1
+    min: -0.2812500, -0.0937500, -0.8000000
+    max: -0.1875000, -0.0312500, -0.5339286
+    color: '#FFFFFF'
+    surface: CMU3DLadderSurface1480
+    surfaceAxis: XZ
+  - label: left rail segment 2
+    min: -0.2812500, -0.0937500, -0.5339286
+    max: -0.1875000, -0.0312500, -0.2678571
+    color: '#FFFFFF'
+    surface: CMU3DLadderSurface1480
+    surfaceAxis: XZ
+  - label: left rail segment 3
+    min: -0.2812500, -0.0937500, -0.2678571
+    max: -0.1875000, -0.0312500, -0.0017857
+    color: '#FFFFFF'
+    surface: CMU3DLadderSurface1480
+    surfaceAxis: XZ
+  - label: left rail segment 4
+    min: -0.2812500, -0.0937500, -0.0017857
+    max: -0.1875000, -0.0312500, 0.2642857
+    color: '#FFFFFF'
+    surface: CMU3DLadderSurface1480
+    surfaceAxis: XZ
+  - label: left rail segment 5
+    min: -0.2812500, -0.0937500, 0.2642857
+    max: -0.1875000, -0.0312500, 0.5303571
+    color: '#FFFFFF'
+    surface: CMU3DLadderSurface1480
+    surfaceAxis: XZ
+  - label: left rail segment 6
+    min: -0.2812500, -0.0937500, 0.5303571
+    max: -0.1875000, -0.0312500, 0.7964286
+    color: '#FFFFFF'
+    surface: CMU3DLadderSurface1480
+    surfaceAxis: XZ
+  - label: left rail segment 7
+    min: -0.2812500, -0.0937500, 0.7964286
+    max: -0.1875000, -0.0312500, 1.0625000
+    color: '#FFFFFF'
+    surface: CMU3DLadderSurface1480
+    surfaceAxis: XZ
+  - label: right rail segment 1
+    min: 0.1875000, -0.0937500, -0.8000000
+    max: 0.2812500, -0.0312500, -0.5339286
+    color: '#FFFFFF'
+    surface: CMU3DLadderSurface1481
+    surfaceAxis: XZ
+  - label: right rail segment 2
+    min: 0.1875000, -0.0937500, -0.5339286
+    max: 0.2812500, -0.0312500, -0.2678571
+    color: '#FFFFFF'
+    surface: CMU3DLadderSurface1481
+    surfaceAxis: XZ
+  - label: right rail segment 3
+    min: 0.1875000, -0.0937500, -0.2678571
+    max: 0.2812500, -0.0312500, -0.0017857
+    color: '#FFFFFF'
+    surface: CMU3DLadderSurface1481
+    surfaceAxis: XZ
+  - label: right rail segment 4
+    min: 0.1875000, -0.0937500, -0.0017857
+    max: 0.2812500, -0.0312500, 0.2642857
+    color: '#FFFFFF'
+    surface: CMU3DLadderSurface1481
+    surfaceAxis: XZ
+  - label: right rail segment 5
+    min: 0.1875000, -0.0937500, 0.2642857
+    max: 0.2812500, -0.0312500, 0.5303571
+    color: '#FFFFFF'
+    surface: CMU3DLadderSurface1481
+    surfaceAxis: XZ
+  - label: right rail segment 6
+    min: 0.1875000, -0.0937500, 0.5303571
+    max: 0.2812500, -0.0312500, 0.7964286
+    color: '#FFFFFF'
+    surface: CMU3DLadderSurface1481
+    surfaceAxis: XZ
+  - label: right rail segment 7
+    min: 0.1875000, -0.0937500, 0.7964286
+    max: 0.2812500, -0.0312500, 1.0625000
+    color: '#FFFFFF'
+    surface: CMU3DLadderSurface1481
+    surfaceAxis: XZ
+  - label: physical rung 1
+    min: -0.1875000, -0.1093750, -0.6600000
+    max: 0.1875000, -0.0312500, -0.5700000
+    color: '#FFFFFF'
+    surface: CMU3DLadderSurface1482
+    surfaceAxis: XZ
+  - label: physical rung 2
+    min: -0.1875000, -0.1093750, -0.3900000
+    max: 0.1875000, -0.0312500, -0.3000000
+    color: '#FFFFFF'
+    surface: CMU3DLadderSurface1482
+    surfaceAxis: XZ
+  - label: physical rung 3
+    min: -0.1875000, -0.1093750, -0.1200000
+    max: 0.1875000, -0.0312500, -0.0300000
+    color: '#FFFFFF'
+    surface: CMU3DLadderSurface1482
+    surfaceAxis: XZ
+  - label: physical rung 4
+    min: -0.1875000, -0.1093750, 0.1500000
+    max: 0.1875000, -0.0312500, 0.2400000
+    color: '#FFFFFF'
+    surface: CMU3DLadderSurface1482
+    surfaceAxis: XZ
+  - label: physical rung 5
+    min: -0.1875000, -0.1093750, 0.4200000
+    max: 0.1875000, -0.0312500, 0.5100000
+    color: '#FFFFFF'
+    surface: CMU3DLadderSurface1482
+    surfaceAxis: XZ
+  - label: physical rung 6
+    min: -0.1875000, -0.1093750, 0.6900000
+    max: 0.1875000, -0.0312500, 0.7800000
+    color: '#FFFFFF'
+    surface: CMU3DLadderSurface1482
+    surfaceAxis: XZ
+  - label: physical rung 7
+    min: -0.1875000, -0.1093750, 0.9600000
+    max: 0.1875000, -0.0312500, 1.0500000
+    color: '#FFFFFF'
+    surface: CMU3DLadderSurface1482
+    surfaceAxis: XZ
+  - label: recess west wall
+    min: -0.3062500, -0.4375000, -0.8200000
+    max: -0.2812500, -0.0312500, 0.0000000
+    color: '#404046'
+  - label: recess east wall
+    min: 0.2812500, -0.4375000, -0.8200000
+    max: 0.3062500, -0.0312500, 0.0000000
+    color: '#404046'
+  - label: recess north wall
+    min: -0.2812500, -0.0312500, -0.8200000
+    max: 0.2812500, -0.0125000, 0.0000000
+    color: '#1D1D23'
+  - label: recess south wall
+    min: -0.2812500, -0.4562500, -0.8200000
+    max: 0.2812500, -0.4375000, 0.0000000
+    color: '#1D1D23'
+  - label: source left hazard rim
+    min: -0.4375000, -0.4687500, 0.0050000
+    max: -0.2812500, 0.0312500, 0.0550000
+    color: '#FFFFFF'
+    surface: CMU3DLadderSurface1483
+    surfaceAxis: XY
+  - label: source right hazard rim
+    min: 0.2812500, -0.4687500, 0.0050000
+    max: 0.4375000, 0.0312500, 0.0550000
+    color: '#FFFFFF'
+    surface: CMU3DLadderSurface1484
+    surfaceAxis: XY
+  - label: metal near rim
+    min: -0.2812500, -0.4687500, 0.0050000
+    max: 0.2812500, -0.4375000, 0.0550000
+    color: '#1D1D23'
+  - label: metal rear rim
+    min: -0.2812500, -0.0312500, 0.0050000
+    max: 0.2812500, 0.0312500, 0.0550000
+    color: '#404046'
+  spriteStates:
+    ladder11:
+      frames:
+      - parts:
+        - label: left rail segment 1
+          min: -0.2812500, -0.0937500, -0.8000000
+          max: -0.1875000, -0.0312500, -0.5339286
+          color: '#FFFFFF'
+          surface: CMU3DLadderSurface1480
+          surfaceAxis: XZ
+        - label: left rail segment 2
+          min: -0.2812500, -0.0937500, -0.5339286
+          max: -0.1875000, -0.0312500, -0.2678571
+          color: '#FFFFFF'
+          surface: CMU3DLadderSurface1480
+          surfaceAxis: XZ
+        - label: left rail segment 3
+          min: -0.2812500, -0.0937500, -0.2678571
+          max: -0.1875000, -0.0312500, -0.0017857
+          color: '#FFFFFF'
+          surface: CMU3DLadderSurface1480
+          surfaceAxis: XZ
+        - label: left rail segment 4
+          min: -0.2812500, -0.0937500, -0.0017857
+          max: -0.1875000, -0.0312500, 0.2642857
+          color: '#FFFFFF'
+          surface: CMU3DLadderSurface1480
+          surfaceAxis: XZ
+        - label: left rail segment 5
+          min: -0.2812500, -0.0937500, 0.2642857
+          max: -0.1875000, -0.0312500, 0.5303571
+          color: '#FFFFFF'
+          surface: CMU3DLadderSurface1480
+          surfaceAxis: XZ
+        - label: left rail segment 6
+          min: -0.2812500, -0.0937500, 0.5303571
+          max: -0.1875000, -0.0312500, 0.7964286
+          color: '#FFFFFF'
+          surface: CMU3DLadderSurface1480
+          surfaceAxis: XZ
+        - label: left rail segment 7
+          min: -0.2812500, -0.0937500, 0.7964286
+          max: -0.1875000, -0.0312500, 1.0625000
+          color: '#FFFFFF'
+          surface: CMU3DLadderSurface1480
+          surfaceAxis: XZ
+        - label: right rail segment 1
+          min: 0.1875000, -0.0937500, -0.8000000
+          max: 0.2812500, -0.0312500, -0.5339286
+          color: '#FFFFFF'
+          surface: CMU3DLadderSurface1481
+          surfaceAxis: XZ
+        - label: right rail segment 2
+          min: 0.1875000, -0.0937500, -0.5339286
+          max: 0.2812500, -0.0312500, -0.2678571
+          color: '#FFFFFF'
+          surface: CMU3DLadderSurface1481
+          surfaceAxis: XZ
+        - label: right rail segment 3
+          min: 0.1875000, -0.0937500, -0.2678571
+          max: 0.2812500, -0.0312500, -0.0017857
+          color: '#FFFFFF'
+          surface: CMU3DLadderSurface1481
+          surfaceAxis: XZ
+        - label: right rail segment 4
+          min: 0.1875000, -0.0937500, -0.0017857
+          max: 0.2812500, -0.0312500, 0.2642857
+          color: '#FFFFFF'
+          surface: CMU3DLadderSurface1481
+          surfaceAxis: XZ
+        - label: right rail segment 5
+          min: 0.1875000, -0.0937500, 0.2642857
+          max: 0.2812500, -0.0312500, 0.5303571
+          color: '#FFFFFF'
+          surface: CMU3DLadderSurface1481
+          surfaceAxis: XZ
+        - label: right rail segment 6
+          min: 0.1875000, -0.0937500, 0.5303571
+          max: 0.2812500, -0.0312500, 0.7964286
+          color: '#FFFFFF'
+          surface: CMU3DLadderSurface1481
+          surfaceAxis: XZ
+        - label: right rail segment 7
+          min: 0.1875000, -0.0937500, 0.7964286
+          max: 0.2812500, -0.0312500, 1.0625000
+          color: '#FFFFFF'
+          surface: CMU3DLadderSurface1481
+          surfaceAxis: XZ
+        - label: physical rung 1
+          min: -0.1875000, -0.1093750, -0.6600000
+          max: 0.1875000, -0.0312500, -0.5700000
+          color: '#FFFFFF'
+          surface: CMU3DLadderSurface1482
+          surfaceAxis: XZ
+        - label: physical rung 2
+          min: -0.1875000, -0.1093750, -0.3900000
+          max: 0.1875000, -0.0312500, -0.3000000
+          color: '#FFFFFF'
+          surface: CMU3DLadderSurface1482
+          surfaceAxis: XZ
+        - label: physical rung 3
+          min: -0.1875000, -0.1093750, -0.1200000
+          max: 0.1875000, -0.0312500, -0.0300000
+          color: '#FFFFFF'
+          surface: CMU3DLadderSurface1482
+          surfaceAxis: XZ
+        - label: physical rung 4
+          min: -0.1875000, -0.1093750, 0.1500000
+          max: 0.1875000, -0.0312500, 0.2400000
+          color: '#FFFFFF'
+          surface: CMU3DLadderSurface1482
+          surfaceAxis: XZ
+        - label: physical rung 5
+          min: -0.1875000, -0.1093750, 0.4200000
+          max: 0.1875000, -0.0312500, 0.5100000
+          color: '#FFFFFF'
+          surface: CMU3DLadderSurface1482
+          surfaceAxis: XZ
+        - label: physical rung 6
+          min: -0.1875000, -0.1093750, 0.6900000
+          max: 0.1875000, -0.0312500, 0.7800000
+          color: '#FFFFFF'
+          surface: CMU3DLadderSurface1482
+          surfaceAxis: XZ
+        - label: physical rung 7
+          min: -0.1875000, -0.1093750, 0.9600000
+          max: 0.1875000, -0.0312500, 1.0500000
+          color: '#FFFFFF'
+          surface: CMU3DLadderSurface1482
+          surfaceAxis: XZ
+        - label: recess west wall
+          min: -0.3062500, -0.4375000, -0.8200000
+          max: -0.2812500, -0.0312500, 0.0000000
+          color: '#404046'
+        - label: recess east wall
+          min: 0.2812500, -0.4375000, -0.8200000
+          max: 0.3062500, -0.0312500, 0.0000000
+          color: '#404046'
+        - label: recess north wall
+          min: -0.2812500, -0.0312500, -0.8200000
+          max: 0.2812500, -0.0125000, 0.0000000
+          color: '#1D1D23'
+        - label: recess south wall
+          min: -0.2812500, -0.4562500, -0.8200000
+          max: 0.2812500, -0.4375000, 0.0000000
+          color: '#1D1D23'
+        - label: source left hazard rim
+          min: -0.4375000, -0.4687500, 0.0050000
+          max: -0.2812500, 0.0312500, 0.0550000
+          color: '#FFFFFF'
+          surface: CMU3DLadderSurface1483
+          surfaceAxis: XY
+        - label: source right hazard rim
+          min: 0.2812500, -0.4687500, 0.0050000
+          max: 0.4375000, 0.0312500, 0.0550000
+          color: '#FFFFFF'
+          surface: CMU3DLadderSurface1484
+          surfaceAxis: XY
+        - label: metal near rim
+          min: -0.2812500, -0.4687500, 0.0050000
+          max: 0.2812500, -0.4375000, 0.0550000
+          color: '#1D1D23'
+        - label: metal rear rim
+          min: -0.2812500, -0.0312500, 0.0050000
+          max: 0.2812500, 0.0312500, 0.0550000
+          color: '#404046'
+      delays:
+      - 1
+  floorOpening:
+    min: -0.2812500, -0.4375000
+    max: 0.2812500, -0.0312500
+- type: cmu3DModel
+  id: CMU3DArchCMUZLevelLadderThroughDown1
+  label: CMUZLevelLadderThroughDown1
+  status: draft
+  referencePrototype: CMUZLevelLadderThroughDown1
+  sourcePrototypes:
+  - CMUZLevelLadderThroughDown1
+  referenceRsi: _RMC14/Structures/ladder.rsi
+  referenceState: ladder10
+  sourceDirections: 1
+  referenceDirection: 0
+  sourceSpriteOffset: 0, 0
+  parts:
+  - label: rail
+    min: -0.28125, -0.15625, -0.8
+    max: -0.1875, -0.09375, -0.55
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaintd99b7bedbf8323ae7487
+    surfaceAxis: XZ
+  - label: rail
+    min: 0.1875, -0.15625, -0.8
+    max: 0.28125, -0.09375, -0.55
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPainteacae3d24e46cf89ab78
+    surfaceAxis: XZ
+  - label: rung
+    min: -0.1875, -0.171875, -0.76875
+    max: 0.1875, -0.09375, -0.675
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaintb2c3aaa83d110c068d5b
+    surfaceAxis: XZ
+  - label: rail
+    min: -0.28125, -0.15625, -0.55
+    max: -0.1875, -0.09375, -0.3
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaintd99b7bedbf8323ae7487
+    surfaceAxis: XZ
+  - label: rail
+    min: 0.1875, -0.15625, -0.55
+    max: 0.28125, -0.09375, -0.3
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPainteacae3d24e46cf89ab78
+    surfaceAxis: XZ
+  - label: rung
+    min: -0.1875, -0.171875, -0.51875
+    max: 0.1875, -0.09375, -0.425
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaintb2c3aaa83d110c068d5b
+    surfaceAxis: XZ
+  - label: rail
+    min: -0.28125, -0.15625, -0.3
+    max: -0.1875, -0.09375, -0.05
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaintd99b7bedbf8323ae7487
+    surfaceAxis: XZ
+  - label: rail
+    min: 0.1875, -0.15625, -0.3
+    max: 0.28125, -0.09375, -0.05
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPainteacae3d24e46cf89ab78
+    surfaceAxis: XZ
+  - label: rung
+    min: -0.1875, -0.171875, -0.26875
+    max: 0.1875, -0.09375, -0.175
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaintb2c3aaa83d110c068d5b
+    surfaceAxis: XZ
+  - label: rail
+    min: -0.28125, -0.15625, -0.05
+    max: -0.1875, -0.09375, 0.2
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaintd99b7bedbf8323ae7487
+    surfaceAxis: XZ
+  - label: rail
+    min: 0.1875, -0.15625, -0.05
+    max: 0.28125, -0.09375, 0.2
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPainteacae3d24e46cf89ab78
+    surfaceAxis: XZ
+  - label: rung
+    min: -0.1875, -0.171875, -0.01875
+    max: 0.1875, -0.09375, 0.075
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaintb2c3aaa83d110c068d5b
+    surfaceAxis: XZ
+  - label: rail
+    min: -0.28125, -0.15625, 0.2
+    max: -0.1875, -0.09375, 0.45
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaintd99b7bedbf8323ae7487
+    surfaceAxis: XZ
+  - label: rail
+    min: 0.1875, -0.15625, 0.2
+    max: 0.28125, -0.09375, 0.45
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPainteacae3d24e46cf89ab78
+    surfaceAxis: XZ
+  - label: rung
+    min: -0.1875, -0.171875, 0.23125
+    max: 0.1875, -0.09375, 0.325
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaintb2c3aaa83d110c068d5b
+    surfaceAxis: XZ
+  - label: rail
+    min: -0.28125, -0.15625, 0.45
+    max: -0.1875, -0.09375, 0.6875
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaintd99b7bedbf8323ae7487
+    surfaceAxis: XZ
+  - label: rail
+    min: 0.1875, -0.15625, 0.45
+    max: 0.28125, -0.09375, 0.6875
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPainteacae3d24e46cf89ab78
+    surfaceAxis: XZ
+  - label: rung
+    min: -0.1875, -0.171875, 0.48125
+    max: 0.1875, -0.09375, 0.575
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaintb2c3aaa83d110c068d5b
+    surfaceAxis: XZ
+  spriteStates:
+    ladder10:
+      frames:
+      - parts:
+        - label: rail
+          min: -0.28125, -0.15625, -0.8
+          max: -0.1875, -0.09375, -0.55
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaintd99b7bedbf8323ae7487
+          surfaceAxis: XZ
+        - label: rail
+          min: 0.1875, -0.15625, -0.8
+          max: 0.28125, -0.09375, -0.55
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPainteacae3d24e46cf89ab78
+          surfaceAxis: XZ
+        - label: rung
+          min: -0.1875, -0.171875, -0.76875
+          max: 0.1875, -0.09375, -0.675
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaintb2c3aaa83d110c068d5b
+          surfaceAxis: XZ
+        - label: rail
+          min: -0.28125, -0.15625, -0.55
+          max: -0.1875, -0.09375, -0.3
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaintd99b7bedbf8323ae7487
+          surfaceAxis: XZ
+        - label: rail
+          min: 0.1875, -0.15625, -0.55
+          max: 0.28125, -0.09375, -0.3
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPainteacae3d24e46cf89ab78
+          surfaceAxis: XZ
+        - label: rung
+          min: -0.1875, -0.171875, -0.51875
+          max: 0.1875, -0.09375, -0.425
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaintb2c3aaa83d110c068d5b
+          surfaceAxis: XZ
+        - label: rail
+          min: -0.28125, -0.15625, -0.3
+          max: -0.1875, -0.09375, -0.05
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaintd99b7bedbf8323ae7487
+          surfaceAxis: XZ
+        - label: rail
+          min: 0.1875, -0.15625, -0.3
+          max: 0.28125, -0.09375, -0.05
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPainteacae3d24e46cf89ab78
+          surfaceAxis: XZ
+        - label: rung
+          min: -0.1875, -0.171875, -0.26875
+          max: 0.1875, -0.09375, -0.175
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaintb2c3aaa83d110c068d5b
+          surfaceAxis: XZ
+        - label: rail
+          min: -0.28125, -0.15625, -0.05
+          max: -0.1875, -0.09375, 0.2
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaintd99b7bedbf8323ae7487
+          surfaceAxis: XZ
+        - label: rail
+          min: 0.1875, -0.15625, -0.05
+          max: 0.28125, -0.09375, 0.2
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPainteacae3d24e46cf89ab78
+          surfaceAxis: XZ
+        - label: rung
+          min: -0.1875, -0.171875, -0.01875
+          max: 0.1875, -0.09375, 0.075
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaintb2c3aaa83d110c068d5b
+          surfaceAxis: XZ
+        - label: rail
+          min: -0.28125, -0.15625, 0.2
+          max: -0.1875, -0.09375, 0.45
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaintd99b7bedbf8323ae7487
+          surfaceAxis: XZ
+        - label: rail
+          min: 0.1875, -0.15625, 0.2
+          max: 0.28125, -0.09375, 0.45
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPainteacae3d24e46cf89ab78
+          surfaceAxis: XZ
+        - label: rung
+          min: -0.1875, -0.171875, 0.23125
+          max: 0.1875, -0.09375, 0.325
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaintb2c3aaa83d110c068d5b
+          surfaceAxis: XZ
+        - label: rail
+          min: -0.28125, -0.15625, 0.45
+          max: -0.1875, -0.09375, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaintd99b7bedbf8323ae7487
+          surfaceAxis: XZ
+        - label: rail
+          min: 0.1875, -0.15625, 0.45
+          max: 0.28125, -0.09375, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPainteacae3d24e46cf89ab78
+          surfaceAxis: XZ
+        - label: rung
+          min: -0.1875, -0.171875, 0.48125
+          max: 0.1875, -0.09375, 0.575
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaintb2c3aaa83d110c068d5b
+          surfaceAxis: XZ
+      delays:
+      - 1
+  description: Original rail and rung paint on an open ladder. The rung spacing, shaft footprint and continuation
+    depth are inferred.
+  useEntityRotation: true
+  floorOpening:
+    min: -0.28125, -0.437500
+    max: 0.28125, -0.093750
+- type: cmu3DModel
+  id: CMU3DArchCMUHunterShipPlacedCMUYautjaStructureYautjaMachinesLadder01SouthOffset0x17
+  label: CMUHunterShipPlacedCMUYautjaStructureYautjaMachinesLadder01SouthOffset0x17
+  status: draft
+  referencePrototype: CMUHunterShipPlacedCMUYautjaStructureYautjaMachinesLadder01SouthOffset0x17
+  sourcePrototypes:
+  - CMUHunterShipPlacedCMUYautjaStructureYautjaMachinesLadder01SouthOffset0x17
+  referenceRsi: CMU14/Yautja/Structures/yautja_machines.rsi
+  referenceState: ladder01
+  sourceDirections: 1
+  referenceDirection: 0
+  sourceSpriteOffset: 0,0.5313
+  parts:
+  - label: rail
+    min: -0.28125, 0.37505, -0.8
+    max: -0.1875, 0.43755, -0.55
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint9a8c3a7e50f114514d54
+    surfaceAxis: XZ
+  - label: rail
+    min: 0.1875, 0.37505, -0.8
+    max: 0.28125, 0.43755, -0.55
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint617da446e2b9a0d68d8f
+    surfaceAxis: XZ
+  - label: rung
+    min: -0.1875, 0.359425, -0.76875
+    max: 0.1875, 0.43755, -0.675
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+    surfaceAxis: XZ
+  - label: rail
+    min: -0.28125, 0.37505, -0.55
+    max: -0.1875, 0.43755, -0.3
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint9a8c3a7e50f114514d54
+    surfaceAxis: XZ
+  - label: rail
+    min: 0.1875, 0.37505, -0.55
+    max: 0.28125, 0.43755, -0.3
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint617da446e2b9a0d68d8f
+    surfaceAxis: XZ
+  - label: rung
+    min: -0.1875, 0.359425, -0.51875
+    max: 0.1875, 0.43755, -0.425
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+    surfaceAxis: XZ
+  - label: rail
+    min: -0.28125, 0.37505, -0.3
+    max: -0.1875, 0.43755, -0.05
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint9a8c3a7e50f114514d54
+    surfaceAxis: XZ
+  - label: rail
+    min: 0.1875, 0.37505, -0.3
+    max: 0.28125, 0.43755, -0.05
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint617da446e2b9a0d68d8f
+    surfaceAxis: XZ
+  - label: rung
+    min: -0.1875, 0.359425, -0.26875
+    max: 0.1875, 0.43755, -0.175
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+    surfaceAxis: XZ
+  - label: rail
+    min: -0.28125, 0.37505, -0.05
+    max: -0.1875, 0.43755, 0.2
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint9a8c3a7e50f114514d54
+    surfaceAxis: XZ
+  - label: rail
+    min: 0.1875, 0.37505, -0.05
+    max: 0.28125, 0.43755, 0.2
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint617da446e2b9a0d68d8f
+    surfaceAxis: XZ
+  - label: rung
+    min: -0.1875, 0.359425, -0.01875
+    max: 0.1875, 0.43755, 0.075
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+    surfaceAxis: XZ
+  - label: rail
+    min: -0.28125, 0.37505, 0.2
+    max: -0.1875, 0.43755, 0.45
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint9a8c3a7e50f114514d54
+    surfaceAxis: XZ
+  - label: rail
+    min: 0.1875, 0.37505, 0.2
+    max: 0.28125, 0.43755, 0.45
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint617da446e2b9a0d68d8f
+    surfaceAxis: XZ
+  - label: rung
+    min: -0.1875, 0.359425, 0.23125
+    max: 0.1875, 0.43755, 0.325
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+    surfaceAxis: XZ
+  - label: rail
+    min: -0.28125, 0.37505, 0.45
+    max: -0.1875, 0.43755, 0.6875
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint9a8c3a7e50f114514d54
+    surfaceAxis: XZ
+  - label: rail
+    min: 0.1875, 0.37505, 0.45
+    max: 0.28125, 0.43755, 0.6875
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint617da446e2b9a0d68d8f
+    surfaceAxis: XZ
+  - label: rung
+    min: -0.1875, 0.359425, 0.48125
+    max: 0.1875, 0.43755, 0.575
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+    surfaceAxis: XZ
+  - label: shaft edging
+    min: -0.4375, 0.06255, 0.002
+    max: -0.28125, 0.4688, 0.047
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint9c829f989dd53d84ffce
+    surfaceAxis: XY
+  - label: shaft edging
+    min: 0.28125, 0.06255, 0.002
+    max: 0.4375, 0.4688, 0.047
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaintfa6c4b4a42bd07b0941b
+    surfaceAxis: XY
+  - label: front shaft lip
+    min: -0.28125, 0.06255, 0.002
+    max: 0.28125, 0.0938, 0.047
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint06634dbdbc7a821cee4c
+    surfaceAxis: XY
+  spriteStates:
+    ladder01:
+      frames:
+      - parts:
+        - label: rail
+          min: -0.28125, 0.37505, -0.8
+          max: -0.1875, 0.43755, -0.55
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint9a8c3a7e50f114514d54
+          surfaceAxis: XZ
+        - label: rail
+          min: 0.1875, 0.37505, -0.8
+          max: 0.28125, 0.43755, -0.55
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint617da446e2b9a0d68d8f
+          surfaceAxis: XZ
+        - label: rung
+          min: -0.1875, 0.359425, -0.76875
+          max: 0.1875, 0.43755, -0.675
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+          surfaceAxis: XZ
+        - label: rail
+          min: -0.28125, 0.37505, -0.55
+          max: -0.1875, 0.43755, -0.3
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint9a8c3a7e50f114514d54
+          surfaceAxis: XZ
+        - label: rail
+          min: 0.1875, 0.37505, -0.55
+          max: 0.28125, 0.43755, -0.3
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint617da446e2b9a0d68d8f
+          surfaceAxis: XZ
+        - label: rung
+          min: -0.1875, 0.359425, -0.51875
+          max: 0.1875, 0.43755, -0.425
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+          surfaceAxis: XZ
+        - label: rail
+          min: -0.28125, 0.37505, -0.3
+          max: -0.1875, 0.43755, -0.05
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint9a8c3a7e50f114514d54
+          surfaceAxis: XZ
+        - label: rail
+          min: 0.1875, 0.37505, -0.3
+          max: 0.28125, 0.43755, -0.05
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint617da446e2b9a0d68d8f
+          surfaceAxis: XZ
+        - label: rung
+          min: -0.1875, 0.359425, -0.26875
+          max: 0.1875, 0.43755, -0.175
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+          surfaceAxis: XZ
+        - label: rail
+          min: -0.28125, 0.37505, -0.05
+          max: -0.1875, 0.43755, 0.2
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint9a8c3a7e50f114514d54
+          surfaceAxis: XZ
+        - label: rail
+          min: 0.1875, 0.37505, -0.05
+          max: 0.28125, 0.43755, 0.2
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint617da446e2b9a0d68d8f
+          surfaceAxis: XZ
+        - label: rung
+          min: -0.1875, 0.359425, -0.01875
+          max: 0.1875, 0.43755, 0.075
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+          surfaceAxis: XZ
+        - label: rail
+          min: -0.28125, 0.37505, 0.2
+          max: -0.1875, 0.43755, 0.45
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint9a8c3a7e50f114514d54
+          surfaceAxis: XZ
+        - label: rail
+          min: 0.1875, 0.37505, 0.2
+          max: 0.28125, 0.43755, 0.45
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint617da446e2b9a0d68d8f
+          surfaceAxis: XZ
+        - label: rung
+          min: -0.1875, 0.359425, 0.23125
+          max: 0.1875, 0.43755, 0.325
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+          surfaceAxis: XZ
+        - label: rail
+          min: -0.28125, 0.37505, 0.45
+          max: -0.1875, 0.43755, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint9a8c3a7e50f114514d54
+          surfaceAxis: XZ
+        - label: rail
+          min: 0.1875, 0.37505, 0.45
+          max: 0.28125, 0.43755, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint617da446e2b9a0d68d8f
+          surfaceAxis: XZ
+        - label: rung
+          min: -0.1875, 0.359425, 0.48125
+          max: 0.1875, 0.43755, 0.575
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+          surfaceAxis: XZ
+        - label: shaft edging
+          min: -0.4375, 0.06255, 0.002
+          max: -0.28125, 0.4688, 0.047
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint9c829f989dd53d84ffce
+          surfaceAxis: XY
+        - label: shaft edging
+          min: 0.28125, 0.06255, 0.002
+          max: 0.4375, 0.4688, 0.047
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaintfa6c4b4a42bd07b0941b
+          surfaceAxis: XY
+        - label: front shaft lip
+          min: -0.28125, 0.06255, 0.002
+          max: 0.28125, 0.0938, 0.047
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint06634dbdbc7a821cee4c
+          surfaceAxis: XY
+      delays:
+      - 1
+  description: Original rail and rung paint on an open ladder. The rung spacing, shaft footprint and continuation
+    depth are inferred.
+  sourcePinnedFacing: true
+  floorOpening:
+    min: -0.28125, 0.093800
+    max: 0.28125, 0.437550
+- type: cmu3DModel
+  id: CMU3DArchCMUHunterShipPlacedCMUYautjaStructureYautjaMachinesLadder01SouthOffset0x2
+  label: CMUHunterShipPlacedCMUYautjaStructureYautjaMachinesLadder01SouthOffset0x2
+  status: draft
+  referencePrototype: CMUHunterShipPlacedCMUYautjaStructureYautjaMachinesLadder01SouthOffset0x2
+  sourcePrototypes:
+  - CMUHunterShipPlacedCMUYautjaStructureYautjaMachinesLadder01SouthOffset0x2
+  referenceRsi: CMU14/Yautja/Structures/yautja_machines.rsi
+  referenceState: ladder01
+  sourceDirections: 1
+  referenceDirection: 0
+  sourceSpriteOffset: 0,0.0625
+  parts:
+  - label: rail
+    min: -0.28125, -0.09375, -0.8
+    max: -0.1875, -0.03125, -0.55
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint9a8c3a7e50f114514d54
+    surfaceAxis: XZ
+  - label: rail
+    min: 0.1875, -0.09375, -0.8
+    max: 0.28125, -0.03125, -0.55
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint617da446e2b9a0d68d8f
+    surfaceAxis: XZ
+  - label: rung
+    min: -0.1875, -0.109375, -0.76875
+    max: 0.1875, -0.03125, -0.675
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+    surfaceAxis: XZ
+  - label: rail
+    min: -0.28125, -0.09375, -0.55
+    max: -0.1875, -0.03125, -0.3
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint9a8c3a7e50f114514d54
+    surfaceAxis: XZ
+  - label: rail
+    min: 0.1875, -0.09375, -0.55
+    max: 0.28125, -0.03125, -0.3
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint617da446e2b9a0d68d8f
+    surfaceAxis: XZ
+  - label: rung
+    min: -0.1875, -0.109375, -0.51875
+    max: 0.1875, -0.03125, -0.425
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+    surfaceAxis: XZ
+  - label: rail
+    min: -0.28125, -0.09375, -0.3
+    max: -0.1875, -0.03125, -0.05
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint9a8c3a7e50f114514d54
+    surfaceAxis: XZ
+  - label: rail
+    min: 0.1875, -0.09375, -0.3
+    max: 0.28125, -0.03125, -0.05
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint617da446e2b9a0d68d8f
+    surfaceAxis: XZ
+  - label: rung
+    min: -0.1875, -0.109375, -0.26875
+    max: 0.1875, -0.03125, -0.175
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+    surfaceAxis: XZ
+  - label: rail
+    min: -0.28125, -0.09375, -0.05
+    max: -0.1875, -0.03125, 0.2
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint9a8c3a7e50f114514d54
+    surfaceAxis: XZ
+  - label: rail
+    min: 0.1875, -0.09375, -0.05
+    max: 0.28125, -0.03125, 0.2
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint617da446e2b9a0d68d8f
+    surfaceAxis: XZ
+  - label: rung
+    min: -0.1875, -0.109375, -0.01875
+    max: 0.1875, -0.03125, 0.075
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+    surfaceAxis: XZ
+  - label: rail
+    min: -0.28125, -0.09375, 0.2
+    max: -0.1875, -0.03125, 0.45
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint9a8c3a7e50f114514d54
+    surfaceAxis: XZ
+  - label: rail
+    min: 0.1875, -0.09375, 0.2
+    max: 0.28125, -0.03125, 0.45
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint617da446e2b9a0d68d8f
+    surfaceAxis: XZ
+  - label: rung
+    min: -0.1875, -0.109375, 0.23125
+    max: 0.1875, -0.03125, 0.325
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+    surfaceAxis: XZ
+  - label: rail
+    min: -0.28125, -0.09375, 0.45
+    max: -0.1875, -0.03125, 0.6875
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint9a8c3a7e50f114514d54
+    surfaceAxis: XZ
+  - label: rail
+    min: 0.1875, -0.09375, 0.45
+    max: 0.28125, -0.03125, 0.6875
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint617da446e2b9a0d68d8f
+    surfaceAxis: XZ
+  - label: rung
+    min: -0.1875, -0.109375, 0.48125
+    max: 0.1875, -0.03125, 0.575
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+    surfaceAxis: XZ
+  - label: shaft edging
+    min: -0.4375, -0.40625, 0.002
+    max: -0.28125, 0, 0.047
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint9c829f989dd53d84ffce
+    surfaceAxis: XY
+  - label: shaft edging
+    min: 0.28125, -0.40625, 0.002
+    max: 0.4375, 0, 0.047
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaintfa6c4b4a42bd07b0941b
+    surfaceAxis: XY
+  - label: front shaft lip
+    min: -0.28125, -0.40625, 0.002
+    max: 0.28125, -0.375, 0.047
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint06634dbdbc7a821cee4c
+    surfaceAxis: XY
+  spriteStates:
+    ladder01:
+      frames:
+      - parts:
+        - label: rail
+          min: -0.28125, -0.09375, -0.8
+          max: -0.1875, -0.03125, -0.55
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint9a8c3a7e50f114514d54
+          surfaceAxis: XZ
+        - label: rail
+          min: 0.1875, -0.09375, -0.8
+          max: 0.28125, -0.03125, -0.55
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint617da446e2b9a0d68d8f
+          surfaceAxis: XZ
+        - label: rung
+          min: -0.1875, -0.109375, -0.76875
+          max: 0.1875, -0.03125, -0.675
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+          surfaceAxis: XZ
+        - label: rail
+          min: -0.28125, -0.09375, -0.55
+          max: -0.1875, -0.03125, -0.3
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint9a8c3a7e50f114514d54
+          surfaceAxis: XZ
+        - label: rail
+          min: 0.1875, -0.09375, -0.55
+          max: 0.28125, -0.03125, -0.3
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint617da446e2b9a0d68d8f
+          surfaceAxis: XZ
+        - label: rung
+          min: -0.1875, -0.109375, -0.51875
+          max: 0.1875, -0.03125, -0.425
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+          surfaceAxis: XZ
+        - label: rail
+          min: -0.28125, -0.09375, -0.3
+          max: -0.1875, -0.03125, -0.05
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint9a8c3a7e50f114514d54
+          surfaceAxis: XZ
+        - label: rail
+          min: 0.1875, -0.09375, -0.3
+          max: 0.28125, -0.03125, -0.05
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint617da446e2b9a0d68d8f
+          surfaceAxis: XZ
+        - label: rung
+          min: -0.1875, -0.109375, -0.26875
+          max: 0.1875, -0.03125, -0.175
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+          surfaceAxis: XZ
+        - label: rail
+          min: -0.28125, -0.09375, -0.05
+          max: -0.1875, -0.03125, 0.2
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint9a8c3a7e50f114514d54
+          surfaceAxis: XZ
+        - label: rail
+          min: 0.1875, -0.09375, -0.05
+          max: 0.28125, -0.03125, 0.2
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint617da446e2b9a0d68d8f
+          surfaceAxis: XZ
+        - label: rung
+          min: -0.1875, -0.109375, -0.01875
+          max: 0.1875, -0.03125, 0.075
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+          surfaceAxis: XZ
+        - label: rail
+          min: -0.28125, -0.09375, 0.2
+          max: -0.1875, -0.03125, 0.45
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint9a8c3a7e50f114514d54
+          surfaceAxis: XZ
+        - label: rail
+          min: 0.1875, -0.09375, 0.2
+          max: 0.28125, -0.03125, 0.45
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint617da446e2b9a0d68d8f
+          surfaceAxis: XZ
+        - label: rung
+          min: -0.1875, -0.109375, 0.23125
+          max: 0.1875, -0.03125, 0.325
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+          surfaceAxis: XZ
+        - label: rail
+          min: -0.28125, -0.09375, 0.45
+          max: -0.1875, -0.03125, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint9a8c3a7e50f114514d54
+          surfaceAxis: XZ
+        - label: rail
+          min: 0.1875, -0.09375, 0.45
+          max: 0.28125, -0.03125, 0.6875
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint617da446e2b9a0d68d8f
+          surfaceAxis: XZ
+        - label: rung
+          min: -0.1875, -0.109375, 0.48125
+          max: 0.1875, -0.03125, 0.575
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+          surfaceAxis: XZ
+        - label: shaft edging
+          min: -0.4375, -0.40625, 0.002
+          max: -0.28125, 0, 0.047
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint9c829f989dd53d84ffce
+          surfaceAxis: XY
+        - label: shaft edging
+          min: 0.28125, -0.40625, 0.002
+          max: 0.4375, 0, 0.047
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaintfa6c4b4a42bd07b0941b
+          surfaceAxis: XY
+        - label: front shaft lip
+          min: -0.28125, -0.40625, 0.002
+          max: 0.28125, -0.375, 0.047
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint06634dbdbc7a821cee4c
+          surfaceAxis: XY
+      delays:
+      - 1
+  description: Original rail and rung paint on an open ladder. The rung spacing, shaft footprint and continuation
+    depth are inferred.
+  sourcePinnedFacing: true
+  floorOpening:
+    min: -0.28125, -0.375000
+    max: 0.28125, -0.031250
+- type: cmu3DModel
+  id: CMU3DArchCMUHunterShipPlacedCMUYautjaStructureYautjaMachinesLadder10SouthOffset0x17
+  label: CMUHunterShipPlacedCMUYautjaStructureYautjaMachinesLadder10SouthOffset0x17
+  status: draft
+  referencePrototype: CMUHunterShipPlacedCMUYautjaStructureYautjaMachinesLadder10SouthOffset0x17
+  sourcePrototypes:
+  - CMUHunterShipPlacedCMUYautjaStructureYautjaMachinesLadder10SouthOffset0x17
+  referenceRsi: CMU14/Yautja/Structures/yautja_machines.rsi
+  referenceState: ladder10
+  sourceDirections: 1
+  referenceDirection: 0
+  sourceSpriteOffset: 0,0.5313
+  parts:
+  - label: rail
+    min: -0.28125, 0.37505, 0
+    max: -0.1875, 0.43755, 0.25
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint9a8c3a7e50f114514d54
+    surfaceAxis: XZ
+  - label: rail
+    min: 0.1875, 0.37505, 0
+    max: 0.28125, 0.43755, 0.25
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint617da446e2b9a0d68d8f
+    surfaceAxis: XZ
+  - label: rung
+    min: -0.1875, 0.359425, 0.03125
+    max: 0.1875, 0.43755, 0.125
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+    surfaceAxis: XZ
+  - label: rail
+    min: -0.28125, 0.37505, 0.25
+    max: -0.1875, 0.43755, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint9a8c3a7e50f114514d54
+    surfaceAxis: XZ
+  - label: rail
+    min: 0.1875, 0.37505, 0.25
+    max: 0.28125, 0.43755, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint617da446e2b9a0d68d8f
+    surfaceAxis: XZ
+  - label: rung
+    min: -0.1875, 0.359425, 0.28125
+    max: 0.1875, 0.43755, 0.375
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+    surfaceAxis: XZ
+  - label: rail
+    min: -0.28125, 0.37505, 0.5
+    max: -0.1875, 0.43755, 0.75
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint9a8c3a7e50f114514d54
+    surfaceAxis: XZ
+  - label: rail
+    min: 0.1875, 0.37505, 0.5
+    max: 0.28125, 0.43755, 0.75
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint617da446e2b9a0d68d8f
+    surfaceAxis: XZ
+  - label: rung
+    min: -0.1875, 0.359425, 0.53125
+    max: 0.1875, 0.43755, 0.625
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+    surfaceAxis: XZ
+  - label: rail
+    min: -0.28125, 0.37505, 0.75
+    max: -0.1875, 0.43755, 1
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint9a8c3a7e50f114514d54
+    surfaceAxis: XZ
+  - label: rail
+    min: 0.1875, 0.37505, 0.75
+    max: 0.28125, 0.43755, 1
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint617da446e2b9a0d68d8f
+    surfaceAxis: XZ
+  - label: rung
+    min: -0.1875, 0.359425, 0.78125
+    max: 0.1875, 0.43755, 0.875
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+    surfaceAxis: XZ
+  - label: rail
+    min: -0.28125, 0.37505, 1
+    max: -0.1875, 0.43755, 1.25
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint9a8c3a7e50f114514d54
+    surfaceAxis: XZ
+  - label: rail
+    min: 0.1875, 0.37505, 1
+    max: 0.28125, 0.43755, 1.25
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint617da446e2b9a0d68d8f
+    surfaceAxis: XZ
+  - label: rung
+    min: -0.1875, 0.359425, 1.03125
+    max: 0.1875, 0.43755, 1.125
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+    surfaceAxis: XZ
+  - label: rail
+    min: -0.28125, 0.37505, 1.25
+    max: -0.1875, 0.43755, 1.5
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint9a8c3a7e50f114514d54
+    surfaceAxis: XZ
+  - label: rail
+    min: 0.1875, 0.37505, 1.25
+    max: 0.28125, 0.43755, 1.5
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint617da446e2b9a0d68d8f
+    surfaceAxis: XZ
+  - label: rung
+    min: -0.1875, 0.359425, 1.28125
+    max: 0.1875, 0.43755, 1.375
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+    surfaceAxis: XZ
+  - label: rail
+    min: -0.28125, 0.37505, 1.5
+    max: -0.1875, 0.43755, 1.75
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint9a8c3a7e50f114514d54
+    surfaceAxis: XZ
+  - label: rail
+    min: 0.1875, 0.37505, 1.5
+    max: 0.28125, 0.43755, 1.75
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint617da446e2b9a0d68d8f
+    surfaceAxis: XZ
+  - label: rung
+    min: -0.1875, 0.359425, 1.53125
+    max: 0.1875, 0.43755, 1.625
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+    surfaceAxis: XZ
+  - label: rail
+    min: -0.28125, 0.37505, 1.75
+    max: -0.1875, 0.43755, 2
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint9a8c3a7e50f114514d54
+    surfaceAxis: XZ
+  - label: rail
+    min: 0.1875, 0.37505, 1.75
+    max: 0.28125, 0.43755, 2
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint617da446e2b9a0d68d8f
+    surfaceAxis: XZ
+  - label: rung
+    min: -0.1875, 0.359425, 1.78125
+    max: 0.1875, 0.43755, 1.875
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+    surfaceAxis: XZ
+  - label: rail
+    min: -0.28125, 0.37505, 2
+    max: -0.1875, 0.43755, 2.25
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint9a8c3a7e50f114514d54
+    surfaceAxis: XZ
+  - label: rail
+    min: 0.1875, 0.37505, 2
+    max: 0.28125, 0.43755, 2.25
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint617da446e2b9a0d68d8f
+    surfaceAxis: XZ
+  - label: rung
+    min: -0.1875, 0.359425, 2.03125
+    max: 0.1875, 0.43755, 2.125
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+    surfaceAxis: XZ
+  - label: rail
+    min: -0.28125, 0.37505, 2.25
+    max: -0.1875, 0.43755, 2.5
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint9a8c3a7e50f114514d54
+    surfaceAxis: XZ
+  - label: rail
+    min: 0.1875, 0.37505, 2.25
+    max: 0.28125, 0.43755, 2.5
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint617da446e2b9a0d68d8f
+    surfaceAxis: XZ
+  - label: rung
+    min: -0.1875, 0.359425, 2.28125
+    max: 0.1875, 0.43755, 2.375
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+    surfaceAxis: XZ
+  - label: rail
+    min: -0.28125, 0.37505, 2.5
+    max: -0.1875, 0.43755, 2.75
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint9a8c3a7e50f114514d54
+    surfaceAxis: XZ
+  - label: rail
+    min: 0.1875, 0.37505, 2.5
+    max: 0.28125, 0.43755, 2.75
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint617da446e2b9a0d68d8f
+    surfaceAxis: XZ
+  - label: rung
+    min: -0.1875, 0.359425, 2.53125
+    max: 0.1875, 0.43755, 2.625
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+    surfaceAxis: XZ
+  - label: rail
+    min: -0.28125, 0.37505, 2.75
+    max: -0.1875, 0.43755, 2.95
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint9a8c3a7e50f114514d54
+    surfaceAxis: XZ
+  - label: rail
+    min: 0.1875, 0.37505, 2.75
+    max: 0.28125, 0.43755, 2.95
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint617da446e2b9a0d68d8f
+    surfaceAxis: XZ
+  - label: rung
+    min: -0.1875, 0.359425, 2.78125
+    max: 0.1875, 0.43755, 2.875
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+    surfaceAxis: XZ
+  spriteStates:
+    ladder10:
+      frames:
+      - parts:
+        - label: rail
+          min: -0.28125, 0.37505, 0
+          max: -0.1875, 0.43755, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint9a8c3a7e50f114514d54
+          surfaceAxis: XZ
+        - label: rail
+          min: 0.1875, 0.37505, 0
+          max: 0.28125, 0.43755, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint617da446e2b9a0d68d8f
+          surfaceAxis: XZ
+        - label: rung
+          min: -0.1875, 0.359425, 0.03125
+          max: 0.1875, 0.43755, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+          surfaceAxis: XZ
+        - label: rail
+          min: -0.28125, 0.37505, 0.25
+          max: -0.1875, 0.43755, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint9a8c3a7e50f114514d54
+          surfaceAxis: XZ
+        - label: rail
+          min: 0.1875, 0.37505, 0.25
+          max: 0.28125, 0.43755, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint617da446e2b9a0d68d8f
+          surfaceAxis: XZ
+        - label: rung
+          min: -0.1875, 0.359425, 0.28125
+          max: 0.1875, 0.43755, 0.375
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+          surfaceAxis: XZ
+        - label: rail
+          min: -0.28125, 0.37505, 0.5
+          max: -0.1875, 0.43755, 0.75
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint9a8c3a7e50f114514d54
+          surfaceAxis: XZ
+        - label: rail
+          min: 0.1875, 0.37505, 0.5
+          max: 0.28125, 0.43755, 0.75
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint617da446e2b9a0d68d8f
+          surfaceAxis: XZ
+        - label: rung
+          min: -0.1875, 0.359425, 0.53125
+          max: 0.1875, 0.43755, 0.625
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+          surfaceAxis: XZ
+        - label: rail
+          min: -0.28125, 0.37505, 0.75
+          max: -0.1875, 0.43755, 1
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint9a8c3a7e50f114514d54
+          surfaceAxis: XZ
+        - label: rail
+          min: 0.1875, 0.37505, 0.75
+          max: 0.28125, 0.43755, 1
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint617da446e2b9a0d68d8f
+          surfaceAxis: XZ
+        - label: rung
+          min: -0.1875, 0.359425, 0.78125
+          max: 0.1875, 0.43755, 0.875
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+          surfaceAxis: XZ
+        - label: rail
+          min: -0.28125, 0.37505, 1
+          max: -0.1875, 0.43755, 1.25
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint9a8c3a7e50f114514d54
+          surfaceAxis: XZ
+        - label: rail
+          min: 0.1875, 0.37505, 1
+          max: 0.28125, 0.43755, 1.25
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint617da446e2b9a0d68d8f
+          surfaceAxis: XZ
+        - label: rung
+          min: -0.1875, 0.359425, 1.03125
+          max: 0.1875, 0.43755, 1.125
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+          surfaceAxis: XZ
+        - label: rail
+          min: -0.28125, 0.37505, 1.25
+          max: -0.1875, 0.43755, 1.5
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint9a8c3a7e50f114514d54
+          surfaceAxis: XZ
+        - label: rail
+          min: 0.1875, 0.37505, 1.25
+          max: 0.28125, 0.43755, 1.5
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint617da446e2b9a0d68d8f
+          surfaceAxis: XZ
+        - label: rung
+          min: -0.1875, 0.359425, 1.28125
+          max: 0.1875, 0.43755, 1.375
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+          surfaceAxis: XZ
+        - label: rail
+          min: -0.28125, 0.37505, 1.5
+          max: -0.1875, 0.43755, 1.75
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint9a8c3a7e50f114514d54
+          surfaceAxis: XZ
+        - label: rail
+          min: 0.1875, 0.37505, 1.5
+          max: 0.28125, 0.43755, 1.75
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint617da446e2b9a0d68d8f
+          surfaceAxis: XZ
+        - label: rung
+          min: -0.1875, 0.359425, 1.53125
+          max: 0.1875, 0.43755, 1.625
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+          surfaceAxis: XZ
+        - label: rail
+          min: -0.28125, 0.37505, 1.75
+          max: -0.1875, 0.43755, 2
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint9a8c3a7e50f114514d54
+          surfaceAxis: XZ
+        - label: rail
+          min: 0.1875, 0.37505, 1.75
+          max: 0.28125, 0.43755, 2
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint617da446e2b9a0d68d8f
+          surfaceAxis: XZ
+        - label: rung
+          min: -0.1875, 0.359425, 1.78125
+          max: 0.1875, 0.43755, 1.875
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+          surfaceAxis: XZ
+        - label: rail
+          min: -0.28125, 0.37505, 2
+          max: -0.1875, 0.43755, 2.25
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint9a8c3a7e50f114514d54
+          surfaceAxis: XZ
+        - label: rail
+          min: 0.1875, 0.37505, 2
+          max: 0.28125, 0.43755, 2.25
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint617da446e2b9a0d68d8f
+          surfaceAxis: XZ
+        - label: rung
+          min: -0.1875, 0.359425, 2.03125
+          max: 0.1875, 0.43755, 2.125
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+          surfaceAxis: XZ
+        - label: rail
+          min: -0.28125, 0.37505, 2.25
+          max: -0.1875, 0.43755, 2.5
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint9a8c3a7e50f114514d54
+          surfaceAxis: XZ
+        - label: rail
+          min: 0.1875, 0.37505, 2.25
+          max: 0.28125, 0.43755, 2.5
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint617da446e2b9a0d68d8f
+          surfaceAxis: XZ
+        - label: rung
+          min: -0.1875, 0.359425, 2.28125
+          max: 0.1875, 0.43755, 2.375
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+          surfaceAxis: XZ
+        - label: rail
+          min: -0.28125, 0.37505, 2.5
+          max: -0.1875, 0.43755, 2.75
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint9a8c3a7e50f114514d54
+          surfaceAxis: XZ
+        - label: rail
+          min: 0.1875, 0.37505, 2.5
+          max: 0.28125, 0.43755, 2.75
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint617da446e2b9a0d68d8f
+          surfaceAxis: XZ
+        - label: rung
+          min: -0.1875, 0.359425, 2.53125
+          max: 0.1875, 0.43755, 2.625
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+          surfaceAxis: XZ
+        - label: rail
+          min: -0.28125, 0.37505, 2.75
+          max: -0.1875, 0.43755, 2.95
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint9a8c3a7e50f114514d54
+          surfaceAxis: XZ
+        - label: rail
+          min: 0.1875, 0.37505, 2.75
+          max: 0.28125, 0.43755, 2.95
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint617da446e2b9a0d68d8f
+          surfaceAxis: XZ
+        - label: rung
+          min: -0.1875, 0.359425, 2.78125
+          max: 0.1875, 0.43755, 2.875
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+          surfaceAxis: XZ
+      delays:
+      - 1
+  description: Original rail and rung paint on an open ladder. The rung spacing, shaft footprint and continuation
+    depth are inferred.
+  sourcePinnedFacing: true
+  ceilingOpening:
+    min: -0.28125, 0.093800
+    max: 0.28125, 0.437550
+- type: cmu3DModel
+  id: CMU3DArchCMUHunterShipPlacedCMUYautjaStructureYautjaMachinesLadder10SouthOffset0x2
+  label: CMUHunterShipPlacedCMUYautjaStructureYautjaMachinesLadder10SouthOffset0x2
+  status: draft
+  referencePrototype: CMUHunterShipPlacedCMUYautjaStructureYautjaMachinesLadder10SouthOffset0x2
+  sourcePrototypes:
+  - CMUHunterShipPlacedCMUYautjaStructureYautjaMachinesLadder10SouthOffset0x2
+  referenceRsi: CMU14/Yautja/Structures/yautja_machines.rsi
+  referenceState: ladder10
+  sourceDirections: 1
+  referenceDirection: 0
+  sourceSpriteOffset: 0,0.0625
+  parts:
+  - label: rail
+    min: -0.28125, -0.09375, 0
+    max: -0.1875, -0.03125, 0.25
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint9a8c3a7e50f114514d54
+    surfaceAxis: XZ
+  - label: rail
+    min: 0.1875, -0.09375, 0
+    max: 0.28125, -0.03125, 0.25
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint617da446e2b9a0d68d8f
+    surfaceAxis: XZ
+  - label: rung
+    min: -0.1875, -0.109375, 0.03125
+    max: 0.1875, -0.03125, 0.125
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+    surfaceAxis: XZ
+  - label: rail
+    min: -0.28125, -0.09375, 0.25
+    max: -0.1875, -0.03125, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint9a8c3a7e50f114514d54
+    surfaceAxis: XZ
+  - label: rail
+    min: 0.1875, -0.09375, 0.25
+    max: 0.28125, -0.03125, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint617da446e2b9a0d68d8f
+    surfaceAxis: XZ
+  - label: rung
+    min: -0.1875, -0.109375, 0.28125
+    max: 0.1875, -0.03125, 0.375
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+    surfaceAxis: XZ
+  - label: rail
+    min: -0.28125, -0.09375, 0.5
+    max: -0.1875, -0.03125, 0.75
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint9a8c3a7e50f114514d54
+    surfaceAxis: XZ
+  - label: rail
+    min: 0.1875, -0.09375, 0.5
+    max: 0.28125, -0.03125, 0.75
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint617da446e2b9a0d68d8f
+    surfaceAxis: XZ
+  - label: rung
+    min: -0.1875, -0.109375, 0.53125
+    max: 0.1875, -0.03125, 0.625
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+    surfaceAxis: XZ
+  - label: rail
+    min: -0.28125, -0.09375, 0.75
+    max: -0.1875, -0.03125, 1
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint9a8c3a7e50f114514d54
+    surfaceAxis: XZ
+  - label: rail
+    min: 0.1875, -0.09375, 0.75
+    max: 0.28125, -0.03125, 1
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint617da446e2b9a0d68d8f
+    surfaceAxis: XZ
+  - label: rung
+    min: -0.1875, -0.109375, 0.78125
+    max: 0.1875, -0.03125, 0.875
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+    surfaceAxis: XZ
+  - label: rail
+    min: -0.28125, -0.09375, 1
+    max: -0.1875, -0.03125, 1.25
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint9a8c3a7e50f114514d54
+    surfaceAxis: XZ
+  - label: rail
+    min: 0.1875, -0.09375, 1
+    max: 0.28125, -0.03125, 1.25
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint617da446e2b9a0d68d8f
+    surfaceAxis: XZ
+  - label: rung
+    min: -0.1875, -0.109375, 1.03125
+    max: 0.1875, -0.03125, 1.125
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+    surfaceAxis: XZ
+  - label: rail
+    min: -0.28125, -0.09375, 1.25
+    max: -0.1875, -0.03125, 1.5
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint9a8c3a7e50f114514d54
+    surfaceAxis: XZ
+  - label: rail
+    min: 0.1875, -0.09375, 1.25
+    max: 0.28125, -0.03125, 1.5
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint617da446e2b9a0d68d8f
+    surfaceAxis: XZ
+  - label: rung
+    min: -0.1875, -0.109375, 1.28125
+    max: 0.1875, -0.03125, 1.375
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+    surfaceAxis: XZ
+  - label: rail
+    min: -0.28125, -0.09375, 1.5
+    max: -0.1875, -0.03125, 1.75
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint9a8c3a7e50f114514d54
+    surfaceAxis: XZ
+  - label: rail
+    min: 0.1875, -0.09375, 1.5
+    max: 0.28125, -0.03125, 1.75
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint617da446e2b9a0d68d8f
+    surfaceAxis: XZ
+  - label: rung
+    min: -0.1875, -0.109375, 1.53125
+    max: 0.1875, -0.03125, 1.625
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+    surfaceAxis: XZ
+  - label: rail
+    min: -0.28125, -0.09375, 1.75
+    max: -0.1875, -0.03125, 2
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint9a8c3a7e50f114514d54
+    surfaceAxis: XZ
+  - label: rail
+    min: 0.1875, -0.09375, 1.75
+    max: 0.28125, -0.03125, 2
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint617da446e2b9a0d68d8f
+    surfaceAxis: XZ
+  - label: rung
+    min: -0.1875, -0.109375, 1.78125
+    max: 0.1875, -0.03125, 1.875
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+    surfaceAxis: XZ
+  - label: rail
+    min: -0.28125, -0.09375, 2
+    max: -0.1875, -0.03125, 2.25
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint9a8c3a7e50f114514d54
+    surfaceAxis: XZ
+  - label: rail
+    min: 0.1875, -0.09375, 2
+    max: 0.28125, -0.03125, 2.25
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint617da446e2b9a0d68d8f
+    surfaceAxis: XZ
+  - label: rung
+    min: -0.1875, -0.109375, 2.03125
+    max: 0.1875, -0.03125, 2.125
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+    surfaceAxis: XZ
+  - label: rail
+    min: -0.28125, -0.09375, 2.25
+    max: -0.1875, -0.03125, 2.5
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint9a8c3a7e50f114514d54
+    surfaceAxis: XZ
+  - label: rail
+    min: 0.1875, -0.09375, 2.25
+    max: 0.28125, -0.03125, 2.5
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint617da446e2b9a0d68d8f
+    surfaceAxis: XZ
+  - label: rung
+    min: -0.1875, -0.109375, 2.28125
+    max: 0.1875, -0.03125, 2.375
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+    surfaceAxis: XZ
+  - label: rail
+    min: -0.28125, -0.09375, 2.5
+    max: -0.1875, -0.03125, 2.75
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint9a8c3a7e50f114514d54
+    surfaceAxis: XZ
+  - label: rail
+    min: 0.1875, -0.09375, 2.5
+    max: 0.28125, -0.03125, 2.75
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint617da446e2b9a0d68d8f
+    surfaceAxis: XZ
+  - label: rung
+    min: -0.1875, -0.109375, 2.53125
+    max: 0.1875, -0.03125, 2.625
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+    surfaceAxis: XZ
+  - label: rail
+    min: -0.28125, -0.09375, 2.75
+    max: -0.1875, -0.03125, 2.95
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint9a8c3a7e50f114514d54
+    surfaceAxis: XZ
+  - label: rail
+    min: 0.1875, -0.09375, 2.75
+    max: 0.28125, -0.03125, 2.95
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint617da446e2b9a0d68d8f
+    surfaceAxis: XZ
+  - label: rung
+    min: -0.1875, -0.109375, 2.78125
+    max: 0.1875, -0.03125, 2.875
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+    surfaceAxis: XZ
+  spriteStates:
+    ladder10:
+      frames:
+      - parts:
+        - label: rail
+          min: -0.28125, -0.09375, 0
+          max: -0.1875, -0.03125, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint9a8c3a7e50f114514d54
+          surfaceAxis: XZ
+        - label: rail
+          min: 0.1875, -0.09375, 0
+          max: 0.28125, -0.03125, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint617da446e2b9a0d68d8f
+          surfaceAxis: XZ
+        - label: rung
+          min: -0.1875, -0.109375, 0.03125
+          max: 0.1875, -0.03125, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+          surfaceAxis: XZ
+        - label: rail
+          min: -0.28125, -0.09375, 0.25
+          max: -0.1875, -0.03125, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint9a8c3a7e50f114514d54
+          surfaceAxis: XZ
+        - label: rail
+          min: 0.1875, -0.09375, 0.25
+          max: 0.28125, -0.03125, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint617da446e2b9a0d68d8f
+          surfaceAxis: XZ
+        - label: rung
+          min: -0.1875, -0.109375, 0.28125
+          max: 0.1875, -0.03125, 0.375
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+          surfaceAxis: XZ
+        - label: rail
+          min: -0.28125, -0.09375, 0.5
+          max: -0.1875, -0.03125, 0.75
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint9a8c3a7e50f114514d54
+          surfaceAxis: XZ
+        - label: rail
+          min: 0.1875, -0.09375, 0.5
+          max: 0.28125, -0.03125, 0.75
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint617da446e2b9a0d68d8f
+          surfaceAxis: XZ
+        - label: rung
+          min: -0.1875, -0.109375, 0.53125
+          max: 0.1875, -0.03125, 0.625
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+          surfaceAxis: XZ
+        - label: rail
+          min: -0.28125, -0.09375, 0.75
+          max: -0.1875, -0.03125, 1
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint9a8c3a7e50f114514d54
+          surfaceAxis: XZ
+        - label: rail
+          min: 0.1875, -0.09375, 0.75
+          max: 0.28125, -0.03125, 1
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint617da446e2b9a0d68d8f
+          surfaceAxis: XZ
+        - label: rung
+          min: -0.1875, -0.109375, 0.78125
+          max: 0.1875, -0.03125, 0.875
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+          surfaceAxis: XZ
+        - label: rail
+          min: -0.28125, -0.09375, 1
+          max: -0.1875, -0.03125, 1.25
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint9a8c3a7e50f114514d54
+          surfaceAxis: XZ
+        - label: rail
+          min: 0.1875, -0.09375, 1
+          max: 0.28125, -0.03125, 1.25
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint617da446e2b9a0d68d8f
+          surfaceAxis: XZ
+        - label: rung
+          min: -0.1875, -0.109375, 1.03125
+          max: 0.1875, -0.03125, 1.125
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+          surfaceAxis: XZ
+        - label: rail
+          min: -0.28125, -0.09375, 1.25
+          max: -0.1875, -0.03125, 1.5
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint9a8c3a7e50f114514d54
+          surfaceAxis: XZ
+        - label: rail
+          min: 0.1875, -0.09375, 1.25
+          max: 0.28125, -0.03125, 1.5
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint617da446e2b9a0d68d8f
+          surfaceAxis: XZ
+        - label: rung
+          min: -0.1875, -0.109375, 1.28125
+          max: 0.1875, -0.03125, 1.375
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+          surfaceAxis: XZ
+        - label: rail
+          min: -0.28125, -0.09375, 1.5
+          max: -0.1875, -0.03125, 1.75
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint9a8c3a7e50f114514d54
+          surfaceAxis: XZ
+        - label: rail
+          min: 0.1875, -0.09375, 1.5
+          max: 0.28125, -0.03125, 1.75
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint617da446e2b9a0d68d8f
+          surfaceAxis: XZ
+        - label: rung
+          min: -0.1875, -0.109375, 1.53125
+          max: 0.1875, -0.03125, 1.625
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+          surfaceAxis: XZ
+        - label: rail
+          min: -0.28125, -0.09375, 1.75
+          max: -0.1875, -0.03125, 2
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint9a8c3a7e50f114514d54
+          surfaceAxis: XZ
+        - label: rail
+          min: 0.1875, -0.09375, 1.75
+          max: 0.28125, -0.03125, 2
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint617da446e2b9a0d68d8f
+          surfaceAxis: XZ
+        - label: rung
+          min: -0.1875, -0.109375, 1.78125
+          max: 0.1875, -0.03125, 1.875
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+          surfaceAxis: XZ
+        - label: rail
+          min: -0.28125, -0.09375, 2
+          max: -0.1875, -0.03125, 2.25
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint9a8c3a7e50f114514d54
+          surfaceAxis: XZ
+        - label: rail
+          min: 0.1875, -0.09375, 2
+          max: 0.28125, -0.03125, 2.25
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint617da446e2b9a0d68d8f
+          surfaceAxis: XZ
+        - label: rung
+          min: -0.1875, -0.109375, 2.03125
+          max: 0.1875, -0.03125, 2.125
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+          surfaceAxis: XZ
+        - label: rail
+          min: -0.28125, -0.09375, 2.25
+          max: -0.1875, -0.03125, 2.5
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint9a8c3a7e50f114514d54
+          surfaceAxis: XZ
+        - label: rail
+          min: 0.1875, -0.09375, 2.25
+          max: 0.28125, -0.03125, 2.5
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint617da446e2b9a0d68d8f
+          surfaceAxis: XZ
+        - label: rung
+          min: -0.1875, -0.109375, 2.28125
+          max: 0.1875, -0.03125, 2.375
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+          surfaceAxis: XZ
+        - label: rail
+          min: -0.28125, -0.09375, 2.5
+          max: -0.1875, -0.03125, 2.75
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint9a8c3a7e50f114514d54
+          surfaceAxis: XZ
+        - label: rail
+          min: 0.1875, -0.09375, 2.5
+          max: 0.28125, -0.03125, 2.75
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint617da446e2b9a0d68d8f
+          surfaceAxis: XZ
+        - label: rung
+          min: -0.1875, -0.109375, 2.53125
+          max: 0.1875, -0.03125, 2.625
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+          surfaceAxis: XZ
+        - label: rail
+          min: -0.28125, -0.09375, 2.75
+          max: -0.1875, -0.03125, 2.95
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint9a8c3a7e50f114514d54
+          surfaceAxis: XZ
+        - label: rail
+          min: 0.1875, -0.09375, 2.75
+          max: 0.28125, -0.03125, 2.95
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint617da446e2b9a0d68d8f
+          surfaceAxis: XZ
+        - label: rung
+          min: -0.1875, -0.109375, 2.78125
+          max: 0.1875, -0.03125, 2.875
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+          surfaceAxis: XZ
+      delays:
+      - 1
+  description: Original rail and rung paint on an open ladder. The rung spacing, shaft footprint and continuation
+    depth are inferred.
+  sourcePinnedFacing: true
+  ceilingOpening:
+    min: -0.28125, -0.375000
+    max: 0.28125, -0.031250
+- type: cmu3DModel
+  id: CMU3DArchCMUHunterShipPlacedCMUYautjaStructureYautjaMachinesLadder11SouthOffset0x17
+  label: CMUHunterShipPlacedCMUYautjaStructureYautjaMachinesLadder11SouthOffset0x17
+  status: draft
+  referencePrototype: CMUHunterShipPlacedCMUYautjaStructureYautjaMachinesLadder11SouthOffset0x17
+  sourcePrototypes:
+  - CMUHunterShipPlacedCMUYautjaStructureYautjaMachinesLadder11SouthOffset0x17
+  referenceRsi: CMU14/Yautja/Structures/yautja_machines.rsi
+  referenceState: ladder11
+  sourceDirections: 1
+  referenceDirection: 0
+  sourceSpriteOffset: 0,0.5313
+  parts:
+  - label: rail
+    min: -0.28125, 0.37505, -0.8
+    max: -0.1875, 0.43755, -0.55
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint0897d6cfb9ef101265a4
+    surfaceAxis: XZ
+  - label: rail
+    min: 0.1875, 0.37505, -0.8
+    max: 0.28125, 0.43755, -0.55
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint956ee7a56b6a76a7e4b3
+    surfaceAxis: XZ
+  - label: rung
+    min: -0.1875, 0.359425, -0.76875
+    max: 0.1875, 0.43755, -0.675
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+    surfaceAxis: XZ
+  - label: rail
+    min: -0.28125, 0.37505, -0.55
+    max: -0.1875, 0.43755, -0.3
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint0897d6cfb9ef101265a4
+    surfaceAxis: XZ
+  - label: rail
+    min: 0.1875, 0.37505, -0.55
+    max: 0.28125, 0.43755, -0.3
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint956ee7a56b6a76a7e4b3
+    surfaceAxis: XZ
+  - label: rung
+    min: -0.1875, 0.359425, -0.51875
+    max: 0.1875, 0.43755, -0.425
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+    surfaceAxis: XZ
+  - label: rail
+    min: -0.28125, 0.37505, -0.3
+    max: -0.1875, 0.43755, -0.05
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint0897d6cfb9ef101265a4
+    surfaceAxis: XZ
+  - label: rail
+    min: 0.1875, 0.37505, -0.3
+    max: 0.28125, 0.43755, -0.05
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint956ee7a56b6a76a7e4b3
+    surfaceAxis: XZ
+  - label: rung
+    min: -0.1875, 0.359425, -0.26875
+    max: 0.1875, 0.43755, -0.175
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+    surfaceAxis: XZ
+  - label: rail
+    min: -0.28125, 0.37505, -0.05
+    max: -0.1875, 0.43755, 0.2
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint0897d6cfb9ef101265a4
+    surfaceAxis: XZ
+  - label: rail
+    min: 0.1875, 0.37505, -0.05
+    max: 0.28125, 0.43755, 0.2
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint956ee7a56b6a76a7e4b3
+    surfaceAxis: XZ
+  - label: rung
+    min: -0.1875, 0.359425, -0.01875
+    max: 0.1875, 0.43755, 0.075
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+    surfaceAxis: XZ
+  - label: rail
+    min: -0.28125, 0.37505, 0.2
+    max: -0.1875, 0.43755, 0.45
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint0897d6cfb9ef101265a4
+    surfaceAxis: XZ
+  - label: rail
+    min: 0.1875, 0.37505, 0.2
+    max: 0.28125, 0.43755, 0.45
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint956ee7a56b6a76a7e4b3
+    surfaceAxis: XZ
+  - label: rung
+    min: -0.1875, 0.359425, 0.23125
+    max: 0.1875, 0.43755, 0.325
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+    surfaceAxis: XZ
+  - label: rail
+    min: -0.28125, 0.37505, 0.45
+    max: -0.1875, 0.43755, 0.7
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint0897d6cfb9ef101265a4
+    surfaceAxis: XZ
+  - label: rail
+    min: 0.1875, 0.37505, 0.45
+    max: 0.28125, 0.43755, 0.7
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint956ee7a56b6a76a7e4b3
+    surfaceAxis: XZ
+  - label: rung
+    min: -0.1875, 0.359425, 0.48125
+    max: 0.1875, 0.43755, 0.575
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+    surfaceAxis: XZ
+  - label: rail
+    min: -0.28125, 0.37505, 0.7
+    max: -0.1875, 0.43755, 0.95
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint0897d6cfb9ef101265a4
+    surfaceAxis: XZ
+  - label: rail
+    min: 0.1875, 0.37505, 0.7
+    max: 0.28125, 0.43755, 0.95
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint956ee7a56b6a76a7e4b3
+    surfaceAxis: XZ
+  - label: rung
+    min: -0.1875, 0.359425, 0.73125
+    max: 0.1875, 0.43755, 0.825
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+    surfaceAxis: XZ
+  - label: rail
+    min: -0.28125, 0.37505, 0.95
+    max: -0.1875, 0.43755, 1.2
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint0897d6cfb9ef101265a4
+    surfaceAxis: XZ
+  - label: rail
+    min: 0.1875, 0.37505, 0.95
+    max: 0.28125, 0.43755, 1.2
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint956ee7a56b6a76a7e4b3
+    surfaceAxis: XZ
+  - label: rung
+    min: -0.1875, 0.359425, 0.98125
+    max: 0.1875, 0.43755, 1.075
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+    surfaceAxis: XZ
+  - label: rail
+    min: -0.28125, 0.37505, 1.2
+    max: -0.1875, 0.43755, 1.45
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint0897d6cfb9ef101265a4
+    surfaceAxis: XZ
+  - label: rail
+    min: 0.1875, 0.37505, 1.2
+    max: 0.28125, 0.43755, 1.45
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint956ee7a56b6a76a7e4b3
+    surfaceAxis: XZ
+  - label: rung
+    min: -0.1875, 0.359425, 1.23125
+    max: 0.1875, 0.43755, 1.325
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+    surfaceAxis: XZ
+  - label: rail
+    min: -0.28125, 0.37505, 1.45
+    max: -0.1875, 0.43755, 1.7
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint0897d6cfb9ef101265a4
+    surfaceAxis: XZ
+  - label: rail
+    min: 0.1875, 0.37505, 1.45
+    max: 0.28125, 0.43755, 1.7
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint956ee7a56b6a76a7e4b3
+    surfaceAxis: XZ
+  - label: rung
+    min: -0.1875, 0.359425, 1.48125
+    max: 0.1875, 0.43755, 1.575
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+    surfaceAxis: XZ
+  - label: rail
+    min: -0.28125, 0.37505, 1.7
+    max: -0.1875, 0.43755, 1.95
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint0897d6cfb9ef101265a4
+    surfaceAxis: XZ
+  - label: rail
+    min: 0.1875, 0.37505, 1.7
+    max: 0.28125, 0.43755, 1.95
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint956ee7a56b6a76a7e4b3
+    surfaceAxis: XZ
+  - label: rung
+    min: -0.1875, 0.359425, 1.73125
+    max: 0.1875, 0.43755, 1.825
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+    surfaceAxis: XZ
+  - label: rail
+    min: -0.28125, 0.37505, 1.95
+    max: -0.1875, 0.43755, 2.2
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint0897d6cfb9ef101265a4
+    surfaceAxis: XZ
+  - label: rail
+    min: 0.1875, 0.37505, 1.95
+    max: 0.28125, 0.43755, 2.2
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint956ee7a56b6a76a7e4b3
+    surfaceAxis: XZ
+  - label: rung
+    min: -0.1875, 0.359425, 1.98125
+    max: 0.1875, 0.43755, 2.075
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+    surfaceAxis: XZ
+  - label: rail
+    min: -0.28125, 0.37505, 2.2
+    max: -0.1875, 0.43755, 2.45
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint0897d6cfb9ef101265a4
+    surfaceAxis: XZ
+  - label: rail
+    min: 0.1875, 0.37505, 2.2
+    max: 0.28125, 0.43755, 2.45
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint956ee7a56b6a76a7e4b3
+    surfaceAxis: XZ
+  - label: rung
+    min: -0.1875, 0.359425, 2.23125
+    max: 0.1875, 0.43755, 2.325
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+    surfaceAxis: XZ
+  - label: rail
+    min: -0.28125, 0.37505, 2.45
+    max: -0.1875, 0.43755, 2.7
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint0897d6cfb9ef101265a4
+    surfaceAxis: XZ
+  - label: rail
+    min: 0.1875, 0.37505, 2.45
+    max: 0.28125, 0.43755, 2.7
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint956ee7a56b6a76a7e4b3
+    surfaceAxis: XZ
+  - label: rung
+    min: -0.1875, 0.359425, 2.48125
+    max: 0.1875, 0.43755, 2.575
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+    surfaceAxis: XZ
+  - label: rail
+    min: -0.28125, 0.37505, 2.7
+    max: -0.1875, 0.43755, 2.95
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint0897d6cfb9ef101265a4
+    surfaceAxis: XZ
+  - label: rail
+    min: 0.1875, 0.37505, 2.7
+    max: 0.28125, 0.43755, 2.95
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint956ee7a56b6a76a7e4b3
+    surfaceAxis: XZ
+  - label: rung
+    min: -0.1875, 0.359425, 2.73125
+    max: 0.1875, 0.43755, 2.825
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+    surfaceAxis: XZ
+  - label: shaft edging
+    min: -0.4375, 0.06255, 0.002
+    max: -0.28125, 0.4688, 0.047
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint9c829f989dd53d84ffce
+    surfaceAxis: XY
+  - label: shaft edging
+    min: 0.28125, 0.06255, 0.002
+    max: 0.4375, 0.4688, 0.047
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaintfa6c4b4a42bd07b0941b
+    surfaceAxis: XY
+  - label: front shaft lip
+    min: -0.28125, 0.06255, 0.002
+    max: 0.28125, 0.0938, 0.047
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint06634dbdbc7a821cee4c
+    surfaceAxis: XY
+  spriteStates:
+    ladder11:
+      frames:
+      - parts:
+        - label: rail
+          min: -0.28125, 0.37505, -0.8
+          max: -0.1875, 0.43755, -0.55
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint0897d6cfb9ef101265a4
+          surfaceAxis: XZ
+        - label: rail
+          min: 0.1875, 0.37505, -0.8
+          max: 0.28125, 0.43755, -0.55
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint956ee7a56b6a76a7e4b3
+          surfaceAxis: XZ
+        - label: rung
+          min: -0.1875, 0.359425, -0.76875
+          max: 0.1875, 0.43755, -0.675
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+          surfaceAxis: XZ
+        - label: rail
+          min: -0.28125, 0.37505, -0.55
+          max: -0.1875, 0.43755, -0.3
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint0897d6cfb9ef101265a4
+          surfaceAxis: XZ
+        - label: rail
+          min: 0.1875, 0.37505, -0.55
+          max: 0.28125, 0.43755, -0.3
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint956ee7a56b6a76a7e4b3
+          surfaceAxis: XZ
+        - label: rung
+          min: -0.1875, 0.359425, -0.51875
+          max: 0.1875, 0.43755, -0.425
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+          surfaceAxis: XZ
+        - label: rail
+          min: -0.28125, 0.37505, -0.3
+          max: -0.1875, 0.43755, -0.05
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint0897d6cfb9ef101265a4
+          surfaceAxis: XZ
+        - label: rail
+          min: 0.1875, 0.37505, -0.3
+          max: 0.28125, 0.43755, -0.05
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint956ee7a56b6a76a7e4b3
+          surfaceAxis: XZ
+        - label: rung
+          min: -0.1875, 0.359425, -0.26875
+          max: 0.1875, 0.43755, -0.175
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+          surfaceAxis: XZ
+        - label: rail
+          min: -0.28125, 0.37505, -0.05
+          max: -0.1875, 0.43755, 0.2
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint0897d6cfb9ef101265a4
+          surfaceAxis: XZ
+        - label: rail
+          min: 0.1875, 0.37505, -0.05
+          max: 0.28125, 0.43755, 0.2
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint956ee7a56b6a76a7e4b3
+          surfaceAxis: XZ
+        - label: rung
+          min: -0.1875, 0.359425, -0.01875
+          max: 0.1875, 0.43755, 0.075
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+          surfaceAxis: XZ
+        - label: rail
+          min: -0.28125, 0.37505, 0.2
+          max: -0.1875, 0.43755, 0.45
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint0897d6cfb9ef101265a4
+          surfaceAxis: XZ
+        - label: rail
+          min: 0.1875, 0.37505, 0.2
+          max: 0.28125, 0.43755, 0.45
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint956ee7a56b6a76a7e4b3
+          surfaceAxis: XZ
+        - label: rung
+          min: -0.1875, 0.359425, 0.23125
+          max: 0.1875, 0.43755, 0.325
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+          surfaceAxis: XZ
+        - label: rail
+          min: -0.28125, 0.37505, 0.45
+          max: -0.1875, 0.43755, 0.7
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint0897d6cfb9ef101265a4
+          surfaceAxis: XZ
+        - label: rail
+          min: 0.1875, 0.37505, 0.45
+          max: 0.28125, 0.43755, 0.7
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint956ee7a56b6a76a7e4b3
+          surfaceAxis: XZ
+        - label: rung
+          min: -0.1875, 0.359425, 0.48125
+          max: 0.1875, 0.43755, 0.575
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+          surfaceAxis: XZ
+        - label: rail
+          min: -0.28125, 0.37505, 0.7
+          max: -0.1875, 0.43755, 0.95
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint0897d6cfb9ef101265a4
+          surfaceAxis: XZ
+        - label: rail
+          min: 0.1875, 0.37505, 0.7
+          max: 0.28125, 0.43755, 0.95
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint956ee7a56b6a76a7e4b3
+          surfaceAxis: XZ
+        - label: rung
+          min: -0.1875, 0.359425, 0.73125
+          max: 0.1875, 0.43755, 0.825
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+          surfaceAxis: XZ
+        - label: rail
+          min: -0.28125, 0.37505, 0.95
+          max: -0.1875, 0.43755, 1.2
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint0897d6cfb9ef101265a4
+          surfaceAxis: XZ
+        - label: rail
+          min: 0.1875, 0.37505, 0.95
+          max: 0.28125, 0.43755, 1.2
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint956ee7a56b6a76a7e4b3
+          surfaceAxis: XZ
+        - label: rung
+          min: -0.1875, 0.359425, 0.98125
+          max: 0.1875, 0.43755, 1.075
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+          surfaceAxis: XZ
+        - label: rail
+          min: -0.28125, 0.37505, 1.2
+          max: -0.1875, 0.43755, 1.45
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint0897d6cfb9ef101265a4
+          surfaceAxis: XZ
+        - label: rail
+          min: 0.1875, 0.37505, 1.2
+          max: 0.28125, 0.43755, 1.45
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint956ee7a56b6a76a7e4b3
+          surfaceAxis: XZ
+        - label: rung
+          min: -0.1875, 0.359425, 1.23125
+          max: 0.1875, 0.43755, 1.325
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+          surfaceAxis: XZ
+        - label: rail
+          min: -0.28125, 0.37505, 1.45
+          max: -0.1875, 0.43755, 1.7
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint0897d6cfb9ef101265a4
+          surfaceAxis: XZ
+        - label: rail
+          min: 0.1875, 0.37505, 1.45
+          max: 0.28125, 0.43755, 1.7
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint956ee7a56b6a76a7e4b3
+          surfaceAxis: XZ
+        - label: rung
+          min: -0.1875, 0.359425, 1.48125
+          max: 0.1875, 0.43755, 1.575
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+          surfaceAxis: XZ
+        - label: rail
+          min: -0.28125, 0.37505, 1.7
+          max: -0.1875, 0.43755, 1.95
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint0897d6cfb9ef101265a4
+          surfaceAxis: XZ
+        - label: rail
+          min: 0.1875, 0.37505, 1.7
+          max: 0.28125, 0.43755, 1.95
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint956ee7a56b6a76a7e4b3
+          surfaceAxis: XZ
+        - label: rung
+          min: -0.1875, 0.359425, 1.73125
+          max: 0.1875, 0.43755, 1.825
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+          surfaceAxis: XZ
+        - label: rail
+          min: -0.28125, 0.37505, 1.95
+          max: -0.1875, 0.43755, 2.2
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint0897d6cfb9ef101265a4
+          surfaceAxis: XZ
+        - label: rail
+          min: 0.1875, 0.37505, 1.95
+          max: 0.28125, 0.43755, 2.2
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint956ee7a56b6a76a7e4b3
+          surfaceAxis: XZ
+        - label: rung
+          min: -0.1875, 0.359425, 1.98125
+          max: 0.1875, 0.43755, 2.075
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+          surfaceAxis: XZ
+        - label: rail
+          min: -0.28125, 0.37505, 2.2
+          max: -0.1875, 0.43755, 2.45
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint0897d6cfb9ef101265a4
+          surfaceAxis: XZ
+        - label: rail
+          min: 0.1875, 0.37505, 2.2
+          max: 0.28125, 0.43755, 2.45
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint956ee7a56b6a76a7e4b3
+          surfaceAxis: XZ
+        - label: rung
+          min: -0.1875, 0.359425, 2.23125
+          max: 0.1875, 0.43755, 2.325
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+          surfaceAxis: XZ
+        - label: rail
+          min: -0.28125, 0.37505, 2.45
+          max: -0.1875, 0.43755, 2.7
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint0897d6cfb9ef101265a4
+          surfaceAxis: XZ
+        - label: rail
+          min: 0.1875, 0.37505, 2.45
+          max: 0.28125, 0.43755, 2.7
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint956ee7a56b6a76a7e4b3
+          surfaceAxis: XZ
+        - label: rung
+          min: -0.1875, 0.359425, 2.48125
+          max: 0.1875, 0.43755, 2.575
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+          surfaceAxis: XZ
+        - label: rail
+          min: -0.28125, 0.37505, 2.7
+          max: -0.1875, 0.43755, 2.95
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint0897d6cfb9ef101265a4
+          surfaceAxis: XZ
+        - label: rail
+          min: 0.1875, 0.37505, 2.7
+          max: 0.28125, 0.43755, 2.95
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint956ee7a56b6a76a7e4b3
+          surfaceAxis: XZ
+        - label: rung
+          min: -0.1875, 0.359425, 2.73125
+          max: 0.1875, 0.43755, 2.825
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+          surfaceAxis: XZ
+        - label: shaft edging
+          min: -0.4375, 0.06255, 0.002
+          max: -0.28125, 0.4688, 0.047
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint9c829f989dd53d84ffce
+          surfaceAxis: XY
+        - label: shaft edging
+          min: 0.28125, 0.06255, 0.002
+          max: 0.4375, 0.4688, 0.047
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaintfa6c4b4a42bd07b0941b
+          surfaceAxis: XY
+        - label: front shaft lip
+          min: -0.28125, 0.06255, 0.002
+          max: 0.28125, 0.0938, 0.047
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint06634dbdbc7a821cee4c
+          surfaceAxis: XY
+      delays:
+      - 1
+  description: Original rail and rung paint on an open ladder. The rung spacing, shaft footprint and continuation
+    depth are inferred.
+  sourcePinnedFacing: true
+  ceilingOpening:
+    min: -0.28125, 0.093800
+    max: 0.28125, 0.437550
+  floorOpening:
+    min: -0.28125, 0.093800
+    max: 0.28125, 0.437550
+- type: cmu3DModel
+  id: CMU3DArchCMUHunterShipPlacedCMUYautjaStructureYautjaMachinesLadder11SouthOffset0x2
+  label: CMUHunterShipPlacedCMUYautjaStructureYautjaMachinesLadder11SouthOffset0x2
+  status: draft
+  referencePrototype: CMUHunterShipPlacedCMUYautjaStructureYautjaMachinesLadder11SouthOffset0x2
+  sourcePrototypes:
+  - CMUHunterShipPlacedCMUYautjaStructureYautjaMachinesLadder11SouthOffset0x2
+  referenceRsi: CMU14/Yautja/Structures/yautja_machines.rsi
+  referenceState: ladder11
+  sourceDirections: 1
+  referenceDirection: 0
+  sourceSpriteOffset: 0,0.0625
+  parts:
+  - label: rail
+    min: -0.28125, -0.09375, -0.8
+    max: -0.1875, -0.03125, -0.55
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint0897d6cfb9ef101265a4
+    surfaceAxis: XZ
+  - label: rail
+    min: 0.1875, -0.09375, -0.8
+    max: 0.28125, -0.03125, -0.55
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint956ee7a56b6a76a7e4b3
+    surfaceAxis: XZ
+  - label: rung
+    min: -0.1875, -0.109375, -0.76875
+    max: 0.1875, -0.03125, -0.675
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+    surfaceAxis: XZ
+  - label: rail
+    min: -0.28125, -0.09375, -0.55
+    max: -0.1875, -0.03125, -0.3
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint0897d6cfb9ef101265a4
+    surfaceAxis: XZ
+  - label: rail
+    min: 0.1875, -0.09375, -0.55
+    max: 0.28125, -0.03125, -0.3
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint956ee7a56b6a76a7e4b3
+    surfaceAxis: XZ
+  - label: rung
+    min: -0.1875, -0.109375, -0.51875
+    max: 0.1875, -0.03125, -0.425
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+    surfaceAxis: XZ
+  - label: rail
+    min: -0.28125, -0.09375, -0.3
+    max: -0.1875, -0.03125, -0.05
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint0897d6cfb9ef101265a4
+    surfaceAxis: XZ
+  - label: rail
+    min: 0.1875, -0.09375, -0.3
+    max: 0.28125, -0.03125, -0.05
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint956ee7a56b6a76a7e4b3
+    surfaceAxis: XZ
+  - label: rung
+    min: -0.1875, -0.109375, -0.26875
+    max: 0.1875, -0.03125, -0.175
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+    surfaceAxis: XZ
+  - label: rail
+    min: -0.28125, -0.09375, -0.05
+    max: -0.1875, -0.03125, 0.2
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint0897d6cfb9ef101265a4
+    surfaceAxis: XZ
+  - label: rail
+    min: 0.1875, -0.09375, -0.05
+    max: 0.28125, -0.03125, 0.2
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint956ee7a56b6a76a7e4b3
+    surfaceAxis: XZ
+  - label: rung
+    min: -0.1875, -0.109375, -0.01875
+    max: 0.1875, -0.03125, 0.075
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+    surfaceAxis: XZ
+  - label: rail
+    min: -0.28125, -0.09375, 0.2
+    max: -0.1875, -0.03125, 0.45
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint0897d6cfb9ef101265a4
+    surfaceAxis: XZ
+  - label: rail
+    min: 0.1875, -0.09375, 0.2
+    max: 0.28125, -0.03125, 0.45
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint956ee7a56b6a76a7e4b3
+    surfaceAxis: XZ
+  - label: rung
+    min: -0.1875, -0.109375, 0.23125
+    max: 0.1875, -0.03125, 0.325
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+    surfaceAxis: XZ
+  - label: rail
+    min: -0.28125, -0.09375, 0.45
+    max: -0.1875, -0.03125, 0.7
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint0897d6cfb9ef101265a4
+    surfaceAxis: XZ
+  - label: rail
+    min: 0.1875, -0.09375, 0.45
+    max: 0.28125, -0.03125, 0.7
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint956ee7a56b6a76a7e4b3
+    surfaceAxis: XZ
+  - label: rung
+    min: -0.1875, -0.109375, 0.48125
+    max: 0.1875, -0.03125, 0.575
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+    surfaceAxis: XZ
+  - label: rail
+    min: -0.28125, -0.09375, 0.7
+    max: -0.1875, -0.03125, 0.95
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint0897d6cfb9ef101265a4
+    surfaceAxis: XZ
+  - label: rail
+    min: 0.1875, -0.09375, 0.7
+    max: 0.28125, -0.03125, 0.95
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint956ee7a56b6a76a7e4b3
+    surfaceAxis: XZ
+  - label: rung
+    min: -0.1875, -0.109375, 0.73125
+    max: 0.1875, -0.03125, 0.825
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+    surfaceAxis: XZ
+  - label: rail
+    min: -0.28125, -0.09375, 0.95
+    max: -0.1875, -0.03125, 1.2
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint0897d6cfb9ef101265a4
+    surfaceAxis: XZ
+  - label: rail
+    min: 0.1875, -0.09375, 0.95
+    max: 0.28125, -0.03125, 1.2
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint956ee7a56b6a76a7e4b3
+    surfaceAxis: XZ
+  - label: rung
+    min: -0.1875, -0.109375, 0.98125
+    max: 0.1875, -0.03125, 1.075
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+    surfaceAxis: XZ
+  - label: rail
+    min: -0.28125, -0.09375, 1.2
+    max: -0.1875, -0.03125, 1.45
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint0897d6cfb9ef101265a4
+    surfaceAxis: XZ
+  - label: rail
+    min: 0.1875, -0.09375, 1.2
+    max: 0.28125, -0.03125, 1.45
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint956ee7a56b6a76a7e4b3
+    surfaceAxis: XZ
+  - label: rung
+    min: -0.1875, -0.109375, 1.23125
+    max: 0.1875, -0.03125, 1.325
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+    surfaceAxis: XZ
+  - label: rail
+    min: -0.28125, -0.09375, 1.45
+    max: -0.1875, -0.03125, 1.7
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint0897d6cfb9ef101265a4
+    surfaceAxis: XZ
+  - label: rail
+    min: 0.1875, -0.09375, 1.45
+    max: 0.28125, -0.03125, 1.7
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint956ee7a56b6a76a7e4b3
+    surfaceAxis: XZ
+  - label: rung
+    min: -0.1875, -0.109375, 1.48125
+    max: 0.1875, -0.03125, 1.575
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+    surfaceAxis: XZ
+  - label: rail
+    min: -0.28125, -0.09375, 1.7
+    max: -0.1875, -0.03125, 1.95
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint0897d6cfb9ef101265a4
+    surfaceAxis: XZ
+  - label: rail
+    min: 0.1875, -0.09375, 1.7
+    max: 0.28125, -0.03125, 1.95
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint956ee7a56b6a76a7e4b3
+    surfaceAxis: XZ
+  - label: rung
+    min: -0.1875, -0.109375, 1.73125
+    max: 0.1875, -0.03125, 1.825
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+    surfaceAxis: XZ
+  - label: rail
+    min: -0.28125, -0.09375, 1.95
+    max: -0.1875, -0.03125, 2.2
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint0897d6cfb9ef101265a4
+    surfaceAxis: XZ
+  - label: rail
+    min: 0.1875, -0.09375, 1.95
+    max: 0.28125, -0.03125, 2.2
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint956ee7a56b6a76a7e4b3
+    surfaceAxis: XZ
+  - label: rung
+    min: -0.1875, -0.109375, 1.98125
+    max: 0.1875, -0.03125, 2.075
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+    surfaceAxis: XZ
+  - label: rail
+    min: -0.28125, -0.09375, 2.2
+    max: -0.1875, -0.03125, 2.45
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint0897d6cfb9ef101265a4
+    surfaceAxis: XZ
+  - label: rail
+    min: 0.1875, -0.09375, 2.2
+    max: 0.28125, -0.03125, 2.45
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint956ee7a56b6a76a7e4b3
+    surfaceAxis: XZ
+  - label: rung
+    min: -0.1875, -0.109375, 2.23125
+    max: 0.1875, -0.03125, 2.325
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+    surfaceAxis: XZ
+  - label: rail
+    min: -0.28125, -0.09375, 2.45
+    max: -0.1875, -0.03125, 2.7
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint0897d6cfb9ef101265a4
+    surfaceAxis: XZ
+  - label: rail
+    min: 0.1875, -0.09375, 2.45
+    max: 0.28125, -0.03125, 2.7
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint956ee7a56b6a76a7e4b3
+    surfaceAxis: XZ
+  - label: rung
+    min: -0.1875, -0.109375, 2.48125
+    max: 0.1875, -0.03125, 2.575
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+    surfaceAxis: XZ
+  - label: rail
+    min: -0.28125, -0.09375, 2.7
+    max: -0.1875, -0.03125, 2.95
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint0897d6cfb9ef101265a4
+    surfaceAxis: XZ
+  - label: rail
+    min: 0.1875, -0.09375, 2.7
+    max: 0.28125, -0.03125, 2.95
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint956ee7a56b6a76a7e4b3
+    surfaceAxis: XZ
+  - label: rung
+    min: -0.1875, -0.109375, 2.73125
+    max: 0.1875, -0.03125, 2.825
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+    surfaceAxis: XZ
+  - label: shaft edging
+    min: -0.4375, -0.40625, 0.002
+    max: -0.28125, 0, 0.047
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint9c829f989dd53d84ffce
+    surfaceAxis: XY
+  - label: shaft edging
+    min: 0.28125, -0.40625, 0.002
+    max: 0.4375, 0, 0.047
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaintfa6c4b4a42bd07b0941b
+    surfaceAxis: XY
+  - label: front shaft lip
+    min: -0.28125, -0.40625, 0.002
+    max: 0.28125, -0.375, 0.047
+    color: '#FFFFFF'
+    surface: CMU3DTraversalPaint06634dbdbc7a821cee4c
+    surfaceAxis: XY
+  spriteStates:
+    ladder11:
+      frames:
+      - parts:
+        - label: rail
+          min: -0.28125, -0.09375, -0.8
+          max: -0.1875, -0.03125, -0.55
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint0897d6cfb9ef101265a4
+          surfaceAxis: XZ
+        - label: rail
+          min: 0.1875, -0.09375, -0.8
+          max: 0.28125, -0.03125, -0.55
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint956ee7a56b6a76a7e4b3
+          surfaceAxis: XZ
+        - label: rung
+          min: -0.1875, -0.109375, -0.76875
+          max: 0.1875, -0.03125, -0.675
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+          surfaceAxis: XZ
+        - label: rail
+          min: -0.28125, -0.09375, -0.55
+          max: -0.1875, -0.03125, -0.3
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint0897d6cfb9ef101265a4
+          surfaceAxis: XZ
+        - label: rail
+          min: 0.1875, -0.09375, -0.55
+          max: 0.28125, -0.03125, -0.3
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint956ee7a56b6a76a7e4b3
+          surfaceAxis: XZ
+        - label: rung
+          min: -0.1875, -0.109375, -0.51875
+          max: 0.1875, -0.03125, -0.425
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+          surfaceAxis: XZ
+        - label: rail
+          min: -0.28125, -0.09375, -0.3
+          max: -0.1875, -0.03125, -0.05
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint0897d6cfb9ef101265a4
+          surfaceAxis: XZ
+        - label: rail
+          min: 0.1875, -0.09375, -0.3
+          max: 0.28125, -0.03125, -0.05
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint956ee7a56b6a76a7e4b3
+          surfaceAxis: XZ
+        - label: rung
+          min: -0.1875, -0.109375, -0.26875
+          max: 0.1875, -0.03125, -0.175
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+          surfaceAxis: XZ
+        - label: rail
+          min: -0.28125, -0.09375, -0.05
+          max: -0.1875, -0.03125, 0.2
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint0897d6cfb9ef101265a4
+          surfaceAxis: XZ
+        - label: rail
+          min: 0.1875, -0.09375, -0.05
+          max: 0.28125, -0.03125, 0.2
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint956ee7a56b6a76a7e4b3
+          surfaceAxis: XZ
+        - label: rung
+          min: -0.1875, -0.109375, -0.01875
+          max: 0.1875, -0.03125, 0.075
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+          surfaceAxis: XZ
+        - label: rail
+          min: -0.28125, -0.09375, 0.2
+          max: -0.1875, -0.03125, 0.45
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint0897d6cfb9ef101265a4
+          surfaceAxis: XZ
+        - label: rail
+          min: 0.1875, -0.09375, 0.2
+          max: 0.28125, -0.03125, 0.45
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint956ee7a56b6a76a7e4b3
+          surfaceAxis: XZ
+        - label: rung
+          min: -0.1875, -0.109375, 0.23125
+          max: 0.1875, -0.03125, 0.325
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+          surfaceAxis: XZ
+        - label: rail
+          min: -0.28125, -0.09375, 0.45
+          max: -0.1875, -0.03125, 0.7
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint0897d6cfb9ef101265a4
+          surfaceAxis: XZ
+        - label: rail
+          min: 0.1875, -0.09375, 0.45
+          max: 0.28125, -0.03125, 0.7
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint956ee7a56b6a76a7e4b3
+          surfaceAxis: XZ
+        - label: rung
+          min: -0.1875, -0.109375, 0.48125
+          max: 0.1875, -0.03125, 0.575
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+          surfaceAxis: XZ
+        - label: rail
+          min: -0.28125, -0.09375, 0.7
+          max: -0.1875, -0.03125, 0.95
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint0897d6cfb9ef101265a4
+          surfaceAxis: XZ
+        - label: rail
+          min: 0.1875, -0.09375, 0.7
+          max: 0.28125, -0.03125, 0.95
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint956ee7a56b6a76a7e4b3
+          surfaceAxis: XZ
+        - label: rung
+          min: -0.1875, -0.109375, 0.73125
+          max: 0.1875, -0.03125, 0.825
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+          surfaceAxis: XZ
+        - label: rail
+          min: -0.28125, -0.09375, 0.95
+          max: -0.1875, -0.03125, 1.2
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint0897d6cfb9ef101265a4
+          surfaceAxis: XZ
+        - label: rail
+          min: 0.1875, -0.09375, 0.95
+          max: 0.28125, -0.03125, 1.2
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint956ee7a56b6a76a7e4b3
+          surfaceAxis: XZ
+        - label: rung
+          min: -0.1875, -0.109375, 0.98125
+          max: 0.1875, -0.03125, 1.075
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+          surfaceAxis: XZ
+        - label: rail
+          min: -0.28125, -0.09375, 1.2
+          max: -0.1875, -0.03125, 1.45
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint0897d6cfb9ef101265a4
+          surfaceAxis: XZ
+        - label: rail
+          min: 0.1875, -0.09375, 1.2
+          max: 0.28125, -0.03125, 1.45
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint956ee7a56b6a76a7e4b3
+          surfaceAxis: XZ
+        - label: rung
+          min: -0.1875, -0.109375, 1.23125
+          max: 0.1875, -0.03125, 1.325
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+          surfaceAxis: XZ
+        - label: rail
+          min: -0.28125, -0.09375, 1.45
+          max: -0.1875, -0.03125, 1.7
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint0897d6cfb9ef101265a4
+          surfaceAxis: XZ
+        - label: rail
+          min: 0.1875, -0.09375, 1.45
+          max: 0.28125, -0.03125, 1.7
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint956ee7a56b6a76a7e4b3
+          surfaceAxis: XZ
+        - label: rung
+          min: -0.1875, -0.109375, 1.48125
+          max: 0.1875, -0.03125, 1.575
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+          surfaceAxis: XZ
+        - label: rail
+          min: -0.28125, -0.09375, 1.7
+          max: -0.1875, -0.03125, 1.95
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint0897d6cfb9ef101265a4
+          surfaceAxis: XZ
+        - label: rail
+          min: 0.1875, -0.09375, 1.7
+          max: 0.28125, -0.03125, 1.95
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint956ee7a56b6a76a7e4b3
+          surfaceAxis: XZ
+        - label: rung
+          min: -0.1875, -0.109375, 1.73125
+          max: 0.1875, -0.03125, 1.825
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+          surfaceAxis: XZ
+        - label: rail
+          min: -0.28125, -0.09375, 1.95
+          max: -0.1875, -0.03125, 2.2
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint0897d6cfb9ef101265a4
+          surfaceAxis: XZ
+        - label: rail
+          min: 0.1875, -0.09375, 1.95
+          max: 0.28125, -0.03125, 2.2
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint956ee7a56b6a76a7e4b3
+          surfaceAxis: XZ
+        - label: rung
+          min: -0.1875, -0.109375, 1.98125
+          max: 0.1875, -0.03125, 2.075
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+          surfaceAxis: XZ
+        - label: rail
+          min: -0.28125, -0.09375, 2.2
+          max: -0.1875, -0.03125, 2.45
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint0897d6cfb9ef101265a4
+          surfaceAxis: XZ
+        - label: rail
+          min: 0.1875, -0.09375, 2.2
+          max: 0.28125, -0.03125, 2.45
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint956ee7a56b6a76a7e4b3
+          surfaceAxis: XZ
+        - label: rung
+          min: -0.1875, -0.109375, 2.23125
+          max: 0.1875, -0.03125, 2.325
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+          surfaceAxis: XZ
+        - label: rail
+          min: -0.28125, -0.09375, 2.45
+          max: -0.1875, -0.03125, 2.7
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint0897d6cfb9ef101265a4
+          surfaceAxis: XZ
+        - label: rail
+          min: 0.1875, -0.09375, 2.45
+          max: 0.28125, -0.03125, 2.7
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint956ee7a56b6a76a7e4b3
+          surfaceAxis: XZ
+        - label: rung
+          min: -0.1875, -0.109375, 2.48125
+          max: 0.1875, -0.03125, 2.575
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+          surfaceAxis: XZ
+        - label: rail
+          min: -0.28125, -0.09375, 2.7
+          max: -0.1875, -0.03125, 2.95
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint0897d6cfb9ef101265a4
+          surfaceAxis: XZ
+        - label: rail
+          min: 0.1875, -0.09375, 2.7
+          max: 0.28125, -0.03125, 2.95
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint956ee7a56b6a76a7e4b3
+          surfaceAxis: XZ
+        - label: rung
+          min: -0.1875, -0.109375, 2.73125
+          max: 0.1875, -0.03125, 2.825
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint352dd03a37d6904b4a90
+          surfaceAxis: XZ
+        - label: shaft edging
+          min: -0.4375, -0.40625, 0.002
+          max: -0.28125, 0, 0.047
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint9c829f989dd53d84ffce
+          surfaceAxis: XY
+        - label: shaft edging
+          min: 0.28125, -0.40625, 0.002
+          max: 0.4375, 0, 0.047
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaintfa6c4b4a42bd07b0941b
+          surfaceAxis: XY
+        - label: front shaft lip
+          min: -0.28125, -0.40625, 0.002
+          max: 0.28125, -0.375, 0.047
+          color: '#FFFFFF'
+          surface: CMU3DTraversalPaint06634dbdbc7a821cee4c
+          surfaceAxis: XY
+      delays:
+      - 1
+  description: Original rail and rung paint on an open ladder. The rung spacing, shaft footprint and continuation
+    depth are inferred.
+  sourcePinnedFacing: true
+  ceilingOpening:
+    min: -0.28125, -0.375000
+    max: 0.28125, -0.031250
+  floorOpening:
+    min: -0.28125, -0.375000
+    max: 0.28125, -0.031250
+- type: cmu3DSurface
+  id: CMU3DTraversalPaintd99b7bedbf8323ae7487
+  atlasIndex: 8764
+  texture: /Textures/CMU14/ThreeD/TraversalLadders/CMU3DTraversalPaintd99b7bedbf8323ae7487.png
+- type: cmu3DSurface
+  id: CMU3DTraversalPainteacae3d24e46cf89ab78
+  atlasIndex: 8765
+  texture: /Textures/CMU14/ThreeD/TraversalLadders/CMU3DTraversalPainteacae3d24e46cf89ab78.png
+- type: cmu3DSurface
+  id: CMU3DTraversalPaintb2c3aaa83d110c068d5b
+  atlasIndex: 8766
+  texture: /Textures/CMU14/ThreeD/TraversalLadders/CMU3DTraversalPaintb2c3aaa83d110c068d5b.png
+- type: cmu3DSurface
+  id: CMU3DTraversalPaint9a8c3a7e50f114514d54
+  atlasIndex: 8777
+  texture: /Textures/CMU14/ThreeD/TraversalLadders/CMU3DTraversalPaint9a8c3a7e50f114514d54.png
+- type: cmu3DSurface
+  id: CMU3DTraversalPaint617da446e2b9a0d68d8f
+  atlasIndex: 8779
+  texture: /Textures/CMU14/ThreeD/TraversalLadders/CMU3DTraversalPaint617da446e2b9a0d68d8f.png
+- type: cmu3DSurface
+  id: CMU3DTraversalPaint352dd03a37d6904b4a90
+  atlasIndex: 8780
+  texture: /Textures/CMU14/ThreeD/TraversalLadders/CMU3DTraversalPaint352dd03a37d6904b4a90.png
+- type: cmu3DSurface
+  id: CMU3DTraversalPaint9c829f989dd53d84ffce
+  atlasIndex: 8792
+  texture: /Textures/CMU14/ThreeD/TraversalLadders/CMU3DTraversalPaint9c829f989dd53d84ffce.png
+- type: cmu3DSurface
+  id: CMU3DTraversalPaintfa6c4b4a42bd07b0941b
+  atlasIndex: 8794
+  texture: /Textures/CMU14/ThreeD/TraversalLadders/CMU3DTraversalPaintfa6c4b4a42bd07b0941b.png
+- type: cmu3DSurface
+  id: CMU3DTraversalPaint06634dbdbc7a821cee4c
+  atlasIndex: 8795
+  texture: /Textures/CMU14/ThreeD/TraversalLadders/CMU3DTraversalPaint06634dbdbc7a821cee4c.png
+- type: cmu3DSurface
+  id: CMU3DTraversalPaint0897d6cfb9ef101265a4
+  atlasIndex: 8816
+  texture: /Textures/CMU14/ThreeD/TraversalLadders/CMU3DTraversalPaint0897d6cfb9ef101265a4.png
+- type: cmu3DSurface
+  id: CMU3DTraversalPaint956ee7a56b6a76a7e4b3
+  atlasIndex: 8817
+  texture: /Textures/CMU14/ThreeD/TraversalLadders/CMU3DTraversalPaint956ee7a56b6a76a7e4b3.png

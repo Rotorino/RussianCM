@@ -131,6 +131,14 @@ public sealed partial class BlockingSystem : EntitySystem
             return;
         }
 
+        // RuMC edit start
+        if (RuMCTryDelayToggle(entity, args.Performer))
+        {
+            args.Handled = true;
+            return;
+        }
+        // RuMC edit end
+
         if (entity.Comp.IsRaised)
             LowerShield(entity, args.Performer);
         else

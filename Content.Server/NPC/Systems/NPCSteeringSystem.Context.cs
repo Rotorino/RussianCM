@@ -136,12 +136,32 @@ public sealed partial class NPCSteeringSystem
             inLos &&
             targetDistance <= steering.Range)
         {
+            // CMU14: drop the old seek direction on arrival. Nearby swarm members can still contribute separation.
+            if (IsSwarmLesser(uid))
+                Array.Clear(steering.Interest);
+
             steering.Status = SteeringStatus.InRange;
             ResetStuck(steering, ourCoordinates);
             return true;
         }
 
         // Grab the target position, either the next path node or our end goal..
+        // CMU14: separation or momentum can carry an arrived lesser back outside its arrival radius.
+        if (steering.Status == SteeringStatus.InRange && IsSwarmLesser(uid))
+            steering.Status = SteeringStatus.Moving;
+
+        // CMU14: inside the final clear polygon, finish the short walk to the formation slot.
+        // Repeatedly requesting a one-node path here can leave the mover waiting just outside range.
+        if ((steering.Flags & PathFlags.PreferSharedDoors) != 0 && targetDistance <= 1f &&
+            _pathfindingSystem.GetPoly(ourCoordinates) is {} final && final == _pathfindingSystem.GetPoly(destinationCoordinates) &&
+            IsFreeSpace(uid, steering, final))
+        {
+            var delta = _transform.ToMapCoordinates(destinationCoordinates).Position - _transform.ToMapCoordinates(ourCoordinates).Position;
+            if (delta != Vector2.Zero)
+                ApplySeek(interest, offsetRot.RotateVec(Vector2.Normalize(delta)), 1f);
+            return true;
+        }
+
         var targetCoordinates = GetTargetCoordinates(steering);
 
         if (!targetCoordinates.IsValid(EntityManager))
@@ -376,6 +396,15 @@ public sealed partial class NPCSteeringSystem
             needsPath = steering.CurrentPath.Count > 0 && (steering.CurrentPath.Peek().Data.Flags & PathfindingBreadcrumbFlag.Invalid) != 0x0;
 
             // If the target has sufficiently moved.
+            // CMU14: a formation slot can be anywhere in the final polygon. Keep the shared
+            // approach while it still reaches that slot, including while a teammate opens the door.
+            if (!needsPath && (steering.Flags & PathFlags.PreferSharedDoors) != 0)
+            {
+                var end = steering.CurrentPath.Last();
+                if (end.IsValid() && _transform.GetGrid(steering.Coordinates) == end.GraphUid &&
+                    end.Box.Contains(_transform.ToCoordinates(end.GraphUid, _transform.ToMapCoordinates(steering.Coordinates)).Position))
+                    return;
+            }
             var lastNode = GetCoordinates(steering.CurrentPath.Last());
 
             if (lastNode.TryDistance(EntityManager, steering.Coordinates, out var lastDistance) &&
@@ -426,7 +455,9 @@ public sealed partial class NPCSteeringSystem
         }
 
         // CMU14: preserve hazard detours when the entity has already moved off the first polygon.
-        if (HasComp<NPCPathAvoidanceComponent>(uid))
+        // CMU14: if (HasComp<NPCPathAvoidanceComponent>(uid))
+        if (HasComp<NPCPathAvoidanceComponent>(uid) ||
+            TryComp<NPCSteeringComponent>(uid, out var path) && (path.Flags & PathFlags.AvoidHazards) != 0)
             return;
 
         // Otherwise, take the node after the nearest node.

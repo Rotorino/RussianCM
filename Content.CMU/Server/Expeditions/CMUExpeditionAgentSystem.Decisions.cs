@@ -92,6 +92,8 @@ public sealed partial class CMUExpeditionAgentSystem
 
     private static readonly Dictionary<string, (float Aggression, float Courage, float Range, float Commitment)> Doctrines = new()
     {
+        ["cautious"] = (.2f, .35f, 2, 1.4f), ["push"] = (.85f, .8f, -2, .75f),
+        ["overwatch"] = (.4f, .75f, 3, 1.6f), ["skirmish"] = (.65f, .55f, 1, .6f),
         ["balanced"] = (.5f, .5f, 0, 1), ["scavenger"] = (.3f, .4f, 1, 1.1f),
         ["uscm"] = (.65f, .75f, 0, 1.2f), ["rmc"] = (.55f, .8f, 1, 1.3f),
         ["upp"] = (.7f, .75f, -1, 1.3f), ["pmc"] = (.45f, .7f, 1, 1.2f),

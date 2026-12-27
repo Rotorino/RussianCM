@@ -26,7 +26,7 @@ cmu-slot-machine-ui-payout = + ${$amount}
 cmu-slot-machine-ui-jackpot-hit = JACKPOT!
 cmu-slot-machine-ui-hands = Hands
 cmu-slot-machine-ui-symbols = Symbols
-cmu-slot-machine-ui-rules = Five lines: 3 rows and 2 Vs. Score = chips × mult, paid ÷ {$divisor}. Five 7s on the middle row wins the jackpot.
+cmu-slot-machine-ui-rules = Five lines: 3 rows and 2 Vs. Score = chips × mult. Payout grows with the pull price and shrinks with divisor {$divisor}. Five 7s on the middle row wins the jackpot.
 
 cmu-slot-hand-five = Five of a Kind
 cmu-slot-hand-four = Four of a Kind
@@ -84,8 +84,8 @@ cmu-slot-machine-owner-withdraw-amount = Take out all the money (${$amount})
 cmu-slot-machine-owner-relinquish = Relinquish ownership
 
 cmu-flatpack-restricted = You don't know how to assemble this flatpack.
-cmu-slot-machine-examine = A pull costs ${$price}. Credit: ${$balance}. Jackpot bonus: ${$jackpot}. Each {$divisor} points pays $1. Use the machine to spin, or right-click to cash out.
-cmu-slot-machine-points-per-dollar = Score points per dollar (1-100)
+cmu-slot-machine-examine = A pull costs ${$price}. Credit: ${$balance}. Jackpot bonus: ${$jackpot}. Payout grows with the pull price and shrinks with divisor {$divisor}. Use the machine to spin, or right-click to cash out.
+cmu-slot-machine-points-per-dollar = Payout divisor (10-100)
 cmu-slot-machine-jackpot-percent = Jackpot paid (0-100%)
 cmu-slot-machine-search = Find a player by name
 cmu-slot-machine-ledger-total = Machine totals: {$spins} spins, {$jackpots} jackpots, ${$wagered} wagered, ${$paid} paid

@@ -14,10 +14,10 @@
     - CLF
   - type: CLFMember
     statusIcon: CLFFactionLeader
-  - type: ANPRCRadioUser
   - type: ANPRCCryptoAuthority
   - type: Skills
     skills:
+      CMUSkillRadio: 1
       RMCSkillCqc: 2
       RMCSkillConstruction: 2
       RMCSkillEndurance: 2
@@ -96,8 +96,7 @@
     id: AU14IDCardCLFCivilian
     eyes: RMCGlassesAviators
     pocket1: AU14StampCLFCell
-  inhand:
-  - AU14HeavyCellKit
+  # RuMC: RuMCCellCommandSystem issues one kit per cell, including late arrivals.
   storage:
     back:
     - ANPRCFillCardCLF

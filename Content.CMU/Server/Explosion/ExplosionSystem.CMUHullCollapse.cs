@@ -24,6 +24,9 @@ public sealed partial class ExplosionSystem
         ExplosionPrototype type)
     {
         var map = Transform(tileRef.GridUid).MapUid ?? tileRef.GridUid;
+        if (HasComp<Content.Server.CMU14.Ship.CMUSealedCrashComponent>(map))
+            return true;
+
         if (!TryComp(map, out CMUHullCollapsingMapComponent? collapsing))
             return false;
 

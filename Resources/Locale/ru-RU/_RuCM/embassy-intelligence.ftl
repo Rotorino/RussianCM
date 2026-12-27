@@ -1,0 +1,14 @@
+rumc-embassy-intel-supervisors = послу вашей делегации
+rumc-embassy-intel-description = Работайте по поручениям посла. Поддерживайте гражданское прикрытие, встречайтесь с информаторами и оформляйте договорённости на бумаге.
+ent-RuCMEmbassyAgreement = соглашение о конфиденциальном сотрудничестве
+    .desc = Бланк для записи псевдонима источника, условий, порядка встреч и подписей. Соглашение действует в рамках отыгрыша.
+rumc-embassy-intel-cca = Сотрудник разведки посольства КЦА
+rumc-embassy-intel-radio-cca = Разведка посольства КЦА
+rumc-embassy-intel-icsc = Сотрудник разведки посольства НКВС
+rumc-embassy-intel-radio-icsc = Разведка посольства НКВС
+rumc-embassy-intel-twe = Сотрудник разведки посольства ИТМ
+rumc-embassy-intel-radio-twe = Разведка посольства ИТМ
+rumc-embassy-intel-ua = Сотрудник разведки посольства ОА
+rumc-embassy-intel-radio-ua = Разведка посольства ОА
+rumc-embassy-intel-upp = Сотрудник разведки посольства СПН
+rumc-embassy-intel-radio-upp = Разведка посольства СПН

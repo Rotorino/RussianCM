@@ -1,0 +1,38 @@
+light_mode unshaded;
+blend_mode none;
+
+// The four probes are inside the current frame, including when it lives on an RSI atlas.
+// A solid rectangular helper layer on an actor must never fill in the silhouette.
+uniform highp vec4 frame_corners;
+uniform bool erase_cell;
+// XYZ transform the atlas pixel into a fraction of the actor's body length.
+// W is the layer's half-depth, signed negative for a prone body. Zero denotes
+// a generic sprite and one selects the anatomical profile of a marine.
+uniform highp vec4 body_section;
+
+void fragment()
+{
+    if (!erase_cell && texture2D(TEXTURE, UV).a < 0.45)
+        discard;
+    if (!erase_cell && frame_corners.z > 0.0 &&
+        texture2D(TEXTURE, frame_corners.xy).a > 0.95 &&
+        texture2D(TEXTURE, frame_corners.zy).a > 0.95 &&
+        texture2D(TEXTURE, frame_corners.xw).a > 0.95 &&
+        texture2D(TEXTURE, frame_corners.zw).a > 0.95)
+        discard;
+    // R is the alpha union. G stores half-depth in units of body height,
+    // B the remaining height fraction above the floor for a prone sprite.
+    // Overdraw replaces a pixel's section rather than adding another shadow.
+    highp float radius = abs(body_section.w);
+    if (radius == 1.0)
+    {
+        highp float h = dot(body_section.xyz, vec3(FRAGCOORD.xy, 1.0));
+        highp float torso = smoothstep(0.32, 0.47, h);
+        highp float head = smoothstep(0.70, 0.79, h);
+        radius = mix(mix(0.047, 0.10, torso), 0.073, head);
+    }
+    else if (radius == 0.0)
+        radius = 0.075;
+    highp float height = body_section.w < 0.0 ? clamp(8.0 * radius, 0.30, 1.0) : 1.0;
+    COLOR = erase_cell ? vec4(0.0) : vec4(1.0, radius * 4.0, height, 1.0);
+}

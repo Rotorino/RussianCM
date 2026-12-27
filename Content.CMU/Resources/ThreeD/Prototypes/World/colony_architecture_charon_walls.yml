@@ -1,0 +1,974 @@
+- type: cmu3DModel
+  id: CMU3DCMUWallCharonsCrucibleStructuralWall
+  status: draft
+  label: Charon colony wall
+  sourcePrototypes:
+  - CMUWallCharonsCrucible
+  referencePrototype: CMUWallCharonsCrucible
+  referenceRsi: CMU14/ThreeD/CharonArchitecture/reference.rsi
+  referenceState: CMUWallCharonsCrucible
+  description: Connected crown from the original solaris_interior sprites. Panel depth and wall height are inferred.
+  cornerSurfaces:
+  - CMU3DCMUWallCharonsCrucibleStructuralWallArt00
+  - CMU3DCMUWallCharonsCrucibleStructuralWallArt01
+  - CMU3DCMUWallCharonsCrucibleStructuralWallArt02
+  - CMU3DCMUWallCharonsCrucibleStructuralWallArt03
+  - CMU3DCMUWallCharonsCrucibleStructuralWallArt04
+  - CMU3DCMUWallCharonsCrucibleStructuralWallArt05
+  - CMU3DCMUWallCharonsCrucibleStructuralWallArt06
+  - CMU3DCMUWallCharonsCrucibleStructuralWallArt07
+  - CMU3DCMUWallCharonsCrucibleStructuralWallArt00
+  - CMU3DCMUWallCharonsCrucibleStructuralWallArt01
+  - CMU3DCMUWallCharonsCrucibleStructuralWallArt02
+  - CMU3DCMUWallCharonsCrucibleStructuralWallArt03
+  - CMU3DCMUWallCharonsCrucibleStructuralWallArt04
+  - CMU3DCMUWallCharonsCrucibleStructuralWallArt05
+  - CMU3DCMUWallCharonsCrucibleStructuralWallArt06
+  - CMU3DCMUWallCharonsCrucibleStructuralWallArt07
+  - CMU3DCMUWallCharonsCrucibleStructuralWallArt08
+  - CMU3DCMUWallCharonsCrucibleStructuralWallArt09
+  - CMU3DCMUWallCharonsCrucibleStructuralWallArt10
+  - CMU3DCMUWallCharonsCrucibleStructuralWallArt11
+  - CMU3DCMUWallCharonsCrucibleStructuralWallArt12
+  - CMU3DCMUWallCharonsCrucibleStructuralWallArt13
+  - CMU3DCMUWallCharonsCrucibleStructuralWallArt14
+  - CMU3DCMUWallCharonsCrucibleStructuralWallArt15
+  - CMU3DCMUWallCharonsCrucibleStructuralWallArt08
+  - CMU3DCMUWallCharonsCrucibleStructuralWallArt09
+  - CMU3DCMUWallCharonsCrucibleStructuralWallArt10
+  - CMU3DCMUWallCharonsCrucibleStructuralWallArt04
+  - CMU3DCMUWallCharonsCrucibleStructuralWallArt16
+  - CMU3DCMUWallCharonsCrucibleStructuralWallArt17
+  - CMU3DCMUWallCharonsCrucibleStructuralWallArt17
+  - CMU3DCMUWallCharonsCrucibleStructuralWallArt16
+  parts:
+  - label: SE connected crown
+    min: 0, -0.5, 2.76
+    max: 0.5, 0.3125, 2.8
+    color: '#FFFFFF'
+    surface: CMU3DCMUWallCharonsCrucibleStructuralWallArt00
+    surfaceAxis: XY
+  - label: NE connected crown
+    min: 0, 0.3125, 2.76
+    max: 0.5, 0.5, 2.8
+    color: '#FFFFFF'
+    surface: CMU3DCMUWallCharonsCrucibleStructuralWallArt02
+    surfaceAxis: XY
+  - label: NW connected crown
+    min: -0.5, 0.3125, 2.76
+    max: 0, 0.5, 2.8
+    color: '#FFFFFF'
+    surface: CMU3DCMUWallCharonsCrucibleStructuralWallArt01
+    surfaceAxis: XY
+  - label: SW connected crown
+    min: -0.5, -0.5, 2.76
+    max: 0, 0.3125, 2.8
+    color: '#FFFFFF'
+    surface: CMU3DCMUWallCharonsCrucibleStructuralWallArt03
+    surfaceAxis: XY
+  - label: foot core
+    min: -0.492, -0.492, 0
+    max: 0.492, 0.492, 0.24
+    color: '#1A2223'
+  - label: south foot
+    min: -0.5, -0.5, 0
+    max: 0.5, -0.492, 0.24
+    color: '#FFFFFF'
+    surface: CMU3DCMUWallCharonsCrucibleStructuralWallArt18
+    surfaceAxis: XZ
+  - label: north foot
+    min: -0.5, 0.492, 0
+    max: 0.5, 0.5, 0.24
+    color: '#FFFFFF'
+    surface: CMU3DCMUWallCharonsCrucibleStructuralWallArt18
+    surfaceAxis: XZ
+  - label: east foot
+    min: 0.492, -0.492, 0
+    max: 0.5, 0.492, 0.24
+    color: '#FFFFFF'
+    surface: CMU3DCMUWallCharonsCrucibleStructuralWallArt18
+    surfaceAxis: YZ
+  - label: west foot
+    min: -0.5, -0.492, 0
+    max: -0.492, 0.492, 0.24
+    color: '#FFFFFF'
+    surface: CMU3DCMUWallCharonsCrucibleStructuralWallArt18
+    surfaceAxis: YZ
+  - label: panel core
+    min: -0.47, -0.47, 0.24
+    max: 0.47, 0.47, 2.3
+    color: '#1A2223'
+  - label: south panel
+    min: -0.478, -0.478, 0.24
+    max: 0.478, -0.47, 2.3
+    color: '#FFFFFF'
+    surface: CMU3DCMUWallCharonsCrucibleStructuralWallArt19
+    surfaceAxis: XZ
+  - label: north panel
+    min: -0.478, 0.47, 0.24
+    max: 0.478, 0.478, 2.3
+    color: '#FFFFFF'
+    surface: CMU3DCMUWallCharonsCrucibleStructuralWallArt19
+    surfaceAxis: XZ
+  - label: east panel
+    min: 0.47, -0.47, 0.24
+    max: 0.478, 0.47, 2.3
+    color: '#FFFFFF'
+    surface: CMU3DCMUWallCharonsCrucibleStructuralWallArt19
+    surfaceAxis: YZ
+  - label: west panel
+    min: -0.478, -0.47, 0.24
+    max: -0.47, 0.47, 2.3
+    color: '#FFFFFF'
+    surface: CMU3DCMUWallCharonsCrucibleStructuralWallArt19
+    surfaceAxis: YZ
+  - label: head core
+    min: -0.492, -0.492, 2.3
+    max: 0.492, 0.492, 2.76
+    color: '#1A2223'
+  - label: south head
+    min: -0.5, -0.5, 2.3
+    max: 0.5, -0.492, 2.76
+    color: '#FFFFFF'
+    surface: CMU3DCMUWallCharonsCrucibleStructuralWallArt20
+    surfaceAxis: XZ
+  - label: north head
+    min: -0.5, 0.492, 2.3
+    max: 0.5, 0.5, 2.76
+    color: '#FFFFFF'
+    surface: CMU3DCMUWallCharonsCrucibleStructuralWallArt20
+    surfaceAxis: XZ
+  - label: east head
+    min: 0.492, -0.492, 2.3
+    max: 0.5, 0.492, 2.76
+    color: '#FFFFFF'
+    surface: CMU3DCMUWallCharonsCrucibleStructuralWallArt20
+    surfaceAxis: YZ
+  - label: west head
+    min: -0.5, -0.492, 2.3
+    max: -0.492, 0.492, 2.76
+    color: '#FFFFFF'
+    surface: CMU3DCMUWallCharonsCrucibleStructuralWallArt20
+    surfaceAxis: YZ
+- type: cmu3DSurface
+  id: CMU3DCMUWallCharonsCrucibleStructuralWallArt00
+  atlasIndex: 31500
+  texture: /Textures/CMU14/ThreeD/CharonArchitecture/CMU3DCMUWallCharonsCrucibleStructuralWallArt00.png
+- type: cmu3DSurface
+  id: CMU3DCMUWallCharonsCrucibleStructuralWallArt01
+  atlasIndex: 31501
+  texture: /Textures/CMU14/ThreeD/CharonArchitecture/CMU3DCMUWallCharonsCrucibleStructuralWallArt01.png
+- type: cmu3DSurface
+  id: CMU3DCMUWallCharonsCrucibleStructuralWallArt02
+  atlasIndex: 31502
+  texture: /Textures/CMU14/ThreeD/CharonArchitecture/CMU3DCMUWallCharonsCrucibleStructuralWallArt02.png
+- type: cmu3DSurface
+  id: CMU3DCMUWallCharonsCrucibleStructuralWallArt03
+  atlasIndex: 31503
+  texture: /Textures/CMU14/ThreeD/CharonArchitecture/CMU3DCMUWallCharonsCrucibleStructuralWallArt03.png
+- type: cmu3DSurface
+  id: CMU3DCMUWallCharonsCrucibleStructuralWallArt04
+  atlasIndex: 31504
+  texture: /Textures/CMU14/ThreeD/CharonArchitecture/CMU3DCMUWallCharonsCrucibleStructuralWallArt04.png
+- type: cmu3DSurface
+  id: CMU3DCMUWallCharonsCrucibleStructuralWallArt05
+  atlasIndex: 31505
+  texture: /Textures/CMU14/ThreeD/CharonArchitecture/CMU3DCMUWallCharonsCrucibleStructuralWallArt05.png
+- type: cmu3DSurface
+  id: CMU3DCMUWallCharonsCrucibleStructuralWallArt06
+  atlasIndex: 31506
+  texture: /Textures/CMU14/ThreeD/CharonArchitecture/CMU3DCMUWallCharonsCrucibleStructuralWallArt06.png
+- type: cmu3DSurface
+  id: CMU3DCMUWallCharonsCrucibleStructuralWallArt07
+  atlasIndex: 31507
+  texture: /Textures/CMU14/ThreeD/CharonArchitecture/CMU3DCMUWallCharonsCrucibleStructuralWallArt07.png
+- type: cmu3DSurface
+  id: CMU3DCMUWallCharonsCrucibleStructuralWallArt08
+  atlasIndex: 31508
+  texture: /Textures/CMU14/ThreeD/CharonArchitecture/CMU3DCMUWallCharonsCrucibleStructuralWallArt08.png
+- type: cmu3DSurface
+  id: CMU3DCMUWallCharonsCrucibleStructuralWallArt09
+  atlasIndex: 31509
+  texture: /Textures/CMU14/ThreeD/CharonArchitecture/CMU3DCMUWallCharonsCrucibleStructuralWallArt09.png
+- type: cmu3DSurface
+  id: CMU3DCMUWallCharonsCrucibleStructuralWallArt10
+  atlasIndex: 31510
+  texture: /Textures/CMU14/ThreeD/CharonArchitecture/CMU3DCMUWallCharonsCrucibleStructuralWallArt10.png
+- type: cmu3DSurface
+  id: CMU3DCMUWallCharonsCrucibleStructuralWallArt11
+  atlasIndex: 31511
+  texture: /Textures/CMU14/ThreeD/CharonArchitecture/CMU3DCMUWallCharonsCrucibleStructuralWallArt11.png
+- type: cmu3DSurface
+  id: CMU3DCMUWallCharonsCrucibleStructuralWallArt12
+  atlasIndex: 31512
+  texture: /Textures/CMU14/ThreeD/CharonArchitecture/CMU3DCMUWallCharonsCrucibleStructuralWallArt12.png
+- type: cmu3DSurface
+  id: CMU3DCMUWallCharonsCrucibleStructuralWallArt13
+  atlasIndex: 31513
+  texture: /Textures/CMU14/ThreeD/CharonArchitecture/CMU3DCMUWallCharonsCrucibleStructuralWallArt13.png
+- type: cmu3DSurface
+  id: CMU3DCMUWallCharonsCrucibleStructuralWallArt14
+  atlasIndex: 31514
+  texture: /Textures/CMU14/ThreeD/CharonArchitecture/CMU3DCMUWallCharonsCrucibleStructuralWallArt14.png
+- type: cmu3DSurface
+  id: CMU3DCMUWallCharonsCrucibleStructuralWallArt15
+  atlasIndex: 31515
+  texture: /Textures/CMU14/ThreeD/CharonArchitecture/CMU3DCMUWallCharonsCrucibleStructuralWallArt15.png
+- type: cmu3DSurface
+  id: CMU3DCMUWallCharonsCrucibleStructuralWallArt16
+  atlasIndex: 31516
+  texture: /Textures/CMU14/ThreeD/CharonArchitecture/CMU3DCMUWallCharonsCrucibleStructuralWallArt16.png
+- type: cmu3DSurface
+  id: CMU3DCMUWallCharonsCrucibleStructuralWallArt17
+  atlasIndex: 31517
+  texture: /Textures/CMU14/ThreeD/CharonArchitecture/CMU3DCMUWallCharonsCrucibleStructuralWallArt17.png
+- type: cmu3DSurface
+  id: CMU3DCMUWallCharonsCrucibleStructuralWallArt18
+  atlasIndex: 31518
+  texture: /Textures/CMU14/ThreeD/CharonArchitecture/CMU3DCMUWallCharonsCrucibleStructuralWallArt18.png
+- type: cmu3DSurface
+  id: CMU3DCMUWallCharonsCrucibleStructuralWallArt19
+  atlasIndex: 31519
+  texture: /Textures/CMU14/ThreeD/CharonArchitecture/CMU3DCMUWallCharonsCrucibleStructuralWallArt19.png
+- type: cmu3DSurface
+  id: CMU3DCMUWallCharonsCrucibleStructuralWallArt20
+  atlasIndex: 31520
+  texture: /Textures/CMU14/ThreeD/CharonArchitecture/CMU3DCMUWallCharonsCrucibleStructuralWallArt20.png
+- type: cmu3DModel
+  id: CMU3DCMUWallCharonsCrucibleReinforcedStructuralWall
+  status: draft
+  label: Charon reinforced wall
+  sourcePrototypes:
+  - CMUWallCharonsCrucibleReinforced
+  - CMUWallCharonsCrucibleHull
+  referencePrototype: CMUWallCharonsCrucibleReinforced
+  referenceRsi: CMU14/ThreeD/CharonArchitecture/reference.rsi
+  referenceState: CMUWallCharonsCrucibleReinforced
+  description: Connected crown from the original solaris_interior_r sprites. Panel depth and wall height are inferred.
+  cornerSurfaces:
+  - CMU3DCMUWallCharonsCrucibleReinforcedStructuralWallArt00
+  - CMU3DCMUWallCharonsCrucibleReinforcedStructuralWallArt01
+  - CMU3DCMUWallCharonsCrucibleReinforcedStructuralWallArt02
+  - CMU3DCMUWallCharonsCrucibleReinforcedStructuralWallArt03
+  - CMU3DCMUWallCharonsCrucibleReinforcedStructuralWallArt04
+  - CMU3DCMUWallCharonsCrucibleReinforcedStructuralWallArt05
+  - CMU3DCMUWallCharonsCrucibleReinforcedStructuralWallArt06
+  - CMU3DCMUWallCharonsCrucibleReinforcedStructuralWallArt07
+  - CMU3DCMUWallCharonsCrucibleReinforcedStructuralWallArt08
+  - CMU3DCMUWallCharonsCrucibleReinforcedStructuralWallArt01
+  - CMU3DCMUWallCharonsCrucibleReinforcedStructuralWallArt02
+  - CMU3DCMUWallCharonsCrucibleReinforcedStructuralWallArt09
+  - CMU3DCMUWallCharonsCrucibleReinforcedStructuralWallArt10
+  - CMU3DCMUWallCharonsCrucibleReinforcedStructuralWallArt05
+  - CMU3DCMUWallCharonsCrucibleReinforcedStructuralWallArt11
+  - CMU3DCMUWallCharonsCrucibleReinforcedStructuralWallArt07
+  - CMU3DCMUWallCharonsCrucibleReinforcedStructuralWallArt12
+  - CMU3DCMUWallCharonsCrucibleReinforcedStructuralWallArt13
+  - CMU3DCMUWallCharonsCrucibleReinforcedStructuralWallArt05
+  - CMU3DCMUWallCharonsCrucibleReinforcedStructuralWallArt14
+  - CMU3DCMUWallCharonsCrucibleReinforcedStructuralWallArt15
+  - CMU3DCMUWallCharonsCrucibleReinforcedStructuralWallArt16
+  - CMU3DCMUWallCharonsCrucibleReinforcedStructuralWallArt17
+  - CMU3DCMUWallCharonsCrucibleReinforcedStructuralWallArt18
+  - CMU3DCMUWallCharonsCrucibleReinforcedStructuralWallArt12
+  - CMU3DCMUWallCharonsCrucibleReinforcedStructuralWallArt13
+  - CMU3DCMUWallCharonsCrucibleReinforcedStructuralWallArt05
+  - CMU3DCMUWallCharonsCrucibleReinforcedStructuralWallArt14
+  - CMU3DCMUWallCharonsCrucibleReinforcedStructuralWallArt19
+  - CMU3DCMUWallCharonsCrucibleReinforcedStructuralWallArt20
+  - CMU3DCMUWallCharonsCrucibleReinforcedStructuralWallArt20
+  - CMU3DCMUWallCharonsCrucibleReinforcedStructuralWallArt19
+  parts:
+  - label: SE connected crown
+    min: 0, -0.5, 2.76
+    max: 0.5, 0.3125, 2.8
+    color: '#FFFFFF'
+    surface: CMU3DCMUWallCharonsCrucibleReinforcedStructuralWallArt00
+    surfaceAxis: XY
+  - label: NE connected crown
+    min: 0, 0.3125, 2.76
+    max: 0.5, 0.5, 2.8
+    color: '#FFFFFF'
+    surface: CMU3DCMUWallCharonsCrucibleReinforcedStructuralWallArt02
+    surfaceAxis: XY
+  - label: NW connected crown
+    min: -0.5, 0.3125, 2.76
+    max: 0, 0.5, 2.8
+    color: '#FFFFFF'
+    surface: CMU3DCMUWallCharonsCrucibleReinforcedStructuralWallArt01
+    surfaceAxis: XY
+  - label: SW connected crown
+    min: -0.5, -0.5, 2.76
+    max: 0, 0.3125, 2.8
+    color: '#FFFFFF'
+    surface: CMU3DCMUWallCharonsCrucibleReinforcedStructuralWallArt03
+    surfaceAxis: XY
+  - label: foot core
+    min: -0.492, -0.492, 0
+    max: 0.492, 0.492, 0.24
+    color: '#1A2223'
+  - label: south foot
+    min: -0.5, -0.5, 0
+    max: 0.5, -0.492, 0.24
+    color: '#FFFFFF'
+    surface: CMU3DCMUWallCharonsCrucibleReinforcedStructuralWallArt21
+    surfaceAxis: XZ
+  - label: north foot
+    min: -0.5, 0.492, 0
+    max: 0.5, 0.5, 0.24
+    color: '#FFFFFF'
+    surface: CMU3DCMUWallCharonsCrucibleReinforcedStructuralWallArt21
+    surfaceAxis: XZ
+  - label: east foot
+    min: 0.492, -0.492, 0
+    max: 0.5, 0.492, 0.24
+    color: '#FFFFFF'
+    surface: CMU3DCMUWallCharonsCrucibleReinforcedStructuralWallArt21
+    surfaceAxis: YZ
+  - label: west foot
+    min: -0.5, -0.492, 0
+    max: -0.492, 0.492, 0.24
+    color: '#FFFFFF'
+    surface: CMU3DCMUWallCharonsCrucibleReinforcedStructuralWallArt21
+    surfaceAxis: YZ
+  - label: panel core
+    min: -0.47, -0.47, 0.24
+    max: 0.47, 0.47, 2.3
+    color: '#1A2223'
+  - label: south panel
+    min: -0.478, -0.478, 0.24
+    max: 0.478, -0.47, 2.3
+    color: '#FFFFFF'
+    surface: CMU3DCMUWallCharonsCrucibleReinforcedStructuralWallArt22
+    surfaceAxis: XZ
+  - label: north panel
+    min: -0.478, 0.47, 0.24
+    max: 0.478, 0.478, 2.3
+    color: '#FFFFFF'
+    surface: CMU3DCMUWallCharonsCrucibleReinforcedStructuralWallArt22
+    surfaceAxis: XZ
+  - label: east panel
+    min: 0.47, -0.47, 0.24
+    max: 0.478, 0.47, 2.3
+    color: '#FFFFFF'
+    surface: CMU3DCMUWallCharonsCrucibleReinforcedStructuralWallArt22
+    surfaceAxis: YZ
+  - label: west panel
+    min: -0.478, -0.47, 0.24
+    max: -0.47, 0.47, 2.3
+    color: '#FFFFFF'
+    surface: CMU3DCMUWallCharonsCrucibleReinforcedStructuralWallArt22
+    surfaceAxis: YZ
+  - label: head core
+    min: -0.492, -0.492, 2.3
+    max: 0.492, 0.492, 2.76
+    color: '#1A2223'
+  - label: south head
+    min: -0.5, -0.5, 2.3
+    max: 0.5, -0.492, 2.76
+    color: '#FFFFFF'
+    surface: CMU3DCMUWallCharonsCrucibleReinforcedStructuralWallArt23
+    surfaceAxis: XZ
+  - label: north head
+    min: -0.5, 0.492, 2.3
+    max: 0.5, 0.5, 2.76
+    color: '#FFFFFF'
+    surface: CMU3DCMUWallCharonsCrucibleReinforcedStructuralWallArt23
+    surfaceAxis: XZ
+  - label: east head
+    min: 0.492, -0.492, 2.3
+    max: 0.5, 0.492, 2.76
+    color: '#FFFFFF'
+    surface: CMU3DCMUWallCharonsCrucibleReinforcedStructuralWallArt23
+    surfaceAxis: YZ
+  - label: west head
+    min: -0.5, -0.492, 2.3
+    max: -0.492, 0.492, 2.76
+    color: '#FFFFFF'
+    surface: CMU3DCMUWallCharonsCrucibleReinforcedStructuralWallArt23
+    surfaceAxis: YZ
+- type: cmu3DSurface
+  id: CMU3DCMUWallCharonsCrucibleReinforcedStructuralWallArt00
+  atlasIndex: 31521
+  texture: /Textures/CMU14/ThreeD/CharonArchitecture/CMU3DCMUWallCharonsCrucibleReinforcedStructuralWallArt00.png
+- type: cmu3DSurface
+  id: CMU3DCMUWallCharonsCrucibleReinforcedStructuralWallArt01
+  atlasIndex: 31522
+  texture: /Textures/CMU14/ThreeD/CharonArchitecture/CMU3DCMUWallCharonsCrucibleReinforcedStructuralWallArt01.png
+- type: cmu3DSurface
+  id: CMU3DCMUWallCharonsCrucibleReinforcedStructuralWallArt02
+  atlasIndex: 31523
+  texture: /Textures/CMU14/ThreeD/CharonArchitecture/CMU3DCMUWallCharonsCrucibleReinforcedStructuralWallArt02.png
+- type: cmu3DSurface
+  id: CMU3DCMUWallCharonsCrucibleReinforcedStructuralWallArt03
+  atlasIndex: 31524
+  texture: /Textures/CMU14/ThreeD/CharonArchitecture/CMU3DCMUWallCharonsCrucibleReinforcedStructuralWallArt03.png
+- type: cmu3DSurface
+  id: CMU3DCMUWallCharonsCrucibleReinforcedStructuralWallArt04
+  atlasIndex: 31525
+  texture: /Textures/CMU14/ThreeD/CharonArchitecture/CMU3DCMUWallCharonsCrucibleReinforcedStructuralWallArt04.png
+- type: cmu3DSurface
+  id: CMU3DCMUWallCharonsCrucibleReinforcedStructuralWallArt05
+  atlasIndex: 31526
+  texture: /Textures/CMU14/ThreeD/CharonArchitecture/CMU3DCMUWallCharonsCrucibleReinforcedStructuralWallArt05.png
+- type: cmu3DSurface
+  id: CMU3DCMUWallCharonsCrucibleReinforcedStructuralWallArt06
+  atlasIndex: 31527
+  texture: /Textures/CMU14/ThreeD/CharonArchitecture/CMU3DCMUWallCharonsCrucibleReinforcedStructuralWallArt06.png
+- type: cmu3DSurface
+  id: CMU3DCMUWallCharonsCrucibleReinforcedStructuralWallArt07
+  atlasIndex: 31528
+  texture: /Textures/CMU14/ThreeD/CharonArchitecture/CMU3DCMUWallCharonsCrucibleReinforcedStructuralWallArt07.png
+- type: cmu3DSurface
+  id: CMU3DCMUWallCharonsCrucibleReinforcedStructuralWallArt08
+  atlasIndex: 31529
+  texture: /Textures/CMU14/ThreeD/CharonArchitecture/CMU3DCMUWallCharonsCrucibleReinforcedStructuralWallArt08.png
+- type: cmu3DSurface
+  id: CMU3DCMUWallCharonsCrucibleReinforcedStructuralWallArt09
+  atlasIndex: 31530
+  texture: /Textures/CMU14/ThreeD/CharonArchitecture/CMU3DCMUWallCharonsCrucibleReinforcedStructuralWallArt09.png
+- type: cmu3DSurface
+  id: CMU3DCMUWallCharonsCrucibleReinforcedStructuralWallArt10
+  atlasIndex: 31531
+  texture: /Textures/CMU14/ThreeD/CharonArchitecture/CMU3DCMUWallCharonsCrucibleReinforcedStructuralWallArt10.png
+- type: cmu3DSurface
+  id: CMU3DCMUWallCharonsCrucibleReinforcedStructuralWallArt11
+  atlasIndex: 31532
+  texture: /Textures/CMU14/ThreeD/CharonArchitecture/CMU3DCMUWallCharonsCrucibleReinforcedStructuralWallArt11.png
+- type: cmu3DSurface
+  id: CMU3DCMUWallCharonsCrucibleReinforcedStructuralWallArt12
+  atlasIndex: 31533
+  texture: /Textures/CMU14/ThreeD/CharonArchitecture/CMU3DCMUWallCharonsCrucibleReinforcedStructuralWallArt12.png
+- type: cmu3DSurface
+  id: CMU3DCMUWallCharonsCrucibleReinforcedStructuralWallArt13
+  atlasIndex: 31534
+  texture: /Textures/CMU14/ThreeD/CharonArchitecture/CMU3DCMUWallCharonsCrucibleReinforcedStructuralWallArt13.png
+- type: cmu3DSurface
+  id: CMU3DCMUWallCharonsCrucibleReinforcedStructuralWallArt14
+  atlasIndex: 31535
+  texture: /Textures/CMU14/ThreeD/CharonArchitecture/CMU3DCMUWallCharonsCrucibleReinforcedStructuralWallArt14.png
+- type: cmu3DSurface
+  id: CMU3DCMUWallCharonsCrucibleReinforcedStructuralWallArt15
+  atlasIndex: 31536
+  texture: /Textures/CMU14/ThreeD/CharonArchitecture/CMU3DCMUWallCharonsCrucibleReinforcedStructuralWallArt15.png
+- type: cmu3DSurface
+  id: CMU3DCMUWallCharonsCrucibleReinforcedStructuralWallArt16
+  atlasIndex: 31537
+  texture: /Textures/CMU14/ThreeD/CharonArchitecture/CMU3DCMUWallCharonsCrucibleReinforcedStructuralWallArt16.png
+- type: cmu3DSurface
+  id: CMU3DCMUWallCharonsCrucibleReinforcedStructuralWallArt17
+  atlasIndex: 31538
+  texture: /Textures/CMU14/ThreeD/CharonArchitecture/CMU3DCMUWallCharonsCrucibleReinforcedStructuralWallArt17.png
+- type: cmu3DSurface
+  id: CMU3DCMUWallCharonsCrucibleReinforcedStructuralWallArt18
+  atlasIndex: 31539
+  texture: /Textures/CMU14/ThreeD/CharonArchitecture/CMU3DCMUWallCharonsCrucibleReinforcedStructuralWallArt18.png
+- type: cmu3DSurface
+  id: CMU3DCMUWallCharonsCrucibleReinforcedStructuralWallArt19
+  atlasIndex: 31540
+  texture: /Textures/CMU14/ThreeD/CharonArchitecture/CMU3DCMUWallCharonsCrucibleReinforcedStructuralWallArt19.png
+- type: cmu3DSurface
+  id: CMU3DCMUWallCharonsCrucibleReinforcedStructuralWallArt20
+  atlasIndex: 31541
+  texture: /Textures/CMU14/ThreeD/CharonArchitecture/CMU3DCMUWallCharonsCrucibleReinforcedStructuralWallArt20.png
+- type: cmu3DSurface
+  id: CMU3DCMUWallCharonsCrucibleReinforcedStructuralWallArt21
+  atlasIndex: 31542
+  texture: /Textures/CMU14/ThreeD/CharonArchitecture/CMU3DCMUWallCharonsCrucibleReinforcedStructuralWallArt21.png
+- type: cmu3DSurface
+  id: CMU3DCMUWallCharonsCrucibleReinforcedStructuralWallArt22
+  atlasIndex: 31543
+  texture: /Textures/CMU14/ThreeD/CharonArchitecture/CMU3DCMUWallCharonsCrucibleReinforcedStructuralWallArt22.png
+- type: cmu3DSurface
+  id: CMU3DCMUWallCharonsCrucibleReinforcedStructuralWallArt23
+  atlasIndex: 31544
+  texture: /Textures/CMU14/ThreeD/CharonArchitecture/CMU3DCMUWallCharonsCrucibleReinforcedStructuralWallArt23.png
+- type: cmu3DModel
+  id: CMU3DCMUWallEngineerRuinsStructuralWall
+  status: draft
+  label: Ancient stone wall
+  sourcePrototypes:
+  - CMUWallEngineerRuins
+  - CMUWallEngineerRuinsHull
+  referencePrototype: CMUWallEngineerRuins
+  referenceRsi: CMU14/ThreeD/CharonArchitecture/reference.rsi
+  referenceState: CMUWallEngineerRuins
+  description: Connected crown from the original engineer_stone sprites. Panel depth and wall height are inferred.
+  cornerSurfaces:
+  - CMU3DCMUWallEngineerRuinsStructuralWallArt00
+  - CMU3DCMUWallEngineerRuinsStructuralWallArt01
+  - CMU3DCMUWallEngineerRuinsStructuralWallArt02
+  - CMU3DCMUWallEngineerRuinsStructuralWallArt03
+  - CMU3DCMUWallEngineerRuinsStructuralWallArt04
+  - CMU3DCMUWallEngineerRuinsStructuralWallArt05
+  - CMU3DCMUWallEngineerRuinsStructuralWallArt06
+  - CMU3DCMUWallEngineerRuinsStructuralWallArt07
+  - CMU3DCMUWallEngineerRuinsStructuralWallArt00
+  - CMU3DCMUWallEngineerRuinsStructuralWallArt01
+  - CMU3DCMUWallEngineerRuinsStructuralWallArt02
+  - CMU3DCMUWallEngineerRuinsStructuralWallArt03
+  - CMU3DCMUWallEngineerRuinsStructuralWallArt04
+  - CMU3DCMUWallEngineerRuinsStructuralWallArt05
+  - CMU3DCMUWallEngineerRuinsStructuralWallArt06
+  - CMU3DCMUWallEngineerRuinsStructuralWallArt07
+  - CMU3DCMUWallEngineerRuinsStructuralWallArt08
+  - CMU3DCMUWallEngineerRuinsStructuralWallArt09
+  - CMU3DCMUWallEngineerRuinsStructuralWallArt10
+  - CMU3DCMUWallEngineerRuinsStructuralWallArt11
+  - CMU3DCMUWallEngineerRuinsStructuralWallArt12
+  - CMU3DCMUWallEngineerRuinsStructuralWallArt13
+  - CMU3DCMUWallEngineerRuinsStructuralWallArt14
+  - CMU3DCMUWallEngineerRuinsStructuralWallArt15
+  - CMU3DCMUWallEngineerRuinsStructuralWallArt08
+  - CMU3DCMUWallEngineerRuinsStructuralWallArt09
+  - CMU3DCMUWallEngineerRuinsStructuralWallArt10
+  - CMU3DCMUWallEngineerRuinsStructuralWallArt11
+  - CMU3DCMUWallEngineerRuinsStructuralWallArt16
+  - CMU3DCMUWallEngineerRuinsStructuralWallArt17
+  - CMU3DCMUWallEngineerRuinsStructuralWallArt18
+  - CMU3DCMUWallEngineerRuinsStructuralWallArt19
+  parts:
+  - label: SE connected crown
+    min: 0, -0.5, 2.76
+    max: 0.5, 0.3125, 2.8
+    color: '#FFFFFF'
+    surface: CMU3DCMUWallEngineerRuinsStructuralWallArt00
+    surfaceAxis: XY
+  - label: NE connected crown
+    min: 0, 0.3125, 2.76
+    max: 0.5, 0.5, 2.8
+    color: '#FFFFFF'
+    surface: CMU3DCMUWallEngineerRuinsStructuralWallArt02
+    surfaceAxis: XY
+  - label: NW connected crown
+    min: -0.5, 0.3125, 2.76
+    max: 0, 0.5, 2.8
+    color: '#FFFFFF'
+    surface: CMU3DCMUWallEngineerRuinsStructuralWallArt01
+    surfaceAxis: XY
+  - label: SW connected crown
+    min: -0.5, -0.5, 2.76
+    max: 0, 0.3125, 2.8
+    color: '#FFFFFF'
+    surface: CMU3DCMUWallEngineerRuinsStructuralWallArt03
+    surfaceAxis: XY
+  - label: foot core
+    min: -0.492, -0.492, 0
+    max: 0.492, 0.492, 0.24
+    color: '#3F3F40'
+  - label: south foot
+    min: -0.5, -0.5, 0
+    max: 0.5, -0.492, 0.24
+    color: '#FFFFFF'
+    surface: CMU3DCMUWallEngineerRuinsStructuralWallArt20
+    surfaceAxis: XZ
+  - label: north foot
+    min: -0.5, 0.492, 0
+    max: 0.5, 0.5, 0.24
+    color: '#FFFFFF'
+    surface: CMU3DCMUWallEngineerRuinsStructuralWallArt20
+    surfaceAxis: XZ
+  - label: east foot
+    min: 0.492, -0.492, 0
+    max: 0.5, 0.492, 0.24
+    color: '#FFFFFF'
+    surface: CMU3DCMUWallEngineerRuinsStructuralWallArt20
+    surfaceAxis: YZ
+  - label: west foot
+    min: -0.5, -0.492, 0
+    max: -0.492, 0.492, 0.24
+    color: '#FFFFFF'
+    surface: CMU3DCMUWallEngineerRuinsStructuralWallArt20
+    surfaceAxis: YZ
+  - label: panel core
+    min: -0.47, -0.47, 0.24
+    max: 0.47, 0.47, 2.3
+    color: '#56535E'
+  - label: south panel
+    min: -0.478, -0.478, 0.24
+    max: 0.478, -0.47, 2.3
+    color: '#FFFFFF'
+    surface: CMU3DCMUWallEngineerRuinsStructuralWallArt21
+    surfaceAxis: XZ
+  - label: north panel
+    min: -0.478, 0.47, 0.24
+    max: 0.478, 0.478, 2.3
+    color: '#FFFFFF'
+    surface: CMU3DCMUWallEngineerRuinsStructuralWallArt21
+    surfaceAxis: XZ
+  - label: east panel
+    min: 0.47, -0.47, 0.24
+    max: 0.478, 0.47, 2.3
+    color: '#FFFFFF'
+    surface: CMU3DCMUWallEngineerRuinsStructuralWallArt21
+    surfaceAxis: YZ
+  - label: west panel
+    min: -0.478, -0.47, 0.24
+    max: -0.47, 0.47, 2.3
+    color: '#FFFFFF'
+    surface: CMU3DCMUWallEngineerRuinsStructuralWallArt21
+    surfaceAxis: YZ
+  - label: head core
+    min: -0.492, -0.492, 2.3
+    max: 0.492, 0.492, 2.76
+    color: '#626168'
+  - label: south head
+    min: -0.5, -0.5, 2.3
+    max: 0.5, -0.492, 2.76
+    color: '#FFFFFF'
+    surface: CMU3DCMUWallEngineerRuinsStructuralWallArt22
+    surfaceAxis: XZ
+  - label: north head
+    min: -0.5, 0.492, 2.3
+    max: 0.5, 0.5, 2.76
+    color: '#FFFFFF'
+    surface: CMU3DCMUWallEngineerRuinsStructuralWallArt22
+    surfaceAxis: XZ
+  - label: east head
+    min: 0.492, -0.492, 2.3
+    max: 0.5, 0.492, 2.76
+    color: '#FFFFFF'
+    surface: CMU3DCMUWallEngineerRuinsStructuralWallArt22
+    surfaceAxis: YZ
+  - label: west head
+    min: -0.5, -0.492, 2.3
+    max: -0.492, 0.492, 2.76
+    color: '#FFFFFF'
+    surface: CMU3DCMUWallEngineerRuinsStructuralWallArt22
+    surfaceAxis: YZ
+- type: cmu3DSurface
+  id: CMU3DCMUWallEngineerRuinsStructuralWallArt00
+  atlasIndex: 31545
+  texture: /Textures/CMU14/ThreeD/CharonArchitecture/CMU3DCMUWallEngineerRuinsStructuralWallArt00.png
+- type: cmu3DSurface
+  id: CMU3DCMUWallEngineerRuinsStructuralWallArt01
+  atlasIndex: 31546
+  texture: /Textures/CMU14/ThreeD/CharonArchitecture/CMU3DCMUWallEngineerRuinsStructuralWallArt01.png
+- type: cmu3DSurface
+  id: CMU3DCMUWallEngineerRuinsStructuralWallArt02
+  atlasIndex: 31547
+  texture: /Textures/CMU14/ThreeD/CharonArchitecture/CMU3DCMUWallEngineerRuinsStructuralWallArt02.png
+- type: cmu3DSurface
+  id: CMU3DCMUWallEngineerRuinsStructuralWallArt03
+  atlasIndex: 31548
+  texture: /Textures/CMU14/ThreeD/CharonArchitecture/CMU3DCMUWallEngineerRuinsStructuralWallArt03.png
+- type: cmu3DSurface
+  id: CMU3DCMUWallEngineerRuinsStructuralWallArt04
+  atlasIndex: 31549
+  texture: /Textures/CMU14/ThreeD/CharonArchitecture/CMU3DCMUWallEngineerRuinsStructuralWallArt04.png
+- type: cmu3DSurface
+  id: CMU3DCMUWallEngineerRuinsStructuralWallArt05
+  atlasIndex: 31550
+  texture: /Textures/CMU14/ThreeD/CharonArchitecture/CMU3DCMUWallEngineerRuinsStructuralWallArt05.png
+- type: cmu3DSurface
+  id: CMU3DCMUWallEngineerRuinsStructuralWallArt06
+  atlasIndex: 31551
+  texture: /Textures/CMU14/ThreeD/CharonArchitecture/CMU3DCMUWallEngineerRuinsStructuralWallArt06.png
+- type: cmu3DSurface
+  id: CMU3DCMUWallEngineerRuinsStructuralWallArt07
+  atlasIndex: 31552
+  texture: /Textures/CMU14/ThreeD/CharonArchitecture/CMU3DCMUWallEngineerRuinsStructuralWallArt07.png
+- type: cmu3DSurface
+  id: CMU3DCMUWallEngineerRuinsStructuralWallArt08
+  atlasIndex: 31553
+  texture: /Textures/CMU14/ThreeD/CharonArchitecture/CMU3DCMUWallEngineerRuinsStructuralWallArt08.png
+- type: cmu3DSurface
+  id: CMU3DCMUWallEngineerRuinsStructuralWallArt09
+  atlasIndex: 31554
+  texture: /Textures/CMU14/ThreeD/CharonArchitecture/CMU3DCMUWallEngineerRuinsStructuralWallArt09.png
+- type: cmu3DSurface
+  id: CMU3DCMUWallEngineerRuinsStructuralWallArt10
+  atlasIndex: 31555
+  texture: /Textures/CMU14/ThreeD/CharonArchitecture/CMU3DCMUWallEngineerRuinsStructuralWallArt10.png
+- type: cmu3DSurface
+  id: CMU3DCMUWallEngineerRuinsStructuralWallArt11
+  atlasIndex: 31556
+  texture: /Textures/CMU14/ThreeD/CharonArchitecture/CMU3DCMUWallEngineerRuinsStructuralWallArt11.png
+- type: cmu3DSurface
+  id: CMU3DCMUWallEngineerRuinsStructuralWallArt12
+  atlasIndex: 31557
+  texture: /Textures/CMU14/ThreeD/CharonArchitecture/CMU3DCMUWallEngineerRuinsStructuralWallArt12.png
+- type: cmu3DSurface
+  id: CMU3DCMUWallEngineerRuinsStructuralWallArt13
+  atlasIndex: 31558
+  texture: /Textures/CMU14/ThreeD/CharonArchitecture/CMU3DCMUWallEngineerRuinsStructuralWallArt13.png
+- type: cmu3DSurface
+  id: CMU3DCMUWallEngineerRuinsStructuralWallArt14
+  atlasIndex: 31559
+  texture: /Textures/CMU14/ThreeD/CharonArchitecture/CMU3DCMUWallEngineerRuinsStructuralWallArt14.png
+- type: cmu3DSurface
+  id: CMU3DCMUWallEngineerRuinsStructuralWallArt15
+  atlasIndex: 31560
+  texture: /Textures/CMU14/ThreeD/CharonArchitecture/CMU3DCMUWallEngineerRuinsStructuralWallArt15.png
+- type: cmu3DSurface
+  id: CMU3DCMUWallEngineerRuinsStructuralWallArt16
+  atlasIndex: 31561
+  texture: /Textures/CMU14/ThreeD/CharonArchitecture/CMU3DCMUWallEngineerRuinsStructuralWallArt16.png
+- type: cmu3DSurface
+  id: CMU3DCMUWallEngineerRuinsStructuralWallArt17
+  atlasIndex: 31562
+  texture: /Textures/CMU14/ThreeD/CharonArchitecture/CMU3DCMUWallEngineerRuinsStructuralWallArt17.png
+- type: cmu3DSurface
+  id: CMU3DCMUWallEngineerRuinsStructuralWallArt18
+  atlasIndex: 31563
+  texture: /Textures/CMU14/ThreeD/CharonArchitecture/CMU3DCMUWallEngineerRuinsStructuralWallArt18.png
+- type: cmu3DSurface
+  id: CMU3DCMUWallEngineerRuinsStructuralWallArt19
+  atlasIndex: 31564
+  texture: /Textures/CMU14/ThreeD/CharonArchitecture/CMU3DCMUWallEngineerRuinsStructuralWallArt19.png
+- type: cmu3DSurface
+  id: CMU3DCMUWallEngineerRuinsStructuralWallArt20
+  atlasIndex: 31565
+  texture: /Textures/CMU14/ThreeD/CharonArchitecture/CMU3DCMUWallEngineerRuinsStructuralWallArt20.png
+- type: cmu3DSurface
+  id: CMU3DCMUWallEngineerRuinsStructuralWallArt21
+  atlasIndex: 31566
+  texture: /Textures/CMU14/ThreeD/CharonArchitecture/CMU3DCMUWallEngineerRuinsStructuralWallArt21.png
+- type: cmu3DSurface
+  id: CMU3DCMUWallEngineerRuinsStructuralWallArt22
+  atlasIndex: 31567
+  texture: /Textures/CMU14/ThreeD/CharonArchitecture/CMU3DCMUWallEngineerRuinsStructuralWallArt22.png
+- type: cmu3DModel
+  id: CMU3DCMUWallEngineerRuinsCarvedStructuralWall
+  status: draft
+  label: Carved stone wall
+  sourcePrototypes:
+  - CMUWallEngineerRuinsCarved
+  referencePrototype: CMUWallEngineerRuinsCarved
+  referenceRsi: CMU14/ThreeD/CharonArchitecture/reference.rsi
+  referenceState: CMUWallEngineerRuinsCarved
+  description: Connected crown from the original engineer_stone sprites. Panel depth and wall height are inferred.
+  cornerSurfaces:
+  - CMU3DCMUWallEngineerRuinsCarvedStructuralWallArt00
+  - CMU3DCMUWallEngineerRuinsCarvedStructuralWallArt01
+  - CMU3DCMUWallEngineerRuinsCarvedStructuralWallArt02
+  - CMU3DCMUWallEngineerRuinsCarvedStructuralWallArt03
+  - CMU3DCMUWallEngineerRuinsCarvedStructuralWallArt04
+  - CMU3DCMUWallEngineerRuinsCarvedStructuralWallArt05
+  - CMU3DCMUWallEngineerRuinsCarvedStructuralWallArt06
+  - CMU3DCMUWallEngineerRuinsCarvedStructuralWallArt07
+  - CMU3DCMUWallEngineerRuinsCarvedStructuralWallArt00
+  - CMU3DCMUWallEngineerRuinsCarvedStructuralWallArt01
+  - CMU3DCMUWallEngineerRuinsCarvedStructuralWallArt02
+  - CMU3DCMUWallEngineerRuinsCarvedStructuralWallArt03
+  - CMU3DCMUWallEngineerRuinsCarvedStructuralWallArt04
+  - CMU3DCMUWallEngineerRuinsCarvedStructuralWallArt05
+  - CMU3DCMUWallEngineerRuinsCarvedStructuralWallArt06
+  - CMU3DCMUWallEngineerRuinsCarvedStructuralWallArt07
+  - CMU3DCMUWallEngineerRuinsCarvedStructuralWallArt08
+  - CMU3DCMUWallEngineerRuinsCarvedStructuralWallArt09
+  - CMU3DCMUWallEngineerRuinsCarvedStructuralWallArt10
+  - CMU3DCMUWallEngineerRuinsCarvedStructuralWallArt11
+  - CMU3DCMUWallEngineerRuinsCarvedStructuralWallArt12
+  - CMU3DCMUWallEngineerRuinsCarvedStructuralWallArt13
+  - CMU3DCMUWallEngineerRuinsCarvedStructuralWallArt14
+  - CMU3DCMUWallEngineerRuinsCarvedStructuralWallArt15
+  - CMU3DCMUWallEngineerRuinsCarvedStructuralWallArt08
+  - CMU3DCMUWallEngineerRuinsCarvedStructuralWallArt09
+  - CMU3DCMUWallEngineerRuinsCarvedStructuralWallArt10
+  - CMU3DCMUWallEngineerRuinsCarvedStructuralWallArt11
+  - CMU3DCMUWallEngineerRuinsCarvedStructuralWallArt16
+  - CMU3DCMUWallEngineerRuinsCarvedStructuralWallArt17
+  - CMU3DCMUWallEngineerRuinsCarvedStructuralWallArt18
+  - CMU3DCMUWallEngineerRuinsCarvedStructuralWallArt19
+  parts:
+  - label: SE connected crown
+    min: 0, -0.5, 2.76
+    max: 0.5, 0.3125, 2.8
+    color: '#FFFFFF'
+    surface: CMU3DCMUWallEngineerRuinsCarvedStructuralWallArt00
+    surfaceAxis: XY
+  - label: NE connected crown
+    min: 0, 0.3125, 2.76
+    max: 0.5, 0.5, 2.8
+    color: '#FFFFFF'
+    surface: CMU3DCMUWallEngineerRuinsCarvedStructuralWallArt02
+    surfaceAxis: XY
+  - label: NW connected crown
+    min: -0.5, 0.3125, 2.76
+    max: 0, 0.5, 2.8
+    color: '#FFFFFF'
+    surface: CMU3DCMUWallEngineerRuinsCarvedStructuralWallArt01
+    surfaceAxis: XY
+  - label: SW connected crown
+    min: -0.5, -0.5, 2.76
+    max: 0, 0.3125, 2.8
+    color: '#FFFFFF'
+    surface: CMU3DCMUWallEngineerRuinsCarvedStructuralWallArt03
+    surfaceAxis: XY
+  - label: foot core
+    min: -0.492, -0.492, 0
+    max: 0.492, 0.492, 0.24
+    color: '#3F3F40'
+  - label: south foot
+    min: -0.5, -0.5, 0
+    max: 0.5, -0.492, 0.24
+    color: '#FFFFFF'
+    surface: CMU3DCMUWallEngineerRuinsCarvedStructuralWallArt20
+    surfaceAxis: XZ
+  - label: north foot
+    min: -0.5, 0.492, 0
+    max: 0.5, 0.5, 0.24
+    color: '#FFFFFF'
+    surface: CMU3DCMUWallEngineerRuinsCarvedStructuralWallArt20
+    surfaceAxis: XZ
+  - label: east foot
+    min: 0.492, -0.492, 0
+    max: 0.5, 0.492, 0.24
+    color: '#FFFFFF'
+    surface: CMU3DCMUWallEngineerRuinsCarvedStructuralWallArt20
+    surfaceAxis: YZ
+  - label: west foot
+    min: -0.5, -0.492, 0
+    max: -0.492, 0.492, 0.24
+    color: '#FFFFFF'
+    surface: CMU3DCMUWallEngineerRuinsCarvedStructuralWallArt20
+    surfaceAxis: YZ
+  - label: panel core
+    min: -0.47, -0.47, 0.24
+    max: 0.47, 0.47, 2.3
+    color: '#56535E'
+  - label: south panel
+    min: -0.478, -0.478, 0.24
+    max: 0.478, -0.47, 2.3
+    color: '#FFFFFF'
+    surface: CMU3DCMUWallEngineerRuinsCarvedStructuralWallArt21
+    surfaceAxis: XZ
+  - label: north panel
+    min: -0.478, 0.47, 0.24
+    max: 0.478, 0.478, 2.3
+    color: '#FFFFFF'
+    surface: CMU3DCMUWallEngineerRuinsCarvedStructuralWallArt21
+    surfaceAxis: XZ
+  - label: east panel
+    min: 0.47, -0.47, 0.24
+    max: 0.478, 0.47, 2.3
+    color: '#FFFFFF'
+    surface: CMU3DCMUWallEngineerRuinsCarvedStructuralWallArt21
+    surfaceAxis: YZ
+  - label: west panel
+    min: -0.478, -0.47, 0.24
+    max: -0.47, 0.47, 2.3
+    color: '#FFFFFF'
+    surface: CMU3DCMUWallEngineerRuinsCarvedStructuralWallArt21
+    surfaceAxis: YZ
+  - label: head core
+    min: -0.492, -0.492, 2.3
+    max: 0.492, 0.492, 2.76
+    color: '#626168'
+  - label: south head
+    min: -0.5, -0.5, 2.3
+    max: 0.5, -0.492, 2.76
+    color: '#FFFFFF'
+    surface: CMU3DCMUWallEngineerRuinsCarvedStructuralWallArt22
+    surfaceAxis: XZ
+  - label: north head
+    min: -0.5, 0.492, 2.3
+    max: 0.5, 0.5, 2.76
+    color: '#FFFFFF'
+    surface: CMU3DCMUWallEngineerRuinsCarvedStructuralWallArt22
+    surfaceAxis: XZ
+  - label: east head
+    min: 0.492, -0.492, 2.3
+    max: 0.5, 0.492, 2.76
+    color: '#FFFFFF'
+    surface: CMU3DCMUWallEngineerRuinsCarvedStructuralWallArt22
+    surfaceAxis: YZ
+  - label: west head
+    min: -0.5, -0.492, 2.3
+    max: -0.492, 0.492, 2.76
+    color: '#FFFFFF'
+    surface: CMU3DCMUWallEngineerRuinsCarvedStructuralWallArt22
+    surfaceAxis: YZ
+- type: cmu3DSurface
+  id: CMU3DCMUWallEngineerRuinsCarvedStructuralWallArt00
+  atlasIndex: 31568
+  texture: /Textures/CMU14/ThreeD/CharonArchitecture/CMU3DCMUWallEngineerRuinsCarvedStructuralWallArt00.png
+- type: cmu3DSurface
+  id: CMU3DCMUWallEngineerRuinsCarvedStructuralWallArt01
+  atlasIndex: 31569
+  texture: /Textures/CMU14/ThreeD/CharonArchitecture/CMU3DCMUWallEngineerRuinsCarvedStructuralWallArt01.png
+- type: cmu3DSurface
+  id: CMU3DCMUWallEngineerRuinsCarvedStructuralWallArt02
+  atlasIndex: 31570
+  texture: /Textures/CMU14/ThreeD/CharonArchitecture/CMU3DCMUWallEngineerRuinsCarvedStructuralWallArt02.png
+- type: cmu3DSurface
+  id: CMU3DCMUWallEngineerRuinsCarvedStructuralWallArt03
+  atlasIndex: 31571
+  texture: /Textures/CMU14/ThreeD/CharonArchitecture/CMU3DCMUWallEngineerRuinsCarvedStructuralWallArt03.png
+- type: cmu3DSurface
+  id: CMU3DCMUWallEngineerRuinsCarvedStructuralWallArt04
+  atlasIndex: 31572
+  texture: /Textures/CMU14/ThreeD/CharonArchitecture/CMU3DCMUWallEngineerRuinsCarvedStructuralWallArt04.png
+- type: cmu3DSurface
+  id: CMU3DCMUWallEngineerRuinsCarvedStructuralWallArt05
+  atlasIndex: 31573
+  texture: /Textures/CMU14/ThreeD/CharonArchitecture/CMU3DCMUWallEngineerRuinsCarvedStructuralWallArt05.png
+- type: cmu3DSurface
+  id: CMU3DCMUWallEngineerRuinsCarvedStructuralWallArt06
+  atlasIndex: 31574
+  texture: /Textures/CMU14/ThreeD/CharonArchitecture/CMU3DCMUWallEngineerRuinsCarvedStructuralWallArt06.png
+- type: cmu3DSurface
+  id: CMU3DCMUWallEngineerRuinsCarvedStructuralWallArt07
+  atlasIndex: 31575
+  texture: /Textures/CMU14/ThreeD/CharonArchitecture/CMU3DCMUWallEngineerRuinsCarvedStructuralWallArt07.png
+- type: cmu3DSurface
+  id: CMU3DCMUWallEngineerRuinsCarvedStructuralWallArt08
+  atlasIndex: 31576
+  texture: /Textures/CMU14/ThreeD/CharonArchitecture/CMU3DCMUWallEngineerRuinsCarvedStructuralWallArt08.png
+- type: cmu3DSurface
+  id: CMU3DCMUWallEngineerRuinsCarvedStructuralWallArt09
+  atlasIndex: 31577
+  texture: /Textures/CMU14/ThreeD/CharonArchitecture/CMU3DCMUWallEngineerRuinsCarvedStructuralWallArt09.png
+- type: cmu3DSurface
+  id: CMU3DCMUWallEngineerRuinsCarvedStructuralWallArt10
+  atlasIndex: 31578
+  texture: /Textures/CMU14/ThreeD/CharonArchitecture/CMU3DCMUWallEngineerRuinsCarvedStructuralWallArt10.png
+- type: cmu3DSurface
+  id: CMU3DCMUWallEngineerRuinsCarvedStructuralWallArt11
+  atlasIndex: 31579
+  texture: /Textures/CMU14/ThreeD/CharonArchitecture/CMU3DCMUWallEngineerRuinsCarvedStructuralWallArt11.png
+- type: cmu3DSurface
+  id: CMU3DCMUWallEngineerRuinsCarvedStructuralWallArt12
+  atlasIndex: 31580
+  texture: /Textures/CMU14/ThreeD/CharonArchitecture/CMU3DCMUWallEngineerRuinsCarvedStructuralWallArt12.png
+- type: cmu3DSurface
+  id: CMU3DCMUWallEngineerRuinsCarvedStructuralWallArt13
+  atlasIndex: 31581
+  texture: /Textures/CMU14/ThreeD/CharonArchitecture/CMU3DCMUWallEngineerRuinsCarvedStructuralWallArt13.png
+- type: cmu3DSurface
+  id: CMU3DCMUWallEngineerRuinsCarvedStructuralWallArt14
+  atlasIndex: 31582
+  texture: /Textures/CMU14/ThreeD/CharonArchitecture/CMU3DCMUWallEngineerRuinsCarvedStructuralWallArt14.png
+- type: cmu3DSurface
+  id: CMU3DCMUWallEngineerRuinsCarvedStructuralWallArt15
+  atlasIndex: 31583
+  texture: /Textures/CMU14/ThreeD/CharonArchitecture/CMU3DCMUWallEngineerRuinsCarvedStructuralWallArt15.png
+- type: cmu3DSurface
+  id: CMU3DCMUWallEngineerRuinsCarvedStructuralWallArt16
+  atlasIndex: 31584
+  texture: /Textures/CMU14/ThreeD/CharonArchitecture/CMU3DCMUWallEngineerRuinsCarvedStructuralWallArt16.png
+- type: cmu3DSurface
+  id: CMU3DCMUWallEngineerRuinsCarvedStructuralWallArt17
+  atlasIndex: 31585
+  texture: /Textures/CMU14/ThreeD/CharonArchitecture/CMU3DCMUWallEngineerRuinsCarvedStructuralWallArt17.png
+- type: cmu3DSurface
+  id: CMU3DCMUWallEngineerRuinsCarvedStructuralWallArt18
+  atlasIndex: 31586
+  texture: /Textures/CMU14/ThreeD/CharonArchitecture/CMU3DCMUWallEngineerRuinsCarvedStructuralWallArt18.png
+- type: cmu3DSurface
+  id: CMU3DCMUWallEngineerRuinsCarvedStructuralWallArt19
+  atlasIndex: 31587
+  texture: /Textures/CMU14/ThreeD/CharonArchitecture/CMU3DCMUWallEngineerRuinsCarvedStructuralWallArt19.png
+- type: cmu3DSurface
+  id: CMU3DCMUWallEngineerRuinsCarvedStructuralWallArt20
+  atlasIndex: 31588
+  texture: /Textures/CMU14/ThreeD/CharonArchitecture/CMU3DCMUWallEngineerRuinsCarvedStructuralWallArt20.png
+- type: cmu3DSurface
+  id: CMU3DCMUWallEngineerRuinsCarvedStructuralWallArt21
+  atlasIndex: 31589
+  texture: /Textures/CMU14/ThreeD/CharonArchitecture/CMU3DCMUWallEngineerRuinsCarvedStructuralWallArt21.png
+- type: cmu3DSurface
+  id: CMU3DCMUWallEngineerRuinsCarvedStructuralWallArt22
+  atlasIndex: 31590
+  texture: /Textures/CMU14/ThreeD/CharonArchitecture/CMU3DCMUWallEngineerRuinsCarvedStructuralWallArt22.png

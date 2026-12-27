@@ -6,7 +6,7 @@ namespace Content.Client.CMU14.ThreeD.Scene;
 public sealed partial class CMU3DLiveSceneSystem
 {
     private readonly record struct GeometryKey(IReadOnlyList<CMU3DModelPart> Parts, float Yaw, float HeightScale,
-        float WallHeight, Color Tint);
+        float WallHeight, Color Tint, bool ReceivesWallStains, bool ReceivesRemains, byte? GlowThreshold, bool ReceivesBoardCover);
     private readonly record struct Geometry(GeometryKey Key, List<CMU3DSceneBox>? Boxes, int PartCount);
     private readonly Dictionary<EntityUid, Geometry> _geometryCache = [];
     private readonly HashSet<EntityUid> _geometryUsed = [];
@@ -24,6 +24,12 @@ public sealed partial class CMU3DLiveSceneSystem
     private bool NearSource(EntityUid uid, Vector2 position, Vector2 origin) =>
         Vector2.DistanceSquared(position, origin) <= (_nearSources.Contains(uid) ? 100 : 64);
 
+    // CMU14 - cache the four selected RSI corners alongside the one-box distant assembly.
+    private sealed class GeologicalShell(ushort[] corners, Color tint) : List<CMU3DModelPart>(1)
+    {
+        public readonly CMU3DSceneBox.Crown Crown = new(corners, tint);
+    }
+
     private IReadOnlyList<CMU3DModelPart> WallDetail(EntityUid uid, IReadOnlyList<CMU3DModelPart> parts,
         Vector2 position, float height)
     {
@@ -33,7 +39,20 @@ public sealed partial class CMU3DLiveSceneSystem
             return parts;
         }
         if (!_distantWalls.TryGetValue(parts, out var distant))
-            _distantWalls[parts] = distant = CMU3DSceneDetail.DistantWall(parts);
+        {
+            distant = CMU3DSceneDetail.DistantWall(parts);
+            if (distant.Count == 1 && distant[0].Label == "distant geological shell" &&
+                parts.Count == 9 && parts[0].Max.Y is 0f or .3125f &&
+                parts[0].Surface is { } se && parts[1].Surface is { } ne &&
+                parts[2].Surface is { } nw && parts[3].Surface is { } sw)
+            {
+                // Order each row west to east. The last entry is the southern band's pixel height.
+                distant = new GeologicalShell([_prototypes.Index(sw).AtlasIndex, _prototypes.Index(se).AtlasIndex,
+                    _prototypes.Index(nw).AtlasIndex, _prototypes.Index(ne).AtlasIndex,
+                    (ushort) ((parts[0].Max.Y + .5f) * 32)], parts[5].Color) { distant[0] };
+            }
+            _distantWalls[parts] = distant;
+        }
         return distant;
     }
 
@@ -54,6 +73,8 @@ public sealed partial class CMU3DLiveSceneSystem
         _nextDetailedWalls.Clear();
         _distantWalls.Clear();
         _activeAnimatedSprites.Clear();
+        _publishedEmptyMounts.Clear();
+        _pendingEmptyMounts.Clear();
     }
 
     private void PruneGeometryCache()

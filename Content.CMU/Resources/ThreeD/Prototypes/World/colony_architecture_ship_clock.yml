@@ -1,0 +1,2076 @@
+- type: cmu3DModel
+  id: CMU3DShipCatClock
+  label: Cat clock
+  status: draft
+  sourcePrototypes:
+  - RMCCatClock
+  referencePrototype: RMCCatClock
+  referenceRsi: _RMC14/Objects/Devices/clocks.rsi
+  referenceState: cat_clock_motion
+  sourceDirections: 1
+  sourceSpriteOffset: 0,0
+  sourceSpriteRotates: true
+  useEntityRotation: true
+  parts: &id001
+  - label: tail
+    min: -0.03125, -0.534, 1.58125
+    max: 0.0625, -0.505, 1.6125
+    color: '#FFFFFF'
+    surface: CMU3DShipClockArt64c06496e2265b1db094
+    surfaceAxis: XZ
+  - label: tail
+    min: -0.03125, -0.534, 1.55
+    max: 0.125, -0.505, 1.58125
+    color: '#FFFFFF'
+    surface: CMU3DShipClockArtbd54c97dd9890cabde47
+    surfaceAxis: XZ
+  - label: tail
+    min: 0.03125, -0.534, 1.51875
+    max: 0.15625, -0.505, 1.55
+    color: '#FFFFFF'
+    surface: CMU3DShipClockArt0a3087b7e7194805d06d
+    surfaceAxis: XZ
+  - label: tail
+    min: 0.09375, -0.534, 1.4875
+    max: 0.15625, -0.505, 1.51875
+    color: '#FFFFFF'
+    surface: CMU3DShipClockArtb7e0925e1c10368a9399
+    surfaceAxis: XZ
+  - label: tail
+    min: 0.0625, -0.534, 1.45625
+    max: 0.15625, -0.505, 1.4875
+    color: '#FFFFFF'
+    surface: CMU3DShipClockArt8d7fdb02a8a5a54d1cad
+    surfaceAxis: XZ
+  - label: tail
+    min: 0.0625, -0.534, 1.425
+    max: 0.125, -0.505, 1.45625
+    color: '#FFFFFF'
+    surface: CMU3DShipClockArtb7e0925e1c10368a9399
+    surfaceAxis: XZ
+  - label: dial
+    min: -0.0625, -0.57, 1.64375
+    max: 0.09375, -0.478, 1.83125
+    color: '#FFFFFF'
+    surface: CMU3DShipClockArt3063c071715f26a5ff44
+    surfaceAxis: XZ
+  - label: dial
+    min: -0.0625, -0.57, 1.6125
+    max: 0.0625, -0.478, 1.64375
+    color: '#FFFFFF'
+    surface: CMU3DShipClockArta84a2339502cf5e7614b
+    surfaceAxis: XZ
+  - label: housing
+    min: -0.09375, -0.555, 2.01875
+    max: -0.0625, -0.478, 2.05
+    color: '#FFFFFF'
+    surface: CMU3DShipClockArt6957d550cdb3b9c31f77
+    surfaceAxis: XZ
+  - label: housing
+    min: 0.03125, -0.555, 2.01875
+    max: 0.0625, -0.478, 2.05
+    color: '#FFFFFF'
+    surface: CMU3DShipClockArt6957d550cdb3b9c31f77
+    surfaceAxis: XZ
+  - label: housing
+    min: -0.09375, -0.555, 1.9875
+    max: -0.03125, -0.478, 2.01875
+    color: '#FFFFFF'
+    surface: CMU3DShipClockArtc4a6e88eeb522ed11d98
+    surfaceAxis: XZ
+  - label: housing
+    min: 0, -0.555, 1.9875
+    max: 0.0625, -0.478, 2.01875
+    color: '#FFFFFF'
+    surface: CMU3DShipClockArtc4a6e88eeb522ed11d98
+    surfaceAxis: XZ
+  - label: housing
+    min: -0.125, -0.555, 1.8625
+    max: 0.09375, -0.478, 1.9875
+    color: '#FFFFFF'
+    surface: CMU3DShipClockArt23f312303c078bc849ec
+    surfaceAxis: XZ
+  - label: housing
+    min: -0.09375, -0.555, 1.83125
+    max: 0.0625, -0.478, 1.8625
+    color: '#FFFFFF'
+    surface: CMU3DShipClockArt7f9bf8a195417b4e5cb1
+    surfaceAxis: XZ
+  - label: housing
+    min: -0.125, -0.555, 1.64375
+    max: -0.0625, -0.478, 1.83125
+    color: '#FFFFFF'
+    surface: CMU3DShipClockArte901eb7476086e7d6d62
+    surfaceAxis: XZ
+  - label: housing
+    min: -0.09375, -0.555, 1.6125
+    max: -0.0625, -0.478, 1.64375
+    color: '#FFFFFF'
+    surface: CMU3DShipClockArt6957d550cdb3b9c31f77
+    surfaceAxis: XZ
+  spriteStates:
+    cat_clock_motion:
+      delays:
+      - 0.125
+      - 0.25
+      - 0.25
+      - 0.25
+      - 0.125
+      - 0.125
+      - 0.25
+      - 0.25
+      - 0.25
+      - 0.125
+      frames:
+      - parts: *id001
+      - parts:
+        - label: tail
+          min: -0.03125, -0.534, 1.58125
+          max: 0.03125, -0.505, 1.6125
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArtb7e0925e1c10368a9399
+          surfaceAxis: XZ
+        - label: tail
+          min: -0.03125, -0.534, 1.55
+          max: 0.0625, -0.505, 1.58125
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt8d7fdb02a8a5a54d1cad
+          surfaceAxis: XZ
+        - label: tail
+          min: 0, -0.534, 1.51875
+          max: 0.09375, -0.505, 1.55
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt8d7fdb02a8a5a54d1cad
+          surfaceAxis: XZ
+        - label: tail
+          min: 0.03125, -0.534, 1.4875
+          max: 0.125, -0.505, 1.51875
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt8d7fdb02a8a5a54d1cad
+          surfaceAxis: XZ
+        - label: tail
+          min: 0.0625, -0.534, 1.45625
+          max: 0.125, -0.505, 1.4875
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArtb7e0925e1c10368a9399
+          surfaceAxis: XZ
+        - label: tail
+          min: 0.03125, -0.534, 1.425
+          max: 0.125, -0.505, 1.45625
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt8d7fdb02a8a5a54d1cad
+          surfaceAxis: XZ
+        - label: tail
+          min: 0.03125, -0.534, 1.39375
+          max: 0.09375, -0.505, 1.425
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArtb7e0925e1c10368a9399
+          surfaceAxis: XZ
+        - label: dial
+          min: -0.0625, -0.57, 1.64375
+          max: 0.09375, -0.478, 1.83125
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt3063c071715f26a5ff44
+          surfaceAxis: XZ
+        - label: dial
+          min: -0.0625, -0.57, 1.6125
+          max: 0.0625, -0.478, 1.64375
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArta84a2339502cf5e7614b
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.09375, -0.555, 2.01875
+          max: -0.0625, -0.478, 2.05
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt6957d550cdb3b9c31f77
+          surfaceAxis: XZ
+        - label: housing
+          min: 0.03125, -0.555, 2.01875
+          max: 0.0625, -0.478, 2.05
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt6957d550cdb3b9c31f77
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.09375, -0.555, 1.9875
+          max: -0.03125, -0.478, 2.01875
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArtc4a6e88eeb522ed11d98
+          surfaceAxis: XZ
+        - label: housing
+          min: 0, -0.555, 1.9875
+          max: 0.0625, -0.478, 2.01875
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArtc4a6e88eeb522ed11d98
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.125, -0.555, 1.8625
+          max: 0.09375, -0.478, 1.9875
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt23f312303c078bc849ec
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.09375, -0.555, 1.83125
+          max: 0.0625, -0.478, 1.8625
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt7f9bf8a195417b4e5cb1
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.125, -0.555, 1.64375
+          max: -0.0625, -0.478, 1.83125
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArte901eb7476086e7d6d62
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.09375, -0.555, 1.6125
+          max: -0.0625, -0.478, 1.64375
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt6957d550cdb3b9c31f77
+          surfaceAxis: XZ
+      - parts:
+        - label: tail
+          min: -0.03125, -0.534, 1.51875
+          max: 0.03125, -0.505, 1.6125
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt056fc76303b226fc9bc9
+          surfaceAxis: XZ
+        - label: tail
+          min: 0, -0.534, 1.45625
+          max: 0.0625, -0.505, 1.51875
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArtb6bcf9fda8023f04033c
+          surfaceAxis: XZ
+        - label: tail
+          min: -0.0625, -0.534, 1.425
+          max: 0.0625, -0.505, 1.45625
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt0a3087b7e7194805d06d
+          surfaceAxis: XZ
+        - label: tail
+          min: -0.0625, -0.534, 1.39375
+          max: 0.03125, -0.505, 1.425
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt64c06496e2265b1db094
+          surfaceAxis: XZ
+        - label: dial
+          min: -0.0625, -0.57, 1.64375
+          max: 0.09375, -0.478, 1.83125
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt3063c071715f26a5ff44
+          surfaceAxis: XZ
+        - label: dial
+          min: -0.0625, -0.57, 1.6125
+          max: 0.0625, -0.478, 1.64375
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArta84a2339502cf5e7614b
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.09375, -0.555, 2.01875
+          max: -0.0625, -0.478, 2.05
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt6957d550cdb3b9c31f77
+          surfaceAxis: XZ
+        - label: housing
+          min: 0.03125, -0.555, 2.01875
+          max: 0.0625, -0.478, 2.05
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt6957d550cdb3b9c31f77
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.09375, -0.555, 1.9875
+          max: -0.03125, -0.478, 2.01875
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArtc4a6e88eeb522ed11d98
+          surfaceAxis: XZ
+        - label: housing
+          min: 0, -0.555, 1.9875
+          max: 0.0625, -0.478, 2.01875
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArtc4a6e88eeb522ed11d98
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.125, -0.555, 1.8625
+          max: 0.09375, -0.478, 1.9875
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt23f312303c078bc849ec
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.09375, -0.555, 1.83125
+          max: 0.0625, -0.478, 1.8625
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt7f9bf8a195417b4e5cb1
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.125, -0.555, 1.64375
+          max: -0.0625, -0.478, 1.83125
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArte901eb7476086e7d6d62
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.09375, -0.555, 1.6125
+          max: -0.0625, -0.478, 1.64375
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt6957d550cdb3b9c31f77
+          surfaceAxis: XZ
+      - parts:
+        - label: tail
+          min: -0.15625, -0.534, 1.45625
+          max: -0.09375, -0.505, 1.4875
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArtc4a6e88eeb522ed11d98
+          surfaceAxis: XZ
+        - label: tail
+          min: -0.0625, -0.534, 1.45625
+          max: 0, -0.505, 1.6125
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArta8025a4a38d5a3a43a8b
+          surfaceAxis: XZ
+        - label: tail
+          min: -0.15625, -0.534, 1.425
+          max: 0, -0.505, 1.45625
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArtbd54c97dd9890cabde47
+          surfaceAxis: XZ
+        - label: tail
+          min: -0.125, -0.534, 1.39375
+          max: -0.03125, -0.505, 1.425
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArtfdc71ecd54248074cbb7
+          surfaceAxis: XZ
+        - label: dial
+          min: -0.0625, -0.57, 1.64375
+          max: 0.09375, -0.478, 1.83125
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt3063c071715f26a5ff44
+          surfaceAxis: XZ
+        - label: dial
+          min: -0.0625, -0.57, 1.6125
+          max: 0.0625, -0.478, 1.64375
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArta84a2339502cf5e7614b
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.09375, -0.555, 2.01875
+          max: -0.0625, -0.478, 2.05
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt6957d550cdb3b9c31f77
+          surfaceAxis: XZ
+        - label: housing
+          min: 0.03125, -0.555, 2.01875
+          max: 0.0625, -0.478, 2.05
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt6957d550cdb3b9c31f77
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.09375, -0.555, 1.9875
+          max: -0.03125, -0.478, 2.01875
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArtc4a6e88eeb522ed11d98
+          surfaceAxis: XZ
+        - label: housing
+          min: 0, -0.555, 1.9875
+          max: 0.0625, -0.478, 2.01875
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArtc4a6e88eeb522ed11d98
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.125, -0.555, 1.8625
+          max: 0.09375, -0.478, 1.9875
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt23f312303c078bc849ec
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.09375, -0.555, 1.83125
+          max: 0.0625, -0.478, 1.8625
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt7f9bf8a195417b4e5cb1
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.125, -0.555, 1.64375
+          max: -0.0625, -0.478, 1.83125
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArte901eb7476086e7d6d62
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.09375, -0.555, 1.6125
+          max: -0.0625, -0.478, 1.64375
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt6957d550cdb3b9c31f77
+          surfaceAxis: XZ
+      - parts:
+        - label: tail
+          min: -0.0625, -0.534, 1.55
+          max: 0, -0.505, 1.6125
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArtb6bcf9fda8023f04033c
+          surfaceAxis: XZ
+        - label: tail
+          min: -0.09375, -0.534, 1.51875
+          max: 0, -0.505, 1.55
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt64c06496e2265b1db094
+          surfaceAxis: XZ
+        - label: tail
+          min: -0.1875, -0.534, 1.4875
+          max: -0.125, -0.505, 1.51875
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArtc4a6e88eeb522ed11d98
+          surfaceAxis: XZ
+        - label: tail
+          min: -0.09375, -0.534, 1.4875
+          max: -0.03125, -0.505, 1.51875
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArtb7e0925e1c10368a9399
+          surfaceAxis: XZ
+        - label: tail
+          min: -0.1875, -0.534, 1.45625
+          max: -0.03125, -0.505, 1.4875
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt528ac7be12718d613b27
+          surfaceAxis: XZ
+        - label: tail
+          min: -0.15625, -0.534, 1.425
+          max: -0.0625, -0.505, 1.45625
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArtfdc71ecd54248074cbb7
+          surfaceAxis: XZ
+        - label: dial
+          min: -0.0625, -0.57, 1.64375
+          max: 0.09375, -0.478, 1.83125
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt3063c071715f26a5ff44
+          surfaceAxis: XZ
+        - label: dial
+          min: -0.0625, -0.57, 1.6125
+          max: 0.0625, -0.478, 1.64375
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArta84a2339502cf5e7614b
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.09375, -0.555, 2.01875
+          max: -0.0625, -0.478, 2.05
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt6957d550cdb3b9c31f77
+          surfaceAxis: XZ
+        - label: housing
+          min: 0.03125, -0.555, 2.01875
+          max: 0.0625, -0.478, 2.05
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt6957d550cdb3b9c31f77
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.09375, -0.555, 1.9875
+          max: -0.03125, -0.478, 2.01875
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArtc4a6e88eeb522ed11d98
+          surfaceAxis: XZ
+        - label: housing
+          min: 0, -0.555, 1.9875
+          max: 0.0625, -0.478, 2.01875
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArtc4a6e88eeb522ed11d98
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.125, -0.555, 1.8625
+          max: 0.09375, -0.478, 1.9875
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt23f312303c078bc849ec
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.09375, -0.555, 1.83125
+          max: 0.0625, -0.478, 1.8625
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt7f9bf8a195417b4e5cb1
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.125, -0.555, 1.64375
+          max: -0.0625, -0.478, 1.83125
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArte901eb7476086e7d6d62
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.09375, -0.555, 1.6125
+          max: -0.0625, -0.478, 1.64375
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt6957d550cdb3b9c31f77
+          surfaceAxis: XZ
+      - parts:
+        - label: tail
+          min: -0.0625, -0.534, 1.55
+          max: 0, -0.505, 1.6125
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArtb6bcf9fda8023f04033c
+          surfaceAxis: XZ
+        - label: tail
+          min: -0.09375, -0.534, 1.51875
+          max: 0, -0.505, 1.55
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt64c06496e2265b1db094
+          surfaceAxis: XZ
+        - label: tail
+          min: -0.1875, -0.534, 1.4875
+          max: -0.125, -0.505, 1.51875
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArtc4a6e88eeb522ed11d98
+          surfaceAxis: XZ
+        - label: tail
+          min: -0.09375, -0.534, 1.4875
+          max: -0.03125, -0.505, 1.51875
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArtb7e0925e1c10368a9399
+          surfaceAxis: XZ
+        - label: tail
+          min: -0.1875, -0.534, 1.45625
+          max: -0.03125, -0.505, 1.4875
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt528ac7be12718d613b27
+          surfaceAxis: XZ
+        - label: tail
+          min: -0.15625, -0.534, 1.425
+          max: -0.0625, -0.505, 1.45625
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArtfdc71ecd54248074cbb7
+          surfaceAxis: XZ
+        - label: dial
+          min: -0.0625, -0.57, 1.64375
+          max: 0.09375, -0.478, 1.83125
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt3063c071715f26a5ff44
+          surfaceAxis: XZ
+        - label: dial
+          min: -0.0625, -0.57, 1.6125
+          max: 0.0625, -0.478, 1.64375
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArta84a2339502cf5e7614b
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.09375, -0.555, 2.01875
+          max: -0.0625, -0.478, 2.05
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt6957d550cdb3b9c31f77
+          surfaceAxis: XZ
+        - label: housing
+          min: 0.03125, -0.555, 2.01875
+          max: 0.0625, -0.478, 2.05
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt6957d550cdb3b9c31f77
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.09375, -0.555, 1.9875
+          max: -0.03125, -0.478, 2.01875
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArtc4a6e88eeb522ed11d98
+          surfaceAxis: XZ
+        - label: housing
+          min: 0, -0.555, 1.9875
+          max: 0.0625, -0.478, 2.01875
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArtc4a6e88eeb522ed11d98
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.125, -0.555, 1.8625
+          max: 0.09375, -0.478, 1.9875
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArte3c2d670fadafb57f469
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.09375, -0.555, 1.83125
+          max: 0.0625, -0.478, 1.8625
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt7f9bf8a195417b4e5cb1
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.125, -0.555, 1.64375
+          max: -0.0625, -0.478, 1.83125
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArte901eb7476086e7d6d62
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.09375, -0.555, 1.6125
+          max: -0.0625, -0.478, 1.64375
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt6957d550cdb3b9c31f77
+          surfaceAxis: XZ
+      - parts:
+        - label: tail
+          min: -0.15625, -0.534, 1.45625
+          max: -0.09375, -0.505, 1.4875
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArtc4a6e88eeb522ed11d98
+          surfaceAxis: XZ
+        - label: tail
+          min: -0.0625, -0.534, 1.45625
+          max: 0, -0.505, 1.6125
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArta8025a4a38d5a3a43a8b
+          surfaceAxis: XZ
+        - label: tail
+          min: -0.15625, -0.534, 1.425
+          max: 0, -0.505, 1.45625
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArtbd54c97dd9890cabde47
+          surfaceAxis: XZ
+        - label: tail
+          min: -0.125, -0.534, 1.39375
+          max: -0.03125, -0.505, 1.425
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArtfdc71ecd54248074cbb7
+          surfaceAxis: XZ
+        - label: dial
+          min: -0.0625, -0.57, 1.64375
+          max: 0.09375, -0.478, 1.83125
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt3063c071715f26a5ff44
+          surfaceAxis: XZ
+        - label: dial
+          min: -0.0625, -0.57, 1.6125
+          max: 0.0625, -0.478, 1.64375
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArta84a2339502cf5e7614b
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.09375, -0.555, 2.01875
+          max: -0.0625, -0.478, 2.05
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt6957d550cdb3b9c31f77
+          surfaceAxis: XZ
+        - label: housing
+          min: 0.03125, -0.555, 2.01875
+          max: 0.0625, -0.478, 2.05
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt6957d550cdb3b9c31f77
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.09375, -0.555, 1.9875
+          max: -0.03125, -0.478, 2.01875
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArtc4a6e88eeb522ed11d98
+          surfaceAxis: XZ
+        - label: housing
+          min: 0, -0.555, 1.9875
+          max: 0.0625, -0.478, 2.01875
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArtc4a6e88eeb522ed11d98
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.125, -0.555, 1.8625
+          max: 0.09375, -0.478, 1.9875
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArte3c2d670fadafb57f469
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.09375, -0.555, 1.83125
+          max: 0.0625, -0.478, 1.8625
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt7f9bf8a195417b4e5cb1
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.125, -0.555, 1.64375
+          max: -0.0625, -0.478, 1.83125
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArte901eb7476086e7d6d62
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.09375, -0.555, 1.6125
+          max: -0.0625, -0.478, 1.64375
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt6957d550cdb3b9c31f77
+          surfaceAxis: XZ
+      - parts:
+        - label: tail
+          min: -0.03125, -0.534, 1.51875
+          max: 0.03125, -0.505, 1.6125
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt056fc76303b226fc9bc9
+          surfaceAxis: XZ
+        - label: tail
+          min: 0, -0.534, 1.45625
+          max: 0.0625, -0.505, 1.51875
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArtb6bcf9fda8023f04033c
+          surfaceAxis: XZ
+        - label: tail
+          min: -0.0625, -0.534, 1.425
+          max: 0.0625, -0.505, 1.45625
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt0a3087b7e7194805d06d
+          surfaceAxis: XZ
+        - label: tail
+          min: -0.0625, -0.534, 1.39375
+          max: 0.03125, -0.505, 1.425
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt64c06496e2265b1db094
+          surfaceAxis: XZ
+        - label: dial
+          min: -0.0625, -0.57, 1.64375
+          max: 0.09375, -0.478, 1.83125
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt3063c071715f26a5ff44
+          surfaceAxis: XZ
+        - label: dial
+          min: -0.0625, -0.57, 1.6125
+          max: 0.0625, -0.478, 1.64375
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArta84a2339502cf5e7614b
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.09375, -0.555, 2.01875
+          max: -0.0625, -0.478, 2.05
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt6957d550cdb3b9c31f77
+          surfaceAxis: XZ
+        - label: housing
+          min: 0.03125, -0.555, 2.01875
+          max: 0.0625, -0.478, 2.05
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt6957d550cdb3b9c31f77
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.09375, -0.555, 1.9875
+          max: -0.03125, -0.478, 2.01875
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArtc4a6e88eeb522ed11d98
+          surfaceAxis: XZ
+        - label: housing
+          min: 0, -0.555, 1.9875
+          max: 0.0625, -0.478, 2.01875
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArtc4a6e88eeb522ed11d98
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.125, -0.555, 1.8625
+          max: 0.09375, -0.478, 1.9875
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArte3c2d670fadafb57f469
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.09375, -0.555, 1.83125
+          max: 0.0625, -0.478, 1.8625
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt7f9bf8a195417b4e5cb1
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.125, -0.555, 1.64375
+          max: -0.0625, -0.478, 1.83125
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArte901eb7476086e7d6d62
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.09375, -0.555, 1.6125
+          max: -0.0625, -0.478, 1.64375
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt6957d550cdb3b9c31f77
+          surfaceAxis: XZ
+      - parts:
+        - label: tail
+          min: -0.03125, -0.534, 1.58125
+          max: 0.03125, -0.505, 1.6125
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArtb7e0925e1c10368a9399
+          surfaceAxis: XZ
+        - label: tail
+          min: -0.03125, -0.534, 1.55
+          max: 0.0625, -0.505, 1.58125
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt8d7fdb02a8a5a54d1cad
+          surfaceAxis: XZ
+        - label: tail
+          min: 0, -0.534, 1.51875
+          max: 0.09375, -0.505, 1.55
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt8d7fdb02a8a5a54d1cad
+          surfaceAxis: XZ
+        - label: tail
+          min: 0.03125, -0.534, 1.4875
+          max: 0.125, -0.505, 1.51875
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt8d7fdb02a8a5a54d1cad
+          surfaceAxis: XZ
+        - label: tail
+          min: 0.0625, -0.534, 1.45625
+          max: 0.125, -0.505, 1.4875
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArtb7e0925e1c10368a9399
+          surfaceAxis: XZ
+        - label: tail
+          min: 0.03125, -0.534, 1.425
+          max: 0.125, -0.505, 1.45625
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt8d7fdb02a8a5a54d1cad
+          surfaceAxis: XZ
+        - label: tail
+          min: 0.03125, -0.534, 1.39375
+          max: 0.09375, -0.505, 1.425
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArtb7e0925e1c10368a9399
+          surfaceAxis: XZ
+        - label: dial
+          min: -0.0625, -0.57, 1.64375
+          max: 0.09375, -0.478, 1.83125
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt3063c071715f26a5ff44
+          surfaceAxis: XZ
+        - label: dial
+          min: -0.0625, -0.57, 1.6125
+          max: 0.0625, -0.478, 1.64375
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArta84a2339502cf5e7614b
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.09375, -0.555, 2.01875
+          max: -0.0625, -0.478, 2.05
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt6957d550cdb3b9c31f77
+          surfaceAxis: XZ
+        - label: housing
+          min: 0.03125, -0.555, 2.01875
+          max: 0.0625, -0.478, 2.05
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt6957d550cdb3b9c31f77
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.09375, -0.555, 1.9875
+          max: -0.03125, -0.478, 2.01875
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArtc4a6e88eeb522ed11d98
+          surfaceAxis: XZ
+        - label: housing
+          min: 0, -0.555, 1.9875
+          max: 0.0625, -0.478, 2.01875
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArtc4a6e88eeb522ed11d98
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.125, -0.555, 1.8625
+          max: 0.09375, -0.478, 1.9875
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArte3c2d670fadafb57f469
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.09375, -0.555, 1.83125
+          max: 0.0625, -0.478, 1.8625
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt7f9bf8a195417b4e5cb1
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.125, -0.555, 1.64375
+          max: -0.0625, -0.478, 1.83125
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArte901eb7476086e7d6d62
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.09375, -0.555, 1.6125
+          max: -0.0625, -0.478, 1.64375
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt6957d550cdb3b9c31f77
+          surfaceAxis: XZ
+      - parts:
+        - label: tail
+          min: -0.03125, -0.534, 1.58125
+          max: 0.0625, -0.505, 1.6125
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt64c06496e2265b1db094
+          surfaceAxis: XZ
+        - label: tail
+          min: -0.03125, -0.534, 1.55
+          max: 0.125, -0.505, 1.58125
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArtbd54c97dd9890cabde47
+          surfaceAxis: XZ
+        - label: tail
+          min: 0.03125, -0.534, 1.51875
+          max: 0.15625, -0.505, 1.55
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt0a3087b7e7194805d06d
+          surfaceAxis: XZ
+        - label: tail
+          min: 0.09375, -0.534, 1.4875
+          max: 0.15625, -0.505, 1.51875
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArtb7e0925e1c10368a9399
+          surfaceAxis: XZ
+        - label: tail
+          min: 0.0625, -0.534, 1.45625
+          max: 0.15625, -0.505, 1.4875
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt8d7fdb02a8a5a54d1cad
+          surfaceAxis: XZ
+        - label: tail
+          min: 0.0625, -0.534, 1.425
+          max: 0.125, -0.505, 1.45625
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArtb7e0925e1c10368a9399
+          surfaceAxis: XZ
+        - label: dial
+          min: -0.0625, -0.57, 1.64375
+          max: 0.09375, -0.478, 1.83125
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt3063c071715f26a5ff44
+          surfaceAxis: XZ
+        - label: dial
+          min: -0.0625, -0.57, 1.6125
+          max: 0.0625, -0.478, 1.64375
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArta84a2339502cf5e7614b
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.09375, -0.555, 2.01875
+          max: -0.0625, -0.478, 2.05
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt6957d550cdb3b9c31f77
+          surfaceAxis: XZ
+        - label: housing
+          min: 0.03125, -0.555, 2.01875
+          max: 0.0625, -0.478, 2.05
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt6957d550cdb3b9c31f77
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.09375, -0.555, 1.9875
+          max: -0.03125, -0.478, 2.01875
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArtc4a6e88eeb522ed11d98
+          surfaceAxis: XZ
+        - label: housing
+          min: 0, -0.555, 1.9875
+          max: 0.0625, -0.478, 2.01875
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArtc4a6e88eeb522ed11d98
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.125, -0.555, 1.8625
+          max: 0.09375, -0.478, 1.9875
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArte3c2d670fadafb57f469
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.09375, -0.555, 1.83125
+          max: 0.0625, -0.478, 1.8625
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt7f9bf8a195417b4e5cb1
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.125, -0.555, 1.64375
+          max: -0.0625, -0.478, 1.83125
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArte901eb7476086e7d6d62
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.09375, -0.555, 1.6125
+          max: -0.0625, -0.478, 1.64375
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt6957d550cdb3b9c31f77
+          surfaceAxis: XZ
+    cat_clock_stare:
+      delays:
+      - 0.125
+      - 0.25
+      - 0.25
+      - 0.25
+      - 0.125
+      - 0.125
+      - 0.25
+      - 0.25
+      - 0.25
+      - 0.125
+      frames:
+      - parts:
+        - label: tail
+          min: -0.03125, -0.534, 1.58125
+          max: 0.0625, -0.505, 1.6125
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt64c06496e2265b1db094
+          surfaceAxis: XZ
+        - label: tail
+          min: -0.03125, -0.534, 1.55
+          max: 0.125, -0.505, 1.58125
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArtbd54c97dd9890cabde47
+          surfaceAxis: XZ
+        - label: tail
+          min: 0.03125, -0.534, 1.51875
+          max: 0.15625, -0.505, 1.55
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt0a3087b7e7194805d06d
+          surfaceAxis: XZ
+        - label: tail
+          min: 0.09375, -0.534, 1.4875
+          max: 0.15625, -0.505, 1.51875
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArtb7e0925e1c10368a9399
+          surfaceAxis: XZ
+        - label: tail
+          min: 0.0625, -0.534, 1.45625
+          max: 0.15625, -0.505, 1.4875
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt8d7fdb02a8a5a54d1cad
+          surfaceAxis: XZ
+        - label: tail
+          min: 0.0625, -0.534, 1.425
+          max: 0.125, -0.505, 1.45625
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArtb7e0925e1c10368a9399
+          surfaceAxis: XZ
+        - label: dial
+          min: -0.0625, -0.57, 1.64375
+          max: 0.09375, -0.478, 1.83125
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt3063c071715f26a5ff44
+          surfaceAxis: XZ
+        - label: dial
+          min: -0.0625, -0.57, 1.6125
+          max: 0.0625, -0.478, 1.64375
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArta84a2339502cf5e7614b
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.09375, -0.555, 2.01875
+          max: -0.0625, -0.478, 2.05
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt6957d550cdb3b9c31f77
+          surfaceAxis: XZ
+        - label: housing
+          min: 0.03125, -0.555, 2.01875
+          max: 0.0625, -0.478, 2.05
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt6957d550cdb3b9c31f77
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.09375, -0.555, 1.9875
+          max: -0.03125, -0.478, 2.01875
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArtc4a6e88eeb522ed11d98
+          surfaceAxis: XZ
+        - label: housing
+          min: 0, -0.555, 1.9875
+          max: 0.0625, -0.478, 2.01875
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArtc4a6e88eeb522ed11d98
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.125, -0.555, 1.8625
+          max: 0.09375, -0.478, 1.9875
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArtf99358201517744ab341
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.09375, -0.555, 1.83125
+          max: 0.0625, -0.478, 1.8625
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt7f9bf8a195417b4e5cb1
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.125, -0.555, 1.64375
+          max: -0.0625, -0.478, 1.83125
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArte901eb7476086e7d6d62
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.09375, -0.555, 1.6125
+          max: -0.0625, -0.478, 1.64375
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt6957d550cdb3b9c31f77
+          surfaceAxis: XZ
+      - parts:
+        - label: tail
+          min: -0.03125, -0.534, 1.58125
+          max: 0.03125, -0.505, 1.6125
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArtb7e0925e1c10368a9399
+          surfaceAxis: XZ
+        - label: tail
+          min: -0.03125, -0.534, 1.55
+          max: 0.0625, -0.505, 1.58125
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt8d7fdb02a8a5a54d1cad
+          surfaceAxis: XZ
+        - label: tail
+          min: 0, -0.534, 1.51875
+          max: 0.09375, -0.505, 1.55
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt8d7fdb02a8a5a54d1cad
+          surfaceAxis: XZ
+        - label: tail
+          min: 0.03125, -0.534, 1.4875
+          max: 0.125, -0.505, 1.51875
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt8d7fdb02a8a5a54d1cad
+          surfaceAxis: XZ
+        - label: tail
+          min: 0.0625, -0.534, 1.45625
+          max: 0.125, -0.505, 1.4875
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArtb7e0925e1c10368a9399
+          surfaceAxis: XZ
+        - label: tail
+          min: 0.03125, -0.534, 1.425
+          max: 0.125, -0.505, 1.45625
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt8d7fdb02a8a5a54d1cad
+          surfaceAxis: XZ
+        - label: tail
+          min: 0.03125, -0.534, 1.39375
+          max: 0.09375, -0.505, 1.425
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArtb7e0925e1c10368a9399
+          surfaceAxis: XZ
+        - label: dial
+          min: -0.0625, -0.57, 1.64375
+          max: 0.09375, -0.478, 1.83125
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt3063c071715f26a5ff44
+          surfaceAxis: XZ
+        - label: dial
+          min: -0.0625, -0.57, 1.6125
+          max: 0.0625, -0.478, 1.64375
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArta84a2339502cf5e7614b
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.09375, -0.555, 2.01875
+          max: -0.0625, -0.478, 2.05
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt6957d550cdb3b9c31f77
+          surfaceAxis: XZ
+        - label: housing
+          min: 0.03125, -0.555, 2.01875
+          max: 0.0625, -0.478, 2.05
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt6957d550cdb3b9c31f77
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.09375, -0.555, 1.9875
+          max: -0.03125, -0.478, 2.01875
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArtc4a6e88eeb522ed11d98
+          surfaceAxis: XZ
+        - label: housing
+          min: 0, -0.555, 1.9875
+          max: 0.0625, -0.478, 2.01875
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArtc4a6e88eeb522ed11d98
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.125, -0.555, 1.8625
+          max: 0.09375, -0.478, 1.9875
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArtf99358201517744ab341
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.09375, -0.555, 1.83125
+          max: 0.0625, -0.478, 1.8625
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt7f9bf8a195417b4e5cb1
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.125, -0.555, 1.64375
+          max: -0.0625, -0.478, 1.83125
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArte901eb7476086e7d6d62
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.09375, -0.555, 1.6125
+          max: -0.0625, -0.478, 1.64375
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt6957d550cdb3b9c31f77
+          surfaceAxis: XZ
+      - parts:
+        - label: tail
+          min: -0.03125, -0.534, 1.51875
+          max: 0.03125, -0.505, 1.6125
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt056fc76303b226fc9bc9
+          surfaceAxis: XZ
+        - label: tail
+          min: 0, -0.534, 1.45625
+          max: 0.0625, -0.505, 1.51875
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArtb6bcf9fda8023f04033c
+          surfaceAxis: XZ
+        - label: tail
+          min: -0.0625, -0.534, 1.425
+          max: 0.0625, -0.505, 1.45625
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt0a3087b7e7194805d06d
+          surfaceAxis: XZ
+        - label: tail
+          min: -0.0625, -0.534, 1.39375
+          max: 0.03125, -0.505, 1.425
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt64c06496e2265b1db094
+          surfaceAxis: XZ
+        - label: dial
+          min: -0.0625, -0.57, 1.64375
+          max: 0.09375, -0.478, 1.83125
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt3063c071715f26a5ff44
+          surfaceAxis: XZ
+        - label: dial
+          min: -0.0625, -0.57, 1.6125
+          max: 0.0625, -0.478, 1.64375
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArta84a2339502cf5e7614b
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.09375, -0.555, 2.01875
+          max: -0.0625, -0.478, 2.05
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt6957d550cdb3b9c31f77
+          surfaceAxis: XZ
+        - label: housing
+          min: 0.03125, -0.555, 2.01875
+          max: 0.0625, -0.478, 2.05
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt6957d550cdb3b9c31f77
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.09375, -0.555, 1.9875
+          max: -0.03125, -0.478, 2.01875
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArtc4a6e88eeb522ed11d98
+          surfaceAxis: XZ
+        - label: housing
+          min: 0, -0.555, 1.9875
+          max: 0.0625, -0.478, 2.01875
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArtc4a6e88eeb522ed11d98
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.125, -0.555, 1.8625
+          max: 0.09375, -0.478, 1.9875
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArtf99358201517744ab341
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.09375, -0.555, 1.83125
+          max: 0.0625, -0.478, 1.8625
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt7f9bf8a195417b4e5cb1
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.125, -0.555, 1.64375
+          max: -0.0625, -0.478, 1.83125
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArte901eb7476086e7d6d62
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.09375, -0.555, 1.6125
+          max: -0.0625, -0.478, 1.64375
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt6957d550cdb3b9c31f77
+          surfaceAxis: XZ
+      - parts:
+        - label: tail
+          min: -0.15625, -0.534, 1.45625
+          max: -0.09375, -0.505, 1.4875
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArtc4a6e88eeb522ed11d98
+          surfaceAxis: XZ
+        - label: tail
+          min: -0.0625, -0.534, 1.45625
+          max: 0, -0.505, 1.6125
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArta8025a4a38d5a3a43a8b
+          surfaceAxis: XZ
+        - label: tail
+          min: -0.15625, -0.534, 1.425
+          max: 0, -0.505, 1.45625
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArtbd54c97dd9890cabde47
+          surfaceAxis: XZ
+        - label: tail
+          min: -0.125, -0.534, 1.39375
+          max: -0.03125, -0.505, 1.425
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArtfdc71ecd54248074cbb7
+          surfaceAxis: XZ
+        - label: dial
+          min: -0.0625, -0.57, 1.64375
+          max: 0.09375, -0.478, 1.83125
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt3063c071715f26a5ff44
+          surfaceAxis: XZ
+        - label: dial
+          min: -0.0625, -0.57, 1.6125
+          max: 0.0625, -0.478, 1.64375
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArta84a2339502cf5e7614b
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.09375, -0.555, 2.01875
+          max: -0.0625, -0.478, 2.05
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt6957d550cdb3b9c31f77
+          surfaceAxis: XZ
+        - label: housing
+          min: 0.03125, -0.555, 2.01875
+          max: 0.0625, -0.478, 2.05
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt6957d550cdb3b9c31f77
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.09375, -0.555, 1.9875
+          max: -0.03125, -0.478, 2.01875
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArtc4a6e88eeb522ed11d98
+          surfaceAxis: XZ
+        - label: housing
+          min: 0, -0.555, 1.9875
+          max: 0.0625, -0.478, 2.01875
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArtc4a6e88eeb522ed11d98
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.125, -0.555, 1.8625
+          max: 0.09375, -0.478, 1.9875
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArtf99358201517744ab341
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.09375, -0.555, 1.83125
+          max: 0.0625, -0.478, 1.8625
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt7f9bf8a195417b4e5cb1
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.125, -0.555, 1.64375
+          max: -0.0625, -0.478, 1.83125
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArte901eb7476086e7d6d62
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.09375, -0.555, 1.6125
+          max: -0.0625, -0.478, 1.64375
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt6957d550cdb3b9c31f77
+          surfaceAxis: XZ
+      - parts:
+        - label: tail
+          min: -0.0625, -0.534, 1.55
+          max: 0, -0.505, 1.6125
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArtb6bcf9fda8023f04033c
+          surfaceAxis: XZ
+        - label: tail
+          min: -0.09375, -0.534, 1.51875
+          max: 0, -0.505, 1.55
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt64c06496e2265b1db094
+          surfaceAxis: XZ
+        - label: tail
+          min: -0.1875, -0.534, 1.4875
+          max: -0.125, -0.505, 1.51875
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArtc4a6e88eeb522ed11d98
+          surfaceAxis: XZ
+        - label: tail
+          min: -0.09375, -0.534, 1.4875
+          max: -0.03125, -0.505, 1.51875
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArtb7e0925e1c10368a9399
+          surfaceAxis: XZ
+        - label: tail
+          min: -0.1875, -0.534, 1.45625
+          max: -0.03125, -0.505, 1.4875
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt528ac7be12718d613b27
+          surfaceAxis: XZ
+        - label: tail
+          min: -0.15625, -0.534, 1.425
+          max: -0.0625, -0.505, 1.45625
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArtfdc71ecd54248074cbb7
+          surfaceAxis: XZ
+        - label: dial
+          min: -0.0625, -0.57, 1.64375
+          max: 0.09375, -0.478, 1.83125
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt3063c071715f26a5ff44
+          surfaceAxis: XZ
+        - label: dial
+          min: -0.0625, -0.57, 1.6125
+          max: 0.0625, -0.478, 1.64375
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArta84a2339502cf5e7614b
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.09375, -0.555, 2.01875
+          max: -0.0625, -0.478, 2.05
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt6957d550cdb3b9c31f77
+          surfaceAxis: XZ
+        - label: housing
+          min: 0.03125, -0.555, 2.01875
+          max: 0.0625, -0.478, 2.05
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt6957d550cdb3b9c31f77
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.09375, -0.555, 1.9875
+          max: -0.03125, -0.478, 2.01875
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArtc4a6e88eeb522ed11d98
+          surfaceAxis: XZ
+        - label: housing
+          min: 0, -0.555, 1.9875
+          max: 0.0625, -0.478, 2.01875
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArtc4a6e88eeb522ed11d98
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.125, -0.555, 1.8625
+          max: 0.09375, -0.478, 1.9875
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArtf99358201517744ab341
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.09375, -0.555, 1.83125
+          max: 0.0625, -0.478, 1.8625
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt7f9bf8a195417b4e5cb1
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.125, -0.555, 1.64375
+          max: -0.0625, -0.478, 1.83125
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArte901eb7476086e7d6d62
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.09375, -0.555, 1.6125
+          max: -0.0625, -0.478, 1.64375
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt6957d550cdb3b9c31f77
+          surfaceAxis: XZ
+      - parts:
+        - label: tail
+          min: -0.0625, -0.534, 1.55
+          max: 0, -0.505, 1.6125
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArtb6bcf9fda8023f04033c
+          surfaceAxis: XZ
+        - label: tail
+          min: -0.09375, -0.534, 1.51875
+          max: 0, -0.505, 1.55
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt64c06496e2265b1db094
+          surfaceAxis: XZ
+        - label: tail
+          min: -0.1875, -0.534, 1.4875
+          max: -0.125, -0.505, 1.51875
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArtc4a6e88eeb522ed11d98
+          surfaceAxis: XZ
+        - label: tail
+          min: -0.09375, -0.534, 1.4875
+          max: -0.03125, -0.505, 1.51875
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArtb7e0925e1c10368a9399
+          surfaceAxis: XZ
+        - label: tail
+          min: -0.1875, -0.534, 1.45625
+          max: -0.03125, -0.505, 1.4875
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt528ac7be12718d613b27
+          surfaceAxis: XZ
+        - label: tail
+          min: -0.15625, -0.534, 1.425
+          max: -0.0625, -0.505, 1.45625
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArtfdc71ecd54248074cbb7
+          surfaceAxis: XZ
+        - label: dial
+          min: -0.0625, -0.57, 1.64375
+          max: 0.09375, -0.478, 1.83125
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt3063c071715f26a5ff44
+          surfaceAxis: XZ
+        - label: dial
+          min: -0.0625, -0.57, 1.6125
+          max: 0.0625, -0.478, 1.64375
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArta84a2339502cf5e7614b
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.09375, -0.555, 2.01875
+          max: -0.0625, -0.478, 2.05
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt6957d550cdb3b9c31f77
+          surfaceAxis: XZ
+        - label: housing
+          min: 0.03125, -0.555, 2.01875
+          max: 0.0625, -0.478, 2.05
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt6957d550cdb3b9c31f77
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.09375, -0.555, 1.9875
+          max: -0.03125, -0.478, 2.01875
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArtc4a6e88eeb522ed11d98
+          surfaceAxis: XZ
+        - label: housing
+          min: 0, -0.555, 1.9875
+          max: 0.0625, -0.478, 2.01875
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArtc4a6e88eeb522ed11d98
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.125, -0.555, 1.8625
+          max: 0.09375, -0.478, 1.9875
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArtf99358201517744ab341
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.09375, -0.555, 1.83125
+          max: 0.0625, -0.478, 1.8625
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt7f9bf8a195417b4e5cb1
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.125, -0.555, 1.64375
+          max: -0.0625, -0.478, 1.83125
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArte901eb7476086e7d6d62
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.09375, -0.555, 1.6125
+          max: -0.0625, -0.478, 1.64375
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt6957d550cdb3b9c31f77
+          surfaceAxis: XZ
+      - parts:
+        - label: tail
+          min: -0.15625, -0.534, 1.45625
+          max: -0.09375, -0.505, 1.4875
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArtc4a6e88eeb522ed11d98
+          surfaceAxis: XZ
+        - label: tail
+          min: -0.0625, -0.534, 1.45625
+          max: 0, -0.505, 1.6125
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArta8025a4a38d5a3a43a8b
+          surfaceAxis: XZ
+        - label: tail
+          min: -0.15625, -0.534, 1.425
+          max: 0, -0.505, 1.45625
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArtbd54c97dd9890cabde47
+          surfaceAxis: XZ
+        - label: tail
+          min: -0.125, -0.534, 1.39375
+          max: -0.03125, -0.505, 1.425
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArtfdc71ecd54248074cbb7
+          surfaceAxis: XZ
+        - label: dial
+          min: -0.0625, -0.57, 1.64375
+          max: 0.09375, -0.478, 1.83125
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt3063c071715f26a5ff44
+          surfaceAxis: XZ
+        - label: dial
+          min: -0.0625, -0.57, 1.6125
+          max: 0.0625, -0.478, 1.64375
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArta84a2339502cf5e7614b
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.09375, -0.555, 2.01875
+          max: -0.0625, -0.478, 2.05
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt6957d550cdb3b9c31f77
+          surfaceAxis: XZ
+        - label: housing
+          min: 0.03125, -0.555, 2.01875
+          max: 0.0625, -0.478, 2.05
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt6957d550cdb3b9c31f77
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.09375, -0.555, 1.9875
+          max: -0.03125, -0.478, 2.01875
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArtc4a6e88eeb522ed11d98
+          surfaceAxis: XZ
+        - label: housing
+          min: 0, -0.555, 1.9875
+          max: 0.0625, -0.478, 2.01875
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArtc4a6e88eeb522ed11d98
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.125, -0.555, 1.8625
+          max: 0.09375, -0.478, 1.9875
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArtf99358201517744ab341
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.09375, -0.555, 1.83125
+          max: 0.0625, -0.478, 1.8625
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt7f9bf8a195417b4e5cb1
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.125, -0.555, 1.64375
+          max: -0.0625, -0.478, 1.83125
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArte901eb7476086e7d6d62
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.09375, -0.555, 1.6125
+          max: -0.0625, -0.478, 1.64375
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt6957d550cdb3b9c31f77
+          surfaceAxis: XZ
+      - parts:
+        - label: tail
+          min: -0.03125, -0.534, 1.51875
+          max: 0.03125, -0.505, 1.6125
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt056fc76303b226fc9bc9
+          surfaceAxis: XZ
+        - label: tail
+          min: 0, -0.534, 1.45625
+          max: 0.0625, -0.505, 1.51875
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArtb6bcf9fda8023f04033c
+          surfaceAxis: XZ
+        - label: tail
+          min: -0.0625, -0.534, 1.425
+          max: 0.0625, -0.505, 1.45625
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt0a3087b7e7194805d06d
+          surfaceAxis: XZ
+        - label: tail
+          min: -0.0625, -0.534, 1.39375
+          max: 0.03125, -0.505, 1.425
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt64c06496e2265b1db094
+          surfaceAxis: XZ
+        - label: dial
+          min: -0.0625, -0.57, 1.64375
+          max: 0.09375, -0.478, 1.83125
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt3063c071715f26a5ff44
+          surfaceAxis: XZ
+        - label: dial
+          min: -0.0625, -0.57, 1.6125
+          max: 0.0625, -0.478, 1.64375
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArta84a2339502cf5e7614b
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.09375, -0.555, 2.01875
+          max: -0.0625, -0.478, 2.05
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt6957d550cdb3b9c31f77
+          surfaceAxis: XZ
+        - label: housing
+          min: 0.03125, -0.555, 2.01875
+          max: 0.0625, -0.478, 2.05
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt6957d550cdb3b9c31f77
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.09375, -0.555, 1.9875
+          max: -0.03125, -0.478, 2.01875
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArtc4a6e88eeb522ed11d98
+          surfaceAxis: XZ
+        - label: housing
+          min: 0, -0.555, 1.9875
+          max: 0.0625, -0.478, 2.01875
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArtc4a6e88eeb522ed11d98
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.125, -0.555, 1.8625
+          max: 0.09375, -0.478, 1.9875
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArtf99358201517744ab341
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.09375, -0.555, 1.83125
+          max: 0.0625, -0.478, 1.8625
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt7f9bf8a195417b4e5cb1
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.125, -0.555, 1.64375
+          max: -0.0625, -0.478, 1.83125
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArte901eb7476086e7d6d62
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.09375, -0.555, 1.6125
+          max: -0.0625, -0.478, 1.64375
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt6957d550cdb3b9c31f77
+          surfaceAxis: XZ
+      - parts:
+        - label: tail
+          min: -0.03125, -0.534, 1.58125
+          max: 0.03125, -0.505, 1.6125
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArtb7e0925e1c10368a9399
+          surfaceAxis: XZ
+        - label: tail
+          min: -0.03125, -0.534, 1.55
+          max: 0.0625, -0.505, 1.58125
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt8d7fdb02a8a5a54d1cad
+          surfaceAxis: XZ
+        - label: tail
+          min: 0, -0.534, 1.51875
+          max: 0.09375, -0.505, 1.55
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt8d7fdb02a8a5a54d1cad
+          surfaceAxis: XZ
+        - label: tail
+          min: 0.03125, -0.534, 1.4875
+          max: 0.125, -0.505, 1.51875
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt8d7fdb02a8a5a54d1cad
+          surfaceAxis: XZ
+        - label: tail
+          min: 0.0625, -0.534, 1.45625
+          max: 0.125, -0.505, 1.4875
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArtb7e0925e1c10368a9399
+          surfaceAxis: XZ
+        - label: tail
+          min: 0.03125, -0.534, 1.425
+          max: 0.125, -0.505, 1.45625
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt8d7fdb02a8a5a54d1cad
+          surfaceAxis: XZ
+        - label: tail
+          min: 0.03125, -0.534, 1.39375
+          max: 0.09375, -0.505, 1.425
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArtb7e0925e1c10368a9399
+          surfaceAxis: XZ
+        - label: dial
+          min: -0.0625, -0.57, 1.64375
+          max: 0.09375, -0.478, 1.83125
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt3063c071715f26a5ff44
+          surfaceAxis: XZ
+        - label: dial
+          min: -0.0625, -0.57, 1.6125
+          max: 0.0625, -0.478, 1.64375
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArta84a2339502cf5e7614b
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.09375, -0.555, 2.01875
+          max: -0.0625, -0.478, 2.05
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt6957d550cdb3b9c31f77
+          surfaceAxis: XZ
+        - label: housing
+          min: 0.03125, -0.555, 2.01875
+          max: 0.0625, -0.478, 2.05
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt6957d550cdb3b9c31f77
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.09375, -0.555, 1.9875
+          max: -0.03125, -0.478, 2.01875
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArtc4a6e88eeb522ed11d98
+          surfaceAxis: XZ
+        - label: housing
+          min: 0, -0.555, 1.9875
+          max: 0.0625, -0.478, 2.01875
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArtc4a6e88eeb522ed11d98
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.125, -0.555, 1.8625
+          max: 0.09375, -0.478, 1.9875
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArtf99358201517744ab341
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.09375, -0.555, 1.83125
+          max: 0.0625, -0.478, 1.8625
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt7f9bf8a195417b4e5cb1
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.125, -0.555, 1.64375
+          max: -0.0625, -0.478, 1.83125
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArte901eb7476086e7d6d62
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.09375, -0.555, 1.6125
+          max: -0.0625, -0.478, 1.64375
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt6957d550cdb3b9c31f77
+          surfaceAxis: XZ
+      - parts:
+        - label: tail
+          min: -0.03125, -0.534, 1.58125
+          max: 0.0625, -0.505, 1.6125
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt64c06496e2265b1db094
+          surfaceAxis: XZ
+        - label: tail
+          min: -0.03125, -0.534, 1.55
+          max: 0.125, -0.505, 1.58125
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArtbd54c97dd9890cabde47
+          surfaceAxis: XZ
+        - label: tail
+          min: 0.03125, -0.534, 1.51875
+          max: 0.15625, -0.505, 1.55
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt0a3087b7e7194805d06d
+          surfaceAxis: XZ
+        - label: tail
+          min: 0.09375, -0.534, 1.4875
+          max: 0.15625, -0.505, 1.51875
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArtb7e0925e1c10368a9399
+          surfaceAxis: XZ
+        - label: tail
+          min: 0.0625, -0.534, 1.45625
+          max: 0.15625, -0.505, 1.4875
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt8d7fdb02a8a5a54d1cad
+          surfaceAxis: XZ
+        - label: tail
+          min: 0.0625, -0.534, 1.425
+          max: 0.125, -0.505, 1.45625
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArtb7e0925e1c10368a9399
+          surfaceAxis: XZ
+        - label: dial
+          min: -0.0625, -0.57, 1.64375
+          max: 0.09375, -0.478, 1.83125
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt3063c071715f26a5ff44
+          surfaceAxis: XZ
+        - label: dial
+          min: -0.0625, -0.57, 1.6125
+          max: 0.0625, -0.478, 1.64375
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArta84a2339502cf5e7614b
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.09375, -0.555, 2.01875
+          max: -0.0625, -0.478, 2.05
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt6957d550cdb3b9c31f77
+          surfaceAxis: XZ
+        - label: housing
+          min: 0.03125, -0.555, 2.01875
+          max: 0.0625, -0.478, 2.05
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt6957d550cdb3b9c31f77
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.09375, -0.555, 1.9875
+          max: -0.03125, -0.478, 2.01875
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArtc4a6e88eeb522ed11d98
+          surfaceAxis: XZ
+        - label: housing
+          min: 0, -0.555, 1.9875
+          max: 0.0625, -0.478, 2.01875
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArtc4a6e88eeb522ed11d98
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.125, -0.555, 1.8625
+          max: 0.09375, -0.478, 1.9875
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArtf99358201517744ab341
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.09375, -0.555, 1.83125
+          max: 0.0625, -0.478, 1.8625
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt7f9bf8a195417b4e5cb1
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.125, -0.555, 1.64375
+          max: -0.0625, -0.478, 1.83125
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArte901eb7476086e7d6d62
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.09375, -0.555, 1.6125
+          max: -0.0625, -0.478, 1.64375
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt6957d550cdb3b9c31f77
+          surfaceAxis: XZ
+    cat_clock_stopped:
+      delays:
+      - 1
+      frames:
+      - parts:
+        - label: tail
+          min: -0.03125, -0.534, 1.51875
+          max: 0.03125, -0.505, 1.6125
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt056fc76303b226fc9bc9
+          surfaceAxis: XZ
+        - label: tail
+          min: 0, -0.534, 1.45625
+          max: 0.0625, -0.505, 1.51875
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArtb6bcf9fda8023f04033c
+          surfaceAxis: XZ
+        - label: tail
+          min: -0.0625, -0.534, 1.425
+          max: 0.0625, -0.505, 1.45625
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt0a3087b7e7194805d06d
+          surfaceAxis: XZ
+        - label: tail
+          min: -0.0625, -0.534, 1.39375
+          max: 0.03125, -0.505, 1.425
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt64c06496e2265b1db094
+          surfaceAxis: XZ
+        - label: dial
+          min: -0.0625, -0.57, 1.64375
+          max: 0.09375, -0.478, 1.83125
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt3063c071715f26a5ff44
+          surfaceAxis: XZ
+        - label: dial
+          min: -0.0625, -0.57, 1.6125
+          max: 0.0625, -0.478, 1.64375
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArta84a2339502cf5e7614b
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.09375, -0.555, 2.01875
+          max: -0.0625, -0.478, 2.05
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt6957d550cdb3b9c31f77
+          surfaceAxis: XZ
+        - label: housing
+          min: 0.03125, -0.555, 2.01875
+          max: 0.0625, -0.478, 2.05
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt6957d550cdb3b9c31f77
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.09375, -0.555, 1.9875
+          max: -0.03125, -0.478, 2.01875
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArtc4a6e88eeb522ed11d98
+          surfaceAxis: XZ
+        - label: housing
+          min: 0, -0.555, 1.9875
+          max: 0.0625, -0.478, 2.01875
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArtc4a6e88eeb522ed11d98
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.125, -0.555, 1.8625
+          max: 0.09375, -0.478, 1.9875
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt23f312303c078bc849ec
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.09375, -0.555, 1.83125
+          max: 0.0625, -0.478, 1.8625
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt7f9bf8a195417b4e5cb1
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.125, -0.555, 1.64375
+          max: -0.0625, -0.478, 1.83125
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArte901eb7476086e7d6d62
+          surfaceAxis: XZ
+        - label: housing
+          min: -0.09375, -0.555, 1.6125
+          max: -0.0625, -0.478, 1.64375
+          color: '#FFFFFF'
+          surface: CMU3DShipClockArt6957d550cdb3b9c31f77
+          surfaceAxis: XZ
+  description: Stock clock animation. Housing and dial project .077 and .092 from the wall skin. Inferred 1.80 height.
+    Keep the along-wall offset and swing the tail clear of the backing.
+- type: cmu3DSurface
+  id: CMU3DShipClockArt64c06496e2265b1db094
+  atlasIndex: 24185
+  texture: /Textures/CMU14/ThreeD/ShipClock/CMU3DShipClockArt64c06496e2265b1db094.png
+- type: cmu3DSurface
+  id: CMU3DShipClockArtbd54c97dd9890cabde47
+  atlasIndex: 24186
+  texture: /Textures/CMU14/ThreeD/ShipClock/CMU3DShipClockArtbd54c97dd9890cabde47.png
+- type: cmu3DSurface
+  id: CMU3DShipClockArt0a3087b7e7194805d06d
+  atlasIndex: 24187
+  texture: /Textures/CMU14/ThreeD/ShipClock/CMU3DShipClockArt0a3087b7e7194805d06d.png
+- type: cmu3DSurface
+  id: CMU3DShipClockArtb7e0925e1c10368a9399
+  atlasIndex: 24188
+  texture: /Textures/CMU14/ThreeD/ShipClock/CMU3DShipClockArtb7e0925e1c10368a9399.png
+- type: cmu3DSurface
+  id: CMU3DShipClockArt8d7fdb02a8a5a54d1cad
+  atlasIndex: 24189
+  texture: /Textures/CMU14/ThreeD/ShipClock/CMU3DShipClockArt8d7fdb02a8a5a54d1cad.png
+- type: cmu3DSurface
+  id: CMU3DShipClockArt3063c071715f26a5ff44
+  atlasIndex: 24190
+  texture: /Textures/CMU14/ThreeD/ShipClock/CMU3DShipClockArt3063c071715f26a5ff44.png
+- type: cmu3DSurface
+  id: CMU3DShipClockArta84a2339502cf5e7614b
+  atlasIndex: 24191
+  texture: /Textures/CMU14/ThreeD/ShipClock/CMU3DShipClockArta84a2339502cf5e7614b.png
+- type: cmu3DSurface
+  id: CMU3DShipClockArt6957d550cdb3b9c31f77
+  atlasIndex: 24192
+  texture: /Textures/CMU14/ThreeD/ShipClock/CMU3DShipClockArt6957d550cdb3b9c31f77.png
+- type: cmu3DSurface
+  id: CMU3DShipClockArtc4a6e88eeb522ed11d98
+  atlasIndex: 24193
+  texture: /Textures/CMU14/ThreeD/ShipClock/CMU3DShipClockArtc4a6e88eeb522ed11d98.png
+- type: cmu3DSurface
+  id: CMU3DShipClockArt23f312303c078bc849ec
+  atlasIndex: 24194
+  texture: /Textures/CMU14/ThreeD/ShipClock/CMU3DShipClockArt23f312303c078bc849ec.png
+- type: cmu3DSurface
+  id: CMU3DShipClockArt7f9bf8a195417b4e5cb1
+  atlasIndex: 24195
+  texture: /Textures/CMU14/ThreeD/ShipClock/CMU3DShipClockArt7f9bf8a195417b4e5cb1.png
+- type: cmu3DSurface
+  id: CMU3DShipClockArte901eb7476086e7d6d62
+  atlasIndex: 24196
+  texture: /Textures/CMU14/ThreeD/ShipClock/CMU3DShipClockArte901eb7476086e7d6d62.png
+- type: cmu3DSurface
+  id: CMU3DShipClockArt056fc76303b226fc9bc9
+  atlasIndex: 24197
+  texture: /Textures/CMU14/ThreeD/ShipClock/CMU3DShipClockArt056fc76303b226fc9bc9.png
+- type: cmu3DSurface
+  id: CMU3DShipClockArtb6bcf9fda8023f04033c
+  atlasIndex: 24198
+  texture: /Textures/CMU14/ThreeD/ShipClock/CMU3DShipClockArtb6bcf9fda8023f04033c.png
+- type: cmu3DSurface
+  id: CMU3DShipClockArta8025a4a38d5a3a43a8b
+  atlasIndex: 24199
+  texture: /Textures/CMU14/ThreeD/ShipClock/CMU3DShipClockArta8025a4a38d5a3a43a8b.png
+- type: cmu3DSurface
+  id: CMU3DShipClockArtfdc71ecd54248074cbb7
+  atlasIndex: 24200
+  texture: /Textures/CMU14/ThreeD/ShipClock/CMU3DShipClockArtfdc71ecd54248074cbb7.png
+- type: cmu3DSurface
+  id: CMU3DShipClockArt528ac7be12718d613b27
+  atlasIndex: 24201
+  texture: /Textures/CMU14/ThreeD/ShipClock/CMU3DShipClockArt528ac7be12718d613b27.png
+- type: cmu3DSurface
+  id: CMU3DShipClockArte3c2d670fadafb57f469
+  atlasIndex: 24202
+  texture: /Textures/CMU14/ThreeD/ShipClock/CMU3DShipClockArte3c2d670fadafb57f469.png
+- type: cmu3DSurface
+  id: CMU3DShipClockArtf99358201517744ab341
+  atlasIndex: 24203
+  texture: /Textures/CMU14/ThreeD/ShipClock/CMU3DShipClockArtf99358201517744ab341.png

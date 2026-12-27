@@ -25,6 +25,7 @@ public sealed partial class RMCActionsManager : IPostInjectInit
 
     public event Action<ICommonSession, Dictionary<EntProtoId, RMCActionOrderData>?>? OnLoaded;
 
+    private readonly Dictionary<NetUserId, CMUPlayerWrites> _writes = new(); // CMU14
     private ISawmill _log = null!;
     private readonly Dictionary<NetUserId, Dictionary<EntProtoId, RMCActionOrderData>> _actionOrders = new();
 
@@ -34,6 +35,8 @@ public sealed partial class RMCActionsManager : IPostInjectInit
         var orders = await _db.GetAllActionOrders(player.UserId);
         orders ??= new Dictionary<string, List<string>>();
 
+        cancel.ThrowIfCancellationRequested(); // CMU14
+        _writes[player.UserId] = new CMUPlayerWrites { ActionBars = orders }; // CMU14
         _actionOrders[player.UserId] = orders.ToDictionary(
             kvp => new EntProtoId(kvp.Key),
             kvp => ParseOrder(kvp.Value)
@@ -44,6 +47,7 @@ public sealed partial class RMCActionsManager : IPostInjectInit
 
     private void ClientDisconnected(ICommonSession player)
     {
+        _writes.Remove(player.UserId); // CMU14
         _actionOrders.Remove(player.UserId);
     }
 
@@ -60,8 +64,19 @@ public sealed partial class RMCActionsManager : IPostInjectInit
     {
         try
         {
+            // CMU14 Begin
+            if (!_writes.TryGetValue(player, out var writes))
+                return;
             _actionOrders.GetOrNew(player)[id] = order;
-            await _db.SetActionOrder(player, id, SerializeOrder(order));
+            var actions = SerializeOrder(order);
+            await writes.Run(() => _db.SetActionOrder(player, id, actions, writes), () =>
+            {
+                if (_writes.GetValueOrDefault(player) == writes &&
+                    IoCManager.Resolve<Robust.Server.Player.IPlayerManager>().TryGetSessionById(player, out var session))
+                    IoCManager.Resolve<Content.Server.Chat.Managers.IChatManager>()
+                        .DispatchServerMessage(session, Loc.GetString("cmu-stale-actions"));
+            });
+            // CMU14 End
         }
         catch (Exception e)
         {

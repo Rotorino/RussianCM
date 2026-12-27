@@ -1,2 +1,2 @@
-ent-RMCSpawnerCorpseSPPSoldier = Создатель трупов - Солдат СПП
+ent-RMCSpawnerCorpseSPPSoldier = Создатель трупов - Солдат СПН
 

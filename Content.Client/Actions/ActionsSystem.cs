@@ -380,13 +380,15 @@ namespace Content.Client.Actions
             if (args.Handled)
                 return;
 
-            args.Handled = true;
-
-            if (args.Input.EntityUid is not { Valid: true } entity)
-            {
-                RaisePredictiveEvent(new RMCMissedTargetActionEvent(GetNetEntity(ent)));
-                return;
-            }
+            // RuMC edit start: leave the click unhandled for the world target handler
+            // args.Handled = true;
+            //
+            // if (args.Input.EntityUid is not { Valid: true } entity)
+            // {
+            //     RaisePredictiveEvent(new RMCMissedTargetActionEvent(GetNetEntity(ent)));
+            //     return;
+            // }
+            // RuMC edit end
 
             // Let world-target actions handle entity-world targeting, including floor clicks.
             var (uid, comp) = ent;
@@ -395,6 +397,16 @@ namespace Content.Client.Actions
                 DebugTools.Assert(HasComp<WorldTargetActionComponent>(ent), $"Action {ToPrettyString(ent)} requires WorldTargetActionComponent for entity-world targeting");
                 return;
             }
+
+            // RuMC edit start
+            args.Handled = true;
+
+            if (args.Input.EntityUid is not { Valid: true } entity)
+            {
+                RaisePredictiveEvent(new RMCMissedTargetActionEvent(GetNetEntity(ent)));
+                return;
+            }
+            // RuMC edit end
 
             var action = args.Action;
             var user = args.User;

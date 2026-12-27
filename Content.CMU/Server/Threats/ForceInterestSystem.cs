@@ -41,6 +41,9 @@ public sealed partial class ForceInterestSystem : EntitySystem
     private static readonly TimeSpan RetryInterval = TimeSpan.FromSeconds(30);
     private static readonly TimeSpan FallbackDeployDelay = TimeSpan.FromMinutes(10);
     private readonly Dictionary<uint, PendingForce> _forces = new();
+    // Open call-ins let volunteers choose their own body after the shuttle spawns.
+    private sealed record BodyChoice(HashSet<EntityUid> Bodies, TimeSpan? AutoEnterAt);
+    private readonly Dictionary<NetUserId, BodyChoice> _choices = new();
     private readonly Dictionary<EntityUid, TimeSpan> _unclaimed = new();
     private readonly ISawmill _sawmill = Logger.GetSawmill("force-interest");
     private uint _nextIdentifier;
@@ -60,6 +63,7 @@ public sealed partial class ForceInterestSystem : EntitySystem
     {
         CancelDeployment();
         _forces.Clear();
+        _choices.Clear();
         _unclaimed.Clear();
         _nextRefresh = TimeSpan.Zero;
         _roundEnded = false;
@@ -73,6 +77,7 @@ public sealed partial class ForceInterestSystem : EntitySystem
             return;
 
         _roundEnded = true;
+        _choices.Clear();
         CancelDeployment();
         _forces.Clear();
         _ghostRole.UpdateAllEui();
@@ -152,7 +157,7 @@ public sealed partial class ForceInterestSystem : EntitySystem
         var canComplete = _admins.HasAdminFlag(player, AdminFlags.Admin);
         // a force that deploys without waiting for interest has nothing to sign up for
         return _forces.Where(pair => pair.Value.Ready && pair.Value.RequireInterest).Select(pair => new ForceInterestInfo(pair.Key, pair.Value.Name,
-            pair.Value.TotalRoles, pair.Value.Interested.Count, ForceInterest.RequiredPlayers(pair.Value.TotalRoles),
+            pair.Value.TotalRoles, pair.Value.Interested.Count, RuMCRequiredPlayers(pair.Value.TotalRoles), // RuMC edit
             pair.Value.Ready, pair.Value.Interested.Contains(player.UserId), CanJoin(pair.Value, player.UserId), canComplete)).ToArray();
     }
 
@@ -161,10 +166,10 @@ public sealed partial class ForceInterestSystem : EntitySystem
         if (!_forces.TryGetValue(id, out var force))
             return;
 
-        if (!interested)
-            force.Interested.Remove(player.UserId);
-        else if (force.Ready && CanJoin(force, player.UserId))
-            force.Interested.Add(player.UserId);
+        if (!interested || !force.RequireInterest || !force.Ready || !CanJoin(force, player.UserId))
+            return;
+
+        force.Interested.Add(player.UserId);
 
         _ghostRole.UpdateAllEui();
     }
@@ -181,9 +186,36 @@ public sealed partial class ForceInterestSystem : EntitySystem
         _ghostRole.UpdateAllEui();
     }
 
+    public bool IsCommitted(NetUserId player) => HasOtherCommitment(player, null);
+
+    public bool BlocksRole(NetUserId player, EntityUid role) =>
+        _choices.TryGetValue(player, out var allowed) ? !allowed.Bodies.Contains(role) : IsCommitted(player);
+
+    public void EnterDraw(NetUserId player, EntityUid role)
+    {
+        if (_choices.TryGetValue(player, out var allowed) && allowed.Bodies.Contains(role))
+            _choices[player] = new BodyChoice([role], null);
+    }
+
+    public void FinishDraw(EntityUid role)
+    {
+        foreach (var (user, allowed) in _choices.ToArray())
+        {
+            if (allowed.Bodies.Remove(role) && allowed.Bodies.Count == 0)
+                _choices.Remove(user);
+        }
+    }
+
+    private bool HasOtherCommitment(NetUserId player, PendingForce? current)
+    {
+        bool Locked(PendingForce force) =>
+            force != current && force.RequireInterest && force.Interested.Contains(player);
+        return _choices.ContainsKey(player) || (_deployment is { } active && Locked(active.Force)) || _forces.Values.Any(Locked);
+    }
+
     private bool CanJoin(PendingForce force, NetUserId player)
     {
-        return _players.TryGetSessionById(player, out var session) &&
+        return !HasOtherCommitment(player, force) && _players.TryGetSessionById(player, out var session) &&
             force.Bodies.Keys.Any(id => _ghostRole.CanJoinForceRole(session, id,
                 force.FallbackJobs != null && force.FallbackJobs.TryGetValue(id, out var job) ? job : (ProtoId<JobPrototype>?) null));
     }
@@ -215,7 +247,7 @@ public sealed partial class ForceInterestSystem : EntitySystem
             // with whoever signed up. A force nobody signed up for stays queued instead of
             // spawning roles nobody asked for. A force that skips the gate deploys once ready.
             if (force.RequireInterest
-                && force.Interested.Count < ForceInterest.RequiredPlayers(force.TotalRoles)
+                && force.Interested.Count < RuMCRequiredPlayers(force.TotalRoles) // RuMC edit
                 && (force.Interested.Count == 0
                     || _timing.CurTime < force.ReadyAt + FallbackDeployDelay))
                 continue;
@@ -244,8 +276,22 @@ public sealed partial class ForceInterestSystem : EntitySystem
                     continue;
             }
 
-            _unclaimed.Remove(entity);
+            StopTracking(entity);
             QueueDel(entity);
+        }
+
+        // Joining a raffle replaces the choice, so iterate a snapshot.
+        foreach (var (id, choice) in _choices.ToArray())
+        {
+            if (choice.AutoEnterAt is not { } deadline || _timing.CurTime < deadline)
+                continue;
+
+            if (!_players.TryGetSessionById(id, out var session) ||
+                !_ghostRole.TryEnterForceRaffle(session, choice.Bodies))
+            {
+                _choices.Remove(id);
+                changed = true;
+            }
         }
 
         if (changed)
@@ -259,6 +305,7 @@ public sealed partial class ForceInterestSystem : EntitySystem
         if (_deployment is not { } deployment)
             return;
 
+        var completed = false;
         try
         {
             using var cost = _performance.MeasureOperation("force-deployment-step");
@@ -267,6 +314,7 @@ public sealed partial class ForceInterestSystem : EntitySystem
                 deployment.Force.Started = true;
                 if (deployment.Steps.Current != ForceDeploymentStep.Completed)
                     return;
+                completed = true;
             }
             else if (!deployment.Force.Started)
             {
@@ -285,6 +333,20 @@ public sealed partial class ForceInterestSystem : EntitySystem
             _sawmill.Error($"Force deployment '{deployment.Force.Name}' failed: {ex}");
         }
 
+        var force = deployment.Force;
+        if (completed && force.RequireInterest)
+        {
+            foreach (var id in force.Interested)
+            {
+                if (!_players.TryGetSessionById(id, out var player))
+                    continue;
+
+                var available = force.Roles.Where(body => _unclaimed.ContainsKey(body) &&
+                    !IsClaimed(body) && _ghostRole.CanChooseForceBody(player, body)).ToHashSet();
+                if (available.Count > 0)
+                    _choices[id] = new BodyChoice(available, _timing.CurTime + TimeSpan.FromMinutes(1));
+            }
+        }
         CancelDeployment();
     }
 
@@ -293,6 +355,8 @@ public sealed partial class ForceInterestSystem : EntitySystem
         var deployment = _deployment;
         _deployment = null;
         deployment?.Steps.Dispose();
+        if (deployment != null)
+            _ghostRole.UpdateAllEui();
     }
 
     private static IEnumerator<ForceDeploymentStep> SpawnImmediately(
@@ -332,6 +396,7 @@ public sealed partial class ForceInterestSystem : EntitySystem
             return;
 
         EnsureComp<UnclaimedForceRoleComponent>(entity);
+        _deployment?.Force.Roles.Add(entity);
         _unclaimed.TryAdd(entity, _timing.CurTime + ClaimDuration);
     }
 
@@ -344,11 +409,17 @@ public sealed partial class ForceInterestSystem : EntitySystem
     }
 
     private void OnMindAdded(EntityUid uid, UnclaimedForceRoleComponent comp, MindAddedMessage args)
-        => StopTracking(uid);
+    {
+        if (args.Mind.Comp.UserId is { } user)
+            _choices.Remove(user);
+        StopTracking(uid);
+    }
 
     private void StopTracking(EntityUid entity)
     {
         _unclaimed.Remove(entity);
+        FinishDraw(entity);
+        _ghostRole.UpdateAllEui();
         if (!Deleted(entity))
             RemComp<UnclaimedForceRoleComponent>(entity);
     }
@@ -361,6 +432,7 @@ public sealed partial class ForceInterestSystem : EntitySystem
         public readonly int TotalRoles = bodies.Values.Sum();
         public readonly Func<IReadOnlySet<NetUserId>, IEnumerator<ForceDeploymentStep>> Spawn = spawn;
         public readonly IReadOnlyDictionary<string, ProtoId<JobPrototype>>? FallbackJobs = fallbackJobs;
+        public readonly HashSet<EntityUid> Roles = new();
         public readonly HashSet<NetUserId> Interested = new();
         public bool RequireInterest = true;
         public bool Ready = ready;

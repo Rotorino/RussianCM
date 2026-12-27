@@ -1,3 +1,4 @@
+using Content.Shared.CMU14.Boats; // CMU14
 using System;
 using System.Numerics;
 using System.Collections.Generic;
@@ -497,6 +498,9 @@ public sealed partial class GridVehicleMoverSystem : EntitySystem
 
         var hasDoor = TryComp(other, out DoorComponent? door);
         var isBarricade = HasComp<BarricadeComponent>(other);
+        // CMU14: folded barricades are passable even while a door update is pending.
+        if (isBarricade && door?.State == DoorState.Open)
+            return false;
         var isFoldable = HasComp<FoldableComponent>(other);
         var isMob = TryComp(other, out MobStateComponent? mob);
         var isXeno = HasComp<XenoComponent>(other);
@@ -838,7 +842,8 @@ public sealed partial class GridVehicleMoverSystem : EntitySystem
         float wheelDamage,
         float hullDamage)
     {
-        if (_net.IsClient || (wheelDamage <= 0f && hullDamage <= 0f) ||
+        // CMU14: blocked contacts and damage probes also reach this path.
+        if (_net.IsClient || CMUIgnoresImpactDamage(vehicle, target) || (wheelDamage <= 0f && hullDamage <= 0f) ||
             MathF.Abs(mover.CurrentSpeed) < MathF.Max(mover.CollisionDamageMinSpeed, mover.WallSmashMinSpeed))
             return false;
 
@@ -1880,6 +1885,10 @@ public sealed partial class GridVehicleMoverSystem : EntitySystem
 
     private void HandleMobCollision(EntityUid vehicle, EntityUid target, MobStateComponent mobState, ref bool playedCollisionSound)
     {
+        // CMU14: boats bump into people without hurting them.
+        if (HasComp<BoatComponent>(vehicle))
+            return;
+
         if (_net.IsClient || _mobState.IsDead(target, mobState))
             return;
 
@@ -2017,7 +2026,8 @@ public sealed partial class GridVehicleMoverSystem : EntitySystem
 
     private void PredictRunover(EntityUid vehicle, EntityUid mob, MobStateComponent mobState)
     {
-        if (!ShouldPredictVehicleInteractions(vehicle))
+        // CMU14: boats never run anyone over.
+        if (HasComp<BoatComponent>(vehicle) || !ShouldPredictVehicleInteractions(vehicle))
             return;
 
         if (_mobState.IsDead(mob, mobState) || _standing.IsDown(mob))
@@ -2430,7 +2440,8 @@ public sealed partial class GridVehicleMoverSystem : EntitySystem
         if (isMob || isXeno)
             return VehicleCollisionClass.SoftMob;
 
-        if (IsNormallyMobPassable(otherFixtures))
+        // CMU14: an upright barricade can block vehicles on its own layer.
+        if (IsNormallyMobPassable(otherFixtures) && !(isBarricade && hardCollidable))
             return VehicleCollisionClass.Ignore;
 
         var isLooseDynamic =

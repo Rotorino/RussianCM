@@ -8,6 +8,7 @@ public sealed partial class CMUSwarmTraversalComponent : Component
 {
     public CMUSwarmStairRoute? Route;
     public bool Crossing;
+    public bool ReturningToApproach;
     public TimeSpan ProgressDeadline;
     public Vector2 LastPosition;
     public TimeSpan NextUse;

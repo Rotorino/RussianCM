@@ -1,0 +1,69 @@
+- type: cmu3DModel
+  id: CMU3DCanalMetalTable
+  label: Canal two-tile steel table
+  status: draft
+  sourcePrototypes:
+  - RMCTableLargeMetalTable
+  referencePrototype: RMCTableLargeMetalTable
+  referenceRsi: _RMC14/Structures/Furniture/Tables/tables_64x64.rsi
+  referenceState: blackmetaltable
+  sourceDirections: 1
+  placement: floor
+  useEntityRotation: true
+  supportSurface: Worktop
+  parts:
+  - label: Worktop
+    color: '#FFFFFF'
+    surface: CMU3DCanalTableSteel54560
+    surfaceAxis: XY
+    min: -0.46875, -0.40625, 0.807
+    max: 1.46875, 0.46875, 0.86
+  - label: Rear trim
+    color: '#FFFFFF'
+    surface: CMU3DCanalTableSteel54561
+    surfaceAxis: XY
+    min: -0.4375, 0.46875, 0.807
+    max: 1.4375, 0.5, 0.86
+  - label: Steel apron
+    color: '#FFFFFF'
+    surface: CMU3DCanalTableSteel54562
+    surfaceAxis: XZ
+    min: -0.46875, -0.39, 0.67
+    max: 1.46875, 0.405, 0.807
+  - label: Left bracket
+    color: '#FFFFFF'
+    surface: CMU3DCanalTableSteel54563
+    surfaceAxis: XZ
+    min: -0.46875, -0.39, 0.625
+    max: -0.34375, 0.405, 0.67
+  - label: Left front leg
+    color: '#FFFFFF'
+    surface: CMU3DCanalTableSteel54564
+    surfaceAxis: XZ
+    min: -0.46875, -0.39, 0
+    max: -0.375, -0.29625, 0.625
+  - label: Left rear leg
+    color: '#FFFFFF'
+    surface: CMU3DCanalTableSteel54564
+    surfaceAxis: XZ
+    min: -0.46875, .31125, 0
+    max: -0.375, .405, .625
+  - label: Right bracket
+    color: '#FFFFFF'
+    surface: CMU3DCanalTableSteel54565
+    surfaceAxis: XZ
+    min: 1.34375, -0.39, 0.625
+    max: 1.46875, 0.405, 0.67
+  - label: Right front leg
+    color: '#FFFFFF'
+    surface: CMU3DCanalTableSteel54566
+    surfaceAxis: XZ
+    min: 1.375, -0.39, 0
+    max: 1.46875, -0.29625, 0.625
+  - label: Right rear leg
+    color: '#FFFFFF'
+    surface: CMU3DCanalTableSteel54566
+    surfaceAxis: XZ
+    min: 1.375, .31125, 0
+    max: 1.46875, .405, .625
+  description: Two-tile steel worktop. The height matches adjacent tables. Hidden structure is inferred.

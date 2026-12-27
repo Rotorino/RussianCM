@@ -331,6 +331,8 @@
   categories: [ HideSpawnMenu ]
   name: headlight beam
   components:
+  - type: CMUCinematicEmitter # CMU14
+    profile: CMUVehicleOptics
   # Under walls, items and mobs, over the floor.
   - type: Sprite
     drawdepth: HighFloorObjects
@@ -2431,6 +2433,8 @@
   categories: [ HideSpawnMenu ]
   name: lamp glow
   components:
+  - type: CMUCinematicEmitter # CMU14
+    profile: CMUVehicleSignal
   - type: PointLight
     enabled: false
     radius: 2
@@ -2445,6 +2449,8 @@
   categories: [ HideSpawnMenu ]
   name: engine fire
   components:
+  - type: CMUCinematicEmitter # CMU14
+    profile: CMUFlareLight
   - type: PointLight
     radius: 3.5
     energy: 2.5

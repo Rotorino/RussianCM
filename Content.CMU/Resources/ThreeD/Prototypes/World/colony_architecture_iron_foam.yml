@@ -1,0 +1,1878 @@
+- type: cmu3DModel
+  id: CMU3DRMCFoamedIronMetal
+  label: Foamed iron wall
+  status: draft
+  sourcePrototypes:
+  - RMCFoamedIronMetal
+  referencePrototype: RMCFoamedIronMetal
+  referenceRsi: Effects/foam.rsi
+  referenceState: iron_foam
+  sourceDirections: 1
+  referenceDirection: 0
+  referenceTint: '#FFFFFFCC'
+  bakedSpriteTint: '#FFFFFFCC'
+  placement: floor
+  useEntityRotation: true
+  groundOffset: 0, 0
+  description: Iron foam cells and four neighbor-controlled lobes use the original artwork. Heights and unseen sides
+    are inferred.
+  foamAppearance:
+    baseParts:
+    - label: cell 0-0 structural core
+      min: -0.5, 0.25, 0
+      max: -0.25, 0.5, 0.72
+      shape: Box
+      color: '#FFFFFFCC'
+      surface: CMU3DIronFoamSurface24b59ee7f4a959374b0c
+      surfaceAxis: XY
+    - label: cell 0-0 crown 0
+      min: -0.5, 0.375, 0.72
+      max: -0.25, 0.5, 0.82
+      shape: WedgeYReverse
+      color: '#FFFFFFCC'
+      surface: CMU3DIronFoamSurfaced8a51dc71b5aa4f67f9e
+      surfaceAxis: XY
+    - label: cell 0-0 crown 1
+      min: -0.5, 0.25, 0.72
+      max: -0.25, 0.375, 0.82
+      shape: WedgeY
+      color: '#FFFFFFCC'
+      surface: CMU3DIronFoamSurface99c3b94ed28f79f8e2e5
+      surfaceAxis: XY
+    - label: cell 0-1 structural core
+      min: -0.25, 0.25, 0
+      max: 0, 0.5, 0.73
+      shape: Box
+      color: '#FFFFFFCC'
+      surface: CMU3DIronFoamSurface24b59ee7f4a959374b0c
+      surfaceAxis: XY
+    - label: cell 0-1 crown 0
+      min: -0.25, 0.375, 0.73
+      max: 0, 0.5, 0.845
+      shape: WedgeYReverse
+      color: '#FFFFFFCC'
+      surface: CMU3DIronFoamSurface79daf23d64eb960366f5
+      surfaceAxis: XY
+    - label: cell 0-1 crown 1
+      min: -0.25, 0.25, 0.73
+      max: 0, 0.375, 0.845
+      shape: WedgeY
+      color: '#FFFFFFCC'
+      surface: CMU3DIronFoamSurfacef625979c9593a31cc7a4
+      surfaceAxis: XY
+    - label: cell 0-2 structural core
+      min: 0, 0.25, 0
+      max: 0.25, 0.5, 0.77
+      shape: Box
+      color: '#FFFFFFCC'
+      surface: CMU3DIronFoamSurface24b59ee7f4a959374b0c
+      surfaceAxis: XY
+    - label: cell 0-2 crown 0
+      min: 0, 0.375, 0.77
+      max: 0.25, 0.5, 0.87
+      shape: WedgeYReverse
+      color: '#FFFFFFCC'
+      surface: CMU3DIronFoamSurface1468fee6a5fdf5acb959
+      surfaceAxis: XY
+    - label: cell 0-2 crown 1
+      min: 0, 0.25, 0.77
+      max: 0.25, 0.375, 0.87
+      shape: WedgeY
+      color: '#FFFFFFCC'
+      surface: CMU3DIronFoamSurfacee170e47bb3ae7de63470
+      surfaceAxis: XY
+    - label: cell 0-3 structural core
+      min: 0.25, 0.25, 0
+      max: 0.5, 0.5, 0.78
+      shape: Box
+      color: '#FFFFFFCC'
+      surface: CMU3DIronFoamSurface24b59ee7f4a959374b0c
+      surfaceAxis: XY
+    - label: cell 0-3 crown 0
+      min: 0.25, 0.375, 0.78
+      max: 0.5, 0.5, 0.895
+      shape: WedgeYReverse
+      color: '#FFFFFFCC'
+      surface: CMU3DIronFoamSurfaceb40fc602ef1621c76657
+      surfaceAxis: XY
+    - label: cell 0-3 crown 1
+      min: 0.25, 0.25, 0.78
+      max: 0.5, 0.375, 0.895
+      shape: WedgeY
+      color: '#FFFFFFCC'
+      surface: CMU3DIronFoamSurfacef48455011bd76ef12875
+      surfaceAxis: XY
+    - label: cell 1-0 structural core
+      min: -0.5, 0, 0
+      max: -0.25, 0.25, 0.755
+      shape: Box
+      color: '#FFFFFFCC'
+      surface: CMU3DIronFoamSurface24b59ee7f4a959374b0c
+      surfaceAxis: XY
+    - label: cell 1-0 crown 0
+      min: -0.5, 0.125, 0.755
+      max: -0.25, 0.25, 0.87
+      shape: WedgeYReverse
+      color: '#FFFFFFCC'
+      surface: CMU3DIronFoamSurface96bade3ad829c17c31d4
+      surfaceAxis: XY
+    - label: cell 1-0 crown 1
+      min: -0.5, 0, 0.755
+      max: -0.25, 0.125, 0.87
+      shape: WedgeY
+      color: '#FFFFFFCC'
+      surface: CMU3DIronFoamSurfacef5a1422d66d08ca93495
+      surfaceAxis: XY
+    - label: cell 1-1 structural core
+      min: -0.25, 0, 0
+      max: 0, 0.25, 0.795
+      shape: Box
+      color: '#FFFFFFCC'
+      surface: CMU3DIronFoamSurface24b59ee7f4a959374b0c
+      surfaceAxis: XY
+    - label: cell 1-1 crown 0
+      min: -0.25, 0.125, 0.795
+      max: 0, 0.25, 0.895
+      shape: WedgeYReverse
+      color: '#FFFFFFCC'
+      surface: CMU3DIronFoamSurface75a9f7fb2b5f8b4310e9
+      surfaceAxis: XY
+    - label: cell 1-1 crown 1
+      min: -0.25, 0, 0.795
+      max: 0, 0.125, 0.895
+      shape: WedgeY
+      color: '#FFFFFFCC'
+      surface: CMU3DIronFoamSurface4052bde30b0f5e28cd22
+      surfaceAxis: XY
+    - label: cell 1-2 structural core
+      min: 0, 0, 0
+      max: 0.25, 0.25, 0.805
+      shape: Box
+      color: '#FFFFFFCC'
+      surface: CMU3DIronFoamSurface24b59ee7f4a959374b0c
+      surfaceAxis: XY
+    - label: cell 1-2 crown 0
+      min: 0, 0.125, 0.805
+      max: 0.25, 0.25, 0.92
+      shape: WedgeYReverse
+      color: '#FFFFFFCC'
+      surface: CMU3DIronFoamSurfacea27740a86fa560487741
+      surfaceAxis: XY
+    - label: cell 1-2 crown 1
+      min: 0, 0, 0.805
+      max: 0.25, 0.125, 0.92
+      shape: WedgeY
+      color: '#FFFFFFCC'
+      surface: CMU3DIronFoamSurface72def3efff2ba88727c8
+      surfaceAxis: XY
+    - label: cell 1-3 structural core
+      min: 0.25, 0, 0
+      max: 0.5, 0.25, 0.72
+      shape: Box
+      color: '#FFFFFFCC'
+      surface: CMU3DIronFoamSurface24b59ee7f4a959374b0c
+      surfaceAxis: XY
+    - label: cell 1-3 crown 0
+      min: 0.25, 0.125, 0.72
+      max: 0.5, 0.25, 0.82
+      shape: WedgeYReverse
+      color: '#FFFFFFCC'
+      surface: CMU3DIronFoamSurface4fa0c4e3300e104d95bb
+      surfaceAxis: XY
+    - label: cell 1-3 crown 1
+      min: 0.25, 0, 0.72
+      max: 0.5, 0.125, 0.82
+      shape: WedgeY
+      color: '#FFFFFFCC'
+      surface: CMU3DIronFoamSurface3ea542c4534dbd8b007b
+      surfaceAxis: XY
+    - label: cell 2-0 structural core
+      min: -0.5, -0.25, 0
+      max: -0.25, 0, 0.82
+      shape: Box
+      color: '#FFFFFFCC'
+      surface: CMU3DIronFoamSurface24b59ee7f4a959374b0c
+      surfaceAxis: XY
+    - label: cell 2-0 crown 0
+      min: -0.5, -0.125, 0.82
+      max: -0.25, 0, 0.92
+      shape: WedgeYReverse
+      color: '#FFFFFFCC'
+      surface: CMU3DIronFoamSurfaceb2625e368620140647d3
+      surfaceAxis: XY
+    - label: cell 2-0 crown 1
+      min: -0.5, -0.25, 0.82
+      max: -0.25, -0.125, 0.92
+      shape: WedgeY
+      color: '#FFFFFFCC'
+      surface: CMU3DIronFoamSurface7b8c5acdcfdd06ab90aa
+      surfaceAxis: XY
+    - label: cell 2-1 structural core
+      min: -0.25, -0.25, 0
+      max: 0, 0, 0.705
+      shape: Box
+      color: '#FFFFFFCC'
+      surface: CMU3DIronFoamSurface24b59ee7f4a959374b0c
+      surfaceAxis: XY
+    - label: cell 2-1 crown 0
+      min: -0.25, -0.125, 0.705
+      max: 0, 0, 0.82
+      shape: WedgeYReverse
+      color: '#FFFFFFCC'
+      surface: CMU3DIronFoamSurfacee96cf3a7234b29ab78e1
+      surfaceAxis: XY
+    - label: cell 2-1 crown 1
+      min: -0.25, -0.25, 0.705
+      max: 0, -0.125, 0.82
+      shape: WedgeY
+      color: '#FFFFFFCC'
+      surface: CMU3DIronFoamSurface2c6ed4ae87921c660078
+      surfaceAxis: XY
+    - label: cell 2-2 structural core
+      min: 0, -0.25, 0
+      max: 0.25, 0, 0.745
+      shape: Box
+      color: '#FFFFFFCC'
+      surface: CMU3DIronFoamSurface24b59ee7f4a959374b0c
+      surfaceAxis: XY
+    - label: cell 2-2 crown 0
+      min: 0, -0.125, 0.745
+      max: 0.25, 0, 0.845
+      shape: WedgeYReverse
+      color: '#FFFFFFCC'
+      surface: CMU3DIronFoamSurfacea633de94bf2ed0197302
+      surfaceAxis: XY
+    - label: cell 2-2 crown 1
+      min: 0, -0.25, 0.745
+      max: 0.25, -0.125, 0.845
+      shape: WedgeY
+      color: '#FFFFFFCC'
+      surface: CMU3DIronFoamSurface9fb7678f4e372c4cc018
+      surfaceAxis: XY
+    - label: cell 2-3 structural core
+      min: 0.25, -0.25, 0
+      max: 0.5, 0, 0.755
+      shape: Box
+      color: '#FFFFFFCC'
+      surface: CMU3DIronFoamSurface24b59ee7f4a959374b0c
+      surfaceAxis: XY
+    - label: cell 2-3 crown 0
+      min: 0.25, -0.125, 0.755
+      max: 0.5, 0, 0.87
+      shape: WedgeYReverse
+      color: '#FFFFFFCC'
+      surface: CMU3DIronFoamSurface4d4a885ecf0e308e31c0
+      surfaceAxis: XY
+    - label: cell 2-3 crown 1
+      min: 0.25, -0.25, 0.755
+      max: 0.5, -0.125, 0.87
+      shape: WedgeY
+      color: '#FFFFFFCC'
+      surface: CMU3DIronFoamSurfacebdb0c85daf6615b4e771
+      surfaceAxis: XY
+    - label: cell 3-0 structural core
+      min: -0.5, -0.5, 0
+      max: -0.25, -0.25, 0.73
+      shape: Box
+      color: '#FFFFFFCC'
+      surface: CMU3DIronFoamSurface24b59ee7f4a959374b0c
+      surfaceAxis: XY
+    - label: cell 3-0 crown 0
+      min: -0.5, -0.375, 0.73
+      max: -0.25, -0.25, 0.845
+      shape: WedgeYReverse
+      color: '#FFFFFFCC'
+      surface: CMU3DIronFoamSurface1014c078daee02cdf9b9
+      surfaceAxis: XY
+    - label: cell 3-0 crown 1
+      min: -0.5, -0.5, 0.73
+      max: -0.25, -0.375, 0.845
+      shape: WedgeY
+      color: '#FFFFFFCC'
+      surface: CMU3DIronFoamSurfacef5e36f4cd6573d927edc
+      surfaceAxis: XY
+    - label: cell 3-1 structural core
+      min: -0.25, -0.5, 0
+      max: 0, -0.25, 0.77
+      shape: Box
+      color: '#FFFFFFCC'
+      surface: CMU3DIronFoamSurface24b59ee7f4a959374b0c
+      surfaceAxis: XY
+    - label: cell 3-1 crown 0
+      min: -0.25, -0.375, 0.77
+      max: 0, -0.25, 0.87
+      shape: WedgeYReverse
+      color: '#FFFFFFCC'
+      surface: CMU3DIronFoamSurfaceffb8cab58a831067590d
+      surfaceAxis: XY
+    - label: cell 3-1 crown 1
+      min: -0.25, -0.5, 0.77
+      max: 0, -0.375, 0.87
+      shape: WedgeY
+      color: '#FFFFFFCC'
+      surface: CMU3DIronFoamSurfacef6469f1973080913d8a9
+      surfaceAxis: XY
+    - label: cell 3-2 structural core
+      min: 0, -0.5, 0
+      max: 0.25, -0.25, 0.78
+      shape: Box
+      color: '#FFFFFFCC'
+      surface: CMU3DIronFoamSurface24b59ee7f4a959374b0c
+      surfaceAxis: XY
+    - label: cell 3-2 crown 0
+      min: 0, -0.375, 0.78
+      max: 0.25, -0.25, 0.895
+      shape: WedgeYReverse
+      color: '#FFFFFFCC'
+      surface: CMU3DIronFoamSurface730965e3720dbf25f1f9
+      surfaceAxis: XY
+    - label: cell 3-2 crown 1
+      min: 0, -0.5, 0.78
+      max: 0.25, -0.375, 0.895
+      shape: WedgeY
+      color: '#FFFFFFCC'
+      surface: CMU3DIronFoamSurfaced7d8c61ff1dcd8ab0c9d
+      surfaceAxis: XY
+    - label: cell 3-3 structural core
+      min: 0.25, -0.5, 0
+      max: 0.5, -0.25, 0.82
+      shape: Box
+      color: '#FFFFFFCC'
+      surface: CMU3DIronFoamSurface24b59ee7f4a959374b0c
+      surfaceAxis: XY
+    - label: cell 3-3 crown 0
+      min: 0.25, -0.375, 0.82
+      max: 0.5, -0.25, 0.92
+      shape: WedgeYReverse
+      color: '#FFFFFFCC'
+      surface: CMU3DIronFoamSurface01e60a7ecc0c5cf00c45
+      surfaceAxis: XY
+    - label: cell 3-3 crown 1
+      min: 0.25, -0.5, 0.82
+      max: 0.5, -0.375, 0.92
+      shape: WedgeY
+      color: '#FFFFFFCC'
+      surface: CMU3DIronFoamSurface6fe7e98684818c27980b
+      surfaceAxis: XY
+    edgeParts:
+      south:
+        parts:
+        - label: south foam lobe 0
+          min: -0.5, -0.5625, 0
+          max: 0.5, -0.5, 0.774
+          shape: Box
+          color: '#FFFFFFCC'
+          surface: CMU3DIronFoamSurface1920d14b875afe996b9e
+          surfaceAxis: XY
+        - label: south foam lobe 1
+          min: -0.46875, -0.59375, 0
+          max: 0.15625, -0.5625, 0.717
+          shape: Box
+          color: '#FFFFFFCC'
+          surface: CMU3DIronFoamSurface8484bb9d4949107896a8
+          surfaceAxis: XY
+        - label: south foam lobe 2
+          min: 0.1875, -0.59375, 0
+          max: 0.5, -0.5625, 0.729
+          shape: Box
+          color: '#FFFFFFCC'
+          surface: CMU3DIronFoamSurface1512014c341af23ac71c
+          surfaceAxis: XY
+        - label: south foam lobe 3
+          min: -0.46875, -0.625, 0
+          max: -0.1875, -0.59375, 0.659
+          shape: Box
+          color: '#FFFFFFCC'
+          surface: CMU3DIronFoamSurfacef2d4c7c9afed917c9fa6
+          surfaceAxis: XY
+        - label: south foam lobe 4
+          min: -0.15625, -0.65625, 0
+          max: 0.15625, -0.59375, 0.648
+          shape: Box
+          color: '#FFFFFFCC'
+          surface: CMU3DIronFoamSurface795f6ed4f5720a6a2411
+          surfaceAxis: XY
+        - label: south foam lobe 5
+          min: 0.1875, -0.65625, 0
+          max: 0.46875, -0.59375, 0.66
+          shape: Box
+          color: '#FFFFFFCC'
+          surface: CMU3DIronFoamSurfacedea0dd2e70ce95c5041d
+          surfaceAxis: XY
+        - label: south foam lobe 6
+          min: -0.4375, -0.65625, 0
+          max: -0.21875, -0.625, 0.613
+          shape: Box
+          color: '#FFFFFFCC'
+          surface: CMU3DIronFoamSurface6adaa4793e820cb8d5d4
+          surfaceAxis: XY
+        - label: south foam lobe 7
+          min: -0.40625, -0.6875, 0
+          max: -0.25, -0.65625, 0.579
+          shape: Box
+          color: '#FFFFFFCC'
+          surface: CMU3DIronFoamSurface1dd087554f99e7330b41
+          surfaceAxis: XY
+        - label: south foam lobe 8
+          min: -0.125, -0.6875, 0
+          max: 0.125, -0.65625, 0.591
+          shape: Box
+          color: '#FFFFFFCC'
+          surface: CMU3DIronFoamSurface0a56ca747e2f17620152
+          surfaceAxis: XY
+        - label: south foam lobe 9
+          min: 0.21875, -0.6875, 0
+          max: 0.4375, -0.65625, 0.567
+          shape: Box
+          color: '#FFFFFFCC'
+          surface: CMU3DIronFoamSurface7363521fff2702c46a8b
+          surfaceAxis: XY
+        - label: south foam lobe 10
+          min: -0.09375, -0.71875, 0
+          max: 0.0625, -0.6875, 0.533
+          shape: Box
+          color: '#FFFFFFCC'
+          surface: CMU3DIronFoamSurface1dd087554f99e7330b41
+          surfaceAxis: XY
+        - label: south foam lobe 11
+          min: 0.25, -0.71875, 0
+          max: 0.40625, -0.6875, 0.545
+          shape: Box
+          color: '#FFFFFFCC'
+          surface: CMU3DIronFoamSurface1dd087554f99e7330b41
+          surfaceAxis: XY
+      east:
+        parts:
+        - label: east foam lobe 0
+          min: 0.5, -0.5, 0
+          max: 0.5625, 0.5, 0.774
+          shape: Box
+          color: '#FFFFFFCC'
+          surface: CMU3DIronFoamSurface354282a6ec8f10c2a744
+          surfaceAxis: XY
+        - label: east foam lobe 1
+          min: 0.5625, 0.25, 0
+          max: 0.59375, 0.46875, 0.717
+          shape: Box
+          color: '#FFFFFFCC'
+          surface: CMU3DIronFoamSurface2f6ded098429633b0dd7
+          surfaceAxis: XY
+        - label: east foam lobe 2
+          min: 0.59375, 0.28125, 0
+          max: 0.625, 0.4375, 0.683
+          shape: Box
+          color: '#FFFFFFCC'
+          surface: CMU3DIronFoamSurfacec944ff9b7a0e9c07d8d9
+          surfaceAxis: XY
+        - label: east foam lobe 3
+          min: 0.625, 0.3125, 0
+          max: 0.65625, 0.40625, 0.613
+          shape: Box
+          color: '#FFFFFFCC'
+          surface: CMU3DIronFoamSurface03f86180b122b6e39cb1
+          surfaceAxis: XY
+        - label: east foam lobe 4
+          min: 0.5625, 0.03125, 0
+          max: 0.65625, 0.21875, 0.671
+          shape: Box
+          color: '#FFFFFFCC'
+          surface: CMU3DIronFoamSurface61a1c24d594940e07ec3
+          surfaceAxis: XY
+        - label: east foam lobe 5
+          min: 0.65625, 0.0625, 0
+          max: 0.6875, 0.1875, 0.591
+          shape: Box
+          color: '#FFFFFFCC'
+          surface: CMU3DIronFoamSurface22b5dd6b8d55aef62fb3
+          surfaceAxis: XY
+        - label: east foam lobe 6
+          min: 0.5625, 0, 0
+          max: 0.625, 0.03125, 0.682
+          shape: Box
+          color: '#FFFFFFCC'
+          surface: CMU3DIronFoamSurface1e44827f77597c98896a
+          surfaceAxis: XY
+        - label: east foam lobe 7
+          min: 0.5625, -0.28125, 0
+          max: 0.59375, -0.03125, 0.717
+          shape: Box
+          color: '#FFFFFFCC'
+          surface: CMU3DIronFoamSurface58ab6bf6224cc6832d64
+          surfaceAxis: XY
+        - label: east foam lobe 8
+          min: 0.59375, -0.21875, 0
+          max: 0.65625, -0.0625, 0.66
+          shape: Box
+          color: '#FFFFFFCC'
+          surface: CMU3DIronFoamSurface9c4c8ddee56d20fc51c9
+          surfaceAxis: XY
+        - label: east foam lobe 9
+          min: 0.65625, -0.1875, 0
+          max: 0.6875, -0.09375, 0.567
+          shape: Box
+          color: '#FFFFFFCC'
+          surface: CMU3DIronFoamSurface03f86180b122b6e39cb1
+          surfaceAxis: XY
+        - label: east foam lobe 10
+          min: 0.59375, -0.25, 0
+          max: 0.625, -0.21875, 0.671
+          shape: Box
+          color: '#FFFFFFCC'
+          surface: CMU3DIronFoamSurface65ff7eb71f175413bb16
+          surfaceAxis: XY
+        - label: east foam lobe 11
+          min: 0.5625, -0.46875, 0
+          max: 0.625, -0.3125, 0.706
+          shape: Box
+          color: '#FFFFFFCC'
+          surface: CMU3DIronFoamSurfacea49d55fc003fbe2d12e8
+          surfaceAxis: XY
+        - label: east foam lobe 12
+          min: 0.625, -0.46875, 0
+          max: 0.65625, -0.34375, 0.613
+          shape: Box
+          color: '#FFFFFFCC'
+          surface: CMU3DIronFoamSurface538376c5372cc46c3949
+          surfaceAxis: XY
+        - label: east foam lobe 13
+          min: 0.65625, -0.4375, 0
+          max: 0.6875, -0.375, 0.579
+          shape: Box
+          color: '#FFFFFFCC'
+          surface: CMU3DIronFoamSurface70ccb5e6fa05333377ec
+          surfaceAxis: XY
+        - label: east foam lobe 14
+          min: 0.5625, -0.5, 0
+          max: 0.59375, -0.46875, 0.729
+          shape: Box
+          color: '#FFFFFFCC'
+          surface: CMU3DIronFoamSurface65ff7eb71f175413bb16
+          surfaceAxis: XY
+      north:
+        parts:
+        - label: north foam lobe 0
+          min: 0.28125, 0.5, 0
+          max: 0.375, 0.71875, 0.659
+          shape: Box
+          color: '#FFFFFFCC'
+          surface: CMU3DIronFoamSurfaced2c06d70d337a23f047a
+          surfaceAxis: XY
+        - label: north foam lobe 1
+          min: -0.0625, 0.5, 0
+          max: 0.09375, 0.6875, 0.694
+          shape: Box
+          color: '#FFFFFFCC'
+          surface: CMU3DIronFoamSurface3587d0226504903f2e07
+          surfaceAxis: XY
+        - label: north foam lobe 2
+          min: 0.25, 0.5, 0
+          max: 0.28125, 0.6875, 0.706
+          shape: Box
+          color: '#FFFFFFCC'
+          surface: CMU3DIronFoamSurfacea2f2e3cbb3a372564e0e
+          surfaceAxis: XY
+        - label: north foam lobe 3
+          min: 0.375, 0.5, 0
+          max: 0.4375, 0.6875, 0.682
+          shape: Box
+          color: '#FFFFFFCC'
+          surface: CMU3DIronFoamSurfacea63f1dfd1c4e726b531d
+          surfaceAxis: XY
+        - label: north foam lobe 4
+          min: -0.40625, 0.5, 0
+          max: -0.25, 0.65625, 0.717
+          shape: Box
+          color: '#FFFFFFCC'
+          surface: CMU3DIronFoamSurface20db61f6a7375c24cc54
+          surfaceAxis: XY
+        - label: north foam lobe 5
+          min: -0.09375, 0.5, 0
+          max: -0.0625, 0.65625, 0.729
+          shape: Box
+          color: '#FFFFFFCC'
+          surface: CMU3DIronFoamSurface99a87d7a0b90fc264a7a
+          surfaceAxis: XY
+        - label: north foam lobe 6
+          min: 0.09375, 0.5, 0
+          max: 0.125, 0.65625, 0.705
+          shape: Box
+          color: '#FFFFFFCC'
+          surface: CMU3DIronFoamSurface05665f8b7f068e114800
+          surfaceAxis: XY
+        - label: north foam lobe 7
+          min: 0.21875, 0.5, 0
+          max: 0.25, 0.65625, 0.717
+          shape: Box
+          color: '#FFFFFFCC'
+          surface: CMU3DIronFoamSurface1646eb00715eb8f65765
+          surfaceAxis: XY
+        - label: north foam lobe 8
+          min: 0.4375, 0.5, 0
+          max: 0.46875, 0.65625, 0.729
+          shape: Box
+          color: '#FFFFFFCC'
+          surface: CMU3DIronFoamSurface2cc80ecdf22bf08a5977
+          surfaceAxis: XY
+        - label: north foam lobe 9
+          min: -0.4375, 0.5, 0
+          max: -0.40625, 0.625, 0.728
+          shape: Box
+          color: '#FFFFFFCC'
+          surface: CMU3DIronFoamSurface4c57c6de47ac6b319fb8
+          surfaceAxis: XY
+        - label: north foam lobe 10
+          min: -0.25, 0.5, 0
+          max: -0.21875, 0.625, 0.74
+          shape: Box
+          color: '#FFFFFFCC'
+          surface: CMU3DIronFoamSurface9d772bd03f377c5c0f0c
+          surfaceAxis: XY
+        - label: north foam lobe 11
+          min: 0.125, 0.5, 0
+          max: 0.15625, 0.625, 0.752
+          shape: Box
+          color: '#FFFFFFCC'
+          surface: CMU3DIronFoamSurface8af605cde9c2d7a481b3
+          surfaceAxis: XY
+        - label: north foam lobe 12
+          min: 0.1875, 0.5, 0
+          max: 0.21875, 0.625, 0.728
+          shape: Box
+          color: '#FFFFFFCC'
+          surface: CMU3DIronFoamSurface4dbb867e51c3425383a9
+          surfaceAxis: XY
+        - label: north foam lobe 13
+          min: -0.46875, 0.5, 0
+          max: -0.4375, 0.59375, 0.763
+          shape: Box
+          color: '#FFFFFFCC'
+          surface: CMU3DIronFoamSurfacead51d62aeb0235f10681
+          surfaceAxis: XY
+        - label: north foam lobe 14
+          min: -0.21875, 0.5, 0
+          max: -0.1875, 0.59375, 0.775
+          shape: Box
+          color: '#FFFFFFCC'
+          surface: CMU3DIronFoamSurfacee09f4ec1393f3acfec5d
+          surfaceAxis: XY
+        - label: north foam lobe 15
+          min: -0.125, 0.5, 0
+          max: -0.09375, 0.59375, 0.751
+          shape: Box
+          color: '#FFFFFFCC'
+          surface: CMU3DIronFoamSurface7f5e8326a3189a8c5307
+          surfaceAxis: XY
+        - label: north foam lobe 16
+          min: 0.15625, 0.5, 0
+          max: 0.1875, 0.59375, 0.763
+          shape: Box
+          color: '#FFFFFFCC'
+          surface: CMU3DIronFoamSurface34589b30b7d63f7142ee
+          surfaceAxis: XY
+        - label: north foam lobe 17
+          min: -0.5, 0.5, 0
+          max: -0.46875, 0.5625, 0.798
+          shape: Box
+          color: '#FFFFFFCC'
+          surface: CMU3DIronFoamSurface70ccb5e6fa05333377ec
+          surfaceAxis: XY
+        - label: north foam lobe 18
+          min: -0.1875, 0.5, 0
+          max: -0.125, 0.5625, 0.774
+          shape: Box
+          color: '#FFFFFFCC'
+          surface: CMU3DIronFoamSurface2ed29c2aa57f4a3cb579
+          surfaceAxis: XY
+        - label: north foam lobe 19
+          min: 0.46875, 0.5, 0
+          max: 0.5, 0.5625, 0.786
+          shape: Box
+          color: '#FFFFFFCC'
+          surface: CMU3DIronFoamSurface70ccb5e6fa05333377ec
+          surfaceAxis: XY
+      west:
+        parts:
+        - label: west foam lobe 0
+          min: -0.53125, -0.5, 0
+          max: -0.5, 0.5, 0.797
+          shape: Box
+          color: '#FFFFFFCC'
+          surface: CMU3DIronFoamSurfacef1aad6a8a3ee4fc4acf1
+          surfaceAxis: XY
+        - label: west foam lobe 1
+          min: -0.625, -0.15625, 0
+          max: -0.53125, 0.46875, 0.717
+          shape: Box
+          color: '#FFFFFFCC'
+          surface: CMU3DIronFoamSurface7996a373207a21850b61
+          surfaceAxis: XY
+        - label: west foam lobe 2
+          min: -0.65625, 0.1875, 0
+          max: -0.625, 0.4375, 0.637
+          shape: Box
+          color: '#FFFFFFCC'
+          surface: CMU3DIronFoamSurface99789e70614c258f1fc2
+          surfaceAxis: XY
+        - label: west foam lobe 3
+          min: -0.6875, 0.1875, 0
+          max: -0.65625, 0.40625, 0.567
+          shape: Box
+          color: '#FFFFFFCC'
+          surface: CMU3DIronFoamSurface65c530c82aae803cf269
+          surfaceAxis: XY
+        - label: west foam lobe 4
+          min: -0.71875, 0.21875, 0
+          max: -0.6875, 0.375, 0.533
+          shape: Box
+          color: '#FFFFFFCC'
+          surface: CMU3DIronFoamSurface62e676f6fddd31485747
+          surfaceAxis: XY
+        - label: west foam lobe 5
+          min: -0.65625, -0.15625, 0
+          max: -0.625, 0.125, 0.637
+          shape: Box
+          color: '#FFFFFFCC'
+          surface: CMU3DIronFoamSurface82f6ade47e03cf8f9d33
+          surfaceAxis: XY
+        - label: west foam lobe 6
+          min: -0.6875, -0.125, 0
+          max: -0.65625, 0.09375, 0.567
+          shape: Box
+          color: '#FFFFFFCC'
+          surface: CMU3DIronFoamSurface4374aa9829082a7500fa
+          surfaceAxis: XY
+        - label: west foam lobe 7
+          min: -0.71875, -0.09375, 0
+          max: -0.6875, 0.0625, 0.533
+          shape: Box
+          color: '#FFFFFFCC'
+          surface: CMU3DIronFoamSurface62e676f6fddd31485747
+          surfaceAxis: XY
+        - label: west foam lobe 8
+          min: -0.59375, -0.46875, 0
+          max: -0.53125, -0.15625, 0.752
+          shape: Box
+          color: '#FFFFFFCC'
+          surface: CMU3DIronFoamSurfaceed0b63d39ecc6931e788
+          surfaceAxis: XY
+        - label: west foam lobe 9
+          min: -0.625, -0.46875, 0
+          max: -0.59375, -0.1875, 0.659
+          shape: Box
+          color: '#FFFFFFCC'
+          surface: CMU3DIronFoamSurface686abcb58fdfc0ea14ee
+          surfaceAxis: XY
+        - label: west foam lobe 10
+          min: -0.65625, -0.4375, 0
+          max: -0.625, -0.21875, 0.625
+          shape: Box
+          color: '#FFFFFFCC'
+          surface: CMU3DIronFoamSurface2a783ba39634d8368eab
+          surfaceAxis: XY
+        - label: west foam lobe 11
+          min: -0.6875, -0.40625, 0
+          max: -0.65625, -0.25, 0.591
+          shape: Box
+          color: '#FFFFFFCC'
+          surface: CMU3DIronFoamSurface62e676f6fddd31485747
+          surfaceAxis: XY
+        - label: west foam lobe 12
+          min: -0.5625, -0.5, 0
+          max: -0.53125, -0.46875, 0.751
+          shape: Box
+          color: '#FFFFFFCC'
+          surface: CMU3DIronFoamSurface65ff7eb71f175413bb16
+          surfaceAxis: XY
+  parts:
+  - label: cell 0-0 structural core
+    min: -0.5, 0.25, 0
+    max: -0.25, 0.5, 0.72
+    shape: Box
+    color: '#FFFFFFCC'
+    surface: CMU3DIronFoamSurface24b59ee7f4a959374b0c
+    surfaceAxis: XY
+  - label: cell 0-0 crown 0
+    min: -0.5, 0.375, 0.72
+    max: -0.25, 0.5, 0.82
+    shape: WedgeYReverse
+    color: '#FFFFFFCC'
+    surface: CMU3DIronFoamSurfaced8a51dc71b5aa4f67f9e
+    surfaceAxis: XY
+  - label: cell 0-0 crown 1
+    min: -0.5, 0.25, 0.72
+    max: -0.25, 0.375, 0.82
+    shape: WedgeY
+    color: '#FFFFFFCC'
+    surface: CMU3DIronFoamSurface99c3b94ed28f79f8e2e5
+    surfaceAxis: XY
+  - label: cell 0-1 structural core
+    min: -0.25, 0.25, 0
+    max: 0, 0.5, 0.73
+    shape: Box
+    color: '#FFFFFFCC'
+    surface: CMU3DIronFoamSurface24b59ee7f4a959374b0c
+    surfaceAxis: XY
+  - label: cell 0-1 crown 0
+    min: -0.25, 0.375, 0.73
+    max: 0, 0.5, 0.845
+    shape: WedgeYReverse
+    color: '#FFFFFFCC'
+    surface: CMU3DIronFoamSurface79daf23d64eb960366f5
+    surfaceAxis: XY
+  - label: cell 0-1 crown 1
+    min: -0.25, 0.25, 0.73
+    max: 0, 0.375, 0.845
+    shape: WedgeY
+    color: '#FFFFFFCC'
+    surface: CMU3DIronFoamSurfacef625979c9593a31cc7a4
+    surfaceAxis: XY
+  - label: cell 0-2 structural core
+    min: 0, 0.25, 0
+    max: 0.25, 0.5, 0.77
+    shape: Box
+    color: '#FFFFFFCC'
+    surface: CMU3DIronFoamSurface24b59ee7f4a959374b0c
+    surfaceAxis: XY
+  - label: cell 0-2 crown 0
+    min: 0, 0.375, 0.77
+    max: 0.25, 0.5, 0.87
+    shape: WedgeYReverse
+    color: '#FFFFFFCC'
+    surface: CMU3DIronFoamSurface1468fee6a5fdf5acb959
+    surfaceAxis: XY
+  - label: cell 0-2 crown 1
+    min: 0, 0.25, 0.77
+    max: 0.25, 0.375, 0.87
+    shape: WedgeY
+    color: '#FFFFFFCC'
+    surface: CMU3DIronFoamSurfacee170e47bb3ae7de63470
+    surfaceAxis: XY
+  - label: cell 0-3 structural core
+    min: 0.25, 0.25, 0
+    max: 0.5, 0.5, 0.78
+    shape: Box
+    color: '#FFFFFFCC'
+    surface: CMU3DIronFoamSurface24b59ee7f4a959374b0c
+    surfaceAxis: XY
+  - label: cell 0-3 crown 0
+    min: 0.25, 0.375, 0.78
+    max: 0.5, 0.5, 0.895
+    shape: WedgeYReverse
+    color: '#FFFFFFCC'
+    surface: CMU3DIronFoamSurfaceb40fc602ef1621c76657
+    surfaceAxis: XY
+  - label: cell 0-3 crown 1
+    min: 0.25, 0.25, 0.78
+    max: 0.5, 0.375, 0.895
+    shape: WedgeY
+    color: '#FFFFFFCC'
+    surface: CMU3DIronFoamSurfacef48455011bd76ef12875
+    surfaceAxis: XY
+  - label: cell 1-0 structural core
+    min: -0.5, 0, 0
+    max: -0.25, 0.25, 0.755
+    shape: Box
+    color: '#FFFFFFCC'
+    surface: CMU3DIronFoamSurface24b59ee7f4a959374b0c
+    surfaceAxis: XY
+  - label: cell 1-0 crown 0
+    min: -0.5, 0.125, 0.755
+    max: -0.25, 0.25, 0.87
+    shape: WedgeYReverse
+    color: '#FFFFFFCC'
+    surface: CMU3DIronFoamSurface96bade3ad829c17c31d4
+    surfaceAxis: XY
+  - label: cell 1-0 crown 1
+    min: -0.5, 0, 0.755
+    max: -0.25, 0.125, 0.87
+    shape: WedgeY
+    color: '#FFFFFFCC'
+    surface: CMU3DIronFoamSurfacef5a1422d66d08ca93495
+    surfaceAxis: XY
+  - label: cell 1-1 structural core
+    min: -0.25, 0, 0
+    max: 0, 0.25, 0.795
+    shape: Box
+    color: '#FFFFFFCC'
+    surface: CMU3DIronFoamSurface24b59ee7f4a959374b0c
+    surfaceAxis: XY
+  - label: cell 1-1 crown 0
+    min: -0.25, 0.125, 0.795
+    max: 0, 0.25, 0.895
+    shape: WedgeYReverse
+    color: '#FFFFFFCC'
+    surface: CMU3DIronFoamSurface75a9f7fb2b5f8b4310e9
+    surfaceAxis: XY
+  - label: cell 1-1 crown 1
+    min: -0.25, 0, 0.795
+    max: 0, 0.125, 0.895
+    shape: WedgeY
+    color: '#FFFFFFCC'
+    surface: CMU3DIronFoamSurface4052bde30b0f5e28cd22
+    surfaceAxis: XY
+  - label: cell 1-2 structural core
+    min: 0, 0, 0
+    max: 0.25, 0.25, 0.805
+    shape: Box
+    color: '#FFFFFFCC'
+    surface: CMU3DIronFoamSurface24b59ee7f4a959374b0c
+    surfaceAxis: XY
+  - label: cell 1-2 crown 0
+    min: 0, 0.125, 0.805
+    max: 0.25, 0.25, 0.92
+    shape: WedgeYReverse
+    color: '#FFFFFFCC'
+    surface: CMU3DIronFoamSurfacea27740a86fa560487741
+    surfaceAxis: XY
+  - label: cell 1-2 crown 1
+    min: 0, 0, 0.805
+    max: 0.25, 0.125, 0.92
+    shape: WedgeY
+    color: '#FFFFFFCC'
+    surface: CMU3DIronFoamSurface72def3efff2ba88727c8
+    surfaceAxis: XY
+  - label: cell 1-3 structural core
+    min: 0.25, 0, 0
+    max: 0.5, 0.25, 0.72
+    shape: Box
+    color: '#FFFFFFCC'
+    surface: CMU3DIronFoamSurface24b59ee7f4a959374b0c
+    surfaceAxis: XY
+  - label: cell 1-3 crown 0
+    min: 0.25, 0.125, 0.72
+    max: 0.5, 0.25, 0.82
+    shape: WedgeYReverse
+    color: '#FFFFFFCC'
+    surface: CMU3DIronFoamSurface4fa0c4e3300e104d95bb
+    surfaceAxis: XY
+  - label: cell 1-3 crown 1
+    min: 0.25, 0, 0.72
+    max: 0.5, 0.125, 0.82
+    shape: WedgeY
+    color: '#FFFFFFCC'
+    surface: CMU3DIronFoamSurface3ea542c4534dbd8b007b
+    surfaceAxis: XY
+  - label: cell 2-0 structural core
+    min: -0.5, -0.25, 0
+    max: -0.25, 0, 0.82
+    shape: Box
+    color: '#FFFFFFCC'
+    surface: CMU3DIronFoamSurface24b59ee7f4a959374b0c
+    surfaceAxis: XY
+  - label: cell 2-0 crown 0
+    min: -0.5, -0.125, 0.82
+    max: -0.25, 0, 0.92
+    shape: WedgeYReverse
+    color: '#FFFFFFCC'
+    surface: CMU3DIronFoamSurfaceb2625e368620140647d3
+    surfaceAxis: XY
+  - label: cell 2-0 crown 1
+    min: -0.5, -0.25, 0.82
+    max: -0.25, -0.125, 0.92
+    shape: WedgeY
+    color: '#FFFFFFCC'
+    surface: CMU3DIronFoamSurface7b8c5acdcfdd06ab90aa
+    surfaceAxis: XY
+  - label: cell 2-1 structural core
+    min: -0.25, -0.25, 0
+    max: 0, 0, 0.705
+    shape: Box
+    color: '#FFFFFFCC'
+    surface: CMU3DIronFoamSurface24b59ee7f4a959374b0c
+    surfaceAxis: XY
+  - label: cell 2-1 crown 0
+    min: -0.25, -0.125, 0.705
+    max: 0, 0, 0.82
+    shape: WedgeYReverse
+    color: '#FFFFFFCC'
+    surface: CMU3DIronFoamSurfacee96cf3a7234b29ab78e1
+    surfaceAxis: XY
+  - label: cell 2-1 crown 1
+    min: -0.25, -0.25, 0.705
+    max: 0, -0.125, 0.82
+    shape: WedgeY
+    color: '#FFFFFFCC'
+    surface: CMU3DIronFoamSurface2c6ed4ae87921c660078
+    surfaceAxis: XY
+  - label: cell 2-2 structural core
+    min: 0, -0.25, 0
+    max: 0.25, 0, 0.745
+    shape: Box
+    color: '#FFFFFFCC'
+    surface: CMU3DIronFoamSurface24b59ee7f4a959374b0c
+    surfaceAxis: XY
+  - label: cell 2-2 crown 0
+    min: 0, -0.125, 0.745
+    max: 0.25, 0, 0.845
+    shape: WedgeYReverse
+    color: '#FFFFFFCC'
+    surface: CMU3DIronFoamSurfacea633de94bf2ed0197302
+    surfaceAxis: XY
+  - label: cell 2-2 crown 1
+    min: 0, -0.25, 0.745
+    max: 0.25, -0.125, 0.845
+    shape: WedgeY
+    color: '#FFFFFFCC'
+    surface: CMU3DIronFoamSurface9fb7678f4e372c4cc018
+    surfaceAxis: XY
+  - label: cell 2-3 structural core
+    min: 0.25, -0.25, 0
+    max: 0.5, 0, 0.755
+    shape: Box
+    color: '#FFFFFFCC'
+    surface: CMU3DIronFoamSurface24b59ee7f4a959374b0c
+    surfaceAxis: XY
+  - label: cell 2-3 crown 0
+    min: 0.25, -0.125, 0.755
+    max: 0.5, 0, 0.87
+    shape: WedgeYReverse
+    color: '#FFFFFFCC'
+    surface: CMU3DIronFoamSurface4d4a885ecf0e308e31c0
+    surfaceAxis: XY
+  - label: cell 2-3 crown 1
+    min: 0.25, -0.25, 0.755
+    max: 0.5, -0.125, 0.87
+    shape: WedgeY
+    color: '#FFFFFFCC'
+    surface: CMU3DIronFoamSurfacebdb0c85daf6615b4e771
+    surfaceAxis: XY
+  - label: cell 3-0 structural core
+    min: -0.5, -0.5, 0
+    max: -0.25, -0.25, 0.73
+    shape: Box
+    color: '#FFFFFFCC'
+    surface: CMU3DIronFoamSurface24b59ee7f4a959374b0c
+    surfaceAxis: XY
+  - label: cell 3-0 crown 0
+    min: -0.5, -0.375, 0.73
+    max: -0.25, -0.25, 0.845
+    shape: WedgeYReverse
+    color: '#FFFFFFCC'
+    surface: CMU3DIronFoamSurface1014c078daee02cdf9b9
+    surfaceAxis: XY
+  - label: cell 3-0 crown 1
+    min: -0.5, -0.5, 0.73
+    max: -0.25, -0.375, 0.845
+    shape: WedgeY
+    color: '#FFFFFFCC'
+    surface: CMU3DIronFoamSurfacef5e36f4cd6573d927edc
+    surfaceAxis: XY
+  - label: cell 3-1 structural core
+    min: -0.25, -0.5, 0
+    max: 0, -0.25, 0.77
+    shape: Box
+    color: '#FFFFFFCC'
+    surface: CMU3DIronFoamSurface24b59ee7f4a959374b0c
+    surfaceAxis: XY
+  - label: cell 3-1 crown 0
+    min: -0.25, -0.375, 0.77
+    max: 0, -0.25, 0.87
+    shape: WedgeYReverse
+    color: '#FFFFFFCC'
+    surface: CMU3DIronFoamSurfaceffb8cab58a831067590d
+    surfaceAxis: XY
+  - label: cell 3-1 crown 1
+    min: -0.25, -0.5, 0.77
+    max: 0, -0.375, 0.87
+    shape: WedgeY
+    color: '#FFFFFFCC'
+    surface: CMU3DIronFoamSurfacef6469f1973080913d8a9
+    surfaceAxis: XY
+  - label: cell 3-2 structural core
+    min: 0, -0.5, 0
+    max: 0.25, -0.25, 0.78
+    shape: Box
+    color: '#FFFFFFCC'
+    surface: CMU3DIronFoamSurface24b59ee7f4a959374b0c
+    surfaceAxis: XY
+  - label: cell 3-2 crown 0
+    min: 0, -0.375, 0.78
+    max: 0.25, -0.25, 0.895
+    shape: WedgeYReverse
+    color: '#FFFFFFCC'
+    surface: CMU3DIronFoamSurface730965e3720dbf25f1f9
+    surfaceAxis: XY
+  - label: cell 3-2 crown 1
+    min: 0, -0.5, 0.78
+    max: 0.25, -0.375, 0.895
+    shape: WedgeY
+    color: '#FFFFFFCC'
+    surface: CMU3DIronFoamSurfaced7d8c61ff1dcd8ab0c9d
+    surfaceAxis: XY
+  - label: cell 3-3 structural core
+    min: 0.25, -0.5, 0
+    max: 0.5, -0.25, 0.82
+    shape: Box
+    color: '#FFFFFFCC'
+    surface: CMU3DIronFoamSurface24b59ee7f4a959374b0c
+    surfaceAxis: XY
+  - label: cell 3-3 crown 0
+    min: 0.25, -0.375, 0.82
+    max: 0.5, -0.25, 0.92
+    shape: WedgeYReverse
+    color: '#FFFFFFCC'
+    surface: CMU3DIronFoamSurface01e60a7ecc0c5cf00c45
+    surfaceAxis: XY
+  - label: cell 3-3 crown 1
+    min: 0.25, -0.5, 0.82
+    max: 0.5, -0.375, 0.92
+    shape: WedgeY
+    color: '#FFFFFFCC'
+    surface: CMU3DIronFoamSurface6fe7e98684818c27980b
+    surfaceAxis: XY
+  - label: south foam lobe 0
+    min: -0.5, -0.5625, 0
+    max: 0.5, -0.5, 0.774
+    shape: Box
+    color: '#FFFFFFCC'
+    surface: CMU3DIronFoamSurface1920d14b875afe996b9e
+    surfaceAxis: XY
+  - label: south foam lobe 1
+    min: -0.46875, -0.59375, 0
+    max: 0.15625, -0.5625, 0.717
+    shape: Box
+    color: '#FFFFFFCC'
+    surface: CMU3DIronFoamSurface8484bb9d4949107896a8
+    surfaceAxis: XY
+  - label: south foam lobe 2
+    min: 0.1875, -0.59375, 0
+    max: 0.5, -0.5625, 0.729
+    shape: Box
+    color: '#FFFFFFCC'
+    surface: CMU3DIronFoamSurface1512014c341af23ac71c
+    surfaceAxis: XY
+  - label: south foam lobe 3
+    min: -0.46875, -0.625, 0
+    max: -0.1875, -0.59375, 0.659
+    shape: Box
+    color: '#FFFFFFCC'
+    surface: CMU3DIronFoamSurfacef2d4c7c9afed917c9fa6
+    surfaceAxis: XY
+  - label: south foam lobe 4
+    min: -0.15625, -0.65625, 0
+    max: 0.15625, -0.59375, 0.648
+    shape: Box
+    color: '#FFFFFFCC'
+    surface: CMU3DIronFoamSurface795f6ed4f5720a6a2411
+    surfaceAxis: XY
+  - label: south foam lobe 5
+    min: 0.1875, -0.65625, 0
+    max: 0.46875, -0.59375, 0.66
+    shape: Box
+    color: '#FFFFFFCC'
+    surface: CMU3DIronFoamSurfacedea0dd2e70ce95c5041d
+    surfaceAxis: XY
+  - label: south foam lobe 6
+    min: -0.4375, -0.65625, 0
+    max: -0.21875, -0.625, 0.613
+    shape: Box
+    color: '#FFFFFFCC'
+    surface: CMU3DIronFoamSurface6adaa4793e820cb8d5d4
+    surfaceAxis: XY
+  - label: south foam lobe 7
+    min: -0.40625, -0.6875, 0
+    max: -0.25, -0.65625, 0.579
+    shape: Box
+    color: '#FFFFFFCC'
+    surface: CMU3DIronFoamSurface1dd087554f99e7330b41
+    surfaceAxis: XY
+  - label: south foam lobe 8
+    min: -0.125, -0.6875, 0
+    max: 0.125, -0.65625, 0.591
+    shape: Box
+    color: '#FFFFFFCC'
+    surface: CMU3DIronFoamSurface0a56ca747e2f17620152
+    surfaceAxis: XY
+  - label: south foam lobe 9
+    min: 0.21875, -0.6875, 0
+    max: 0.4375, -0.65625, 0.567
+    shape: Box
+    color: '#FFFFFFCC'
+    surface: CMU3DIronFoamSurface7363521fff2702c46a8b
+    surfaceAxis: XY
+  - label: south foam lobe 10
+    min: -0.09375, -0.71875, 0
+    max: 0.0625, -0.6875, 0.533
+    shape: Box
+    color: '#FFFFFFCC'
+    surface: CMU3DIronFoamSurface1dd087554f99e7330b41
+    surfaceAxis: XY
+  - label: south foam lobe 11
+    min: 0.25, -0.71875, 0
+    max: 0.40625, -0.6875, 0.545
+    shape: Box
+    color: '#FFFFFFCC'
+    surface: CMU3DIronFoamSurface1dd087554f99e7330b41
+    surfaceAxis: XY
+  - label: east foam lobe 0
+    min: 0.5, -0.5, 0
+    max: 0.5625, 0.5, 0.774
+    shape: Box
+    color: '#FFFFFFCC'
+    surface: CMU3DIronFoamSurface354282a6ec8f10c2a744
+    surfaceAxis: XY
+  - label: east foam lobe 1
+    min: 0.5625, 0.25, 0
+    max: 0.59375, 0.46875, 0.717
+    shape: Box
+    color: '#FFFFFFCC'
+    surface: CMU3DIronFoamSurface2f6ded098429633b0dd7
+    surfaceAxis: XY
+  - label: east foam lobe 2
+    min: 0.59375, 0.28125, 0
+    max: 0.625, 0.4375, 0.683
+    shape: Box
+    color: '#FFFFFFCC'
+    surface: CMU3DIronFoamSurfacec944ff9b7a0e9c07d8d9
+    surfaceAxis: XY
+  - label: east foam lobe 3
+    min: 0.625, 0.3125, 0
+    max: 0.65625, 0.40625, 0.613
+    shape: Box
+    color: '#FFFFFFCC'
+    surface: CMU3DIronFoamSurface03f86180b122b6e39cb1
+    surfaceAxis: XY
+  - label: east foam lobe 4
+    min: 0.5625, 0.03125, 0
+    max: 0.65625, 0.21875, 0.671
+    shape: Box
+    color: '#FFFFFFCC'
+    surface: CMU3DIronFoamSurface61a1c24d594940e07ec3
+    surfaceAxis: XY
+  - label: east foam lobe 5
+    min: 0.65625, 0.0625, 0
+    max: 0.6875, 0.1875, 0.591
+    shape: Box
+    color: '#FFFFFFCC'
+    surface: CMU3DIronFoamSurface22b5dd6b8d55aef62fb3
+    surfaceAxis: XY
+  - label: east foam lobe 6
+    min: 0.5625, 0, 0
+    max: 0.625, 0.03125, 0.682
+    shape: Box
+    color: '#FFFFFFCC'
+    surface: CMU3DIronFoamSurface1e44827f77597c98896a
+    surfaceAxis: XY
+  - label: east foam lobe 7
+    min: 0.5625, -0.28125, 0
+    max: 0.59375, -0.03125, 0.717
+    shape: Box
+    color: '#FFFFFFCC'
+    surface: CMU3DIronFoamSurface58ab6bf6224cc6832d64
+    surfaceAxis: XY
+  - label: east foam lobe 8
+    min: 0.59375, -0.21875, 0
+    max: 0.65625, -0.0625, 0.66
+    shape: Box
+    color: '#FFFFFFCC'
+    surface: CMU3DIronFoamSurface9c4c8ddee56d20fc51c9
+    surfaceAxis: XY
+  - label: east foam lobe 9
+    min: 0.65625, -0.1875, 0
+    max: 0.6875, -0.09375, 0.567
+    shape: Box
+    color: '#FFFFFFCC'
+    surface: CMU3DIronFoamSurface03f86180b122b6e39cb1
+    surfaceAxis: XY
+  - label: east foam lobe 10
+    min: 0.59375, -0.25, 0
+    max: 0.625, -0.21875, 0.671
+    shape: Box
+    color: '#FFFFFFCC'
+    surface: CMU3DIronFoamSurface65ff7eb71f175413bb16
+    surfaceAxis: XY
+  - label: east foam lobe 11
+    min: 0.5625, -0.46875, 0
+    max: 0.625, -0.3125, 0.706
+    shape: Box
+    color: '#FFFFFFCC'
+    surface: CMU3DIronFoamSurfacea49d55fc003fbe2d12e8
+    surfaceAxis: XY
+  - label: east foam lobe 12
+    min: 0.625, -0.46875, 0
+    max: 0.65625, -0.34375, 0.613
+    shape: Box
+    color: '#FFFFFFCC'
+    surface: CMU3DIronFoamSurface538376c5372cc46c3949
+    surfaceAxis: XY
+  - label: east foam lobe 13
+    min: 0.65625, -0.4375, 0
+    max: 0.6875, -0.375, 0.579
+    shape: Box
+    color: '#FFFFFFCC'
+    surface: CMU3DIronFoamSurface70ccb5e6fa05333377ec
+    surfaceAxis: XY
+  - label: east foam lobe 14
+    min: 0.5625, -0.5, 0
+    max: 0.59375, -0.46875, 0.729
+    shape: Box
+    color: '#FFFFFFCC'
+    surface: CMU3DIronFoamSurface65ff7eb71f175413bb16
+    surfaceAxis: XY
+  - label: north foam lobe 0
+    min: 0.28125, 0.5, 0
+    max: 0.375, 0.71875, 0.659
+    shape: Box
+    color: '#FFFFFFCC'
+    surface: CMU3DIronFoamSurfaced2c06d70d337a23f047a
+    surfaceAxis: XY
+  - label: north foam lobe 1
+    min: -0.0625, 0.5, 0
+    max: 0.09375, 0.6875, 0.694
+    shape: Box
+    color: '#FFFFFFCC'
+    surface: CMU3DIronFoamSurface3587d0226504903f2e07
+    surfaceAxis: XY
+  - label: north foam lobe 2
+    min: 0.25, 0.5, 0
+    max: 0.28125, 0.6875, 0.706
+    shape: Box
+    color: '#FFFFFFCC'
+    surface: CMU3DIronFoamSurfacea2f2e3cbb3a372564e0e
+    surfaceAxis: XY
+  - label: north foam lobe 3
+    min: 0.375, 0.5, 0
+    max: 0.4375, 0.6875, 0.682
+    shape: Box
+    color: '#FFFFFFCC'
+    surface: CMU3DIronFoamSurfacea63f1dfd1c4e726b531d
+    surfaceAxis: XY
+  - label: north foam lobe 4
+    min: -0.40625, 0.5, 0
+    max: -0.25, 0.65625, 0.717
+    shape: Box
+    color: '#FFFFFFCC'
+    surface: CMU3DIronFoamSurface20db61f6a7375c24cc54
+    surfaceAxis: XY
+  - label: north foam lobe 5
+    min: -0.09375, 0.5, 0
+    max: -0.0625, 0.65625, 0.729
+    shape: Box
+    color: '#FFFFFFCC'
+    surface: CMU3DIronFoamSurface99a87d7a0b90fc264a7a
+    surfaceAxis: XY
+  - label: north foam lobe 6
+    min: 0.09375, 0.5, 0
+    max: 0.125, 0.65625, 0.705
+    shape: Box
+    color: '#FFFFFFCC'
+    surface: CMU3DIronFoamSurface05665f8b7f068e114800
+    surfaceAxis: XY
+  - label: north foam lobe 7
+    min: 0.21875, 0.5, 0
+    max: 0.25, 0.65625, 0.717
+    shape: Box
+    color: '#FFFFFFCC'
+    surface: CMU3DIronFoamSurface1646eb00715eb8f65765
+    surfaceAxis: XY
+  - label: north foam lobe 8
+    min: 0.4375, 0.5, 0
+    max: 0.46875, 0.65625, 0.729
+    shape: Box
+    color: '#FFFFFFCC'
+    surface: CMU3DIronFoamSurface2cc80ecdf22bf08a5977
+    surfaceAxis: XY
+  - label: north foam lobe 9
+    min: -0.4375, 0.5, 0
+    max: -0.40625, 0.625, 0.728
+    shape: Box
+    color: '#FFFFFFCC'
+    surface: CMU3DIronFoamSurface4c57c6de47ac6b319fb8
+    surfaceAxis: XY
+  - label: north foam lobe 10
+    min: -0.25, 0.5, 0
+    max: -0.21875, 0.625, 0.74
+    shape: Box
+    color: '#FFFFFFCC'
+    surface: CMU3DIronFoamSurface9d772bd03f377c5c0f0c
+    surfaceAxis: XY
+  - label: north foam lobe 11
+    min: 0.125, 0.5, 0
+    max: 0.15625, 0.625, 0.752
+    shape: Box
+    color: '#FFFFFFCC'
+    surface: CMU3DIronFoamSurface8af605cde9c2d7a481b3
+    surfaceAxis: XY
+  - label: north foam lobe 12
+    min: 0.1875, 0.5, 0
+    max: 0.21875, 0.625, 0.728
+    shape: Box
+    color: '#FFFFFFCC'
+    surface: CMU3DIronFoamSurface4dbb867e51c3425383a9
+    surfaceAxis: XY
+  - label: north foam lobe 13
+    min: -0.46875, 0.5, 0
+    max: -0.4375, 0.59375, 0.763
+    shape: Box
+    color: '#FFFFFFCC'
+    surface: CMU3DIronFoamSurfacead51d62aeb0235f10681
+    surfaceAxis: XY
+  - label: north foam lobe 14
+    min: -0.21875, 0.5, 0
+    max: -0.1875, 0.59375, 0.775
+    shape: Box
+    color: '#FFFFFFCC'
+    surface: CMU3DIronFoamSurfacee09f4ec1393f3acfec5d
+    surfaceAxis: XY
+  - label: north foam lobe 15
+    min: -0.125, 0.5, 0
+    max: -0.09375, 0.59375, 0.751
+    shape: Box
+    color: '#FFFFFFCC'
+    surface: CMU3DIronFoamSurface7f5e8326a3189a8c5307
+    surfaceAxis: XY
+  - label: north foam lobe 16
+    min: 0.15625, 0.5, 0
+    max: 0.1875, 0.59375, 0.763
+    shape: Box
+    color: '#FFFFFFCC'
+    surface: CMU3DIronFoamSurface34589b30b7d63f7142ee
+    surfaceAxis: XY
+  - label: north foam lobe 17
+    min: -0.5, 0.5, 0
+    max: -0.46875, 0.5625, 0.798
+    shape: Box
+    color: '#FFFFFFCC'
+    surface: CMU3DIronFoamSurface70ccb5e6fa05333377ec
+    surfaceAxis: XY
+  - label: north foam lobe 18
+    min: -0.1875, 0.5, 0
+    max: -0.125, 0.5625, 0.774
+    shape: Box
+    color: '#FFFFFFCC'
+    surface: CMU3DIronFoamSurface2ed29c2aa57f4a3cb579
+    surfaceAxis: XY
+  - label: north foam lobe 19
+    min: 0.46875, 0.5, 0
+    max: 0.5, 0.5625, 0.786
+    shape: Box
+    color: '#FFFFFFCC'
+    surface: CMU3DIronFoamSurface70ccb5e6fa05333377ec
+    surfaceAxis: XY
+  - label: west foam lobe 0
+    min: -0.53125, -0.5, 0
+    max: -0.5, 0.5, 0.797
+    shape: Box
+    color: '#FFFFFFCC'
+    surface: CMU3DIronFoamSurfacef1aad6a8a3ee4fc4acf1
+    surfaceAxis: XY
+  - label: west foam lobe 1
+    min: -0.625, -0.15625, 0
+    max: -0.53125, 0.46875, 0.717
+    shape: Box
+    color: '#FFFFFFCC'
+    surface: CMU3DIronFoamSurface7996a373207a21850b61
+    surfaceAxis: XY
+  - label: west foam lobe 2
+    min: -0.65625, 0.1875, 0
+    max: -0.625, 0.4375, 0.637
+    shape: Box
+    color: '#FFFFFFCC'
+    surface: CMU3DIronFoamSurface99789e70614c258f1fc2
+    surfaceAxis: XY
+  - label: west foam lobe 3
+    min: -0.6875, 0.1875, 0
+    max: -0.65625, 0.40625, 0.567
+    shape: Box
+    color: '#FFFFFFCC'
+    surface: CMU3DIronFoamSurface65c530c82aae803cf269
+    surfaceAxis: XY
+  - label: west foam lobe 4
+    min: -0.71875, 0.21875, 0
+    max: -0.6875, 0.375, 0.533
+    shape: Box
+    color: '#FFFFFFCC'
+    surface: CMU3DIronFoamSurface62e676f6fddd31485747
+    surfaceAxis: XY
+  - label: west foam lobe 5
+    min: -0.65625, -0.15625, 0
+    max: -0.625, 0.125, 0.637
+    shape: Box
+    color: '#FFFFFFCC'
+    surface: CMU3DIronFoamSurface82f6ade47e03cf8f9d33
+    surfaceAxis: XY
+  - label: west foam lobe 6
+    min: -0.6875, -0.125, 0
+    max: -0.65625, 0.09375, 0.567
+    shape: Box
+    color: '#FFFFFFCC'
+    surface: CMU3DIronFoamSurface4374aa9829082a7500fa
+    surfaceAxis: XY
+  - label: west foam lobe 7
+    min: -0.71875, -0.09375, 0
+    max: -0.6875, 0.0625, 0.533
+    shape: Box
+    color: '#FFFFFFCC'
+    surface: CMU3DIronFoamSurface62e676f6fddd31485747
+    surfaceAxis: XY
+  - label: west foam lobe 8
+    min: -0.59375, -0.46875, 0
+    max: -0.53125, -0.15625, 0.752
+    shape: Box
+    color: '#FFFFFFCC'
+    surface: CMU3DIronFoamSurfaceed0b63d39ecc6931e788
+    surfaceAxis: XY
+  - label: west foam lobe 9
+    min: -0.625, -0.46875, 0
+    max: -0.59375, -0.1875, 0.659
+    shape: Box
+    color: '#FFFFFFCC'
+    surface: CMU3DIronFoamSurface686abcb58fdfc0ea14ee
+    surfaceAxis: XY
+  - label: west foam lobe 10
+    min: -0.65625, -0.4375, 0
+    max: -0.625, -0.21875, 0.625
+    shape: Box
+    color: '#FFFFFFCC'
+    surface: CMU3DIronFoamSurface2a783ba39634d8368eab
+    surfaceAxis: XY
+  - label: west foam lobe 11
+    min: -0.6875, -0.40625, 0
+    max: -0.65625, -0.25, 0.591
+    shape: Box
+    color: '#FFFFFFCC'
+    surface: CMU3DIronFoamSurface62e676f6fddd31485747
+    surfaceAxis: XY
+  - label: west foam lobe 12
+    min: -0.5625, -0.5, 0
+    max: -0.53125, -0.46875, 0.751
+    shape: Box
+    color: '#FFFFFFCC'
+    surface: CMU3DIronFoamSurface65ff7eb71f175413bb16
+    surfaceAxis: XY
+- type: cmu3DSurface
+  id: CMU3DIronFoamSurface24b59ee7f4a959374b0c
+  atlasIndex: 16609
+  texture: /Textures/CMU14/ThreeD/IronFoamWall/CMU3DIronFoamSurface24b59ee7f4a959374b0c.png
+- type: cmu3DSurface
+  id: CMU3DIronFoamSurfaced8a51dc71b5aa4f67f9e
+  atlasIndex: 16610
+  texture: /Textures/CMU14/ThreeD/IronFoamWall/CMU3DIronFoamSurfaced8a51dc71b5aa4f67f9e.png
+- type: cmu3DSurface
+  id: CMU3DIronFoamSurface99c3b94ed28f79f8e2e5
+  atlasIndex: 16611
+  texture: /Textures/CMU14/ThreeD/IronFoamWall/CMU3DIronFoamSurface99c3b94ed28f79f8e2e5.png
+- type: cmu3DSurface
+  id: CMU3DIronFoamSurface79daf23d64eb960366f5
+  atlasIndex: 16612
+  texture: /Textures/CMU14/ThreeD/IronFoamWall/CMU3DIronFoamSurface79daf23d64eb960366f5.png
+- type: cmu3DSurface
+  id: CMU3DIronFoamSurfacef625979c9593a31cc7a4
+  atlasIndex: 16613
+  texture: /Textures/CMU14/ThreeD/IronFoamWall/CMU3DIronFoamSurfacef625979c9593a31cc7a4.png
+- type: cmu3DSurface
+  id: CMU3DIronFoamSurface1468fee6a5fdf5acb959
+  atlasIndex: 16614
+  texture: /Textures/CMU14/ThreeD/IronFoamWall/CMU3DIronFoamSurface1468fee6a5fdf5acb959.png
+- type: cmu3DSurface
+  id: CMU3DIronFoamSurfacee170e47bb3ae7de63470
+  atlasIndex: 16615
+  texture: /Textures/CMU14/ThreeD/IronFoamWall/CMU3DIronFoamSurfacee170e47bb3ae7de63470.png
+- type: cmu3DSurface
+  id: CMU3DIronFoamSurfaceb40fc602ef1621c76657
+  atlasIndex: 16616
+  texture: /Textures/CMU14/ThreeD/IronFoamWall/CMU3DIronFoamSurfaceb40fc602ef1621c76657.png
+- type: cmu3DSurface
+  id: CMU3DIronFoamSurfacef48455011bd76ef12875
+  atlasIndex: 16617
+  texture: /Textures/CMU14/ThreeD/IronFoamWall/CMU3DIronFoamSurfacef48455011bd76ef12875.png
+- type: cmu3DSurface
+  id: CMU3DIronFoamSurface96bade3ad829c17c31d4
+  atlasIndex: 16618
+  texture: /Textures/CMU14/ThreeD/IronFoamWall/CMU3DIronFoamSurface96bade3ad829c17c31d4.png
+- type: cmu3DSurface
+  id: CMU3DIronFoamSurfacef5a1422d66d08ca93495
+  atlasIndex: 16619
+  texture: /Textures/CMU14/ThreeD/IronFoamWall/CMU3DIronFoamSurfacef5a1422d66d08ca93495.png
+- type: cmu3DSurface
+  id: CMU3DIronFoamSurface75a9f7fb2b5f8b4310e9
+  atlasIndex: 16620
+  texture: /Textures/CMU14/ThreeD/IronFoamWall/CMU3DIronFoamSurface75a9f7fb2b5f8b4310e9.png
+- type: cmu3DSurface
+  id: CMU3DIronFoamSurface4052bde30b0f5e28cd22
+  atlasIndex: 16621
+  texture: /Textures/CMU14/ThreeD/IronFoamWall/CMU3DIronFoamSurface4052bde30b0f5e28cd22.png
+- type: cmu3DSurface
+  id: CMU3DIronFoamSurfacea27740a86fa560487741
+  atlasIndex: 16622
+  texture: /Textures/CMU14/ThreeD/IronFoamWall/CMU3DIronFoamSurfacea27740a86fa560487741.png
+- type: cmu3DSurface
+  id: CMU3DIronFoamSurface72def3efff2ba88727c8
+  atlasIndex: 16623
+  texture: /Textures/CMU14/ThreeD/IronFoamWall/CMU3DIronFoamSurface72def3efff2ba88727c8.png
+- type: cmu3DSurface
+  id: CMU3DIronFoamSurface4fa0c4e3300e104d95bb
+  atlasIndex: 16624
+  texture: /Textures/CMU14/ThreeD/IronFoamWall/CMU3DIronFoamSurface4fa0c4e3300e104d95bb.png
+- type: cmu3DSurface
+  id: CMU3DIronFoamSurface3ea542c4534dbd8b007b
+  atlasIndex: 16625
+  texture: /Textures/CMU14/ThreeD/IronFoamWall/CMU3DIronFoamSurface3ea542c4534dbd8b007b.png
+- type: cmu3DSurface
+  id: CMU3DIronFoamSurfaceb2625e368620140647d3
+  atlasIndex: 16626
+  texture: /Textures/CMU14/ThreeD/IronFoamWall/CMU3DIronFoamSurfaceb2625e368620140647d3.png
+- type: cmu3DSurface
+  id: CMU3DIronFoamSurface7b8c5acdcfdd06ab90aa
+  atlasIndex: 16627
+  texture: /Textures/CMU14/ThreeD/IronFoamWall/CMU3DIronFoamSurface7b8c5acdcfdd06ab90aa.png
+- type: cmu3DSurface
+  id: CMU3DIronFoamSurfacee96cf3a7234b29ab78e1
+  atlasIndex: 16628
+  texture: /Textures/CMU14/ThreeD/IronFoamWall/CMU3DIronFoamSurfacee96cf3a7234b29ab78e1.png
+- type: cmu3DSurface
+  id: CMU3DIronFoamSurface2c6ed4ae87921c660078
+  atlasIndex: 16629
+  texture: /Textures/CMU14/ThreeD/IronFoamWall/CMU3DIronFoamSurface2c6ed4ae87921c660078.png
+- type: cmu3DSurface
+  id: CMU3DIronFoamSurfacea633de94bf2ed0197302
+  atlasIndex: 16630
+  texture: /Textures/CMU14/ThreeD/IronFoamWall/CMU3DIronFoamSurfacea633de94bf2ed0197302.png
+- type: cmu3DSurface
+  id: CMU3DIronFoamSurface9fb7678f4e372c4cc018
+  atlasIndex: 16631
+  texture: /Textures/CMU14/ThreeD/IronFoamWall/CMU3DIronFoamSurface9fb7678f4e372c4cc018.png
+- type: cmu3DSurface
+  id: CMU3DIronFoamSurface4d4a885ecf0e308e31c0
+  atlasIndex: 16632
+  texture: /Textures/CMU14/ThreeD/IronFoamWall/CMU3DIronFoamSurface4d4a885ecf0e308e31c0.png
+- type: cmu3DSurface
+  id: CMU3DIronFoamSurfacebdb0c85daf6615b4e771
+  atlasIndex: 16633
+  texture: /Textures/CMU14/ThreeD/IronFoamWall/CMU3DIronFoamSurfacebdb0c85daf6615b4e771.png
+- type: cmu3DSurface
+  id: CMU3DIronFoamSurface1014c078daee02cdf9b9
+  atlasIndex: 16634
+  texture: /Textures/CMU14/ThreeD/IronFoamWall/CMU3DIronFoamSurface1014c078daee02cdf9b9.png
+- type: cmu3DSurface
+  id: CMU3DIronFoamSurfacef5e36f4cd6573d927edc
+  atlasIndex: 16644
+  texture: /Textures/CMU14/ThreeD/IronFoamWall/CMU3DIronFoamSurfacef5e36f4cd6573d927edc.png
+- type: cmu3DSurface
+  id: CMU3DIronFoamSurfaceffb8cab58a831067590d
+  atlasIndex: 16645
+  texture: /Textures/CMU14/ThreeD/IronFoamWall/CMU3DIronFoamSurfaceffb8cab58a831067590d.png
+- type: cmu3DSurface
+  id: CMU3DIronFoamSurfacef6469f1973080913d8a9
+  atlasIndex: 16646
+  texture: /Textures/CMU14/ThreeD/IronFoamWall/CMU3DIronFoamSurfacef6469f1973080913d8a9.png
+- type: cmu3DSurface
+  id: CMU3DIronFoamSurface730965e3720dbf25f1f9
+  atlasIndex: 16647
+  texture: /Textures/CMU14/ThreeD/IronFoamWall/CMU3DIronFoamSurface730965e3720dbf25f1f9.png
+- type: cmu3DSurface
+  id: CMU3DIronFoamSurfaced7d8c61ff1dcd8ab0c9d
+  atlasIndex: 16648
+  texture: /Textures/CMU14/ThreeD/IronFoamWall/CMU3DIronFoamSurfaced7d8c61ff1dcd8ab0c9d.png
+- type: cmu3DSurface
+  id: CMU3DIronFoamSurface01e60a7ecc0c5cf00c45
+  atlasIndex: 16649
+  texture: /Textures/CMU14/ThreeD/IronFoamWall/CMU3DIronFoamSurface01e60a7ecc0c5cf00c45.png
+- type: cmu3DSurface
+  id: CMU3DIronFoamSurface6fe7e98684818c27980b
+  atlasIndex: 16650
+  texture: /Textures/CMU14/ThreeD/IronFoamWall/CMU3DIronFoamSurface6fe7e98684818c27980b.png
+- type: cmu3DSurface
+  id: CMU3DIronFoamSurface1920d14b875afe996b9e
+  atlasIndex: 16651
+  texture: /Textures/CMU14/ThreeD/IronFoamWall/CMU3DIronFoamSurface1920d14b875afe996b9e.png
+- type: cmu3DSurface
+  id: CMU3DIronFoamSurface8484bb9d4949107896a8
+  atlasIndex: 16652
+  texture: /Textures/CMU14/ThreeD/IronFoamWall/CMU3DIronFoamSurface8484bb9d4949107896a8.png
+- type: cmu3DSurface
+  id: CMU3DIronFoamSurface1512014c341af23ac71c
+  atlasIndex: 16653
+  texture: /Textures/CMU14/ThreeD/IronFoamWall/CMU3DIronFoamSurface1512014c341af23ac71c.png
+- type: cmu3DSurface
+  id: CMU3DIronFoamSurfacef2d4c7c9afed917c9fa6
+  atlasIndex: 16654
+  texture: /Textures/CMU14/ThreeD/IronFoamWall/CMU3DIronFoamSurfacef2d4c7c9afed917c9fa6.png
+- type: cmu3DSurface
+  id: CMU3DIronFoamSurface795f6ed4f5720a6a2411
+  atlasIndex: 16655
+  texture: /Textures/CMU14/ThreeD/IronFoamWall/CMU3DIronFoamSurface795f6ed4f5720a6a2411.png
+- type: cmu3DSurface
+  id: CMU3DIronFoamSurfacedea0dd2e70ce95c5041d
+  atlasIndex: 16656
+  texture: /Textures/CMU14/ThreeD/IronFoamWall/CMU3DIronFoamSurfacedea0dd2e70ce95c5041d.png
+- type: cmu3DSurface
+  id: CMU3DIronFoamSurface6adaa4793e820cb8d5d4
+  atlasIndex: 16657
+  texture: /Textures/CMU14/ThreeD/IronFoamWall/CMU3DIronFoamSurface6adaa4793e820cb8d5d4.png
+- type: cmu3DSurface
+  id: CMU3DIronFoamSurface1dd087554f99e7330b41
+  atlasIndex: 16658
+  texture: /Textures/CMU14/ThreeD/IronFoamWall/CMU3DIronFoamSurface1dd087554f99e7330b41.png
+- type: cmu3DSurface
+  id: CMU3DIronFoamSurface0a56ca747e2f17620152
+  atlasIndex: 16659
+  texture: /Textures/CMU14/ThreeD/IronFoamWall/CMU3DIronFoamSurface0a56ca747e2f17620152.png
+- type: cmu3DSurface
+  id: CMU3DIronFoamSurface7363521fff2702c46a8b
+  atlasIndex: 16660
+  texture: /Textures/CMU14/ThreeD/IronFoamWall/CMU3DIronFoamSurface7363521fff2702c46a8b.png
+- type: cmu3DSurface
+  id: CMU3DIronFoamSurface354282a6ec8f10c2a744
+  atlasIndex: 16661
+  texture: /Textures/CMU14/ThreeD/IronFoamWall/CMU3DIronFoamSurface354282a6ec8f10c2a744.png
+- type: cmu3DSurface
+  id: CMU3DIronFoamSurface2f6ded098429633b0dd7
+  atlasIndex: 16662
+  texture: /Textures/CMU14/ThreeD/IronFoamWall/CMU3DIronFoamSurface2f6ded098429633b0dd7.png
+- type: cmu3DSurface
+  id: CMU3DIronFoamSurfacec944ff9b7a0e9c07d8d9
+  atlasIndex: 16663
+  texture: /Textures/CMU14/ThreeD/IronFoamWall/CMU3DIronFoamSurfacec944ff9b7a0e9c07d8d9.png
+- type: cmu3DSurface
+  id: CMU3DIronFoamSurface03f86180b122b6e39cb1
+  atlasIndex: 16664
+  texture: /Textures/CMU14/ThreeD/IronFoamWall/CMU3DIronFoamSurface03f86180b122b6e39cb1.png
+- type: cmu3DSurface
+  id: CMU3DIronFoamSurface61a1c24d594940e07ec3
+  atlasIndex: 16665
+  texture: /Textures/CMU14/ThreeD/IronFoamWall/CMU3DIronFoamSurface61a1c24d594940e07ec3.png
+- type: cmu3DSurface
+  id: CMU3DIronFoamSurface22b5dd6b8d55aef62fb3
+  atlasIndex: 16666
+  texture: /Textures/CMU14/ThreeD/IronFoamWall/CMU3DIronFoamSurface22b5dd6b8d55aef62fb3.png
+- type: cmu3DSurface
+  id: CMU3DIronFoamSurface1e44827f77597c98896a
+  atlasIndex: 16667
+  texture: /Textures/CMU14/ThreeD/IronFoamWall/CMU3DIronFoamSurface1e44827f77597c98896a.png
+- type: cmu3DSurface
+  id: CMU3DIronFoamSurface58ab6bf6224cc6832d64
+  atlasIndex: 16668
+  texture: /Textures/CMU14/ThreeD/IronFoamWall/CMU3DIronFoamSurface58ab6bf6224cc6832d64.png
+- type: cmu3DSurface
+  id: CMU3DIronFoamSurface9c4c8ddee56d20fc51c9
+  atlasIndex: 16669
+  texture: /Textures/CMU14/ThreeD/IronFoamWall/CMU3DIronFoamSurface9c4c8ddee56d20fc51c9.png
+- type: cmu3DSurface
+  id: CMU3DIronFoamSurface65ff7eb71f175413bb16
+  atlasIndex: 16670
+  texture: /Textures/CMU14/ThreeD/IronFoamWall/CMU3DIronFoamSurface65ff7eb71f175413bb16.png
+- type: cmu3DSurface
+  id: CMU3DIronFoamSurfacea49d55fc003fbe2d12e8
+  atlasIndex: 16671
+  texture: /Textures/CMU14/ThreeD/IronFoamWall/CMU3DIronFoamSurfacea49d55fc003fbe2d12e8.png
+- type: cmu3DSurface
+  id: CMU3DIronFoamSurface538376c5372cc46c3949
+  atlasIndex: 16672
+  texture: /Textures/CMU14/ThreeD/IronFoamWall/CMU3DIronFoamSurface538376c5372cc46c3949.png
+- type: cmu3DSurface
+  id: CMU3DIronFoamSurface70ccb5e6fa05333377ec
+  atlasIndex: 16673
+  texture: /Textures/CMU14/ThreeD/IronFoamWall/CMU3DIronFoamSurface70ccb5e6fa05333377ec.png
+- type: cmu3DSurface
+  id: CMU3DIronFoamSurfaced2c06d70d337a23f047a
+  atlasIndex: 16674
+  texture: /Textures/CMU14/ThreeD/IronFoamWall/CMU3DIronFoamSurfaced2c06d70d337a23f047a.png
+- type: cmu3DSurface
+  id: CMU3DIronFoamSurface3587d0226504903f2e07
+  atlasIndex: 16675
+  texture: /Textures/CMU14/ThreeD/IronFoamWall/CMU3DIronFoamSurface3587d0226504903f2e07.png
+- type: cmu3DSurface
+  id: CMU3DIronFoamSurfacea2f2e3cbb3a372564e0e
+  atlasIndex: 16676
+  texture: /Textures/CMU14/ThreeD/IronFoamWall/CMU3DIronFoamSurfacea2f2e3cbb3a372564e0e.png
+- type: cmu3DSurface
+  id: CMU3DIronFoamSurfacea63f1dfd1c4e726b531d
+  atlasIndex: 16677
+  texture: /Textures/CMU14/ThreeD/IronFoamWall/CMU3DIronFoamSurfacea63f1dfd1c4e726b531d.png
+- type: cmu3DSurface
+  id: CMU3DIronFoamSurface20db61f6a7375c24cc54
+  atlasIndex: 16678
+  texture: /Textures/CMU14/ThreeD/IronFoamWall/CMU3DIronFoamSurface20db61f6a7375c24cc54.png
+- type: cmu3DSurface
+  id: CMU3DIronFoamSurface99a87d7a0b90fc264a7a
+  atlasIndex: 16679
+  texture: /Textures/CMU14/ThreeD/IronFoamWall/CMU3DIronFoamSurface99a87d7a0b90fc264a7a.png
+- type: cmu3DSurface
+  id: CMU3DIronFoamSurface05665f8b7f068e114800
+  atlasIndex: 16680
+  texture: /Textures/CMU14/ThreeD/IronFoamWall/CMU3DIronFoamSurface05665f8b7f068e114800.png
+- type: cmu3DSurface
+  id: CMU3DIronFoamSurface1646eb00715eb8f65765
+  atlasIndex: 16681
+  texture: /Textures/CMU14/ThreeD/IronFoamWall/CMU3DIronFoamSurface1646eb00715eb8f65765.png
+- type: cmu3DSurface
+  id: CMU3DIronFoamSurface2cc80ecdf22bf08a5977
+  atlasIndex: 16682
+  texture: /Textures/CMU14/ThreeD/IronFoamWall/CMU3DIronFoamSurface2cc80ecdf22bf08a5977.png
+- type: cmu3DSurface
+  id: CMU3DIronFoamSurface4c57c6de47ac6b319fb8
+  atlasIndex: 16683
+  texture: /Textures/CMU14/ThreeD/IronFoamWall/CMU3DIronFoamSurface4c57c6de47ac6b319fb8.png
+- type: cmu3DSurface
+  id: CMU3DIronFoamSurface9d772bd03f377c5c0f0c
+  atlasIndex: 16684
+  texture: /Textures/CMU14/ThreeD/IronFoamWall/CMU3DIronFoamSurface9d772bd03f377c5c0f0c.png
+- type: cmu3DSurface
+  id: CMU3DIronFoamSurface8af605cde9c2d7a481b3
+  atlasIndex: 16685
+  texture: /Textures/CMU14/ThreeD/IronFoamWall/CMU3DIronFoamSurface8af605cde9c2d7a481b3.png
+- type: cmu3DSurface
+  id: CMU3DIronFoamSurface4dbb867e51c3425383a9
+  atlasIndex: 16686
+  texture: /Textures/CMU14/ThreeD/IronFoamWall/CMU3DIronFoamSurface4dbb867e51c3425383a9.png
+- type: cmu3DSurface
+  id: CMU3DIronFoamSurfacead51d62aeb0235f10681
+  atlasIndex: 16687
+  texture: /Textures/CMU14/ThreeD/IronFoamWall/CMU3DIronFoamSurfacead51d62aeb0235f10681.png
+- type: cmu3DSurface
+  id: CMU3DIronFoamSurfacee09f4ec1393f3acfec5d
+  atlasIndex: 16688
+  texture: /Textures/CMU14/ThreeD/IronFoamWall/CMU3DIronFoamSurfacee09f4ec1393f3acfec5d.png
+- type: cmu3DSurface
+  id: CMU3DIronFoamSurface7f5e8326a3189a8c5307
+  atlasIndex: 16689
+  texture: /Textures/CMU14/ThreeD/IronFoamWall/CMU3DIronFoamSurface7f5e8326a3189a8c5307.png
+- type: cmu3DSurface
+  id: CMU3DIronFoamSurface34589b30b7d63f7142ee
+  atlasIndex: 16690
+  texture: /Textures/CMU14/ThreeD/IronFoamWall/CMU3DIronFoamSurface34589b30b7d63f7142ee.png
+- type: cmu3DSurface
+  id: CMU3DIronFoamSurface2ed29c2aa57f4a3cb579
+  atlasIndex: 16691
+  texture: /Textures/CMU14/ThreeD/IronFoamWall/CMU3DIronFoamSurface2ed29c2aa57f4a3cb579.png
+- type: cmu3DSurface
+  id: CMU3DIronFoamSurfacef1aad6a8a3ee4fc4acf1
+  atlasIndex: 16692
+  texture: /Textures/CMU14/ThreeD/IronFoamWall/CMU3DIronFoamSurfacef1aad6a8a3ee4fc4acf1.png
+- type: cmu3DSurface
+  id: CMU3DIronFoamSurface7996a373207a21850b61
+  atlasIndex: 16693
+  texture: /Textures/CMU14/ThreeD/IronFoamWall/CMU3DIronFoamSurface7996a373207a21850b61.png
+- type: cmu3DSurface
+  id: CMU3DIronFoamSurface99789e70614c258f1fc2
+  atlasIndex: 16694
+  texture: /Textures/CMU14/ThreeD/IronFoamWall/CMU3DIronFoamSurface99789e70614c258f1fc2.png
+- type: cmu3DSurface
+  id: CMU3DIronFoamSurface65c530c82aae803cf269
+  atlasIndex: 16695
+  texture: /Textures/CMU14/ThreeD/IronFoamWall/CMU3DIronFoamSurface65c530c82aae803cf269.png
+- type: cmu3DSurface
+  id: CMU3DIronFoamSurface62e676f6fddd31485747
+  atlasIndex: 16696
+  texture: /Textures/CMU14/ThreeD/IronFoamWall/CMU3DIronFoamSurface62e676f6fddd31485747.png
+- type: cmu3DSurface
+  id: CMU3DIronFoamSurface82f6ade47e03cf8f9d33
+  atlasIndex: 16697
+  texture: /Textures/CMU14/ThreeD/IronFoamWall/CMU3DIronFoamSurface82f6ade47e03cf8f9d33.png
+- type: cmu3DSurface
+  id: CMU3DIronFoamSurface4374aa9829082a7500fa
+  atlasIndex: 16698
+  texture: /Textures/CMU14/ThreeD/IronFoamWall/CMU3DIronFoamSurface4374aa9829082a7500fa.png
+- type: cmu3DSurface
+  id: CMU3DIronFoamSurfaceed0b63d39ecc6931e788
+  atlasIndex: 16699
+  texture: /Textures/CMU14/ThreeD/IronFoamWall/CMU3DIronFoamSurfaceed0b63d39ecc6931e788.png
+- type: cmu3DSurface
+  id: CMU3DIronFoamSurface686abcb58fdfc0ea14ee
+  atlasIndex: 16700
+  texture: /Textures/CMU14/ThreeD/IronFoamWall/CMU3DIronFoamSurface686abcb58fdfc0ea14ee.png
+- type: cmu3DSurface
+  id: CMU3DIronFoamSurface2a783ba39634d8368eab
+  atlasIndex: 16701
+  texture: /Textures/CMU14/ThreeD/IronFoamWall/CMU3DIronFoamSurface2a783ba39634d8368eab.png

@@ -19,11 +19,6 @@ public sealed class RuMCDynamicCassetteSystem : EntitySystem
 
     public event Action<RuMCCassetteUploadStatus, Guid>? UploadFinished;
 
-    private void ConfirmTrackReady(Guid trackId)
-    {
-        _net.ClientSendMessage(new RuMCCassetteTrackReadyMsg { TrackId = trackId });
-    }
-
     public override void Initialize()
     {
         base.Initialize();
@@ -43,6 +38,11 @@ public sealed class RuMCDynamicCassetteSystem : EntitySystem
             _uploadInFlight = null;
             UploadFinished?.Invoke(RuMCCassetteUploadStatus.InvalidPermit, default);
         }
+    }
+
+    private void ConfirmTrackReady(Guid trackId)
+    {
+        _net.ClientSendMessage(new RuMCCassetteTrackReadyMsg { TrackId = trackId });
     }
 
     public bool TryQueueUpload(EntityUid cassette, string title, byte[] trackData)
@@ -106,15 +106,18 @@ public sealed class RuMCDynamicCassetteSystem : EntitySystem
         ConfirmTrackReady(message.TrackId);
     }
 
-    internal void OnTrackCacheRequest(RuMCCassetteTrackCacheRequestMsg message)
+    internal static RuMCCassetteTrackCacheMsg TrackCacheReply(
+        IEntitySystemManager systems, RuMCCassetteTrackCacheRequestMsg request)
     {
-        var trackIds = new Guid[_knownTracks.Count];
-        _knownTracks.CopyTo(trackIds);
-        _net.ClientSendMessage(new RuMCCassetteTrackCacheMsg
+        // A server can request the cache before the client starts entity systems.
+        // The cache belongs to this session, so there are no tracks to advertise yet.
+        var reply = new RuMCCassetteTrackCacheMsg { RequestId = request.RequestId };
+        if (systems.TryGetEntitySystem<RuMCDynamicCassetteSystem>(out var cassette))
         {
-            RequestId = message.RequestId,
-            TrackIds = trackIds,
-        });
+            reply.TrackIds = new Guid[cassette._knownTracks.Count];
+            cassette._knownTracks.CopyTo(reply.TrackIds);
+        }
+        return reply;
     }
 
     internal void OnUploadResult(RuMCCassetteUploadResultMsg message)

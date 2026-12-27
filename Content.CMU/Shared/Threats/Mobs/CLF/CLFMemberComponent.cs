@@ -19,6 +19,9 @@ public sealed partial class CLFMemberComponent : Component
     [DataField, AutoNetworkedField]
     public EntProtoId<IFFFactionComponent> IFF = "FactionCLF";
 
+    [AutoNetworkedField]
+    public bool Tattooed;
+
     // Networked so a faction-driven icon swap (InsurgencyFactionApplySystem) actually reaches clients;
     // without state sync the client kept rendering the default CLF icon.
     [DataField, AutoNetworkedField]

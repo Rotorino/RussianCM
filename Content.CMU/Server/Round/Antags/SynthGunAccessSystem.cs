@@ -18,14 +18,15 @@ public sealed partial class SynthGunAccessSystem : EntitySystem
     {
         SubscribeLocalEvent<SynthGunAccessComponent, ComponentStartup>(OnGunAccessStartup);
 
-        // any antagonist synth may fire guns, however it became one: antag selection, an admin, a
-        // subversion (INSFOR) key; a reset key that clears the role takes the guns back
+        // any antagonist synth may fire guns, however it became one: antag selection, an admin
+        // RuMC edit: except INSFOR recruits
         SubscribeLocalEvent<RoleAddedEvent>(OnRoleChanged);
         SubscribeLocalEvent<RoleRemovedEvent>(OnRoleChanged);
         SubscribeLocalEvent<SynthComponent, MindAddedMessage>(OnSynthMindAdded);
         // the Early Warning Joe never fires guns, even if its role arrived before its component
         SubscribeLocalEvent<EWJoeComponent, ComponentStartup>(OnJoeStartup);
         SubscribeLocalEvent<CMUJoeThreatUnitComponent, ComponentStartup>(OnShipmentStartup);
+        SubscribeLocalEvent<CMUNoAntagSynthGunsComponent, ComponentStartup>(OnNoAntagGunsStartup);
         SubscribeLocalEvent<CMUJoeThreatUnitComponent, ComponentShutdown>(OnShipmentShutdown);
     }
 
@@ -63,6 +64,11 @@ public sealed partial class SynthGunAccessSystem : EntitySystem
             SetGuns((ent, synth), true);
     }
 
+    private void OnNoAntagGunsStartup(Entity<CMUNoAntagSynthGunsComponent> ent, ref ComponentStartup args)
+    {
+        Refresh(ent);
+    }
+
     private void OnRoleChanged(RoleEvent args)
     {
         if (args.Mind.OwnedEntity is { } body)
@@ -94,9 +100,10 @@ public sealed partial class SynthGunAccessSystem : EntitySystem
         var shipment = HasComp<CMUJoeThreatUnitComponent>(body);
         var antag = !joe
             && !shipment
+            && !HasComp<CMUNoAntagSynthGunsComponent>(body) // e.g. the HIG Support Synthetic
             && _mind.TryGetMind(body, out var mindId, out _)
             && !(ewJoe == null && _role.MindHasRole<EWJoeRoleComponent>(mindId))
-            && _role.MindIsAntagonist(mindId);
+            && HasGunAntagRole(mindId); // RuMC edit
 
         if (antag && !synth.CanUseGuns)
         {

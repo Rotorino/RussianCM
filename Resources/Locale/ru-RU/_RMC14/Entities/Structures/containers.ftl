@@ -7,7 +7,7 @@ ent-RMCContainerUNMCLeft = Грузовой контейнер Корпуса М
 ent-RMCContainerMSPLeft = Грузовой контейнер Министерства космической охраны
   .desc = Огромный промышленный транспортный контейнер.
 
-ent-RMCContainerSPPLeft = Грузовой контейнер СПП
+ent-RMCContainerSPPLeft = Грузовой контейнер СПН
   .desc = Огромный промышленный транспортный контейнер.
 
 ent-RMCContainerAICMiddle = Грузовой контейнер АИК
@@ -115,19 +115,19 @@ ent-RMCContainerNovarisMiddle = Грузовой контейнер Новари
 ent-RMCContainerNovarisRight = Грузовой контейнер Новарис
   .desc = Огромный промышленный транспортный контейнер. Этот от Novaris, они производят практически всё.
 
-ent-RMCContainerSPPMiddle = Грузовой контейнер СПП
+ent-RMCContainerSPPMiddle = Грузовой контейнер СПН
   .desc = Огромный промышленный транспортный контейнер.
 
-ent-RMCContainerSPPRight = Грузовой контейнер СПП
+ent-RMCContainerSPPRight = Грузовой контейнер СПН
   .desc = Огромный промышленный транспортный контейнер.
 
-ent-RMCContainerSPPAltLeft = Грузовой контейнер СПП
+ent-RMCContainerSPPAltLeft = Грузовой контейнер СПН
   .desc = Огромный промышленный транспортный контейнер.
 
-ent-RMCContainerSPPAltMiddle = Грузовой контейнер СПП
+ent-RMCContainerSPPAltMiddle = Грузовой контейнер СПН
   .desc = Огромный промышленный транспортный контейнер.
 
-ent-RMCContainerSPPAltRight = Грузовой контейнер СПП
+ent-RMCContainerSPPAltRight = Грузовой контейнер СПН
   .desc = Огромный промышленный транспортный контейнер.
 
 ent-RMCContainerMSPMiddle = Грузовой контейнер Министерства космической охраны

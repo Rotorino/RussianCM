@@ -29,6 +29,8 @@ public sealed partial class CMU3DSceneCatalog
             "DisposalRouter" => "j1s",
             "DisposalRouterFlipped" => "j2s",
             "DisposalYJunction" => "y",
+            "DisposalTagger" => "tagger",
+            "DisposalPipeBroken" => "b",
             _ => null,
         };
         if (suffix == null || model.Anchored is not { } anchored || model.ReferencePrototype != reference ||
@@ -43,7 +45,7 @@ public sealed partial class CMU3DSceneCatalog
             return false;
         if (anchored ? model.SourcePrototypes.Length != 1 || model.SourcePrototypes[0] != reference : model.SourcePrototypes.Length != 0)
             return false;
-        var state = (anchored ? "pipe-" : "conpipe-") + suffix;
+        var state = (anchored || suffix == "b" ? "pipe-" : "conpipe-") + suffix;
         return model.ReferenceState == state && model.SpriteStates.Count == 1 &&
                model.SpriteStates.TryGetValue(state, out var pose) && pose.Frames.Count == 1 &&
                pose.Delays.Count == 1 && pose.Delays[0] == 1f;

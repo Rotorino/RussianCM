@@ -8,7 +8,6 @@ using Content.Server.CMU14.ThreeD;
 using Content.Server.CMU14.ZLevels.Core;
 using Content.Shared.Administration;
 using Content.Shared.CMU14.ThreeD;
-using Content.Shared.Maps;
 using Robust.Client.Graphics;
 using Robust.Client.State;
 using Robust.Shared.Console;
@@ -19,19 +18,17 @@ namespace Content.IntegrationTests.CMU14.ThreeD;
 [TestOf(typeof(CMU3DLiveSceneSystem))]
 public sealed class CMU3DAccessTest : GameTest
 {
-    private static readonly Robust.Shared.Prototypes.ProtoId<GameMapPrototype> StableGarrisonReduxPrototype = "StableGarrisonRedux";
-
     public override PoolSettings PoolSettings => new() { Connected = true, Dirty = true };
 
     [Test]
-    public async Task PlayerCanToggleReduxViewAndLeavingMapRevokesSubscription()
+    public async Task PlayerCanToggleOnUnmarkedMapsAndDetachingRevokesSubscription()
     {
         var map = await Pair.CreateTestMap();
         var session = ServerSession!;
         var original = session.AttachedEntity;
         EntityUid actor = default;
         EntityUid upper = default;
-        EntityUid unsupported = default;
+        EntityUid standalone = default;
         EntityUid root = default;
         WeakReference? modelMemory = null;
         WeakReference? mappingMemory = null;
@@ -43,7 +40,7 @@ public sealed class CMU3DAccessTest : GameTest
                 root = SComp<TransformComponent>(map.GridCoords.EntityId).MapUid!.Value;
                 var maps = Server.System<SharedMapSystem>();
                 upper = maps.CreateMap(runMapInit: true);
-                unsupported = maps.CreateMap(runMapInit: true);
+                standalone = maps.CreateMap(runMapInit: true);
                 var levels = Server.System<CMUZLevelsSystem>();
                 Assert.That(levels.TryAddMapsIntoZNetwork(levels.CreateZNetwork(),
                     new() { [root] = 0, [upper] = 1 }), Is.True);
@@ -58,27 +55,31 @@ public sealed class CMU3DAccessTest : GameTest
             await RunTicksSync(1);
             var eyes = Client.ResolveDependency<IEyeManager>();
             var previous = eyes.MainViewport;
+            // CMU14 - drive the same staged startup as the render loop, without a graphical client.
+            void FinishLoading()
+            {
+                var scene = Client.System<CMU3DLiveSceneSystem>();
+                for (var i = 0; scene.IsLoading && i < 10000; i++)
+                    scene.FrameUpdate(1f / 60);
+                Assert.That(scene.IsLoading, Is.False);
+            }
+
             await Client.WaitAssertion(() =>
             {
                 var admins = Client.ResolveDependency<IClientAdminManager>();
                 Assert.That(admins.HasFlag(AdminFlags.Debug), Is.False);
                 Assert.That(admins.CanCommand("cmu3d"), Is.True, "The toggle must be available to ordinary players.");
-                Assert.That(Client.System<CMU3DLiveSceneSystem>().ToggleFirstPerson(), Is.False,
-                    "Ordinary maps must reject the player toggle.");
-            });
-            await Server.WaitPost(() =>
-            {
-                // Apply the same registry that the Redux map loader applies to every floor.
-                var components = SProtoMan.Index<GameMapPrototype>(StableGarrisonReduxPrototype).ZLevelsComponentOverrides;
-                SEntMan.AddComponents(root, components);
-                SEntMan.AddComponents(upper, components);
-            });
-            await Pair.RunUntilSynced();
-            await Client.WaitAssertion(() =>
-            {
-                Assert.That(CEntMan.HasComponent<CMU3DMapComponent>(ToClientUid(root)), Is.True,
-                    "The map opt-in must reach the client before the toggle can open its view.");
+                // CMU14 - cancellation during parsing leaves 2D active and permits a clean retry.
+                var scene = Client.System<CMU3DLiveSceneSystem>();
                 Client.ResolveDependency<IConsoleHost>().ExecuteCommand("cmu3d");
+                Assert.That(scene.IsLoading, Is.True);
+                Assert.That(eyes.MainViewport, Is.SameAs(previous));
+                Client.ResolveDependency<IConsoleHost>().ExecuteCommand("cmu3d");
+                Assert.That(scene.IsLoading, Is.False);
+                Assert.That(scene.IsOpen, Is.False);
+                Assert.That(eyes.MainViewport, Is.SameAs(previous));
+                Client.ResolveDependency<IConsoleHost>().ExecuteCommand("cmu3d");
+                FinishLoading();
                 Assert.That(eyes.MainViewport, Is.TypeOf<CMU3DSceneControl>());
                 viewportMemory = new WeakReference(eyes.MainViewport);
                 Assert.That(Client.System<CMU3DLiveSceneSystem>().IsOpen, Is.True);
@@ -99,7 +100,7 @@ public sealed class CMU3DAccessTest : GameTest
             {
                 var scene = Client.System<CMU3DLiveSceneSystem>();
                 scene.FrameUpdate(1);
-                Assert.That(scene.IsOpen, Is.True, "Changing to another Redux floor must keep first person active.");
+                Assert.That(scene.IsOpen, Is.True, "Changing to another floor must keep first person active.");
                 Client.ResolveDependency<IConsoleHost>().ExecuteCommand("cmu3d");
                 Assert.That(scene.IsOpen, Is.False);
                 Assert.That(eyes.MainViewport, Is.SameAs(previous), "Toggling off must restore the normal viewport.");
@@ -120,12 +121,27 @@ public sealed class CMU3DAccessTest : GameTest
             Assert.That(mappingMemory!.IsAlive, Is.False, "Raw YAML must be reclaimable along with the model objects.");
             Assert.That(viewportMemory!.IsAlive, Is.False, "The closed viewport and its scene encoders must be reclaimable.");
             await Client.WaitPost(() => Client.ResolveDependency<IConsoleHost>().ExecuteCommand("cmu3d"));
+            await Client.WaitAssertion(FinishLoading); // CMU14
             await RunTicksSync(10);
             await Server.WaitAssertion(() =>
             {
                 Assert.That(session.ViewSubscriptions.Any(SEntMan.HasComponent<CMU3DViewProbeComponent>), Is.True);
-                Server.System<SharedTransformSystem>().SetCoordinates(actor, new EntityCoordinates(unsupported, Vector2.Zero));
-                // Exercise revocation before the client can send a close request.
+                Server.System<SharedTransformSystem>().SetCoordinates(actor, new EntityCoordinates(standalone, Vector2.Zero));
+                // Switching networks must discard the old floors' probes before the client refreshes.
+                Server.System<CMU3DViewSystem>().Update(0);
+                var probe = session.ViewSubscriptions.Single(SEntMan.HasComponent<CMU3DViewProbeComponent>);
+                Assert.That(SComp<TransformComponent>(probe).MapUid, Is.EqualTo(standalone));
+            });
+            await Pair.RunUntilSynced();
+            await Client.WaitAssertion(() =>
+            {
+                var scene = Client.System<CMU3DLiveSceneSystem>();
+                scene.FrameUpdate(1);
+                Assert.That(scene.IsOpen, Is.True, "Travelling to an unrelated map must keep first person active.");
+            });
+            await Server.WaitAssertion(() =>
+            {
+                Server.PlayerMan.SetAttachedEntity(session, null);
                 Server.System<CMU3DViewSystem>().Update(0);
                 Assert.That(session.ViewSubscriptions.Any(SEntMan.HasComponent<CMU3DViewProbeComponent>), Is.False);
             });
@@ -137,7 +153,46 @@ public sealed class CMU3DAccessTest : GameTest
                 Assert.That(scene.IsOpen, Is.False);
                 Assert.That(eyes.MainViewport, Is.SameAs(previous));
                 Assert.That(CProtoMan.EnumeratePrototypes<CMU3DModelPrototype>(), Is.Empty,
-                    "Leaving a supported map must release the same model data as explicitly toggling off.");
+                    "Detaching the player must release the same model data as explicitly toggling off.");
+            });
+
+            await Server.WaitPost(() =>
+            {
+                var replacement = SSpawnAtPosition("MobHuman", map.GridCoords);
+                Server.PlayerMan.SetAttachedEntity(session, replacement);
+            });
+            await RunTicksSync(10);
+            await Pair.RunUntilSynced();
+            await Client.WaitAssertion(() =>
+            {
+                var scene = Client.System<CMU3DLiveSceneSystem>();
+                scene.FrameUpdate(1);
+                FinishLoading(); // CMU14
+                Assert.That(scene.IsOpen, Is.True, "Regaining control must resume first person without another command.");
+                Assert.That(eyes.MainViewport, Is.TypeOf<CMU3DSceneControl>());
+            });
+            await RunTicksSync(10);
+            await Server.WaitAssertion(() => Assert.That(
+                session.ViewSubscriptions.Count(SEntMan.HasComponent<CMU3DViewProbeComponent>), Is.EqualTo(2)));
+
+            await Server.WaitPost(() => Server.PlayerMan.SetAttachedEntity(session, null));
+            await Pair.RunUntilSynced();
+            await Client.WaitAssertion(() =>
+            {
+                var scene = Client.System<CMU3DLiveSceneSystem>();
+                scene.FrameUpdate(1);
+                Assert.That(scene.IsOpen, Is.False);
+                Client.ResolveDependency<IConsoleHost>().ExecuteCommand("cmu3d");
+            });
+            await Server.WaitPost(() => Server.PlayerMan.SetAttachedEntity(session, actor));
+            await RunTicksSync(10);
+            await Pair.RunUntilSynced();
+            await Client.WaitAssertion(() =>
+            {
+                var scene = Client.System<CMU3DLiveSceneSystem>();
+                scene.FrameUpdate(1);
+                Assert.That(scene.IsOpen, Is.False, "Toggling off while detached must cancel automatic resume.");
+                Assert.That(eyes.MainViewport, Is.SameAs(previous));
             });
         }
         finally

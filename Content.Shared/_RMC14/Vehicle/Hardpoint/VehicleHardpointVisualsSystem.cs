@@ -15,19 +15,21 @@ public sealed partial class VehicleHardpointVisualsSystem : EntitySystem
 
     public override void Initialize()
     {
-        SubscribeLocalEvent<VehicleHardpointVisualsComponent, ComponentInit>(OnInit);
+        // SubscribeLocalEvent<VehicleHardpointVisualsComponent, ComponentInit>(OnInit); // RuMC edit: slots may not exist yet
         SubscribeLocalEvent<VehicleHardpointVisualsComponent, MapInitEvent>(OnInit);
         SubscribeLocalEvent<VehicleHardpointVisualsComponent, HardpointSlotsChangedEvent>(OnHardpointSlotsChanged);
         SubscribeLocalEvent<HardpointIntegrityComponent, HardpointIntegrityChangedEvent>(OnHardpointIntegrityChanged);
     }
 
-    private void OnInit(Entity<VehicleHardpointVisualsComponent> ent, ref ComponentInit args)
-    {
-        if (_net.IsClient)
-            return;
-
-        UpdateAppearance(ent.Owner);
-    }
+    // RuMC edit start
+    // private void OnInit(Entity<VehicleHardpointVisualsComponent> ent, ref ComponentInit args)
+    // {
+    //     if (_net.IsClient)
+    //         return;
+    //
+    //     UpdateAppearance(ent.Owner);
+    // }
+    // RuMC edit end
 
     private void OnInit(Entity<VehicleHardpointVisualsComponent> ent, ref MapInitEvent args)
     {
@@ -65,6 +67,10 @@ public sealed partial class VehicleHardpointVisualsSystem : EntitySystem
         ItemSlotsComponent? itemSlots = null,
         VehicleHardpointVisualsComponent? visuals = null)
     {
+        // CMU14: Leave editor prototypes untouched until MapInit rebuilds their hardpoint layers.
+        if (LifeStage(vehicle) != EntityLifeStage.MapInitialized)
+            return;
+
         if (!Resolve(vehicle, ref hardpoints, ref itemSlots, ref visuals, logMissing: false))
             return;
 

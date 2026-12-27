@@ -359,6 +359,8 @@ public sealed partial class WorldMarketSystem
             {
                 project.Rewarded = true;
                 AddCityInfluence(market, project.Faction, project.City, project.Gain);
+                if (project.Action == "RUMCActionHospital" && project.Partner.Length == 0)
+                    RaiseLocalEvent(new Embassies.CMUHospitalCompletedEvent(project, CityName(project.City)));
             }
 
             if (project.Rewarded && project.ExpiresAt > now && project.FrozenUntil <= now && action.IncomePerMinute != 0f && JointWorks(market, project))

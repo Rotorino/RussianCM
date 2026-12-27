@@ -1,0 +1,35 @@
+// Intersect a vertical extrusion of the alpha mask with the light ray.
+// Composite coverage once, including thin edges and gaps between supports.
+// The receiver's elevation shortens the available segment before sampling.
+highp float silhouette(highp vec2 uv)
+{
+    return sectionAt(uv).r;
+}
+
+// The filtered section is premultiplied by coverage. A ray above a low
+// limb should miss even when a taller backpack in the same sprite can cast.
+highp float volumeSlice(highp vec2 uv, highp float height)
+{
+    highp vec3 section = sectionAt(uv);
+    return clamp((section.b - (height - 0.04) * section.r) * 12.5, 0.0, section.r);
+}
+
+highp float castVolume(highp vec2 uv, highp vec2 travel, highp vec2 side, highp float fraction)
+{
+    highp float a = volumeSlice(uv - travel * 0.08, 1.0 - fraction * 0.92);
+    highp float b = volumeSlice(uv - travel * 0.30 + side * 0.25, 1.0 - fraction * 0.70);
+    highp float c = volumeSlice(uv - travel * 0.53 - side * 0.5, 1.0 - fraction * 0.47);
+    highp float d = volumeSlice(uv - travel * 0.76 + side * 0.75, 1.0 - fraction * 0.24);
+    highp float e = volumeSlice(uv - travel * 0.96 - side, 1.0 - fraction * 0.04);
+    highp float hit = max(max(a, b), max(c, max(d, e)));
+    return 0.42 * hit + 0.116 * (a + b + c + d + e);
+}
+
+highp float contactVolume(highp vec2 uv, highp vec2 texel)
+{
+    highp vec2 center = uv + vec2(0.0, 0.047) * texel;
+    highp vec2 a = texel * 0.041;
+    highp vec2 b = vec2(-a.x, a.y);
+    return 0.36 * silhouette(center) + 0.16 * (silhouette(center - a) + silhouette(center + a)
+        + silhouette(center - b) + silhouette(center + b));
+}

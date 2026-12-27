@@ -29,6 +29,8 @@ public sealed class CMUCritCrawlTest : GameTest
 
             Hit(human, crit.Value + 5);
             Assert.That(Server.System<MobStateSystem>().IsCritical(human), Is.True);
+            Assert.That(SComp<ActiveCrawlWhileCritComponent>(human).Started, Is.False,
+                "entering crit should start the crawl delay");
         });
 
         // Past the crawl's activation delay.

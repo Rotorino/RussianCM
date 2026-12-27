@@ -5,8 +5,13 @@ FIELDS = ('anchored', 'alternateAnchorModel', 'preserveSlabCladding')
 # CMU14: Redux uses the ordinary straight, elbow, trunk and routing castings too.
 SOURCES = {'DisposalJunction': 'j1', 'DisposalJunctionFlipped': 'j2', 'DisposalXJunction': 'x',
            'DisposalPipe': 's', 'DisposalBend': 'c', 'DisposalTrunk': 't',
-           'DisposalRouter': 'j1s', 'DisposalRouterFlipped': 'j2s', 'DisposalYJunction': 'y'}
+           'DisposalRouter': 'j1s', 'DisposalRouterFlipped': 'j2s', 'DisposalYJunction': 'y', 'DisposalTagger': 'tagger',
+           'DisposalPipeBroken': 'b'}
 RSI = 'Structures/Piping/disposal.rsi'
+
+
+def source_state(kind, anchored):
+    return ('pipe-' if anchored or kind == 'b' else 'conpipe-') + kind
 
 
 def opted_in(model):
@@ -20,7 +25,7 @@ def validate(model):
     anchored = model.get('anchored')
     if prototype not in SOURCES or type(anchored) is not bool:
         raise ValueError('Anchor poses require an explicit audited disposal source and boolean anchored state')
-    state = ('pipe-' if anchored else 'conpipe-') + SOURCES[prototype]
+    state = source_state(SOURCES[prototype], anchored)
     poses = model.get('spriteStates', {})
     if (not isinstance(model.get('alternateAnchorModel'), str) or not model['alternateAnchorModel'] or
             model['alternateAnchorModel'] == model['id'] or model.get('referenceRsi') != RSI or
@@ -70,7 +75,7 @@ def select_saved(model, library, default_components, saved_components):
         return None, 'Disposal anchor model pair is unsupported'
 
 
-def saved_pose(model, default_components, saved_components, normalize_tint):
+def saved_pose(model, default_components, saved_components, normalize_tint, *, exposed=False):
     """Prove exactly the original AnchorVisuals owner before evaluating ordinary sprite guards."""
     try:
         validate(model)
@@ -81,18 +86,22 @@ def saved_pose(model, default_components, saved_components, normalize_tint):
             return None, 'Model anchor pose differs from the effective source transform'
         visualizer = {**default_components.get('GenericVisualizer', {}), **saved_components.get('GenericVisualizer', {})}
         visuals = visualizer.get('visuals')
-        if not isinstance(visuals, dict) or set(visuals) != {'enum.AnchorVisuals.Anchored'}:
-            return None, 'Disposal source requires exactly its AnchorVisuals owner'
-        layer_map = visuals['enum.AnchorVisuals.Anchored']
-        if not isinstance(layer_map, dict) or set(layer_map) != {'pipe'}:
-            return None, 'Disposal anchor owner targets an unsupported layer'
-        choices = {str(k).lower(): v for k, v in layer_map['pipe'].items()}
-        if choices != {'false': {'state': 'conpipe-'+kind}, 'true': {'state': 'pipe-'+kind}}:
-            return None, 'Disposal anchor owner has unsupported state changes'
+        if kind == 'b':
+            if visuals:
+                return None, 'Broken disposal casting has an unexpected visualizer'
+        else:
+            if not isinstance(visuals, dict) or set(visuals) != {'enum.AnchorVisuals.Anchored'}:
+                return None, 'Disposal source requires exactly its AnchorVisuals owner'
+            layer_map = visuals['enum.AnchorVisuals.Anchored']
+            if not isinstance(layer_map, dict) or set(layer_map) != {'pipe'}:
+                return None, 'Disposal anchor owner targets an unsupported layer'
+            choices = {str(k).lower(): v for k, v in layer_map['pipe'].items()}
+            if choices != {'false': {'state': source_state(kind,False)}, 'true': {'state': source_state(kind,True)}}:
+                return None, 'Disposal anchor owner has unsupported state changes'
         sprite = {**default_components.get('Sprite', {}), **saved_components.get('Sprite', {})}
         layers = sprite.get('layers')
         if (not isinstance(layers, list) or len(layers) != 1 or not isinstance(layers[0], dict) or
-                layers[0].get('map') != ['pipe'] or layers[0].get('state') not in ('pipe-'+kind, 'conpipe-'+kind)):
+                layers[0].get('map') != ['pipe'] or layers[0].get('state') not in (source_state(kind,True), source_state(kind,False))):
             return None, 'Disposal source requires its sole mapped pipe layer'
         if saved_components.get('Appearance', {}).get('data'):
             return None, 'Saved disposal appearance data requires the live owner'
@@ -101,6 +110,10 @@ def saved_pose(model, default_components, saved_components, normalize_tint):
         local_defaults = deepcopy(default_components)
         local_saved = deepcopy(saved_components)
         sprite = deepcopy(sprite)
+        if exposed:
+            # SubFloorHideSystem restores the entity and every mapped layer after tile exposure.
+            sprite['visible'] = True
+            sprite['layers'][0]['visible'] = True
         sprite['layers'][0]['state'] = model['referenceState']
         local_defaults['Sprite'] = sprite
         local_saved.pop('Sprite', None)
@@ -110,8 +123,8 @@ def saved_pose(model, default_components, saved_components, normalize_tint):
         return None, 'Disposal source appearance cannot be proven'
 
 
-def resolve_scene_pose(instance, model, default_components, saved_components, normalize_tint):
-    state, reason = saved_pose(model, default_components, saved_components, normalize_tint)
+def resolve_scene_pose(instance, model, default_components, saved_components, normalize_tint, *, exposed=False):
+    state, reason = saved_pose(model, default_components, saved_components, normalize_tint, exposed=exposed)
     if state is None:
         instance.update(baseModelId=model['id'], modelId=None, modelStatus=None, matchKind='unmapped', unsupportedState=reason)
         return False

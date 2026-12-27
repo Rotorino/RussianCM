@@ -1,0 +1,99 @@
+light_mode unshaded;
+blend_mode add;
+
+#include "/Textures/Shaders/CMU14/Cinematic/source.swsl"
+
+uniform highp float atmosphere_density;
+uniform highp vec4 mote_flow;
+uniform sampler2D density_texture;
+uniform highp vec2 medium_strength;
+uniform highp float atmosphere_strength;
+uniform highp float beam_width;
+uniform highp float beam_falloff;
+uniform bool beam_cone;
+
+// One candidate per metre of drifting air. Keeping the centre inside the cell
+// leaves room for a soft pixel footprint without sampling neighbours.
+highp float motes(highp vec2 world)
+{
+    highp vec2 drift = mote_flow.xy + vec2(0.10, -0.025) * (TIME * mote_flow.z);
+    highp vec2 p = world - drift;
+    highp vec3 seed = fract(floor(p).xyx * vec3(0.1031, 0.1030, 0.0973));
+    seed += dot(seed, seed.yzx + 33.33);
+    seed = fract((seed.xxy + seed.yzz) * seed.zyx);
+    highp vec2 centre = 0.18 + 0.64 * seed.xy;
+    centre.y += 0.07 * sin(seed.x * 6.28 + drift.x * 3.0);
+    highp vec2 delta = fract(p) - centre;
+    highp float footprint = clamp(1.12 * length(world_x) / target_size.x, 0.022, 0.075);
+    return smoothstep(0.35, 0.86, seed.z)
+        * (1.0 - smoothstep(0.0, footprint * footprint, dot(delta, delta)));
+}
+
+// R is accumulated sprite opacity, G is the exposed part of the ground.
+// A second cloud increases optical depth even when the first already looks opaque.
+highp float mediumAt(highp vec2 uv)
+{
+    if (uv.x < 0.0 || uv.y < 0.0 || uv.x > 1.0 || uv.y > 1.0)
+        return 0.0;
+    highp vec2 medium = texture2D(density_texture, uv).rg;
+    return dot(vec2(min(medium.r, 3.0), medium.g), medium_strength);
+}
+
+void fragment()
+{
+    highp vec2 uv = frameUv(FRAGCOORD.xy);
+    highp vec2 world = frameWorld(uv);
+    highp vec2 offset = world - emission_position;
+    highp float lamp_distance_sq = dot(offset, offset);
+    // In clear air reject the rest of the light radius before sampling masks or FOV.
+    bool has_medium = medium_strength.x + medium_strength.y > 0.0;
+    highp float local_medium = has_medium ? mediumAt(uv) : 0.0;
+    if (atmosphere_density <= 0.0 && local_medium <= 0.0
+        && (mote_flow.w <= 0.0 || lamp_distance_sq >= 3.24))
+        discard;
+    if (visibleAt(source_position) < 0.5 || visibleAt(world) < 0.5)
+        discard;
+    highp float distance = length(world - source_position);
+    highp float radial = max(1.0 - distance / source_radius, 0.0);
+    highp float beam = sourceMask(world, beam_width);
+    if (beam_cone && !has_light_mask && dot(headlight_axis, headlight_axis) < 0.5)
+    {
+        highp vec2 delta = world - source_position;
+        highp vec2 forward = vec2(-sin(source_rotation), cos(source_rotation));
+        highp float along = dot(delta, forward);
+        highp float across = abs(delta.x * forward.y - delta.y * forward.x);
+        beam *= (1.0 - smoothstep(0.35, 0.65, across / max(along, 0.01)))
+            * smoothstep(0.0, 0.35, along);
+    }
+    if (dot(muzzle_axis.xy, muzzle_axis.xy) > 0.5)
+        beam *= flashFootprint(world);
+    if (beam <= 0.001 || radial <= 0.0)
+        discard;
+    highp float density = atmosphere_density + local_medium;
+    highp float scattering = 0.0;
+    if (density > 0.0)
+    {
+        highp float depth = pow(radial, beam_falloff) * smoothstep(0.02, 0.45, distance);
+        // Only illuminated matter scatters. Denser smoke between it and the lamp
+        // attenuates the beam, even when the front cloud is a separate sprite.
+        highp float optical_depth = 0.0;
+        if (local_medium > 0.0)
+        {
+            highp vec2 step_uv = (worldUv(source_position) - uv) / 3.0;
+            optical_depth = (mediumAt(uv + 0.5 * step_uv) + mediumAt(uv + 1.5 * step_uv)
+                + mediumAt(uv + 2.5 * step_uv)) * distance / 3.0;
+        }
+        scattering = (1.0 - exp(-min(density, 1.0) * atmosphere_strength * 5.5))
+            * exp(-0.55 * optical_depth) * depth;
+    }
+    // The small halo follows the luminous sprite, not the base of a tall lamp.
+    // Outside the lens only sparse dust contributes, fading out within 1.8 tiles.
+    if (mote_flow.w > 0.0 && lamp_distance_sq < 3.24 && visibleAt(emission_position) > 0.5)
+    {
+        highp float lens = 1.0 - smoothstep(0.0, 0.28, lamp_distance_sq);
+        highp float reach = 1.0 - smoothstep(0.18, 3.24, lamp_distance_sq);
+        scattering += (0.07 * lens * lens + 0.52 * reach * motes(world))
+            * mote_flow.w * atmosphere_strength * radial;
+    }
+    COLOR = vec4(source_color * scattering * beam * source_energy, 1.0);
+}

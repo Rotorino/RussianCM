@@ -137,6 +137,9 @@ public sealed partial class CorporateConsoleSystem : EntitySystem
 
     private void OnCallThirdParty(EntityUid uid, CorporateConsoleComponent comp, CorporateConsoleCallThirdPartyBuiMsg msg)
     {
+        if (_thirdParty.ReinforcementsBlocked(msg.Actor))
+            return;
+
         // RuMC edit start
         if (!TryGetThirdPartyCall(comp, msg.ThirdPartyId, out _, out _, out _))
             return;
@@ -150,7 +153,8 @@ public sealed partial class CorporateConsoleSystem : EntitySystem
 
     private void CallThirdParty(EntityUid uid, EntityUid actor, string thirdPartyId, RuMCReinforcementCall call)
     {
-        if (!TryComp(uid, out CorporateConsoleComponent? comp) ||
+        if (_thirdParty.ReinforcementsBlocked(actor) ||
+            !TryComp(uid, out CorporateConsoleComponent? comp) ||
             !TryGetThirdPartyCall(comp, thirdPartyId, out var cost, out var partyProto, out var spawnProto))
             return;
         // RuMC edit end

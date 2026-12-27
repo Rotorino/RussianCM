@@ -58,6 +58,7 @@ public sealed partial class CrewManifestSystem : EntitySystem
 
         _openEuis.Clear();
         _cachedEntries.Clear();
+        _queuedManifests.Clear(); // CMU14: a failed start can leave work queued for the previous station.
     }
 
     private void OnRequestCrewManifest(RequestCrewManifestMessage message, EntitySessionEventArgs args)
@@ -113,8 +114,13 @@ public sealed partial class CrewManifestSystem : EntitySystem
     /// <returns>The name and crew manifest entries (unordered) of the station.</returns>
     public (string name, CrewManifestEntries? entries) GetCrewManifest(EntityUid station)
     {
-        var valid = _cachedEntries.TryGetValue(station, out var manifest);
-        return (valid ? MetaData(station).EntityName : string.Empty, valid ? manifest : null);
+        // CMU14: stations can disappear while a manifest window is open.
+        // var valid = _cachedEntries.TryGetValue(station, out var manifest);
+        // return (valid ? MetaData(station).EntityName : string.Empty, valid ? manifest : null);
+        if (!_cachedEntries.TryGetValue(station, out var manifest) || !TryComp<MetaDataComponent>(station, out var meta))
+            return (string.Empty, null);
+
+        return (meta.EntityName, manifest);
     }
 
     private void UpdateEuis(EntityUid station)
@@ -275,6 +281,15 @@ public sealed partial class CrewManifestSystem : EntitySystem
 
         foreach (var queuedStation in _queuedManifests)
         {
+            // CMU14: records can be removed or the station deleted between the event and this tick.
+            // Skip just that station so a stale entry cannot block every later rebuild.
+            if (TerminatingOrDeleted(queuedStation) || !HasComp<StationDataComponent>(queuedStation) ||
+                !HasComp<StationRecordsComponent>(queuedStation))
+            {
+                _cachedEntries.Remove(queuedStation);
+                continue;
+            }
+
             RMCBuildCrewManifest(queuedStation);
             UpdateEuis(queuedStation);
         }

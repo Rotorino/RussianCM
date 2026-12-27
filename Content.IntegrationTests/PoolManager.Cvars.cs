@@ -50,5 +50,6 @@ public static partial class PoolManager
         (CCCVars.TTSEnabled.Name, "false"), // CMU14: fixtures opt into the offline TTS provider explicitly.
         // CMU14: perf heartbeats flood pooled test logs (~1k lines a shard) and no test reads them
         (CCVars.CMUServerPerformanceHeartbeatInterval.Name, "0"),
+        (CCCVars.ForceInterestRequiredCap.Name, "0"), // RuMC edit: tests check the real threshold
     };
 }

@@ -25,6 +25,7 @@ public sealed partial class VehicleViewportSystem : EntitySystem
         SubscribeLocalEvent<VehicleViewportComponent, InteractUsingEvent>(OnInteractUsing);
         SubscribeLocalEvent<VehicleEnterComponent, GetVerbsEvent<AlternativeVerb>>(OnVehicleEnterVerbs);
         SubscribeLocalEvent<VehicleViewportUserComponent, MoveInputEvent>(OnUserMove);
+        InitializeHatches(); // CMU14
     }
 
     private void OnActivate(Entity<VehicleViewportComponent> ent, ref ActivateInWorldEvent args)

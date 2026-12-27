@@ -1,0 +1,722 @@
+- type: cmu3DModel
+  referencePrototype: WaterTankHighCapacity
+  referenceRsi: Structures/Storage/tanks.rsi
+  sourceDirections: 1
+  placement: floor
+  sourceSpriteOffset: 0,0
+  status: draft
+  id: CMU3DShipWaterCart
+  sourcePrototypes:
+  - WaterTankHighCapacity
+  referenceState: highwatertank-2
+  label: High-capacity water cart
+  parts: &id001
+  - label: Water cylinder
+    min: -0.229167, -0.23, 1.153846
+    max: -0.041667, 0.23, 1.192308
+    color: '#FFFFFF'
+    surface: CMU3DShipWaterArt818d95ae47a4a923d532
+    surfaceAxis: XZ
+  - label: Water cylinder
+    min: -0.25, -0.23, 1.115385
+    max: -0.020833, 0.23, 1.153846
+    color: '#FFFFFF'
+    surface: CMU3DShipWaterArtefec84f821390bc17f04
+    surfaceAxis: XZ
+  - label: Water cylinder
+    min: -0.270833, -0.23, 0.307692
+    max: 0, 0.23, 1.115385
+    color: '#FFFFFF'
+    surface: CMU3DShipWaterArt0dacaa57ee481b3f9e2c
+    surfaceAxis: XZ
+  - label: Left grip
+    min: -0.291667, -0.12, 0.692308
+    max: -0.270833, 0.12, 0.730769
+    color: '#FFFFFF'
+    surface: CMU3DShipWaterArtab8bca308b8fe90a3ed1
+    surfaceAxis: XZ
+  - label: Left grip
+    min: -0.3125, -0.12, 0.653846
+    max: -0.270833, 0.12, 0.692308
+    color: '#FFFFFF'
+    surface: CMU3DShipWaterArt0dab8b0f78b8b31634d6
+    surfaceAxis: XZ
+  - label: Left grip
+    min: -0.333333, -0.12, 0.538462
+    max: -0.270833, 0.12, 0.653846
+    color: '#FFFFFF'
+    surface: CMU3DShipWaterArta13f1d9c968ccd1968a4
+    surfaceAxis: XZ
+  - label: Left grip
+    min: -0.3125, -0.12, 0.307692
+    max: -0.270833, 0.12, 0.538462
+    color: '#FFFFFF'
+    surface: CMU3DShipWaterArtfa46c10cc39b402c4119
+    surfaceAxis: XZ
+  - label: Upper pipes
+    min: 0.041667, -0.169, 1.038462
+    max: 0.125, 0.169, 1.076923
+    color: '#FFFFFF'
+    surface: CMU3DShipWaterArt68c21e7ab1edd2fc29fb
+    surfaceAxis: XZ
+  - label: Upper pipes
+    min: 0.145833, -0.169, 1.038462
+    max: 0.229167, 0.169, 1.076923
+    color: '#FFFFFF'
+    surface: CMU3DShipWaterArtfbc9d9f398c6b7e63497
+    surfaceAxis: XZ
+  - label: Upper pipes
+    min: 0.020833, -0.169, 0.923077
+    max: 0.25, 0.169, 1.038462
+    color: '#FFFFFF'
+    surface: CMU3DShipWaterArt55f24dd09d2cd5c714be
+    surfaceAxis: XZ
+  - label: Upper pipes
+    min: 0, -0.169, 0.807692
+    max: 0.25, 0.169, 0.923077
+    color: '#FFFFFF'
+    surface: CMU3DShipWaterArtefb305607f12adb3ab2b
+    surfaceAxis: XZ
+  - label: Right housing
+    min: 0.020833, -0.198, 0.730769
+    max: 0.25, 0.198, 0.807692
+    color: '#FFFFFF'
+    surface: CMU3DShipWaterArt7d305d9852c8eaba6166
+    surfaceAxis: XZ
+  - label: Right housing
+    min: 0, -0.198, 0.307692
+    max: 0.25, 0.198, 0.730769
+    color: '#FFFFFF'
+    surface: CMU3DShipWaterArtf99321f8b4c290f5009e
+    surfaceAxis: XZ
+  - label: Right grip
+    min: 0.25, -0.12, 0.692308
+    max: 0.270833, 0.12, 0.730769
+    color: '#FFFFFF'
+    surface: CMU3DShipWaterArtab8bca308b8fe90a3ed1
+    surfaceAxis: XZ
+  - label: Right grip
+    min: 0.25, -0.12, 0.653846
+    max: 0.291667, 0.12, 0.692308
+    color: '#FFFFFF'
+    surface: CMU3DShipWaterArt32827611dc76e68fa23d
+    surfaceAxis: XZ
+  - label: Right grip
+    min: 0.25, -0.12, 0.538462
+    max: 0.3125, 0.12, 0.653846
+    color: '#FFFFFF'
+    surface: CMU3DShipWaterArt9e446d2de33719fdb41f
+    surfaceAxis: XZ
+  - label: Right grip
+    min: 0.25, -0.12, 0.307692
+    max: 0.291667, 0.12, 0.538462
+    color: '#FFFFFF'
+    surface: CMU3DShipWaterArtc05b793d4daa045eed95
+    surfaceAxis: XZ
+  - label: Carrier
+    min: -0.3125, -0.216, 0.230769
+    max: 0.291667, 0.216, 0.307692
+    color: '#FFFFFF'
+    surface: CMU3DShipWaterArt9e1cd40bf6ca513fc5e7
+    surfaceAxis: XZ
+  - label: Carrier
+    min: -0.333333, -0.216, 0.115385
+    max: 0.3125, 0.216, 0.230769
+    color: '#FFFFFF'
+    surface: CMU3DShipWaterArt6692b7ae14ff0d92c2a6
+    surfaceAxis: XZ
+  - label: Wheels
+    min: -0.3125, -0.179, 0.038462
+    max: -0.229167, 0.179, 0.115385
+    color: '#FFFFFF'
+    surface: CMU3DShipWaterArt300addcbb5057e0564b5
+    surfaceAxis: XZ
+  - label: Wheels
+    min: 0.208333, -0.179, 0.038462
+    max: 0.291667, 0.179, 0.115385
+    color: '#FFFFFF'
+    surface: CMU3DShipWaterArt300addcbb5057e0564b5
+    surfaceAxis: XZ
+  - label: Wheels
+    min: -0.291667, -0.179, 0
+    max: -0.25, 0.179, 0.038462
+    color: '#FFFFFF'
+    surface: CMU3DShipWaterArtc7287f8ab69d01632916
+    surfaceAxis: XZ
+  - label: Wheels
+    min: 0.229167, -0.179, 0
+    max: 0.270833, 0.179, 0.038462
+    color: '#FFFFFF'
+    surface: CMU3DShipWaterArtc7287f8ab69d01632916
+    surfaceAxis: XZ
+  - label: fill
+    min: -0.229167, -0.233, 1.153846
+    max: -0.041667, -0.23, 1.192308
+    color: '#0064C8'
+    surface: CMU3DShipWaterArt174623b92b14afc20fb8
+    surfaceAxis: XZ
+  - label: fill
+    min: -0.25, -0.233, 1.115385
+    max: -0.020833, -0.23, 1.153846
+    color: '#0064C8'
+    surface: CMU3DShipWaterArt936f75959a949395bd11
+    surfaceAxis: XZ
+  - label: fill
+    min: -0.270833, -0.233, 0.961538
+    max: 0, -0.23, 1.115385
+    color: '#0064C8'
+    surface: CMU3DShipWaterArta865fe4a5d58c87b3f11
+    surfaceAxis: XZ
+  - label: fill
+    min: -0.270833, -0.233, 0.923077
+    max: -0.1875, -0.23, 0.961538
+    color: '#0064C8'
+    surface: CMU3DShipWaterArt0fe11e81e024cc531a1a
+    surfaceAxis: XZ
+  - label: fill
+    min: -0.083333, -0.233, 0.923077
+    max: 0, -0.23, 0.961538
+    color: '#0064C8'
+    surface: CMU3DShipWaterArtc8b201feb33fdae67039
+    surfaceAxis: XZ
+  - label: fill
+    min: -0.25, -0.233, 0.846154
+    max: -0.1875, -0.23, 0.923077
+    color: '#0064C8'
+    surface: CMU3DShipWaterArtc661270938fef92a905c
+    surfaceAxis: XZ
+  - label: fill
+    min: -0.083333, -0.233, 0.846154
+    max: -0.020833, -0.23, 0.923077
+    color: '#0064C8'
+    surface: CMU3DShipWaterArt386d9e080f5affb6c49c
+    surfaceAxis: XZ
+  - label: fill
+    min: -0.25, -0.233, 0.807692
+    max: -0.166667, -0.23, 0.846154
+    color: '#0064C8'
+    surface: CMU3DShipWaterArt92dcb02988a488b6d348
+    surfaceAxis: XZ
+  - label: fill
+    min: -0.145833, -0.233, 0.807692
+    max: -0.125, -0.23, 0.846154
+    color: '#0064C8'
+    surface: CMU3DShipWaterArta49c1117c0079d0faf06
+    surfaceAxis: XZ
+  - label: fill
+    min: -0.104167, -0.233, 0.807692
+    max: -0.020833, -0.23, 0.846154
+    color: '#0064C8'
+    surface: CMU3DShipWaterArt92dcb02988a488b6d348
+    surfaceAxis: XZ
+  - label: fill
+    min: -0.25, -0.233, 0.346154
+    max: -0.020833, -0.23, 0.807692
+    color: '#0064C8'
+    surface: CMU3DShipWaterArt2152409b6587076f3f03
+    surfaceAxis: XZ
+  - label: fill
+    min: -0.229167, -0.233, 0.307692
+    max: -0.041667, -0.23, 0.346154
+    color: '#0064C8'
+    surface: CMU3DShipWaterArta0fccfc474a963e5425c
+    surfaceAxis: XZ
+  spriteStates:
+    highwatertank-2:
+      delays:
+      - 1
+      frames:
+      - parts: *id001
+  description: Inferred .646 tile width between the raised corner trims, .46 deep cylinder and .003 gauge. Original
+    fill owner supplies tint and mask.
+- type: cmu3DModel
+  referencePrototype: WaterTankHighCapacity
+  referenceRsi: Structures/Storage/tanks.rsi
+  sourceDirections: 1
+  placement: floor
+  sourceSpriteOffset: 0,0
+  status: draft
+  id: CMU3DShipWaterGauge
+  sourcePrototypes: []
+  referenceState: highwatertank-2-1
+  label: Water cart level masks
+  parts: &id002
+  - label: fill
+    min: -0.229167, -0.233, 0.461538
+    max: -0.041667, -0.23, 0.5
+    color: '#FFFFFF'
+    surface: CMU3DShipWaterArt9050d2defd2e14c1141c
+    surfaceAxis: XZ
+  - label: fill
+    min: -0.25, -0.233, 0.346154
+    max: -0.020833, -0.23, 0.461538
+    color: '#FFFFFF'
+    surface: CMU3DShipWaterArtfd4178e7924ffbe698c5
+    surfaceAxis: XZ
+  - label: fill
+    min: -0.229167, -0.233, 0.307692
+    max: -0.041667, -0.23, 0.346154
+    color: '#FFFFFF'
+    surface: CMU3DShipWaterArta0fccfc474a963e5425c
+    surfaceAxis: XZ
+  spriteStates:
+    highwatertank-2-1:
+      delays:
+      - 1
+      frames:
+      - parts: *id002
+    highwatertank-2-2:
+      delays:
+      - 1
+      frames:
+      - parts:
+        - label: fill
+          min: -0.229167, -0.233, 0.576923
+          max: -0.041667, -0.23, 0.615385
+          color: '#FFFFFF'
+          surface: CMU3DShipWaterArt9050d2defd2e14c1141c
+          surfaceAxis: XZ
+        - label: fill
+          min: -0.25, -0.233, 0.346154
+          max: -0.020833, -0.23, 0.576923
+          color: '#FFFFFF'
+          surface: CMU3DShipWaterArtcf4381c2a61eb3113928
+          surfaceAxis: XZ
+        - label: fill
+          min: -0.229167, -0.233, 0.307692
+          max: -0.041667, -0.23, 0.346154
+          color: '#FFFFFF'
+          surface: CMU3DShipWaterArta0fccfc474a963e5425c
+          surfaceAxis: XZ
+    highwatertank-2-3:
+      delays:
+      - 1
+      frames:
+      - parts:
+        - label: fill
+          min: -0.229167, -0.233, 0.692308
+          max: -0.041667, -0.23, 0.730769
+          color: '#FFFFFF'
+          surface: CMU3DShipWaterArt9050d2defd2e14c1141c
+          surfaceAxis: XZ
+        - label: fill
+          min: -0.25, -0.233, 0.346154
+          max: -0.020833, -0.23, 0.692308
+          color: '#FFFFFF'
+          surface: CMU3DShipWaterArte630b2e917df46e2fd9e
+          surfaceAxis: XZ
+        - label: fill
+          min: -0.229167, -0.233, 0.307692
+          max: -0.041667, -0.23, 0.346154
+          color: '#FFFFFF'
+          surface: CMU3DShipWaterArta0fccfc474a963e5425c
+          surfaceAxis: XZ
+    highwatertank-2-4:
+      delays:
+      - 1
+      frames:
+      - parts:
+        - label: fill
+          min: -0.229167, -0.233, 0.807692
+          max: -0.166667, -0.23, 0.846154
+          color: '#FFFFFF'
+          surface: CMU3DShipWaterArtbe3f019035be98302a61
+          surfaceAxis: XZ
+        - label: fill
+          min: -0.145833, -0.233, 0.807692
+          max: -0.125, -0.23, 0.846154
+          color: '#FFFFFF'
+          surface: CMU3DShipWaterArta49c1117c0079d0faf06
+          surfaceAxis: XZ
+        - label: fill
+          min: -0.104167, -0.233, 0.807692
+          max: -0.041667, -0.23, 0.846154
+          color: '#FFFFFF'
+          surface: CMU3DShipWaterArtf54c5ddd51591884f12d
+          surfaceAxis: XZ
+        - label: fill
+          min: -0.25, -0.233, 0.346154
+          max: -0.020833, -0.23, 0.807692
+          color: '#FFFFFF'
+          surface: CMU3DShipWaterArt2152409b6587076f3f03
+          surfaceAxis: XZ
+        - label: fill
+          min: -0.229167, -0.233, 0.307692
+          max: -0.041667, -0.23, 0.346154
+          color: '#FFFFFF'
+          surface: CMU3DShipWaterArta0fccfc474a963e5425c
+          surfaceAxis: XZ
+    highwatertank-2-5:
+      delays:
+      - 1
+      frames:
+      - parts:
+        - label: fill
+          min: -0.229167, -0.233, 0.961538
+          max: -0.041667, -0.23, 1
+          color: '#FFFFFF'
+          surface: CMU3DShipWaterArt239f715fde9def7db2b8
+          surfaceAxis: XZ
+        - label: fill
+          min: -0.270833, -0.233, 0.923077
+          max: -0.1875, -0.23, 0.961538
+          color: '#FFFFFF'
+          surface: CMU3DShipWaterArt0fe11e81e024cc531a1a
+          surfaceAxis: XZ
+        - label: fill
+          min: -0.083333, -0.233, 0.923077
+          max: 0, -0.23, 0.961538
+          color: '#FFFFFF'
+          surface: CMU3DShipWaterArtc8b201feb33fdae67039
+          surfaceAxis: XZ
+        - label: fill
+          min: -0.25, -0.233, 0.846154
+          max: -0.1875, -0.23, 0.923077
+          color: '#FFFFFF'
+          surface: CMU3DShipWaterArtc661270938fef92a905c
+          surfaceAxis: XZ
+        - label: fill
+          min: -0.083333, -0.233, 0.846154
+          max: -0.020833, -0.23, 0.923077
+          color: '#FFFFFF'
+          surface: CMU3DShipWaterArt386d9e080f5affb6c49c
+          surfaceAxis: XZ
+        - label: fill
+          min: -0.25, -0.233, 0.807692
+          max: -0.166667, -0.23, 0.846154
+          color: '#FFFFFF'
+          surface: CMU3DShipWaterArt92dcb02988a488b6d348
+          surfaceAxis: XZ
+        - label: fill
+          min: -0.145833, -0.233, 0.807692
+          max: -0.125, -0.23, 0.846154
+          color: '#FFFFFF'
+          surface: CMU3DShipWaterArta49c1117c0079d0faf06
+          surfaceAxis: XZ
+        - label: fill
+          min: -0.104167, -0.233, 0.807692
+          max: -0.020833, -0.23, 0.846154
+          color: '#FFFFFF'
+          surface: CMU3DShipWaterArt92dcb02988a488b6d348
+          surfaceAxis: XZ
+        - label: fill
+          min: -0.25, -0.233, 0.346154
+          max: -0.020833, -0.23, 0.807692
+          color: '#FFFFFF'
+          surface: CMU3DShipWaterArt2152409b6587076f3f03
+          surfaceAxis: XZ
+        - label: fill
+          min: -0.229167, -0.233, 0.307692
+          max: -0.041667, -0.23, 0.346154
+          color: '#FFFFFF'
+          surface: CMU3DShipWaterArta0fccfc474a963e5425c
+          surfaceAxis: XZ
+    highwatertank-2-6:
+      delays:
+      - 1
+      frames:
+      - parts:
+        - label: fill
+          min: -0.229167, -0.233, 1.038462
+          max: -0.041667, -0.23, 1.076923
+          color: '#FFFFFF'
+          surface: CMU3DShipWaterArt0f20ea6b683e01107458
+          surfaceAxis: XZ
+        - label: fill
+          min: -0.270833, -0.233, 0.961538
+          max: 0, -0.23, 1.038462
+          color: '#FFFFFF'
+          surface: CMU3DShipWaterArt2bc04d2fb009b0175ad4
+          surfaceAxis: XZ
+        - label: fill
+          min: -0.270833, -0.233, 0.923077
+          max: -0.1875, -0.23, 0.961538
+          color: '#FFFFFF'
+          surface: CMU3DShipWaterArt0fe11e81e024cc531a1a
+          surfaceAxis: XZ
+        - label: fill
+          min: -0.083333, -0.233, 0.923077
+          max: 0, -0.23, 0.961538
+          color: '#FFFFFF'
+          surface: CMU3DShipWaterArtc8b201feb33fdae67039
+          surfaceAxis: XZ
+        - label: fill
+          min: -0.25, -0.233, 0.846154
+          max: -0.1875, -0.23, 0.923077
+          color: '#FFFFFF'
+          surface: CMU3DShipWaterArtc661270938fef92a905c
+          surfaceAxis: XZ
+        - label: fill
+          min: -0.083333, -0.233, 0.846154
+          max: -0.020833, -0.23, 0.923077
+          color: '#FFFFFF'
+          surface: CMU3DShipWaterArt386d9e080f5affb6c49c
+          surfaceAxis: XZ
+        - label: fill
+          min: -0.25, -0.233, 0.807692
+          max: -0.166667, -0.23, 0.846154
+          color: '#FFFFFF'
+          surface: CMU3DShipWaterArt92dcb02988a488b6d348
+          surfaceAxis: XZ
+        - label: fill
+          min: -0.145833, -0.233, 0.807692
+          max: -0.125, -0.23, 0.846154
+          color: '#FFFFFF'
+          surface: CMU3DShipWaterArta49c1117c0079d0faf06
+          surfaceAxis: XZ
+        - label: fill
+          min: -0.104167, -0.233, 0.807692
+          max: -0.020833, -0.23, 0.846154
+          color: '#FFFFFF'
+          surface: CMU3DShipWaterArt92dcb02988a488b6d348
+          surfaceAxis: XZ
+        - label: fill
+          min: -0.25, -0.233, 0.346154
+          max: -0.020833, -0.23, 0.807692
+          color: '#FFFFFF'
+          surface: CMU3DShipWaterArt2152409b6587076f3f03
+          surfaceAxis: XZ
+        - label: fill
+          min: -0.229167, -0.233, 0.307692
+          max: -0.041667, -0.23, 0.346154
+          color: '#FFFFFF'
+          surface: CMU3DShipWaterArta0fccfc474a963e5425c
+          surfaceAxis: XZ
+    highwatertank-2-7:
+      delays:
+      - 1
+      frames:
+      - parts:
+        - label: fill
+          min: -0.229167, -0.233, 1.153846
+          max: -0.041667, -0.23, 1.192308
+          color: '#FFFFFF'
+          surface: CMU3DShipWaterArt174623b92b14afc20fb8
+          surfaceAxis: XZ
+        - label: fill
+          min: -0.25, -0.233, 1.115385
+          max: -0.020833, -0.23, 1.153846
+          color: '#FFFFFF'
+          surface: CMU3DShipWaterArt936f75959a949395bd11
+          surfaceAxis: XZ
+        - label: fill
+          min: -0.270833, -0.233, 0.961538
+          max: 0, -0.23, 1.115385
+          color: '#FFFFFF'
+          surface: CMU3DShipWaterArta865fe4a5d58c87b3f11
+          surfaceAxis: XZ
+        - label: fill
+          min: -0.270833, -0.233, 0.923077
+          max: -0.1875, -0.23, 0.961538
+          color: '#FFFFFF'
+          surface: CMU3DShipWaterArt0fe11e81e024cc531a1a
+          surfaceAxis: XZ
+        - label: fill
+          min: -0.083333, -0.233, 0.923077
+          max: 0, -0.23, 0.961538
+          color: '#FFFFFF'
+          surface: CMU3DShipWaterArtc8b201feb33fdae67039
+          surfaceAxis: XZ
+        - label: fill
+          min: -0.25, -0.233, 0.846154
+          max: -0.1875, -0.23, 0.923077
+          color: '#FFFFFF'
+          surface: CMU3DShipWaterArtc661270938fef92a905c
+          surfaceAxis: XZ
+        - label: fill
+          min: -0.083333, -0.233, 0.846154
+          max: -0.020833, -0.23, 0.923077
+          color: '#FFFFFF'
+          surface: CMU3DShipWaterArt386d9e080f5affb6c49c
+          surfaceAxis: XZ
+        - label: fill
+          min: -0.25, -0.233, 0.807692
+          max: -0.166667, -0.23, 0.846154
+          color: '#FFFFFF'
+          surface: CMU3DShipWaterArt92dcb02988a488b6d348
+          surfaceAxis: XZ
+        - label: fill
+          min: -0.145833, -0.233, 0.807692
+          max: -0.125, -0.23, 0.846154
+          color: '#FFFFFF'
+          surface: CMU3DShipWaterArta49c1117c0079d0faf06
+          surfaceAxis: XZ
+        - label: fill
+          min: -0.104167, -0.233, 0.807692
+          max: -0.020833, -0.23, 0.846154
+          color: '#FFFFFF'
+          surface: CMU3DShipWaterArt92dcb02988a488b6d348
+          surfaceAxis: XZ
+        - label: fill
+          min: -0.25, -0.233, 0.346154
+          max: -0.020833, -0.23, 0.807692
+          color: '#FFFFFF'
+          surface: CMU3DShipWaterArt2152409b6587076f3f03
+          surfaceAxis: XZ
+        - label: fill
+          min: -0.229167, -0.233, 0.307692
+          max: -0.041667, -0.23, 0.346154
+          color: '#FFFFFF'
+          surface: CMU3DShipWaterArta0fccfc474a963e5425c
+          surfaceAxis: XZ
+  description: Stock level masks for the native cart. No independent placement.
+- type: cmu3DSurface
+  id: CMU3DShipWaterArt818d95ae47a4a923d532
+  atlasIndex: 47680
+  texture: /Textures/CMU14/ThreeD/ShipWaterCart/CMU3DShipWaterArt818d95ae47a4a923d532.png
+- type: cmu3DSurface
+  id: CMU3DShipWaterArtefec84f821390bc17f04
+  atlasIndex: 47681
+  texture: /Textures/CMU14/ThreeD/ShipWaterCart/CMU3DShipWaterArtefec84f821390bc17f04.png
+- type: cmu3DSurface
+  id: CMU3DShipWaterArt0dacaa57ee481b3f9e2c
+  atlasIndex: 47682
+  texture: /Textures/CMU14/ThreeD/ShipWaterCart/CMU3DShipWaterArt0dacaa57ee481b3f9e2c.png
+- type: cmu3DSurface
+  id: CMU3DShipWaterArtab8bca308b8fe90a3ed1
+  atlasIndex: 47683
+  texture: /Textures/CMU14/ThreeD/ShipWaterCart/CMU3DShipWaterArtab8bca308b8fe90a3ed1.png
+- type: cmu3DSurface
+  id: CMU3DShipWaterArt0dab8b0f78b8b31634d6
+  atlasIndex: 47684
+  texture: /Textures/CMU14/ThreeD/ShipWaterCart/CMU3DShipWaterArt0dab8b0f78b8b31634d6.png
+- type: cmu3DSurface
+  id: CMU3DShipWaterArta13f1d9c968ccd1968a4
+  atlasIndex: 47685
+  texture: /Textures/CMU14/ThreeD/ShipWaterCart/CMU3DShipWaterArta13f1d9c968ccd1968a4.png
+- type: cmu3DSurface
+  id: CMU3DShipWaterArtfa46c10cc39b402c4119
+  atlasIndex: 47686
+  texture: /Textures/CMU14/ThreeD/ShipWaterCart/CMU3DShipWaterArtfa46c10cc39b402c4119.png
+- type: cmu3DSurface
+  id: CMU3DShipWaterArt68c21e7ab1edd2fc29fb
+  atlasIndex: 47687
+  texture: /Textures/CMU14/ThreeD/ShipWaterCart/CMU3DShipWaterArt68c21e7ab1edd2fc29fb.png
+- type: cmu3DSurface
+  id: CMU3DShipWaterArtfbc9d9f398c6b7e63497
+  atlasIndex: 47688
+  texture: /Textures/CMU14/ThreeD/ShipWaterCart/CMU3DShipWaterArtfbc9d9f398c6b7e63497.png
+- type: cmu3DSurface
+  id: CMU3DShipWaterArt55f24dd09d2cd5c714be
+  atlasIndex: 47689
+  texture: /Textures/CMU14/ThreeD/ShipWaterCart/CMU3DShipWaterArt55f24dd09d2cd5c714be.png
+- type: cmu3DSurface
+  id: CMU3DShipWaterArtefb305607f12adb3ab2b
+  atlasIndex: 47690
+  texture: /Textures/CMU14/ThreeD/ShipWaterCart/CMU3DShipWaterArtefb305607f12adb3ab2b.png
+- type: cmu3DSurface
+  id: CMU3DShipWaterArt7d305d9852c8eaba6166
+  atlasIndex: 47691
+  texture: /Textures/CMU14/ThreeD/ShipWaterCart/CMU3DShipWaterArt7d305d9852c8eaba6166.png
+- type: cmu3DSurface
+  id: CMU3DShipWaterArtf99321f8b4c290f5009e
+  atlasIndex: 47692
+  texture: /Textures/CMU14/ThreeD/ShipWaterCart/CMU3DShipWaterArtf99321f8b4c290f5009e.png
+- type: cmu3DSurface
+  id: CMU3DShipWaterArt32827611dc76e68fa23d
+  atlasIndex: 47693
+  texture: /Textures/CMU14/ThreeD/ShipWaterCart/CMU3DShipWaterArt32827611dc76e68fa23d.png
+- type: cmu3DSurface
+  id: CMU3DShipWaterArt9e446d2de33719fdb41f
+  atlasIndex: 47694
+  texture: /Textures/CMU14/ThreeD/ShipWaterCart/CMU3DShipWaterArt9e446d2de33719fdb41f.png
+- type: cmu3DSurface
+  id: CMU3DShipWaterArtc05b793d4daa045eed95
+  atlasIndex: 47695
+  texture: /Textures/CMU14/ThreeD/ShipWaterCart/CMU3DShipWaterArtc05b793d4daa045eed95.png
+- type: cmu3DSurface
+  id: CMU3DShipWaterArt9e1cd40bf6ca513fc5e7
+  atlasIndex: 47696
+  texture: /Textures/CMU14/ThreeD/ShipWaterCart/CMU3DShipWaterArt9e1cd40bf6ca513fc5e7.png
+- type: cmu3DSurface
+  id: CMU3DShipWaterArt6692b7ae14ff0d92c2a6
+  atlasIndex: 47697
+  texture: /Textures/CMU14/ThreeD/ShipWaterCart/CMU3DShipWaterArt6692b7ae14ff0d92c2a6.png
+- type: cmu3DSurface
+  id: CMU3DShipWaterArt300addcbb5057e0564b5
+  atlasIndex: 47698
+  texture: /Textures/CMU14/ThreeD/ShipWaterCart/CMU3DShipWaterArt300addcbb5057e0564b5.png
+- type: cmu3DSurface
+  id: CMU3DShipWaterArtc7287f8ab69d01632916
+  atlasIndex: 47699
+  texture: /Textures/CMU14/ThreeD/ShipWaterCart/CMU3DShipWaterArtc7287f8ab69d01632916.png
+- type: cmu3DSurface
+  id: CMU3DShipWaterArt9050d2defd2e14c1141c
+  atlasIndex: 47700
+  texture: /Textures/CMU14/ThreeD/ShipWaterCart/CMU3DShipWaterArt9050d2defd2e14c1141c.png
+- type: cmu3DSurface
+  id: CMU3DShipWaterArtfd4178e7924ffbe698c5
+  atlasIndex: 47701
+  texture: /Textures/CMU14/ThreeD/ShipWaterCart/CMU3DShipWaterArtfd4178e7924ffbe698c5.png
+- type: cmu3DSurface
+  id: CMU3DShipWaterArta0fccfc474a963e5425c
+  atlasIndex: 47702
+  texture: /Textures/CMU14/ThreeD/ShipWaterCart/CMU3DShipWaterArta0fccfc474a963e5425c.png
+- type: cmu3DSurface
+  id: CMU3DShipWaterArtcf4381c2a61eb3113928
+  atlasIndex: 47703
+  texture: /Textures/CMU14/ThreeD/ShipWaterCart/CMU3DShipWaterArtcf4381c2a61eb3113928.png
+- type: cmu3DSurface
+  id: CMU3DShipWaterArte630b2e917df46e2fd9e
+  atlasIndex: 47704
+  texture: /Textures/CMU14/ThreeD/ShipWaterCart/CMU3DShipWaterArte630b2e917df46e2fd9e.png
+- type: cmu3DSurface
+  id: CMU3DShipWaterArtbe3f019035be98302a61
+  atlasIndex: 47705
+  texture: /Textures/CMU14/ThreeD/ShipWaterCart/CMU3DShipWaterArtbe3f019035be98302a61.png
+- type: cmu3DSurface
+  id: CMU3DShipWaterArta49c1117c0079d0faf06
+  atlasIndex: 47706
+  texture: /Textures/CMU14/ThreeD/ShipWaterCart/CMU3DShipWaterArta49c1117c0079d0faf06.png
+- type: cmu3DSurface
+  id: CMU3DShipWaterArtf54c5ddd51591884f12d
+  atlasIndex: 47707
+  texture: /Textures/CMU14/ThreeD/ShipWaterCart/CMU3DShipWaterArtf54c5ddd51591884f12d.png
+- type: cmu3DSurface
+  id: CMU3DShipWaterArt2152409b6587076f3f03
+  atlasIndex: 47708
+  texture: /Textures/CMU14/ThreeD/ShipWaterCart/CMU3DShipWaterArt2152409b6587076f3f03.png
+- type: cmu3DSurface
+  id: CMU3DShipWaterArt239f715fde9def7db2b8
+  atlasIndex: 47709
+  texture: /Textures/CMU14/ThreeD/ShipWaterCart/CMU3DShipWaterArt239f715fde9def7db2b8.png
+- type: cmu3DSurface
+  id: CMU3DShipWaterArt0fe11e81e024cc531a1a
+  atlasIndex: 47710
+  texture: /Textures/CMU14/ThreeD/ShipWaterCart/CMU3DShipWaterArt0fe11e81e024cc531a1a.png
+- type: cmu3DSurface
+  id: CMU3DShipWaterArtc8b201feb33fdae67039
+  atlasIndex: 47711
+  texture: /Textures/CMU14/ThreeD/ShipWaterCart/CMU3DShipWaterArtc8b201feb33fdae67039.png
+- type: cmu3DSurface
+  id: CMU3DShipWaterArtc661270938fef92a905c
+  atlasIndex: 47712
+  texture: /Textures/CMU14/ThreeD/ShipWaterCart/CMU3DShipWaterArtc661270938fef92a905c.png
+- type: cmu3DSurface
+  id: CMU3DShipWaterArt386d9e080f5affb6c49c
+  atlasIndex: 47713
+  texture: /Textures/CMU14/ThreeD/ShipWaterCart/CMU3DShipWaterArt386d9e080f5affb6c49c.png
+- type: cmu3DSurface
+  id: CMU3DShipWaterArt92dcb02988a488b6d348
+  atlasIndex: 47714
+  texture: /Textures/CMU14/ThreeD/ShipWaterCart/CMU3DShipWaterArt92dcb02988a488b6d348.png
+- type: cmu3DSurface
+  id: CMU3DShipWaterArt0f20ea6b683e01107458
+  atlasIndex: 47715
+  texture: /Textures/CMU14/ThreeD/ShipWaterCart/CMU3DShipWaterArt0f20ea6b683e01107458.png
+- type: cmu3DSurface
+  id: CMU3DShipWaterArt2bc04d2fb009b0175ad4
+  atlasIndex: 47716
+  texture: /Textures/CMU14/ThreeD/ShipWaterCart/CMU3DShipWaterArt2bc04d2fb009b0175ad4.png
+- type: cmu3DSurface
+  id: CMU3DShipWaterArt174623b92b14afc20fb8
+  atlasIndex: 47717
+  texture: /Textures/CMU14/ThreeD/ShipWaterCart/CMU3DShipWaterArt174623b92b14afc20fb8.png
+- type: cmu3DSurface
+  id: CMU3DShipWaterArt936f75959a949395bd11
+  atlasIndex: 47718
+  texture: /Textures/CMU14/ThreeD/ShipWaterCart/CMU3DShipWaterArt936f75959a949395bd11.png
+- type: cmu3DSurface
+  id: CMU3DShipWaterArta865fe4a5d58c87b3f11
+  atlasIndex: 47719
+  texture: /Textures/CMU14/ThreeD/ShipWaterCart/CMU3DShipWaterArta865fe4a5d58c87b3f11.png

@@ -8,6 +8,9 @@ using Robust.Shared.Prototypes;
 using Robust.Shared.Configuration;
 using System.Linq;
 using Content.Server.CMU14.Threats;
+using Content.Server.CMU14.Round.Nightmare;
+using Content.Server._RMC14.MapInsert;
+using Content.Server.CMU14.Insurgency;
 using Content.Server.GameTicking.Presets;
 using Content.Shared.Maps;
 using Content.Server.Voting;
@@ -75,6 +78,8 @@ namespace Content.Server.CMU14.Round
         [Dependency] private ItemCamouflageSystem _camo = default!;
         [Dependency] private IChatManager _chatManager = default!;
         [Dependency] private GameTicker _gameTicker = default!;
+        [Dependency] private MapInsertSystem _mapInsert = default!;
+        [Dependency] private CMUForcedNightmareSystem _forcedNightmare = default!;
 
         [ViewVariables]
         public string? SelectedPlanetMapName => SelectedPlanetMap?.Announcement;
@@ -86,6 +91,11 @@ namespace Content.Server.CMU14.Round
         private RMCPlanetMapPrototypeComponent? SelectedPlanetMap { get; set; }
 
         private readonly AuRoundSelectionState _state = new();
+        // Survives vote restarts. Only a completed round changes the exclusions.
+        private string? _lastPlanet;
+        private string? _lastGovfor;
+        private string? _lastOpfor;
+
         private readonly AuRoundVoteSequenceTracker _voteSequence = new();
         private readonly ISawmill _sawmill = Logger.GetSawmill("content");
 
@@ -96,6 +106,8 @@ namespace Content.Server.CMU14.Round
         }
 
         public GamePresetPrototype? SelectedPreset => _state.SelectedPreset;
+        internal int? VehiclePopulation => _state.VehiclePopulation;
+        internal void LockVehiclePopulation(int connectedPlayers) => _state.LockVehiclePopulation(connectedPlayers);
 
         private RMCPlanetMapPrototypeComponent? _selectedPlanet
         {
@@ -152,6 +164,19 @@ namespace Content.Server.CMU14.Round
                 StopVoteSequence(false); // CMU14: retain the new ticker preset while discarding the old paid plan.
             _selectedPreset = preset;
         }
+
+        // The admin preset skips the planet, ship and threat votes. Discard any earlier lobby results
+        // before GameTicker.LoadMaps reads the selected planet.
+        internal void SelectGunGamePlanet(GamePresetPrototype preset)
+        {
+            var planets = GamePlanetPoolPrototype.ExpandPlanetIds(_prototypeManager, preset.PlanetPool, preset.SupportedPlanets);
+            var id = _random.Pick(planets);
+            _state.Reset();
+            _state.SelectedPreset = preset;
+            if (!SetPlanet(id))
+                throw new InvalidOperationException($"Invalid Gun Game planet {id}");
+        }
+
         public void SetSelectedThreat(ThreatPrototype? threat)
         {
             _state.SelectedThreat = threat;
@@ -173,6 +198,8 @@ namespace Content.Server.CMU14.Round
 
         private List<ThirdPartyPrototype> _selectedThirdParties => _state.SelectedThirdParties;
         public IReadOnlyList<ThirdPartyPrototype> SelectedThirdParties => _state.SelectedThirdParties;
+        /// <summary>HIG announced in the lobby alongside the locked survivors.</summary>
+        public int DistressSignalHIGCount => _state.DistressSignalHIGCount;
 
         private HashSet<ThirdPartyPrototype> _spawnedThirdParties => _state.SpawnedThirdParties;
         public IReadOnlySet<ThirdPartyPrototype> SpawnedThirdParties => _spawnedThirdParties;
@@ -181,10 +208,19 @@ namespace Content.Server.CMU14.Round
         internal void MarkThirdPartySpawned(ThirdPartyPrototype party)
             => _spawnedThirdParties.Add(party);
 
+        private void RememberLastRound(RoundEndTextAppendEvent args)
+        {
+            var platoons = _entityManager.System<PlatoonSpawnRuleSystem>();
+            _lastPlanet = _selectedPlanet?.MapId;
+            _lastGovfor = platoons.SelectedGovforPlatoon?.ID;
+            _lastOpfor = platoons.SelectedOpforPlatoon?.ID;
+        }
+
         public override void Initialize()
         {
 
             base.Initialize();
+            SubscribeLocalEvent<RoundEndTextAppendEvent>(RememberLastRound);
             SubscribeLocalEvent<LoadingMapsEvent>(OnLoadingMaps);
             SubscribeLocalEvent<PostGameMapLoad>(OnPostGameMapLoad);
             _voteSequence.Reset();
@@ -266,6 +302,7 @@ namespace Content.Server.CMU14.Round
             _selectedPreset = null;
             _selectedPlanet = null;
             _selectedPlanetId = null;
+            _entityManager.System<PlatoonSpawnRuleSystem>().ClearLobbyPlatoons();
             _state.SelectedThreat = null;
             _state.ResetDistressSignalThirdPartyLock();
             _selectedThirdParties.Clear();
@@ -343,6 +380,12 @@ namespace Content.Server.CMU14.Round
                     return;
                 }
 
+                // RuCM changes — CFB-14: forced Kaban choices have already been handled above.
+                planetProtos = EntityManager.System<Content.Server._RuMC14.Maps.RuMCMapRotationSystem>() // RuCM changes
+                    .FilterVote(planetProtos, p => p.Planet.MapId, p => // RuCM changes
+                        string.IsNullOrWhiteSpace(p.Planet.VoteName) ? p.Planet.MapId : p.Planet.VoteName); // RuCM changes
+
+                AuRoundSelectionRules.ExcludePrevious(planetProtos, _lastPlanet, p => p.Planet.MapId);
                 var planets = planetProtos
                     .Select(planet => planet.Planet)
                     .ToList();
@@ -405,12 +448,15 @@ namespace Content.Server.CMU14.Round
                 return true;
 
             var platoonSpawnRuleSystem = _entityManager.EntitySysManager.GetEntitySystem<PlatoonSpawnRuleSystem>();
+            var factionId =
+                _entityManager.EntitySysManager.GetEntitySystem<InsurgencyFactionApplySystem>().GetActiveFactionId();
             return IsThirdPartyAllowed(
                 proto,
                 _selectedPreset.ID,
                 SelectedThreat?.ID,
                 platoonSpawnRuleSystem.SelectedGovforPlatoon?.ID,
                 platoonSpawnRuleSystem.SelectedOpforPlatoon?.ID,
+                factionId,
                 _playerManager.PlayerCount);
         }
 
@@ -428,6 +474,25 @@ namespace Content.Server.CMU14.Round
                 currentThreat,
                 govforPlatoon,
                 opforPlatoon,
+                playerCount);
+        }
+
+        private static bool IsThirdPartyAllowed(
+            ThirdPartyPrototype proto,
+            string currentGamemode,
+            string? currentThreat,
+            string? govforPlatoon,
+            string? opforPlatoon,
+            string? activeInsurgencyFaction,
+            int playerCount)
+        {
+            return AuRoundSelectionRules.IsThirdPartyAllowed(
+                proto,
+                currentGamemode,
+                currentThreat,
+                govforPlatoon,
+                opforPlatoon,
+                activeInsurgencyFaction,
                 playerCount);
         }
 
@@ -763,7 +828,7 @@ namespace Content.Server.CMU14.Round
 
         /// <summary>
         ///     Locks a safe Distress Signal third-party roster before the post-roundstart threat vote.
-        ///     Revalidation at round start replaces a roster that no longer fits the ready population.
+        ///     Revalidation at round start replaces a roster that no longer fits the population.
         /// </summary>
         public bool TryLockDistressSignalThirdParties(out int survivorCount, bool revalidate = false)
         {
@@ -777,8 +842,8 @@ namespace Content.Server.CMU14.Round
                 return false;
             }
 
-            // Threat voting and spawning use ready profiles, not everyone connected to the server.
-            var playerCount = _gameTicker.ReadyPlayerCount();
+            // Everyone connected, like the rest of round selection (survivor brackets go by server population).
+            var playerCount = _playerManager.PlayerCount;
             var platoonSpawnRule = _entityManager.EntitySysManager.GetEntitySystem<PlatoonSpawnRuleSystem>();
             var govforId = platoonSpawnRule.SelectedGovforPlatoon?.ID;
             var opforId = platoonSpawnRule.SelectedOpforPlatoon?.ID;
@@ -879,8 +944,10 @@ namespace Content.Server.CMU14.Round
 
             survivorCount = CalculateAnnouncedSurvivorCount(selected, party => bodyCounts[party]);
             _state.DistressSignalSurvivorCount = survivorCount;
+            _state.DistressSignalHIGCount = CalculateLobbyHIGCount(selected); // only on a nightmare round
             _state.DistressSignalThirdPartiesLocked = true;
             _state.DistressSignalThirdPartyFillCompleted = false;
+            LockVehiclePopulation(_playerManager.PlayerCount);
 
             _sawmill.Info(
                 $"[AuRoundSystem] Locked Distress Signal third parties before round start: selected={selected.Count}, readyPlayers={playerCount}, bodies={selectedBodyCount + additionalBodyCount}/{bodyBudget}, survivors={survivorCount}, eligibleThreats=[{string.Join(", ", eligibleThreatIds)}].");
@@ -905,6 +972,79 @@ namespace Content.Server.CMU14.Round
             return (
                 threatLimits.Min(limit => Math.Max(0, limit.MaxThirdParties)),
                 threatLimits.Min(limit => Math.Max(0, limit.BodyBudget)));
+        }
+
+        /// <summary>The HIG the announced survivor parties bring with them (their <c>lobbyHIGGroups</c>).</summary>
+        internal static int CalculateAnnouncedHIGCount(IEnumerable<ThirdPartyPrototype> selected)
+        {
+            return selected
+                .Where(party => party.RoundStart && party.AnnounceAsSurvivors)
+                .Sum(party => party.ScaledSpawns
+                    .Where(group => party.LobbyHIGGroups.Contains(group.Key))
+                    .Sum(group => Math.Max(0, group.Value)));
+        }
+
+        // The lobby survivor count includes a nightmare's HIG only on a round that will be a nightmare. The planet's
+        // nightmare is normally rolled when the map loads, after the lobby count goes out, so it is rolled here
+        // instead and held for round start (where MapInsertSystem.SelectMapScenario takes it back).
+
+        /// <summary>
+        ///     This round's nightmare scenario on the selected planet: an admin's <c>forcenightmare</c>, or a roll kept for
+        ///     round start. Empty for no nightmare.
+        /// </summary>
+        private string RollLobbyNightmare()
+        {
+            if (_selectedPlanet?.NightmareScenarios is not { Count: > 0 } scenarios)
+                return string.Empty;
+
+            // already forced or rolled for this planet (an empty one means no nightmare)
+            if (_forcedNightmare.Forced is { } held &&
+                (held.Length == 0 || scenarios.Exists(s => s.ScenarioName == held)))
+            {
+                return held;
+            }
+
+            var rolled = _mapInsert.SelectMapScenario(scenarios);
+            _forcedNightmare.Force(rolled, _forcedNightmare.ForcedSurvivorParty);
+            return rolled;
+        }
+
+        /// <summary>
+        ///     The HIG this round brings: the scaled spawns of the selected survivor parties that are the nightmare's
+        ///     brackets, or, if none is, the bracket the nightmare falls back to for the player count. None without a
+        ///     nightmare.
+        /// </summary>
+        internal int CalculateLobbyHIGCount(IReadOnlyCollection<ThirdPartyPrototype> selected)
+        {
+            var nightmare = RollLobbyNightmare();
+            if (nightmare.Length == 0 ||
+                _selectedPlanet?.NightmareScenarios?.FirstOrDefault(s => s.ScenarioName == nightmare) is not { } scenario ||
+                scenario.Brackets.Count == 0)
+            {
+                return 0;
+            }
+
+            var brackets = scenario.Brackets.Values
+                .Select(id => _prototypeManager.TryIndex(id, out var party) ? party : null)
+                .OfType<ThirdPartyPrototype>()
+                .OrderBy(party => party.MinPlayers)
+                .ToList();
+
+            var bracketIds = brackets.Select(party => party.ID).ToHashSet();
+            var fromParties = selected.Where(party => bracketIds.Contains(party.ID)).ToList();
+            if (fromParties.Count > 0)
+                return CalculateAnnouncedHIGCount(fromParties);
+
+            if (brackets.Count == 0)
+                return 0;
+
+            // no bracket party rolled: CMUSurvivorScaledSpawnSystem spawns the player count's bracket on its own
+            var players = _playerManager.PlayerCount;
+            var fallback = brackets.FirstOrDefault(party => players >= party.MinPlayers && players <= party.MaxPlayers) ??
+                           (players < brackets[0].MinPlayers ? brackets[0] : brackets[^1]);
+            return fallback.ScaledSpawns
+                .Where(group => fallback.LobbyHIGGroups.Contains(group.Key))
+                .Sum(group => Math.Max(0, group.Value));
         }
 
         internal static int CalculateAnnouncedSurvivorCount(
@@ -1016,7 +1156,8 @@ namespace Content.Server.CMU14.Round
             // Respect upstream vote visibility and CMU's Kaban platoon restrictions.
             List<(string text, object data)> BuildVoteOptions(
                 List<ProtoId<PlatoonPrototype>> platoons,
-                bool isGovfor)
+                bool isGovfor,
+                string? previous)
             {
                 var options = new List<(string text, object data)>();
                 foreach (var platoonId in platoons)
@@ -1029,10 +1170,11 @@ namespace Content.Server.CMU14.Round
                     options.Add((Loc.GetString(platoon.Name), platoon));
                 }
 
+                AuRoundSelectionRules.ExcludePrevious(options, previous, o => ((PlatoonPrototype) o.data).ID);
                 return options;
             }
 
-            var optionsplatoons = BuildVoteOptions(govforPlatoons, true);
+            var optionsplatoons = BuildVoteOptions(govforPlatoons, true, _lastGovfor);
             if (presetProto.RequiresGovforVote &&
                 govforPlatoons.Count > 0 &&
                 !ApplyKabanPlatoon(true, StartShipVote) &&
@@ -1089,7 +1231,7 @@ namespace Content.Server.CMU14.Round
                 };
             }
 
-            optionsplatoons = BuildVoteOptions(opforPlatoons, false);
+            optionsplatoons = BuildVoteOptions(opforPlatoons, false, _lastOpfor);
             if (presetProto.RequiresOpforVote &&
                 opforPlatoons.Count > 0 &&
                 !ApplyKabanPlatoon(false, StartShipVote) &&
@@ -1261,7 +1403,11 @@ namespace Content.Server.CMU14.Round
 
         public void StartVoteSequence(Action? onFinished = null)
         {
+            var previousPlanet = _selectedPlanet;
             StartKabanVoteSequence(onFinished); // CMU14
+            // Publish an empty planet during a new ballot even if the old lobby stays open.
+            if (previousPlanet != null && _selectedPlanet == null)
+                _gameTicker.UpdateInfoText();
         }
 
         /// <summary>
@@ -1326,15 +1472,9 @@ namespace Content.Server.CMU14.Round
                 _entityManager.AddComponent<TacticalMapComponent>(map);
         }
 
-        public void SetOpfor(string opfor)
-        {
-            _selectedOpforShip = opfor;
-        }
+        public void SetOpfor(string opfor) => SetOpforShip(opfor);
 
-        public void SetGovfor(string govfor)
-        {
-            _selectedGovforShip = govfor;
-        }
+        public void SetGovfor(string govfor) => SetGovforShip(govfor);
 
         public bool SetPlanet(string planetId)
         {

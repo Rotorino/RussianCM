@@ -1,0 +1,447 @@
+# Linear radiance is authored independently of native gameplay-light radius/energy.
+# Saturated native alert colors are preserved by the neutral-only fixture tint.
+- type: cmuCinematicLightProfile
+  id: CMUFixture
+  # Mount-relative art direction: ordinary downlight, warm reverse uplight, cold side utility.
+  # Uses the actual local mounting rotation, never a map coordinate or camera direction.
+  mountProfiles:
+    East: CMUTechnicalFixture
+    North: CMUIndustrial
+    West: CMUTechnicalFixture
+  color: "#F0E9DD"
+  tint: 0.65
+  threshold: 0.43
+  core: 5
+  emissionSize: 0.55, 0.10
+  bloom: 1.1
+  spill: 1.7
+  reflection: 1.8
+  radius: 3.6
+  atmosphere: 0.045
+  shape: Linear
+  wallMounted: true
+  falloff: 3.6
+  indirect: 0.20
+  innerGlow: 3.0
+  outerGlow: 1.2
+  emissionMask: CMUTubeMask
+
+- type: cmuCinematicLightProfile
+  id: CMUTechnicalFixture
+  color: "#A7DCEB"
+  tint: 0.85
+  shape: Linear
+  wallMounted: true
+  threshold: 0.43
+  core: 4.5
+  emissionSize: 0.55, 0.10
+  emissionMask: CMUTubeMask
+  bloom: 1.1
+  innerGlow: 2.7
+  outerGlow: 1.1
+  spill: 1.4
+  indirect: 0.18
+  reflection: 1.8
+  radius: 3.6
+  falloff: 3.6
+  atmosphere: 0.025
+
+- type: cmuCinematicLightProfile
+  id: CMUIndustrial
+  color: "#FFBE80"
+  tint: 0.85
+  threshold: 0.43
+  core: 5.5
+  emissionSize: 0.65, 0.10
+  bloom: 1.2
+  spill: 2.2
+  reflection: 1.8
+  radius: 4.0
+  atmosphere: 0.08
+  shape: Linear
+  wallMounted: true
+  falloff: 3.0
+  indirect: 0.24
+  innerGlow: 3.2
+  outerGlow: 1.4
+  emissionMask: CMUTubeMask
+
+- type: cmuCinematicLightProfile
+  id: CMUTerminal
+  color: "#84DDAA"
+  tint: 1.0
+  emissionSize: 0.35, 0.3
+  emissionRegion: 0.16, 0.42, 0.85, 0.84
+  threshold: 0.12
+  emissionChroma: 0.45
+  core: 1.85
+  textureColor: 1.0
+  bloom: 0.56
+  spill: 1.1
+  reflection: 0.95
+  radius: 2.4
+  requireLight: false
+  shape: EmissiveSurface
+  falloff: 5.0
+  indirect: 0.32
+  innerGlow: 1.6
+  outerGlow: 0.58
+  emissionMask: CMUTerminalMask
+
+- type: cmuCinematicLightProfile
+  id: CMUNeon
+  color: "#6DBCCC"
+  emissionSize: 0.85, 0.45
+  threshold: 0.2
+  core: 4
+  textureColor: 0.9
+  bloom: 1.2
+  spill: 0.8
+  reflection: 1.1
+  radius: 2.5
+  requireLight: false
+  shape: EmissiveSurface
+  indirect: 0.2
+  innerGlow: 3.0
+  outerGlow: 1.1
+
+- type: cmuCinematicLightProfile
+  id: CMUVendor
+  color: "#75CDE7"
+  tint: 1.0
+  threshold: 0.28
+  emissionChroma: 0.35
+  emissionRegion: 0.02, 0.15, 0.98, 0.98
+  core: 2.15
+  textureColor: 1.0
+  bloom: 0.48
+  spill: 1.5
+  reflection: 0.95
+  radius: 2.7
+  requireLight: false
+  shape: EmissiveSurface
+  falloff: 4.5
+  indirect: 0.32
+  innerGlow: 1.8
+  outerGlow: 0.62
+  emissionMask: CMUVendorMask
+
+- type: cmuCinematicLightProfile
+  id: CMUVendorRed
+  color: "#FF5555"
+  tint: 1.0
+  threshold: 0.24
+  emissionChroma: 0.35
+  emissionRegion: 0.02, 0.15, 0.98, 0.98
+  core: 2.35
+  textureColor: 1.0
+  bloom: 0.52
+  spill: 1.3
+  reflection: 0.95
+  radius: 2.6
+  requireLight: false
+  shape: EmissiveSurface
+  falloff: 4.5
+  indirect: 0.3
+  innerGlow: 1.8
+  outerGlow: 0.64
+  emissionMask: CMUVendorMask
+
+- type: cmuCinematicLightProfile
+  id: CMUFlashlight
+  emissionSize: 0.16, 0.16
+  threshold: 0.35
+  core: 4.5
+  bloom: 0.65
+  spill: 1.3
+  reflection: 1.4
+  radius: 5
+  atmosphere: 0.7
+  priority: 1
+  shape: Cone
+  innerGlow: 1.4
+  outerGlow: 0.4
+
+- type: cmuCinematicLightProfile
+  id: CMUFloodlight
+  emissionMask: CMUTallFloodMask
+  color: "#D7EEF1"
+  emissionSize: 0.36, 0.36
+  threshold: 0.25
+  core: 5.5
+  bloom: 1.0
+  spill: 2.5
+  reflection: 1.6
+  radius: 6
+  atmosphere: 1.1
+  beamFalloff: 1.6
+  beamCone: true
+  priority: 1
+  shape: Cone
+  innerGlow: 2.5
+  outerGlow: 1.1
+
+- type: cmuCinematicLightProfile
+  id: CMUBeacon
+  emissionSize: 0.13, 0.13
+  core: 4
+  bloom: 1.0
+  spill: 2.2
+  reflection: 2.0
+  radius: 4.5
+  atmosphere: 0.6
+  proceduralEmission: true
+  followParentLight: true
+  priority: 2
+  innerGlow: 2.5
+  outerGlow: 1.1
+  indirect: 0.3
+
+- type: cmuCinematicLightProfile
+  id: CMUMuzzleFlash
+  atmosphere: 0.48
+  beamFalloff: 1.3
+  emissionSize: 0.78, 0.13
+  core: 4.5
+  bloom: 0.8
+  spill: 2.1
+  falloff: 0.6
+  indirect: 0
+  reflection: 0.85
+  radius: 2
+  proceduralEmission: true
+  requirePower: false
+  pulseDuration: 0.22
+  priority: 3
+  innerGlow: 1.2
+  outerGlow: 0.22
+
+- type: cmuCinematicLightProfile
+  id: CMULauncherFlash
+  atmosphere: 0.9
+  beamFalloff: 1.25
+  emissionSize: 1.02, 0.2
+  core: 5
+  bloom: 0.9
+  spill: 2
+  indirect: 0
+  reflection: 0.8
+  radius: 2
+  falloff: 0.6
+  proceduralEmission: true
+  requirePower: false
+  pulseDuration: 0.25
+  priority: 4
+  innerGlow: 1.35
+  outerGlow: 0.3
+
+- type: cmuCinematicLightProfile
+  id: CMUExplosion
+  color: "#EAA55C"
+  emissionSize: 0.65, 0.65
+  core: 8
+  bloom: 1.4
+  spill: 4
+  reflection: 2.5
+  radius: 5.5
+  atmosphere: 0.35
+  proceduralEmission: true
+  requirePower: false
+  pulseDuration: 0.32
+  priority: 4
+  innerGlow: 2.3
+  outerGlow: 0.8
+- type: cmuCinematicLightProfile
+  id: CMUSmallFloodlight
+  color: "#A7DCEB"
+  shape: Cone
+  emissionSize: 0.24, 0.10
+  emissionMask: CMUSmallFloodMask
+  threshold: 0.25
+  core: 5.0
+  bloom: 1.0
+  innerGlow: 2.2
+  outerGlow: 0.9
+  spill: 2.0
+  indirect: 0.14
+  reflection: 1.6
+  radius: 6
+  atmosphere: 0.9
+  beamFalloff: 1.6
+  beamCone: true
+  priority: 1
+
+- type: cmuCinematicLightProfile
+  id: CMUStreetlight
+  emissionMask: CMUStreetMask
+  color: "#D7EEF1"
+  emissionSize: 0.4, 0.23
+  threshold: 0.25
+  core: 4.5
+  bloom: 1.0
+  innerGlow: 1.8
+  outerGlow: 0.45
+  spill: 2.5
+  reflection: 1.6
+  radius: 7
+  atmosphere: 0.6
+  beamCone: true
+  priority: 1
+  shape: Cone
+
+# The landing pad fixture illuminates all sides. Unlike the portable floodlight
+# it has no directional light mask and uses the fixed ring of lamps.
+- type: cmuCinematicLightProfile
+  id: CMULandingFloodlight
+  emissionMask: CMULandingFloodMask
+  color: "#ECFFFF"
+  emissionSize: 0.35, 0.24
+  threshold: 0.25
+  core: 1.35
+  bloom: 0.8
+  innerGlow: 1.35
+  outerGlow: 0.64
+  spill: 2.0
+  indirect: 0.14
+  reflection: 0.55
+  radius: 6
+  atmosphere: 0.35
+  priority: 1
+
+- type: cmuCinematicLightProfile
+  id: CMUAperture
+  requirePower: false
+  core: 0
+  bloom: 0
+  innerGlow: 0
+  outerGlow: 0
+  indirect: 0.16
+  spill: 0.45
+  reflection: 0
+  radius: 2.5
+  proceduralEmission: true
+
+# Use the live flame pixels and the native light colour, including coloured
+# incendiaries. Keep the gain low enough for overlapping burning tiles.
+- type: cmuCinematicLightProfile
+  id: CMUOpenFlame
+  requirePower: false
+  requireLight: true
+  threshold: 0.22
+  core: 1.35
+  bloom: 0.52
+  innerGlow: 0.8
+  outerGlow: 0.34
+  spill: 1.2
+  indirect: 0.12
+  falloff: 1.3
+  reflection: 1.15
+  atmosphere: 0.18
+  radius: 4
+  priority: 1
+
+# FireVisualizerSystem creates a sprite-less child with a stack-scaled light.
+- type: cmuCinematicLightProfile
+  id: CMUBurningEntity
+  requirePower: false
+  proceduralEmission: true
+  emissionSize: 0.28, 0.34
+  core: 0.65
+  bloom: 0.4
+  spill: 1.1
+  falloff: 1.5
+  reflection: 1
+  radius: 4
+
+# Flares keep the live pigment and phase curve from ExpendableLight.
+- type: cmuCinematicLightProfile
+  id: CMUFlareLight
+  proceduralEmission: true
+  requirePower: false
+  emissionSize: 0.095, 0.14
+  core: 3.2
+  bloom: 0.88
+  innerGlow: 1.6
+  outerGlow: 0.55
+  spill: 1.1
+  falloff: 1.35
+  reflection: 1.35
+  atmosphere: 0.38
+  radius: 7
+  priority: 2
+
+# Use the native beam mask, rotation and lens offset. Never extract bloom
+# from painted bodywork or the jeep's full-size transparent beam sprite.
+- type: cmuCinematicLightProfile
+  id: CMUVehicleOptics
+  shape: Cone
+  proceduralEmission: true
+  requirePower: false
+  emissionSize: 0.105, 0.08
+  core: 2.1
+  bloom: 0.55
+  spill: 0.95
+  falloff: 1.25
+  indirect: 0.05
+  reflection: 1.25
+  atmosphere: 0.48
+  beamCone: true
+  beamFalloff: 1.5
+  radius: 7
+  priority: 2
+
+- type: cmuCinematicLightProfile
+  id: CMUVehicleSignal
+  proceduralEmission: true
+  requirePower: false
+  emissionSize: 0.09, 0.065
+  core: 1.65
+  bloom: 0.55
+  spill: 0.75
+  indirect: 0
+  reflection: 1.15
+  radius: 4
+
+# Cabin markers have no visible fixture. Only illuminate surfaces.
+- type: cmuCinematicLightProfile
+  id: CMUCabinLight
+  requirePower: false
+  proceduralEmission: true
+  core: 0
+  bloom: 0
+  reflection: 0
+  spill: 1.2
+  falloff: 1.4
+  radius: 4
+
+- type: cmuCinematicLightProfile
+  id: CMUDeskLamp
+  shape: Linear
+  emissionSize: 0.17, 0.055
+  threshold: 0.42
+  core: 2.3
+  bloom: 0.45
+  spill: 1.05
+  falloff: 2.1
+  reflection: 0.65
+  radius: 4
+  atmosphere: 0
+
+# Upper glass strip only, excluding the gold base and painted cone.
+- type: cmuCinematicLightProfile
+  id: CMUGreenDeskLamp
+  shape: Linear
+  emissionRegion: 0.3125, 0.75, 0.71875, 0.9375
+  emissionSize: 0.19, 0.055
+  color: "#F9E9BD"
+  tint: 0.42
+  threshold: 0.45
+  core: 2
+  bloom: 0.4
+  innerGlow: 0.75
+  outerGlow: 0.2
+  spill: 1.05
+  falloff: 2.1
+  reflection: 0.65
+  radius: 4
+  atmosphere: 0

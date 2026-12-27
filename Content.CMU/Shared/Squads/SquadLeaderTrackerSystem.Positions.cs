@@ -1,4 +1,5 @@
 using Content.Shared._RMC14.Marines.Squads;
+using Content.Shared._RuMC14.Insurgency; // RuMC
 using Robust.Shared.Map;
 
 namespace Content.Shared._RMC14.Tracker.SquadLeader;
@@ -8,10 +9,12 @@ public sealed partial class SquadLeaderTrackerSystem
     private void RefreshCMULeaderPositions()
     {
         _squadLeaders.Clear();
-        var squadLeaders = EntityQueryEnumerator<SquadLeaderComponent, SquadMemberComponent, RMCTrackableComponent>();
-        while (squadLeaders.MoveNext(out var uid, out _, out var member, out _))
+        // RuMC: a cell leader is visible to the squad compass, not in the global tracking list.
+        var squadLeaders = EntityQueryEnumerator<SquadLeaderComponent, SquadMemberComponent>();
+        while (squadLeaders.MoveNext(out var uid, out _, out var member))
         {
-            if (member.Squad is not { } squad)
+            if (member.Squad is not { } squad ||
+                (!HasComp<RMCTrackableComponent>(uid) && !HasComp<RuMCCellCommanderComponent>(uid)))
                 continue;
 
             _squadLeaders.TryAdd(squad, _transform.GetMapCoordinates(uid));

@@ -1,0 +1,456 @@
+- type: cmu3DModel
+  id: CMU3DPlanetHydroponicsLattice
+  label: Floating root lattice and twin pontoons
+  status: draft
+  referencePrototype: RMCHydroponicsLattice
+  sourcePrototypes:
+  - RMCHydroponicsLattice
+  referenceRsi: _RMC14/Structures/Machines/hydro_tray.rsi
+  referenceState: hydro_tray
+  sourceDirections: 1
+  sourceSpriteOffset: 0,0
+  sourceSpriteRotates: true
+  useEntityRotation: true
+  parts:
+  - label: Water shadow original face
+    min: -0.5, -0.5, 0.005
+    max: 0.5, 0.5, 0.006
+    color: '#FFFFFF'
+    surface: CMU3DPlanetLatticeSurface34380
+    surfaceAxis: XY
+  - label: Connecting stays
+    min: -0.1875, 0.21875, 0.032
+    max: -0.125, 0.25, 0.069
+    color: '#4F4F4F'
+  - label: Connecting stays
+    min: 0.125, 0.21875, 0.032
+    max: 0.1875, 0.25, 0.069
+    color: '#4F4F4F'
+  - label: Connecting stays
+    min: -0.1875, -0.28125, 0.032
+    max: -0.125, -0.1875, 0.069
+    color: '#4F4F4F'
+  - label: Connecting stays
+    min: 0.125, -0.28125, 0.032
+    max: 0.1875, -0.1875, 0.069
+    color: '#4F4F4F'
+  - label: Connecting stays original face
+    min: -0.5, -0.5, 0.069
+    max: 0.5, 0.5, 0.07
+    color: '#FFFFFF'
+    surface: CMU3DPlanetLatticeSurface34381
+    surfaceAxis: XY
+  - label: Root lattice
+    min: -0.25, 0.15625, 0.055
+    max: 0.25, 0.21875, 0.094
+    color: '#2D3336'
+  - label: Root lattice
+    min: -0.28125, -0.125, 0.055
+    max: -0.25, 0.1875, 0.094
+    color: '#2D3336'
+  - label: Root lattice
+    min: 0.25, -0.125, 0.055
+    max: 0.28125, 0.1875, 0.094
+    color: '#2D3336'
+  - label: Root lattice
+    min: -0.25, -0.15625, 0.055
+    max: -0.21875, 0.15625, 0.094
+    color: '#2D3336'
+  - label: Root lattice
+    min: -0.15625, -0.1875, 0.055
+    max: -0.125, 0.15625, 0.094
+    color: '#2D3336'
+  - label: Root lattice
+    min: 0.125, -0.1875, 0.055
+    max: 0.15625, 0.15625, 0.094
+    color: '#2D3336'
+  - label: Root lattice
+    min: 0.21875, -0.15625, 0.055
+    max: 0.25, 0.15625, 0.094
+    color: '#2D3336'
+  - label: Root lattice
+    min: -0.21875, 0.0625, 0.055
+    max: -0.15625, 0.09375, 0.094
+    color: '#464D4B'
+  - label: Root lattice
+    min: -0.125, 0.0625, 0.055
+    max: 0.125, 0.09375, 0.094
+    color: '#464D4B'
+  - label: Root lattice
+    min: 0.15625, 0.0625, 0.055
+    max: 0.21875, 0.09375, 0.094
+    color: '#464D4B'
+  - label: Root lattice
+    min: -0.21875, -0.03125, 0.055
+    max: -0.15625, 0, 0.094
+    color: '#464D4B'
+  - label: Root lattice
+    min: -0.125, -0.03125, 0.055
+    max: 0.125, 0, 0.094
+    color: '#464D4B'
+  - label: Root lattice
+    min: 0.15625, -0.03125, 0.055
+    max: 0.21875, 0, 0.094
+    color: '#464D4B'
+  - label: Root lattice
+    min: -0.21875, -0.1875, 0.055
+    max: -0.15625, -0.09375, 0.094
+    color: '#464D4B'
+  - label: Root lattice
+    min: -0.125, -0.1875, 0.055
+    max: 0.125, -0.09375, 0.094
+    color: '#464D4B'
+  - label: Root lattice
+    min: 0.15625, -0.1875, 0.055
+    max: 0.21875, -0.09375, 0.094
+    color: '#464D4B'
+  - label: Root lattice original face
+    min: -0.5, -0.5, 0.094
+    max: 0.5, 0.5, 0.095
+    color: '#FFFFFF'
+    surface: CMU3DPlanetLatticeSurface34382
+    surfaceAxis: XY
+  - label: Pontoon shoulders
+    min: -0.5, 0.40625, 0.012
+    max: 0.5, 0.46875, 0.113
+    color: '#858585'
+  - label: Pontoon shoulders
+    min: -0.5, 0.28125, 0.012
+    max: 0.5, 0.3125, 0.113
+    color: '#2D2D2D'
+  - label: Pontoon shoulders
+    min: -0.1875, 0.25, 0.012
+    max: -0.125, 0.28125, 0.113
+    color: '#4F4F4F'
+  - label: Pontoon shoulders
+    min: 0.125, 0.25, 0.012
+    max: 0.1875, 0.28125, 0.113
+    color: '#4F4F4F'
+  - label: Pontoon shoulders
+    min: -0.5, -0.34375, 0.012
+    max: 0.5, -0.28125, 0.113
+    color: '#858585'
+  - label: Pontoon shoulders
+    min: -0.5, -0.46875, 0.012
+    max: 0.5, -0.4375, 0.113
+    color: '#2D2D2D'
+  - label: Pontoon shoulders original face
+    min: -0.5, -0.5, 0.113
+    max: 0.5, 0.5, 0.114
+    color: '#FFFFFF'
+    surface: CMU3DPlanetLatticeSurface34383
+    surfaceAxis: XY
+  - label: Pontoon crowns
+    min: -0.5, 0.3125, 0.012
+    max: 0.5, 0.40625, 0.141
+    color: '#858585'
+  - label: Pontoon crowns
+    min: -0.5, -0.4375, 0.012
+    max: 0.5, -0.34375, 0.141
+    color: '#858585'
+  - label: Pontoon crowns original face
+    min: -0.5, -0.5, 0.141
+    max: 0.5, 0.5, 0.142
+    color: '#FFFFFF'
+    surface: CMU3DPlanetLatticeSurface34384
+    surfaceAxis: XY
+  spriteStates:
+    hydro_tray:
+      frames:
+      - parts:
+        - label: Water shadow original face
+          min: -0.5, -0.5, 0.005
+          max: 0.5, 0.5, 0.006
+          color: '#FFFFFF'
+          surface: CMU3DPlanetLatticeSurface34380
+          surfaceAxis: XY
+        - label: Connecting stays
+          min: -0.1875, 0.21875, 0.032
+          max: -0.125, 0.25, 0.069
+          color: '#4F4F4F'
+        - label: Connecting stays
+          min: 0.125, 0.21875, 0.032
+          max: 0.1875, 0.25, 0.069
+          color: '#4F4F4F'
+        - label: Connecting stays
+          min: -0.1875, -0.28125, 0.032
+          max: -0.125, -0.1875, 0.069
+          color: '#4F4F4F'
+        - label: Connecting stays
+          min: 0.125, -0.28125, 0.032
+          max: 0.1875, -0.1875, 0.069
+          color: '#4F4F4F'
+        - label: Connecting stays original face
+          min: -0.5, -0.5, 0.069
+          max: 0.5, 0.5, 0.07
+          color: '#FFFFFF'
+          surface: CMU3DPlanetLatticeSurface34381
+          surfaceAxis: XY
+        - label: Root lattice
+          min: -0.25, 0.15625, 0.055
+          max: 0.25, 0.21875, 0.094
+          color: '#2D3336'
+        - label: Root lattice
+          min: -0.28125, -0.125, 0.055
+          max: -0.25, 0.1875, 0.094
+          color: '#2D3336'
+        - label: Root lattice
+          min: 0.25, -0.125, 0.055
+          max: 0.28125, 0.1875, 0.094
+          color: '#2D3336'
+        - label: Root lattice
+          min: -0.25, -0.15625, 0.055
+          max: -0.21875, 0.15625, 0.094
+          color: '#2D3336'
+        - label: Root lattice
+          min: -0.15625, -0.1875, 0.055
+          max: -0.125, 0.15625, 0.094
+          color: '#2D3336'
+        - label: Root lattice
+          min: 0.125, -0.1875, 0.055
+          max: 0.15625, 0.15625, 0.094
+          color: '#2D3336'
+        - label: Root lattice
+          min: 0.21875, -0.15625, 0.055
+          max: 0.25, 0.15625, 0.094
+          color: '#2D3336'
+        - label: Root lattice
+          min: -0.21875, 0.0625, 0.055
+          max: -0.15625, 0.09375, 0.094
+          color: '#464D4B'
+        - label: Root lattice
+          min: -0.125, 0.0625, 0.055
+          max: 0.125, 0.09375, 0.094
+          color: '#464D4B'
+        - label: Root lattice
+          min: 0.15625, 0.0625, 0.055
+          max: 0.21875, 0.09375, 0.094
+          color: '#464D4B'
+        - label: Root lattice
+          min: -0.21875, -0.03125, 0.055
+          max: -0.15625, 0, 0.094
+          color: '#464D4B'
+        - label: Root lattice
+          min: -0.125, -0.03125, 0.055
+          max: 0.125, 0, 0.094
+          color: '#464D4B'
+        - label: Root lattice
+          min: 0.15625, -0.03125, 0.055
+          max: 0.21875, 0, 0.094
+          color: '#464D4B'
+        - label: Root lattice
+          min: -0.21875, -0.1875, 0.055
+          max: -0.15625, -0.09375, 0.094
+          color: '#464D4B'
+        - label: Root lattice
+          min: -0.125, -0.1875, 0.055
+          max: 0.125, -0.09375, 0.094
+          color: '#464D4B'
+        - label: Root lattice
+          min: 0.15625, -0.1875, 0.055
+          max: 0.21875, -0.09375, 0.094
+          color: '#464D4B'
+        - label: Root lattice original face
+          min: -0.5, -0.5, 0.094
+          max: 0.5, 0.5, 0.095
+          color: '#FFFFFF'
+          surface: CMU3DPlanetLatticeSurface34382
+          surfaceAxis: XY
+        - label: Pontoon shoulders
+          min: -0.5, 0.40625, 0.012
+          max: 0.5, 0.46875, 0.113
+          color: '#858585'
+        - label: Pontoon shoulders
+          min: -0.5, 0.28125, 0.012
+          max: 0.5, 0.3125, 0.113
+          color: '#2D2D2D'
+        - label: Pontoon shoulders
+          min: -0.1875, 0.25, 0.012
+          max: -0.125, 0.28125, 0.113
+          color: '#4F4F4F'
+        - label: Pontoon shoulders
+          min: 0.125, 0.25, 0.012
+          max: 0.1875, 0.28125, 0.113
+          color: '#4F4F4F'
+        - label: Pontoon shoulders
+          min: -0.5, -0.34375, 0.012
+          max: 0.5, -0.28125, 0.113
+          color: '#858585'
+        - label: Pontoon shoulders
+          min: -0.5, -0.46875, 0.012
+          max: 0.5, -0.4375, 0.113
+          color: '#2D2D2D'
+        - label: Pontoon shoulders original face
+          min: -0.5, -0.5, 0.113
+          max: 0.5, 0.5, 0.114
+          color: '#FFFFFF'
+          surface: CMU3DPlanetLatticeSurface34383
+          surfaceAxis: XY
+        - label: Pontoon crowns
+          min: -0.5, 0.3125, 0.012
+          max: 0.5, 0.40625, 0.141
+          color: '#858585'
+        - label: Pontoon crowns
+          min: -0.5, -0.4375, 0.012
+          max: 0.5, -0.34375, 0.141
+          color: '#858585'
+        - label: Pontoon crowns original face
+          min: -0.5, -0.5, 0.141
+          max: 0.5, 0.5, 0.142
+          color: '#FFFFFF'
+          surface: CMU3DPlanetLatticeSurface34384
+          surfaceAxis: XY
+      - parts:
+        - label: Water shadow original face
+          min: -0.5, -0.5, 0.005
+          max: 0.5, 0.5, 0.006
+          color: '#FFFFFF'
+          surface: CMU3DPlanetLatticeSurface34385
+          surfaceAxis: XY
+        - label: Connecting stays
+          min: -0.1875, 0.1875, 0.032
+          max: -0.125, 0.25, 0.069
+          color: '#4F4F4F'
+        - label: Connecting stays
+          min: 0.125, 0.1875, 0.032
+          max: 0.1875, 0.25, 0.069
+          color: '#4F4F4F'
+        - label: Connecting stays
+          min: -0.1875, -0.28125, 0.032
+          max: -0.125, -0.21875, 0.069
+          color: '#4F4F4F'
+        - label: Connecting stays
+          min: 0.125, -0.28125, 0.032
+          max: 0.1875, -0.21875, 0.069
+          color: '#4F4F4F'
+        - label: Connecting stays original face
+          min: -0.5, -0.5, 0.069
+          max: 0.5, 0.5, 0.07
+          color: '#FFFFFF'
+          surface: CMU3DPlanetLatticeSurface34386
+          surfaceAxis: XY
+        - label: Root lattice
+          min: -0.25, 0.125, 0.055
+          max: 0.25, 0.1875, 0.094
+          color: '#2D3336'
+        - label: Root lattice
+          min: -0.28125, -0.15625, 0.055
+          max: -0.25, 0.15625, 0.094
+          color: '#2D3336'
+        - label: Root lattice
+          min: 0.25, -0.15625, 0.055
+          max: 0.28125, 0.15625, 0.094
+          color: '#2D3336'
+        - label: Root lattice
+          min: -0.25, -0.1875, 0.055
+          max: -0.21875, 0.125, 0.094
+          color: '#2D3336'
+        - label: Root lattice
+          min: -0.15625, -0.21875, 0.055
+          max: -0.125, 0.125, 0.094
+          color: '#2D3336'
+        - label: Root lattice
+          min: 0.125, -0.21875, 0.055
+          max: 0.15625, 0.125, 0.094
+          color: '#2D3336'
+        - label: Root lattice
+          min: 0.21875, -0.1875, 0.055
+          max: 0.25, 0.125, 0.094
+          color: '#2D3336'
+        - label: Root lattice
+          min: -0.21875, 0.03125, 0.055
+          max: -0.15625, 0.0625, 0.094
+          color: '#464D4B'
+        - label: Root lattice
+          min: -0.125, 0.03125, 0.055
+          max: 0.125, 0.0625, 0.094
+          color: '#464D4B'
+        - label: Root lattice
+          min: 0.15625, 0.03125, 0.055
+          max: 0.21875, 0.0625, 0.094
+          color: '#464D4B'
+        - label: Root lattice
+          min: -0.21875, -0.0625, 0.055
+          max: -0.15625, -0.03125, 0.094
+          color: '#464D4B'
+        - label: Root lattice
+          min: -0.125, -0.0625, 0.055
+          max: 0.125, -0.03125, 0.094
+          color: '#464D4B'
+        - label: Root lattice
+          min: 0.15625, -0.0625, 0.055
+          max: 0.21875, -0.03125, 0.094
+          color: '#464D4B'
+        - label: Root lattice
+          min: -0.21875, -0.21875, 0.055
+          max: -0.15625, -0.125, 0.094
+          color: '#464D4B'
+        - label: Root lattice
+          min: -0.125, -0.21875, 0.055
+          max: 0.125, -0.125, 0.094
+          color: '#464D4B'
+        - label: Root lattice
+          min: 0.15625, -0.21875, 0.055
+          max: 0.21875, -0.125, 0.094
+          color: '#464D4B'
+        - label: Root lattice original face
+          min: -0.5, -0.5, 0.094
+          max: 0.5, 0.5, 0.095
+          color: '#FFFFFF'
+          surface: CMU3DPlanetLatticeSurface34387
+          surfaceAxis: XY
+        - label: Pontoon shoulders
+          min: -0.5, 0.375, 0.012
+          max: 0.5, 0.4375, 0.113
+          color: '#858585'
+        - label: Pontoon shoulders
+          min: -0.1875, 0.25, 0.012
+          max: -0.125, 0.28125, 0.113
+          color: '#4F4F4F'
+        - label: Pontoon shoulders
+          min: 0.125, 0.25, 0.012
+          max: 0.1875, 0.28125, 0.113
+          color: '#4F4F4F'
+        - label: Pontoon shoulders
+          min: -0.1875, -0.375, 0.012
+          max: -0.125, -0.28125, 0.113
+          color: '#4F4F4F'
+        - label: Pontoon shoulders
+          min: 0.125, -0.375, 0.012
+          max: 0.1875, -0.28125, 0.113
+          color: '#4F4F4F'
+        - label: Pontoon shoulders
+          min: -0.5, -0.375, 0.012
+          max: -0.1875, -0.3125, 0.113
+          color: '#858585'
+        - label: Pontoon shoulders
+          min: -0.125, -0.375, 0.012
+          max: 0.125, -0.3125, 0.113
+          color: '#858585'
+        - label: Pontoon shoulders
+          min: 0.1875, -0.375, 0.012
+          max: 0.5, -0.3125, 0.113
+          color: '#858585'
+        - label: Pontoon shoulders original face
+          min: -0.5, -0.5, 0.113
+          max: 0.5, 0.5, 0.114
+          color: '#FFFFFF'
+          surface: CMU3DPlanetLatticeSurface34388
+          surfaceAxis: XY
+        - label: Pontoon crowns
+          min: -0.5, 0.28125, 0.012
+          max: 0.5, 0.375, 0.141
+          color: '#858585'
+        - label: Pontoon crowns
+          min: -0.5, -0.46875, 0.012
+          max: 0.5, -0.375, 0.141
+          color: '#858585'
+        - label: Pontoon crowns original face
+          min: -0.5, -0.5, 0.141
+          max: 0.5, 0.5, 0.142
+          color: '#FFFFFF'
+          surface: CMU3DPlanetLatticeSurface34389
+          surfaceAxis: XY
+      delays:
+      - 0.9
+      - 1.3

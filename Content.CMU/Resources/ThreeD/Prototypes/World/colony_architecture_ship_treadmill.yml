@@ -1,0 +1,326 @@
+- type: cmu3DModel
+  id: CMU3DShipTreadmillEast
+  label: Bush treadmill
+  status: draft
+  referencePrototype: CMUTreadmill
+  sourcePrototypes:
+  - CMUTreadmill
+  referenceRsi: CMU14/Structures/Gym/treadmill.rsi
+  referenceState: console_off
+  sourceDirections: 4
+  referenceDirection: 2
+  directionalModels:
+  - ''
+  - ''
+  - CMU3DShipTreadmillEast
+  - ''
+  useEntityRotation: true
+  yawOffset: -90
+  sourceSpriteRotates: true
+  sourceSpriteOffset: 0,0
+  parts: &id001
+  - label: belt
+    min: -0.875, -0.388, 0.15625
+    max: -0.5, 0.388, 0.166667
+    color: '#FFFFFF'
+    surface: CMU3DShipTreadmillArt2197cf7d6315c8b9a1d8
+    surfaceAxis: XZ
+  - label: belt
+    min: -0.90625, -0.388, 0.010417
+    max: -0.5, 0.388, 0.15625
+    color: '#FFFFFF'
+    surface: CMU3DShipTreadmillArt7e22e8f9231fa277aebd
+    surfaceAxis: XZ
+  - label: belt
+    min: -0.90625, -0.388, 0
+    max: -0.78125, 0.388, 0.010417
+    color: '#FFFFFF'
+    surface: CMU3DShipTreadmillArt7f2d6ccc7f7f643c9d8c
+    surfaceAxis: XZ
+  - label: belt
+    min: -0.5, -0.388, 0.010417
+    max: 0.5, 0.388, 0.166667
+    color: '#FFFFFF'
+    surface: CMU3DShipTreadmillArt22864b90fe6d0b116edd
+    surfaceAxis: XZ
+  - label: belt
+    min: -0.03125, -0.388, 0
+    max: 0.5, 0.388, 0.010417
+    color: '#FFFFFF'
+    surface: CMU3DShipTreadmillArtb364a0ada2f3933686dc
+    surfaceAxis: XZ
+  - label: console
+    min: 0.4375, -0.216, 1.166667
+    max: 0.5, 0.216, 1.233333
+    color: '#FFFFFF'
+    surface: CMU3DShipTreadmillArtfbc2e1e32277cae952b6
+    surfaceAxis: XZ
+  - label: console
+    min: 0.25, -0.216, 0.3
+    max: 0.5, 0.216, 1.166667
+    color: '#FFFFFF'
+    surface: CMU3DShipTreadmillArt872ecded468a10886af6
+    surfaceAxis: XZ
+  - label: console
+    min: 0.25, -0.216, 0.166667
+    max: 0.46875, 0.216, 0.3
+    color: '#FFFFFF'
+    surface: CMU3DShipTreadmillArtd553ffc38c41663520fd
+    surfaceAxis: XZ
+  - label: side rail
+    min: 0.03125, -0.315, 1.033333
+    max: 0.25, 0.315, 1.166667
+    color: '#FFFFFF'
+    surface: CMU3DShipTreadmillArt5800ca38a6e500c886d8
+    surfaceAxis: XZ
+  - label: side rail
+    min: 0.0625, -0.315, 0.966667
+    max: 0.25, 0.315, 1.033333
+    color: '#FFFFFF'
+    surface: CMU3DShipTreadmillArt617a3be37cf360d6ebfa
+    surfaceAxis: XZ
+  - label: side rail
+    min: 0.03125, -0.315, 0.166667
+    max: 0.25, 0.315, 0.3
+    color: '#FFFFFF'
+    surface: CMU3DShipTreadmillArt5800ca38a6e500c886d8
+    surfaceAxis: XZ
+  - label: handles
+    min: 0.03125, -0.415, 0.166667
+    max: 0.375, -0.315, 0.3
+    color: '#FFFFFF'
+    surface: CMU3DShipTreadmillArt1365e328471a7dd0cc22
+    surfaceAxis: XZ
+  - label: handles
+    min: 0.0625, -0.415, 0.15625
+    max: 0.375, -0.315, 0.166667
+    color: '#FFFFFF'
+    surface: CMU3DShipTreadmillArtda8b4a428ecf7a98d613
+    surfaceAxis: XZ
+  spriteStates:
+    console_off:
+      delays:
+      - 1
+      frames:
+      - parts: *id001
+    console_on:
+      delays:
+      - 0.18
+      - 0.18
+      frames:
+      - parts:
+        - label: belt
+          min: -0.875, -0.388, 0.15625
+          max: -0.5, 0.388, 0.166667
+          color: '#FFFFFF'
+          surface: CMU3DShipTreadmillArt2197cf7d6315c8b9a1d8
+          surfaceAxis: XZ
+        - label: belt
+          min: -0.90625, -0.388, 0.010417
+          max: -0.5, 0.388, 0.15625
+          color: '#FFFFFF'
+          surface: CMU3DShipTreadmillArt7e22e8f9231fa277aebd
+          surfaceAxis: XZ
+        - label: belt
+          min: -0.90625, -0.388, 0
+          max: -0.78125, 0.388, 0.010417
+          color: '#FFFFFF'
+          surface: CMU3DShipTreadmillArt7f2d6ccc7f7f643c9d8c
+          surfaceAxis: XZ
+        - label: belt
+          min: -0.5, -0.388, 0.010417
+          max: 0.5, 0.388, 0.166667
+          color: '#FFFFFF'
+          surface: CMU3DShipTreadmillArt22864b90fe6d0b116edd
+          surfaceAxis: XZ
+        - label: belt
+          min: -0.03125, -0.388, 0
+          max: 0.5, 0.388, 0.010417
+          color: '#FFFFFF'
+          surface: CMU3DShipTreadmillArtb364a0ada2f3933686dc
+          surfaceAxis: XZ
+        - label: console
+          min: 0.4375, -0.216, 1.166667
+          max: 0.5, 0.216, 1.233333
+          color: '#FFFFFF'
+          surface: CMU3DShipTreadmillArtfbc2e1e32277cae952b6
+          surfaceAxis: XZ
+        - label: console
+          min: 0.25, -0.216, 0.3
+          max: 0.5, 0.216, 1.166667
+          color: '#FFFFFF'
+          surface: CMU3DShipTreadmillArt872ecded468a10886af6
+          surfaceAxis: XZ
+        - label: console
+          min: 0.25, -0.216, 0.166667
+          max: 0.46875, 0.216, 0.3
+          color: '#FFFFFF'
+          surface: CMU3DShipTreadmillArtd553ffc38c41663520fd
+          surfaceAxis: XZ
+        - label: side rail
+          min: 0.03125, -0.315, 1.033333
+          max: 0.25, 0.315, 1.166667
+          color: '#FFFFFF'
+          surface: CMU3DShipTreadmillArt5800ca38a6e500c886d8
+          surfaceAxis: XZ
+        - label: side rail
+          min: 0.0625, -0.315, 0.966667
+          max: 0.25, 0.315, 1.033333
+          color: '#FFFFFF'
+          surface: CMU3DShipTreadmillArt617a3be37cf360d6ebfa
+          surfaceAxis: XZ
+        - label: side rail
+          min: 0.03125, -0.315, 0.166667
+          max: 0.25, 0.315, 0.3
+          color: '#FFFFFF'
+          surface: CMU3DShipTreadmillArt5800ca38a6e500c886d8
+          surfaceAxis: XZ
+        - label: handles
+          min: 0.03125, -0.415, 0.166667
+          max: 0.375, -0.315, 0.3
+          color: '#FFFFFF'
+          surface: CMU3DShipTreadmillArt1365e328471a7dd0cc22
+          surfaceAxis: XZ
+        - label: handles
+          min: 0.0625, -0.415, 0.15625
+          max: 0.375, -0.315, 0.166667
+          color: '#FFFFFF'
+          surface: CMU3DShipTreadmillArtda8b4a428ecf7a98d613
+          surfaceAxis: XZ
+      - parts:
+        - label: belt
+          min: -0.875, -0.388, 0.15625
+          max: -0.5, 0.388, 0.166667
+          color: '#FFFFFF'
+          surface: CMU3DShipTreadmillArt2197cf7d6315c8b9a1d8
+          surfaceAxis: XZ
+        - label: belt
+          min: -0.90625, -0.388, 0.010417
+          max: -0.5, 0.388, 0.15625
+          color: '#FFFFFF'
+          surface: CMU3DShipTreadmillArt4ef1f83dac21dfa6a4c9
+          surfaceAxis: XZ
+        - label: belt
+          min: -0.90625, -0.388, 0
+          max: -0.78125, 0.388, 0.010417
+          color: '#FFFFFF'
+          surface: CMU3DShipTreadmillArt7f2d6ccc7f7f643c9d8c
+          surfaceAxis: XZ
+        - label: belt
+          min: -0.5, -0.388, 0.010417
+          max: 0.5, 0.388, 0.166667
+          color: '#FFFFFF'
+          surface: CMU3DShipTreadmillArt724e3ad59a70226f73b8
+          surfaceAxis: XZ
+        - label: belt
+          min: -0.03125, -0.388, 0
+          max: 0.5, 0.388, 0.010417
+          color: '#FFFFFF'
+          surface: CMU3DShipTreadmillArtb364a0ada2f3933686dc
+          surfaceAxis: XZ
+        - label: console
+          min: 0.4375, -0.216, 1.166667
+          max: 0.5, 0.216, 1.233333
+          color: '#FFFFFF'
+          surface: CMU3DShipTreadmillArtfbc2e1e32277cae952b6
+          surfaceAxis: XZ
+        - label: console
+          min: 0.25, -0.216, 0.3
+          max: 0.5, 0.216, 1.166667
+          color: '#FFFFFF'
+          surface: CMU3DShipTreadmillArt872ecded468a10886af6
+          surfaceAxis: XZ
+        - label: console
+          min: 0.25, -0.216, 0.166667
+          max: 0.46875, 0.216, 0.3
+          color: '#FFFFFF'
+          surface: CMU3DShipTreadmillArtd553ffc38c41663520fd
+          surfaceAxis: XZ
+        - label: side rail
+          min: 0.03125, -0.315, 1.033333
+          max: 0.25, 0.315, 1.166667
+          color: '#FFFFFF'
+          surface: CMU3DShipTreadmillArt5800ca38a6e500c886d8
+          surfaceAxis: XZ
+        - label: side rail
+          min: 0.0625, -0.315, 0.966667
+          max: 0.25, 0.315, 1.033333
+          color: '#FFFFFF'
+          surface: CMU3DShipTreadmillArt617a3be37cf360d6ebfa
+          surfaceAxis: XZ
+        - label: side rail
+          min: 0.03125, -0.315, 0.166667
+          max: 0.25, 0.315, 0.3
+          color: '#FFFFFF'
+          surface: CMU3DShipTreadmillArt5800ca38a6e500c886d8
+          surfaceAxis: XZ
+        - label: handles
+          min: 0.03125, -0.415, 0.166667
+          max: 0.375, -0.315, 0.3
+          color: '#FFFFFF'
+          surface: CMU3DShipTreadmillArt1365e328471a7dd0cc22
+          surfaceAxis: XZ
+        - label: handles
+          min: 0.0625, -0.415, 0.15625
+          max: 0.375, -0.315, 0.166667
+          color: '#FFFFFF'
+          surface: CMU3DShipTreadmillArtda8b4a428ecf7a98d613
+          surfaceAxis: XZ
+  description: Saved east console with its map-init rear half one cell west and overlay handles. The source advances
+    both belt halves together. Belt depth, display and rail heights are inferred.
+- type: cmu3DSurface
+  id: CMU3DShipTreadmillArt2197cf7d6315c8b9a1d8
+  atlasIndex: 24139
+  texture: /Textures/CMU14/ThreeD/ShipTreadmill/CMU3DShipTreadmillArt2197cf7d6315c8b9a1d8.png
+- type: cmu3DSurface
+  id: CMU3DShipTreadmillArt7e22e8f9231fa277aebd
+  atlasIndex: 24140
+  texture: /Textures/CMU14/ThreeD/ShipTreadmill/CMU3DShipTreadmillArt7e22e8f9231fa277aebd.png
+- type: cmu3DSurface
+  id: CMU3DShipTreadmillArt7f2d6ccc7f7f643c9d8c
+  atlasIndex: 24141
+  texture: /Textures/CMU14/ThreeD/ShipTreadmill/CMU3DShipTreadmillArt7f2d6ccc7f7f643c9d8c.png
+- type: cmu3DSurface
+  id: CMU3DShipTreadmillArt22864b90fe6d0b116edd
+  atlasIndex: 24142
+  texture: /Textures/CMU14/ThreeD/ShipTreadmill/CMU3DShipTreadmillArt22864b90fe6d0b116edd.png
+- type: cmu3DSurface
+  id: CMU3DShipTreadmillArtb364a0ada2f3933686dc
+  atlasIndex: 24143
+  texture: /Textures/CMU14/ThreeD/ShipTreadmill/CMU3DShipTreadmillArtb364a0ada2f3933686dc.png
+- type: cmu3DSurface
+  id: CMU3DShipTreadmillArtfbc2e1e32277cae952b6
+  atlasIndex: 24144
+  texture: /Textures/CMU14/ThreeD/ShipTreadmill/CMU3DShipTreadmillArtfbc2e1e32277cae952b6.png
+- type: cmu3DSurface
+  id: CMU3DShipTreadmillArt872ecded468a10886af6
+  atlasIndex: 24145
+  texture: /Textures/CMU14/ThreeD/ShipTreadmill/CMU3DShipTreadmillArt872ecded468a10886af6.png
+- type: cmu3DSurface
+  id: CMU3DShipTreadmillArtd553ffc38c41663520fd
+  atlasIndex: 24146
+  texture: /Textures/CMU14/ThreeD/ShipTreadmill/CMU3DShipTreadmillArtd553ffc38c41663520fd.png
+- type: cmu3DSurface
+  id: CMU3DShipTreadmillArt5800ca38a6e500c886d8
+  atlasIndex: 24147
+  texture: /Textures/CMU14/ThreeD/ShipTreadmill/CMU3DShipTreadmillArt5800ca38a6e500c886d8.png
+- type: cmu3DSurface
+  id: CMU3DShipTreadmillArt617a3be37cf360d6ebfa
+  atlasIndex: 24148
+  texture: /Textures/CMU14/ThreeD/ShipTreadmill/CMU3DShipTreadmillArt617a3be37cf360d6ebfa.png
+- type: cmu3DSurface
+  id: CMU3DShipTreadmillArt1365e328471a7dd0cc22
+  atlasIndex: 24149
+  texture: /Textures/CMU14/ThreeD/ShipTreadmill/CMU3DShipTreadmillArt1365e328471a7dd0cc22.png
+- type: cmu3DSurface
+  id: CMU3DShipTreadmillArtda8b4a428ecf7a98d613
+  atlasIndex: 24150
+  texture: /Textures/CMU14/ThreeD/ShipTreadmill/CMU3DShipTreadmillArtda8b4a428ecf7a98d613.png
+- type: cmu3DSurface
+  id: CMU3DShipTreadmillArt4ef1f83dac21dfa6a4c9
+  atlasIndex: 24151
+  texture: /Textures/CMU14/ThreeD/ShipTreadmill/CMU3DShipTreadmillArt4ef1f83dac21dfa6a4c9.png
+- type: cmu3DSurface
+  id: CMU3DShipTreadmillArt724e3ad59a70226f73b8
+  atlasIndex: 24152
+  texture: /Textures/CMU14/ThreeD/ShipTreadmill/CMU3DShipTreadmillArt724e3ad59a70226f73b8.png

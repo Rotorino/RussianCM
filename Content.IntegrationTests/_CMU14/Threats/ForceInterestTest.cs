@@ -167,7 +167,9 @@ public sealed class ForceInterestTest : GameTest
     }
 
     [Test]
-    public async Task ShelvedForceDoesNotBlockScheduledForceAndInterestIsUniqueAndRevocable()
+    // CMU14: a confirmed player can only volunteer for one force.
+    // public async Task ShelvedForceDoesNotBlockScheduledForceAndInterestIsUniqueAndRevocable()
+    public async Task ShelvedForceDoesNotBlockScheduledForceAndConfirmedInterestIsBinding()
     {
         uint shelved = 0;
         uint scheduled = 0;
@@ -180,9 +182,10 @@ public sealed class ForceInterestTest : GameTest
                 _ => throw new AssertionException("One volunteer cannot deploy two roles."));
             scheduled = interest.QueueForce("Scheduled", new Dictionary<string, int> { ["TestForceInterestBody"] = 1 },
                 _ => { spawned++; return true; }, false);
-            interest.SetInterest(ServerSession!, shelved, true);
-            interest.SetInterest(ServerSession!, shelved, true);
-            Assert.That(interest.GetForces(ServerSession!).Single(force => force.Identifier == shelved).InterestedPlayers, Is.EqualTo(1));
+            // CMU14: leave the shelved force unstaffed so the same player can test the scheduled force.
+            // interest.SetInterest(ServerSession!, shelved, true);
+            // interest.SetInterest(ServerSession!, shelved, true);
+            // Assert.That(interest.GetForces(ServerSession!).Single(force => force.Identifier == shelved).InterestedPlayers, Is.EqualTo(1));
             interest.SetInterest(ServerSession!, scheduled, true);
             Assert.That(interest.GetForces(ServerSession!).Select(force => force.Identifier), Is.EqualTo(new[] { shelved }));
         });
@@ -195,14 +198,21 @@ public sealed class ForceInterestTest : GameTest
             Assert.That(interest.GetForces(ServerSession!).Single(force => force.Identifier == scheduled).InterestedPlayers,
                 Is.Zero, "interest sent before a force is due must be ignored");
             interest.SetInterest(ServerSession!, scheduled, true);
+            // CMU14: duplicate confirmation and withdrawal must leave exactly one committed volunteer.
+            interest.SetInterest(ServerSession!, scheduled, true);
             interest.SetInterest(ServerSession!, scheduled, false);
+            interest.SetInterest(ServerSession!, shelved, true);
+            var forces = interest.GetForces(ServerSession!);
+            Assert.That(forces.Single(force => force.Identifier == scheduled).InterestedPlayers, Is.EqualTo(1));
+            Assert.That(forces.Single(force => force.Identifier == shelved).InterestedPlayers, Is.Zero);
         });
-        await RunSeconds(2);
-        await Server.WaitAssertion(() =>
-        {
-            Assert.That(spawned, Is.Zero, "withdrawing interest must prevent deployment");
-            SEntMan.System<ForceInterestSystem>().SetInterest(ServerSession!, scheduled, true);
-        });
+        // await RunSeconds(2);
+        // await Server.WaitAssertion(() =>
+        // {
+        //     Assert.That(spawned, Is.Zero, "withdrawing interest must prevent deployment");
+        //     SEntMan.System<ForceInterestSystem>().SetInterest(ServerSession!, scheduled, true);
+        // });
+        // CMU14 end
         await RunSeconds(2);
         await Server.WaitAssertion(() =>
         {

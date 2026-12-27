@@ -1,5 +1,6 @@
 rmc-donor-ghosts-tab = Ghosts
-rmc-donor-ghosts-description = How your ghost looks after death or when observing. "Like character" keeps the look of your body or selected character. The classic ghost is free; the rest depend on your subscription tier.
+# CMU14: staff uniforms are independent of sponsor tiers.
+rmc-donor-ghosts-description = How your ghost looks after death or when observing. "Like character" keeps the look of your body or selected character. The classic ghost is free. Subscriptions unlock sponsor skins. Admins and hosts can also choose admiral uniforms that apply to aghost.
 rmc-donor-ghosts-none = Like character
 rmc-donor-ghosts-locked = Requires subscription tier: {$tier}
 rmc-donor-ghosts-required = From tier: {$tier}

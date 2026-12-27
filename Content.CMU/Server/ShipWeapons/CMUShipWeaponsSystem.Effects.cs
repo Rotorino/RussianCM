@@ -386,23 +386,23 @@ public sealed partial class CMUShipWeaponsSystem
         {
             if (depth <= level.Depth ||
                 !_zLevels.TryGetMapCoordinates(map, impact.Position, out var coordinates) ||
-                !_map.TryFindGridAt(coordinates, out var gridUid, out var grid))
-            {
-                continue;
-            }
-
-            var tile = _map.WorldToTile(gridUid, grid, coordinates.Position);
-            if (!_map.TryGetTileRef(gridUid, grid, tile, out var tileRef) ||
-                tileRef.Tile.IsEmpty ||
-                _cloudTileDefinitions[tileRef.Tile.TypeId] is not ContentTileDefinition tileDefinition ||
-                !tileDefinition.BreachableCaveRoof ||
-                tileDefinition.Indestructible)
+                !TryGetBreachableRoof(coordinates, out var tileRef))
             {
                 continue;
             }
 
             _tileDestruction.DestroyTile(tileRef);
         }
+    }
+
+    private bool TryGetBreachableRoof(MapCoordinates coordinates, out TileRef tileRef)
+    {
+        tileRef = default;
+        return _map.TryFindGridAt(coordinates, out var gridUid, out var grid) &&
+               _map.TryGetTileRef(gridUid, grid, _map.WorldToTile(gridUid, grid, coordinates.Position), out tileRef) &&
+               !tileRef.Tile.IsEmpty &&
+               _cloudTileDefinitions[tileRef.Tile.TypeId] is ContentTileDefinition
+                   { BreachableCaveRoof: true, Indestructible: false };
     }
 
     private void RailImpactOnLevel(EntityUid source, DamageSpecifier damage, MapCoordinates impact)

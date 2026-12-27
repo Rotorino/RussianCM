@@ -17,6 +17,9 @@ namespace Content.IntegrationTests.Tests;
 
 public sealed class CargoTest : GameTest
 {
+    // CMU14: Pricing only needs the server. Avoid reconnecting a PVS session during pooled map cleanup.
+    public override PoolSettings PoolSettings => new() { Connected = false };
+
     /// <summary>
     /// <see cref="NoCargoOrderArbitrage"/> will ignore all <see cref="CargoProductPrototype"/>s listed here.
     /// </summary>

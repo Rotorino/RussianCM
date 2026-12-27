@@ -1,0 +1,36 @@
+light_mode unshaded;
+blend_mode none;
+
+#include "/Textures/Shaders/CMU14/Cinematic/composite-base.swsl"
+
+uniform highp int debug_view;
+uniform sampler2D debug_texture;
+
+void fragment()
+{
+    highp vec2 uv = frameUv(FRAGCOORD.xy);
+    highp float alpha = texture2D(scene_texture, uv).a;
+    highp float visible = visibleAt(frameWorld(uv)) * step(0.001, alpha);
+    // Bodies and grating can be visible above an opening in the grid.
+    if (debug_view < 13)
+        visible *= texture2D(surface_texture, uv).a;
+
+    highp vec3 diagnostic = texture2D(debug_texture, uv).rgb;
+    if (debug_view == 7 || debug_view == 12)
+    {
+        highp vec3 outer = texture2D(bloom_medium, uv).rgb * 0.25 + texture2D(bloom_wide, uv).rgb * 0.75;
+        diagnostic = debug_view == 7 ? outer
+            : diagnostic * 0.8 + texture2D(bloom_compact, uv).rgb * 0.95 + outer;
+    }
+    if (debug_view == 11)
+        diagnostic = diagnostic.rrr;
+    if (debug_view == 13)
+        diagnostic = diagnostic.bbb;
+    if (debug_view == 14)
+        diagnostic = max(diagnostic.r, diagnostic.b) > 0.5 / 255.0 ? vec3(0.1 + diagnostic.g * 6.0) : vec3(0.0);
+    if (debug_view == 15)
+        diagnostic = vec3(receivedShadow(diagnostic, texture2D(blocker_texture, uv).rgb, visible) * 2.5);
+
+    highp float peak = max(max(diagnostic.r, diagnostic.g), diagnostic.b);
+    COLOR = vec4(diagnostic / (1.0 + peak) * visible, alpha);
+}

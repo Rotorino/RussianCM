@@ -58,6 +58,19 @@ public sealed partial class CMUSlotMachineComponent : Component
 
     public const int MaxScoreDivisor = 100;
 
+    // RuMC edit start
+    /// <summary>Dollars paid = chips * mult * spin price / (divisor * this). Divisor 10 returns about 80%.</summary>
+    [DataField]
+    public int RuMCPayoutScale = 11;
+
+    /// <summary>Lowest divisor an owner may set.</summary>
+    public const int RuMCMinScoreDivisor = 10;
+
+    /// <summary>Money the machine started with.</summary>
+    [DataField]
+    public int RuMCSeedMoney;
+    // RuMC edit end
+
     public int JackpotAward => (int) (((long) Jackpot + PrizePool) * JackpotPercent / 100);
 
     [DataField, AutoNetworkedField]

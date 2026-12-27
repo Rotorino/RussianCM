@@ -1,4 +1,4 @@
-"""Exact static aluminium foam layers and the original SmoothEdge visibility owner."""
+"""Exact static aluminium and iron foam layers and the original SmoothEdge visibility owner."""
 from collections import defaultdict
 from copy import deepcopy
 import json
@@ -14,6 +14,14 @@ OFFSETS = ((0, -1), (1, 0), (0, 1), (-1, 0))
 MAPS = ('enum.FoamVisualLayers.Base',) + tuple('enum.EdgeLayer.'+d.title() for d in EDGES)
 STATES = (BASE,) + tuple(BASE+'-'+d for d in EDGES)
 TINT = '#FFFFFFCC'
+
+
+BASES = {PROTOTYPE: BASE, 'RMCFoamedIronMetal': 'iron_foam'}
+
+
+def states_for(model):
+    base = BASES[model['referencePrototype']]
+    return (base, *(base+'-'+edge for edge in EDGES))
 
 
 def compose_parts(model, mask=15, tint=TINT):
@@ -37,9 +45,9 @@ def compose_parts(model, mask=15, tint=TINT):
 def validate(model, validate_model):
     definition = model.get('foamAppearance')
     if (not isinstance(definition, dict) or set(definition) != {'baseParts', 'edgeParts'} or
-            set(definition['edgeParts']) != set(EDGES) or model.get('referencePrototype') != PROTOTYPE or
-            model.get('sourcePrototypes') != [PROTOTYPE] or model.get('referenceRsi') != RSI or
-            model.get('referenceState') != BASE or model.get('sourceDirections', 1) != 1 or
+            set(definition['edgeParts']) != set(EDGES) or model.get('referencePrototype') not in BASES or
+            model.get('sourcePrototypes') != [model['referencePrototype']] or model.get('referenceRsi') != RSI or
+            model.get('referenceState') != BASES[model['referencePrototype']] or model.get('sourceDirections', 1) != 1 or
             model.get('referenceDirection', 0) != 0 or model.get('placement', 'floor') != 'floor' or
             model.get('useEntityRotation') is not True or vector2(model.get('groundOffset', (0, 0))) != (0, 0) or
             model.get('bakedSpriteTint', '').upper() != TINT or model.get('referenceTint', '').upper() != TINT or
@@ -71,12 +79,12 @@ def validate_source(model, resource_file):
         raise ValueError('Foam source dimensions changed')
     states = {s['name']: s for s in meta['states']}
     images = {}
-    for name in STATES:
+    for name in states_for(model):
         state = states.get(name, {})
         if state.get('directions', 1) != 1 or state.get('delays', [[1]]) != [[1]]:
             raise ValueError('Foam source must remain static and one-directional')
         image = Image.open(folder/(name+'.png')).convert('RGBA')
-        expected = {255} if name == BASE else {0, 240, 255}
+        expected = {255} if name == model['referenceState'] else {0, 240, 255}
         if image.size != (32, 32) or set(image.getchannel('A').get_flattened_data()) != expected:
             raise ValueError('Foam source dimensions or original alpha classes changed')
         images[name] = image
@@ -93,7 +101,7 @@ def viewer_references(model, resource_file, png_bytes):
     output, references = {}, {}
     for mask in range(16):
         canvas = Image.new('RGBA', (96, 96))
-        for index, state in enumerate(STATES):
+        for index, state in enumerate(states_for(model)):
             if index and not mask & (1 << (index-1)):
                 continue
             image = images[state].copy()
@@ -142,7 +150,7 @@ def saved_pose(model, defaults, saved, normalize_tint):
         for i, layer in enumerate(layers):
             offset = (0, 0) if not i else OFFSETS[i-1]
             # Serialized defaults precede SmoothEdge startup, which sets exact offsets.
-            if (layer.get('state') != STATES[i] or layer.get('map') != [MAPS[i]] or
+            if (layer.get('state') != states_for(model)[i] or layer.get('map') != [MAPS[i]] or
                     layer.get('visible', True) is not True or
                     vector2(layer.get('offset', offset)) != offset or
                     vector2(layer.get('scale', (1, 1))) != (1, 1) or layer.get('rotation', 0) not in (0, '0', '0 rad') or
@@ -222,9 +230,9 @@ def apply_scene(instances, library, records, defaults, transforms, variants, nor
     for entity in targets:
         model = library[entity['modelId']]
         try:
-            if entity['prototype'] != PROTOTYPE or entity.get('matchKind') != 'exact':
-                raise ValueError('Only the exact aluminium foam source can use this geometry')
-            pose, reason = saved_pose(model, defaults.get(PROTOTYPE, {}), records[entity['id']]['components'], normalize_tint)
+            if entity['prototype'] != model.get('referencePrototype') or entity['prototype'] not in BASES or entity.get('matchKind') != 'exact':
+                raise ValueError('Only the matching exact foam source can use this geometry')
+            pose, reason = saved_pose(model, defaults.get(entity['prototype'], {}), records[entity['id']]['components'], normalize_tint)
             if pose is None:
                 raise ValueError(reason)
             mask, matches = graph.mask(entity['id'])

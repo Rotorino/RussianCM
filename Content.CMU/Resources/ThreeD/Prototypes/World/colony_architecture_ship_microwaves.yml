@@ -1,0 +1,886 @@
+- type: cmu3DModel
+  id: CMU3DShipMicrowave
+  label: Counter microwave
+  status: draft
+  sourcePrototypes:
+  - KitchenMicrowave
+  referencePrototype: KitchenMicrowave
+  referenceRsi: Structures/Machines/microwave.rsi
+  referenceState: mw0
+  sourceDirections: 1
+  sourceSpriteRotates: true
+  useEntityRotation: false
+  sourceSpriteOffset: 0,0.2
+  parts: &id001
+  - label: Vent
+    min: -0.3, -0.124, 0.425
+    max: 0.325, 0.16, 0.55
+    color: '#FFFFFF'
+    surface: CMU3DShipMicrowaveArte128e0f49b2b8f3dcac5
+    surfaceAxis: XZ
+  - label: Brow
+    min: -0.3, -0.155, 0.35
+    max: 0.325, 0.16, 0.425
+    color: '#FFFFFF'
+    surface: CMU3DShipMicrowaveArt7e18de15a5737b4b8bb3
+    surfaceAxis: XZ
+  - label: Surround
+    min: -0.3, -0.16, 0.075
+    max: -0.225, 0.16, 0.35
+    color: '#FFFFFF'
+    surface: CMU3DShipMicrowaveArt195dceea4bbc3b3d7fea
+    surfaceAxis: XZ
+  - label: Door
+    min: -0.225, -0.156, 0.075
+    max: 0.125, 0.16, 0.35
+    color: '#FFFFFF'
+    surface: CMU3DShipMicrowaveArt095a67a67bec23ec4175
+    surfaceAxis: XZ
+  - label: Handle
+    min: 0.125, -0.16, 0.075
+    max: 0.175, 0.16, 0.35
+    color: '#FFFFFF'
+    surface: CMU3DShipMicrowaveArt7ca49cac1c86ae94aea9
+    surfaceAxis: XZ
+  - label: Controls
+    min: 0.175, -0.155, 0.075
+    max: 0.325, 0.16, 0.35
+    color: '#FFFFFF'
+    surface: CMU3DShipMicrowaveArtacdaa467e3db75b8df87
+    surfaceAxis: XZ
+  - label: Base
+    min: -0.3, -0.155, 0
+    max: 0.325, 0.16, 0.075
+    color: '#FFFFFF'
+    surface: CMU3DShipMicrowaveArtbae5b93eaed3bf1c9dca
+    surfaceAxis: XZ
+  spriteStates:
+    mw0:
+      delays:
+      - 1
+      frames:
+      - parts: *id001
+    mw:
+      delays:
+      - 1
+      frames:
+      - parts:
+        - label: Vent
+          min: -0.3, -0.124, 0.425
+          max: 0.325, 0.16, 0.55
+          color: '#FFFFFF'
+          surface: CMU3DShipMicrowaveArte128e0f49b2b8f3dcac5
+          surfaceAxis: XZ
+        - label: Brow
+          min: -0.3, -0.155, 0.35
+          max: 0.325, 0.16, 0.425
+          color: '#FFFFFF'
+          surface: CMU3DShipMicrowaveArt7e18de15a5737b4b8bb3
+          surfaceAxis: XZ
+        - label: Surround
+          min: -0.3, -0.16, 0.075
+          max: -0.225, 0.16, 0.35
+          color: '#FFFFFF'
+          surface: CMU3DShipMicrowaveArt195dceea4bbc3b3d7fea
+          surfaceAxis: XZ
+        - label: Door
+          min: -0.225, -0.156, 0.075
+          max: 0.125, 0.16, 0.35
+          color: '#FFFFFF'
+          surface: CMU3DShipMicrowaveArt095a67a67bec23ec4175
+          surfaceAxis: XZ
+        - label: Handle
+          min: 0.125, -0.16, 0.075
+          max: 0.175, 0.16, 0.35
+          color: '#FFFFFF'
+          surface: CMU3DShipMicrowaveArt7ca49cac1c86ae94aea9
+          surfaceAxis: XZ
+        - label: Controls
+          min: 0.175, -0.155, 0.075
+          max: 0.325, 0.16, 0.35
+          color: '#FFFFFF'
+          surface: CMU3DShipMicrowaveArtff14ad6267c5b14fd3b1
+          surfaceAxis: XZ
+        - label: Base
+          min: -0.3, -0.155, 0
+          max: 0.325, 0.16, 0.075
+          color: '#FFFFFF'
+          surface: CMU3DShipMicrowaveArtbae5b93eaed3bf1c9dca
+          surfaceAxis: XZ
+    mwb:
+      delays:
+      - 1
+      frames:
+      - parts:
+        - label: Vent
+          min: -0.3, -0.124, 0.525
+          max: 0.275, 0.16, 0.55
+          color: '#FFFFFF'
+          surface: CMU3DShipMicrowaveArt72662bd282f26c4adc70
+          surfaceAxis: XZ
+        - label: Vent
+          min: -0.3, -0.124, 0.5
+          max: 0.3, 0.16, 0.525
+          color: '#FFFFFF'
+          surface: CMU3DShipMicrowaveArt2427809307a7d3dad1b3
+          surfaceAxis: XZ
+        - label: Vent
+          min: -0.3, -0.124, 0.425
+          max: 0.325, 0.16, 0.5
+          color: '#FFFFFF'
+          surface: CMU3DShipMicrowaveArtf5a0a1d6728ec7c2d2a5
+          surfaceAxis: XZ
+        - label: Brow
+          min: -0.3, -0.155, 0.35
+          max: 0.325, 0.16, 0.425
+          color: '#FFFFFF'
+          surface: CMU3DShipMicrowaveArta0a1a7600b83d9bee1fb
+          surfaceAxis: XZ
+        - label: Surround
+          min: -0.3, -0.16, 0.2
+          max: -0.225, 0.16, 0.35
+          color: '#FFFFFF'
+          surface: CMU3DShipMicrowaveArtbc83e012a520f65160f9
+          surfaceAxis: XZ
+        - label: Surround
+          min: -0.325, -0.16, 0.075
+          max: -0.225, 0.16, 0.2
+          color: '#FFFFFF'
+          surface: CMU3DShipMicrowaveArtd51f29e4b7a3d4dfbd17
+          surfaceAxis: XZ
+        - label: Door
+          min: -0.225, -0.156, 0.075
+          max: 0.125, 0.16, 0.35
+          color: '#FFFFFF'
+          surface: CMU3DShipMicrowaveArta0ed3b912210781cc7ed
+          surfaceAxis: XZ
+        - label: Handle
+          min: 0.125, -0.16, 0.075
+          max: 0.175, 0.16, 0.35
+          color: '#FFFFFF'
+          surface: CMU3DShipMicrowaveArt7ca49cac1c86ae94aea9
+          surfaceAxis: XZ
+        - label: Controls
+          min: 0.175, -0.155, 0.075
+          max: 0.325, 0.16, 0.35
+          color: '#FFFFFF'
+          surface: CMU3DShipMicrowaveArt46a2b6877f5817b634a6
+          surfaceAxis: XZ
+        - label: Base
+          min: -0.3, -0.155, 0.01875
+          max: 0.325, 0.16, 0.075
+          color: '#FFFFFF'
+          surface: CMU3DShipMicrowaveArte39e8fa9995c6a1915a6
+          surfaceAxis: XZ
+        - label: Base
+          min: -0.225, -0.155, 0
+          max: -0.2, 0.16, 0.01875
+          color: '#FFFFFF'
+          surface: CMU3DShipMicrowaveArtf89009a8ffa73220f12d
+          surfaceAxis: XZ
+    mw_unlit:
+      delays:
+      - 1
+      frames:
+      - parts:
+        - label: mw_unlit
+          min: 0.175, -0.162, 0.25
+          max: 0.25, -0.161, 0.325
+          color: '#FFFFFF'
+          surface: CMU3DShipMicrowaveArt23e8068c9471c19b7b1b
+          surfaceAxis: XZ
+          unshaded: true
+    mw_running_unlit:
+      delays:
+      - 1
+      frames:
+      - parts:
+        - label: mw_running_unlit
+          min: 0.175, -0.162, 0.25
+          max: 0.25, -0.161, 0.325
+          color: '#FFFFFF'
+          surface: CMU3DShipMicrowaveArt23e8068c9471c19b7b1b
+          surfaceAxis: XZ
+          unshaded: true
+        - label: mw_running_unlit
+          min: -0.225, -0.162, 0.225
+          max: 0.1, -0.161, 0.325
+          color: '#FFFFFF'
+          surface: CMU3DShipMicrowaveArt4cb8368ddd631ce7a0c1
+          surfaceAxis: XZ
+          unshaded: true
+        - label: mw_running_unlit
+          min: -0.225, -0.162, 0.2
+          max: 0.075, -0.161, 0.225
+          color: '#FFFFFF'
+          surface: CMU3DShipMicrowaveArt13e8d1750649658ac3bf
+          surfaceAxis: XZ
+          unshaded: true
+        - label: mw_running_unlit
+          min: -0.225, -0.162, 0.075
+          max: 0.05, -0.161, 0.2
+          color: '#FFFFFF'
+          surface: CMU3DShipMicrowaveArt4d3fa5c709ab2d1afe62
+          surfaceAxis: XZ
+          unshaded: true
+    mwbloody0:
+      delays:
+      - 1
+      frames:
+      - parts:
+        - label: mwbloody0
+          min: -0.2, -0.164, 0.375
+          max: -0.175, -0.163, 0.4
+          color: '#FFFFFF'
+          surface: CMU3DShipMicrowaveArt2754a4e58bfbdeb04f08
+          surfaceAxis: XZ
+        - label: mwbloody0
+          min: -0.225, -0.164, 0.35
+          max: -0.175, -0.163, 0.375
+          color: '#FFFFFF'
+          surface: CMU3DShipMicrowaveArt5c21f1cc5f9877b7f04c
+          surfaceAxis: XZ
+        - label: mwbloody0
+          min: -0.15, -0.164, 0.35
+          max: -0.125, -0.163, 0.375
+          color: '#FFFFFF'
+          surface: CMU3DShipMicrowaveArt2754a4e58bfbdeb04f08
+          surfaceAxis: XZ
+        - label: mwbloody0
+          min: 0.15, -0.164, 0.3
+          max: 0.175, -0.163, 0.325
+          color: '#FFFFFF'
+          surface: CMU3DShipMicrowaveArt2754a4e58bfbdeb04f08
+          surfaceAxis: XZ
+        - label: mwbloody0
+          min: -0.2, -0.164, 0.275
+          max: -0.175, -0.163, 0.3
+          color: '#FFFFFF'
+          surface: CMU3DShipMicrowaveArt5632ff800af482260102
+          surfaceAxis: XZ
+        - label: mwbloody0
+          min: -0.15, -0.164, 0.275
+          max: -0.125, -0.163, 0.3
+          color: '#FFFFFF'
+          surface: CMU3DShipMicrowaveArt5632ff800af482260102
+          surfaceAxis: XZ
+        - label: mwbloody0
+          min: -0.1, -0.164, 0.275
+          max: -0.075, -0.163, 0.3
+          color: '#FFFFFF'
+          surface: CMU3DShipMicrowaveArte22b59be177cb5c01baf
+          surfaceAxis: XZ
+        - label: mwbloody0
+          min: -0.05, -0.164, 0.275
+          max: -0.025, -0.163, 0.3
+          color: '#FFFFFF'
+          surface: CMU3DShipMicrowaveArte22b59be177cb5c01baf
+          surfaceAxis: XZ
+        - label: mwbloody0
+          min: 0, -0.164, 0.275
+          max: 0.025, -0.163, 0.3
+          color: '#FFFFFF'
+          surface: CMU3DShipMicrowaveArt2754a4e58bfbdeb04f08
+          surfaceAxis: XZ
+        - label: mwbloody0
+          min: 0.05, -0.164, 0.275
+          max: 0.075, -0.163, 0.3
+          color: '#FFFFFF'
+          surface: CMU3DShipMicrowaveArt2754a4e58bfbdeb04f08
+          surfaceAxis: XZ
+        - label: mwbloody0
+          min: -0.175, -0.164, 0.25
+          max: -0.15, -0.163, 0.275
+          color: '#FFFFFF'
+          surface: CMU3DShipMicrowaveArt5632ff800af482260102
+          surfaceAxis: XZ
+        - label: mwbloody0
+          min: -0.125, -0.164, 0.25
+          max: -0.1, -0.163, 0.275
+          color: '#FFFFFF'
+          surface: CMU3DShipMicrowaveArt5632ff800af482260102
+          surfaceAxis: XZ
+        - label: mwbloody0
+          min: -0.075, -0.164, 0.25
+          max: -0.05, -0.163, 0.275
+          color: '#FFFFFF'
+          surface: CMU3DShipMicrowaveArte22b59be177cb5c01baf
+          surfaceAxis: XZ
+        - label: mwbloody0
+          min: -0.025, -0.164, 0.25
+          max: 0, -0.163, 0.275
+          color: '#FFFFFF'
+          surface: CMU3DShipMicrowaveArte22b59be177cb5c01baf
+          surfaceAxis: XZ
+        - label: mwbloody0
+          min: 0.025, -0.164, 0.25
+          max: 0.05, -0.163, 0.275
+          color: '#FFFFFF'
+          surface: CMU3DShipMicrowaveArt2754a4e58bfbdeb04f08
+          surfaceAxis: XZ
+        - label: mwbloody0
+          min: 0.125, -0.164, 0.25
+          max: 0.15, -0.163, 0.3
+          color: '#FFFFFF'
+          surface: CMU3DShipMicrowaveArtda72642892a8db923652
+          surfaceAxis: XZ
+        - label: mwbloody0
+          min: -0.2, -0.164, 0.225
+          max: -0.175, -0.163, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipMicrowaveArt5632ff800af482260102
+          surfaceAxis: XZ
+        - label: mwbloody0
+          min: -0.15, -0.164, 0.225
+          max: -0.125, -0.163, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipMicrowaveArt2754a4e58bfbdeb04f08
+          surfaceAxis: XZ
+        - label: mwbloody0
+          min: -0.1, -0.164, 0.225
+          max: -0.075, -0.163, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipMicrowaveArte22b59be177cb5c01baf
+          surfaceAxis: XZ
+        - label: mwbloody0
+          min: -0.05, -0.164, 0.225
+          max: -0.025, -0.163, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipMicrowaveArt5632ff800af482260102
+          surfaceAxis: XZ
+        - label: mwbloody0
+          min: 0, -0.164, 0.225
+          max: 0.025, -0.163, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipMicrowaveArt5632ff800af482260102
+          surfaceAxis: XZ
+        - label: mwbloody0
+          min: 0.05, -0.164, 0.225
+          max: 0.075, -0.163, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipMicrowaveArt5632ff800af482260102
+          surfaceAxis: XZ
+        - label: mwbloody0
+          min: -0.175, -0.164, 0.2
+          max: -0.15, -0.163, 0.225
+          color: '#FFFFFF'
+          surface: CMU3DShipMicrowaveArt5632ff800af482260102
+          surfaceAxis: XZ
+        - label: mwbloody0
+          min: -0.125, -0.164, 0.2
+          max: -0.1, -0.163, 0.225
+          color: '#FFFFFF'
+          surface: CMU3DShipMicrowaveArt5632ff800af482260102
+          surfaceAxis: XZ
+        - label: mwbloody0
+          min: -0.075, -0.164, 0.2
+          max: -0.05, -0.163, 0.225
+          color: '#FFFFFF'
+          surface: CMU3DShipMicrowaveArte22b59be177cb5c01baf
+          surfaceAxis: XZ
+        - label: mwbloody0
+          min: -0.025, -0.164, 0.2
+          max: 0, -0.163, 0.225
+          color: '#FFFFFF'
+          surface: CMU3DShipMicrowaveArte22b59be177cb5c01baf
+          surfaceAxis: XZ
+        - label: mwbloody0
+          min: 0.025, -0.164, 0.2
+          max: 0.05, -0.163, 0.225
+          color: '#FFFFFF'
+          surface: CMU3DShipMicrowaveArt5632ff800af482260102
+          surfaceAxis: XZ
+        - label: mwbloody0
+          min: -0.275, -0.164, 0.175
+          max: -0.25, -0.163, 0.225
+          color: '#FFFFFF'
+          surface: CMU3DShipMicrowaveArtda72642892a8db923652
+          surfaceAxis: XZ
+        - label: mwbloody0
+          min: -0.2, -0.164, 0.175
+          max: -0.175, -0.163, 0.2
+          color: '#FFFFFF'
+          surface: CMU3DShipMicrowaveArte22b59be177cb5c01baf
+          surfaceAxis: XZ
+        - label: mwbloody0
+          min: -0.15, -0.164, 0.175
+          max: -0.125, -0.163, 0.2
+          color: '#FFFFFF'
+          surface: CMU3DShipMicrowaveArte22b59be177cb5c01baf
+          surfaceAxis: XZ
+        - label: mwbloody0
+          min: -0.1, -0.164, 0.175
+          max: -0.075, -0.163, 0.2
+          color: '#FFFFFF'
+          surface: CMU3DShipMicrowaveArt5632ff800af482260102
+          surfaceAxis: XZ
+        - label: mwbloody0
+          min: -0.05, -0.164, 0.175
+          max: -0.025, -0.163, 0.2
+          color: '#FFFFFF'
+          surface: CMU3DShipMicrowaveArt5632ff800af482260102
+          surfaceAxis: XZ
+        - label: mwbloody0
+          min: 0, -0.164, 0.175
+          max: 0.025, -0.163, 0.2
+          color: '#FFFFFF'
+          surface: CMU3DShipMicrowaveArt5632ff800af482260102
+          surfaceAxis: XZ
+        - label: mwbloody0
+          min: 0.175, -0.164, 0.175
+          max: 0.225, -0.163, 0.2
+          color: '#FFFFFF'
+          surface: CMU3DShipMicrowaveArt5c94126f8a6af1cc526d
+          surfaceAxis: XZ
+        - label: mwbloody0
+          min: -0.175, -0.164, 0.15
+          max: -0.15, -0.163, 0.175
+          color: '#FFFFFF'
+          surface: CMU3DShipMicrowaveArte22b59be177cb5c01baf
+          surfaceAxis: XZ
+        - label: mwbloody0
+          min: -0.125, -0.164, 0.15
+          max: -0.1, -0.163, 0.175
+          color: '#FFFFFF'
+          surface: CMU3DShipMicrowaveArt5632ff800af482260102
+          surfaceAxis: XZ
+        - label: mwbloody0
+          min: -0.075, -0.164, 0.15
+          max: -0.05, -0.163, 0.175
+          color: '#FFFFFF'
+          surface: CMU3DShipMicrowaveArt2754a4e58bfbdeb04f08
+          surfaceAxis: XZ
+        - label: mwbloody0
+          min: -0.025, -0.164, 0.15
+          max: 0, -0.163, 0.175
+          color: '#FFFFFF'
+          surface: CMU3DShipMicrowaveArte22b59be177cb5c01baf
+          surfaceAxis: XZ
+        - label: mwbloody0
+          min: 0.025, -0.164, 0.15
+          max: 0.05, -0.163, 0.175
+          color: '#FFFFFF'
+          surface: CMU3DShipMicrowaveArt5632ff800af482260102
+          surfaceAxis: XZ
+        - label: mwbloody0
+          min: 0.125, -0.164, 0.15
+          max: 0.15, -0.163, 0.175
+          color: '#FFFFFF'
+          surface: CMU3DShipMicrowaveArt2754a4e58bfbdeb04f08
+          surfaceAxis: XZ
+        - label: mwbloody0
+          min: -0.2, -0.164, 0.125
+          max: -0.175, -0.163, 0.15
+          color: '#FFFFFF'
+          surface: CMU3DShipMicrowaveArte22b59be177cb5c01baf
+          surfaceAxis: XZ
+        - label: mwbloody0
+          min: -0.15, -0.164, 0.125
+          max: -0.125, -0.163, 0.15
+          color: '#FFFFFF'
+          surface: CMU3DShipMicrowaveArte22b59be177cb5c01baf
+          surfaceAxis: XZ
+        - label: mwbloody0
+          min: -0.1, -0.164, 0.125
+          max: -0.075, -0.163, 0.15
+          color: '#FFFFFF'
+          surface: CMU3DShipMicrowaveArte22b59be177cb5c01baf
+          surfaceAxis: XZ
+        - label: mwbloody0
+          min: -0.05, -0.164, 0.125
+          max: -0.025, -0.163, 0.15
+          color: '#FFFFFF'
+          surface: CMU3DShipMicrowaveArte22b59be177cb5c01baf
+          surfaceAxis: XZ
+        - label: mwbloody0
+          min: 0, -0.164, 0.125
+          max: 0.025, -0.163, 0.15
+          color: '#FFFFFF'
+          surface: CMU3DShipMicrowaveArte22b59be177cb5c01baf
+          surfaceAxis: XZ
+        - label: mwbloody0
+          min: 0.125, -0.164, 0.125
+          max: 0.175, -0.163, 0.15
+          color: '#FFFFFF'
+          surface: CMU3DShipMicrowaveArtb1856414c3d5f3fb31c1
+          surfaceAxis: XZ
+        - label: mwbloody0
+          min: 0.2, -0.164, 0.125
+          max: 0.25, -0.163, 0.15
+          color: '#FFFFFF'
+          surface: CMU3DShipMicrowaveArtc4027190bb38834588c0
+          surfaceAxis: XZ
+        - label: mwbloody0
+          min: -0.275, -0.164, 0.1
+          max: -0.25, -0.163, 0.15
+          color: '#FFFFFF'
+          surface: CMU3DShipMicrowaveArt2cb4a67447103752c05c
+          surfaceAxis: XZ
+        - label: mwbloody0
+          min: -0.175, -0.164, 0.1
+          max: -0.15, -0.163, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DShipMicrowaveArte22b59be177cb5c01baf
+          surfaceAxis: XZ
+        - label: mwbloody0
+          min: -0.125, -0.164, 0.1
+          max: -0.1, -0.163, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DShipMicrowaveArte22b59be177cb5c01baf
+          surfaceAxis: XZ
+        - label: mwbloody0
+          min: -0.075, -0.164, 0.1
+          max: -0.05, -0.163, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DShipMicrowaveArte22b59be177cb5c01baf
+          surfaceAxis: XZ
+        - label: mwbloody0
+          min: -0.025, -0.164, 0.1
+          max: 0, -0.163, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DShipMicrowaveArte22b59be177cb5c01baf
+          surfaceAxis: XZ
+        - label: mwbloody0
+          min: 0.025, -0.164, 0.1
+          max: 0.05, -0.163, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DShipMicrowaveArte22b59be177cb5c01baf
+          surfaceAxis: XZ
+        - label: mwbloody0
+          min: 0.125, -0.164, 0.1
+          max: 0.15, -0.163, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DShipMicrowaveArte22b59be177cb5c01baf
+          surfaceAxis: XZ
+        - label: mwbloody0
+          min: 0.025, -0.164, 0.025
+          max: 0.075, -0.163, 0.05
+          color: '#FFFFFF'
+          surface: CMU3DShipMicrowaveArt006cb63633c8b6198c5e
+          surfaceAxis: XZ
+        - label: mwbloody0
+          min: 0.025, -0.164, 0
+          max: 0.05, -0.163, 0.025
+          color: '#FFFFFF'
+          surface: CMU3DShipMicrowaveArte22b59be177cb5c01baf
+          surfaceAxis: XZ
+    mwbloody1:
+      delays:
+      - 1
+      frames:
+      - parts:
+        - label: mwbloody1
+          min: -0.2, -0.166, 0.275
+          max: -0.175, -0.165, 0.3
+          color: '#FFFFFF'
+          surface: CMU3DShipMicrowaveArt6c731ac1548d1575f606
+          surfaceAxis: XZ
+          unshaded: true
+        - label: mwbloody1
+          min: -0.15, -0.166, 0.275
+          max: -0.125, -0.165, 0.3
+          color: '#FFFFFF'
+          surface: CMU3DShipMicrowaveArtdf13bc3c571110d8c531
+          surfaceAxis: XZ
+          unshaded: true
+        - label: mwbloody1
+          min: -0.1, -0.166, 0.275
+          max: -0.025, -0.165, 0.3
+          color: '#FFFFFF'
+          surface: CMU3DShipMicrowaveArt8c6c05f70ea186fcbcfb
+          surfaceAxis: XZ
+          unshaded: true
+        - label: mwbloody1
+          min: 0, -0.166, 0.275
+          max: 0.075, -0.165, 0.3
+          color: '#FFFFFF'
+          surface: CMU3DShipMicrowaveArt2dc85a9e514020c22ef1
+          surfaceAxis: XZ
+          unshaded: true
+        - label: mwbloody1
+          min: -0.175, -0.166, 0.25
+          max: -0.15, -0.165, 0.275
+          color: '#FFFFFF'
+          surface: CMU3DShipMicrowaveArtdf13bc3c571110d8c531
+          surfaceAxis: XZ
+          unshaded: true
+        - label: mwbloody1
+          min: -0.125, -0.166, 0.25
+          max: -0.05, -0.165, 0.275
+          color: '#FFFFFF'
+          surface: CMU3DShipMicrowaveArt4af4ac816829b2580a75
+          surfaceAxis: XZ
+          unshaded: true
+        - label: mwbloody1
+          min: -0.025, -0.166, 0.25
+          max: 0.05, -0.165, 0.275
+          color: '#FFFFFF'
+          surface: CMU3DShipMicrowaveArt2dc85a9e514020c22ef1
+          surfaceAxis: XZ
+          unshaded: true
+        - label: mwbloody1
+          min: -0.2, -0.166, 0.225
+          max: -0.175, -0.165, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipMicrowaveArtdf13bc3c571110d8c531
+          surfaceAxis: XZ
+          unshaded: true
+        - label: mwbloody1
+          min: -0.15, -0.166, 0.225
+          max: 0.025, -0.165, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipMicrowaveArtbedf7c8d92ebbf071843
+          surfaceAxis: XZ
+          unshaded: true
+        - label: mwbloody1
+          min: 0.05, -0.166, 0.225
+          max: 0.075, -0.165, 0.25
+          color: '#FFFFFF'
+          surface: CMU3DShipMicrowaveArt6c731ac1548d1575f606
+          surfaceAxis: XZ
+          unshaded: true
+        - label: mwbloody1
+          min: -0.175, -0.166, 0.2
+          max: 0.05, -0.165, 0.225
+          color: '#FFFFFF'
+          surface: CMU3DShipMicrowaveArt306a1c1e01167c41ba6b
+          surfaceAxis: XZ
+          unshaded: true
+        - label: mwbloody1
+          min: -0.2, -0.166, 0.175
+          max: -0.175, -0.165, 0.2
+          color: '#FFFFFF'
+          surface: CMU3DShipMicrowaveArt6c731ac1548d1575f606
+          surfaceAxis: XZ
+          unshaded: true
+        - label: mwbloody1
+          min: -0.15, -0.166, 0.175
+          max: 0.05, -0.165, 0.2
+          color: '#FFFFFF'
+          surface: CMU3DShipMicrowaveArt598fef50d33d6497357f
+          surfaceAxis: XZ
+          unshaded: true
+        - label: mwbloody1
+          min: -0.175, -0.166, 0.15
+          max: 0.05, -0.165, 0.175
+          color: '#FFFFFF'
+          surface: CMU3DShipMicrowaveArt675c8f516088d47dad64
+          surfaceAxis: XZ
+          unshaded: true
+        - label: mwbloody1
+          min: -0.2, -0.166, 0.125
+          max: -0.175, -0.165, 0.15
+          color: '#FFFFFF'
+          surface: CMU3DShipMicrowaveArtdf13bc3c571110d8c531
+          surfaceAxis: XZ
+          unshaded: true
+        - label: mwbloody1
+          min: -0.15, -0.166, 0.125
+          max: 0.05, -0.165, 0.15
+          color: '#FFFFFF'
+          surface: CMU3DShipMicrowaveArt80d66c5a86e00b958adc
+          surfaceAxis: XZ
+          unshaded: true
+        - label: mwbloody1
+          min: -0.175, -0.166, 0.1
+          max: -0.15, -0.165, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DShipMicrowaveArtdf13bc3c571110d8c531
+          surfaceAxis: XZ
+          unshaded: true
+        - label: mwbloody1
+          min: -0.125, -0.166, 0.1
+          max: -0.05, -0.165, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DShipMicrowaveArtcd0380e8678972aae4ce
+          surfaceAxis: XZ
+          unshaded: true
+        - label: mwbloody1
+          min: -0.025, -0.166, 0.1
+          max: 0, -0.165, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DShipMicrowaveArt6c731ac1548d1575f606
+          surfaceAxis: XZ
+          unshaded: true
+        - label: mwbloody1
+          min: 0.025, -0.166, 0.1
+          max: 0.05, -0.165, 0.125
+          color: '#FFFFFF'
+          surface: CMU3DShipMicrowaveArt6c731ac1548d1575f606
+          surfaceAxis: XZ
+          unshaded: true
+  placement: surface
+  description: Fixture depth .32. Inferred .625 width and .55 height. Stock .2 screen offset represents worktop
+    elevation. Four ordered layers retain status, power and door paint.
+- type: cmu3DSurface
+  id: CMU3DShipMicrowaveArte128e0f49b2b8f3dcac5
+  atlasIndex: 44795
+  texture: /Textures/CMU14/ThreeD/ShipMicrowave/CMU3DShipMicrowaveArte128e0f49b2b8f3dcac5.png
+- type: cmu3DSurface
+  id: CMU3DShipMicrowaveArt7e18de15a5737b4b8bb3
+  atlasIndex: 44796
+  texture: /Textures/CMU14/ThreeD/ShipMicrowave/CMU3DShipMicrowaveArt7e18de15a5737b4b8bb3.png
+- type: cmu3DSurface
+  id: CMU3DShipMicrowaveArt195dceea4bbc3b3d7fea
+  atlasIndex: 44797
+  texture: /Textures/CMU14/ThreeD/ShipMicrowave/CMU3DShipMicrowaveArt195dceea4bbc3b3d7fea.png
+- type: cmu3DSurface
+  id: CMU3DShipMicrowaveArt095a67a67bec23ec4175
+  atlasIndex: 44798
+  texture: /Textures/CMU14/ThreeD/ShipMicrowave/CMU3DShipMicrowaveArt095a67a67bec23ec4175.png
+- type: cmu3DSurface
+  id: CMU3DShipMicrowaveArt7ca49cac1c86ae94aea9
+  atlasIndex: 44799
+  texture: /Textures/CMU14/ThreeD/ShipMicrowave/CMU3DShipMicrowaveArt7ca49cac1c86ae94aea9.png
+- type: cmu3DSurface
+  id: CMU3DShipMicrowaveArtacdaa467e3db75b8df87
+  atlasIndex: 44800
+  texture: /Textures/CMU14/ThreeD/ShipMicrowave/CMU3DShipMicrowaveArtacdaa467e3db75b8df87.png
+- type: cmu3DSurface
+  id: CMU3DShipMicrowaveArtbae5b93eaed3bf1c9dca
+  atlasIndex: 44801
+  texture: /Textures/CMU14/ThreeD/ShipMicrowave/CMU3DShipMicrowaveArtbae5b93eaed3bf1c9dca.png
+- type: cmu3DSurface
+  id: CMU3DShipMicrowaveArtff14ad6267c5b14fd3b1
+  atlasIndex: 44802
+  texture: /Textures/CMU14/ThreeD/ShipMicrowave/CMU3DShipMicrowaveArtff14ad6267c5b14fd3b1.png
+- type: cmu3DSurface
+  id: CMU3DShipMicrowaveArt72662bd282f26c4adc70
+  atlasIndex: 44803
+  texture: /Textures/CMU14/ThreeD/ShipMicrowave/CMU3DShipMicrowaveArt72662bd282f26c4adc70.png
+- type: cmu3DSurface
+  id: CMU3DShipMicrowaveArt2427809307a7d3dad1b3
+  atlasIndex: 44804
+  texture: /Textures/CMU14/ThreeD/ShipMicrowave/CMU3DShipMicrowaveArt2427809307a7d3dad1b3.png
+- type: cmu3DSurface
+  id: CMU3DShipMicrowaveArtf5a0a1d6728ec7c2d2a5
+  atlasIndex: 44805
+  texture: /Textures/CMU14/ThreeD/ShipMicrowave/CMU3DShipMicrowaveArtf5a0a1d6728ec7c2d2a5.png
+- type: cmu3DSurface
+  id: CMU3DShipMicrowaveArta0a1a7600b83d9bee1fb
+  atlasIndex: 44806
+  texture: /Textures/CMU14/ThreeD/ShipMicrowave/CMU3DShipMicrowaveArta0a1a7600b83d9bee1fb.png
+- type: cmu3DSurface
+  id: CMU3DShipMicrowaveArtbc83e012a520f65160f9
+  atlasIndex: 44807
+  texture: /Textures/CMU14/ThreeD/ShipMicrowave/CMU3DShipMicrowaveArtbc83e012a520f65160f9.png
+- type: cmu3DSurface
+  id: CMU3DShipMicrowaveArtd51f29e4b7a3d4dfbd17
+  atlasIndex: 44808
+  texture: /Textures/CMU14/ThreeD/ShipMicrowave/CMU3DShipMicrowaveArtd51f29e4b7a3d4dfbd17.png
+- type: cmu3DSurface
+  id: CMU3DShipMicrowaveArta0ed3b912210781cc7ed
+  atlasIndex: 44809
+  texture: /Textures/CMU14/ThreeD/ShipMicrowave/CMU3DShipMicrowaveArta0ed3b912210781cc7ed.png
+- type: cmu3DSurface
+  id: CMU3DShipMicrowaveArt46a2b6877f5817b634a6
+  atlasIndex: 44810
+  texture: /Textures/CMU14/ThreeD/ShipMicrowave/CMU3DShipMicrowaveArt46a2b6877f5817b634a6.png
+- type: cmu3DSurface
+  id: CMU3DShipMicrowaveArte39e8fa9995c6a1915a6
+  atlasIndex: 44811
+  texture: /Textures/CMU14/ThreeD/ShipMicrowave/CMU3DShipMicrowaveArte39e8fa9995c6a1915a6.png
+- type: cmu3DSurface
+  id: CMU3DShipMicrowaveArtf89009a8ffa73220f12d
+  atlasIndex: 44812
+  texture: /Textures/CMU14/ThreeD/ShipMicrowave/CMU3DShipMicrowaveArtf89009a8ffa73220f12d.png
+- type: cmu3DSurface
+  id: CMU3DShipMicrowaveArt23e8068c9471c19b7b1b
+  atlasIndex: 44813
+  texture: /Textures/CMU14/ThreeD/ShipMicrowave/CMU3DShipMicrowaveArt23e8068c9471c19b7b1b.png
+- type: cmu3DSurface
+  id: CMU3DShipMicrowaveArt4cb8368ddd631ce7a0c1
+  atlasIndex: 44814
+  texture: /Textures/CMU14/ThreeD/ShipMicrowave/CMU3DShipMicrowaveArt4cb8368ddd631ce7a0c1.png
+- type: cmu3DSurface
+  id: CMU3DShipMicrowaveArt13e8d1750649658ac3bf
+  atlasIndex: 44815
+  texture: /Textures/CMU14/ThreeD/ShipMicrowave/CMU3DShipMicrowaveArt13e8d1750649658ac3bf.png
+- type: cmu3DSurface
+  id: CMU3DShipMicrowaveArt4d3fa5c709ab2d1afe62
+  atlasIndex: 44816
+  texture: /Textures/CMU14/ThreeD/ShipMicrowave/CMU3DShipMicrowaveArt4d3fa5c709ab2d1afe62.png
+- type: cmu3DSurface
+  id: CMU3DShipMicrowaveArt2754a4e58bfbdeb04f08
+  atlasIndex: 44817
+  texture: /Textures/CMU14/ThreeD/ShipMicrowave/CMU3DShipMicrowaveArt2754a4e58bfbdeb04f08.png
+- type: cmu3DSurface
+  id: CMU3DShipMicrowaveArt5c21f1cc5f9877b7f04c
+  atlasIndex: 44818
+  texture: /Textures/CMU14/ThreeD/ShipMicrowave/CMU3DShipMicrowaveArt5c21f1cc5f9877b7f04c.png
+- type: cmu3DSurface
+  id: CMU3DShipMicrowaveArt5632ff800af482260102
+  atlasIndex: 44819
+  texture: /Textures/CMU14/ThreeD/ShipMicrowave/CMU3DShipMicrowaveArt5632ff800af482260102.png
+- type: cmu3DSurface
+  id: CMU3DShipMicrowaveArte22b59be177cb5c01baf
+  atlasIndex: 44820
+  texture: /Textures/CMU14/ThreeD/ShipMicrowave/CMU3DShipMicrowaveArte22b59be177cb5c01baf.png
+- type: cmu3DSurface
+  id: CMU3DShipMicrowaveArtda72642892a8db923652
+  atlasIndex: 44821
+  texture: /Textures/CMU14/ThreeD/ShipMicrowave/CMU3DShipMicrowaveArtda72642892a8db923652.png
+- type: cmu3DSurface
+  id: CMU3DShipMicrowaveArt5c94126f8a6af1cc526d
+  atlasIndex: 44822
+  texture: /Textures/CMU14/ThreeD/ShipMicrowave/CMU3DShipMicrowaveArt5c94126f8a6af1cc526d.png
+- type: cmu3DSurface
+  id: CMU3DShipMicrowaveArtb1856414c3d5f3fb31c1
+  atlasIndex: 44823
+  texture: /Textures/CMU14/ThreeD/ShipMicrowave/CMU3DShipMicrowaveArtb1856414c3d5f3fb31c1.png
+- type: cmu3DSurface
+  id: CMU3DShipMicrowaveArtc4027190bb38834588c0
+  atlasIndex: 44824
+  texture: /Textures/CMU14/ThreeD/ShipMicrowave/CMU3DShipMicrowaveArtc4027190bb38834588c0.png
+- type: cmu3DSurface
+  id: CMU3DShipMicrowaveArt2cb4a67447103752c05c
+  atlasIndex: 44825
+  texture: /Textures/CMU14/ThreeD/ShipMicrowave/CMU3DShipMicrowaveArt2cb4a67447103752c05c.png
+- type: cmu3DSurface
+  id: CMU3DShipMicrowaveArt006cb63633c8b6198c5e
+  atlasIndex: 44826
+  texture: /Textures/CMU14/ThreeD/ShipMicrowave/CMU3DShipMicrowaveArt006cb63633c8b6198c5e.png
+- type: cmu3DSurface
+  id: CMU3DShipMicrowaveArt6c731ac1548d1575f606
+  atlasIndex: 44827
+  texture: /Textures/CMU14/ThreeD/ShipMicrowave/CMU3DShipMicrowaveArt6c731ac1548d1575f606.png
+- type: cmu3DSurface
+  id: CMU3DShipMicrowaveArtdf13bc3c571110d8c531
+  atlasIndex: 44828
+  texture: /Textures/CMU14/ThreeD/ShipMicrowave/CMU3DShipMicrowaveArtdf13bc3c571110d8c531.png
+- type: cmu3DSurface
+  id: CMU3DShipMicrowaveArt8c6c05f70ea186fcbcfb
+  atlasIndex: 44829
+  texture: /Textures/CMU14/ThreeD/ShipMicrowave/CMU3DShipMicrowaveArt8c6c05f70ea186fcbcfb.png
+- type: cmu3DSurface
+  id: CMU3DShipMicrowaveArt2dc85a9e514020c22ef1
+  atlasIndex: 44830
+  texture: /Textures/CMU14/ThreeD/ShipMicrowave/CMU3DShipMicrowaveArt2dc85a9e514020c22ef1.png
+- type: cmu3DSurface
+  id: CMU3DShipMicrowaveArt4af4ac816829b2580a75
+  atlasIndex: 44831
+  texture: /Textures/CMU14/ThreeD/ShipMicrowave/CMU3DShipMicrowaveArt4af4ac816829b2580a75.png
+- type: cmu3DSurface
+  id: CMU3DShipMicrowaveArtbedf7c8d92ebbf071843
+  atlasIndex: 44832
+  texture: /Textures/CMU14/ThreeD/ShipMicrowave/CMU3DShipMicrowaveArtbedf7c8d92ebbf071843.png
+- type: cmu3DSurface
+  id: CMU3DShipMicrowaveArt306a1c1e01167c41ba6b
+  atlasIndex: 44833
+  texture: /Textures/CMU14/ThreeD/ShipMicrowave/CMU3DShipMicrowaveArt306a1c1e01167c41ba6b.png
+- type: cmu3DSurface
+  id: CMU3DShipMicrowaveArt598fef50d33d6497357f
+  atlasIndex: 44834
+  texture: /Textures/CMU14/ThreeD/ShipMicrowave/CMU3DShipMicrowaveArt598fef50d33d6497357f.png
+- type: cmu3DSurface
+  id: CMU3DShipMicrowaveArt675c8f516088d47dad64
+  atlasIndex: 44835
+  texture: /Textures/CMU14/ThreeD/ShipMicrowave/CMU3DShipMicrowaveArt675c8f516088d47dad64.png
+- type: cmu3DSurface
+  id: CMU3DShipMicrowaveArt80d66c5a86e00b958adc
+  atlasIndex: 44836
+  texture: /Textures/CMU14/ThreeD/ShipMicrowave/CMU3DShipMicrowaveArt80d66c5a86e00b958adc.png
+- type: cmu3DSurface
+  id: CMU3DShipMicrowaveArtcd0380e8678972aae4ce
+  atlasIndex: 44837
+  texture: /Textures/CMU14/ThreeD/ShipMicrowave/CMU3DShipMicrowaveArtcd0380e8678972aae4ce.png

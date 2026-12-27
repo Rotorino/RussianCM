@@ -69,6 +69,13 @@ public sealed partial class TraitSystem : EntitySystem
 
             var coords = Transform(args.Mob).Coordinates;
             var inhandEntity = Spawn(traitPrototype.TraitGear, coords);
+            // CMU14: preserve worn equipment and use any free hand for spare glasses.
+            if (traitId == "Nearsighted")
+            {
+                CMUGiveGlasses(args.Mob, inhandEntity);
+                continue;
+            }
+
             _sharedHandsSystem.TryPickup(args.Mob,
                 inhandEntity,
                 checkActionBlocker: false,

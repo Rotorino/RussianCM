@@ -6,7 +6,9 @@ using Content.Shared._RMC14.Xenonids.Construction.Nest;
 using Content.Shared.ActionBlocker;
 using Content.Shared.Interaction;
 using Content.Shared.Popups;
+using Content.Shared.Roles;
 using Robust.Shared.Player;
+using Robust.Shared.Prototypes;
 using Robust.Shared.Random;
 
 namespace Content.Shared._RMC14.Xenonids.Parasite;
@@ -14,6 +16,20 @@ namespace Content.Shared._RMC14.Xenonids.Parasite;
 // CMU14: how long a parasite holds on to a face, and shaking it loose.
 public abstract partial class SharedXenoParasiteSystem
 {
+    private static readonly ProtoId<JobPrototype> LesserDroneRole = "CMXenoLesserDrone";
+
+    private void CMUSetDroneInfector(Entity<XenoParasiteComponent> parasite, EntityUid? attacher)
+    {
+        parasite.Comp.CMUInfectorDrone = null;
+        if (attacher is not { } drone || drone == parasite.Owner ||
+            !TryComp(drone, out XenoComponent? xeno) || xeno.Role != LesserDroneRole ||
+            !TryComp(drone, out ActorComponent? actor))
+            return;
+
+        parasite.Comp.CMUInfectorDrone = drone;
+        parasite.Comp.InfectorUser = actor.PlayerSession.UserId;
+    }
+
     /// <summary>
     /// Neomorph infections produce raspy breathing after stage one, before the late burst symptoms.
     /// Ordinary xenonid embryos do not produce this diagnostic clue.

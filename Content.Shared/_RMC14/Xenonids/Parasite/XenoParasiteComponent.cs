@@ -55,6 +55,9 @@ public sealed partial class XenoParasiteComponent : Component
     /// </summary>
     public NetUserId? InfectorUser;
 
+    // CMU14: only this lesser drone can claim the larva without ghosting.
+    public EntityUid? CMUInfectorDrone;
+
     /// <summary>
     ///     Whether the infector accepted becoming the larva from this infection.
     /// </summary>
