@@ -1,4 +1,5 @@
 using System.Linq;
+using Content.Server._RMC14.TacticalMap;
 using Content.Server.CMU14.Insurgency;
 using Content.Server.Players.PlayTimeTracking;
 using Content.Shared._RMC14.Chat;
@@ -39,7 +40,7 @@ public sealed partial class RuMCCellCommandSystem : EntitySystem
     private const string LeaderJob = "AU14JobCLFCellLeader";
     private const string AnnouncementGroup = "RuMCCell";
     internal static readonly EntProtoId CellSquad = "SquadCLF";
-    private static readonly EntProtoId Tablet = "RuMCTabletCLF";
+    internal static readonly EntProtoId Tablet = "RuMCTabletCLF";
     private static readonly EntProtoId Kit = "AU14HeavyCellKit";
     private EntityUid? _tablet;
     private readonly HashSet<EntityUid> _removed = new();
@@ -124,6 +125,7 @@ public sealed partial class RuMCCellCommandSystem : EntitySystem
 
     private void JoinCell(EntityUid member, Entity<SquadTeamComponent> squad)
     {
+        EntityManager.System<TacticalMapSystem>().SyncCellMap(member);
         EnsureComp<CMUAnnouncementGroupMemberComponent>(member).Groups.Add(AnnouncementGroup);
         if (!_squads.TryGetMemberSquad(member, out var current) || current.Owner != squad.Owner)
         {
@@ -139,6 +141,7 @@ public sealed partial class RuMCCellCommandSystem : EntitySystem
         if (TerminatingOrDeleted(member) || HasComp<CLFMemberComponent>(member))
             return;
 
+        EntityManager.System<TacticalMapSystem>().SyncCellMap(member);
         if (TryComp(member, out CMUAnnouncementGroupMemberComponent? group))
             group.Groups.Remove(AnnouncementGroup);
 

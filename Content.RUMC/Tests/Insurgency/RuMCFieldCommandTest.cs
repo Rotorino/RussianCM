@@ -4,6 +4,7 @@ using Content.IntegrationTests.Fixtures;
 using Content.IntegrationTests.Tests.Helpers;
 using Content.Server._RuMC14.Insurgency;
 using Content.Server.CMU14.Insurgency;
+using Content.Server.CMU14.TacticalMap.Reconstruction;
 using Content.Server.GameTicking;
 using Content.Server.GameTicking.Presets;
 using Content.Shared._RMC14.Cryostorage;
@@ -16,6 +17,7 @@ using Content.Shared._RuMC14.Insurgency;
 using Content.Shared.Access.Components;
 using Content.Shared.Alert;
 using Content.Shared.CMU14.Insurgency;
+using Content.Shared.CMU14.TacticalMap.Reconstruction;
 using Content.Shared.CMU14.Threats.Mobs.CLF;
 using Content.Shared.CMU14.UserInterface;
 using Content.Shared.Hands.EntitySystems;
@@ -26,6 +28,7 @@ using Content.Shared.Mobs.Systems;
 using Content.Shared.Roles;
 using Content.Shared.UserInterface;
 using Robust.Shared.GameObjects;
+using Robust.Shared.Maths;
 using Robust.Shared.Prototypes;
 using Robust.Shared.Timing;
 
@@ -72,6 +75,7 @@ public sealed class RuMCFieldCommandTest : GameTest
             ProtoId<GamePresetPrototype> insurgency = "Insurgency";
             typeof(GameTicker).GetProperty(nameof(GameTicker.CurrentPreset))!
                 .SetValue(Server.System<GameTicker>(), SProtoMan.Index(insurgency));
+            SEntMan.EnsureComponent<TacticalMapComponent>(map.Grid.Owner);
             user = SEntMan.SpawnAtPosition("CMMobHuman", map.GridCoords);
             SEntMan.EnsureComponent<CLFMemberComponent>(user);
             var minds = Server.System<SharedMindSystem>();
@@ -152,6 +156,7 @@ public sealed class RuMCFieldCommandTest : GameTest
             ui.RaiseUiMessage(tablet, MarineCommunicationsComputerUI.Key,
                 new MarineCommunicationsOpenMapMsg { Actor = user });
             Assert.That(ui.IsUiOpen(tablet, TacticalMapComputerUi.Key, user), Is.True);
+            CheckCellMap(tablet, user, fighter, outsider);
             ui.RaiseUiMessage(tablet, MarineCommunicationsComputerUI.Key,
                 new MarineCommunicationsComputerMsg("Hold position") { Actor = user });
             Assert.That(ui.IsUiOpen(tablet, MarineCommunicationsComputerUI.Key), Is.False);
@@ -235,8 +240,12 @@ public sealed class RuMCFieldCommandTest : GameTest
             SEntMan.RemoveComponent<CLFMemberComponent>(user);
             command.Update(0);
             Assert.That(board.Commander, Is.Null);
+            Assert.That(SEntMan.GetComponent<TacticalMapUserComponent>(user).Clf, Is.False);
+            Assert.That(SEntMan.GetComponent<TacticalMapLinesComponent>(user).ClfLines, Is.Empty);
+            Assert.That(SEntMan.GetComponent<TacticalMapLabelsComponent>(user).ClfLabels, Is.Empty);
             SEntMan.EnsureComponent<CLFMemberComponent>(user);
             command.Update(0);
+            Assert.That(SEntMan.GetComponent<TacticalMapUserComponent>(user).Clf, Is.True);
             Assert.That(board.IsLeader(user), Is.True);
             Assert.That(SEntMan.EntityQuery<InsurgencyCellKitComponent>().Count(), Is.EqualTo(1));
             Assert.That(board.DescribeSquads().Single(), Does.Contain("North"));
@@ -249,5 +258,45 @@ public sealed class RuMCFieldCommandTest : GameTest
             Server.PlayerMan.SetAttachedEntity(other, null);
         });
         await Pair.RunUntilSynced();
+    }
+
+    private void CheckCellMap(EntityUid tablet, EntityUid commander, EntityUid fighter, EntityUid outsider)
+    {
+        var ui = Server.System<SharedUserInterfaceSystem>();
+        var point = new Vector2i(3, 6);
+        var line = new TacticalMapLine(point, new Vector2i(12, 9), Color.Red);
+        var board = Server.System<InsurgentBoardSystem>();
+        Assert.That(board.CanWriteMap(tablet, commander), Is.True);
+        Assert.That(board.CanWriteMap(tablet, fighter), Is.False);
+        Assert.That(board.CanReadMap(tablet, outsider), Is.False);
+
+        // The fighter already has the map open. The commander opens their personal copy afterwards.
+        SEntMan.EventBus.RaiseLocalEvent(fighter, new OpenTacticalMapActionEvent { Performer = fighter });
+        ui.RaiseUiMessage(tablet, TacticalMapComputerUi.Key,
+            new TacticalMapUpdateCanvasMsg([line], new() { [point] = "North" }) { Actor = commander });
+        SEntMan.EventBus.RaiseLocalEvent(commander, new OpenTacticalMapActionEvent { Performer = commander });
+        SEntMan.EventBus.RaiseLocalEvent(outsider, new OpenTacticalMapActionEvent { Performer = outsider });
+
+        foreach (var source in new[] { tablet, fighter, commander })
+        {
+            Assert.That(SEntMan.GetComponent<TacticalMapLinesComponent>(source).ClfLines, Does.Contain(line));
+            Assert.That(SEntMan.GetComponent<TacticalMapLabelsComponent>(source).ClfLabels[point], Is.EqualTo("North"));
+        }
+        Assert.That(SEntMan.GetComponent<TacticalMapLinesComponent>(outsider).ClfLines, Is.Empty);
+        Assert.That(SEntMan.GetComponent<TacticalMapLabelsComponent>(outsider).ClfLabels, Is.Empty);
+
+        var recon = Server.System<CMUTacticalReconstructionSystem>();
+        ui.RaiseUiMessage(tablet, TacticalMapComputerUi.Key, new CMUReconViewMessage(Vector2i.Zero) { Actor = commander });
+        var scene = recon.BuildSnapshot(tablet, commander)!;
+        Assert.That(scene.CanOrder, Is.True);
+        ui.RaiseUiMessage(tablet, TacticalMapComputerUi.Key,
+            new CMUReconSendMessage(scene.Generation, 1, [new(0, [new(2, 3), new(4, 5)], CMUReconInk.Blue)], [])
+                { Actor = commander });
+        ui.RaiseUiMessage(fighter, TacticalMapUserUi.Key, new CMUReconViewMessage(Vector2i.Zero) { Actor = fighter });
+        var received = recon.BuildSnapshot(fighter, fighter)!;
+        Assert.That(received.CanOrder, Is.False);
+        Assert.That(received.Orders.Select(order => order.Ink), Does.Contain(CMUReconInk.Blue));
+        ui.RaiseUiMessage(outsider, TacticalMapUserUi.Key, new CMUReconViewMessage(Vector2i.Zero) { Actor = outsider });
+        Assert.That(recon.BuildSnapshot(outsider, outsider)!.Orders, Is.Empty);
     }
 }
