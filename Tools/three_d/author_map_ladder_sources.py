@@ -82,7 +82,10 @@ def build(project, output):
     pit, = [m for m in donors if m['id'] == 'CMU3DLadderThroughDown3']
     if pit['referenceRsi'] != '_RMC14/Structures/ladder.rsi' or pit['referenceState'] != 'ladderdown':
         raise ValueError('Recheck pit ladder source')
-    pit.update(id='CMU3DMapPitLadderDown', label='Pit ladder down', sourcePrototypes=[PIT], referencePrototype=PIT)
+    # The pit shares the shaft geometry but overrides the parent ladder's sprite.
+    pit.update(id='CMU3DMapPitLadderDown', label='Pit ladder down', sourcePrototypes=[PIT], referencePrototype=PIT,
+               referenceRsi='CMU14/Structures/pit_ladder.rsi', referenceState='ladder')
+    pit['spriteStates']['ladder'] = pit['spriteStates'].pop('ladderdown')
     (world / 'cmu_pit_ladder.yml').write_bytes(yaml.safe_dump([pit], sort_keys=False, width=100).encode())
     return [ladder, pit]
 

@@ -17,7 +17,8 @@ namespace Content.IntegrationTests.CMU14.ThreeD;
 [TestFixture]
 public sealed class CMU3DPackagingTest : GameTest
 {
-    public override PoolSettings PoolSettings => new() { Connected = true, Fresh = true, Dirty = true };
+    // Both the test prototypes and the mounted texture page survive a round reset.
+    public override PoolSettings PoolSettings => new() { Connected = true, Fresh = true, Destructive = true };
 
     [Test]
     public async Task PackedModelNeedsNeitherLooseRsiStatesNorIndividualModelPngs()
