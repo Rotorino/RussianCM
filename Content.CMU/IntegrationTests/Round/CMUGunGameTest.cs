@@ -53,14 +53,31 @@ public sealed class CMUGunGameTestLateJoin : GameTest
 {
     public override PoolSettings PoolSettings => new() { Dirty = true, InLobby = true };
 
+    private System.Action? _restorePreset;
+
     private void SetArena(GameTicker ticker)
     {
         // Use a fixed, compact planet so the join tests don't depend on the size of a random map's initial state.
         var preset = Server.ResolveDependency<ISerializationManager>()
             .CreateCopy(ticker.FindGamePreset("CMUGunGame")!, notNullableOverride: true);
         preset.SupportedPlanets = ["CMUPlanetFortMcNeil"];
-        // Limit Gun Game to this round so the recycled pair returns to the normal lobby.
-        ticker.SetGamePreset(preset, resetDelay: 1);
+        // A round restart alone can leave the armory selected for the next test on this pair.
+        var previous = ticker.Preset;
+        var decoy = ticker.Decoy;
+        var countdown = ticker.ResetCountdown;
+        _restorePreset = () =>
+        {
+            ticker.SetGamePreset(previous, decoy: decoy);
+            ticker.ResetCountdown = countdown;
+        };
+        ticker.SetGamePreset(preset);
+    }
+
+    [TearDown]
+    public async Task RestorePreset()
+    {
+        if (_restorePreset is { } restore)
+            await Server.WaitPost(restore);
     }
 
     [TestCase(false), TestCase(true), CancelAfter(300000)]
