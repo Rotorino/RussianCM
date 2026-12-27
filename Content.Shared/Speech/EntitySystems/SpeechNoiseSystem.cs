@@ -41,7 +41,7 @@ public sealed partial class SpeechSoundSystem : EntitySystem
             // cmu edit start
             var filter = Robust.Shared.Player.Filter.Pvs(ent)
                 .RemoveWhere(session => !_netConfig.GetClientCVar(session.Channel, Content.Shared.CCVar.CCVars.ChatSpeechSounds));
-            _audio.PlayEntity(sound, filter, ent, true);
+            PlaySpeechWithBarks(ent, filter, speechSounds.Value, sound); // RuMC edit
             // cmu edit end
         }
     }
