@@ -1,4 +1,5 @@
 using System.Linq;
+using Content.Client._RMC14.Marines;
 using Content.IntegrationTests.Fixtures;
 using Content.IntegrationTests.Tests.Helpers;
 using Content.Server._RuMC14.Insurgency;
@@ -63,6 +64,7 @@ public sealed class RuMCFieldCommandTest : GameTest
         var other = await Server.AddDummySession();
         EntityUid user = default;
         EntityUid fighter = default;
+        EntityUid outsider = default;
         EntityUid tablet = default;
         await Server.WaitAssertion(() =>
         {
@@ -78,6 +80,7 @@ public sealed class RuMCFieldCommandTest : GameTest
             minds.TransferTo(mind, user);
             Server.System<SharedRoleSystem>().MindAddJobRole(mind, silent: true, jobPrototype: "AU14JobCLFGuerilla");
             fighter = SEntMan.SpawnAtPosition("CMMobHuman", map.GridCoords);
+            outsider = SEntMan.SpawnAtPosition("CMMobHuman", map.GridCoords);
             var oldTracker = SEntMan.EnsureComponent<SquadLeaderTrackerComponent>(user);
             oldTracker.ManualMode = true;
             oldTracker.Target = fighter;
@@ -119,6 +122,26 @@ public sealed class RuMCFieldCommandTest : GameTest
             Assert.That(ui.IsUiOpen(user, SquadLeaderTrackerUI.Key), Is.True);
         });
         await Pair.RunUntilSynced();
+        await Client.WaitAssertion(() =>
+        {
+            var commander = ToClientUid(user);
+            var member = ToClientUid(fighter);
+            var stranger = ToClientUid(outsider);
+            var hud = Client.System<MarineSystem>();
+            Assert.That(CEntMan.HasComponent<SquadLeaderComponent>(commander), Is.True);
+            Assert.That(hud.CanSeeSquadMarkers(member, commander), Is.True);
+            Assert.That(hud.CanSeeSquadMarkers(stranger, commander), Is.False);
+            Assert.That(hud.CanSeeSquadMarkers(stranger, member), Is.False);
+            Assert.That(hud.CanSeeSquadMarkers(null, commander), Is.False);
+            Assert.That(hud.CanSeeSquadMarkers(member, stranger), Is.True);
+            foreach (var speaker in new[] { commander, member })
+            {
+                Assert.That(CEntMan.HasComponent<SquadMemberComponent>(speaker), Is.True);
+                var squads = Client.System<SquadSystem>();
+                Assert.That(squads.TryGetSquadMemberColor(speaker, out _), Is.False);
+                Assert.That(squads.TryGetSquadMemberColor(speaker, out _, accessible: true), Is.False);
+            }
+        });
         await Server.WaitAssertion(() =>
         {
             var ui = Server.System<SharedUserInterfaceSystem>();
