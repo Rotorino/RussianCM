@@ -8,6 +8,7 @@ using Content.Server.CMU14.TacticalMap.Reconstruction;
 using Content.Server.GameTicking;
 using Content.Server.GameTicking.Presets;
 using Content.Shared._RMC14.Cryostorage;
+using Content.Shared._RMC14.Marines;
 using Content.Shared._RMC14.Marines.Announce;
 using Content.Shared._RMC14.Marines.Squads;
 using Content.Shared._RMC14.TacticalMap;
@@ -31,6 +32,7 @@ using Robust.Shared.GameObjects;
 using Robust.Shared.Maths;
 using Robust.Shared.Prototypes;
 using Robust.Shared.Timing;
+using Robust.Shared.Utility;
 
 namespace Content.IntegrationTests._RuMC14.Insurgency;
 
@@ -85,6 +87,7 @@ public sealed class RuMCFieldCommandTest : GameTest
             Server.System<SharedRoleSystem>().MindAddJobRole(mind, silent: true, jobPrototype: "AU14JobCLFGuerilla");
             fighter = SEntMan.SpawnAtPosition("CMMobHuman", map.GridCoords);
             outsider = SEntMan.SpawnAtPosition("CMMobHuman", map.GridCoords);
+            SEntMan.EnsureComponent<SquadLeaderComponent>(outsider);
             var oldTracker = SEntMan.EnsureComponent<SquadLeaderTrackerComponent>(user);
             oldTracker.ManualMode = true;
             oldTracker.Target = fighter;
@@ -133,6 +136,10 @@ public sealed class RuMCFieldCommandTest : GameTest
             var stranger = ToClientUid(outsider);
             var hud = Client.System<MarineSystem>();
             Assert.That(CEntMan.HasComponent<SquadLeaderComponent>(commander), Is.True);
+            Assert.That(CEntMan.HasComponent<RuMCCellCommanderComponent>(commander), Is.True);
+            // The overlay asks for the same icon for the commander and every friendly viewer.
+            Assert.That(hud.GetMarineIcon(commander).Icon, Is.Null);
+            Assert.That((hud.GetMarineIcon(stranger).Icon as SpriteSpecifier.Rsi)?.RsiState, Is.EqualTo("hudsquad_leader_a"));
             Assert.That(hud.CanSeeSquadMarkers(member, commander), Is.True);
             Assert.That(hud.CanSeeSquadMarkers(stranger, commander), Is.False);
             Assert.That(hud.CanSeeSquadMarkers(stranger, member), Is.False);
@@ -202,6 +209,8 @@ public sealed class RuMCFieldCommandTest : GameTest
             var command = Server.System<RuMCCellCommandSystem>();
             command.Update(0);
             command.LeaderArrived(leader);
+            Assert.That(SEntMan.HasComponent<SquadLeaderComponent>(leader), Is.True);
+            Assert.That(Server.System<SharedMarineSystem>().GetMarineIcon(leader).Icon, Is.Null);
             Assert.That(board.IsLeader(user), Is.False);
             Assert.That(SEntMan.HasComponent<SquadLeaderComponent>(user), Is.False);
             Assert.That(Server.System<CMUUserWhitelistUISystem>().CanUse(tablet, user), Is.False);
