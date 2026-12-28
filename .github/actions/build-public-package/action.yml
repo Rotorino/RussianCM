@@ -5,6 +5,15 @@ inputs:
   platform:
     description: client, linux-x64, or win-x64
     required: true
+  skip-private-audio:
+    description: Explicitly build with public placeholders
+    default: 'false'
+  audio-ref:
+    description: Pinned RussianCM-Audio commit
+    default: ''
+  audio-token:
+    description: Read-only access to RussianCM-Audio
+    default: ''
   patch:
     description: Workspace-relative test merge patch
     default: ''
@@ -24,9 +33,14 @@ runs:
           fi
         fi
         git submodule update --init --recursive --depth=1 --jobs=4
-        if [[ -d ../publish-audio ]]; then
-          rsync -a ../publish-audio/Resources/Audio/_CMU14/Private/ Content.CMU/Resources/Audio/CMU14/Private/
-        fi
+
+    # CMU14: validate against the merged placeholders, using trusted release tooling.
+    - uses: ./.github/actions/private-audio
+      if: inputs.skip-private-audio != 'true'
+      with:
+        token: ${{ inputs.audio-token }}
+        ref: ${{ inputs.audio-ref }}
+        game: publish-source
 
     - name: Build release archive
       shell: bash
@@ -49,3 +63,8 @@ runs:
         unzip -tq "release/$archive"
         mkdir -p "$GITHUB_WORKSPACE/release"
         mv "release/$archive" "$GITHUB_WORKSPACE/release/"
+
+    - name: Verify packaged audio
+      if: inputs.skip-private-audio != 'true'
+      shell: bash
+      run: python3 Tools/_CMU14/private_audio.py verify "$RUNNER_TEMP/audio.json" release/*.zip

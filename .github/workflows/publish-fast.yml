@@ -9,6 +9,10 @@ on:
   # schedule:
   # - cron: '0 10 * * *'
     inputs:
+      skip_private_audio:
+        description: Use public audio placeholders for this release
+        type: boolean
+        default: false
       use_changelog:
         description: Require a merged, up-to-date changelog before publishing
         type: boolean
@@ -17,7 +21,6 @@ on:
 env:
   DOTNET_VERSION: 10.0.x
   CONFIGURATION: Release
-  AUDIO_REPO_TOKEN: ${{ secrets.AUDIO_REPO_TOKEN }}
 
 jobs:
   changelog:
@@ -39,6 +42,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     outputs:
+      audio_sha: ${{ steps.audio.outputs.sha }}
       already-published: ${{ steps.start.outputs.already-published }}
       ref: ${{ steps.checkout.outputs.commit }} # CMU14
     steps:
@@ -51,6 +55,15 @@ jobs:
           sparse-checkout: |
             RobustToolbox
             Tools
+            .github/actions/private-audio
+
+      # CMU14: resolve main once so every platform gets identical recordings.
+      - uses: ./.github/actions/private-audio
+        id: audio
+        if: ${{ !inputs.skip_private_audio }}
+        with:
+          token: ${{ secrets.AUDIO_REPO_TOKEN }}
+          ref: main
 
       - name: Checkout RobustToolbox
         run: |
@@ -99,28 +112,17 @@ jobs:
           persist-credentials: true
           submodules: false
 
+      # CMU14: the audio credential is confined to checkout.
+      - uses: ./.github/actions/private-audio
+        if: ${{ !inputs.skip_private_audio }}
+        with:
+          token: ${{ secrets.AUDIO_REPO_TOKEN }}
+          ref: ${{ needs.publish_start.outputs.audio_sha }}
+
       - name: Checkout submodules
         run: |
           git config --global url."https://x-access-token:${{ github.token }}@github.com/".insteadOf "https://github.com/"
           git submodule update --init --recursive --depth=1
-
-      - name: Checkout ColonialMarinesAudio
-        if: ${{ env.AUDIO_REPO_TOKEN != '' }}
-        uses: actions/checkout@v7
-        with:
-          repository: AU-14/ColonialMarinesAudio
-          token: ${{ env.AUDIO_REPO_TOKEN }}
-          path: __audio-overlay
-
-      - name: Rsync CMAudio into Resources
-        if: ${{ env.AUDIO_REPO_TOKEN != '' }}
-        run: |
-          mkdir -p Content.CMU/Resources/Audio/CMU14/Private/
-          rsync -a --delete \
-            __audio-overlay/Resources/Audio/_CMU14/Private/ \
-            Content.CMU/Resources/Audio/CMU14/Private/
-          du -sh Content.CMU/Resources/Audio/CMU14/Private/
-          rm -rf __audio-overlay
 
       - uses: actions/setup-dotnet@v6.1.0
         with:
@@ -140,6 +142,10 @@ jobs:
 
       - name: Package ${{ matrix.name }}
         run: dotnet run --project Content.Packaging --configuration ${{ env.CONFIGURATION }} --no-build --no-restore -- ${{ matrix.command }} --no-restore
+
+      - name: Verify packaged audio
+        if: ${{ !inputs.skip_private_audio }}
+        run: python3 Tools/_CMU14/private_audio.py verify "$RUNNER_TEMP/audio.json" release/*.zip
 
       - name: Upload ${{ matrix.name }} package
         uses: actions/upload-artifact@v7

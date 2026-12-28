@@ -1,0 +1,51 @@
+# CMU14: resolve before publication, then stage the same revision in each package job.
+name: RussianCM private audio
+description: Pin the audio library or validate and stage its pinned recordings
+inputs:
+  token:
+    description: Read-only token for RussianCM-Audio
+    required: true
+  ref:
+    description: main to resolve a revision, full commit SHA to stage recordings
+    required: true
+  game:
+    description: Disposable game checkout relative to the workspace
+    default: .
+outputs:
+  sha:
+    description: Exact audio commit
+    value: ${{ steps.checkout.outputs.commit }}
+runs:
+  using: composite
+  steps:
+    - name: Check audio configuration
+      shell: bash
+      env:
+        HAS_TOKEN: ${{ inputs.token != '' }}
+        AUDIO_REF: ${{ inputs.ref }}
+      run: |
+        if [[ "$HAS_TOKEN" != true ]]; then
+          echo "::error::Set AUDIO_REPO_TOKEN or explicitly select skip_private_audio."
+          exit 1
+        fi
+        [[ "$AUDIO_REF" == main || "$AUDIO_REF" =~ ^[0-9a-f]{40}$ ]]
+
+    - uses: actions/checkout@v7
+      id: checkout
+      with:
+        repository: Russian-Colonial-Marines/RussianCM-Audio
+        ref: ${{ inputs.ref }}
+        token: ${{ inputs.token }}
+        path: publish-audio
+        persist-credentials: false
+        sparse-checkout-cone-mode: false
+        sparse-checkout: ${{ inputs.ref == 'main' && '/README.md' || '/Resources/Audio/_CMU14/Private/' }}
+
+    - name: Validate and stage private recordings
+      if: inputs.ref != 'main'
+      shell: bash
+      env:
+        GAME_DIR: ${{ inputs.game }}
+      run: |
+        python3 -m pip install --only-binary=:all: soundfile==0.13.1 PyYAML==6.0.3
+        python3 Tools/_CMU14/private_audio.py stage publish-audio --game "$GAME_DIR" --manifest "$RUNNER_TEMP/audio.json"
