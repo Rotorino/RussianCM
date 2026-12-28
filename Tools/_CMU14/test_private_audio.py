@@ -1,3 +1,4 @@
+import json
 import tempfile
 import unittest
 import zipfile
@@ -42,6 +43,59 @@ class PrivateAudioTest(unittest.TestCase):
             self.stage()
         self.assertEqual(self.target.read_bytes(), b"placeholder")
         self.assertFalse(self.manifest.exists())
+
+    def coverage(self, missing=(), extra=()):
+        (self.library / audio.PRIVATE.parent / "coverage.json").write_text(
+            json.dumps({"missing": missing, "extra": extra}), encoding="utf-8"
+        )
+
+    def test_declared_gaps_and_legacy_tracks_are_verified(self):
+        missing = "Ambience/missing.ogg"
+        legacy = "Legacy/scene, one.ogg"
+        silent = self.game / audio.PUBLIC / missing
+        silent.parent.mkdir()
+        template = Path(audio.__file__).resolve().parents[1] / "sync_audio_placeholder.ogg"
+        silent.write_bytes(template.read_bytes())
+        recording = self.library / audio.PRIVATE / legacy
+        recording.parent.mkdir()
+        recording.write_bytes(self.source.read_bytes())
+        self.coverage([missing], [legacy])
+
+        with self.assertRaisesRegex(ValueError, "Still missing 1"):
+            audio.prepare(self.game, self.library, require_complete=True)
+        self.stage()
+        self.assertEqual(silent.read_bytes(), template.read_bytes())
+        self.assertEqual((self.game / audio.PUBLIC / legacy).read_bytes(), recording.read_bytes())
+        expected = json.loads(self.manifest.read_text())
+        self.assertEqual(set(expected), {self.name, missing, legacy})
+        client = self.root / "SS14.Client.zip"
+        with zipfile.ZipFile(client, "w") as archive:
+            for name in expected:
+                archive.write(self.game / audio.PUBLIC / name, audio.PREFIX + name)
+        audio.verify(self.manifest, client)
+
+    def test_extra_track_cannot_disappear(self):
+        self.coverage(extra=["Legacy/missing.ogg"])
+        with self.assertRaisesRegex(ValueError, "missing 1"):
+            self.stage()
+
+    def test_declared_gap_requires_real_public_placeholder(self):
+        self.target.with_name("gap.ogg").write_bytes(self.source.read_bytes())
+        self.coverage(missing=["Music/Cassette/gap.ogg"])
+        with self.assertRaisesRegex(ValueError, "Expected a public placeholder"):
+            self.stage()
+        self.assertEqual(self.target.read_bytes(), b"placeholder")
+
+    def test_new_placeholder_is_not_implicitly_accepted(self):
+        self.coverage()
+        self.target.with_name("new.ogg").touch()
+        with self.assertRaisesRegex(ValueError, "missing 1"):
+            self.stage()
+
+    def test_stale_gap_list_is_rejected(self):
+        self.coverage(missing=["Gone.ogg"])
+        with self.assertRaisesRegex(ValueError, "stale coverage"):
+            self.stage()
 
     def test_silence_rejected(self):
         sf.write(self.source, np.zeros(4800), 24000)

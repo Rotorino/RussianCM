@@ -43,7 +43,7 @@ def recordings(repo, folder):
     return result
 
 
-def describe(path):
+def describe(path, *, allow_silence=False):
     # Decode the entire stream. A valid header alone also accepts our silent public assets.
     try:
         with sf.SoundFile(path) as audio:
@@ -56,7 +56,7 @@ def describe(path):
             for block in audio.blocks(blocksize=65536, dtype="int16"):
                 frames += len(block)
                 audible |= bool(np.any(block))
-            if not audible or frames != audio.frames:
+            if not frames or frames != audio.frames or (not allow_silence and not audible):
                 raise ValueError(f"Silent or incomplete recording: {path}")
             duration = frames / audio.samplerate
     except sf.SoundFileError as exc:
@@ -64,19 +64,45 @@ def describe(path):
     return {"seconds": duration, "sha256": hashlib.sha256(path.read_bytes()).hexdigest()}
 
 
-def prepare(game, private, manifest=None):
+def prepare(game, private, manifest=None, *, require_complete=False):
     targets = recordings(game, PUBLIC)
     if not targets:
         raise ValueError("No public audio placeholders found")
     sources = recordings(private, PRIVATE)
-    require_same(targets, sources, "Private audio")
+    # Older CMU archives have a known set of missing and retired paths. Only
+    # permit those exact differences, declared alongside the private recordings.
+    coverage = private / PRIVATE.parent / "coverage.json"
+    if coverage.is_symlink():
+        raise ValueError("Unexpected coverage symlink")
+    plan = json.loads(coverage.read_text(encoding="utf-8")) if coverage.exists() else {}
+    missing = set(plan.get("missing", []))
+    extra = set(plan.get("extra", []))
+    if not sources or not missing <= targets.keys() or extra & targets.keys():
+        raise ValueError("Empty private library or stale coverage.json")
+    require_same((targets.keys() - missing) | extra, sources, "Private audio")
+    if require_complete and missing:
+        raise ValueError(f"Still missing {len(missing)} private recordings")
+    if len({name.casefold() for name in targets.keys() | extra}) != len(targets) + len(extra):
+        raise ValueError("Case-insensitive audio path collision")
+
     result = {name: describe(path) for name, path in sources.items()}
+    if missing:
+        template = Path(__file__).resolve().parents[1] / "sync_audio_placeholder.ogg"
+        placeholder = describe(template, allow_silence=True)
+        for name in missing:
+            if hashlib.sha256(targets[name].read_bytes()).hexdigest() != placeholder["sha256"]:
+                raise ValueError(f"Expected a public placeholder: {name}")
+            result[name] = placeholder
+        print(f"::warning::Using {len(missing)} declared silent placeholders from coverage.json")
+
     if manifest is not None:
         # Never copy provenance files, metadata or Git files to the client.
         for name, path in sources.items():
-            shutil.copyfile(path, targets[name])
+            dest = game / PUBLIC / name
+            dest.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copyfile(path, dest)
         manifest.write_text(json.dumps(result, sort_keys=True), encoding="utf-8")
-    print(f"Checked {len(result)} private recordings")
+    print(f"Checked {len(sources)} recordings ({len(extra)} additional), {len(missing)} placeholders")
 
 
 def verify(manifest, archive):
@@ -109,7 +135,7 @@ def verify(manifest, archive):
             for name, info in expected.items():
                 if not math.isclose(lengths[name], info["seconds"], abs_tol=0.001):
                     raise ValueError(f"Wrong server duration: {name}")
-    print(f"Verified {len(expected)} private recordings in {archive.name}")
+    print(f"Verified {len(expected)} audio entries in {archive.name}")
 
 
 def main():
@@ -119,6 +145,7 @@ def main():
         sub = commands.add_parser(command)
         sub.add_argument("private", type=Path, help="RussianCM-Audio checkout")
         sub.add_argument("--game", type=Path, default=Path.cwd())
+        sub.add_argument("--require-complete", action="store_true", help="Reject even declared placeholders")
         if command == "stage":
             sub.add_argument("--manifest", type=Path, required=True)
     sub = commands.add_parser("verify")
@@ -128,7 +155,7 @@ def main():
     if args.command == "verify":
         verify(args.manifest, args.archive)
     else:
-        prepare(args.game, args.private, getattr(args, "manifest", None))
+        prepare(args.game, args.private, getattr(args, "manifest", None), require_complete=args.require_complete)
 
 
 if __name__ == "__main__":

@@ -39,7 +39,7 @@ runs:
         path: publish-audio
         persist-credentials: false
         sparse-checkout-cone-mode: false
-        sparse-checkout: ${{ inputs.ref == 'main' && '/README.md' || '/Resources/Audio/_CMU14/Private/' }}
+        sparse-checkout: ${{ inputs.ref == 'main' && '/README.md' || '/Resources/Audio/_CMU14/' }}
 
     - name: Validate and stage private recordings
       if: inputs.ref != 'main'
