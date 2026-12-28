@@ -5,6 +5,7 @@ using Content.Server._RMC14.Announce;
 using Content.Server._RMC14.Marines;
 using Content.Server._RMC14.Rules;
 using Content.Server._RMC14.Xenonids.Watch;
+using Content.Server._RuMC14.Insurgency; // CMU14 (RuMC)
 using Content.Server.Administration.Logs;
 using Content.Server.GameTicking.Events;
 using Content.Shared._RMC14.Announce;
@@ -33,6 +34,7 @@ using Content.Shared.Actions;
 using Content.Shared.Atmos.Rotting;
 using Content.Shared.Cuffs.Components;
 using Content.Shared.CMU14.Ambassador; // CMU14
+using Content.Shared.CMU14.Threats.Mobs.CLF; // CMU14 (RuMC)
 using Content.Shared.CMU14.TacticalMap; // CMU14
 using Content.Shared.CMU14.Weapons.Ranged.IFF; // CMU14
 using Content.Shared.CMU14.Yautja; // CMU14
@@ -286,6 +288,13 @@ public sealed partial class TacticalMapSystem : SharedTacticalMapSystem
             SyncUserFactionFlags((ent.Owner, user));
     }
 
+    // CMU14 (RuMC): recruitment and leaving the cell do not change the cover job.
+    internal void SyncCellMap(EntityUid member)
+    {
+        if (TryComp<TacticalMapUserComponent>(member, out var user) && user.Clf != HasComp<CLFMemberComponent>(member))
+            SyncUserFactionFlags((member, user));
+    }
+
     private void OnUserFactionChanged<T>(Entity<TacticalMapUserComponent> ent, ref T args)
     {
         if (_timing.ApplyingState || TerminatingOrDeleted(ent))
@@ -412,12 +421,16 @@ public sealed partial class TacticalMapSystem : SharedTacticalMapSystem
         }
 
         bool marines = false, opfor = false, govfor = false, clf = false;
-        if (TryComp<MarineComponent>(ent, out var marine))
+        // CMU14 (RuMC): the personal map follows cell membership without changing the visible faction.
+        var insurgency = EntityManager.System<InsurgentBoardSystem>().Active;
+        if (insurgency && HasComp<CLFMemberComponent>(ent))
+            clf = true;
+        else if (TryComp<MarineComponent>(ent, out var marine))
         {
             if (TryNormalizeHumanFaction(marine.Faction, out var faction))
             {
                 if (faction == ClfFaction)
-                    clf = true;
+                    clf = !insurgency;
                 else if (faction == OpforFaction)
                     opfor = true;
                 else if (faction == GovforFaction)
@@ -440,6 +453,20 @@ public sealed partial class TacticalMapSystem : SharedTacticalMapSystem
         var desired = (marines, opfor, govfor, clf, false);
         if (current != desired)
         {
+            // CMU14 (RuMC): the classic map renders all cached lines, even for a previous faction.
+            if (insurgency && ent.Comp.Clf != clf)
+            {
+                RemComp<TacticalMapLinesComponent>(ent);
+                RemComp<TacticalMapLabelsComponent>(ent);
+                ent.Comp.MarineBlips = new();
+                ent.Comp.OpforBlips = new();
+                ent.Comp.GovforBlips = new();
+                ent.Comp.ClfBlips = new();
+                ent.Comp.HasSquad = false;
+                ent.Comp.SquadBlips = new();
+                ent.Comp.SquadLines = _emptyLines;
+                ent.Comp.SquadLabels = _emptyLabels;
+            }
             ent.Comp.Marines = marines;
             ent.Comp.Opfor = opfor;
             ent.Comp.Govfor = govfor;
@@ -447,6 +474,8 @@ public sealed partial class TacticalMapSystem : SharedTacticalMapSystem
             ent.Comp.Yautja = false;
             ent.Comp.Lasalle = false;
             Dirty(ent);
+            if (insurgency && HasComp<ActiveTacticalMapUserComponent>(ent) && TryComp(ent.Comp.Map, out TacticalMapComponent? map))
+                UpdateUserData(ent, map);
         }
         // CMU14 End
     }
@@ -782,20 +811,6 @@ public sealed partial class TacticalMapSystem : SharedTacticalMapSystem
         if (time < ent.Comp.NextAnnounceAt)
             return;
 
-        var nextAnnounce = time + _announceCooldown;
-        ent.Comp.LastAnnounceAt = time;
-        ent.Comp.NextAnnounceAt = nextAnnounce;
-        Dirty(ent);
-
-        // Mirror the old behavior: update other computers' announce timestamps as well
-        var computers = EntityQueryEnumerator<TacticalMapComputerComponent>();
-        while (computers.MoveNext(out var uid, out var computer))
-        {
-            computer.LastAnnounceAt = time;
-            computer.NextAnnounceAt = nextAnnounce;
-            Dirty(uid, computer);
-        }
-
         // Overwatch consoles route their canvas to the assigned squad's tacmap only
         if (TryComp<OverwatchConsoleComponent>(ent.Owner, out var overwatch) &&
             overwatch.Squad is { } overwatchSquadNet)
@@ -804,6 +819,7 @@ public sealed partial class TacticalMapSystem : SharedTacticalMapSystem
             if (!TerminatingOrDeleted(overwatchSquadUid) &&
                 _squadTeamQuery.TryComp(overwatchSquadUid, out var overwatchSquadTeam))
             {
+                StartComputerCanvasCooldown(time); // CMU14 (RuMC)
                 overwatchSquadTeam.TacMapLines = new List<TacticalMapLine>(lines);
                 overwatchSquadTeam.TacMapLabels = new Dictionary<Vector2i, string>(labels);
 
@@ -834,7 +850,21 @@ public sealed partial class TacticalMapSystem : SharedTacticalMapSystem
         if (!wantsMarines && !wantsXenos && !wantsOpfor && !wantsGovfor && !wantsClf)
             return;
 
+        StartComputerCanvasCooldown(time); // CMU14 (RuMC)
         UpdateCanvas(lines, labels, wantsMarines, wantsXenos, wantsOpfor, wantsGovfor, wantsClf, user);
+    }
+
+    // CMU14 (RuMC): a rejected submission from a read-only board must not lock every console.
+    private void StartComputerCanvasCooldown(TimeSpan time)
+    {
+        var nextAnnounce = time + _announceCooldown;
+        var computers = EntityQueryEnumerator<TacticalMapComputerComponent>();
+        while (computers.MoveNext(out var uid, out var computer))
+        {
+            computer.LastAnnounceAt = time;
+            computer.NextAnnounceAt = nextAnnounce;
+            Dirty(uid, computer);
+        }
     }
 
     // Resolves which faction's canvas a drawing/label from a TacticalMapComputer should be written to.
@@ -845,7 +875,7 @@ public sealed partial class TacticalMapSystem : SharedTacticalMapSystem
     {
         var faction = NormalizeMapFaction(computer.Comp.Faction);
         if (faction == ClfFaction && EntityManager.System<Content.Server._RuMC14.Insurgency.InsurgentBoardSystem>() is { Active: true } board && // RuCM changes — CFB-08
-            (!board.CanWrite(computer, user) || !_ui.IsUiOpen(computer.Owner, TacticalMapComputerUi.Key, user))) // RuCM changes — CFB-08: require the actual local open board.
+            (!board.CanWriteMap(computer, user) || !_ui.IsUiOpen(computer.Owner, TacticalMapComputerUi.Key, user))) // CMU14 (RuMC): local board or command tablet.
             return default; // RuCM changes — CFB-08
 
         if (faction != null)
@@ -2196,6 +2226,14 @@ public sealed partial class TacticalMapSystem : SharedTacticalMapSystem
             {
                 map.ClfLines = lines;
                 map.ClfLabels = new Dictionary<Vector2i, string>(labels);
+                // CMU14 (RuMC): the classic cell map has no live contact feed. Refresh open maps on publication.
+                if (onlyMap == null && EntityManager.System<InsurgentBoardSystem>().Active)
+                {
+                    var viewers = EntityQueryEnumerator<ActiveTacticalMapUserComponent, TacticalMapUserComponent>();
+                    while (viewers.MoveNext(out var uid, out _, out var viewer))
+                        if (viewer.Clf && viewer.Map == mapId)
+                            UpdateUserData((uid, viewer), map);
+                }
                 map.LastUpdateClfBlips = map.ClfBlips.ToDictionary();
                 if (TeamHasActiveSensors("CLF"))
                 {
@@ -2343,13 +2381,13 @@ public sealed partial class TacticalMapSystem : SharedTacticalMapSystem
     // Use the shared implementation (it knows about faction filtering)
     protected override bool CanShowClfCanvas(Entity<TacticalMapComputerComponent> computer) => // RuCM changes — CFB-08
         !EntityManager.System<Content.Server._RuMC14.Insurgency.InsurgentBoardSystem>().Active || // RuCM changes — CFB-08
-        HasComp<Content.Shared._RuMC14.Insurgency.InsurgentBoardComponent>(computer); // RuCM changes — CFB-08
+        EntityManager.System<InsurgentBoardSystem>().IsCellMap(computer); // CMU14 (RuMC)
 
     protected override void UpdateMapData(Entity<TacticalMapComputerComponent> computer, TacticalMapComponent map) // RuCM changes — CFB-08
     {
         // First let shared logic populate computer.Blips
         base.UpdateMapData(computer, map);
-        if (HasComp<Content.Shared._RuMC14.Insurgency.InsurgentBoardComponent>(computer)) // RuCM changes — CFB-08
+        if (EntityManager.System<InsurgentBoardSystem>().IsCellMap(computer)) // CMU14 (RuMC)
         { // RuCM changes — CFB-08
             computer.Comp.Blips.Clear(); // RuCM changes — CFB-08: the board has no automatic tracking.
             Dirty(computer); // RuCM changes — CFB-08

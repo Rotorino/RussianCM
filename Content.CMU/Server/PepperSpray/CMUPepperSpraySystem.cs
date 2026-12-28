@@ -5,6 +5,8 @@ using Content.Shared._RMC14.Emote;
 using Content.Shared.Chat.Prototypes;
 using Robust.Shared.Map;
 using Content.Shared._RMC14.BlurredVision;
+using Content.Shared._RMC14.Xenonids; // RuMC edit
+using Content.Shared.CMU14.Threats.Mobs.Wendigo.Pack; // RuMC edit
 using Content.Shared.CMU14.Medical.Injuries.Pain;
 using Content.Shared.CMU14.PepperSpray;
 using Content.Shared.Chemistry.EntitySystems;
@@ -216,6 +218,15 @@ public sealed class CMUPepperSpraySystem : EntitySystem
             WashOut(target, user, strength, targetName, userName, direct);
             return;
         }
+
+        // RuMC edit start: no effect on xenos
+        if (HasComp<XenoComponent>(target) || HasComp<CMUWendigoPackComponent>(target))
+        {
+            if (direct)
+                _popup.PopupEntity(Loc.GetString("cmu-pepper-spray-antidote-nothing"), target, user);
+            return;
+        }
+        // RuMC edit end
 
         // Watered down, it barely stings.
         if (strength < 0.25f)

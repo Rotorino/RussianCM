@@ -77,6 +77,21 @@ public sealed partial class InsurgentBoardSystem : EntitySystem
     // RuMC: the board and the command tablet share one commander.
     internal EntityUid? Commander;
 
+    internal bool IsCellMap(EntityUid source) =>
+        HasComp<InsurgentBoardComponent>(source) || Prototype(source)?.ID == RuMCCellCommandSystem.Tablet.Id;
+
+    internal bool CanReadMap(EntityUid source, EntityUid user)
+    {
+        if (Prototype(source)?.ID != RuMCCellCommandSystem.Tablet.Id)
+            return CanRead(source, user);
+
+        return IsLeader(user) && HasComp<RuMCCellCommanderComponent>(user) &&
+            _blocker.CanInteract(user, source) && _interaction.InRangeUnobstructed(user, source);
+    }
+
+    internal bool CanWriteMap(EntityUid source, EntityUid user) =>
+        IsLeader(user) && CanReadMap(source, user);
+
     internal bool IsLeader(EntityUid user)
     {
         return Active && Commander == user && HasComp<CLFMemberComponent>(user)

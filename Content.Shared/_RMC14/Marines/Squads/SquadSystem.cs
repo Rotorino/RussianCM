@@ -1,4 +1,5 @@
 using Content.Shared.CMU14.Intel; // CMU14
+using Content.Shared.CMU14.Threats.Mobs.CLF; // CMU14 (RuMC)
 using System.Collections.Immutable;
 using System.Linq;
 using Content.Shared._RMC14.Admin;
@@ -1040,7 +1041,8 @@ public sealed partial class SquadSystem : EntitySystem
     {
         color = default;
 
-        if (EntityManager.IsUndercover(entity)) // CMU14: hide squad colors in speech
+        // CMU14 / RuMC: both local speech bubbles and chat names must preserve civilian cover.
+        if (EntityManager.IsUndercover(entity) || HasComp<CLFMemberComponent>(entity))
             return false;
 
         if (!TryComp(entity, out SquadMemberComponent? comp))

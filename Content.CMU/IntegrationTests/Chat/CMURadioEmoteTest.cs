@@ -75,6 +75,18 @@ public sealed class CMURadioEmoteTest : GameTest
             chat.TrySendInGameICMessage(speaker, ";Radio check.", InGameICChatType.Speak, ChatTransmitRange.Normal);
             Assert.That(probe.Senders.Single(), Does.Contain("Smith").And.Not.Contain("(IO)")); // RuMC edit
 
+            // RuMC: a cell leader using a public channel speaks under their civilian name.
+            ProtoId<JobPrototype> leaderJob = "AU14JobCLFCellLeader";
+            var leader = SEntMan.SpawnAtPosition("CMMobHuman", map.GridCoords);
+            SEntMan.AddComponents(leader, SProtoMan.Index(leaderJob).RoundComponents);
+            SEntMan.EnsureComponent<IntrinsicRadioTransmitterComponent>(leader);
+            SEntMan.EnsureComponent<TelecomExemptComponent>(leader);
+            SEntMan.System<MetaDataSystem>().SetEntityName(leader, "Taylor");
+            probe.Senders.Clear();
+            chat.TrySendInGameICMessage(leader, ";Radio check.", InGameICChatType.Speak, ChatTransmitRange.Normal);
+            Assert.That(probe.Senders.Single(), Is.EqualTo("Taylor"));
+            SEntMan.DeleteEntity(leader);
+
             SEntMan.DeleteEntity(speaker);
             SEntMan.DeleteEntity(receiver);
         });

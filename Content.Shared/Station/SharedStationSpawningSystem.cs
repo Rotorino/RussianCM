@@ -115,9 +115,9 @@ public abstract partial class SharedStationSpawningSystem : EntitySystem
     /// <summary>
     /// <see cref="EquipStartingGear(Robust.Shared.GameObjects.EntityUid,System.Nullable{Robust.Shared.Prototypes.ProtoId{Content.Shared.Roles.StartingGearPrototype}},bool)"/>
     /// </summary>
-    public void EquipStartingGear(EntityUid entity, StartingGearPrototype? startingGear, bool raiseEvent = true, bool keepOnFail = false) // CMU14: keepOnFail
+    public void EquipStartingGear(EntityUid entity, StartingGearPrototype? startingGear, bool raiseEvent = true, bool keepOnFail = false, bool dropInhand = false) // CMU14: keepOnFail // RuMC edit: dropInhand
     {
-        EquipStartingGear(entity, (IEquipmentLoadout?) startingGear, raiseEvent, keepOnFail);
+        EquipStartingGear(entity, (IEquipmentLoadout?) startingGear, raiseEvent, keepOnFail, dropInhand); // RuMC edit
     }
 
     /// <summary>
@@ -127,7 +127,8 @@ public abstract partial class SharedStationSpawningSystem : EntitySystem
     /// <param name="startingGear">Starting gear to use.</param>
     /// <param name="raiseEvent">Should we raise the event for equipped. Set to false if you will call this manually</param>
     /// <param name="keepOnFail">CMU14: on a failed slot equip, hold the item in a free hand or a carried bag. Job gear keeps the default so a loadout selection that already filled the slot does not leave a spare.</param>
-    public void EquipStartingGear(EntityUid entity, IEquipmentLoadout? startingGear, bool raiseEvent = true, bool keepOnFail = false) // CMU14: keepOnFail
+    /// <param name="dropInhand">RuMC: drop inhand items that don't fit instead of deleting them.</param>
+    public void EquipStartingGear(EntityUid entity, IEquipmentLoadout? startingGear, bool raiseEvent = true, bool keepOnFail = false, bool dropInhand = false) // CMU14: keepOnFail // RuMC edit: dropInhand
     {
         if (startingGear == null)
             return;
@@ -163,7 +164,7 @@ public abstract partial class SharedStationSpawningSystem : EntitySystem
                 var inhandEntity = Spawn(CMUOverrideGear(prototype), coords); // cmu edit: platoon equipment swaps
 
                 // CMU14: a full hand or rejected pickup must not leak kit at the spawn marker.
-                if (!CMUTryCarryGear(entity, inhandEntity))
+                if (!CMUTryCarryGear(entity, inhandEntity) && !dropInhand) // RuMC edit
                     Del(inhandEntity);
             }
         }

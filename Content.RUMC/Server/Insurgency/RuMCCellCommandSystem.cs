@@ -1,4 +1,5 @@
 using System.Linq;
+using Content.Server._RMC14.TacticalMap;
 using Content.Server.CMU14.Insurgency;
 using Content.Server.Players.PlayTimeTracking;
 using Content.Shared._RMC14.Chat;
@@ -39,7 +40,7 @@ public sealed partial class RuMCCellCommandSystem : EntitySystem
     private const string LeaderJob = "AU14JobCLFCellLeader";
     private const string AnnouncementGroup = "RuMCCell";
     internal static readonly EntProtoId CellSquad = "SquadCLF";
-    private static readonly EntProtoId Tablet = "RuMCTabletCLF";
+    internal static readonly EntProtoId Tablet = "RuMCTabletCLF";
     private static readonly EntProtoId Kit = "AU14HeavyCellKit";
     private EntityUid? _tablet;
     private readonly HashSet<EntityUid> _removed = new();
@@ -132,6 +133,9 @@ public sealed partial class RuMCCellCommandSystem : EntitySystem
         }
         else if (_tracker.CMUTryGrantSquadVisorTracker(member))
             _tracker.RuMCRefreshCell(squad);
+
+        // The map snapshots both faction and squad data, so update it after the roster.
+        EntityManager.System<TacticalMapSystem>().SyncCellMap(member);
     }
 
     private void LeaveCell(EntityUid member)
@@ -142,13 +146,15 @@ public sealed partial class RuMCCellCommandSystem : EntitySystem
         if (TryComp(member, out CMUAnnouncementGroupMemberComponent? group))
             group.Groups.Remove(AnnouncementGroup);
 
-        if (!_squads.TryGetMemberSquad(member, out var current) || Prototype(current)?.ID != CellSquad.Id)
-            return;
+        if (_squads.TryGetMemberSquad(member, out var current) && Prototype(current)?.ID == CellSquad.Id)
+        {
+            _ui.CloseUi(member, SquadLeaderTrackerUI.Key);
+            RemComp<FireteamLeaderComponent>(member);
+            _squads.RemoveSquad(member, null);
+            _tracker.RuMCRemoveCellTracker(member);
+        }
 
-        _ui.CloseUi(member, SquadLeaderTrackerUI.Key);
-        RemComp<FireteamLeaderComponent>(member);
-        _squads.RemoveSquad(member, null);
-        _tracker.RuMCRemoveCellTracker(member);
+        EntityManager.System<TacticalMapSystem>().SyncCellMap(member);
     }
 
     private void SelectCommander()

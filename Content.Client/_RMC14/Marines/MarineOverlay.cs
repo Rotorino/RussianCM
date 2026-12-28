@@ -229,7 +229,8 @@ public sealed partial class MarineOverlay : Overlay
             }
             // CMU14: faction gameplay fixes.
 
-            if (marineHudComp == null)
+            // CMU14 (RuMC): check the viewer before reading cached leader icons or drawing fireteam marks.
+            if (marineHudComp == null || !_marine.CanSeeSquadMarkers(localEnt, uid))
                 continue;
 
             var icon = GetCachedMarineIcon(uid, marineHudComp.Factions, isSpectator);
