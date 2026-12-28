@@ -43,7 +43,7 @@ public sealed partial class QualificationWindow : DefaultWindow
     private readonly List<(Button Button, Func<bool> Enabled)> _actions = new();
     private QualificationView _view = new();
     private string _page = "dossier";
-    private string _selectedDefinition = "enlisted";
+    private string _selectedDefinition = "squad_leader"; // CMU14
     private string _selectedJob = "";
     private string _scope = "";
     private string _scrollScope = ""; // CMU14: independent of per-role and per-definition draft scopes.
@@ -107,7 +107,7 @@ public sealed partial class QualificationWindow : DefaultWindow
 
     private static string L(string key) => Loc.GetString("rucm-qualifications-" + key);
     private static string Name(string name) => Loc.TryGetString(name, out var translated) ? translated : name;
-    private string DefinitionName(string id) => id == "instructor_accreditation" ? L("instructor-accreditation") : id == "recruit" ? L("level-none") : Name(_view.Store.Definitions.GetValueOrDefault(id)?.Name ?? id);
+    private string DefinitionName(string id) => QualificationRules.InstructorRequirement(id) is { } requirement ? Loc.GetString(requirement) : id == "recruit" ? L("level-none") : Name(_view.Store.Definitions.GetValueOrDefault(id)?.Name ?? id);
     private string AccountName(Guid id) => id == Guid.Empty ? L("server-console") :
         _view.OnlinePlayers.GetValueOrDefault(id, _view.AccountNames.GetValueOrDefault(id, L("unknown-account")));
     private string TargetName => AccountName(_view.Target);
@@ -120,9 +120,10 @@ public sealed partial class QualificationWindow : DefaultWindow
     private bool CanSuspend => _view.Officer || _view.CommandingOfficer || _view.Administrator;
     private bool Ready => _view.Available && !_pending && !_preview;
     private bool Confirmed => Ready && _confirmed && !string.IsNullOrWhiteSpace(_reason);
-    private bool TrainingTargetReady => !_view.TargetSynthetic && _view.Target != _view.Viewer &&
-        (_view.Management || _view.InstructorOnDuty && _view.TargetOnline &&
-            !_view.TrainingRecruits.Any(r => r.Recruit == _view.Target && r.Instructor != _view.Viewer)); // CMU14
+    // CMU14: the server provides assignment status even if another instructor's roster is private.
+    private bool TrainingTargetReady => Ready && !string.IsNullOrWhiteSpace(_reason)
+        && !_view.TargetSynthetic && _view.Target != _view.Viewer && !_view.TargetRequiresAssignment
+        && (_view.Management || (_view.InstructorOnDuty || _view.InstructorInLobby) && _view.TargetOnline);
     private static BoxContainer Column() => new() { Orientation = BoxContainer.LayoutOrientation.Vertical,
         HorizontalExpand = true, SeparationOverride = 8 };
     private static BoxContainer Row() => new() { HorizontalExpand = true, SeparationOverride = 10 };
@@ -543,7 +544,7 @@ public sealed partial class QualificationWindow : DefaultWindow
             foreach (var role in _view.Store.Roles.Values.Where(r => !r.Synthetic && (r.Enabled || QualificationRules.IsDrillInstructor(r.JobId))).OrderBy(r => _view.Jobs.GetValueOrDefault(r.JobId, r.JobId)))
             {
                 var name = _view.Jobs.GetValueOrDefault(role.JobId, role.JobId);
-                var eligibility = QualificationRules.CanTakeJob(State, role, _view.Store.Instructors.GetValueOrDefault(_view.Target));
+                var eligibility = QualificationRules.CanTakeJob(State, role, _view.Store.Instructors.GetValueOrDefault(_view.Target), _view.TargetManagement);
                 if (!name.Contains(search.Text, StringComparison.OrdinalIgnoreCase) && !role.JobId.Contains(search.Text, StringComparison.OrdinalIgnoreCase) || onlyMissing.Pressed && eligibility.Allowed) continue;
                 count++;
                 var card = Card(list, name);
@@ -578,6 +579,8 @@ public sealed partial class QualificationWindow : DefaultWindow
         Text(action, L("training-steps"));
         if (_view.Target == _view.Viewer) Text(action, L("training-self-locked"), StyleNano.CrtWarning);
         else if (!_view.Management && !_view.TargetOnline) Text(action, L("training-offline-locked"), StyleNano.CrtWarning);
+        else if (_view.TargetRequiresAssignment) Text(action, T("assignment-required"), StyleNano.CrtWarning);
+        else if (!_view.Management && _view.InstructorInLobby) Text(action, T("lobby"));
         else if (!_view.Management && !_view.InstructorOnDuty) Text(action, L("training-duty-locked"), StyleNano.CrtWarning);
         Text(action, L("program-label"), StyleNano.CrtGreen);
         var rank = ViewerRank; // CMU14
@@ -585,7 +588,7 @@ public sealed partial class QualificationWindow : DefaultWindow
         if (!definitions.Any(d => d.Id == _selectedDefinition)) _selectedDefinition = definitions.FirstOrDefault()?.Id ?? "";
         Select(action, definitions.Select(d => new KeyValuePair<string, string>(d.Id, Name(d.Name))), _selectedDefinition,
             id => { _selectedDefinition = id; Render(); });
-        ReasonAndConfirmation(action, true, compact: true);
+        ReasonAndConfirmation(action, false, compact: true); // CMU14: assessment needs a reason only.
         var definition = definitions.FirstOrDefault(d => d.Id == _selectedDefinition);
         if (definition != null)
         {
@@ -596,7 +599,7 @@ public sealed partial class QualificationWindow : DefaultWindow
                 AddTrainingMaterials(step, definition.Id, item.Id);
                 if (completion != null) Text(step, L("completed-by") + " " + Author(completion.By), StyleNano.CrtGreen);
                 else Button(step, L("complete"), () => { var req = Request(definition.Id); req.Item = item.Id; Send(QualificationAction.Complete, req); },
-                    () => Confirmed && TrainingTargetReady, name: "complete-" + item.Id);
+                    () => TrainingTargetReady, name: "complete-" + item.Id);
             }
             var canCertify = State != null && State.Grants.GetValueOrDefault(definition.Id)?.Status is not QualificationStatus.Active and not QualificationStatus.Suspended && QualificationRules.ChecklistComplete(State, definition);
             var certify = Card(_content, L("certify"), canCertify ? L("certify-ready") : L("certify-locked"));
@@ -605,13 +608,13 @@ public sealed partial class QualificationWindow : DefaultWindow
             if (State?.Grants.GetValueOrDefault(definition.Id) is { } existing)
                 Text(certify, L("current-status") + " " + L("status-" + existing.Status.ToString().ToLowerInvariant()));
             Button(certify, L("certify"), () => Send(QualificationAction.Certify, Request(definition.Id)),
-                () => canCertify && Confirmed && TrainingTargetReady, name: "certify");
+                () => canCertify && TrainingTargetReady, name: "certify");
         }
         else Text(action, L("empty-instructor"));
         var notes = Card(_content, L("training-notes"), L("notes-help"));
         var note = Field(notes, "note-text", L("note-text"), help: L("notes-privacy"));
         Button(notes, L("note"), () => { var req = Request(); req.Reason = note.Text; Send(QualificationAction.Note, req); },
-            () => Ready && (_view.Management || _view.InstructorOnDuty && _view.TargetOnline) && !string.IsNullOrWhiteSpace(note.Text), name: "save-note");
+            () => Ready && (_view.Management || _view.InstructorOnDuty && _view.TargetOnline && !_view.TargetRequiresAssignment) && !string.IsNullOrWhiteSpace(note.Text), name: "save-note");
         foreach (var entry in _view.Store.Notes.Where(n => n.Target == _view.Target).Reverse())
         {
             var card = Card(notes, Author(entry.Author) + " · " + entry.Author.At.ToLocalTime().ToString("g"));

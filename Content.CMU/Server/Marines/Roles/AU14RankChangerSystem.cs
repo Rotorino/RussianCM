@@ -1,4 +1,5 @@
 using Content.Server._RMC14.Marines.Roles.Ranks;
+using Content.Server.CMU14.Qualifications;
 using Content.Shared.CMU14.Marines.Roles.Ranks;
 using Content.Shared._RMC14.Marines;
 using Content.Shared._RMC14.Marines.Roles.Ranks;
@@ -106,7 +107,7 @@ public sealed partial class RankChangerSystem : EntitySystem
     public void ApplyRank(EntityUid wearer, RankChangerComponent comp)
     {
         // Check inventory and accessory slots for any already-applied RankChanger
-        if (IsAnyChevronActive(wearer, comp))
+        if (HasComp<CMUInstructorGradeComponent>(wearer) || IsAnyChevronActive(wearer, comp))
             return;
 
         if (!_prototypes.TryIndex(comp.Rank, out var rankProto))

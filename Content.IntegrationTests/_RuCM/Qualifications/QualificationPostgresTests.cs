@@ -47,6 +47,9 @@ public sealed class QualificationPostgresTests
         var seed = new QualificationStore();
         foreach (var id in QualificationRules.Levels.Concat(new[] { "medical" })) seed.Definitions[id] = new() { Id = id, Name = id, Items = new() { new() { Id = "practice" } } };
         seed.Roles["test_officer"] = new() { JobId = "test_officer", Govfor = true, MinimumLevel = MilitaryLevel.Officer, Tracker = "test_officer_tracker" };
+        await using (var definitions = new NpgsqlCommand(
+                         "SELECT count(*) FROM rucm_training.record WHERE kind='qualification_definition' AND key='enlisted'", guard))
+            await QualificationProgrammeUpgrade.Check(repository, seed, definitions);
         var s = new QualificationService(repository); await s.Initialize(seed);
         Assert.That(s.Available, Is.True);
         var actorId = Guid.NewGuid(); var target = Guid.NewGuid();

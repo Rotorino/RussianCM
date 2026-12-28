@@ -6,7 +6,7 @@ using Robust.Shared.Serialization;
 namespace Content.Shared._RuCM.Qualifications;
 
 [Serializable, NetSerializable]
-public enum MilitaryLevel { None, Enlisted, Sergeant, Officer }
+public enum MilitaryLevel { None = 0, Sergeant = 2, Officer = 3 } // CMU14: value 1 belongs to retired records.
 [Serializable, NetSerializable]
 public enum QualificationStatus { Active, Suspended, Revoked }
 [Serializable, NetSerializable]
@@ -192,41 +192,64 @@ public sealed record JobEligibility(bool Allowed, string[] Missing);
 /// <summary>Pure domain rules. The caller supplies server-resolved identity and authority.</summary>
 public static partial class QualificationRules // CMU14: allocation-free admission checks.
 {
-    public static readonly string[] Levels = { "enlisted", "sergeant", "officer" };
+    // CMU14: persisted IDs and numeric values stay stable across programme changes.
+    public const string RetiredEnlisted = "enlisted";
+    public static readonly string[] Levels = { "sergeant", "officer" };
 
     public static MilitaryLevel EffectiveLevel(PlayerTrainingState? player)
     {
-        if (player == null) return MilitaryLevel.None;
-        var highest = MilitaryLevel.None;
-        for (var i = 0; i < Levels.Length; i++)
-        {
-            if (player.Grants.TryGetValue(Levels[i], out var grant) && grant.Status == QualificationStatus.Active)
-                highest = (MilitaryLevel) (i + 1);
-        }
-        // Higher grants imply lower levels; explicit suspension/revocation interrupts that chain.
-        for (var i = 0; i < (int) highest; i++)
-        {
-            if (player.Grants.TryGetValue(Levels[i], out var grant) && grant.Status != QualificationStatus.Active)
-                return (MilitaryLevel) i;
-        }
-        return highest;
+        if (player == null)
+            return MilitaryLevel.None;
+
+        // An officer implies sergeant unless the latter has been explicitly suspended or revoked.
+        var sergeant = player.Grants.GetValueOrDefault("sergeant");
+        if (sergeant != null && sergeant.Status != QualificationStatus.Active)
+            return MilitaryLevel.None;
+        if (player.Grants.GetValueOrDefault("officer")?.Status == QualificationStatus.Active)
+            return MilitaryLevel.Officer;
+        return sergeant == null ? MilitaryLevel.None : MilitaryLevel.Sergeant;
     }
 
-    public static bool IsDrillInstructor(string job) => job is
-        "AU14JobGOVFORadvisor" or "AU14JobGOVFORadvisorRMC" or "AU14JobGOVFORadvisorUPP";
+    public const string InstructorJob = "AU14JobGOVFORadvisor";
+    public const string SeniorInstructorJob = "CMUJobGOVFORSeniorInstructor";
+    public const string ChiefInstructorJob = "CMUJobGOVFORChiefInstructor";
+    public static readonly string[] InstructorJobs =
+        [InstructorJob, "AU14JobGOVFORadvisorRMC", "AU14JobGOVFORadvisorUPP", SeniorInstructorJob, ChiefInstructorJob];
+
+    public static bool IsDrillInstructor(string job) => Array.IndexOf(InstructorJobs, job) >= 0;
+    public static bool IsSeniorInstructorJob(string job) => job is SeniorInstructorJob or ChiefInstructorJob;
+
+    // Management can certify as chief, but a physical billet still needs an active accreditation.
+    public static bool HasInstructorAccreditation(string job, InstructorAccreditation? accreditation, bool management)
+    {
+        if (GetInstructorRank(false, accreditation) is not { } rank)
+            return false;
+        return job switch
+        {
+            ChiefInstructorJob => management,
+            SeniorInstructorJob => management || rank == InstructorRank.SeniorInstructor,
+            _ => true,
+        };
+    }
 
     // CMU14 method: reuse the boolean rule before building explanatory missing requirements.
     public static JobEligibility CanTakeJob(PlayerTrainingState? player, RoleRequirement? role,
-        InstructorAccreditation? accreditation = null)
+        InstructorAccreditation? accreditation = null, bool management = false)
     {
-        if (IsJobAllowed(player, role, accreditation)) return new(true, Array.Empty<string>());
+        if (IsJobAllowed(player, role, accreditation, management)) return new(true, Array.Empty<string>());
         // A denied role is non-null and non-synthetic.
         if (role == null) return new(true, Array.Empty<string>());
         var instructor = IsDrillInstructor(role.JobId);
         if (!role.Enabled && !instructor) return new(true, Array.Empty<string>());
         var missing = new List<string>();
         var minimum = instructor && role.MinimumLevel < MilitaryLevel.Sergeant ? MilitaryLevel.Sergeant : role.MinimumLevel;
-        if (instructor && GetInstructorRank(false, accreditation) == null) missing.Add("instructor_accreditation"); // CMU14
+        if (instructor && !HasInstructorAccreditation(role.JobId, accreditation, management))
+            missing.Add(role.JobId switch
+            {
+                SeniorInstructorJob => "senior_instructor_accreditation",
+                ChiefInstructorJob => "chief_instructor_accreditation",
+                _ => "instructor_accreditation",
+            });
         if (EffectiveLevel(player) < minimum) missing.Add(minimum.ToString().ToLowerInvariant());
         foreach (var id in role.Professional.OrderBy(x => x, StringComparer.Ordinal))
         {
@@ -241,11 +264,11 @@ public static partial class QualificationRules // CMU14: allocation-free admissi
         management ? InstructorRank.ChiefInstructor : accreditation is
             { Active: true, Rank: InstructorRank.Instructor or InstructorRank.SeniorInstructor } ? accreditation.Rank : null;
 
-    public static bool CanTrain(InstructorRank? rank, string id) => rank switch
+    public static bool CanTrain(InstructorRank? rank, string id) => id != RetiredEnlisted && rank switch
     {
         InstructorRank.ChiefInstructor => true,
         InstructorRank.SeniorInstructor => id != "commanding_officer",
-        InstructorRank.Instructor => id is "enlisted" or "squad_leader" or "heavy_weapons" or "field_engineering",
+        InstructorRank.Instructor => id is "squad_leader" or "heavy_weapons" or "field_engineering",
         _ => false,
     };
     // CMU14 End

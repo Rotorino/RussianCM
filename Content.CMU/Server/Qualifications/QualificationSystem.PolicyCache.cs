@@ -17,7 +17,7 @@ public sealed partial class QualificationSystem
     private readonly Dictionary<Guid, CMUPolicyStamp> _sentPolicyStates = new();
 
     private readonly record struct CMUPolicyStamp(ICommonSession Session, QualificationService Source, long Revision,
-        QualificationMode Mode, bool Available, bool FailOpen, bool Staff, string Baseline,
+        QualificationMode Mode, bool Insurgency, bool Host, bool Available, bool FailOpen, bool Staff, string Baseline,
         HashSet<string> Jobs, int PrototypeRevision);
 
     private void ApplyRolePolicy()

@@ -107,6 +107,9 @@ public sealed class QualificationView
     // CMU14 End
     public bool Instructor { get; set; }
     public bool InstructorOnDuty { get; set; }
+    public bool InstructorInLobby { get; set; } // CMU14: persistent records only, never live lessons.
+    public bool TargetManagement { get; set; } // CMU14: role requirements for this record, without exposing the ACL.
+    public bool TargetRequiresAssignment { get; set; } // CMU14
     public bool TargetOnline { get; set; }
     public bool TargetSynthetic { get; set; }
     public bool Officer { get; set; }

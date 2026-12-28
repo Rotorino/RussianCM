@@ -251,7 +251,7 @@ public sealed class QualificationAdmissionTests : GameTest
         {
             var system = Server.System<QualificationSystem>();
             system.Submit(ServerSession, action, new QualificationRequest { Target = student.UserId,
-                Qualification = "enlisted", Item = "practice", Reason = "stale human training window" }, result => error = result);
+                Qualification = "field_engineering", Item = "practice", Reason = "stale human training window" }, result => error = result);
             // Switch to a synthetic job after submission to exercise the authoritative dequeue check.
             var body = Server.EntMan.SpawnEntity("CMMobHuman", map.GridCoords);
             var minds = Server.System<SharedMindSystem>(); var mind = minds.GetOrCreateMind(student.UserId);

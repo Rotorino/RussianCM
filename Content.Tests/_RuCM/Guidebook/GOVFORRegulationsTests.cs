@@ -97,7 +97,7 @@ public sealed class GOVFORRegulationsTests : ContentUnitTest
     }
 
     [Test]
-    public void RecruitCourseChaptersPreserveCompleteApprovedTextWithoutDuplicationAndCoverActualEnlistedChecklist()
+    public void RecruitCoursePreservesCompleteTextAndRemainsAccessibleWithoutQualification()
     {
         using var manifest = JsonDocument.Parse(File.ReadAllText(Find("Resources/RuCM/GOVFOR/Regulations/recruit_course_manifest.json")));
         var sourceBytes = File.ReadAllBytes(Find(manifest.RootElement.GetProperty("source").GetString()));
@@ -106,7 +106,10 @@ public sealed class GOVFORRegulationsTests : ContentUnitTest
         var chapters = manifest.RootElement.GetProperty("chapters").EnumerateArray().ToArray();
         Assert.That(chapters, Has.Length.EqualTo(11));
         var combined = new StringBuilder();
-        var items = new System.Collections.Generic.List<string>();
+        // CMU14: the basic course is optional and its chapters are accessible from the index.
+        var index = XDocument.Load(Find("Resources/ServerInfo/Guidebook/_RuCM/GOVFOR/RecruitCourse/Index.xml"));
+        Assert.That(index.Descendants("GOVFORGuideLink").Select(link => link.Attribute("Guide").Value),
+            Is.EqualTo(chapters.Select(chapter => chapter.GetProperty("id").GetString())));
         foreach (var chapter in chapters)
         {
             var xml = File.ReadAllText(Find(chapter.GetProperty("xml").GetString()));
@@ -120,24 +123,18 @@ public sealed class GOVFORRegulationsTests : ContentUnitTest
             Assert.That(GOVFORTrainingGuides.IsReference(chapter.GetProperty("id").GetString()), Is.True);
             foreach (var link in parsed.Descendants("GOVFORGuideLink"))
                 Assert.That(GOVFORTrainingGuides.IsReference(link.Attribute("Guide").Value), Is.True);
-            if (chapter.GetProperty("checklist_item").ValueKind != JsonValueKind.Null)
-            {
-                var item = chapter.GetProperty("checklist_item").GetString();
-                items.Add(item);
-                Assert.That(GOVFORTrainingGuides.ForChecklistItem("enlisted", item), Does.Contain(chapter.GetProperty("id").GetString()));
-            }
         }
         Assert.That(Prose(combined.ToString()), Is.EqualTo(Prose(Encoding.UTF8.GetString(sourceBytes))), "Every paragraph once, in approved order");
         var seed = JsonSerializer.Deserialize<QualificationStore>(File.ReadAllText(Find("Resources/RuCM/Qualifications/seed.json")));
-        Assert.That(items, Is.EquivalentTo(seed.Definitions["enlisted"].Items.Select(i => i.Id)));
-        Assert.That(items.Distinct().Count(), Is.EqualTo(9));
-        Assert.That(seed.Definitions["enlisted"].Items.Where(i => i.Enabled && i.Required).Select(i => i.Id),
-            Is.EquivalentTo(new[] { "drill", "military_regulations", "firearms" }));
+        Assert.That(seed.Definitions.Keys, Does.Not.Contain("enlisted"));
+        var topics = chapters.Select(chapter => chapter.GetProperty("topic").GetString()).Where(t => t != null).ToArray();
+        Assert.That(topics, Has.Length.EqualTo(9));
+        Assert.That(topics, Is.Unique);
     }
 
-    [TestCase("enlisted", "drill", GOVFORTrainingGuides.Drill)]
-    [TestCase("enlisted", "communications", GOVFORTrainingGuides.Communications)]
-    [TestCase("enlisted", "military_regulations", GOVFORTrainingGuides.MilitaryCode)]
+    [TestCase("sergeant", "drill", GOVFORTrainingGuides.Drill)]
+    [TestCase("squad_leader", "unit_command", GOVFORTrainingGuides.Command)]
+    [TestCase("squad_leader", "military_regulations", GOVFORTrainingGuides.MilitaryCode)]
     [TestCase("sergeant", "tactics", GOVFORTrainingGuides.Command)]
     [TestCase("sergeant", "teaching", GOVFORTrainingGuides.InstructorHandbook)] // CMU14: teaching now opens the instructor handbook.
     [TestCase("sergeant", "unit_command", GOVFORTrainingGuides.Command)]
