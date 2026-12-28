@@ -56,28 +56,34 @@ public sealed partial class XenoScissorCutSystem : EntitySystem
         if (args.Handled)
             return;
 
+        // CMU14 Begin: reject overlapping targets before consuming plasma or starting the cooldown.
+        if (_transform.GetGrid(args.Target) is not { } gridId ||
+            !TryComp(gridId, out MapGridComponent? grid))
+            return;
+
+        // The lookup expects world bounds. The target and attacker may use different local origins.
+        var origin = _transform.GetMapCoordinates(xeno.Owner);
+        var target = _transform.ToMapCoordinates(args.Target);
+        var offset = target.Position - origin.Position;
+        if (origin.MapId != target.MapId || offset == Vector2.Zero || !offset.IsValid())
+            return;
+
         if (!_rmcActions.TryUseAction(args))
             return;
 
-        var slows = xeno.Comp.AlwaysSlows || HasComp<XenoSuperEmpoweredComponent>(xeno);
         args.Handled = true;
-
-        if (_transform.GetGrid(args.Target) is not { } gridId ||
-    !TryComp(gridId, out MapGridComponent? grid))
-            return;
-
-        var direction = (args.Target.Position - _transform.GetMoverCoordinates(xeno).Position).Normalized().ToAngle() - Angle.FromDegrees(90);
-
-        var xenoCoord = _transform.GetMoverCoordinates(xeno);
-        var area = Box2.CenteredAround(xenoCoord.Position, new(1, xeno.Comp.Range)).Translated(new(0, (xeno.Comp.Range / 2) + 0.5f));
-        var rot = new Box2Rotated(area, direction, xenoCoord.Position); // Correct the angle
-
-        _destructibles.Clear();
-        _mobs.Clear();
-
         if (_net.IsClient)
             return;
 
+        var slows = xeno.Comp.AlwaysSlows || HasComp<XenoSuperEmpoweredComponent>(xeno);
+        var direction = offset.ToAngle() - Angle.FromDegrees(90);
+        var area = Box2.CenteredAround(origin.Position, new(1, xeno.Comp.Range))
+            .Translated(new(0, (xeno.Comp.Range / 2) + 0.5f));
+        var rot = new Box2Rotated(area, direction, origin.Position);
+        // CMU14 End
+
+        _destructibles.Clear();
+        _mobs.Clear();
         _areaHits.Clear();
         _lookup.GetEntitiesIntersecting(gridId, rot, _areaHits, LookupFlags.Dynamic | LookupFlags.Static);
         foreach (var ent in _areaHits)
@@ -168,9 +174,11 @@ public sealed partial class XenoScissorCutSystem : EntitySystem
         if (hitEnt != null)
             _rmcMelee.DoLunge(xeno, hitEnt.Value);
 
-        var bounds = rot.CalcBoundingBox();
-
-        foreach (var tile in _map.GetTilesIntersecting(gridId, grid, rot))
+        // CMU14 Begin: compare the telegraph bounds with tile centres in grid-local coordinates.
+        var bounds = _transform.GetInvWorldMatrix(gridId).TransformBox(rot);
+        var tiles = _map.GetLocalTilesIntersecting(gridId, grid, bounds);
+        // CMU14 End
+        foreach (var tile in tiles)
         {
             if (!_interaction.InRangeUnobstructed(xeno.Owner, _turf.GetTileCenter(tile), xeno.Comp.Range + 0.5f))
                 continue;
