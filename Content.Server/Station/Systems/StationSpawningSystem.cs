@@ -414,7 +414,7 @@ public sealed partial class StationSpawningSystem : SharedStationSpawningSystem
             // cmu edit start: the platoon's own starting gear for this job, if it has one
             var startingGear = ProtoMan.Index<StartingGearPrototype>(CMUPlatoonStartingGear(originalSide, prototype.ID, prototype.StartingGear.Value));
             // cmu edit end
-            EquipStartingGear(entity.Value, startingGear, raiseEvent: false);
+            EquipStartingGear(entity.Value, startingGear, raiseEvent: false, dropInhand: true); // RuMC edit
         }
 
         if (!Equals(job, originalJob) && originalPrototype?.StartingGear != null)
@@ -482,6 +482,8 @@ public sealed partial class StationSpawningSystem : SharedStationSpawningSystem
                 }
             }
         }
+
+        RuMCMatchIdIffToSide(entity.Value, originalSide); // RuMC edit
 
         var gearEquippedEv = new StartingGearEquippedEvent(entity.Value);
         RaiseLocalEvent(entity.Value, ref gearEquippedEv);
