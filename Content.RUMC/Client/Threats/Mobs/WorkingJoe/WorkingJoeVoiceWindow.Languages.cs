@@ -1,5 +1,4 @@
 using System.Linq;
-using Content.Shared.Chat.Prototypes;
 using Content.Shared.CMU14.Threats.Mobs.WorkingJoe;
 
 namespace Content.Client.CMU14.Threats.Mobs.WorkingJoe;
@@ -14,18 +13,27 @@ public sealed partial class WorkingJoeVoiceWindow
             ? _englishLines
             : _russianLines;
 
-    private void SetLanguages(EmoteSoundsPrototype russian)
+    private void SetLanguages()
     {
         _russianLines.Clear();
         _englishLines.Clear();
         foreach (var line in _allLines)
         {
-            var language = russian.Sounds.ContainsKey(line.EmoteId) ? _russianLines : _englishLines;
+            var language = line.English ? _englishLines : _russianLines;
             language.Add(line);
         }
 
         EnglishRecordings.Visible = _russianLines.Count > 0 && _englishLines.Count > 0;
         UpdateLanguage();
+    }
+
+    private string LineText(WorkingJoeVoiceLine line)
+    {
+        if (!EnglishRecordings.Visible || (!_showFavorites && _selectedCategory != "__recent"))
+            return line.DisplayName;
+
+        return Loc.GetString(line.English ? "cmu-joe-voice-line-english" : "cmu-joe-voice-line-russian",
+            ("line", line.DisplayName));
     }
 
     private void UpdateLanguage()

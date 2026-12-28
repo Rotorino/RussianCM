@@ -1,5 +1,6 @@
 using Content.Shared.CMU14.Threats.Mobs.WorkingJoe;
 using Content.Shared.Chat.Prototypes;
+using Robust.Shared.Audio; // RuMC edit
 using Robust.Shared.ContentPack;
 using Robust.Shared.Prototypes;
 
@@ -27,6 +28,7 @@ public sealed partial class WorkingJoeVoiceBui : BoundUserInterface
         _window.OnLineSelected += OnLineSelected;
 
         var voice = EntMan.GetComponent<WorkingJoeVoiceComponent>(Owner);
+        var russian = _proto.Index(WorkingJoeVoiceComponent.RussianSounds).Sounds; // RuMC edit
         var lines = new List<WorkingJoeVoiceLine>();
         foreach (EmotePrototype emote in _proto.EnumeratePrototypes<EmotePrototype>())
         {
@@ -35,19 +37,38 @@ public sealed partial class WorkingJoeVoiceBui : BoundUserInterface
             if (!emote.Whitelist.Tags.Contains(voice.VoiceTag))
                 continue;
 
-            lines.Add(new()
+            // RuMC edit start: Russian and original recordings can coexist.
+            var hasRussian = russian.ContainsKey(emote.ID);
+            var name = _loc.GetString(emote.Name);
+            var category = emote.Category.ToString();
+            if (hasRussian)
+                AddRecording(english: false);
+            if (_proto.HasIndex<SoundCollectionPrototype>(voice.SoundPrefix + emote.ID))
+                AddRecording(english: true);
+
+            void AddRecording(bool english)
             {
-                EmoteId = emote.ID,
-                DisplayName = _loc.GetString(emote.Name),
-                Category = emote.Category.ToString()
-            });
+                lines.Add(new()
+                {
+                    EmoteId = emote.ID,
+                    DisplayName = name,
+                    Category = category,
+                    English = english,
+                    // Keep existing favorites on their current recording.
+                    RecordingId = english && hasRussian ? $"{emote.ID}:en" : emote.ID,
+                });
+            }
+            // RuMC edit end
         }
 
-        _window.SetLines(lines, _proto.Index(WorkingJoeVoiceComponent.RussianSounds)); // RuMC edit
+        _window.SetLines(lines); // RuMC edit
         _window.OpenCentered();
     }
 
-    private void OnLineSelected(string emoteId) { SendMessage(new WorkingJoePlayLineMessage(emoteId)); }
+    // RuMC edit start
+    private void OnLineSelected(WorkingJoeVoiceLine line)
+        => SendMessage(new WorkingJoePlayLineMessage(line.EmoteId, line.English));
+    // RuMC edit end
 
     protected override void Dispose(bool disposing)
     {
