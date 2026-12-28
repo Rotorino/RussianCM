@@ -92,6 +92,19 @@ public sealed class CMUColonySoundscapeTest : GameTest
                 Assert.That(mix.Bed, Is.EqualTo(bed));
                 Assert.That(mix.LocalLayer, Is.EqualTo(area));
                 Assert.That(mix.WeatherLayer, Is.EqualTo(weather));
+                if (weather == "tinroof")
+                    Assert.That(mix.TargetOf("tinroof"), Is.Positive);
+                else
+                    Assert.That(mix.TargetOf("tinroof"), Is.Zero);
+
+                if (area == "rapids")
+                {
+                    Assert.That(mix.TargetOf("rainfall"), Is.Positive, "Outdoor rain must use the colony recording.");
+                    Assert.That(mix.TargetOf("weather/WeatherRain"), Is.Zero, "Do not double the outdoor rain.");
+                }
+                else
+                    Assert.That(mix.TargetOf("rainfall"), Is.Zero, "Outdoor rain must stop under cover and on exit.");
+
                 if (bed != null && area != "rapids")
                 {
                     Assert.That(mix.Isolated, Is.EqualTo(weather == null));
