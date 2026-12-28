@@ -1390,18 +1390,18 @@ public abstract partial class SharedDropshipSystem : EntitySystem
         var message = Loc.GetString("rmc-announcement-ares-lz-designated", ("name", Name(lz)));
         // RMC14: on-screen LZ notice, CMU14 keeps the faction filter.
         var overlayText = Loc.GetString("cmu-announcement-lz-designated-overlay", ("name", Name(lz)));
-        // CMU14: GOVFOR and OPFOR command get the classic portrait card their signed announcements use
-        var classicPortrait = Exists(actor) &&
-                              SharedMarineAnnounceSystem.ResolveAnnouncementFaction(desiredFaction) is "govfor" or "opfor";
-        CMUAnnouncementOverlay? overlay = classicPortrait
+        // CMU14: use the same faction filter and portrait as signed commands, even for an unassigned LZ.
+        var commandPortrait = Exists(actor)
+            && SharedMarineAnnounceSystem.ResolveAnnouncementFaction(desiredFaction) is "govfor" or "opfor";
+        CMUAnnouncementOverlay? overlay = commandPortrait
             ? null
             : Exists(actor)
                 ? new CMUAnnouncementOverlay(LZDesignatedOverlay, overlayText, actor)
                 : new CMUAnnouncementOverlay(SharedMarineAnnounceSystem.ResolveAnnouncementFaction(desiredFaction) == "opfor" ? LZDesignatedAutoOverlayOpfor : LZDesignatedAutoOverlay, overlayText); // CMU14: OPFOR's is red
 
         _marineAnnounce.AnnounceARESStaging(actor, message, null, null, desiredFaction, overlay: overlay);
-        if (classicPortrait)
-            _marineAnnounce.AnnounceClassicPortrait(actor, overlayText, desiredFaction); // CMU14
+        if (commandPortrait)
+            _marineAnnounce.AnnounceCommandPortrait(actor, overlayText, desiredFaction); // CMU14
 
         return true;
     }

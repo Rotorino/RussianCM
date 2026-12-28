@@ -26,7 +26,7 @@ public sealed partial class CMUAnnouncementPresetComponent : Component
     public bool Standalone;
 
     /// <summary>
-    ///     For observers, this card waits for the classic GOVFOR/OPFOR portrait card: one sent alongside it shows
+    ///     For observers, this card waits for the classic OPFOR portrait card: one sent alongside it shows
     ///     first, and a classic card arriving while this one is up waits for it, so the two never overlap.
     /// </summary>
     [DataField]

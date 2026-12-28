@@ -5,6 +5,7 @@ using Content.Server._RMC14.Announce.Core;
 using Content.Server._RMC14.Announce.Validation;
 using Content.Server.Administration.Logs;
 using Content.Shared._RMC14.Announce;
+using Content.Shared.CMU14.Announce.Overlay; // CMU14
 using Content.Shared.Database;
 using Robust.Server.GameStates;
 using Robust.Server.Player;
@@ -14,11 +15,13 @@ using Robust.Shared.Network;
 using Robust.Shared.Player;
 using Robust.Shared.Prototypes;
 using Robust.Shared.Timing;
+using Robust.Shared.Utility; // CMU14
 
 namespace Content.Server._RMC14.Announce;
 
 public sealed partial class GeneralAnnounceSystem : EntitySystem
 {
+    [Dependency] private CMUAnnouncementOverlaySystem _overlay = default!; // CMU14
     [Dependency] private CMUApolloAnnouncementSystem _apollo = default!; // CMU14
     [Dependency] private IAdminLogManager _adminLogs = default!;
     [Dependency] private INetManager _net = default!;
@@ -71,15 +74,22 @@ public sealed partial class GeneralAnnounceSystem : EntitySystem
         AnnounceAdvanced(request, preset, filter);
     }
 
-    public void AnnounceAdvanced(AnnouncementRequest request, Filter filter)
+    public void AnnounceAdvanced(
+        AnnouncementRequest request,
+        Filter filter,
+        EntProtoId<CMUAnnouncementPresetComponent>? overlayPreset = null) // CMU14
     {
         if (_net.IsClient || !ValidateRequest(request) || !TryResolvePreset(request.Preset, out var preset))
             return;
 
-        AnnounceAdvanced(request, preset, filter);
+        AnnounceAdvanced(request, preset, filter, overlayPreset);
     }
 
-    private void AnnounceAdvanced(AnnouncementRequest request, AnnouncementPresetPrototype preset, Filter filter)
+    private void AnnounceAdvanced(
+        AnnouncementRequest request,
+        AnnouncementPresetPrototype preset,
+        Filter filter,
+        EntProtoId<CMUAnnouncementPresetComponent>? overlayPreset = null) // CMU14
     {
         if (filter.Count == 0)
             return;
@@ -88,6 +98,28 @@ public sealed partial class GeneralAnnounceSystem : EntitySystem
         if (plan == null)
             return;
 
+        // CMU14: both cards share recipient preferences, logging and speech. The overlay handles its own portrait visibility.
+        if (overlayPreset is { } overlay)
+        {
+            var text = FormattedMessage.EscapeText(string.Join('\n', plan.Lines));
+            var card = new CMUAnnouncementOverlay(overlay, text, request.Speaker, request.SpeakerNameOverride);
+            _overlay.Show(card, plan.DeliveredFilter);
+        }
+        else
+        {
+            SendClassicAnnouncement(request, preset, plan);
+        }
+
+        LogAnnouncement(preset.ID, plan.Lines, request.Target, request.Source, plan.DeliveredCount);
+        RaiseLocalEvent(new Content.Shared.Corvax.TTS.RMCAnnouncementMadeEvent(
+            request.Speaker, string.Join(". ", plan.Lines), plan.DeliveredFilter));
+    }
+
+    private void SendClassicAnnouncement(
+        AnnouncementRequest request,
+        AnnouncementPresetPrototype preset,
+        AnnouncementDeliveryPlan plan)
+    {
         if (plan.LongestStyle != null && plan.DeliveredFilter.Count > 0)
             EnsureSpeakerPvs(request, plan.DeliveredFilter, plan.LongestStyle);
 
@@ -112,10 +144,6 @@ public sealed partial class GeneralAnnounceSystem : EntitySystem
             var clientData = BuildClientData(request, group.Preset, group.Style, plan.Lines, plan.SpeakerName);
             RaiseNetworkEvent(new AnnouncementNetMessage(clientData), group.Filter);
         }
-
-        LogAnnouncement(preset.ID, plan.Lines, request.Target, request.Source, plan.DeliveredCount);
-        RaiseLocalEvent(new Content.Shared.Corvax.TTS.RMCAnnouncementMadeEvent(
-            request.Speaker, string.Join(". ", plan.Lines), plan.DeliveredFilter));
     }
 
     private AnnouncementNetData BuildClientData(
