@@ -13,6 +13,7 @@ using Content.Server.Station.Events;
 using Content.Shared._RuCM.Qualifications;
 using Content.Shared.Administration;
 using Content.Shared.GameTicking;
+using Content.Shared.Ghost.Components; // CMU14
 using Content.Shared.Mind;
 using Content.Shared.Roles;
 using Content.Shared.Roles.Jobs;
@@ -32,8 +33,6 @@ namespace Content.Server._RuCM.Qualifications;
 
 public sealed partial class QualificationSystem : EntitySystem
 {
-    private static readonly string[] DrillInstructorJobIds =
-        { "AU14JobGOVFORadvisor", "AU14JobGOVFORadvisorRMC", "AU14JobGOVFORadvisorUPP" };
     [Dependency] private IConfigurationManager _cfg = default!;
     [Dependency] private IResourceManager _resources = default!;
     [Dependency] private IPlayerManager _players = default!;
@@ -217,6 +216,9 @@ public sealed partial class QualificationSystem : EntitySystem
     }
 
     // CMU14 method: admission polling doesn't allocate missing-requirement DTOs.
+    private bool IsHost(Guid account) => _players.TryGetSessionById(new NetUserId(account), out var session)
+        && _admins.HasAdminFlag(session, AdminFlags.Host);
+
     public bool CanTakeJob(Guid player, string job)
     {
         // Initial training must remain reachable even when qualification storage is unavailable.
@@ -225,8 +227,13 @@ public sealed partial class QualificationSystem : EntitySystem
         SynchronizeRolePolicy();
         // CMU14: qualifications replace the separate instructor whitelist in every mode.
         if (QualificationRules.IsDrillInstructor(job) && ProtoMan.TryIndex<JobPrototype>(job, out var instructor) && !instructor.IsSynthetic)
-            return _ready && Service.IsJobAllowed(player, job);
+        {
+            var senior = QualificationRules.IsSeniorInstructorJob(job);
+            return _ready && (!senior || IsInsurgency) && Service.IsJobAllowed(player, job, senior && IsHost(player));
+        }
         if (Mode == QualificationMode.Disabled || !ProtoMan.TryIndex<JobPrototype>(job, out var prototype) || prototype.RoundSide != RoundJobSide.Govfor || prototype.IsSynthetic) return true;
+        // CMU14: an open job needs no player history, even during storage recovery.
+        if (Service.HasNoRequirements(job)) return true;
         if (!_ready) return _cfg.GetCVar(QualificationCVars.FailOpen);
         if (!Service.IsRoleEnabled(job)) return true;
         if (Service.Available) _warnedUnavailable = false;
@@ -282,7 +289,7 @@ public sealed partial class QualificationSystem : EntitySystem
             return;
         }
         if (Mode == QualificationMode.Disabled || ev.JobId == null || !ProtoMan.TryIndex<JobPrototype>(ev.JobId, out var job) || job.RoundSide != RoundJobSide.Govfor || job.IsSynthetic) return;
-        var eligibility = Service.CanTakeJob(ev.Player.UserId, ev.JobId);
+        var eligibility = Service.CanTakeJob(ev.Player.UserId, ev.JobId, _admins.HasAdminFlag(ev.Player, AdminFlags.Host));
         if (eligibility.Allowed || !QualificationRules.IsDrillInstructor(ev.JobId) &&
             !Service.Available && !Service.HasCachedPlayer(ev.Player.UserId) && _cfg.GetCVar(QualificationCVars.FailOpen)) return;
         _chat.DispatchServerMessage(ev.Player, Loc.GetString("rucm-qualifications-job-denied", ("requirements", string.Join(", ", eligibility.Missing.Select(DisplayQualification)))));
@@ -293,7 +300,8 @@ public sealed partial class QualificationSystem : EntitySystem
     private string DisplayQualification(string id)
     {
         var definition = Service.GetDefinitionName(id);
-        if (id == "instructor_accreditation") return Loc.GetString("rucm-qualifications-instructor-accreditation");
+        if (QualificationRules.InstructorRequirement(id) is { } requirement)
+            return Loc.GetString(requirement);
         return definition == null ? id : Loc.TryGetString(definition, out var name) ? name : definition;
     }
     private void OnSpawnComplete(PlayerSpawnCompleteEvent ev)
@@ -318,10 +326,18 @@ public sealed partial class QualificationSystem : EntitySystem
     {
         var job = "";
         if (_minds.TryGetMind(player.UserId, out var mind, out var mindComp) && _jobs.MindTryGetJobId(mind, out var prototype)) job = prototype?.Id ?? "";
-        var participant = _ticker.RunLevel == GameRunLevel.InRound && player.AttachedEntity != null && mindComp?.OwnedEntity == player.AttachedEntity && !IsSynthetic(player.UserId);
-        return Service.GetAuthority(new(player.UserId, _minds.GetCharacterName(player.UserId) ?? "", job, GameTicker.GetRoundId(EntityManager.EntitySysManager),
+        var participant = _ticker.RunLevel == GameRunLevel.InRound && player.AttachedEntity is { } body
+            && mindComp?.OwnedEntity == body && !HasComp<GhostComponent>(body) && !IsSynthetic(player.UserId);
+        // CMU14: detaching from a character or observing does not confer lobby privileges.
+        var lobby = Online(player) && player.AttachedEntity == null &&
+            (_ticker.RunLevel == GameRunLevel.PreRoundLobby ||
+             _ticker.RunLevel == GameRunLevel.InRound && mindComp?.OwnedEntity == null &&
+             _ticker.PlayerGameStatuses.TryGetValue(player.UserId, out var status) &&
+             status is PlayerGameStatus.NotReadyToPlay or PlayerGameStatus.ReadyToPlay);
+        return Service.GetAuthority(new(player.UserId, lobby ? "" : _minds.GetCharacterName(player.UserId) ?? "",
+            lobby ? "" : job, GameTicker.GetRoundId(EntityManager.EntitySysManager),
             _cfg.GetCVar(QualificationCVars.ServerId), DateTimeOffset.UtcNow), _admins.HasAdminFlag(player, AdminFlags.Host),
-            participant, verified);
+            participant, verified, lobby);
     }
 
     /// <summary>Server-side repository injection for isolated hosts and integration fixtures. No client route.</summary>
@@ -372,7 +388,10 @@ public sealed partial class QualificationSystem : EntitySystem
         if (!manager && !instructor && !actor.CurrentOfficer && !actor.CurrentCo) target = player.UserId;
         if (target == Guid.Empty) target = player.UserId;
         var result = new QualificationView { Viewer = player.UserId, Target = target, Management = manager, Instructor = instructor,
-            InstructorOnDuty = actor.CurrentParticipant, TargetOnline = TargetOnline(target), TargetSynthetic = IsSynthetic(target),
+            InstructorOnDuty = actor.CurrentParticipant, InstructorInLobby = actor.InLobby,
+            TargetManagement = Service.IsManager(target) || IsHost(target),
+            TargetRequiresAssignment = !manager && !CanRecordForRecruit(player, target),
+            TargetOnline = TargetOnline(target), TargetSynthetic = IsSynthetic(target),
             Officer = actor.CurrentOfficer, CommandingOfficer = actor.CurrentCo, Administrator = actor.Administrator, Available = Service.Available, Enforcing = Mode == QualificationMode.Enforce, Error = error };
         foreach (var job in ProtoMan.EnumeratePrototypes<JobPrototype>()) result.Jobs[job.ID] = job.LocalizedName;
         if (manager)
@@ -399,6 +418,12 @@ public sealed partial class QualificationSystem : EntitySystem
         _training.Decorate(result, player); // CMU14: permission-filtered, nonpersistent training roster.
         return result;
     }
+
+    // CMU14: a live recruit must belong to this instructor, including when a stale lobby UI submits.
+    private bool CanRecordForRecruit(ICommonSession instructor, Guid target) =>
+        !_players.TryGetSessionById(new NetUserId(target), out var session)
+        || session.AttachedEntity is not { } recruit || !_training.IsRecruit(recruit)
+        || instructor.AttachedEntity is { } teacher && _training.Owns(teacher, recruit);
 
     public void Open(ICommonSession player, bool bound = false, Guid? target = null)
     {
@@ -547,17 +572,12 @@ public sealed partial class QualificationSystem : EntitySystem
                     if (IsSynthetic(request.Target)) throw new QualificationValidationException("synthetic_excluded");
                 if (action == QualificationAction.Complete || action == QualificationAction.Certify || action == QualificationAction.Note)
                 {
-                    // CMU14: checklist progress cannot retain gameplay access or train another instructor's recruit.
-                    if (_players.TryGetSessionById(new NetUserId(request.Target), out var recruitSession) &&
-                        recruitSession.AttachedEntity is { } recruit && _training.IsRecruit(recruit))
-                    {
-                        if (!Service.IsManagement(authority) &&
-                            (player.AttachedEntity is not { } teacher || !_training.Owns(teacher, recruit)))
-                            throw new QualificationPermissionException();
-                    }
                     if (!Service.IsManagement(authority))
                     {
-                        if (!authority.CurrentParticipant || !Service.IsActiveInstructor(player.UserId)) throw new QualificationPermissionException();
+                        // Only the two persistent assessment actions are available from the lobby.
+                        if (!(authority.CurrentParticipant || authority.InLobby && action != QualificationAction.Note)
+                            || !Service.IsActiveInstructor(player.UserId) || !CanRecordForRecruit(player, request.Target))
+                            throw new QualificationPermissionException();
                         // Check live sessions immediately before the authoritative mutation, never trust UI flags.
                         if (!TargetOnline(request.Target)) throw new QualificationValidationException("target_offline");
                     }

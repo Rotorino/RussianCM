@@ -3,10 +3,14 @@ using System.Numerics;
 using Content.IntegrationTests.Fixtures;
 using Content.Server.CMU14.Xenomorphs.Packs;
 using Content.Server.CMU14.Xenomorphs.Runner;
+using Content.Shared._RMC14.Actions;
 using Content.Shared._RMC14.Marines;
 using Content.Shared._RMC14.Vehicle;
 using Content.Shared._RMC14.Xenonids.Hive;
 using Content.Shared._RMC14.Xenonids.Acid;
+using Content.Shared._RMC14.Xenonids.Plasma;
+using Content.Shared._RMC14.Xenonids.ScissorCut;
+using Content.Shared.Actions;
 using Content.Shared.CMU14.Expeditions;
 using Content.Shared.Damage;
 using Content.Shared.Damage.Systems;
@@ -188,6 +192,57 @@ public sealed class CMUXenoZoneCombatTest : GameTest
             Assert.That(sides.All(site.Planned.Contains), Is.True);
             Assert.That(sides.Any(site.Built.Contains), Is.True);
             Assert.That(site.SolidResin.Contains(Vector2i.Zero), Is.False);
+        });
+    }
+
+    [TestCase(false)]
+    [TestCase(true)]
+    public async Task ScissorCutRejectsOverlappingTargetAndCanImmediatelyHitAlongTheGrid(bool moveGrid)
+    {
+        var map = await Pair.CreateTestMap();
+        await Server.WaitAssertion(() =>
+        {
+            var maps = Server.System<SharedMapSystem>();
+            var transform = Server.System<SharedTransformSystem>();
+            if (moveGrid)
+            {
+                transform.SetWorldPosition(map.Grid.Owner, new Vector2(30, 20));
+                transform.SetWorldRotation(map.Grid.Owner, Angle.FromDegrees(90));
+            }
+
+            for (var x = 0; x <= 5; x++)
+                maps.SetTile(map.Grid, map.Grid.Comp, new Vector2i(x, 0), map.Tile.Tile);
+
+            var origin = new EntityCoordinates(map.Grid.Owner, .5f, .5f);
+            var ravager = SSpawnAtPosition("CMUXenoRavagerNPC", origin);
+            var marine = SSpawnAtPosition("CMMobHuman", origin);
+            SEntMan.EnsureComponent<MarineComponent>(marine).Faction = "govfor";
+            var action = Server.System<SharedRMCActionsSystem>()
+                .GetActionsWithEvent<XenoScissorCutActionEvent>(ravager).Single();
+            var actions = Server.System<SharedActionsSystem>();
+            var plasma = Server.System<XenoPlasmaSystem>();
+            var pool = SEntMan.GetComponent<XenoPlasmaComponent>(ravager);
+            const int initialPlasma = 100;
+            plasma.SetPlasma((ravager, pool), initialPlasma);
+            var initialCooldown = action.Comp.Cooldown;
+            var damage = Server.System<DamageableSystem>();
+            var initialDamage = damage.GetTotalDamage(marine);
+
+            // The NPC aims at the exact position of the marine, even when both occupy the same point.
+            var cut = new XenoScissorCutActionEvent { Target = transform.GetMoverCoordinates(marine) };
+            actions.PerformAction(ravager, action, cut);
+            Assert.That(cut.Handled, Is.False);
+            Assert.That(action.Comp.Cooldown, Is.EqualTo(initialCooldown));
+            Assert.That(plasma.HasPlasma((ravager, pool), initialPlasma), Is.True);
+            Assert.That(damage.GetTotalDamage(marine), Is.EqualTo(initialDamage));
+
+            transform.SetCoordinates(marine, origin.Offset(new Vector2(2, 0)));
+            cut.Target = transform.GetMoverCoordinates(marine);
+            actions.PerformAction(ravager, action, cut);
+            Assert.That(cut.Handled, Is.True);
+            Assert.That(action.Comp.Cooldown, Is.Not.EqualTo(initialCooldown));
+            Assert.That(plasma.HasPlasma((ravager, pool), initialPlasma), Is.False);
+            Assert.That(damage.GetTotalDamage(marine), Is.GreaterThan(initialDamage));
         });
     }
 

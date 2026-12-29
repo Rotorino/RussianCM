@@ -20,6 +20,7 @@ internal sealed class CMUQualificationWriteSet
 {
     public QualificationStore Records { get; }
     public Guid[]? Players { get; }
+    public string[] RemovedDefinitions { get; private init; } = [];
 
     private CMUQualificationWriteSet(QualificationStore records, Guid[]? players)
     {
@@ -56,7 +57,10 @@ internal sealed class CMUQualificationWriteSet
             TrackerAliases = store.TrackerAliases,
             Migrations = store.Migrations,
         };
-        return new(records, players.Keys.ToArray());
+        return new(records, players.Keys.ToArray())
+        {
+            RemovedDefinitions = previous.Definitions.Keys.Except(store.Definitions.Keys).ToArray(),
+        };
     }
 }
 

@@ -34,8 +34,7 @@ public sealed partial class QualificationWindow
             var list = recruit.Instructor == null ? free : mine;
             var row = Card(list, recruit.Name);
             Text(row, recruit.Distance is { } distance ? Loc.GetString("cmu-training-distance", ("distance", (int) distance)) : T("distance-unavailable"));
-            Text(row, Loc.GetString("cmu-training-progress", ("completed", recruit.Completed), ("required", recruit.Required)));
-            Text(row, recruit.Topic.Length > 0 ? T("state-training") : recruit.Available ? T("state-available") : T("state-unavailable"));
+            Text(row, recruit.Topic.Length > 0 ? T("state-training") : T("state-available"));
             if (recruit.Topic.Length > 0)
                 Text(row, Loc.GetString(recruit.TopicName));
             if (recruit.Instructor is { } instructor)
@@ -71,14 +70,13 @@ public sealed partial class QualificationWindow
         if (!_view.TrainingTopics.Any()) return;
         var topics = _view.TrainingTopics.Select(t => new KeyValuePair<string, string>(t.Id, Loc.GetString(t.Name))).ToArray();
         if (!topics.Any(t => t.Key == _trainingTopic)) _trainingTopic = topics[0].Key;
-        Select(controls, topics, _trainingTopic, id => { _trainingTopic = id; _checks.Remove(_scope + "/training-confirm"); Render(); });
+        Select(controls, topics, _trainingTopic, id => { _trainingTopic = id; Render(); });
         var topic = _view.TrainingTopics.Single(t => t.Id == _trainingTopic);
         Text(controls, T("temporary-access"));
         foreach (var (skill, level) in topic.Skills) Text(controls, skill + " (" + level + ")");
         Text(controls, T("temporary-help"));
-        var confirm = Check(controls, "training-confirm", T("confirm"), false);
         Button(controls, T("start"), () => Send(QualificationAction.TrainingStart,
             new() { Target = _view.Target, Qualification = _trainingTopic }),
-            () => Ready && confirm.Pressed, name: "training-start");
+            () => Ready, name: "training-start");
     }
 }

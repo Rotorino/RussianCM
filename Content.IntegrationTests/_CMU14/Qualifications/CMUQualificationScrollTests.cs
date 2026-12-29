@@ -27,7 +27,7 @@ public sealed class CMUQualificationScrollTests : GameTest
         {
             var view = CreateLongView();
             var state = view.Store.Players[view.Target];
-            var definition = view.Store.Definitions["enlisted"];
+            var definition = view.Store.Definitions["sergeant"];
             var context = state.Progress[definition.Id]["firearms"].By;
             foreach (var step in definition.Items.Where(step => step.Id != item))
                 state.Progress[definition.Id][step.Id] = new(definition.Id, step.Id, context, "");
@@ -37,7 +37,7 @@ public sealed class CMUQualificationScrollTests : GameTest
             window.Update(view);
             Navigate(window, "training");
             Descendants(window).OfType<LineEdit>().Single(e => e.Name == "action-reason").SetText("Verified", true);
-            QualificationUiTests.Click(Descendants(window).OfType<CheckBox>().Single(c => c.Name == "action-confirm"));
+            Assert.That(Descendants(window).OfType<CheckBox>().Any(b => b.Name == "action-confirm"), Is.False);
             var button = Descendants(window).OfType<Button>().Single(b => b.Name == buttonName);
             Assert.That(button.Disabled, Is.False);
             QualificationUiTests.Click(button);
@@ -140,7 +140,7 @@ public sealed class CMUQualificationScrollTests : GameTest
         var view = QualificationPreviewCommand.CreateView(Client.ResolveDependency<IPrototypeManager>());
         for (var item = 0; item < 30; item++)
         {
-            view.Store.Definitions["enlisted"].Items.Add(new ChecklistItem
+            view.Store.Definitions["sergeant"].Items.Add(new ChecklistItem
             { Id = "scroll-step-" + item, Name = "Training step " + item, Description = "Training details" });
             view.OnlinePlayers[Guid.NewGuid()] = "Recruit " + item.ToString("D2");
         }

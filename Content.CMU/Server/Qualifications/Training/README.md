@@ -8,14 +8,19 @@ current bodies. No assignment or skill overlay is written to the database.
 The existing qualification EUI/BUI request queue carries single-recruit actions.
 The server resolves the account to its current body and validates the round,
 GOVFOR recruit role, synthetic exclusion, instructor accreditation, ownership,
-topic/checklist permission and capacity. Only management can reassign or release
+and topic permission. A recruit has one instructor at a time. An instructor can
+take any number of recruits. Only management can reassign or release
 another instructor's recruit. Management cannot start lessons on their behalf.
 
-Topics are cmuTrainingTopic prototypes linked to an enabled qualification and
-checklist item. Their temporarySkills maps contain native skill prototype IDs
-and levels. Add a topic in training_topics.yml and localize its name; the client
-sends only its ID, never a skill list. The default capacity is four:
-rucm.qualifications.max_recruits_per_instructor.
+A cmuTrainingTopic either links to an enabled qualification and checklist
+item or sets `basicPractice: true` without either ID. Any on-duty instructor
+can teach basic practice. The client sends only the topic ID. The server
+reads native skill prototype IDs and levels from temporarySkills.
+
+Accredited instructors can also credit skills and certify online students
+from the lobby. Assigning recruits, starting practical lessons, granting
+temporary skills and writing notes as an instructor require a current body.
+Live recruits still have to belong to the instructor recording the result.
 
 CMUTrainingSkillsComponent is a separate replicated overlay. SkillsSystem reads
 max(normal role level, temporary level) through its existing GetSkill/HasSkill/
@@ -47,4 +52,4 @@ and every finish/removal with its reason.
 
 Regression coverage: CMUGovforTrainingTests exercises ownership, forged topics,
 native skill queries, preserving normal skills, reassignment/navigation, instructor
-detachment/disconnect, synthetic exclusion, capacity and round cleanup.
+detachment/disconnect, synthetic exclusion, groups above four and round cleanup.

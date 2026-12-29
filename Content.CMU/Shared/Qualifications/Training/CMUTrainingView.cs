@@ -10,9 +10,6 @@ public sealed class CMUTrainingRosterEntry
     public string Topic = "";
     public string TopicName = "";
     public float? Distance;
-    public int Completed;
-    public int Required;
-    public bool Available;
 }
 [Serializable, NetSerializable]
 public sealed class CMUTrainingTopicView

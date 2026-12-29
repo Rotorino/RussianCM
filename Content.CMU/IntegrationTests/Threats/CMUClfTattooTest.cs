@@ -43,6 +43,7 @@ public sealed class CMUClfTattooTest : GameTest
             foreach (var job in new[]
             {
                 "AU14JobGOVFORPlatCo", "AU14JobGOVFORAdjutant", "AU14JobGOVFORPlatOp",
+                "CMUJobGOVFORSeniorInstructor", "CMUJobGOVFORChiefInstructor",
                 "AU14JobGOVFORadvisor", "AU14JobGOVFOROfficerIntel", "AU14JobGOVFOROfficerLogistics",
                 "AU14JobGOVFOROfficerMedical", "AU14JobGOVFOROfficerMP", "AU14JobGOVFOROfficerEngi",
                 "AU14JobGOVFORAuxSupportSynth", "AU14JobCivilianColonySynthetic",

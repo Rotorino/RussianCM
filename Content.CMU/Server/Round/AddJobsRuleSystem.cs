@@ -6,6 +6,7 @@ using Content.Server.Station.Systems;
 using Content.Server.Station.Components;
 using Content.Shared.CMU14;
 using Content.Shared.CMU14.Threats;
+using Content.Shared._RuCM.Qualifications;
 using Content.Shared.CMU14.util;
 using Content.Shared.GameTicking.Components;
 using Content.Shared.Roles;
@@ -213,6 +214,16 @@ public sealed partial class AddJobsRuleSystem : GameRuleSystem<AddJobsRuleCompon
             }
         }
         // --- END: Job Scaling Logic ---
+
+        // Reserve the senior billets within the existing instructor allocation, after scaling.
+        if (insurgency && component.Jobs != null
+            && component.Jobs.TryGetValue(QualificationRules.InstructorJob, out var instructors)
+            && instructors >= 3)
+        {
+            component.Jobs[QualificationRules.InstructorJob] = instructors - 2;
+            component.Jobs[QualificationRules.SeniorInstructorJob] = 1;
+            component.Jobs[QualificationRules.ChiefInstructorJob] = 1;
+        }
 
         // The Foxtrot squad's slots sit on top of the regular, scaled slots.
         if (component.Jobs != null && !string.IsNullOrEmpty(component.ShipFaction))

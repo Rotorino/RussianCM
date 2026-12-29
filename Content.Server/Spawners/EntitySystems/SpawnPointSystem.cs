@@ -94,14 +94,14 @@ public sealed partial class SpawnPointSystem : EntitySystem
                 var fallback  = new List<EntityCoordinates>();
 
                 var pts = EntityQueryEnumerator<SpawnPointComponent, TransformComponent>();
-                while (pts.MoveNext(out var _, out var sp, out var xform))
+                while (pts.MoveNext(out var marker, out var sp, out var xform))
                 {
                     if (!IsOnShip(xform, factionShipGrids, factionShipStations))
                         continue;
                     if (sp.SpawnType == SpawnPointType.Observer)
                         continue;
 
-                    if (sp.Job != null && sp.Job == args.Job)
+                    if (sp.Job != null && sp.Job == args.Job || CMUTakesJob(marker, args.Job)) // CMU14: shared faction markers
                         preferred.Add(xform.Coordinates);
                     else
                         fallback.Add(xform.Coordinates);
@@ -127,14 +127,14 @@ public sealed partial class SpawnPointSystem : EntitySystem
                 var fallback  = new List<EntityCoordinates>();
 
                 var pts = EntityQueryEnumerator<SpawnPointComponent, TransformComponent>();
-                while (pts.MoveNext(out var _, out var sp, out var xform))
+                while (pts.MoveNext(out var marker, out var sp, out var xform))
                 {
                     // Exclude anything on a faction ship
                     if (IsOnShip(xform, allShipGrids, allShipStations))
                         continue;
 
                     if ((sp.SpawnType == SpawnPointType.Job || sp.SpawnType == SpawnPointType.Unset) &&
-                        (args.Job == null || sp.Job == args.Job))
+                        (args.Job == null || sp.Job == args.Job || CMUTakesJob(marker, args.Job))) // CMU14: shared faction markers
                     {
                         preferred.Add(xform.Coordinates);
                     }
