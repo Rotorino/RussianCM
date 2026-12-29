@@ -51,7 +51,7 @@ public sealed class QualificationSqliteTests
         var seed = new QualificationStore();
         foreach (var id in QualificationRules.Levels.Concat(new[] { "medical" }))
             seed.Definitions[id] = new() { Id = id, Name = id, Items = new() { new() { Id = "practice" } } };
-        seed.Roles["medical_job"] = new() { JobId = "medical_job", Govfor = true, MinimumLevel = MilitaryLevel.Enlisted, Professional = new() { "medical" }, Tracker = "medical_tracker" };
+        seed.Roles["medical_job"] = new() { JobId = "medical_job", Govfor = true, MinimumLevel = MilitaryLevel.None, Professional = new() { "medical" }, Tracker = "medical_tracker" };
         seed.Roles["officer_job"] = new() { JobId = "officer_job", Govfor = true, MinimumLevel = MilitaryLevel.Officer, Tracker = "officer_tracker" };
         return seed;
     }
@@ -96,7 +96,7 @@ public sealed class QualificationSqliteTests
         }
         await service.Apply(Manager, QualificationAction.Complete, complete);
         await service.Apply(Manager, QualificationAction.Certify, Request("medical"));
-        await service.Apply(Manager, QualificationAction.Grant, Request("enlisted"));
+        await service.Apply(Manager, QualificationAction.Grant, Request("sergeant"));
         await service.Apply(Manager, QualificationAction.Note, Request(""));
         await service.Apply(Manager, QualificationAction.Suspend, Request("medical"));
         var instructor = Request(""); instructor.Revision = service.Snapshot().Revision;
@@ -142,6 +142,18 @@ public sealed class QualificationSqliteTests
     }
 
     [Test]
+    public async Task RetiringEnlistedTrainingUpdatesBothStateAndProjectionOnce()
+    {
+        await using var game = new SqliteServerDbContext(GameOptions);
+        await game.Database.MigrateAsync();
+        await using var connection = new SqliteConnection(_gameConnection);
+        await connection.OpenAsync();
+        await using var count = new SqliteCommand(
+            "SELECT count(*) FROM rucm_training_record WHERE kind='qualification_definition' AND key='enlisted'", connection);
+        await QualificationProgrammeUpgrade.Check(new SqliteQualificationRepository(_qualificationConnection), Seed(), count);
+    }
+
+    [Test]
     public async Task ConcurrentWritersUseAtomicCasAndPreserveTheWinner()
     {
         var service = await CreateService();
@@ -183,7 +195,7 @@ public sealed class QualificationSqliteTests
     public async Task AuditRejectsUpdateDeleteAndImplicitReplace(string sql)
     {
         var service = await CreateService();
-        await service.Apply(Manager, QualificationAction.Grant, Request("enlisted"));
+        await service.Apply(Manager, QualificationAction.Grant, Request("sergeant"));
         await using var connection = new SqliteConnection(_gameConnection); await connection.OpenAsync();
         await using var attack = new SqliteCommand(sql, connection);
         Assert.ThrowsAsync<SqliteException>(async () => await attack.ExecuteNonQueryAsync());

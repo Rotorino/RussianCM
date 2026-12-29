@@ -79,3 +79,69 @@ rmc-donor-cape-13-name = MC logo
 rmc-donor-cape-14-name = Phoenix
 rmc-donor-cape-15-name = Snake
 rmc-donor-cape-16-name = RuMC cloak
+
+ent-RMCDonorCapeItem17 = {rmc-donor-cape-17-name}
+    .desc = {rmc-donor-cape-17-description}
+
+rmc-donor-cape-17-description = A cape depicting an angel.
+rmc-donor-cape-17-name = Angel
+
+ent-RMCDonorCapeItem18 = {rmc-donor-cape-18-name}
+    .desc = {rmc-donor-cape-18-description}
+
+rmc-donor-cape-18-description = A cape with an arrow pattern.
+rmc-donor-cape-18-name = Arrows
+
+ent-RMCDonorCapeItem19 = {rmc-donor-cape-19-name}
+    .desc = {rmc-donor-cape-19-description}
+
+rmc-donor-cape-19-description = A cape bearing an eagle emblem.
+rmc-donor-cape-19-name = Eagle
+
+ent-RMCDonorCapeItem20 = {rmc-donor-cape-20-name}
+    .desc = {rmc-donor-cape-20-description}
+
+rmc-donor-cape-20-description = A cape bearing an eye emblem.
+rmc-donor-cape-20-name = Eyes
+
+ent-RMCDonorCapeItem21 = {rmc-donor-cape-21-name}
+    .desc = {rmc-donor-cape-21-description}
+
+rmc-donor-cape-21-description = A cape depicting a fox.
+rmc-donor-cape-21-name = Fox
+
+ent-RMCDonorCapeItem22 = {rmc-donor-cape-22-name}
+    .desc = {rmc-donor-cape-22-description}
+
+rmc-donor-cape-22-description = A cape depicting a helmet.
+rmc-donor-cape-22-name = Helmet
+
+ent-RMCDonorCapeItem23 = {rmc-donor-cape-23-name}
+    .desc = {rmc-donor-cape-23-description}
+
+rmc-donor-cape-23-description = A cape bearing a red skull emblem.
+rmc-donor-cape-23-name = Red Skull
+
+ent-RMCDonorCapeItem24 = {rmc-donor-cape-24-name}
+    .desc = {rmc-donor-cape-24-description}
+
+rmc-donor-cape-24-description = A cape bearing a rocket emblem.
+rmc-donor-cape-24-name = Rocket
+
+ent-RMCDonorCapeItem25 = {rmc-donor-cape-25-name}
+    .desc = {rmc-donor-cape-25-description}
+
+rmc-donor-cape-25-description = A cape bearing the Sauron emblem.
+rmc-donor-cape-25-name = Sauron
+
+ent-RMCDonorCapeItem26 = {rmc-donor-cape-26-name}
+    .desc = {rmc-donor-cape-26-description}
+
+rmc-donor-cape-26-description = A cape depicting a shark.
+rmc-donor-cape-26-name = Shark
+
+ent-RMCDonorCapeItem27 = {rmc-donor-cape-27-name}
+    .desc = {rmc-donor-cape-27-description}
+
+rmc-donor-cape-27-description = A cape bearing a Viking skull.
+rmc-donor-cape-27-name = Viking Skull

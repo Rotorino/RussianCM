@@ -1,5 +1,6 @@
 using Content.Server.Access.Systems;
 using Content.Shared._RMC14.Marines.Squads;
+using Content.Shared.CMU14.Threats.Mobs.CLF; // RuMC edit
 using Content.Shared.GameTicking;
 using Content.Shared.Inventory;
 using Content.Shared.StationRecords;
@@ -41,7 +42,7 @@ public sealed partial class RMCStationRecordsSystem : EntitySystem
         if (string.IsNullOrEmpty(generalRecord.DNA))
             generalRecord.DNA = "none found";
 
-        if (_squad.TryGetMemberSquad(args.Mob, out var memberSquad))
+        if (_squad.TryGetMemberSquad(args.Mob, out var memberSquad) && !IsCell(memberSquad)) // RuMC edit
         {
             generalRecord.Squad = Name(memberSquad);
             generalRecord.SquadColor = memberSquad.Comp.Color;
@@ -50,8 +51,18 @@ public sealed partial class RMCStationRecordsSystem : EntitySystem
         _record.Synchronize(key);
     }
 
+    // RuMC edit start
+    private static bool IsCell(Entity<SquadTeamComponent> squad)
+        => squad.Comp.Group == "CLF";
+    // RuMC edit end
+
     private void OnSquadMemberAdded(ref SquadMemberAddedEvent ev)
     {
+        // RuMC edit start: keep the cover record
+        if (IsCell(ev.Squad))
+            return;
+        // RuMC edit end
+
         if (!_idCard.TryFindIdCard(ev.Member, out var idCard))
             return;
         if (!TryComp(idCard, out StationRecordKeyStorageComponent? keyStorage)
@@ -68,6 +79,13 @@ public sealed partial class RMCStationRecordsSystem : EntitySystem
 
     private void OnSquadMemberRemoved(ref SquadMemberRemovedEvent ev)
     {
+        // RuMC edit start: keep the cover record when joining or leaving the cell
+        if (_squad.TryGetMemberSquad(ev.Member, out var current) && IsCell(current))
+            return;
+        if (IsCell(ev.Squad) && !HasComp<CLFMemberComponent>(ev.Member))
+            return;
+        // RuMC edit end
+
         if (!_idCard.TryFindIdCard(ev.Member, out var idCard))
             return;
         if (!TryComp(idCard, out StationRecordKeyStorageComponent? keyStorage)

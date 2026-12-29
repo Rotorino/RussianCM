@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using Content.Shared._RuCM.Qualifications;
+using Content.Server.GameTicking;
 using Robust.Shared.Enums;
 using Robust.Shared.GameObjects;
 using Robust.Shared.Player;
@@ -13,20 +14,23 @@ public sealed partial class QualificationSystem
     private readonly List<Guid> _staleRosterEntries = new();
     private readonly List<Guid> _completedNameLoads = new();
     private int _rosterGeneration;
+    private GameRunLevel _viewRunLevel;
 
     private readonly record struct CMURosterEntry(ICommonSession Session, string Name,
-        SessionStatus Status, EntityUid? Entity, int Generation);
+        SessionStatus Status, EntityUid? Entity, bool JoinedGame, int Generation);
 
     private bool ViewRosterChanged()
     {
         _rosterGeneration++;
-        var changed = false;
+        var changed = _viewRunLevel != _ticker.RunLevel;
+        _viewRunLevel = _ticker.RunLevel;
         foreach (var session in _players.Sessions)
         {
-            var entry = new CMURosterEntry(session, session.Name, session.Status, session.AttachedEntity, _rosterGeneration);
+            var entry = new CMURosterEntry(session, session.Name, session.Status, session.AttachedEntity,
+                _ticker.UserHasJoinedGame(session), _rosterGeneration);
             if (!_viewRoster.TryGetValue(session.UserId, out var previous)
                 || previous.Session != entry.Session || previous.Name != entry.Name
-                || previous.Status != entry.Status || previous.Entity != entry.Entity)
+                || previous.Status != entry.Status || previous.Entity != entry.Entity || previous.JoinedGame != entry.JoinedGame)
                 changed = true;
             _viewRoster[session.UserId] = entry;
         }

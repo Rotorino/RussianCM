@@ -21,7 +21,7 @@ public sealed class QualificationResetTests
         seed.Players[target] = new() { Player = target };
         foreach (var id in seed.Definitions.Keys)
             seed.Players[target].Grants[id] = new(id, QualificationStatus.Active, 1, new[] { "practice" }, context, "original");
-        seed.Players[target].Progress["enlisted"] = new() { ["practice"] = new("enlisted", "practice", context, "original") };
+        seed.Players[target].Progress["sergeant"] = new() { ["practice"] = new("sergeant", "practice", context, "original") };
         seed.Instructors[target] = new(true, InstructorRank.SeniorInstructor, manager, context.At, manager, context.At);
         seed.Notes.Add(new(Guid.NewGuid(), target, context, "retain historical note"));
         var service = new QualificationService(new MemoryQualificationRepository()); await service.Initialize(seed); return service;
@@ -41,9 +41,9 @@ public sealed class QualificationResetTests
             Assert.That(state.Audit.Single().OldState, Does.Contain("practice"));
             Assert.That(state.Audit.Single().Reason, Is.EqualTo(reason));
         });
-        await service.Apply(Actor(manager, manager: true), QualificationAction.Complete, new() { Target = target, Qualification = "enlisted", Item = "practice", Reason = "new practice" });
-        await service.Apply(Actor(manager, manager: true), QualificationAction.Certify, new() { Target = target, Qualification = "enlisted", Reason = "new certification" });
-        Assert.That(QualificationRules.EffectiveLevel(service.Snapshot().Players[target]), Is.EqualTo(MilitaryLevel.Enlisted));
+        await service.Apply(Actor(manager, manager: true), QualificationAction.Complete, new() { Target = target, Qualification = "sergeant", Item = "practice", Reason = "new practice" });
+        await service.Apply(Actor(manager, manager: true), QualificationAction.Certify, new() { Target = target, Qualification = "sergeant", Reason = "new certification" });
+        Assert.That(QualificationRules.EffectiveLevel(service.Snapshot().Players[target]), Is.EqualTo(MilitaryLevel.Sergeant));
     }
     [Test]
     public async Task TwoDifferentCurrentRoundOfficersMustApproveReset()

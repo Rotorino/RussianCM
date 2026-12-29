@@ -13,7 +13,6 @@ using Content.Server.Maps;
 using Content.Server.Players.PlayTimeTracking;
 using Content.Server.Station.Systems;
 using Content.Shared._RMC14.Marines;
-using Content.Shared._RMC14.Marines.Skills;
 using Content.Shared._RMC14.Marines.Roles.Ranks;
 using Content.Shared._RMC14.Marines.Skills;
 using Content.Shared._RMC14.Marines.Squads;
@@ -24,6 +23,7 @@ using Content.Shared.CMU14;
 using Content.Shared.CMU14.Marines.Roles.Ranks;
 using Content.Shared.CMU14.util;
 using Content.Shared.GameTicking;
+using Content.Shared.Hands.EntitySystems;
 using Content.Shared.Inventory;
 using Content.Shared.Preferences;
 using Content.Shared.Roles;
@@ -41,6 +41,10 @@ namespace Content.IntegrationTests.CMU14.Qualifications;
 [TestFixture]
 public sealed class CMURecruitCmuParityTest : GameTest
 {
+    private static readonly ProtoId<GamePresetPrototype> Insurgency = "Insurgency";
+    private static readonly ProtoId<GamePresetPrototype> ForceOnForce = "ForceOnForce";
+    private static readonly EntProtoId AddGovfor = "AddGovfor";
+
     // RuMC edit: changes qualifications, CVars
     public override PoolSettings PoolSettings => new() { Connected = true, Destructive = true };
     [TestPrototypes]
@@ -121,7 +125,7 @@ public sealed class CMURecruitCmuParityTest : GameTest
             Assert.That(jobs.TryGetJobSlot(station.Value, recruit.ID, out slots), Is.True);
             Assert.That(slots, Is.EqualTo(2), "CVar changes preserve occupied places");
 
-            entities.System<AuRoundSystem>().SetPreset(server.ProtoMan.Index<GamePresetPrototype>("ForceOnForce"));
+            entities.System<AuRoundSystem>().SetPreset(server.ProtoMan.Index(ForceOnForce));
             RefreshSlots(entities);
             Assert.That(jobs.TryGetJobSlot(station.Value, recruit.ID, out slots), Is.True);
             Assert.That(slots, Is.Zero);
@@ -157,6 +161,34 @@ public sealed class CMURecruitCmuParityTest : GameTest
             Assert.That(slots, Is.EqualTo(4));
             Assert.That(jobs.TryGetJobSlot(opStation, GOVFORRecruitJob.Id, out slots) && slots != 0, Is.False);
             Assert.That(jobs.TryGetJobSlot(colonyStation, GOVFORRecruitJob.Id, out slots) && slots != 0, Is.False);
+
+            // Run the real rule and check both the lobby and late-join allocations.
+            var ticker = entities.System<GameTicker>();
+            typeof(GameTicker).GetProperty(nameof(GameTicker.CurrentPreset))!.SetValue(
+                ticker, server.ProtoMan.Index(Insurgency));
+            Assert.That(ticker.StartGameRule(AddGovfor), Is.True);
+            var roundStart = jobs.GetRoundStartJobs(govStation);
+            foreach (var (job, expected) in new[]
+                     {
+                         (QualificationRules.InstructorJob, 2),
+                         (QualificationRules.SeniorInstructorJob, 1),
+                         (QualificationRules.ChiefInstructorJob, 1),
+                     })
+            {
+                Assert.That(roundStart[job], Is.EqualTo(expected), job);
+                Assert.That(jobs.TryGetJobSlot(govStation, job, out var remaining), Is.True, job);
+                Assert.That(remaining, Is.EqualTo(expected), job);
+                Assert.That(jobs.TryGetJobSlot(opStation, job, out remaining) && remaining != 0, Is.False);
+                if (QualificationRules.IsSeniorInstructorJob(job))
+                {
+                    var prototype = server.ProtoMan.Index<JobPrototype>(job);
+                    Assert.That(prototype.Hidden, Is.False, job);
+                    Assert.That(prototype.SetPreference, Is.True, job);
+                    Assert.That(prototype.IsAvailableInCharacterSetup("Insurgency"), Is.True, job);
+                    Assert.That(prototype.IsAvailableInCharacterSetup("ForceOnForce"), Is.False, job);
+                    Assert.That(prototype.PlayTimeTracker.Id, Is.EqualTo(QualificationRules.InstructorJob));
+                }
+            }
 
             Assert.That(entities.System<AuRoundSystem>().SetPlanet("CMUTestRecruitGroundPlanet"), Is.True);
             typeof(GameTicker).GetProperty(nameof(GameTicker.DefaultMap))!.SetValue(
@@ -205,7 +237,13 @@ public sealed class CMURecruitCmuParityTest : GameTest
             foreach (var platoon in nativePlatoons)
             {
                 platoons.SelectedGovforPlatoon = platoon;
-                foreach (var jobId in new[] { GOVFORRecruitJob.Id, "AU14JobGOVFORadvisor" })
+                foreach (var (jobId, paygrade, chevron, prefix) in new[]
+                         {
+                             (GOVFORRecruitJob.Id, "E0", "CMUChevronRecruit", ""),
+                             (QualificationRules.InstructorJob, "E5", "AU14ChevronUSCMSergeant", "cmu-job-prefix-drill-instructor"),
+                             (QualificationRules.SeniorInstructorJob, "E6", "AU14ChevronUSCMStaffSergeant", "cmu-job-prefix-senior-instructor"),
+                             (QualificationRules.ChiefInstructorJob, "E7", "AU14ChevronUSCMGunnerySergeant", "cmu-job-prefix-chief-instructor"),
+                         })
                 {
                     var isRecruit = jobId == GOVFORRecruitJob.Id;
                     var gearId = isRecruit ? platoon.RecruitGear : platoon.InstructorGear;
@@ -234,9 +272,6 @@ public sealed class CMURecruitCmuParityTest : GameTest
                         Assert.That(skills.GetSkill(mob, "RMCSkillFirearms"), Is.EqualTo(1), platoon.ID);
                         Assert.That(skills.GetSkill(mob, "RMCSkillConstruction"), Is.EqualTo(1), platoon.ID);
                         Assert.That(skills.GetSkill(mob, "RMCSkillMedical"), Is.Zero, platoon.ID);
-                        Assert.That(ranks.GetRank(mob)!.Paygrade, Is.EqualTo("E0"), platoon.ID);
-                        Assert.That(accessories.ContainedEntities.Select(e => entities.GetComponent<MetaDataComponent>(e).EntityPrototype!.ID),
-                            Does.Contain("CMUChevronRecruit"));
                     }
                     else
                     {
@@ -245,10 +280,20 @@ public sealed class CMURecruitCmuParityTest : GameTest
                         Assert.That(intended, Is.Not.Null, platoon.ID);
                         Assert.That(ranks.GetRank(mob)!.ID, Is.EqualTo(intended!.ID), platoon.ID);
                         Assert.That(entities.GetComponent<JobPrefixComponent>(mob).Prefix.ToString(),
-                            Is.EqualTo("cmu-job-prefix-drill-instructor"));
+                            Is.EqualTo(prefix));
+                        var job = prototypes.Index<JobPrototype>(jobId);
+                        Assert.That(job.Whitelisted, Is.False);
+                        Assert.That(inventory.TryGetSlotEntity(mob, "id", out var card), Is.True, $"{platoon.ID}/{jobId}");
+                        Assert.That(entities.GetComponent<IdCardComponent>(card!.Value).LocalizedJobTitle, Is.EqualTo(job.LocalizedName));
                     }
+                    var kits = entities.System<SharedHandsSystem>().EnumerateHeld(mob)
+                        .Count(e => entities.GetComponent<MetaDataComponent>(e).EntityPrototype?.ID == "CMUInstructorKit");
+                    Assert.That(kits, Is.EqualTo(isRecruit ? 0 : 1), $"{platoon.ID}/{jobId}");
+                    Assert.That(ranks.GetRank(mob)!.Paygrade, Is.EqualTo(paygrade), $"{platoon.ID}/{jobId}");
+                    Assert.That(accessories.ContainedEntities.Select(e => entities.GetComponent<MetaDataComponent>(e).EntityPrototype!.ID),
+                        Does.Contain(chevron));
                     var expectedRank = ranks.GetRank(mob)!.ID;
-                    var fallbackRank = isRecruit ? "RMCRankRecruit" : "RMCRankCivilian";
+                    var fallbackRank = isRecruit ? "RMCRankRecruit" : expectedRank;
                     Assert.That(inventory.TryUnequip(mob, "jumpsuit", force: true), Is.True);
                     Assert.That(ranks.GetRank(mob)!.ID, Is.EqualTo(fallbackRank), "Removing uniform restores base job rank");
                     Assert.That(inventory.TryEquip(mob, uniform.Value, "jumpsuit", force: true), Is.True);
@@ -262,12 +307,14 @@ public sealed class CMURecruitCmuParityTest : GameTest
                     entities.DeleteEntity(mob);
                 }
             }
-            entities.System<AuRoundSystem>().SetPreset(prototypes.Index<GamePresetPrototype>("ForceOnForce"));
+            entities.System<AuRoundSystem>().SetPreset(prototypes.Index(ForceOnForce));
             var advisor = spawning.SpawnPlayerMob(map.GridCoords, "AU14JobGOVFORadvisor", profile, station);
             entities.EventBus.RaiseEvent(EventSource.Local, new PlayerSpawnCompleteEvent(
                 advisor, ServerSession, "AU14JobGOVFORadvisor", false, true, 1, station, profile));
             Assert.That(entities.GetComponent<JobPrefixComponent>(advisor).Prefix.ToString(),
                 Is.EqualTo("au14-job-prefix-govforadvisor"));
+            Assert.That(entities.System<SharedHandsSystem>().EnumerateHeld(advisor)
+                .Select(e => entities.GetComponent<MetaDataComponent>(e).EntityPrototype?.ID), Does.Not.Contain("CMUInstructorKit"));
         });
     }
 
@@ -275,7 +322,7 @@ public sealed class CMURecruitCmuParityTest : GameTest
     {
         var round = server.System<AuRoundSystem>();
         Assert.That(round.SetPlanet(ship ? "CMUTestRecruitShipPlanet" : "CMUTestRecruitGroundPlanet"), Is.True);
-        round.SetPreset(server.ProtoMan.Index<GamePresetPrototype>("Insurgency"));
+        round.SetPreset(server.ProtoMan.Index(Insurgency));
         typeof(GameTicker).GetField("_runLevel", BindingFlags.NonPublic | BindingFlags.Instance)!
             .SetValue(server.System<GameTicker>(), GameRunLevel.PreRoundLobby);
         server.ResolveDependency<IConfigurationManager>().SetCVar(GOVFORRecruitJob.Slots, 4);

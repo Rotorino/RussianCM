@@ -1,29 +1,133 @@
 using System;
 using System.Linq;
+using System.Text.Json;
 using Content.IntegrationTests.Fixtures;
 using Content.Server._RuCM.Qualifications;
 using Content.Server.CMU14.Round;
 using Content.Server.GameTicking.Events;
 using Content.Server.GameTicking.Presets;
+using Content.Server.Preferences.Managers;
+using Content.Server.Station.Events;
 using Content.Shared._RuCM.Qualifications;
 using Content.Shared.CCVar;
+using Content.Shared.CMU14.Roles;
+using Content.Shared.GameTicking;
 using Content.Shared.Preferences;
 using Content.Shared.Roles;
 using Content.Shared.Roles.Jobs;
 using Robust.Shared.Configuration;
+using Robust.Shared.ContentPack;
 using Robust.Shared.GameObjects;
 using Robust.Shared.Prototypes;
+using Robust.Shared.Utility;
 
 namespace Content.IntegrationTests._RuCM.Qualifications;
 
 public sealed class QualificationInsurgencyTests : GameTest
 {
+    private static readonly ProtoId<GamePresetPrototype> Insurgency = "Insurgency";
+    private static readonly ProtoId<GamePresetPrototype> ForceOnForce = "ForceOnForce";
+
+    // Changes qualification storage, game preset and native role requirements on the pair.
     public override PoolSettings PoolSettings => new() { Connected = true, Destructive = true };
     // RuMC edit start
     private static bool SameRequirement(JobRequirement a, JobRequirement b) =>
         ReferenceEquals(a, b) || a is TraitsRequirement ta && b is TraitsRequirement tb &&
         ta.Inverted == tb.Inverted && ta.Traits.SetEquals(tb.Traits);
     // RuMC edit end
+
+    [Test]
+    public async Task DefaultProgrammeLetsNovicesChooseEveryRiflemanAtRoundStartAndLateJoin()
+    {
+        var regular = Guid.NewGuid();
+        var senior = Guid.NewGuid();
+        var chief = Guid.NewGuid();
+        // GetDisallowedJobsEvent reads the selected character, which starts with randomized age and height.
+        var preferences = Server.ResolveDependency<IServerPreferencesManager>();
+        await Server.WaitPost(() => preferences.SetProfile(ServerSession.UserId, 0,
+            HumanoidCharacterProfile.DefaultWithSpecies().WithAge(25).WithHeight("5'10").WithWeight(160)).Wait());
+        await Server.WaitAssertion(() =>
+        {
+            using var reader = Server.ResolveDependency<IResourceManager>().ContentFileReadText(new ResPath("/RuCM/Qualifications/seed.json"));
+            var seed = JsonSerializer.Deserialize<QualificationStore>(reader.ReadToEnd());
+            var now = DateTimeOffset.UtcNow;
+            var context = new TrainingContext(chief, "", "", 1, "test", now);
+            foreach (var id in new[] { regular, senior, chief })
+            {
+                seed.Instructors[id] = new(true, id == regular ? InstructorRank.Instructor : InstructorRank.SeniorInstructor,
+                    chief, now, chief, now);
+                seed.Players[id] = new()
+                {
+                    Player = id,
+                    Grants = new() { ["sergeant"] = new("sergeant", QualificationStatus.Active, 1, [], context, "test") },
+                };
+            }
+            seed.Management.Add(chief);
+            Server.System<QualificationSystem>().ConfigureRepository(new MemoryQualificationRepository(), seed);
+        });
+        await Pair.RunTicksSync(5);
+        await Server.WaitAssertion(() =>
+        {
+            var cfg = Server.ResolveDependency<IConfigurationManager>();
+            cfg.SetCVar(QualificationCVars.Enabled, true);
+            cfg.SetCVar(QualificationCVars.Enforce, true);
+            Server.System<AuRoundSystem>().SetPreset(Server.ProtoMan.Index(Insurgency));
+            var system = Server.System<QualificationSystem>();
+            system.SynchronizeRolePolicy();
+            Assert.That(system.Mode, Is.EqualTo(QualificationMode.Enforce));
+            Assert.That(system.Service.HasCachedPlayer(ServerSession.UserId), Is.False);
+            var events = Server.EntMan.EventBus;
+            var profile = preferences.GetPreferences(ServerSession.UserId).SelectedCharacter;
+            var disallowed = new GetDisallowedJobsEvent(ServerSession, new());
+            events.RaiseEvent(EventSource.Local, ref disallowed);
+            foreach (var suffix in new[] { "", "RMC", "UPP", "WYPMC", "CMBCIU" })
+            {
+                var job = "AU14JobGOVFORSquadRifleman" + suffix;
+                var prototype = Server.ProtoMan.Index<JobPrototype>(job);
+                Assert.That(prototype.Whitelisted, Is.False, job);
+                Assert.That(system.CanTakeJob(ServerSession.UserId, job), Is.True, job);
+                var requirements = Server.System<SharedRoleSystem>().GetRoleRequirements(prototype);
+                Assert.That(requirements.Any(r => r is OverallPlaytimeRequirement or RoleTimeRequirement or DepartmentTimeRequirement),
+                    Is.False, job);
+                Assert.That(CMUMilitaryHeightRequirement.Check(prototype, Server.EntMan.ComponentFactory, profile, out _),
+                    Is.True, job);
+                Assert.That(CMUMilitaryHeightRequirement.Check(prototype, Server.EntMan.ComponentFactory, profile.WithAge(70), out _),
+                    Is.False, job);
+                Assert.That(JobRequirements.TryRequirementsMet(prototype, new System.Collections.Generic.Dictionary<string, TimeSpan>(),
+                    out var reason, Server.EntMan, Server.ProtoMan, profile), Is.True, $"{job}: {reason}");
+                Assert.That(disallowed.Jobs, Does.Not.Contain(new ProtoId<JobPrototype>(job)));
+                var candidates = new StationJobsGetCandidatesEvent(ServerSession.UserId, new() { job }, profile);
+                events.RaiseEvent(EventSource.Local, ref candidates);
+                Assert.That(candidates.Jobs, Does.Contain(new ProtoId<JobPrototype>(job)));
+                var allowed = new IsRoleAllowedEvent(ServerSession, new() { job }, null);
+                events.RaiseEvent(EventSource.Local, ref allowed);
+                Assert.That(allowed.Cancelled, Is.False, job);
+                foreach (var late in new[] { false, true })
+                {
+                    var spawn = new PlayerBeforeSpawnEvent(ServerSession, profile, job, late, EntityUid.Invalid);
+                    events.RaiseEvent(EventSource.Local, spawn);
+                    Assert.That(spawn.JobId, Is.EqualTo(job));
+                }
+            }
+
+            foreach (var job in QualificationRules.InstructorJobs.Concat(new[] { "AU14JobGOVFORPlatoonCorpsman", "AU14JobGOVFORSquadSergeant" }))
+            {
+                Assert.That(system.CanTakeJob(ServerSession.UserId, job), Is.False, job);
+                Assert.That(disallowed.Jobs, Does.Contain(new ProtoId<JobPrototype>(job)));
+            }
+
+            foreach (var id in new[] { regular, senior, chief })
+            {
+                Assert.That(system.CanTakeJob(id, QualificationRules.InstructorJob), Is.True);
+                Assert.That(system.CanTakeJob(id, QualificationRules.SeniorInstructorJob), Is.EqualTo(id != regular));
+                Assert.That(system.CanTakeJob(id, QualificationRules.ChiefInstructorJob), Is.EqualTo(id == chief));
+            }
+            Server.System<AuRoundSystem>().SetPreset(Server.ProtoMan.Index(ForceOnForce));
+            Assert.That(system.CanTakeJob(chief, QualificationRules.InstructorJob), Is.True);
+            Assert.That(system.CanTakeJob(chief, QualificationRules.SeniorInstructorJob), Is.False);
+            Assert.That(system.CanTakeJob(chief, QualificationRules.ChiefInstructorJob), Is.False);
+        });
+    }
 
     [Test]
     public async Task InsurgencyReplacesOnlyTimersAndOtherModesRestoreOriginalRequirements()
@@ -50,7 +154,7 @@ public sealed class QualificationInsurgencyTests : GameTest
             Assert.That(prototypes.Index<JobPrototype>("AU14JobGOVFORadvisorRMC").LocalizedName, Is.EqualTo(Server.ResolveDependency<Robust.Shared.Localization.ILocalizationManager>().GetString("rucm-qualifications-drill-instructor-name")));
             Assert.That(prototypes.Index<JobPrototype>("AU14JobGOVFORadvisorUPP").LocalizedName, Is.EqualTo(Server.ResolveDependency<Robust.Shared.Localization.ILocalizationManager>().GetString("rucm-qualifications-drill-instructor-name")));
             cfg.SetCVar(QualificationCVars.Enabled, true); cfg.SetCVar(QualificationCVars.Enforce, true);
-            round.SetPreset(prototypes.Index<GamePresetPrototype>("Insurgency")); system.SynchronizeRolePolicy();
+            round.SetPreset(prototypes.Index(Insurgency)); system.SynchronizeRolePolicy();
             var insurgency = roles.GetRoleRequirements(job);
             Assert.That(insurgency.Any(r => r is OverallPlaytimeRequirement or RoleTimeRequirement or DepartmentTimeRequirement), Is.False);
             foreach (var requirement in original.Where(r => r is not OverallPlaytimeRequirement and not RoleTimeRequirement and not DepartmentTimeRequirement))

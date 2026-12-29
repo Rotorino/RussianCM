@@ -57,7 +57,10 @@ public sealed partial class CmuTab : Control
         // cmu edit end
         // cmu edit start
         Control.AddOptionCheckBox(CCVars.ChatSpeechSounds, ChatSpeechSoundsCheckBox);
-        Control.AddOptionCheckBox(RuMCBarkCVars.HullrotBarks, HullrotBarksCheckBox); // RuMC edit
+        // RuMC edit Start
+        Control.AddOptionCheckBox(RuMCBarkCVars.HullrotBarks, HullrotBarksCheckBox);
+        Control.OnValuesUpdated += () => HullrotBarksCheckBox.Disabled = !ChatSpeechSoundsCheckBox.Pressed;
+        // RuMC edit End
         Control.AddOptionCheckBox(CCVars.ChatResetToLocal, ChatResetToLocalCheckBox);
         Control.AddOptionCheckBox(CCVars.ChatCenterInput, ChatCenterInputCheckBox);
         Control.AddOptionCheckBox(CCVars.PopupsInChat, PopupsInChatCheckBox);

@@ -24,6 +24,7 @@ using Robust.Shared.Configuration;
 using Robust.Shared.Map.Components;
 using Robust.Shared.Map;
 using Robust.Shared.Player;
+using Robust.Shared.Prototypes;
 using Robust.Shared.Random;
 using Robust.Shared.Timing;
 
@@ -50,6 +51,7 @@ public sealed partial class CMUMapAmbienceSystem : EntitySystem
     [Dependency] private CMUCombatParticleSystem _particles = default!;
     [Dependency] private CMUWindSystem _wind = default!;
 
+    private static readonly ProtoId<SoundCollectionPrototype> Rain = "Rain";
     private static readonly TimeSpan CheckInterval = TimeSpan.FromSeconds(.15);
     private EntityUid? _gridUid;
     private bool _sealed;
@@ -365,7 +367,11 @@ public sealed partial class CMUMapAmbienceSystem : EntitySystem
         if (!covered && direct != null)
         {
             var gain = Math.Min(.12f, SharedAudioSystem.VolumeToGain(direct.Params.Volume));
-            Request("weather/" + directId, gain * strength, sound: direct);
+            // Only replace standard rain. Thunder is already timed to lightning by RMCWeatherSystem.
+            if (WeatherLayer == "mist" && direct is SoundCollectionSpecifier collection && collection.Collection == Rain)
+                Request("rainfall", gain * strength);
+            else
+                Request("weather/" + directId, gain * strength, sound: direct);
         }
         if (WeatherLayer != null)
         {
@@ -396,6 +402,11 @@ public sealed partial class CMUMapAmbienceSystem : EntitySystem
         var name = _random.NextFloat(0, 1) < 0.3f + 0.4f * day ? pair.Item1 : pair.Item2;
         if (name == _lastDetail)
             name = name == pair.Item1 ? pair.Item2 : pair.Item1;
+
+        // Use the existing detail slot so forest sounds never overlap or repeat back to back.
+        if (profile.CanPlayWoodpecker(LocalLayer, day, weather, _lastDetail) && _random.Prob(0.25f))
+            name = "woodpecker";
+
         var response = CMUColonySoundscape.Response(name, _facility.Powered, _particles.WildlifeActivity, _windSpeed);
         if (response <= 0)
             return;

@@ -23,9 +23,10 @@ namespace Content.IntegrationTests._RuCM.Qualifications;
 
 public sealed class QualificationRecruitTests : GameTest
 {
+    // This fixture replaces the qualification repository and controls the game run level.
     public override PoolSettings PoolSettings => new() { Connected = true, Destructive = true };
 
-    private async Task PrepareInstructor()
+    private async Task PrepareInstructor(bool lobby = false)
     {
         var map = await Pair.CreateTestMap();
         await Server.WaitAssertion(() =>
@@ -34,11 +35,18 @@ public sealed class QualificationRecruitTests : GameTest
             if (admins.GetAdminData(ServerSession) != null) admins.DeAdmin(ServerSession);
             var entities = Server.ResolveDependency<IEntityManager>();
             var seed = new QualificationStore();
-            seed.Definitions["enlisted"] = new() { Id = "enlisted", Name = "rucm-qualifications-definition-enlisted",
+            seed.Definitions["field_engineering"] = new() { Id = "field_engineering", Name = "rucm-qualifications-definition-field_engineering",
                 Items = new() { new() { Id = "practice", Name = "practice" } } };
             var now = DateTimeOffset.UtcNow;
             seed.Instructors[ServerSession.UserId] = new(true, InstructorRank.Instructor, ServerSession.UserId, now, ServerSession.UserId, now);
             entities.System<QualificationSystem>().ConfigureRepository(new MemoryQualificationRepository(), seed);
+            if (lobby)
+            {
+                typeof(GameTicker).GetField("_runLevel", BindingFlags.NonPublic | BindingFlags.Instance)!
+                    .SetValue(entities.System<GameTicker>(), GameRunLevel.PreRoundLobby);
+                Server.PlayerMan.SetAttachedEntity(ServerSession, null);
+                return;
+            }
             // A minimal round fixture: actual mind/session authority without loading an unrelated station map.
             typeof(GameTicker).GetField("_runLevel", BindingFlags.NonPublic | BindingFlags.Instance)!
                 .SetValue(entities.System<GameTicker>(), GameRunLevel.InRound);
@@ -49,7 +57,13 @@ public sealed class QualificationRecruitTests : GameTest
             Server.PlayerMan.SetAttachedEntity(ServerSession, body);
         });
         await Pair.RunTicksSync(10);
-        await Server.WaitAssertion(() => Assert.That(Server.System<QualificationSystem>().Authority(ServerSession).CurrentParticipant, Is.True));
+        await Server.WaitAssertion(() =>
+        {
+            var actor = Server.System<QualificationSystem>().Authority(ServerSession);
+            Assert.That(actor.CurrentParticipant, Is.EqualTo(!lobby));
+            Assert.That(actor.InLobby, Is.EqualTo(lobby));
+            Assert.That(actor.CurrentOfficer || actor.CurrentCo, Is.False);
+        });
     }
 
     [Test]
@@ -77,10 +91,11 @@ public sealed class QualificationRecruitTests : GameTest
         });
     }
 
-    [Test]
-    public async Task InstructorEuiSelectsAnotherOnlineAccountWithoutCharacterAndTrainsOnlyThatRecruit()
+    [TestCase(false)]
+    [TestCase(true)]
+    public async Task InstructorEuiSelectsOnlineAccountAndCertifiesOnlyThatRecruit(bool lobby)
     {
-        await PrepareInstructor();
+        await PrepareInstructor(lobby);
         var recruit = await Server.AddDummySession("RecruitNick");
         Content.Server._RuCM.Qualifications.QualificationEui eui = null;
         await Pair.RunTicksSync(5);
@@ -101,13 +116,14 @@ public sealed class QualificationRecruitTests : GameTest
             Assert.That(view.AccountNames[recruit.UserId], Is.EqualTo("RecruitNick"));
             Assert.That(view.TargetOnline, Is.True);
         });
-        foreach (var action in new[] { QualificationAction.Complete, QualificationAction.Certify, QualificationAction.Note })
+        var actions = new[] { QualificationAction.Complete, QualificationAction.Certify, QualificationAction.Note };
+        foreach (var action in actions.Take(lobby ? 2 : 3))
         {
             await Task.Delay(250);
             var service = Server.System<QualificationSystem>().Service; // RuMC edit
             var committedRevision = service.Revision + 1; // RuMC edit
             await Server.WaitPost(() => eui.HandleMessage(new QualificationEuiRequest(action, new()
-            { Target = recruit.UserId, Qualification = "enlisted", Item = "practice", Reason = "Skills checked in person",
+            { Target = recruit.UserId, Qualification = "field_engineering", Item = "practice", Reason = "Skills checked in person",
                 Revision = Server.System<QualificationSystem>().Service.Snapshot().Revision })));
             await PoolManager.WaitUntil(Server, () => service.Revision >= committedRevision); // RuMC edit: saved on a background thread
             await Pair.RunTicksSync(10);
@@ -116,10 +132,38 @@ public sealed class QualificationRecruitTests : GameTest
         await Server.WaitAssertion(() =>
         {
             var snapshot = Server.System<QualificationSystem>().Service.Snapshot();
-            Assert.That(snapshot.Players[recruit.UserId].Grants["enlisted"].Status, Is.EqualTo(QualificationStatus.Active));
-            Assert.That(snapshot.Notes.Single().Target, Is.EqualTo((Guid) recruit.UserId));
+            Assert.That(snapshot.Players[recruit.UserId].Grants["field_engineering"].Status, Is.EqualTo(QualificationStatus.Active));
+            if (lobby)
+            {
+                var view = ((QualificationEuiState) eui.GetNewState()).View;
+                Assert.That(view.InstructorInLobby, Is.True);
+                Assert.That(view.InstructorOnDuty || view.TrainingInstructor, Is.False);
+                Assert.That(view.TrainingTopics, Is.Empty);
+                Assert.That(snapshot.Players[recruit.UserId].Grants["field_engineering"].Issuer.Job, Is.Empty);
+                Assert.That(snapshot.Notes, Is.Empty);
+            }
+            else
+                Assert.That(snapshot.Notes.Single().Target, Is.EqualTo((Guid) recruit.UserId));
             Assert.That(snapshot.Players.ContainsKey(ServerSession.UserId), Is.False, "Never mutate the instructor's own record");
             eui.Close();
+        });
+
+        if (!lobby)
+            return;
+
+        // Once the round starts an instructor still waiting to join can record results.
+        // A joined session with no owned character cannot use a stale lobby window.
+        await Server.WaitAssertion(() =>
+        {
+            var ticker = Server.System<GameTicker>();
+            typeof(GameTicker).GetField("_runLevel", BindingFlags.NonPublic | BindingFlags.Instance)!
+                .SetValue(ticker, GameRunLevel.InRound);
+            var statuses = (System.Collections.Generic.IDictionary<NetUserId, PlayerGameStatus>) ticker.PlayerGameStatuses;
+            var system = Server.System<QualificationSystem>();
+            statuses[ServerSession.UserId] = PlayerGameStatus.NotReadyToPlay;
+            Assert.That(system.Authority(ServerSession).InLobby, Is.True);
+            statuses[ServerSession.UserId] = PlayerGameStatus.JoinedGame;
+            Assert.That(system.Authority(ServerSession).InLobby, Is.False);
         });
     }
 
@@ -135,7 +179,7 @@ public sealed class QualificationRecruitTests : GameTest
         await Server.WaitPost(() =>
         {
             var system = Server.System<QualificationSystem>();
-            system.Submit(ServerSession, action, new QualificationRequest { Target = recruit.UserId, Qualification = "enlisted", Item = "practice", Reason = "forged stale window" }, result => error = result);
+            system.Submit(ServerSession, action, new QualificationRequest { Target = recruit.UserId, Qualification = "field_engineering", Item = "practice", Reason = "forged stale window" }, result => error = result);
             // Disconnect after queueing; leave the stale session registered to exercise the status check too.
             recruit.GetType().GetMethod("SetStatus")!.Invoke(recruit, new object[] { SessionStatus.Disconnected });
         });
@@ -151,10 +195,11 @@ public sealed class QualificationRecruitTests : GameTest
     }
 
     [Test]
-    public async Task AccreditedInstructorCanSelectRecruitBeforeSpawningButCannotMutate()
+    public async Task DetachingFromARoundCharacterDoesNotGrantLobbyAuthority()
     {
         await PrepareInstructor();
         var recruit = await Server.AddDummySession("LobbyRecruit");
+        var body = ServerSession.AttachedEntity!.Value;
         await Server.WaitPost(() => Server.PlayerMan.SetAttachedEntity(ServerSession, null));
         string error = null;
         Guid selected = Guid.Empty;
@@ -169,9 +214,18 @@ public sealed class QualificationRecruitTests : GameTest
         });
         await Task.Delay(250);
         await Server.WaitPost(() => Server.System<QualificationSystem>().Submit(ServerSession, QualificationAction.Complete,
-            new QualificationRequest { Target = recruit.UserId, Qualification = "enlisted", Item = "practice", Reason = "outside round" }, result => error = result));
+            new QualificationRequest { Target = recruit.UserId, Qualification = "field_engineering", Item = "practice", Reason = "outside round" }, result => error = result));
         await Pair.RunTicksSync(10);
-        await Server.WaitAssertion(() => Assert.That(error, Is.EqualTo("permission")));
+        await Server.WaitAssertion(() =>
+        {
+            Assert.That(error, Is.EqualTo("permission"));
+            var observer = SSpawnAtPosition("MobObserver", Server.EntMan.GetComponent<TransformComponent>(body).Coordinates);
+            var minds = Server.System<SharedMindSystem>();
+            minds.TransferTo(minds.GetOrCreateMind(ServerSession.UserId), observer);
+            Server.PlayerMan.SetAttachedEntity(ServerSession, observer);
+            var actor = Server.System<QualificationSystem>().Authority(ServerSession);
+            Assert.That(actor.InLobby || actor.CurrentParticipant, Is.False);
+        });
     }
 
     [Test]

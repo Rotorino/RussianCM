@@ -83,7 +83,7 @@ cmu-tech-govfor-tier-four-announce =
     По приказу командования театра военных действий. С Богом.
 cmu-tech-govfor-prodigy-part-announce = Вооруженный ремонтный отряд Продиджи направлен на помощь в операции.
 cmu-tech-govfor-us-army-armored-announce = Отделение 32-й бронетанковой дивизии армии США направлено на помощь в операции.
-cmu-tech-govfor-kraken-announce = AEG-538-KRA санкционирован к применению и будет доставлен в Снабжение через ASRS. Обращаться с предельной осторожностью.
+cmu-tech-govfor-kraken-announce = AEG-538-KRA санкционирован к применению и будет доставлен в снабжение через АСХВ. Обращаться с предельной осторожностью.
 cmu-tech-govfor-bear-announce = Отряд наёмником "BEAR" скоро прибудет.
 
 ## OPFOR

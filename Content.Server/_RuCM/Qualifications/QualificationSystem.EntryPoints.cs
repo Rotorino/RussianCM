@@ -40,7 +40,7 @@ public sealed partial class QualificationSystem
         _policySource = Service;
         _policyRevision = Service.Revision;
         _policyPrototypeRevision = _policy.PrototypeRevision;
-        _policyJobs = Service.EnabledJobIds().Concat(new[] { "AU14JobGOVFORadvisor", "AU14JobGOVFORadvisorRMC", "AU14JobGOVFORadvisorUPP" }).Where(id =>
+        _policyJobs = Service.EnabledJobIds().Concat(QualificationRules.InstructorJobs).Where(id =>
             ProtoMan.TryIndex<Content.Shared.Roles.JobPrototype>(id, out var job) &&
             job.RoundSide == Content.Shared.CMU14.Round.Roles.RoundJobSide.Govfor && !job.IsSynthetic).ToHashSet();
         return _policyJobs;
@@ -83,7 +83,8 @@ public sealed partial class QualificationSystem
         SynchronizeRolePolicy();
         var mode = Mode;
         var staff = CanBrowseRecords(player) || _admins.IsAdmin(player);
-        var stamp = new CMUPolicyStamp(player, Service, Service.Revision, mode, Service.Available,
+        var stamp = new CMUPolicyStamp(player, Service, Service.Revision, mode, IsInsurgency,
+            _admins.HasAdminFlag(player, AdminFlags.Host), Service.Available,
             _cfg.GetCVar(QualificationCVars.FailOpen), staff, _policyBaseline, PolicyJobs(), _policy.PrototypeRevision);
         if (!force && _sentPolicyStates.TryGetValue(player.UserId, out var previous) && previous == stamp) return;
         var state = new QualificationPolicyState { Active = mode == QualificationMode.Enforce, Staff = staff,

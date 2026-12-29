@@ -53,7 +53,7 @@ public sealed partial class QualificationPreviewCommand : LocalizedCommands
         var view = new QualificationView { Viewer = viewer, Target = player, Management = true, Instructor = true,
             Officer = true, Available = true, Enforcing = true, InstructorOnDuty = true, TargetOnline = true,
             OnlinePlayers = new() { [player] = "Morozov", [viewer] = "Instructor" }, AccountNames = new() { [player] = "Morozov", [viewer] = "Instructor" } };
-        foreach (var (id, itemIds) in new[] { ("enlisted", new[] { "firearms", "drill", "military_regulations" }), // CMU14
+        foreach (var (id, itemIds) in new[] { ("sergeant", new[] { "firearms", "drill", "military_regulations" }), // CMU14
                      ("medical", new[] { "theory", "safety", "practice" }), ("field_engineering", new[] { "theory", "safety", "practice" }) })
         {
             view.Store.Definitions[id] = new() { Id = id, Name = "rucm-qualifications-definition-" + id,
@@ -62,13 +62,13 @@ public sealed partial class QualificationPreviewCommand : LocalizedCommands
                     Description = "rucm-qualifications-training-help", SortOrder = i }).ToList() };
         }
         view.Store.Players[player] = new() { Player = player, FirstTrainingAt = now,
-            Progress = new() { ["enlisted"] = new() { ["firearms"] = new("enlisted", "firearms", context, "preview"),
-                ["drill"] = new("enlisted", "drill", context, "preview") } } }; // CMU14
+            Progress = new() { ["sergeant"] = new() { ["firearms"] = new("sergeant", "firearms", context, "preview"),
+                ["drill"] = new("sergeant", "drill", context, "preview") } } }; // CMU14
         view.Store.Notes.Add(new(Guid.NewGuid(), player, context, Robust.Shared.Localization.Loc.GetString("rucm-qualifications-demo-note")));
-        foreach (var job in prototypes.EnumeratePrototypes<JobPrototype>().Where(j => j.ID.StartsWith("AU14JobGOVFOR")))
+        foreach (var job in prototypes.EnumeratePrototypes<JobPrototype>().Where(j => j.ID.StartsWith("AU14JobGOVFOR") || QualificationRules.IsDrillInstructor(j.ID)))
         {
             view.Jobs[job.ID] = job.LocalizedName;
-            view.Store.Roles[job.ID] = new() { JobId = job.ID, MinimumLevel = MilitaryLevel.Enlisted,
+            view.Store.Roles[job.ID] = new() { JobId = job.ID, MinimumLevel = MilitaryLevel.None,
                 Professional = job.ID.Contains("Medic") ? new() { "medical" } : new() };
         }
         view.Metrics["level_None"] = 12;

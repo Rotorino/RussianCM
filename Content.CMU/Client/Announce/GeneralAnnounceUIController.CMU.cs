@@ -4,7 +4,7 @@ using Content.Shared._RMC14.Announce;
 // ReSharper disable once CheckNamespace
 namespace Content.Client._RMC14.Announce;
 
-// CMU14: observers see the classic GOVFOR/OPFOR portrait card and the HIG overwatch card one after the other.
+// CMU14: observers see the classic OPFOR portrait card and the HIG overwatch card one after the other.
 public sealed partial class GeneralAnnounceUIController
 {
     /// <summary>A classic card is showing or waiting.</summary>

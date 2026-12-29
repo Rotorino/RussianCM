@@ -21,6 +21,10 @@
   abstract: true
   parent: AU14JobadvisorBaseAbstract
   id: AU14JobadvisorBase
+  instructorGrade:
+    rank: RMCRankSergeant
+    chevron: AU14ChevronUSCMSergeant
+    prefix: cmu-job-prefix-drill-instructor
   roundRole: Advisor
   roundProfiles:
   - AU14RoundJobProfileMilitaryBase
@@ -121,6 +125,32 @@
     - type: InnateCommandSpeech # RMC-14/RMC-14#10523: toggled with an action
 
 - type: job
+  parent: AU14JobGOVFORadvisor
+  id: CMUJobGOVFORSeniorInstructor
+  name: rucm-qualifications-instructor-rank-seniorinstructor
+  description: cmu-job-description-senior-instructor
+  spawnMenuRoleName: rucm-qualifications-instructor-rank-seniorinstructor
+  characterSetupPresets: [Insurgency]
+  useLoadoutOfJob: AU14JobGOVFORadvisor
+  instructorGrade:
+    rank: RMCRankStaffSergeant
+    chevron: AU14ChevronUSCMStaffSergeant
+    prefix: cmu-job-prefix-senior-instructor
+
+- type: job
+  parent: AU14JobGOVFORadvisor
+  id: CMUJobGOVFORChiefInstructor
+  name: rucm-qualifications-instructor-rank-chiefinstructor
+  description: cmu-job-description-chief-instructor
+  spawnMenuRoleName: rucm-qualifications-instructor-rank-chiefinstructor
+  characterSetupPresets: [Insurgency]
+  useLoadoutOfJob: AU14JobGOVFORadvisor
+  instructorGrade:
+    rank: RMCRankGunnerySergeant
+    chevron: AU14ChevronUSCMGunnerySergeant
+    prefix: cmu-job-prefix-chief-instructor
+
+- type: job
   parent: AU14JobadvisorBase
   id: AU14JobOPFORadvisor
   roundSide: Opfor
@@ -209,6 +239,8 @@
   components:
   - type: SpawnPoint
     job_id: AU14JobGOVFORadvisor
+  - type: CMUSpawnPointExtraJobs
+    jobs: [CMUJobGOVFORSeniorInstructor, CMUJobGOVFORChiefInstructor]
   - type: Sprite
     state: syn_spawn
 
