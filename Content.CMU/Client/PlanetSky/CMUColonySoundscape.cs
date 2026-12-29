@@ -51,10 +51,15 @@ internal sealed record CMUColonySoundscape(
             ["RUMCArgon2"] = new("canopy", "pistons", "drips", "howler", "leaves", ColonyEnvironment.Wild), // RuMC edit
         };
 
+    // The local forest layer is cleared on entering a building, cabin or underground area.
+    internal bool CanPlayWoodpecker(string? layer, float day, float weather, string? previous)
+        => Environment == ColonyEnvironment.Wild && layer == "leaves" && day > 0.5f &&
+            weather == 0 && previous != "woodpecker";
+
     // Apply after deduplication to silence wildlife from both the planet profile and the local biome.
     internal static float Response(string layer, bool powered, float wildlife, float speed) => layer switch
     {
-        "woodland" or "marsh" or "crickets" or "diver" or "howler" => wildlife,
+        "woodland" or "marsh" or "crickets" or "diver" or "howler" or "woodpecker" => wildlife,
         "wind" or "leaves" or "canopy" or "dunes" or "whiteout" or "cinders" =>
             0.72f + Math.Clamp(speed, 0, 1.5f) * 0.43f,
         "Ship/strain" or "Ship/bulkhead" => 1,

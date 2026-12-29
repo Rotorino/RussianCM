@@ -44,7 +44,8 @@ public sealed partial class QualificationRolePolicy : EntitySystem
         if (_renamed) return;
         _renamed = true;
         // Keep existing IDs, trackers, gear, ranks and job preferences compatible.
-        foreach (var job in ProtoMan.EnumeratePrototypes<JobPrototype>().Where(j => QualificationRules.IsDrillInstructor(j.ID)))
+        foreach (var job in ProtoMan.EnumeratePrototypes<JobPrototype>().Where(j => QualificationRules.IsDrillInstructor(j.ID)
+            && !QualificationRules.IsSeniorInstructorJob(j.ID)))
         {
             job.Name = "rucm-qualifications-drill-instructor-name";
             job.Description = "rucm-qualifications-drill-instructor-description";
@@ -113,7 +114,9 @@ public sealed partial class QualificationAccessRequirement : JobRequirement
         // CMU14: instructor buttons stay locked until the server has supplied positive eligibility.
         if (!policy.ClientPolicy || policy.Eligibility.GetValueOrDefault(Job, !QualificationRules.IsDrillInstructor(Job))) { reason = null; return true; }
         reason = new FormattedMessage();
-        reason.AddText(Loc.GetString("rucm-qualifications-instructor-access-required"));
+        reason.AddText(Loc.GetString(QualificationRules.IsDrillInstructor(Job)
+            ? "rucm-qualifications-instructor-access-required"
+            : "rucm-qualifications-role-access-required"));
         return false;
     }
 }

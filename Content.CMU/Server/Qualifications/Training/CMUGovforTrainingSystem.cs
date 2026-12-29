@@ -23,13 +23,6 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Server.CMU14.Qualifications.Training;
 
-[CVarDefs]
-public sealed class CMUTrainingCVars
-{
-    public static readonly CVarDef<int> MaxRecruits = CVarDef.Create(
-        "rucm.qualifications.max_recruits_per_instructor", 4, CVar.SERVERONLY);
-}
-
 /// <summary>Round-only assignments. Every mutation names exactly one live recruit.</summary>
 public sealed class CMUGovforTrainingSystem : EntitySystem
 {
@@ -97,7 +90,7 @@ public sealed class CMUGovforTrainingSystem : EntitySystem
         && ProtoMan.TryIndex<JobPrototype>(authority.Context.Job, out var job) && job.RoundSide == RoundJobSide.Govfor
         && (_qualifications.Service.IsManagement(authority) || _qualifications.Service.IsActiveInstructor(player.UserId))
         && (!QualificationRules.IsDrillInstructor(authority.Context.Job)
-            || _qualifications.Service.IsJobAllowed(player.UserId, authority.Context.Job));
+            || _qualifications.Service.IsJobAllowed(player.UserId, authority.Context.Job, authority.Administrator));
 
     private bool Resolve(Guid account, out EntityUid body)
     {
@@ -167,8 +160,6 @@ public sealed class CMUGovforTrainingSystem : EntitySystem
             if (old.Instructor == instructor) return "";
             if (!reassign) return "cmu-training-assigned";
         }
-        if (_assignments.Values.Count(a => a.InstructorId == instructorId) >= Math.Clamp(_cfg.GetCVar(CMUTrainingCVars.MaxRecruits), 0, 128))
-            return "cmu-training-limit";
         if (old != null)
         {
             _logs.Add(LogType.Action, LogImpact.Medium,
@@ -188,7 +179,7 @@ public sealed class CMUGovforTrainingSystem : EntitySystem
     {
         if (!Owns(instructor, recruit, out var teacher) || !Live(recruit, out var recruitPlayer, out _) ||
             !ProtoMan.TryIndex<CMUTrainingTopicPrototype>(topicId, out var topic) ||
-            !_qualifications.Service.CMUCanTeach(teacher, topic.Qualification, topic.Item) ||
+            !_qualifications.Service.CMUCanTeach(teacher, topic) ||
             topic.TemporarySkills.Any(s => s.Value is < 1 or > 5 || !ProtoMan.TryIndex(s.Key, out var skill) || !skill.HasComponent<SkillDefinitionComponent>()))
             return "cmu-training-topic";
         var assignment = _assignments[recruitPlayer.UserId];
@@ -286,7 +277,7 @@ public sealed class CMUGovforTrainingSystem : EntitySystem
             !_assignments.TryGetValue(player.UserId, out var assignment) || assignment.Recruit != ent.Owner ||
             assignment.Topic == null || !Owns(assignment.Instructor, assignment.Recruit, out var instructor) ||
             !ProtoMan.TryIndex<CMUTrainingTopicPrototype>(assignment.Topic, out var topic) ||
-            !_qualifications.Service.CMUCanTeach(instructor, topic.Qualification, topic.Item);
+            !_qualifications.Service.CMUCanTeach(instructor, topic);
     }
     private void RemoveEntity(EntityUid entity)
     {
@@ -319,7 +310,7 @@ public sealed class CMUGovforTrainingSystem : EntitySystem
             if (!IsRecruit(assignment.Recruit)) { Remove(assignment.RecruitId, "recruit unavailable"); continue; }
             if (assignment.Topic is { } topicId &&
                 (!ProtoMan.TryIndex<CMUTrainingTopicPrototype>(topicId, out var topic) ||
-                 !_qualifications.Service.CMUCanTeach(instructor, topic.Qualification, topic.Item)))
+                 !_qualifications.Service.CMUCanTeach(instructor, topic)))
                 Finish(assignment.RecruitId, "teaching authority or topic removed");
             if (assignment.Topic != null && !HasComp<CMUTrainingSkillsComponent>(assignment.Recruit))
                 Finish(assignment.RecruitId, "temporary skill component removed");
@@ -347,10 +338,8 @@ public sealed class CMUGovforTrainingSystem : EntitySystem
                 && session.UserId != viewer.UserId) continue;
             if (assignment != null && !TerminatingOrDeleted(assignment.Instructor))
                 view.TrainingInstructors[assignment.InstructorId] = Name(assignment.Instructor);
-            var (completed, required) = _qualifications.Service.CMUChecklistSummary(session.UserId);
             var entry = new CMUTrainingRosterEntry { Recruit = session.UserId, Name = Name(entity),
-                Instructor = assignment?.InstructorId, Topic = assignment?.Topic ?? "", Completed = completed,
-                Required = required, Available = Live(entity, out _, out _) };
+                Instructor = assignment?.InstructorId, Topic = assignment?.Topic ?? "" };
             if (assignment?.Topic is { } current && ProtoMan.TryIndex<CMUTrainingTopicPrototype>(current, out var currentTopic))
                 entry.TopicName = currentTopic.Name;
             if (body is { } owner)
@@ -363,7 +352,7 @@ public sealed class CMUGovforTrainingSystem : EntitySystem
         }
         if (canTeach)
             foreach (var topic in ProtoMan.EnumeratePrototypes<CMUTrainingTopicPrototype>())
-                if (_qualifications.Service.CMUCanTeach(instructor, topic.Qualification, topic.Item))
+                if (_qualifications.Service.CMUCanTeach(instructor, topic))
                     view.TrainingTopics.Add(new CMUTrainingTopicView { Id = topic.ID, Name = topic.Name,
                         Qualification = topic.Qualification, Item = topic.Item,
                         Skills = topic.TemporarySkills.ToDictionary(s => ProtoMan.Index(s.Key).Name, s => s.Value) });

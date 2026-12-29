@@ -348,14 +348,14 @@ public abstract partial class SharedMarineAnnounceSystem : EntitySystem
         name ??= _rankSystem.GetSpeakerFullRankName(sender) ?? Name(sender);
         var wrappedMessage = Loc.GetString("rmc-announcement-message-signed", ("author", author), ("message", message), ("name", name));
 
-        // CMU14: GOVFOR and OPFOR keep the classic portrait card (AnnounceSignedUi); other factions get the overlay
-        var classicPortrait = ResolveAnnouncementFaction(faction) is "govfor" or "opfor";
-        CMUAnnouncementOverlay? announcementOverlay = !classicPortrait && overlay is { } preset
+        // CMU14: command portraits go through AnnounceSignedUi for recipient preferences and speech.
+        var commandPortrait = ResolveAnnouncementFaction(faction) is "govfor" or "opfor";
+        CMUAnnouncementOverlay? announcementOverlay = !commandPortrait && overlay is { } preset
             ? new CMUAnnouncementOverlay(preset, FormattedMessage.EscapeText(message), sender, overlayName)
             : null;
 
         AnnounceToMarines(wrappedMessage, sound, filter, excludeSurvivors, faction, announcementOverlay);
-        if (classicPortrait)
+        if (commandPortrait)
             AnnounceSignedUi(sender, message, author, name, sound, filter, excludeSurvivors, faction);
         _adminLog.Add(LogType.RMCMarineAnnounce, $"{ToPrettyString(sender):source} marine announced message: {message}");
 
@@ -368,12 +368,10 @@ public abstract partial class SharedMarineAnnounceSystem : EntitySystem
         }
     }
 
-    // CMU14: the classic signed announcement card (GeneralAnnounceSystem's Marine Command preset with the speaker portrait)
     /// <summary>
-    ///     CMU14: the classic GOVFOR/OPFOR portrait card (as on a signed announcement) for a message already sent to
-    ///     chat by another announcement.
+    ///     CMU14: show the faction's command portrait for a message already sent to chat.
     /// </summary>
-    public void AnnounceClassicPortrait(EntityUid sender, string message, string? faction)
+    public void AnnounceCommandPortrait(EntityUid sender, string message, string? faction)
     {
         if (_net.IsClient)
             return;

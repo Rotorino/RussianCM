@@ -1,8 +1,10 @@
 using System.Linq;
 using System.Numerics;
+using Content.Client._RMC14.RoundEnd;
 using Content.Client.CMU14.Lobby;
 using Content.Client.CMU14.Round.GunGame;
 using Content.Client.Lobby.UI;
+using Content.Client.RoundEnd;
 using Content.Client.UserInterface.Systems.Ghost.Widgets;
 using Content.IntegrationTests.Fixtures;
 using Content.Server.CMU14.Round;
@@ -600,6 +602,16 @@ public sealed class CMUGunGameTest : GameTest
         {
             Assert.That(rule.Winner, Is.EqualTo("First"));
             Assert.That(ticker.RunLevel, Is.EqualTo(GameRunLevel.PostRound));
+        });
+
+        // GunGame ends the round. Close its dialogs before the pool reuses this client.
+        await Pair.RunUntilSynced();
+        await Client.WaitAssertion(() =>
+        {
+            var windows = Client.ResolveDependency<IUserInterfaceManager>().WindowRoot.Children;
+            windows.OfType<NoEorgPopup>().SingleOrDefault()?.Close();
+            windows.OfType<RoundEndSummaryWindow>().SingleOrDefault()?.Close();
+            Assert.That(windows.Any(window => window is NoEorgPopup or RoundEndSummaryWindow), Is.False);
         });
 
         EntityCoordinates TileAt(int x, int y) => new(map.Grid, x + 0.5f, y + 0.5f);

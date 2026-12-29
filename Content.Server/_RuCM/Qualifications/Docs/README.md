@@ -85,27 +85,29 @@ permissions and physical reach on the server. The same entry works for managemen
 `qualifications` and `qualifications bui` remain available as optional console shortcuts.
 The Esc button is shown for active administrators, management, officers/CO and instructors;
 existing Host/ACL rights still govern management actions.
-Platoon Advisor is displayed as **Drill Instructor / Сержант-инструктор** on the three real GOVFOR
-IDs (`AU14JobGOVFORadvisor`, `...RMC`, `...UPP`); IDs, preferences, gear and ranks stay
-compatible. In Enforce, those roles require at least Sergeant and active Instructor Accreditation.
-Revoking accreditation immediately denies further admission; holding the job never creates accreditation.
-Their job whitelist is permanently removed; outside Insurgency the ordinary non-time role requirements remain in force, alongside the instructor accreditation gate. A one-time audited additive upgrade enables
-their default role requirements in existing stores unless management has explicitly edited that role.
-Holding the role allows browsing; certification still requires explicit instructor accreditation.
+The existing GOVFOR advisor IDs (`AU14JobGOVFORadvisor`, `...RMC`, `...UPP`) serve as
+Drill Instructor. In Insurgency, the four default billets are divided into two Drill Instructors
+(E5), one Senior Instructor (E6) and one Chief Instructor (E7). Their jobs fix the grade and
+insignia regardless of selected platoon and tracked hours. The last two billets are Insurgency-only.
+Every instructor job requires at least Sergeant and active instructor accreditation. The senior
+billet requires senior accreditation or management, the chief billet requires management.
+A higher grade can fill a lower billet. The job alone confers no certification authority.
+Revoking accreditation denies further admission. Ordinary non-time restrictions still apply.
+
 Every loaded job with `isSynthetic=true` is excluded from human qualification admission, participation,
-historical-hours Enlisted migration and all hours-based migration groups. Prototype facts override
+and all hours-based migration groups. Prototype facts override
 old stored classification and management edits. Synthetic tracker hours are excluded before alias folding;
-ambiguous shared trackers are excluded conservatively. Historical synthetic participation is retained
-as history but cannot grant Enlisted. This does not revoke previously migrated account grants.
+ambiguous shared trackers are excluded conservatively. Historical synthetic participation stays in storage and has no effect on admission.
 The synthetic role whitelist remains unchanged. A currently synthetic character has a separate-admission
 record heading instead of Recruit, and cannot receive human checklist completions, certifications or
 Recruit resets. The server rechecks the current job/body after queueing an action. Accounts are not
 permanently classified as synthetic: their genuine human-job evidence remains eligible.
 Ordinary players see only their own preparation and suspension reasons. Accredited instructors can
-browse online recruits even before spawning. Mutations require the instructor's current round character
-and explicit persisted accreditation, independent of Sergeant/Officer qualifications.
-Instructors can select connected accounts (including lobby/observer accounts), complete authorized checklists, certify them and add/read
-training notes. They cannot self-certify, train Officer/CO, manage roles or view global audit.
+browse online students and record checks and certifications from the lobby or on duty.
+The student must be connected and cannot be the instructor. Live recruits must be assigned to
+the assessing instructor. Notes and practical lessons require a current round character.
+Observer status and losing one's body do not confer lobby authority. Instructor accreditation is
+independent of Sergeant/Officer qualifications. Only managers can edit roles or view global audit.
 Managers can select offline accounts by exact last account nickname from the existing game database
 (GUID lookup remains an explicitly expanded advanced option), grant/restore/revoke, correct progress, edit definitions,
 stable checklist items, requirements for any loaded job, instructors, ACL, command authorities and
@@ -115,12 +117,12 @@ All rights are revalidated on the server; UI flags confer no authority.
 The terminal starts with **Choose player** for staff. Search the online roster by account nickname and
 press **Open record**, then use **Instructor assessment** for training or **Player clearances** for
 management decisions. The selected nickname and online status remain visible in every section.
-Enter a reason and confirm the selected name before crediting a skill or certifying a qualification.
-Missing mandatory skills, self-assessment, off-duty instructors and disconnected recruits have visible
+Enter a reason, then credit the skill or certify the qualification directly.
+Missing mandatory skills, self-assessment, observers and disconnected recruits have visible
 explanations. Accreditation applies to the selected account; it does not grant management authority.
 Project management accounts and active Host administrators are Chief Instructors. In **Instructor
 accreditation**, they can activate or assign Instructor or Senior Instructor to a selected account.
-Existing accreditations start at Instructor. Instructors can assess Enlisted, Squad Leader, Heavy
+Existing accreditations start at Instructor. Instructors can assess Squad Leader, Heavy
 Weapons, and Field Engineering. Senior Instructors can assess all programmes through the training
 checklist except Commanding Officer. Chief Instructors can assess Commanding Officer as well.
 Instructor Complete/Certify/Note requests recheck live Connected/InGame session status when dequeued,
@@ -139,12 +141,14 @@ assemblies together when changing these network contracts.
 
 Definitions and checklist items are soft-disabled. Removed item IDs are retained disabled automatically.
 Definition versions increase on edits; existing grants keep their original version and requirement snapshot.
-The Enlisted programme requires drill, SOP/ЕКВЮ, and firearms. Squad and Fireteam Leader positions
-require the Enlisted level and Squad Leader qualification. An effective Sergeant level also meets
-those requirements unless the Squad Leader qualification has been separately suspended or revoked.
-An Officer implies the lower military levels, but an explicitly suspended/revoked prerequisite interrupts
-inheritance. Professional suspensions are independent. CO admission is an independent management-only
-grant and never follows from Officer or migration.
+All five GOVFOR rifleman variants accept a new account without training progress. The voluntary
+recruit course remains in the guidebook. Existing stores drop the retired `enlisted` definition
+and level 1 requirements on upgrade. Historical evidence remains available for audit. The numeric
+values for Sergeant (2) and Officer (3) have not changed. Medical and other specializations still
+require their professional qualification. Squad and Fireteam Leader require Squad Leader or an
+effective Sergeant level unless Squad Leader has been explicitly suspended or revoked.
+Officer includes Sergeant. An explicit suspension or revocation of Sergeant interrupts inheritance.
+CO admission requires an explicit grant and cannot be obtained through hours or Officer alone.
 
 ## Suspensions
 
@@ -180,14 +184,10 @@ and total grants. It changes neither game data nor qualification data. Advanced 
 preview remains available for deliberate partial imports; Execute consumes the same global
 one-time marker, so use the full scan for the initial server migration.
 
-- Enlisted: strictly **> 3 h** summed across all real human GOVFOR role trackers, including
-  roles without an enabled qualification gate. Exactly 3:00:00 does not qualify.
-- Sergeant: **≥ 5 h** in the Sergeant group; includes Enlisted.
-- Officer: **≥ 10 h** in the Officer group; includes Sergeant and Enlisted.
-- Professional: **≥ 5 h** in the corresponding role group; no military rank is awarded by
-  professional certification itself (the independent total-human-hours rule still applies).
-- Commanding Officer qualification is never migrated. CO service counts toward human
-  Enlisted hours, but CO jobs do not contribute to rank/professional migration groups.
+- Sergeant requires **≥ 5 h** in the Sergeant group.
+- Officer requires **≥ 10 h** in the Officer group and includes Sergeant.
+- Each professional qualification requires **≥ 5 h** in its own group and grants no military rank.
+- Commanding Officer is never migrated. CO jobs do not contribute to any migration group.
 - Synthetic jobs, their trackers, aliases and ambiguous shared trackers are excluded.
   Non-GOVFOR, unknown, negative and non-finite timers cannot prove service.
 
@@ -222,9 +222,8 @@ Own events: RuCMQualificationGrantedEvent, RuCMQualificationSuspendedEvent,
 RuCMQualificationRestoredEvent and RuCMChecklistItemCompletedEvent. They are server-local;
 the network request contains no trusted actor, admin flag, management right or current job.
 
-Metrics count known training records, not every registered account or a player ranking. Recruit→Enlisted
-time is elapsed wall time from the first recorded training participation/progress; round count is the
-number of distinct training rounds with completions. Imported grants are not RP training performance.
+Metrics count known training records and current programmes. Past actions stay in the audit counters.
+Retired grants and checklist entries do not count towards the number of people trained.
 
 ## Verification
 

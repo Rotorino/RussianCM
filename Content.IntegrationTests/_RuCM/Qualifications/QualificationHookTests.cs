@@ -59,7 +59,7 @@ public sealed class QualificationHookTests : GameTest
             using var output = new System.IO.MemoryStream();
             var request = new QualificationRequest { Target = target, TargetName = "RecruitNick", RequestId = actor, Configuration = new()
             {
-                Role = new() { JobId = "AU14JobGOVFORSquadRifleman", MinimumLevel = MilitaryLevel.Enlisted },
+                Role = new() { JobId = "AU14JobGOVFORSquadRifleman", MinimumLevel = MilitaryLevel.Sergeant },
                 Instructor = new(true, InstructorRank.SeniorInstructor, actor, at, actor, at),
                 MigrationGroups = new() { ["medical"] = new() { "job" } }, TrackerAliases = new() { ["old"] = "new" }
             } };
@@ -70,7 +70,7 @@ public sealed class QualificationHookTests : GameTest
         {
             using var stream = new System.IO.MemoryStream(bytes);
             var request = Server.ResolveDependency<IRobustSerializer>().Deserialize<QualificationEuiRequest>(stream).Request;
-            Assert.That(request.Configuration.Role.MinimumLevel, Is.EqualTo(MilitaryLevel.Enlisted));
+            Assert.That(request.Configuration.Role.MinimumLevel, Is.EqualTo(MilitaryLevel.Sergeant));
             Assert.That(request.Configuration.Instructor.Rank, Is.EqualTo(InstructorRank.SeniorInstructor));
             Assert.That(request.Configuration.TrackerAliases["old"], Is.EqualTo("new"));
             Assert.That(request.TargetName, Is.EqualTo("RecruitNick")); Assert.That(request.RequestId, Is.EqualTo(actor));
@@ -86,8 +86,8 @@ public sealed class QualificationHookTests : GameTest
             var entityManager = Server.ResolveDependency<IEntityManager>();
             var system = entityManager.System<QualificationSystem>();
             var seed = new QualificationStore();
-            seed.Definitions["enlisted"] = new() { Id = "enlisted" };
-            seed.Roles[job] = new() { JobId = job, MinimumLevel = MilitaryLevel.Enlisted };
+            seed.Definitions["sergeant"] = new() { Id = "sergeant" };
+            seed.Roles[job] = new() { JobId = job, MinimumLevel = MilitaryLevel.Sergeant };
             system.ConfigureRepository(new MemoryQualificationRepository(), seed);
         });
         await Pair.RunTicksSync(5);
@@ -225,7 +225,7 @@ public sealed class QualificationHookTests : GameTest
         {
             var system = Server.ResolveDependency<IEntityManager>().System<QualificationSystem>();
             var req = new QualificationRequest { Revision = system.Service.Snapshot().Revision, Reason = "test role requirement change",
-                Configuration = new() { Role = new RoleRequirement { JobId = job, MinimumLevel = MilitaryLevel.Enlisted } } };
+                Configuration = new() { Role = new RoleRequirement { JobId = job, MinimumLevel = MilitaryLevel.Sergeant } } };
             service = system.Service; committedRevision = service.Revision + 1;
             eui.HandleMessage(new QualificationEuiRequest(QualificationAction.SaveRole, req));
         });

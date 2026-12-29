@@ -1,3 +1,4 @@
+using Content.Server.CMU14.Qualifications;
 using Content.Shared.CMU14.Roles.Ranks;
 using System.Linq;
 using Content.Server.Players.PlayTimeTracking;
@@ -56,6 +57,13 @@ public sealed partial class ChevronSystem : EntitySystem
 
         if (jobPrototype.Chevrons == null || jobPrototype.Chevrons.Count == 0)
             return;
+
+        if (TryComp<CMUInstructorGradeComponent>(ev.Mob, out var instructor))
+        {
+            if (!HasComp<ChevronSpawnedComponent>(ev.Mob))
+                SpawnChevron(new ChevronDefinition { Entity = instructor.Grade.Chevron }, ev.Mob);
+            return;
+        }
 
         if (!_tracking.TryGetTrackerTimes(ev.Player, out var playTimes))
         {
@@ -376,6 +384,9 @@ public sealed partial class ChevronSystem : EntitySystem
     /// </summary>
     public RankPrototype? ResolveIntendedRank(EntityUid mob, string jobId, HumanoidCharacterProfile? profile, Dictionary<string, TimeSpan> playTimes)
     {
+        if (TryComp<CMUInstructorGradeComponent>(mob, out var instructor))
+            return _prototypes.Index(instructor.Grade.Rank);
+
         if (!_prototypes.TryIndex<JobPrototype>(jobId, out var jobPrototype))
             return null;
 

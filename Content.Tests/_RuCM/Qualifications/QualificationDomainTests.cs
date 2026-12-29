@@ -21,7 +21,7 @@ public sealed class QualificationDomainTests
         var s = new QualificationStore();
         foreach (var id in QualificationRules.Levels.Concat(new[] { "medical", "aviation" }))
             s.Definitions[id] = new() { Id = id, Name = id, Items = new() { new() { Id = "required" }, new() { Id = "optional", Required = false }, new() { Id = "disabled", Enabled = false } } };
-        s.Roles["medical_job"] = new() { JobId = "medical_job", Govfor = true, MinimumLevel = MilitaryLevel.Enlisted, Professional = new() { "medical" }, Tracker = "medical_tracker" };
+        s.Roles["medical_job"] = new() { JobId = "medical_job", Govfor = true, MinimumLevel = MilitaryLevel.None, Professional = new() { "medical" }, Tracker = "medical_tracker" };
         s.Roles["sergeant_job"] = new() { JobId = "sergeant_job", Govfor = true, MinimumLevel = MilitaryLevel.Sergeant, Tracker = "sergeant_tracker" };
         s.Roles["officer_job"] = new() { JobId = "officer_job", Govfor = true, MinimumLevel = MilitaryLevel.Officer, Tracker = "officer_tracker" };
         return s;
@@ -62,12 +62,12 @@ public sealed class QualificationDomainTests
     }
 
     [TestCase("officer", MilitaryLevel.Sergeant)]
-    [TestCase("sergeant", MilitaryLevel.Enlisted)]
+    [TestCase("sergeant", MilitaryLevel.Sergeant)]
     public async Task HigherLevelSatisfiesLower(string grant, MilitaryLevel required)
     { var s = await Service(); await Grant(s, grant); Assert.That(QualificationRules.CanTakeJob(s.GetPlayerTrainingState(_student), new() { MinimumLevel = required }).Allowed, Is.True); }
 
-    [TestCase("sergeant", MilitaryLevel.Enlisted)]
-    [TestCase("enlisted", MilitaryLevel.None)]
+    [TestCase("officer", MilitaryLevel.Sergeant)]
+    [TestCase("sergeant", MilitaryLevel.None)]
     public async Task SuspensionInterruptsInheritance(string id, MilitaryLevel expected)
     { var s = await Service(); await Grant(s, "officer"); await s.Apply(Manager, QualificationAction.Suspend, Request(id)); Assert.That(QualificationRules.EffectiveLevel(s.GetPlayerTrainingState(_student)), Is.EqualTo(expected)); }
 
@@ -84,12 +84,12 @@ public sealed class QualificationDomainTests
     { var s = await Service(); await Grant(s, "medical"); Assert.That(QualificationRules.CanTakeJob(s.GetPlayerTrainingState(_student), new() { Professional = new() { "medical", "aviation" } }).Allowed, Is.False); }
 
     [TestCase(QualificationAction.Grant, "officer")]
-    [TestCase(QualificationAction.Complete, "enlisted")]
-    [TestCase(QualificationAction.Restore, "enlisted")]
-    [TestCase(QualificationAction.SaveInstructor, "enlisted")]
-    [TestCase(QualificationAction.SaveRole, "enlisted")]
-    [TestCase(QualificationAction.SaveDefinition, "enlisted")]
-    [TestCase(QualificationAction.MigrationExecute, "enlisted")]
+    [TestCase(QualificationAction.Complete, "sergeant")]
+    [TestCase(QualificationAction.Restore, "sergeant")]
+    [TestCase(QualificationAction.SaveInstructor, "sergeant")]
+    [TestCase(QualificationAction.SaveRole, "sergeant")]
+    [TestCase(QualificationAction.SaveDefinition, "sergeant")]
+    [TestCase(QualificationAction.MigrationExecute, "sergeant")]
     public async Task ForgedClientActionsNeverAuthorize(QualificationAction action, string id)
     {
         var s = await Service(); var actor = new QualificationAuthority(Context(_student), false, false, false, false, true);
@@ -106,21 +106,21 @@ public sealed class QualificationDomainTests
     [TestCase("sergeant")]
     [TestCase("officer")]
     [TestCase("medical")]
-    public void EnlistedInstructorCannotTrainUnauthorizedChecklist(string id)
+    public void OrdinaryInstructorCannotTrainUnauthorizedChecklist(string id)
     { Assert.That(QualificationRules.CanTrain(InstructorRank.Instructor, id), Is.False); }
 
     [Test]
     public async Task ChecklistRequiredOptionalAndDisabledRules()
     {
         var s = await Service();
-        Assert.ThrowsAsync<QualificationValidationException>(() => s.Apply(Manager, QualificationAction.Certify, Request("enlisted")));
-        await s.Apply(Manager, QualificationAction.Complete, Request("enlisted", "required"));
-        await s.Apply(Manager, QualificationAction.Certify, Request("enlisted"));
-        Assert.That(s.GetPlayerTrainingState(_student).Grants.ContainsKey("enlisted"), Is.True);
+        Assert.ThrowsAsync<QualificationValidationException>(() => s.Apply(Manager, QualificationAction.Certify, Request("sergeant")));
+        await s.Apply(Manager, QualificationAction.Complete, Request("sergeant", "required"));
+        await s.Apply(Manager, QualificationAction.Certify, Request("sergeant"));
+        Assert.That(s.GetPlayerTrainingState(_student).Grants.ContainsKey("sergeant"), Is.True);
     }
     [Test]
     public async Task CompletionIsIdempotentUnderConcurrency()
-    { var s = await Service(); await Task.WhenAll(Enumerable.Range(0, 12).Select(_ => s.Apply(Manager, QualificationAction.Complete, Request("enlisted", "required")))); Assert.That(s.Snapshot().Audit.Count, Is.EqualTo(1)); }
+    { var s = await Service(); await Task.WhenAll(Enumerable.Range(0, 12).Select(_ => s.Apply(Manager, QualificationAction.Complete, Request("sergeant", "required")))); Assert.That(s.Snapshot().Audit.Count, Is.EqualTo(1)); }
     [Test]
     public async Task ExistingGrantSurvivesChecklistVersionEdit()
     {
@@ -134,32 +134,32 @@ public sealed class QualificationDomainTests
     [Test]
     public async Task TwoOfficersRequireDistinctAccountsAndCurrentInitiator()
     {
-        var s = await Service(); await Grant(s, "enlisted"); var first = Guid.NewGuid(); var second = Guid.NewGuid();
+        var s = await Service(); await Grant(s, "sergeant"); var first = Guid.NewGuid(); var second = Guid.NewGuid();
         var officer = new QualificationAuthority(Context(first), false, false, true, false, true);
-        await s.Apply(officer, QualificationAction.Suspend, Request("enlisted"));
+        await s.Apply(officer, QualificationAction.Suspend, Request("sergeant"));
         var pending = s.Snapshot().Suspensions.Single(); var req = new QualificationRequest { Suspension = pending.Id };
-        Assert.That(s.GetPlayerTrainingState(_student).Grants["enlisted"].Status, Is.EqualTo(QualificationStatus.Active));
+        Assert.That(s.GetPlayerTrainingState(_student).Grants["sergeant"].Status, Is.EqualTo(QualificationStatus.Active));
         Assert.ThrowsAsync<QualificationPermissionException>(() => s.Apply(officer with { VerifiedInitiator = first }, QualificationAction.ConfirmSuspension, req));
         var confirmer = new QualificationAuthority(Context(second), false, false, true, false, true);
         Assert.ThrowsAsync<QualificationPermissionException>(() => s.Apply(confirmer, QualificationAction.ConfirmSuspension, req));
         await s.Apply(confirmer with { VerifiedInitiator = first }, QualificationAction.ConfirmSuspension, req);
-        Assert.That(s.GetPlayerTrainingState(_student).Grants["enlisted"].Status, Is.EqualTo(QualificationStatus.Suspended));
+        Assert.That(s.GetPlayerTrainingState(_student).Grants["sergeant"].Status, Is.EqualTo(QualificationStatus.Suspended));
     }
     [TestCase(true, false)]
     [TestCase(false, true)]
     public async Task AdminAndCoSuspendWithoutSecond(bool admin, bool co)
-    { var s = await Service(); await Grant(s, "enlisted"); await s.Apply(new(Context(Guid.NewGuid()), admin, false, false, co, true), QualificationAction.Suspend, Request("enlisted")); Assert.That(s.Snapshot().Suspensions.Single().Status, Is.EqualTo("active")); }
+    { var s = await Service(); await Grant(s, "sergeant"); await s.Apply(new(Context(Guid.NewGuid()), admin, false, false, co, true), QualificationAction.Suspend, Request("sergeant")); Assert.That(s.Snapshot().Suspensions.Single().Status, Is.EqualTo("active")); }
 
     [Test]
     public async Task PersistenceAuditAndRestorationSurviveServiceRestart()
     {
-        var repository = new MemoryQualificationRepository(); var s = await Service(repository); await Grant(s, "enlisted");
-        await s.Apply(Manager, QualificationAction.Suspend, Request("enlisted")); await s.Apply(Manager, QualificationAction.Restore, Request("enlisted"));
+        var repository = new MemoryQualificationRepository(); var s = await Service(repository); await Grant(s, "sergeant");
+        await s.Apply(Manager, QualificationAction.Suspend, Request("sergeant")); await s.Apply(Manager, QualificationAction.Restore, Request("sergeant"));
         var restarted = await Service(repository);
         Assert.That(restarted.Snapshot().Audit.Count, Is.EqualTo(3));
         Assert.That(restarted.Snapshot().Suspensions.Single().Status, Is.EqualTo("resolved"));
         Assert.That(restarted.CanTakeJob(_student, "medical_job").Allowed, Is.False);
-        Assert.That(QualificationRules.EffectiveLevel(restarted.GetPlayerTrainingState(_student)), Is.EqualTo(MilitaryLevel.Enlisted));
+        Assert.That(QualificationRules.EffectiveLevel(restarted.GetPlayerTrainingState(_student)), Is.EqualTo(MilitaryLevel.Sergeant));
     }
     [Test]
     public async Task DryRunDoesNotWriteAndExecuteIsIdempotent()
@@ -224,11 +224,11 @@ public sealed class QualificationDomainTests
     [Test]
     public async Task FailedWriteDoesNotPublishUncommittedCacheAndRecoveryReloadsLastKnownState()
     {
-        var repo = new FailingRepository(); var s = await Service(repo); await Grant(s, "enlisted"); var revision = s.Snapshot().Revision;
+        var repo = new FailingRepository(); var s = await Service(repo); await Grant(s, "sergeant"); var revision = s.Snapshot().Revision;
         repo.Fail = true;
         Assert.ThrowsAsync<InvalidOperationException>(() => s.Apply(Manager, QualificationAction.Grant, Request("medical")));
         Assert.That(s.Snapshot().Revision, Is.EqualTo(revision)); Assert.That(s.GetPlayerTrainingState(_student).Grants.ContainsKey("medical"), Is.False);
-        Assert.That(s.Available, Is.False); Assert.That(QualificationRules.EffectiveLevel(s.GetPlayerTrainingState(_student)), Is.EqualTo(MilitaryLevel.Enlisted));
+        Assert.That(s.Available, Is.False); Assert.That(QualificationRules.EffectiveLevel(s.GetPlayerTrainingState(_student)), Is.EqualTo(MilitaryLevel.Sergeant));
         repo.Fail = false; await s.Refresh(); Assert.That(s.Available, Is.True);
         await Grant(s, "medical"); Assert.That(s.GetPlayerTrainingState(_student).Grants.ContainsKey("medical"), Is.True);
     }

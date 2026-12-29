@@ -18,6 +18,10 @@ public sealed partial class CPRDummyComponent : Component
     public List<ProtoId<JobPrototype>> ResetCPRCounterJobs = new()
     {
         "AU14JobGOVFORadvisor",
+        "AU14JobGOVFORadvisorRMC", // CMU14: training staff
+        "AU14JobGOVFORadvisorUPP",
+        "CMUJobGOVFORSeniorInstructor",
+        "CMUJobGOVFORChiefInstructor",
         "AU14JobOPFORadvisor",
         "AU14JobGOVFOROfficerMedical",
         "AU14JobOPFOROfficerMedical",
@@ -25,7 +29,6 @@ public sealed partial class CPRDummyComponent : Component
         "AU14JobOPFORMilitaryDoctor",
         "AU14JobCivilianHeadPhysician",
         "AU14JobCivilianPhysician"
-        // TODO: faction specific roles (e.g. AU14JobGOVFORadvisorUPP), preferably support Base
     };
 }
 

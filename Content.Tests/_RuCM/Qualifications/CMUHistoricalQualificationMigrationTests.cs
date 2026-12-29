@@ -29,25 +29,25 @@ public sealed class CMUHistoricalQualificationMigrationTests
         return seed;
     }
 
-    [TestCase(3, false)]
-    [TestCase(3.000277777777778, true)]
-    [TestCase(2.999722222222222, false)]
-    public async Task EnlistedHasStrictTotalHumanHoursThreshold(double hours, bool enlisted)
+    [TestCase(0)]
+    [TestCase(3.000277777777778)]
+    [TestCase(1000)]
+    public async Task GeneralPlaytimeNeverGrantsRetiredTraining(double hours)
     {
         var service = new QualificationService(new MemoryQualificationRepository()); await service.Initialize(Seed());
         var player = Guid.NewGuid();
         var plan = service.MigrationDryRun(new[] { new MigrationCandidate(player, new() { ["rifle"] = hours / 2, ["support"] = hours / 2 }) }, DateTimeOffset.UtcNow);
-        Assert.That(plan.Grants.GetValueOrDefault(player)?.Contains("enlisted") ?? false, Is.EqualTo(enlisted));
+        Assert.That(plan.Grants, Is.Empty);
         Assert.That(plan.AccountsScanned, Is.EqualTo(1));
     }
 
-    [TestCase("sergeant", 4.999, "enlisted")]
-    [TestCase("sergeant", 5, "enlisted,sergeant")]
-    [TestCase("officer", 9.999, "enlisted")]
-    [TestCase("officer", 10, "enlisted,sergeant,officer")]
-    [TestCase("medic", 4.999, "enlisted")]
-    [TestCase("medic", 5, "enlisted,medical")]
-    [TestCase("co", 100, "enlisted")]
+    [TestCase("sergeant", 4.999, "")]
+    [TestCase("sergeant", 5, "sergeant")]
+    [TestCase("officer", 9.999, "")]
+    [TestCase("officer", 10, "sergeant,officer")]
+    [TestCase("medic", 4.999, "")]
+    [TestCase("medic", 5, "medical")]
+    [TestCase("co", 100, "")]
     [TestCase("synth", 100, "")]
     [TestCase("outsider", 100, "")]
     public async Task LevelsProfessionsAndExcludedRoles(string tracker, double hours, string expected)
@@ -78,17 +78,17 @@ public sealed class CMUHistoricalQualificationMigrationTests
     {
         var seed = Seed(); var player = Guid.NewGuid(); var manager = Guid.NewGuid();
         var context = new TrainingContext(manager, "test", "test", 1, "test", DateTimeOffset.UtcNow);
-        seed.Players[player] = new() { Player = player, Grants = new() { ["enlisted"] = new("enlisted", status, 1, Array.Empty<string>(), context, "test") } };
+        seed.Players[player] = new() { Player = player, Grants = new() { ["sergeant"] = new("sergeant", status, 1, Array.Empty<string>(), context, "test") } };
         var repository = new MemoryQualificationRepository();
         var service = new QualificationService(repository); await service.Initialize(seed);
         var before = System.Text.Json.JsonSerializer.Serialize(service.Snapshot());
         var plan = service.MigrationDryRun(new[] { new MigrationCandidate(player, new() { ["officer"] = 10, ["medic"] = 5 }), new(Guid.NewGuid(), new()), new(Guid.Empty, new()) }, context.At);
         Assert.That(plan.AccountsScanned, Is.EqualTo(2));
-        Assert.That(plan.Grants[player], Does.Not.Contain("enlisted"));
+        Assert.That(plan.Grants[player], Does.Not.Contain("sergeant"));
         Assert.That(System.Text.Json.JsonSerializer.Serialize(service.Snapshot()), Is.EqualTo(before));
         var authority = new QualificationAuthority(context, true, false, false, false, false);
         await service.ExecuteMigration(authority, plan);
-        Assert.That(service.Snapshot().Players[player].Grants["enlisted"].Status, Is.EqualTo(status));
+        Assert.That(service.Snapshot().Players[player].Grants["sergeant"].Status, Is.EqualTo(status));
         var after = System.Text.Json.JsonSerializer.Serialize(service.Snapshot());
         var restarted = new QualificationService(repository); await restarted.Initialize(seed);
         await restarted.ExecuteMigration(authority, plan);

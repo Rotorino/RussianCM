@@ -12,12 +12,14 @@ using Content.Server.GameTicking.Presets;
 using Content.Shared._RMC14.Marines.Skills;
 using Content.Shared._RMC14.Synth;
 using Content.Shared._RMC14.Tracker.SquadLeader;
+using Content.Shared._RMC14.Vendors;
 using Content.Shared._RuCM.Qualifications;
 using Content.Shared.Alert;
 using Content.Shared.CMU14.Qualifications.Training;
 using Content.Shared.Mind;
 using Content.Shared.Roles;
-using Robust.Shared.Configuration;
+using Content.Shared.UserInterface;
+using Content.Shared.Weapons.Ranged.Components;
 using Robust.Shared.GameObjects;
 using Robust.Shared.Player;
 using Robust.Shared.Prototypes;
@@ -47,14 +49,12 @@ public sealed class CMUGovforTrainingTests : GameTest
             foreach (var session in new[] { _other, _student })
                 if (admins.GetAdminData(session) != null) admins.DeAdmin(session);
             var seed = new QualificationStore();
-            foreach (var id in new[] { "enlisted", "field_engineering", "medical" })
+            foreach (var id in new[] { "field_engineering", "medical" })
                 seed.Definitions[id] = new()
                 {
                     Id = id,
                     Name = id,
-                    Items = new() { new() { Id = "firearms", Name = "firearms" },
-                        new() { Id = "first_aid", Name = "first_aid" }, new() { Id = "engineering_basics", Name = "engineering_basics" },
-                        new() { Id = "practice", Name = "practice" } }
+                    Items = [new() { Id = "practice", Name = "practice" }]
                 };
             var now = DateTimeOffset.UtcNow;
             foreach (var session in new[] { ServerSession, _other })
@@ -101,6 +101,63 @@ public sealed class CMUGovforTrainingTests : GameTest
             var skillSystem = Server.System<SkillsSystem>();
             foreach (var (skill, level) in ((SkillsComponent)job.RoundComponents["Skills"].Component).Skills)
                 skillSystem.SetSkill(_recruit, skill, level);
+        });
+    }
+
+    [Test]
+    public async Task OnlyInstructorsCanOpenCaseAndDispenseRangeSupplies()
+    {
+        await Prepare();
+        await Server.WaitAssertion(() =>
+        {
+            var entities = Server.EntMan;
+            var kit = SSpawnAtPosition("CMUInstructorKit", entities.GetComponent<TransformComponent>(_teacherA).Coordinates);
+            var vendor = entities.GetComponent<CMAutomatedVendorComponent>(kit);
+            Assert.That(vendor.Jobs.Select(job => job.Id), Is.EquivalentTo(QualificationRules.InstructorJobs));
+            var denied = new ActivatableUIOpenAttemptEvent(_recruit, false);
+            entities.EventBus.RaiseLocalEvent(kit, denied);
+            Assert.That(denied.Cancelled, Is.True);
+            var allowed = new ActivatableUIOpenAttemptEvent(_teacherA, false);
+            entities.EventBus.RaiseLocalEvent(kit, allowed);
+            Assert.That(allowed.Cancelled, Is.False);
+
+            Assert.That(vendor.Sections, Has.Count.EqualTo(2));
+            Assert.That(vendor.Sections[0].Entries.Select(entry => entry.Id.Id), Is.EquivalentTo(new[]
+                { "RMCCPRDummy", "RMCTrainingDummy", "CMUWarningConeOrange", "CMUWarningConeRed" }));
+            Assert.That(vendor.Sections[1].Entries, Is.Not.Empty);
+            var magazineIds = vendor.Sections[1].Entries.Select(entry => entry.Id.Id).ToHashSet();
+
+            for (var section = 0; section < vendor.Sections.Count; section++)
+            {
+                var entries = vendor.Sections[section].Entries;
+                for (var i = 0; i < entries.Count; i++)
+                {
+                    var id = entries[i].Id.Id;
+                    var stock = entries[i].Amount;
+                    Assert.That(stock, Is.Positive, id);
+                    int Count() => entities.EntityQuery<MetaDataComponent>(true).Count(meta => meta.EntityPrototype?.ID == id);
+                    var before = Count();
+                    entities.EventBus.RaiseLocalEvent(kit, new CMVendorVendBuiMsg(section, i, new())
+                    {
+                        Actor = _teacherA,
+                        UiKey = CMAutomatedVendorUI.Key,
+                    });
+                    Assert.That(entries[i].Amount, Is.EqualTo(stock - 1), id);
+                    Assert.That(Count(), Is.EqualTo(before + 1), id);
+                }
+            }
+
+            // Inspect the actual ammunition loaded in each dispensed magazine, including inherited prototypes.
+            var magazines = entities.AllEntityQueryEnumerator<BallisticAmmoProviderComponent, MetaDataComponent>();
+            while (magazines.MoveNext(out _, out var ammo, out var metadata))
+            {
+                if (metadata.EntityPrototype?.ID is not { } id || !magazineIds.Remove(id))
+                    continue;
+
+                Assert.That(ammo.Count, Is.Positive, id);
+                Assert.That(ammo.Proto?.Id, Does.EndWith("Rubber"), id);
+            }
+            Assert.That(magazineIds, Is.Empty, "All magazine entries must vend loaded magazines.");
         });
     }
 
@@ -239,7 +296,7 @@ public sealed class CMUGovforTrainingTests : GameTest
         {
             var training = Server.System<CMUGovforTrainingSystem>();
             Assert.That(training.Assign(_teacherA, _recruit), Is.Empty);
-            Assert.That(training.Start(_teacherA, _recruit, Engineering), Is.Empty);
+            Assert.That(training.Start(_teacherA, _recruit, "CMUFieldEngineeringPracticeTraining"), Is.Empty);
             Assert.That(training.Apply(ServerSession, QualificationAction.TrainingTrack,
                 new() { Target = _student.UserId }), Is.Empty);
         });
@@ -252,23 +309,26 @@ public sealed class CMUGovforTrainingTests : GameTest
             Assert.That(instructorAlerts[AlertKey.ForCategory("SquadTracker")].Type.ToString(), Is.EqualTo("CMUTrainingRecruit"));
             Assert.That(Server.EntMan.GetComponent<CMUTrainingNavigationComponent>(_recruit).SendOnlyToOwner, Is.True);
             var qualification = Server.System<QualificationSystem>();
+            Assert.That(qualification.View(_other, _student.UserId).TargetRequiresAssignment, Is.True);
+            Assert.That(qualification.View(ServerSession, _student.UserId).TargetRequiresAssignment, Is.False);
             qualification.Submit(ServerSession, QualificationAction.Complete,
                 new QualificationRequest
                 {
                     Target = _student.UserId,
-                    Qualification = "enlisted",
-                    Item = "engineering_basics",
+                    Qualification = "field_engineering",
+                    Item = "practice",
                     Reason = "Personally verified engineering practice",
                     Revision = qualification.Service.Revision
                 },
                 error => response = error);
         });
-        await Pair.RunTicksSync(15);
+        await PoolManager.WaitUntil(Server, () => response != null);
+        await Pair.RunTicksSync(3);
         await Server.WaitAssertion(() =>
         {
             Assert.That(response, Is.Empty);
             Assert.That(Server.System<QualificationSystem>().Service.PlayerSnapshot(_student.UserId)!
-                .Progress["enlisted"].ContainsKey("engineering_basics"), Is.True);
+                .Progress["field_engineering"].ContainsKey("practice"), Is.True);
             Assert.That(Server.System<CMUGovforTrainingSystem>().ActiveTopic(_student.UserId), Is.Null);
             Assert.That(Server.EntMan.HasComponent<CMUTrainingSkillsComponent>(_recruit), Is.False);
             Assert.That(Server.System<SkillsSystem>().HasSkill(_recruit, "RMCSkillConstruction", 2), Is.False);
@@ -328,18 +388,35 @@ public sealed class CMUGovforTrainingTests : GameTest
     }
 
     [Test]
-    public async Task RecruitLimitAndRoundCleanupAreEnforced()
+    public async Task SixRecruitsCanShareOneInstructorAndRoundCleanupReleasesEveryone()
     {
         await Prepare();
+        var recruits = new ICommonSession[5];
+        for (var i = 0; i < recruits.Length; i++)
+            recruits[i] = await Server.AddDummySession("ExtraRecruit" + i);
+        await Pair.RunTicksSync(5);
         await Server.WaitAssertion(() =>
         {
             var training = Server.System<CMUGovforTrainingSystem>();
-            Server.ResolveDependency<IConfigurationManager>().SetCVar(CMUTrainingCVars.MaxRecruits, 0);
-            Assert.That(training.Assign(_teacherA, _recruit), Is.EqualTo("cmu-training-limit"));
-            Server.ResolveDependency<IConfigurationManager>().SetCVar(CMUTrainingCVars.MaxRecruits, 4);
             Assert.That(training.Assign(_teacherA, _recruit), Is.Empty);
+            var minds = Server.System<SharedMindSystem>();
+            foreach (var session in recruits)
+            {
+                var body = SSpawnAtPosition("CMMobHuman", Server.EntMan.GetComponent<TransformComponent>(_recruit).Coordinates);
+                var mind = minds.GetOrCreateMind(session.UserId);
+                minds.TransferTo(mind, body);
+                Server.System<SharedRoleSystem>().MindAddJobRole(mind, jobPrototype: GOVFORRecruitJob.Id);
+                Server.PlayerMan.SetAttachedEntity(session, body);
+                Assert.That(training.Assign(_teacherA, body), Is.Empty);
+                Assert.That(training.AssignedInstructor(session.UserId), Is.EqualTo((Guid) ServerSession.UserId));
+                Assert.That(training.Assign(_teacherB, body), Is.EqualTo("cmu-training-assigned"));
+            }
+            var roster = Server.System<QualificationSystem>().View(ServerSession, _student.UserId);
+            Assert.That(roster.TrainingRecruits.Count(r => r.Instructor == (Guid) ServerSession.UserId), Is.EqualTo(6));
             Assert.That(training.Start(_teacherA, _recruit, Firearms), Is.Empty);
             Server.EntMan.EventBus.RaiseEvent(EventSource.Local, new Content.Shared.GameTicking.RoundRestartCleanupEvent());
+            foreach (var session in recruits)
+                Assert.That(training.AssignedInstructor(session.UserId), Is.Null);
             Assert.That(training.AssignedInstructor(_student.UserId), Is.Null);
             Assert.That(Server.EntMan.HasComponent<CMUTrainingSkillsComponent>(_recruit), Is.False);
             Assert.That(Server.EntMan.HasComponent<CMUTrainingNavigationComponent>(_recruit), Is.False);

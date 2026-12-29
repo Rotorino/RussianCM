@@ -10,6 +10,7 @@ namespace Content.Tests.CMU14.PlanetSky;
 public sealed class CMUColonySoundscapeTest
 {
     [TestCase("woodland")]
+    [TestCase("woodpecker")]
     [TestCase("diver")]
     [TestCase("howler")]
     [TestCase("marsh")]
@@ -18,6 +19,20 @@ public sealed class CMUColonySoundscapeTest
     {
         Assert.That(CMUColonySoundscape.Response(name, true, 0, 1), Is.Zero);
         Assert.That(CMUColonySoundscape.Response(name, false, 0.7f, 1), Is.EqualTo(0.7f));
+    }
+
+    [Test]
+    public void WoodpeckerRequiresADryDayInTheForest()
+    {
+        var forest = CMUColonySoundscape.Profiles["Sheperds"];
+        var city = CMUColonySoundscape.Profiles["hybrisaprospera"];
+        Assert.That(forest.CanPlayWoodpecker("leaves", 1, 0, "howler"), Is.True);
+        Assert.That(forest.CanPlayWoodpecker("leaves", 1, 0, "woodpecker"), Is.False);
+        Assert.That(forest.CanPlayWoodpecker("leaves", 0, 0, null), Is.False);
+        Assert.That(forest.CanPlayWoodpecker("leaves", 1, 0.26f, null), Is.False);
+        Assert.That(forest.CanPlayWoodpecker("rapids", 1, 0, null), Is.False);
+        Assert.That(forest.CanPlayWoodpecker(null, 1, 0, null), Is.False);
+        Assert.That(city.CanPlayWoodpecker("leaves", 1, 0, null), Is.False);
     }
 
     [Test]

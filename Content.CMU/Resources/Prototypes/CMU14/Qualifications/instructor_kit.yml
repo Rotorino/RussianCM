@@ -1,0 +1,47 @@
+- type: entity
+  parent: RMCPortableVendor
+  id: CMUInstructorKit
+  name: instructor's training case
+  description: A portable dispenser for range markers, training dummies and magazines loaded with rubber rounds.
+  components:
+  - type: CMAutomatedVendor
+    scaling: false
+    jobs:
+    - AU14JobGOVFORadvisor
+    - AU14JobGOVFORadvisorRMC
+    - AU14JobGOVFORadvisorUPP
+    - CMUJobGOVFORSeniorInstructor
+    - CMUJobGOVFORChiefInstructor
+    sections:
+    - name: cmu-training-case-equipment
+      entries:
+      - id: RMCCPRDummy
+        amount: 2
+      - id: RMCTrainingDummy
+        amount: 2
+      - id: CMUWarningConeOrange
+        amount: 10
+      - id: CMUWarningConeRed
+        amount: 4
+    - name: cmu-training-case-magazines
+      entries:
+      - id: CMU14MagazineRifleM54CRubber
+        amount: 12
+      - id: CMU14MagazineRifleM54CMK1Rubber
+        amount: 6
+      - id: CMU14MagazineRifleM4SPRRubber
+        amount: 4
+      - id: CMU14MagazineRifleAG80Rubber
+        amount: 8
+      - id: CMU14MagazineRifleM20ARubber
+        amount: 8
+      - id: CMU14MagazineRifleKramerRubber
+        amount: 8
+      - id: CMU14MagazineSMGM63Rubber
+        amount: 6
+      - id: CMU14MagazinePistolM1984Rubber
+        amount: 6
+      - id: CMU14MagazinePistolL54Rubber
+        amount: 6
+      - id: CMU14MagazinePistolGlock75RubberRefillable
+        amount: 6

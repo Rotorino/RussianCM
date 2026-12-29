@@ -1,5 +1,3 @@
-This directory intentionally contains silent placeholder assets.
-
-Real assets are maintained in the private ColonialMarinesAudio repository.
-
-Currently supports .ogg and .mp3 files.
+This public directory contains silent placeholders for local builds.
+RussianCM releases replace the recordings from the private RussianCM-Audio repository.
+See Tools/_CMU14/private_audio.md for validation and release instructions.
