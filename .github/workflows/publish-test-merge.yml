@@ -84,7 +84,7 @@ jobs:
         id: audio
         if: ${{ vars.CMU_USE_PRIVATE_BUILDER != 'true' && !inputs.skip_private_audio }}
         with:
-          token: ${{ secrets.AUDIO_REPO_TOKEN }}
+          token: ${{ secrets.RUCM_AUDIO_REPO_TOKEN }}
           ref: main
 
       - name: Collect PRs
@@ -251,7 +251,7 @@ jobs:
           patch: .test-merge/test-merge.patch
           skip-private-audio: ${{ inputs.skip_private_audio }}
           audio-ref: ${{ needs.prepare.outputs.audio_sha }}
-          audio-token: ${{ !inputs.skip_private_audio && secrets.AUDIO_REPO_TOKEN || '' }}
+          audio-token: ${{ !inputs.skip_private_audio && secrets.RUCM_AUDIO_REPO_TOKEN || '' }}
 
       - name: Upload ${{ matrix.name }} package
         uses: actions/upload-artifact@v7

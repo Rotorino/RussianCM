@@ -25,7 +25,7 @@ runs:
         AUDIO_REF: ${{ inputs.ref }}
       run: |
         if [[ "$HAS_TOKEN" != true ]]; then
-          echo "::error::Set AUDIO_REPO_TOKEN or explicitly select skip_private_audio."
+          echo "::error::Set RUCM_AUDIO_REPO_TOKEN or explicitly select skip_private_audio."
           exit 1
         fi
         [[ "$AUDIO_REF" == main || "$AUDIO_REF" =~ ^[0-9a-f]{40}$ ]]

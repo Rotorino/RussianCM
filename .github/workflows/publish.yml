@@ -62,7 +62,7 @@ jobs:
         id: audio
         if: ${{ !inputs.skip_private_audio }}
         with:
-          token: ${{ secrets.AUDIO_REPO_TOKEN }}
+          token: ${{ secrets.RUCM_AUDIO_REPO_TOKEN }}
           ref: main
 
       - name: Checkout RobustToolbox
@@ -113,7 +113,7 @@ jobs:
       - uses: ./.github/actions/private-audio
         if: ${{ !inputs.skip_private_audio }}
         with:
-          token: ${{ secrets.AUDIO_REPO_TOKEN }}
+          token: ${{ secrets.RUCM_AUDIO_REPO_TOKEN }}
           ref: ${{ needs.publish_start.outputs.audio_sha }}
 
       - name: Checkout submodules
