@@ -120,13 +120,14 @@ def verify(manifest, archive):
                 if entries[entry] != 1 or hashlib.sha256(package.read(entry)).hexdigest() != info["sha256"]:
                     raise ValueError(f"Duplicate or changed client recording: {name}")
         else:
-            if entries[METADATA] != 1 or any(n.startswith("Resources/" + PREFIX) and n.endswith((".ogg", ".wav"))
-                                             for n in entries):
+            if entries[METADATA] != 1 or any(n.startswith("Resources/" + PREFIX) for n in entries):
                 raise ValueError("Expected server metadata instead of raw audio")
             rows = yaml.load(package.read(METADATA), Loader=getattr(yaml, "CSafeLoader", yaml.SafeLoader))
             lengths = {}
             for row in rows:
                 if row["id"].startswith("/" + PREFIX):
+                    if row.get("type") != "audioMetadata":
+                        raise ValueError(f"Wrong server audio type: {row['id']}")
                     name = row["id"].removeprefix("/" + PREFIX)
                     if name in lengths:
                         raise ValueError(f"Duplicate server audio metadata: {name}")

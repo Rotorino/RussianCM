@@ -41,6 +41,11 @@ runs:
         sparse-checkout-cone-mode: false
         sparse-checkout: ${{ inputs.ref == 'main' && '/README.md' || '/Resources/Audio/_CMU14/' }}
 
+    - uses: actions/setup-python@v7.1.0
+      if: inputs.ref != 'main'
+      with:
+        python-version: '3.13'
+
     - name: Validate and stage private recordings
       if: inputs.ref != 'main'
       shell: bash
@@ -49,3 +54,9 @@ runs:
       run: |
         python3 -m pip install --only-binary=:all: -r Tools/_CMU14/audio-requirements.txt
         python3 Tools/_CMU14/private_audio.py stage publish-audio --game "$GAME_DIR" --manifest "$RUNNER_TEMP/audio.json"
+
+    # Discard the checkout (including Git objects and attribution files) before building game code.
+    - name: Remove temporary library checkout
+      if: always() && steps.checkout.outcome == 'success'
+      shell: bash
+      run: python3 -c "import shutil; shutil.rmtree('publish-audio')"

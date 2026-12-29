@@ -132,13 +132,19 @@ class PrivateAudioTest(unittest.TestCase):
         self.stage()
         server = self.root / "SS14.Server_linux-x64.zip"
         row = {"type": "audioMetadata", "id": "/" + audio.PREFIX + self.name, "length": 0.2}
+
         def write(rows):
             with zipfile.ZipFile(server, "w") as archive:
                 archive.writestr(audio.METADATA, yaml.safe_dump(rows))
 
         write([row])
         audio.verify(self.manifest, server)
-        for rows in ([], [row, row], [dict(row, length=1.0)], [dict(row, id=row["id"].lower())]):
+        with zipfile.ZipFile(server, "a") as archive:
+            archive.writestr("Resources/" + audio.PREFIX + "info.source", "private provenance")
+        with self.assertRaisesRegex(ValueError, "Expected server metadata"):
+            audio.verify(self.manifest, server)
+        for rows in ([], [row, row], [dict(row, length=1.0)], [dict(row, type="other")],
+                     [dict(row, id=row["id"].lower())]):
             with self.subTest(rows=rows), self.assertRaises(ValueError):
                 write(rows)
                 audio.verify(self.manifest, server)
