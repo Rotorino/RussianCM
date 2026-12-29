@@ -400,7 +400,8 @@ jobs:
 
       # CMU14: test_private_audio decodes real Ogg samples in public CI.
       - name: Install audio validation dependencies
-        run: python3 -m pip install --only-binary=:all: -r Tools/_CMU14/audio-requirements.txt
+        run: |
+          python3 -m pip install --only-binary=:all: -r Tools/_CMU14/audio-requirements.txt
 
       - name: Check CI planner and runner
         # CMU14: fixture plans and verdicts must not append to this run's summary.
