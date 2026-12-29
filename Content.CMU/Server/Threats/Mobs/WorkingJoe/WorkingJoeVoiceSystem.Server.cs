@@ -51,20 +51,26 @@ public sealed partial class WorkingJoeVoiceSystem : EntitySystem
         args.Handled = true;
     }
 
-    // RuMC edit start: resolve Russian recordings for both the voice menu and NPCs.
+    // RuMC edit start: NPCs and default requests prefer the Russian recording.
     private void OnPlayLine(Entity<WorkingJoeVoiceComponent> ent, ref WorkingJoePlayLineMessage args)
     {
         if (args.Actor == ent.Owner)
-            TryPlayLine(ent, args.EmoteId);
+            TryPlayLine(ent, args.EmoteId, args.English);
     }
 
-    public bool TryPlayLine(Entity<WorkingJoeVoiceComponent> ent, ProtoId<EmotePrototype> id)
+    public bool TryPlayLine(Entity<WorkingJoeVoiceComponent> ent, ProtoId<EmotePrototype> id, bool english = false)
     {
         if (!_proto.TryIndex(id, out var emote) || emote.Whitelist?.Tags?.Contains(ent.Comp.VoiceTag) != true)
             return false;
 
-        if (!_proto.Index(WorkingJoeVoiceComponent.RussianSounds).Sounds.TryGetValue(id, out var sound))
-            sound = new SoundCollectionSpecifier(ent.Comp.SoundPrefix + emote.ID);
+        if (english || !_proto.Index(WorkingJoeVoiceComponent.RussianSounds).Sounds.TryGetValue(id, out var sound))
+        {
+            var collection = ent.Comp.SoundPrefix + emote.ID;
+            if (!_proto.HasIndex<SoundCollectionPrototype>(collection))
+                return false;
+
+            sound = new SoundCollectionSpecifier(collection);
+        }
 
         if (emote.ChatMessages.Count > 0)
         {

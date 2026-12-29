@@ -16,6 +16,8 @@ cmu-joe-voice-category-statement = Statement
 cmu-joe-voice-category-threat = Threat
 cmu-joe-voice-category-warning = Warning
 cmu-joe-voice-english = English recordings
+cmu-joe-voice-line-english = EN · { $line }
+cmu-joe-voice-line-russian = RU · { $line }
 
 # CM-SS13 UPP Joe
 cmu-joe-heat-tolerance = I can withstand temperatures of up to 600 degrees.
