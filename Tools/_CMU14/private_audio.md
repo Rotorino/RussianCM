@@ -8,7 +8,7 @@
 2. Установите зависимости в виртуальном окружении. Из корня игры запустите проверку, указав путь к локальной копии библиотеки.
 
    ```sh
-   python -m pip install --only-binary=:all: soundfile==0.13.1 PyYAML==6.0.3
+   python -m pip install --only-binary=:all: -r Tools/_CMU14/audio-requirements.txt
    python Tools/_CMU14/private_audio.py check ../RussianCM-Audio
    python -m unittest discover -s Tools/_CMU14 -p test_private_audio.py
    ```

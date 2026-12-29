@@ -47,5 +47,5 @@ runs:
       env:
         GAME_DIR: ${{ inputs.game }}
       run: |
-        python3 -m pip install --only-binary=:all: soundfile==0.13.1 PyYAML==6.0.3
+        python3 -m pip install --only-binary=:all: -r Tools/_CMU14/audio-requirements.txt
         python3 Tools/_CMU14/private_audio.py stage publish-audio --game "$GAME_DIR" --manifest "$RUNNER_TEMP/audio.json"
