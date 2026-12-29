@@ -145,12 +145,23 @@ public sealed class CMUAnnouncementUIController : UIController,
     }
 
     /// <summary>
-    /// The announcement style for an overlay settings group: its own Accessibility choice, else the overall style.
+    /// Resolve the style for an overlay settings group, preferring its own Accessibility choice.
     /// Stylized and Default play the card as designed, Simplified turns its effects off and Disabled hides it.
     /// </summary>
     public AnnouncementDisplayPreference GetStyle(string groupId)
     {
-        return _styleOverrides.TryGetValue(groupId, out var style) ? style : _style;
+        if (_styleOverrides.TryGetValue(groupId, out var style))
+            return style;
+
+        // Keep effects off for players who simplified command announcements before the switch to overlays.
+        if (groupId == "CMUAnnouncementMarineCommand"
+            && _style != AnnouncementDisplayPreference.Disabled
+            && _styleOverrides.GetValueOrDefault("MarineCommand") == AnnouncementDisplayPreference.Simplified)
+        {
+            return AnnouncementDisplayPreference.Simplified;
+        }
+
+        return _style;
     }
 
     private bool IsHidden(CMUAnnouncementDisplay display)
