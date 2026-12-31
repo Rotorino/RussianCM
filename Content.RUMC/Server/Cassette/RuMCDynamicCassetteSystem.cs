@@ -504,7 +504,7 @@ public sealed class RuMCDynamicCassetteSystem : EntitySystem
 
         foreach (var (speaker, playback) in _playbacks)
         {
-            if (!TryGetPlaybackPlayer(speaker, playback, out var player))
+            if (!TryGetPlaybackPlayer(speaker, playback, out var player) || player.State != AudioState.Playing)
                 continue;
 
             var deliveryRange = GetAudibleRange(player);
@@ -570,7 +570,8 @@ public sealed class RuMCDynamicCassetteSystem : EntitySystem
         foreach (var (speaker, playback) in _playbacks)
         {
             if (playback.TrackId != trackId ||
-                !TryGetPlaybackPlayer(speaker, playback, out var player))
+                !TryGetPlaybackPlayer(speaker, playback, out var player) ||
+                player.State != AudioState.Playing)
                 continue;
 
             if (_transform.InRange(user, speaker, GetAudibleRange(player)))

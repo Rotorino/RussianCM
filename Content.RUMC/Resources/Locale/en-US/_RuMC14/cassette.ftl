@@ -1,6 +1,6 @@
-ent-RuMCCassetteTapeCustomRitoka = Ritoka cassette
+ent-CMUCassetteTapeCustomRitoka = Ritoka cassette
     .desc = Holds up to three user-provided OGG tracks for the current round.
-ent-RuMCCassetteSpeakerPortable = cassette boombox
+ent-CMUCassetteSpeakerPortable = cassette boombox
     .desc = Plays the inserted cassette for everyone nearby.
 
 rumc-cassette-upload-started = Track upload started.

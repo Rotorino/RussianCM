@@ -22,7 +22,7 @@ public sealed class RuMCDynamicCassettePrototypeTest
                 Assert.That(entities.HasComponent<RuMCDynamicCassetteComponent>(originalCustomTape), Is.False,
                     "The original custom cassette must keep its client-local behavior.");
 
-                var tape = entities.SpawnEntity("RuMCCassetteTapeCustomRitoka", MapCoordinates.Nullspace);
+                var tape = entities.SpawnEntity("CMUCassetteTapeCustomRitoka", MapCoordinates.Nullspace);
                 var dynamicCassette = entities.GetComponent<RuMCDynamicCassetteComponent>(tape);
                 var cassetteTape = entities.GetComponent<CassetteTapeComponent>(tape);
                 Assert.Multiple(() =>
@@ -53,7 +53,7 @@ public sealed class RuMCDynamicCassettePrototypeTest
                         Is.EqualTo(nameAfterFirstPickup));
                 });
 
-                var speaker = entities.SpawnEntity("RuMCCassetteSpeakerPortable", MapCoordinates.Nullspace);
+                var speaker = entities.SpawnEntity("CMUCassetteSpeakerPortable", MapCoordinates.Nullspace);
                 Assert.Multiple(() =>
                 {
                     Assert.That(entities.HasComponent<CassettePlayerComponent>(speaker), Is.True);
