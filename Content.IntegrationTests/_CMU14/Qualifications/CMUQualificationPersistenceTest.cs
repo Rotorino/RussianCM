@@ -119,7 +119,7 @@ public sealed class CMUQualificationPersistenceTest
             Assert.That(Convert.ToInt64(await Scalar($"SELECT count(*) FROM {record} WHERE kind='progress' AND player<>'{student}'")), Is.EqualTo(5000));
             await service.Apply(manager, QualificationAction.Complete, Request("medical", "practice"));
             await service.Apply(manager, QualificationAction.Certify, Request("medical"));
-            await service.Apply(manager, QualificationAction.Grant, Request("enlisted"));
+            await service.Apply(manager, QualificationAction.Grant, Request("sergeant"));
             await service.Apply(manager, QualificationAction.Suspend, Request("medical"));
             var accreditation = Request();
             accreditation.Revision = service.Revision;

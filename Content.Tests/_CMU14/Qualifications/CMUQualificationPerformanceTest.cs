@@ -186,7 +186,7 @@ public sealed class CMUQualificationPerformanceTest
         var actor = Actor(viewer, true);
         var request = new QualificationRequest
         {
-            Target = target, Qualification = action == QualificationAction.Grant ? "enlisted" : "medical",
+            Target = target, Qualification = action == QualificationAction.Grant ? "sergeant" : "medical",
             Item = action == QualificationAction.Complete ? "second" : "practice",
             Reason = "test rollback", Revision = service.Revision,
         };

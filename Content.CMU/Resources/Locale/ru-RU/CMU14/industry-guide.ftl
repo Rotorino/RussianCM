@@ -1,12 +1,12 @@
 cmu-guide-entry-industry-recipes = Рецепты и источники материалов
 cmu-guide-entry-industry-machine-recipes = Производственные рецепты и цепочки
-cmu-guide-entry-industry-prices = Цены продажи ASRS
+cmu-guide-entry-industry-prices = Цены продажи АСХВ
 cmu-industry-price-sheet-value = { $price } кр. за единицу
 cmu-industry-recipes-station = Выберите станок или рабочее место RUMC
 cmu-industry-recipes-all-stations = Все станки и рабочие места RUMC
 cmu-industry-station-casting = Литейные формы
 cmu-industry-station-forge = Печи и тигли
-cmu-reagent-name-asrs-crude-oil = Нефтяное сырьё ASRS
+cmu-reagent-name-asrs-crude-oil = Нефтяное сырьё АСХВ
 cmu-industry-recipes-full-path = Полная цепочка производства
 cmu-industry-recipes-path-route = Одна партия, способ — { $method }
 cmu-industry-recipes-path-step = { $method }, партий — { $batches }, других способов — { $alternates }

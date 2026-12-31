@@ -104,6 +104,15 @@ public sealed partial class SqliteQualificationRepository : IRuCMQualificationRe
             if (state.ExecuteNonQuery() != 1) throw new QualificationConflictException();
         }
 
+        // CMU14: a retired programme must also disappear from the definition index.
+        foreach (var id in changes.RemovedDefinitions)
+        {
+            using var remove = Command(connection, transaction,
+                "DELETE FROM rucm_training_record WHERE kind='qualification_definition' AND key=@key");
+            remove.Parameters.AddWithValue("key", id);
+            remove.ExecuteNonQuery();
+        }
+
         // CMU14: clear progress only for owned players; full bootstrap retains replacement semantics.
         using (var obsolete = Command(connection, transaction, changes.Players == null
                    ? "DELETE FROM rucm_training_record WHERE kind='progress'"

@@ -8,6 +8,7 @@ using Content.Server.CMU14.TacticalMap.Reconstruction;
 using Content.Server.GameTicking;
 using Content.Server.GameTicking.Presets;
 using Content.Shared._RMC14.Cryostorage;
+using Content.Shared._RMC14.Marines;
 using Content.Shared._RMC14.Marines.Announce;
 using Content.Shared._RMC14.Marines.Squads;
 using Content.Shared._RMC14.TacticalMap;
@@ -26,11 +27,15 @@ using Content.Shared.Mind;
 using Content.Shared.Mobs;
 using Content.Shared.Mobs.Systems;
 using Content.Shared.Roles;
+using Content.Shared.StationRecords;
+using Content.Shared.StationRecords.Components;
+using Content.Shared.StationRecords.Systems;
 using Content.Shared.UserInterface;
 using Robust.Shared.GameObjects;
 using Robust.Shared.Maths;
 using Robust.Shared.Prototypes;
 using Robust.Shared.Timing;
+using Robust.Shared.Utility;
 
 namespace Content.IntegrationTests._RuMC14.Insurgency;
 
@@ -85,6 +90,7 @@ public sealed class RuMCFieldCommandTest : GameTest
             Server.System<SharedRoleSystem>().MindAddJobRole(mind, silent: true, jobPrototype: "AU14JobCLFGuerilla");
             fighter = SEntMan.SpawnAtPosition("CMMobHuman", map.GridCoords);
             outsider = SEntMan.SpawnAtPosition("CMMobHuman", map.GridCoords);
+            SEntMan.EnsureComponent<SquadLeaderComponent>(outsider);
             var oldTracker = SEntMan.EnsureComponent<SquadLeaderTrackerComponent>(user);
             oldTracker.ManualMode = true;
             oldTracker.Target = fighter;
@@ -133,6 +139,10 @@ public sealed class RuMCFieldCommandTest : GameTest
             var stranger = ToClientUid(outsider);
             var hud = Client.System<MarineSystem>();
             Assert.That(CEntMan.HasComponent<SquadLeaderComponent>(commander), Is.True);
+            Assert.That(CEntMan.HasComponent<RuMCCellCommanderComponent>(commander), Is.True);
+            // The overlay asks for the same icon for the commander and every friendly viewer.
+            Assert.That(hud.GetMarineIcon(commander).Icon, Is.Null);
+            Assert.That((hud.GetMarineIcon(stranger).Icon as SpriteSpecifier.Rsi)?.RsiState, Is.EqualTo("hudsquad_leader_a"));
             Assert.That(hud.CanSeeSquadMarkers(member, commander), Is.True);
             Assert.That(hud.CanSeeSquadMarkers(stranger, commander), Is.False);
             Assert.That(hud.CanSeeSquadMarkers(stranger, member), Is.False);
@@ -202,6 +212,8 @@ public sealed class RuMCFieldCommandTest : GameTest
             var command = Server.System<RuMCCellCommandSystem>();
             command.Update(0);
             command.LeaderArrived(leader);
+            Assert.That(SEntMan.HasComponent<SquadLeaderComponent>(leader), Is.True);
+            Assert.That(Server.System<SharedMarineSystem>().GetMarineIcon(leader).Icon, Is.Null);
             Assert.That(board.IsLeader(user), Is.False);
             Assert.That(SEntMan.HasComponent<SquadLeaderComponent>(user), Is.False);
             Assert.That(Server.System<CMUUserWhitelistUISystem>().CanUse(tablet, user), Is.False);
@@ -261,6 +273,71 @@ public sealed class RuMCFieldCommandTest : GameTest
             Server.PlayerMan.SetAttachedEntity(other, null);
         });
         await Pair.RunUntilSynced();
+    }
+
+    [Test]
+    public async Task RecruitKeepsTheManifestRecord()
+    {
+        var map = await Pair.CreateTestMap();
+        await Server.WaitAssertion(() =>
+        {
+            // The test ticker ignores SetGamePreset.
+            ProtoId<GamePresetPrototype> insurgency = "Insurgency";
+            typeof(GameTicker).GetProperty(nameof(GameTicker.CurrentPreset))!
+                .SetValue(Server.System<GameTicker>(), SProtoMan.Index(insurgency));
+
+            const string job = "AU14JobCivilianEngineer";
+            var records = Server.System<StationRecordsSystem>();
+            var station = SEntMan.Spawn();
+            SEntMan.EnsureComponent<StationRecordsComponent>(station);
+            var key = records.AddRecordEntry(station, new GeneralStationRecord
+            {
+                Name = "Recruit",
+                JobTitle = "Engineer",
+                JobPrototype = job,
+            });
+
+            var recruit = SEntMan.SpawnAtPosition("CMMobHuman", map.GridCoords);
+            var card = SEntMan.SpawnAtPosition("AU14IDCardCLFCivilian", map.GridCoords);
+            SEntMan.EnsureComponent<StationRecordKeyStorageComponent>(card);
+            records.SetIdKey(card, key);
+            Assert.That(Server.System<SharedHandsSystem>().TryPickupAnyHand(recruit, card), Is.True);
+            Server.PlayerMan.SetAttachedEntity(ServerSession!, recruit);
+
+            var squads = Server.System<SquadSystem>();
+            var command = Server.System<RuMCCellCommandSystem>();
+            Assert.That(squads.TryEnsureSquad("SquadAlpha", out var alpha), Is.True);
+            var alphaName = SEntMan.GetComponent<MetaDataComponent>(alpha).EntityName;
+            squads.AssignSquad(recruit, (alpha.Owner, alpha.Comp), null);
+            CheckRecord(alphaName);
+
+            SEntMan.EnsureComponent<CLFMemberComponent>(recruit);
+            command.Update(0);
+            Assert.That(squads.IsInSquad(recruit, "SquadCLF"), Is.True);
+            CheckRecord(alphaName);
+
+            SEntMan.RemoveComponent<CLFMemberComponent>(recruit);
+            command.Update(0);
+            Assert.That(squads.TryGetMemberSquad(recruit, out _), Is.False);
+            CheckRecord(alphaName);
+
+            // An ID console unassigning a recruit must still show in the manifest.
+            SEntMan.EnsureComponent<CLFMemberComponent>(recruit);
+            command.Update(0);
+            Assert.That(squads.IsInSquad(recruit, "SquadCLF"), Is.True);
+            squads.RemoveSquad(recruit, null);
+            CheckRecord(null);
+            return;
+
+            void CheckRecord(string? squad)
+            {
+                Assert.That(records.TryGetRecord<GeneralStationRecord>(key, out var record), Is.True);
+                Assert.That(record!.Squad, Is.EqualTo(squad));
+                Assert.That(record.SquadColor, Is.EqualTo(squad == null ? (Color?) null : alpha.Comp.Color));
+                Assert.That(record.JobTitle, Is.EqualTo("Engineer"));
+                Assert.That(record.JobPrototype, Is.EqualTo(job));
+            }
+        });
     }
 
     private void CheckCellMap(EntityUid tablet, EntityUid surface, EntityUid commander, EntityUid fighter, EntityUid outsider)

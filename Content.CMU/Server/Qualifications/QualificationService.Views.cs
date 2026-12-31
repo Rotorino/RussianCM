@@ -54,6 +54,12 @@ public sealed partial class QualificationService
             if (instructor && cache.Instructors.TryGetValue(actor.Context.Actor, out var own))
                 view.Instructors[actor.Context.Actor] = own;
         }
-        return view.Clone();
+        var copy = view.Clone();
+        if (copy.Players.TryGetValue(selected, out var visible))
+        {
+            visible.Grants.Remove(QualificationRules.RetiredEnlisted);
+            visible.Progress.Remove(QualificationRules.RetiredEnlisted);
+        }
+        return copy;
     }
 }

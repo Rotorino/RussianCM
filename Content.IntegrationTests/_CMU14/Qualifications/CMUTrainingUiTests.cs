@@ -35,8 +35,6 @@ public sealed class CMUTrainingUiTests : GameTest
             Distance = 27,
             Topic = "CMUBasicEngineeringTraining",
             TopicName = "cmu-training-topic-engineering",
-            Completed = 2,
-            Required = 9
         });
         view.TrainingTopics.Add(new()
         {
@@ -65,14 +63,14 @@ public sealed class CMUTrainingUiTests : GameTest
     }
 
     [Test]
-    public async Task StartRequiresConfirmationAndNamesExactlyOneRecruitAndTopic()
+    public async Task StartWithoutConfirmationNamesExactlyOneRecruitAndTopic()
     {
         await Client.WaitAssertion(() =>
         {
             var view = QualificationPreviewCommand.CreateView(Client.ResolveDependency<IPrototypeManager>());
             view.TrainingInstructor = true;
             view.TrainingRecruits.Add(new CMUTrainingRosterEntry
-            { Recruit = view.Target, Instructor = view.Viewer, Name = "Petrov", Available = true });
+            { Recruit = view.Target, Instructor = view.Viewer, Name = "Petrov" });
             view.TrainingTopics.Add(new CMUTrainingTopicView
             {
                 Id = "CMUBasicEngineeringTraining",
@@ -87,8 +85,7 @@ public sealed class CMUTrainingUiTests : GameTest
             QualificationUiTests.Click(Children(window).OfType<Button>().Single(b => b.Name == "nav-training"));
             Layout(window);
             var start = Children(window).OfType<Button>().Single(b => b.Name == "training-start");
-            Assert.That(start.Disabled, Is.True);
-            QualificationUiTests.Click(Children(window).OfType<CheckBox>().Single(b => b.Name == "training-confirm"));
+            Assert.That(Children(window).OfType<CheckBox>().Any(b => b.Name is "training-confirm" or "action-confirm"), Is.False);
             Assert.That(start.Disabled, Is.False);
             QualificationUiTests.Click(start);
             Assert.That(sent, Has.Count.EqualTo(1));
@@ -99,7 +96,7 @@ public sealed class CMUTrainingUiTests : GameTest
             Assert.That(start.Disabled, Is.True);
             view.ResponseId = sent[0].Request.RequestId;
             window.Update(view);
-            Assert.That(Children(window).OfType<CheckBox>().Single(b => b.Name == "training-confirm").Pressed, Is.False);
+            Assert.That(Children(window).OfType<Button>().Single(b => b.Name == "training-start").Disabled, Is.False);
         });
     }
 

@@ -4,3 +4,6 @@ rumc-job-prefix-civiliancorporatesynthetic = КОРПСИНТ
 rumc-spawn-role-name-wy-corporate-synthetic = Корпоративный синт Ве-Ю
 ent-RuMCIDCardCorporateSynthetic = ID-карта корпоративного синтетика
 ent-RuMCSpawnPointCorporateSynthetic = точка спавна корпоративного синтетика
+
+ent-RuMCIDCardOPFORMilitaryPoliceMan = ID-карта военного полицейского
+    .desc = {ent-AU14IDCardOPFOR.desc}

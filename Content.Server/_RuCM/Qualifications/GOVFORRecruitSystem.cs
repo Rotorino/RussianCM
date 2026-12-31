@@ -158,7 +158,7 @@ public sealed class GOVFORRecruitSystem : EntitySystem
         if (point.SpawnType is not (SpawnPointType.Job or SpawnPointType.Unset)) return -1;
         var job = point.Job?.Id;
         if (job == GOVFORRecruitJob.Id) return 0;
-        if (job?.StartsWith("AU14JobGOVFORadvisor", StringComparison.Ordinal) == true) return 1;
+        if (job != null && QualificationRules.IsDrillInstructor(job)) return 1; // CMU14: all instructor billets.
         if (job?.StartsWith("AU14JobGOVFORSquadRifleman", StringComparison.Ordinal) == true) return 2;
         return -1;
     }

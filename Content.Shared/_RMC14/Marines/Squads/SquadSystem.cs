@@ -12,6 +12,7 @@ using Content.Shared._RMC14.Pointing;
 using Content.Shared._RMC14.Recommendation;
 using Content.Shared._RMC14.Roles;
 using Content.Shared._RMC14.Tracker;
+using Content.Shared._RuMC14.Insurgency; // CMU14 (RuMC)
 using Content.Shared.Access.Components;
 using Content.Shared.Access.Systems;
 using Content.Shared.Chat;
@@ -282,10 +283,9 @@ public sealed partial class SquadSystem : EntitySystem
 
     private void OnSquadLeaderGetMarineIcon(Entity<SquadLeaderComponent> ent, ref GetMarineIconEvent args)
     {
-        // cmu edit start: auxiliary squad leaders keep their job icon
-        if (HasComp<CMUKeepJobIconComponent>(ent))
+        // CMU14 (RuMC): cell commanders use the squad compass without the marine leader badge.
+        if (HasComp<CMUKeepJobIconComponent>(ent) || HasComp<RuMCCellCommanderComponent>(ent))
             return;
-        // cmu edit end
 
         args.Icon = ent.Comp.Icon;
     }

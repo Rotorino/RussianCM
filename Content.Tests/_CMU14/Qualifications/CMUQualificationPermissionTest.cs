@@ -11,7 +11,9 @@ namespace Content.Tests.CMU14.Qualifications;
 [TestFixture]
 public sealed class CMUQualificationPermissionTest
 {
-    [TestCase(InstructorRank.Instructor, false, "enlisted", true)]
+    [TestCase(InstructorRank.Instructor, false, "enlisted", false)]
+    [TestCase(InstructorRank.SeniorInstructor, false, "enlisted", false)]
+    [TestCase(null, true, "enlisted", false)]
     [TestCase(InstructorRank.Instructor, false, "squad_leader", true)]
     [TestCase(InstructorRank.Instructor, false, "sergeant", false)]
     [TestCase(InstructorRank.Instructor, false, "field_engineering", true)]
@@ -81,54 +83,105 @@ public sealed class CMUQualificationPermissionTest
         Assert.That(service.Snapshot().Instructors[teacher].Rank, Is.EqualTo(InstructorRank.SeniorInstructor));
     }
 
-    [Test]
-    public async Task ExistingStoreKeepsTrainingHistoryAndUsesShortenedChecklist()
+    [TestCase(false)]
+    [TestCase(true)]
+    public async Task RetirementOpensRiflemenWithoutRevivingRestrictedJobsOrErasingHistory(bool existingCourse)
     {
         const string squadLeader = "AU14JobGOVFORSquadSergeant";
-        const string platoonSergeant = "AU14JobGOVFORSectionSergeant";
+        const string rifleman = "AU14JobGOVFORSquadRifleman";
+        const string medic = "AU14JobGOVFORPlatoonCorpsman";
         var context = new TrainingContext(Guid.NewGuid(), "chief", "", 42, "test", DateTimeOffset.UtcNow);
         var authority = new QualificationAuthority(context, true, false, false, false, false);
         var rookie = Guid.NewGuid();
         var veteran = Guid.NewGuid();
-        var oldSeed = new QualificationStore();
-        var qualification = oldSeed.Definitions["enlisted"] = new()
+        var old = new QualificationStore { Revision = 1 };
+        old.Definitions["enlisted"] = new() { Id = "enlisted", Items = [new() { Id = "drill" }] };
+        old.Definitions["sergeant"] = new() { Id = "sergeant" };
+        old.Definitions["medical"] = new() { Id = "medical" };
+        if (existingCourse)
+            old.Definitions["squad_leader"] = new() { Id = "squad_leader", Name = "Customized" };
+        old.Roles[squadLeader] = new() { JobId = squadLeader, MinimumLevel = MilitaryLevel.Sergeant };
+        old.Roles[rifleman] = new() { JobId = rifleman, MinimumLevel = (MilitaryLevel) 1 };
+        old.Roles[medic] = new() { JobId = medic, MinimumLevel = (MilitaryLevel) 1, Professional = ["medical"] };
+        old.Players[veteran] = new()
         {
-            Id = "enlisted",
-            Items = [new() { Id = "drill" }, new() { Id = "military_regulations" }, new() { Id = "firearms" }, new() { Id = "first_aid" }],
+            Player = veteran,
+            Grants = new()
+            {
+                ["enlisted"] = new("enlisted", QualificationStatus.Suspended, 1, ["drill"], context, "historic"),
+                ["sergeant"] = new("sergeant", QualificationStatus.Active, 1, [], context, "verified"),
+            },
+            Progress = new() { ["enlisted"] = new() { ["drill"] = new("enlisted", "drill", context, "historic") } },
         };
-        oldSeed.Definitions["sergeant"] = new() { Id = "sergeant" };
-        oldSeed.Roles[squadLeader] = new() { JobId = squadLeader, MinimumLevel = MilitaryLevel.Sergeant };
-        oldSeed.Roles[platoonSergeant] = new() { JobId = platoonSergeant, MinimumLevel = MilitaryLevel.Sergeant };
-
+        old.Suspensions.Add(new() { Target = veteran, Qualification = "enlisted", Initiator = context, Status = "active" });
         var repository = new MemoryQualificationRepository();
-        var oldService = new QualificationService(repository);
-        await oldService.Initialize(oldSeed);
-        foreach (var item in qualification.Items.Where(item => item.Id != "drill"))
-            await oldService.Apply(authority, QualificationAction.Complete, new() { Target = rookie, Qualification = "enlisted", Item = item.Id });
-        await oldService.Apply(authority, QualificationAction.Grant, new() { Target = veteran, Qualification = "sergeant", Reason = "Verified" });
-
-        var seed = oldSeed.Clone();
-        seed.Definitions["enlisted"].Items.Single(item => item.Id == "first_aid").Enabled = false;
-        seed.Definitions["squad_leader"] = new() { Id = "squad_leader", Items = [new() { Id = "unit_command" }] };
-        seed.Roles[squadLeader].MinimumLevel = MilitaryLevel.Enlisted;
-        seed.Roles[squadLeader].Professional.Add("squad_leader");
+        await repository.Save(old, 0);
+        var seed = new QualificationStore();
+        seed.Definitions["squad_leader"] = new() { Id = "squad_leader" };
+        seed.Roles[squadLeader] = new() { JobId = squadLeader, Professional = ["squad_leader"] };
         var service = new QualificationService(repository);
         await service.Initialize(seed);
+        var store = service.Snapshot();
 
-        Assert.That(service.Snapshot().Definitions["enlisted"].Version, Is.EqualTo(2));
-        Assert.That(service.PlayerSnapshot(rookie)!.Progress["enlisted"].Keys, Does.Contain("first_aid"));
-        Assert.That(service.PlayerSnapshot(veteran)!.Grants["enlisted"].RequiredItems, Does.Contain("first_aid"));
+        Assert.That(store.Definitions, Does.Not.ContainKey("enlisted"));
+        if (existingCourse)
+            Assert.That(store.Definitions["squad_leader"].Name, Is.EqualTo("Customized"));
+        Assert.That(store.Players[veteran].Progress["enlisted"], Does.ContainKey("drill"));
+        Assert.That(store.Players[veteran].Grants["enlisted"].Status, Is.EqualTo(QualificationStatus.Suspended));
+        Assert.That(store.Suspensions.Single().Status, Is.EqualTo("resolved"));
+        var target = veteran;
+        var view = service.RecordSnapshot(authority, ref target);
+        Assert.That(view.Players[veteran].Grants, Does.Not.ContainKey("enlisted"));
+        Assert.That(view.Players[veteran].Progress, Does.Not.ContainKey("enlisted"));
         Assert.That(service.CanTakeJob(veteran, squadLeader).Allowed, Is.True);
-        await service.Apply(authority, QualificationAction.Complete, new() { Target = rookie, Qualification = "enlisted", Item = "drill" });
-        await service.Apply(authority, QualificationAction.Certify, new() { Target = rookie, Qualification = "enlisted" });
+        Assert.That(service.CanTakeJob(rookie, rifleman).Allowed, Is.True);
+        Assert.That(service.CanTakeJob(rookie, medic).Missing, Is.EquivalentTo(new[] { "medical" }));
         Assert.That(service.CanTakeJob(rookie, squadLeader).Allowed, Is.False);
+        Assert.ThrowsAsync<QualificationValidationException>(() => service.Apply(authority, QualificationAction.SaveDefinition,
+            new() { Reason = "stale", Revision = service.Revision, Payload = JsonSerializer.Serialize(old.Definitions["enlisted"]) }));
+        Assert.ThrowsAsync<QualificationValidationException>(() => service.Apply(authority, QualificationAction.Grant,
+            new() { Target = rookie, Qualification = "enlisted", Reason = "stale" }));
         await service.Apply(authority, QualificationAction.Grant, new() { Target = rookie, Qualification = "squad_leader", Reason = "Verified" });
         Assert.That(service.CanTakeJob(rookie, squadLeader).Allowed, Is.True);
-        Assert.That(service.CanTakeJob(rookie, platoonSergeant).Allowed, Is.False);
+        Assert.That(service.PlayerSnapshot(rookie)!.Grants, Does.Not.ContainKey("enlisted"));
 
         var restarted = new QualificationService(repository);
         await restarted.Initialize(seed);
         Assert.That(restarted.Revision, Is.EqualTo(service.Revision));
+        Assert.That(restarted.Snapshot().Definitions, Does.Not.ContainKey("enlisted"));
+        Assert.That(restarted.IsJobAllowed(rookie, rifleman), Is.True);
+    }
+
+    [TestCase(false, false, false, false, false)]
+    [TestCase(false, false, true, false, false)]
+    [TestCase(true, false, false, false, false)]
+    [TestCase(true, true, false, true, false)]
+    [TestCase(true, false, true, true, true)]
+    public async Task ReservedInstructorBilletsCheckAccreditationAndManagement(
+        bool active, bool senior, bool management, bool allowSenior, bool allowChief)
+    {
+        var id = Guid.NewGuid();
+        var context = new TrainingContext(id, "", "", 0, "test", DateTimeOffset.UtcNow);
+        var store = new QualificationStore();
+        store.Instructors[id] = new(active, senior ? InstructorRank.SeniorInstructor : InstructorRank.Instructor,
+            id, context.At, id, context.At);
+        if (management)
+            store.Management.Add(id);
+        var player = store.Players[id] = new() { Player = id };
+        var service = new QualificationService(new MemoryQualificationRepository());
+        await service.Initialize(store);
+        foreach (var job in QualificationRules.InstructorJobs)
+            Assert.That(service.IsJobAllowed(id, job), Is.False, "Requires sergeant even for management");
+
+        player.Grants["sergeant"] = new("sergeant", QualificationStatus.Active, 1, [], context, "verified");
+        service = new QualificationService(new MemoryQualificationRepository());
+        await service.Initialize(store);
+        foreach (var (job, allowed) in new[] { (QualificationRules.InstructorJob, active),
+                     (QualificationRules.SeniorInstructorJob, allowSenior), (QualificationRules.ChiefInstructorJob, allowChief) })
+        {
+            Assert.That(service.IsJobAllowed(id, job), Is.EqualTo(allowed), job);
+            Assert.That(service.CanTakeJob(id, job).Allowed, Is.EqualTo(allowed), job);
+        }
     }
 
     [Test, Combinatorial]

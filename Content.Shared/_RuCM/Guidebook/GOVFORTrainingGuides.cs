@@ -98,15 +98,6 @@ public static class GOVFORTrainingGuides
     /// <summary>Uses existing stable IDs, while also supporting the equivalent IDs in custom training programmes.</summary>
     public static string[] ForChecklistItem(string qualification, string item) => (qualification, item) switch
     {
-        ("enlisted", "drill") => [Drill, RecruitDrill],
-        ("enlisted", "communications") => [Communications, RecruitCommunications],
-        ("enlisted", "military_regulations") => [Sop, MilitaryCode, Drill, RecruitMilitaryRegulations],
-        ("enlisted", "firearms") => [RecruitFirearms],
-        ("enlisted", "tactics") => [RecruitTactics],
-        ("enlisted", "first_aid") => [RecruitFirstAid],
-        ("enlisted", "topography") => [RecruitTopography],
-        ("enlisted", "engineering_basics") => [RecruitEngineering],
-        ("enlisted", "field_exercise") => [RecruitFieldExercise],
         ("squad_leader", "military_regulations") => [Sop, MilitaryCode], // CMU14
         ("squad_leader", "tactics" or "unit_command") => [Command, SergeantAssessment], // CMU14
         ("sergeant", "drill") => [SergeantCourse, SergeantAssessment, Drill],

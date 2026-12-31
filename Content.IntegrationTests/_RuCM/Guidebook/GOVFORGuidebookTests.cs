@@ -166,7 +166,7 @@ public sealed class GOVFORGuidebookTests : GameTest
             Assert.That(Descendants(dossier).OfType<Button>().Where(b => b.Name.StartsWith("nav-")).Select(b => b.Name),
                 Is.EquivalentTo(new[] { "nav-dossier", "nav-role-access" }));
             var reading = Descendants(dossier).OfType<Button>().Single(b => b.Name ==
-                "qualification-guide-enlisted-drill-" + GOVFORTrainingGuides.Drill); // RuMC edit
+                "qualification-guide-sergeant-drill-" + GOVFORTrainingGuides.Drill); // RuMC edit
             Assert.That(reading.Disabled, Is.False);
             QualificationUiTests.Click(reading);
             Assert.That(guides.Selected?.Id, Is.EqualTo(GOVFORTrainingGuides.Drill)); // RuMC edit

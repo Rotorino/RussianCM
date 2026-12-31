@@ -1,3 +1,15 @@
 cmu-job-prefix-drill-instructor = DI
 ent-CMUChevronRecruit = recruit insignia
     .desc = Universal E0 training insignia for recruits.
+cmu-job-prefix-senior-instructor = SDI
+cmu-job-prefix-chief-instructor = CDI
+cmu-job-description-senior-instructor = Staff Sergeant (E6). Trains instructors and certifies all roles except Commanding Officer.
+cmu-job-description-chief-instructor = Gunnery Sergeant (E7). Leads the training staff and certifies all roles, including Commanding Officer.
+cmu-training-requires-senior = Senior Instructor accreditation or active instructor accreditation with management access
+cmu-training-requires-chief = Active instructor accreditation and management access
+cmu-training-assignment-required = Take this recruit before recording an assessment. If another instructor is assigned, contact them first.
+cmu-training-lobby = In the lobby you can credit assessed skills and certify online players. Practical lessons require an active round.
+ent-CMUInstructorKit = instructor's training case
+    .desc = Holds dummies, cones and magazines loaded with rubber rounds for training on base.
+cmu-training-case-equipment = Dummies and range markers
+cmu-training-case-magazines = Rubber magazines
