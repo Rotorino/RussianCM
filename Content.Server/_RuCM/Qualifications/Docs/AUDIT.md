@@ -81,7 +81,7 @@ These functions were deliberately not patched:
 
 ## Actual roles
 
-`role-matrix.tsv` lists the 93 concrete seed job IDs and their exact source files, including
+`role-matrix.tsv` lists the 94 current seed jobs and their source files, including both new instructor jobs,
 RMC/UPP/CMBCIU/WYPMC variants and `CMUJobGOVFORDroneOperator` (not an invented AU14 ID).
 `AU14JobGOVFORAuxTech` has the actual Logistics Technician spawn-menu label.
 `AU14JobGOVFOROfficerMedical` / `AU14JobGOVFORMilitaryDoctor` cover the existing medical officer/doctor
@@ -97,8 +97,7 @@ are not embedded in JobPrototype or C# role-ID lists.
 
 ## Recruit semantics
 
-No effective Enlisted level means Recruit in the domain and UI. Enforce denies the configured
-combat roles. This addon does not silently replace station job slots, inventory/vending systems,
-or upstream equipment rules. A base-access/unarmed Recruit role or map training area must be
-configured by the server's map/role maintainers if recruits are to spawn on a GOVFOR base.
+The default access policy now opens all five rifleman variants without prior training.
+Recruit is an optional unarmed training job with base access. Specialist roles keep
+their own requirements. The three instructor jobs use a restricted training case.
 E4+ RP supervision remains manual. Recruit tasks and training are restricted to the GOVFOR base by server rules; emergency deployment is forbidden, including by CO order. A GOVFOR carrier counts as the base; a FOB does not. No scripted training game mode is added.

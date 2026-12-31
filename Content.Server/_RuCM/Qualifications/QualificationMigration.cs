@@ -40,9 +40,9 @@ public sealed partial class QualificationService
                 var group = s.MigrationGroups.TryGetValue(groupId, out var jobs) ? s.Roles.Values.Where(r => jobs.Contains(r.JobId) && r.Govfor && !r.Synthetic && !s.CommandingOfficerJobs.Contains(r.JobId)) : fallback;
                 return group.Where(r => !s.CommandingOfficerJobs.Contains(r.JobId)).Select(r => s.TrackerAliases.GetValueOrDefault(r.Tracker, r.Tracker)).Where(t => t.Length > 0).Distinct().Sum(t => canonicalHours.GetValueOrDefault(t));
             }
-            var humanHours = roles.Select(r => s.TrackerAliases.GetValueOrDefault(r.Tracker, r.Tracker)).Where(t => t.Length > 0).Distinct().Sum(t => canonicalHours.GetValueOrDefault(t));
-            if (humanHours > 3) earned.Add("enlisted");
-            if (Hours("sergeant", roles.Where(r => r.MinimumLevel == MilitaryLevel.Sergeant)) >= 5) earned.UnionWith(new[] { "enlisted", "sergeant" });
+            // CMU14: riflemen no longer need a grant or historical playtime.
+            if (Hours("sergeant", roles.Where(r => r.MinimumLevel == MilitaryLevel.Sergeant)) >= 5)
+                earned.Add("sergeant");
             if (Hours("officer", roles.Where(r => r.MinimumLevel == MilitaryLevel.Officer)) >= 10) earned.UnionWith(QualificationRules.Levels);
             foreach (var definition in s.Definitions.Values.Where(d => d.Enabled && !QualificationRules.Levels.Contains(d.Id) && d.Id != "commanding_officer"))
                 if (Hours(definition.Id, roles.Where(r => r.Professional.Contains(definition.Id))) >= 5) earned.Add(definition.Id);

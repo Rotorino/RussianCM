@@ -79,3 +79,69 @@ rmc-donor-cape-13-name = Логотип MC
 rmc-donor-cape-14-name = Феникс
 rmc-donor-cape-15-name = Змея
 rmc-donor-cape-16-name = Плащ RuMC
+
+ent-RMCDonorCapeItem17 = {rmc-donor-cape-17-name}
+    .desc = {rmc-donor-cape-17-description}
+
+rmc-donor-cape-17-description = Плащ с изображением ангела.
+rmc-donor-cape-17-name = Ангел
+
+ent-RMCDonorCapeItem18 = {rmc-donor-cape-18-name}
+    .desc = {rmc-donor-cape-18-description}
+
+rmc-donor-cape-18-description = Плащ с узором из стрел.
+rmc-donor-cape-18-name = Стрелы
+
+ent-RMCDonorCapeItem19 = {rmc-donor-cape-19-name}
+    .desc = {rmc-donor-cape-19-description}
+
+rmc-donor-cape-19-description = Плащ с эмблемой орла.
+rmc-donor-cape-19-name = Орёл
+
+ent-RMCDonorCapeItem20 = {rmc-donor-cape-20-name}
+    .desc = {rmc-donor-cape-20-description}
+
+rmc-donor-cape-20-description = Плащ с эмблемой глаз.
+rmc-donor-cape-20-name = Глаза
+
+ent-RMCDonorCapeItem21 = {rmc-donor-cape-21-name}
+    .desc = {rmc-donor-cape-21-description}
+
+rmc-donor-cape-21-description = Плащ с изображением лисы.
+rmc-donor-cape-21-name = Лиса
+
+ent-RMCDonorCapeItem22 = {rmc-donor-cape-22-name}
+    .desc = {rmc-donor-cape-22-description}
+
+rmc-donor-cape-22-description = Плащ с изображением шлема.
+rmc-donor-cape-22-name = Шлем
+
+ent-RMCDonorCapeItem23 = {rmc-donor-cape-23-name}
+    .desc = {rmc-donor-cape-23-description}
+
+rmc-donor-cape-23-description = Плащ с эмблемой красного черепа.
+rmc-donor-cape-23-name = Красный череп
+
+ent-RMCDonorCapeItem24 = {rmc-donor-cape-24-name}
+    .desc = {rmc-donor-cape-24-description}
+
+rmc-donor-cape-24-description = Плащ с эмблемой ракеты.
+rmc-donor-cape-24-name = Ракета
+
+ent-RMCDonorCapeItem25 = {rmc-donor-cape-25-name}
+    .desc = {rmc-donor-cape-25-description}
+
+rmc-donor-cape-25-description = Плащ с эмблемой Саурона.
+rmc-donor-cape-25-name = Саурон
+
+ent-RMCDonorCapeItem26 = {rmc-donor-cape-26-name}
+    .desc = {rmc-donor-cape-26-description}
+
+rmc-donor-cape-26-description = Плащ с изображением акулы.
+rmc-donor-cape-26-name = Акула
+
+ent-RMCDonorCapeItem27 = {rmc-donor-cape-27-name}
+    .desc = {rmc-donor-cape-27-description}
+
+rmc-donor-cape-27-description = Плащ с черепом викинга.
+rmc-donor-cape-27-name = Череп викинга

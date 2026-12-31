@@ -10,7 +10,8 @@ using Content.Shared._RuCM.Qualifications;
 namespace Content.Server._RuCM.Qualifications;
 
 public sealed record QualificationAuthority(TrainingContext Context, bool Administrator, bool Management,
-    bool CurrentOfficer, bool CurrentCo, bool CurrentParticipant, Guid? VerifiedInitiator = null);
+    bool CurrentOfficer, bool CurrentCo, bool CurrentParticipant, Guid? VerifiedInitiator = null,
+    bool InLobby = false); // CMU14: server-resolved, separate from round authority.
 public sealed record QualificationMutationEvent(string Action, Guid Target, string Qualification, Guid Actor);
 
 /// <summary>All mutations copy-on-write, serialize under a lock, persist atomically, then publish cache.</summary>
@@ -34,13 +35,14 @@ public sealed partial class QualificationService
     public async Task Initialize(QualificationStore seed)
     {
         _seed = seed.Clone();
+        RemoveEnlistedRequirements(_seed); // CMU14
         await _mutations.WaitAsync();
         try
         {
             var loaded = await _repository.Load();
             if (loaded == null)
             {
-                loaded = seed.Clone();
+                loaded = _seed.Clone();
                 loaded.Revision = 1;
                 await _repository.Save(loaded, 0);
             }
@@ -94,19 +96,21 @@ public sealed partial class QualificationService
         finally { _mutations.Release(); }
     }
 
-    public JobEligibility CanTakeJob(Guid player, string job)
+    public JobEligibility CanTakeJob(Guid player, string job, bool administrator = false)
     {
         var cache = Volatile.Read(ref _cache);
         cache.Players.TryGetValue(player, out var state);
         cache.Roles.TryGetValue(job, out var requirement);
         if (requirement == null && QualificationRules.IsDrillInstructor(job))
             requirement = new() { JobId = job, MinimumLevel = MilitaryLevel.Sergeant };
-        return QualificationRules.CanTakeJob(state, requirement, cache.Instructors.GetValueOrDefault(player));
+        return QualificationRules.CanTakeJob(state, requirement, cache.Instructors.GetValueOrDefault(player),
+            administrator || cache.Management.Contains(player));
     }
     // Reapply runtime prototype facts to old persisted stores and every cross-server refresh.
     // This also ignores legacy synthetic participation without rewriting historical audit data.
     private void ApplyPrototypeFacts(QualificationStore store)
     {
+        RemoveEnlistedRequirements(store); // CMU14: a refresh from an older writer must not reinstate the gate.
         foreach (var fact in _seed.Roles.Values)
         {
             if (!store.Roles.TryGetValue(fact.JobId, out var role)) store.Roles[fact.JobId] = role = new()
@@ -126,7 +130,7 @@ public sealed partial class QualificationService
     // CMU14: only management can exercise Chief Instructor authority, including outside a round.
     private InstructorRank? GetInstructorRank(QualificationAuthority actor, QualificationStore store) =>
         QualificationRules.GetInstructorRank(IsManagement(actor, store),
-            actor.CurrentParticipant ? store.Instructors.GetValueOrDefault(actor.Context.Actor) : null);
+            actor.CurrentParticipant || actor.InLobby ? store.Instructors.GetValueOrDefault(actor.Context.Actor) : null);
 
     // CMU14 method: take ownership of an existing history before modifying the unpublished store.
     private static PlayerTrainingState Player(QualificationStore store, Guid target, DateTimeOffset at)
@@ -188,7 +192,7 @@ public sealed partial class QualificationService
                     }
                     break;
                 case QualificationAction.Note:
-                    if (GetInstructorRank(actor, next) == null) // CMU14
+                    if (!manager && !actor.CurrentParticipant || GetInstructorRank(actor, next) == null) // CMU14: no notes from the lobby.
                         throw new QualificationPermissionException();
                     Reason(request.Reason);
                     Player(next, request.Target, context.At);
@@ -239,6 +243,7 @@ public sealed partial class QualificationService
                 case QualificationAction.Suspend:
                     if (!actor.Administrator && !actor.CurrentCo && !actor.CurrentOfficer) throw new QualificationPermissionException();
                     Reason(request.Reason);
+                    if (request.Qualification == QualificationRules.RetiredEnlisted) throw new QualificationValidationException("definition");
                     if (request.Target == context.Actor) throw new QualificationPermissionException();
                     var suspended = Player(next, request.Target, context.At);
                     if (!suspended.Grants.TryGetValue(request.Qualification, out var active) || active.Status != QualificationStatus.Active)
@@ -259,7 +264,7 @@ public sealed partial class QualificationService
                 case QualificationAction.ConfirmSuspension:
                     if (!actor.CurrentOfficer && !actor.CurrentCo) throw new QualificationPermissionException();
                     var pending = next.Suspensions.SingleOrDefault(s => s.Id == request.Suspension);
-                    if (pending == null || pending.Status != "pending" || pending.Initiator.Actor == context.Actor || pending.Target == context.Actor)
+                    if (pending == null || pending.Qualification == QualificationRules.RetiredEnlisted || pending.Status != "pending" || pending.Initiator.Actor == context.Actor || pending.Target == context.Actor)
                         throw new QualificationPermissionException();
                     if (actor.VerifiedInitiator != pending.Initiator.Actor) throw new QualificationPermissionException();
                     // Integration re-resolves initiator's current-round authority before allowing this action.
@@ -369,6 +374,7 @@ public sealed partial class QualificationService
                 var definition = JsonSerializer.Deserialize<QualificationDefinition>(request.Payload) ?? throw new QualificationValidationException("definition");
                 if (definition.Id is null || definition.Name is null || definition.Description is null || definition.Items is null || definition.Items.Any(i => i is null || i.Id is null || i.Name is null || i.Description is null)) throw new QualificationValidationException("definition");
                 Id(definition.Id);
+                if (definition.Id == QualificationRules.RetiredEnlisted) throw new QualificationValidationException("definition");
                 if (definition.Name.Length > 200 || definition.Description.Length > 4000 || definition.Items.Count > 200 || definition.Items.Select(i => i.Id).Distinct().Count() != definition.Items.Count)
                     throw new QualificationValidationException("definition");
                 foreach (var item in definition.Items) { Id(item.Id); if (item.Name.Length > 200 || item.Description.Length > 4000) throw new QualificationValidationException("item"); }
@@ -434,11 +440,9 @@ public sealed partial class QualificationService
         result["restorations"] = s.Audit.Count(a => a.Action == QualificationAction.Restore.ToString());
         result["revocations"] = s.Audit.Count(a => a.Action == QualificationAction.Revoke.ToString());
         result["migration_grants"] = s.Audit.Count(a => a.Action == "MigrationGrant");
-        result["started_training"] = s.Players.Values.Count(p => p.Progress.Count > 0);
-        result["completed_training"] = s.Players.Values.Count(p => p.Grants.Count > 0);
-        var enlisted = s.Players.Values.Where(p => p.Grants.ContainsKey("enlisted") && p.Progress.Count > 0).ToArray();
-        result["average_enlisted_hours"] = enlisted.Length == 0 ? 0 : enlisted.Average(p => Math.Max(0, (p.Grants["enlisted"].Issuer.At - p.FirstTrainingAt).TotalHours));
-        result["average_enlisted_rounds"] = enlisted.Length == 0 ? 0 : enlisted.Average(p => (double) p.Progress.Values.SelectMany(x => x.Values).Select(x => (x.By.Server, x.By.Round)).Distinct().Count());
+        // CMU14: retired grants and checklists are historical, not active training.
+        result["started_training"] = s.Players.Values.Count(p => p.Progress.Keys.Any(id => id != QualificationRules.RetiredEnlisted));
+        result["completed_training"] = s.Players.Values.Count(p => p.Grants.Keys.Any(id => id != QualificationRules.RetiredEnlisted));
         return result;
     }
 }

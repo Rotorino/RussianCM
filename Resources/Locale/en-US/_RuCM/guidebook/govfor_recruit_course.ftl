@@ -1,5 +1,5 @@
 rucm-guide-course-title = GOVFOR Recruit Training Course
-rucm-guide-course-purpose = A practical handbook for recruits completing Enlisted training. It explains existing rules and does not replace SOP, the military code or service regulations. Choose the introduction or a training chapter. Reading alone does not complete training.
+rucm-guide-course-purpose = A handbook for optional practice with an instructor. Pick a topic to work on. Playing Rifleman does not require this course.
 rucm-guide-course-references = Related regulations
 rucm-guide-course-introduction = Introduction
 rucm-guide-course-militaryregulations = General military training

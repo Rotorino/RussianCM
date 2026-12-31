@@ -1,10 +1,7 @@
-# CMU14: while the source downloads, prepare the SDK and any optional audio in a sibling directory.
+# CMU14: prepare the SDK independently of the audio checkout.
 name: Set up public packaging
-description: Install the SDK and prepare optional audio without modifying the game checkout.
+description: Install the SDK without modifying the game checkout.
 inputs:
-  audio-token:
-    description: Read-only token for the optional audio checkout
-    default: ''
   cache-nuget:
     description: Cache dependencies only for clean releases
     default: 'false'
@@ -19,12 +16,3 @@ runs:
           global.json
           Directory.Packages.props
           Directory.Build.targets
-
-    - if: inputs.audio-token != ''
-      uses: actions/checkout@v7
-      with:
-        repository: cmss13-devs/ColonialMarinesAudio
-        token: ${{ inputs.audio-token }}
-        path: publish-audio
-        persist-credentials: false
-        sparse-checkout: Resources/Audio/_CMU14/Private

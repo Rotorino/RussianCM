@@ -56,7 +56,9 @@ public sealed class WorkingJoeRussianVoiceTest
             var system = server.System<WorkingJoeVoiceSystem>();
             Assert.That(system.TryPlayLine((joe, voice), "WorkingJoeHello"), Is.True);
             Assert.That(system.TryPlayLine((joe, voice), "CMUWorkingJoeLeaveTheVent"), Is.True);
+            Assert.That(system.TryPlayLine((joe, voice), "CMUWorkingJoeLeaveTheVent", english: true), Is.False);
             Assert.That(system.TryPlayLine((joe, voice), "DanielAnotherArgument"), Is.False);
+            Assert.That(system.TryPlayLine((joe, voice), "DanielAnotherArgument", english: true), Is.False);
         });
 
         await pair.CleanReturnAsync();

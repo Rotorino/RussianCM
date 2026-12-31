@@ -38,7 +38,7 @@ public sealed partial class MarineAnnounceSystem : SharedMarineAnnounceSystem
     [Dependency] private ARESCoreSystem _core = default!;
     [Dependency] private CMDistressSignalRuleSystem _distressSignal = default!;
     [Dependency] private SharedDropshipSystem _dropship = default!;
-    [Dependency] private GeneralAnnounceSystem _generalAnnounce = default!; // CMU14: the classic GOVFOR/OPFOR card
+    [Dependency] private GeneralAnnounceSystem _generalAnnounce = default!; // CMU14: signed command announcements
     [Dependency] private RadioSystem _radio = default!;
     [Dependency] private SquadSystem _squad = default!;
     [Dependency] private SharedUserInterfaceSystem _ui = default!;
@@ -46,6 +46,7 @@ public sealed partial class MarineAnnounceSystem : SharedMarineAnnounceSystem
     [Dependency] private CMUApolloAnnouncementSystem _apollo = default!; // CMU14
 
     private static readonly EntProtoId<ARESLogTypeComponent> LogCat = "ARESTabAnnouncementLogs";
+    private static readonly EntProtoId<CMUAnnouncementPresetComponent> GovforCommandOverlay = "CMUAnnouncementMarineCommand"; // CMU14
     private static readonly EntProtoId<CMUAnnouncementPresetComponent> OverwatchOverlay = "CMUAnnouncementOverwatch"; // RMC14
 
     public override void Initialize()
@@ -261,7 +262,7 @@ public sealed partial class MarineAnnounceSystem : SharedMarineAnnounceSystem
         _audio.PlayEntity(sound, receiver, receiver, AudioParams.Default.WithVolume(-2f));
     }
 
-    // CMU14: the classic signed announcement card, kept for GOVFOR and OPFOR
+    // CMU14: signed commands and manual LZ designations share the same faction card.
     protected override void AnnounceSignedUi(
         EntityUid sender,
         string message,
@@ -272,10 +273,11 @@ public sealed partial class MarineAnnounceSystem : SharedMarineAnnounceSystem
         bool excludeSurvivors,
         string? faction)
     {
+        var opfor = ResolveAnnouncementFaction(faction) == "opfor";
         var request = new AnnouncementRequest
         {
             Message = message,
-            Preset = ResolveAnnouncementFaction(faction) == "opfor" ? "OpforCommand" : "MarineCommand", // CMU14: OPFOR's card is red
+            Preset = opfor ? "OpforCommand" : "MarineCommand",
             Target = AnnouncementTarget.Marines,
             Speaker = sender,
             ShowSprite = true
@@ -288,7 +290,10 @@ public sealed partial class MarineAnnounceSystem : SharedMarineAnnounceSystem
         if (excludeSurvivors)
             RemoveSurvivors(uiFilter, ResolveAnnouncementFaction(faction));
 
-        _generalAnnounce.AnnounceAdvanced(request, uiFilter);
+        if (opfor)
+            _generalAnnounce.AnnounceAdvanced(request, uiFilter);
+        else
+            _generalAnnounce.AnnounceAdvanced(request, uiFilter, GovforCommandOverlay);
     }
 
     private Filter BuildMarineAnnouncementFilter(string? faction)

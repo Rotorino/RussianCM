@@ -111,6 +111,14 @@ public sealed partial class PostgresQualificationRepository : IRuCMQualification
             command.Parameters.AddWithValue("body", JsonSerializer.Serialize(value));
             await Queue(command);
         }
+        // CMU14: retire definitions in the same transaction as the canonical store.
+        foreach (var id in changes.RemovedDefinitions)
+        {
+            var remove = new NpgsqlBatchCommand(
+                "DELETE FROM rucm_training.record WHERE kind='qualification_definition' AND key=@key");
+            remove.Parameters.AddWithValue("key", id);
+            await Queue(remove);
+        }
         foreach (var (id, definition) in changes.Records.Definitions) await Record("qualification_definition", id, null, definition);
         foreach (var (id, role) in changes.Records.Roles) await Record("role_requirement", id, null, role);
         var progressKeys = new System.Collections.Generic.List<string>();

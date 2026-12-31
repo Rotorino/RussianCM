@@ -13,5 +13,13 @@ public sealed class WorkingJoePlayLineMessage : BoundUserInterfaceMessage
 {
     public string EmoteId;
 
-    public WorkingJoePlayLineMessage(string emoteId) => EmoteId = emoteId;
+    // RuMC edit start: the selected row determines the language, including in favorites.
+    public bool English;
+
+    public WorkingJoePlayLineMessage(string emoteId, bool english = false)
+    {
+        EmoteId = emoteId;
+        English = english;
+    }
+    // RuMC edit end
 }

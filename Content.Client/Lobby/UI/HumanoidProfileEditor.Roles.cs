@@ -552,7 +552,10 @@ public sealed partial class HumanoidProfileEditor
             };
         }
 
-        var rankEntry = BuildRankPreferenceJobEntry(job);
+        // CMU14: the training billet determines its own insignia in Insurgency.
+        var rankEntry = gamemode == GamemodeInsurgency && job.InstructorGrade != null
+            && Content.Shared._RuCM.Qualifications.QualificationRules.IsDrillInstructor(job.ID)
+            ? null : BuildRankPreferenceJobEntry(job);
         var rankButton = new Button
         {
             Text = Loc.GetString("cmu14-rank-preference-button"),
