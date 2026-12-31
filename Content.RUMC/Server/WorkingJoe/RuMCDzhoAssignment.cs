@@ -10,25 +10,34 @@ public static class RuMCDzhoAssignment
     private const string OpforJob = "AU14JobOPFORWorkingJoe";
     private const int Slots = 3;
 
-    public static EntProtoId ResolveBody(PlatoonSpawnRuleSystem rules, string? job, EntProtoId fallback)
+    public static EntProtoId ResolveBody(PlatoonSpawnRuleSystem rules, string? preset, string? job, EntProtoId fallback)
     {
         return job switch
         {
-            GovforJob when IsEligible(rules.SelectedGovforPlatoon?.ID) => "RuMCMobDzhoAutomaton",
-            OpforJob when IsEligible(rules.SelectedOpforPlatoon?.ID) => "RuMCMobDzhoAutomatonOPFOR",
+            GovforJob when IsEligible(preset, rules.SelectedGovforPlatoon?.ID) => "RuMCMobDzhoAutomaton",
+            OpforJob when IsEligible(preset, rules.SelectedOpforPlatoon?.ID) => "RuMCMobDzhoAutomatonOPFOR",
             _ => fallback,
         };
     }
 
-    public static void ApplySlots(Dictionary<ProtoId<JobPrototype>, int>? jobs, string? side, string? platoon)
+    public static void ApplySlots(Dictionary<ProtoId<JobPrototype>, int>? jobs, string? preset, string? side, string? platoon)
     {
-        if (jobs == null || !IsEligible(platoon) || string.IsNullOrEmpty(side))
+        if (jobs == null || !IsEligible(preset, platoon) || string.IsNullOrEmpty(side))
             return;
 
-        ProtoId<JobPrototype> job = side.Equals("opfor", StringComparison.OrdinalIgnoreCase) ? OpforJob : GovforJob;
-        if (jobs.ContainsKey(job))
+        ProtoId<JobPrototype> job;
+        if (side.Equals("opfor", StringComparison.OrdinalIgnoreCase))
+            job = OpforJob;
+        else if (side.Equals("govfor", StringComparison.OrdinalIgnoreCase))
+            job = GovforJob;
+        else
+            return;
+
+        // A disabled slot must stay disabled even after the platoon has been selected.
+        if (jobs.TryGetValue(job, out var current) && current > 0)
             jobs[job] = Slots;
     }
 
-    private static bool IsEligible(string? platoon) => platoon is "BEAR" or "UPP";
+    private static bool IsEligible(string? preset, string? platoon) =>
+        string.Equals(preset, "ForceOnForce", StringComparison.OrdinalIgnoreCase) && platoon is "BEAR" or "UPP";
 }

@@ -5,6 +5,7 @@ using Content.Server.Access.Systems;
 using Content.Server.CMU14.Roles;
 using Content.Server.CMU14.Diagnostics.Performance; // CMU14
 using Content.Server.CMU14.Round;
+using Content.Server.GameTicking; // RuMC edit
 using Content.Server.Humanoid;
 using Content.Server.Jobs;
 using Content.Server.Mind.Commands;
@@ -82,6 +83,7 @@ public sealed partial class StationSpawningSystem : SharedStationSpawningSystem
     [Dependency] private IPrototypeManager _prototypeManager = default!;
     [Dependency] private IComponentFactory _componentFactory = default!;
     [Dependency] private SharedContainerSystem _containers = default!;
+    [Dependency] private GameTicker _gameTicker = default!; // RuMC edit
     [Dependency] private PlatoonSpawnRuleSystem _platoonSpawnRuleSystem = default!;
     [Dependency] private SquadSystem _squadSystem = default!;
     [Dependency] private NpcFactionSystem _npcFaction = default!;
@@ -319,7 +321,8 @@ public sealed partial class StationSpawningSystem : SharedStationSpawningSystem
         {
             DebugTools.Assert(entity is null);
             // RuMC edit Start
-            var jobBody = RuMCDzhoAssignment.ResolveBody(_platoonSpawnRuleSystem, originalJob?.Id, prototype.JobEntity.Value);
+            var preset = _gameTicker.CurrentPreset?.ID ?? _gameTicker.Preset?.ID;
+            var jobBody = RuMCDzhoAssignment.ResolveBody(_platoonSpawnRuleSystem, preset, originalJob?.Id, prototype.JobEntity.Value);
             var jobEntity = Spawn(jobBody, coordinates);
             // RuMC edit End
             _mindSystem.MakeSentient(jobEntity);

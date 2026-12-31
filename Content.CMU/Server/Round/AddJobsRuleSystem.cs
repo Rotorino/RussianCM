@@ -240,8 +240,9 @@ public sealed partial class AddJobsRuleSystem : GameRuleSystem<AddJobsRuleCompon
                 _foxtrotSquad.AddReservedSlots(component.Jobs, side);
         }
 
+        RuMCDzhoAssignment.ApplySlots(component.Jobs, presetId, component.ShipFaction, platoon?.ID); // RuMC edit
+
         // If there are no jobs to add, return early
-        RuMCDzhoAssignment.ApplySlots(component.Jobs, component.ShipFaction, platoon?.ID); // RuMC edit
         if (component.Jobs == null || component.Jobs.Count == 0)
             return;
 
